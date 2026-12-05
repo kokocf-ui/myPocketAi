@@ -1,0 +1,3446 @@
+{
+ "schema": "mypocket-exam-bank/v1",
+ "country": "GB-ENG",
+ "exam": "gcse",
+ "subject": "computing",
+ "language": "en",
+ "title": "GCSE Computer Science (AQA 8525 model)",
+ "status": "review-pending",
+ "source": "https://www.aqa.org.uk/subjects/computer-science-and-it/gcse/computer-science-8525",
+ "official": [
+  {
+   "type": "page",
+   "label": "AQA 8525 specification",
+   "url": "https://www.aqa.org.uk/subjects/computer-science-and-it/gcse/computer-science-8525"
+  },
+  {
+   "type": "page",
+   "label": "AQA past papers and mark schemes",
+   "url": "https://www.aqa.org.uk/find-past-papers-and-mark-schemes"
+  }
+ ],
+ "notice": "Original questions modelled on AQA GCSE Computer Science 8525. Programs are written in Python 3 (AQA also allows C# and VB.NET); all programs and database tables are original practice material, and every program output has been checked by running it. Grades are orientative estimates.",
+ "simulation": {
+  "formulaSheet": false,
+  "office": 0,
+  "papers": [
+   {
+    "id": "paper1",
+    "label": "Paper 1 · Computational thinking and programming · 90 marks",
+    "minutes": 120,
+    "marks": 90,
+    "total": 90,
+    "gradeScale": [
+     [
+      0,
+      "U"
+     ],
+     [
+      8,
+      1
+     ],
+     [
+      17,
+      2
+     ],
+     [
+      25,
+      3
+     ],
+     [
+      33,
+      4
+     ],
+     [
+      41,
+      5
+     ],
+     [
+      49,
+      6
+     ],
+     [
+      57,
+      7
+     ],
+     [
+      64,
+      8
+     ],
+     [
+      71,
+      9
+     ]
+    ],
+    "parts": [
+     {
+      "id": "A1",
+      "label": "Multiple choice and short answers · 14 marks",
+      "take": 14,
+      "points": 1
+     },
+     {
+      "id": "TA",
+      "label": "Program A · trace and analyse · 9 marks",
+      "take": 3,
+      "passage": true,
+      "passages": [
+       "totals",
+       "halving",
+       "strings"
+      ],
+      "passageItems": 3
+     },
+     {
+      "id": "TB",
+      "label": "Program B · trace and analyse · 9 marks",
+      "take": 3,
+      "passage": true,
+      "passages": [
+       "search",
+       "bubble",
+       "validate"
+      ],
+      "passageItems": 3
+     },
+     {
+      "id": "S2",
+      "label": "2-mark questions · 12 marks",
+      "take": 6
+     },
+     {
+      "id": "S3",
+      "label": "3-mark questions · 6 marks",
+      "take": 2
+     },
+     {
+      "id": "W4",
+      "label": "Write code · 4-mark questions · 12 marks",
+      "take": 3
+     },
+     {
+      "id": "W6",
+      "label": "Write code · 6-mark questions · 12 marks",
+      "take": 2
+     },
+     {
+      "id": "W8",
+      "label": "Write code · 8-mark questions · 16 marks",
+      "take": 2
+     }
+    ]
+   },
+   {
+    "id": "paper2",
+    "label": "Paper 2 · Computing concepts · 90 marks",
+    "minutes": 105,
+    "marks": 90,
+    "total": 90,
+    "gradeScale": [
+     [
+      0,
+      "U"
+     ],
+     [
+      8,
+      1
+     ],
+     [
+      17,
+      2
+     ],
+     [
+      25,
+      3
+     ],
+     [
+      33,
+      4
+     ],
+     [
+      41,
+      5
+     ],
+     [
+      49,
+      6
+     ],
+     [
+      57,
+      7
+     ],
+     [
+      64,
+      8
+     ],
+     [
+      71,
+      9
+     ]
+    ],
+    "parts": [
+     {
+      "id": "B1",
+      "label": "Multiple choice and calculations · 18 marks",
+      "take": 18,
+      "points": 1
+     },
+     {
+      "id": "C2",
+      "label": "2-mark questions · 20 marks",
+      "take": 10
+     },
+     {
+      "id": "C3",
+      "label": "3-mark questions · 12 marks",
+      "take": 4
+     },
+     {
+      "id": "C4",
+      "label": "4-mark questions · 12 marks",
+      "take": 3
+     },
+     {
+      "id": "SQ",
+      "label": "Relational databases and SQL · 8 marks",
+      "take": 3,
+      "passage": true,
+      "passages": [
+       "school",
+       "shop"
+      ],
+      "passageItems": 3
+     },
+     {
+      "id": "C6",
+      "label": "6-mark questions · 12 marks",
+      "take": 2
+     },
+     {
+      "id": "C8",
+      "label": "Extended answer · ethical, legal and environmental impacts · 8 marks",
+      "take": 1
+     }
+    ]
+   }
+  ]
+ },
+ "passages": {
+  "totals": {
+   "kind": "training",
+   "code": true,
+   "title": "Program A · Total and largest (Python, original practice code)",
+   "text": "numbers = [7, 3, 9, 2, 8]\ntotal = 0\nlargest = numbers[0]\nfor n in numbers:\n    total = total + n\n    if n > largest:\n        largest = n\nprint(total)\nprint(largest)"
+  },
+  "halving": {
+   "kind": "training",
+   "code": true,
+   "title": "Program A · Halving loop (Python, original practice code)",
+   "text": "count = 0\nx = 50\nwhile x > 1:\n    x = x // 2\n    count = count + 1\nprint(count)"
+  },
+  "strings": {
+   "kind": "training",
+   "code": true,
+   "title": "Program A · Reverse and count (Python, original practice code)",
+   "text": "word = \"BANANA\"\nresult = \"\"\nfor i in range(len(word) - 1, -1, -1):\n    result = result + word[i]\nvowels = 0\nfor ch in word:\n    if ch in \"AEIOU\":\n        vowels = vowels + 1\nprint(result)\nprint(vowels)"
+  },
+  "search": {
+   "kind": "training",
+   "code": true,
+   "title": "Program B · Searching a list (Python, original practice code)",
+   "text": "def find(items, target):\n    for i in range(len(items)):\n        if items[i] == target:\n            return i\n    return -1\n\nnames = [\"Ali\", \"Bea\", \"Cai\", \"Dev\", \"Eve\"]\nprint(find(names, \"Dev\"))\nprint(find(names, \"Zoe\"))"
+  },
+  "bubble": {
+   "kind": "training",
+   "code": true,
+   "title": "Program B · Sorting a list (Python, original practice code)",
+   "text": "data = [5, 1, 4, 2, 8]\nswapped = True\npasses = 0\nwhile swapped:\n    swapped = False\n    for i in range(len(data) - 1):\n        if data[i] > data[i + 1]:\n            data[i], data[i + 1] = data[i + 1], data[i]\n            swapped = True\n    passes = passes + 1\nprint(data)\nprint(passes)"
+  },
+  "validate": {
+   "kind": "training",
+   "code": true,
+   "title": "Program B · Validating input (Python, original practice code)",
+   "text": "age = int(input(\"Enter age: \"))\nwhile age < 11 or age > 18:\n    print(\"Invalid\")\n    age = int(input(\"Enter age: \"))\nprint(\"Accepted\")"
+  },
+  "school": {
+   "kind": "training",
+   "code": true,
+   "title": "Database · School clubs (original practice data)",
+   "text": "Table: Student\nStudentID | FirstName | Surname | YearGroup\nS01       | Amara     | Khan    | 10\nS02       | Ben       | Lewis   | 11\nS03       | Chloe     | Patel   | 10\nS04       | Daniel    | Okafor  | 9\nS05       | Ella      | Wright  | 11\n\nTable: Club\nClubID | ClubName | Day\nC1     | Chess    | Monday\nC2     | Robotics | Wednesday\nC3     | Drama    | Friday\n\nTable: Membership\nStudentID | ClubID\nS01       | C2\nS02       | C1\nS03       | C2\nS03       | C3\nS05       | C2"
+  },
+  "shop": {
+   "kind": "training",
+   "code": true,
+   "title": "Database · Online shop (original practice data)",
+   "text": "Table: Product\nProductID | Name       | Category    | Price | Stock\nP1        | USB cable  | Accessories | 4.99  | 120\nP2        | Headphones | Audio       | 24.50 | 35\nP3        | Keyboard   | Peripherals | 18.00 | 0\nP4        | Speaker    | Audio       | 39.99 | 12\nP5        | Mouse      | Peripherals | 9.50  | 64"
+  }
+ },
+ "chapters": [
+  {
+   "id": "algorithms",
+   "title": "Paper 1 · Fundamentals of algorithms",
+   "lesson": {
+    "summary": "Computational thinking — decomposition and abstraction — and the standard searching and sorting algorithms. You must be able to follow, explain and compare algorithms written as flowcharts, pseudocode or code.",
+    "keyPoints": [
+     "Decomposition breaks a problem into sub-problems; abstraction removes unnecessary detail.",
+     "Linear search checks each item; binary search needs a sorted list and halves it with each comparison.",
+     "Bubble sort swaps adjacent items over repeated passes; merge sort splits then merges — faster but uses more memory.",
+     "Trace tables follow variables step by step to find logic errors."
+    ],
+    "formulas": [
+     "Binary search on n items: at most about log₂ n + 1 checks"
+    ],
+    "example": "For 1,000 items a binary search needs at most 10 checks, because 2¹⁰ = 1,024."
+   }
+  },
+  {
+   "id": "programming",
+   "title": "Paper 1 · Programming (Python)",
+   "lesson": {
+    "summary": "Writing, tracing and correcting programs: data types, sequence, selection, iteration, data structures, subroutines, string handling, files, random numbers and robust programs.",
+    "keyPoints": [
+     "Data types: integer, real, Boolean, character, string; MOD (%) and DIV (//).",
+     "Selection (if/elif/else) and iteration (for = definite, while = indefinite).",
+     "Lists and 2D lists; subroutines with parameters and return values; local variables.",
+     "Robust programs: validation, authentication, testing with normal, boundary and erroneous data."
+    ],
+    "formulas": [
+     "17 % 5 = 2 · 17 // 5 = 3 · 2 ** 5 = 32"
+    ],
+    "example": "Answer code questions in Python, C# or VB.NET — whichever language you studied. Clear logic matters more than perfect syntax."
+   }
+  },
+  {
+   "id": "data",
+   "title": "Paper 2 · Data representation",
+   "lesson": {
+    "summary": "Numbers, text, images and sound are all stored in binary. You convert between number bases, calculate file sizes and explain compression.",
+    "keyPoints": [
+     "Binary, denary and hexadecimal conversions; binary addition; shifts.",
+     "Units: bit, nibble, byte, kB (1,000 bytes), MB, GB, TB.",
+     "Characters: 7-bit ASCII and Unicode; images: pixels, colour depth, resolution.",
+     "Sound: sample rate and resolution; compression: RLE and Huffman coding."
+    ],
+    "formulas": [
+     "Image size (bits) = width × height × colour depth",
+     "Sound size (bits) = sample rate × resolution × seconds"
+    ],
+    "example": "Divide bits by 8 for bytes, then by 1,000 for kilobytes."
+   }
+  },
+  {
+   "id": "systems",
+   "title": "Paper 2 · Computer systems",
+   "lesson": {
+    "summary": "Hardware and software, Boolean logic, programming languages and translators, and how the CPU, memory and storage work together.",
+    "keyPoints": [
+     "Logic gates AND, OR, NOT, XOR; truth tables and Boolean expressions.",
+     "System software (OS, utilities) and application software.",
+     "High- and low-level languages; compilers, interpreters, assemblers.",
+     "CPU: ALU, control unit, clock, cache; the fetch–execute cycle; RAM/ROM; HDD, SSD and optical storage; embedded systems."
+    ],
+    "formulas": [],
+    "example": "Performance depends on clock speed, number of cores and cache size."
+   }
+  },
+  {
+   "id": "networks",
+   "title": "Paper 2 · Computer networks",
+   "lesson": {
+    "summary": "How devices communicate: network types and topologies, wired and wireless connections, protocols and the TCP/IP model.",
+    "keyPoints": [
+     "PAN, LAN, WAN; star and bus topologies.",
+     "Wired versus wireless: speed, reliability, security, cost, mobility.",
+     "Protocols: Ethernet, Wi-Fi, TCP, UDP, IP, HTTP, HTTPS, SMTP, IMAP.",
+     "TCP/IP layers: application, transport, internet, link."
+    ],
+    "formulas": [],
+    "example": "Always apply your answer to the scenario in the question."
+   }
+  },
+  {
+   "id": "security",
+   "title": "Paper 2 · Cyber security",
+   "lesson": {
+    "summary": "Threats to computer systems and the ways of detecting and preventing them.",
+    "keyPoints": [
+     "Social engineering: blagging, phishing, pharming, shouldering.",
+     "Malware: viruses, trojans, spyware; brute-force attacks; SQL injection.",
+     "Weak passwords, unpatched software, misconfigured access.",
+     "Protection: penetration testing, biometrics, strong passwords, CAPTCHA, email confirmation, automatic updates, firewalls, anti-malware."
+    ],
+    "formulas": [],
+    "example": "For each threat, be ready to explain how it works AND how to prevent it."
+   }
+  },
+  {
+   "id": "databases",
+   "title": "Paper 2 · Relational databases and SQL",
+   "lesson": {
+    "summary": "Relational databases store data in linked tables to reduce redundancy and inconsistency. You read and write SQL.",
+    "keyPoints": [
+     "Table, record, field, primary key, foreign key.",
+     "SELECT … FROM … WHERE … ORDER BY …",
+     "INSERT INTO … VALUES …; UPDATE … SET … WHERE …; DELETE FROM … WHERE …",
+     "Querying two tables by matching the foreign key to the primary key."
+    ],
+    "formulas": [
+     "SELECT field(s) FROM table(s) WHERE condition ORDER BY field ASC/DESC"
+    ],
+    "example": "Text values go in quotation marks; numbers do not."
+   }
+  },
+  {
+   "id": "impacts",
+   "title": "Paper 2 · Ethical, legal and environmental impacts",
+   "lesson": {
+    "summary": "Digital technology affects individuals, society and the planet. Extended answers must consider several perspectives and reach a conclusion.",
+    "keyPoints": [
+     "Ethical: privacy, surveillance, bias, job changes, the digital divide.",
+     "Legal: Computer Misuse Act 1990, Data Protection Act 2018 / UK GDPR, Copyright, Designs and Patents Act 1988.",
+     "Environmental: energy use, rare-metal mining, e-waste, but also energy savings from smart technology.",
+     "Cyber security and mobile technology raise privacy issues."
+    ],
+    "formulas": [],
+    "example": "Use a balanced argument with examples, then a clear conclusion."
+   }
+  },
+  {
+   "id": "revision",
+   "title": "Practice papers",
+   "lesson": {
+    "summary": "AQA GCSE Computer Science has two papers of 90 marks each: Paper 1 (2 hours) on algorithms and programming, and Paper 2 (1 hour 45 minutes) on computing concepts. Open answers are self-marked with checklists based on AQA mark schemes.",
+    "keyPoints": [
+     "Aim for about one mark per minute, leaving time for the long programming questions.",
+     "Show your working in calculations.",
+     "Read programs line by line and keep a trace table."
+    ],
+    "formulas": [],
+    "example": "The grade shown is an orientative estimate — real boundaries change every year."
+   }
+  }
+ ],
+ "items": [
+  {
+   "part": "A1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-a1",
+   "type": "single",
+   "chapter": "algorithms",
+   "prompt": "What is decomposition?",
+   "choices": [
+    "testing a program with boundary data",
+    "breaking a problem down into smaller sub-problems",
+    "removing unnecessary detail from a problem",
+    "writing a program in a high-level language"
+   ],
+   "correct": 1,
+   "explanation": "Decomposition makes a big problem manageable; each sub-problem can be solved separately."
+  },
+  {
+   "part": "A1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-a2",
+   "type": "single",
+   "chapter": "algorithms",
+   "prompt": "What is abstraction?",
+   "choices": [
+    "repeating a set of instructions",
+    "converting source code into machine code",
+    "breaking a problem into sub-problems",
+    "removing unnecessary detail to focus on the important parts of a problem"
+   ],
+   "correct": 3,
+   "explanation": "A map of the London Underground is a classic abstraction: it keeps only what travellers need."
+  },
+  {
+   "part": "A1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-a3",
+   "type": "single",
+   "chapter": "algorithms",
+   "prompt": "Which condition must be true before a binary search can be used?",
+   "choices": [
+    "the list must be sorted",
+    "the list must contain numbers only",
+    "the list must contain no more than 100 items",
+    "the list must have an even number of items"
+   ],
+   "correct": 0,
+   "explanation": "Binary search discards half the list after comparing with the middle item, which only works if the list is in order."
+  },
+  {
+   "part": "A1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-a4",
+   "type": "single",
+   "chapter": "algorithms",
+   "prompt": "Which algorithm is generally the most efficient way to search a large sorted list?",
+   "choices": [
+    "bubble sort",
+    "merge sort",
+    "binary search",
+    "linear search"
+   ],
+   "correct": 2,
+   "explanation": "Binary search halves the remaining items with each comparison; sorts do not search."
+  },
+  {
+   "part": "A1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-a5",
+   "type": "single",
+   "chapter": "algorithms",
+   "prompt": "Which sorting algorithm repeatedly splits a list in half and then merges the sorted halves?",
+   "choices": [
+    "bubble sort",
+    "merge sort",
+    "binary search",
+    "linear search"
+   ],
+   "correct": 1,
+   "explanation": "Merge sort is a divide-and-conquer algorithm."
+  },
+  {
+   "part": "A1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-a6",
+   "type": "single",
+   "chapter": "algorithms",
+   "prompt": "In a flowchart, which symbol represents a decision?",
+   "choices": [
+    "a parallelogram",
+    "a diamond",
+    "a rectangle",
+    "a rounded rectangle"
+   ],
+   "correct": 1,
+   "explanation": "Rectangles are processes, parallelograms are input/output and rounded rectangles are start/stop."
+  },
+  {
+   "part": "A1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-a7",
+   "type": "single",
+   "chapter": "algorithms",
+   "prompt": "What does a trace table help a programmer to do?",
+   "choices": [
+    "convert source code into machine code",
+    "follow the values of variables as an algorithm runs, to find logic errors",
+    "store data permanently",
+    "draw a flowchart automatically"
+   ],
+   "correct": 1,
+   "explanation": "Trace tables record each variable after every step."
+  },
+  {
+   "part": "A1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-a8",
+   "type": "single",
+   "chapter": "algorithms",
+   "prompt": "After the first complete pass of a bubble sort into ascending order, which item is guaranteed to be in its correct place?",
+   "choices": [
+    "the middle item",
+    "no item is guaranteed to be in place",
+    "the smallest item, at the start of the list",
+    "the largest item, at the end of the list"
+   ],
+   "correct": 3,
+   "explanation": "The largest value is swapped along until it reaches the end."
+  },
+  {
+   "part": "A1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-p1",
+   "type": "single",
+   "chapter": "programming",
+   "prompt": "Which data type should be used to store the value 3.75?",
+   "choices": [
+    "integer",
+    "character",
+    "real (float)",
+    "Boolean"
+   ],
+   "correct": 2,
+   "explanation": "Numbers with a fractional part are stored as real (float) values."
+  },
+  {
+   "part": "A1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-p2",
+   "type": "single",
+   "chapter": "programming",
+   "prompt": "Which data type is the most suitable for storing whether a light is on or off?",
+   "choices": [
+    "real",
+    "string",
+    "character",
+    "Boolean"
+   ],
+   "correct": 3,
+   "explanation": "A Boolean has exactly two values, True and False."
+  },
+  {
+   "part": "A1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-p3",
+   "type": "numeric",
+   "chapter": "programming",
+   "prompt": "What is the value of 17 MOD 5? (In Python: 17 % 5)",
+   "answer": 2,
+   "explanation": "MOD gives the remainder: 17 = 3 × 5 + 2."
+  },
+  {
+   "part": "A1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-p4",
+   "type": "numeric",
+   "chapter": "programming",
+   "prompt": "What is the value of 17 DIV 5? (In Python: 17 // 5)",
+   "answer": 3,
+   "explanation": "DIV gives the whole-number part of the division: 17 ÷ 5 = 3 remainder 2."
+  },
+  {
+   "part": "A1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-p5",
+   "type": "numeric",
+   "chapter": "programming",
+   "prompt": "What does the Python statement print(len(\"Computer\")) display?",
+   "answer": 8,
+   "explanation": "len returns the number of characters: C-o-m-p-u-t-e-r = 8."
+  },
+  {
+   "part": "A1",
+   "difficulty": 2,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-p6",
+   "type": "single",
+   "chapter": "programming",
+   "prompt": "What does the Python statement print(\"Hello\"[1:4]) display?",
+   "choices": [
+    "Hel",
+    "Hell",
+    "ell",
+    "ello"
+   ],
+   "correct": 2,
+   "explanation": "Indexing starts at 0; the slice [1:4] takes positions 1, 2 and 3."
+  },
+  {
+   "part": "A1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-p7",
+   "type": "single",
+   "chapter": "programming",
+   "prompt": "Which of these is an example of iteration?",
+   "choices": [
+    "a print statement",
+    "a while loop",
+    "an if statement",
+    "an assignment statement"
+   ],
+   "correct": 1,
+   "explanation": "Iteration means repetition; if statements are selection."
+  },
+  {
+   "part": "A1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-p8",
+   "type": "single",
+   "chapter": "programming",
+   "prompt": "What is a local variable?",
+   "choices": [
+    "a variable that can only be used inside the subroutine where it is declared",
+    "a variable stored on a local network",
+    "a variable whose value never changes",
+    "a variable that can be used anywhere in the program"
+   ],
+   "correct": 0,
+   "explanation": "Local variables avoid accidental changes elsewhere in the program."
+  },
+  {
+   "part": "A1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-p9",
+   "type": "single",
+   "chapter": "programming",
+   "prompt": "Which Boolean expression is True when x = 7?",
+   "choices": [
+    "x > 5 and x < 10",
+    "x > 10 or x < 5",
+    "x < 7",
+    "not (x == 7)"
+   ],
+   "correct": 0,
+   "explanation": "7 > 5 is True and 7 < 10 is True, so the AND is True."
+  },
+  {
+   "part": "A1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-p10",
+   "type": "numeric",
+   "chapter": "programming",
+   "prompt": "What is the value of 2 ** 5 in Python?",
+   "answer": 32,
+   "explanation": "** is exponentiation: 2 × 2 × 2 × 2 × 2 = 32."
+  },
+  {
+   "part": "A1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-p11",
+   "type": "single",
+   "chapter": "programming",
+   "prompt": "Which type of error stops a program from being translated because it breaks the rules of the language?",
+   "choices": [
+    "a logic error",
+    "an overflow error",
+    "a rounding error",
+    "a syntax error"
+   ],
+   "correct": 3,
+   "explanation": "Syntax errors, such as a missing bracket, are found by the translator; logic errors give wrong results."
+  },
+  {
+   "part": "A1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-p12",
+   "type": "single",
+   "chapter": "programming",
+   "prompt": "A program accepts whole numbers from 1 to 100. Which of these is boundary test data?",
+   "choices": [
+    "50",
+    "100",
+    "150",
+    "\"fifty\""
+   ],
+   "correct": 1,
+   "explanation": "Boundary data lies at the edge of the valid range; 50 is normal and 150 and \"fifty\" are erroneous."
+  },
+  {
+   "part": "A1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-p13",
+   "type": "numeric",
+   "chapter": "programming",
+   "prompt": "After scores = [4, 9, 2, 7], what does print(scores[2]) display?",
+   "answer": 2,
+   "explanation": "Index 0 is 4, index 1 is 9, index 2 is 2."
+  },
+  {
+   "part": "A1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-p14",
+   "type": "single",
+   "chapter": "programming",
+   "prompt": "What does random.randint(1, 6) return in Python?",
+   "choices": [
+    "a random real number between 1 and 6",
+    "a random whole number from 1 to 6 inclusive",
+    "always either 1 or 6",
+    "a random whole number from 1 to 5"
+   ],
+   "correct": 1,
+   "explanation": "randint includes both end values, so it can simulate a dice roll."
+  },
+  {
+   "part": "A1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-p15",
+   "type": "single",
+   "chapter": "programming",
+   "prompt": "Why are subroutines used in programs?",
+   "choices": [
+    "code can be reused, and programs are easier to test and maintain",
+    "they remove the need for variables",
+    "they make programs use more memory",
+    "programs always run faster"
+   ],
+   "correct": 0,
+   "explanation": "Subroutines also let a team work on different parts of a program."
+  },
+  {
+   "part": "A1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-p16",
+   "type": "single",
+   "chapter": "programming",
+   "prompt": "What is a constant?",
+   "choices": [
+    "a value entered by the user",
+    "a named value that cannot change while the program runs",
+    "a variable declared inside a loop",
+    "a value stored in a file"
+   ],
+   "correct": 1,
+   "explanation": "e.g. VAT_RATE = 0.2; changing it in one place updates the whole program."
+  },
+  {
+   "part": "A1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-p17",
+   "type": "single",
+   "chapter": "programming",
+   "prompt": "Which of these is a two-dimensional data structure?",
+   "choices": [
+    "a single string",
+    "a Boolean variable",
+    "a table of results stored as a list of lists",
+    "an integer variable"
+   ],
+   "correct": 2,
+   "explanation": "A 2D array/list is accessed with two indexes, e.g. board[row][col]."
+  },
+  {
+   "part": "A1",
+   "difficulty": 2,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-p18",
+   "type": "numeric",
+   "chapter": "programming",
+   "prompt": "What is the value of (8 + 4) * 3 - 6 / 2 in Python?",
+   "answer": 33,
+   "explanation": "Brackets first: 12 × 3 = 36; then 6 ÷ 2 = 3; 36 − 3 = 33 (Python shows 33.0)."
+  },
+  {
+   "part": "A1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-p19",
+   "type": "single",
+   "chapter": "programming",
+   "prompt": "What is the purpose of authentication in a program?",
+   "choices": [
+    "to check that a user is who they claim to be, e.g. with a username and password",
+    "to sort data into order",
+    "to translate the code into machine code",
+    "to check that data is in the correct range"
+   ],
+   "correct": 0,
+   "explanation": "Authentication is part of writing robust, secure programs."
+  },
+  {
+   "part": "S2",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-cs-s21",
+   "type": "open",
+   "chapter": "programming",
+   "prompt": "Explain the difference between a variable and a constant.",
+   "barem": [
+    {
+     "text": "A variable's value can change while the program runs",
+     "points": 1
+    },
+    {
+     "text": "A constant's value is fixed once set, e.g. VAT_RATE = 0.2, which makes the code easier to read and update",
+     "points": 1
+    }
+   ],
+   "explanation": "Contrast both, with an example if possible."
+  },
+  {
+   "part": "S2",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-cs-s22",
+   "type": "open",
+   "chapter": "programming",
+   "prompt": "A program should report a pass for marks of 50 or more, but it uses the condition if mark > 50:. Explain the error and how to correct it.",
+   "barem": [
+    {
+     "text": "It is a logic error: a mark of exactly 50 is treated as a fail",
+     "points": 1
+    },
+    {
+     "text": "Correct the condition to if mark >= 50:",
+     "points": 1
+    }
+   ],
+   "explanation": "Boundary values often reveal logic errors."
+  },
+  {
+   "part": "S2",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-cs-s23",
+   "type": "open",
+   "chapter": "programming",
+   "prompt": "Describe the difference between definite and indefinite iteration.",
+   "barem": [
+    {
+     "text": "Definite (count-controlled) iteration repeats a set number of times, e.g. a for loop",
+     "points": 1
+    },
+    {
+     "text": "Indefinite (condition-controlled) iteration repeats until a condition changes, e.g. a while loop",
+     "points": 1
+    }
+   ],
+   "explanation": "Give the loop type for each."
+  },
+  {
+   "part": "S2",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-cs-s24",
+   "type": "open",
+   "chapter": "programming",
+   "prompt": "Give two reasons why programmers use meaningful identifiers and comments.",
+   "barem": [
+    {
+     "text": "They make the code easier to read and understand, by others or later",
+     "points": 1
+    },
+    {
+     "text": "They make the code easier to debug and maintain",
+     "points": 1
+    }
+   ],
+   "explanation": "Think about maintenance."
+  },
+  {
+   "part": "S2",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-cs-s25",
+   "type": "open",
+   "chapter": "algorithms",
+   "prompt": "Explain what an algorithm is and how it differs from a program.",
+   "barem": [
+    {
+     "text": "An algorithm is a sequence of steps that solves a problem",
+     "points": 1
+    },
+    {
+     "text": "A program is an algorithm written in a programming language so that a computer can execute it",
+     "points": 1
+    }
+   ],
+   "explanation": "Algorithms can be written in pseudocode or as flowcharts."
+  },
+  {
+   "part": "S2",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-cs-s26",
+   "type": "open",
+   "chapter": "programming",
+   "prompt": "Explain the purpose of a parameter in a subroutine.",
+   "barem": [
+    {
+     "text": "It passes a value into the subroutine when it is called",
+     "points": 1
+    },
+    {
+     "text": "It lets the same subroutine work with different data, e.g. def area(width, height):",
+     "points": 1
+    }
+   ],
+   "explanation": "Parameters make subroutines reusable."
+  },
+  {
+   "part": "S2",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-cs-s27",
+   "type": "open",
+   "chapter": "algorithms",
+   "prompt": "Describe how a linear search finds an item in a list.",
+   "barem": [
+    {
+     "text": "It checks each item in turn, starting from the first",
+     "points": 1
+    },
+    {
+     "text": "It stops when the item is found, or reports that it is not there after reaching the end of the list",
+     "points": 1
+    }
+   ],
+   "explanation": "Linear search also works on unsorted lists."
+  },
+  {
+   "part": "S2",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-cs-s28",
+   "type": "open",
+   "chapter": "algorithms",
+   "prompt": "Give two differences between merge sort and bubble sort.",
+   "barem": [
+    {
+     "text": "Merge sort is usually much faster for large lists",
+     "points": 1
+    },
+    {
+     "text": "Merge sort needs extra memory for the sub-lists; bubble sort sorts in place and is simpler to code",
+     "points": 1
+    }
+   ],
+   "explanation": "Compare speed and memory."
+  },
+  {
+   "part": "S2",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-cs-s29",
+   "type": "open",
+   "chapter": "programming",
+   "prompt": "Explain why programs use input validation.",
+   "barem": [
+    {
+     "text": "It checks that input is sensible before it is processed, e.g. a range or length check",
+     "points": 1
+    },
+    {
+     "text": "It prevents crashes and incorrect results (garbage in, garbage out)",
+     "points": 1
+    }
+   ],
+   "explanation": "Validation cannot check that data is correct, only that it is reasonable."
+  },
+  {
+   "part": "S3",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-gcse-cs-s31",
+   "type": "open",
+   "chapter": "algorithms",
+   "prompt": "Describe the steps a binary search takes to find 23 in the sorted list [3, 8, 12, 17, 23, 31, 40].",
+   "barem": [
+    {
+     "text": "Compares 23 with the middle item, 17",
+     "points": 1
+    },
+    {
+     "text": "23 is greater, so it discards the lower half and searches [23, 31, 40]",
+     "points": 1
+    },
+    {
+     "text": "Compares 23 with the new middle item, 31; 23 is smaller, so it checks 23 — found",
+     "points": 1
+    }
+   ],
+   "explanation": "Each comparison halves the part of the list still being searched."
+  },
+  {
+   "part": "S3",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-gcse-cs-s32",
+   "type": "open",
+   "chapter": "programming",
+   "prompt": "Explain three ways of making a program robust.",
+   "barem": [
+    {
+     "text": "Input validation, e.g. range, length, type or presence checks",
+     "points": 1
+    },
+    {
+     "text": "Authentication, e.g. usernames and passwords, to restrict access",
+     "points": 1
+    },
+    {
+     "text": "Planning for errors, e.g. exception handling, and testing with normal, boundary and erroneous data",
+     "points": 1
+    }
+   ],
+   "explanation": "Robust programs keep working with unexpected input."
+  },
+  {
+   "part": "S3",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-gcse-cs-s33",
+   "type": "open",
+   "chapter": "algorithms",
+   "prompt": "Explain how merge sort would sort the list [6, 2, 9, 4].",
+   "barem": [
+    {
+     "text": "Splits the list into [6, 2] and [9, 4], then into single items [6] [2] [9] [4]",
+     "points": 1
+    },
+    {
+     "text": "Merges pairs in order: [2, 6] and [4, 9]",
+     "points": 1
+    },
+    {
+     "text": "Merges these into [2, 4, 6, 9]",
+     "points": 1
+    }
+   ],
+   "explanation": "Split until single items, then merge in order."
+  },
+  {
+   "part": "W4",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "gb-gcse-cs-w41",
+   "type": "open",
+   "chapter": "programming",
+   "prompt": "Write a Python program that asks the user to enter a password and displays \"Strong\" if it has at least 8 characters, otherwise \"Weak\".",
+   "barem": [
+    {
+     "text": "Uses input() to get the password",
+     "points": 1
+    },
+    {
+     "text": "Uses len() to find its length",
+     "points": 1
+    },
+    {
+     "text": "Correct condition, >= 8, with if/else",
+     "points": 1
+    },
+    {
+     "text": "Displays the correct message in each case",
+     "points": 1
+    }
+   ],
+   "explanation": "Example: pw = input(\"Password: \") / if len(pw) >= 8: print(\"Strong\") / else: print(\"Weak\")."
+  },
+  {
+   "part": "W4",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "gb-gcse-cs-w42",
+   "type": "open",
+   "chapter": "programming",
+   "prompt": "Write a Python program that uses a for loop to print the 7 times table from 1 × 7 to 12 × 7.",
+   "barem": [
+    {
+     "text": "Uses a for loop",
+     "points": 1
+    },
+    {
+     "text": "Correct range, e.g. range(1, 13)",
+     "points": 1
+    },
+    {
+     "text": "Multiplies the loop variable by 7",
+     "points": 1
+    },
+    {
+     "text": "Prints each result",
+     "points": 1
+    }
+   ],
+   "explanation": "Example: for i in range(1, 13): print(i, \"x 7 =\", i * 7)."
+  },
+  {
+   "part": "W4",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "gb-gcse-cs-w43",
+   "type": "open",
+   "chapter": "programming",
+   "prompt": "Write a Python subroutine called is_even that takes an integer and returns True if it is even and False otherwise.",
+   "barem": [
+    {
+     "text": "Defines the subroutine with one parameter: def is_even(n):",
+     "points": 1
+    },
+    {
+     "text": "Uses n % 2 == 0 to test for even numbers",
+     "points": 1
+    },
+    {
+     "text": "Uses return (not print) to give the result",
+     "points": 1
+    },
+    {
+     "text": "Returns True and False correctly",
+     "points": 1
+    }
+   ],
+   "explanation": "Example: def is_even(n): return n % 2 == 0."
+  },
+  {
+   "part": "W4",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "gb-gcse-cs-w44",
+   "type": "open",
+   "chapter": "programming",
+   "prompt": "Write Python code that asks for 5 numbers, stores them in a list and prints the smallest.",
+   "barem": [
+    {
+     "text": "Creates an empty list and uses a loop that runs 5 times",
+     "points": 1
+    },
+    {
+     "text": "Converts each input to a number and appends it to the list",
+     "points": 1
+    },
+    {
+     "text": "Finds the smallest, e.g. min(list) or a loop with a comparison",
+     "points": 1
+    },
+    {
+     "text": "Prints the smallest value",
+     "points": 1
+    }
+   ],
+   "explanation": "Either min() or your own comparison loop earns the mark."
+  },
+  {
+   "part": "W4",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "gb-gcse-cs-w45",
+   "type": "open",
+   "chapter": "programming",
+   "prompt": "Write a Python program that simulates rolling two dice and displays their total.",
+   "barem": [
+    {
+     "text": "Imports the random module",
+     "points": 1
+    },
+    {
+     "text": "Uses random.randint(1, 6) for the first die",
+     "points": 1
+    },
+    {
+     "text": "Generates a second, separate value for the second die",
+     "points": 1
+    },
+    {
+     "text": "Adds the two values and displays the total",
+     "points": 1
+    }
+   ],
+   "explanation": "Two separate rolls give totals from 2 to 12."
+  },
+  {
+   "part": "W6",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-cs-w61",
+   "type": "open",
+   "chapter": "programming",
+   "prompt": "Write a Python program for a guessing game: the computer picks a random whole number from 1 to 100; the user keeps guessing until correct; after each wrong guess the program displays \"Too high\" or \"Too low\"; at the end it displays the number of guesses.",
+   "barem": [
+    {
+     "text": "Generates a random number from 1 to 100 and reads each guess as an integer",
+     "points": 2
+    },
+    {
+     "text": "Uses a loop that continues until the guess is correct, with correct Too high / Too low messages",
+     "points": 2
+    },
+    {
+     "text": "Counts the guesses correctly and displays the count at the end",
+     "points": 2
+    }
+   ],
+   "explanation": "A while loop is the natural choice, because the number of guesses is not known in advance."
+  },
+  {
+   "part": "W6",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-cs-w62",
+   "type": "open",
+   "chapter": "programming",
+   "prompt": "A file called scores.txt holds one whole number on each line. Write a Python program that reads the file and displays the number of scores, the total and the mean.",
+   "barem": [
+    {
+     "text": "Opens the file for reading and closes it (or uses with open(...))",
+     "points": 2
+    },
+    {
+     "text": "Loops through the lines, converting each to an integer and keeping a count and a total",
+     "points": 2
+    },
+    {
+     "text": "Calculates the mean as total ÷ count and displays all three values",
+     "points": 2
+    }
+   ],
+   "explanation": "Remember to convert each line with int(), because files contain text."
+  },
+  {
+   "part": "W6",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-cs-w63",
+   "type": "open",
+   "chapter": "programming",
+   "prompt": "Write a Python program that checks a username and password against the stored values \"admin\" and \"Secret123\". The user has three attempts; display \"Access granted\" or \"Locked out\".",
+   "barem": [
+    {
+     "text": "Stores the correct username and password and reads both inputs",
+     "points": 2
+    },
+    {
+     "text": "Uses a loop limited to three attempts that stops early when both are correct",
+     "points": 2
+    },
+    {
+     "text": "Displays \"Access granted\" on success and \"Locked out\" after three failures",
+     "points": 2
+    }
+   ],
+   "explanation": "Check both values in a single condition with and."
+  },
+  {
+   "part": "W8",
+   "difficulty": 3,
+   "time": 900,
+   "points": 5,
+   "id": "gb-gcse-cs-w81",
+   "type": "open",
+   "chapter": "programming",
+   "prompt": "A teacher stores marks in a list: marks = [56, 72, 38, 91, 64, 45]. Write a Python program that: (a) displays the mean mark to 1 decimal place; (b) counts how many marks are 50 or more; (c) displays the highest mark and its position in the list; (d) displays a grade for each mark — \"Distinction\" for 80 or more, \"Pass\" for 50 to 79, \"Fail\" otherwise.",
+   "barem": [
+    {
+     "text": "(a) Mean calculated as sum ÷ count and rounded to 1 d.p. (61.0)",
+     "points": 2
+    },
+    {
+     "text": "(b) Correct count of marks >= 50 (4)",
+     "points": 2
+    },
+    {
+     "text": "(c) Highest mark (91) and its position (index 3, or 4th) found and displayed",
+     "points": 2
+    },
+    {
+     "text": "(d) Loop with if/elif/else giving the correct grade for every mark",
+     "points": 2
+    }
+   ],
+   "explanation": "Plan each part separately; reuse one loop where you can."
+  },
+  {
+   "part": "W8",
+   "difficulty": 3,
+   "time": 900,
+   "points": 5,
+   "id": "gb-gcse-cs-w82",
+   "type": "open",
+   "chapter": "programming",
+   "prompt": "Write a Python program for a cinema ticket system. Child tickets (under 16) cost £6, senior tickets (65 and over) cost £7 and adult tickets cost £10. The user enters the age of each person until they enter 0; the program then displays the number of tickets and the total cost. Ages below 0 or above 120 must be rejected.",
+   "barem": [
+    {
+     "text": "Loop that reads ages until 0 is entered",
+     "points": 2
+    },
+    {
+     "text": "Validation that rejects ages below 0 or above 120 without counting them",
+     "points": 2
+    },
+    {
+     "text": "Correct prices using if/elif/else with the right boundaries (under 16, 65 and over)",
+     "points": 2
+    },
+    {
+     "text": "Running totals for tickets and cost, displayed at the end",
+     "points": 2
+    }
+   ],
+   "explanation": "Check the boundaries 16 and 65 carefully."
+  },
+  {
+   "part": "W8",
+   "difficulty": 3,
+   "time": 900,
+   "points": 5,
+   "id": "gb-gcse-cs-w83",
+   "type": "open",
+   "chapter": "programming",
+   "prompt": "Write a Python program that stores a noughts-and-crosses board as a 3 × 3 two-dimensional list (all squares \"-\" at the start), lets two players take turns to enter a row and column, rejects squares that are already taken, and displays the board after each move. You do not need to check for a winner.",
+   "barem": [
+    {
+     "text": "Creates the 3 × 3 2D list correctly",
+     "points": 2
+    },
+    {
+     "text": "Alternates between players X and O",
+     "points": 2
+    },
+    {
+     "text": "Reads row and column and rejects squares that are already taken (or out of range)",
+     "points": 2
+    },
+    {
+     "text": "Updates the board and displays it row by row after each move",
+     "points": 2
+    }
+   ],
+   "explanation": "Access a square with board[row][col]."
+  },
+  {
+   "part": "TA",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "gb-gcse-cs-ta1a",
+   "type": "numeric",
+   "chapter": "programming",
+   "prompt": "Study Program A. What is the FIRST value the program prints?",
+   "answer": 29,
+   "explanation": "total adds every number: 7 + 3 + 9 + 2 + 8 = 29.",
+   "passage": "totals"
+  },
+  {
+   "part": "TA",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-gcse-cs-ta1b",
+   "type": "open",
+   "chapter": "programming",
+   "prompt": "Study Program A. State the purpose of the variable largest and explain how the program finds its final value.",
+   "barem": [
+    {
+     "text": "largest stores the biggest number found so far",
+     "points": 1
+    },
+    {
+     "text": "It starts as the first item, numbers[0] (7)",
+     "points": 1
+    },
+    {
+     "text": "Each number is compared with largest and replaces it if it is bigger, so it ends as 9",
+     "points": 1
+    }
+   ],
+   "explanation": "This is the standard ‘find the maximum’ pattern.",
+   "passage": "totals"
+  },
+  {
+   "part": "TA",
+   "difficulty": 3,
+   "time": 360,
+   "points": 5,
+   "id": "gb-gcse-cs-ta1c",
+   "type": "open",
+   "chapter": "programming",
+   "prompt": "Study Program A. Describe how the program could be changed to also print the mean of the numbers to 1 decimal place. Write the extra Python code.",
+   "barem": [
+    {
+     "text": "Divides total by the number of items, e.g. total / len(numbers)",
+     "points": 2
+    },
+    {
+     "text": "Rounds to 1 decimal place with round(…, 1) and prints it after the loop (5.8)",
+     "points": 2
+    }
+   ],
+   "explanation": "The mean is 29 ÷ 5 = 5.8.",
+   "passage": "totals"
+  },
+  {
+   "part": "TA",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "gb-gcse-cs-ta2a",
+   "type": "numeric",
+   "chapter": "programming",
+   "prompt": "Study Program A. What does the program print?",
+   "answer": 5,
+   "explanation": "x takes the values 25, 12, 6, 3, 1, so the loop runs 5 times.",
+   "passage": "halving"
+  },
+  {
+   "part": "TA",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-gcse-cs-ta2b",
+   "type": "open",
+   "chapter": "programming",
+   "prompt": "Study Program A. Complete a trace of the program: give the values of x and count after each pass of the loop, and explain why the loop stops.",
+   "barem": [
+    {
+     "text": "x takes the values 25, 12, 6, 3, 1",
+     "points": 1
+    },
+    {
+     "text": "count takes the values 1, 2, 3, 4, 5",
+     "points": 1
+    },
+    {
+     "text": "The loop stops when x is 1, because the condition x > 1 is then False",
+     "points": 1
+    }
+   ],
+   "explanation": "Work through the loop one pass at a time.",
+   "passage": "halving"
+  },
+  {
+   "part": "TA",
+   "difficulty": 3,
+   "time": 360,
+   "points": 5,
+   "id": "gb-gcse-cs-ta2c",
+   "type": "open",
+   "chapter": "programming",
+   "prompt": "Study Program A. Explain the difference between // and / in Python, and what the program would print if x = x // 2 were replaced by x = x / 2.",
+   "barem": [
+    {
+     "text": "// is integer (floor) division; / is real division and gives a float",
+     "points": 2
+    },
+    {
+     "text": "x would be 25, 12.5, 6.25, 3.125, 1.5625, 0.78125, so the loop runs 6 times and prints 6",
+     "points": 2
+    }
+   ],
+   "explanation": "With real division x passes 1 without ever equalling it.",
+   "passage": "halving"
+  },
+  {
+   "part": "TA",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "gb-gcse-cs-ta3a",
+   "type": "numeric",
+   "chapter": "programming",
+   "prompt": "Study Program A. What is the SECOND value the program prints?",
+   "answer": 3,
+   "explanation": "BANANA contains three vowels: A, A, A.",
+   "passage": "strings"
+  },
+  {
+   "part": "TA",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-gcse-cs-ta3b",
+   "type": "open",
+   "chapter": "programming",
+   "prompt": "Study Program A. What is the first line printed? Explain how the first loop produces it.",
+   "barem": [
+    {
+     "text": "It prints ANANAB",
+     "points": 1
+    },
+    {
+     "text": "range(len(word) - 1, -1, -1) counts down the indexes from 5 to 0",
+     "points": 1
+    },
+    {
+     "text": "Each character is added to the end of result, so the word is built in reverse",
+     "points": 1
+    }
+   ],
+   "explanation": "Trace the index i and the string result.",
+   "passage": "strings"
+  },
+  {
+   "part": "TA",
+   "difficulty": 3,
+   "time": 360,
+   "points": 5,
+   "id": "gb-gcse-cs-ta3c",
+   "type": "open",
+   "chapter": "programming",
+   "prompt": "Study Program A. Explain how the vowel-counting code could be rewritten as a subroutine, and write the Python code.",
+   "barem": [
+    {
+     "text": "Defines a subroutine with a parameter, e.g. def count_vowels(text):, containing the loop",
+     "points": 2
+    },
+    {
+     "text": "Returns the count with return and calls it, e.g. print(count_vowels(word))",
+     "points": 2
+    }
+   ],
+   "explanation": "A function with a parameter can be reused for any word.",
+   "passage": "strings"
+  },
+  {
+   "part": "TB",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "gb-gcse-cs-tb1a",
+   "type": "numeric",
+   "chapter": "algorithms",
+   "prompt": "Study Program B. What is the FIRST value the program prints?",
+   "answer": 3,
+   "explanation": "\"Dev\" is at index 3 (Ali 0, Bea 1, Cai 2, Dev 3).",
+   "passage": "search"
+  },
+  {
+   "part": "TB",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-gcse-cs-tb1b",
+   "type": "open",
+   "chapter": "algorithms",
+   "prompt": "Study Program B. Name the search algorithm used, explain how it works, and explain why the second print statement displays -1.",
+   "barem": [
+    {
+     "text": "It is a linear search",
+     "points": 1
+    },
+    {
+     "text": "It checks each item in turn from index 0, returning the index as soon as the item matches",
+     "points": 1
+    },
+    {
+     "text": "\"Zoe\" is not in the list, so the loop ends and the function returns -1",
+     "points": 1
+    }
+   ],
+   "explanation": "-1 is used because it can never be a valid index.",
+   "passage": "search"
+  },
+  {
+   "part": "TB",
+   "difficulty": 3,
+   "time": 360,
+   "points": 5,
+   "id": "gb-gcse-cs-tb1c",
+   "type": "open",
+   "chapter": "algorithms",
+   "prompt": "Study Program B. The list is sorted. Explain why a binary search would be more efficient for a large sorted list, and state the maximum number of items a binary search would need to check in a list of 1,000 items.",
+   "barem": [
+    {
+     "text": "Binary search compares with the middle item and discards half of the list each time",
+     "points": 2
+    },
+    {
+     "text": "At most 10 items need checking for 1,000 items (2¹⁰ = 1,024), compared with up to 1,000 for a linear search",
+     "points": 2
+    }
+   ],
+   "explanation": "Each comparison halves the remaining list.",
+   "passage": "search"
+  },
+  {
+   "part": "TB",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "gb-gcse-cs-tb2a",
+   "type": "numeric",
+   "chapter": "algorithms",
+   "prompt": "Study Program B. What is the SECOND value the program prints?",
+   "answer": 3,
+   "explanation": "Pass 1 gives [1, 4, 2, 5, 8], pass 2 gives [1, 2, 4, 5, 8], pass 3 makes no swaps and ends the loop.",
+   "passage": "bubble"
+  },
+  {
+   "part": "TB",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-gcse-cs-tb2b",
+   "type": "open",
+   "chapter": "algorithms",
+   "prompt": "Study Program B. Give the contents of data after the first pass of the while loop, and explain what the variable swapped is used for.",
+   "barem": [
+    {
+     "text": "[1, 4, 2, 5, 8]",
+     "points": 1
+    },
+    {
+     "text": "swapped records whether any swap happened during a pass",
+     "points": 1
+    },
+    {
+     "text": "When a whole pass makes no swaps the list is sorted, so the loop stops",
+     "points": 1
+    }
+   ],
+   "explanation": "Follow the comparisons one pair at a time.",
+   "passage": "bubble"
+  },
+  {
+   "part": "TB",
+   "difficulty": 3,
+   "time": 360,
+   "points": 5,
+   "id": "gb-gcse-cs-tb2c",
+   "type": "open",
+   "chapter": "algorithms",
+   "prompt": "Study Program B. Compare bubble sort with merge sort for sorting a list of one million items.",
+   "barem": [
+    {
+     "text": "Merge sort is much faster for large lists; bubble sort compares and swaps adjacent items over many passes",
+     "points": 2
+    },
+    {
+     "text": "Bubble sort is simpler and needs no extra memory; merge sort needs extra memory for the sub-lists",
+     "points": 2
+    }
+   ],
+   "explanation": "Efficiency matters most for large data sets.",
+   "passage": "bubble"
+  },
+  {
+   "part": "TB",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "gb-gcse-cs-tb3a",
+   "type": "numeric",
+   "chapter": "programming",
+   "prompt": "Study Program B. The user enters 9, then 25, then 16. How many times is \"Invalid\" displayed?",
+   "answer": 2,
+   "explanation": "9 and 25 are outside 11–18; 16 is accepted.",
+   "passage": "validate"
+  },
+  {
+   "part": "TB",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-gcse-cs-tb3b",
+   "type": "open",
+   "chapter": "programming",
+   "prompt": "Study Program B. Give one example each of normal, boundary and erroneous test data for this program, and say what should happen.",
+   "barem": [
+    {
+     "text": "Normal, e.g. 14 — accepted",
+     "points": 1
+    },
+    {
+     "text": "Boundary, e.g. 11 or 18 — accepted (10 or 19 rejected)",
+     "points": 1
+    },
+    {
+     "text": "Erroneous, e.g. \"twelve\" — should be rejected, but this program crashes",
+     "points": 1
+    }
+   ],
+   "explanation": "Test all three types of data.",
+   "passage": "validate"
+  },
+  {
+   "part": "TB",
+   "difficulty": 3,
+   "time": 360,
+   "points": 5,
+   "id": "gb-gcse-cs-tb3c",
+   "type": "open",
+   "chapter": "programming",
+   "prompt": "Study Program B. Identify the type of validation used and explain one weakness of the program, with a way to fix it.",
+   "barem": [
+    {
+     "text": "It is a range check (age must be from 11 to 18)",
+     "points": 2
+    },
+    {
+     "text": "int() crashes if the user types text; fix it with exception handling (try/except) or by checking isdigit() before converting",
+     "points": 2
+    }
+   ],
+   "explanation": "Robust programs handle unexpected input without crashing.",
+   "passage": "validate"
+  },
+  {
+   "part": "B1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-d1",
+   "type": "numeric",
+   "chapter": "data",
+   "prompt": "Convert the binary number 10110101 to denary.",
+   "answer": 181,
+   "explanation": "128 + 32 + 16 + 4 + 1 = 181."
+  },
+  {
+   "part": "B1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-d2",
+   "type": "single",
+   "chapter": "data",
+   "prompt": "What is the denary number 77 as an 8-bit binary number?",
+   "choices": [
+    "01001011",
+    "01001110",
+    "01001101",
+    "01010101"
+   ],
+   "correct": 2,
+   "explanation": "77 = 64 + 8 + 4 + 1."
+  },
+  {
+   "part": "B1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-d3",
+   "type": "single",
+   "chapter": "data",
+   "prompt": "What is the binary number 1110 0110 in hexadecimal?",
+   "choices": [
+    "E5",
+    "D6",
+    "E6",
+    "F6"
+   ],
+   "correct": 2,
+   "explanation": "1110 = 14 = E and 0110 = 6."
+  },
+  {
+   "part": "B1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-d4",
+   "type": "numeric",
+   "chapter": "data",
+   "prompt": "Convert the hexadecimal number 3F to denary.",
+   "answer": 63,
+   "explanation": "3 × 16 + 15 = 63."
+  },
+  {
+   "part": "B1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-d5",
+   "type": "numeric",
+   "chapter": "data",
+   "prompt": "How many different values can be represented with 6 bits?",
+   "answer": 64,
+   "explanation": "2⁶ = 64 values (0 to 63)."
+  },
+  {
+   "part": "B1",
+   "difficulty": 2,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-d6",
+   "type": "single",
+   "chapter": "data",
+   "prompt": "What is the result of the binary addition 0110 1101 + 0011 0110?",
+   "choices": [
+    "1110 0011",
+    "1001 0011",
+    "1010 0111",
+    "1010 0011"
+   ],
+   "correct": 3,
+   "explanation": "109 + 54 = 163 = 1010 0011."
+  },
+  {
+   "part": "B1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-d7",
+   "type": "single",
+   "chapter": "data",
+   "prompt": "What is the effect of a logical shift left by 2 places on an unsigned binary number, if no bits are lost?",
+   "choices": [
+    "it multiplies the number by 2",
+    "it adds 2 to the number",
+    "it multiplies the number by 4",
+    "it divides the number by 4"
+   ],
+   "correct": 2,
+   "explanation": "Each place shifted left doubles the value: 2 × 2 = 4."
+  },
+  {
+   "part": "B1",
+   "difficulty": 2,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-d8",
+   "type": "numeric",
+   "chapter": "data",
+   "prompt": "An image is 800 pixels wide and 600 pixels high, with a colour depth of 8 bits. Calculate its file size in kilobytes (1 kB = 1,000 bytes).",
+   "answer": 480,
+   "explanation": "800 × 600 × 8 bits = 3,840,000 bits = 480,000 bytes = 480 kB.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B1",
+   "difficulty": 2,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-d9",
+   "type": "numeric",
+   "chapter": "data",
+   "prompt": "A mono sound is sampled at 44,100 Hz with a sample resolution of 16 bits for 10 seconds. Calculate its file size in bytes.",
+   "answer": 882000,
+   "explanation": "44,100 × 16 × 10 = 7,056,000 bits ÷ 8 = 882,000 bytes.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-d10",
+   "type": "single",
+   "chapter": "data",
+   "prompt": "How many bits does standard ASCII use to represent each character?",
+   "choices": [
+    "32",
+    "8",
+    "7",
+    "16"
+   ],
+   "correct": 2,
+   "explanation": "7-bit ASCII represents 128 characters."
+  },
+  {
+   "part": "B1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-d11",
+   "type": "single",
+   "chapter": "data",
+   "prompt": "Why does Unicode use more bits per character than ASCII?",
+   "choices": [
+    "to make text files smaller",
+    "to store colour information",
+    "to speed up the processor",
+    "to represent the characters of many more languages, and symbols"
+   ],
+   "correct": 3,
+   "explanation": "Unicode includes ASCII's characters as its first 128 codes."
+  },
+  {
+   "part": "B1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-d12",
+   "type": "single",
+   "chapter": "data",
+   "prompt": "Which compression method stores repeated data as a count and a value, e.g. AAAABB → 4A 2B?",
+   "choices": [
+    "lossy compression",
+    "Huffman coding",
+    "run-length encoding (RLE)",
+    "hexadecimal encoding"
+   ],
+   "correct": 2,
+   "explanation": "RLE is lossless and works best on data with long runs."
+  },
+  {
+   "part": "B1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-d13",
+   "type": "numeric",
+   "chapter": "data",
+   "prompt": "How many bits are in 3 kilobytes? (1 kB = 1,000 bytes)",
+   "answer": 24000,
+   "explanation": "3 × 1,000 bytes × 8 bits = 24,000 bits.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-d14",
+   "type": "numeric",
+   "chapter": "data",
+   "prompt": "In a Huffman tree the character E has the code 10, and E appears 12 times in a text. How many bits are needed to store all the Es?",
+   "answer": 24,
+   "explanation": "Each E uses 2 bits: 12 × 2 = 24."
+  },
+  {
+   "part": "B1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-y1",
+   "type": "single",
+   "chapter": "systems",
+   "prompt": "Which logic gate outputs 1 only when both inputs are 1?",
+   "choices": [
+    "XOR",
+    "AND",
+    "OR",
+    "NOT"
+   ],
+   "correct": 1,
+   "explanation": "AND: 1 AND 1 = 1; every other combination gives 0."
+  },
+  {
+   "part": "B1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-y2",
+   "type": "single",
+   "chapter": "systems",
+   "prompt": "Which logic gate outputs 1 when exactly one of its two inputs is 1?",
+   "choices": [
+    "NOT",
+    "XOR",
+    "OR",
+    "AND"
+   ],
+   "correct": 1,
+   "explanation": "XOR (exclusive OR) is 0 when both inputs are the same."
+  },
+  {
+   "part": "B1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-y3",
+   "type": "single",
+   "chapter": "systems",
+   "prompt": "What is the output of Q = NOT (A OR B) when A = 0 and B = 0?",
+   "choices": [
+    "Q = A",
+    "Q = B",
+    "Q = 0",
+    "Q = 1"
+   ],
+   "correct": 3,
+   "explanation": "0 OR 0 = 0, and NOT 0 = 1."
+  },
+  {
+   "part": "B1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-y4",
+   "type": "single",
+   "chapter": "systems",
+   "prompt": "Which component of the CPU carries out arithmetic and logical operations?",
+   "choices": [
+    "the arithmetic logic unit (ALU)",
+    "the clock",
+    "the control unit",
+    "the cache"
+   ],
+   "correct": 0,
+   "explanation": "The control unit decodes instructions and coordinates the other parts."
+  },
+  {
+   "part": "B1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-y5",
+   "type": "single",
+   "chapter": "systems",
+   "prompt": "Which type of memory is volatile?",
+   "choices": [
+    "a hard disk drive",
+    "RAM",
+    "ROM",
+    "flash storage"
+   ],
+   "correct": 1,
+   "explanation": "RAM loses its contents when the power is turned off."
+  },
+  {
+   "part": "B1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-y6",
+   "type": "single",
+   "chapter": "systems",
+   "prompt": "Which type of secondary storage has no moving parts and uses flash memory?",
+   "choices": [
+    "a hard disk drive (HDD)",
+    "magnetic tape",
+    "a solid-state drive (SSD)",
+    "a Blu-ray disc"
+   ],
+   "correct": 2,
+   "explanation": "SSDs are fast, robust and silent."
+  },
+  {
+   "part": "B1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-y7",
+   "type": "single",
+   "chapter": "systems",
+   "prompt": "Which translator converts a whole high-level program into machine code before it is run?",
+   "choices": [
+    "an assembler",
+    "an interpreter",
+    "a compiler",
+    "a text editor"
+   ],
+   "correct": 2,
+   "explanation": "An interpreter translates and runs one statement at a time; an assembler translates assembly language."
+  },
+  {
+   "part": "B1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-y8",
+   "type": "single",
+   "chapter": "systems",
+   "prompt": "Which of these is a function of an operating system?",
+   "choices": [
+    "creating spreadsheets",
+    "designing web pages",
+    "managing memory and processes",
+    "editing photographs"
+   ],
+   "correct": 2,
+   "explanation": "The OS also manages files, peripherals, users and security."
+  },
+  {
+   "part": "B1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-y9",
+   "type": "single",
+   "chapter": "systems",
+   "prompt": "Which change would usually improve CPU performance?",
+   "choices": [
+    "more processor cores",
+    "a lower clock speed",
+    "less cache memory",
+    "fewer instructions processed per second"
+   ],
+   "correct": 0,
+   "explanation": "More cores, a higher clock speed and more cache usually improve performance."
+  },
+  {
+   "part": "B1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-y10",
+   "type": "single",
+   "chapter": "systems",
+   "prompt": "What is an embedded system?",
+   "choices": [
+    "a computer built into a larger device to do one dedicated job, e.g. in a washing machine",
+    "software installed from the internet",
+    "a computer used by many people at once",
+    "a server in a data centre"
+   ],
+   "correct": 0,
+   "explanation": "Embedded systems are usually small, cheap and reliable."
+  },
+  {
+   "part": "B1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-y11",
+   "type": "single",
+   "chapter": "systems",
+   "prompt": "Which of these is utility software?",
+   "choices": [
+    "a spreadsheet",
+    "a video game",
+    "a word processor",
+    "a backup program"
+   ],
+   "correct": 3,
+   "explanation": "Utilities help maintain the computer: backup, encryption, defragmentation, compression."
+  },
+  {
+   "part": "B1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-y12",
+   "type": "single",
+   "chapter": "systems",
+   "prompt": "Why is cache memory used?",
+   "choices": [
+    "it connects the computer to a network",
+    "it stores files permanently when the computer is off",
+    "it holds frequently used data and instructions close to the CPU for faster access",
+    "it holds the start-up program"
+   ],
+   "correct": 2,
+   "explanation": "Cache is faster but much smaller than RAM."
+  },
+  {
+   "part": "B1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-n1",
+   "type": "single",
+   "chapter": "networks",
+   "prompt": "What does LAN stand for?",
+   "choices": [
+    "local area network",
+    "linked application node",
+    "large access network",
+    "line address number"
+   ],
+   "correct": 0,
+   "explanation": "A LAN covers a small area, such as a school or home."
+  },
+  {
+   "part": "B1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-n2",
+   "type": "single",
+   "chapter": "networks",
+   "prompt": "Which network topology connects every device to a central switch?",
+   "choices": [
+    "bus",
+    "star",
+    "ring",
+    "mesh"
+   ],
+   "correct": 1,
+   "explanation": "In a bus topology all devices share one backbone cable."
+  },
+  {
+   "part": "B1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-n3",
+   "type": "single",
+   "chapter": "networks",
+   "prompt": "Which protocol is used to send email from a client to a mail server?",
+   "choices": [
+    "SMTP",
+    "HTTP",
+    "IMAP",
+    "FTP"
+   ],
+   "correct": 0,
+   "explanation": "SMTP sends email; IMAP retrieves it from the server."
+  },
+  {
+   "part": "B1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-n4",
+   "type": "single",
+   "chapter": "networks",
+   "prompt": "Which protocol is used to transfer web pages securely?",
+   "choices": [
+    "SMTP",
+    "HTTPS",
+    "FTP",
+    "HTTP"
+   ],
+   "correct": 1,
+   "explanation": "HTTPS encrypts data between the browser and the server."
+  },
+  {
+   "part": "B1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-n5",
+   "type": "single",
+   "chapter": "networks",
+   "prompt": "In the TCP/IP model, which layer does HTTP belong to?",
+   "choices": [
+    "the internet layer",
+    "the application layer",
+    "the link layer",
+    "the transport layer"
+   ],
+   "correct": 1,
+   "explanation": "TCP and UDP work at the transport layer, IP at the internet layer."
+  },
+  {
+   "part": "B1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-n6",
+   "type": "single",
+   "chapter": "networks",
+   "prompt": "Which of these is an advantage of a wired network over a wireless one?",
+   "choices": [
+    "a faster and more reliable connection",
+    "no cables are needed",
+    "it is cheaper to install in old buildings",
+    "users can move around freely"
+   ],
+   "correct": 0,
+   "explanation": "Wireless networks are more flexible but can be slower and less secure."
+  },
+  {
+   "part": "B1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-n7",
+   "type": "single",
+   "chapter": "networks",
+   "prompt": "Which type of network covers a large geographical area, such as the internet?",
+   "choices": [
+    "PAN",
+    "WAN",
+    "LAN",
+    "WLAN"
+   ],
+   "correct": 1,
+   "explanation": "A wide area network connects LANs over long distances."
+  },
+  {
+   "part": "B1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-c1",
+   "type": "single",
+   "chapter": "security",
+   "prompt": "What is phishing?",
+   "choices": [
+    "secretly recording keystrokes",
+    "flooding a server with traffic",
+    "trying every possible password",
+    "emails or messages that trick people into revealing personal information"
+   ],
+   "correct": 3,
+   "explanation": "Phishing is a form of social engineering."
+  },
+  {
+   "part": "B1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-c2",
+   "type": "single",
+   "chapter": "security",
+   "prompt": "Which attack tries every possible password combination?",
+   "choices": [
+    "pharming",
+    "a brute-force attack",
+    "shouldering",
+    "phishing"
+   ],
+   "correct": 1,
+   "explanation": "Long passwords and limits on login attempts defend against brute force."
+  },
+  {
+   "part": "B1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-c3",
+   "type": "single",
+   "chapter": "security",
+   "prompt": "What does a firewall do?",
+   "choices": [
+    "backs up data to the cloud",
+    "removes viruses from infected files",
+    "monitors and filters network traffic according to a set of rules",
+    "encrypts the hard drive"
+   ],
+   "correct": 2,
+   "explanation": "A firewall blocks unauthorised access to or from a network."
+  },
+  {
+   "part": "B1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-c4",
+   "type": "single",
+   "chapter": "security",
+   "prompt": "What is blagging?",
+   "choices": [
+    "inventing a scenario to persuade someone to give information or perform an action",
+    "redirecting users to a fake website",
+    "looking over someone's shoulder to see their PIN",
+    "sending fake emails to thousands of people"
+   ],
+   "correct": 0,
+   "explanation": "The other options describe shouldering, phishing and pharming."
+  },
+  {
+   "part": "B1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-c5",
+   "type": "single",
+   "chapter": "security",
+   "prompt": "Which is a way of preventing SQL injection?",
+   "choices": [
+    "using a faster processor",
+    "installing more RAM",
+    "using a star topology",
+    "validating input and using parameterised queries"
+   ],
+   "correct": 3,
+   "explanation": "SQL injection enters database commands into input boxes."
+  },
+  {
+   "part": "B1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-c6",
+   "type": "single",
+   "chapter": "security",
+   "prompt": "What is penetration testing?",
+   "choices": [
+    "authorised attempts to attack a system in order to find its weaknesses",
+    "training staff to spot phishing",
+    "encrypting data before it is sent",
+    "installing anti-malware software"
+   ],
+   "correct": 0,
+   "explanation": "Testers simulate real attacks so weaknesses can be fixed."
+  },
+  {
+   "part": "B1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-b1",
+   "type": "single",
+   "chapter": "databases",
+   "prompt": "What is a primary key?",
+   "choices": [
+    "a field that uniquely identifies each record in a table",
+    "the field used to sort a table",
+    "a password that unlocks a database",
+    "a field that refers to the primary key of another table"
+   ],
+   "correct": 0,
+   "explanation": "The second option describes a foreign key."
+  },
+  {
+   "part": "B1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-b2",
+   "type": "single",
+   "chapter": "databases",
+   "prompt": "What is data redundancy?",
+   "choices": [
+    "the same data being stored more than once",
+    "data that has been deleted",
+    "data that is entered incorrectly",
+    "data that has been encrypted"
+   ],
+   "correct": 0,
+   "explanation": "Relational databases reduce redundancy by splitting data into linked tables."
+  },
+  {
+   "part": "B1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-b3",
+   "type": "single",
+   "chapter": "databases",
+   "prompt": "Which SQL keyword selects which rows are returned by a query?",
+   "choices": [
+    "FROM",
+    "ORDER BY",
+    "WHERE",
+    "SELECT"
+   ],
+   "correct": 2,
+   "explanation": "SELECT chooses the fields, FROM the tables, WHERE the rows and ORDER BY the order."
+  },
+  {
+   "part": "B1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-b4",
+   "type": "single",
+   "chapter": "databases",
+   "prompt": "Which SQL statement adds a new record to a table?",
+   "choices": [
+    "INSERT INTO",
+    "SELECT",
+    "UPDATE",
+    "DELETE"
+   ],
+   "correct": 0,
+   "explanation": "UPDATE changes existing records; DELETE removes them."
+  },
+  {
+   "part": "B1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-i1",
+   "type": "single",
+   "chapter": "impacts",
+   "prompt": "Which UK law makes it illegal to gain unauthorised access to computer material?",
+   "choices": [
+    "the Freedom of Information Act 2000",
+    "the Computer Misuse Act 1990",
+    "the Data Protection Act 2018",
+    "the Copyright, Designs and Patents Act 1988"
+   ],
+   "correct": 1,
+   "explanation": "It also covers creating malware and access with intent to commit further crimes."
+  },
+  {
+   "part": "B1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-i2",
+   "type": "single",
+   "chapter": "impacts",
+   "prompt": "Which law sets out how organisations in the UK must store and process personal data?",
+   "choices": [
+    "the Computer Misuse Act 1990",
+    "the Copyright, Designs and Patents Act 1988",
+    "the Communications Act 2003",
+    "the Data Protection Act 2018 (with the UK GDPR)"
+   ],
+   "correct": 3,
+   "explanation": "Data must be used fairly, kept secure and not kept longer than needed."
+  },
+  {
+   "part": "B1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-i3",
+   "type": "single",
+   "chapter": "impacts",
+   "prompt": "What is e-waste?",
+   "choices": [
+    "discarded electronic devices such as old phones and computers",
+    "deleted files on a hard drive",
+    "spam email",
+    "unused cloud storage"
+   ],
+   "correct": 0,
+   "explanation": "E-waste contains toxic materials and valuable metals; much is shipped abroad."
+  },
+  {
+   "part": "B1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-cs-i4",
+   "type": "single",
+   "chapter": "impacts",
+   "prompt": "Which of these is an environmental impact of digital technology?",
+   "choices": [
+    "hacking",
+    "loss of privacy",
+    "cyberbullying",
+    "the energy used by data centres"
+   ],
+   "correct": 3,
+   "explanation": "The others are ethical or legal issues."
+  },
+  {
+   "part": "C2",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-cs-k1",
+   "type": "open",
+   "chapter": "data",
+   "prompt": "Explain why hexadecimal is often used instead of binary by computer scientists.",
+   "barem": [
+    {
+     "text": "It is shorter and easier for people to read and write — one hex digit represents 4 bits",
+     "points": 1
+    },
+    {
+     "text": "Fewer mistakes are made when reading or copying values, e.g. colour codes; the computer still works in binary",
+     "points": 1
+    }
+   ],
+   "explanation": "Hex is for humans, not computers."
+  },
+  {
+   "part": "C2",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-cs-k2",
+   "type": "open",
+   "chapter": "data",
+   "prompt": "Explain the difference between lossy and lossless compression.",
+   "barem": [
+    {
+     "text": "Lossy compression permanently removes some data, giving much smaller files",
+     "points": 1
+    },
+    {
+     "text": "Lossless compression lets the original be rebuilt exactly, e.g. RLE or Huffman coding",
+     "points": 1
+    }
+   ],
+   "explanation": "Compare what happens to the original data."
+  },
+  {
+   "part": "C2",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-cs-k3",
+   "type": "open",
+   "chapter": "data",
+   "prompt": "Explain how increasing the sample rate affects a sound file.",
+   "barem": [
+    {
+     "text": "The quality improves, as the recording is closer to the original sound",
+     "points": 1
+    },
+    {
+     "text": "The file size increases, as more samples are stored each second",
+     "points": 1
+    }
+   ],
+   "explanation": "Quality versus size."
+  },
+  {
+   "part": "C2",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-cs-k4",
+   "type": "open",
+   "chapter": "systems",
+   "prompt": "Give two differences between a compiler and an interpreter.",
+   "barem": [
+    {
+     "text": "A compiler translates the whole program at once into an executable file; an interpreter translates and runs one line at a time",
+     "points": 1
+    },
+    {
+     "text": "Compiled programs run faster and hide the source code; an interpreter stops at the first error, which helps debugging",
+     "points": 1
+    }
+   ],
+   "explanation": "Each difference should compare both translators."
+  },
+  {
+   "part": "C2",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-cs-k5",
+   "type": "open",
+   "chapter": "systems",
+   "prompt": "Explain the difference between RAM and ROM.",
+   "barem": [
+    {
+     "text": "RAM is volatile and holds the programs and data currently in use",
+     "points": 1
+    },
+    {
+     "text": "ROM is non-volatile and read-only, and holds the start-up instructions",
+     "points": 1
+    }
+   ],
+   "explanation": "Compare volatility and purpose."
+  },
+  {
+   "part": "C2",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-cs-k6",
+   "type": "open",
+   "chapter": "systems",
+   "prompt": "State two advantages of a high-level language over a low-level language.",
+   "barem": [
+    {
+     "text": "It is easier to read, write and debug, using English-like statements",
+     "points": 1
+    },
+    {
+     "text": "It is portable between processors / one statement does the work of many machine-code instructions",
+     "points": 1
+    }
+   ],
+   "explanation": "Low-level languages give direct control of hardware."
+  },
+  {
+   "part": "C2",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-cs-k7",
+   "type": "open",
+   "chapter": "systems",
+   "prompt": "Explain why a solid-state drive might be chosen instead of a hard disk drive for a laptop.",
+   "barem": [
+    {
+     "text": "Faster access to data, because there are no moving parts",
+     "points": 1
+    },
+    {
+     "text": "More robust if dropped, lighter and uses less power, so the battery lasts longer",
+     "points": 1
+    }
+   ],
+   "explanation": "Link each feature to laptop use."
+  },
+  {
+   "part": "C2",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-cs-k8",
+   "type": "open",
+   "chapter": "networks",
+   "prompt": "Give two advantages of a star topology.",
+   "barem": [
+    {
+     "text": "If one cable fails, only that device is affected",
+     "points": 1
+    },
+    {
+     "text": "It is easy to add devices, and performance is good because the switch sends data only to its destination",
+     "points": 1
+    }
+   ],
+   "explanation": "Compare with a bus topology."
+  },
+  {
+   "part": "C2",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-cs-k9",
+   "type": "open",
+   "chapter": "networks",
+   "prompt": "Explain what a protocol is and why protocols are needed.",
+   "barem": [
+    {
+     "text": "A protocol is a set of rules for communication between devices",
+     "points": 1
+    },
+    {
+     "text": "They let devices from different manufacturers communicate, e.g. TCP/IP",
+     "points": 1
+    }
+   ],
+   "explanation": "Give an example."
+  },
+  {
+   "part": "C2",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-cs-k10",
+   "type": "open",
+   "chapter": "security",
+   "prompt": "Explain two ways an organisation can protect itself against phishing.",
+   "barem": [
+    {
+     "text": "Train staff to recognise suspicious emails, links and senders",
+     "points": 1
+    },
+    {
+     "text": "Use email filters, and two-factor authentication so stolen passwords alone are not enough",
+     "points": 1
+    }
+   ],
+   "explanation": "People are the weakest link."
+  },
+  {
+   "part": "C2",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-cs-k11",
+   "type": "open",
+   "chapter": "security",
+   "prompt": "Describe how biometric measures help to protect a computer system.",
+   "barem": [
+    {
+     "text": "They use unique physical characteristics, e.g. a fingerprint, face or iris",
+     "points": 1
+    },
+    {
+     "text": "These are hard to copy or share, unlike passwords, so only authorised users gain access",
+     "points": 1
+    }
+   ],
+   "explanation": "Biometrics identify the person, not something they know."
+  },
+  {
+   "part": "C2",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-cs-k12",
+   "type": "open",
+   "chapter": "databases",
+   "prompt": "Explain why a relational database links tables with foreign keys instead of storing all the data in one table.",
+   "barem": [
+    {
+     "text": "It reduces data redundancy — each item is stored only once",
+     "points": 1
+    },
+    {
+     "text": "It reduces inconsistency, because a change only has to be made in one place",
+     "points": 1
+    }
+   ],
+   "explanation": "Think about repeated data."
+  },
+  {
+   "part": "C2",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-cs-k13",
+   "type": "open",
+   "chapter": "impacts",
+   "prompt": "Give two ways in which mobile technology raises privacy concerns.",
+   "barem": [
+    {
+     "text": "Location tracking through GPS",
+     "points": 1
+    },
+    {
+     "text": "Apps collecting personal data, cameras and microphones, data sold to advertisers",
+     "points": 1
+    }
+   ],
+   "explanation": "Give two distinct concerns."
+  },
+  {
+   "part": "C2",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-cs-k14",
+   "type": "open",
+   "chapter": "impacts",
+   "prompt": "Explain one positive and one negative environmental impact of digital technology.",
+   "barem": [
+    {
+     "text": "Positive, e.g. smart heating saves energy; video calls reduce travel",
+     "points": 1
+    },
+    {
+     "text": "Negative, e.g. mining rare metals, energy used by data centres, e-waste",
+     "points": 1
+    }
+   ],
+   "explanation": "Give one of each, with an example."
+  },
+  {
+   "part": "C3",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-gcse-cs-t1",
+   "type": "open",
+   "chapter": "data",
+   "prompt": "Explain how a bitmap image is represented in binary.",
+   "barem": [
+    {
+     "text": "The image is made of pixels arranged in a grid",
+     "points": 1
+    },
+    {
+     "text": "Each pixel is stored as a binary code for its colour",
+     "points": 1
+    },
+    {
+     "text": "The colour depth sets the number of bits per pixel and so the number of possible colours; metadata stores the width and height",
+     "points": 1
+    }
+   ],
+   "explanation": "Use the key terms pixel, colour depth and resolution."
+  },
+  {
+   "part": "C3",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-gcse-cs-t2",
+   "type": "open",
+   "chapter": "data",
+   "prompt": "Compress the data AAAAAABBBCCCCCCCC using run-length encoding, and explain why RLE works well for this data.",
+   "barem": [
+    {
+     "text": "6A 3B 8C (in any clear format, e.g. 6 A 3 B 8 C)",
+     "points": 2
+    },
+    {
+     "text": "The data has long runs of repeated characters, so far fewer values need to be stored (6 instead of 17)",
+     "points": 1
+    }
+   ],
+   "explanation": "Count each run carefully: six As, three Bs, eight Cs."
+  },
+  {
+   "part": "C3",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-gcse-cs-t3",
+   "type": "open",
+   "chapter": "systems",
+   "prompt": "Describe the fetch–execute cycle.",
+   "barem": [
+    {
+     "text": "Fetch: the next instruction is copied from main memory to the CPU",
+     "points": 1
+    },
+    {
+     "text": "Decode: the control unit works out what the instruction means",
+     "points": 1
+    },
+    {
+     "text": "Execute: the instruction is carried out, e.g. by the ALU, and the cycle repeats",
+     "points": 1
+    }
+   ],
+   "explanation": "The cycle runs billions of times a second."
+  },
+  {
+   "part": "C3",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-gcse-cs-t4",
+   "type": "open",
+   "chapter": "systems",
+   "prompt": "For the expression P = (A AND B) OR NOT C, give the output P for: (i) A = 1, B = 0, C = 0; (ii) A = 0, B = 0, C = 1; (iii) A = 1, B = 1, C = 1.",
+   "barem": [
+    {
+     "text": "(i) P = 1",
+     "points": 1
+    },
+    {
+     "text": "(ii) P = 0",
+     "points": 1
+    },
+    {
+     "text": "(iii) P = 1",
+     "points": 1
+    }
+   ],
+   "explanation": "Work out A AND B and NOT C first, then OR them."
+  },
+  {
+   "part": "C3",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-gcse-cs-t5",
+   "type": "open",
+   "chapter": "networks",
+   "prompt": "Describe the four layers of the TCP/IP model.",
+   "barem": [
+    {
+     "text": "Application layer: protocols used by programs, e.g. HTTP, SMTP",
+     "points": 1
+    },
+    {
+     "text": "Transport layer: TCP splits data into packets and checks for errors / internet layer: IP addresses and routes packets",
+     "points": 1
+    },
+    {
+     "text": "Link layer: the network hardware that physically sends the data",
+     "points": 1
+    }
+   ],
+   "explanation": "Name each layer and its job."
+  },
+  {
+   "part": "C3",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-gcse-cs-t6",
+   "type": "open",
+   "chapter": "security",
+   "prompt": "Explain three methods of protecting a network from cyber attacks.",
+   "barem": [
+    {
+     "text": "A firewall filters traffic and blocks unauthorised access",
+     "points": 1
+    },
+    {
+     "text": "Anti-malware software detects and removes malicious programs; software updates fix security holes",
+     "points": 1
+    },
+    {
+     "text": "Strong passwords, two-factor authentication and encryption protect accounts and data",
+     "points": 1
+    }
+   ],
+   "explanation": "Each method should say how it protects the network."
+  },
+  {
+   "part": "C4",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "gb-gcse-cs-u1",
+   "type": "open",
+   "chapter": "data",
+   "prompt": "Calculate the file size of a 30-second mono recording sampled at 8,000 Hz with an 8-bit sample resolution. Give your answer in kilobytes (1 kB = 1,000 bytes) and show your working.",
+   "barem": [
+    {
+     "text": "Correct method: 8,000 × 8 × 30 = 1,920,000 bits",
+     "points": 2
+    },
+    {
+     "text": "Converts to bytes: ÷ 8 = 240,000 bytes = 240 kB",
+     "points": 2
+    }
+   ],
+   "explanation": "File size = sample rate × resolution × time."
+  },
+  {
+   "part": "C4",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "gb-gcse-cs-u2",
+   "type": "open",
+   "chapter": "systems",
+   "prompt": "Explain how three factors affect the performance of a CPU.",
+   "barem": [
+    {
+     "text": "Clock speed: a higher clock speed carries out more fetch–execute cycles per second",
+     "points": 2
+    },
+    {
+     "text": "Cores and cache: more cores process instructions in parallel; more cache means frequently used data is fetched faster",
+     "points": 2
+    }
+   ],
+   "explanation": "Cover clock speed, number of cores and cache size."
+  },
+  {
+   "part": "C4",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "gb-gcse-cs-u3",
+   "type": "open",
+   "chapter": "networks",
+   "prompt": "A school is choosing between a wired and a wireless network for its classrooms. Explain one advantage and one disadvantage of each.",
+   "barem": [
+    {
+     "text": "Wired: faster, more reliable and secure; but cables are costly to install and restrict movement",
+     "points": 2
+    },
+    {
+     "text": "Wireless: flexible, works with tablets and laptops anywhere; but slower, affected by interference and needs encryption",
+     "points": 2
+    }
+   ],
+   "explanation": "Compare both types."
+  },
+  {
+   "part": "C4",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "gb-gcse-cs-u4",
+   "type": "open",
+   "chapter": "security",
+   "prompt": "Explain how an SQL injection attack works and how it can be prevented.",
+   "barem": [
+    {
+     "text": "The attacker types SQL code into an input box, e.g. a login form, so the database runs it and reveals or changes data",
+     "points": 2
+    },
+    {
+     "text": "Prevent it with input validation and parameterised queries, and by limiting database permissions",
+     "points": 2
+    }
+   ],
+   "explanation": "Explain both the attack and the defence."
+  },
+  {
+   "part": "C4",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "gb-gcse-cs-u5",
+   "type": "open",
+   "chapter": "systems",
+   "prompt": "Explain the difference between system software and application software, giving an example of each.",
+   "barem": [
+    {
+     "text": "System software manages the computer itself, e.g. the operating system or utility programs",
+     "points": 2
+    },
+    {
+     "text": "Application software lets users carry out tasks, e.g. a word processor, web browser or game",
+     "points": 2
+    }
+   ],
+   "explanation": "Definition + example for each."
+  },
+  {
+   "part": "C6",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-cs-v1",
+   "type": "open",
+   "chapter": "systems",
+   "prompt": "A school needs to back up 10 TB of data every week. Compare hard disk drives, solid-state drives and optical discs for this purpose.",
+   "barem": [
+    {
+     "text": "HDD: high capacity at low cost per gigabyte, but moving parts make it less robust",
+     "points": 2
+    },
+    {
+     "text": "SSD: fast and robust, but more expensive per gigabyte",
+     "points": 2
+    },
+    {
+     "text": "Optical discs: cheap and portable, but very low capacity, so impractical for 10 TB; a justified recommendation",
+     "points": 2
+    }
+   ],
+   "explanation": "Compare capacity, speed, cost, durability and portability."
+  },
+  {
+   "part": "C6",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-cs-v2",
+   "type": "open",
+   "chapter": "networks",
+   "prompt": "A small business with 15 staff is setting up its first network. Discuss whether it should use a wired or wireless network, and explain the hardware it will need.",
+   "barem": [
+    {
+     "text": "Discusses the advantages and disadvantages of wired and wireless for this business",
+     "points": 2
+    },
+    {
+     "text": "Explains the hardware: switch, router, network interface cards, wireless access point, cables",
+     "points": 2
+    },
+    {
+     "text": "Reaches a justified recommendation, e.g. wired for desktops plus Wi-Fi for laptops",
+     "points": 2
+    }
+   ],
+   "explanation": "Apply your knowledge to the scenario."
+  },
+  {
+   "part": "C6",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-cs-v3",
+   "type": "open",
+   "chapter": "security",
+   "prompt": "Discuss the threats posed by social engineering and how an organisation can reduce them.",
+   "barem": [
+    {
+     "text": "Explains threats such as phishing, blagging, pharming and shouldering",
+     "points": 2
+    },
+    {
+     "text": "Explains the possible impact: stolen data, money or access to systems",
+     "points": 2
+    },
+    {
+     "text": "Explains measures: staff training, policies, two-factor authentication, email filtering, privacy screens",
+     "points": 2
+    }
+   ],
+   "explanation": "Social engineering targets people rather than technology."
+  },
+  {
+   "part": "C8",
+   "difficulty": 3,
+   "time": 900,
+   "points": 5,
+   "id": "gb-gcse-cs-x1",
+   "type": "open",
+   "chapter": "impacts",
+   "prompt": "Discuss the ethical, legal and environmental issues raised by self-driving cars.",
+   "barem": [
+    {
+     "text": "Ethical: who is responsible in an accident; how the car's software makes life-or-death decisions; job losses for drivers",
+     "points": 2
+    },
+    {
+     "text": "Legal: liability and insurance, data protection for location data, testing laws",
+     "points": 2
+    },
+    {
+     "text": "Environmental: possible fuel savings and fewer cars versus energy use and e-waste",
+     "points": 2
+    },
+    {
+     "text": "A balanced, well-supported conclusion",
+     "points": 2
+    }
+   ],
+   "explanation": "Discuss all three areas, then conclude."
+  },
+  {
+   "part": "C8",
+   "difficulty": 3,
+   "time": 900,
+   "points": 5,
+   "id": "gb-gcse-cs-x2",
+   "type": "open",
+   "chapter": "impacts",
+   "prompt": "Discuss the impact on individuals and society of companies, such as social media firms, collecting large amounts of personal data.",
+   "barem": [
+    {
+     "text": "Benefits: free services, personalised content, useful recommendations",
+     "points": 2
+    },
+    {
+     "text": "Privacy and ethical concerns: profiling, targeted advertising, data sold or leaked",
+     "points": 2
+    },
+    {
+     "text": "Legal issues: the Data Protection Act 2018 / UK GDPR, consent, the right to see and delete data",
+     "points": 2
+    },
+    {
+     "text": "A balanced, well-supported conclusion",
+     "points": 2
+    }
+   ],
+   "explanation": "Discuss several perspectives, then conclude."
+  },
+  {
+   "part": "SQ",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-cs-sq1",
+   "type": "open",
+   "chapter": "databases",
+   "prompt": "Study the School clubs database. Identify the primary key of the Student table and a foreign key in the Membership table.",
+   "barem": [
+    {
+     "text": "StudentID is the primary key of the Student table",
+     "points": 1
+    },
+    {
+     "text": "StudentID (or ClubID) in Membership is a foreign key, linking to the Student (or Club) table",
+     "points": 1
+    }
+   ],
+   "explanation": "Membership links students and clubs, so a student can join many clubs.",
+   "passage": "school"
+  },
+  {
+   "part": "SQ",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-gcse-cs-sq2",
+   "type": "open",
+   "chapter": "databases",
+   "prompt": "Study the School clubs database. Write an SQL query to display the first name and surname of every student in Year 10, in alphabetical order of surname.",
+   "barem": [
+    {
+     "text": "SELECT FirstName, Surname FROM Student",
+     "points": 1
+    },
+    {
+     "text": "WHERE YearGroup = 10",
+     "points": 1
+    },
+    {
+     "text": "ORDER BY Surname (ASC)",
+     "points": 1
+    }
+   ],
+   "explanation": "Result: Amara Khan, then Chloe Patel.",
+   "passage": "school"
+  },
+  {
+   "part": "SQ",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "gb-gcse-cs-sq3",
+   "type": "open",
+   "chapter": "databases",
+   "prompt": "Study the School clubs database. Write an SQL query to display the first names of the students who are members of the Robotics club.",
+   "barem": [
+    {
+     "text": "SELECT Student.FirstName FROM Student, Membership, Club (or with JOINs)",
+     "points": 1
+    },
+    {
+     "text": "Links the tables: Student.StudentID = Membership.StudentID AND Membership.ClubID = Club.ClubID",
+     "points": 1
+    },
+    {
+     "text": "Restricts the club: Club.ClubName = 'Robotics' (or Membership.ClubID = 'C2')",
+     "points": 1
+    }
+   ],
+   "explanation": "Result: Amara, Chloe and Ella.",
+   "passage": "school"
+  },
+  {
+   "part": "SQ",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-cs-sq4",
+   "type": "open",
+   "chapter": "databases",
+   "prompt": "Study the Online shop database. How many records would this query return, and which products are they? SELECT Name FROM Product WHERE Price > 10 AND Stock > 0",
+   "barem": [
+    {
+     "text": "2 records",
+     "points": 1
+    },
+    {
+     "text": "Headphones and Speaker — the Keyboard costs more than 10 but has no stock",
+     "points": 1
+    }
+   ],
+   "explanation": "Both conditions must be true with AND.",
+   "passage": "shop"
+  },
+  {
+   "part": "SQ",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-gcse-cs-sq5",
+   "type": "open",
+   "chapter": "databases",
+   "prompt": "Study the Online shop database. Write an SQL statement to change the price of the Mouse to 8.99.",
+   "barem": [
+    {
+     "text": "UPDATE Product",
+     "points": 1
+    },
+    {
+     "text": "SET Price = 8.99",
+     "points": 1
+    },
+    {
+     "text": "WHERE ProductID = 'P5' (or Name = 'Mouse')",
+     "points": 1
+    }
+   ],
+   "explanation": "Without WHERE, every product's price would change.",
+   "passage": "shop"
+  },
+  {
+   "part": "SQ",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "gb-gcse-cs-sq6",
+   "type": "open",
+   "chapter": "databases",
+   "prompt": "Study the Online shop database. Write an SQL statement to add this product: P6, Webcam, Peripherals, price 29.99, stock 20.",
+   "barem": [
+    {
+     "text": "INSERT INTO Product",
+     "points": 1
+    },
+    {
+     "text": "VALUES ('P6', 'Webcam', 'Peripherals', 29.99, 20) in the correct field order",
+     "points": 1
+    },
+    {
+     "text": "Text values in quotation marks; numbers without them",
+     "points": 1
+    }
+   ],
+   "explanation": "You may also list the field names after the table name.",
+   "passage": "shop"
+  }
+ ],
+ "version": "5cc3141deffd14a86ce50d3177478b227c5ad8536df4eccd5a68086baadee894"
+}

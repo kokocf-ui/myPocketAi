@@ -281,10 +281,22 @@ try{
   await sim.locator('.exam-passage-open').first().click();{const ps=page.locator('dialog.exam-sheet[open]');await ps.waitFor();
    assert.match(await ps.textContent(),/fictional case written for this course/);await shot('19-gb-gcse-geography');await ps.getByRole('button',{name:/Close|Închide/}).click();}
   await page.locator('dialog.exam-session-dialog[open] .education-theory-head button').click();}
+ // 6k. England GCSE Computer Science Paper 1: 35 questions = 90 marks in 2 hours; programs open as monospace practice code.
+ await page.evaluate(()=>window.__examTest.open('gcse','computing','11','GB-ENG','England','en'));
+ await page.locator('.exam-hub-card[data-view="simulation"]').click();
+ await page.getByRole('button',{name:/▶ Start: Paper 1/}).click();
+ {const sim=page.locator('dialog.exam-session-dialog[open]');await sim.locator('.exam-question').waitFor();
+  assert.equal(await sim.locator('.exam-chip').count(),35,'GCSE Computer Science Paper 1: 35 questions');
+  assert.match(await sim.locator('.exam-timer').textContent(),/⏱ 1(20:00|19:5\d)/);
+  await sim.locator('.exam-chip').nth(14).click();
+  assert.equal(await sim.locator('.exam-passage-kind').first().textContent(),'Practice text');
+  await sim.locator('.exam-passage-open').first().click();{const ps=page.locator('dialog.exam-sheet[open]');await ps.waitFor();
+   assert.equal(await ps.locator('pre.exam-code').count(),1,'Python program shown as monospace code');await shot('20-gb-gcse-computing');await ps.getByRole('button',{name:/Close|Închide/}).click();}
+  await page.locator('dialog.exam-session-dialog[open] .education-theory-head button').click();}
  await page.evaluate(()=>window.__examTest.open('en8','romanian','8'));await page.locator('.exam-hub-card[data-view="simulation"]').click();
  // 7. Hardware back: from a card view back to the plan, then out of the workspace.
  await page.locator('.exam-hub-back').click();await page.locator('.exam-hub-card[data-view="review"]').click();await page.locator('.exam-hub-back').waitFor();
  await page.evaluate(()=>window.pocketAndroidBack());await page.locator('.exam-hub-card').first().waitFor();
  assert.deepEqual(errors,[],'No browser runtime errors');
- console.log('PASS exam hub on mobile Chromium: 6-card plan, diagnostic priorities, micro-lesson, instant feedback, 18-item timed mock with barem grade, AI barem check, spaced repetition, Romanian bottom sheet and tap-to-match, Bacalaureat 7-part mock with monospace pseudocode, Moldova EN9 mock with points→grade conversion, Moldova BAC English mock on a shared text, England KS2 per-paper mocks with scaled scores and three reading texts, GCSE English Paper 2 with paired sources, GCSE History with verbatim sources, GCSE Geography Paper 3 with a practice booklet, practice-text tags, authentic-source labels and official test links');
+ console.log('PASS exam hub on mobile Chromium: 6-card plan, diagnostic priorities, micro-lesson, instant feedback, 18-item timed mock with barem grade, AI barem check, spaced repetition, Romanian bottom sheet and tap-to-match, Bacalaureat 7-part mock with monospace pseudocode, Moldova EN9 mock with points→grade conversion, Moldova BAC English mock on a shared text, England KS2 per-paper mocks with scaled scores and three reading texts, GCSE English Paper 2 with paired sources, GCSE History with verbatim sources, GCSE Geography Paper 3 with a practice booklet, GCSE Computer Science with Python code, practice-text tags, authentic-source labels and official test links');
 }finally{await browser?.close();await new Promise(r=>server.close(r))}
