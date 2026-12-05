@@ -78,7 +78,7 @@
    "exam": "bac12",
    "subject": "romanian",
    "file": "MD/bac12-romanian.json",
-   "version": "5f7a08e11444873005cdd987b22aa7580e723e83dc525002774d77c582de3ccf",
+   "version": "8b1cac09bb4af20816f207bcba0947974aa815cae6f2fa3a82cfa9b4dec48068",
    "items": 76,
    "title": "Bacalaureat — Limba și literatura română (profil real)"
   },
@@ -105,7 +105,7 @@
    "exam": "en9",
    "subject": "romanian",
    "file": "MD/en9-romanian.json",
-   "version": "823cf0bdf89c49d290ef3d3de5a6f382eace7a4cc6efa4d23c3afc66b093655e",
+   "version": "cdb7dcb5d4c28d922e344a073cf4dfb8bd02707a5756871963ef03110596590b",
    "items": 55,
    "title": "Examen de absolvire a gimnaziului — Limba și literatura română"
   },
@@ -236,5 +236,5 @@
    "title": "Evaluarea Națională clasa a VIII-a — Limba și literatura română"
   }
  ],
- "version": "6ff9326c78762561363db458ccbb9b2fedbdc23964ef5d55f0dbb403a500dcbe"
+ "version": "605cb8bad977d36d260f88fdd9eb0dcfeb9b4b263b829c16346fed1c34298f02"
 }
