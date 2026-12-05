@@ -919,17 +919,17 @@ export const EXAM_ORDERED_PATHWAYS={
     [
       "data",
       "Informația și sistemele de numerație",
-      "Volumul textelor și imaginilor, conversii între baze."
+      "Codificare binară, volumul textelor și imaginilor, conversii între baze (și fracționare)."
     ],
     [
       "types",
       "Logică, tipuri de date și expresii",
-      "Expresii logice, tipuri Pascal, div, mod, funcții standard."
+      "Funcții logice și circuite, bistabil RS, tipuri de date Pascal/C++, expresii."
     ],
     [
       "programming",
       "Programare: decizii, cicluri, șiruri",
-      "Caractere, coduri ASCII, urmărirea programelor, formule."
+      "Caractere, coduri ASCII, subprograme, calcul numeric (dreptunghiuri, bisecție)."
     ],
     [
       "files",
