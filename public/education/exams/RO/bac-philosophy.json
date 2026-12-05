@@ -8,6 +8,12 @@
  "status": "review-pending",
  "track": "umanist",
  "source": "https://www.edu.ro/bacalaureat",
+ "official": [
+  {
+   "type": "page",
+   "url": "https://subiecte.edu.ro/"
+  }
+ ],
  "notice": "Itemi și texte ORIGINALE de antrenament (sinteze ale ideilor filosofilor), după structura orientativă a probei E. d) Filosofie. Logica, Psihologia, Economia și Sociologia au programe separate.",
  "simulation": {
   "minutes": 180,
@@ -46,14 +52,17 @@
  "passages": {
   "t1": {
    "title": "Text pentru Subiectul al II-lea · Platon, mitul peșterii (sinteză)",
+   "kind": "training",
    "text": "Platon ne cere să ne imaginăm niște oameni legați de mici într-o peșteră, cu privirea fixată pe un perete. În spatele lor arde un foc, iar pe perete se văd umbrele unor obiecte purtate prin fața focului. Prizonierii cred că umbrele sunt singura realitate. Dacă unul dintre ei ar fi eliberat și ar ieși la lumină, la început ar fi orbit și ar suferi; abia treptat ar putea privi lucrurile adevărate și, în cele din urmă, soarele. Întors în peșteră, el ar fi luat în râs de ceilalți, care nu ar crede ce le povestește. Pentru Platon, drumul din peșteră spre lumină este drumul sufletului de la aparențe la cunoașterea Ideilor, iar soarele simbolizează Ideea de Bine."
   },
   "t2": {
    "title": "Text pentru Subiectul al II-lea · Kant despre datorie (sinteză)",
+   "kind": "training",
    "text": "Kant observă că un negustor care nu își înșală clienții, deși ar putea, acționează conform datoriei. Dar dacă face asta doar pentru că onestitatea îi aduce mai mulți clienți, acțiunea lui nu are valoare morală: este corectă, dar motivată de interes. Valoarea morală apare numai când acționăm din datorie, adică din respect pentru legea morală. Legea morală se exprimă printr-un imperativ categoric: trebuie să acționăm doar după acele principii pe care am putea dori să devină legi universale. Un om care minte pentru a scăpa dintr-o situație dificilă nu poate dori ca toată lumea să mintă, pentru că atunci nimeni nu ar mai crede pe nimeni. Imperativul categoric nu depinde de scopurile pe care le avem, ci se impune oricărei ființe raționale."
   },
   "t3": {
    "title": "Text pentru Subiectul al II-lea · Locke despre statul civil (sinteză)",
+   "kind": "training",
    "text": "Locke consideră că, în starea naturală, oamenii sunt liberi și egali și au drepturi naturale la viață, libertate și proprietate. Starea naturală nu este, pentru el, un război permanent, dar este nesigură: fiecare este judecător în propria cauză, iar conflictele nu au un arbitru imparțial. De aceea oamenii consimt să formeze o societate civilă și un guvern. Puterea guvernului vine din consimțământul celor guvernați și are un scop precis: protejarea drepturilor naturale. Dacă guvernanții încalcă aceste drepturi și devin tirani, poporul are dreptul să-i înlăture și să instituie o nouă conducere."
   }
  },
@@ -1420,5 +1429,5 @@
    "explanation": "Concepte: văl al ignoranței, poziție originară (Rawls), stat minimal, drepturi (Nozick). Contraargument: redistribuirea poate încălca drepturile individuale."
   }
  ],
- "version": "b3bbec65299f4d8d4b8bd5238eae87ffc52279116e73f6453167583718d9409c"
+ "version": "db4924e6ef14a37fc5b1a11838c0ae56a49cea9eb50b4e08a6cd4b4ed735cf34"
 }

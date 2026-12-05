@@ -8,7 +8,7 @@
 import {bankKit,lesson} from './_kit.mjs';
 const {items,S,M,N,O,MA,OR}=bankKit('ro-en8-hu-');
 
-const set=(t1,x1,t2,x2)=>({title:'1. szöveg: '+t1+' · 2. szöveg: '+t2,text:'1. SZÖVEG — '+t1+'\n\n'+x1+'\n\n2. SZÖVEG — '+t2+'\n\n'+x2});
+const set=(t1,x1,t2,x2)=>({kind:'training',title:'1. szöveg: '+t1+' · 2. szöveg: '+t2,text:'1. SZÖVEG — '+t1+'\n\n'+x1+'\n\n2. SZÖVEG — '+t2+'\n\n'+x2});
 const passages={
  e1:set('Kert az iskolaudvaron',
 `Két évvel ezelőtt a Gyöngyvirág Általános Iskola udvarának hátsó része még szürke, betonozott terület volt, ahová senki sem szeretett kimenni. Ma paradicsom, bab, tök és fűszernövények nőnek ott, a sarokban pedig méhbarát virágos rét virít.
@@ -202,6 +202,7 @@ export default {
  schema:'mypocket-exam-bank/v1',country:'RO',exam:'en8',subject:'native',language:'hu',
  title:'Evaluarea Națională — Limba și literatura maghiară maternă (Magyar nyelv és irodalom)',status:'review-pending',track:'maghiara',
  source:'https://subiecte.edu.ro/',
+ official:[{type:'page',url:'https://subiecte.edu.ro/'}],
  notice:'EREDETI gyakorló feladatok a VIII. osztályos magyar anyanyelvi országos felmérő 2026-os modelljének szerkezete szerint. A hivatalos B rész feladatai az A szöveg mondataira épülnek; itt önálló példamondatok szerepelnek. A német vagy más anyanyelvek külön bankot kapnak.',
  simulation:{minutes:120,office:10,formulaSheet:false,parts:[
   {id:'I.A',label:'I. TÉTEL A · 30 pont (nem irodalmi szöveg)',take:9,passage:true,passageItems:9,types:['single','open','match','multi']},

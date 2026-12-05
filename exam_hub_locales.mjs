@@ -3,6 +3,8 @@ export const EXAM_HUB_UI_TRANSLATIONS={
 "en": {
 "Text de antrenament": "Practice text",
 "Izvor autentic": "Authentic source",
+"Fragment din operă": "Excerpt from the work",
+"Fragment literar autentic, citat textual după o ediție în domeniul public; autorul și opera sunt indicate în titlu.": "Authentic literary excerpt, quoted verbatim from a public-domain edition; author and work are given in the title.",
 "Izvoare autentice + note de antrenament": "Authentic sources + practice notes",
 "Text de antrenament (original): nu este un text din programă și nici dintr-un test oficial.": "Practice text (original): not a set text from the curriculum or from an official test.",
 "Fragmente autentice din izvoare, citate textual, cu proveniența indicată.": "Authentic source extracts, quoted verbatim, with their origin given.",
@@ -136,6 +138,8 @@ export const EXAM_HUB_UI_TRANSLATIONS={
 "fr": {
 "Text de antrenament": "Texte d'entraînement",
 "Izvor autentic": "Source authentique",
+"Fragment din operă": "Extrait de l'œuvre",
+"Fragment literar autentic, citat textual după o ediție în domeniul public; autorul și opera sunt indicate în titlu.": "Extrait littéraire authentique, cité mot pour mot d'après une édition du domaine public ; l'auteur et l'œuvre figurent dans le titre.",
 "Izvoare autentice + note de antrenament": "Sources authentiques + notes d'entraînement",
 "Text de antrenament (original): nu este un text din programă și nici dintr-un test oficial.": "Texte d'entraînement (original) : ce n'est ni un texte du programme ni un extrait d'une épreuve officielle.",
 "Fragmente autentice din izvoare, citate textual, cu proveniența indicată.": "Extraits authentiques de sources, cités mot pour mot, avec leur provenance.",
@@ -269,6 +273,8 @@ export const EXAM_HUB_UI_TRANSLATIONS={
 "de": {
 "Text de antrenament": "Übungstext",
 "Izvor autentic": "Authentische Quelle",
+"Fragment din operă": "Auszug aus dem Werk",
+"Fragment literar autentic, citat textual după o ediție în domeniul public; autorul și opera sunt indicate în titlu.": "Authentischer literarischer Auszug, wörtlich nach einer gemeinfreien Ausgabe zitiert; Autor und Werk stehen im Titel.",
 "Izvoare autentice + note de antrenament": "Authentische Quellen + Übungshinweise",
 "Text de antrenament (original): nu este un text din programă și nici dintr-un test oficial.": "Übungstext (eigener Text): kein Text aus dem Lehrplan und keine offizielle Prüfungsaufgabe.",
 "Fragmente autentice din izvoare, citate textual, cu proveniența indicată.": "Authentische Quellenauszüge, wörtlich zitiert, mit Herkunftsangabe.",
@@ -402,6 +408,8 @@ export const EXAM_HUB_UI_TRANSLATIONS={
 "it": {
 "Text de antrenament": "Testo di esercitazione",
 "Izvor autentic": "Fonte autentica",
+"Fragment din operă": "Brano dall'opera",
+"Fragment literar autentic, citat textual după o ediție în domeniul public; autorul și opera sunt indicate în titlu.": "Brano letterario autentico, citato alla lettera da un'edizione di pubblico dominio; autore e opera sono indicati nel titolo.",
 "Izvoare autentice + note de antrenament": "Fonti autentiche + note di esercitazione",
 "Text de antrenament (original): nu este un text din programă și nici dintr-un test oficial.": "Testo di esercitazione (originale): non è un testo del programma né di una prova ufficiale.",
 "Fragmente autentice din izvoare, citate textual, cu proveniența indicată.": "Estratti autentici di fonti, citati alla lettera, con la provenienza indicata.",
@@ -535,6 +543,8 @@ export const EXAM_HUB_UI_TRANSLATIONS={
 "es": {
 "Text de antrenament": "Texto de práctica",
 "Izvor autentic": "Fuente auténtica",
+"Fragment din operă": "Fragmento de la obra",
+"Fragment literar autentic, citat textual după o ediție în domeniul public; autorul și opera sunt indicate în titlu.": "Fragmento literario auténtico, citado literalmente de una edición de dominio público; el autor y la obra figuran en el título.",
 "Izvoare autentice + note de antrenament": "Fuentes auténticas + notas de práctica",
 "Text de antrenament (original): nu este un text din programă și nici dintr-un test oficial.": "Texto de práctica (original): no es un texto del programa ni de un examen oficial.",
 "Fragmente autentice din izvoare, citate textual, cu proveniența indicată.": "Fragmentos auténticos de fuentes, citados literalmente, con su procedencia.",
@@ -668,6 +678,8 @@ export const EXAM_HUB_UI_TRANSLATIONS={
 "pt": {
 "Text de antrenament": "Texto de treino",
 "Izvor autentic": "Fonte autêntica",
+"Fragment din operă": "Excerto da obra",
+"Fragment literar autentic, citat textual după o ediție în domeniul public; autorul și opera sunt indicate în titlu.": "Excerto literário autêntico, citado textualmente a partir de uma edição de domínio público; o autor e a obra constam do título.",
 "Izvoare autentice + note de antrenament": "Fontes autênticas + notas de treino",
 "Text de antrenament (original): nu este un text din programă și nici dintr-un test oficial.": "Texto de treino (original): não é um texto do programa nem de uma prova oficial.",
 "Fragmente autentice din izvoare, citate textual, cu proveniența indicată.": "Excertos autênticos de fontes, citados textualmente, com a proveniência indicada.",
@@ -801,6 +813,8 @@ export const EXAM_HUB_UI_TRANSLATIONS={
 "nl": {
 "Text de antrenament": "Oefentekst",
 "Izvor autentic": "Authentieke bron",
+"Fragment din operă": "Fragment uit het werk",
+"Fragment literar autentic, citat textual după o ediție în domeniul public; autorul și opera sunt indicate în titlu.": "Authentiek literair fragment, letterlijk geciteerd uit een uitgave in het publieke domein; auteur en werk staan in de titel.",
 "Izvoare autentice + note de antrenament": "Authentieke bronnen + oefennotities",
 "Text de antrenament (original): nu este un text din programă și nici dintr-un test oficial.": "Oefentekst (eigen tekst): geen tekst uit het leerplan en geen officiële examenopgave.",
 "Fragmente autentice din izvoare, citate textual, cu proveniența indicată.": "Authentieke bronfragmenten, letterlijk geciteerd, met herkomst.",
@@ -934,6 +948,8 @@ export const EXAM_HUB_UI_TRANSLATIONS={
 "ru": {
 "Text de antrenament": "Тренировочный текст",
 "Izvor autentic": "Подлинный источник",
+"Fragment din operă": "Фрагмент произведения",
+"Fragment literar autentic, citat textual după o ediție în domeniul public; autorul și opera sunt indicate în titlu.": "Подлинный литературный фрагмент, процитированный дословно по изданию, находящемуся в общественном достоянии; автор и произведение указаны в заголовке.",
 "Izvoare autentice + note de antrenament": "Подлинные источники + учебные примечания",
 "Text de antrenament (original): nu este un text din programă și nici dintr-un test oficial.": "Тренировочный текст (оригинальный): это не текст из программы и не задание официального экзамена.",
 "Fragmente autentice din izvoare, citate textual, cu proveniența indicată.": "Подлинные фрагменты источников, процитированные дословно, с указанием происхождения.",
@@ -1067,6 +1083,8 @@ export const EXAM_HUB_UI_TRANSLATIONS={
 "pl": {
 "Text de antrenament": "Tekst ćwiczeniowy",
 "Izvor autentic": "Autentyczne źródło",
+"Fragment din operă": "Fragment utworu",
+"Fragment literar autentic, citat textual după o ediție în domeniul public; autorul și opera sunt indicate în titlu.": "Autentyczny fragment literacki, cytowany dosłownie według wydania w domenie publicznej; autor i utwór podano w tytule.",
 "Izvoare autentice + note de antrenament": "Autentyczne źródła + notatki ćwiczeniowe",
 "Text de antrenament (original): nu este un text din programă și nici dintr-un test oficial.": "Tekst ćwiczeniowy (oryginalny): nie jest tekstem z podstawy programowej ani z oficjalnego egzaminu.",
 "Fragmente autentice din izvoare, citate textual, cu proveniența indicată.": "Autentyczne fragmenty źródeł, cytowane dosłownie, ze wskazaniem pochodzenia.",

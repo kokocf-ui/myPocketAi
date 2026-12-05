@@ -93,6 +93,7 @@ export default {
  schema:'mypocket-exam-bank/v1',country:'RO',exam:'bac',subject:'geography',language:'ro',
  title:'Bacalaureat — Geografie: Europa, România, Uniunea Europeană',status:'review-pending',track:'XII',
  source:'https://www.edu.ro/bacalaureat',
+ official:[{type:'page',url:'https://subiecte.edu.ro/'}],
  notice:'Itemi ORIGINALI de antrenament după distribuția publică a punctajului la proba E. d) Geografie. Subiectele oficiale folosesc hărți; aici elementele hărții sunt descrise în text — exersează și pe atlas.',
  simulation:{minutes:180,office:10,formulaSheet:false,parts:[
   {id:'I',label:'Subiectul I · 30 de puncte (Europa și Uniunea Europeană)',points:3,take:10,types:['single']},

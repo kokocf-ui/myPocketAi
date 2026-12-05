@@ -8,6 +8,12 @@
  "status": "review-pending",
  "track": "M_mate-info",
  "source": "https://www.edu.ro/bacalaureat",
+ "official": [
+  {
+   "type": "page",
+   "url": "https://subiecte.edu.ro/"
+  }
+ ],
  "notice": "Itemi ORIGINALI de antrenament, construiți după modelul public 2026 al probei E. c) M_mate-info. Nu sunt subiecte oficiale; pentru M_științe-ale-naturii, M_tehnologic și M_pedagogic programa este mai restrânsă — verifică programa profilului tău.",
  "simulation": {
   "minutes": 180,
@@ -2458,5 +2464,5 @@
    "explanation": "∫₀¹ x/(x² + 1) dx = (1/2) ln(x² + 1) |₀¹ = (ln 2)/2."
   }
  ],
- "version": "46b32ec96f35bb12190410e4a3be5c7c9ff27ee76eb8701f97c3519001d50c8c"
+ "version": "78e17e74c8f21340c6a4940323d9b392ae873403f9561c8bdeefb9284f69c9a0"
 }

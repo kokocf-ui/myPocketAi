@@ -17,7 +17,7 @@
    "url": "https://ance.gov.md/sites/default/files/12_llro_barem_r_sb25.pdf"
   }
  ],
- "notice": "Texte-suport și itemi ORIGINALI după structura testului ANCE, profil real (12 itemi + redactare = 100 de puncte). Răspunsurile deschise se autoevaluează pe barem. Nota se estimează cu un barem de convertire orientativ.",
+ "notice": "Itemi după structura testului ANCE, profil real (12 itemi + redactare = 100 de puncte). Texte-suport: fragmente autentice din Ion Creangă și I. L. Caragiale (domeniul public) și texte de antrenament originale, marcate ca atare. Răspunsurile deschise se autoevaluează pe barem. Nota se estimează cu un barem de convertire orientativ.",
  "simulation": {
   "minutes": 180,
   "office": 0,
@@ -192,16 +192,37 @@
  },
  "passages": {
   "atelier": {
-   "title": "Text-suport · „Atelierul” (fragment original)",
+   "title": "Text de antrenament · „Atelierul” (text original)",
+   "kind": "training",
    "text": "De când mă știu, mirosul de rășină și de vopsea a fost pentru mine mirosul fericirii. Bunicul Toader avea în fundul curții un atelier strâmt, în care făcea scaune, lăzi de zestre și, uneori, câte o vioară pentru lăutarii din satele vecine. Eu stăteam pe un butuc în colț și desenam pe bucăți de scândură tot ce vedeam: rindeaua, mâinile lui noduroase, pisica dormind pe talaș. Pasiunea pentru desen mă mistuia ca un foc mocnit, de care nu știam încă să mă feresc.\nBunicul se uita uneori peste umărul meu și tăcea mult.\n– Ai mână bună, zicea într-un târziu. Dar mâna fără răbdare e ca o vioară fără coarde... Mai învață.\nEra un om sever cu sine, care nu-și ierta nicio greșeală, dar blând cu ceilalți. Muncea de la răsăritul soarelui până seara, iar banii câștigați îi împărțea cu grijă, „ca să ajungă și la necaz, și la bucurie”.\nÎn vara în care am împlinit paisprezece ani, a venit în sat pictorul Andrei Rusu, să restaureze picturile bisericii. Am stat zile întregi la poalele schelei, privindu-l cum readuce la viață chipurile sfinților. Mi se părea un vrăjitor care știe limba culorilor. Într-o seară mi-a cerut să-i arăt desenele. Le-a privit îndelung, apoi mi-a întins o pensulă:\n– Mâine începi cu mine. Întâi vei amesteca vopselele o lună întreagă.\nAm plecat acasă alergând, cu **inima** cât un clopot. Bunicul m-a ascultat, a pus rindeaua jos și a zâmbit pentru prima dată după multă vreme."
   },
   "vioara": {
-   "title": "Text-suport · „Vioara” (fragment original)",
+   "title": "Text de antrenament · „Vioara” (text original)",
+   "kind": "training",
    "text": "Mama a cumpărat vioara cu banii puși deoparte pentru o haină de iarnă. Am aflat asta abia după mulți ani. Atunci știam doar că, într-o seară de noiembrie, pe masa din bucătărie a apărut o cutie neagră, iar înăuntru, pe catifea roșie, dormea cel mai frumos lucru pe care îl văzusem vreodată.\nMuzica pentru mine nu era un hobby, era aerul fără de care nu puteam respira. Exersam câte cinci ore pe zi, până îmi sângerau vârfurile degetelor. Vecinii băteau în perete, iar mama le ducea plăcinte și le cerea iertare, fără să-mi spună vreodată să mă opresc.\nProfesorul meu, domnul Ilie Vrabie, fusese cândva prim-violonist la Filarmonică. Era mic de statură, cu ochi vioi și o mustață albă, mereu îngrijită. Nu lăuda niciodată. Când cântam bine, închidea ochii și dădea din cap încet, iar asta valora pentru mine mai mult decât toate diplomele din lume.\n– Nu degetele cântă, îmi spunea, ci ceea ce ai aici, și își punea palma pe piept. Degetele doar ascultă.\nÎn ziua concursului de la București, mama m-a condus la gară. Mi-a îndreptat gulerul cămășii, mi-a dat un pachet cu sandvișuri și a spus doar:\n– Cântă ca acasă... Restul nu contează.\nPe scenă, sub lumina orbitoare a reflectoarelor, am închis ochii. Am văzut bucătăria noastră mică, cutia neagră pe masă și mâinile mamei. Și am început să **citesc** muzica din amintiri."
   },
   "plecarea": {
-   "title": "Text-suport · „Plecarea” (fragment original)",
+   "title": "Text de antrenament · „Plecarea” (text original)",
+   "kind": "training",
    "text": "În dimineața plecării, satul era învăluit într-o ceață laptoasă, care ștergea marginile caselor. Tata înhămase calul încă de la cinci și aștepta în fața porții, fumând în tăcere. Eu îmi strângeam pentru a zecea oară valiza, în care mama pusese, printre cărțile de anatomie, un borcan cu dulceață de gutui și o iconiță.\nHotărârea de a studia medicina se născuse cu un an în urmă, în noaptea în care doctorul Grigore Lungu venise pe viscol, pe jos, opt kilometri, ca să-mi salveze sora. Îl văzusem lucrând în lumina lămpii, calm și sigur, ca un meșter care știe exact ce face. Dimineața, când sora mea a deschis ochii, doctorul a zâmbit obosit și a plecat fără să ceară nimic.\nTata nu vorbea mult. Era un om așezat, care măsura de trei ori înainte să taie o dată. Vânduse o bucată de pământ ca să-mi plătească gazda de la Chișinău și nu pomenise de asta nici măcar o dată.\n– La oraș să nu uiți de unde ai plecat, mi-a spus când am urcat în căruță. Pământul ăsta te-a hrănit... Să-i dai înapoi ce-ți dă.\nPe drum am trecut pe lângă **școala** veche, cu acoperișul ei de țiglă roșie, unde învățasem să scriu primele litere. Am privit înapoi: casa noastră se topea în ceață, dar fumul din horn urca drept, ca un semn că cineva rămâne și mă așteaptă."
+  },
+  "amintiri": {
+   "title": "Ion Creangă, „Amintiri din copilărie”, partea I (fragment)",
+   "kind": "literary",
+   "source": "https://ro.wikisource.org/wiki/Amintiri_din_copilărie",
+   "text": "Nu știu alții cum sunt, dar eu, când mă gândesc la locul nașterii mele, la casa părintească din Humulești, la stâlpul hornului unde lega mama o șfară cu motocei la capăt, de crăpau mâțele jucându-se cu ei, la prichiciul vetrei cel humuit, de care mă țineam când începusem a merge copăcel, la cuptorul pe care mă ascundeam, când ne jucam noi, băieții, de-a mijoarca, și la alte jocuri și jucării pline de hazul și farmecul copilăresc, parcă-mi saltă și acum inima de bucurie! Și, Doamne, frumos era pe atunci, căci și părinții, și frații și surorile îmi erau sănătoși, și casa ne era îndestulată, și copiii și copilele megieșilor erau de-a pururea în petrecere cu noi, și toate îmi mergeau după plac, fără leac de supărare, de parcă era toată lumea a mea!\nȘi eu eram vesel ca vremea cea bună și sturlubatic și copilăros ca vântul în tulburarea sa.\nȘi mama, care era vestită pentru năzdrăvăniile sale, îmi zicea cu zâmbet uneori, când începea a se ivi soarele dintre nori după o ploaie îndelungată: „Ieși, copile cu părul bălan, afară și râde la soare, doar s-a îndrepta vremea” și vremea se îndrepta după râsul meu...\nȘtia, vezi bine, soarele cu cine are de-a face, căci eram feciorul mamei, care și ea cu adevărat că știa a face multe și mari minunății: alunga nourii cei negri de pe deasupra satului nostru și abătea grindina în alte părți, înfingând toporul în pământ, afară, dinaintea ușii; [...] și altele multe încă făcea...\nAșa era mama în vremea copilăriei mele, plină de minunății, pe cât mi-aduc aminte, și-mi aduc bine aminte, căci brațele ei m-au legănat când îi sugeam țâța cea dulce și mă alintam la sânu-i, gângurind și uitându-mă în ochi-i cu drag! Și sânge din sângele ei și carne din carnea ei am împrumutat, și a vorbi de la dânsa am învățat. Iar înțelepciunea de la Dumnezeu, când vine vremea de a pricepe omul ce-i bine și ce-i rău.\nDar vremea trecea cu amăgeli, și eu creșteam pe nesimțite, și tot alte gânduri îmi zburau prin cap, și alte plăceri mi se deșteptau în suflet, și, în loc de înțelepciune, mă făceam tot mai neastâmpărat, și dorul meu era acum nemărginit; căci sprințar și înșelător este gândul omului, pe ale cărui aripi te poartă dorul necontenit și nu te lasă în pace, până ce intri în mormânt!\nÎnsă vai de omul care se ia pe gânduri! Uite cum te trage pe furiș apa la adânc, și din veselia cea mai mare cazi deodată în urâcioasa întristare!\nHai mai bine despre copilărie să povestim, căci ea singură este veselă și nevinovată. Și, drept vorbind, acesta-i adevărul."
+  },
+  "ciresele": {
+   "title": "Ion Creangă, „Amintiri din copilărie”, partea a II-a (fragment)",
+   "kind": "literary",
+   "source": "https://ro.wikisource.org/wiki/Amintiri_din_copilărie",
+   "text": "Odată, vara, pe-aproape de Moși, mă furișez din casă și mă duc, ziua miaza-mare, la moș Vasile, fratele tatei cel mai mare, să fur niște cireșe; căci numai la dânsul și încă la vro două locuri din sat era câteun cireș văratic, care se cocea-pălea de Duminica Mare. Și mă chitesc eu în mine, cum s-o dau, ca să nu mă prindă. Intru mai întâi în casa omului și mă fac a cere pe Ioan, să ne ducem la scăldat.\n— Nu-i acasă Ion, zise mătușa Mărioara; s-a dus cu moșu-tău Vasile sub cetate, la o chiuă din Codreni, s-aducă niște sumani.\n— Apoi dar, mai rămâi sănătoasă, mătușă Mărioară! vorba de dinioarea; și-mi pare rău că nu-i vărul Ion acasă, că tare-aș fi avut plăcere să ne scăldăm împreună... Dar în gândul meu: „Știi c-am nimerit-o? bine că nu-s acasă; și, de n-ar veni degrabă, și mai bine-ar fi!...”\nȘi, scurt și cuprinzător, sărut mâna mătușei, luându-mi ziua bună, ca un băiat de treabă, ies din casă cu chip că mă duc la scăldat, mă șupuresc pe unde pot și, când colo, mă trezesc în cireșul femeii și încep a cărăbăni la cireșe în sân, crude, coapte, cum se găseau. Și cum eram îngrijit și mă sileam să fac ce-oi face mai degrabă, iaca mătușa Mărioara, c-o jordie în mână, la tulpina cireșului.\n— Dar bine, ghiavole, aici ți-i scăldatul? zise ea, cu ochii holbați la mine; coboară-te jos, tâlharule, că te-oi învăța eu!\nDar cum să te cobori, căci jos era prăpădenie! Dacă vede ea și vede că nu mă dau, zvârr! de vro două-trei ori cu bulgări în mine, dar nu mă chitește. Apoi începe a se aburca pe cireș în sus, zicând: „Stai, măi porcane, că te căptușește ea, Mărioara, acuș!” Atunci eu mă dau iute pe-o creangă, mai spre poale, și odată fac zup! în niște cânepă, care se întindea de la cireș înainte și era crudă și până la brâu de naltă. Și nebuna de mătușa Mărioara, după mine, și eu fuga iepurește prin cânepă, și ea pe urma mea, până la gardul din fundul grădinii, pe care neavând vreme să-l sar, o cotigeam înapoi, iar prin cânepă, fugind tot iepurește, și ea după mine până-n dreptul ocolului pe unde-mi era iar greu de sărit; pe de lături iar gard, și hârsita de mătușă nu mă slăbea din fugă nici în ruptul capului! Cât pe ce să pună mâna pe mine! Și eu fuga, și ea fuga, și eu fuga, și ea fuga, până ce dăm cânepa toată palancă la pământ; căci, să nu spun minciuni, erau vro zece-douăsprezece prăjini de cânepă, frumoasă și deasă cum îi peria, de care nu s-a ales nimica. Și după ce facem noi trebușoara asta, mătușa, nu știu cum, se încâlcește prin cânepă, ori se împiedică de ceva, și cade jos. Eu, atunci, iute mă răsucesc într-un picior, fac vro două sărituri mai potrivite, mă azvârl peste gard, de parcă nici nu l-am atins, și-mi pierd urma, ducându-mă acasă și fiind foarte cuminte în ziua aceea...."
+  },
+  "bubico": {
+   "title": "I. L. Caragiale, „Bubico” (fragment)",
+   "kind": "literary",
+   "source": "https://ro.wikisource.org/wiki/Bubico",
+   "text": "Nouă ceasuri și nouă minute... Peste șase minute pleacă trenul. Un minut încă și se-nchide casa. Repede-mi iau biletul, ies pe peron, alerg la tren, sunt în vagon... Trec de colo până colo prin coridor, să văz în care compartiment aș găsi un loc mai comod... Aci. O damă singură, și fumează, atât mai bine! Intru și salut, când auz o mârâitură și văz apărând dintr-un paneraș de lângă cocoana capul unui cățel lățos, plin de funde de panglici roșii și albastre, care-ncepe să mă latre ca pe un făcător de rele intrat noaptea în iatacul stăpânii-si.\n– Bubico! zice cocoana... șezi mumos, mamă!\n„Norocul meu, gândesc eu, să trăiesc bine!... Lua-te-ar dracul de javră!”\nBubico se liniștește puțin; nu mai latră; își retrage capul în paneraș, unde i-l acopere iar cocoana cu un tărtănaș de lână roșie; dar tot mârâie înfundat... Eu, foarte plictisit, mă lungesc pe canapeaua din fața cocoanii și-nchiz ochii. Trenul a pornit... Prin coridor umblă pasajeri și vorbesc. Bubico mârâie arțăgos.\n[...]\nDar auz hârșâitul unui chibrit: cocoana își aprinde o țigaretă... Încă nu mi-e somn. De ce n-aș aprinde și eu una? A! de degrabă să nu pierz trenul, am uitat să-mi iau chibrituri. Dar nu face nimic... S-o rog pe mamița lui Bubico... Scot o țigaretă, mă ridic și dau să m-apropiu de cocoana. Dar n-apuc să fac bine o mișcare, și Bubico scoate capul lătrându-mă mai furios decât pe conductor; latră și chelălăie și tușește și...\n– Bubico – zice cocoana – șezi mumos, mamițico!\n„Lovi-te-ar jigodia, potaia dracului!” zic în gândul meu. N-am văzut de când sunt o javră mai antipatică și mai scârboasă... Dacă aș putea, i-aș rupe gâtul.\nÎn zbieretele desperate ale lui Bubico, mamițica îmi dă s-aprind. Îi mulțumesc și m-așez în locul cel mai depărtat din compartiment, de teamă că n-am să mai pot rezista pornirii și am să-i trag la cap când și l-o mai scoate din paner.\n– Frumușel cățel aveți, zic eu cocoanii, după câteva momente de tăcere; da' rău!\n– Aș! nu e rău, zice cocoana; până se-nvață cu omul; dar nu știți ce cuminte și fidel este, și deștept! Ei bine! e ca un om, frate! doar că nu vorbește..."
   }
  },
  "chapters": [
@@ -1104,6 +1125,828 @@
    "passage": "plecarea"
   },
   {
+   "part": "I1",
+   "difficulty": 1,
+   "time": 300,
+   "points": 5,
+   "id": "md-bac-r-i1-amintiri",
+   "type": "open",
+   "chapter": "vocabulary",
+   "prompt": "Rescrie, din lista propusă, un sinonim contextual adecvat pentru lexemul „îndestulată” (și casa ne era îndestulată), argumentându-ți alegerea într-un enunț.\nLista: îmbelșugată, săracă, plină, strâmtă, bogată, goală, liniștită, prosperă.",
+   "barem": [
+    {
+     "text": "Un sinonim contextual adecvat ales din listă",
+     "points": 1
+    },
+    {
+     "text": "Enunț argumentativ construit corect",
+     "points": 2
+    },
+    {
+     "text": "Referința la text în argumentare",
+     "points": 1
+    }
+   ],
+   "explanation": "Sinonime acceptate: îmbelșugată, plină (de toate cele necesare), bogată, prosperă — naratorul enumeră motivele fericirii: părinții sănătoși, casa „îndestulată”, „toate îmi mergeau după plac”. „Săracă”, „goală”, „strâmtă”, „liniștită” nu redau sensul din context.",
+   "passage": "amintiri"
+  },
+  {
+   "part": "I2",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "md-bac-r-i2-amintiri",
+   "type": "open",
+   "chapter": "vocabulary",
+   "prompt": "Alcătuiește câte un enunț, ilustrând sensuri figurate ale cuvintelor: soare, aripă, vânt.",
+   "barem": [
+    {
+     "text": "Primul enunț logic, cu sensul figurat al cuvântului (2p; 1p dacă e corect, dar fără sens figurat)",
+     "points": 2
+    },
+    {
+     "text": "Al doilea enunț, cu sens figurat",
+     "points": 2
+    },
+    {
+     "text": "Al treilea enunț, cu sens figurat",
+     "points": 2
+    }
+   ],
+   "explanation": "Exemple: „Copilul acesta este soarele casei noastre” (bucurie, lumină); „Lauda profesorului i-a dat aripi” (încredere, avânt); „Un vânt de schimbare a trecut prin școală” (înnoire).",
+   "passage": "amintiri"
+  },
+  {
+   "part": "I3",
+   "difficulty": 2,
+   "time": 480,
+   "points": 5,
+   "id": "md-bac-r-i3-amintiri",
+   "type": "open",
+   "chapter": "literary",
+   "prompt": "Identifică tipul uman reprezentat de personajul-narator, susținându-ți afirmația cu două citate din fragment, comentate în câte un enunț.",
+   "barem": [
+    {
+     "text": "Identificarea tipului uman",
+     "points": 1
+    },
+    {
+     "text": "Primul citat adecvat tipologiei",
+     "points": 1
+    },
+    {
+     "text": "Comentarea primului citat în sprijinul afirmației",
+     "points": 1
+    },
+    {
+     "text": "Al doilea citat adecvat",
+     "points": 1
+    },
+    {
+     "text": "Comentarea celui de-al doilea citat",
+     "points": 1
+    }
+   ],
+   "explanation": "Tipul uman: copilul fericit, năzdrăvan și neastâmpărat, legat sufletește de mamă și de casa părintească. Citate: „Și eu eram vesel ca vremea cea bună și sturlubatic și copilăros ca vântul în tulburarea sa”; „mă făceam tot mai neastâmpărat”.",
+   "passage": "amintiri"
+  },
+  {
+   "part": "I4",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-r-i4-amintiri",
+   "type": "open",
+   "chapter": "literary",
+   "prompt": "Comentează, în text coerent de 6–7 rânduri, sugestia unei figuri de stil din secvența: „căci sprințar și înșelător este gândul omului, pe ale cărui aripi te poartă dorul necontenit” (Rescrie și numește figura de stil.)",
+   "barem": [
+    {
+     "text": "Rescrierea completă a figurii de stil",
+     "points": 1
+    },
+    {
+     "text": "Numirea corectă a figurii de stil",
+     "points": 1
+    },
+    {
+     "text": "Examinarea modului în care este construită figura",
+     "points": 1
+    },
+    {
+     "text": "Evidențierea sugestiei contextuale (interpretare cu referire la text)",
+     "points": 2
+    }
+   ],
+   "explanation": "Metaforă („aripi” ale gândului), întărită de epitetele „sprințar și înșelător”: gândul este imaginat ca o pasăre care îl poartă pe om fără odihnă; se sugerează neliniștea maturizării și dorul care ia locul veseliei copilărești.",
+   "passage": "amintiri"
+  },
+  {
+   "part": "I5",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-r-i5-amintiri",
+   "type": "open",
+   "chapter": "literary",
+   "prompt": "Schițează, în text coerent de 7–8 rânduri, portretul moral al mamei, numind două trăsături, susținute cu exemple din fragment.",
+   "barem": [
+    {
+     "text": "Prima trăsătură morală identificată corect",
+     "points": 1
+    },
+    {
+     "text": "A doua trăsătură morală identificată corect",
+     "points": 1
+    },
+    {
+     "text": "Exemplu concludent din text pentru prima trăsătură",
+     "points": 1
+    },
+    {
+     "text": "Exemplu concludent din text pentru a doua trăsătură",
+     "points": 1
+    },
+    {
+     "text": "Coerența textului",
+     "points": 1
+    }
+   ],
+   "explanation": "Trăsături: iubitoare și ocrotitoare („brațele ei m-au legănat”, „mă alintam la sânu-i”); credincioasă în puterile ei „năzdrăvane”, superstițioasă („alunga nourii cei negri […] înfingând toporul în pământ”); blândă și senină („îmi zicea cu zâmbet”). Mama este și cea de la care a învățat „a vorbi”.",
+   "passage": "amintiri"
+  },
+  {
+   "part": "I6",
+   "difficulty": 3,
+   "time": 720,
+   "points": 5,
+   "id": "md-bac-r-i6-amintiri",
+   "type": "open",
+   "chapter": "literary",
+   "prompt": "Analizează motivul literar al casei părintești în textul dat, în raport cu același motiv dintr-un alt text din literatura română (numește textul și autorul, citează/prezintă o situație din textul ales).",
+   "barem": [
+    {
+     "text": "Relevarea semnificației motivului în textul dat",
+     "points": 1
+    },
+    {
+     "text": "Indicarea unui indiciu/exemplu din text prin care se construiește motivul",
+     "points": 1
+    },
+    {
+     "text": "Referința exactă la textul ales: titlul și autorul",
+     "points": 1
+    },
+    {
+     "text": "Interpretarea motivului în textul ales, în raport cu textul dat",
+     "points": 2
+    },
+    {
+     "text": "Citarea/prezentarea unei situații din textul ales",
+     "points": 1
+    }
+   ],
+   "explanation": "În text, casa părintească din Humulești este spațiul fericirii depline („parcă-mi saltă și acum inima de bucurie!”), evocat prin detalii concrete: stâlpul hornului, prichiciul vetrei, cuptorul. Comparație posibilă: Mihai Eminescu, „Fiind băiet păduri cutreieram” sau George Coșbuc, „Mama” — orice text argumentat cu titlu și autor corecte.",
+   "passage": "amintiri"
+  },
+  {
+   "part": "I7",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-r-i7-amintiri",
+   "type": "open",
+   "chapter": "literary",
+   "prompt": "Determină, în text coerent de 5–6 rânduri, atitudinea personajului-narator față de copilărie, angajând două citate din fragment.",
+   "barem": [
+    {
+     "text": "Atitudinea numită exact, printr-un cuvânt (nu „o atitudine bună”)",
+     "points": 1
+    },
+    {
+     "text": "Primul citat adecvat",
+     "points": 1
+    },
+    {
+     "text": "Comentarea primului citat",
+     "points": 1
+    },
+    {
+     "text": "Al doilea citat adecvat",
+     "points": 1
+    },
+    {
+     "text": "Comentarea celui de-al doilea citat",
+     "points": 1
+    },
+    {
+     "text": "Coerența textului",
+     "points": 1
+    }
+   ],
+   "explanation": "Atitudine: nostalgie (duioșie). Citate: „parcă-mi saltă și acum inima de bucurie!” — bucuria amintirii persistă la maturitate; „Hai mai bine despre copilărie să povestim, căci ea singură este veselă și nevinovată” — copilăria este idealizată, opusă grijilor vârstei mature.",
+   "passage": "amintiri"
+  },
+  {
+   "part": "I8",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "md-bac-r-i8-amintiri",
+   "type": "open",
+   "chapter": "language",
+   "prompt": "Interpretează valoarea stilistică a punctelor de suspensie din secvența: „«Ieși, copile cu părul bălan, afară și râde la soare, doar s-a îndrepta vremea» și vremea se îndrepta după râsul meu...”",
+   "barem": [
+    {
+     "text": "Motivarea utilizării gramaticale (întreruperea comunicării, pauză)",
+     "points": 1
+    },
+    {
+     "text": "Explicarea valorii stilistice în raport cu textul (ezitare, emoție, reticență etc.)",
+     "points": 2
+    }
+   ],
+   "explanation": "Punctele de suspensie marchează o pauză la finalul enunțului; stilistic, prelungesc impresia de miracol și sugerează zâmbetul matur, ușor ironic și duios, al naratorului care își amintește credința copilului că vremea „se îndrepta după râsul meu”.",
+   "passage": "amintiri"
+  },
+  {
+   "part": "I9",
+   "difficulty": 2,
+   "time": 480,
+   "points": 5,
+   "id": "md-bac-r-i9-amintiri",
+   "type": "open",
+   "chapter": "literary",
+   "prompt": "Prezintă două argumente, ilustrate cu câte o secvență din text, care califică fragmentul dat ca pe o narațiune.",
+   "barem": [
+    {
+     "text": "Primul argument formulat corect (narator, acțiune, personaje, timp, spațiu etc.)",
+     "points": 1
+    },
+    {
+     "text": "Secvență ilustrativă pentru primul argument",
+     "points": 1
+    },
+    {
+     "text": "Al doilea argument formulat corect",
+     "points": 1
+    },
+    {
+     "text": "Secvență ilustrativă pentru al doilea argument",
+     "points": 1
+    }
+   ],
+   "explanation": "Argumente: narator-personaj, relatare la persoana I („eu, când mă gândesc la locul nașterii mele”); personaje (mama, părinții, frații, copiii megieșilor); spațiu precizat („casa părintească din Humulești”); relatarea unor fapte și obiceiuri ale trecutului („alunga nourii cei negri […] înfingând toporul în pământ”).",
+   "passage": "amintiri"
+  },
+  {
+   "part": "I1",
+   "difficulty": 1,
+   "time": 300,
+   "points": 5,
+   "id": "md-bac-r-i1-ciresele",
+   "type": "open",
+   "chapter": "vocabulary",
+   "prompt": "Rescrie, din lista propusă, un sinonim contextual adecvat pentru lexemul „îngrijit” (Și cum eram îngrijit și mă sileam să fac ce-oi face mai degrabă), argumentându-ți alegerea într-un enunț.\nLista: neliniștit, curat, îngrijorat, ordonat, grăbit, liniștit, temător, elegant.",
+   "barem": [
+    {
+     "text": "Un sinonim contextual adecvat ales din listă",
+     "points": 1
+    },
+    {
+     "text": "Enunț argumentativ construit corect",
+     "points": 2
+    },
+    {
+     "text": "Referința la text în argumentare",
+     "points": 1
+    }
+   ],
+   "explanation": "Sinonime contextuale acceptate: neliniștit, îngrijorat, temător — în context, „îngrijit” nu înseamnă „curat, aranjat”, ci „plin de grijă, cu teamă”: băiatul fură cireșe și se teme să nu fie prins („mă sileam să fac ce-oi face mai degrabă”). „Curat”, „ordonat”, „elegant”, „liniștit” sunt greșite aici.",
+   "passage": "ciresele"
+  },
+  {
+   "part": "I2",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "md-bac-r-i2-ciresele",
+   "type": "open",
+   "chapter": "vocabulary",
+   "prompt": "Alcătuiește câte un enunț, ilustrând sensuri figurate ale cuvintelor: a fura, creangă, gard.",
+   "barem": [
+    {
+     "text": "Primul enunț logic, cu sensul figurat al cuvântului (2p; 1p dacă e corect, dar fără sens figurat)",
+     "points": 2
+    },
+    {
+     "text": "Al doilea enunț, cu sens figurat",
+     "points": 2
+    },
+    {
+     "text": "Al treilea enunț, cu sens figurat",
+     "points": 2
+    }
+   ],
+   "explanation": "Exemple: „Muzica aceea ne-a furat inima” (a cuceri); „Familia lor are o creangă stabilită în Italia” (ramură a neamului); „Între ei s-a ridicat un gard de tăcere” (barieră, despărțire).",
+   "passage": "ciresele"
+  },
+  {
+   "part": "I3",
+   "difficulty": 2,
+   "time": 480,
+   "points": 5,
+   "id": "md-bac-r-i3-ciresele",
+   "type": "open",
+   "chapter": "literary",
+   "prompt": "Identifică tipul uman reprezentat de personajul-narator, susținându-ți afirmația cu două citate din fragment, comentate în câte un enunț.",
+   "barem": [
+    {
+     "text": "Identificarea tipului uman",
+     "points": 1
+    },
+    {
+     "text": "Primul citat adecvat tipologiei",
+     "points": 1
+    },
+    {
+     "text": "Comentarea primului citat în sprijinul afirmației",
+     "points": 1
+    },
+    {
+     "text": "Al doilea citat adecvat",
+     "points": 1
+    },
+    {
+     "text": "Comentarea celui de-al doilea citat",
+     "points": 1
+    }
+   ],
+   "explanation": "Tipul uman: copilul năzdrăvan, isteț și șiret. Citate: „Intru mai întâi în casa omului și mă fac a cere pe Ioan, să ne ducem la scăldat” — pretextul pregătit dinainte arată viclenia; „ies din casă cu chip că mă duc la scăldat” — se preface pentru a-și atinge scopul.",
+   "passage": "ciresele"
+  },
+  {
+   "part": "I4",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-r-i4-ciresele",
+   "type": "open",
+   "chapter": "literary",
+   "prompt": "Comentează, în text coerent de 6–7 rânduri, sugestia unei figuri de stil din secvența: „Și eu fuga, și ea fuga, și eu fuga, și ea fuga” (Rescrie și numește figura de stil.)",
+   "barem": [
+    {
+     "text": "Rescrierea completă a figurii de stil",
+     "points": 1
+    },
+    {
+     "text": "Numirea corectă a figurii de stil",
+     "points": 1
+    },
+    {
+     "text": "Examinarea modului în care este construită figura",
+     "points": 1
+    },
+    {
+     "text": "Evidențierea sugestiei contextuale (interpretare cu referire la text)",
+     "points": 2
+    }
+   ],
+   "explanation": "Repetiția (cu paralelism sintactic) imită ritmul alert al urmăririi prin cânepă: propozițiile scurte, reluate, redau goana fără sfârșit a băiatului și a mătușii; se sugerează dinamismul scenei și comicul situației.",
+   "passage": "ciresele"
+  },
+  {
+   "part": "I5",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-r-i5-ciresele",
+   "type": "open",
+   "chapter": "literary",
+   "prompt": "Schițează, în text coerent de 7–8 rânduri, portretul moral al mătușii Mărioara, numind două trăsături, susținute cu exemple din fragment.",
+   "barem": [
+    {
+     "text": "Prima trăsătură morală identificată corect",
+     "points": 1
+    },
+    {
+     "text": "A doua trăsătură morală identificată corect",
+     "points": 1
+    },
+    {
+     "text": "Exemplu concludent din text pentru prima trăsătură",
+     "points": 1
+    },
+    {
+     "text": "Exemplu concludent din text pentru a doua trăsătură",
+     "points": 1
+    },
+    {
+     "text": "Coerența textului",
+     "points": 1
+    }
+   ],
+   "explanation": "Trăsături: aprigă, iute la mânie („c-o jordie în mână”, „coboară-te jos, tâlharule”); perseverentă, încăpățânată („nu mă slăbea din fugă nici în ruptul capului”); energică (se urcă în cireș, aleargă după băiat prin cânepă).",
+   "passage": "ciresele"
+  },
+  {
+   "part": "I6",
+   "difficulty": 3,
+   "time": 720,
+   "points": 5,
+   "id": "md-bac-r-i6-ciresele",
+   "type": "open",
+   "chapter": "literary",
+   "prompt": "Analizează motivul literar al copilului năzdrăvan în textul dat, în raport cu același motiv dintr-un alt text din literatura română (numește textul și autorul, citează/prezintă o situație din textul ales).",
+   "barem": [
+    {
+     "text": "Relevarea semnificației motivului în textul dat",
+     "points": 1
+    },
+    {
+     "text": "Indicarea unui indiciu/exemplu din text prin care se construiește motivul",
+     "points": 1
+    },
+    {
+     "text": "Referința exactă la textul ales: titlul și autorul",
+     "points": 1
+    },
+    {
+     "text": "Interpretarea motivului în textul ales, în raport cu textul dat",
+     "points": 2
+    },
+    {
+     "text": "Citarea/prezentarea unei situații din textul ales",
+     "points": 1
+    }
+   ],
+   "explanation": "În text, motivul se construiește prin isprava cu cireșele: pretextul scăldatului, fuga prin cânepă, „cumințenia” de după. Comparație posibilă: I. L. Caragiale, „D-l Goe” (copilul răsfățat, ale cărui năzbâtii nu sunt pedepsite) — se pot opune vina recunoscută cu umor la Creangă și impertinența lui Goe.",
+   "passage": "ciresele"
+  },
+  {
+   "part": "I7",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-r-i7-ciresele",
+   "type": "open",
+   "chapter": "literary",
+   "prompt": "Determină, în text coerent de 5–6 rânduri, atitudinea personajului-narator față de propria faptă (furtul cireșelor), angajând două citate din fragment.",
+   "barem": [
+    {
+     "text": "Atitudinea numită exact, printr-un cuvânt (nu „o atitudine bună”)",
+     "points": 1
+    },
+    {
+     "text": "Primul citat adecvat",
+     "points": 1
+    },
+    {
+     "text": "Comentarea primului citat",
+     "points": 1
+    },
+    {
+     "text": "Al doilea citat adecvat",
+     "points": 1
+    },
+    {
+     "text": "Comentarea celui de-al doilea citat",
+     "points": 1
+    },
+    {
+     "text": "Coerența textului",
+     "points": 1
+    }
+   ],
+   "explanation": "Atitudine: autoironie (umor). Citate: „sărut mâna mătușei, luându-mi ziua bună, ca un băiat de treabă” — naratorul matur își ironizează prefăcătoria; „fiind foarte cuminte în ziua aceea” — cumințenia de după ispravă este prezentată cu haz.",
+   "passage": "ciresele"
+  },
+  {
+   "part": "I8",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "md-bac-r-i8-ciresele",
+   "type": "open",
+   "chapter": "language",
+   "prompt": "Interpretează valoarea stilistică a punctelor de suspensie din secvența: „și-mi pare rău că nu-i vărul Ion acasă, că tare-aș fi avut plăcere să ne scăldăm împreună...”",
+   "barem": [
+    {
+     "text": "Motivarea utilizării gramaticale (întreruperea comunicării, pauză)",
+     "points": 1
+    },
+    {
+     "text": "Explicarea valorii stilistice în raport cu textul (ezitare, emoție, reticență etc.)",
+     "points": 2
+    }
+   ],
+   "explanation": "Punctele de suspensie marchează o pauză, o întrerupere a replicii; stilistic, ele semnalează prefăcătoria: regretul este fals, iar adevăratul gând urmează imediat („bine că nu-s acasă”), de unde efectul comic.",
+   "passage": "ciresele"
+  },
+  {
+   "part": "I9",
+   "difficulty": 2,
+   "time": 480,
+   "points": 5,
+   "id": "md-bac-r-i9-ciresele",
+   "type": "open",
+   "chapter": "literary",
+   "prompt": "Prezintă două argumente, ilustrate cu câte o secvență din text, care califică fragmentul dat ca pe o narațiune.",
+   "barem": [
+    {
+     "text": "Primul argument formulat corect (narator, acțiune, personaje, timp, spațiu etc.)",
+     "points": 1
+    },
+    {
+     "text": "Secvență ilustrativă pentru primul argument",
+     "points": 1
+    },
+    {
+     "text": "Al doilea argument formulat corect",
+     "points": 1
+    },
+    {
+     "text": "Secvență ilustrativă pentru al doilea argument",
+     "points": 1
+    }
+   ],
+   "explanation": "Argumente: narator-personaj, persoana I („mă furișez din casă și mă duc […] la moș Vasile”); succesiune de întâmplări (pretextul, furtul, urmărirea, fuga peste gard); timp și spațiu („Odată, vara, pe-aproape de Moși”; cireșul, cânepa, gardul); dialog între personaje (băiatul și mătușa Mărioara).",
+   "passage": "ciresele"
+  },
+  {
+   "part": "I1",
+   "difficulty": 1,
+   "time": 300,
+   "points": 5,
+   "id": "md-bac-r-i1-bubico",
+   "type": "open",
+   "chapter": "vocabulary",
+   "prompt": "Rescrie, din lista propusă, un sinonim contextual adecvat pentru lexemul „antipatică” (N-am văzut de când sunt o javră mai antipatică și mai scârboasă), argumentându-ți alegerea într-un enunț.\nLista: neplăcută, simpatică, respingătoare, frumoasă, odioasă, prietenoasă, supărătoare, blândă.",
+   "barem": [
+    {
+     "text": "Un sinonim contextual adecvat ales din listă",
+     "points": 1
+    },
+    {
+     "text": "Enunț argumentativ construit corect",
+     "points": 2
+    },
+    {
+     "text": "Referința la text în argumentare",
+     "points": 1
+    }
+   ],
+   "explanation": "Sinonime acceptate: neplăcută, respingătoare, odioasă, supărătoare — naratorul este iritat de lătratul continuu al cățelului („Lua-te-ar dracul de javră!”). „Simpatică”, „frumoasă”, „prietenoasă”, „blândă” au sens opus.",
+   "passage": "bubico"
+  },
+  {
+   "part": "I2",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "md-bac-r-i2-bubico",
+   "type": "open",
+   "chapter": "vocabulary",
+   "prompt": "Alcătuiește câte un enunț, ilustrând sensuri figurate ale cuvintelor: a lătra, furtună, tunet.",
+   "barem": [
+    {
+     "text": "Primul enunț logic, cu sensul figurat al cuvântului (2p; 1p dacă e corect, dar fără sens figurat)",
+     "points": 2
+    },
+    {
+     "text": "Al doilea enunț, cu sens figurat",
+     "points": 2
+    },
+    {
+     "text": "Al treilea enunț, cu sens figurat",
+     "points": 2
+    }
+   ],
+   "explanation": "Exemple: „Șeful latră la toți angajații” (a vorbi răstit); „Vestea a stârnit o furtună în familie” (ceartă, tulburare); „Sala a izbucnit într-un tunet de aplauze” (zgomot puternic, entuziasm).",
+   "passage": "bubico"
+  },
+  {
+   "part": "I3",
+   "difficulty": 2,
+   "time": 480,
+   "points": 5,
+   "id": "md-bac-r-i3-bubico",
+   "type": "open",
+   "chapter": "literary",
+   "prompt": "Identifică tipul uman reprezentat de personajul-narator, susținându-ți afirmația cu două citate din fragment, comentate în câte un enunț.",
+   "barem": [
+    {
+     "text": "Identificarea tipului uman",
+     "points": 1
+    },
+    {
+     "text": "Primul citat adecvat tipologiei",
+     "points": 1
+    },
+    {
+     "text": "Comentarea primului citat în sprijinul afirmației",
+     "points": 1
+    },
+    {
+     "text": "Al doilea citat adecvat",
+     "points": 1
+    },
+    {
+     "text": "Comentarea celui de-al doilea citat",
+     "points": 1
+    }
+   ],
+   "explanation": "Tipul uman: omul fățarnic (politicos doar în aparență). Citate: „Frumușel cățel aveți, zic eu cocoanii” — laudă de complezență; „«Lovi-te-ar jigodia, potaia dracului!» zic în gândul meu” — gândul real contrazice vorbele politicoase.",
+   "passage": "bubico"
+  },
+  {
+   "part": "I4",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-r-i4-bubico",
+   "type": "open",
+   "chapter": "literary",
+   "prompt": "Comentează, în text coerent de 6–7 rânduri, sugestia unei figuri de stil din secvența: „Bubico mârâie înfundat ca tunetul care se tot depărtează după trecerea unei grozave furtuni” (Rescrie și numește figura de stil.)",
+   "barem": [
+    {
+     "text": "Rescrierea completă a figurii de stil",
+     "points": 1
+    },
+    {
+     "text": "Numirea corectă a figurii de stil",
+     "points": 1
+    },
+    {
+     "text": "Examinarea modului în care este construită figura",
+     "points": 1
+    },
+    {
+     "text": "Evidențierea sugestiei contextuale (interpretare cu referire la text)",
+     "points": 2
+    }
+   ],
+   "explanation": "Comparație („ca tunetul”) cu nuanță hiperbolică: mârâitul unui cățel de salon este asemănat cu tunetul de după o furtună; disproporția creează efect comic și sugerează exasperarea naratorului.",
+   "passage": "bubico"
+  },
+  {
+   "part": "I5",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-r-i5-bubico",
+   "type": "open",
+   "chapter": "literary",
+   "prompt": "Schițează, în text coerent de 7–8 rânduri, portretul moral al cocoanei (stăpâna lui Bubico), numind două trăsături, susținute cu exemple din fragment.",
+   "barem": [
+    {
+     "text": "Prima trăsătură morală identificată corect",
+     "points": 1
+    },
+    {
+     "text": "A doua trăsătură morală identificată corect",
+     "points": 1
+    },
+    {
+     "text": "Exemplu concludent din text pentru prima trăsătură",
+     "points": 1
+    },
+    {
+     "text": "Exemplu concludent din text pentru a doua trăsătură",
+     "points": 1
+    },
+    {
+     "text": "Coerența textului",
+     "points": 1
+    }
+   ],
+   "explanation": "Trăsături: afectată, ridicolă prin alintul exagerat („șezi mumos, mamițico!”); oarbă la defectele cățelului („nu e rău […] e ca un om, frate!”); politicoasă și binevoitoare (îi „dă s-aprind” naratorului).",
+   "passage": "bubico"
+  },
+  {
+   "part": "I6",
+   "difficulty": 3,
+   "time": 720,
+   "points": 5,
+   "id": "md-bac-r-i6-bubico",
+   "type": "open",
+   "chapter": "literary",
+   "prompt": "Analizează motivul literar al călătoriei cu trenul în textul dat, în raport cu același motiv dintr-un alt text din literatura română (numește textul și autorul, citează/prezintă o situație din textul ales).",
+   "barem": [
+    {
+     "text": "Relevarea semnificației motivului în textul dat",
+     "points": 1
+    },
+    {
+     "text": "Indicarea unui indiciu/exemplu din text prin care se construiește motivul",
+     "points": 1
+    },
+    {
+     "text": "Referința exactă la textul ales: titlul și autorul",
+     "points": 1
+    },
+    {
+     "text": "Interpretarea motivului în textul ales, în raport cu textul dat",
+     "points": 2
+    },
+    {
+     "text": "Citarea/prezentarea unei situații din textul ales",
+     "points": 1
+    }
+   ],
+   "explanation": "În text, compartimentul de tren devine scena unei comedii de moravuri: naratorul nu-și poate găsi liniștea din cauza lui Bubico. Comparație posibilă: I. L. Caragiale, „D-l Goe” (călătoria spre București, unde Goe își terorizează familia și pe ceilalți călători).",
+   "passage": "bubico"
+  },
+  {
+   "part": "I7",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-r-i7-bubico",
+   "type": "open",
+   "chapter": "literary",
+   "prompt": "Determină, în text coerent de 5–6 rânduri, atitudinea personajului-narator față de Bubico, angajând două citate din fragment.",
+   "barem": [
+    {
+     "text": "Atitudinea numită exact, printr-un cuvânt (nu „o atitudine bună”)",
+     "points": 1
+    },
+    {
+     "text": "Primul citat adecvat",
+     "points": 1
+    },
+    {
+     "text": "Comentarea primului citat",
+     "points": 1
+    },
+    {
+     "text": "Al doilea citat adecvat",
+     "points": 1
+    },
+    {
+     "text": "Comentarea celui de-al doilea citat",
+     "points": 1
+    },
+    {
+     "text": "Coerența textului",
+     "points": 1
+    }
+   ],
+   "explanation": "Atitudine: aversiune (antipatie, iritare). Citate: „Lua-te-ar dracul de javră!” — blestemul exprimă enervarea; „N-am văzut de când sunt o javră mai antipatică și mai scârboasă...” — superlativul accentuează repulsia.",
+   "passage": "bubico"
+  },
+  {
+   "part": "I8",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "md-bac-r-i8-bubico",
+   "type": "open",
+   "chapter": "language",
+   "prompt": "Interpretează valoarea stilistică a punctelor de suspensie din secvența: „Nouă ceasuri și nouă minute... Peste șase minute pleacă trenul.”",
+   "barem": [
+    {
+     "text": "Motivarea utilizării gramaticale (întreruperea comunicării, pauză)",
+     "points": 1
+    },
+    {
+     "text": "Explicarea valorii stilistice în raport cu textul (ezitare, emoție, reticență etc.)",
+     "points": 2
+    }
+   ],
+   "explanation": "Punctele de suspensie marchează o pauză între gânduri; stilistic, redau monologul interior fragmentat și grăbit al naratorului, nerăbdarea și agitația de dinaintea plecării trenului.",
+   "passage": "bubico"
+  },
+  {
+   "part": "I9",
+   "difficulty": 2,
+   "time": 480,
+   "points": 5,
+   "id": "md-bac-r-i9-bubico",
+   "type": "open",
+   "chapter": "literary",
+   "prompt": "Prezintă două argumente, ilustrate cu câte o secvență din text, care califică fragmentul dat ca pe o narațiune.",
+   "barem": [
+    {
+     "text": "Primul argument formulat corect (narator, acțiune, personaje, timp, spațiu etc.)",
+     "points": 1
+    },
+    {
+     "text": "Secvență ilustrativă pentru primul argument",
+     "points": 1
+    },
+    {
+     "text": "Al doilea argument formulat corect",
+     "points": 1
+    },
+    {
+     "text": "Secvență ilustrativă pentru al doilea argument",
+     "points": 1
+    }
+   ],
+   "explanation": "Argumente: narator-personaj, persoana I („Repede-mi iau biletul, ies pe peron”); acțiune prezentată în succesiune (urcarea în tren, lătratul lui Bubico, aprinderea țigaretei); personaje (cocoana, Bubico, conductorul); replici în dialog („– Bubico! zice cocoana”).",
+   "passage": "bubico"
+  },
+  {
    "part": "I10",
    "difficulty": 2,
    "time": 900,
@@ -1806,5 +2649,5 @@
    "explanation": "Teza este ideea susținută, urmată de argumente și exemple."
   }
  ],
- "version": "d5b63c05313c8c731f68ec3580323e9d6b8f3abf4d2d49a6b28d34ad56bbc293"
+ "version": "5f7a08e11444873005cdd987b22aa7580e723e83dc525002774d77c582de3ccf"
 }

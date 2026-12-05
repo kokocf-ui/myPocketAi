@@ -33,7 +33,7 @@
    "exam": "bac12",
    "subject": "foreign",
    "file": "MD/bac12-foreign.json",
-   "version": "84225864ec87f4fbba5eeee3807bc504f79d6d2552557a0f3c9a1b69eb55d4f2",
+   "version": "4abe46fda7007154657fa03a0cd3cf4e117684b7d50a2cf1e3a3b7d2eaaba0c1",
    "items": 58,
    "title": "Bacalaureat — Limba engleză"
   },
@@ -78,8 +78,8 @@
    "exam": "bac12",
    "subject": "romanian",
    "file": "MD/bac12-romanian.json",
-   "version": "d5b63c05313c8c731f68ec3580323e9d6b8f3abf4d2d49a6b28d34ad56bbc293",
-   "items": 49,
+   "version": "5f7a08e11444873005cdd987b22aa7580e723e83dc525002774d77c582de3ccf",
+   "items": 76,
    "title": "Bacalaureat — Limba și literatura română (profil real)"
   },
   {
@@ -105,8 +105,8 @@
    "exam": "en9",
    "subject": "romanian",
    "file": "MD/en9-romanian.json",
-   "version": "51962ad480ace707881a63d2ef351aead92171747643fcef956b961bab55bdda",
-   "items": 47,
+   "version": "823cf0bdf89c49d290ef3d3de5a6f382eace7a4cc6efa4d23c3afc66b093655e",
+   "items": 55,
    "title": "Examen de absolvire a gimnaziului — Limba și literatura română"
   },
   {
@@ -114,7 +114,7 @@
    "exam": "bac",
    "subject": "biology",
    "file": "RO/bac-biology.json",
-   "version": "819d190c3e5457b9a3d37f6a3b3f0ab6ba3574843bbe4802fe9d645d088385c8",
+   "version": "f844cc327fc82b4a24d511ea00f55138e4f236ccecc278f180abb692d96879ed",
    "items": 68,
    "title": "Bacalaureat — Biologie: Anatomie și fiziologie umană, genetică și ecologie umană"
   },
@@ -123,7 +123,7 @@
    "exam": "bac",
    "subject": "chemistry",
    "file": "RO/bac-chemistry.json",
-   "version": "5fab4cacb79c1478b086991fa7291208d2a7c6f443624d4c83496719e5116f33",
+   "version": "bc091e3d75b2a29b38ce581f0c00576f317a35d8514a90f4f4a653cacd5fc740",
    "items": 56,
    "title": "Bacalaureat — Chimie organică"
   },
@@ -132,7 +132,7 @@
    "exam": "bac",
    "subject": "computing",
    "file": "RO/bac-computing.json",
-   "version": "fcbb456f8a308796fb7d6ad7ae73f5651fa3b18518cb5d447b8e7a51b86d1447",
+   "version": "0e3dbdb66cd935f5314ef12c0521cbc6cb1a8fefa400c76011387a007f9c3616",
    "items": 58,
    "title": "Bacalaureat — Informatică C/C++ (matematică-informatică)"
   },
@@ -141,7 +141,7 @@
    "exam": "bac",
    "subject": "foreign",
    "file": "RO/bac-foreign.json",
-   "version": "930a39a20876ad6afc52f89495b8f02800835532c8b2e6599c48c7278b027f47",
+   "version": "0d142e63210e943d0ec94fc59e09f1210e0aa5eccd365c66b3401efc92547ac7",
    "items": 59,
    "title": "Bacalaureat — Proba C: limba engleză (B1–B2, citire și scriere)"
   },
@@ -150,7 +150,7 @@
    "exam": "bac",
    "subject": "geography",
    "file": "RO/bac-geography.json",
-   "version": "6b302b10b3fcef5f0fadb4aee4f78b67362cdfb9a5ea0f5751f500fd3b2a9edc",
+   "version": "ed394ad1ffb175749f8097e14b7cbedd52c0c043644067b87b8e77637f9d269b",
    "items": 59,
    "title": "Bacalaureat — Geografie: Europa, România, Uniunea Europeană"
   },
@@ -168,7 +168,7 @@
    "exam": "bac",
    "subject": "math",
    "file": "RO/bac-math.json",
-   "version": "46b32ec96f35bb12190410e4a3be5c7c9ff27ee76eb8701f97c3519001d50c8c",
+   "version": "78e17e74c8f21340c6a4940323d9b392ae873403f9561c8bdeefb9284f69c9a0",
    "items": 114,
    "title": "Bacalaureat — Matematică M_mate-info"
   },
@@ -177,7 +177,7 @@
    "exam": "bac",
    "subject": "native",
    "file": "RO/bac-native.json",
-   "version": "a8b0a050347b6b313d55fc8877424f867463fcddb6ce1d3d7d940ce536684acb",
+   "version": "afd732bf1a579341e3d077edb23742f80c5e243b927df3f79ac1f65ecd19aa22",
    "items": 87,
    "title": "Bacalaureat — Limba și literatura maghiară maternă (Magyar nyelv és irodalom)"
   },
@@ -186,7 +186,7 @@
    "exam": "bac",
    "subject": "philosophy",
    "file": "RO/bac-philosophy.json",
-   "version": "b3bbec65299f4d8d4b8bd5238eae87ffc52279116e73f6453167583718d9409c",
+   "version": "db4924e6ef14a37fc5b1a11838c0ae56a49cea9eb50b4e08a6cd4b4ed735cf34",
    "items": 58,
    "title": "Bacalaureat — Filosofie (profil umanist)"
   },
@@ -195,7 +195,7 @@
    "exam": "bac",
    "subject": "physics",
    "file": "RO/bac-physics.json",
-   "version": "a19bbc66076dced645aa0639758355982845eb21ff06aa53c41cc59453492bfb",
+   "version": "8c2d44059b3ad7a5109ca5d111fba591026e10b3c8f13f85b71ae600ee116442",
    "items": 61,
    "title": "Bacalaureat — Fizică (filiera teoretică, profil real)"
   },
@@ -204,8 +204,8 @@
    "exam": "bac",
    "subject": "romanian",
    "file": "RO/bac-romanian.json",
-   "version": "169adad3057fe5da0e7bb2f25e1c9edad8b2bc2b11486e5e9e717c28189c9e14",
-   "items": 124,
+   "version": "591f214f6d10bfdfb3e0e02fa632cc6f5210c0e16486ed36d692feefa20389ac",
+   "items": 136,
    "title": "Bacalaureat — Limba și literatura română (profil real / tehnologic)"
   },
   {
@@ -213,7 +213,7 @@
    "exam": "en8",
    "subject": "math",
    "file": "RO/en8-math.json",
-   "version": "abb04183b65d7e8ffaef0c98060be5b13ba80cf8d8b3ef6d8b42ccdac083e220",
+   "version": "67745c66ef619f07b4567e15535d821f6bf04db8d6b7a9cb739d427a6ff8f126",
    "items": 108,
    "title": "Evaluarea Națională clasa a VIII-a — Matematică"
   },
@@ -222,7 +222,7 @@
    "exam": "en8",
    "subject": "native",
    "file": "RO/en8-native.json",
-   "version": "e11ba7150c762c5bee52bc6956643f2caffbd5a557e08120015320d38481b26a",
+   "version": "6ba1badc4a8b867901315fae644948309e90c60a6fb0939254f5699f239cd228",
    "items": 69,
    "title": "Evaluarea Națională — Limba și literatura maghiară maternă (Magyar nyelv és irodalom)"
   },
@@ -231,10 +231,10 @@
    "exam": "en8",
    "subject": "romanian",
    "file": "RO/en8-romanian.json",
-   "version": "b75aee76466f581f46a853bb86fe8e0c9850453a2670297da4fc8ae3ecb1bf59",
-   "items": 83,
+   "version": "10d7619c0895980149bea6f13e16d677a5a44f1070463c16cbcc9624d868897c",
+   "items": 92,
    "title": "Evaluarea Națională clasa a VIII-a — Limba și literatura română"
   }
  ],
- "version": "ccf3f679e789b5f4078285722cb783d573927c29b3cfd878b04b6afdffd6ef26"
+ "version": "75e87b60671dec8c0c2983bd14c919921621839fbcfcea7c06d59f12ad9a19e7"
 }

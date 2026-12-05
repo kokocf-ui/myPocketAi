@@ -8,6 +8,12 @@
  "status": "review-pending",
  "track": "mate-info-cpp",
  "source": "https://www.edu.ro/bacalaureat",
+ "official": [
+  {
+   "type": "page",
+   "url": "https://subiecte.edu.ro/"
+  }
+ ],
  "notice": "Itemi ORIGINALI de antrenament după structura publică a probei E. d) Informatică, limbajul C/C++, specializarea matematică-informatică. Varianta Pascal și profilul științe ale naturii au programe diferite.",
  "simulation": {
   "minutes": 180,
@@ -1365,5 +1371,5 @@
    "explanation": "Maximul este 9, aflat pe poziția 4."
   }
  ],
- "version": "fcbb456f8a308796fb7d6ad7ae73f5651fa3b18518cb5d447b8e7a51b86d1447"
+ "version": "0e3dbdb66cd935f5314ef12c0521cbc6cb1a8fefa400c76011387a007f9c3616"
 }

@@ -101,6 +101,7 @@ export default {
  schema:'mypocket-exam-bank/v1',country:'RO',exam:'bac',subject:'biology',language:'ro',
  title:'Bacalaureat — Biologie: Anatomie și fiziologie umană, genetică și ecologie umană',status:'review-pending',track:'anatomie-XI-XII',
  source:'https://www.edu.ro/bacalaureat',
+ official:[{type:'page',url:'https://subiecte.edu.ro/'}],
  notice:'Itemi ORIGINALI de antrenament după structura publică a probei E. d) Biologie. Varianta Biologie vegetală și animală (IX–X) va fi adăugată separat.',
  simulation:{minutes:180,office:10,formulaSheet:false,parts:[
   {id:'I.A',label:'Subiectul I · A · 4 puncte (completare)',take:1,types:['open']},

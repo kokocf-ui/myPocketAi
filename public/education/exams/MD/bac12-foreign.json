@@ -163,14 +163,17 @@
  "passages": {
   "p1": {
    "title": "Reading · The return of the paper book (original text)",
+   "kind": "training",
    "text": "In an age of smartphones, many people expected printed books to disappear. Yet recent surveys in several European countries show that teenagers buy more paper books than they did ten years ago. Publishers were surprised: the fastest-growing group of readers is aged between fourteen and nineteen.\n\nPart of the explanation lies online. On video platforms, young reviewers recommend novels in short, emotional clips. A single enthusiastic video can turn an almost forgotten title into a bestseller within weeks. Bookshops have responded by creating special tables labelled with the names of these online communities.\n\nTeenagers also say that paper offers something screens cannot. “When I read on my phone, notifications keep interrupting me,” explains Ana, sixteen. “A book is a place where nobody can reach me.” Researchers add that readers often remember the plot of a printed story better, perhaps because they can feel how far they have travelled through the pages.\n\nNot everyone is convinced that the trend will last. Some librarians point out that buying a book is not the same as reading it, and that beautiful covers are often shared as photos rather than opened. Still, most agree that any habit which brings young people into libraries and bookshops is worth encouraging."
   },
   "p2": {
    "title": "Reading · The village that powers itself (original text)",
+   "kind": "training",
    "text": "Ten years ago, the village of Greenmoor, a community of nine hundred people, paid some of the highest energy bills in the region. Today it produces more electricity than it uses. The change began when a retired engineer, Tom Harris, suggested covering the roofs of the school and the old barn with solar panels.\n\nAt first, the idea seemed far too expensive. So the villagers formed a cooperative: each family could buy shares, starting from just fifty pounds. Within a year, three hundred households had joined, and a local bank agreed to lend the rest of the money.\n\nThe results have exceeded everyone’s expectations. Profits from selling extra electricity have paid for a new playground, free bus tickets for pensioners and repairs to the village hall. “We used to complain about prices,” says shop owner Lucy Grant. “Now we decide together how to spend what we earn.”\n\nExperts warn that the Greenmoor model cannot be copied everywhere. Villages need sunny roofs, patient investors and, above all, trust between neighbours. Yet visitors arrive every month from other communities, and Tom Harris always gives them the same advice: start small, and invite everyone."
   },
   "p3": {
    "title": "Reading · A library of things (original text)",
+   "kind": "training",
    "text": "When Maya Patel moved into a small flat in Leeds, she needed a drill for exactly ten minutes to hang two shelves. Buying one seemed wasteful, so she asked online whether anyone could lend her a drill. Within an hour, five neighbours had offered theirs. That evening gave her an idea.\n\nTwo years later, Maya runs a “library of things” in a former shop on her street. Members pay a small yearly fee and can borrow more than six hundred objects, from tents and sewing machines to projectors and ice-cream makers. Most items were donated by local people who rarely used them.\n\nThe library has changed more than shopping habits. Volunteers repair returned items, and weekly workshops teach members how to fix bicycles or mend clothes. “People come for a ladder and stay for a cup of tea,” Maya laughs. Many members say they now know their neighbours by name.\n\nThe project still faces difficulties. Some objects come back broken, and insurance costs keep rising. However, the city council has offered to support three new libraries in other districts, convinced that sharing can reduce waste and bring communities closer together."
   }
  },
@@ -1659,5 +1662,5 @@
    "explanation": "Trinity College Dublin houses the Old Library and the Book of Kells."
   }
  ],
- "version": "84225864ec87f4fbba5eeee3807bc504f79d6d2552557a0f3c9a1b69eb55d4f2"
+ "version": "4abe46fda7007154657fa03a0cd3cf4e117684b7d50a2cf1e3a3b7d2eaaba0c1"
 }

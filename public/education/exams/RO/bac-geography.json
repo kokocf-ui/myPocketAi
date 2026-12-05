@@ -8,6 +8,12 @@
  "status": "review-pending",
  "track": "XII",
  "source": "https://www.edu.ro/bacalaureat",
+ "official": [
+  {
+   "type": "page",
+   "url": "https://subiecte.edu.ro/"
+  }
+ ],
  "notice": "Itemi ORIGINALI de antrenament după distribuția publică a punctajului la proba E. d) Geografie. Subiectele oficiale folosesc hărți; aici elementele hărții sunt descrise în text — exersează și pe atlas.",
  "simulation": {
   "minutes": 180,
@@ -1339,5 +1345,5 @@
    "explanation": "Construcția europeană a pornit de la integrarea economică."
   }
  ],
- "version": "6b302b10b3fcef5f0fadb4aee4f78b67362cdfb9a5ea0f5751f500fd3b2a9edc"
+ "version": "ed394ad1ffb175749f8097e14b7cbedd52c0c043644067b87b8e77637f9d269b"
 }

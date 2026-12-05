@@ -138,10 +138,10 @@ function examHubPool(ctx,topic){
 function examHubChapters(ctx){return ctx.sections.filter(x=>x[0]!=='revision')}
 function examHubChapterTitle(ctx,id){return ctx.sections.find(x=>x[0]===id)?.[1]||ctx.bank?.chapters?.find(c=>c.id===id)?.title||examLabel('General','General')}
 function examHubPassage(ctx,item){if(item.passage&&ctx.bank?.passages?.[item.passage])return ctx.bank.passages[item.passage];if(item.ref&&ctx.bank?.passages?.[item.ref])return ctx.bank.passages[item.ref];if(item.passageText)return {title:examLabel('Textul-suport','Reading passage'),text:item.passageText};return null}
-// Passage provenance: 'authentic' (verbatim source extracts), 'mixed' (extracts + practice notes) or 'training' (original text).
+// Passage provenance: 'authentic' (verbatim source extracts), 'literary' (verbatim excerpt from a public-domain literary work), 'mixed' (extracts + practice notes) or 'training' (original text).
 function examHubPassageKind(passage){if(!passage)return '';if(passage.kind)return passage.kind;return /original|sinteză|sinteza|eredeti|összefoglal/i.test(passage.title||'')?'training':''}
-function examHubPassageTag(kind){return kind==='training'?examLabel('Text de antrenament','Practice text'):kind==='authentic'?examLabel('Izvor autentic','Authentic source'):kind==='mixed'?examLabel('Izvoare autentice + note de antrenament','Authentic sources + practice notes'):''}
-function examHubPassageNote(kind){return kind==='training'?examLabel('Text de antrenament (original): nu este un text din programă și nici dintr-un test oficial.','Practice text (original): not a set text from the curriculum or from an official test.'):kind==='authentic'?examLabel('Fragmente autentice din izvoare, citate textual, cu proveniența indicată.','Authentic source extracts, quoted verbatim, with their origin given.'):kind==='mixed'?examLabel('Fragmente autentice citate textual; notele de context și hărțile descrise sunt text de antrenament.','Authentic extracts quoted verbatim; context notes and described maps are practice text.'):''}
+function examHubPassageTag(kind){return kind==='training'?examLabel('Text de antrenament','Practice text'):kind==='authentic'?examLabel('Izvor autentic','Authentic source'):kind==='literary'?examLabel('Fragment din operă','Excerpt from the work'):kind==='mixed'?examLabel('Izvoare autentice + note de antrenament','Authentic sources + practice notes'):''}
+function examHubPassageNote(kind){return kind==='training'?examLabel('Text de antrenament (original): nu este un text din programă și nici dintr-un test oficial.','Practice text (original): not a set text from the curriculum or from an official test.'):kind==='authentic'?examLabel('Fragmente autentice din izvoare, citate textual, cu proveniența indicată.','Authentic source extracts, quoted verbatim, with their origin given.'):kind==='literary'?examLabel('Fragment literar autentic, citat textual după o ediție în domeniul public; autorul și opera sunt indicate în titlu.','Authentic literary excerpt, quoted verbatim from a public-domain edition; author and work are given in the title.'):kind==='mixed'?examLabel('Fragmente autentice citate textual; notele de context și hărțile descrise sunt text de antrenament.','Authentic extracts quoted verbatim; context notes and described maps are practice text.'):''}
 // Links (never copies) to the official past tests and marking schemes.
 function examHubOfficialLinks(bank){
  const list=(Array.isArray(bank?.official)&&bank.official.length?bank.official:(bank?.source?[{url:bank.source,type:'page'}]:[])).filter(x=>x&&/^https:\/\//.test(String(x.url||'')));
@@ -156,7 +156,7 @@ function examHubSheet(title,text,code,meta){
  sheet.append(head);
  const note=examHubPassageNote(meta?.kind);if(note)sheet.append(examEl('p',note,'exam-passage-note'));
  sheet.append(examEl(code?'pre':'p',text,code?'exam-code':''));
- if(meta?.kind==='training'||meta?.kind==='mixed'){const links=examHubOfficialLinks(meta.bank);if(links)sheet.append(links)}sheet.addEventListener('close',()=>sheet.remove());document.body.append(sheet);sheet.showModal();return sheet;
+ if(meta?.kind==='training'||meta?.kind==='mixed'||meta?.kind==='literary'){const links=examHubOfficialLinks(meta.bank);if(links)sheet.append(links)}sheet.addEventListener('close',()=>sheet.remove());document.body.append(sheet);sheet.showModal();return sheet;
 }
 function examHubConfirm(message,okLabel,onOk){
  const sheet=examEl('dialog','','exam-sheet exam-confirm');sheet.setAttribute('aria-label',message);

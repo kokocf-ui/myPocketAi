@@ -88,6 +88,7 @@ export default {
  schema:'mypocket-exam-bank/v1',country:'RO',exam:'bac',subject:'chemistry',language:'ro',
  title:'Bacalaureat — Chimie organică',status:'review-pending',track:'organic',
  source:'https://www.edu.ro/bacalaureat',
+ official:[{type:'page',url:'https://subiecte.edu.ro/'}],
  notice:'Itemi ORIGINALI de antrenament după structura publică a probei E. d) Chimie. Mase atomice: H 1, C 12, N 14, O 16, Na 23, Ca 40, Br 80; V = 22,4 L/mol (c.n.). Varianta de chimie anorganică va fi adăugată separat.',
  simulation:{minutes:180,office:10,formulaSheet:false,parts:[
   {id:'I.A',label:'Subiectul I · A · 10 puncte (afirmații adevărate)',points:10,take:1,types:['multi']},

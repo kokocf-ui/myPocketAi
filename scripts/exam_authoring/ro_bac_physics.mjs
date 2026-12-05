@@ -98,6 +98,7 @@ export default {
  schema:'mypocket-exam-bank/v1',country:'RO',exam:'bac',subject:'physics',language:'ro',
  title:'Bacalaureat — Fizică (filiera teoretică, profil real)',status:'review-pending',track:'teoretic-real',
  source:'https://www.edu.ro/bacalaureat',
+ official:[{type:'page',url:'https://subiecte.edu.ro/'}],
  notice:'Itemi ORIGINALI de antrenament după structura publică a probei E. d) Fizică. La examen alegi două arii din patru; simularea fixează Mecanica și alege aleatoriu a doua arie.',
  simulation:{minutes:180,office:10,formulaSheet:true,parts:[
   {id:'A.I',label:'A. Mecanică · Subiectul I · 15 puncte',points:3,take:5,types:['single']},

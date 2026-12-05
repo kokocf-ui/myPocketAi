@@ -7,7 +7,13 @@
  "title": "Evaluarea Națională clasa a VIII-a — Limba și literatura română",
  "status": "review-pending",
  "source": "https://www.edu.ro/evaluare-nationala-clasa-a-viii-a",
- "notice": "Texte și itemi ORIGINALI de antrenament. Structura simulării este orientativă (lectură și limbă 60 p, redactare 30 p, 10 p din oficiu); verifică modelul oficial publicat pentru anul tău.",
+ "official": [
+  {
+   "type": "page",
+   "url": "https://subiecte.edu.ro/"
+  }
+ ],
+ "notice": "Itemi de antrenament. Texte-suport: un fragment autentic din Ion Creangă (domeniul public) și texte de antrenament originale, marcate ca atare. Structura simulării este orientativă (lectură și limbă 60 p, redactare 30 p, 10 p din oficiu); verifică modelul oficial publicat pentru anul tău.",
  "simulation": {
   "minutes": 120,
   "office": 10,
@@ -36,16 +42,25 @@
  },
  "passages": {
   "p1": {
-   "title": "Ceasul bunicului (text narativ original)",
+   "title": "Text de antrenament · „Ceasul bunicului” (text narativ original)",
+   "kind": "training",
    "text": "Toată vara, ceasul din camera bunicului tăcuse. Andrei îl privea în fiecare dimineață, ca pe un prieten supărat. Într-o seară, bunicul a scos din sertar o cutie de tablă și o lupă cu mânerul ciobit.\n— Azi îl trezim, a spus el, zâmbind pe sub mustață.\nAu lucrat până târziu. Bunicul desfăcea șuruburile mărunte cu degete care tremurau puțin, iar Andrei le așeza în capacul cutiei, ca pe niște boabe de mac. Când rotița cea mai mică i-a scăpat pe podea, băiatul s-a aruncat în genunchi și a căutat-o printre scânduri, cu sufletul la gură.\n— Răbdarea găsește tot, i-a șoptit bunicul.\nAu găsit-o lângă piciorul mesei, strălucind ca o picătură de rouă. După încă o oră, ceasul a tresărit și a început să bată, rar și sigur, ca o inimă care își amintește ce are de făcut. Andrei a înțeles atunci că nu reparaseră doar un mecanism: în casa aceea, timpul se întorsese acasă."
   },
   "p2": {
-   "title": "Seară la fereastră (poezie originală)",
+   "title": "Text de antrenament · „Seară la fereastră” (poezie originală)",
+   "kind": "training",
    "text": "Se-așază seara pe pervaz, ușoară,\nCu pași de pisică și ochi de cărbune;\nLumina din geam se retrage și moare,\nCa o poveste ce nu mai are ce spune.\n\nEu număr stelele ca pe nasturi de aur\nCusuți pe haina întunericului mare,\nȘi-n liniștea care ne doarme pe umeri\nAud cum crește-n grădină o floare."
   },
   "p3": {
-   "title": "Albinele și orașul (text nonliterar original)",
+   "title": "Text de antrenament · „Albinele și orașul” (text nonliterar original)",
+   "kind": "training",
    "text": "În ultimii ani, tot mai multe orașe europene instalează stupi pe acoperișurile clădirilor. Ideea pare surprinzătoare, dar are o explicație simplă: în parcuri, pe balcoane și pe marginea străzilor cresc numeroase plante cu flori, iar albinele găsesc hrană variată pe tot parcursul sezonului cald.\nSpecialiștii atrag însă atenția că un stup are nevoie de îngrijire regulată. Apicultorii verifică familia de albine o dată la una-două săptămâni, urmăresc sănătatea reginei și se asigură că există apă în apropiere.\nProiectele urbane au și un rol educativ: elevii pot vizita stupii, învață cum se formează mierea și înțeleg de ce polenizarea este importantă pentru fructele și legumele pe care le consumăm.\nTotuși, numărul stupilor nu trebuie să crească la nesfârșit. Dacă într-o zonă sunt prea multe albine domestice, acestea pot concura cu albinele sălbatice pentru aceleași flori. De aceea, autoritățile recomandă ca stupii să fie însoțiți de plantarea unor noi spații verzi."
+  },
+  "p4": {
+   "title": "Ion Creangă, „Amintiri din copilărie”, partea a II-a (fragment)",
+   "kind": "literary",
+   "source": "https://ro.wikisource.org/wiki/Amintiri_din_copilărie",
+   "text": "Odată, vara, pe-aproape de Moși, mă furișez din casă și mă duc, ziua miaza-mare, la moș Vasile, fratele tatei cel mai mare, să fur niște cireșe; căci numai la dânsul și încă la vro două locuri din sat era câteun cireș văratic, care se cocea-pălea de Duminica Mare. Și mă chitesc eu în mine, cum s-o dau, ca să nu mă prindă. Intru mai întâi în casa omului și mă fac a cere pe Ioan, să ne ducem la scăldat.\n— Nu-i acasă Ion, zise mătușa Mărioara; s-a dus cu moșu-tău Vasile sub cetate, la o chiuă din Codreni, s-aducă niște sumani.\n— Apoi dar, mai rămâi sănătoasă, mătușă Mărioară! vorba de dinioarea; și-mi pare rău că nu-i vărul Ion acasă, că tare-aș fi avut plăcere să ne scăldăm împreună... Dar în gândul meu: „Știi c-am nimerit-o? bine că nu-s acasă; și, de n-ar veni degrabă, și mai bine-ar fi!...”\nȘi, scurt și cuprinzător, sărut mâna mătușei, luându-mi ziua bună, ca un băiat de treabă, ies din casă cu chip că mă duc la scăldat, mă șupuresc pe unde pot și, când colo, mă trezesc în cireșul femeii și încep a cărăbăni la cireșe în sân, crude, coapte, cum se găseau. Și cum eram îngrijit și mă sileam să fac ce-oi face mai degrabă, iaca mătușa Mărioara, c-o jordie în mână, la tulpina cireșului.\n— Dar bine, ghiavole, aici ți-i scăldatul? zise ea, cu ochii holbați la mine; coboară-te jos, tâlharule, că te-oi învăța eu!\nDar cum să te cobori, căci jos era prăpădenie! Dacă vede ea și vede că nu mă dau, zvârr! de vro două-trei ori cu bulgări în mine, dar nu mă chitește. Apoi începe a se aburca pe cireș în sus, zicând: „Stai, măi porcane, că te căptușește ea, Mărioara, acuș!” Atunci eu mă dau iute pe-o creangă, mai spre poale, și odată fac zup! în niște cânepă, care se întindea de la cireș înainte și era crudă și până la brâu de naltă. [...] Eu, atunci, iute mă răsucesc într-un picior, fac vro două sărituri mai potrivite, mă azvârl peste gard, de parcă nici nu l-am atins, și-mi pierd urma, ducându-mă acasă și fiind foarte cuminte în ziua aceea...."
   }
  },
  "chapters": [
@@ -597,6 +612,158 @@
    "correct": 3,
    "explanation": "Îngrijirea se face periodic, la intervale fixe.",
    "passage": "p3"
+  },
+  {
+   "id": "ro-en8-r-p4a",
+   "type": "single",
+   "chapter": "reading",
+   "part": "I",
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "Ce vrea să fure naratorul din grădina lui moș Vasile?",
+   "choices": [
+    "mere",
+    "cireșe",
+    "cânepă",
+    "nuci"
+   ],
+   "correct": 1,
+   "explanation": "Chiar din prima frază: „mă duc […] la moș Vasile […] să fur niște cireșe”.",
+   "passage": "p4"
+  },
+  {
+   "id": "ro-en8-r-p4b",
+   "type": "single",
+   "chapter": "reading",
+   "part": "I",
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "Ce pretext folosește copilul când intră în casa mătușii Mărioara?",
+   "choices": [
+    "că a venit să ajute la cânepă",
+    "că vrea să cumpere cireșe",
+    "că l-a trimis tata după sumani",
+    "că vrea să meargă cu vărul Ion la scăldat"
+   ],
+   "correct": 3,
+   "explanation": "„mă fac a cere pe Ioan, să ne ducem la scăldat” — scăldatul este doar un pretext.",
+   "passage": "p4"
+  },
+  {
+   "id": "ro-en8-r-p4c",
+   "type": "single",
+   "chapter": "vocabulary",
+   "part": "I",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "prompt": "În secvența „Și cum eram îngrijit și mă sileam să fac ce-oi face mai degrabă”, cuvântul „îngrijit” înseamnă:",
+   "choices": [
+    "curat, aranjat",
+    "elegant, gătit",
+    "bolnav, îngrijit de doctor",
+    "neliniștit, îngrijorat"
+   ],
+   "correct": 3,
+   "explanation": "Băiatul se grăbește de teamă să nu fie prins; „îngrijit” are aici sensul vechi de „plin de grijă, neliniștit”.",
+   "passage": "p4"
+  },
+  {
+   "id": "ro-en8-r-p4d",
+   "type": "single",
+   "chapter": "reading",
+   "part": "I",
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "Textul este o narațiune la persoana:",
+   "choices": [
+    "I",
+    "a II-a",
+    "a III-a, la plural",
+    "a III-a"
+   ],
+   "correct": 0,
+   "explanation": "Naratorul este și personaj: „mă furișez din casă”, „mă trezesc în cireșul femeii”.",
+   "passage": "p4"
+  },
+  {
+   "id": "ro-en8-r-p4e",
+   "type": "single",
+   "chapter": "reading",
+   "part": "I",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "prompt": "Punctele de suspensie din replica „tare-aș fi avut plăcere să ne scăldăm împreună...” sugerează:",
+   "choices": [
+    "oboseala după drum",
+    "prefăcătoria copilului, al cărui regret este fals",
+    "tristețea sinceră a despărțirii",
+    "frica de vărul Ion"
+   ],
+   "correct": 1,
+   "explanation": "Imediat după replică apare gândul adevărat: „bine că nu-s acasă” — regretul era prefăcut.",
+   "passage": "p4"
+  },
+  {
+   "id": "ro-en8-r-p4f",
+   "type": "single",
+   "chapter": "reading",
+   "part": "I",
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "Ce face mătușa Mărioara când îl descoperă pe copil în cireș?",
+   "choices": [
+    "îl ceartă și încearcă să urce după el",
+    "îl roagă să culeagă cireșe și pentru ea",
+    "îl laudă pentru curaj",
+    "pleacă să-l cheme pe moș Vasile"
+   ],
+   "correct": 0,
+   "explanation": "Mătușa strigă „coboară-te jos, tâlharule”, aruncă bulgări și „începe a se aburca pe cireș în sus”.",
+   "passage": "p4"
+  },
+  {
+   "id": "ro-en8-r-p4g",
+   "type": "single",
+   "chapter": "reading",
+   "part": "I",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "prompt": "Figura de stil din secvența „mă azvârl peste gard, de parcă nici nu l-am atins” este:",
+   "choices": [
+    "comparația",
+    "repetiția",
+    "enumerația",
+    "personificarea"
+   ],
+   "correct": 0,
+   "explanation": "„de parcă” introduce o comparație (cu nuanță hiperbolică): săritura este atât de iute, încât pare că nici n-a atins gardul.",
+   "passage": "p4"
+  },
+  {
+   "id": "ro-en8-r-p4h",
+   "type": "single",
+   "chapter": "reading",
+   "part": "I",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "prompt": "Finalul „fiind foarte cuminte în ziua aceea” exprimă, din partea naratorului matur:",
+   "choices": [
+    "admirație pentru mătușă",
+    "regret profund și tristețe",
+    "indiferență față de întâmplare",
+    "umor și autoironie"
+   ],
+   "correct": 3,
+   "explanation": "Cumințenia de după ispravă este prezentată cu haz: naratorul matur își ironizează propria năzbâtie.",
+   "passage": "p4"
   },
   {
    "id": "ro-en8-r-g01",
@@ -1786,6 +1953,52 @@
    "ref": "p1"
   },
   {
+   "id": "ro-en8-r-w09",
+   "type": "open",
+   "chapter": "writing",
+   "part": "II",
+   "difficulty": 2,
+   "time": 2400,
+   "points": 30,
+   "prompt": "Redactează o compunere de minimum 150 de cuvinte, în care să prezinți două trăsături ale personajului-narator (Nică) din fragmentul din „Amintiri din copilărie” de Ion Creangă.",
+   "barem": [
+    {
+     "text": "Numirea personajului și a textului (titlul, autorul)",
+     "points": 2
+    },
+    {
+     "text": "Statutul personajului (copil, fiu, nepot, narator al propriei copilării)",
+     "points": 3
+    },
+    {
+     "text": "Prezentarea a două trăsături (de exemplu: isteț și șiret, neastâmpărat)",
+     "points": 6
+    },
+    {
+     "text": "Ilustrarea fiecărei trăsături prin câte o secvență din fragment (pretextul scăldatului, fuga prin cânepă)",
+     "points": 8
+    },
+    {
+     "text": "Precizarea mijloacelor de caracterizare (indirectă: fapte, vorbe, gânduri; autocaracterizare cu umor)",
+     "points": 4
+    },
+    {
+     "text": "Structura textului: introducere, cuprins, încheiere, paragrafe",
+     "points": 3
+    },
+    {
+     "text": "Ortografie corectă",
+     "points": 2
+    },
+    {
+     "text": "Punctuație corectă",
+     "points": 2
+    }
+   ],
+   "explanation": "Exemplu: Nică este isteț și șiret („mă fac a cere pe Ioan, să ne ducem la scăldat”) și neastâmpărat (fuga prin cânepă, saltul peste gard). Caracterizarea este mai ales indirectă, prin fapte și gânduri, iar naratorul matur privește isprava cu autoironie („fiind foarte cuminte în ziua aceea”).",
+   "ref": "p4"
+  },
+  {
    "id": "ro-en8-r-m01",
    "type": "match",
    "chapter": "reading",
@@ -1954,5 +2167,5 @@
    "explanation": "Ordinea clasică a momentelor subiectului în textul narativ."
   }
  ],
- "version": "b75aee76466f581f46a853bb86fe8e0c9850453a2670297da4fc8ae3ecb1bf59"
+ "version": "10d7619c0895980149bea6f13e16d677a5a44f1070463c16cbcc9624d868897c"
 }
