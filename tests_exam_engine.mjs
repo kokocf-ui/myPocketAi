@@ -14,6 +14,7 @@ const numeric={id:'n',type:'numeric',chapter:'a',prompt:'p',answer:0.4,accept:['
 for(const v of ['0,4','0.4','2/5',' 2 / 5 ','40%'])assert.equal(E.examEngineGrade(numeric,v).ok,true,v);
 assert.equal(E.examEngineGrade(numeric,'0,5').ok,false);
 assert.equal(E.examEngineParseNumber('−3,5'),-3.5);assert.equal(E.examEngineParseNumber('12 cm²'),12);assert.equal(E.examEngineParseNumber('1 1/2'),1.5);assert.ok(Number.isNaN(E.examEngineParseNumber('abc')));
+for(const [v,n] of [['0.010 g/s',0.01],['2 cm³/s',2],['−185 kJ/mol',-185],['9.8 m/s²',9.8],['30 µm',30],['50 g/dm³',50],['.4',0.4],['£84',84],['100 °C',100]])assert.equal(E.examEngineParseNumber(v),n,'units and decimals: '+v);
 const match={id:'t',type:'match',chapter:'a',prompt:'p',pairs:[['a','1'],['b','2'],['c','3'],['d','4']],points:4};
 assert.equal(E.examEngineGrade(match,[0,1,2,3]).score,4);assert.equal(E.examEngineGrade(match,[0,1,3,2]).score,2);
 const order={id:'o',type:'order',chapter:'a',prompt:'p',sequence:['a','b','c'],points:3};

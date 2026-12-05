@@ -22,14 +22,16 @@ export function examEngineNormalizeText(value){
 // Accepts 12, -3,5, 3.5, −2, 3/4, -1 1/2 and a trailing unit (cm, m², %, lei…).
 export function examEngineParseNumber(value){
  let s=String(value??'').trim().replace(/[−–]/g,'-').replace(/\s+/g,' ');
- s=s.replace(/^([£$€])\s*/,'').replace(/\s*(cm|dm|mm|km|m|kg|g|l|ml|lei|grade|°c?|%|ani|ore|min|p|h|s|cl|litres?|metres?|grams?|minutes?|hours?|seconds?|degrees?|days?|years?)([²³23])?\s*$/i,'').trim();
+ // Units (also compound ones such as g/s, cm³/s, kJ/mol, m/s²) are ignored after the number.
+ const unit='(?:cm|dm|mm|km|nm|µm|μm|um|m|kg|g|l|ml|cl|kj|j|kwh|kw|w|v|a|n|hz|pa|mol|lei|grade|°c?|%|ani|ore|min|p|h|s|litres?|metres?|grams?|minutes?|hours?|seconds?|degrees?|days?|years?|ω)(?:[²³23])?';
+ s=s.replace(/^([£$€])\s*/,'').replace(new RegExp('(\\d)\\s*'+unit+'(?:\\s*/\\s*'+unit+')?\\s*$','i'),'$1').trim();
  const mixed=s.match(/^(-?)(\d+) (\d+)\/(\d+)$/);
  if(mixed){const v=Number(mixed[2])+Number(mixed[3])/Number(mixed[4]);return mixed[1]?-v:v}
  const frac=s.replace(/\s/g,'').match(/^(-?\d+(?:[.,]\d+)?)\/(-?\d+(?:[.,]\d+)?)$/);
  if(frac){const d=Number(frac[2].replace(',','.'));return d?Number(frac[1].replace(',','.'))/d:NaN}
  const plain=s.replace(/\s/g,'');
- if(!/^-?\d+(?:[.,]\d+)?$/.test(plain))return NaN;
- return Number(plain.replace(',','.'));
+ if(!/^-?(?:\d+(?:[.,]\d+)?|[.,]\d+)$/.test(plain))return NaN;
+ return Number(plain.replace(',','.').replace(/^(-?)\./,'$10.'));
 }
 
 export function examEngineItemPoints(item){
