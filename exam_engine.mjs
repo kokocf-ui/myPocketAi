@@ -141,6 +141,14 @@ export function examEngineEstimate(score,max,office=10){
  return Math.round((office+scale*score/max))/10;
 }
 
+// Conversion-table estimate (e.g. ANCE Moldova): scale=[[minPoints,grade],…] on the test total.
+export function examEngineScaleGrade(score,max,scale,total){
+ if(!max||!Array.isArray(scale)||!scale.length)return null;
+ const pts=Math.round(score*(Number(total)||max)/max);let grade=null;
+ for(const [min,g] of scale)if(pts>=min)grade=g;
+ return grade;
+}
+
 // Leitner boxes for spaced repetition of mistakes (days until the next review).
 export const EXAM_ENGINE_BOXES=[0,1,3,7,16,35];
 export function examEngineSchedule(entry,ok,now=Date.now()){
@@ -178,5 +186,5 @@ export function examEngineValidBank(x){
  return Boolean(x&&x.schema==='mypocket-exam-bank/v1'&&text(x.country)&&text(x.exam)&&text(x.subject)&&Array.isArray(x.chapters)&&Array.isArray(x.items)&&x.items.length>0&&x.items.every(typed));
 }
 
-export const EXAM_ENGINE_FUNCTIONS=[examEngineRandom,examEngineShuffle,examEngineNormalizeText,examEngineParseNumber,examEngineItemPoints,examEngineGrade,examEngineSelect,examEngineBuildSimulation,examEngineDiagnostic,examEngineChapterStats,examEngineMerge,examEnginePriorities,examEngineEstimate,examEngineSchedule,examEngineDue,examEngineDayKey,examEngineStreak,examEngineValidBank];
+export const EXAM_ENGINE_FUNCTIONS=[examEngineRandom,examEngineShuffle,examEngineNormalizeText,examEngineParseNumber,examEngineItemPoints,examEngineGrade,examEngineSelect,examEngineBuildSimulation,examEngineDiagnostic,examEngineChapterStats,examEngineMerge,examEnginePriorities,examEngineEstimate,examEngineScaleGrade,examEngineSchedule,examEngineDue,examEngineDayKey,examEngineStreak,examEngineValidBank];
 export const EXAM_ENGINE_SCRIPT=EXAM_ENGINE_FUNCTIONS.map(f=>'var '+f.name+'='+f.toString()+';').join('\n')+'\n';

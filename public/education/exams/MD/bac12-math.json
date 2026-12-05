@@ -1,0 +1,1473 @@
+{
+ "schema": "mypocket-exam-bank/v1",
+ "country": "MD",
+ "exam": "bac12",
+ "subject": "math",
+ "language": "ro",
+ "title": "Bacalaureat — Matematica (profil real)",
+ "status": "review-pending",
+ "source": "https://ance.gov.md/sites/default/files/12_mat_barem_r_ro_ss25.pdf",
+ "notice": "Itemi ORIGINALI după structura testului ANCE la matematică, profil real (14 itemi, 100 de puncte). Orice metodă corectă se punctează integral. Nota se estimează cu un barem de convertire orientativ.",
+ "simulation": {
+  "minutes": 180,
+  "office": 0,
+  "total": 100,
+  "formulaSheet": false,
+  "gradeScale": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    9,
+    3
+   ],
+   [
+    17,
+    4
+   ],
+   [
+    25,
+    5
+   ],
+   [
+    42,
+    6
+   ],
+   [
+    58,
+    7
+   ],
+   [
+    74,
+    8
+   ],
+   [
+    87,
+    9
+   ],
+   [
+    96,
+    10
+   ]
+  ],
+  "parts": [
+   {
+    "id": "I1",
+    "label": "Itemul 1 · 5 puncte",
+    "take": 1,
+    "points": 5,
+    "types": [
+     "numeric"
+    ]
+   },
+   {
+    "id": "I2",
+    "label": "Itemul 2 · 5 puncte (ecuație exponențială)",
+    "take": 1,
+    "points": 5,
+    "types": [
+     "numeric",
+     "open"
+    ]
+   },
+   {
+    "id": "I3",
+    "label": "Itemul 3 · 8 puncte (numere complexe)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "I4",
+    "label": "Itemul 4 · 8 puncte (trigonometrie)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "I5",
+    "label": "Itemul 5 · 8 puncte (inecuație logaritmică)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "I6",
+    "label": "Itemul 6 · 5 puncte (corpuri)",
+    "take": 1,
+    "points": 5,
+    "types": [
+     "numeric"
+    ]
+   },
+   {
+    "id": "I7",
+    "label": "Itemul 7 · 8 puncte (geometrie în spațiu)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "I8",
+    "label": "Itemul 8 · 8 puncte (geometrie plană)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "I9",
+    "label": "Itemul 9 · 5 puncte (progresii)",
+    "take": 1,
+    "points": 5,
+    "types": [
+     "numeric"
+    ]
+   },
+   {
+    "id": "I10a",
+    "label": "Itemul 10a · 8 puncte (extreme)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "I10b",
+    "label": "Itemul 10b · 8 puncte (asimptote)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "I10c",
+    "label": "Itemul 10c · 8 puncte (integrale)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "I11",
+    "label": "Itemul 11 · 8 puncte (probabilități)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "I12",
+    "label": "Itemul 12 · 8 puncte (binomul lui Newton)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "id": "algebra",
+   "title": "Algebră: radicali, ecuații, numere complexe, progresii",
+   "lesson": {
+    "summary": "Primii itemi verifică calculul cu puteri și radicali, ecuațiile exponențiale, numerele complexe (inclusiv determinanți de ordinul 2), inecuațiile logaritmice și progresiile geometrice.",
+    "keyPoints": [
+     "a^(m/n) = ⁿ√(aᵐ); a⁻ⁿ = 1/aⁿ.",
+     "Ecuație exponențială: aceeași bază sau substituția t = aˣ > 0.",
+     "Logaritm: DVA + monotonie (bază < 1 schimbă sensul).",
+     "bₙ = b₁qⁿ⁻¹; Sₙ = b₁(qⁿ − 1)/(q − 1)."
+    ],
+    "formulas": [
+     "|a + bi| = √(a² + b²)",
+     "det[[a, b], [c, d]] = ad − bc"
+    ],
+    "example": "log₁/₂ x > 1 ⇔ 0 < x < 1/2 (sensul se schimbă)."
+   }
+  },
+  {
+   "id": "geometry",
+   "title": "Trigonometrie și geometrie",
+   "lesson": {
+    "summary": "Itemii de geometrie cer formule trigonometrice, teoremele sinusurilor și cosinusului, arii și volume ale corpurilor și distanțe în spațiu (teorema celor trei perpendiculare).",
+    "keyPoints": [
+     "sin²x + cos²x = 1; semnul după cadran.",
+     "a² = b² + c² − 2bc·cos A; a/sin A = 2R.",
+     "Sferă: V = 4πR³/3; con: Al = πRg; cilindru: Al = 2πRh.",
+     "Distanța punct–dreaptă în spațiu: teorema celor trei perpendiculare."
+    ],
+    "formulas": [
+     "cos(a ± b) = cos a cos b ∓ sin a sin b",
+     "A = ½·b·c·sin A"
+    ],
+    "example": "Triunghi 7–8–13: cel mai mare unghi are cos = −1/2 ⇒ 120°."
+   }
+  },
+  {
+   "id": "analysis",
+   "title": "Analiză matematică",
+   "lesson": {
+    "summary": "Itemul 10 are trei părți a câte 8 puncte: extreme cu derivata, asimptote oblice și integrale definite (inclusiv arii).",
+    "keyPoints": [
+     "Extrem: f′ = 0 și schimbarea semnului derivatei.",
+     "Asimptota oblică y = mx + n: m = lim f/x, n = lim (f − mx).",
+     "Leibniz–Newton: ∫ₐᵇ f = F(b) − F(a).",
+     "Aria între grafice: ∫ |f − g|."
+    ],
+    "formulas": [
+     "(uv)′ = u′v + uv′",
+     "(eˣ)′ = eˣ; (ln x)′ = 1/x"
+    ],
+    "example": "f(x) = x·eˣ: f′ = (x + 1)eˣ ⇒ minim în x = −1."
+   }
+  },
+  {
+   "id": "combinatorics",
+   "title": "Combinatorică, probabilități, binomul lui Newton",
+   "lesson": {
+    "summary": "Itemii 11 și 12 cer calculul probabilităților (cazuri favorabile / cazuri posibile) și lucrul cu termenul general al binomului lui Newton.",
+    "keyPoints": [
+     "P = cazuri favorabile / cazuri posibile.",
+     "Extragere simultană ⇒ combinări C(n,k).",
+     "T(k+1) = C(n,k)·aⁿ⁻ᵏ·bᵏ.",
+     "Suma coeficienților binomiali = 2ⁿ."
+    ],
+    "formulas": [
+     "C(n,k) = n!/(k!(n − k)!)"
+    ],
+    "example": "Termenul liber: exponentul lui x din termenul general = 0."
+   }
+  },
+  {
+   "id": "revision",
+   "title": "Teste complete",
+   "lesson": {
+    "summary": "Testul are 14 itemi (inclusiv 10a, 10b, 10c), 100 de puncte, 180 de minute. Orice metodă corectă se punctează integral; punctele se acordă numai întregi.",
+    "keyPoints": [
+     "Scrie toate etapele rezolvării — baremul punctează pașii.",
+     "Verifică DVA la logaritmi și radicali.",
+     "Lasă timp pentru itemul 10 (24 de puncte)."
+    ],
+    "formulas": [],
+    "example": "Notă estimată după un barem de convertire orientativ (100 de puncte)."
+   }
+  }
+ ],
+ "items": [
+  {
+   "part": "I1",
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "id": "md-bac-m-i1a",
+   "type": "numeric",
+   "chapter": "algebra",
+   "prompt": "Calculează: (√12 − √3)² + 2⁻¹ · 4.",
+   "answer": 5,
+   "explanation": "√12 = 2√3, deci √12 − √3 = √3 și (√3)² = 3; 2⁻¹ · 4 = 2; rezultat 3 + 2 = 5."
+  },
+  {
+   "part": "I1",
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "id": "md-bac-m-i1b",
+   "type": "numeric",
+   "chapter": "algebra",
+   "prompt": "Calculează: ∛27 + (1/2)⁻² − √0,25 · 6.",
+   "answer": 4,
+   "explanation": "∛27 = 3; (1/2)⁻² = 4; √0,25 = 0,5 și 0,5 · 6 = 3; rezultat 3 + 4 − 3 = 4."
+  },
+  {
+   "part": "I1",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "md-bac-m-i1c",
+   "type": "numeric",
+   "chapter": "algebra",
+   "prompt": "Calculează: 8^(2/3) − (√5 − 1)(√5 + 1) + 3⁰.",
+   "answer": 1,
+   "explanation": "8^(2/3) = (∛8)² = 4; (√5 − 1)(√5 + 1) = 5 − 1 = 4; 3⁰ = 1; rezultat 4 − 4 + 1 = 1."
+  },
+  {
+   "part": "I2",
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "id": "md-bac-m-i2a",
+   "type": "numeric",
+   "chapter": "algebra",
+   "prompt": "Rezolvă în ℝ ecuația 2^(x+1) = 32. Scrie soluția.",
+   "answer": 4,
+   "explanation": "32 = 2⁵, deci x + 1 = 5 și x = 4 (funcția exponențială este injectivă)."
+  },
+  {
+   "part": "I2",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "md-bac-m-i2b",
+   "type": "numeric",
+   "chapter": "algebra",
+   "prompt": "Rezolvă în ℝ ecuația 3^(2x−1) = 1/27. Scrie soluția.",
+   "answer": -1,
+   "explanation": "1/27 = 3⁻³, deci 2x − 1 = −3, adică x = −1."
+  },
+  {
+   "part": "I2",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "md-bac-m-i2c",
+   "type": "open",
+   "chapter": "algebra",
+   "prompt": "Rezolvă în ℝ ecuația 4ˣ − 3 · 2ˣ − 4 = 0.",
+   "barem": [
+    {
+     "text": "Substituția t = 2ˣ, t > 0, și ecuația t² − 3t − 4 = 0",
+     "points": 2
+    },
+    {
+     "text": "Rădăcinile t = 4 și t = −1; respingerea t = −1 (t > 0)",
+     "points": 2
+    },
+    {
+     "text": "Soluția x = 2",
+     "points": 1
+    }
+   ],
+   "explanation": "Cu t = 2ˣ > 0: t² − 3t − 4 = 0 ⇒ (t − 4)(t + 1) = 0; doar t = 4 convine, deci 2ˣ = 4 ⇒ x = 2."
+  },
+  {
+   "part": "I3",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-m-i3a",
+   "type": "open",
+   "chapter": "algebra",
+   "prompt": "Fie z = det[[2 + i, i], [1, 1 − i]]. Determină modulul numărului z.",
+   "barem": [
+    {
+     "text": "Formula determinantului de ordinul 2: (2 + i)(1 − i) − i · 1",
+     "points": 2
+    },
+    {
+     "text": "Calculul (2 + i)(1 − i) = 3 − i",
+     "points": 2
+    },
+    {
+     "text": "z = 3 − 2i",
+     "points": 2
+    },
+    {
+     "text": "|z| = √(9 + 4) = √13",
+     "points": 2
+    }
+   ],
+   "explanation": "(2 + i)(1 − i) = 2 − 2i + i − i² = 3 − i; z = 3 − i − i = 3 − 2i; |z| = √13."
+  },
+  {
+   "part": "I3",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-m-i3b",
+   "type": "open",
+   "chapter": "algebra",
+   "prompt": "Fie z = det[[1 + i, 2], [i, 3]]. Calculează z · z̄.",
+   "barem": [
+    {
+     "text": "Formula determinantului: 3(1 + i) − 2i",
+     "points": 2
+    },
+    {
+     "text": "z = 3 + i",
+     "points": 3
+    },
+    {
+     "text": "Conjugatul z̄ = 3 − i",
+     "points": 1
+    },
+    {
+     "text": "z · z̄ = 9 + 1 = 10",
+     "points": 2
+    }
+   ],
+   "explanation": "z = 3 + 3i − 2i = 3 + i; z · z̄ = |z|² = 3² + 1² = 10."
+  },
+  {
+   "part": "I3",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-m-i3c",
+   "type": "open",
+   "chapter": "algebra",
+   "prompt": "Scrie în formă algebrică numărul complex z = (1 + i)² / (1 − i).",
+   "barem": [
+    {
+     "text": "(1 + i)² = 2i",
+     "points": 2
+    },
+    {
+     "text": "Amplificarea cu conjugatul numitorului (1 + i)",
+     "points": 2
+    },
+    {
+     "text": "Calculul 2i(1 + i) / 2 = i(1 + i)",
+     "points": 2
+    },
+    {
+     "text": "z = −1 + i",
+     "points": 2
+    }
+   ],
+   "explanation": "(1 + i)² = 1 + 2i + i² = 2i; 2i/(1 − i) = 2i(1 + i)/2 = i + i² = −1 + i."
+  },
+  {
+   "part": "I4",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-m-i4a",
+   "type": "open",
+   "chapter": "geometry",
+   "prompt": "Știind că sin α = 3/5 și α ∈ (π/2, π), calculează cos α și tg 2α.",
+   "barem": [
+    {
+     "text": "Formula fundamentală sin²α + cos²α = 1",
+     "points": 2
+    },
+    {
+     "text": "cos α = −4/5 (cadranul II, cosinus negativ)",
+     "points": 2
+    },
+    {
+     "text": "tg α = −3/4",
+     "points": 1
+    },
+    {
+     "text": "Formula tg 2α = 2tg α / (1 − tg²α)",
+     "points": 2
+    },
+    {
+     "text": "tg 2α = −24/7",
+     "points": 1
+    }
+   ],
+   "explanation": "cos²α = 16/25, cos α < 0 ⇒ −4/5; tg α = −3/4; tg 2α = (−3/2)/(7/16) = −24/7."
+  },
+  {
+   "part": "I4",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-m-i4b",
+   "type": "open",
+   "chapter": "geometry",
+   "prompt": "Simplifică expresia E(x) = sin 2x / (1 + cos 2x) și calculează E(π/3).",
+   "barem": [
+    {
+     "text": "sin 2x = 2 sin x cos x",
+     "points": 2
+    },
+    {
+     "text": "1 + cos 2x = 2cos²x",
+     "points": 2
+    },
+    {
+     "text": "E(x) = tg x",
+     "points": 2
+    },
+    {
+     "text": "E(π/3) = √3",
+     "points": 2
+    }
+   ],
+   "explanation": "E(x) = 2 sin x cos x / (2cos²x) = sin x / cos x = tg x; tg(π/3) = √3."
+  },
+  {
+   "part": "I4",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-m-i4c",
+   "type": "open",
+   "chapter": "geometry",
+   "prompt": "Calculează cos 75°.",
+   "barem": [
+    {
+     "text": "Scrierea 75° = 45° + 30°",
+     "points": 2
+    },
+    {
+     "text": "Formula cos(a + b) = cos a cos b − sin a sin b",
+     "points": 2
+    },
+    {
+     "text": "Valorile funcțiilor pentru 45° și 30°",
+     "points": 2
+    },
+    {
+     "text": "cos 75° = (√6 − √2)/4",
+     "points": 2
+    }
+   ],
+   "explanation": "cos 75° = (√2/2)(√3/2) − (√2/2)(1/2) = (√6 − √2)/4."
+  },
+  {
+   "part": "I5",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-m-i5a",
+   "type": "open",
+   "chapter": "algebra",
+   "prompt": "Rezolvă în ℝ inecuația log₂(x − 1) < 3.",
+   "barem": [
+    {
+     "text": "DVA: x − 1 > 0, adică x > 1",
+     "points": 2
+    },
+    {
+     "text": "Funcția log₂ este crescătoare ⇒ x − 1 < 2³",
+     "points": 3
+    },
+    {
+     "text": "x < 9",
+     "points": 1
+    },
+    {
+     "text": "S = (1; 9)",
+     "points": 2
+    }
+   ],
+   "explanation": "Baza 2 > 1 păstrează sensul: x − 1 < 8 ⇒ x < 9; intersectat cu x > 1 ⇒ S = (1; 9)."
+  },
+  {
+   "part": "I5",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-m-i5b",
+   "type": "open",
+   "chapter": "algebra",
+   "prompt": "Rezolvă în ℝ inecuația log₁/₃(2x + 1) ≥ −2.",
+   "barem": [
+    {
+     "text": "DVA: 2x + 1 > 0, adică x > −1/2",
+     "points": 2
+    },
+    {
+     "text": "Baza 1/3 < 1 ⇒ funcția este descrescătoare, sensul se schimbă: 2x + 1 ≤ 9",
+     "points": 3
+    },
+    {
+     "text": "x ≤ 4",
+     "points": 1
+    },
+    {
+     "text": "S = (−1/2; 4]",
+     "points": 2
+    }
+   ],
+   "explanation": "(1/3)⁻² = 9; schimbăm sensul: 2x + 1 ≤ 9 ⇒ x ≤ 4; cu DVA: S = (−1/2; 4]."
+  },
+  {
+   "part": "I5",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-m-i5c",
+   "type": "open",
+   "chapter": "algebra",
+   "prompt": "Rezolvă în ℝ inecuația lg x + lg(x − 3) ≤ 1.",
+   "barem": [
+    {
+     "text": "DVA: x > 3",
+     "points": 2
+    },
+    {
+     "text": "lg[x(x − 3)] ≤ lg 10 ⇒ x² − 3x − 10 ≤ 0",
+     "points": 2
+    },
+    {
+     "text": "Rezolvarea: x ∈ [−2; 5]",
+     "points": 2
+    },
+    {
+     "text": "S = (3; 5]",
+     "points": 2
+    }
+   ],
+   "explanation": "Suma logaritmilor = logaritmul produsului; (x − 5)(x + 2) ≤ 0 ⇒ x ∈ [−2; 5]; cu x > 3 ⇒ S = (3; 5]."
+  },
+  {
+   "part": "I6",
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "id": "md-bac-m-i6a",
+   "type": "numeric",
+   "chapter": "geometry",
+   "prompt": "O sferă are raza 3 cm. Volumul ei este kπ cm³. Determină k.",
+   "answer": 36,
+   "explanation": "V = (4/3)πR³ = (4/3)π · 27 = 36π."
+  },
+  {
+   "part": "I6",
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "id": "md-bac-m-i6b",
+   "type": "numeric",
+   "chapter": "geometry",
+   "prompt": "Un cilindru are raza bazei 2 cm și înălțimea 5 cm. Aria laterală este kπ cm². Determină k.",
+   "answer": 20,
+   "explanation": "Al = 2πRh = 2π · 2 · 5 = 20π."
+  },
+  {
+   "part": "I6",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "md-bac-m-i6c",
+   "type": "numeric",
+   "chapter": "geometry",
+   "prompt": "Un con are raza bazei 3 cm și înălțimea 4 cm. Aria laterală este kπ cm². Determină k.",
+   "answer": 15,
+   "explanation": "Generatoarea g = √(9 + 16) = 5; Al = πRg = 15π."
+  },
+  {
+   "part": "I7",
+   "difficulty": 3,
+   "time": 900,
+   "points": 5,
+   "id": "md-bac-m-i7a",
+   "type": "open",
+   "chapter": "geometry",
+   "prompt": "Cubul ABCDA′B′C′D′ are muchia de 6 cm. Calculează distanța de la punctul A la dreapta B′D′.",
+   "barem": [
+    {
+     "text": "AB′ = AD′ = B′D′ = 6√2 cm (diagonale ale fețelor)",
+     "points": 3
+    },
+    {
+     "text": "Triunghiul AB′D′ este echilateral",
+     "points": 1
+    },
+    {
+     "text": "Distanța este înălțimea triunghiului: l√3/2",
+     "points": 2
+    },
+    {
+     "text": "d = 3√6 cm",
+     "points": 2
+    }
+   ],
+   "explanation": "Înălțimea triunghiului echilateral cu latura 6√2: 6√2 · √3/2 = 3√6."
+  },
+  {
+   "part": "I7",
+   "difficulty": 3,
+   "time": 900,
+   "points": 5,
+   "id": "md-bac-m-i7b",
+   "type": "open",
+   "chapter": "geometry",
+   "prompt": "Piramida patrulateră regulată VABCD are latura bazei 6 cm și înălțimea VO = 4 cm. Calculează distanța de la O la planul (VBC).",
+   "barem": [
+    {
+     "text": "OM = 3 cm, unde M este mijlocul lui BC",
+     "points": 2
+    },
+    {
+     "text": "Apotema VM = √(16 + 9) = 5 cm",
+     "points": 2
+    },
+    {
+     "text": "Distanța este înălțimea din O în triunghiul dreptunghic VOM",
+     "points": 2
+    },
+    {
+     "text": "d = VO · OM / VM = 12/5 = 2,4 cm",
+     "points": 2
+    }
+   ],
+   "explanation": "În triunghiul VOM dreptunghic în O, înălțimea pe ipotenuză = produsul catetelor / ipotenuză = 4 · 3/5."
+  },
+  {
+   "part": "I7",
+   "difficulty": 3,
+   "time": 900,
+   "points": 5,
+   "id": "md-bac-m-i7c",
+   "type": "open",
+   "chapter": "geometry",
+   "prompt": "Triunghiul ABC este echilateral cu latura 6 cm, iar AM ⊥ (ABC), AM = 5 cm. Calculează distanța de la M la dreapta BC.",
+   "barem": [
+    {
+     "text": "AD ⊥ BC, AD = 3√3 cm (înălțimea triunghiului echilateral)",
+     "points": 2
+    },
+    {
+     "text": "Teorema celor trei perpendiculare ⇒ MD ⊥ BC",
+     "points": 2
+    },
+    {
+     "text": "Teorema lui Pitagora în triunghiul MAD",
+     "points": 2
+    },
+    {
+     "text": "MD = √(25 + 27) = 2√13 cm",
+     "points": 2
+    }
+   ],
+   "explanation": "MD² = AM² + AD² = 25 + 27 = 52 ⇒ MD = 2√13."
+  },
+  {
+   "part": "I8",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-m-i8a",
+   "type": "open",
+   "chapter": "geometry",
+   "prompt": "În triunghiul ABC, AB = 5 cm, AC = 8 cm și m(∠A) = 60°. Calculează BC și aria triunghiului.",
+   "barem": [
+    {
+     "text": "Teorema cosinusului: BC² = AB² + AC² − 2·AB·AC·cos A",
+     "points": 2
+    },
+    {
+     "text": "BC = 7 cm",
+     "points": 2
+    },
+    {
+     "text": "Aria = ½·AB·AC·sin A",
+     "points": 2
+    },
+    {
+     "text": "Aria = 10√3 cm²",
+     "points": 2
+    }
+   ],
+   "explanation": "BC² = 25 + 64 − 40 = 49; A = ½ · 5 · 8 · √3/2 = 10√3."
+  },
+  {
+   "part": "I8",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-m-i8b",
+   "type": "open",
+   "chapter": "geometry",
+   "prompt": "În triunghiul ABC, BC = 6 cm și m(∠A) = 30°. Calculează raza cercului circumscris și aria discului delimitat de el.",
+   "barem": [
+    {
+     "text": "Teorema sinusurilor: BC / sin A = 2R",
+     "points": 3
+    },
+    {
+     "text": "R = 6 cm",
+     "points": 2
+    },
+    {
+     "text": "Aria discului = 36π cm²",
+     "points": 3
+    }
+   ],
+   "explanation": "2R = 6 / (1/2) = 12 ⇒ R = 6; aria = πR² = 36π."
+  },
+  {
+   "part": "I8",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-m-i8c",
+   "type": "open",
+   "chapter": "geometry",
+   "prompt": "Laturile unui triunghi au lungimile 7 cm, 8 cm și 13 cm. Determină măsura celui mai mare unghi.",
+   "barem": [
+    {
+     "text": "Cel mai mare unghi se opune laturii de 13 cm",
+     "points": 2
+    },
+    {
+     "text": "Teorema cosinusului pentru acest unghi",
+     "points": 2
+    },
+    {
+     "text": "cos = (49 + 64 − 169)/(2 · 7 · 8) = −1/2",
+     "points": 2
+    },
+    {
+     "text": "Unghiul are 120°",
+     "points": 2
+    }
+   ],
+   "explanation": "cos = −56/112 = −1/2 ⇒ 120°."
+  },
+  {
+   "part": "I9",
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "id": "md-bac-m-i9a",
+   "type": "numeric",
+   "chapter": "algebra",
+   "prompt": "Progresia geometrică (bₙ) are b₁ = 3 și rația q = 2. Calculează b₅.",
+   "answer": 48,
+   "explanation": "b₅ = b₁ · q⁴ = 3 · 16 = 48."
+  },
+  {
+   "part": "I9",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "md-bac-m-i9b",
+   "type": "numeric",
+   "chapter": "algebra",
+   "prompt": "Progresia geometrică (bₙ) cu termeni pozitivi are b₂ = 6 și b₄ = 24. Calculează suma primilor 5 termeni.",
+   "answer": 93,
+   "explanation": "q² = 24/6 = 4, q = 2, b₁ = 3; S₅ = 3(2⁵ − 1)/(2 − 1) = 93."
+  },
+  {
+   "part": "I9",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "md-bac-m-i9c",
+   "type": "numeric",
+   "chapter": "algebra",
+   "prompt": "Calculează suma 1 + 3 + 9 + … + 243.",
+   "answer": 364,
+   "explanation": "Progresie geometrică cu b₁ = 1, q = 3, 6 termeni (243 = 3⁵): S = (3⁶ − 1)/2 = 364."
+  },
+  {
+   "part": "I10a",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-m-i10a1",
+   "type": "open",
+   "chapter": "analysis",
+   "prompt": "Determină punctele de extrem ale funcției f: ℝ → ℝ, f(x) = x³ − 3x + 2, și valorile extreme.",
+   "barem": [
+    {
+     "text": "f′(x) = 3x² − 3",
+     "points": 2
+    },
+    {
+     "text": "f′(x) = 0 ⇔ x = −1 sau x = 1",
+     "points": 2
+    },
+    {
+     "text": "Tabelul de semne al derivatei",
+     "points": 2
+    },
+    {
+     "text": "Maxim f(−1) = 4, minim f(1) = 0",
+     "points": 2
+    }
+   ],
+   "explanation": "f′ > 0 pe (−∞; −1) și (1; +∞), f′ < 0 pe (−1; 1): x = −1 punct de maxim, x = 1 punct de minim."
+  },
+  {
+   "part": "I10a",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-m-i10a2",
+   "type": "open",
+   "chapter": "analysis",
+   "prompt": "Determină punctul de extrem al funcției f: ℝ → ℝ, f(x) = x · eˣ, și valoarea extremă.",
+   "barem": [
+    {
+     "text": "f′(x) = (x + 1)eˣ",
+     "points": 2
+    },
+    {
+     "text": "f′(x) = 0 ⇔ x = −1",
+     "points": 2
+    },
+    {
+     "text": "Semnul derivatei: negativ înainte, pozitiv după",
+     "points": 2
+    },
+    {
+     "text": "Minim f(−1) = −1/e",
+     "points": 2
+    }
+   ],
+   "explanation": "eˣ > 0, deci semnul lui f′ este semnul lui x + 1; x = −1 este punct de minim."
+  },
+  {
+   "part": "I10a",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-m-i10a3",
+   "type": "open",
+   "chapter": "analysis",
+   "prompt": "Determină punctul de extrem al funcției f: (0; +∞) → ℝ, f(x) = x² ln x.",
+   "barem": [
+    {
+     "text": "f′(x) = 2x ln x + x = x(2 ln x + 1)",
+     "points": 2
+    },
+    {
+     "text": "f′(x) = 0 ⇔ x = e^(−1/2) = 1/√e",
+     "points": 2
+    },
+    {
+     "text": "Semnul derivatei (x > 0)",
+     "points": 2
+    },
+    {
+     "text": "Minim f(1/√e) = −1/(2e)",
+     "points": 2
+    }
+   ],
+   "explanation": "Pe (0; +∞), semnul lui f′ este al lui 2 ln x + 1; f(1/√e) = (1/e) · (−1/2)."
+  },
+  {
+   "part": "I10b",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-m-i10b1",
+   "type": "open",
+   "chapter": "analysis",
+   "prompt": "Determină asimptota oblică a graficului funcției f(x) = (x² + 1)/(x − 1).",
+   "barem": [
+    {
+     "text": "m = lim f(x)/x",
+     "points": 2
+    },
+    {
+     "text": "m = 1",
+     "points": 2
+    },
+    {
+     "text": "n = lim [f(x) − x] = lim (x + 1)/(x − 1)",
+     "points": 2
+    },
+    {
+     "text": "n = 1, asimptota y = x + 1",
+     "points": 2
+    }
+   ],
+   "explanation": "f(x) − x = (x² + 1 − x² + x)/(x − 1) = (x + 1)/(x − 1) → 1."
+  },
+  {
+   "part": "I10b",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-m-i10b2",
+   "type": "open",
+   "chapter": "analysis",
+   "prompt": "Determină asimptota oblică a graficului funcției f(x) = (2x² − 3x)/(x + 1).",
+   "barem": [
+    {
+     "text": "m = lim f(x)/x",
+     "points": 2
+    },
+    {
+     "text": "m = 2",
+     "points": 2
+    },
+    {
+     "text": "n = lim [f(x) − 2x] = lim (−5x)/(x + 1)",
+     "points": 2
+    },
+    {
+     "text": "n = −5, asimptota y = 2x − 5",
+     "points": 2
+    }
+   ],
+   "explanation": "f(x) − 2x = (2x² − 3x − 2x² − 2x)/(x + 1) = −5x/(x + 1) → −5."
+  },
+  {
+   "part": "I10b",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-m-i10b3",
+   "type": "open",
+   "chapter": "analysis",
+   "prompt": "Determină asimptota oblică spre +∞ a graficului funcției f(x) = √(x² + 4x).",
+   "barem": [
+    {
+     "text": "m = lim √(x² + 4x)/x = 1",
+     "points": 2
+    },
+    {
+     "text": "n = lim [√(x² + 4x) − x]",
+     "points": 2
+    },
+    {
+     "text": "Amplificarea cu conjugata: 4x/(√(x² + 4x) + x)",
+     "points": 2
+    },
+    {
+     "text": "n = 2, asimptota y = x + 2",
+     "points": 2
+    }
+   ],
+   "explanation": "4x/(√(x² + 4x) + x) → 4/2 = 2 când x → +∞."
+  },
+  {
+   "part": "I10c",
+   "difficulty": 1,
+   "time": 420,
+   "points": 5,
+   "id": "md-bac-m-i10c1",
+   "type": "open",
+   "chapter": "analysis",
+   "prompt": "Calculează ∫₀¹ (3x² + 2x) dx.",
+   "barem": [
+    {
+     "text": "O primitivă: x³ + x²",
+     "points": 4
+    },
+    {
+     "text": "Formula Leibniz–Newton",
+     "points": 2
+    },
+    {
+     "text": "Rezultatul 2",
+     "points": 2
+    }
+   ],
+   "explanation": "(1 + 1) − 0 = 2."
+  },
+  {
+   "part": "I10c",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "md-bac-m-i10c2",
+   "type": "open",
+   "chapter": "analysis",
+   "prompt": "Calculează ∫₁ᵉ (1/x + 2x) dx.",
+   "barem": [
+    {
+     "text": "O primitivă: ln x + x²",
+     "points": 4
+    },
+    {
+     "text": "Formula Leibniz–Newton",
+     "points": 2
+    },
+    {
+     "text": "Rezultatul e²",
+     "points": 2
+    }
+   ],
+   "explanation": "(1 + e²) − (0 + 1) = e²."
+  },
+  {
+   "part": "I10c",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-m-i10c3",
+   "type": "open",
+   "chapter": "analysis",
+   "prompt": "Calculează aria figurii delimitate de graficele funcțiilor f(x) = x și g(x) = x².",
+   "barem": [
+    {
+     "text": "Punctele de intersecție: x = 0 și x = 1",
+     "points": 2
+    },
+    {
+     "text": "Aria = ∫₀¹ (x − x²) dx (x ≥ x² pe [0; 1])",
+     "points": 2
+    },
+    {
+     "text": "O primitivă: x²/2 − x³/3",
+     "points": 2
+    },
+    {
+     "text": "Aria = 1/6",
+     "points": 2
+    }
+   ],
+   "explanation": "1/2 − 1/3 = 1/6 unități de arie."
+  },
+  {
+   "part": "I11",
+   "difficulty": 2,
+   "time": 480,
+   "points": 5,
+   "id": "md-bac-m-i11a",
+   "type": "open",
+   "chapter": "combinatorics",
+   "prompt": "O urnă conține 5 bile albe și 3 bile negre. Se extrag simultan 2 bile. Calculează probabilitatea ca ambele să fie albe.",
+   "barem": [
+    {
+     "text": "Numărul cazurilor posibile: C(8,2) = 28",
+     "points": 3
+    },
+    {
+     "text": "Numărul cazurilor favorabile: C(5,2) = 10",
+     "points": 3
+    },
+    {
+     "text": "P = 10/28 = 5/14",
+     "points": 2
+    }
+   ],
+   "explanation": "Extragere simultană ⇒ combinări; P = 5/14."
+  },
+  {
+   "part": "I11",
+   "difficulty": 1,
+   "time": 480,
+   "points": 5,
+   "id": "md-bac-m-i11b",
+   "type": "open",
+   "chapter": "combinatorics",
+   "prompt": "Se aruncă două zaruri. Calculează probabilitatea ca suma numerelor apărute să fie 7.",
+   "barem": [
+    {
+     "text": "Numărul cazurilor posibile: 36",
+     "points": 3
+    },
+    {
+     "text": "Cazurile favorabile: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1) — 6",
+     "points": 3
+    },
+    {
+     "text": "P = 6/36 = 1/6",
+     "points": 2
+    }
+   ],
+   "explanation": "Perechile ordonate cu suma 7 sunt 6."
+  },
+  {
+   "part": "I11",
+   "difficulty": 1,
+   "time": 480,
+   "points": 5,
+   "id": "md-bac-m-i11c",
+   "type": "open",
+   "chapter": "combinatorics",
+   "prompt": "Se alege la întâmplare un număr de două cifre. Calculează probabilitatea ca el să fie divizibil cu 5.",
+   "barem": [
+    {
+     "text": "Numărul cazurilor posibile: 90",
+     "points": 3
+    },
+    {
+     "text": "Cazurile favorabile: numerele care se termină în 0 sau 5 — 18",
+     "points": 3
+    },
+    {
+     "text": "P = 18/90 = 1/5",
+     "points": 2
+    }
+   ],
+   "explanation": "De la 10 la 99 sunt 90 de numere; câte 9 se termină în 0 și în 5."
+  },
+  {
+   "part": "I12",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-m-i12a",
+   "type": "open",
+   "chapter": "combinatorics",
+   "prompt": "Determină numărul termenilor raționali ai dezvoltării (√3 + ∛2)⁶.",
+   "barem": [
+    {
+     "text": "Termenul general T(k+1) = C(6,k) · 3^((6−k)/2) · 2^(k/3)",
+     "points": 3
+    },
+    {
+     "text": "Condițiile: k divizibil cu 3 și 6 − k par",
+     "points": 2
+    },
+    {
+     "text": "k ∈ {0, 6}",
+     "points": 2
+    },
+    {
+     "text": "Doi termeni raționali",
+     "points": 1
+    }
+   ],
+   "explanation": "k ∈ {0, 3, 6} pentru 2^(k/3); dintre acestea, 6 − k par doar pentru k = 0 și k = 6."
+  },
+  {
+   "part": "I12",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-m-i12b",
+   "type": "open",
+   "chapter": "combinatorics",
+   "prompt": "Determină termenul care nu conține x din dezvoltarea (x + 1/x²)⁶.",
+   "barem": [
+    {
+     "text": "Termenul general T(k+1) = C(6,k) · x^(6−k) · x^(−2k)",
+     "points": 3
+    },
+    {
+     "text": "Condiția 6 − 3k = 0",
+     "points": 2
+    },
+    {
+     "text": "k = 2",
+     "points": 1
+    },
+    {
+     "text": "Termenul este C(6,2) = 15",
+     "points": 2
+    }
+   ],
+   "explanation": "Exponentul lui x este 6 − 3k; se anulează pentru k = 2, adică T₃ = 15."
+  },
+  {
+   "part": "I12",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-m-i12c",
+   "type": "open",
+   "chapter": "combinatorics",
+   "prompt": "Suma coeficienților binomiali ai dezvoltării (2x + 1)ⁿ este 64. Determină termenul din mijloc.",
+   "barem": [
+    {
+     "text": "2ⁿ = 64",
+     "points": 2
+    },
+    {
+     "text": "n = 6",
+     "points": 2
+    },
+    {
+     "text": "Termenul din mijloc este T₄ (k = 3)",
+     "points": 2
+    },
+    {
+     "text": "T₄ = C(6,3)(2x)³ = 160x³",
+     "points": 2
+    }
+   ],
+   "explanation": "Suma coeficienților binomiali este 2ⁿ; pentru n = 6 există 7 termeni, cel din mijloc este al 4-lea."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-m-t01",
+   "type": "single",
+   "chapter": "algebra",
+   "prompt": "Care este valoarea lui log₂ 8?",
+   "choices": [
+    "2",
+    "8",
+    "3",
+    "4"
+   ],
+   "correct": 2,
+   "explanation": "2³ = 8, deci log₂ 8 = 3."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-m-t02",
+   "type": "single",
+   "chapter": "algebra",
+   "prompt": "Care este partea imaginară a numărului z = 4 − 5i?",
+   "choices": [
+    "4",
+    "−5i",
+    "−5",
+    "5"
+   ],
+   "correct": 2,
+   "explanation": "Partea imaginară este coeficientul lui i, adică −5 (fără i)."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-m-t03",
+   "type": "single",
+   "chapter": "geometry",
+   "prompt": "Cât este sin 30°?",
+   "choices": [
+    "√3/2",
+    "√2/2",
+    "1/2",
+    "1"
+   ],
+   "correct": 2,
+   "explanation": "Valoare tabelară: sin 30° = 1/2."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-m-t04",
+   "type": "single",
+   "chapter": "geometry",
+   "prompt": "Volumul unui cub cu muchia de 3 cm este:",
+   "choices": [
+    "9 cm³",
+    "27 cm³",
+    "18 cm³",
+    "54 cm³"
+   ],
+   "correct": 1,
+   "explanation": "Volumul cubului este V = a³ = 3³ = 27 cm³."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-m-t05",
+   "type": "single",
+   "chapter": "analysis",
+   "prompt": "Derivata funcției f(x) = x³ este:",
+   "choices": [
+    "3x²",
+    "x²",
+    "3x",
+    "x⁴/4"
+   ],
+   "correct": 0,
+   "explanation": "(xⁿ)′ = n·xⁿ⁻¹."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-m-t06",
+   "type": "single",
+   "chapter": "analysis",
+   "prompt": "O primitivă a funcției f(x) = 2x este:",
+   "choices": [
+    "2x²",
+    "2",
+    "x²/2",
+    "x²"
+   ],
+   "correct": 3,
+   "explanation": "Verificare prin derivare: (x²)′ = 2x."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-m-t07",
+   "type": "single",
+   "chapter": "analysis",
+   "prompt": "Cât este lim (x→∞) (3x + 1)/(x − 2)?",
+   "choices": [
+    "1",
+    "0",
+    "3",
+    "+∞"
+   ],
+   "correct": 2,
+   "explanation": "Raportul coeficienților termenilor de grad maxim: 3/1."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-m-t08",
+   "type": "single",
+   "chapter": "combinatorics",
+   "prompt": "Cât este C(5,2)?",
+   "choices": [
+    "20",
+    "5",
+    "25",
+    "10"
+   ],
+   "correct": 3,
+   "explanation": "Combinări: C(5,2) = 5!/(2!·3!) = 10."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-m-t09",
+   "type": "single",
+   "chapter": "combinatorics",
+   "prompt": "Câte permutări are mulțimea {a, b, c, d}?",
+   "choices": [
+    "4",
+    "12",
+    "16",
+    "24"
+   ],
+   "correct": 3,
+   "explanation": "Permutări de 4 elemente: P₄ = 4! = 24."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-m-t10",
+   "type": "single",
+   "chapter": "combinatorics",
+   "prompt": "Câți termeni are dezvoltarea (a + b)⁸?",
+   "choices": [
+    "9",
+    "7",
+    "8",
+    "16"
+   ],
+   "correct": 0,
+   "explanation": "Dezvoltarea (a + b)ⁿ are n + 1 termeni."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-m-t11",
+   "type": "single",
+   "chapter": "combinatorics",
+   "prompt": "Probabilitatea apariției unei fețe pare la aruncarea unui zar este:",
+   "choices": [
+    "2/3",
+    "1/2",
+    "1/6",
+    "1/3"
+   ],
+   "correct": 1,
+   "explanation": "Fețele pare sunt 2, 4, 6: 3 din 6."
+  }
+ ],
+ "version": "bbb837608c756c3cb8d308b4ab813da1c7c0affaf2c6df8b8cc832f3fc23d05b"
+}

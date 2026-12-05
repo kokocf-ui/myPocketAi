@@ -1,0 +1,1800 @@
+{
+ "schema": "mypocket-exam-bank/v1",
+ "country": "MD",
+ "exam": "bac12",
+ "subject": "romanian",
+ "language": "ro",
+ "title": "Bacalaureat — Limba și literatura română (profil real)",
+ "status": "review-pending",
+ "source": "https://ance.gov.md/sites/default/files/12_llro_barem_r_sb25.pdf",
+ "notice": "Texte-suport și itemi ORIGINALI după structura testului ANCE, profil real (12 itemi + redactare = 100 de puncte). Răspunsurile deschise se autoevaluează pe barem. Nota se estimează cu un barem de convertire orientativ.",
+ "simulation": {
+  "minutes": 180,
+  "office": 0,
+  "total": 100,
+  "formulaSheet": false,
+  "gradeScale": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    9,
+    3
+   ],
+   [
+    17,
+    4
+   ],
+   [
+    25,
+    5
+   ],
+   [
+    42,
+    6
+   ],
+   [
+    58,
+    7
+   ],
+   [
+    74,
+    8
+   ],
+   [
+    87,
+    9
+   ],
+   [
+    96,
+    10
+   ]
+  ],
+  "parts": [
+   {
+    "id": "I1",
+    "label": "Itemul 1 · 4 puncte (sinonim contextual)",
+    "take": 1,
+    "passage": true,
+    "passageItems": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "I2",
+    "label": "Itemul 2 · 6 puncte (sensuri figurate)",
+    "take": 1,
+    "passage": true,
+    "passageItems": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "I3",
+    "label": "Itemul 3 · 5 puncte (tipul uman)",
+    "take": 1,
+    "passage": true,
+    "passageItems": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "I4",
+    "label": "Itemul 4 · 5 puncte (figura de stil)",
+    "take": 1,
+    "passage": true,
+    "passageItems": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "I5",
+    "label": "Itemul 5 · 5 puncte (portret moral)",
+    "take": 1,
+    "passage": true,
+    "passageItems": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "I6",
+    "label": "Itemul 6 · 6 puncte (motiv literar)",
+    "take": 1,
+    "passage": true,
+    "passageItems": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "I7",
+    "label": "Itemul 7 · 6 puncte (atitudinea naratorului)",
+    "take": 1,
+    "passage": true,
+    "passageItems": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "I8",
+    "label": "Itemul 8 · 3 puncte (punctuație)",
+    "take": 1,
+    "passage": true,
+    "passageItems": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "I9",
+    "label": "Itemul 9 · 4 puncte (modul de expunere)",
+    "take": 1,
+    "passage": true,
+    "passageItems": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "I10",
+    "label": "Itemul 10 · 10 puncte (text funcțional)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "I11",
+    "label": "Itemul 11 · 6 puncte (punct de vedere)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "I12",
+    "label": "Itemul 12 · 20 de puncte (eseu argumentativ)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "R",
+    "label": "Redactare · 20 de puncte",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   }
+  ]
+ },
+ "passages": {
+  "atelier": {
+   "title": "Text-suport · „Atelierul” (fragment original)",
+   "text": "De când mă știu, mirosul de rășină și de vopsea a fost pentru mine mirosul fericirii. Bunicul Toader avea în fundul curții un atelier strâmt, în care făcea scaune, lăzi de zestre și, uneori, câte o vioară pentru lăutarii din satele vecine. Eu stăteam pe un butuc în colț și desenam pe bucăți de scândură tot ce vedeam: rindeaua, mâinile lui noduroase, pisica dormind pe talaș. Pasiunea pentru desen mă mistuia ca un foc mocnit, de care nu știam încă să mă feresc.\nBunicul se uita uneori peste umărul meu și tăcea mult.\n– Ai mână bună, zicea într-un târziu. Dar mâna fără răbdare e ca o vioară fără coarde... Mai învață.\nEra un om sever cu sine, care nu-și ierta nicio greșeală, dar blând cu ceilalți. Muncea de la răsăritul soarelui până seara, iar banii câștigați îi împărțea cu grijă, „ca să ajungă și la necaz, și la bucurie”.\nÎn vara în care am împlinit paisprezece ani, a venit în sat pictorul Andrei Rusu, să restaureze picturile bisericii. Am stat zile întregi la poalele schelei, privindu-l cum readuce la viață chipurile sfinților. Mi se părea un vrăjitor care știe limba culorilor. Într-o seară mi-a cerut să-i arăt desenele. Le-a privit îndelung, apoi mi-a întins o pensulă:\n– Mâine începi cu mine. Întâi vei amesteca vopselele o lună întreagă.\nAm plecat acasă alergând, cu **inima** cât un clopot. Bunicul m-a ascultat, a pus rindeaua jos și a zâmbit pentru prima dată după multă vreme."
+  },
+  "vioara": {
+   "title": "Text-suport · „Vioara” (fragment original)",
+   "text": "Mama a cumpărat vioara cu banii puși deoparte pentru o haină de iarnă. Am aflat asta abia după mulți ani. Atunci știam doar că, într-o seară de noiembrie, pe masa din bucătărie a apărut o cutie neagră, iar înăuntru, pe catifea roșie, dormea cel mai frumos lucru pe care îl văzusem vreodată.\nMuzica pentru mine nu era un hobby, era aerul fără de care nu puteam respira. Exersam câte cinci ore pe zi, până îmi sângerau vârfurile degetelor. Vecinii băteau în perete, iar mama le ducea plăcinte și le cerea iertare, fără să-mi spună vreodată să mă opresc.\nProfesorul meu, domnul Ilie Vrabie, fusese cândva prim-violonist la Filarmonică. Era mic de statură, cu ochi vioi și o mustață albă, mereu îngrijită. Nu lăuda niciodată. Când cântam bine, închidea ochii și dădea din cap încet, iar asta valora pentru mine mai mult decât toate diplomele din lume.\n– Nu degetele cântă, îmi spunea, ci ceea ce ai aici, și își punea palma pe piept. Degetele doar ascultă.\nÎn ziua concursului de la București, mama m-a condus la gară. Mi-a îndreptat gulerul cămășii, mi-a dat un pachet cu sandvișuri și a spus doar:\n– Cântă ca acasă... Restul nu contează.\nPe scenă, sub lumina orbitoare a reflectoarelor, am închis ochii. Am văzut bucătăria noastră mică, cutia neagră pe masă și mâinile mamei. Și am început să **citesc** muzica din amintiri."
+  },
+  "plecarea": {
+   "title": "Text-suport · „Plecarea” (fragment original)",
+   "text": "În dimineața plecării, satul era învăluit într-o ceață laptoasă, care ștergea marginile caselor. Tata înhămase calul încă de la cinci și aștepta în fața porții, fumând în tăcere. Eu îmi strângeam pentru a zecea oară valiza, în care mama pusese, printre cărțile de anatomie, un borcan cu dulceață de gutui și o iconiță.\nHotărârea de a studia medicina se născuse cu un an în urmă, în noaptea în care doctorul Grigore Lungu venise pe viscol, pe jos, opt kilometri, ca să-mi salveze sora. Îl văzusem lucrând în lumina lămpii, calm și sigur, ca un meșter care știe exact ce face. Dimineața, când sora mea a deschis ochii, doctorul a zâmbit obosit și a plecat fără să ceară nimic.\nTata nu vorbea mult. Era un om așezat, care măsura de trei ori înainte să taie o dată. Vânduse o bucată de pământ ca să-mi plătească gazda de la Chișinău și nu pomenise de asta nici măcar o dată.\n– La oraș să nu uiți de unde ai plecat, mi-a spus când am urcat în căruță. Pământul ăsta te-a hrănit... Să-i dai înapoi ce-ți dă.\nPe drum am trecut pe lângă **școala** veche, cu acoperișul ei de țiglă roșie, unde învățasem să scriu primele litere. Am privit înapoi: casa noastră se topea în ceață, dar fumul din horn urca drept, ca un semn că cineva rămâne și mă așteaptă."
+  }
+ },
+ "chapters": [
+  {
+   "id": "vocabulary",
+   "title": "Vocabular și sensuri",
+   "lesson": {
+    "summary": "Itemii 1–2 verifică sinonimia contextuală (cu argumentare legată de text) și sensurile figurate ale cuvintelor, inclusiv cele din expresii.",
+    "keyPoints": [
+     "Sinonimul contextual se verifică prin substituție în enunțul din text.",
+     "Argumentarea: „Am ales…, deoarece în text…”.",
+     "Sensul figurat — transferul de semnificație (inimă = sentiment).",
+     "Enunțurile trebuie să fie logice și coerente."
+    ],
+    "formulas": [],
+    "example": "„Pasiunea pentru desen” → „înclinația pentru desen”: sensul se păstrează."
+   }
+  },
+  {
+   "id": "literary",
+   "title": "Interpretarea textului literar",
+   "lesson": {
+    "summary": "Itemii 3–7 și 9 cer tipul uman, comentarea figurilor de stil, portretul moral, analiza unui motiv literar în raport cu alt text, atitudinea naratorului și argumentarea modului de expunere.",
+    "keyPoints": [
+     "Tip uman + două citate comentate.",
+     "Figura de stil: rescriere, numire, construcție, sugestie.",
+     "Portret moral: trăsătură + exemplu din text.",
+     "Motiv literar: semnificație în text + comparație cu alt text (titlu, autor, situație)."
+    ],
+    "formulas": [],
+    "example": "Atitudinea se numește exact, cu un cuvânt: admirație, respect, recunoștință."
+   }
+  },
+  {
+   "id": "language",
+   "title": "Limbă și punctuație",
+   "lesson": {
+    "summary": "Itemul 8 cere valoarea gramaticală și stilistică a unui semn de punctuație; redactarea notează separat stilistica, ortografia și punctuația.",
+    "keyPoints": [
+     "Punctele de suspensie: pauză, întrerupere; stilistic — emoție, ezitare.",
+     "Linia de dialog introduce replicile.",
+     "Virgula izolează apoziția și vocativul.",
+     "Scrierea corectă: niciun, nicio, aceeași."
+    ],
+    "formulas": [],
+    "example": "„Cântă ca acasă... Restul nu contează.” — pauză care exprimă emoția stăpânită."
+   }
+  },
+  {
+   "id": "writing",
+   "title": "Redactare: text funcțional, punct de vedere, eseu",
+   "lesson": {
+    "summary": "Itemul 10 este un text funcțional (invitație, cerere, anunț), itemul 11 un punct de vedere cu exemplu personal, iar itemul 12 un eseu argumentativ cu două teze, argumente și două texte literare. Redactarea întregii lucrări valorează 20 de puncte.",
+    "keyPoints": [
+     "Invitația: adresare, organizatori, eveniment, scop, timp, loc, semnătură.",
+     "Punct de vedere: opinie + justificare + exemplu personal.",
+     "Eseu: opinie, 2 teze, 2 argumente, 2 texte literare, concluzie.",
+     "Conectori: în primul rând, de asemenea, prin urmare, în concluzie."
+    ],
+    "formulas": [],
+    "example": "Redactare: câte 5p pentru stilistică, ortografie și punctuație (0–1 greșeli = 5p)."
+   }
+  },
+  {
+   "id": "revision",
+   "title": "Teste complete",
+   "lesson": {
+    "summary": "Testul are 12 itemi (80p) și redactarea (20p), în total 100 de puncte, timp de 180 de minute. Itemii 1–9 se referă la același text-suport.",
+    "keyPoints": [
+     "Citește textul de două ori și subliniază secvențele-cheie.",
+     "Rezervă 50 de minute pentru eseu.",
+     "Recitește lucrarea pentru greșelile de limbă."
+    ],
+    "formulas": [],
+    "example": "Notă estimată după un barem de convertire orientativ (100 de puncte)."
+   }
+  }
+ ],
+ "items": [
+  {
+   "part": "I1",
+   "difficulty": 1,
+   "time": 300,
+   "points": 5,
+   "id": "md-bac-r-i1-atelier",
+   "type": "open",
+   "chapter": "vocabulary",
+   "prompt": "Rescrie, din lista propusă, un sinonim contextual adecvat pentru lexemul „pasiunea” (Pasiunea pentru desen mă mistuia ca un foc mocnit…), argumentându-ți alegerea într-un enunț.\nLista: patimă, suferință, înclinație, mânie, dăruire, chin, atracție, slăbiciune.",
+   "barem": [
+    {
+     "text": "Un sinonim contextual adecvat ales din listă",
+     "points": 1
+    },
+    {
+     "text": "Enunț argumentativ construit corect",
+     "points": 2
+    },
+    {
+     "text": "Referința la text în argumentare",
+     "points": 1
+    }
+   ],
+   "explanation": "Sinonime acceptate: patimă, înclinație, atracție, dăruire (argumentate: naratorul desenează tot timpul, „pe bucăți de scândură tot ce vedeam”). „Suferință”, „chin”, „mânie” nu se potrivesc contextului.",
+   "passage": "atelier"
+  },
+  {
+   "part": "I2",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "md-bac-r-i2-atelier",
+   "type": "open",
+   "chapter": "vocabulary",
+   "prompt": "Alcătuiește câte un enunț, ilustrând sensuri figurate ale cuvintelor: mână, foc, inimă.",
+   "barem": [
+    {
+     "text": "Primul enunț logic, cu sensul figurat al cuvântului (2p; 1p dacă e corect, dar fără sens figurat)",
+     "points": 2
+    },
+    {
+     "text": "Al doilea enunț, cu sens figurat",
+     "points": 2
+    },
+    {
+     "text": "Al treilea enunț, cu sens figurat",
+     "points": 2
+    }
+   ],
+   "explanation": "Exemple: „Are mână bună la desen” (pricepere); „Foc de copil!” (energie, vioiciune); „Și-a pus toată inima în această lucrare” (dăruire, sentiment).",
+   "passage": "atelier"
+  },
+  {
+   "part": "I3",
+   "difficulty": 2,
+   "time": 480,
+   "points": 5,
+   "id": "md-bac-r-i3-atelier",
+   "type": "open",
+   "chapter": "literary",
+   "prompt": "Identifică tipul uman reprezentat de personajul-narator, susținându-ți afirmația cu două citate din fragment, comentate în câte un enunț.",
+   "barem": [
+    {
+     "text": "Identificarea tipului uman",
+     "points": 1
+    },
+    {
+     "text": "Primul citat adecvat tipologiei",
+     "points": 1
+    },
+    {
+     "text": "Comentarea primului citat în sprijinul afirmației",
+     "points": 1
+    },
+    {
+     "text": "Al doilea citat adecvat",
+     "points": 1
+    },
+    {
+     "text": "Comentarea celui de-al doilea citat",
+     "points": 1
+    }
+   ],
+   "explanation": "Tipul uman: tânărul artist în formare / copilul înzestrat, pasionat de artă. Citate: „desenam pe bucăți de scândură tot ce vedeam”; „Am stat zile întregi la poalele schelei, privindu-l…”.",
+   "passage": "atelier"
+  },
+  {
+   "part": "I4",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-r-i4-atelier",
+   "type": "open",
+   "chapter": "literary",
+   "prompt": "Comentează, în text coerent de 6–7 rânduri, sugestia unei figuri de stil din secvența: „Mi se părea un vrăjitor care știe limba culorilor” (Rescrie și numește figura de stil.)",
+   "barem": [
+    {
+     "text": "Rescrierea completă a figurii de stil",
+     "points": 1
+    },
+    {
+     "text": "Numirea corectă a figurii de stil",
+     "points": 1
+    },
+    {
+     "text": "Examinarea modului în care este construită figura",
+     "points": 1
+    },
+    {
+     "text": "Evidențierea sugestiei contextuale (interpretare cu referire la text)",
+     "points": 2
+    }
+   ],
+   "explanation": "Comparație („Mi se părea un vrăjitor”) și metaforă („limba culorilor”): pictorul este perceput ca un inițiat, capabil să „vorbească” prin culori; sugerează admirația copilului și caracterul aproape magic al artei.",
+   "passage": "atelier"
+  },
+  {
+   "part": "I5",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-r-i5-atelier",
+   "type": "open",
+   "chapter": "literary",
+   "prompt": "Schițează, în text coerent de 7–8 rânduri, portretul moral al bunicului Toader, numind două trăsături, susținute cu exemple din fragment.",
+   "barem": [
+    {
+     "text": "Prima trăsătură morală identificată corect",
+     "points": 1
+    },
+    {
+     "text": "A doua trăsătură morală identificată corect",
+     "points": 1
+    },
+    {
+     "text": "Exemplu concludent din text pentru prima trăsătură",
+     "points": 1
+    },
+    {
+     "text": "Exemplu concludent din text pentru a doua trăsătură",
+     "points": 1
+    },
+    {
+     "text": "Coerența textului",
+     "points": 1
+    }
+   ],
+   "explanation": "Trăsături: harnic („Muncea de la răsăritul soarelui până seara”), sever cu sine și blând cu ceilalți, chibzuit („ca să ajungă și la necaz, și la bucurie”), înțelept („mâna fără răbdare e ca o vioară fără coarde”).",
+   "passage": "atelier"
+  },
+  {
+   "part": "I6",
+   "difficulty": 3,
+   "time": 720,
+   "points": 5,
+   "id": "md-bac-r-i6-atelier",
+   "type": "open",
+   "chapter": "literary",
+   "prompt": "Analizează motivul literar al vocației artistice în textul dat, în raport cu același motiv dintr-un alt text din literatura română (numește textul și autorul, citează/prezintă o situație din textul ales).",
+   "barem": [
+    {
+     "text": "Relevarea semnificației motivului în textul dat",
+     "points": 1
+    },
+    {
+     "text": "Indicarea unui indiciu/exemplu din text prin care se construiește motivul",
+     "points": 1
+    },
+    {
+     "text": "Referința exactă la textul ales: titlul și autorul",
+     "points": 1
+    },
+    {
+     "text": "Interpretarea motivului în textul ales, în raport cu textul dat",
+     "points": 2
+    },
+    {
+     "text": "Citarea/prezentarea unei situații din textul ales",
+     "points": 1
+    }
+   ],
+   "explanation": "În text, vocația se vede în desenul permanent și în ucenicia la pictor. Comparație posibilă: Ion Creangă, „Amintiri din copilărie” (chemarea spre învățătură) sau Mihai Eminescu, „Geniu pustiu” — orice text argumentat cu titlu și autor corecte.",
+   "passage": "atelier"
+  },
+  {
+   "part": "I7",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-r-i7-atelier",
+   "type": "open",
+   "chapter": "literary",
+   "prompt": "Determină, în text coerent de 5–6 rânduri, atitudinea personajului-narator față de pictorul Andrei Rusu, angajând două citate din fragment.",
+   "barem": [
+    {
+     "text": "Atitudinea numită exact, printr-un cuvânt (nu „o atitudine bună”)",
+     "points": 1
+    },
+    {
+     "text": "Primul citat adecvat",
+     "points": 1
+    },
+    {
+     "text": "Comentarea primului citat",
+     "points": 1
+    },
+    {
+     "text": "Al doilea citat adecvat",
+     "points": 1
+    },
+    {
+     "text": "Comentarea celui de-al doilea citat",
+     "points": 1
+    },
+    {
+     "text": "Coerența textului",
+     "points": 1
+    }
+   ],
+   "explanation": "Atitudine: admirație (fascinație). Citate: „Mi se părea un vrăjitor care știe limba culorilor”; „Am stat zile întregi la poalele schelei, privindu-l…”.",
+   "passage": "atelier"
+  },
+  {
+   "part": "I8",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "md-bac-r-i8-atelier",
+   "type": "open",
+   "chapter": "language",
+   "prompt": "Interpretează valoarea stilistică a punctelor de suspensie din secvența: „Ai mână bună, zicea într-un târziu. Dar mâna fără răbdare e ca o vioară fără coarde... Mai învață.”",
+   "barem": [
+    {
+     "text": "Motivarea utilizării gramaticale (întreruperea comunicării, pauză)",
+     "points": 1
+    },
+    {
+     "text": "Explicarea valorii stilistice în raport cu textul (ezitare, emoție, reticență etc.)",
+     "points": 2
+    }
+   ],
+   "explanation": "Punctele de suspensie marchează o pauză în vorbire; stilistic, sugerează reflecția bunicului, grija și ezitarea de a-l lăuda deschis pe nepot.",
+   "passage": "atelier"
+  },
+  {
+   "part": "I9",
+   "difficulty": 2,
+   "time": 480,
+   "points": 5,
+   "id": "md-bac-r-i9-atelier",
+   "type": "open",
+   "chapter": "literary",
+   "prompt": "Prezintă două argumente, ilustrate cu câte o secvență din text, care califică fragmentul dat ca pe o narațiune.",
+   "barem": [
+    {
+     "text": "Primul argument formulat corect (narator, acțiune, personaje, timp, spațiu etc.)",
+     "points": 1
+    },
+    {
+     "text": "Secvență ilustrativă pentru primul argument",
+     "points": 1
+    },
+    {
+     "text": "Al doilea argument formulat corect",
+     "points": 1
+    },
+    {
+     "text": "Secvență ilustrativă pentru al doilea argument",
+     "points": 1
+    }
+   ],
+   "explanation": "Argumente: narator-personaj la persoana I („Eu stăteam pe un butuc”); succesiune de întâmplări (venirea pictorului, propunerea lui); personaje (bunicul, pictorul); coordonate temporale („În vara în care am împlinit paisprezece ani”).",
+   "passage": "atelier"
+  },
+  {
+   "part": "I1",
+   "difficulty": 1,
+   "time": 300,
+   "points": 5,
+   "id": "md-bac-r-i1-vioara",
+   "type": "open",
+   "chapter": "vocabulary",
+   "prompt": "Rescrie, din lista propusă, un sinonim contextual adecvat pentru lexemul „muzica” (Muzica pentru mine nu era un hobby, era aerul fără de care nu puteam respira), argumentându-ți alegerea într-un enunț.\nLista: zgomot, pasiune, sunet, menire, chemare, ritm, distracție, vocație.",
+   "barem": [
+    {
+     "text": "Un sinonim contextual adecvat ales din listă",
+     "points": 1
+    },
+    {
+     "text": "Enunț argumentativ construit corect",
+     "points": 2
+    },
+    {
+     "text": "Referința la text în argumentare",
+     "points": 1
+    }
+   ],
+   "explanation": "Sinonime contextuale acceptate: pasiune, menire, chemare, vocație (naratorul exersează cinci ore pe zi, „până îmi sângerau vârfurile degetelor”). „Zgomot”, „distracție”, „sunet”, „ritm” nu redau sensul din context.",
+   "passage": "vioara"
+  },
+  {
+   "part": "I2",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "md-bac-r-i2-vioara",
+   "type": "open",
+   "chapter": "vocabulary",
+   "prompt": "Alcătuiește câte un enunț, ilustrând sensuri figurate ale cuvintelor: a citi, aer, lumină.",
+   "barem": [
+    {
+     "text": "Primul enunț logic, cu sensul figurat al cuvântului (2p; 1p dacă e corect, dar fără sens figurat)",
+     "points": 2
+    },
+    {
+     "text": "Al doilea enunț, cu sens figurat",
+     "points": 2
+    },
+    {
+     "text": "Al treilea enunț, cu sens figurat",
+     "points": 2
+    }
+   ],
+   "explanation": "Exemple: „Mama îmi citea tristețea în ochi” (a ghici, a sesiza); „Prietenia lui este aerul meu” (ceva vital); „Profesorul a fost o lumină pentru noi” (călăuză, învățătură).",
+   "passage": "vioara"
+  },
+  {
+   "part": "I3",
+   "difficulty": 2,
+   "time": 480,
+   "points": 5,
+   "id": "md-bac-r-i3-vioara",
+   "type": "open",
+   "chapter": "literary",
+   "prompt": "Identifică tipul uman reprezentat de personajul-narator, susținându-ți afirmația cu două citate din fragment, comentate în câte un enunț.",
+   "barem": [
+    {
+     "text": "Identificarea tipului uman",
+     "points": 1
+    },
+    {
+     "text": "Primul citat adecvat tipologiei",
+     "points": 1
+    },
+    {
+     "text": "Comentarea primului citat în sprijinul afirmației",
+     "points": 1
+    },
+    {
+     "text": "Al doilea citat adecvat",
+     "points": 1
+    },
+    {
+     "text": "Comentarea celui de-al doilea citat",
+     "points": 1
+    }
+   ],
+   "explanation": "Tipul uman: tânărul artist / muzicianul dedicat, perseverent. Citate: „Exersam câte cinci ore pe zi, până îmi sângerau vârfurile degetelor”; „era aerul fără de care nu puteam respira”.",
+   "passage": "vioara"
+  },
+  {
+   "part": "I4",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-r-i4-vioara",
+   "type": "open",
+   "chapter": "literary",
+   "prompt": "Comentează, în text coerent de 6–7 rânduri, sugestia unei figuri de stil din secvența: „pe catifea roșie, dormea cel mai frumos lucru pe care îl văzusem vreodată” (Rescrie și numește figura de stil.)",
+   "barem": [
+    {
+     "text": "Rescrierea completă a figurii de stil",
+     "points": 1
+    },
+    {
+     "text": "Numirea corectă a figurii de stil",
+     "points": 1
+    },
+    {
+     "text": "Examinarea modului în care este construită figura",
+     "points": 1
+    },
+    {
+     "text": "Evidențierea sugestiei contextuale (interpretare cu referire la text)",
+     "points": 2
+    }
+   ],
+   "explanation": "Personificare („dormea”) și superlativ: vioara devine o ființă vie, prețioasă, iar privirea copilului o transfigurează; se sugerează emoția și începutul unei legături aproape afective cu instrumentul.",
+   "passage": "vioara"
+  },
+  {
+   "part": "I5",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-r-i5-vioara",
+   "type": "open",
+   "chapter": "literary",
+   "prompt": "Schițează, în text coerent de 7–8 rânduri, portretul moral al mamei, numind două trăsături, susținute cu exemple din fragment.",
+   "barem": [
+    {
+     "text": "Prima trăsătură morală identificată corect",
+     "points": 1
+    },
+    {
+     "text": "A doua trăsătură morală identificată corect",
+     "points": 1
+    },
+    {
+     "text": "Exemplu concludent din text pentru prima trăsătură",
+     "points": 1
+    },
+    {
+     "text": "Exemplu concludent din text pentru a doua trăsătură",
+     "points": 1
+    },
+    {
+     "text": "Coerența textului",
+     "points": 1
+    }
+   ],
+   "explanation": "Trăsături: sacrificiu de sine/generozitate (a cumpărat vioara „cu banii puși deoparte pentru o haină de iarnă”), discreție („Am aflat asta abia după mulți ani”), răbdare și sprijin necondiționat (le ducea vecinilor plăcinte „fără să-mi spună vreodată să mă opresc”).",
+   "passage": "vioara"
+  },
+  {
+   "part": "I6",
+   "difficulty": 3,
+   "time": 720,
+   "points": 5,
+   "id": "md-bac-r-i6-vioara",
+   "type": "open",
+   "chapter": "literary",
+   "prompt": "Analizează motivul literar al artei ca mod de existență în textul dat, în raport cu același motiv dintr-un alt text din literatura română (numește textul și autorul, citează/prezintă o situație din textul ales).",
+   "barem": [
+    {
+     "text": "Relevarea semnificației motivului în textul dat",
+     "points": 1
+    },
+    {
+     "text": "Indicarea unui indiciu/exemplu din text prin care se construiește motivul",
+     "points": 1
+    },
+    {
+     "text": "Referința exactă la textul ales: titlul și autorul",
+     "points": 1
+    },
+    {
+     "text": "Interpretarea motivului în textul ales, în raport cu textul dat",
+     "points": 2
+    },
+    {
+     "text": "Citarea/prezentarea unei situații din textul ales",
+     "points": 1
+    }
+   ],
+   "explanation": "Muzica este „aerul” naratorului; arta izvorăște din trăire („Nu degetele cântă…”). Comparație posibilă: Mihai Eminescu, „Geniu pustiu” sau Tudor Arghezi, „Testament” — orice text argumentat cu titlu și autor corecte.",
+   "passage": "vioara"
+  },
+  {
+   "part": "I7",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-r-i7-vioara",
+   "type": "open",
+   "chapter": "literary",
+   "prompt": "Determină, în text coerent de 5–6 rânduri, atitudinea personajului-narator față de profesorul Ilie Vrabie, angajând două citate din fragment.",
+   "barem": [
+    {
+     "text": "Atitudinea numită exact, printr-un cuvânt (nu „o atitudine bună”)",
+     "points": 1
+    },
+    {
+     "text": "Primul citat adecvat",
+     "points": 1
+    },
+    {
+     "text": "Comentarea primului citat",
+     "points": 1
+    },
+    {
+     "text": "Al doilea citat adecvat",
+     "points": 1
+    },
+    {
+     "text": "Comentarea celui de-al doilea citat",
+     "points": 1
+    },
+    {
+     "text": "Coerența textului",
+     "points": 1
+    }
+   ],
+   "explanation": "Atitudine: respect (venerație, recunoștință). Citate: „asta valora pentru mine mai mult decât toate diplomele din lume”; „fusese cândva prim-violonist la Filarmonică”.",
+   "passage": "vioara"
+  },
+  {
+   "part": "I8",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "md-bac-r-i8-vioara",
+   "type": "open",
+   "chapter": "language",
+   "prompt": "Interpretează valoarea stilistică a punctelor de suspensie din secvența: „Cântă ca acasă... Restul nu contează.”",
+   "barem": [
+    {
+     "text": "Motivarea utilizării gramaticale (întreruperea comunicării, pauză)",
+     "points": 1
+    },
+    {
+     "text": "Explicarea valorii stilistice în raport cu textul (ezitare, emoție, reticență etc.)",
+     "points": 2
+    }
+   ],
+   "explanation": "Punctele de suspensie marchează o pauză încărcată de emoție; sugerează grija, emoția stăpânită a mamei și ceea ce rămâne nespus în despărțire.",
+   "passage": "vioara"
+  },
+  {
+   "part": "I9",
+   "difficulty": 2,
+   "time": 480,
+   "points": 5,
+   "id": "md-bac-r-i9-vioara",
+   "type": "open",
+   "chapter": "literary",
+   "prompt": "Prezintă două argumente, ilustrate cu câte o secvență din text, care califică fragmentul dat ca pe o narațiune.",
+   "barem": [
+    {
+     "text": "Primul argument formulat corect (narator, acțiune, personaje, timp, spațiu etc.)",
+     "points": 1
+    },
+    {
+     "text": "Secvență ilustrativă pentru primul argument",
+     "points": 1
+    },
+    {
+     "text": "Al doilea argument formulat corect",
+     "points": 1
+    },
+    {
+     "text": "Secvență ilustrativă pentru al doilea argument",
+     "points": 1
+    }
+   ],
+   "explanation": "Argumente: narator-personaj („Am aflat asta abia după mulți ani”); acțiune (cumpărarea viorii, exercițiul, concursul); personaje (mama, profesorul); timp și spațiu („într-o seară de noiembrie”, „gară”, „scenă”).",
+   "passage": "vioara"
+  },
+  {
+   "part": "I1",
+   "difficulty": 1,
+   "time": 300,
+   "points": 5,
+   "id": "md-bac-r-i1-plecarea",
+   "type": "open",
+   "chapter": "vocabulary",
+   "prompt": "Rescrie, din lista propusă, un sinonim contextual adecvat pentru lexemul „hotărârea” (Hotărârea de a studia medicina se născuse cu un an în urmă), argumentându-ți alegerea într-un enunț.\nLista: decizia, ezitarea, intenția, porunca, alegerea, îndoiala, sentința, voința.",
+   "barem": [
+    {
+     "text": "Un sinonim contextual adecvat ales din listă",
+     "points": 1
+    },
+    {
+     "text": "Enunț argumentativ construit corect",
+     "points": 2
+    },
+    {
+     "text": "Referința la text în argumentare",
+     "points": 1
+    }
+   ],
+   "explanation": "Sinonime acceptate: decizia, alegerea, intenția, voința (naratorul pleacă la Chișinău să studieze medicina după exemplul doctorului). „Ezitarea”, „îndoiala”, „porunca”, „sentința” nu se potrivesc.",
+   "passage": "plecarea"
+  },
+  {
+   "part": "I2",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "md-bac-r-i2-plecarea",
+   "type": "open",
+   "chapter": "vocabulary",
+   "prompt": "Alcătuiește câte un enunț, ilustrând sensuri figurate ale cuvintelor: școală, rădăcină, ceață.",
+   "barem": [
+    {
+     "text": "Primul enunț logic, cu sensul figurat al cuvântului (2p; 1p dacă e corect, dar fără sens figurat)",
+     "points": 2
+    },
+    {
+     "text": "Al doilea enunț, cu sens figurat",
+     "points": 2
+    },
+    {
+     "text": "Al treilea enunț, cu sens figurat",
+     "points": 2
+    }
+   ],
+   "explanation": "Exemple: „Viața a fost pentru el o școală aspră” (experiență); „Rădăcinile noastre sunt în acest sat” (origine); „Avea în minte o ceață de amintiri” (neclaritate).",
+   "passage": "plecarea"
+  },
+  {
+   "part": "I3",
+   "difficulty": 2,
+   "time": 480,
+   "points": 5,
+   "id": "md-bac-r-i3-plecarea",
+   "type": "open",
+   "chapter": "literary",
+   "prompt": "Identifică tipul uman reprezentat de personajul-narator, susținându-ți afirmația cu două citate din fragment, comentate în câte un enunț.",
+   "barem": [
+    {
+     "text": "Identificarea tipului uman",
+     "points": 1
+    },
+    {
+     "text": "Primul citat adecvat tipologiei",
+     "points": 1
+    },
+    {
+     "text": "Comentarea primului citat în sprijinul afirmației",
+     "points": 1
+    },
+    {
+     "text": "Al doilea citat adecvat",
+     "points": 1
+    },
+    {
+     "text": "Comentarea celui de-al doilea citat",
+     "points": 1
+    }
+   ],
+   "explanation": "Tipul uman: tânărul aspirant, idealist, care își urmează vocația (viitorul medic). Citate: „Hotărârea de a studia medicina se născuse cu un an în urmă”; „printre cărțile de anatomie”.",
+   "passage": "plecarea"
+  },
+  {
+   "part": "I4",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-r-i4-plecarea",
+   "type": "open",
+   "chapter": "literary",
+   "prompt": "Comentează, în text coerent de 6–7 rânduri, sugestia unei figuri de stil din secvența: „casa noastră se topea în ceață” (Rescrie și numește figura de stil.)",
+   "barem": [
+    {
+     "text": "Rescrierea completă a figurii de stil",
+     "points": 1
+    },
+    {
+     "text": "Numirea corectă a figurii de stil",
+     "points": 1
+    },
+    {
+     "text": "Examinarea modului în care este construită figura",
+     "points": 1
+    },
+    {
+     "text": "Evidențierea sugestiei contextuale (interpretare cu referire la text)",
+     "points": 2
+    }
+   ],
+   "explanation": "Metaforă/personificare („se topea”): casa pare că dispare treptat; sugerează îndepărtarea, nostalgia despărțirii și fragilitatea legăturii cu locul natal.",
+   "passage": "plecarea"
+  },
+  {
+   "part": "I5",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-r-i5-plecarea",
+   "type": "open",
+   "chapter": "literary",
+   "prompt": "Schițează, în text coerent de 7–8 rânduri, portretul moral al tatălui, numind două trăsături, susținute cu exemple din fragment.",
+   "barem": [
+    {
+     "text": "Prima trăsătură morală identificată corect",
+     "points": 1
+    },
+    {
+     "text": "A doua trăsătură morală identificată corect",
+     "points": 1
+    },
+    {
+     "text": "Exemplu concludent din text pentru prima trăsătură",
+     "points": 1
+    },
+    {
+     "text": "Exemplu concludent din text pentru a doua trăsătură",
+     "points": 1
+    },
+    {
+     "text": "Coerența textului",
+     "points": 1
+    }
+   ],
+   "explanation": "Trăsături: chibzuit, așezat („măsura de trei ori înainte să taie o dată”), capabil de sacrificiu și discret („Vânduse o bucată de pământ… nu pomenise de asta nici măcar o dată”), legat de pământ și de valori („Să-i dai înapoi ce-ți dă”).",
+   "passage": "plecarea"
+  },
+  {
+   "part": "I6",
+   "difficulty": 3,
+   "time": 720,
+   "points": 5,
+   "id": "md-bac-r-i6-plecarea",
+   "type": "open",
+   "chapter": "literary",
+   "prompt": "Analizează motivul literar al casei părintești în textul dat, în raport cu același motiv dintr-un alt text din literatura română (numește textul și autorul, citează/prezintă o situație din textul ales).",
+   "barem": [
+    {
+     "text": "Relevarea semnificației motivului în textul dat",
+     "points": 1
+    },
+    {
+     "text": "Indicarea unui indiciu/exemplu din text prin care se construiește motivul",
+     "points": 1
+    },
+    {
+     "text": "Referința exactă la textul ales: titlul și autorul",
+     "points": 1
+    },
+    {
+     "text": "Interpretarea motivului în textul ales, în raport cu textul dat",
+     "points": 2
+    },
+    {
+     "text": "Citarea/prezentarea unei situații din textul ales",
+     "points": 1
+    }
+   ],
+   "explanation": "Casa este reperul și locul de întoarcere (fumul din horn — „cineva rămâne și mă așteaptă”). Comparație posibilă: Ion Druță, „Casa mare” sau Grigore Vieru, poezii despre casa părintească — orice text argumentat cu titlu și autor corecte.",
+   "passage": "plecarea"
+  },
+  {
+   "part": "I7",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-r-i7-plecarea",
+   "type": "open",
+   "chapter": "literary",
+   "prompt": "Determină, în text coerent de 5–6 rânduri, atitudinea personajului-narator față de doctorul Grigore Lungu, angajând două citate din fragment.",
+   "barem": [
+    {
+     "text": "Atitudinea numită exact, printr-un cuvânt (nu „o atitudine bună”)",
+     "points": 1
+    },
+    {
+     "text": "Primul citat adecvat",
+     "points": 1
+    },
+    {
+     "text": "Comentarea primului citat",
+     "points": 1
+    },
+    {
+     "text": "Al doilea citat adecvat",
+     "points": 1
+    },
+    {
+     "text": "Comentarea celui de-al doilea citat",
+     "points": 1
+    },
+    {
+     "text": "Coerența textului",
+     "points": 1
+    }
+   ],
+   "explanation": "Atitudine: admirație (respect, recunoștință). Citate: „calm și sigur, ca un meșter care știe exact ce face”; „a plecat fără să ceară nimic”.",
+   "passage": "plecarea"
+  },
+  {
+   "part": "I8",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "md-bac-r-i8-plecarea",
+   "type": "open",
+   "chapter": "language",
+   "prompt": "Interpretează valoarea stilistică a punctelor de suspensie din secvența: „Pământul ăsta te-a hrănit... Să-i dai înapoi ce-ți dă.”",
+   "barem": [
+    {
+     "text": "Motivarea utilizării gramaticale (întreruperea comunicării, pauză)",
+     "points": 1
+    },
+    {
+     "text": "Explicarea valorii stilistice în raport cu textul (ezitare, emoție, reticență etc.)",
+     "points": 2
+    }
+   ],
+   "explanation": "Punctele de suspensie marchează o pauză; stilistic, sugerează emoția tatălui, care își caută cuvintele, și greutatea sfatului dat la despărțire.",
+   "passage": "plecarea"
+  },
+  {
+   "part": "I9",
+   "difficulty": 2,
+   "time": 480,
+   "points": 5,
+   "id": "md-bac-r-i9-plecarea",
+   "type": "open",
+   "chapter": "literary",
+   "prompt": "Prezintă două argumente, ilustrate cu câte o secvență din text, care califică fragmentul dat ca pe o narațiune.",
+   "barem": [
+    {
+     "text": "Primul argument formulat corect (narator, acțiune, personaje, timp, spațiu etc.)",
+     "points": 1
+    },
+    {
+     "text": "Secvență ilustrativă pentru primul argument",
+     "points": 1
+    },
+    {
+     "text": "Al doilea argument formulat corect",
+     "points": 1
+    },
+    {
+     "text": "Secvență ilustrativă pentru al doilea argument",
+     "points": 1
+    }
+   ],
+   "explanation": "Argumente: narator-personaj („Eu îmi strângeam … valiza”); evenimente narate (plecarea, amintirea nopții cu doctorul); personaje (tata, doctorul, mama); timp și spațiu („În dimineața plecării”, satul, drumul).",
+   "passage": "plecarea"
+  },
+  {
+   "part": "I10",
+   "difficulty": 2,
+   "time": 900,
+   "points": 5,
+   "id": "md-bac-r-i10a",
+   "type": "open",
+   "chapter": "writing",
+   "prompt": "Scrie o invitație adresată colegilor, valorificând datele legendei: „Te numești Andrei/Andreea Ciobanu, ești elev/elevă în clasa a XII-a la Liceul Teoretic „Ion Creangă” din orașul Orhei și membru/membră al/a Clubului de lectură „Litera”. Organizați o întâlnire cu un scriitor contemporan, cu genericul „Cartea care ne-a schimbat”, pe 15 mai, la ora 15:00, în biblioteca liceului.” Vei semna textul.",
+   "barem": [
+    {
+     "text": "Formula de adresare",
+     "points": 1
+    },
+    {
+     "text": "Nominalizarea organizatorilor",
+     "points": 1
+    },
+    {
+     "text": "Denumirea evenimentului și a genericului",
+     "points": 2
+    },
+    {
+     "text": "Scopul activității",
+     "points": 1
+    },
+    {
+     "text": "Timpul desfășurării (data și ora)",
+     "points": 2
+    },
+    {
+     "text": "Locul desfășurării",
+     "points": 1
+    },
+    {
+     "text": "Respectarea marginii și a alineatelor",
+     "points": 1
+    },
+    {
+     "text": "Semnătura",
+     "points": 1
+    }
+   ],
+   "explanation": "Structură: „Stimați colegi,” — Clubul „Litera” vă invită la întâlnirea „Cartea care ne-a schimbat”, scopul (promovarea lecturii), 15 mai, ora 15:00, biblioteca liceului; semnătura."
+  },
+  {
+   "part": "I10",
+   "difficulty": 2,
+   "time": 900,
+   "points": 5,
+   "id": "md-bac-r-i10b",
+   "type": "open",
+   "chapter": "writing",
+   "prompt": "Scrie o cerere adresată directorului liceului, valorificând datele legendei: „Te numești Mihai/Mihaela Rotaru, elev/elevă în clasa a XII-a „B” la Liceul Teoretic „Mihai Eminescu” din orașul Soroca. Soliciți permisiunea de a folosi sala de festivități pe 20 aprilie, între orele 14:00 și 17:00, pentru repetițiile echipei de teatru a liceului.” Vei semna textul.",
+   "barem": [
+    {
+     "text": "Formula de adresare (Domnule/Doamnă director)",
+     "points": 1
+    },
+    {
+     "text": "Prezentarea solicitantului (nume, clasă)",
+     "points": 2
+    },
+    {
+     "text": "Formularea solicitării",
+     "points": 2
+    },
+    {
+     "text": "Motivul cererii",
+     "points": 1
+    },
+    {
+     "text": "Data și intervalul orar solicitate",
+     "points": 1
+    },
+    {
+     "text": "Data redactării și semnătura",
+     "points": 1
+    },
+    {
+     "text": "Destinatarul (instituția, numele directorului) la final",
+     "points": 1
+    },
+    {
+     "text": "Așezarea în pagină (alineate, margini)",
+     "points": 1
+    }
+   ],
+   "explanation": "Cererea are formula de adresare, prezentarea, „Vă rog să-mi permiteți…”, motivul (repetițiile echipei de teatru), data/ora, data redactării, semnătura și destinatarul."
+  },
+  {
+   "part": "I10",
+   "difficulty": 2,
+   "time": 900,
+   "points": 5,
+   "id": "md-bac-r-i10c",
+   "type": "open",
+   "chapter": "writing",
+   "prompt": "Scrie un anunț pentru panoul liceului, valorificând datele legendei: „Te numești Ion/Ioana Cebotari, președinte/președintă al/a Consiliului elevilor de la Liceul Teoretic „Alexei Mateevici” din orașul Ungheni. Organizați o campanie de colectare a cărților pentru biblioteca satului Florești, între 1 și 10 martie, zilnic între orele 8:00 și 13:00, în holul liceului.” Vei semna textul.",
+   "barem": [
+    {
+     "text": "Titlul anunțului",
+     "points": 1
+    },
+    {
+     "text": "Organizatorul",
+     "points": 1
+    },
+    {
+     "text": "Denumirea acțiunii",
+     "points": 2
+    },
+    {
+     "text": "Scopul acțiunii",
+     "points": 1
+    },
+    {
+     "text": "Perioada și orarul",
+     "points": 2
+    },
+    {
+     "text": "Locul",
+     "points": 1
+    },
+    {
+     "text": "Așezarea în pagină",
+     "points": 1
+    },
+    {
+     "text": "Semnătura",
+     "points": 1
+    }
+   ],
+   "explanation": "Anunțul cuprinde: ANUNȚ, Consiliul elevilor, campania de colectare a cărților, scopul (biblioteca din Florești), 1–10 martie, 8:00–13:00, holul liceului; semnătura."
+  },
+  {
+   "part": "I11",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-r-i11a",
+   "type": "open",
+   "chapter": "writing",
+   "prompt": "Formulează, în text coerent de 7–8 rânduri, un punct de vedere prin care să argumentezi dacă voluntariatul îi ajută pe tineri să se maturizeze, referindu-te la propria experiență.",
+   "barem": [
+    {
+     "text": "Formularea punctului de vedere",
+     "points": 2
+    },
+    {
+     "text": "Plauzibilitatea punctului de vedere expus",
+     "points": 2
+    },
+    {
+     "text": "Un exemplu concret din experiența proprie",
+     "points": 1
+    },
+    {
+     "text": "Coerența textului",
+     "points": 1
+    }
+   ],
+   "explanation": "Exemplu de construcție: „Consider că voluntariatul îi maturizează pe tineri, deoarece…”; argument + exemplu personal (o acțiune la care ai participat); concluzie."
+  },
+  {
+   "part": "I11",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-r-i11b",
+   "type": "open",
+   "chapter": "writing",
+   "prompt": "Formulează, în text coerent de 7–8 rânduri, un punct de vedere prin care să argumentezi dacă lectura cărților te ajută să-i înțelegi mai bine pe ceilalți, referindu-te la propria experiență.",
+   "barem": [
+    {
+     "text": "Formularea punctului de vedere",
+     "points": 2
+    },
+    {
+     "text": "Plauzibilitatea punctului de vedere expus",
+     "points": 2
+    },
+    {
+     "text": "Un exemplu concret din experiența proprie",
+     "points": 1
+    },
+    {
+     "text": "Coerența textului",
+     "points": 1
+    }
+   ],
+   "explanation": "Punct de vedere clar, justificat (empatia, experiențe trăite prin personaje), un exemplu personal (o carte care ți-a schimbat perspectiva)."
+  },
+  {
+   "part": "I11",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-r-i11c",
+   "type": "open",
+   "chapter": "writing",
+   "prompt": "Formulează, în text coerent de 7–8 rânduri, un punct de vedere prin care să argumentezi dacă tehnologia digitală apropie sau îndepărtează oamenii, referindu-te la propria experiență.",
+   "barem": [
+    {
+     "text": "Formularea punctului de vedere",
+     "points": 2
+    },
+    {
+     "text": "Plauzibilitatea punctului de vedere expus",
+     "points": 2
+    },
+    {
+     "text": "Un exemplu concret din experiența proprie",
+     "points": 1
+    },
+    {
+     "text": "Coerența textului",
+     "points": 1
+    }
+   ],
+   "explanation": "Se acceptă orice poziție argumentată; un exemplu din experiența proprie (comunicarea cu rudele plecate, timpul petrecut pe telefon etc.)."
+  },
+  {
+   "part": "I12",
+   "difficulty": 3,
+   "time": 2400,
+   "points": 5,
+   "id": "md-bac-r-i12a",
+   "type": "open",
+   "chapter": "writing",
+   "prompt": "Redactează un eseu argumentativ de 1–1,5 pagini, în raport cu aserțiunea: „Omul sfințește locul. (proverb)” Ai în vedere: a) exprimarea clară a opiniei; b) două teze distincte; c) câte un argument pentru fiecare teză; d) referința la două texte din literatura română care confirmă tezele; e) structura eseului argumentativ; f) limita de întindere.",
+   "barem": [
+    {
+     "text": "a) Opinia exprimată clar",
+     "points": 2
+    },
+    {
+     "text": "b) Prima teză formulată distinct",
+     "points": 2
+    },
+    {
+     "text": "b) A doua teză formulată distinct",
+     "points": 2
+    },
+    {
+     "text": "c) Argument valid pentru prima teză",
+     "points": 2
+    },
+    {
+     "text": "c) Argument valid pentru a doua teză",
+     "points": 2
+    },
+    {
+     "text": "d) Primul text literar (titlu, autor, referințe exacte, exemple)",
+     "points": 3
+    },
+    {
+     "text": "d) Al doilea text literar (titlu, autor, referințe exacte, exemple)",
+     "points": 3
+    },
+    {
+     "text": "e) Structura (teză, justificare graduală, concluzie)",
+     "points": 1
+    },
+    {
+     "text": "e) Conectori specifici argumentării",
+     "points": 1
+    },
+    {
+     "text": "e) Aspect grafic îngrijit",
+     "points": 1
+    },
+    {
+     "text": "f) Limita de întindere respectată",
+     "points": 1
+    }
+   ],
+   "explanation": "Teze posibile: munca și dăruirea dau valoare unui loc; omul își asumă responsabilitatea pentru comunitate. Texte posibile: Ion Druță, „Ultima lună de toamnă”; Ion Creangă, „Amintiri din copilărie” (satul Humulești); Liviu Rebreanu, „Ion” (pământul)."
+  },
+  {
+   "part": "I12",
+   "difficulty": 3,
+   "time": 2400,
+   "points": 5,
+   "id": "md-bac-r-i12b",
+   "type": "open",
+   "chapter": "writing",
+   "prompt": "Redactează un eseu argumentativ de 1–1,5 pagini, în raport cu aserțiunea: „Nu există vânt favorabil pentru cel care nu știe încotro navighează. (Seneca)” Ai în vedere: a) exprimarea clară a opiniei; b) două teze distincte; c) câte un argument pentru fiecare teză; d) referința la două texte din literatura română care confirmă tezele; e) structura eseului argumentativ; f) limita de întindere.",
+   "barem": [
+    {
+     "text": "a) Opinia exprimată clar",
+     "points": 2
+    },
+    {
+     "text": "b) Prima teză formulată distinct",
+     "points": 2
+    },
+    {
+     "text": "b) A doua teză formulată distinct",
+     "points": 2
+    },
+    {
+     "text": "c) Argument valid pentru prima teză",
+     "points": 2
+    },
+    {
+     "text": "c) Argument valid pentru a doua teză",
+     "points": 2
+    },
+    {
+     "text": "d) Primul text literar (titlu, autor, referințe exacte, exemple)",
+     "points": 3
+    },
+    {
+     "text": "d) Al doilea text literar (titlu, autor, referințe exacte, exemple)",
+     "points": 3
+    },
+    {
+     "text": "e) Structura (teză, justificare graduală, concluzie)",
+     "points": 1
+    },
+    {
+     "text": "e) Conectori specifici argumentării",
+     "points": 1
+    },
+    {
+     "text": "e) Aspect grafic îngrijit",
+     "points": 1
+    },
+    {
+     "text": "f) Limita de întindere respectată",
+     "points": 1
+    }
+   ],
+   "explanation": "Teze: un scop clar dă sens eforturilor; lipsa direcției duce la eșec. Texte posibile: Mihai Eminescu, „Luceafărul” (aspirația Luceafărului vs. a lui Cătălin); Ion Creangă, „Povestea lui Harap-Alb” (drumul inițiatic)."
+  },
+  {
+   "part": "I12",
+   "difficulty": 3,
+   "time": 2400,
+   "points": 5,
+   "id": "md-bac-r-i12c",
+   "type": "open",
+   "chapter": "writing",
+   "prompt": "Redactează un eseu argumentativ de 1–1,5 pagini, în raport cu aserțiunea: „Cine are carte are parte. (proverb)” Ai în vedere: a) exprimarea clară a opiniei; b) două teze distincte; c) câte un argument pentru fiecare teză; d) referința la două texte din literatura română care confirmă tezele; e) structura eseului argumentativ; f) limita de întindere.",
+   "barem": [
+    {
+     "text": "a) Opinia exprimată clar",
+     "points": 2
+    },
+    {
+     "text": "b) Prima teză formulată distinct",
+     "points": 2
+    },
+    {
+     "text": "b) A doua teză formulată distinct",
+     "points": 2
+    },
+    {
+     "text": "c) Argument valid pentru prima teză",
+     "points": 2
+    },
+    {
+     "text": "c) Argument valid pentru a doua teză",
+     "points": 2
+    },
+    {
+     "text": "d) Primul text literar (titlu, autor, referințe exacte, exemple)",
+     "points": 3
+    },
+    {
+     "text": "d) Al doilea text literar (titlu, autor, referințe exacte, exemple)",
+     "points": 3
+    },
+    {
+     "text": "e) Structura (teză, justificare graduală, concluzie)",
+     "points": 1
+    },
+    {
+     "text": "e) Conectori specifici argumentării",
+     "points": 1
+    },
+    {
+     "text": "e) Aspect grafic îngrijit",
+     "points": 1
+    },
+    {
+     "text": "f) Limita de întindere respectată",
+     "points": 1
+    }
+   ],
+   "explanation": "Teze: învățătura deschide drumuri; cunoașterea formează caracterul. Texte posibile: Ion Creangă, „Amintiri din copilărie” (drumul spre școală); Mihai Eminescu, „Scrisoarea I” (bătrânul dascăl)."
+  },
+  {
+   "part": "R",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-r-r01",
+   "type": "open",
+   "chapter": "writing",
+   "prompt": "REDACTARE — autoevaluează întreaga lucrare (bifează fiecare criteriu respectat; la normele de limbă, bifează fiecare prag atins).",
+   "barem": [
+    {
+     "text": "Claritatea și consecutivitatea ideilor",
+     "points": 1
+    },
+    {
+     "text": "Respectarea limitelor de întindere",
+     "points": 1
+    },
+    {
+     "text": "Constatarea aspectelor definitorii ale sarcinilor",
+     "points": 1
+    },
+    {
+     "text": "Utilizarea de date, informații, fapte elocvente",
+     "points": 1
+    },
+    {
+     "text": "Interpretarea critică a informației / fenomenelor literare",
+     "points": 1
+    },
+    {
+     "text": "Stilistică: cel mult 9 greșeli de exprimare",
+     "points": 1
+    },
+    {
+     "text": "Stilistică: cel mult 7 greșeli",
+     "points": 1
+    },
+    {
+     "text": "Stilistică: cel mult 5 greșeli",
+     "points": 1
+    },
+    {
+     "text": "Stilistică: cel mult 3 greșeli",
+     "points": 1
+    },
+    {
+     "text": "Stilistică: cel mult 1 greșeală",
+     "points": 1
+    },
+    {
+     "text": "Ortografie și gramatică: cel mult 9 greșeli",
+     "points": 1
+    },
+    {
+     "text": "Ortografie și gramatică: cel mult 7 greșeli",
+     "points": 1
+    },
+    {
+     "text": "Ortografie și gramatică: cel mult 5 greșeli",
+     "points": 1
+    },
+    {
+     "text": "Ortografie și gramatică: cel mult 3 greșeli",
+     "points": 1
+    },
+    {
+     "text": "Ortografie și gramatică: cel mult 1 greșeală",
+     "points": 1
+    },
+    {
+     "text": "Punctuație: cel mult 9 greșeli",
+     "points": 1
+    },
+    {
+     "text": "Punctuație: cel mult 7 greșeli",
+     "points": 1
+    },
+    {
+     "text": "Punctuație: cel mult 5 greșeli",
+     "points": 1
+    },
+    {
+     "text": "Punctuație: cel mult 3 greșeli",
+     "points": 1
+    },
+    {
+     "text": "Punctuație: cel mult 1 greșeală",
+     "points": 1
+    }
+   ],
+   "explanation": "Barem ANCE: câte 5p pentru stilistică, ortografie/gramatică și punctuație (0–1 greșeli = 5p; 2–3 = 4p; 4–5 = 3p; 6–7 = 2p; 8–9 = 1p; 10+ = 0p), plus 2p organizare și 3p analiză critică."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-r-t01",
+   "type": "single",
+   "chapter": "vocabulary",
+   "prompt": "Ce este un sinonim contextual?",
+   "choices": [
+    "un cuvânt cu aceeași formă și sens diferit",
+    "un cuvânt nou intrat în limbă",
+    "un cuvânt care poate înlocui altul fără să schimbe sensul enunțului dat",
+    "un cuvânt cu sens opus"
+   ],
+   "correct": 2,
+   "explanation": "Sinonimul contextual este echivalent semantic doar în contextul dat."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-r-t02",
+   "type": "single",
+   "chapter": "vocabulary",
+   "prompt": "În „Profesorul a fost o lumină pentru noi”, cuvântul „lumină” are sens:",
+   "choices": [
+    "arhaic",
+    "figurat",
+    "regional",
+    "propriu"
+   ],
+   "correct": 1,
+   "explanation": "„Lumină” = călăuză, învățătură — sens figurat."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-r-t03",
+   "type": "single",
+   "chapter": "vocabulary",
+   "prompt": "Care este antonimul cuvântului „sever”?",
+   "choices": [
+    "strict",
+    "exigent",
+    "îngăduitor",
+    "aspru"
+   ],
+   "correct": 2,
+   "explanation": "„Aspru”, „strict”, „exigent” sunt sinonime; antonimul este „îngăduitor”."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-r-t04",
+   "type": "single",
+   "chapter": "literary",
+   "prompt": "Ce figură de stil apare în „inima mi se zbătea ca peștele în năvod”?",
+   "choices": [
+    "antiteză",
+    "comparație",
+    "enumerație",
+    "hiperbolă"
+   ],
+   "correct": 1,
+   "explanation": "Termenul „ca” leagă două realități: inima și peștele prins — comparație."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-r-t05",
+   "type": "single",
+   "chapter": "literary",
+   "prompt": "Personajul-narator relatează la persoana:",
+   "choices": [
+    "I",
+    "a III-a, fără să participe",
+    "a II-a",
+    "a III-a plural"
+   ],
+   "correct": 0,
+   "explanation": "Naratorul-personaj participă la acțiune și relatează la persoana I."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-r-t06",
+   "type": "single",
+   "chapter": "language",
+   "prompt": "Ce semn de punctuație marchează replicile personajelor în dialog?",
+   "choices": [
+    "două puncte și ghilimele obligatoriu",
+    "parantezele",
+    "linia de dialog",
+    "punctul și virgula"
+   ],
+   "correct": 2,
+   "explanation": "În textul narativ, replicile sunt introduse prin linia de dialog."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-r-t07",
+   "type": "single",
+   "chapter": "language",
+   "prompt": "Care enunț este scris corect?",
+   "choices": [
+    "Nu am nici-un motiv să plec.",
+    "Nu am nicioun motiv să plec.",
+    "Nu am niciun motiv să plec.",
+    "Nu am niciun-motiv să plec."
+   ],
+   "correct": 2,
+   "explanation": "Conform normelor actuale (DOOM 2), adjectivul pronominal negativ se scrie „niciun”, „nicio”."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-r-t08",
+   "type": "single",
+   "chapter": "language",
+   "prompt": "În enunțul „Bunicul, om sever, tăcea”, virgulele izolează:",
+   "choices": [
+    "o apoziție",
+    "o interjecție",
+    "o enumerație",
+    "un vocativ"
+   ],
+   "correct": 0,
+   "explanation": "„om sever” explică substantivul „bunicul” — apoziție izolată prin virgule."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-r-t09",
+   "type": "single",
+   "chapter": "language",
+   "prompt": "Alege enunțul fără greșeli de ortografie:",
+   "choices": [
+    "Am citit aceași carte.",
+    "Am citit aceeași carte.",
+    "Am citit aceaiași carte.",
+    "Am citit aceiași carte."
+   ],
+   "correct": 1,
+   "explanation": "Pentru feminin singular: „aceeași” (cu doi e)."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-r-t10",
+   "type": "single",
+   "chapter": "language",
+   "prompt": "Punctele de suspensie pot marca:",
+   "choices": [
+    "o întrebare retorică",
+    "o enumerare închisă",
+    "o întrerupere a vorbirii, ezitare sau emoție",
+    "sfârșitul obligatoriu al oricărei fraze"
+   ],
+   "correct": 2,
+   "explanation": "Punctele de suspensie redau pauze, ezitări, sentimente nerostite."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-r-t11",
+   "type": "single",
+   "chapter": "writing",
+   "prompt": "Ce element NU este obligatoriu într-o cerere oficială?",
+   "choices": [
+    "formula de adresare",
+    "o poezie",
+    "semnătura",
+    "formularea solicitării"
+   ],
+   "correct": 1,
+   "explanation": "Cererea are formulă de adresare, prezentare, solicitare, motiv, dată, semnătură, destinatar."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-r-t12",
+   "type": "single",
+   "chapter": "writing",
+   "prompt": "Într-un eseu argumentativ, teza este:",
+   "choices": [
+    "concluzia finală, fără argumente",
+    "afirmația pe care o susții prin argumente",
+    "rezumatul unei opere",
+    "un citat din text"
+   ],
+   "correct": 1,
+   "explanation": "Teza este ideea susținută, urmată de argumente și exemple."
+  }
+ ],
+ "version": "5707c75291e78a771285e9af4878df0198f715ce4845082d6c54a7dbf8d1cffb"
+}

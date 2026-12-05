@@ -644,6 +644,141 @@ export const EXAM_ORDERED_PATHWAYS={
       "Szimuláció és ismétlés",
       "Két tétel, 2 óra, javítókulcs."
     ]
+  ],
+  "MD:en9:math": [
+    [
+      "numbers",
+      "Numere și calcule",
+      "Operații, procente, puteri, radicali."
+    ],
+    [
+      "algebra",
+      "Ecuații, inecuații și expresii",
+      "Ecuația de gradul II, sisteme, inecuații, DVA, expresii raționale."
+    ],
+    [
+      "geometry",
+      "Geometrie",
+      "Unghiuri, Pitagora, arii, volume."
+    ],
+    [
+      "functions",
+      "Funcții",
+      "Funcția liniară și de gradul II."
+    ],
+    [
+      "revision",
+      "Teste complete",
+      "12 itemi, 50 de puncte, 120 de minute."
+    ]
+  ],
+  "MD:en9:history": [
+    [
+      "interwar",
+      "Perioada interbelică și Marea Unire",
+      "1917–1939: Sfatul Țării, Unirea, Constituția din 1923, Marea Criză."
+    ],
+    [
+      "ww2",
+      "Al Doilea Război Mondial",
+      "1939–1945: Pactul Ribbentrop–Molotov, 1940, războiul, Ialta."
+    ],
+    [
+      "postwar",
+      "Lumea postbelică și RSS Moldovenească",
+      "Războiul Rece, deportări, colectivizare."
+    ],
+    [
+      "independence",
+      "Renașterea națională și Republica Moldova",
+      "1989–1994: limba, suveranitatea, independența, Constituția."
+    ],
+    [
+      "revision",
+      "Teste complete",
+      "3 subiecte, 50 de puncte, 120 de minute."
+    ]
+  ],
+  "MD:en9:romanian": [
+    [
+      "reading",
+      "Lectura textului",
+      "Întrebări pe text, rezumat, opinie argumentată."
+    ],
+    [
+      "vocabulary",
+      "Vocabular",
+      "Articolul de dicționar, sinonime, expresii, câmpuri semantice."
+    ],
+    [
+      "grammar",
+      "Gramatică, ortografie și punctuație",
+      "Părți de vorbire, virgula, ortograme."
+    ],
+    [
+      "writing",
+      "Redactare",
+      "Anunț, text narativ, text descriptiv, corectitudinea limbii."
+    ],
+    [
+      "revision",
+      "Teste complete",
+      "12 itemi + corectitudinea limbii, 50 de puncte, 120 de minute."
+    ]
+  ],
+  "MD:bac12:math": [
+    [
+      "algebra",
+      "Algebră",
+      "Radicali, ecuații exponențiale, numere complexe, logaritmi, progresii."
+    ],
+    [
+      "geometry",
+      "Trigonometrie și geometrie",
+      "Formule trigonometrice, teoremele sinusurilor și cosinusului, corpuri, distanțe."
+    ],
+    [
+      "analysis",
+      "Analiză matematică",
+      "Extreme, asimptote, integrale definite."
+    ],
+    [
+      "combinatorics",
+      "Combinatorică și probabilități",
+      "Probabilități, binomul lui Newton."
+    ],
+    [
+      "revision",
+      "Teste complete",
+      "14 itemi, 100 de puncte, 180 de minute."
+    ]
+  ],
+  "MD:bac12:romanian": [
+    [
+      "vocabulary",
+      "Vocabular și sensuri",
+      "Sinonimie contextuală, sensuri figurate."
+    ],
+    [
+      "literary",
+      "Interpretarea textului literar",
+      "Tip uman, figuri de stil, portret moral, motiv literar, atitudine, narațiune."
+    ],
+    [
+      "language",
+      "Limbă și punctuație",
+      "Valoarea stilistică a semnelor de punctuație, norme."
+    ],
+    [
+      "writing",
+      "Redactare",
+      "Text funcțional, punct de vedere, eseu argumentativ, redactare."
+    ],
+    [
+      "revision",
+      "Teste complete",
+      "12 itemi + redactare, 100 de puncte, 180 de minute."
+    ]
   ]
 };
 export const EXAM_GENERAL_PATHWAYS={

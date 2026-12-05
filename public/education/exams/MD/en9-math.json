@@ -1,0 +1,1366 @@
+{
+ "schema": "mypocket-exam-bank/v1",
+ "country": "MD",
+ "exam": "en9",
+ "subject": "math",
+ "language": "ro",
+ "title": "Examen de absolvire a gimnaziului — Matematică",
+ "status": "review-pending",
+ "source": "https://ance.gov.md/",
+ "notice": "Itemi ORIGINALI de antrenament după structura testelor ANCE (12 itemi, 50 de puncte). Nota se estimează cu un barem de convertire orientativ; ANCE stabilește baremul exact pentru fiecare sesiune.",
+ "simulation": {
+  "minutes": 120,
+  "office": 0,
+  "total": 50,
+  "formulaSheet": false,
+  "gradeScale": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    5,
+    3
+   ],
+   [
+    9,
+    4
+   ],
+   [
+    13,
+    5
+   ],
+   [
+    21,
+    6
+   ],
+   [
+    29,
+    7
+   ],
+   [
+    37,
+    8
+   ],
+   [
+    44,
+    9
+   ],
+   [
+    48,
+    10
+   ]
+  ],
+  "parts": [
+   {
+    "id": "P1",
+    "label": "Itemul 1 · 3 puncte",
+    "take": 1,
+    "types": [
+     "match"
+    ]
+   },
+   {
+    "id": "P2",
+    "label": "Itemul 2 · 2 puncte",
+    "take": 1,
+    "types": [
+     "single"
+    ]
+   },
+   {
+    "id": "P3",
+    "label": "Itemul 3 · 2 puncte",
+    "take": 1,
+    "types": [
+     "numeric"
+    ]
+   },
+   {
+    "id": "P4",
+    "label": "Itemul 4 · 5 puncte (procente)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "P5",
+    "label": "Itemul 5 · 5 puncte (puteri, radicali)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "P6",
+    "label": "Itemul 6 · 4 puncte (ecuația de gradul II)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "P7",
+    "label": "Itemul 7 · 5 puncte (geometrie plană)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "P8",
+    "label": "Itemul 8 · 5 puncte (problemă)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "P9",
+    "label": "Itemul 9 · 5 puncte (inecuații, DVA)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "P10",
+    "label": "Itemul 10 · 4 puncte (corpuri)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "P11",
+    "label": "Itemul 11 · 6 puncte (expresii raționale)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "P12",
+    "label": "Itemul 12 · 4 puncte (funcții)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "id": "numbers",
+   "title": "Numere și calcule",
+   "lesson": {
+    "summary": "Itemii 1, 2, 4 și 5 verifică ordinea operațiilor, numerele raționale și iraționale, divizibilitatea, procentele, puterile cu exponent întreg și radicalii. Scrie fiecare pas: punctajul se acordă pe etape.",
+    "keyPoints": [
+     "Ordinea operațiilor: paranteze, puteri, înmulțiri/împărțiri, adunări/scăderi.",
+     "a⁻ⁿ = 1/aⁿ; aᵐ · aⁿ = aᵐ⁺ⁿ; (aᵐ)ⁿ = aᵐⁿ.",
+     "√(a²b) = a√b pentru a ≥ 0.",
+     "p % din N = p · N / 100."
+    ],
+    "formulas": [
+     "p % din N = p·N/100",
+     "aᵐ · aⁿ = aᵐ⁺ⁿ",
+     "√a · √a = a"
+    ],
+    "example": "Reducere de 675 din 4 500 → 675/4 500 · 100 % = 15 %."
+   }
+  },
+  {
+   "id": "algebra",
+   "title": "Ecuații, inecuații și expresii",
+   "lesson": {
+    "summary": "Itemii 6, 8, 9 și 11 cer rezolvarea ecuațiilor de gradul II, a problemelor prin sisteme, a inecuațiilor și simplificarea expresiilor raționale (cu DVA). Începe întotdeauna cu DVA când apar numitori sau radicali.",
+    "keyPoints": [
+     "Δ = b² − 4ac; x = (−b ± √Δ) / 2a.",
+     "Viète: x₁ + x₂ = −b/a; x₁ · x₂ = c/a.",
+     "La înmulțirea/împărțirea unei inecuații cu un număr negativ se schimbă sensul.",
+     "Formule: a² − b² = (a − b)(a + b); (a ± b)² = a² ± 2ab + b²."
+    ],
+    "formulas": [
+     "Δ = b² − 4ac",
+     "a² − b² = (a − b)(a + b)"
+    ],
+    "example": "x² − 9 / (x² + 3x) = (x − 3)/x, cu x ≠ 0 și x ≠ −3."
+   }
+  },
+  {
+   "id": "geometry",
+   "title": "Geometrie",
+   "lesson": {
+    "summary": "Itemii 3, 7 și 10 verifică unghiurile triunghiului, teorema lui Pitagora, ariile figurilor plane și volumele corpurilor. Fă un desen și notează pe el datele.",
+    "keyPoints": [
+     "Suma unghiurilor triunghiului: 180°.",
+     "Pitagora: c² = a² + b² în triunghiul dreptunghic.",
+     "Arii: triunghi b·h/2, romb d₁·d₂/2, trapez (B + b)·h/2.",
+     "Volume: cub a³, paralelipiped L·l·h, cilindru πr²h."
+    ],
+    "formulas": [
+     "c² = a² + b²",
+     "A_trapez = (B + b)·h/2",
+     "V_cilindru = πr²h"
+    ],
+    "example": "Catete 6 și 8 → ipotenuza 10, înălțimea 6 · 8 / 10 = 4,8."
+   }
+  },
+  {
+   "id": "functions",
+   "title": "Funcții",
+   "lesson": {
+    "summary": "Itemul 12 verifică funcția liniară și funcția de gradul II: valori, zerouri, intersecții cu axele, vârful parabolei și valoarea minimă/maximă.",
+    "keyPoints": [
+     "Intersecția cu Oy: (0; f(0)); cu Ox: f(x) = 0.",
+     "Vârful parabolei: x = −b/2a, y = −Δ/4a.",
+     "a > 0: minim; a < 0: maxim.",
+     "Graficul trece prin A(x; y) ⇔ f(x) = y."
+    ],
+    "formulas": [
+     "x_v = −b/2a",
+     "y_v = −Δ/4a"
+    ],
+    "example": "f(x) = x² − 6x + 5: vârful (3; −4)."
+   }
+  },
+  {
+   "id": "revision",
+   "title": "Teste complete",
+   "lesson": {
+    "summary": "Simularea are structura testului ANCE: 12 itemi, 50 de puncte, 120 de minute. Nota se obține din punctaj după un barem de convertire (aici orientativ).",
+    "keyPoints": [
+     "Rezolvă întâi itemii 1–3 (răspuns scurt).",
+     "Lasă 25–30 de minute pentru itemii 11 și 12.",
+     "Verifică DVA și unitățile de măsură."
+    ],
+    "formulas": [],
+    "example": "50 de puncte: 48–50 → nota 10; 13–20 → nota 5 (orientativ)."
+   }
+  }
+ ],
+ "items": [
+  {
+   "part": "P1",
+   "difficulty": 1,
+   "time": 180,
+   "points": 3,
+   "id": "md-en9-m-p1a",
+   "type": "match",
+   "chapter": "numbers",
+   "prompt": "Asociază fiecare expresie cu valoarea ei.",
+   "pairs": [
+    [
+     "(−3)² − 12",
+     "−3"
+    ],
+    [
+     "2⁵ : 8",
+     "4"
+    ],
+    [
+     "−4 · 3",
+     "−12"
+    ]
+   ],
+   "explanation": "(−3)² = 9, deci 9 − 12 = −3; 2⁵ = 32, 32 : 8 = 4; −4 · 3 = −12."
+  },
+  {
+   "part": "P1",
+   "difficulty": 1,
+   "time": 180,
+   "points": 3,
+   "id": "md-en9-m-p1b",
+   "type": "match",
+   "chapter": "numbers",
+   "prompt": "Completează: asociază fiecare calcul cu valoarea obținută.",
+   "pairs": [
+    [
+     "√49 − 10",
+     "−3"
+    ],
+    [
+     "1,2 · 5",
+     "6"
+    ],
+    [
+     "(−2)⁴",
+     "16"
+    ]
+   ],
+   "explanation": "√49 = 7, 7 − 10 = −3; 1,2 · 5 = 6; (−2)⁴ = 16 (exponent par, rezultat pozitiv)."
+  },
+  {
+   "part": "P1",
+   "difficulty": 1,
+   "time": 180,
+   "points": 3,
+   "id": "md-en9-m-p1c",
+   "type": "match",
+   "chapter": "numbers",
+   "prompt": "Asociază fiecare calcul cu rezultatul lui.",
+   "pairs": [
+    [
+     "3/4 + 1/4",
+     "1"
+    ],
+    [
+     "0,25 · 20",
+     "5"
+    ],
+    [
+     "−7 + 2 · 3",
+     "−1"
+    ]
+   ],
+   "explanation": "3/4 + 1/4 = 4/4 = 1; 0,25 · 20 = 5; înmulțirea se face înaintea adunării: −7 + 6 = −1."
+  },
+  {
+   "part": "P2",
+   "difficulty": 1,
+   "time": 60,
+   "points": 2,
+   "id": "md-en9-m-p2a",
+   "type": "single",
+   "chapter": "numbers",
+   "prompt": "Ce semn completează corect relația 0,(3) … 1/3?",
+   "choices": [
+    "≠",
+    "<",
+    ">",
+    "="
+   ],
+   "correct": 3,
+   "explanation": "0,(3) = 3/9 = 1/3, deci numerele sunt egale."
+  },
+  {
+   "part": "P2",
+   "difficulty": 1,
+   "time": 60,
+   "points": 2,
+   "id": "md-en9-m-p2b",
+   "type": "single",
+   "chapter": "numbers",
+   "prompt": "Care dintre numerele de mai jos este irațional?",
+   "choices": [
+    "√9",
+    "0,(6)",
+    "−2/5",
+    "√7"
+   ],
+   "correct": 3,
+   "explanation": "√9 = 3 este natural, 0,(6) = 2/3 și −2/5 sunt raționale; 7 nu este pătrat perfect, deci √7 este irațional."
+  },
+  {
+   "part": "P2",
+   "difficulty": 1,
+   "time": 60,
+   "points": 2,
+   "id": "md-en9-m-p2c",
+   "type": "single",
+   "chapter": "numbers",
+   "prompt": "Cel mai mare divizor comun al numerelor 24 și 36 este:",
+   "choices": [
+    "6",
+    "4",
+    "72",
+    "12"
+   ],
+   "correct": 3,
+   "explanation": "24 = 2³ · 3, 36 = 2² · 3²; c.m.m.d.c. = 2² · 3 = 12 (72 este c.m.m.m.c.)."
+  },
+  {
+   "part": "P3",
+   "difficulty": 1,
+   "time": 60,
+   "points": 2,
+   "id": "md-en9-m-p3a",
+   "type": "numeric",
+   "chapter": "geometry",
+   "prompt": "Într-un triunghi, două unghiuri au 47° și 63°. Care este măsura celui de-al treilea unghi (în grade)?",
+   "answer": 70,
+   "explanation": "Suma unghiurilor unui triunghi este 180°: 180° − 47° − 63° = 70°."
+  },
+  {
+   "part": "P3",
+   "difficulty": 1,
+   "time": 60,
+   "points": 2,
+   "id": "md-en9-m-p3b",
+   "type": "numeric",
+   "chapter": "geometry",
+   "prompt": "Un dreptunghi are lungimea de 9 cm și lățimea de 4 cm. Calculează aria lui (în cm²).",
+   "answer": 36,
+   "explanation": "Aria dreptunghiului = L · l = 9 · 4 = 36 cm²."
+  },
+  {
+   "part": "P3",
+   "difficulty": 1,
+   "time": 60,
+   "points": 2,
+   "id": "md-en9-m-p3c",
+   "type": "numeric",
+   "chapter": "geometry",
+   "prompt": "Un cerc are raza de 5 cm. Care este lungimea diametrului (în cm)?",
+   "answer": 10,
+   "explanation": "Diametrul este dublul razei: d = 2r = 10 cm."
+  },
+  {
+   "part": "P4",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "md-en9-m-p4a",
+   "type": "open",
+   "chapter": "numbers",
+   "prompt": "Prețul unui telefon a fost de 4 500 de lei. După o reducere, telefonul costă 3 825 de lei. Cu câte procente s-a redus prețul?",
+   "barem": [
+    {
+     "text": "Calculul reducerii: 4 500 − 3 825 = 675 de lei",
+     "points": 1
+    },
+    {
+     "text": "Scrierea raportului (proporției) 675 / 4 500 · 100 %",
+     "points": 2
+    },
+    {
+     "text": "Calculul: 15 %",
+     "points": 1
+    },
+    {
+     "text": "Răspuns corect: prețul s-a redus cu 15 %",
+     "points": 1
+    }
+   ],
+   "explanation": "Procentul de reducere = reducerea / prețul inițial · 100 % = 675 / 4 500 · 100 % = 15 %."
+  },
+  {
+   "part": "P4",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "md-en9-m-p4b",
+   "type": "open",
+   "chapter": "numbers",
+   "prompt": "Într-o școală învață 640 de elevi, iar 35 % dintre ei practică un sport. Câți elevi nu practică niciun sport?",
+   "barem": [
+    {
+     "text": "Calculul: 35 % din 640 = 0,35 · 640",
+     "points": 1
+    },
+    {
+     "text": "Obținerea a 224 de elevi care practică sport",
+     "points": 1
+    },
+    {
+     "text": "Calculul: 640 − 224",
+     "points": 2
+    },
+    {
+     "text": "Răspuns corect: 416 elevi",
+     "points": 1
+    }
+   ],
+   "explanation": "Se poate calcula și direct 65 % din 640 = 416."
+  },
+  {
+   "part": "P4",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "md-en9-m-p4c",
+   "type": "open",
+   "chapter": "numbers",
+   "prompt": "Un depozit bancar de 12 000 de lei aduce o dobândă anuală de 6 %. Ce sumă va fi în cont după un an?",
+   "barem": [
+    {
+     "text": "Calculul dobânzii: 6 % din 12 000 = 0,06 · 12 000",
+     "points": 2
+    },
+    {
+     "text": "Obținerea dobânzii de 720 de lei",
+     "points": 1
+    },
+    {
+     "text": "Calculul: 12 000 + 720",
+     "points": 1
+    },
+    {
+     "text": "Răspuns corect: 12 720 de lei",
+     "points": 1
+    }
+   ],
+   "explanation": "Suma finală = 12 000 · 1,06 = 12 720 de lei."
+  },
+  {
+   "part": "P5",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "md-en9-m-p5a",
+   "type": "open",
+   "chapter": "numbers",
+   "prompt": "Calculează: 2⁷ · 4⁻² + (1/3)⁻².",
+   "barem": [
+    {
+     "text": "Scrierea 4⁻² = 2⁻⁴",
+     "points": 1
+    },
+    {
+     "text": "Calculul 2⁷ · 2⁻⁴ = 2³ = 8",
+     "points": 2
+    },
+    {
+     "text": "Calculul (1/3)⁻² = 9",
+     "points": 1
+    },
+    {
+     "text": "Rezultatul corect: 17",
+     "points": 1
+    }
+   ],
+   "explanation": "La înmulțirea puterilor cu aceeași bază se adună exponenții; o putere cu exponent negativ se inversează."
+  },
+  {
+   "part": "P5",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "md-en9-m-p5b",
+   "type": "open",
+   "chapter": "numbers",
+   "prompt": "Calculează: (√12 + √27) · √3.",
+   "barem": [
+    {
+     "text": "Scrierea √12 = 2√3",
+     "points": 1
+    },
+    {
+     "text": "Scrierea √27 = 3√3",
+     "points": 1
+    },
+    {
+     "text": "Obținerea 5√3",
+     "points": 1
+    },
+    {
+     "text": "Calculul 5√3 · √3 = 15",
+     "points": 2
+    }
+   ],
+   "explanation": "Se scot factorii de sub radical, se adună termenii asemenea, apoi √3 · √3 = 3."
+  },
+  {
+   "part": "P5",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "md-en9-m-p5c",
+   "type": "open",
+   "chapter": "numbers",
+   "prompt": "Calculează: (5³)² : 5⁴ − 3⁰.",
+   "barem": [
+    {
+     "text": "Calculul (5³)² = 5⁶",
+     "points": 1
+    },
+    {
+     "text": "Calculul 5⁶ : 5⁴ = 5² = 25",
+     "points": 2
+    },
+    {
+     "text": "Scrierea 3⁰ = 1",
+     "points": 1
+    },
+    {
+     "text": "Rezultatul corect: 24",
+     "points": 1
+    }
+   ],
+   "explanation": "Puterea unei puteri: se înmulțesc exponenții; la împărțire se scad; orice număr nenul la puterea 0 este 1."
+  },
+  {
+   "part": "P6",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "md-en9-m-p6a",
+   "type": "open",
+   "chapter": "algebra",
+   "prompt": "Rezolvă în ℝ ecuația x² − 5x + 6 = 0 și determină suma pătratelor soluțiilor.",
+   "barem": [
+    {
+     "text": "Calculul Δ = 25 − 24 = 1",
+     "points": 1
+    },
+    {
+     "text": "Obținerea x₁ = 2",
+     "points": 1
+    },
+    {
+     "text": "Obținerea x₂ = 3",
+     "points": 1
+    },
+    {
+     "text": "Răspuns: 2² + 3² = 13",
+     "points": 1
+    }
+   ],
+   "explanation": "x = (5 ± 1) / 2, deci soluțiile sunt 2 și 3."
+  },
+  {
+   "part": "P6",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "md-en9-m-p6b",
+   "type": "open",
+   "chapter": "algebra",
+   "prompt": "Rezolvă în ℝ ecuația 2x² + 3x − 2 = 0 și indică produsul soluțiilor.",
+   "barem": [
+    {
+     "text": "Calculul Δ = 9 + 16 = 25",
+     "points": 1
+    },
+    {
+     "text": "Obținerea x₁ = 1/2",
+     "points": 1
+    },
+    {
+     "text": "Obținerea x₂ = −2",
+     "points": 1
+    },
+    {
+     "text": "Răspuns: produsul este −1",
+     "points": 1
+    }
+   ],
+   "explanation": "x = (−3 ± 5) / 4; verificare cu Viète: x₁ · x₂ = c / a = −2 / 2 = −1."
+  },
+  {
+   "part": "P6",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "md-en9-m-p6c",
+   "type": "open",
+   "chapter": "algebra",
+   "prompt": "Rezolvă în ℝ ecuația x² − 4x − 5 = 0 și determină modulul diferenței soluțiilor.",
+   "barem": [
+    {
+     "text": "Calculul Δ = 16 + 20 = 36",
+     "points": 1
+    },
+    {
+     "text": "Obținerea x₁ = 5",
+     "points": 1
+    },
+    {
+     "text": "Obținerea x₂ = −1",
+     "points": 1
+    },
+    {
+     "text": "Răspuns: |5 − (−1)| = 6",
+     "points": 1
+    }
+   ],
+   "explanation": "x = (4 ± 6) / 2, deci soluțiile sunt 5 și −1."
+  },
+  {
+   "part": "P7",
+   "difficulty": 2,
+   "time": 480,
+   "points": 5,
+   "id": "md-en9-m-p7a",
+   "type": "open",
+   "chapter": "geometry",
+   "prompt": "Triunghiul ABC este dreptunghic în C, cu catetele AC = 6 cm și BC = 8 cm. Calculează lungimea ipotenuzei AB și a înălțimii CH.",
+   "barem": [
+    {
+     "text": "Aplicarea teoremei lui Pitagora: AB² = 6² + 8²",
+     "points": 1
+    },
+    {
+     "text": "Obținerea AB = 10 cm",
+     "points": 1
+    },
+    {
+     "text": "Calculul ariei: A = 6 · 8 / 2 = 24 cm²",
+     "points": 1
+    },
+    {
+     "text": "Scrierea CH = 2A / AB (sau CH = AC · BC / AB)",
+     "points": 1
+    },
+    {
+     "text": "Obținerea CH = 4,8 cm",
+     "points": 1
+    }
+   ],
+   "explanation": "Înălțimea din unghiul drept = produsul catetelor / ipotenuză = 48 / 10 = 4,8 cm."
+  },
+  {
+   "part": "P7",
+   "difficulty": 2,
+   "time": 480,
+   "points": 5,
+   "id": "md-en9-m-p7b",
+   "type": "open",
+   "chapter": "geometry",
+   "prompt": "Un romb are diagonalele de 10 cm și 24 cm. Calculează aria și perimetrul rombului.",
+   "barem": [
+    {
+     "text": "Formula ariei: A = d₁ · d₂ / 2",
+     "points": 1
+    },
+    {
+     "text": "Obținerea A = 120 cm²",
+     "points": 1
+    },
+    {
+     "text": "Pitagora în triunghiul cu semidiagonalele 5 cm și 12 cm",
+     "points": 1
+    },
+    {
+     "text": "Obținerea laturii de 13 cm",
+     "points": 1
+    },
+    {
+     "text": "Obținerea perimetrului P = 52 cm",
+     "points": 1
+    }
+   ],
+   "explanation": "Diagonalele rombului sunt perpendiculare și se înjumătățesc: latura² = 5² + 12² = 169."
+  },
+  {
+   "part": "P7",
+   "difficulty": 2,
+   "time": 480,
+   "points": 5,
+   "id": "md-en9-m-p7c",
+   "type": "open",
+   "chapter": "geometry",
+   "prompt": "Trapezul isoscel ABCD are bazele AB = 14 cm, CD = 6 cm și laturile neparalele de 5 cm. Calculează înălțimea și aria trapezului.",
+   "barem": [
+    {
+     "text": "Proiecția laturii neparalele pe bază: (14 − 6) / 2 = 4 cm",
+     "points": 1
+    },
+    {
+     "text": "Pitagora: h² = 5² − 4²",
+     "points": 1
+    },
+    {
+     "text": "Obținerea h = 3 cm",
+     "points": 1
+    },
+    {
+     "text": "Formula ariei: A = (B + b) · h / 2",
+     "points": 1
+    },
+    {
+     "text": "Obținerea A = 30 cm²",
+     "points": 1
+    }
+   ],
+   "explanation": "A = (14 + 6) · 3 / 2 = 30 cm²."
+  },
+  {
+   "part": "P8",
+   "difficulty": 2,
+   "time": 480,
+   "points": 5,
+   "id": "md-en9-m-p8a",
+   "type": "open",
+   "chapter": "algebra",
+   "prompt": "La un concert s-au vândut 120 de bilete, unele cu 50 de lei, altele cu 80 de lei, încasându-se 7 200 de lei. Câte bilete de fiecare fel s-au vândut?",
+   "barem": [
+    {
+     "text": "Prima ecuație a sistemului",
+     "points": 1
+    },
+    {
+     "text": "A doua ecuație a sistemului",
+     "points": 1
+    },
+    {
+     "text": "Determinarea primei necunoscute",
+     "points": 1
+    },
+    {
+     "text": "Determinarea celei de-a doua necunoscute",
+     "points": 1
+    },
+    {
+     "text": "Răspuns corect formulat",
+     "points": 1
+    }
+   ],
+   "explanation": "x + y = 120 și 50x + 80y = 7 200 ⇒ x = 80 de bilete a câte 50 de lei, y = 40 de bilete a câte 80 de lei."
+  },
+  {
+   "part": "P8",
+   "difficulty": 2,
+   "time": 480,
+   "points": 5,
+   "id": "md-en9-m-p8b",
+   "type": "open",
+   "chapter": "algebra",
+   "prompt": "Într-o curte sunt găini și iepuri: în total 30 de capete și 84 de picioare. Câte găini și câți iepuri sunt?",
+   "barem": [
+    {
+     "text": "Prima ecuație a sistemului",
+     "points": 1
+    },
+    {
+     "text": "A doua ecuație a sistemului",
+     "points": 1
+    },
+    {
+     "text": "Determinarea primei necunoscute",
+     "points": 1
+    },
+    {
+     "text": "Determinarea celei de-a doua necunoscute",
+     "points": 1
+    },
+    {
+     "text": "Răspuns corect formulat",
+     "points": 1
+    }
+   ],
+   "explanation": "g + i = 30 și 2g + 4i = 84 ⇒ i = 12 iepuri, g = 18 găini."
+  },
+  {
+   "part": "P8",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "md-en9-m-p8c",
+   "type": "open",
+   "chapter": "algebra",
+   "prompt": "Suma a două numere este 47, iar diferența lor este 13. Află cele două numere.",
+   "barem": [
+    {
+     "text": "Prima ecuație a sistemului",
+     "points": 1
+    },
+    {
+     "text": "A doua ecuație a sistemului",
+     "points": 1
+    },
+    {
+     "text": "Determinarea primei necunoscute",
+     "points": 1
+    },
+    {
+     "text": "Determinarea celei de-a doua necunoscute",
+     "points": 1
+    },
+    {
+     "text": "Răspuns corect formulat",
+     "points": 1
+    }
+   ],
+   "explanation": "x + y = 47, x − y = 13 ⇒ 2x = 60, x = 30, y = 17."
+  },
+  {
+   "part": "P9",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "md-en9-m-p9a",
+   "type": "open",
+   "chapter": "algebra",
+   "prompt": "Determină domeniul valorilor admisibile (DVA) al expresiei E(x) = √(x + 2) / √(10 − 2x).",
+   "barem": [
+    {
+     "text": "Condiția x + 2 ≥ 0",
+     "points": 1
+    },
+    {
+     "text": "Condiția 10 − 2x > 0 (radicand pozitiv la numitor)",
+     "points": 1
+    },
+    {
+     "text": "Rezolvarea: x ≥ −2",
+     "points": 1
+    },
+    {
+     "text": "Rezolvarea: x < 5",
+     "points": 1
+    },
+    {
+     "text": "Răspuns: x ∈ [−2; 5)",
+     "points": 1
+    }
+   ],
+   "explanation": "La numitor radicandul trebuie să fie strict pozitiv, la numărător doar nenegativ."
+  },
+  {
+   "part": "P9",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "md-en9-m-p9b",
+   "type": "open",
+   "chapter": "algebra",
+   "prompt": "Rezolvă în mulțimea numerelor naturale inecuația 3(x − 2) − 5 ≤ 2x + 1.",
+   "barem": [
+    {
+     "text": "Desfacerea parantezei: 3x − 6 − 5 ≤ 2x + 1",
+     "points": 1
+    },
+    {
+     "text": "Gruparea termenilor: 3x − 2x ≤ 1 + 11",
+     "points": 1
+    },
+    {
+     "text": "Obținerea x ≤ 12",
+     "points": 1
+    },
+    {
+     "text": "Restricția x ∈ ℕ",
+     "points": 1
+    },
+    {
+     "text": "Răspuns: S = {0, 1, 2, …, 12}",
+     "points": 1
+    }
+   ],
+   "explanation": "După rezolvarea în ℝ (x ≤ 12) se păstrează doar numerele naturale."
+  },
+  {
+   "part": "P9",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "md-en9-m-p9c",
+   "type": "open",
+   "chapter": "algebra",
+   "prompt": "Rezolvă în ℝ sistemul de inecuații: 2x − 3 > 1 și 5 − x ≥ −2.",
+   "barem": [
+    {
+     "text": "Rezolvarea primei inecuații: 2x > 4",
+     "points": 1
+    },
+    {
+     "text": "Obținerea x > 2",
+     "points": 1
+    },
+    {
+     "text": "Rezolvarea celei de-a doua: −x ≥ −7",
+     "points": 1
+    },
+    {
+     "text": "Obținerea x ≤ 7 (schimbarea sensului la împărțirea cu −1)",
+     "points": 1
+    },
+    {
+     "text": "Răspuns: x ∈ (2; 7]",
+     "points": 1
+    }
+   ],
+   "explanation": "Soluția sistemului este intersecția soluțiilor celor două inecuații."
+  },
+  {
+   "part": "P10",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "md-en9-m-p10a",
+   "type": "open",
+   "chapter": "geometry",
+   "prompt": "Un cub de ceară cu muchia de 6 cm este topit și turnat în cuburi mici cu muchia de 2 cm. Câte cuburi mici se obțin?",
+   "barem": [
+    {
+     "text": "Volumul cubului mare: 6³ = 216 cm³",
+     "points": 1
+    },
+    {
+     "text": "Volumul unui cub mic: 2³ = 8 cm³",
+     "points": 1
+    },
+    {
+     "text": "Împărțirea 216 : 8",
+     "points": 1
+    },
+    {
+     "text": "Răspuns: 27 de cuburi",
+     "points": 1
+    }
+   ],
+   "explanation": "Volumul se păstrează la topire: numărul de cuburi = raportul volumelor."
+  },
+  {
+   "part": "P10",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "md-en9-m-p10b",
+   "type": "open",
+   "chapter": "geometry",
+   "prompt": "Un acvariu în formă de paralelipiped dreptunghic are dimensiunile 50 cm, 30 cm și 40 cm (înălțimea). Câți litri de apă conține dacă este umplut până la 3/4 din înălțime?",
+   "barem": [
+    {
+     "text": "Volumul acvariului: 50 · 30 · 40 = 60 000 cm³",
+     "points": 1
+    },
+    {
+     "text": "Transformarea: 60 000 cm³ = 60 L",
+     "points": 1
+    },
+    {
+     "text": "Calculul 3/4 din 60 L",
+     "points": 1
+    },
+    {
+     "text": "Răspuns: 45 L",
+     "points": 1
+    }
+   ],
+   "explanation": "1 L = 1 dm³ = 1 000 cm³; se poate calcula și direct cu înălțimea apei de 30 cm."
+  },
+  {
+   "part": "P10",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "md-en9-m-p10c",
+   "type": "open",
+   "chapter": "geometry",
+   "prompt": "Un cilindru are raza bazei de 3 cm și înălțimea de 10 cm. Calculează volumul cilindrului (în funcție de π).",
+   "barem": [
+    {
+     "text": "Formula V = πr²h",
+     "points": 1
+    },
+    {
+     "text": "Calculul r² = 9",
+     "points": 1
+    },
+    {
+     "text": "Calculul π · 9 · 10",
+     "points": 1
+    },
+    {
+     "text": "Răspuns: 90π cm³",
+     "points": 1
+    }
+   ],
+   "explanation": "Volumul cilindrului = aria bazei · înălțimea."
+  },
+  {
+   "part": "P11",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "md-en9-m-p11a",
+   "type": "open",
+   "chapter": "algebra",
+   "prompt": "Se dă expresia E(x) = (x² − 9) / (x² + 3x). Simplifică expresia și rezolvă ecuația E(x) = 1/2.",
+   "barem": [
+    {
+     "text": "DVA: x ≠ 0 și x ≠ −3",
+     "points": 1
+    },
+    {
+     "text": "Descompunerea x² − 9 = (x − 3)(x + 3)",
+     "points": 1
+    },
+    {
+     "text": "Descompunerea x² + 3x = x(x + 3)",
+     "points": 1
+    },
+    {
+     "text": "Obținerea E(x) = (x − 3) / x",
+     "points": 1
+    },
+    {
+     "text": "Rezolvarea ecuației: 2(x − 3) = x, x = 6",
+     "points": 1
+    },
+    {
+     "text": "Verificarea apartenenței la DVA",
+     "points": 1
+    }
+   ],
+   "explanation": "x = 6 aparține DVA, deci este soluție."
+  },
+  {
+   "part": "P11",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "md-en9-m-p11b",
+   "type": "open",
+   "chapter": "algebra",
+   "prompt": "Se dă expresia E(x) = (x² − 4x + 4) / (x² − 4). Simplifică expresia și calculează E(4).",
+   "barem": [
+    {
+     "text": "DVA: x ≠ 2 și x ≠ −2",
+     "points": 1
+    },
+    {
+     "text": "Scrierea x² − 4x + 4 = (x − 2)²",
+     "points": 1
+    },
+    {
+     "text": "Scrierea x² − 4 = (x − 2)(x + 2)",
+     "points": 1
+    },
+    {
+     "text": "Obținerea E(x) = (x − 2) / (x + 2)",
+     "points": 1
+    },
+    {
+     "text": "Înlocuirea x = 4",
+     "points": 1
+    },
+    {
+     "text": "Răspuns: E(4) = 1/3",
+     "points": 1
+    }
+   ],
+   "explanation": "E(4) = (4 − 2) / (4 + 2) = 2/6 = 1/3."
+  },
+  {
+   "part": "P11",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "md-en9-m-p11c",
+   "type": "open",
+   "chapter": "algebra",
+   "prompt": "Adu la forma cea mai simplă expresia E(x) = 1/(x − 1) − 1/(x + 1) și determină valorile lui x pentru care E(x) = 1/4.",
+   "barem": [
+    {
+     "text": "DVA: x ≠ 1 și x ≠ −1",
+     "points": 1
+    },
+    {
+     "text": "Aducerea la numitor comun (x − 1)(x + 1)",
+     "points": 1
+    },
+    {
+     "text": "Obținerea E(x) = 2 / (x² − 1)",
+     "points": 1
+    },
+    {
+     "text": "Obținerea ecuației x² − 1 = 8",
+     "points": 1
+    },
+    {
+     "text": "Rezolvarea: x = ±3",
+     "points": 1
+    },
+    {
+     "text": "Verificarea apartenenței la DVA",
+     "points": 1
+    }
+   ],
+   "explanation": "Numărătorul: (x + 1) − (x − 1) = 2; ambele soluții, 3 și −3, aparțin DVA."
+  },
+  {
+   "part": "P12",
+   "difficulty": 3,
+   "time": 420,
+   "points": 5,
+   "id": "md-en9-m-p12a",
+   "type": "open",
+   "chapter": "functions",
+   "prompt": "Funcția f: ℝ → ℝ, f(x) = x² − 6x + m. Determină m știind că f(1) = 0, apoi află valoarea minimă a funcției.",
+   "barem": [
+    {
+     "text": "Scrierea ecuației f(1) = 1 − 6 + m = 0",
+     "points": 1
+    },
+    {
+     "text": "Obținerea m = 5",
+     "points": 1
+    },
+    {
+     "text": "Abscisa vârfului: x = −b / 2a = 3",
+     "points": 1
+    },
+    {
+     "text": "Valoarea minimă: f(3) = −4",
+     "points": 1
+    }
+   ],
+   "explanation": "Valoarea minimă se poate calcula și cu −Δ / 4a = −16 / 4 = −4."
+  },
+  {
+   "part": "P12",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "md-en9-m-p12b",
+   "type": "open",
+   "chapter": "functions",
+   "prompt": "Determină coordonatele punctelor de intersecție ale graficului funcției f(x) = x² − 2x − 3 cu axele de coordonate.",
+   "barem": [
+    {
+     "text": "Intersecția cu Oy: (0; −3)",
+     "points": 1
+    },
+    {
+     "text": "Scrierea ecuației x² − 2x − 3 = 0",
+     "points": 1
+    },
+    {
+     "text": "Rezolvarea: x = 3 și x = −1",
+     "points": 1
+    },
+    {
+     "text": "Intersecțiile cu Ox: (3; 0) și (−1; 0)",
+     "points": 1
+    }
+   ],
+   "explanation": "Pentru Oy se calculează f(0); pentru Ox se rezolvă f(x) = 0."
+  },
+  {
+   "part": "P12",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "md-en9-m-p12c",
+   "type": "open",
+   "chapter": "functions",
+   "prompt": "Graficul funcției f(x) = ax + b trece prin punctele A(1; 5) și B(−1; 1). Determină a și b, apoi calculează f(3).",
+   "barem": [
+    {
+     "text": "Scrierea sistemului a + b = 5 și −a + b = 1",
+     "points": 1
+    },
+    {
+     "text": "Obținerea b = 3",
+     "points": 1
+    },
+    {
+     "text": "Obținerea a = 2",
+     "points": 1
+    },
+    {
+     "text": "Calculul f(3) = 9",
+     "points": 1
+    }
+   ],
+   "explanation": "f(x) = 2x + 3, deci f(3) = 2 · 3 + 3 = 9."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 90,
+   "points": 5,
+   "id": "md-en9-m-f1",
+   "type": "numeric",
+   "chapter": "functions",
+   "prompt": "Pentru f(x) = 3x − 4, calculează f(2).",
+   "answer": 2,
+   "explanation": "f(2) = 3 · 2 − 4 = 2."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 90,
+   "points": 5,
+   "id": "md-en9-m-f2",
+   "type": "numeric",
+   "chapter": "functions",
+   "prompt": "Care este zeroul funcției f(x) = 2x − 10?",
+   "answer": 5,
+   "explanation": "2x − 10 = 0 ⇒ x = 5."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 90,
+   "points": 5,
+   "id": "md-en9-m-f3",
+   "type": "numeric",
+   "chapter": "functions",
+   "prompt": "Pentru f(x) = x² − 4x + 1, care este abscisa vârfului parabolei?",
+   "answer": 2,
+   "explanation": "x_v = −b / 2a = 4 / 2 = 2."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-en9-m-f4",
+   "type": "single",
+   "chapter": "functions",
+   "prompt": "Graficul funcției f(x) = −2x + 3 intersectează axa Oy în punctul:",
+   "choices": [
+    "(0; 3)",
+    "(1,5; 0)",
+    "(3; 0)",
+    "(0; −2)"
+   ],
+   "correct": 0,
+   "explanation": "Intersecția cu Oy are abscisa 0: f(0) = 3."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 60,
+   "points": 5,
+   "id": "md-en9-m-f5",
+   "type": "single",
+   "chapter": "functions",
+   "prompt": "Funcția f(x) = −x² + 4 are:",
+   "choices": [
+    "valoarea minimă 4",
+    "valoarea maximă −4",
+    "valoarea minimă 0",
+    "valoarea maximă 4"
+   ],
+   "correct": 3,
+   "explanation": "Coeficientul lui x² este negativ, deci parabola are un maxim, atins în x = 0: f(0) = 4."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 90,
+   "points": 5,
+   "id": "md-en9-m-a1",
+   "type": "numeric",
+   "chapter": "algebra",
+   "prompt": "Rezolvă ecuația 3x − 7 = 11. x = ?",
+   "answer": 6,
+   "explanation": "3x = 18 ⇒ x = 6."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 90,
+   "points": 5,
+   "id": "md-en9-m-a2",
+   "type": "numeric",
+   "chapter": "algebra",
+   "prompt": "Dacă x + y = 10 și x − y = 4, atunci x = ?",
+   "answer": 7,
+   "explanation": "Adunând ecuațiile: 2x = 14 ⇒ x = 7."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 90,
+   "points": 5,
+   "id": "md-en9-m-g1",
+   "type": "numeric",
+   "chapter": "geometry",
+   "prompt": "Un pătrat are diagonala de 6√2 cm. Câți centimetri are latura?",
+   "answer": 6,
+   "explanation": "Diagonala pătratului este l√2, deci l = 6 cm."
+  }
+ ],
+ "version": "7fc5fb7c70d3597c2a59410bcae2bfe32454d17ebd99b10a0fe1e9b9bb565f13"
+}
