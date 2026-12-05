@@ -167,10 +167,23 @@ try{
   await sim.getByText('Notă estimată: 2 (barem de convertire orientativ)').waitFor();
   await shot('11-md-en9-nota');
   await page.locator('dialog.exam-session-dialog[open] .education-theory-head button').click();}
+ // 6d. Moldova BAC limba engleză: 13 items on one shared text, 180 minutes, English reading passage.
+ await page.evaluate(()=>window.__examTest.open('bac12','foreign','12','MD','Republica Moldova'));
+ await page.locator('.exam-hub-card[data-view="simulation"]').click();
+ await page.getByText('Reading VI · 8 puncte (ordinea ideilor)').waitFor();
+ await page.getByRole('button',{name:'▶ Începe simularea'}).click();
+ {const sim=page.locator('dialog.exam-session-dialog[open]');await sim.locator('.exam-question').waitFor();
+  assert.equal(await sim.locator('.exam-chip').count(),13,'MD BAC English: 13 items');
+  assert.match(await sim.locator('.exam-timer').textContent(),/⏱ 1(80:00|79:5\d)/);
+  await sim.locator('.exam-passage-open').click();
+  await page.locator('dialog.exam-sheet[open]').getByText(/Reading · (The return of the paper book|The village that powers itself|A library of things)/).waitFor();
+  await shot('12-md-bac-engleza');
+  await page.locator('dialog.exam-sheet[open]').getByRole('button',{name:'Închide'}).click();
+  await page.locator('dialog.exam-session-dialog[open] .education-theory-head button').click();}
  await page.evaluate(()=>window.__examTest.open('en8','romanian','8'));await page.locator('.exam-hub-card[data-view="simulation"]').click();
  // 7. Hardware back: from a card view back to the plan, then out of the workspace.
  await page.locator('.exam-hub-back').click();await page.locator('.exam-hub-card[data-view="review"]').click();await page.locator('.exam-hub-back').waitFor();
  await page.evaluate(()=>window.pocketAndroidBack());await page.locator('.exam-hub-card').first().waitFor();
  assert.deepEqual(errors,[],'No browser runtime errors');
- console.log('PASS exam hub on mobile Chromium: 6-card plan, diagnostic priorities, micro-lesson, instant feedback, 18-item timed mock with barem grade, AI barem check, spaced repetition, Romanian bottom sheet and tap-to-match, Bacalaureat 7-part mock with monospace pseudocode, Moldova EN9 mock with points→grade conversion');
+ console.log('PASS exam hub on mobile Chromium: 6-card plan, diagnostic priorities, micro-lesson, instant feedback, 18-item timed mock with barem grade, AI barem check, spaced repetition, Romanian bottom sheet and tap-to-match, Bacalaureat 7-part mock with monospace pseudocode, Moldova EN9 mock with points→grade conversion, Moldova BAC English mock on a shared text');
 }finally{await browser?.close();await new Promise(r=>server.close(r))}

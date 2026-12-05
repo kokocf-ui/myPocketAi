@@ -1,0 +1,1653 @@
+{
+ "schema": "mypocket-exam-bank/v1",
+ "country": "MD",
+ "exam": "bac12",
+ "subject": "foreign",
+ "language": "en",
+ "title": "Bacalaureat — Limba engleză",
+ "status": "review-pending",
+ "track": "english",
+ "source": "https://ance.gov.md/sites/default/files/12_len_barem_sb25.pdf",
+ "notice": "Itemi și texte ORIGINALE după structura testului ANCE la limba engleză (Reading 30, Writing 40, Culture 30). Compunerile se autoevaluează după barem (opțional cu verificare AI). Nota se estimează cu un barem de convertire orientativ. Franceza, germana și celelalte limbi vor fi adăugate separat.",
+ "simulation": {
+  "minutes": 180,
+  "office": 0,
+  "total": 100,
+  "formulaSheet": false,
+  "gradeScale": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    9,
+    3
+   ],
+   [
+    17,
+    4
+   ],
+   [
+    25,
+    5
+   ],
+   [
+    42,
+    6
+   ],
+   [
+    58,
+    7
+   ],
+   [
+    74,
+    8
+   ],
+   [
+    87,
+    9
+   ],
+   [
+    96,
+    10
+   ]
+  ],
+  "parts": [
+   {
+    "id": "R1",
+    "label": "Reading I · 4 puncte (completări)",
+    "points": 1,
+    "take": 4,
+    "passage": true,
+    "passageItems": 4,
+    "types": [
+     "single"
+    ]
+   },
+   {
+    "id": "R2",
+    "label": "Reading II · 2 puncte (sensul cuvintelor)",
+    "points": 1,
+    "take": 2,
+    "passage": true,
+    "passageItems": 2,
+    "types": [
+     "single"
+    ]
+   },
+   {
+    "id": "R3",
+    "label": "Reading III · 4 puncte (răspunsuri scurte)",
+    "take": 1,
+    "passage": true,
+    "passageItems": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "R4",
+    "label": "Reading IV · 4 puncte (potriviri)",
+    "points": 4,
+    "take": 1,
+    "passage": true,
+    "passageItems": 1,
+    "types": [
+     "match"
+    ]
+   },
+   {
+    "id": "R5",
+    "label": "Reading V · 6 puncte (adevărat / fals cu citat)",
+    "take": 1,
+    "passage": true,
+    "passageItems": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "R6",
+    "label": "Reading VI · 8 puncte (ordinea ideilor)",
+    "points": 8,
+    "take": 1,
+    "passage": true,
+    "passageItems": 1,
+    "types": [
+     "order"
+    ]
+   },
+   {
+    "id": "R7",
+    "label": "Reading VII · 2 puncte (ideea principală)",
+    "points": 2,
+    "take": 1,
+    "passage": true,
+    "passageItems": 1,
+    "types": [
+     "single"
+    ]
+   },
+   {
+    "id": "W",
+    "label": "Writing · 40 de puncte (eseu, 180–200 de cuvinte)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "C",
+    "label": "Culture · 30 de puncte (90–100 de cuvinte)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   }
+  ]
+ },
+ "passages": {
+  "p1": {
+   "title": "Reading · The return of the paper book (original text)",
+   "text": "In an age of smartphones, many people expected printed books to disappear. Yet recent surveys in several European countries show that teenagers buy more paper books than they did ten years ago. Publishers were surprised: the fastest-growing group of readers is aged between fourteen and nineteen.\n\nPart of the explanation lies online. On video platforms, young reviewers recommend novels in short, emotional clips. A single enthusiastic video can turn an almost forgotten title into a bestseller within weeks. Bookshops have responded by creating special tables labelled with the names of these online communities.\n\nTeenagers also say that paper offers something screens cannot. “When I read on my phone, notifications keep interrupting me,” explains Ana, sixteen. “A book is a place where nobody can reach me.” Researchers add that readers often remember the plot of a printed story better, perhaps because they can feel how far they have travelled through the pages.\n\nNot everyone is convinced that the trend will last. Some librarians point out that buying a book is not the same as reading it, and that beautiful covers are often shared as photos rather than opened. Still, most agree that any habit which brings young people into libraries and bookshops is worth encouraging."
+  },
+  "p2": {
+   "title": "Reading · The village that powers itself (original text)",
+   "text": "Ten years ago, the village of Greenmoor, a community of nine hundred people, paid some of the highest energy bills in the region. Today it produces more electricity than it uses. The change began when a retired engineer, Tom Harris, suggested covering the roofs of the school and the old barn with solar panels.\n\nAt first, the idea seemed far too expensive. So the villagers formed a cooperative: each family could buy shares, starting from just fifty pounds. Within a year, three hundred households had joined, and a local bank agreed to lend the rest of the money.\n\nThe results have exceeded everyone’s expectations. Profits from selling extra electricity have paid for a new playground, free bus tickets for pensioners and repairs to the village hall. “We used to complain about prices,” says shop owner Lucy Grant. “Now we decide together how to spend what we earn.”\n\nExperts warn that the Greenmoor model cannot be copied everywhere. Villages need sunny roofs, patient investors and, above all, trust between neighbours. Yet visitors arrive every month from other communities, and Tom Harris always gives them the same advice: start small, and invite everyone."
+  },
+  "p3": {
+   "title": "Reading · A library of things (original text)",
+   "text": "When Maya Patel moved into a small flat in Leeds, she needed a drill for exactly ten minutes to hang two shelves. Buying one seemed wasteful, so she asked online whether anyone could lend her a drill. Within an hour, five neighbours had offered theirs. That evening gave her an idea.\n\nTwo years later, Maya runs a “library of things” in a former shop on her street. Members pay a small yearly fee and can borrow more than six hundred objects, from tents and sewing machines to projectors and ice-cream makers. Most items were donated by local people who rarely used them.\n\nThe library has changed more than shopping habits. Volunteers repair returned items, and weekly workshops teach members how to fix bicycles or mend clothes. “People come for a ladder and stay for a cup of tea,” Maya laughs. Many members say they now know their neighbours by name.\n\nThe project still faces difficulties. Some objects come back broken, and insurance costs keep rising. However, the city council has offered to support three new libraries in other districts, convinced that sharing can reduce waste and bring communities closer together."
+  }
+ },
+ "chapters": [
+  {
+   "id": "reading",
+   "title": "Reading — înțelegerea textului",
+   "lesson": {
+    "summary": "Partea de citire (30 de puncte) are șapte sarcini pe același text: completări, sensul cuvintelor, răspunsuri scurte, potriviri, adevărat/fals cu citat, ordinea ideilor și ideea principală.",
+    "keyPoints": [
+     "Citește întâi întrebările, apoi textul.",
+     "La adevărat/fals copiază exact propoziția din text.",
+     "Fiecare paragraf are o idee principală — notează-o pe margine.",
+     "Ideea principală a textului acoperă toate paragrafele."
+    ],
+    "formulas": [],
+    "example": "Sarcina V: „FALSE — “Publishers were surprised.””"
+   }
+  },
+  {
+   "id": "language",
+   "title": "Use of English — gramatică și vocabular",
+   "lesson": {
+    "summary": "Gramatica și vocabularul se notează în ambele compuneri (câte 6 + 6 puncte la eseu). Exersează timpurile, condiționalele, pasivul, vorbirea indirectă și colocațiile.",
+    "keyPoints": [
+     "Second conditional: if + past simple, would + verb.",
+     "Since + moment; for + durată.",
+     "Pasiv: be + participiu.",
+     "Vorbirea indirectă: ordinea cuvintelor ca în enunț."
+    ],
+    "formulas": [],
+    "example": "“If I had more time, I would travel more.”"
+   }
+  },
+  {
+   "id": "writing",
+   "title": "Writing — eseul (180–200 de cuvinte)",
+   "lesson": {
+    "summary": "Eseul valorează 40 de puncte: 20 pentru conținut, 4 pentru coerență și paragrafe, 16 pentru vocabular, gramatică și volum.",
+    "keyPoints": [
+     "Introducere: tema.",
+     "Două aspecte + avantaje și provocări.",
+     "Două exemple concrete.",
+     "Opinie + justificare; concluzie."
+    ],
+    "formulas": [],
+    "example": "Folosește conectori: however, moreover, therefore, for example."
+   }
+  },
+  {
+   "id": "culture",
+   "title": "Culture — o clădire dintr-o țară anglofonă",
+   "lesson": {
+    "summary": "Textul de cultură (90–100 de cuvinte, 30 de puncte) cere numele clădirii și al țării, descrierea, importanța și motivul alegerii.",
+    "keyPoints": [
+     "Numește clădirea și țara (câte 1 punct).",
+     "Descriere: loc, aspect, istorie (6 puncte).",
+     "Importanță (4) și alegere personală (4).",
+     "Respectă volumul: 90–100 de cuvinte."
+    ],
+    "formulas": [],
+    "example": "The Sydney Opera House, Australia — sail-shaped roofs, UNESCO World Heritage Site."
+   }
+  },
+  {
+   "id": "revision",
+   "title": "Teste complete",
+   "lesson": {
+    "summary": "Testul are trei părți, 100 de puncte, 180 de minute: Reading 30, Writing 40, Culture 30.",
+    "keyPoints": [
+     "Rezervă ~60 de minute pentru citire.",
+     "Scrie un plan înainte de eseu.",
+     "Numără cuvintele la final."
+    ],
+    "formulas": [],
+    "example": "Notă estimată după un barem de convertire orientativ (100 de puncte)."
+   }
+  }
+ ],
+ "items": [
+  {
+   "part": "R1",
+   "difficulty": 1,
+   "time": 90,
+   "points": 1,
+   "id": "md-bac-en-p1-i1",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "Read the text and complete the sentence: Publishers were surprised because the fastest-growing group of readers is …",
+   "choices": [
+    "aged between fourteen and nineteen",
+    "made up of young children",
+    "over sixty years old",
+    "made up of university teachers"
+   ],
+   "correct": 0,
+   "explanation": "“The fastest-growing group of readers is aged between fourteen and nineteen.”",
+   "passage": "p1"
+  },
+  {
+   "part": "R1",
+   "difficulty": 1,
+   "time": 90,
+   "points": 1,
+   "id": "md-bac-en-p1-i2",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "Read the text and complete the sentence: According to the text, a single enthusiastic video can …",
+   "choices": [
+    "replace bookshops completely",
+    "make books much cheaper",
+    "stop teenagers from reading",
+    "turn a forgotten title into a bestseller"
+   ],
+   "correct": 3,
+   "explanation": "“A single enthusiastic video can turn an almost forgotten title into a bestseller within weeks.”",
+   "passage": "p1"
+  },
+  {
+   "part": "R1",
+   "difficulty": 1,
+   "time": 90,
+   "points": 1,
+   "id": "md-bac-en-p1-i3",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "Read the text and complete the sentence: Ana prefers paper books because …",
+   "choices": [
+    "her teachers ask her to use them",
+    "she does not own a phone",
+    "nobody can interrupt her while she reads",
+    "they are cheaper than e-books"
+   ],
+   "correct": 2,
+   "explanation": "“A book is a place where nobody can reach me.”",
+   "passage": "p1"
+  },
+  {
+   "part": "R1",
+   "difficulty": 2,
+   "time": 90,
+   "points": 1,
+   "id": "md-bac-en-p1-i4",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "Read the text and complete the sentence: Some librarians doubt the trend because …",
+   "choices": [
+    "teenagers never visit libraries",
+    "online reviews are always negative",
+    "paper books are too heavy",
+    "buying a book is not the same as reading it"
+   ],
+   "correct": 3,
+   "explanation": "“Buying a book is not the same as reading it.”",
+   "passage": "p1"
+  },
+  {
+   "part": "R2",
+   "difficulty": 2,
+   "time": 60,
+   "points": 1,
+   "id": "md-bac-en-p1-ii1",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "Choose the meaning of the word “labelled” as it is used in the text.",
+   "choices": [
+    "painted brightly",
+    "sold cheaply",
+    "marked with a name",
+    "hidden from view"
+   ],
+   "correct": 2,
+   "explanation": "The tables are “labelled with the names” — marked with names.",
+   "passage": "p1"
+  },
+  {
+   "part": "R2",
+   "difficulty": 2,
+   "time": 60,
+   "points": 1,
+   "id": "md-bac-en-p1-ii2",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "Choose the meaning of the word “trend” as it is used in the text.",
+   "choices": [
+    "a short online video",
+    "a library rule",
+    "a general change in behaviour",
+    "a type of novel"
+   ],
+   "correct": 2,
+   "explanation": "A trend is a general direction in which behaviour is changing.",
+   "passage": "p1"
+  },
+  {
+   "part": "R3",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "md-bac-en-p1-iii",
+   "type": "open",
+   "chapter": "reading",
+   "prompt": "Answer the questions in 1–6 words, according to the text: 1) Which age group is buying more paper books? 2) Where do young reviewers recommend novels? 3) What interrupts Ana when she reads on her phone? 4) What do people often share instead of opening the books?",
+   "barem": [
+    {
+     "text": "1) teenagers (14–19)",
+     "points": 1
+    },
+    {
+     "text": "2) on video platforms",
+     "points": 1
+    },
+    {
+     "text": "3) notifications",
+     "points": 1
+    },
+    {
+     "text": "4) photos of the covers",
+     "points": 1
+    }
+   ],
+   "explanation": "All four answers are stated explicitly in the text.",
+   "passage": "p1"
+  },
+  {
+   "part": "R4",
+   "difficulty": 2,
+   "time": 240,
+   "points": 4,
+   "id": "md-bac-en-p1-iv",
+   "type": "match",
+   "chapter": "reading",
+   "prompt": "Match the beginnings of the sentences with their endings, according to the text.",
+   "pairs": [
+    [
+     "Surveys show that teenagers",
+     "buy more paper books than ten years ago."
+    ],
+    [
+     "Bookshops have created",
+     "special tables for online communities."
+    ],
+    [
+     "Researchers say that readers",
+     "remember printed stories better."
+    ],
+    [
+     "Most librarians agree that",
+     "the habit is worth encouraging."
+    ]
+   ],
+   "explanation": "Each ending reproduces the information of one paragraph.",
+   "passage": "p1"
+  },
+  {
+   "part": "R5",
+   "difficulty": 3,
+   "time": 360,
+   "points": 5,
+   "id": "md-bac-en-p1-v",
+   "type": "open",
+   "chapter": "reading",
+   "prompt": "Decide whether the statements are TRUE or FALSE and copy the sentence from the text that supports your answer: 1) Publishers expected teenagers to buy more books. 2) Online videos can make old titles popular again. 3) All librarians believe the trend will last.",
+   "barem": [
+    {
+     "text": "1) FALSE",
+     "points": 1
+    },
+    {
+     "text": "1) Supporting quotation: “Publishers were surprised.”",
+     "points": 1
+    },
+    {
+     "text": "2) TRUE",
+     "points": 1
+    },
+    {
+     "text": "2) Supporting quotation: “A single enthusiastic video can turn an almost forgotten title into a bestseller within weeks.”",
+     "points": 1
+    },
+    {
+     "text": "3) FALSE",
+     "points": 1
+    },
+    {
+     "text": "3) Supporting quotation: “Not everyone is convinced that the trend will last.”",
+     "points": 1
+    }
+   ],
+   "explanation": "Copy the exact sentence that proves or contradicts each statement.",
+   "passage": "p1"
+  },
+  {
+   "part": "R6",
+   "difficulty": 2,
+   "time": 240,
+   "points": 8,
+   "id": "md-bac-en-p1-vi",
+   "type": "order",
+   "chapter": "reading",
+   "prompt": "Put the main ideas in the order in which they appear in the text.",
+   "sequence": [
+    "Teenagers are buying more paper books than before.",
+    "Online reviewers help make books popular.",
+    "Paper offers a calm reading experience.",
+    "Some people doubt that the trend will last."
+   ],
+   "explanation": "Paragraph 1 — the surprise; 2 — online videos; 3 — why paper; 4 — doubts.",
+   "passage": "p1"
+  },
+  {
+   "part": "R7",
+   "difficulty": 2,
+   "time": 120,
+   "points": 2,
+   "id": "md-bac-en-p1-vii",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "Which sentence best expresses the main idea of the whole text?",
+   "choices": [
+    "Young people are buying printed books again, for both online and personal reasons.",
+    "Smartphones have completely replaced books.",
+    "Publishers sell more books to adults than to teenagers.",
+    "Librarians want teenagers to stop using video platforms."
+   ],
+   "correct": 0,
+   "explanation": "The text presents the trend, its causes and some doubts about it.",
+   "passage": "p1"
+  },
+  {
+   "part": "R1",
+   "difficulty": 1,
+   "time": 90,
+   "points": 1,
+   "id": "md-bac-en-p2-i1",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "Read the text and complete the sentence: Ten years ago, the people of Greenmoor …",
+   "choices": [
+    "paid very high energy bills",
+    "produced more electricity than they used",
+    "sold electricity to other villages",
+    "had no electricity at all"
+   ],
+   "correct": 0,
+   "explanation": "“Paid some of the highest energy bills in the region.”",
+   "passage": "p2"
+  },
+  {
+   "part": "R1",
+   "difficulty": 1,
+   "time": 90,
+   "points": 1,
+   "id": "md-bac-en-p2-i2",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "Read the text and complete the sentence: The first solar panels were suggested by …",
+   "choices": [
+    "the shop owner",
+    "a local bank",
+    "the village school",
+    "a retired engineer"
+   ],
+   "correct": 3,
+   "explanation": "Tom Harris, a retired engineer, suggested the panels.",
+   "passage": "p2"
+  },
+  {
+   "part": "R1",
+   "difficulty": 1,
+   "time": 90,
+   "points": 1,
+   "id": "md-bac-en-p2-i3",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "Read the text and complete the sentence: Families could join the cooperative by …",
+   "choices": [
+    "voting in an election",
+    "paying a monthly tax",
+    "buying shares from fifty pounds",
+    "working on the roofs"
+   ],
+   "correct": 2,
+   "explanation": "“Each family could buy shares, starting from just fifty pounds.”",
+   "passage": "p2"
+  },
+  {
+   "part": "R1",
+   "difficulty": 2,
+   "time": 90,
+   "points": 1,
+   "id": "md-bac-en-p2-i4",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "Read the text and complete the sentence: The profits have paid for …",
+   "choices": [
+    "a new school building",
+    "a playground and free bus tickets for pensioners",
+    "a new bank in the village",
+    "higher salaries for engineers"
+   ],
+   "correct": 1,
+   "explanation": "Profits paid for a playground, bus tickets for pensioners and hall repairs.",
+   "passage": "p2"
+  },
+  {
+   "part": "R2",
+   "difficulty": 2,
+   "time": 60,
+   "points": 1,
+   "id": "md-bac-en-p2-ii1",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "Choose the meaning of the word “exceeded” as it is used in the text.",
+   "choices": [
+    "been hidden by",
+    "been greater than",
+    "been similar to",
+    "failed to reach"
+   ],
+   "correct": 1,
+   "explanation": "The results were better than expected — they exceeded expectations.",
+   "passage": "p2"
+  },
+  {
+   "part": "R2",
+   "difficulty": 2,
+   "time": 60,
+   "points": 1,
+   "id": "md-bac-en-p2-ii2",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "Choose the meaning of the word “trust” as it is used in the text.",
+   "choices": [
+    "belief that others are honest and reliable",
+    "a type of contract",
+    "fear of neighbours",
+    "a large amount of money"
+   ],
+   "correct": 0,
+   "explanation": "Trust means confidence in other people’s honesty.",
+   "passage": "p2"
+  },
+  {
+   "part": "R3",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "md-bac-en-p2-iii",
+   "type": "open",
+   "chapter": "reading",
+   "prompt": "Answer the questions in 1–6 words, according to the text: 1) How many people live in Greenmoor? 2) Which roofs were covered first? 3) Who lent the rest of the money? 4) What advice does Tom Harris give visitors?",
+   "barem": [
+    {
+     "text": "1) nine hundred",
+     "points": 1
+    },
+    {
+     "text": "2) the school and the old barn",
+     "points": 1
+    },
+    {
+     "text": "3) a local bank",
+     "points": 1
+    },
+    {
+     "text": "4) start small, and invite everyone",
+     "points": 1
+    }
+   ],
+   "explanation": "All answers come directly from the text.",
+   "passage": "p2"
+  },
+  {
+   "part": "R4",
+   "difficulty": 2,
+   "time": 240,
+   "points": 4,
+   "id": "md-bac-en-p2-iv",
+   "type": "match",
+   "chapter": "reading",
+   "prompt": "Match the beginnings of the sentences with their endings, according to the text.",
+   "pairs": [
+    [
+     "Today the village",
+     "produces more electricity than it uses."
+    ],
+    [
+     "Within a year, three hundred households",
+     "had joined the cooperative."
+    ],
+    [
+     "Lucy Grant says that villagers",
+     "decide together how to spend their earnings."
+    ],
+    [
+     "Experts warn that the model",
+     "cannot be copied everywhere."
+    ]
+   ],
+   "explanation": "Each sentence half matches one piece of information from the text.",
+   "passage": "p2"
+  },
+  {
+   "part": "R5",
+   "difficulty": 3,
+   "time": 360,
+   "points": 5,
+   "id": "md-bac-en-p2-v",
+   "type": "open",
+   "chapter": "reading",
+   "prompt": "Decide whether the statements are TRUE or FALSE and copy the sentence from the text that supports your answer: 1) The idea of solar panels seemed cheap at first. 2) The villagers now decide together how to use their profits. 3) Nobody is interested in the Greenmoor model.",
+   "barem": [
+    {
+     "text": "1) FALSE",
+     "points": 1
+    },
+    {
+     "text": "1) Supporting quotation: “At first, the idea seemed far too expensive.”",
+     "points": 1
+    },
+    {
+     "text": "2) TRUE",
+     "points": 1
+    },
+    {
+     "text": "2) Supporting quotation: “Now we decide together how to spend what we earn.”",
+     "points": 1
+    },
+    {
+     "text": "3) FALSE",
+     "points": 1
+    },
+    {
+     "text": "3) Supporting quotation: “Yet visitors arrive every month from other communities.”",
+     "points": 1
+    }
+   ],
+   "explanation": "Quote the exact sentence for each statement.",
+   "passage": "p2"
+  },
+  {
+   "part": "R6",
+   "difficulty": 2,
+   "time": 240,
+   "points": 8,
+   "id": "md-bac-en-p2-vi",
+   "type": "order",
+   "chapter": "reading",
+   "prompt": "Put the main ideas in the order in which they appear in the text.",
+   "sequence": [
+    "A village changed from high bills to producing its own energy.",
+    "The villagers formed a cooperative to pay for the panels.",
+    "The profits benefit the whole community.",
+    "The model has limits, but others want to learn from it."
+   ],
+   "explanation": "Paragraph 1 — the change; 2 — the cooperative; 3 — the results; 4 — limits and advice.",
+   "passage": "p2"
+  },
+  {
+   "part": "R7",
+   "difficulty": 2,
+   "time": 120,
+   "points": 2,
+   "id": "md-bac-en-p2-vii",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "Which sentence best expresses the main idea of the whole text?",
+   "choices": [
+    "Banks refuse to lend money to rural communities.",
+    "Solar panels are too expensive for small villages.",
+    "Energy prices are rising all over the world.",
+    "A small village worked together to produce its own energy and share the benefits."
+   ],
+   "correct": 3,
+   "explanation": "The whole text describes a successful community energy project.",
+   "passage": "p2"
+  },
+  {
+   "part": "R1",
+   "difficulty": 1,
+   "time": 90,
+   "points": 1,
+   "id": "md-bac-en-p3-i1",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "Read the text and complete the sentence: Maya needed a drill because she wanted to …",
+   "choices": [
+    "sell it online",
+    "hang two shelves",
+    "build a new kitchen",
+    "repair her bicycle"
+   ],
+   "correct": 1,
+   "explanation": "“She needed a drill for exactly ten minutes to hang two shelves.”",
+   "passage": "p3"
+  },
+  {
+   "part": "R1",
+   "difficulty": 1,
+   "time": 90,
+   "points": 1,
+   "id": "md-bac-en-p3-i2",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "Read the text and complete the sentence: After her online request, …",
+   "choices": [
+    "nobody answered for a week",
+    "a shop gave her a discount",
+    "five neighbours offered their drills",
+    "her landlord bought a drill"
+   ],
+   "correct": 2,
+   "explanation": "“Within an hour, five neighbours had offered theirs.”",
+   "passage": "p3"
+  },
+  {
+   "part": "R1",
+   "difficulty": 1,
+   "time": 90,
+   "points": 1,
+   "id": "md-bac-en-p3-i3",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "Read the text and complete the sentence: Most of the objects in the library …",
+   "choices": [
+    "came from a closed factory",
+    "belong to Maya herself",
+    "were donated by local people",
+    "were bought by the city council"
+   ],
+   "correct": 2,
+   "explanation": "“Most items were donated by local people who rarely used them.”",
+   "passage": "p3"
+  },
+  {
+   "part": "R1",
+   "difficulty": 2,
+   "time": 90,
+   "points": 1,
+   "id": "md-bac-en-p3-i4",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "Read the text and complete the sentence: In the weekly workshops, members learn how to …",
+   "choices": [
+    "write online reviews",
+    "open their own shops",
+    "fix bicycles or mend clothes",
+    "make ice cream"
+   ],
+   "correct": 2,
+   "explanation": "“Weekly workshops teach members how to fix bicycles or mend clothes.”",
+   "passage": "p3"
+  },
+  {
+   "part": "R2",
+   "difficulty": 2,
+   "time": 60,
+   "points": 1,
+   "id": "md-bac-en-p3-ii1",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "Choose the meaning of the word “wasteful” as it is used in the text.",
+   "choices": [
+    "using something without good reason or need",
+    "very expensive",
+    "difficult to carry",
+    "extremely useful"
+   ],
+   "correct": 0,
+   "explanation": "Buying a drill for ten minutes of work seemed a waste.",
+   "passage": "p3"
+  },
+  {
+   "part": "R2",
+   "difficulty": 2,
+   "time": 60,
+   "points": 1,
+   "id": "md-bac-en-p3-ii2",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "Choose the meaning of the word “mend” as it is used in the text.",
+   "choices": [
+    "repair",
+    "design",
+    "throw away",
+    "sell"
+   ],
+   "correct": 0,
+   "explanation": "To mend clothes means to repair them.",
+   "passage": "p3"
+  },
+  {
+   "part": "R3",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "md-bac-en-p3-iii",
+   "type": "open",
+   "chapter": "reading",
+   "prompt": "Answer the questions in 1–6 words, according to the text: 1) In which city does Maya live? 2) Where is the library of things? 3) How many objects can members borrow? 4) Who has offered to support new libraries?",
+   "barem": [
+    {
+     "text": "1) Leeds",
+     "points": 1
+    },
+    {
+     "text": "2) in a former shop on her street",
+     "points": 1
+    },
+    {
+     "text": "3) more than six hundred",
+     "points": 1
+    },
+    {
+     "text": "4) the city council",
+     "points": 1
+    }
+   ],
+   "explanation": "Short answers copied or paraphrased from the text.",
+   "passage": "p3"
+  },
+  {
+   "part": "R4",
+   "difficulty": 2,
+   "time": 240,
+   "points": 4,
+   "id": "md-bac-en-p3-iv",
+   "type": "match",
+   "chapter": "reading",
+   "prompt": "Match the beginnings of the sentences with their endings, according to the text.",
+   "pairs": [
+    [
+     "Members pay",
+     "a small yearly fee."
+    ],
+    [
+     "Volunteers repair",
+     "returned items."
+    ],
+    [
+     "People come for a ladder",
+     "and stay for a cup of tea."
+    ],
+    [
+     "The city council believes that sharing",
+     "can reduce waste."
+    ]
+   ],
+   "explanation": "Each ending completes a sentence from the text.",
+   "passage": "p3"
+  },
+  {
+   "part": "R5",
+   "difficulty": 3,
+   "time": 360,
+   "points": 5,
+   "id": "md-bac-en-p3-v",
+   "type": "open",
+   "chapter": "reading",
+   "prompt": "Decide whether the statements are TRUE or FALSE and copy the sentence from the text that supports your answer: 1) Maya bought a drill to hang her shelves. 2) Members of the library have got to know their neighbours. 3) The project has no problems.",
+   "barem": [
+    {
+     "text": "1) FALSE",
+     "points": 1
+    },
+    {
+     "text": "1) Supporting quotation: “Buying one seemed wasteful, so she asked online whether anyone could lend her a drill.”",
+     "points": 1
+    },
+    {
+     "text": "2) TRUE",
+     "points": 1
+    },
+    {
+     "text": "2) Supporting quotation: “Many members say they now know their neighbours by name.”",
+     "points": 1
+    },
+    {
+     "text": "3) FALSE",
+     "points": 1
+    },
+    {
+     "text": "3) Supporting quotation: “The project still faces difficulties.”",
+     "points": 1
+    }
+   ],
+   "explanation": "Each answer needs a quotation from the text.",
+   "passage": "p3"
+  },
+  {
+   "part": "R6",
+   "difficulty": 2,
+   "time": 240,
+   "points": 8,
+   "id": "md-bac-en-p3-vi",
+   "type": "order",
+   "chapter": "reading",
+   "prompt": "Put the main ideas in the order in which they appear in the text.",
+   "sequence": [
+    "A small problem gave Maya an idea.",
+    "Maya now runs a library where people borrow objects.",
+    "The library brings neighbours together.",
+    "The project has problems but is expanding."
+   ],
+   "explanation": "Paragraph 1 — the drill; 2 — the library; 3 — community; 4 — difficulties and support.",
+   "passage": "p3"
+  },
+  {
+   "part": "R7",
+   "difficulty": 2,
+   "time": 120,
+   "points": 2,
+   "id": "md-bac-en-p3-vii",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "Which sentence best expresses the main idea of the whole text?",
+   "choices": [
+    "People should buy more tools for their homes.",
+    "A shared library of objects reduces waste and brings neighbours closer.",
+    "Insurance is the main problem for small shops.",
+    "Leeds is the best city for young people."
+   ],
+   "correct": 1,
+   "explanation": "The text describes the idea, how it works, its social effect and its future.",
+   "passage": "p3"
+  },
+  {
+   "part": "W",
+   "difficulty": 3,
+   "time": 2400,
+   "points": 5,
+   "id": "md-bac-en-w1",
+   "type": "open",
+   "chapter": "writing",
+   "prompt": "Write an essay of 180–200 words on the topic: “Exploring different cultures helps young people grow.” In your essay: state the topic; present two aspects of it; discuss its benefits and challenges; give two examples; express your opinion and justify it.",
+   "barem": [
+    {
+     "text": "Content: states the theme",
+     "points": 1
+    },
+    {
+     "text": "Content: presents two aspects",
+     "points": 4
+    },
+    {
+     "text": "Content: discusses benefits and challenges",
+     "points": 6
+    },
+    {
+     "text": "Content: gives two relevant examples",
+     "points": 4
+    },
+    {
+     "text": "Content: expresses a personal opinion",
+     "points": 2
+    },
+    {
+     "text": "Content: justifies the opinion",
+     "points": 3
+    },
+    {
+     "text": "Coherence and cohesion (linking words, logical order)",
+     "points": 3
+    },
+    {
+     "text": "Paragraphing (introduction, body, conclusion)",
+     "points": 1
+    },
+    {
+     "text": "Lexical range and accuracy",
+     "points": 6
+    },
+    {
+     "text": "Grammatical range and accuracy",
+     "points": 6
+    },
+    {
+     "text": "Volume: 180–200 words",
+     "points": 4
+    }
+   ],
+   "explanation": "Plan: introduction (theme) → aspect 1: travel and exchanges; aspect 2: films, music, food at home → benefits (tolerance, languages) vs. challenges (cost, culture shock) → examples → opinion + justification → conclusion."
+  },
+  {
+   "part": "W",
+   "difficulty": 3,
+   "time": 2400,
+   "points": 5,
+   "id": "md-bac-en-w2",
+   "type": "open",
+   "chapter": "writing",
+   "prompt": "Write an essay of 180–200 words on the topic: “Studying abroad: an opportunity or a risk?” In your essay: state the topic; present two aspects of it; discuss its benefits and challenges; give two examples; express your opinion and justify it.",
+   "barem": [
+    {
+     "text": "Content: states the theme",
+     "points": 1
+    },
+    {
+     "text": "Content: presents two aspects",
+     "points": 4
+    },
+    {
+     "text": "Content: discusses benefits and challenges",
+     "points": 6
+    },
+    {
+     "text": "Content: gives two relevant examples",
+     "points": 4
+    },
+    {
+     "text": "Content: expresses a personal opinion",
+     "points": 2
+    },
+    {
+     "text": "Content: justifies the opinion",
+     "points": 3
+    },
+    {
+     "text": "Coherence and cohesion (linking words, logical order)",
+     "points": 3
+    },
+    {
+     "text": "Paragraphing (introduction, body, conclusion)",
+     "points": 1
+    },
+    {
+     "text": "Lexical range and accuracy",
+     "points": 6
+    },
+    {
+     "text": "Grammatical range and accuracy",
+     "points": 6
+    },
+    {
+     "text": "Volume: 180–200 words",
+     "points": 4
+    }
+   ],
+   "explanation": "Plan: theme → aspects: education quality, independence → benefits (languages, career) vs. challenges (homesickness, costs) → two examples → opinion with reasons."
+  },
+  {
+   "part": "W",
+   "difficulty": 3,
+   "time": 2400,
+   "points": 5,
+   "id": "md-bac-en-w3",
+   "type": "open",
+   "chapter": "writing",
+   "prompt": "Write an essay of 180–200 words on the topic: “Should students use artificial intelligence to do their homework?” In your essay: state the topic; present two aspects of it; discuss its benefits and challenges; give two examples; express your opinion and justify it.",
+   "barem": [
+    {
+     "text": "Content: states the theme",
+     "points": 1
+    },
+    {
+     "text": "Content: presents two aspects",
+     "points": 4
+    },
+    {
+     "text": "Content: discusses benefits and challenges",
+     "points": 6
+    },
+    {
+     "text": "Content: gives two relevant examples",
+     "points": 4
+    },
+    {
+     "text": "Content: expresses a personal opinion",
+     "points": 2
+    },
+    {
+     "text": "Content: justifies the opinion",
+     "points": 3
+    },
+    {
+     "text": "Coherence and cohesion (linking words, logical order)",
+     "points": 3
+    },
+    {
+     "text": "Paragraphing (introduction, body, conclusion)",
+     "points": 1
+    },
+    {
+     "text": "Lexical range and accuracy",
+     "points": 6
+    },
+    {
+     "text": "Grammatical range and accuracy",
+     "points": 6
+    },
+    {
+     "text": "Volume: 180–200 words",
+     "points": 4
+    }
+   ],
+   "explanation": "Plan: theme → aspects: learning support, honesty → benefits (explanations, speed) vs. challenges (less thinking, mistakes, cheating) → two examples → opinion with justification."
+  },
+  {
+   "part": "C",
+   "difficulty": 3,
+   "time": 1500,
+   "points": 5,
+   "id": "md-bac-en-c1",
+   "type": "open",
+   "chapter": "culture",
+   "prompt": "Write a text of 90–100 words about a famous building in the United Kingdom that you would like to visit. Name the building and the country, describe it, explain its importance and say why you chose it.",
+   "barem": [
+    {
+     "text": "Names the building",
+     "points": 1
+    },
+    {
+     "text": "Names the country",
+     "points": 1
+    },
+    {
+     "text": "Describes the building (location, appearance, history)",
+     "points": 6
+    },
+    {
+     "text": "Explains its importance",
+     "points": 4
+    },
+    {
+     "text": "Explains the personal choice",
+     "points": 4
+    },
+    {
+     "text": "Coherence and cohesion",
+     "points": 2
+    },
+    {
+     "text": "Lexical range and accuracy",
+     "points": 5
+    },
+    {
+     "text": "Grammatical range and accuracy",
+     "points": 4
+    },
+    {
+     "text": "Volume: 90–100 words",
+     "points": 3
+    }
+   ],
+   "explanation": "Ideas: the Palace of Westminster and Big Ben (London) — Gothic Revival, seat of Parliament, symbol of democracy; Edinburgh Castle — on a volcanic rock, Scottish history."
+  },
+  {
+   "part": "C",
+   "difficulty": 3,
+   "time": 1500,
+   "points": 5,
+   "id": "md-bac-en-c2",
+   "type": "open",
+   "chapter": "culture",
+   "prompt": "Write a text of 90–100 words about a famous building in the United States of America. Name the building and the country, describe it, explain its importance and say why you chose it.",
+   "barem": [
+    {
+     "text": "Names the building",
+     "points": 1
+    },
+    {
+     "text": "Names the country",
+     "points": 1
+    },
+    {
+     "text": "Describes the building (location, appearance, history)",
+     "points": 6
+    },
+    {
+     "text": "Explains its importance",
+     "points": 4
+    },
+    {
+     "text": "Explains the personal choice",
+     "points": 4
+    },
+    {
+     "text": "Coherence and cohesion",
+     "points": 2
+    },
+    {
+     "text": "Lexical range and accuracy",
+     "points": 5
+    },
+    {
+     "text": "Grammatical range and accuracy",
+     "points": 4
+    },
+    {
+     "text": "Volume: 90–100 words",
+     "points": 3
+    }
+   ],
+   "explanation": "Ideas: the Empire State Building (New York, 1931, Art Deco), the White House (Washington, D.C., residence of the president), the Statue of Liberty (a monument rather than a building)."
+  },
+  {
+   "part": "C",
+   "difficulty": 3,
+   "time": 1500,
+   "points": 5,
+   "id": "md-bac-en-c3",
+   "type": "open",
+   "chapter": "culture",
+   "prompt": "Write a text of 90–100 words about a famous building in an English-speaking country other than the UK and the USA (for example Australia, Canada or Ireland). Name the building and the country, describe it, explain its importance and say why you chose it.",
+   "barem": [
+    {
+     "text": "Names the building",
+     "points": 1
+    },
+    {
+     "text": "Names the country",
+     "points": 1
+    },
+    {
+     "text": "Describes the building (location, appearance, history)",
+     "points": 6
+    },
+    {
+     "text": "Explains its importance",
+     "points": 4
+    },
+    {
+     "text": "Explains the personal choice",
+     "points": 4
+    },
+    {
+     "text": "Coherence and cohesion",
+     "points": 2
+    },
+    {
+     "text": "Lexical range and accuracy",
+     "points": 5
+    },
+    {
+     "text": "Grammatical range and accuracy",
+     "points": 4
+    },
+    {
+     "text": "Volume: 90–100 words",
+     "points": 3
+    }
+   ],
+   "explanation": "Ideas: the Sydney Opera House (Australia, sail-shaped roofs, UNESCO site), the CN Tower (Toronto, Canada), Trinity College Library (Dublin, Ireland)."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-en-t01",
+   "type": "single",
+   "chapter": "language",
+   "prompt": "Choose the correct form: “If I ___ more time, I would travel more.”",
+   "choices": [
+    "would have",
+    "will have",
+    "had",
+    "have"
+   ],
+   "correct": 2,
+   "explanation": "Second conditional: if + past simple, would + infinitive."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-en-t02",
+   "type": "single",
+   "chapter": "language",
+   "prompt": "Choose the correct form: “She has lived in Chișinău ___ 2019.”",
+   "choices": [
+    "for",
+    "from",
+    "during",
+    "since"
+   ],
+   "correct": 3,
+   "explanation": "Since + a point in time; for + a period of time."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-en-t03",
+   "type": "single",
+   "chapter": "language",
+   "prompt": "Choose the correct form: “The panels ___ by volunteers last year.”",
+   "choices": [
+    "installed",
+    "were installed",
+    "are installing",
+    "have installed"
+   ],
+   "correct": 1,
+   "explanation": "Passive voice, past simple: were + past participle."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-en-t04",
+   "type": "single",
+   "chapter": "language",
+   "prompt": "Choose the word closest in meaning to “reliable”.",
+   "choices": [
+    "careless",
+    "dependable",
+    "temporary",
+    "expensive"
+   ],
+   "correct": 1,
+   "explanation": "Reliable = dependable, trustworthy."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-en-t05",
+   "type": "single",
+   "chapter": "language",
+   "prompt": "Choose the correct phrasal verb: “We had to ___ the meeting until Monday.”",
+   "choices": [
+    "put on",
+    "give in",
+    "take off",
+    "put off"
+   ],
+   "correct": 3,
+   "explanation": "Put off = postpone."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-en-t06",
+   "type": "single",
+   "chapter": "language",
+   "prompt": "Choose the correct form: “He asked me where ___.”",
+   "choices": [
+    "I lived",
+    "did I live",
+    "do I live",
+    "I do live"
+   ],
+   "correct": 0,
+   "explanation": "Reported questions use statement word order."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-en-t07",
+   "type": "single",
+   "chapter": "language",
+   "prompt": "Choose the correct preposition: “She is interested ___ photography.”",
+   "choices": [
+    "for",
+    "at",
+    "in",
+    "on"
+   ],
+   "correct": 2,
+   "explanation": "Interested in — dependent preposition."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-en-t08",
+   "type": "single",
+   "chapter": "language",
+   "prompt": "Choose the correct form: “This is the ___ book I have ever read.”",
+   "choices": [
+    "more interesting",
+    "most interesting",
+    "interestingest",
+    "most interested"
+   ],
+   "correct": 1,
+   "explanation": "Superlative of a long adjective: the most + adjective."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-en-t09",
+   "type": "single",
+   "chapter": "writing",
+   "prompt": "Which linking word introduces a contrast?",
+   "choices": [
+    "for example",
+    "therefore",
+    "however",
+    "moreover"
+   ],
+   "correct": 2,
+   "explanation": "However introduces an opposing idea."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-en-t10",
+   "type": "single",
+   "chapter": "writing",
+   "prompt": "Which phrase is best for introducing your opinion in an essay?",
+   "choices": [
+    "Anyway,",
+    "In my opinion,",
+    "You know,",
+    "By the way,"
+   ],
+   "correct": 1,
+   "explanation": "“In my opinion” is a neutral, formal way to express a view."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-en-t11",
+   "type": "single",
+   "chapter": "writing",
+   "prompt": "Which linking word introduces a result?",
+   "choices": [
+    "therefore",
+    "despite",
+    "although",
+    "whereas"
+   ],
+   "correct": 0,
+   "explanation": "Therefore = as a result."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-en-t12",
+   "type": "single",
+   "chapter": "writing",
+   "prompt": "Where should you restate your opinion in an essay?",
+   "choices": [
+    "in every sentence",
+    "nowhere",
+    "only in the title",
+    "in the conclusion"
+   ],
+   "correct": 3,
+   "explanation": "The conclusion summarises the arguments and restates the opinion."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-en-t13",
+   "type": "single",
+   "chapter": "writing",
+   "prompt": "Which sentence is the most suitable for a formal essay?",
+   "choices": [
+    "Travel is like super cool.",
+    "Abroad is awesome, trust me.",
+    "Many young people benefit from travelling abroad.",
+    "Loads of kids love going places, right?"
+   ],
+   "correct": 2,
+   "explanation": "Formal register avoids slang and direct address."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-en-t14",
+   "type": "single",
+   "chapter": "culture",
+   "prompt": "In which city is the Sydney Opera House?",
+   "choices": [
+    "Canberra",
+    "Melbourne",
+    "Perth",
+    "Sydney"
+   ],
+   "correct": 3,
+   "explanation": "The Sydney Opera House stands on Bennelong Point in Sydney Harbour."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-en-t15",
+   "type": "single",
+   "chapter": "culture",
+   "prompt": "What is “Big Ben”?",
+   "choices": [
+    "the great bell in the clock tower of the Palace of Westminster",
+    "a bridge in London",
+    "a museum in New York",
+    "a castle in Scotland"
+   ],
+   "correct": 0,
+   "explanation": "Big Ben is the nickname of the great bell; the tower is called the Elizabeth Tower."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-en-t16",
+   "type": "single",
+   "chapter": "culture",
+   "prompt": "In which country is the CN Tower?",
+   "choices": [
+    "the USA",
+    "Australia",
+    "Canada",
+    "Ireland"
+   ],
+   "correct": 2,
+   "explanation": "The CN Tower is in Toronto, Canada."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-en-t17",
+   "type": "single",
+   "chapter": "culture",
+   "prompt": "Which building is the official residence of the US president?",
+   "choices": [
+    "the White House",
+    "the Empire State Building",
+    "the Pentagon",
+    "the Capitol"
+   ],
+   "correct": 0,
+   "explanation": "The White House is in Washington, D.C."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-en-t18",
+   "type": "single",
+   "chapter": "culture",
+   "prompt": "Edinburgh Castle is located in:",
+   "choices": [
+    "Wales",
+    "England",
+    "Scotland",
+    "Ireland"
+   ],
+   "correct": 2,
+   "explanation": "Edinburgh is the capital of Scotland."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-en-t19",
+   "type": "single",
+   "chapter": "culture",
+   "prompt": "Which famous library is part of Trinity College?",
+   "choices": [
+    "the Old Library in Dublin",
+    "the British Library in London",
+    "the Library of Congress",
+    "the Bodleian Library in Oxford"
+   ],
+   "correct": 0,
+   "explanation": "Trinity College Dublin houses the Old Library and the Book of Kells."
+  }
+ ],
+ "version": "76717fe359377304c82d84bae744fbb7b459bd6166db47dea93557ec4ebe0499"
+}

@@ -1,0 +1,2169 @@
+{
+ "schema": "mypocket-exam-bank/v1",
+ "country": "MD",
+ "exam": "bac12",
+ "subject": "geography",
+ "language": "ro",
+ "title": "Bacalaureat — Geografia",
+ "status": "review-pending",
+ "source": "https://ance.gov.md/sites/default/files/12_geo_barem_ro_sb25.pdf",
+ "notice": "Itemi ORIGINALI după structura testului ANCE la geografie (15 itemi, 100 de puncte). Hărțile, graficele și climogramele sunt descrise în text; se acceptă și alte formulări corecte. Nota se estimează cu un barem de convertire orientativ.",
+ "simulation": {
+  "minutes": 180,
+  "office": 0,
+  "total": 100,
+  "formulaSheet": false,
+  "gradeScale": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    9,
+    3
+   ],
+   [
+    17,
+    4
+   ],
+   [
+    25,
+    5
+   ],
+   [
+    42,
+    6
+   ],
+   [
+    58,
+    7
+   ],
+   [
+    74,
+    8
+   ],
+   [
+    87,
+    9
+   ],
+   [
+    96,
+    10
+   ]
+  ],
+  "parts": [
+   {
+    "id": "G1",
+    "label": "Itemul 1 · 6 puncte (adevărat / fals)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "G2",
+    "label": "Itemul 2 · 6 puncte (industrie)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "G3",
+    "label": "Itemul 3 · 6 puncte (hazarde)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "G4",
+    "label": "Itemul 4 · 6 puncte (vegetație)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "G5",
+    "label": "Itemul 5 · 6 puncte (state)",
+    "take": 1,
+    "points": 6,
+    "types": [
+     "match"
+    ]
+   },
+   {
+    "id": "G6",
+    "label": "Itemul 6 · 4 puncte (fuse orare)",
+    "take": 1,
+    "points": 4,
+    "types": [
+     "numeric"
+    ]
+   },
+   {
+    "id": "G7",
+    "label": "Itemul 7 · 7 puncte (distanțe)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "G8",
+    "label": "Itemul 8 · 6 puncte (cauze)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "G9",
+    "label": "Itemul 9 · 8 puncte (climogramă)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "G10",
+    "label": "Itemul 10 · 7 puncte (demografie)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "G11",
+    "label": "Itemul 11 · 8 puncte (hartă topografică)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "G12",
+    "label": "Itemul 12 · 6 puncte (poluare)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "G13",
+    "label": "Itemul 13 · 8 puncte (gradient termic)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "G14",
+    "label": "Itemul 14 · 8 puncte (resurse)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "G15",
+    "label": "Itemul 15 · 8 puncte (zone naturale)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "id": "earth",
+   "title": "Pământul și harta: calcule geografice",
+   "lesson": {
+    "summary": "Itemii 6, 7, 11 și 13 cer calcule: fuse orare, distanțe pe meridian, hărți cu izohipse și gradient termic.",
+    "keyPoints": [
+     "1 fus orar = 15° longitudine = 1 oră.",
+     "Distanța pe meridian: Δφ · 111 km (aceeași emisferă — scazi, emisfere diferite — aduni).",
+     "Gradient termic: 0,6 °C la 100 m.",
+     "Distanța reală = distanța pe hartă · numitorul scării."
+    ],
+    "formulas": [
+     "d = Δφ · 111 km",
+     "ΔT = Δh/100 · 0,6 °C"
+    ],
+    "example": "Chișinău 14:00 (+2) ⇒ Londra 12:00."
+   }
+  },
+  {
+   "id": "physical",
+   "title": "Geografia fizică: clima, apele, zonele naturale",
+   "lesson": {
+    "summary": "Itemii 1, 4, 9 și 15 cer caracterizarea climei (climograma), a vegetației, a solurilor și a zonelor naturale.",
+    "keyPoints": [
+     "Amplitudinea termică = T(max) − T(min).",
+     "Climă ecuatorială: cald și umed tot anul.",
+     "Climă mediteraneeană: veri uscate, ierni ploioase.",
+     "Zonele naturale urmează latitudinea: tundră, taiga, stepă, deșert, savană."
+    ],
+    "formulas": [],
+    "example": "Ianuarie −4 °C, iulie +22 °C ⇒ amplitudine 26 °C."
+   }
+  },
+  {
+   "id": "human",
+   "title": "Geografia umană și economică",
+   "lesson": {
+    "summary": "Itemii despre populație, industrie și state cer calcule demografice, factori de amplasare și cunoașterea țărilor lumii.",
+    "keyPoints": [
+     "Natalitatea / mortalitatea = număr / populație · 1000 (‰).",
+     "Sporul natural = N − M.",
+     "Factori de amplasare: materie primă, forță de muncă, piață, transport.",
+     "Capitalele nu sunt întotdeauna cele mai mari orașe."
+    ],
+    "formulas": [
+     "N = n / P · 1000"
+    ],
+    "example": "25 000 născuți la 2,5 mil. ⇒ 10‰."
+   }
+  },
+  {
+   "id": "environment",
+   "title": "Mediul, hazardele și resursele",
+   "lesson": {
+    "summary": "Itemii 3, 12 și 14 cer cauze, consecințe și măsuri pentru hazarde, poluare și utilizarea resurselor.",
+    "keyPoints": [
+     "Hazarde: geologice, climatice, hidrologice.",
+     "Poluanți: SO₂, NOₓ, CO, CO₂, particule.",
+     "Resurse epuizabile (petrol) și inepuizabile (Soare, vânt).",
+     "Măsurile trebuie argumentate concret."
+    ],
+    "formulas": [],
+    "example": "Alunecări de teren: cauze — ploi, defrișări; măsură — împădurirea versanților."
+   }
+  },
+  {
+   "id": "revision",
+   "title": "Teste complete",
+   "lesson": {
+    "summary": "Testul are 15 itemi, 100 de puncte, 180 de minute; aproximativ 12 minute pe item.",
+    "keyPoints": [
+     "Scrie formula înainte de calcul.",
+     "La „explică” — cauza și explicația ei.",
+     "Se acceptă și alte formulări corecte."
+    ],
+    "formulas": [],
+    "example": "Notă estimată după un barem de convertire orientativ (100 de puncte)."
+   }
+  }
+ ],
+ "items": [
+  {
+   "part": "G1",
+   "difficulty": 1,
+   "time": 300,
+   "points": 5,
+   "id": "md-bac-g-g1a",
+   "type": "open",
+   "chapter": "physical",
+   "prompt": "Citește afirmațiile. Încercuiește A dacă afirmația este adevărată și F dacă este falsă; corectează afirmațiile false. 1) Râul Nistru se varsă în Marea Neagră. 2) Cel mai înalt punct al Republicii Moldova este dealul Bălănești (430 m). 3) Ecuatorul împarte Pământul în emisfera estică și emisfera vestică.",
+   "barem": [
+    {
+     "text": "Afirmația 1: A",
+     "points": 2
+    },
+    {
+     "text": "Afirmația 2: A",
+     "points": 2
+    },
+    {
+     "text": "Afirmația 3: F",
+     "points": 1
+    },
+    {
+     "text": "Corectarea: Ecuatorul împarte Pământul în emisferele nordică și sudică (meridianul 0° — în estică și vestică).",
+     "points": 1
+    }
+   ],
+   "explanation": "Nistrul se varsă în Marea Neagră prin liman; Bălănești (430 m) este cel mai înalt punct; ecuatorul separă emisferele nordică și sudică."
+  },
+  {
+   "part": "G1",
+   "difficulty": 1,
+   "time": 300,
+   "points": 5,
+   "id": "md-bac-g-g1b",
+   "type": "open",
+   "chapter": "physical",
+   "prompt": "Citește afirmațiile. Încercuiește A dacă afirmația este adevărată și F dacă este falsă; corectează afirmațiile false. 1) Cel mai lung fluviu din Europa este Volga. 2) Atmosfera se încălzește direct de la razele Soarelui, nu de la suprafața terestră. 3) Cernoziomurile sunt cele mai fertile soluri ale Republicii Moldova.",
+   "barem": [
+    {
+     "text": "Afirmația 1: A",
+     "points": 2
+    },
+    {
+     "text": "Afirmația 2: F",
+     "points": 1
+    },
+    {
+     "text": "Corectarea: Troposfera se încălzește în principal de la suprafața terestră încălzită de Soare.",
+     "points": 1
+    },
+    {
+     "text": "Afirmația 3: A",
+     "points": 2
+    }
+   ],
+   "explanation": "Volga (~3530 km) este cel mai lung fluviu european; aerul se încălzește de la sol; cernoziomurile ocupă cea mai mare parte a țării."
+  },
+  {
+   "part": "G1",
+   "difficulty": 1,
+   "time": 300,
+   "points": 5,
+   "id": "md-bac-g-g1c",
+   "type": "open",
+   "chapter": "human",
+   "prompt": "Citește afirmațiile. Încercuiește A dacă afirmația este adevărată și F dacă este falsă; corectează afirmațiile false. 1) China și India sunt cele mai populate state ale lumii. 2) Sporul natural este diferența dintre numărul imigranților și al emigranților. 3) Capitala Republicii Moldova este situată pe râul Bâc.",
+   "barem": [
+    {
+     "text": "Afirmația 1: A",
+     "points": 2
+    },
+    {
+     "text": "Afirmația 2: F",
+     "points": 1
+    },
+    {
+     "text": "Corectarea: Sporul natural este diferența dintre natalitate și mortalitate (cel migratoriu — dintre imigranți și emigranți).",
+     "points": 1
+    },
+    {
+     "text": "Afirmația 3: A",
+     "points": 2
+    }
+   ],
+   "explanation": "India și China depășesc fiecare 1,4 miliarde de locuitori; Chișinăul se află pe Bâc."
+  },
+  {
+   "part": "G2",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "md-bac-g-g2a",
+   "type": "open",
+   "chapter": "human",
+   "prompt": "Despre industria alimentară a Republicii Moldova: a) Numește două produse sau ramuri componente. b) Numește doi factori de amplasare. c) Numește două centre (state sau orașe) reprezentative.",
+   "barem": [
+    {
+     "text": "a) Vinificația",
+     "points": 1
+    },
+    {
+     "text": "a) Industria conservelor / a zahărului",
+     "points": 1
+    },
+    {
+     "text": "b) Materia primă agricolă (struguri, fructe, sfeclă)",
+     "points": 1
+    },
+    {
+     "text": "b) Forța de muncă / piața de desfacere",
+     "points": 1
+    },
+    {
+     "text": "c) Cricova / Mileștii Mici (vinuri)",
+     "points": 1
+    },
+    {
+     "text": "c) Drochia / Bălți (zahăr, conserve)",
+     "points": 1
+    }
+   ],
+   "explanation": "Industria alimentară se amplasează lângă materia primă agricolă; vinificația are centre la Cricova, Mileștii Mici, Purcari."
+  },
+  {
+   "part": "G2",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "md-bac-g-g2b",
+   "type": "open",
+   "chapter": "human",
+   "prompt": "Despre industria constructoare de mașini (automobile) a lumii: a) Numește două produse sau ramuri componente. b) Numește doi factori de amplasare. c) Numește două centre (state sau orașe) reprezentative.",
+   "barem": [
+    {
+     "text": "a) Automobile",
+     "points": 1
+    },
+    {
+     "text": "a) Mașini agricole / nave / avioane",
+     "points": 1
+    },
+    {
+     "text": "b) Forța de muncă calificată",
+     "points": 1
+    },
+    {
+     "text": "b) Tehnologia și capitalul (cercetare)",
+     "points": 1
+    },
+    {
+     "text": "c) Japonia / Germania",
+     "points": 1
+    },
+    {
+     "text": "c) SUA / China / Coreea de Sud",
+     "points": 1
+    }
+   ],
+   "explanation": "China, SUA, Japonia, Germania și Coreea de Sud sunt mari producători de automobile."
+  },
+  {
+   "part": "G2",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "md-bac-g-g2c",
+   "type": "open",
+   "chapter": "human",
+   "prompt": "Despre industria energetică: a) Numește două produse sau ramuri componente. b) Numește doi factori de amplasare. c) Numește două centre (state sau orașe) reprezentative.",
+   "barem": [
+    {
+     "text": "a) Energia termoelectrică",
+     "points": 1
+    },
+    {
+     "text": "a) Energia hidroelectrică / nucleară / regenerabilă",
+     "points": 1
+    },
+    {
+     "text": "b) Resursele energetice (cărbune, gaze, râuri)",
+     "points": 1
+    },
+    {
+     "text": "b) Consumatorii (orașe, industrie)",
+     "points": 1
+    },
+    {
+     "text": "c) CTE Moldovenească (Dnestrovsc)",
+     "points": 1
+    },
+    {
+     "text": "c) CHE Dubăsari / Costești",
+     "points": 1
+    }
+   ],
+   "explanation": "Republica Moldova importă cea mai mare parte a energiei; termocentrala de la Dnestrovsc este cea mai mare."
+  },
+  {
+   "part": "G3",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "md-bac-g-g3a",
+   "type": "open",
+   "chapter": "environment",
+   "prompt": "Pentru hazardul natural „alunecările de teren”: a) Numește tipul (geologic, climatic, hidrologic). b) Explică două cauze. c) Numește două consecințe. d) Propune o măsură de diminuare.",
+   "barem": [
+    {
+     "text": "a) Tipul hazardului",
+     "points": 1
+    },
+    {
+     "text": "b) Prima cauză",
+     "points": 1
+    },
+    {
+     "text": "b) A doua cauză",
+     "points": 1
+    },
+    {
+     "text": "c) Prima consecință",
+     "points": 1
+    },
+    {
+     "text": "c) A doua consecință",
+     "points": 1
+    },
+    {
+     "text": "d) Măsura propusă",
+     "points": 1
+    }
+   ],
+   "explanation": "Hazard geomorfologic (geologic). Cauze: precipitații abundente, defrișarea versanților, roci argiloase. Consecințe: distrugerea caselor, drumurilor, a terenurilor agricole. Măsuri: împădurirea versanților, drenarea apelor."
+  },
+  {
+   "part": "G3",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "md-bac-g-g3b",
+   "type": "open",
+   "chapter": "environment",
+   "prompt": "Pentru hazardul natural „seceta”: a) Numește tipul (geologic, climatic, hidrologic). b) Explică două cauze. c) Numește două consecințe. d) Propune o măsură de diminuare.",
+   "barem": [
+    {
+     "text": "a) Tipul hazardului",
+     "points": 1
+    },
+    {
+     "text": "b) Prima cauză",
+     "points": 1
+    },
+    {
+     "text": "b) A doua cauză",
+     "points": 1
+    },
+    {
+     "text": "c) Prima consecință",
+     "points": 1
+    },
+    {
+     "text": "c) A doua consecință",
+     "points": 1
+    },
+    {
+     "text": "d) Măsura propusă",
+     "points": 1
+    }
+   ],
+   "explanation": "Hazard climatic. Cauze: lipsa precipitațiilor, temperaturi ridicate, anticicloni persistenți. Consecințe: pierderea recoltelor, scăderea nivelului apelor, incendii. Măsuri: irigații, fâșii forestiere, culturi rezistente."
+  },
+  {
+   "part": "G3",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "md-bac-g-g3c",
+   "type": "open",
+   "chapter": "environment",
+   "prompt": "Pentru hazardul natural „inundațiile”: a) Numește tipul (geologic, climatic, hidrologic). b) Explică două cauze. c) Numește două consecințe. d) Propune o măsură de diminuare.",
+   "barem": [
+    {
+     "text": "a) Tipul hazardului",
+     "points": 1
+    },
+    {
+     "text": "b) Prima cauză",
+     "points": 1
+    },
+    {
+     "text": "b) A doua cauză",
+     "points": 1
+    },
+    {
+     "text": "c) Prima consecință",
+     "points": 1
+    },
+    {
+     "text": "c) A doua consecință",
+     "points": 1
+    },
+    {
+     "text": "d) Măsura propusă",
+     "points": 1
+    }
+   ],
+   "explanation": "Hazard hidrologic. Cauze: ploi torențiale, topirea bruscă a zăpezii, defrișări. Consecințe: pierderi de vieți și bunuri, eroziunea solului. Măsuri: diguri, lacuri de acumulare, împădurire."
+  },
+  {
+   "part": "G4",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "md-bac-g-g4a",
+   "type": "open",
+   "chapter": "physical",
+   "prompt": "Pentru zona de vegetație „stepa”: a) Numește tipul de climă. b) Numește două specii de plante caracteristice. c) Numește tipul de sol. d) Numește două adaptări ale plantelor la condițiile zonei.",
+   "barem": [
+    {
+     "text": "a) Tipul de climă",
+     "points": 1
+    },
+    {
+     "text": "b) Prima specie",
+     "points": 1
+    },
+    {
+     "text": "b) A doua specie",
+     "points": 1
+    },
+    {
+     "text": "c) Tipul de sol",
+     "points": 1
+    },
+    {
+     "text": "d) Prima adaptare",
+     "points": 1
+    },
+    {
+     "text": "d) A doua adaptare",
+     "points": 1
+    }
+   ],
+   "explanation": "Climă temperat-continentală, cu veri secetoase. Plante: colilia, păiușul, pelinul. Sol: cernoziom. Adaptări: rădăcini lungi, frunze înguste, ciclu scurt de vegetație."
+  },
+  {
+   "part": "G4",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "md-bac-g-g4b",
+   "type": "open",
+   "chapter": "physical",
+   "prompt": "Pentru zona de vegetație „pădurea ecuatorială”: a) Numește tipul de climă. b) Numește două specii de plante caracteristice. c) Numește tipul de sol. d) Numește două adaptări ale plantelor la condițiile zonei.",
+   "barem": [
+    {
+     "text": "a) Tipul de climă",
+     "points": 1
+    },
+    {
+     "text": "b) Prima specie",
+     "points": 1
+    },
+    {
+     "text": "b) A doua specie",
+     "points": 1
+    },
+    {
+     "text": "c) Tipul de sol",
+     "points": 1
+    },
+    {
+     "text": "d) Prima adaptare",
+     "points": 1
+    },
+    {
+     "text": "d) A doua adaptare",
+     "points": 1
+    }
+   ],
+   "explanation": "Climă ecuatorială (caldă și umedă tot anul). Plante: arbori de cauciuc, palmieri, liane, epifite. Sol: lateritic (feralitic). Adaptări: frunze mari cu vârf picurător, creștere pe etaje, rădăcini proptitoare."
+  },
+  {
+   "part": "G4",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "md-bac-g-g4c",
+   "type": "open",
+   "chapter": "physical",
+   "prompt": "Pentru zona de vegetație „deșertul tropical”: a) Numește tipul de climă. b) Numește două specii de plante caracteristice. c) Numește tipul de sol. d) Numește două adaptări ale plantelor la condițiile zonei.",
+   "barem": [
+    {
+     "text": "a) Tipul de climă",
+     "points": 1
+    },
+    {
+     "text": "b) Prima specie",
+     "points": 1
+    },
+    {
+     "text": "b) A doua specie",
+     "points": 1
+    },
+    {
+     "text": "c) Tipul de sol",
+     "points": 1
+    },
+    {
+     "text": "d) Prima adaptare",
+     "points": 1
+    },
+    {
+     "text": "d) A doua adaptare",
+     "points": 1
+    }
+   ],
+   "explanation": "Climă tropical-deșertică (aridă). Plante: cactuși, saxaulul, ghimpele cămilei. Sol: deșertic (nisipos, pietros). Adaptări: frunze transformate în spini, rădăcini foarte lungi, țesuturi care rețin apa."
+  },
+  {
+   "part": "G5",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "md-bac-g-g5a",
+   "type": "match",
+   "chapter": "human",
+   "prompt": "Asociază fiecare stat cu capitala lui.",
+   "pairs": [
+    [
+     "Canada",
+     "Ottawa"
+    ],
+    [
+     "Australia",
+     "Canberra"
+    ],
+    [
+     "Brazilia",
+     "Brasília"
+    ],
+    [
+     "Turcia",
+     "Ankara"
+    ],
+    [
+     "Elveția",
+     "Berna"
+    ],
+    [
+     "Kazahstan",
+     "Astana"
+    ]
+   ],
+   "explanation": "Capitalele nu sunt întotdeauna cele mai mari orașe: Ottawa, Canberra, Brasília, Ankara, Berna, Astana."
+  },
+  {
+   "part": "G5",
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "id": "md-bac-g-g5b",
+   "type": "match",
+   "chapter": "human",
+   "prompt": "Asociază fiecare stat cu continentul pe care se află.",
+   "pairs": [
+    [
+     "Egipt",
+     "Africa"
+    ],
+    [
+     "Argentina",
+     "America de Sud"
+    ],
+    [
+     "Mexic",
+     "America de Nord"
+    ],
+    [
+     "Vietnam",
+     "Asia"
+    ],
+    [
+     "Noua Zeelandă",
+     "Oceania (Australia și Oceania)"
+    ],
+    [
+     "Portugalia",
+     "Europa"
+    ]
+   ],
+   "explanation": "Egiptul este în Africa de nord-est; Mexicul aparține Americii de Nord."
+  },
+  {
+   "part": "G5",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "md-bac-g-g5c",
+   "type": "match",
+   "chapter": "human",
+   "prompt": "Asociază fiecare stat cu o resursă sau un produs pentru care este renumit.",
+   "pairs": [
+    [
+     "Arabia Saudită",
+     "Petrol"
+    ],
+    [
+     "Chile",
+     "Cupru"
+    ],
+    [
+     "Africa de Sud",
+     "Aur și diamante"
+    ],
+    [
+     "Brazilia",
+     "Cafea"
+    ],
+    [
+     "Australia",
+     "Lână și minereu de fier"
+    ],
+    [
+     "Japonia",
+     "Electronică și automobile"
+    ]
+   ],
+   "explanation": "Arabia Saudită — petrol; Chile — cel mai mare producător de cupru; Brazilia — cafea."
+  },
+  {
+   "part": "G6",
+   "difficulty": 1,
+   "time": 120,
+   "points": 5,
+   "id": "md-bac-g-g6a",
+   "type": "numeric",
+   "chapter": "earth",
+   "prompt": "La Chișinău (fusul orar +2, ora de iarnă) este ora 14:00. Cât este ora la Londra (fusul 0)? Scrie doar ora (număr întreg).",
+   "answer": 12,
+   "explanation": "Diferența este de 2 fuse spre vest: 14 − 2 = 12:00."
+  },
+  {
+   "part": "G6",
+   "difficulty": 2,
+   "time": 120,
+   "points": 5,
+   "id": "md-bac-g-g6b",
+   "type": "numeric",
+   "chapter": "earth",
+   "prompt": "La Chișinău (fusul +2) este ora 10:00. Cât este ora la Tokyo (fusul +9)? Scrie doar ora (număr întreg).",
+   "answer": 17,
+   "explanation": "Tokyo este cu 7 fuse spre est: 10 + 7 = 17:00."
+  },
+  {
+   "part": "G6",
+   "difficulty": 2,
+   "time": 120,
+   "points": 5,
+   "id": "md-bac-g-g6c",
+   "type": "numeric",
+   "chapter": "earth",
+   "prompt": "La New York (fusul −5) este ora 8:00. Cât este ora la Chișinău (fusul +2)? Scrie doar ora (număr întreg).",
+   "answer": 15,
+   "explanation": "Diferența este de 7 ore: 8 + 7 = 15:00."
+  },
+  {
+   "part": "G6",
+   "difficulty": 2,
+   "time": 120,
+   "points": 5,
+   "id": "md-bac-g-g6d",
+   "type": "numeric",
+   "chapter": "earth",
+   "prompt": "Două localități au longitudinile 15° E și 75° E. Câte ore este diferența de timp solar dintre ele?",
+   "answer": 4,
+   "explanation": "Δλ = 60°; 15° = 1 oră ⇒ 4 ore."
+  },
+  {
+   "part": "G7",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "md-bac-g-g7a",
+   "type": "open",
+   "chapter": "earth",
+   "prompt": "Două localități se află pe același meridian: A (50° lat. N) și B (20° lat. N). a) Calculează diferența de latitudine. b) Calculează distanța reală dintre ele (1° ≈ 111 km). c) Indică în ce emisferă se află fiecare.",
+   "barem": [
+    {
+     "text": "a) Regula de calcul (aceeași emisferă — scădere; emisfere diferite — adunare)",
+     "points": 1
+    },
+    {
+     "text": "a) Diferența de latitudine corectă",
+     "points": 1
+    },
+    {
+     "text": "b) Formula: Δφ · 111 km",
+     "points": 2
+    },
+    {
+     "text": "b) Rezultatul: ≈ 3330 km",
+     "points": 1
+    },
+    {
+     "text": "c) Prima localitate — emisfera corectă",
+     "points": 1
+    },
+    {
+     "text": "c) A doua localitate — emisfera corectă",
+     "points": 1
+    }
+   ],
+   "explanation": "Aceeași emisferă: Δφ = 50° − 20° = 30°; d = 30 · 111 = 3330 km; ambele în emisfera nordică."
+  },
+  {
+   "part": "G7",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "md-bac-g-g7b",
+   "type": "open",
+   "chapter": "earth",
+   "prompt": "Două localități se află pe același meridian: A (15° lat. N) și B (25° lat. S). a) Calculează diferența de latitudine. b) Calculează distanța reală dintre ele (1° ≈ 111 km). c) Indică în ce emisferă se află fiecare.",
+   "barem": [
+    {
+     "text": "a) Regula de calcul (aceeași emisferă — scădere; emisfere diferite — adunare)",
+     "points": 1
+    },
+    {
+     "text": "a) Diferența de latitudine corectă",
+     "points": 1
+    },
+    {
+     "text": "b) Formula: Δφ · 111 km",
+     "points": 2
+    },
+    {
+     "text": "b) Rezultatul: ≈ 4440 km",
+     "points": 1
+    },
+    {
+     "text": "c) Prima localitate — emisfera corectă",
+     "points": 1
+    },
+    {
+     "text": "c) A doua localitate — emisfera corectă",
+     "points": 1
+    }
+   ],
+   "explanation": "Emisfere diferite: Δφ = 15° + 25° = 40°; d = 40 · 111 = 4440 km; A — nordică, B — sudică."
+  },
+  {
+   "part": "G7",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "md-bac-g-g7c",
+   "type": "open",
+   "chapter": "earth",
+   "prompt": "Două localități se află pe același meridian: A (47° lat. N, Chișinău aproximativ) și B (10° lat. S). a) Calculează diferența de latitudine. b) Calculează distanța reală dintre ele (1° ≈ 111 km). c) Indică în ce emisferă se află fiecare.",
+   "barem": [
+    {
+     "text": "a) Regula de calcul (aceeași emisferă — scădere; emisfere diferite — adunare)",
+     "points": 1
+    },
+    {
+     "text": "a) Diferența de latitudine corectă",
+     "points": 1
+    },
+    {
+     "text": "b) Formula: Δφ · 111 km",
+     "points": 2
+    },
+    {
+     "text": "b) Rezultatul: ≈ 6327 km",
+     "points": 1
+    },
+    {
+     "text": "c) Prima localitate — emisfera corectă",
+     "points": 1
+    },
+    {
+     "text": "c) A doua localitate — emisfera corectă",
+     "points": 1
+    }
+   ],
+   "explanation": "Δφ = 47° + 10° = 57°; d = 57 · 111 = 6327 km; A — nordică, B — sudică."
+  },
+  {
+   "part": "G8",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "md-bac-g-g8a",
+   "type": "open",
+   "chapter": "human",
+   "prompt": "Explică trei cauze: de ce populația rurală a Republicii Moldova scade?",
+   "barem": [
+    {
+     "text": "Cauza 1: migrația spre orașe",
+     "points": 1
+    },
+    {
+     "text": "Explicarea cauzei 1",
+     "points": 1
+    },
+    {
+     "text": "Cauza 2: emigrarea la muncă în străinătate",
+     "points": 1
+    },
+    {
+     "text": "Explicarea cauzei 2",
+     "points": 1
+    },
+    {
+     "text": "Cauza 3: sporul natural negativ (îmbătrânirea)",
+     "points": 1
+    },
+    {
+     "text": "Explicarea cauzei 3",
+     "points": 1
+    }
+   ],
+   "explanation": "Lipsa locurilor de muncă bine plătite la sate determină migrația; îmbătrânirea face mortalitatea mai mare decât natalitatea."
+  },
+  {
+   "part": "G8",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "md-bac-g-g8b",
+   "type": "open",
+   "chapter": "physical",
+   "prompt": "Explică trei cauze: de ce în zona ecuatorială cad precipitații abundente tot anul?",
+   "barem": [
+    {
+     "text": "Cauza 1: temperaturile ridicate tot anul",
+     "points": 1
+    },
+    {
+     "text": "Explicarea cauzei 1",
+     "points": 1
+    },
+    {
+     "text": "Cauza 2: evaporarea intensă",
+     "points": 1
+    },
+    {
+     "text": "Explicarea cauzei 2",
+     "points": 1
+    },
+    {
+     "text": "Cauza 3: mișcările ascendente ale aerului (presiune scăzută)",
+     "points": 1
+    },
+    {
+     "text": "Explicarea cauzei 3",
+     "points": 1
+    }
+   ],
+   "explanation": "Aerul cald și umed urcă, se răcește, iar vaporii condensează în ploi zilnice de convecție."
+  },
+  {
+   "part": "G8",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "md-bac-g-g8c",
+   "type": "open",
+   "chapter": "human",
+   "prompt": "Explică trei cauze: de ce Japonia, deși săracă în resurse, are o industrie puternică?",
+   "barem": [
+    {
+     "text": "Cauza 1: forța de muncă înalt calificată",
+     "points": 1
+    },
+    {
+     "text": "Explicarea cauzei 1",
+     "points": 1
+    },
+    {
+     "text": "Cauza 2: tehnologiile avansate și investițiile în cercetare",
+     "points": 1
+    },
+    {
+     "text": "Explicarea cauzei 2",
+     "points": 1
+    },
+    {
+     "text": "Cauza 3: poziția maritimă care ușurează importul materiilor prime",
+     "points": 1
+    },
+    {
+     "text": "Explicarea cauzei 3",
+     "points": 1
+    }
+   ],
+   "explanation": "Japonia importă materii prime pe mare și exportă produse cu valoare mare."
+  },
+  {
+   "part": "G9",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-g-g9a",
+   "type": "open",
+   "chapter": "physical",
+   "prompt": "Climograma (descrisă): temperatura medie a lunii ianuarie este −4 °C, a lunii iulie +22 °C; precipitațiile lunare variază între 30 mm (iarna) și 70 mm (iunie), totalizând ~550 mm. a) Determină amplitudinea termică anuală. b) Determină cantitatea anuală de precipitații (aproximativ). c) Numește tipul de climă. d) Numește zona naturală corespunzătoare. e) Indică două particularități ale regimului precipitațiilor.",
+   "barem": [
+    {
+     "text": "a) Calcul și rezultat: 22 − (−4) = 26 °C",
+     "points": 2
+    },
+    {
+     "text": "b) ≈ 550 mm/an",
+     "points": 1
+    },
+    {
+     "text": "c) temperat-continentală",
+     "points": 2
+    },
+    {
+     "text": "d) stepa și silvostepa",
+     "points": 1
+    },
+    {
+     "text": "e) Prima particularitate",
+     "points": 1
+    },
+    {
+     "text": "e) A doua particularitate",
+     "points": 1
+    }
+   ],
+   "explanation": "Amplitudine mare, maximum de precipitații vara (ploi de convecție) — clima Republicii Moldova."
+  },
+  {
+   "part": "G9",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-g-g9b",
+   "type": "open",
+   "chapter": "physical",
+   "prompt": "Climograma (descrisă): temperaturile medii lunare se mențin între 26 °C și 28 °C tot anul; precipitațiile depășesc 150 mm în fiecare lună, totalizând ~2500 mm. a) Determină amplitudinea termică anuală. b) Determină cantitatea anuală de precipitații (aproximativ). c) Numește tipul de climă. d) Numește zona naturală corespunzătoare. e) Indică două particularități ale regimului precipitațiilor.",
+   "barem": [
+    {
+     "text": "a) Calcul și rezultat: 28 − 26 = 2 °C",
+     "points": 2
+    },
+    {
+     "text": "b) ≈ 2500 mm/an",
+     "points": 1
+    },
+    {
+     "text": "c) ecuatorială",
+     "points": 2
+    },
+    {
+     "text": "d) pădurea ecuatorială",
+     "points": 1
+    },
+    {
+     "text": "e) Prima particularitate",
+     "points": 1
+    },
+    {
+     "text": "e) A doua particularitate",
+     "points": 1
+    }
+   ],
+   "explanation": "Amplitudine foarte mică și precipitații abundente, repartizate uniform."
+  },
+  {
+   "part": "G9",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-g-g9c",
+   "type": "open",
+   "chapter": "physical",
+   "prompt": "Climograma (descrisă): ianuarie +10 °C, iulie +26 °C; vara aproape fără precipitații (sub 10 mm/lună), iarna 80–100 mm/lună; total ~600 mm. a) Determină amplitudinea termică anuală. b) Determină cantitatea anuală de precipitații (aproximativ). c) Numește tipul de climă. d) Numește zona naturală corespunzătoare. e) Indică două particularități ale regimului precipitațiilor.",
+   "barem": [
+    {
+     "text": "a) Calcul și rezultat: 26 − 10 = 16 °C",
+     "points": 2
+    },
+    {
+     "text": "b) ≈ 600 mm/an",
+     "points": 1
+    },
+    {
+     "text": "c) subtropicală mediteraneeană",
+     "points": 2
+    },
+    {
+     "text": "d) pădurile și tufărișurile mediteraneene (maquis)",
+     "points": 1
+    },
+    {
+     "text": "e) Prima particularitate",
+     "points": 1
+    },
+    {
+     "text": "e) A doua particularitate",
+     "points": 1
+    }
+   ],
+   "explanation": "Veri calde și uscate, ierni blânde și ploioase — clima mediteraneeană."
+  },
+  {
+   "part": "G10",
+   "difficulty": 2,
+   "time": 480,
+   "points": 5,
+   "id": "md-bac-g-g10a",
+   "type": "open",
+   "chapter": "human",
+   "prompt": "Datele unui stat: populația 2 500 000 de locuitori, 25 000 de născuți vii și 35 000 de decedați într-un an. a) Calculează natalitatea și mortalitatea (‰). b) Calculează sporul natural (‰). c) Formulează o concluzie despre tipul de reproducere a populației.",
+   "barem": [
+    {
+     "text": "a) Formula: (număr / populație) · 1000",
+     "points": 1
+    },
+    {
+     "text": "a) Natalitatea: 10‰",
+     "points": 1
+    },
+    {
+     "text": "a) Mortalitatea: 14‰",
+     "points": 1
+    },
+    {
+     "text": "b) Formula sporului natural",
+     "points": 1
+    },
+    {
+     "text": "b) Rezultatul: −4‰",
+     "points": 1
+    },
+    {
+     "text": "c) Concluzia argumentată: spor natural negativ, populație în scădere și îmbătrânire",
+     "points": 2
+    }
+   ],
+   "explanation": "N = 25 000/2 500 000 · 1000 = 10‰; M = 14‰; Sn = −4‰ — situație asemănătoare Republicii Moldova."
+  },
+  {
+   "part": "G10",
+   "difficulty": 2,
+   "time": 480,
+   "points": 5,
+   "id": "md-bac-g-g10b",
+   "type": "open",
+   "chapter": "human",
+   "prompt": "Datele unui stat: populația 20 000 000 de locuitori, 700 000 de născuți vii și 160 000 de decedați într-un an. a) Calculează natalitatea și mortalitatea (‰). b) Calculează sporul natural (‰). c) Formulează o concluzie despre tipul de reproducere a populației.",
+   "barem": [
+    {
+     "text": "a) Formula: (număr / populație) · 1000",
+     "points": 1
+    },
+    {
+     "text": "a) Natalitatea: 35‰",
+     "points": 1
+    },
+    {
+     "text": "a) Mortalitatea: 8‰",
+     "points": 1
+    },
+    {
+     "text": "b) Formula sporului natural",
+     "points": 1
+    },
+    {
+     "text": "b) Rezultatul: +27‰",
+     "points": 1
+    },
+    {
+     "text": "c) Concluzia argumentată: spor natural ridicat, populație tânără — tip de reproducere tradițional",
+     "points": 2
+    }
+   ],
+   "explanation": "N = 35‰, M = 8‰ ⇒ Sn = +27‰ — tipic pentru multe state africane."
+  },
+  {
+   "part": "G10",
+   "difficulty": 2,
+   "time": 480,
+   "points": 5,
+   "id": "md-bac-g-g10c",
+   "type": "open",
+   "chapter": "human",
+   "prompt": "Datele unui stat: populația 60 000 000 de locuitori, 480 000 de născuți vii și 600 000 de decedați într-un an. a) Calculează natalitatea și mortalitatea (‰). b) Calculează sporul natural (‰). c) Formulează o concluzie despre tipul de reproducere a populației.",
+   "barem": [
+    {
+     "text": "a) Formula: (număr / populație) · 1000",
+     "points": 1
+    },
+    {
+     "text": "a) Natalitatea: 8‰",
+     "points": 1
+    },
+    {
+     "text": "a) Mortalitatea: 10‰",
+     "points": 1
+    },
+    {
+     "text": "b) Formula sporului natural",
+     "points": 1
+    },
+    {
+     "text": "b) Rezultatul: −2‰",
+     "points": 1
+    },
+    {
+     "text": "c) Concluzia argumentată: spor natural negativ, populație îmbătrânită — tip modern",
+     "points": 2
+    }
+   ],
+   "explanation": "N = 8‰, M = 10‰ ⇒ Sn = −2‰ — situație întâlnită în Europa de Sud."
+  },
+  {
+   "part": "G11",
+   "difficulty": 3,
+   "time": 540,
+   "points": 5,
+   "id": "md-bac-g-g11a",
+   "type": "open",
+   "chapter": "earth",
+   "prompt": "Harta cu izohipse (descrisă): echidistanța 20 m; A se află pe izohipsa de 180 m, B pe vârful marcat cu 260 m; distanța pe hartă AB = 4 cm, scara 1 : 25 000; pe versantul vestic izohipsele sunt mult mai apropiate. a) Determină altitudinea punctelor A și B. b) Calculează diferența de nivel. c) Calculează distanța reală dintre puncte. d) Indică versantul mai abrupt și argumentează.",
+   "barem": [
+    {
+     "text": "a) Altitudinea punctului A",
+     "points": 1
+    },
+    {
+     "text": "a) Altitudinea punctului B",
+     "points": 1
+    },
+    {
+     "text": "b) 260 − 180 = 80 m",
+     "points": 1
+    },
+    {
+     "text": "c) Formula: distanța pe hartă · numitorul scării",
+     "points": 2
+    },
+    {
+     "text": "c) 4 · 25 000 = 100 000 cm = 1 km",
+     "points": 1
+    },
+    {
+     "text": "d) Versantul mai abrupt",
+     "points": 1
+    },
+    {
+     "text": "d) Argumentarea (izohipsele sunt mai dese)",
+     "points": 1
+    }
+   ],
+   "explanation": "Diferența de nivel 80 m; 4 cm · 25 000 = 1 km; versantul vestic este mai abrupt (izohipse dese)."
+  },
+  {
+   "part": "G11",
+   "difficulty": 3,
+   "time": 540,
+   "points": 5,
+   "id": "md-bac-g-g11b",
+   "type": "open",
+   "chapter": "earth",
+   "prompt": "Harta cu izohipse (descrisă): echidistanța 10 m; A pe izohipsa de 90 m, B pe izohipsa de 150 m; AB = 3 cm, scara 1 : 50 000; pe versantul estic izohipsele sunt rare, pe cel nordic — dese. a) Determină altitudinea punctelor A și B. b) Calculează diferența de nivel. c) Calculează distanța reală dintre puncte. d) Indică versantul mai abrupt și argumentează.",
+   "barem": [
+    {
+     "text": "a) Altitudinea punctului A",
+     "points": 1
+    },
+    {
+     "text": "a) Altitudinea punctului B",
+     "points": 1
+    },
+    {
+     "text": "b) 150 − 90 = 60 m",
+     "points": 1
+    },
+    {
+     "text": "c) Formula: distanța pe hartă · numitorul scării",
+     "points": 2
+    },
+    {
+     "text": "c) 3 · 50 000 = 150 000 cm = 1,5 km",
+     "points": 1
+    },
+    {
+     "text": "d) Versantul mai abrupt",
+     "points": 1
+    },
+    {
+     "text": "d) Argumentarea (izohipsele sunt mai dese)",
+     "points": 1
+    }
+   ],
+   "explanation": "Δh = 60 m; d = 1,5 km; versantul nordic este mai abrupt."
+  },
+  {
+   "part": "G11",
+   "difficulty": 3,
+   "time": 540,
+   "points": 5,
+   "id": "md-bac-g-g11c",
+   "type": "open",
+   "chapter": "earth",
+   "prompt": "Harta cu izohipse (descrisă): echidistanța 50 m; A pe izohipsa de 300 m, B pe vârful de 550 m; AB = 5 cm, scara 1 : 100 000; pe versantul sudic izohipsele sunt dese. a) Determină altitudinea punctelor A și B. b) Calculează diferența de nivel. c) Calculează distanța reală dintre puncte. d) Indică versantul mai abrupt și argumentează.",
+   "barem": [
+    {
+     "text": "a) Altitudinea punctului A",
+     "points": 1
+    },
+    {
+     "text": "a) Altitudinea punctului B",
+     "points": 1
+    },
+    {
+     "text": "b) 550 − 300 = 250 m",
+     "points": 1
+    },
+    {
+     "text": "c) Formula: distanța pe hartă · numitorul scării",
+     "points": 2
+    },
+    {
+     "text": "c) 5 · 100 000 = 500 000 cm = 5 km",
+     "points": 1
+    },
+    {
+     "text": "d) Versantul mai abrupt",
+     "points": 1
+    },
+    {
+     "text": "d) Argumentarea (izohipsele sunt mai dese)",
+     "points": 1
+    }
+   ],
+   "explanation": "Δh = 250 m; d = 5 km; versantul sudic este mai abrupt."
+  },
+  {
+   "part": "G12",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "md-bac-g-g12a",
+   "type": "open",
+   "chapter": "environment",
+   "prompt": "Poluarea aerului în marile orașe. a) Numește două surse. b) Numește doi poluanți. c) Explică o consecință pentru sănătate și una pentru mediu.",
+   "barem": [
+    {
+     "text": "a) Prima sursă",
+     "points": 1
+    },
+    {
+     "text": "a) A doua sursă",
+     "points": 1
+    },
+    {
+     "text": "b) Primul poluant",
+     "points": 1
+    },
+    {
+     "text": "b) Al doilea poluant",
+     "points": 1
+    },
+    {
+     "text": "c) Consecința pentru sănătate",
+     "points": 1
+    },
+    {
+     "text": "c) Consecința pentru mediu",
+     "points": 1
+    }
+   ],
+   "explanation": "Surse: transportul auto, centralele termice, industria. Poluanți: CO, NO₂, particule în suspensie. Consecințe: boli respiratorii; smogul și ploile acide."
+  },
+  {
+   "part": "G12",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "md-bac-g-g12b",
+   "type": "open",
+   "chapter": "environment",
+   "prompt": "Ploile acide. a) Numește două surse. b) Numește doi poluanți. c) Explică o consecință pentru sănătate și una pentru mediu.",
+   "barem": [
+    {
+     "text": "a) Prima sursă",
+     "points": 1
+    },
+    {
+     "text": "a) A doua sursă",
+     "points": 1
+    },
+    {
+     "text": "b) Primul poluant",
+     "points": 1
+    },
+    {
+     "text": "b) Al doilea poluant",
+     "points": 1
+    },
+    {
+     "text": "c) Consecința pentru sănătate",
+     "points": 1
+    },
+    {
+     "text": "c) Consecința pentru mediu",
+     "points": 1
+    }
+   ],
+   "explanation": "Surse: termocentralele pe cărbune, metalurgia, transportul. Poluanți: SO₂, oxizii de azot. Consecințe: afecțiuni respiratorii; acidifierea solurilor și apelor, uscarea pădurilor."
+  },
+  {
+   "part": "G12",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "md-bac-g-g12c",
+   "type": "open",
+   "chapter": "environment",
+   "prompt": "Intensificarea efectului de seră. a) Numește două surse. b) Numește doi poluanți. c) Explică o consecință pentru sănătate și una pentru mediu.",
+   "barem": [
+    {
+     "text": "a) Prima sursă",
+     "points": 1
+    },
+    {
+     "text": "a) A doua sursă",
+     "points": 1
+    },
+    {
+     "text": "b) Primul poluant",
+     "points": 1
+    },
+    {
+     "text": "b) Al doilea poluant",
+     "points": 1
+    },
+    {
+     "text": "c) Consecința pentru sănătate",
+     "points": 1
+    },
+    {
+     "text": "c) Consecința pentru mediu",
+     "points": 1
+    }
+   ],
+   "explanation": "Surse: arderea combustibililor fosili, defrișările, zootehnia. Gaze: CO₂, metan. Consecințe: valuri de căldură periculoase; topirea ghețarilor, creșterea nivelului oceanului."
+  },
+  {
+   "part": "G13",
+   "difficulty": 2,
+   "time": 480,
+   "points": 5,
+   "id": "md-bac-g-g13a",
+   "type": "open",
+   "chapter": "earth",
+   "prompt": "Rezolvă (gradient termic 0,6 °C la 100 m): la poalele unui munte (200 m) temperatura este +20 °C. Care este temperatura pe vârful de 2200 m?",
+   "barem": [
+    {
+     "text": "Formula diferenței de altitudine",
+     "points": 1
+    },
+    {
+     "text": "Calculul diferenței de altitudine",
+     "points": 1
+    },
+    {
+     "text": "Formula scăderii temperaturii",
+     "points": 1
+    },
+    {
+     "text": "Calculul scăderii temperaturii",
+     "points": 2
+    },
+    {
+     "text": "Rezultatul: +8 °C",
+     "points": 1
+    },
+    {
+     "text": "Unitatea de măsură",
+     "points": 1
+    },
+    {
+     "text": "Explicarea fenomenului (aerul se încălzește de la suprafața terestră)",
+     "points": 1
+    }
+   ],
+   "explanation": "Δh = 2000 m; ΔT = 2000/100 · 0,6 = 12 °C; T = 20 − 12 = +8 °C."
+  },
+  {
+   "part": "G13",
+   "difficulty": 2,
+   "time": 480,
+   "points": 5,
+   "id": "md-bac-g-g13b",
+   "type": "open",
+   "chapter": "earth",
+   "prompt": "Rezolvă (gradient termic 0,6 °C la 100 m): pe vârful unui munte de 3000 m temperatura este −6 °C. Care este temperatura la nivelul mării (0 m)?",
+   "barem": [
+    {
+     "text": "Formula diferenței de altitudine",
+     "points": 1
+    },
+    {
+     "text": "Calculul diferenței de altitudine",
+     "points": 1
+    },
+    {
+     "text": "Formula scăderii temperaturii",
+     "points": 1
+    },
+    {
+     "text": "Calculul scăderii temperaturii",
+     "points": 2
+    },
+    {
+     "text": "Rezultatul: +12 °C",
+     "points": 1
+    },
+    {
+     "text": "Unitatea de măsură",
+     "points": 1
+    },
+    {
+     "text": "Explicarea fenomenului (aerul se încălzește de la suprafața terestră)",
+     "points": 1
+    }
+   ],
+   "explanation": "ΔT = 3000/100 · 0,6 = 18 °C; T = −6 + 18 = +12 °C."
+  },
+  {
+   "part": "G13",
+   "difficulty": 2,
+   "time": 480,
+   "points": 5,
+   "id": "md-bac-g-g13c",
+   "type": "open",
+   "chapter": "earth",
+   "prompt": "Rezolvă (gradient termic 0,6 °C la 100 m): la 500 m temperatura este +15 °C, iar pe vârf este +3 °C. Calculează altitudinea vârfului.",
+   "barem": [
+    {
+     "text": "Formula diferenței de altitudine",
+     "points": 1
+    },
+    {
+     "text": "Calculul diferenței de altitudine",
+     "points": 1
+    },
+    {
+     "text": "Formula scăderii temperaturii",
+     "points": 1
+    },
+    {
+     "text": "Calculul scăderii temperaturii",
+     "points": 2
+    },
+    {
+     "text": "Rezultatul: 2500 m",
+     "points": 1
+    },
+    {
+     "text": "Unitatea de măsură",
+     "points": 1
+    },
+    {
+     "text": "Explicarea fenomenului (aerul se încălzește de la suprafața terestră)",
+     "points": 1
+    }
+   ],
+   "explanation": "ΔT = 12 °C ⇒ Δh = 12/0,6 · 100 = 2000 m; altitudinea = 500 + 2000 = 2500 m."
+  },
+  {
+   "part": "G14",
+   "difficulty": 2,
+   "time": 540,
+   "points": 5,
+   "id": "md-bac-g-g14a",
+   "type": "open",
+   "chapter": "environment",
+   "prompt": "Pentru resursa „petrolul”: a) Clasifică resursa (epuizabilă / inepuizabilă, regenerabilă sau nu). b) Numește două state sau regiuni bogate în această resursă. c) Explică două utilizări. d) Propune două măsuri de folosire rațională.",
+   "barem": [
+    {
+     "text": "a) Clasificarea corectă",
+     "points": 1
+    },
+    {
+     "text": "a) Argumentarea clasificării",
+     "points": 1
+    },
+    {
+     "text": "b) Primul stat / regiune",
+     "points": 1
+    },
+    {
+     "text": "b) Al doilea stat / regiune",
+     "points": 1
+    },
+    {
+     "text": "c) Prima utilizare",
+     "points": 1
+    },
+    {
+     "text": "c) A doua utilizare",
+     "points": 1
+    },
+    {
+     "text": "d) Prima măsură",
+     "points": 1
+    },
+    {
+     "text": "d) A doua măsură",
+     "points": 1
+    }
+   ],
+   "explanation": "Resursă epuizabilă, neregenerabilă. Arabia Saudită, Rusia, SUA, Irak, Venezuela. Utilizări: combustibili, materie primă pentru mase plastice. Măsuri: economisire, trecerea la surse regenerabile."
+  },
+  {
+   "part": "G14",
+   "difficulty": 2,
+   "time": 540,
+   "points": 5,
+   "id": "md-bac-g-g14b",
+   "type": "open",
+   "chapter": "environment",
+   "prompt": "Pentru resursa „apa dulce”: a) Clasifică resursa (epuizabilă / inepuizabilă, regenerabilă sau nu). b) Numește două state sau regiuni bogate în această resursă. c) Explică două utilizări. d) Propune două măsuri de folosire rațională.",
+   "barem": [
+    {
+     "text": "a) Clasificarea corectă",
+     "points": 1
+    },
+    {
+     "text": "a) Argumentarea clasificării",
+     "points": 1
+    },
+    {
+     "text": "b) Primul stat / regiune",
+     "points": 1
+    },
+    {
+     "text": "b) Al doilea stat / regiune",
+     "points": 1
+    },
+    {
+     "text": "c) Prima utilizare",
+     "points": 1
+    },
+    {
+     "text": "c) A doua utilizare",
+     "points": 1
+    },
+    {
+     "text": "d) Prima măsură",
+     "points": 1
+    },
+    {
+     "text": "d) A doua măsură",
+     "points": 1
+    }
+   ],
+   "explanation": "Resursă inepuizabilă, dar limitată regional (regenerabilă). Brazilia, Rusia, Canada. Utilizări: alimentarea populației, irigații, industrie. Măsuri: epurarea apelor uzate, irigații prin picurare."
+  },
+  {
+   "part": "G14",
+   "difficulty": 2,
+   "time": 540,
+   "points": 5,
+   "id": "md-bac-g-g14c",
+   "type": "open",
+   "chapter": "environment",
+   "prompt": "Pentru resursa „solurile (cernoziomurile) Republicii Moldova”: a) Clasifică resursa (epuizabilă / inepuizabilă, regenerabilă sau nu). b) Numește două state sau regiuni bogate în această resursă. c) Explică două utilizări. d) Propune două măsuri de folosire rațională.",
+   "barem": [
+    {
+     "text": "a) Clasificarea corectă",
+     "points": 1
+    },
+    {
+     "text": "a) Argumentarea clasificării",
+     "points": 1
+    },
+    {
+     "text": "b) Primul stat / regiune",
+     "points": 1
+    },
+    {
+     "text": "b) Al doilea stat / regiune",
+     "points": 1
+    },
+    {
+     "text": "c) Prima utilizare",
+     "points": 1
+    },
+    {
+     "text": "c) A doua utilizare",
+     "points": 1
+    },
+    {
+     "text": "d) Prima măsură",
+     "points": 1
+    },
+    {
+     "text": "d) A doua măsură",
+     "points": 1
+    }
+   ],
+   "explanation": "Resursă relativ regenerabilă, dar refacerea durează sute de ani. Moldova, Ucraina, câmpia Dunării. Utilizări: agricultură (cereale, viță-de-vie). Măsuri: asolament, arat de-a curmezișul pantei, fâșii forestiere."
+  },
+  {
+   "part": "G15",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-g-g15a",
+   "type": "open",
+   "chapter": "physical",
+   "prompt": "Pentru zona naturală „savana”: a) Indică poziția geografică (latitudini, continente). b) Caracterizează clima (temperaturi și precipitații). c) Numește două animale caracteristice. d) Explică o activitate economică și o problemă de mediu.",
+   "barem": [
+    {
+     "text": "a) Latitudinile",
+     "points": 1
+    },
+    {
+     "text": "a) Un continent / o regiune",
+     "points": 1
+    },
+    {
+     "text": "b) Temperaturile",
+     "points": 1
+    },
+    {
+     "text": "b) Precipitațiile",
+     "points": 1
+    },
+    {
+     "text": "c) Primul animal",
+     "points": 1
+    },
+    {
+     "text": "c) Al doilea animal",
+     "points": 1
+    },
+    {
+     "text": "d) Activitatea economică",
+     "points": 1
+    },
+    {
+     "text": "d) Problema de mediu",
+     "points": 1
+    }
+   ],
+   "explanation": "Între 5° și 20° latitudine, în Africa, America de Sud, Australia. Cald tot anul; anotimp ploios și anotimp secetos. Animale: girafa, zebra, leul, elefantul. Activitate: păstoritul, turismul (safari). Problemă: deșertificarea, braconajul."
+  },
+  {
+   "part": "G15",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-g-g15b",
+   "type": "open",
+   "chapter": "physical",
+   "prompt": "Pentru zona naturală „tundra”: a) Indică poziția geografică (latitudini, continente). b) Caracterizează clima (temperaturi și precipitații). c) Numește două animale caracteristice. d) Explică o activitate economică și o problemă de mediu.",
+   "barem": [
+    {
+     "text": "a) Latitudinile",
+     "points": 1
+    },
+    {
+     "text": "a) Un continent / o regiune",
+     "points": 1
+    },
+    {
+     "text": "b) Temperaturile",
+     "points": 1
+    },
+    {
+     "text": "b) Precipitațiile",
+     "points": 1
+    },
+    {
+     "text": "c) Primul animal",
+     "points": 1
+    },
+    {
+     "text": "c) Al doilea animal",
+     "points": 1
+    },
+    {
+     "text": "d) Activitatea economică",
+     "points": 1
+    },
+    {
+     "text": "d) Problema de mediu",
+     "points": 1
+    }
+   ],
+   "explanation": "Dincolo de cercul polar nordic: nordul Eurasiei și al Americii de Nord. Ierni lungi și geroase, veri scurte și răcoroase; precipitații reduse. Animale: renul, vulpea polară, lemingul. Activitate: creșterea renilor, extracția petrolului și gazelor. Problemă: topirea permafrostului, poluarea cu petrol."
+  },
+  {
+   "part": "G15",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-g-g15c",
+   "type": "open",
+   "chapter": "physical",
+   "prompt": "Pentru zona naturală „taigaua”: a) Indică poziția geografică (latitudini, continente). b) Caracterizează clima (temperaturi și precipitații). c) Numește două animale caracteristice. d) Explică o activitate economică și o problemă de mediu.",
+   "barem": [
+    {
+     "text": "a) Latitudinile",
+     "points": 1
+    },
+    {
+     "text": "a) Un continent / o regiune",
+     "points": 1
+    },
+    {
+     "text": "b) Temperaturile",
+     "points": 1
+    },
+    {
+     "text": "b) Precipitațiile",
+     "points": 1
+    },
+    {
+     "text": "c) Primul animal",
+     "points": 1
+    },
+    {
+     "text": "c) Al doilea animal",
+     "points": 1
+    },
+    {
+     "text": "d) Activitatea economică",
+     "points": 1
+    },
+    {
+     "text": "d) Problema de mediu",
+     "points": 1
+    }
+   ],
+   "explanation": "Între ~50° și 65° lat. N, în Rusia, Canada, Scandinavia. Ierni lungi și reci, veri scurte și calde; precipitații moderate. Animale: ursul brun, elanul, râsul, veverița. Activitate: exploatarea lemnului. Problemă: defrișările masive, incendiile."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-g-t01",
+   "type": "single",
+   "chapter": "physical",
+   "prompt": "Care este cel mai înalt punct al Republicii Moldova?",
+   "choices": [
+    "Dealul Măgura",
+    "Vârful Hoverla",
+    "Vârful Moldoveanu",
+    "Dealul Bălănești"
+   ],
+   "correct": 3,
+   "explanation": "Bălănești, 430 m, în Codrii Centrali."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-g-t02",
+   "type": "single",
+   "chapter": "earth",
+   "prompt": "Cu câte grade se rotește Pământul într-o oră?",
+   "choices": [
+    "15°",
+    "24°",
+    "10°",
+    "30°"
+   ],
+   "correct": 0,
+   "explanation": "360° : 24 h = 15° pe oră — lățimea unui fus orar."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-g-t03",
+   "type": "single",
+   "chapter": "human",
+   "prompt": "Care este cel mai populat oraș al Republicii Moldova după Chișinău?",
+   "choices": [
+    "Bălți",
+    "Cahul",
+    "Soroca",
+    "Ungheni"
+   ],
+   "correct": 0,
+   "explanation": "Bălți este al doilea oraș ca mărime, „capitala nordului”."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-g-t04",
+   "type": "single",
+   "chapter": "human",
+   "prompt": "Diferența dintre natalitate și mortalitate se numește:",
+   "choices": [
+    "spor migratoriu",
+    "densitate",
+    "spor natural",
+    "urbanizare"
+   ],
+   "correct": 2,
+   "explanation": "Sporul natural = N − M, exprimat de obicei în ‰."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-g-t05",
+   "type": "single",
+   "chapter": "environment",
+   "prompt": "Ce gaz contribuie cel mai mult la ploile acide?",
+   "choices": [
+    "argonul",
+    "heliul",
+    "dioxidul de sulf",
+    "oxigenul"
+   ],
+   "correct": 2,
+   "explanation": "SO₂ formează în atmosferă acid sulfuric."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-g-t06",
+   "type": "single",
+   "chapter": "environment",
+   "prompt": "Care dintre resurse este inepuizabilă?",
+   "choices": [
+    "cărbunele",
+    "gazele naturale",
+    "minereul de fier",
+    "energia solară"
+   ],
+   "correct": 3,
+   "explanation": "Radiația solară nu se epuizează la scara timpului uman."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-g-t07",
+   "type": "single",
+   "chapter": "environment",
+   "prompt": "Cea mai mare arie protejată naturală din Republica Moldova este rezervația:",
+   "choices": [
+    "Plaiul Fagului",
+    "Codrii",
+    "Pădurea Domnească",
+    "Valea Mare"
+   ],
+   "correct": 1,
+   "explanation": "Rezervația „Codrii” (1971) este cea mai veche rezervație științifică a țării."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-g-t08",
+   "type": "single",
+   "chapter": "human",
+   "prompt": "Republica Moldova se învecinează cu:",
+   "choices": [
+    "România și Ucraina",
+    "Ucraina și Belarus",
+    "România și Bulgaria",
+    "România și Ungaria"
+   ],
+   "correct": 0,
+   "explanation": "Prut — granița cu România; la nord, est și sud — Ucraina."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-g-t09",
+   "type": "single",
+   "chapter": "earth",
+   "prompt": "Dacă scara hărții este 1 : 100 000, 1 cm pe hartă reprezintă în realitate:",
+   "choices": [
+    "100 m",
+    "10 km",
+    "100 km",
+    "1 km"
+   ],
+   "correct": 3,
+   "explanation": "100 000 cm = 1000 m = 1 km."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-g-t10",
+   "type": "single",
+   "chapter": "physical",
+   "prompt": "Ce tip de climă are Republica Moldova?",
+   "choices": [
+    "temperat-continentală",
+    "subarctică",
+    "ecuatorială",
+    "subtropicală"
+   ],
+   "correct": 0,
+   "explanation": "Veri calde, ierni reci, precipitații moderate cu maxim vara."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-g-t11",
+   "type": "single",
+   "chapter": "physical",
+   "prompt": "În ce zonă naturală trăiesc girafa și zebra?",
+   "choices": [
+    "pădurea de foioase",
+    "taigaua",
+    "savana",
+    "tundra"
+   ],
+   "correct": 2,
+   "explanation": "Savana africană — ierburi înalte și arbori răzleți."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-g-t12",
+   "type": "single",
+   "chapter": "physical",
+   "prompt": "Care este cel mai lung râu care traversează Republica Moldova?",
+   "choices": [
+    "Răut",
+    "Nistru",
+    "Prut",
+    "Bâc"
+   ],
+   "correct": 1,
+   "explanation": "Nistrul are aproximativ 1350 km lungime totală."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-g-t13",
+   "type": "single",
+   "chapter": "earth",
+   "prompt": "Pe ce paralelă se află ecuatorul?",
+   "choices": [
+    "0°",
+    "23°27′",
+    "90°",
+    "66°33′"
+   ],
+   "correct": 0,
+   "explanation": "Ecuatorul este paralela de 0°, cel mai lung cerc paralel."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-g-t14",
+   "type": "single",
+   "chapter": "human",
+   "prompt": "Cea mai mare țară din lume după suprafață este:",
+   "choices": [
+    "China",
+    "Rusia",
+    "Canada",
+    "SUA"
+   ],
+   "correct": 1,
+   "explanation": "Rusia are peste 17 milioane km²."
+  }
+ ],
+ "version": "ffc4f1cf9b1e149f914a2f70f054bdc62a90121030e022da25fba2289ad4dea1"
+}

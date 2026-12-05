@@ -1,0 +1,2035 @@
+{
+ "schema": "mypocket-exam-bank/v1",
+ "country": "MD",
+ "exam": "bac12",
+ "subject": "history",
+ "language": "ro",
+ "title": "Bacalaureat — Istoria românilor și universală (profil umanist)",
+ "status": "review-pending",
+ "source": "https://ance.gov.md/sites/default/files/12_ist_barem_u_ro_sb25.pdf",
+ "notice": "Surse ORIGINALE de sinteză (nu citate din documente) și itemi după structura testului ANCE, profil umanist (4 subiecte, 100 de puncte). Hărțile sunt descrise în text. Nota se estimează cu un barem de convertire orientativ.",
+ "simulation": {
+  "minutes": 180,
+  "office": 0,
+  "total": 100,
+  "formulaSheet": false,
+  "gradeScale": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    9,
+    3
+   ],
+   [
+    17,
+    4
+   ],
+   [
+    25,
+    5
+   ],
+   [
+    42,
+    6
+   ],
+   [
+    58,
+    7
+   ],
+   [
+    74,
+    8
+   ],
+   [
+    87,
+    9
+   ],
+   [
+    96,
+    10
+   ]
+  ],
+  "parts": [
+   {
+    "id": "I1",
+    "label": "Subiectul I · 1 · 3 puncte (termen)",
+    "take": 1,
+    "passage": true,
+    "passageItems": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "I2",
+    "label": "Subiectul I · 2 · 2 puncte",
+    "take": 1,
+    "passage": true,
+    "passageItems": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "I3",
+    "label": "Subiectul I · 3 · 5 puncte (dedu)",
+    "take": 1,
+    "passage": true,
+    "passageItems": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "I4",
+    "label": "Subiectul I · 4 · 7 puncte (compară)",
+    "take": 1,
+    "passage": true,
+    "passageItems": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "I5",
+    "label": "Subiectul I · 5 · 7 puncte (opinie)",
+    "take": 1,
+    "passage": true,
+    "passageItems": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "II1",
+    "label": "Subiectul al II-lea · 1 · 2 puncte",
+    "take": 1,
+    "passage": true,
+    "passageItems": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "II2",
+    "label": "Subiectul al II-lea · 2 · 2 puncte",
+    "take": 1,
+    "passage": true,
+    "passageItems": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "II3",
+    "label": "Subiectul al II-lea · 3 · 5 puncte",
+    "take": 1,
+    "passage": true,
+    "passageItems": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "II4",
+    "label": "Subiectul al II-lea · 4 · 5 puncte",
+    "take": 1,
+    "passage": true,
+    "passageItems": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "II5",
+    "label": "Subiectul al II-lea · 5 · 6 puncte (apreciază)",
+    "take": 1,
+    "passage": true,
+    "passageItems": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "III1",
+    "label": "Subiectul al III-lea · 1 · 7 puncte (hartă)",
+    "take": 1,
+    "passage": true,
+    "passageItems": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "III2",
+    "label": "Subiectul al III-lea · 2 · 7 puncte (hartă)",
+    "take": 1,
+    "passage": true,
+    "passageItems": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "III3",
+    "label": "Subiectul al III-lea · 3 · 7 puncte (consecințe)",
+    "take": 1,
+    "passage": true,
+    "passageItems": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "IV",
+    "label": "Subiectul al IV-lea · 35 de puncte (eseu)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   }
+  ]
+ },
+ "passages": {
+  "d1": {
+   "title": "Dosarul 1 — Lupta antiotomană · Imperiul Roman · Unificarea Italiei (surse originale de sinteză)",
+   "text": "SUBIECTUL I\nSursa A. Ștefan cel Mare (1457–1504) a refăcut cetățile Moldovei și a organizat „oastea cea mare”, la care participau și țăranii liberi. La 10 ianuarie 1475, la Vaslui, oastea moldovenească a învins armata otomană condusă de Soliman Pașa. Domnul a ridicat numeroase mănăstiri, între care Putna, și a cerut sprijinul statelor creștine, numind Moldova „poarta creștinătății”.\nSursa B. Mircea cel Bătrân (1386–1418) a extins hotarele Țării Românești până la Marea Neagră. În 1395, la Rovine, a înfruntat oastea sultanului Baiazid. Pentru a păstra autonomia țării, domnul a acceptat plata unui tribut, fără ca turcii să-și instaleze stăpânirea directă.\n\nSUBIECTUL al II-lea\nSursa. După războaiele civile, Octavian a primit în anul 27 î.Hr. titlul de Augustus. Formal, instituțiile Republicii au rămas, dar puterea reală se concentra în mâinile „primului cetățean” (princeps): comanda armatei, dreptul de a propune legi și controlul provinciilor. A organizat o armată permanentă, a construit drumuri și apeducte, a sprijinit poeți ca Vergiliu și Horațiu. Perioada de liniște care a urmat a fost numită Pax Romana.\n\nSUBIECTUL al III-lea\nHarta (descrisă): Peninsula Italică între 1859 și 1870. Legenda: Regatul Sardiniei (Piemont) în 1859; teritorii anexate în 1859–1860 (Lombardia, ducatele centrale); expediția lui Garibaldi din 1860 (săgeată din Genova spre Sicilia și Neapole); Veneția anexată în 1866; Roma anexată în 1870. Mențiune: „Victor Emanuel al II-lea, rege al Italiei, 1861”."
+  },
+  "d2": {
+   "title": "Dosarul 2 — Unirea lui Mihai Viteazul · Imperiul Carolingian · Unificarea Germaniei (surse originale de sinteză)",
+   "text": "SUBIECTUL I\nSursa A. Mihai Viteazul (1593–1601) a pornit lupta împotriva Imperiului Otoman în 1594. În 1595, la Călugăreni, a oprit înaintarea armatei lui Sinan Pașa. În 1599 a intrat în Transilvania, iar în mai 1600 a preluat stăpânirea Moldovei, intitulându-se „domn al Țării Românești, al Ardealului și a toată țara Moldovei”. Unirea a durat puțin: nobilimea maghiară și Polonia i s-au opus, iar în 1601 domnul a fost ucis la Câmpia Turzii.\nSursa B. Petru Rareș (1527–1538; 1541–1546) a încercat să scape Moldova de dominația otomană, intrând în alianțe cu Habsburgii. În 1538, sultanul Soliman Magnificul a condus personal o campanie în Moldova; Petru Rareș a pierdut tronul, iar Tighina a fost transformată în raia turcească.\n\nSUBIECTUL al II-lea\nSursa. Carol cel Mare (768–814), regele francilor, a cucerit Lombardia, Saxonia și o parte din Spania. În anul 800, la Roma, papa l-a încoronat împărat. Imperiul a fost împărțit în comitate conduse de conți, controlați de inspectori regali (missi dominici). La curtea de la Aachen, Carol a adunat învățați, a deschis școli pe lângă mănăstiri și a sprijinit copierea manuscriselor — fenomen numit „Renașterea carolingiană”.\n\nSUBIECTUL al III-lea\nHarta (descrisă): Europa Centrală între 1864 și 1871. Legenda: Regatul Prusiei; ducatele Schleswig și Holstein (război cu Danemarca, 1864); Confederația Germană de Nord (după războiul cu Austria, 1866); statele germane din sud; Alsacia și Lorena anexate după războiul cu Franța (1870–1871). Mențiune: „Versailles, 18 ianuarie 1871 — proclamarea Imperiului German”."
+  },
+  "d3": {
+   "title": "Dosarul 3 — Cantemir și Brâncoveanu · Imperiul Bizantin · Unirea Principatelor (surse originale de sinteză)",
+   "text": "SUBIECTUL I\nSursa A. Dimitrie Cantemir, domn al Moldovei (1693; 1710–1711), a încheiat în 1711, la Luțk, un tratat cu țarul Petru I, prin care Moldova urma să-și recapete independența sub protecție rusă. Campania s-a încheiat cu înfrângerea de la Stănilești (1711), iar Cantemir s-a refugiat în Rusia. Savant de renume european, a scris „Descrierea Moldovei” și „Istoria creșterii și descreșterii Curții Otomane”.\nSursa B. Constantin Brâncoveanu (1688–1714) a dus o politică prudentă de echilibru între Imperiul Otoman, Habsburgi și Rusia. A sprijinit tiparul, școlile și arta — stilul „brâncovenesc” (mănăstirea Hurezi). Bănuit de trădare, a fost mazilit și executat la Istanbul în 1714, împreună cu cei patru fii ai săi.\n\nSUBIECTUL al II-lea\nSursa. Iustinian (527–565), împărat al Bizanțului, a dorit refacerea Imperiului Roman: generalii săi au recucerit nordul Africii, Italia și sudul Spaniei. A dispus adunarea legilor romane într-un singur corp — „Codul lui Iustinian” —, care a stat la baza dreptului european. A reprimat răscoala Nika (532) și a construit biserica Sfânta Sofia din Constantinopol (532–537).\n\nSUBIECTUL al III-lea\nHarta (descrisă): Moldova și Țara Românească în 1859–1862. Legenda: granițele celor două principate; capitalele Iași și București; data „5 ianuarie 1859 — Alexandru Ioan Cuza ales domn al Moldovei”; data „24 ianuarie 1859 — ales domn al Țării Românești”; mențiunea „1862 — un singur guvern și o singură adunare; capitala la București; numele de România”."
+  }
+ },
+ "chapters": [
+  {
+   "id": "medieval",
+   "title": "Țările Române în Evul Mediu (Subiectul I)",
+   "lesson": {
+    "summary": "Subiectul I cere lucrul cu două surse despre istoria românilor: explicarea unui termen, determinarea unor informații, deducerea direcțiilor politice, compararea opiniilor și o opinie argumentată.",
+    "keyPoints": [
+     "Termeni: tribut, suzeranitate, raia, mazilire, autonomie.",
+     "Ștefan cel Mare (1457–1504): Vaslui 1475; Mircea cel Bătrân: Rovine 1395.",
+     "Mihai Viteazul: unirea din 1600; Petru Rareș: 1538, Tighina raia.",
+     "Cantemir: Luțk și Stănilești (1711); Brâncoveanu: executat în 1714."
+    ],
+    "formulas": [],
+    "example": "Comparație = concluzie (identice/diferite) + criteriu + argumente din ambele surse."
+   }
+  },
+  {
+   "id": "universal",
+   "title": "Istorie universală pe surse (Subiectul al II-lea)",
+   "lesson": {
+    "summary": "Subiectul al II-lea pornește de la o sursă despre o personalitate de istorie universală: identifici, selectezi, determini forma de guvernare, demonstrezi și apreciezi rolul personalității.",
+    "keyPoints": [
+     "Augustus: principatul (27 î.Hr.), Pax Romana.",
+     "Carol cel Mare: împărat (800), Renașterea carolingiană.",
+     "Iustinian: Codul, Sfânta Sofia, recucerirea Occidentului.",
+     "„Apreciază” = judecată de valoare + argument cu exemplu."
+    ],
+    "formulas": [],
+    "example": "Determinarea formei de guvernământ se sprijină pe un citat din sursă."
+   }
+  },
+  {
+   "id": "modern",
+   "title": "Procese istorice pe hartă (Subiectul al III-lea)",
+   "lesson": {
+    "summary": "Subiectul al III-lea cere identificarea procesului reprezentat pe hartă, demonstrarea rezultatului (formarea unui stat) și consecințele politice și social-economice, folosind harta și cunoștințele anterioare.",
+    "keyPoints": [
+     "Unificarea Italiei: 1859–1870 (Cavour, Garibaldi).",
+     "Unificarea Germaniei: 1864–1871 (Bismarck, Versailles).",
+     "Unirea Principatelor: 1859–1862 (Cuza).",
+     "Folosește atât legenda hărții, cât și informații care nu sunt pe hartă."
+    ],
+    "formulas": [],
+    "example": "Utilizează: 1p hartă + 2p cunoștințe anterioare."
+   }
+  },
+  {
+   "id": "contemporary",
+   "title": "Eseul istoric (Subiectul al IV-lea)",
+   "lesson": {
+    "summary": "Eseul (35 de puncte) cere trei argumente, relații cauză–efect, integrarea critică a surselor, repere de timp și spațiu, o personalitate și structura introducere–cuprins–concluzie.",
+    "keyPoints": [
+     "Teza din introducere trebuie să răspundă la întrebarea temei.",
+     "Trei argumente: raționament + exemplu.",
+     "Două relații cauză–efect, două date, două spații, o personalitate.",
+     "Sursele se integrează în text, nu se copiază."
+    ],
+    "formulas": [],
+    "example": "Barem orientativ: argumente 10p, cauză–efect 6p, surse 4p, timp/spațiu 4p, personalitate 2p, structură 7p, corectitudine 2p."
+   }
+  },
+  {
+   "id": "revision",
+   "title": "Teste complete",
+   "lesson": {
+    "summary": "Testul are patru subiecte: I (24p), II (20p), III (21p), IV (35p) — 100 de puncte, 180 de minute.",
+    "keyPoints": [
+     "Citește întâi toate sursele dosarului.",
+     "Lasă cel puțin 45 de minute pentru eseu.",
+     "La fiecare „argumentează”, dă un exemplu concret."
+    ],
+    "formulas": [],
+    "example": "Notă estimată după un barem de convertire orientativ (100 de puncte)."
+   }
+  }
+ ],
+ "items": [
+  {
+   "part": "I1",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "md-bac-h-I1-d1",
+   "type": "open",
+   "chapter": "medieval",
+   "prompt": "Explică, în baza surselor, termenul „tribut”.",
+   "barem": [
+    {
+     "text": "Explicație parțială a termenului",
+     "points": 1
+    },
+    {
+     "text": "Explicație deplină a termenului",
+     "points": 1
+    },
+    {
+     "text": "Explicația are suport din surse",
+     "points": 1
+    }
+   ],
+   "explanation": "Tributul era suma plătită anual Imperiului Otoman pentru recunoașterea autonomiei; sursa B: Mircea a acceptat plata tributului „fără ca turcii să-și instaleze stăpânirea directă”.",
+   "passage": "d1"
+  },
+  {
+   "part": "I2",
+   "difficulty": 1,
+   "time": 180,
+   "points": 5,
+   "id": "md-bac-h-I2-d1",
+   "type": "open",
+   "chapter": "medieval",
+   "prompt": "Determină, în baza sursei A, două măsuri prin care Ștefan cel Mare a întărit capacitatea de apărare a Moldovei.",
+   "barem": [
+    {
+     "text": "Primul element identificat corect, cu suport din sursă",
+     "points": 1
+    },
+    {
+     "text": "Al doilea element identificat corect",
+     "points": 1
+    }
+   ],
+   "explanation": "Refacerea cetăților; organizarea „oastei celei mari”, cu participarea țăranilor liberi (și cererea de sprijin de la statele creștine).",
+   "passage": "d1"
+  },
+  {
+   "part": "I3",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "md-bac-h-I3-d1",
+   "type": "open",
+   "chapter": "medieval",
+   "prompt": "Dedu, în baza sursei A și a cunoștințelor obținute anterior, direcțiile politicii interne promovate de Ștefan cel Mare.",
+   "barem": [
+    {
+     "text": "Deducție parțială",
+     "points": 1
+    },
+    {
+     "text": "Deducție deplină",
+     "points": 1
+    },
+    {
+     "text": "Utilizează informații din sursă",
+     "points": 1
+    },
+    {
+     "text": "Utilizează cunoștințe obținute anterior",
+     "points": 2
+    }
+   ],
+   "explanation": "Militar (cetăți, oastea cea mare), religios-cultural (Putna și alte mănăstiri), administrativ (întărirea puterii domnești). Cunoștințe: lupta cu boierii, sprijinirea scrisului și a artei.",
+   "passage": "d1"
+  },
+  {
+   "part": "I4",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-h-I4-d1",
+   "type": "open",
+   "chapter": "medieval",
+   "prompt": "Compară politica externă a lui Ștefan cel Mare și a lui Mircea cel Bătrân față de Imperiul Otoman. Argumentează răspunsul cu trimitere la surse.",
+   "barem": [
+    {
+     "text": "Concluzia comparației (opinii identice / diferite)",
+     "points": 1
+    },
+    {
+     "text": "Criteriul de comparație",
+     "points": 1
+    },
+    {
+     "text": "Comparație corectă și deplină",
+     "points": 1
+    },
+    {
+     "text": "Argumentare parțială",
+     "points": 1
+    },
+    {
+     "text": "Argumentare deplină, integrând informația din surse",
+     "points": 1
+    },
+    {
+     "text": "Valorifică sursa A",
+     "points": 1
+    },
+    {
+     "text": "Valorifică sursa B",
+     "points": 1
+    }
+   ],
+   "explanation": "Asemănare: ambii au luptat împotriva otomanilor (Vaslui 1475; Rovine 1395). Deosebire: Mircea a acceptat tributul pentru a păstra autonomia; Ștefan a căutat alianțe creștine. Criteriu: atitudinea față de Imperiul Otoman.",
+   "passage": "d1"
+  },
+  {
+   "part": "I5",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-h-I5-d1",
+   "type": "open",
+   "chapter": "medieval",
+   "prompt": "Exprimă-ți argumentat opinia referitoare la importanța luptei antiotomane pentru păstrarea statalității Țărilor Române.",
+   "barem": [
+    {
+     "text": "Opinie formulată",
+     "points": 1
+    },
+    {
+     "text": "Opinie clar exprimată, relevantă, corectă științific",
+     "points": 1
+    },
+    {
+     "text": "Raționament formulat",
+     "points": 1
+    },
+    {
+     "text": "Raționament logic și coerent",
+     "points": 1
+    },
+    {
+     "text": "Argument susținut cu un exemplu",
+     "points": 1
+    },
+    {
+     "text": "Utilizează termeni și concepte istorice",
+     "points": 1
+    },
+    {
+     "text": "Concordanța argumentului cu opinia",
+     "points": 1
+    }
+   ],
+   "explanation": "Opinie posibilă: lupta a permis păstrarea autonomiei (țările nu au devenit pașalâcuri). Exemple: Rovine 1395, Vaslui 1475; termeni: autonomie, suzeranitate, tribut.",
+   "passage": "d1"
+  },
+  {
+   "part": "II1",
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "id": "md-bac-h-II1-d1",
+   "type": "open",
+   "chapter": "universal",
+   "prompt": "Identifică în sursă două atribuții deținute de Augustus.",
+   "barem": [
+    {
+     "text": "Primul element selectat corect",
+     "points": 1
+    },
+    {
+     "text": "Al doilea element selectat corect",
+     "points": 1
+    }
+   ],
+   "explanation": "Comanda armatei; dreptul de a propune legi; controlul provinciilor (oricare două).",
+   "passage": "d1"
+  },
+  {
+   "part": "II2",
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "id": "md-bac-h-II2-d1",
+   "type": "open",
+   "chapter": "universal",
+   "prompt": "Selectează din sursă aportul lui Augustus în domeniul militar și în cel cultural.",
+   "barem": [
+    {
+     "text": "Primul aport selectat corect",
+     "points": 1
+    },
+    {
+     "text": "Al doilea aport selectat corect",
+     "points": 1
+    }
+   ],
+   "explanation": "Militar: armata permanentă; cultural: sprijinirea poeților Vergiliu și Horațiu.",
+   "passage": "d1"
+  },
+  {
+   "part": "II3",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "md-bac-h-II3-d1",
+   "type": "open",
+   "chapter": "universal",
+   "prompt": "Determină forma de guvernământ instaurată de Augustus. Argumentează răspunsul cu trimitere la sursă.",
+   "barem": [
+    {
+     "text": "Determinare parțială",
+     "points": 1
+    },
+    {
+     "text": "Determinare corectă și deplină",
+     "points": 1
+    },
+    {
+     "text": "Argumentare: raționament formulat",
+     "points": 1
+    },
+    {
+     "text": "Argumentare logică și coerentă",
+     "points": 1
+    },
+    {
+     "text": "Utilizează informații din sursă",
+     "points": 1
+    }
+   ],
+   "explanation": "Principatul — monarhie mascată sub forma instituțiilor republicane: „Formal, instituțiile Republicii au rămas, dar puterea reală se concentra în mâinile primului cetățean”.",
+   "passage": "d1"
+  },
+  {
+   "part": "II4",
+   "difficulty": 2,
+   "time": 480,
+   "points": 5,
+   "id": "md-bac-h-II4-d1",
+   "type": "open",
+   "chapter": "universal",
+   "prompt": "Demonstrează că domnia lui Augustus a adus o perioadă de stabilitate Imperiului Roman. Argumentează cu trimitere la un fapt istoric.",
+   "barem": [
+    {
+     "text": "Concluzie formulată",
+     "points": 1
+    },
+    {
+     "text": "Concluzie clară, care reflectă esența temei",
+     "points": 1
+    },
+    {
+     "text": "Raționament formulat",
+     "points": 1
+    },
+    {
+     "text": "Raționament logic și coerent",
+     "points": 1
+    },
+    {
+     "text": "Argument bazat pe un fapt istoric",
+     "points": 1
+    }
+   ],
+   "explanation": "Pax Romana; încheierea războaielor civile; drumuri, apeducte, administrație provincială eficientă.",
+   "passage": "d1"
+  },
+  {
+   "part": "II5",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-h-II5-d1",
+   "type": "open",
+   "chapter": "universal",
+   "prompt": "Apreciază rolul lui Augustus în istorie. Argumentează răspunsul.",
+   "barem": [
+    {
+     "text": "Apreciere formulată",
+     "points": 1
+    },
+    {
+     "text": "Apreciere clară, relevantă",
+     "points": 1
+    },
+    {
+     "text": "Raționament formulat",
+     "points": 1
+    },
+    {
+     "text": "Raționament logic și coerent",
+     "points": 1
+    },
+    {
+     "text": "Argument cu exemplu, corect științific",
+     "points": 1
+    },
+    {
+     "text": "Concordanța argumentului cu aprecierea",
+     "points": 1
+    }
+   ],
+   "explanation": "Fondatorul Imperiului Roman; a pus capăt războaielor civile, a organizat armata și provinciile, a inaugurat Pax Romana.",
+   "passage": "d1"
+  },
+  {
+   "part": "III1",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-h-III1-d1",
+   "type": "open",
+   "chapter": "modern",
+   "prompt": "Identifică un proces istoric pentru care harta servește ca sursă de informare. Argumentează răspunsul cu trimitere la hartă și la cunoștințele obținute anterior.",
+   "barem": [
+    {
+     "text": "Procesul identificat (corelare parțială cu harta)",
+     "points": 1
+    },
+    {
+     "text": "Procesul numit este în deplină concordanță cu harta",
+     "points": 1
+    },
+    {
+     "text": "Argumentare parțială",
+     "points": 1
+    },
+    {
+     "text": "Argumentare logică și coerentă",
+     "points": 1
+    },
+    {
+     "text": "Utilizează informația hărții",
+     "points": 1
+    },
+    {
+     "text": "Utilizează cunoștințe obținute anterior",
+     "points": 2
+    }
+   ],
+   "explanation": "Procesul: unificarea Italiei (1859–1870). Harta: anexările din 1859–1860, expediția lui Garibaldi, Veneția 1866, Roma 1870. Cunoștințe: rolul lui Cavour, Risorgimento.",
+   "passage": "d1"
+  },
+  {
+   "part": "III2",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-h-III2-d1",
+   "type": "open",
+   "chapter": "modern",
+   "prompt": "Demonstrează că procesul reprezentat pe hartă a dus la formarea unui stat. Argumentează cu trimitere la hartă și la cunoștințele obținute anterior.",
+   "barem": [
+    {
+     "text": "Mesaj formulat (corespunde parțial sarcinii)",
+     "points": 1
+    },
+    {
+     "text": "Mesaj clar, în concordanță cu sarcina",
+     "points": 1
+    },
+    {
+     "text": "Argumentare parțială",
+     "points": 1
+    },
+    {
+     "text": "Argumentare logică și coerentă",
+     "points": 1
+    },
+    {
+     "text": "Utilizează informația hărții",
+     "points": 1
+    },
+    {
+     "text": "Utilizează cunoștințe obținute anterior",
+     "points": 2
+    }
+   ],
+   "explanation": "Regatul Italiei proclamat în 1861 (Victor Emanuel al II-lea); încheiat prin anexarea Romei (1870), devenită capitală.",
+   "passage": "d1"
+  },
+  {
+   "part": "III3",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-h-III3-d1",
+   "type": "open",
+   "chapter": "modern",
+   "prompt": "Formulează, în baza hărții și a cunoștințelor obținute anterior, două consecințe politice și social-economice ale procesului reprezentat pe hartă.",
+   "barem": [
+    {
+     "text": "Prima consecință formulată",
+     "points": 1
+    },
+    {
+     "text": "Prima consecință clar formulată, reflectă esența temei",
+     "points": 1
+    },
+    {
+     "text": "A doua consecință formulată",
+     "points": 1
+    },
+    {
+     "text": "A doua consecință clar formulată",
+     "points": 1
+    },
+    {
+     "text": "Utilizează informația hărții",
+     "points": 1
+    },
+    {
+     "text": "Utilizează cunoștințe obținute anterior",
+     "points": 2
+    }
+   ],
+   "explanation": "Politice: un stat național unitar, monarhie constituțională, noua mare putere europeană; social-economice: piață internă unică, dezvoltarea industriei în nord, decalaj nord–sud, emigrare.",
+   "passage": "d1"
+  },
+  {
+   "part": "I1",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "md-bac-h-I1-d2",
+   "type": "open",
+   "chapter": "medieval",
+   "prompt": "Explică, în baza surselor, termenul „raia”.",
+   "barem": [
+    {
+     "text": "Explicație parțială a termenului",
+     "points": 1
+    },
+    {
+     "text": "Explicație deplină a termenului",
+     "points": 1
+    },
+    {
+     "text": "Explicația are suport din surse",
+     "points": 1
+    }
+   ],
+   "explanation": "Raiaua era un teritoriu aflat sub administrare otomană directă; sursa B: Tighina a fost transformată în raia turcească după campania din 1538.",
+   "passage": "d2"
+  },
+  {
+   "part": "I2",
+   "difficulty": 1,
+   "time": 180,
+   "points": 5,
+   "id": "md-bac-h-I2-d2",
+   "type": "open",
+   "chapter": "medieval",
+   "prompt": "Determină, în baza sursei A, două provincii unite sub stăpânirea lui Mihai Viteazul.",
+   "barem": [
+    {
+     "text": "Primul element identificat corect, cu suport din sursă",
+     "points": 1
+    },
+    {
+     "text": "Al doilea element identificat corect",
+     "points": 1
+    }
+   ],
+   "explanation": "Țara Românească, Transilvania (Ardealul) și Moldova — oricare două, cu suport din titlul domnului.",
+   "passage": "d2"
+  },
+  {
+   "part": "I3",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "md-bac-h-I3-d2",
+   "type": "open",
+   "chapter": "medieval",
+   "prompt": "Dedu, în baza sursei A și a cunoștințelor obținute anterior, cauzele eșecului unirii realizate de Mihai Viteazul.",
+   "barem": [
+    {
+     "text": "Deducție parțială",
+     "points": 1
+    },
+    {
+     "text": "Deducție deplină",
+     "points": 1
+    },
+    {
+     "text": "Utilizează informații din sursă",
+     "points": 1
+    },
+    {
+     "text": "Utilizează cunoștințe obținute anterior",
+     "points": 2
+    }
+   ],
+   "explanation": "Opoziția nobilimii maghiare și a Poloniei; interesele Habsburgilor; durata scurtă; cunoștințe: Mirăslău (1600), uciderea la Câmpia Turzii (1601).",
+   "passage": "d2"
+  },
+  {
+   "part": "I4",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-h-I4-d2",
+   "type": "open",
+   "chapter": "medieval",
+   "prompt": "Compară rezultatele luptei antiotomane conduse de Mihai Viteazul și de Petru Rareș. Argumentează răspunsul cu trimitere la surse.",
+   "barem": [
+    {
+     "text": "Concluzia comparației (opinii identice / diferite)",
+     "points": 1
+    },
+    {
+     "text": "Criteriul de comparație",
+     "points": 1
+    },
+    {
+     "text": "Comparație corectă și deplină",
+     "points": 1
+    },
+    {
+     "text": "Argumentare parțială",
+     "points": 1
+    },
+    {
+     "text": "Argumentare deplină, integrând informația din surse",
+     "points": 1
+    },
+    {
+     "text": "Valorifică sursa A",
+     "points": 1
+    },
+    {
+     "text": "Valorifică sursa B",
+     "points": 1
+    }
+   ],
+   "explanation": "Ambii au luptat contra otomanilor; Mihai a obținut victorii (Călugăreni) și unirea din 1600; Rareș a pierdut tronul și Tighina în 1538. Criteriu: rezultatul luptei.",
+   "passage": "d2"
+  },
+  {
+   "part": "I5",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-h-I5-d2",
+   "type": "open",
+   "chapter": "medieval",
+   "prompt": "Exprimă-ți argumentat opinia referitoare la semnificația unirii din 1600 pentru istoria românilor.",
+   "barem": [
+    {
+     "text": "Opinie formulată",
+     "points": 1
+    },
+    {
+     "text": "Opinie clar exprimată, relevantă, corectă științific",
+     "points": 1
+    },
+    {
+     "text": "Raționament formulat",
+     "points": 1
+    },
+    {
+     "text": "Raționament logic și coerent",
+     "points": 1
+    },
+    {
+     "text": "Argument susținut cu un exemplu",
+     "points": 1
+    },
+    {
+     "text": "Utilizează termeni și concepte istorice",
+     "points": 1
+    },
+    {
+     "text": "Concordanța argumentului cu opinia",
+     "points": 1
+    }
+   ],
+   "explanation": "Unirea din 1600 a devenit un simbol al unității, invocat în secolul al XIX-lea; exemple: titlul domnului, Alba Iulia; termeni: unire politică, conștiință națională.",
+   "passage": "d2"
+  },
+  {
+   "part": "II1",
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "id": "md-bac-h-II1-d2",
+   "type": "open",
+   "chapter": "universal",
+   "prompt": "Identifică în sursă două teritorii cucerite de Carol cel Mare.",
+   "barem": [
+    {
+     "text": "Primul element selectat corect",
+     "points": 1
+    },
+    {
+     "text": "Al doilea element selectat corect",
+     "points": 1
+    }
+   ],
+   "explanation": "Lombardia, Saxonia, o parte a Spaniei — oricare două.",
+   "passage": "d2"
+  },
+  {
+   "part": "II2",
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "id": "md-bac-h-II2-d2",
+   "type": "open",
+   "chapter": "universal",
+   "prompt": "Selectează din sursă aportul lui Carol cel Mare în domeniul administrativ și în cel cultural.",
+   "barem": [
+    {
+     "text": "Primul aport selectat corect",
+     "points": 1
+    },
+    {
+     "text": "Al doilea aport selectat corect",
+     "points": 1
+    }
+   ],
+   "explanation": "Administrativ: comitatele conduse de conți, controlați de missi dominici; cultural: școli pe lângă mănăstiri, copierea manuscriselor.",
+   "passage": "d2"
+  },
+  {
+   "part": "II3",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "md-bac-h-II3-d2",
+   "type": "open",
+   "chapter": "universal",
+   "prompt": "Determină tipul de stat condus de Carol cel Mare după anul 800. Argumentează răspunsul cu trimitere la sursă.",
+   "barem": [
+    {
+     "text": "Determinare parțială",
+     "points": 1
+    },
+    {
+     "text": "Determinare corectă și deplină",
+     "points": 1
+    },
+    {
+     "text": "Argumentare: raționament formulat",
+     "points": 1
+    },
+    {
+     "text": "Argumentare logică și coerentă",
+     "points": 1
+    },
+    {
+     "text": "Utilizează informații din sursă",
+     "points": 1
+    }
+   ],
+   "explanation": "Imperiu (Imperiul Carolingian): încoronarea ca împărat la Roma, în anul 800, de către papă.",
+   "passage": "d2"
+  },
+  {
+   "part": "II4",
+   "difficulty": 2,
+   "time": 480,
+   "points": 5,
+   "id": "md-bac-h-II4-d2",
+   "type": "open",
+   "chapter": "universal",
+   "prompt": "Demonstrează că domnia lui Carol cel Mare a însemnat o renaștere culturală. Argumentează cu trimitere la un fapt istoric.",
+   "barem": [
+    {
+     "text": "Concluzie formulată",
+     "points": 1
+    },
+    {
+     "text": "Concluzie clară, care reflectă esența temei",
+     "points": 1
+    },
+    {
+     "text": "Raționament formulat",
+     "points": 1
+    },
+    {
+     "text": "Raționament logic și coerent",
+     "points": 1
+    },
+    {
+     "text": "Argument bazat pe un fapt istoric",
+     "points": 1
+    }
+   ],
+   "explanation": "Renașterea carolingiană: curtea de la Aachen, școli, copierea manuscriselor, scrierea minusculă carolingiană.",
+   "passage": "d2"
+  },
+  {
+   "part": "II5",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-h-II5-d2",
+   "type": "open",
+   "chapter": "universal",
+   "prompt": "Apreciază rolul lui Carol cel Mare în istorie. Argumentează răspunsul.",
+   "barem": [
+    {
+     "text": "Apreciere formulată",
+     "points": 1
+    },
+    {
+     "text": "Apreciere clară, relevantă",
+     "points": 1
+    },
+    {
+     "text": "Raționament formulat",
+     "points": 1
+    },
+    {
+     "text": "Raționament logic și coerent",
+     "points": 1
+    },
+    {
+     "text": "Argument cu exemplu, corect științific",
+     "points": 1
+    },
+    {
+     "text": "Concordanța argumentului cu aprecierea",
+     "points": 1
+    }
+   ],
+   "explanation": "A refăcut unitatea politică a Occidentului, a reînnoit titlul imperial și a stimulat cultura; considerat „părintele Europei”.",
+   "passage": "d2"
+  },
+  {
+   "part": "III1",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-h-III1-d2",
+   "type": "open",
+   "chapter": "modern",
+   "prompt": "Identifică un proces istoric pentru care harta servește ca sursă de informare. Argumentează răspunsul cu trimitere la hartă și la cunoștințele obținute anterior.",
+   "barem": [
+    {
+     "text": "Procesul identificat (corelare parțială cu harta)",
+     "points": 1
+    },
+    {
+     "text": "Procesul numit este în deplină concordanță cu harta",
+     "points": 1
+    },
+    {
+     "text": "Argumentare parțială",
+     "points": 1
+    },
+    {
+     "text": "Argumentare logică și coerentă",
+     "points": 1
+    },
+    {
+     "text": "Utilizează informația hărții",
+     "points": 1
+    },
+    {
+     "text": "Utilizează cunoștințe obținute anterior",
+     "points": 2
+    }
+   ],
+   "explanation": "Procesul: unificarea Germaniei (1864–1871). Harta: războaiele din 1864, 1866, 1870–1871. Cunoștințe: Bismarck și politica „prin fier și sânge”.",
+   "passage": "d2"
+  },
+  {
+   "part": "III2",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-h-III2-d2",
+   "type": "open",
+   "chapter": "modern",
+   "prompt": "Demonstrează că procesul reprezentat pe hartă a dus la formarea unui stat. Argumentează cu trimitere la hartă și la cunoștințele obținute anterior.",
+   "barem": [
+    {
+     "text": "Mesaj formulat (corespunde parțial sarcinii)",
+     "points": 1
+    },
+    {
+     "text": "Mesaj clar, în concordanță cu sarcina",
+     "points": 1
+    },
+    {
+     "text": "Argumentare parțială",
+     "points": 1
+    },
+    {
+     "text": "Argumentare logică și coerentă",
+     "points": 1
+    },
+    {
+     "text": "Utilizează informația hărții",
+     "points": 1
+    },
+    {
+     "text": "Utilizează cunoștințe obținute anterior",
+     "points": 2
+    }
+   ],
+   "explanation": "Imperiul German proclamat la Versailles, la 18 ianuarie 1871; Wilhelm I împărat, Bismarck cancelar.",
+   "passage": "d2"
+  },
+  {
+   "part": "III3",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-h-III3-d2",
+   "type": "open",
+   "chapter": "modern",
+   "prompt": "Formulează, în baza hărții și a cunoștințelor obținute anterior, două consecințe politice și social-economice ale procesului reprezentat pe hartă.",
+   "barem": [
+    {
+     "text": "Prima consecință formulată",
+     "points": 1
+    },
+    {
+     "text": "Prima consecință clar formulată, reflectă esența temei",
+     "points": 1
+    },
+    {
+     "text": "A doua consecință formulată",
+     "points": 1
+    },
+    {
+     "text": "A doua consecință clar formulată",
+     "points": 1
+    },
+    {
+     "text": "Utilizează informația hărții",
+     "points": 1
+    },
+    {
+     "text": "Utilizează cunoștințe obținute anterior",
+     "points": 2
+    }
+   ],
+   "explanation": "Politice: apariția unei mari puteri în centrul Europei, rivalitatea franco-germană (Alsacia și Lorena); economice: dezvoltare industrială rapidă, piață unificată, căi ferate.",
+   "passage": "d2"
+  },
+  {
+   "part": "I1",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "md-bac-h-I1-d3",
+   "type": "open",
+   "chapter": "medieval",
+   "prompt": "Explică, în baza surselor, termenul „mazilire”.",
+   "barem": [
+    {
+     "text": "Explicație parțială a termenului",
+     "points": 1
+    },
+    {
+     "text": "Explicație deplină a termenului",
+     "points": 1
+    },
+    {
+     "text": "Explicația are suport din surse",
+     "points": 1
+    }
+   ],
+   "explanation": "Mazilirea era îndepărtarea unui domn din scaun de către Poarta Otomană; sursa B: Brâncoveanu „a fost mazilit și executat la Istanbul în 1714”.",
+   "passage": "d3"
+  },
+  {
+   "part": "I2",
+   "difficulty": 1,
+   "time": 180,
+   "points": 5,
+   "id": "md-bac-h-I2-d3",
+   "type": "open",
+   "chapter": "medieval",
+   "prompt": "Determină, în baza sursei A, două lucrări scrise de Dimitrie Cantemir.",
+   "barem": [
+    {
+     "text": "Primul element identificat corect, cu suport din sursă",
+     "points": 1
+    },
+    {
+     "text": "Al doilea element identificat corect",
+     "points": 1
+    }
+   ],
+   "explanation": "„Descrierea Moldovei”; „Istoria creșterii și descreșterii Curții Otomane”.",
+   "passage": "d3"
+  },
+  {
+   "part": "I3",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "md-bac-h-I3-d3",
+   "type": "open",
+   "chapter": "medieval",
+   "prompt": "Dedu, în baza sursei B și a cunoștințelor obținute anterior, direcțiile politicii lui Constantin Brâncoveanu.",
+   "barem": [
+    {
+     "text": "Deducție parțială",
+     "points": 1
+    },
+    {
+     "text": "Deducție deplină",
+     "points": 1
+    },
+    {
+     "text": "Utilizează informații din sursă",
+     "points": 1
+    },
+    {
+     "text": "Utilizează cunoștințe obținute anterior",
+     "points": 2
+    }
+   ],
+   "explanation": "Externă: echilibru între marile puteri; culturală: tipar, școli, stilul brâncovenesc (Hurezi); cunoștințe: Academia Domnească, tipăriturile lui Antim Ivireanul.",
+   "passage": "d3"
+  },
+  {
+   "part": "I4",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-h-I4-d3",
+   "type": "open",
+   "chapter": "medieval",
+   "prompt": "Compară politica externă a lui Dimitrie Cantemir și a lui Constantin Brâncoveanu. Argumentează răspunsul cu trimitere la surse.",
+   "barem": [
+    {
+     "text": "Concluzia comparației (opinii identice / diferite)",
+     "points": 1
+    },
+    {
+     "text": "Criteriul de comparație",
+     "points": 1
+    },
+    {
+     "text": "Comparație corectă și deplină",
+     "points": 1
+    },
+    {
+     "text": "Argumentare parțială",
+     "points": 1
+    },
+    {
+     "text": "Argumentare deplină, integrând informația din surse",
+     "points": 1
+    },
+    {
+     "text": "Valorifică sursa A",
+     "points": 1
+    },
+    {
+     "text": "Valorifică sursa B",
+     "points": 1
+    }
+   ],
+   "explanation": "Cantemir: alianță deschisă cu Rusia (Luțk 1711); Brâncoveanu: politică prudentă de echilibru. Asemănare: dorința de a slăbi dependența de otomani; ambii au pierdut tronul.",
+   "passage": "d3"
+  },
+  {
+   "part": "I5",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-h-I5-d3",
+   "type": "open",
+   "chapter": "medieval",
+   "prompt": "Exprimă-ți argumentat opinia referitoare la consecințele eșecului campaniei din 1711 pentru Țările Române.",
+   "barem": [
+    {
+     "text": "Opinie formulată",
+     "points": 1
+    },
+    {
+     "text": "Opinie clar exprimată, relevantă, corectă științific",
+     "points": 1
+    },
+    {
+     "text": "Raționament formulat",
+     "points": 1
+    },
+    {
+     "text": "Raționament logic și coerent",
+     "points": 1
+    },
+    {
+     "text": "Argument susținut cu un exemplu",
+     "points": 1
+    },
+    {
+     "text": "Utilizează termeni și concepte istorice",
+     "points": 1
+    },
+    {
+     "text": "Concordanța argumentului cu opinia",
+     "points": 1
+    }
+   ],
+   "explanation": "Instaurarea regimului fanariot în Moldova (1711) și Țara Românească (1716); exemple: Stănilești, domnii numiți de Poartă; termeni: regim fanariot, autonomie.",
+   "passage": "d3"
+  },
+  {
+   "part": "II1",
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "id": "md-bac-h-II1-d3",
+   "type": "open",
+   "chapter": "universal",
+   "prompt": "Identifică în sursă două teritorii recucerite în timpul lui Iustinian.",
+   "barem": [
+    {
+     "text": "Primul element selectat corect",
+     "points": 1
+    },
+    {
+     "text": "Al doilea element selectat corect",
+     "points": 1
+    }
+   ],
+   "explanation": "Nordul Africii, Italia, sudul Spaniei — oricare două.",
+   "passage": "d3"
+  },
+  {
+   "part": "II2",
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "id": "md-bac-h-II2-d3",
+   "type": "open",
+   "chapter": "universal",
+   "prompt": "Selectează din sursă aportul lui Iustinian în domeniul juridic și în cel arhitectural.",
+   "barem": [
+    {
+     "text": "Primul aport selectat corect",
+     "points": 1
+    },
+    {
+     "text": "Al doilea aport selectat corect",
+     "points": 1
+    }
+   ],
+   "explanation": "Juridic: Codul lui Iustinian; arhitectural: biserica Sfânta Sofia din Constantinopol.",
+   "passage": "d3"
+  },
+  {
+   "part": "II3",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "md-bac-h-II3-d3",
+   "type": "open",
+   "chapter": "universal",
+   "prompt": "Determină obiectivul principal al politicii externe a lui Iustinian. Argumentează răspunsul cu trimitere la sursă.",
+   "barem": [
+    {
+     "text": "Determinare parțială",
+     "points": 1
+    },
+    {
+     "text": "Determinare corectă și deplină",
+     "points": 1
+    },
+    {
+     "text": "Argumentare: raționament formulat",
+     "points": 1
+    },
+    {
+     "text": "Argumentare logică și coerentă",
+     "points": 1
+    },
+    {
+     "text": "Utilizează informații din sursă",
+     "points": 1
+    }
+   ],
+   "explanation": "Refacerea Imperiului Roman (renovatio imperii): recucerirea Africii, Italiei și sudului Spaniei.",
+   "passage": "d3"
+  },
+  {
+   "part": "II4",
+   "difficulty": 2,
+   "time": 480,
+   "points": 5,
+   "id": "md-bac-h-II4-d3",
+   "type": "open",
+   "chapter": "universal",
+   "prompt": "Demonstrează că opera juridică a lui Iustinian a influențat civilizația europeană. Argumentează cu trimitere la un fapt istoric.",
+   "barem": [
+    {
+     "text": "Concluzie formulată",
+     "points": 1
+    },
+    {
+     "text": "Concluzie clară, care reflectă esența temei",
+     "points": 1
+    },
+    {
+     "text": "Raționament formulat",
+     "points": 1
+    },
+    {
+     "text": "Raționament logic și coerent",
+     "points": 1
+    },
+    {
+     "text": "Argument bazat pe un fapt istoric",
+     "points": 1
+    }
+   ],
+   "explanation": "Codul lui Iustinian a stat la baza dreptului european (dreptul roman receptat în Evul Mediu și în codurile moderne).",
+   "passage": "d3"
+  },
+  {
+   "part": "II5",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-h-II5-d3",
+   "type": "open",
+   "chapter": "universal",
+   "prompt": "Apreciază rolul lui Iustinian în istorie. Argumentează răspunsul.",
+   "barem": [
+    {
+     "text": "Apreciere formulată",
+     "points": 1
+    },
+    {
+     "text": "Apreciere clară, relevantă",
+     "points": 1
+    },
+    {
+     "text": "Raționament formulat",
+     "points": 1
+    },
+    {
+     "text": "Raționament logic și coerent",
+     "points": 1
+    },
+    {
+     "text": "Argument cu exemplu, corect științific",
+     "points": 1
+    },
+    {
+     "text": "Concordanța argumentului cu aprecierea",
+     "points": 1
+    }
+   ],
+   "explanation": "Restaurator al imperiului, legiuitor (Codul), constructor (Sfânta Sofia); a consolidat Bizanțul, dar războaiele au epuizat resursele.",
+   "passage": "d3"
+  },
+  {
+   "part": "III1",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-h-III1-d3",
+   "type": "open",
+   "chapter": "modern",
+   "prompt": "Identifică un proces istoric pentru care harta servește ca sursă de informare. Argumentează răspunsul cu trimitere la hartă și la cunoștințele obținute anterior.",
+   "barem": [
+    {
+     "text": "Procesul identificat (corelare parțială cu harta)",
+     "points": 1
+    },
+    {
+     "text": "Procesul numit este în deplină concordanță cu harta",
+     "points": 1
+    },
+    {
+     "text": "Argumentare parțială",
+     "points": 1
+    },
+    {
+     "text": "Argumentare logică și coerentă",
+     "points": 1
+    },
+    {
+     "text": "Utilizează informația hărții",
+     "points": 1
+    },
+    {
+     "text": "Utilizează cunoștințe obținute anterior",
+     "points": 2
+    }
+   ],
+   "explanation": "Procesul: Unirea Principatelor Române (1859–1862). Harta: dubla alegere a lui Cuza, capitala la București, numele România. Cunoștințe: Convenția de la Paris (1858), adunările ad-hoc.",
+   "passage": "d3"
+  },
+  {
+   "part": "III2",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-h-III2-d3",
+   "type": "open",
+   "chapter": "modern",
+   "prompt": "Demonstrează că procesul reprezentat pe hartă a dus la formarea statului român modern. Argumentează cu trimitere la hartă și la cunoștințele obținute anterior.",
+   "barem": [
+    {
+     "text": "Mesaj formulat (corespunde parțial sarcinii)",
+     "points": 1
+    },
+    {
+     "text": "Mesaj clar, în concordanță cu sarcina",
+     "points": 1
+    },
+    {
+     "text": "Argumentare parțială",
+     "points": 1
+    },
+    {
+     "text": "Argumentare logică și coerentă",
+     "points": 1
+    },
+    {
+     "text": "Utilizează informația hărții",
+     "points": 1
+    },
+    {
+     "text": "Utilizează cunoștințe obținute anterior",
+     "points": 2
+    }
+   ],
+   "explanation": "Dubla alegere a lui Cuza (5 și 24 ianuarie 1859); 1862 — guvern, adunare și capitală unice, numele România.",
+   "passage": "d3"
+  },
+  {
+   "part": "III3",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-h-III3-d3",
+   "type": "open",
+   "chapter": "modern",
+   "prompt": "Formulează, în baza hărții și a cunoștințelor obținute anterior, două consecințe politice și social-economice ale procesului reprezentat pe hartă.",
+   "barem": [
+    {
+     "text": "Prima consecință formulată",
+     "points": 1
+    },
+    {
+     "text": "Prima consecință clar formulată, reflectă esența temei",
+     "points": 1
+    },
+    {
+     "text": "A doua consecință formulată",
+     "points": 1
+    },
+    {
+     "text": "A doua consecință clar formulată",
+     "points": 1
+    },
+    {
+     "text": "Utilizează informația hărții",
+     "points": 1
+    },
+    {
+     "text": "Utilizează cunoștințe obținute anterior",
+     "points": 2
+    }
+   ],
+   "explanation": "Politice: statul român modern, recunoașterea internațională, baza pentru independența din 1877–1878; social-economice: reformele lui Cuza (legea rurală, legea instrucțiunii, 1864), secularizarea averilor mănăstirești.",
+   "passage": "d3"
+  },
+  {
+   "part": "IV",
+   "difficulty": 3,
+   "time": 2700,
+   "points": 5,
+   "id": "md-bac-h-e1",
+   "type": "open",
+   "chapter": "contemporary",
+   "prompt": "Utilizează sursele și cunoștințele obținute anterior pentru a redacta, într-o pagină, un eseu la tema: „A fost Unirea Principatelor din 1859 începutul statului român modern?”\nSursa A: Convenția de la Paris (1858) stabilea două domnii și două adunări. Sursa B: În ianuarie 1859, Alexandru Ioan Cuza a fost ales domn în ambele principate. Sursa C: Reformele din 1864 (legea rurală, legea instrucțiunii) au modernizat societatea. Sursa D: În 1866, Constituția a consacrat monarhia constituțională.",
+   "barem": [
+    {
+     "text": "Primul argument (raționament și exemplu)",
+     "points": 2
+    },
+    {
+     "text": "Al doilea argument (raționament și exemplu)",
+     "points": 2
+    },
+    {
+     "text": "Al treilea argument (raționament și exemplu)",
+     "points": 2
+    },
+    {
+     "text": "Concordanța argumentelor cu opinia din introducere",
+     "points": 2
+    },
+    {
+     "text": "Relevanța tematică a argumentelor",
+     "points": 2
+    },
+    {
+     "text": "Menționează cel puțin două cauze/consecințe",
+     "points": 2
+    },
+    {
+     "text": "Formulează prima relație cauză–efect",
+     "points": 2
+    },
+    {
+     "text": "Formulează a doua relație cauză–efect",
+     "points": 2
+    },
+    {
+     "text": "Integrează critic informațiile din surse (sursele susțin reflecția proprie)",
+     "points": 4
+    },
+    {
+     "text": "Două date cronologice relevante",
+     "points": 2
+    },
+    {
+     "text": "Două spații (țări/regiuni) relevante",
+     "points": 2
+    },
+    {
+     "text": "O personalitate istorică relevantă, încadrată în text",
+     "points": 2
+    },
+    {
+     "text": "Introducere: teză clară, personalizată",
+     "points": 2
+    },
+    {
+     "text": "Cuprins organizat în alineate, în succesiune logică",
+     "points": 2
+    },
+    {
+     "text": "Concluzie clară, în concordanță cu teza",
+     "points": 3
+    },
+    {
+     "text": "Corectitudine științifică și a limbajului istoric",
+     "points": 2
+    }
+   ],
+   "explanation": "Argumente: dubla alegere, unificarea administrativă (1862), reformele lui Cuza, Constituția din 1866, independența 1877–1878. Personalități: Cuza, Mihail Kogălniceanu."
+  },
+  {
+   "part": "IV",
+   "difficulty": 3,
+   "time": 2700,
+   "points": 5,
+   "id": "md-bac-h-e2",
+   "type": "open",
+   "chapter": "contemporary",
+   "prompt": "Utilizează sursele și cunoștințele obținute anterior pentru a redacta, într-o pagină, un eseu la tema: „A reușit Marea Unire din 1918 să consolideze statul național român?”\nSursa A: În 1918, Basarabia, Bucovina și Transilvania s-au unit cu România. Sursa B: Reforma agrară din 1921 a împroprietărit țăranii. Sursa C: Constituția din 1923 a consacrat statul național unitar. Sursa D: Integrarea administrativă și culturală a provinciilor a fost un proces dificil.",
+   "barem": [
+    {
+     "text": "Primul argument (raționament și exemplu)",
+     "points": 2
+    },
+    {
+     "text": "Al doilea argument (raționament și exemplu)",
+     "points": 2
+    },
+    {
+     "text": "Al treilea argument (raționament și exemplu)",
+     "points": 2
+    },
+    {
+     "text": "Concordanța argumentelor cu opinia din introducere",
+     "points": 2
+    },
+    {
+     "text": "Relevanța tematică a argumentelor",
+     "points": 2
+    },
+    {
+     "text": "Menționează cel puțin două cauze/consecințe",
+     "points": 2
+    },
+    {
+     "text": "Formulează prima relație cauză–efect",
+     "points": 2
+    },
+    {
+     "text": "Formulează a doua relație cauză–efect",
+     "points": 2
+    },
+    {
+     "text": "Integrează critic informațiile din surse (sursele susțin reflecția proprie)",
+     "points": 4
+    },
+    {
+     "text": "Două date cronologice relevante",
+     "points": 2
+    },
+    {
+     "text": "Două spații (țări/regiuni) relevante",
+     "points": 2
+    },
+    {
+     "text": "O personalitate istorică relevantă, încadrată în text",
+     "points": 2
+    },
+    {
+     "text": "Introducere: teză clară, personalizată",
+     "points": 2
+    },
+    {
+     "text": "Cuprins organizat în alineate, în succesiune logică",
+     "points": 2
+    },
+    {
+     "text": "Concluzie clară, în concordanță cu teza",
+     "points": 3
+    },
+    {
+     "text": "Corectitudine științifică și a limbajului istoric",
+     "points": 2
+    }
+   ],
+   "explanation": "Argumente: unificarea teritorială, Constituția din 1923, reforma agrară, unificarea legislativă și școlară; dificultăți: diferențele regionale. Personalități: Ion I.C. Brătianu, Ion Inculeț, Iuliu Maniu."
+  },
+  {
+   "part": "IV",
+   "difficulty": 3,
+   "time": 2700,
+   "points": 5,
+   "id": "md-bac-h-e3",
+   "type": "open",
+   "chapter": "contemporary",
+   "prompt": "Utilizează sursele și cunoștințele obținute anterior pentru a redacta, într-o pagină, un eseu la tema: „A fost proclamarea independenței Republicii Moldova (1991) rezultatul mișcării de renaștere națională?”\nSursa A: În 1989, legile limbii au revenit la grafia latină. Sursa B: În 1990 a fost adoptată Declarația de Suveranitate. Sursa C: La 27 august 1991 a fost proclamată independența. Sursa D: Destrămarea URSS a creat contextul internațional favorabil.",
+   "barem": [
+    {
+     "text": "Primul argument (raționament și exemplu)",
+     "points": 2
+    },
+    {
+     "text": "Al doilea argument (raționament și exemplu)",
+     "points": 2
+    },
+    {
+     "text": "Al treilea argument (raționament și exemplu)",
+     "points": 2
+    },
+    {
+     "text": "Concordanța argumentelor cu opinia din introducere",
+     "points": 2
+    },
+    {
+     "text": "Relevanța tematică a argumentelor",
+     "points": 2
+    },
+    {
+     "text": "Menționează cel puțin două cauze/consecințe",
+     "points": 2
+    },
+    {
+     "text": "Formulează prima relație cauză–efect",
+     "points": 2
+    },
+    {
+     "text": "Formulează a doua relație cauză–efect",
+     "points": 2
+    },
+    {
+     "text": "Integrează critic informațiile din surse (sursele susțin reflecția proprie)",
+     "points": 4
+    },
+    {
+     "text": "Două date cronologice relevante",
+     "points": 2
+    },
+    {
+     "text": "Două spații (țări/regiuni) relevante",
+     "points": 2
+    },
+    {
+     "text": "O personalitate istorică relevantă, încadrată în text",
+     "points": 2
+    },
+    {
+     "text": "Introducere: teză clară, personalizată",
+     "points": 2
+    },
+    {
+     "text": "Cuprins organizat în alineate, în succesiune logică",
+     "points": 2
+    },
+    {
+     "text": "Concluzie clară, în concordanță cu teza",
+     "points": 3
+    },
+    {
+     "text": "Corectitudine științifică și a limbajului istoric",
+     "points": 2
+    }
+   ],
+   "explanation": "Argumente: Frontul Popular, Marea Adunare Națională, legile din 31 august 1989, suveranitatea (1990), independența (1991); contextul: puciul de la Moscova, destrămarea URSS. Personalități: Alexandru Moșanu, Mircea Snegur."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-h-t01",
+   "type": "single",
+   "chapter": "medieval",
+   "prompt": "În ce an a avut loc bătălia de la Vaslui?",
+   "choices": [
+    "1538",
+    "1475",
+    "1600",
+    "1395"
+   ],
+   "correct": 1,
+   "explanation": "La 10 ianuarie 1475, Ștefan cel Mare a învins armata otomană la Vaslui."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-h-t12",
+   "type": "single",
+   "chapter": "medieval",
+   "prompt": "Ce domn a realizat în 1600 prima unire politică a Țării Românești, Transilvaniei și Moldovei?",
+   "choices": [
+    "Petru Rareș",
+    "Vlad Țepeș",
+    "Ștefan cel Mare",
+    "Mihai Viteazul"
+   ],
+   "correct": 3,
+   "explanation": "Mihai Viteazul s-a intitulat în 1600 domn al celor trei țări."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-h-t13",
+   "type": "single",
+   "chapter": "medieval",
+   "prompt": "Unde a fost înfrânt Dimitrie Cantemir în campania din 1711?",
+   "choices": [
+    "Războieni",
+    "Rovine",
+    "Stănilești",
+    "Călugăreni"
+   ],
+   "correct": 2,
+   "explanation": "Campania ruso-moldovenească s-a încheiat cu înfrângerea de la Stănilești (1711)."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-h-t02",
+   "type": "single",
+   "chapter": "universal",
+   "prompt": "Ce eveniment a avut loc în anul 800?",
+   "choices": [
+    "încoronarea lui Carol cel Mare ca împărat",
+    "proclamarea Imperiului German",
+    "căderea Romei",
+    "răscoala Nika"
+   ],
+   "correct": 0,
+   "explanation": "Carol cel Mare a fost încoronat împărat la Roma de către papă."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-h-t03",
+   "type": "single",
+   "chapter": "universal",
+   "prompt": "Ce lucrare juridică este asociată cu Iustinian?",
+   "choices": [
+    "Magna Charta",
+    "Codul lui Hammurabi",
+    "Codul civil francez",
+    "Codul lui Iustinian"
+   ],
+   "correct": 3,
+   "explanation": "Corpus Iuris Civilis (Codul lui Iustinian) a reunit dreptul roman."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-h-t04",
+   "type": "single",
+   "chapter": "modern",
+   "prompt": "Cine a fost cancelarul care a condus unificarea Germaniei?",
+   "choices": [
+    "Napoleon al III-lea",
+    "Otto von Bismarck",
+    "Giuseppe Garibaldi",
+    "Camillo Cavour"
+   ],
+   "correct": 1,
+   "explanation": "Bismarck a unificat Germania prin trei războaie (1864, 1866, 1870–1871)."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-h-t05",
+   "type": "single",
+   "chapter": "modern",
+   "prompt": "Când a fost ales Alexandru Ioan Cuza domn al Țării Românești?",
+   "choices": [
+    "24 ianuarie 1859",
+    "1 decembrie 1918",
+    "27 martie 1918",
+    "5 ianuarie 1859"
+   ],
+   "correct": 0,
+   "explanation": "Dubla alegere: 5 ianuarie (Moldova) și 24 ianuarie 1859 (Țara Românească)."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-h-t06",
+   "type": "single",
+   "chapter": "contemporary",
+   "prompt": "În ce an a fost adoptată Constituția României considerată cea mai democratică din perioada interbelică?",
+   "choices": [
+    "1923",
+    "1991",
+    "1938",
+    "1866"
+   ],
+   "correct": 0,
+   "explanation": "Constituția din 1923 a consacrat statul național unitar și drepturile cetățenești."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-h-t07",
+   "type": "single",
+   "chapter": "contemporary",
+   "prompt": "Ce eveniment din 1877–1878 a consfințit independența României?",
+   "choices": [
+    "Războiul Crimeii",
+    "Războiul ruso-româno-turc și Congresul de la Berlin",
+    "Revoluția de la 1848",
+    "Pacea de la București din 1812"
+   ],
+   "correct": 1,
+   "explanation": "Independența proclamată la 9 mai 1877 a fost recunoscută la Berlin (1878)."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-h-t08",
+   "type": "single",
+   "chapter": "contemporary",
+   "prompt": "Ce reformă din 1864 a împroprietărit țăranii?",
+   "choices": [
+    "legea instrucțiunii publice",
+    "Constituția",
+    "secularizarea averilor mănăstirești",
+    "legea rurală"
+   ],
+   "correct": 3,
+   "explanation": "Legea rurală din 1864, promovată de Cuza și Kogălniceanu, a împroprietărit țăranii."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-h-t09",
+   "type": "single",
+   "chapter": "contemporary",
+   "prompt": "Ce eveniment a marcat sfârșitul URSS?",
+   "choices": [
+    "criza rachetelor din Cuba",
+    "destrămarea din decembrie 1991",
+    "căderea Zidului Berlinului",
+    "moartea lui Stalin"
+   ],
+   "correct": 1,
+   "explanation": "URSS și-a încetat existența în decembrie 1991."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-h-t10",
+   "type": "single",
+   "chapter": "contemporary",
+   "prompt": "Ce a proclamat Parlamentul Republicii Moldova la 27 august 1991?",
+   "choices": [
+    "independența",
+    "Constituția",
+    "aderarea la ONU",
+    "suveranitatea"
+   ],
+   "correct": 0,
+   "explanation": "Declarația de Independență a fost adoptată la 27 august 1991."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-h-t11",
+   "type": "single",
+   "chapter": "modern",
+   "prompt": "Ce a stabilit Convenția de la Paris din 1858 pentru Principatele Române?",
+   "choices": [
+    "independența față de Imperiul Otoman",
+    "două domnii și două adunări, cu unele instituții comune",
+    "anexarea la Rusia",
+    "unirea deplină sub un prinț străin"
+   ],
+   "correct": 1,
+   "explanation": "Convenția (1858) prevedea două domnii separate; românii au ales același domn în ambele."
+  }
+ ],
+ "version": "4bba4e33370ed60cd87a313121599b55716e8095d1986d797b057c5ece4fad65"
+}
