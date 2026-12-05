@@ -1,0 +1,1982 @@
+{
+ "schema": "mypocket-exam-bank/v1",
+ "country": "GB-ENG",
+ "exam": "gcse",
+ "subject": "history",
+ "language": "en",
+ "title": "GCSE History (AQA 8145 model)",
+ "status": "review-pending",
+ "source": "https://www.aqa.org.uk/subjects/history/gcse/history-8145",
+ "official": [
+  {
+   "type": "page",
+   "label": "AQA 8145 specification",
+   "url": "https://www.aqa.org.uk/subjects/history/gcse/history-8145"
+  },
+  {
+   "type": "page",
+   "label": "AQA past papers and mark schemes",
+   "url": "https://www.aqa.org.uk/find-past-papers-and-mark-schemes"
+  }
+ ],
+ "notice": "Original questions modelled on AQA GCSE History 8145 with four common options: Germany 1890–1945; Conflict and tension 1918–1939; Health and the people; Elizabethan England. Primary sources are verbatim public-domain extracts (Wilson, the Treaty of Versailles, Keynes, Jenner, Snow, Nightingale, Harrison). The Germany interpretations are original practice texts, because modern historians' work is under copyright. Check which options your school studies. Grades are orientative estimates.",
+ "simulation": {
+  "formulaSheet": false,
+  "office": 0,
+  "papers": [
+   {
+    "id": "paper1",
+    "label": "Paper 1 · Understanding the modern world · 84 marks",
+    "minutes": 120,
+    "marks": 84,
+    "total": 84,
+    "gradeScale": [
+     [
+      0,
+      "U"
+     ],
+     [
+      7,
+      1
+     ],
+     [
+      14,
+      2
+     ],
+     [
+      22,
+      3
+     ],
+     [
+      29,
+      4
+     ],
+     [
+      36,
+      5
+     ],
+     [
+      43,
+      6
+     ],
+     [
+      50,
+      7
+     ],
+     [
+      56,
+      8
+     ],
+     [
+      62,
+      9
+     ]
+    ],
+    "parts": [
+     {
+      "id": "GA",
+      "label": "Section A · Germany · Q1–Q3 interpretations · 16 marks",
+      "take": 3,
+      "passage": true,
+      "passages": [
+       "weimar",
+       "rise"
+      ],
+      "passageItems": 3
+     },
+     {
+      "id": "GK4",
+      "label": "Section A · Q4 describe · 4 marks",
+      "take": 1
+     },
+     {
+      "id": "GK5",
+      "label": "Section A · Q5 explain · 8 marks",
+      "take": 1
+     },
+     {
+      "id": "GK6",
+      "label": "Section A · Q6 which was more important · 12 marks",
+      "take": 1
+     },
+     {
+      "id": "CS",
+      "label": "Section B · Conflict and tension · Q1–Q2 sources · 16 marks",
+      "take": 2,
+      "passage": true,
+      "passages": [
+       "versailles"
+      ],
+      "passageItems": 2
+     },
+     {
+      "id": "CK3",
+      "label": "Section B · Q3 account · 8 marks",
+      "take": 1
+     },
+     {
+      "id": "CK4",
+      "label": "Section B · Q4 essay · 16 marks + 4 SPaG",
+      "take": 1
+     }
+    ]
+   },
+   {
+    "id": "paper2",
+    "label": "Paper 2 · Shaping the nation · 84 marks",
+    "minutes": 120,
+    "marks": 84,
+    "total": 84,
+    "gradeScale": [
+     [
+      0,
+      "U"
+     ],
+     [
+      7,
+      1
+     ],
+     [
+      14,
+      2
+     ],
+     [
+      22,
+      3
+     ],
+     [
+      29,
+      4
+     ],
+     [
+      36,
+      5
+     ],
+     [
+      43,
+      6
+     ],
+     [
+      50,
+      7
+     ],
+     [
+      56,
+      8
+     ],
+     [
+      62,
+      9
+     ]
+    ],
+    "parts": [
+     {
+      "id": "HS",
+      "label": "Section A · Health and the people · Q1 source · 8 marks",
+      "take": 1,
+      "passage": true,
+      "passages": [
+       "jenner",
+       "snow",
+       "nightingale"
+      ],
+      "passageItems": 1
+     },
+     {
+      "id": "HK2",
+      "label": "Section A · Q2 significance · 8 marks",
+      "take": 1
+     },
+     {
+      "id": "HK3",
+      "label": "Section A · Q3 similarity · 8 marks",
+      "take": 1
+     },
+     {
+      "id": "HK4",
+      "label": "Section A · Q4 essay · 16 marks + 4 SPaG",
+      "take": 1
+     },
+     {
+      "id": "ES",
+      "label": "Section B · Elizabethan England · Q1 interpretation · 8 marks",
+      "take": 1,
+      "passage": true,
+      "passages": [
+       "poor",
+       "houses"
+      ],
+      "passageItems": 1
+     },
+     {
+      "id": "EK2",
+      "label": "Section B · Q2 importance · 8 marks",
+      "take": 1
+     },
+     {
+      "id": "EK3",
+      "label": "Section B · Q3 account · 8 marks",
+      "take": 1
+     },
+     {
+      "id": "EK4",
+      "label": "Section B · Q4 historic environment · 16 marks",
+      "take": 1
+     }
+    ]
+   }
+  ]
+ },
+ "passages": {
+  "weimar": {
+   "kind": "training",
+   "title": "Practice interpretations · The Weimar Republic (original texts, not by real historians)",
+   "text": "Interpretation A — a practice interpretation written for this course.\nThe Weimar Republic was doomed from the moment it was born. It had to sign the hated Treaty of Versailles, so many Germans saw its leaders as the \"November Criminals\" who had stabbed the army in the back. Proportional representation produced weak coalition governments, and Article 48 gave the President the power to rule by decree. When hyperinflation wiped out people's savings in 1923, the middle classes lost faith in democracy for good.\n\nInterpretation B — a practice interpretation written for this course.\nBetween 1924 and 1929 the Weimar Republic recovered remarkably. Stresemann ended hyperinflation with the Rentenmark, and the Dawes Plan brought American loans that rebuilt industry. Germany joined the League of Nations in 1926, and support for extremist parties fell in the 1928 election. The Republic was not doomed: it was the Wall Street Crash and the Depression that destroyed it."
+  },
+  "rise": {
+   "kind": "training",
+   "title": "Practice interpretations · Hitler's rise to power (original texts, not by real historians)",
+   "text": "Interpretation A — a practice interpretation written for this course.\nHitler won power through his own extraordinary skills. His speeches drew huge crowds, Goebbels's propaganda presented him as Germany's saviour, and the Nazis used aeroplanes, posters and rallies as no party had done before. By July 1932 the Nazis were the largest party in the Reichstag. The German people chose Hitler.\n\nInterpretation B — a practice interpretation written for this course.\nHitler did not seize power; he was handed it. The Nazi vote actually fell in November 1932. A small group of conservative politicians, led by von Papen, persuaded President Hindenburg to appoint Hitler as Chancellor in January 1933, believing they could control him. The Depression made Germans desperate, but it was a deal behind closed doors that put Hitler in office."
+  },
+  "versailles": {
+   "kind": "authentic",
+   "title": "Sources A–C · The peace settlement, 1918–1919",
+   "text": "SOURCE A — From President Woodrow Wilson's \"Fourteen Points\", an address to the United States Congress, 8 January 1918.\nXIV. A general association of nations must be formed under specific covenants for the purpose of affording mutual guarantees of political independence and territorial integrity to great and small states alike.\n\nSOURCE B — Article 231 of the Treaty of Versailles, signed on 28 June 1919.\nThe Allied and Associated Governments affirm and Germany accepts the responsibility of Germany and her allies for causing all the loss and damage to which the Allied and Associated Governments and their nationals have been subjected as a consequence of the war imposed upon them by the aggression of Germany and her allies.\n\nSOURCE C — From John Maynard Keynes, The Economic Consequences of the Peace (1919). Keynes was a British Treasury official at the Paris Peace Conference; he resigned in protest in June 1919.\nThe policy of reducing Germany to servitude for a generation, of degrading the lives of millions of human beings, and of depriving a whole nation of happiness should be abhorrent and detestable,—abhorrent and detestable, even if it were possible, even if it enriched ourselves, even if it did not sow the decay of the whole civilized life of Europe. Some preach it in the name of Justice. In the great events of man's history, in the unwinding of the complex fates of nations Justice is not so simple. And if it were, nations are not authorized, by religion or by natural morals, to visit on the children of their enemies the misdoings of parents or of rulers."
+  },
+  "jenner": {
+   "kind": "authentic",
+   "title": "Source A · Edward Jenner, An Inquiry into the Causes and Effects of the Variolæ Vaccinæ (1798)",
+   "text": "SOURCE A — Edward Jenner, a country doctor in Gloucestershire, describes his experiment on James Phipps (Case XVII), published in 1798.\nThe more accurately to observe the progress of the infection, I selected a healthy boy, about eight years old, for the purpose of inoculation for the Cow Pox. The matter was taken from a sore on the hand of a dairymaid, who was infected by her master's cows, and it was inserted, on the 14th of May, 1796, into the arm of the boy by means of two superficial incisions, barely penetrating the cutis, each about half an inch long.\nOn the seventh day he complained of uneasiness in the axilla, and on the ninth he became a little chilly, lost his appetite, and had a slight head-ach. During the whole of this day he was perceptibly indisposed, and spent the night with some degree of restlessness, but on the day following he was perfectly well."
+  },
+  "snow": {
+   "kind": "authentic",
+   "title": "Source A · John Snow, On the Mode of Communication of Cholera (2nd edition, 1855)",
+   "text": "SOURCE A — Dr John Snow describes his investigation of the cholera outbreak around Broad Street, Soho, London, in September 1854.\nOn proceeding to the spot, I found that nearly all the deaths had taken place within a short distance of the pump. There were only ten deaths in houses situated decidedly nearer to another street pump. In five of these cases the families of the deceased persons informed me that they always sent to the pump in Broad Street, as they preferred the water to that of the pump which was nearer. In three other cases, the deceased were children who went to school near the pump in Broad Street. Two of them were known to drink the water; and the parents of the third think it probable that it did so. The other two deaths, beyond the district which this pump supplies, represent only the amount of mortality from cholera that was occurring before the irruption took place.\nWith regard to the deaths occurring in the locality belonging to the pump, there were sixty-one instances in which I was informed that the deceased persons used to drink the pump-water from Broad Street, either constantly or occasionally. In six instances I could get no information, owing to the death or departure of every one connected with the deceased individuals; and in six cases I was informed that the deceased persons did not drink the pump-water before their illness.\nThe result of the inquiry then was, that there had been no particular outbreak or increase of cholera, in this part of London, except among the persons who were in the habit of drinking the water of the above-mentioned pump-well.\nI had an interview with the Board of Guardians of St. James’s parish, on the evening of Thursday, 7th September, and represented the above circumstances to them. In consequence of what I said, the handle of the pump was removed on the following day."
+  },
+  "nightingale": {
+   "kind": "authentic",
+   "title": "Source A · Florence Nightingale, Notes on Nursing (1859)",
+   "text": "SOURCE A — From Notes on Nursing: What It Is, and What It Is Not, written by Florence Nightingale after her work in the military hospital at Scutari during the Crimean War.\nThe very first canon of nursing, the first and the last thing upon which a nurse's attention must be fixed, the first essential to a patient, without which all the rest you can do for him is as nothing, with which I had almost said you may leave all the rest alone, is this: TO KEEP THE AIR HE BREATHES AS PURE AS THE EXTERNAL AIR, WITHOUT CHILLING HIM. Yet what is so little attended, to? Even where it is thought of at all, the most extraordinary misconceptions reign about it. Even in admitting air into the patient's room or ward, few people ever think, where that air comes from."
+  },
+  "poor": {
+   "kind": "authentic",
+   "title": "Interpretation A · William Harrison, A Description of England (1577) — the poor",
+   "text": "INTERPRETATION A — William Harrison, a Church of England clergyman in Essex, describes the poor in his Description of England, written for Holinshed's Chronicles (1577; modernised spelling).\nWith us the poor is commonly divided into three sorts, so that some are poor by impotence, as the fatherless child, the aged, blind, and lame, and the diseased person that is judged to be incurable; the second are poor by casualty, as the wounded soldier, the decayed householder, and the sick person visited with grievous and painful diseases; the third consisteth of thriftless poor, as the rioter that hath consumed all, the vagabond that will abide nowhere, but runneth up and down from place to place (as it were seeking work and finding none), and finally the rogue and the strumpet, which are not possible to be divided in sunder, but run to and fro over all the realm, chiefly keeping the champaign soils in summer to avoid the scorching heat, and the woodland grounds in winter to eschew the blustering winds.\nFor the first two sorts (that is to say, the poor by impotence and poor by casualty, which are the true poor indeed, and for whom the Word doth bind us to make some daily provision), there is order taken throughout every parish in the realm that weekly collection shall be made for their help and sustentation—to the end they shall not scatter abroad, and, by begging here and there, annoy both town and country. Authority also is given unto the justices in every county (and great penalties appointed for such as make default) to see that the intent of the statute in this behalf be truly executed according to the purpose and meaning of the same, so that these two sorts are sufficiently provided for; and such as can live within the limits of their allowance (as each one will do that is godly and well disposed) may well forbear to roam and range about. But if they refuse to be supported by this benefit of the law, and will rather endeavour by going to and fro to maintain their idle trades, then are they adjudged to be parcel of the third sort, and so, instead of courteous refreshing at home, are often corrected with sharp execution and whip of justice abroad."
+  },
+  "houses": {
+   "kind": "authentic",
+   "title": "Interpretation A · William Harrison, A Description of England (1577) — homes",
+   "text": "INTERPRETATION A — William Harrison, a Church of England clergyman in Essex, describes changes in ordinary people's homes in his Description of England (1577; modernised spelling).\nThere are old men yet dwelling in the village where I remain which have noted three things to be marvellously altered in England within their sound remembrance, and other three things too much increased.\nOne is the multitude of chimneys lately erected, whereas in their young days there were not above two or three, if so many, in most uplandish towns of the realm (the religious houses and manor places of their lords always excepted, and peradventure some great personages), but each one made his fire against a reredos in the hall, where he dined and dressed his meat.\nThe second is the great (although not general) amendment of lodging; for, said they, our fathers, yea and we ourselves also, have lain full oft upon straw pallets, on rough mats covered only with a sheet, under coverlets made of dagswain or hopharlots (I use their own terms), and a good round log under their heads instead of a bolster or pillow. If it were so that our fathers—or the good man of the house had within seven years after his marriage purchased a mattress or flock bed, and thereto a stack of chaff to rest his head upon, he thought himself to be as well lodged as the lord of the town, that peradventure lay seldom in a bed of down or whole feathers, so well were they content, and with such base kind of furniture: which also is not very much amended as yet in some parts of Bedfordshire, and elsewhere, further off from our southern parts. Pillows (said they) were thought meet only for women in childbed. As for servants, if they had any sheet above them, it was well, for seldom had they any under their bodies to keep them from the pricking straws that ran oft through the canvas of the pallet and rased their hardened hides."
+  }
+ },
+ "chapters": [
+  {
+   "id": "germany",
+   "title": "Paper 1A · Germany, 1890–1945",
+   "lesson": {
+    "summary": "Germany moved from the Kaiser's empire through the Weimar Republic to Nazi dictatorship. Questions test interpretations (Q1–Q3) and knowledge (Q4–Q6).",
+    "keyPoints": [
+     "1890–1918: Kaiser Wilhelm II, the growth of socialism, the Navy Laws, defeat in war.",
+     "1919–29: Weimar weaknesses, 1923 crises, recovery under Stresemann.",
+     "1929–34: the Depression, Nazi support, Hitler as Chancellor, the Reichstag Fire, the Enabling Act, the Night of the Long Knives.",
+     "1933–45: terror and propaganda, women, young people, persecution, the Second World War on the home front."
+    ],
+    "formulas": [
+     "Q1–Q3: compare interpretations · Q4 describe · Q5 explain · Q6 which more important"
+    ],
+    "example": "Hyperinflation: a loaf cost 200,000 million marks by November 1923."
+   }
+  },
+  {
+   "id": "conflict",
+   "title": "Paper 1B · Conflict and tension, 1918–1939",
+   "lesson": {
+    "summary": "From the peace settlement through the League of Nations to the outbreak of the Second World War. Questions use contemporary sources.",
+    "keyPoints": [
+     "Versailles: the Big Three's aims; terms (war guilt, reparations, territory, army).",
+     "The League: structure, successes in the 1920s, failures in Manchuria and Abyssinia.",
+     "The road to war: rearmament, the Rhineland, Anschluss, the Sudetenland, appeasement, the Nazi–Soviet Pact.",
+     "Source questions: content + provenance + context."
+    ],
+    "formulas": [
+     "Q1 source inference · Q2 usefulness of two sources · Q3 account · Q4 essay + SPaG"
+    ],
+    "example": "Article 231 — the \"war guilt\" clause — was the legal basis for reparations."
+   }
+  },
+  {
+   "id": "health",
+   "title": "Paper 2A · Britain: Health and the people, c1000 to the present",
+   "lesson": {
+    "summary": "A thematic study of how ideas about the causes of disease, prevention, treatment and public health changed over 1,000 years, and why.",
+    "keyPoints": [
+     "Medieval: the Four Humours, the Church, the Black Death.",
+     "Renaissance: Vesalius, Paré, Harvey; the Great Plague of 1665.",
+     "18th–19th centuries: Jenner, germ theory, anaesthetics, antiseptics, Snow, public health reform.",
+     "Modern: penicillin, the NHS, new technology, lifestyle and public health campaigns."
+    ],
+    "formulas": [
+     "Factors: war · superstition and religion · chance · government · communication · science and technology · individuals"
+    ],
+    "example": "Snow had the Broad Street pump handle removed in 1854."
+   }
+  },
+  {
+   "id": "elizabethan",
+   "title": "Paper 2B · Elizabethan England, c1568–1603",
+   "lesson": {
+    "summary": "Elizabeth's court and Parliament, life in Elizabethan times, problems at home and abroad, and a historic environment site set by AQA each year.",
+    "keyPoints": [
+     "Court and Parliament: the Privy Council, patronage, marriage and succession, the Essex rebellion (1601).",
+     "Life: the \"Golden Age\" of theatre and building; poverty and the Poor Laws; exploration.",
+     "Troubles: religion (Catholics, Puritans), Mary, Queen of Scots, war with Spain and the Armada.",
+     "Historic environment: use specific features of the named site."
+    ],
+    "formulas": [
+     "Q1 interpretation · Q2 importance · Q3 account · Q4 historic environment"
+    ],
+    "example": "The 1601 Poor Law made every parish responsible for its poor."
+   }
+  },
+  {
+   "id": "revision",
+   "title": "Practice papers",
+   "lesson": {
+    "summary": "Each AQA GCSE History paper lasts 2 hours and is worth 84 marks (including 4 marks for spelling, punctuation and grammar). Open answers here are self-marked with a checklist based on the levels in AQA mark schemes.",
+    "keyPoints": [
+     "Spend about 50 minutes on each section, leaving time to check.",
+     "Use precise dates, names and statistics.",
+     "For essays, plan a line of argument before writing."
+    ],
+    "formulas": [],
+    "example": "The grade shown is an orientative estimate — real boundaries change every year."
+   }
+  }
+ ],
+ "items": [
+  {
+   "part": "GA",
+   "difficulty": 1,
+   "time": 300,
+   "points": 5,
+   "id": "gb-gcse-h-w1",
+   "type": "open",
+   "chapter": "germany",
+   "prompt": "Question 1 · How does Interpretation B differ from Interpretation A about the Weimar Republic? Explain your answer using Interpretations A and B.",
+   "barem": [
+    {
+     "text": "Identifies a difference in content: A says the Republic was doomed from the start; B says it recovered and was only destroyed by the Depression",
+     "points": 2
+    },
+    {
+     "text": "Explains the difference with detail from both, e.g. A stresses Versailles and hyperinflation (1923); B stresses Stresemann, the Dawes Plan and the 1928 election",
+     "points": 2
+    }
+   ],
+   "explanation": "Q1 compares WHAT the interpretations say; you do not need to say which is right.",
+   "passage": "weimar"
+  },
+  {
+   "part": "GA",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "gb-gcse-h-w2",
+   "type": "open",
+   "chapter": "germany",
+   "prompt": "Question 2 · Why might the authors of Interpretations A and B have a different interpretation about the Weimar Republic? Explain your answer using Interpretations A and B and your contextual knowledge.",
+   "barem": [
+    {
+     "text": "Gives a reason: they focus on different periods (A on 1919–23, B on 1924–29)",
+     "points": 2
+    },
+    {
+     "text": "Explains with context, e.g. a historian studying the crisis years would stress weaknesses; one studying the \"Golden Age\" would stress recovery and argue the Depression was decisive",
+     "points": 2
+    }
+   ],
+   "explanation": "Q2 asks why historians differ — focus, period, purpose or the evidence they use.",
+   "passage": "weimar"
+  },
+  {
+   "part": "GA",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-h-w3",
+   "type": "open",
+   "chapter": "germany",
+   "prompt": "Question 3 · Which interpretation gives the more convincing explanation of the problems of the Weimar Republic? Explain your answer using Interpretations A and B and your contextual knowledge.",
+   "barem": [
+    {
+     "text": "Evaluates Interpretation A using contextual knowledge (e.g. the \"stab in the back\" myth, the Spartacist and Kapp risings, the Ruhr occupation)",
+     "points": 3
+    },
+    {
+     "text": "Evaluates Interpretation B using contextual knowledge (e.g. recovery depended on American loans; farmers and the middle classes still struggled)",
+     "points": 3
+    },
+    {
+     "text": "Substantiated judgement on which is more convincing",
+     "points": 2
+    }
+   ],
+   "explanation": "Q3 needs a judgement, with knowledge used to test both interpretations.",
+   "passage": "weimar"
+  },
+  {
+   "part": "GA",
+   "difficulty": 1,
+   "time": 300,
+   "points": 5,
+   "id": "gb-gcse-h-r1",
+   "type": "open",
+   "chapter": "germany",
+   "prompt": "Question 1 · How does Interpretation B differ from Interpretation A about how Hitler became Chancellor? Explain your answer using Interpretations A and B.",
+   "barem": [
+    {
+     "text": "Identifies a difference: A says Hitler won power through his own skills and popular support; B says he was handed power by a group of elite politicians",
+     "points": 2
+    },
+    {
+     "text": "Explains with detail from both, e.g. A — speeches, propaganda, largest party in July 1932; B — the falling vote in November 1932, von Papen and Hindenburg",
+     "points": 2
+    }
+   ],
+   "explanation": "Q1 compares the content of the two interpretations.",
+   "passage": "rise"
+  },
+  {
+   "part": "GA",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "gb-gcse-h-r2",
+   "type": "open",
+   "chapter": "germany",
+   "prompt": "Question 2 · Why might the authors of Interpretations A and B have a different interpretation about how Hitler became Chancellor? Explain your answer using Interpretations A and B and your contextual knowledge.",
+   "barem": [
+    {
+     "text": "Gives a reason: A focuses on Nazi campaigning and elections; B focuses on the political deals of late 1932 – January 1933",
+     "points": 2
+    },
+    {
+     "text": "Explains with context, e.g. different evidence (election results vs. records of the backstairs intrigue)",
+     "points": 2
+    }
+   ],
+   "explanation": "Historians emphasise different evidence and factors.",
+   "passage": "rise"
+  },
+  {
+   "part": "GA",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-h-r3",
+   "type": "open",
+   "chapter": "germany",
+   "prompt": "Question 3 · Which interpretation gives the more convincing explanation of how Hitler became Chancellor? Explain your answer using Interpretations A and B and your contextual knowledge.",
+   "barem": [
+    {
+     "text": "Evaluates Interpretation A with knowledge (e.g. 37 % of the vote in July 1932, the appeal of propaganda during the Depression)",
+     "points": 3
+    },
+    {
+     "text": "Evaluates Interpretation B with knowledge (e.g. Hindenburg refused Hitler in August 1932; von Schleicher's fall; the deal of January 1933)",
+     "points": 3
+    },
+    {
+     "text": "Substantiated judgement",
+     "points": 2
+    }
+   ],
+   "explanation": "Both factors mattered — your judgement must explain which was more decisive.",
+   "passage": "rise"
+  },
+  {
+   "part": "GK4",
+   "difficulty": 1,
+   "time": 300,
+   "points": 5,
+   "id": "gb-gcse-h-g41",
+   "type": "open",
+   "chapter": "germany",
+   "prompt": "Question 4 · Describe two problems faced by the Weimar Republic in 1923.",
+   "barem": [
+    {
+     "text": "First problem with detail, e.g. the French and Belgian occupation of the Ruhr after Germany failed to pay reparations",
+     "points": 2
+    },
+    {
+     "text": "Second problem with detail, e.g. hyperinflation — by November 1923 savings were worthless / the Munich Putsch",
+     "points": 2
+    }
+   ],
+   "explanation": "Q4 \"describe\" needs two features, each with supporting detail."
+  },
+  {
+   "part": "GK4",
+   "difficulty": 1,
+   "time": 300,
+   "points": 5,
+   "id": "gb-gcse-h-g42",
+   "type": "open",
+   "chapter": "germany",
+   "prompt": "Question 4 · Describe two features of the Hitler Youth.",
+   "barem": [
+    {
+     "text": "First feature with detail, e.g. it trained boys for military service through camping, marching and sport",
+     "points": 2
+    },
+    {
+     "text": "Second feature with detail, e.g. membership became compulsory in 1936/1939; girls joined the League of German Maidens",
+     "points": 2
+    }
+   ],
+   "explanation": "Two features, each developed."
+  },
+  {
+   "part": "GK4",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "gb-gcse-h-g43",
+   "type": "open",
+   "chapter": "germany",
+   "prompt": "Question 4 · Describe two problems Kaiser Wilhelm II faced in governing Germany before 1914.",
+   "barem": [
+    {
+     "text": "First problem with detail, e.g. the growth of socialism — the SPD became the largest party in the Reichstag in 1912",
+     "points": 2
+    },
+    {
+     "text": "Second problem with detail, e.g. the cost of the Navy Laws / industrialisation creating a discontented working class",
+     "points": 2
+    }
+   ],
+   "explanation": "Kaiser Wilhelm II's Germany, 1890–1914."
+  },
+  {
+   "part": "GK5",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-h-g51",
+   "type": "open",
+   "chapter": "germany",
+   "prompt": "Question 5 · In what ways were the lives of German women affected by Nazi policies? Explain your answer.",
+   "barem": [
+    {
+     "text": "First aspect explained with precise knowledge, e.g. the \"Kinder, Küche, Kirche\" ideal; women were pushed out of professions such as medicine and law",
+     "points": 4
+    },
+    {
+     "text": "Second aspect explained with precise knowledge, e.g. the Law for the Encouragement of Marriage (loans) and the Mother's Cross for large families",
+     "points": 4
+    }
+   ],
+   "explanation": "Q5 asks you to explain change/effects in two or more ways."
+  },
+  {
+   "part": "GK5",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-h-g52",
+   "type": "open",
+   "chapter": "germany",
+   "prompt": "Question 5 · In what ways did the Nazis use terror to control Germany? Explain your answer.",
+   "barem": [
+    {
+     "text": "First aspect explained with precise knowledge, e.g. the SS and the Gestapo — arrests without trial, informers",
+     "points": 4
+    },
+    {
+     "text": "Second aspect explained with precise knowledge, e.g. concentration camps (Dachau, 1933) for political opponents, later for other groups",
+     "points": 4
+    }
+   ],
+   "explanation": "Explain how each method worked and its effect."
+  },
+  {
+   "part": "GK5",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-h-g53",
+   "type": "open",
+   "chapter": "germany",
+   "prompt": "Question 5 · In what ways was Germany affected by the Wall Street Crash of 1929? Explain your answer.",
+   "barem": [
+    {
+     "text": "First aspect explained with precise knowledge, e.g. American loans were recalled; businesses closed and unemployment reached about 6 million by 1932",
+     "points": 4
+    },
+    {
+     "text": "Second aspect explained with precise knowledge, e.g. the coalition government collapsed and Brüning ruled using Article 48; support for the Nazis and Communists rose",
+     "points": 4
+    }
+   ],
+   "explanation": "Link economic effects to political consequences."
+  },
+  {
+   "part": "GK6",
+   "difficulty": 3,
+   "time": 900,
+   "points": 5,
+   "id": "gb-gcse-h-g61",
+   "type": "open",
+   "chapter": "germany",
+   "prompt": "Question 6 · Which of the following was the more important reason why Hitler was able to establish a dictatorship in 1933–34: the Reichstag Fire OR the Night of the Long Knives? Explain your answer with reference to both reasons.",
+   "barem": [
+    {
+     "text": "Explains the importance of the Reichstag Fire with precise knowledge (emergency decree, arrests of Communists, the Enabling Act in March 1933)",
+     "points": 4
+    },
+    {
+     "text": "Explains the importance of the Night of the Long Knives with precise knowledge (removal of Röhm and the SA leadership, the army's oath to Hitler in August 1934)",
+     "points": 4
+    },
+    {
+     "text": "Substantiated judgement on which was more important, comparing the two",
+     "points": 4
+    }
+   ],
+   "explanation": "Q6 (12 marks): explain both bullet points, then justify a judgement."
+  },
+  {
+   "part": "GK6",
+   "difficulty": 3,
+   "time": 900,
+   "points": 5,
+   "id": "gb-gcse-h-g62",
+   "type": "open",
+   "chapter": "germany",
+   "prompt": "Question 6 · Which of the following was the more important reason for the Nazis' growing support in 1929–32: the Depression OR Nazi propaganda? Explain your answer with reference to both reasons.",
+   "barem": [
+    {
+     "text": "Explains the importance of the Depression (unemployment, fear of Communism, the failure of Weimar governments)",
+     "points": 4
+    },
+    {
+     "text": "Explains the importance of propaganda (Goebbels, Hitler's speeches, simple messages targeting different groups)",
+     "points": 4
+    },
+    {
+     "text": "Substantiated judgement comparing the two",
+     "points": 4
+    }
+   ],
+   "explanation": "Show how the factors interacted, then decide."
+  },
+  {
+   "part": "GK6",
+   "difficulty": 3,
+   "time": 900,
+   "points": 5,
+   "id": "gb-gcse-h-g63",
+   "type": "open",
+   "chapter": "germany",
+   "prompt": "Question 6 · Which of the following was the more important threat to the Weimar Republic in 1919–23: the Treaty of Versailles OR political uprisings? Explain your answer with reference to both reasons.",
+   "barem": [
+    {
+     "text": "Explains the threat from Versailles (the \"diktat\", Article 231, reparations, the \"November Criminals\")",
+     "points": 4
+    },
+    {
+     "text": "Explains the threat from uprisings (the Spartacists 1919, the Kapp Putsch 1920, the Munich Putsch 1923)",
+     "points": 4
+    },
+    {
+     "text": "Substantiated judgement comparing the two",
+     "points": 4
+    }
+   ],
+   "explanation": "Judge the threats against each other."
+  },
+  {
+   "part": "CS",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "gb-gcse-h-vs1",
+   "type": "open",
+   "chapter": "conflict",
+   "prompt": "Question 1 · Study Source A. Source A supports the idea of an international organisation to keep the peace. How do you know? Explain your answer using Source A and your contextual knowledge.",
+   "barem": [
+    {
+     "text": "Uses the content of Source A, e.g. \"a general association of nations\", \"mutual guarantees of political independence and territorial integrity\"",
+     "points": 2
+    },
+    {
+     "text": "Uses contextual knowledge, e.g. Wilson wanted a League of Nations to settle disputes by discussion; it was set up in 1920",
+     "points": 2
+    }
+   ],
+   "explanation": "Q1 (4 marks): content + provenance or context.",
+   "passage": "versailles"
+  },
+  {
+   "part": "CS",
+   "difficulty": 3,
+   "time": 900,
+   "points": 5,
+   "id": "gb-gcse-h-vs2",
+   "type": "open",
+   "chapter": "conflict",
+   "prompt": "Question 2 · Study Sources B and C. How useful are Sources B and C to a historian studying attitudes to the Treaty of Versailles? Explain your answer using Sources B and C and your contextual knowledge.",
+   "barem": [
+    {
+     "text": "Analyses the content of Source B: Germany had to accept responsibility for \"all the loss and damage\" — the basis for reparations",
+     "points": 3
+    },
+    {
+     "text": "Analyses the provenance of Source B: the official treaty text, drafted by the Allies and imposed on Germany — shows the victors' view",
+     "points": 3
+    },
+    {
+     "text": "Analyses the content and provenance of Source C: Keynes, a British official who resigned, calls the policy \"abhorrent and detestable\"; written to persuade the public that the treaty was too harsh",
+     "points": 3
+    },
+    {
+     "text": "Uses contextual knowledge to evaluate both, e.g. German anger at the \"diktat\", the £6,600 million reparations bill (1921), Clemenceau's aims",
+     "points": 3
+    }
+   ],
+   "explanation": "Q2 (12 marks): judge the usefulness of BOTH sources using content, provenance and context.",
+   "passage": "versailles"
+  },
+  {
+   "part": "CK3",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-h-c31",
+   "type": "open",
+   "chapter": "conflict",
+   "prompt": "Question 3 · Write an account of how the Abyssinian crisis of 1935–36 weakened the League of Nations.",
+   "barem": [
+    {
+     "text": "Narrative sequence: Mussolini invades Abyssinia in October 1935; Haile Selassie appeals to the League",
+     "points": 3
+    },
+    {
+     "text": "Develops the account with precise knowledge: sanctions excluded oil; the Suez Canal stayed open; the secret Hoare–Laval Pact (December 1935)",
+     "points": 3
+    },
+    {
+     "text": "Analyses cause or consequence that links the events: the crisis showed Britain and France would not act, Italy left the League and moved closer to Hitler",
+     "points": 2
+    }
+   ],
+   "explanation": "Q3 (8 marks): an account is an analytical narrative — show how one event led to another."
+  },
+  {
+   "part": "CK3",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-h-c32",
+   "type": "open",
+   "chapter": "conflict",
+   "prompt": "Question 3 · Write an account of how events in Czechoslovakia led to the Munich Agreement in 1938.",
+   "barem": [
+    {
+     "text": "Narrative sequence: Hitler demands the Sudetenland, home to about 3 million German speakers",
+     "points": 3
+    },
+    {
+     "text": "Develops the account with precise knowledge: Chamberlain flies to meet Hitler at Berchtesgaden and Bad Godesberg; Hitler raises his demands",
+     "points": 3
+    },
+    {
+     "text": "Analyses cause or consequence that links the events: the Munich conference (29–30 September 1938) gives Germany the Sudetenland without Czechoslovakia present",
+     "points": 2
+    }
+   ],
+   "explanation": "Order the events and explain the links between them."
+  },
+  {
+   "part": "CK3",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-h-c33",
+   "type": "open",
+   "chapter": "conflict",
+   "prompt": "Question 3 · Write an account of how the Manchurian crisis of 1931–33 affected the League of Nations.",
+   "barem": [
+    {
+     "text": "Narrative sequence: Japan invades Manchuria after the Mukden incident in September 1931",
+     "points": 3
+    },
+    {
+     "text": "Develops the account with precise knowledge: the Lytton Commission took a year to report; it condemned Japan",
+     "points": 3
+    },
+    {
+     "text": "Analyses cause or consequence that links the events: Japan left the League in 1933; the League's weakness against a major power was exposed",
+     "points": 2
+    }
+   ],
+   "explanation": "Explain consequences, not just events."
+  },
+  {
+   "part": "CK4",
+   "difficulty": 3,
+   "time": 1200,
+   "points": 5,
+   "id": "gb-gcse-h-c41",
+   "type": "open",
+   "chapter": "conflict",
+   "prompt": "Question 4 · \"The main reason for the outbreak of war in 1939 was Hitler's aggressive foreign policy.\" How far do you agree with this statement? Explain your answer.",
+   "barem": [
+    {
+     "text": "Explains the stated factor with precise, relevant knowledge: rearmament, the Rhineland (1936), Anschluss (1938), the Sudetenland and the invasion of Poland",
+     "points": 4
+    },
+    {
+     "text": "Explains at least one other factor with precise knowledge, e.g. the policy of appeasement, the weakness of the League, the Nazi–Soviet Pact (August 1939)",
+     "points": 4
+    },
+    {
+     "text": "A sustained line of reasoning that links the factors (causation or change)",
+     "points": 4
+    },
+    {
+     "text": "A substantiated judgement on \"how far\", supported throughout",
+     "points": 4
+    },
+    {
+     "text": "SPaG: spelling, punctuation and grammar are consistently accurate",
+     "points": 2
+    },
+    {
+     "text": "SPaG: a wide range of specialist historical terms is used precisely",
+     "points": 2
+    }
+   ],
+   "explanation": "Q4 (16 + 4 SPaG): weigh the stated factor against others and reach a judgement."
+  },
+  {
+   "part": "CK4",
+   "difficulty": 3,
+   "time": 1200,
+   "points": 5,
+   "id": "gb-gcse-h-c42",
+   "type": "open",
+   "chapter": "conflict",
+   "prompt": "Question 4 · \"The main reason why the League of Nations failed was the absence of the USA.\" How far do you agree with this statement? Explain your answer.",
+   "barem": [
+    {
+     "text": "Explains the stated factor with precise, relevant knowledge: without the USA the League lacked economic power and sanctions were less effective",
+     "points": 4
+    },
+    {
+     "text": "Explains at least one other factor with precise knowledge, e.g. its structure (unanimity, no army), the self-interest of Britain and France, the Depression, Manchuria and Abyssinia",
+     "points": 4
+    },
+    {
+     "text": "A sustained line of reasoning that links the factors (causation or change)",
+     "points": 4
+    },
+    {
+     "text": "A substantiated judgement on \"how far\", supported throughout",
+     "points": 4
+    },
+    {
+     "text": "SPaG: spelling, punctuation and grammar are consistently accurate",
+     "points": 2
+    },
+    {
+     "text": "SPaG: a wide range of specialist historical terms is used precisely",
+     "points": 2
+    }
+   ],
+   "explanation": "Consider several reasons and how they combined."
+  },
+  {
+   "part": "CK4",
+   "difficulty": 3,
+   "time": 1200,
+   "points": 5,
+   "id": "gb-gcse-h-c43",
+   "type": "open",
+   "chapter": "conflict",
+   "prompt": "Question 4 · \"The Treaty of Versailles was too harsh on Germany.\" How far do you agree with this statement? Explain your answer.",
+   "barem": [
+    {
+     "text": "Explains the stated factor with precise, relevant knowledge: war guilt, reparations, loss of territory (13 %), the army limited to 100,000 men",
+     "points": 4
+    },
+    {
+     "text": "Explains at least one other factor with precise knowledge, e.g. Germany's own harsh Treaty of Brest-Litovsk (1918); France's losses; Germany remained a large industrial power",
+     "points": 4
+    },
+    {
+     "text": "A sustained line of reasoning that links the factors (causation or change)",
+     "points": 4
+    },
+    {
+     "text": "A substantiated judgement on \"how far\", supported throughout",
+     "points": 4
+    },
+    {
+     "text": "SPaG: spelling, punctuation and grammar are consistently accurate",
+     "points": 2
+    },
+    {
+     "text": "SPaG: a wide range of specialist historical terms is used precisely",
+     "points": 2
+    }
+   ],
+   "explanation": "Use different perspectives (German, French, British, American) to support your judgement."
+  },
+  {
+   "part": "HS",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-h-hj1",
+   "type": "open",
+   "chapter": "health",
+   "prompt": "Question 1 · Study Source A. How useful is Source A to a historian studying the development of vaccination? Explain your answer using Source A and your contextual knowledge.",
+   "barem": [
+    {
+     "text": "Content: what the source shows about vaccination, e.g. Jenner deliberately inserted cowpox matter into a healthy boy and recorded his mild symptoms day by day",
+     "points": 2
+    },
+    {
+     "text": "Provenance: who wrote it, when and why — e.g. Jenner's own published account (1798) — detailed and first-hand, but written to persuade other doctors",
+     "points": 2
+    },
+    {
+     "text": "Contextual knowledge used to judge the source, e.g. Jenner then exposed Phipps to smallpox; opposition from the Royal Society and inoculators; vaccination made compulsory in 1853",
+     "points": 2
+    },
+    {
+     "text": "Substantiated judgement on how useful the source is",
+     "points": 2
+    }
+   ],
+   "explanation": "Q1 (8 marks): judge usefulness through content, provenance and context.",
+   "passage": "jenner"
+  },
+  {
+   "part": "HS",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-h-hs1",
+   "type": "open",
+   "chapter": "health",
+   "prompt": "Question 1 · Study Source A. How useful is Source A to a historian studying the fight against cholera in the 19th century? Explain your answer using Source A and your contextual knowledge.",
+   "barem": [
+    {
+     "text": "Content: what the source shows about cholera, e.g. nearly all deaths were near the Broad Street pump; 61 victims drank its water",
+     "points": 2
+    },
+    {
+     "text": "Provenance: who wrote it, when and why — e.g. Snow's own careful investigation (1855), using evidence to challenge miasma theory",
+     "points": 2
+    },
+    {
+     "text": "Contextual knowledge used to judge the source, e.g. cholera epidemics in 1832, 1848 and 1854; germ theory (Pasteur, 1861) not yet accepted; the Great Stink (1858) and Bazalgette's sewers",
+     "points": 2
+    },
+    {
+     "text": "Substantiated judgement on how useful the source is",
+     "points": 2
+    }
+   ],
+   "explanation": "Snow's method — mapping and evidence — is part of what makes the source useful.",
+   "passage": "snow"
+  },
+  {
+   "part": "HS",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-h-hn1",
+   "type": "open",
+   "chapter": "health",
+   "prompt": "Question 1 · Study Source A. How useful is Source A to a historian studying hospital care in the 19th century? Explain your answer using Source A and your contextual knowledge.",
+   "barem": [
+    {
+     "text": "Content: what the source shows about nursing and hospitals, e.g. fresh air is presented as the most important rule of nursing",
+     "points": 2
+    },
+    {
+     "text": "Provenance: who wrote it, when and why — e.g. Nightingale's influential handbook (1859), based on her experience at Scutari",
+     "points": 2
+    },
+    {
+     "text": "Contextual knowledge used to judge the source, e.g. she believed in miasma; she reduced the death rate at Scutari; the Nightingale School at St Thomas' (1860); pavilion-style hospitals",
+     "points": 2
+    },
+    {
+     "text": "Substantiated judgement on how useful the source is",
+     "points": 2
+    }
+   ],
+   "explanation": "A source can be useful even when it reflects mistaken ideas — it shows what people believed.",
+   "passage": "nightingale"
+  },
+  {
+   "part": "HK2",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-h-h21",
+   "type": "open",
+   "chapter": "health",
+   "prompt": "Question 2 · Explain the significance of Pasteur's germ theory for the development of medicine.",
+   "barem": [
+    {
+     "text": "First aspect explained with precise knowledge, e.g. it proved that microbes cause decay (1861), replacing spontaneous generation and miasma theories",
+     "points": 4
+    },
+    {
+     "text": "Second aspect explained with precise knowledge, e.g. it led to Koch identifying specific bacteria, Lister's antiseptics and new vaccines — the basis of modern medicine",
+     "points": 4
+    }
+   ],
+   "explanation": "Q2 (8 marks): significance = impact at the time AND in the long term."
+  },
+  {
+   "part": "HK2",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-h-h22",
+   "type": "open",
+   "chapter": "health",
+   "prompt": "Question 2 · Explain the significance of the discovery of penicillin for the development of medicine.",
+   "barem": [
+    {
+     "text": "First aspect explained with precise knowledge, e.g. Fleming noticed in 1928 that penicillin mould killed bacteria",
+     "points": 4
+    },
+    {
+     "text": "Second aspect explained with precise knowledge, e.g. Florey and Chain developed it; mass production in the Second World War saved many lives and began the age of antibiotics",
+     "points": 4
+    }
+   ],
+   "explanation": "Show short- and long-term significance."
+  },
+  {
+   "part": "HK2",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-h-h23",
+   "type": "open",
+   "chapter": "health",
+   "prompt": "Question 2 · Explain the significance of the creation of the National Health Service in 1948.",
+   "barem": [
+    {
+     "text": "First aspect explained with precise knowledge, e.g. it provided free healthcare for everyone at the point of use, funded by taxation",
+     "points": 4
+    },
+    {
+     "text": "Second aspect explained with precise knowledge, e.g. it greatly improved access to doctors, hospitals and medicines and became central to British life",
+     "points": 4
+    }
+   ],
+   "explanation": "Link significance to change over time."
+  },
+  {
+   "part": "HK3",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-h-h31",
+   "type": "open",
+   "chapter": "health",
+   "prompt": "Question 3 · Explain two ways in which the Black Death (1348–49) and the Great Plague (1665) were similar.",
+   "barem": [
+    {
+     "text": "First aspect explained with precise knowledge, e.g. similar explanations: both were blamed on God's punishment and miasma (bad air)",
+     "points": 4
+    },
+    {
+     "text": "Second aspect explained with precise knowledge, e.g. similar responses: prayer, fleeing, and local authorities restricting movement and burying the dead quickly",
+     "points": 4
+    }
+   ],
+   "explanation": "Q3 (8 marks): two similarities, each explained with knowledge of BOTH events."
+  },
+  {
+   "part": "HK3",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-h-h32",
+   "type": "open",
+   "chapter": "health",
+   "prompt": "Question 3 · Explain two ways in which the work of Vesalius and William Harvey was similar.",
+   "barem": [
+    {
+     "text": "First aspect explained with precise knowledge, e.g. both based ideas on dissection and observation rather than accepting Galen",
+     "points": 4
+    },
+    {
+     "text": "Second aspect explained with precise knowledge, e.g. both faced opposition and had little immediate impact on treatments, though printing spread their work",
+     "points": 4
+    }
+   ],
+   "explanation": "Compare both individuals in each paragraph."
+  },
+  {
+   "part": "HK3",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-h-h33",
+   "type": "open",
+   "chapter": "health",
+   "prompt": "Question 3 · Explain two ways in which public health in medieval towns and in industrial towns before 1875 was similar.",
+   "barem": [
+    {
+     "text": "First aspect explained with precise knowledge, e.g. both had dirty streets, poor sewage disposal and contaminated water",
+     "points": 4
+    },
+    {
+     "text": "Second aspect explained with precise knowledge, e.g. in both, government action was limited (laissez-faire / voluntary local measures), so disease spread",
+     "points": 4
+    }
+   ],
+   "explanation": "Each similarity needs evidence from both periods."
+  },
+  {
+   "part": "HK4",
+   "difficulty": 3,
+   "time": 1200,
+   "points": 5,
+   "id": "gb-gcse-h-h41",
+   "type": "open",
+   "chapter": "health",
+   "prompt": "Question 4 · \"Science and technology have been the main factor in the development of medicine in Britain since c1000.\" Have science and technology been the main factor? Explain your answer with reference to science and technology and other factors. Use a range of examples from across your study of Health and the people.",
+   "barem": [
+    {
+     "text": "Explains the stated factor with precise, relevant knowledge: the microscope, germ theory, X-rays, penicillin, DNA and modern scanning technology",
+     "points": 4
+    },
+    {
+     "text": "Explains at least one other factor with precise knowledge, e.g. government (NHS, Public Health Act 1875), war, individuals, the Church, chance",
+     "points": 4
+    },
+    {
+     "text": "A sustained line of reasoning that links the factors (causation or change)",
+     "points": 4
+    },
+    {
+     "text": "A substantiated judgement on \"how far\", supported throughout",
+     "points": 4
+    },
+    {
+     "text": "SPaG: spelling, punctuation and grammar are consistently accurate",
+     "points": 2
+    },
+    {
+     "text": "SPaG: a wide range of specialist historical terms is used precisely",
+     "points": 2
+    }
+   ],
+   "explanation": "Q4 (16 + 4 SPaG): range across medieval, renaissance, 18th–19th century and modern periods."
+  },
+  {
+   "part": "HK4",
+   "difficulty": 3,
+   "time": 1200,
+   "points": 5,
+   "id": "gb-gcse-h-h42",
+   "type": "open",
+   "chapter": "health",
+   "prompt": "Question 4 · \"Government has been the main factor in improving public health in Britain since c1000.\" Has government been the main factor? Explain your answer with reference to government and other factors. Use a range of examples from across your study of Health and the people.",
+   "barem": [
+    {
+     "text": "Explains the stated factor with precise, relevant knowledge: the Public Health Acts of 1848 and 1875, the Liberal reforms, the NHS (1948), anti-smoking laws",
+     "points": 4
+    },
+    {
+     "text": "Explains at least one other factor with precise knowledge, e.g. science (Snow, Pasteur), individuals (Chadwick), the Church in medieval towns, war (Boer War recruits)",
+     "points": 4
+    },
+    {
+     "text": "A sustained line of reasoning that links the factors (causation or change)",
+     "points": 4
+    },
+    {
+     "text": "A substantiated judgement on \"how far\", supported throughout",
+     "points": 4
+    },
+    {
+     "text": "SPaG: spelling, punctuation and grammar are consistently accurate",
+     "points": 2
+    },
+    {
+     "text": "SPaG: a wide range of specialist historical terms is used precisely",
+     "points": 2
+    }
+   ],
+   "explanation": "Compare government with other factors across time."
+  },
+  {
+   "part": "HK4",
+   "difficulty": 3,
+   "time": 1200,
+   "points": 5,
+   "id": "gb-gcse-h-h43",
+   "type": "open",
+   "chapter": "health",
+   "prompt": "Question 4 · \"War has been the main factor in the development of surgery in Britain since c1000.\" Has war been the main factor? Explain your answer with reference to war and other factors. Use a range of examples from across your study of Health and the people.",
+   "barem": [
+    {
+     "text": "Explains the stated factor with precise, relevant knowledge: Paré's ligatures, blood transfusion and plastic surgery (Gillies) in the World Wars",
+     "points": 4
+    },
+    {
+     "text": "Explains at least one other factor with precise knowledge, e.g. anaesthetics (Simpson, 1847), antiseptics (Lister, 1867), science and technology, individuals",
+     "points": 4
+    },
+    {
+     "text": "A sustained line of reasoning that links the factors (causation or change)",
+     "points": 4
+    },
+    {
+     "text": "A substantiated judgement on \"how far\", supported throughout",
+     "points": 4
+    },
+    {
+     "text": "SPaG: spelling, punctuation and grammar are consistently accurate",
+     "points": 2
+    },
+    {
+     "text": "SPaG: a wide range of specialist historical terms is used precisely",
+     "points": 2
+    }
+   ],
+   "explanation": "Show how war interacted with science, individuals and government."
+  },
+  {
+   "part": "ES",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-h-ep1",
+   "type": "open",
+   "chapter": "elizabethan",
+   "prompt": "Question 1 · Read Interpretation A. How convincing is Interpretation A about the Elizabethan poor? Explain your answer using Interpretation A and your contextual knowledge.",
+   "barem": [
+    {
+     "text": "Analyses what Interpretation A says: the \"true poor\" (impotent and by casualty) are helped by weekly parish collections; the \"thriftless\" are punished",
+     "points": 2
+    },
+    {
+     "text": "Uses provenance: Harrison wrote in 1577 as a clergyman, reflecting the attitudes of the respectable classes",
+     "points": 2
+    },
+    {
+     "text": "Tests it with contextual knowledge: the 1572 Act (compulsory poor rate), vagabonds whipped and bored through the ear, the 1601 Poor Law",
+     "points": 2
+    },
+    {
+     "text": "Substantiated judgement on how convincing it is",
+     "points": 2
+    }
+   ],
+   "explanation": "Q1 (8 marks): test the interpretation against what you know.",
+   "passage": "poor"
+  },
+  {
+   "part": "ES",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-h-eh1",
+   "type": "open",
+   "chapter": "elizabethan",
+   "prompt": "Question 1 · Read Interpretation A. How convincing is Interpretation A about changes in Elizabethan homes? Explain your answer using Interpretation A and your contextual knowledge.",
+   "barem": [
+    {
+     "text": "Analyses what Interpretation A says: more chimneys and better beds and bedding than in the old men's youth",
+     "points": 2
+    },
+    {
+     "text": "Uses provenance: Harrison reports the memories of old villagers in Essex in 1577; he notes change was \"not general\"",
+     "points": 2
+    },
+    {
+     "text": "Tests it with contextual knowledge: the \"great rebuilding\", prosperity of the gentry and yeomen, while the poor still lived in one-room cottages",
+     "points": 2
+    },
+    {
+     "text": "Substantiated judgement on how convincing it is",
+     "points": 2
+    }
+   ],
+   "explanation": "Consider who benefited from the changes and who did not.",
+   "passage": "houses"
+  },
+  {
+   "part": "EK2",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-h-e21",
+   "type": "open",
+   "chapter": "elizabethan",
+   "prompt": "Question 2 · Explain what was important about the Religious Settlement of 1559.",
+   "barem": [
+    {
+     "text": "First aspect explained with precise knowledge, e.g. the Act of Supremacy made Elizabeth Supreme Governor of the Church of England",
+     "points": 4
+    },
+    {
+     "text": "Second aspect explained with precise knowledge, e.g. the Act of Uniformity and the Book of Common Prayer created a \"middle way\" that most people accepted, though Catholics and Puritans opposed parts of it",
+     "points": 4
+    }
+   ],
+   "explanation": "Q2 (8 marks): explain two ways it mattered."
+  },
+  {
+   "part": "EK2",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-h-e22",
+   "type": "open",
+   "chapter": "elizabethan",
+   "prompt": "Question 2 · Explain what was important about the Poor Law of 1601.",
+   "barem": [
+    {
+     "text": "First aspect explained with precise knowledge, e.g. it made every parish responsible for its poor through a compulsory poor rate and overseers of the poor",
+     "points": 4
+    },
+    {
+     "text": "Second aspect explained with precise knowledge, e.g. it set the system for treating the deserving and undeserving poor for over 200 years",
+     "points": 4
+    }
+   ],
+   "explanation": "Importance at the time and in the long term."
+  },
+  {
+   "part": "EK2",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-h-e23",
+   "type": "open",
+   "chapter": "elizabethan",
+   "prompt": "Question 2 · Explain what was important about Francis Drake's circumnavigation of the globe (1577–80).",
+   "barem": [
+    {
+     "text": "First aspect explained with precise knowledge, e.g. it brought back treasure worth a huge sum, much of it taken from Spanish ships and ports",
+     "points": 4
+    },
+    {
+     "text": "Second aspect explained with precise knowledge, e.g. it boosted English pride and confidence at sea and increased tension with Spain",
+     "points": 4
+    }
+   ],
+   "explanation": "Explain two consequences."
+  },
+  {
+   "part": "EK3",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-h-e31",
+   "type": "open",
+   "chapter": "elizabethan",
+   "prompt": "Question 3 · Write an account of the ways in which Mary, Queen of Scots threatened Elizabeth I.",
+   "barem": [
+    {
+     "text": "Narrative sequence: Mary fled to England in 1568 and was held prisoner; she had a strong claim to the throne",
+     "points": 3
+    },
+    {
+     "text": "Develops the account with precise knowledge: she was the focus of Catholic plots: the Northern Rebellion (1569), Ridolfi (1571), Throckmorton (1583), Babington (1586)",
+     "points": 3
+    },
+    {
+     "text": "Analyses cause or consequence that links the events: Walsingham's evidence from the Babington Plot led to her execution in 1587, which helped provoke the Spanish Armada",
+     "points": 2
+    }
+   ],
+   "explanation": "Q3 (8 marks): an analytical narrative that links events."
+  },
+  {
+   "part": "EK3",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-h-e32",
+   "type": "open",
+   "chapter": "elizabethan",
+   "prompt": "Question 3 · Write an account of the ways in which the Spanish Armada was defeated in 1588.",
+   "barem": [
+    {
+     "text": "Narrative sequence: the Armada sailed in a crescent formation up the Channel in July 1588",
+     "points": 3
+    },
+    {
+     "text": "Develops the account with precise knowledge: English fireships at Calais broke the formation; the Battle of Gravelines",
+     "points": 3
+    },
+    {
+     "text": "Analyses cause or consequence that links the events: storms (\"Protestant wind\") wrecked many ships as they sailed around Scotland and Ireland",
+     "points": 2
+    }
+   ],
+   "explanation": "Show how one stage led to the next."
+  },
+  {
+   "part": "EK3",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-h-e33",
+   "type": "open",
+   "chapter": "elizabethan",
+   "prompt": "Question 3 · Write an account of the ways in which the Puritans challenged Elizabeth I.",
+   "barem": [
+    {
+     "text": "Narrative sequence: Puritans wanted a \"purer\" church without bishops and ornaments (the vestments controversy)",
+     "points": 3
+    },
+    {
+     "text": "Develops the account with precise knowledge: prophesyings; Archbishop Grindal suspended in 1577; Puritan MPs raised religion in Parliament",
+     "points": 3
+    },
+    {
+     "text": "Analyses cause or consequence that links the events: Elizabeth and Archbishop Whitgift clamped down; the 1593 Act against Seditious Sectaries",
+     "points": 2
+    }
+   ],
+   "explanation": "Explain the consequences of each challenge."
+  },
+  {
+   "part": "EK4",
+   "difficulty": 3,
+   "time": 1200,
+   "points": 5,
+   "id": "gb-gcse-h-e41",
+   "type": "open",
+   "chapter": "elizabethan",
+   "prompt": "Question 4 · \"The main purpose of Hardwick Hall was to display the wealth and power of Bess of Hardwick.\" How far does a study of Hardwick Hall support this statement? Explain your answer. (AQA names a different historic site each year — check the site for your exam.)",
+   "barem": [
+    {
+     "text": "Explains how the site's design shows wealth and status, e.g. huge windows (\"more glass than wall\"), the initials ES on the roofline, the High Great Chamber",
+     "points": 4
+    },
+    {
+     "text": "Explains other purposes or features, e.g. a comfortable family home, entertaining, the long gallery for exercise, servants' areas",
+     "points": 4
+    },
+    {
+     "text": "Links the site to its Elizabethan context (prodigy houses, Renaissance style, the importance of patronage)",
+     "points": 4
+    },
+    {
+     "text": "A substantiated judgement on the statement",
+     "points": 4
+    }
+   ],
+   "explanation": "Q4 (16 marks) — the historic environment question: use specific knowledge of the named site."
+  },
+  {
+   "part": "EK4",
+   "difficulty": 3,
+   "time": 1200,
+   "points": 5,
+   "id": "gb-gcse-h-e42",
+   "type": "open",
+   "chapter": "elizabethan",
+   "prompt": "Question 4 · \"The main reason the Globe Theatre was popular was that it appealed to all social classes.\" How far does a study of the Globe Theatre support this statement? Explain your answer. (Practice site — AQA names a different historic site each year.)",
+   "barem": [
+    {
+     "text": "Explains how the design catered for all classes: groundlings paid a penny in the yard; galleries and Lords' Rooms for the wealthy",
+     "points": 4
+    },
+    {
+     "text": "Explains other reasons for popularity: Shakespeare's plays, special effects, location on Bankside outside City control",
+     "points": 4
+    },
+    {
+     "text": "Links the site to its context (rise of professional theatre, Puritan opposition, royal patronage)",
+     "points": 4
+    },
+    {
+     "text": "A substantiated judgement on the statement",
+     "points": 4
+    }
+   ],
+   "explanation": "Use precise features of the site to support your argument."
+  },
+  {
+   "part": "EK4",
+   "difficulty": 3,
+   "time": 1200,
+   "points": 5,
+   "id": "gb-gcse-h-e43",
+   "type": "open",
+   "chapter": "elizabethan",
+   "prompt": "Question 4 · \"The main purpose of Elizabethan voyages of exploration was to gain wealth.\" How far does a study of Drake's ship, the Golden Hind, support this statement? Explain your answer. (Practice site — AQA names a different historic site each year.)",
+   "barem": [
+    {
+     "text": "Explains the wealth gained: Spanish treasure seized on the voyage; investors including the Queen made huge profits",
+     "points": 4
+    },
+    {
+     "text": "Explains other purposes: national prestige, challenging Spain, new trade routes, navigation knowledge",
+     "points": 4
+    },
+    {
+     "text": "Links to context: the ship's design, technology (astrolabes, maps), the Spanish rivalry",
+     "points": 4
+    },
+    {
+     "text": "A substantiated judgement on the statement",
+     "points": 4
+    }
+   ],
+   "explanation": "Historic-environment answers must use the site as evidence."
+  },
+  {
+   "part": "PR",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-h-kg1",
+   "type": "single",
+   "chapter": "germany",
+   "prompt": "In which year did Kaiser Wilhelm II abdicate?",
+   "choices": [
+    "1923",
+    "1918",
+    "1919",
+    "1914"
+   ],
+   "correct": 1,
+   "explanation": "He abdicated on 9 November 1918; the Armistice followed on 11 November."
+  },
+  {
+   "part": "PR",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-h-kg2",
+   "type": "single",
+   "chapter": "germany",
+   "prompt": "What did Article 48 of the Weimar Constitution allow?",
+   "choices": [
+    "the President to rule by decree in an emergency",
+    "the army to be limited to 100,000 men",
+    "women over 30 only to vote",
+    "the Chancellor to dissolve the President"
+   ],
+   "correct": 0,
+   "explanation": "Article 48 emergency powers were used heavily from 1930 onwards."
+  },
+  {
+   "part": "PR",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-h-kg3",
+   "type": "single",
+   "chapter": "germany",
+   "prompt": "Which event happened in Germany in January 1923?",
+   "choices": [
+    "the Wall Street Crash",
+    "the Reichstag Fire",
+    "the Night of the Long Knives",
+    "French and Belgian troops occupied the Ruhr"
+   ],
+   "correct": 3,
+   "explanation": "The occupation followed Germany's failure to pay reparations and triggered hyperinflation."
+  },
+  {
+   "part": "PR",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-h-kg4",
+   "type": "single",
+   "chapter": "germany",
+   "prompt": "What was the Dawes Plan (1924)?",
+   "choices": [
+    "a scheme that reorganised reparations and provided American loans",
+    "a treaty returning the Saar to Germany",
+    "a plan to end hyperinflation by printing money",
+    "a Nazi plan for rearmament"
+   ],
+   "correct": 0,
+   "explanation": "The Dawes Plan helped the \"Golden Age\" of 1924–29."
+  },
+  {
+   "part": "PR",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-h-kg5",
+   "type": "single",
+   "chapter": "germany",
+   "prompt": "When was Hitler appointed Chancellor?",
+   "choices": [
+    "January 1933",
+    "September 1930",
+    "November 1923",
+    "August 1934"
+   ],
+   "correct": 0,
+   "explanation": "30 January 1933; he became Führer after Hindenburg's death in August 1934."
+  },
+  {
+   "part": "PR",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-h-kg6",
+   "type": "single",
+   "chapter": "germany",
+   "prompt": "What did the Nuremberg Laws of 1935 do?",
+   "choices": [
+    "banned all trade unions",
+    "deprived Jews of German citizenship and banned marriage between Jews and non-Jewish Germans",
+    "set up the first concentration camp",
+    "created the Hitler Youth"
+   ],
+   "correct": 1,
+   "explanation": "The Nuremberg Laws were a key step in Nazi persecution of the Jews."
+  },
+  {
+   "part": "PR",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-h-kc1",
+   "type": "single",
+   "chapter": "conflict",
+   "prompt": "Under the Treaty of Versailles, what was the maximum size of the German army?",
+   "choices": [
+    "500,000 men",
+    "10,000 men",
+    "100,000 men",
+    "1 million men"
+   ],
+   "correct": 2,
+   "explanation": "Conscription was banned, and Germany was allowed no tanks, submarines or air force."
+  },
+  {
+   "part": "PR",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-h-kc2",
+   "type": "single",
+   "chapter": "conflict",
+   "prompt": "Which major country never joined the League of Nations?",
+   "choices": [
+    "the USSR",
+    "Japan",
+    "the USA",
+    "Germany"
+   ],
+   "correct": 2,
+   "explanation": "The US Senate rejected membership; Germany joined in 1926 and the USSR in 1934."
+  },
+  {
+   "part": "PR",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-h-kc3",
+   "type": "single",
+   "chapter": "conflict",
+   "prompt": "Which country invaded Abyssinia in 1935?",
+   "choices": [
+    "Italy",
+    "France",
+    "Germany",
+    "Japan"
+   ],
+   "correct": 0,
+   "explanation": "Mussolini's invasion exposed the weakness of League sanctions."
+  },
+  {
+   "part": "PR",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-h-kc4",
+   "type": "single",
+   "chapter": "conflict",
+   "prompt": "What was the Anschluss (March 1938)?",
+   "choices": [
+    "the occupation of the Sudetenland",
+    "the German remilitarisation of the Rhineland",
+    "the union of Germany and Austria",
+    "the Nazi–Soviet Pact"
+   ],
+   "correct": 2,
+   "explanation": "Anschluss had been forbidden by the Treaty of Versailles."
+  },
+  {
+   "part": "PR",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-h-kc5",
+   "type": "single",
+   "chapter": "conflict",
+   "prompt": "Which agreement gave the Sudetenland to Germany in September 1938?",
+   "choices": [
+    "the Locarno Treaties",
+    "the Kellogg–Briand Pact",
+    "the Treaty of Brest-Litovsk",
+    "the Munich Agreement"
+   ],
+   "correct": 3,
+   "explanation": "Britain, France, Germany and Italy signed it; Czechoslovakia was not invited."
+  },
+  {
+   "part": "PR",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-h-kc6",
+   "type": "single",
+   "chapter": "conflict",
+   "prompt": "What did the Nazi–Soviet Pact of August 1939 agree?",
+   "choices": [
+    "Britain would guarantee Poland",
+    "the USSR would join the League of Nations",
+    "Germany would return the Sudetenland",
+    "Germany and the USSR would not attack each other and would divide Poland"
+   ],
+   "correct": 3,
+   "explanation": "Signed on 23 August 1939; Germany invaded Poland on 1 September."
+  },
+  {
+   "part": "PR",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-h-kh1",
+   "type": "single",
+   "chapter": "health",
+   "prompt": "Who developed vaccination against smallpox in 1796?",
+   "choices": [
+    "Edward Jenner",
+    "John Snow",
+    "Louis Pasteur",
+    "Joseph Lister"
+   ],
+   "correct": 0,
+   "explanation": "Jenner used cowpox to protect James Phipps against smallpox."
+  },
+  {
+   "part": "PR",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-h-kh2",
+   "type": "single",
+   "chapter": "health",
+   "prompt": "What did Joseph Lister use as an antiseptic from 1867?",
+   "choices": [
+    "chloroform",
+    "penicillin",
+    "ether",
+    "carbolic acid"
+   ],
+   "correct": 3,
+   "explanation": "Carbolic acid spray reduced deaths from infection after surgery."
+  },
+  {
+   "part": "PR",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-h-kh3",
+   "type": "single",
+   "chapter": "health",
+   "prompt": "Who discovered the anaesthetic properties of chloroform in 1847?",
+   "choices": [
+    "James Simpson",
+    "William Harvey",
+    "Humphry Davy",
+    "Florence Nightingale"
+   ],
+   "correct": 0,
+   "explanation": "Chloroform made longer operations possible."
+  },
+  {
+   "part": "PR",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-h-kh4",
+   "type": "single",
+   "chapter": "health",
+   "prompt": "In which year was the National Health Service founded?",
+   "choices": [
+    "1875",
+    "1948",
+    "1965",
+    "1918"
+   ],
+   "correct": 1,
+   "explanation": "Aneurin Bevan launched the NHS on 5 July 1948."
+  },
+  {
+   "part": "PR",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-h-kh5",
+   "type": "single",
+   "chapter": "health",
+   "prompt": "Which Public Health Act forced local authorities to provide clean water and proper drainage?",
+   "choices": [
+    "the 1946 Act",
+    "the 1848 Act",
+    "the 1875 Act",
+    "the 1834 Act"
+   ],
+   "correct": 2,
+   "explanation": "The 1848 Act was voluntary; the 1875 Act was compulsory."
+  },
+  {
+   "part": "PR",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-h-kh6",
+   "type": "single",
+   "chapter": "health",
+   "prompt": "Who showed that blood circulates around the body, publishing his work in 1628?",
+   "choices": [
+    "Galen",
+    "William Harvey",
+    "Ambroise Paré",
+    "Andreas Vesalius"
+   ],
+   "correct": 1,
+   "explanation": "Harvey's discovery challenged Galen's ideas."
+  },
+  {
+   "part": "PR",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-h-ke1",
+   "type": "single",
+   "chapter": "elizabethan",
+   "prompt": "When did Elizabeth I become queen?",
+   "choices": [
+    "1588",
+    "1568",
+    "1603",
+    "1558"
+   ],
+   "correct": 3,
+   "explanation": "She succeeded her half-sister Mary I in November 1558 and reigned until 1603."
+  },
+  {
+   "part": "PR",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-h-ke2",
+   "type": "single",
+   "chapter": "elizabethan",
+   "prompt": "When was Mary, Queen of Scots executed?",
+   "choices": [
+    "1568",
+    "1587",
+    "1601",
+    "1588"
+   ],
+   "correct": 1,
+   "explanation": "She was executed at Fotheringhay Castle in February 1587."
+  },
+  {
+   "part": "PR",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-h-ke3",
+   "type": "single",
+   "chapter": "elizabethan",
+   "prompt": "In which year did the Spanish Armada sail against England?",
+   "choices": [
+    "1588",
+    "1601",
+    "1577",
+    "1558"
+   ],
+   "correct": 0,
+   "explanation": "Philip II sent the Armada in 1588; it was defeated."
+  },
+  {
+   "part": "PR",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-h-ke4",
+   "type": "single",
+   "chapter": "elizabethan",
+   "prompt": "Who was Elizabeth's Principal Secretary and \"spymaster\"?",
+   "choices": [
+    "Sir Francis Walsingham",
+    "Robert Dudley",
+    "Sir Walter Raleigh",
+    "Sir Francis Drake"
+   ],
+   "correct": 0,
+   "explanation": "Walsingham's spy network uncovered the Babington Plot."
+  },
+  {
+   "part": "PR",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-h-ke5",
+   "type": "single",
+   "chapter": "elizabethan",
+   "prompt": "Which plot of 1586 led directly to the execution of Mary, Queen of Scots?",
+   "choices": [
+    "the Throckmorton Plot",
+    "the Gunpowder Plot",
+    "the Ridolfi Plot",
+    "the Babington Plot"
+   ],
+   "correct": 3,
+   "explanation": "Coded letters showed Mary approving the plan to kill Elizabeth."
+  },
+  {
+   "part": "PR",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-h-ke6",
+   "type": "single",
+   "chapter": "elizabethan",
+   "prompt": "Who led the failed attempt to found a colony at Roanoke in 1585?",
+   "choices": [
+    "Robert Cecil",
+    "Sir Francis Drake",
+    "the Earl of Essex",
+    "Sir Walter Raleigh (organiser)"
+   ],
+   "correct": 3,
+   "explanation": "Raleigh organised the voyages; Elizabeth refused to let him sail himself."
+  }
+ ],
+ "version": "4ea89c55807f9807776515ff9092dce5a7f311bac2c448a973a112079cde31bc"
+}

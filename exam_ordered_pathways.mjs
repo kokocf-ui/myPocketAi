@@ -225,6 +225,33 @@ export const EXAM_ORDERED_PATHWAYS={
       "Full mocks of Paper 1 and Paper 2: 80 marks in 1 hour 45 minutes each, with orientative grades."
     ]
   ],
+  "GB-ENG:gcse:history": [
+    [
+      "germany",
+      "Paper 1A · Germany, 1890–1945",
+      "Paper 1 Section A period study: Kaiser Wilhelm II, the Weimar Republic, the rise of the Nazis and life in Nazi Germany."
+    ],
+    [
+      "conflict",
+      "Paper 1B · Conflict and tension, 1918–1939",
+      "Paper 1 Section B wider world depth study: the peace settlement, the League of Nations and the origins of the Second World War."
+    ],
+    [
+      "health",
+      "Paper 2A · Britain: Health and the people, c1000 to the present",
+      "Paper 2 Section A thematic study: causes, prevention and treatment of disease and public health from c1000 to the present."
+    ],
+    [
+      "elizabethan",
+      "Paper 2B · Elizabethan England, c1568–1603",
+      "Paper 2 Section B British depth study: court and Parliament, life in Elizabethan times, troubles at home and abroad, the historic environment."
+    ],
+    [
+      "revision",
+      "Practice papers",
+      "Full mocks: two 84-mark papers in 2 hours each, with orientative grades."
+    ]
+  ],
   "GB-ENG:gcse:math": [
     [
       "number",
