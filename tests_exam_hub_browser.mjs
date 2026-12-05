@@ -206,7 +206,7 @@ try{
  await session.locator('.exam-question').waitFor();
  assert.equal(await session.locator('.exam-passage-kind').first().textContent(),'Fragment din operă');
  await session.locator('.exam-passage-open').first().click();{const ls=page.locator('dialog.exam-sheet[open]');await ls.waitFor();
-  assert.match(await ls.textContent(),/Ion Creangă, „Amintiri din copilărie”, partea I \(fragment\)/);
+  assert.match(await ls.textContent(),/Ion Creangă, „Amintiri din copilărie”, partea a II-a \(fragment\)/);
   assert.match(await ls.textContent(),/Nu știu alții cum sunt, dar eu, când mă gândesc la locul nașterii mele/,'Verbatim Creangă');
   await ls.locator('.exam-passage-note').getByText(/^Fragment literar autentic, citat textual/).waitFor();
   assert.equal(await ls.locator('.exam-official-links a').first().getAttribute('href'),'https://ance.gov.md/sites/default/files/12_llro_test_r_sb25.pdf');
