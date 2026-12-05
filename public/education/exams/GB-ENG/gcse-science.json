@@ -1,0 +1,2128 @@
+{
+ "schema": "mypocket-exam-bank/v1",
+ "country": "GB-ENG",
+ "exam": "gcse",
+ "subject": "science",
+ "language": "en",
+ "title": "GCSE Combined Science: Trilogy (AQA 8464 model)",
+ "status": "review-pending",
+ "source": "https://www.aqa.org.uk/subjects/science/gcse/combined-science-trilogy-8464",
+ "official": [
+  {
+   "type": "page",
+   "label": "AQA 8464 specification",
+   "url": "https://www.aqa.org.uk/subjects/science/gcse/combined-science-trilogy-8464"
+  },
+  {
+   "type": "page",
+   "label": "AQA past papers and mark schemes",
+   "url": "https://www.aqa.org.uk/find-past-papers-and-mark-schemes"
+  }
+ ],
+ "notice": "Original questions modelled on AQA GCSE Combined Science: Trilogy 8464 (six papers of 70 marks, 1 hour 15 minutes each). This version covers Biology Papers 1 and 2, including the required practicals; Chemistry and Physics papers will be added. Grades are orientative double-award estimates (Higher tier).",
+ "simulation": {
+  "formulaSheet": false,
+  "office": 0,
+  "papers": [
+   {
+    "id": "bio1",
+    "label": "Biology Paper 1 · cells, organisation, infection, bioenergetics · 70 marks",
+    "minutes": 75,
+    "marks": 70,
+    "total": 70,
+    "gradeScale": [
+     [
+      0,
+      "U"
+     ],
+     [
+      10,
+      "4-3"
+     ],
+     [
+      13,
+      "4-4"
+     ],
+     [
+      17,
+      "5-4"
+     ],
+     [
+      21,
+      "5-5"
+     ],
+     [
+      25,
+      "6-5"
+     ],
+     [
+      29,
+      "6-6"
+     ],
+     [
+      33,
+      "7-6"
+     ],
+     [
+      37,
+      "7-7"
+     ],
+     [
+      41,
+      "8-7"
+     ],
+     [
+      45,
+      "8-8"
+     ],
+     [
+      49,
+      "9-8"
+     ],
+     [
+      53,
+      "9-9"
+     ]
+    ],
+    "parts": [
+     {
+      "id": "B1a",
+      "label": "10 questions · 1 mark each",
+      "take": 10
+     },
+     {
+      "id": "B1b",
+      "label": "9 questions · 2 marks each",
+      "take": 9
+     },
+     {
+      "id": "B1c",
+      "label": "6 questions · 3 marks each",
+      "take": 6
+     },
+     {
+      "id": "B1d",
+      "label": "3 questions · 4 marks each",
+      "take": 3
+     },
+     {
+      "id": "B1e",
+      "label": "2 extended responses · 6 marks each",
+      "take": 2
+     }
+    ]
+   },
+   {
+    "id": "bio2",
+    "label": "Biology Paper 2 · homeostasis, inheritance, ecology · 70 marks",
+    "minutes": 75,
+    "marks": 70,
+    "total": 70,
+    "gradeScale": [
+     [
+      0,
+      "U"
+     ],
+     [
+      10,
+      "4-3"
+     ],
+     [
+      13,
+      "4-4"
+     ],
+     [
+      17,
+      "5-4"
+     ],
+     [
+      21,
+      "5-5"
+     ],
+     [
+      25,
+      "6-5"
+     ],
+     [
+      29,
+      "6-6"
+     ],
+     [
+      33,
+      "7-6"
+     ],
+     [
+      37,
+      "7-7"
+     ],
+     [
+      41,
+      "8-7"
+     ],
+     [
+      45,
+      "8-8"
+     ],
+     [
+      49,
+      "9-8"
+     ],
+     [
+      53,
+      "9-9"
+     ]
+    ],
+    "parts": [
+     {
+      "id": "B2a",
+      "label": "10 questions · 1 mark each",
+      "take": 10
+     },
+     {
+      "id": "B2b",
+      "label": "9 questions · 2 marks each",
+      "take": 9
+     },
+     {
+      "id": "B2c",
+      "label": "6 questions · 3 marks each",
+      "take": 6
+     },
+     {
+      "id": "B2d",
+      "label": "3 questions · 4 marks each",
+      "take": 3
+     },
+     {
+      "id": "B2e",
+      "label": "2 extended responses · 6 marks each",
+      "take": 2
+     }
+    ]
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "id": "cells",
+   "title": "Biology · Cell biology (4.1)",
+   "lesson": {
+    "summary": "Cells are the basic unit of life. Eukaryotic cells (animal, plant) have a nucleus; prokaryotic cells (bacteria) do not. Substances move into and out of cells by diffusion, osmosis and active transport.",
+    "keyPoints": [
+     "Animal cell: nucleus, cytoplasm, cell membrane, mitochondria, ribosomes; plant cells add a cell wall, chloroplasts and a permanent vacuole.",
+     "magnification = size of image ÷ size of real object; 1 mm = 1,000 µm.",
+     "Mitosis produces two genetically identical cells; stem cells can differentiate.",
+     "Osmosis is the movement of water from a dilute to a concentrated solution through a partially permeable membrane."
+    ],
+    "formulas": [
+     "magnification = image ÷ real",
+     "% change = change ÷ start × 100"
+    ],
+    "example": "An image of 12 mm at ×400 → 0.03 mm = 30 µm."
+   }
+  },
+  {
+   "id": "organisation",
+   "title": "Biology · Organisation (4.2)",
+   "lesson": {
+    "summary": "Cells form tissues, organs and organ systems. Key systems: digestion (enzymes), circulation (heart, blood, vessels) and plant transport (xylem, phloem, transpiration).",
+    "keyPoints": [
+     "Enzymes: amylase → starch, protease → proteins, lipase → lipids; each has an optimum pH and temperature.",
+     "Food tests: iodine (starch), Benedict's (sugars), Biuret (protein).",
+     "Arteries carry blood away from the heart at high pressure; veins have valves; capillaries are one cell thick.",
+     "Transpiration increases with temperature, light, air movement and lower humidity."
+    ],
+    "formulas": [
+     "rate = 1000 ÷ time"
+    ],
+    "example": "Biuret turns from blue to purple when protein is present."
+   }
+  },
+  {
+   "id": "infection",
+   "title": "Biology · Infection and response (4.3)",
+   "lesson": {
+    "summary": "Pathogens are microorganisms that cause infectious disease: viruses, bacteria, protists and fungi. The body defends itself with barriers and white blood cells; vaccines and medicines help.",
+    "keyPoints": [
+     "Viruses: measles, HIV, tobacco mosaic virus. Bacteria: salmonella, gonorrhoea. Fungus: rose black spot. Protist: malaria.",
+     "White blood cells: phagocytosis, antibodies, antitoxins.",
+     "Antibiotics kill bacteria, not viruses; painkillers only treat symptoms.",
+     "New drugs: preclinical testing, then clinical trials (double-blind, placebo)."
+    ],
+    "formulas": [],
+    "example": "A vaccine contains a dead or inactive pathogen, so the body makes antibodies in advance."
+   }
+  },
+  {
+   "id": "bioenergetics",
+   "title": "Biology · Bioenergetics (4.4)",
+   "lesson": {
+    "summary": "Photosynthesis stores energy in glucose; respiration releases it. Photosynthesis is endothermic and respiration exothermic.",
+    "keyPoints": [
+     "Photosynthesis: carbon dioxide + water → glucose + oxygen (light energy, chlorophyll).",
+     "Limiting factors: temperature, light intensity, carbon dioxide concentration, chlorophyll.",
+     "Aerobic respiration: glucose + oxygen → carbon dioxide + water.",
+     "Anaerobic in muscles: glucose → lactic acid (oxygen debt)."
+    ],
+    "formulas": [
+     "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂"
+    ],
+    "example": "24 cm³ of oxygen in 8 minutes → 3 cm³/min."
+   }
+  },
+  {
+   "id": "homeostasis",
+   "title": "Biology · Homeostasis and response (4.5)",
+   "lesson": {
+    "summary": "Homeostasis keeps internal conditions constant. The nervous system responds quickly with electrical impulses; the endocrine system uses hormones carried in the blood.",
+    "keyPoints": [
+     "Reflex arc: receptor → sensory neurone → relay neurone → motor neurone → effector.",
+     "Blood glucose: insulin (and glucagon, Higher) from the pancreas.",
+     "Type 1 diabetes: too little insulin; Type 2: cells stop responding to insulin.",
+     "Menstrual cycle: FSH, LH, oestrogen and progesterone; hormonal and barrier contraception."
+    ],
+    "formulas": [],
+    "example": "Touching a hot plate: the hand moves away before you feel pain."
+   }
+  },
+  {
+   "id": "inheritance",
+   "title": "Biology · Inheritance, variation and evolution (4.6)",
+   "lesson": {
+    "summary": "Genetic information is passed on in DNA. Meiosis makes gametes; fertilisation restores the full number of chromosomes. Variation and natural selection drive evolution.",
+    "keyPoints": [
+     "DNA → genes → alleles; dominant and recessive alleles; genotype and phenotype.",
+     "Punnett squares give probabilities, e.g. Ff × Ff → 25 % ff.",
+     "Natural selection: variation, survival of the best adapted, inheritance.",
+     "Selective breeding and genetic engineering are human-driven changes."
+    ],
+    "formulas": [
+     "Ff × Ff → FF : Ff : ff = 1 : 2 : 1"
+    ],
+    "example": "Two carriers of cystic fibrosis have a 1 in 4 chance of an affected child."
+   }
+  },
+  {
+   "id": "ecology",
+   "title": "Biology · Ecology (4.7)",
+   "lesson": {
+    "summary": "Organisms interact with each other and with abiotic factors in ecosystems. Materials cycle; human activity affects biodiversity.",
+    "keyPoints": [
+     "Abiotic factors: light, temperature, water, CO₂, wind, soil pH; biotic: food, predators, pathogens, competition.",
+     "Quadrats estimate population size; transects show how distribution changes.",
+     "Carbon cycle: photosynthesis removes CO₂; respiration, decay and combustion return it.",
+     "Deforestation and burning fossil fuels increase CO₂ and reduce biodiversity."
+    ],
+    "formulas": [
+     "population ≈ mean per m² × area"
+    ],
+    "example": "A mean of 24 daisies per m² in a 400 m² field → about 9,600 daisies."
+   }
+  },
+  {
+   "id": "revision",
+   "title": "Practice papers",
+   "lesson": {
+    "summary": "Each Combined Science paper lasts 1 hour 15 minutes and is worth 70 marks. Questions range from 1-mark recall to 6-mark extended responses marked by levels.",
+    "keyPoints": [
+     "Use about one minute per mark.",
+     "Show every step of a calculation and include units.",
+     "For 6-mark answers, write a logical sequence of linked points."
+    ],
+    "formulas": [],
+    "example": "The grade shown is an orientative double-award estimate for the Higher tier — real boundaries change every year."
+   }
+  }
+ ],
+ "items": [
+  {
+   "part": "B1a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-b1a01",
+   "type": "single",
+   "chapter": "cells",
+   "prompt": "Which part of an animal cell controls its activities and contains genetic material?",
+   "choices": [
+    "cytoplasm",
+    "cell membrane",
+    "nucleus",
+    "ribosome"
+   ],
+   "correct": 2,
+   "explanation": "The nucleus contains the chromosomes (DNA) and controls the cell's activities.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B1a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-b1a02",
+   "type": "single",
+   "chapter": "cells",
+   "prompt": "Which structure is found in plant cells but not in animal cells?",
+   "choices": [
+    "ribosomes",
+    "mitochondria",
+    "cell wall",
+    "nucleus"
+   ],
+   "correct": 2,
+   "explanation": "Plant cells also have a cell wall (cellulose), chloroplasts and a permanent vacuole; the other three are in both.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B1a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-b1a03",
+   "type": "single",
+   "chapter": "cells",
+   "prompt": "Where in a cell does aerobic respiration mainly take place?",
+   "choices": [
+    "ribosomes",
+    "permanent vacuole",
+    "nucleus",
+    "mitochondria"
+   ],
+   "correct": 3,
+   "explanation": "Mitochondria are the site of aerobic respiration; ribosomes make proteins.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B1a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-b1a04",
+   "type": "single",
+   "chapter": "cells",
+   "prompt": "Bacteria are prokaryotic cells. Which feature do they NOT have?",
+   "choices": [
+    "a cell membrane",
+    "a nucleus",
+    "ribosomes",
+    "cytoplasm"
+   ],
+   "correct": 1,
+   "explanation": "Prokaryotes have their genetic material in a single DNA loop (and plasmids), not in a nucleus.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B1a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-b1a05",
+   "type": "single",
+   "chapter": "cells",
+   "prompt": "Which process is the movement of water from a dilute solution to a more concentrated solution through a partially permeable membrane?",
+   "choices": [
+    "translocation",
+    "respiration",
+    "osmosis",
+    "active transport"
+   ],
+   "correct": 2,
+   "explanation": "Osmosis is the diffusion of water across a partially permeable membrane.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B1a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-b1a06",
+   "type": "single",
+   "chapter": "organisation",
+   "prompt": "Which enzyme breaks down starch into sugars?",
+   "choices": [
+    "lipase",
+    "amylase",
+    "insulin",
+    "protease"
+   ],
+   "correct": 1,
+   "explanation": "Amylase (a carbohydrase) digests starch; protease → proteins; lipase → lipids. Insulin is a hormone.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B1a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-b1a07",
+   "type": "single",
+   "chapter": "organisation",
+   "prompt": "Which reagent is used to test for starch?",
+   "choices": [
+    "iodine solution",
+    "Benedict's solution",
+    "limewater",
+    "Biuret reagent"
+   ],
+   "correct": 0,
+   "explanation": "Iodine turns from orange-brown to blue-black if starch is present.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B1a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-b1a08",
+   "type": "single",
+   "chapter": "organisation",
+   "prompt": "Which type of blood vessel carries blood away from the heart at high pressure?",
+   "choices": [
+    "vein",
+    "valve",
+    "capillary",
+    "artery"
+   ],
+   "correct": 3,
+   "explanation": "Arteries have thick, muscular, elastic walls to withstand high pressure.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B1a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-b1a09",
+   "type": "single",
+   "chapter": "infection",
+   "prompt": "Which disease is caused by a protist?",
+   "choices": [
+    "salmonella food poisoning",
+    "measles",
+    "malaria",
+    "rose black spot"
+   ],
+   "correct": 2,
+   "explanation": "Malaria is caused by a protist spread by mosquitoes; measles is viral, salmonella bacterial, rose black spot fungal.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B1a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-b1a10",
+   "type": "single",
+   "chapter": "infection",
+   "prompt": "Antibiotics can be used to treat infections caused by…",
+   "choices": [
+    "bacteria",
+    "fungi in plants",
+    "viruses",
+    "protists"
+   ],
+   "correct": 0,
+   "explanation": "Antibiotics kill bacteria inside the body; they do not affect viruses.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B1a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-b1a11",
+   "type": "single",
+   "chapter": "bioenergetics",
+   "prompt": "Which is the word equation for photosynthesis?",
+   "choices": [
+    "carbon dioxide + oxygen → glucose + water",
+    "carbon dioxide + water → glucose + oxygen",
+    "glucose + oxygen → carbon dioxide + water",
+    "glucose → lactic acid"
+   ],
+   "correct": 1,
+   "explanation": "Photosynthesis uses light energy to make glucose and oxygen from carbon dioxide and water.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B1a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-b1a12",
+   "type": "single",
+   "chapter": "bioenergetics",
+   "prompt": "Which substance is produced by anaerobic respiration in human muscle cells?",
+   "choices": [
+    "glucose",
+    "lactic acid",
+    "oxygen",
+    "ethanol"
+   ],
+   "correct": 1,
+   "explanation": "In muscles, glucose → lactic acid; ethanol and carbon dioxide are produced by yeast (fermentation).",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B1a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-b1a13",
+   "type": "single",
+   "chapter": "infection",
+   "prompt": "What type of pathogen causes HIV?",
+   "choices": [
+    "a protist",
+    "a bacterium",
+    "a virus",
+    "a fungus"
+   ],
+   "correct": 2,
+   "explanation": "HIV (human immunodeficiency virus) attacks the body's immune cells.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B1a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-b1a14",
+   "type": "single",
+   "chapter": "infection",
+   "prompt": "How is rose black spot spread?",
+   "choices": [
+    "by eating undercooked food",
+    "by mosquitoes",
+    "by spores carried in the environment by wind or water",
+    "by sexual contact"
+   ],
+   "correct": 2,
+   "explanation": "Rose black spot is a fungal disease; its spores spread by wind or water.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B1a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-b1a15",
+   "type": "single",
+   "chapter": "bioenergetics",
+   "prompt": "Plants use some of the glucose they make to produce which substance for their cell walls?",
+   "choices": [
+    "protein",
+    "starch",
+    "lipid",
+    "cellulose"
+   ],
+   "correct": 3,
+   "explanation": "Glucose is used for respiration, starch storage, cellulose (cell walls), fats/oils and, with nitrate ions, proteins.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B1b",
+   "difficulty": 2,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-s-b1b01",
+   "type": "numeric",
+   "chapter": "cells",
+   "prompt": "A cell is 0.02 mm long. In a drawing it is 40 mm long. Calculate the magnification of the drawing.",
+   "answer": 2000,
+   "explanation": "magnification = size of image ÷ size of real object = 40 ÷ 0.02 = ×2,000.",
+   "accept": [
+    "×2000",
+    "x2000",
+    "2000x",
+    "×2,000",
+    "x2,000"
+   ],
+   "numberFormat": "en"
+  },
+  {
+   "part": "B1b",
+   "difficulty": 2,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-s-b1b02",
+   "type": "numeric",
+   "chapter": "cells",
+   "prompt": "In a photograph taken at a magnification of ×400, a cell is 12 mm long. Calculate the real length of the cell in micrometres (µm).",
+   "answer": 30,
+   "explanation": "real size = image ÷ magnification = 12 ÷ 400 = 0.03 mm = 30 µm (1 mm = 1,000 µm).",
+   "accept": [
+    "30 µm",
+    "30µm",
+    "30 um",
+    "30um",
+    "30 μm"
+   ],
+   "numberFormat": "en"
+  },
+  {
+   "part": "B1b",
+   "difficulty": 2,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-s-b1b03",
+   "type": "multi",
+   "chapter": "cells",
+   "prompt": "Tick two ways in which a sperm cell is adapted to its function.",
+   "choices": [
+    "It contains chloroplasts.",
+    "It has a cell wall.",
+    "It has a tail to swim.",
+    "It contains many mitochondria."
+   ],
+   "correct": [
+    2,
+    3
+   ],
+   "explanation": "The tail moves the sperm; mitochondria release the energy needed to swim.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B1b",
+   "difficulty": 2,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-s-b1b04",
+   "type": "numeric",
+   "chapter": "cells",
+   "prompt": "A cube-shaped cell model has sides of 2 cm. Calculate its surface area to volume ratio.",
+   "answer": "3:1",
+   "explanation": "Surface area = 6 × 2 × 2 = 24 cm²; volume = 2 × 2 × 2 = 8 cm³; 24 : 8 = 3 : 1.",
+   "accept": [
+    "3 : 1",
+    "3"
+   ],
+   "numberFormat": "en"
+  },
+  {
+   "part": "B1b",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-s-b1b05",
+   "type": "open",
+   "chapter": "organisation",
+   "prompt": "Explain one way in which the small intestine is adapted for the absorption of digested food.",
+   "barem": [
+    {
+     "text": "Feature: it is lined with villi (and microvilli) / has a good blood supply / thin walls",
+     "points": 1
+    },
+    {
+     "text": "Explanation: a large surface area / short diffusion distance / maintained concentration gradient for faster absorption",
+     "points": 1
+    }
+   ],
+   "explanation": "A 2-mark \"explain\" needs a feature AND why it helps.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B1b",
+   "difficulty": 2,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-s-b1b06",
+   "type": "multi",
+   "chapter": "organisation",
+   "prompt": "Tick two correct statements about the components of blood.",
+   "choices": [
+    "Platelets help the blood to clot.",
+    "Plasma digests proteins.",
+    "White blood cells carry carbon dioxide.",
+    "Red blood cells carry oxygen."
+   ],
+   "correct": [
+    0,
+    3
+   ],
+   "explanation": "Plasma transports CO₂, glucose, urea and hormones; white blood cells defend against pathogens.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B1b",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-s-b1b07",
+   "type": "open",
+   "chapter": "infection",
+   "prompt": "Give two ways in which white blood cells defend the body against pathogens.",
+   "barem": [
+    {
+     "text": "Phagocytosis: they engulf and digest pathogens",
+     "points": 1
+    },
+    {
+     "text": "They produce antibodies or antitoxins",
+     "points": 1
+    }
+   ],
+   "explanation": "The three ways in the specification are phagocytosis, antibodies and antitoxins.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B1b",
+   "difficulty": 1,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-s-b1b08",
+   "type": "numeric",
+   "chapter": "bioenergetics",
+   "prompt": "A pondweed plant produced 24 cm³ of oxygen in 8 minutes. Calculate the mean rate of oxygen production in cm³/min.",
+   "answer": 3,
+   "explanation": "rate = volume ÷ time = 24 ÷ 8 = 3 cm³/min.",
+   "accept": [
+    "3 cm³/min",
+    "3 cm3/min"
+   ],
+   "numberFormat": "en"
+  },
+  {
+   "part": "B1b",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-s-b1b09",
+   "type": "open",
+   "chapter": "infection",
+   "prompt": "Explain how a vaccine protects a person from a disease.",
+   "barem": [
+    {
+     "text": "The vaccine contains a dead or inactive form of the pathogen, which stimulates white blood cells to produce antibodies",
+     "points": 1
+    },
+    {
+     "text": "If the live pathogen enters later, the right antibodies are produced quickly, so the person does not become ill",
+     "points": 1
+    }
+   ],
+   "explanation": "Vaccination relies on the immune system \"remembering\" the pathogen.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B1b",
+   "difficulty": 2,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-s-b1b10",
+   "type": "multi",
+   "chapter": "bioenergetics",
+   "prompt": "Tick two factors that can limit the rate of photosynthesis.",
+   "choices": [
+    "lactic acid concentration",
+    "light intensity",
+    "carbon dioxide concentration",
+    "oxygen concentration"
+   ],
+   "correct": [
+    1,
+    2
+   ],
+   "explanation": "Limiting factors are temperature, light intensity, CO₂ concentration and the amount of chlorophyll.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B1b",
+   "difficulty": 2,
+   "time": 120,
+   "points": 5,
+   "id": "gb-gcse-s-b1b11",
+   "type": "open",
+   "chapter": "infection",
+   "prompt": "Explain why painkillers do not cure an infection.",
+   "barem": [
+    {
+     "text": "Painkillers only relieve the symptoms (pain)",
+     "points": 1
+    },
+    {
+     "text": "They do not kill the pathogens causing the infection",
+     "points": 1
+    }
+   ],
+   "explanation": "Painkillers treat symptoms; antibiotics kill bacteria.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B1c",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-gcse-s-b1c01",
+   "type": "open",
+   "chapter": "cells",
+   "prompt": "Describe how to prepare a slide of onion cells and view it with a light microscope.",
+   "barem": [
+    {
+     "text": "Peel a thin layer of onion epidermis and place it on a slide with a drop of water or iodine stain",
+     "points": 1
+    },
+    {
+     "text": "Lower a coverslip at an angle to avoid air bubbles",
+     "points": 1
+    },
+    {
+     "text": "Start with the lowest-power objective lens and focus with the coarse, then fine focusing wheel",
+     "points": 1
+    }
+   ],
+   "explanation": "Required practical: microscopy.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B1c",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-gcse-s-b1c02",
+   "type": "open",
+   "chapter": "cells",
+   "prompt": "Describe what happens during the cell cycle to produce two new cells.",
+   "barem": [
+    {
+     "text": "The cell grows: DNA replicates and organelles such as mitochondria and ribosomes increase in number",
+     "points": 1
+    },
+    {
+     "text": "Mitosis: one set of chromosomes is pulled to each end of the cell",
+     "points": 1
+    },
+    {
+     "text": "The cytoplasm and cell membrane divide, forming two genetically identical cells",
+     "points": 1
+    }
+   ],
+   "explanation": "The cell cycle produces identical cells for growth and repair.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B1c",
+   "difficulty": 2,
+   "time": 240,
+   "points": 3,
+   "id": "gb-gcse-s-b1c03",
+   "type": "numeric",
+   "chapter": "cells",
+   "prompt": "In the osmosis practical, a potato cylinder had a mass of 2.50 g at the start and 2.20 g after 24 hours in a sugar solution. Calculate the percentage change in mass.",
+   "answer": -12,
+   "explanation": "change = 2.20 − 2.50 = −0.30 g; −0.30 ÷ 2.50 × 100 = −12 %. The minus sign shows the potato lost water by osmosis.",
+   "accept": [
+    "−12",
+    "-12%",
+    "−12%",
+    "-12 %"
+   ],
+   "numberFormat": "en"
+  },
+  {
+   "part": "B1c",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-gcse-s-b1c04",
+   "type": "open",
+   "chapter": "organisation",
+   "prompt": "Explain why the wall of the left ventricle is thicker than the wall of the right ventricle.",
+   "barem": [
+    {
+     "text": "The left ventricle pumps blood around the whole body",
+     "points": 1
+    },
+    {
+     "text": "so it must produce a higher pressure",
+     "points": 1
+    },
+    {
+     "text": "The right ventricle only pumps blood to the lungs, which are close by",
+     "points": 1
+    }
+   ],
+   "explanation": "The heart is a double pump: the right side to the lungs, the left side to the body.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B1c",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-gcse-s-b1c05",
+   "type": "open",
+   "chapter": "cells",
+   "prompt": "Embryonic stem cells could be used to treat diabetes. Explain how, and give one concern about their use.",
+   "barem": [
+    {
+     "text": "Embryonic stem cells can differentiate into any type of cell",
+     "points": 1
+    },
+    {
+     "text": "They could be used to produce insulin-secreting cells",
+     "points": 1
+    },
+    {
+     "text": "Concern: ethical or religious objections to using embryos / risk of transferring viral infection",
+     "points": 1
+    }
+   ],
+   "explanation": "Stem cells are undifferentiated cells able to become other cell types.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B1c",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-gcse-s-b1c06",
+   "type": "open",
+   "chapter": "infection",
+   "prompt": "Describe how measles is spread and how its spread can be reduced.",
+   "barem": [
+    {
+     "text": "Measles is spread by inhaling droplets from the sneezes and coughs of infected people",
+     "points": 1
+    },
+    {
+     "text": "Vaccinating young children",
+     "points": 1
+    },
+    {
+     "text": "Isolating infected people",
+     "points": 1
+    }
+   ],
+   "explanation": "Measles is a viral disease; there is no cure, so prevention matters.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B1c",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-gcse-s-b1c07",
+   "type": "open",
+   "chapter": "bioenergetics",
+   "prompt": "Compare aerobic and anaerobic respiration in human muscle cells.",
+   "barem": [
+    {
+     "text": "Aerobic respiration uses oxygen; anaerobic respiration does not",
+     "points": 1
+    },
+    {
+     "text": "Aerobic produces carbon dioxide and water; anaerobic produces lactic acid",
+     "points": 1
+    },
+    {
+     "text": "Aerobic respiration releases much more energy per glucose molecule",
+     "points": 1
+    }
+   ],
+   "explanation": "A \"compare\" answer needs both sides of each point.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B1c",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-gcse-s-b1c08",
+   "type": "open",
+   "chapter": "infection",
+   "prompt": "Describe the stages in testing a new drug before it can be prescribed.",
+   "barem": [
+    {
+     "text": "Preclinical testing on cells, tissues and live animals",
+     "points": 1
+    },
+    {
+     "text": "Clinical trials on healthy volunteers with very low doses, to check for toxicity and side effects",
+     "points": 1
+    },
+    {
+     "text": "Trials on patients to find the optimum dose; often double-blind with a placebo",
+     "points": 1
+    }
+   ],
+   "explanation": "Drugs are tested for toxicity, efficacy and dose.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B1d",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "gb-gcse-s-b1d01",
+   "type": "open",
+   "chapter": "cells",
+   "prompt": "Describe a method to investigate the effect of different sugar concentrations on the mass of potato tissue.",
+   "barem": [
+    {
+     "text": "Cut potato cylinders of equal size and record the starting mass of each",
+     "points": 1
+    },
+    {
+     "text": "Place each cylinder in a different concentration of sugar solution (including distilled water)",
+     "points": 1
+    },
+    {
+     "text": "After a set time, blot them dry and measure the mass again",
+     "points": 1
+    },
+    {
+     "text": "Calculate the percentage change in mass; control variables such as volume, temperature and time",
+     "points": 1
+    }
+   ],
+   "explanation": "Required practical: osmosis.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B1d",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "gb-gcse-s-b1d02",
+   "type": "open",
+   "chapter": "bioenergetics",
+   "prompt": "Explain how the rate of photosynthesis changes as light intensity increases, and why the rate eventually stops increasing.",
+   "barem": [
+    {
+     "text": "As light intensity increases, the rate of photosynthesis increases",
+     "points": 1
+    },
+    {
+     "text": "because more light energy is available for the reaction",
+     "points": 1
+    },
+    {
+     "text": "The rate levels off because another factor becomes limiting",
+     "points": 1
+    },
+    {
+     "text": "such as carbon dioxide concentration or temperature",
+     "points": 1
+    }
+   ],
+   "explanation": "Required practical: photosynthesis rate and limiting factors.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B1d",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "gb-gcse-s-b1d03",
+   "type": "open",
+   "chapter": "organisation",
+   "prompt": "Describe how to test a food sample for protein and for sugars, and give the positive results.",
+   "barem": [
+    {
+     "text": "Protein: add Biuret reagent",
+     "points": 1
+    },
+    {
+     "text": "A colour change from blue to purple (lilac) shows protein",
+     "points": 1
+    },
+    {
+     "text": "Sugars: add Benedict's solution and heat in a water bath",
+     "points": 1
+    },
+    {
+     "text": "A colour change from blue to green, yellow or brick-red shows a reducing sugar",
+     "points": 1
+    }
+   ],
+   "explanation": "Required practical: food tests.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B1d",
+   "difficulty": 3,
+   "time": 420,
+   "points": 5,
+   "id": "gb-gcse-s-b1d04",
+   "type": "open",
+   "chapter": "organisation",
+   "prompt": "Describe the cause of coronary heart disease and evaluate the use of stents and statins to treat it.",
+   "barem": [
+    {
+     "text": "Layers of fatty material build up inside the coronary arteries, narrowing them and reducing the flow of oxygen to the heart muscle",
+     "points": 1
+    },
+    {
+     "text": "Stents keep the arteries open — an immediate effect, but surgery carries risks",
+     "points": 1
+    },
+    {
+     "text": "Statins reduce blood cholesterol, slowing the build-up of fatty material — but must be taken long-term and may have side effects",
+     "points": 1
+    },
+    {
+     "text": "A reasoned judgement comparing the two treatments",
+     "points": 1
+    }
+   ],
+   "explanation": "An \"evaluate\" answer needs advantages, disadvantages and a judgement.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B1e",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-s-b1e01",
+   "type": "open",
+   "chapter": "organisation",
+   "prompt": "Describe a method to investigate the effect of pH on the rate of reaction of amylase.",
+   "barem": [
+    {
+     "text": "Mix amylase and starch solution with a buffer solution of a known pH",
+     "points": 1
+    },
+    {
+     "text": "Keep the temperature constant using a water bath (e.g. 35 °C)",
+     "points": 1
+    },
+    {
+     "text": "At regular intervals (e.g. every 30 s), place a drop of the mixture into iodine on a spotting tile",
+     "points": 1
+    },
+    {
+     "text": "Record the time when the iodine no longer turns blue-black (starch has gone)",
+     "points": 1
+    },
+    {
+     "text": "Repeat with buffers of different pH, using the same volumes and concentrations",
+     "points": 1
+    },
+    {
+     "text": "Calculate the rate (e.g. 1 ÷ time), identify the optimum pH and repeat to check results",
+     "points": 1
+    }
+   ],
+   "explanation": "Required practical: enzymes. A 6-mark method must be logical and complete enough for someone else to follow.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B1e",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-s-b1e02",
+   "type": "open",
+   "chapter": "organisation",
+   "prompt": "Describe how water and sugars are transported in a plant, and explain how environmental factors affect the rate of transpiration.",
+   "barem": [
+    {
+     "text": "Xylem transports water and mineral ions from the roots to the stems and leaves",
+     "points": 1
+    },
+    {
+     "text": "Transpiration: water evaporates from the leaves through the stomata, drawing more water up",
+     "points": 1
+    },
+    {
+     "text": "Phloem transports dissolved sugars around the plant (translocation)",
+     "points": 1
+    },
+    {
+     "text": "A higher temperature increases the rate of transpiration",
+     "points": 1
+    },
+    {
+     "text": "More air movement or lower humidity increases the rate",
+     "points": 1
+    },
+    {
+     "text": "A higher light intensity opens more stomata, increasing the rate",
+     "points": 1
+    }
+   ],
+   "explanation": "Link each factor to evaporation or diffusion of water vapour.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B1e",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-s-b1e03",
+   "type": "open",
+   "chapter": "bioenergetics",
+   "prompt": "Explain how the body responds to vigorous exercise and what happens afterwards.",
+   "barem": [
+    {
+     "text": "Heart rate increases",
+     "points": 1
+    },
+    {
+     "text": "Breathing rate and breath volume increase",
+     "points": 1
+    },
+    {
+     "text": "More oxygenated blood and glucose reach the muscles for aerobic respiration, and more CO₂ is removed",
+     "points": 1
+    },
+    {
+     "text": "If not enough oxygen is supplied, muscles respire anaerobically and lactic acid builds up",
+     "points": 1
+    },
+    {
+     "text": "Lactic acid causes muscle fatigue; the oxygen debt must be repaid after exercise",
+     "points": 1
+    },
+    {
+     "text": "Blood carries lactic acid to the liver, where it is converted back into glucose",
+     "points": 1
+    }
+   ],
+   "explanation": "Bioenergetics: response to exercise and oxygen debt.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B2a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-b2a01",
+   "type": "single",
+   "chapter": "homeostasis",
+   "prompt": "Which gland produces insulin?",
+   "choices": [
+    "thyroid",
+    "pancreas",
+    "adrenal",
+    "pituitary"
+   ],
+   "correct": 1,
+   "explanation": "The pancreas monitors blood glucose and releases insulin (and glucagon).",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B2a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-b2a02",
+   "type": "single",
+   "chapter": "homeostasis",
+   "prompt": "What is the main female reproductive hormone produced by the ovaries?",
+   "choices": [
+    "adrenaline",
+    "oestrogen",
+    "testosterone",
+    "insulin"
+   ],
+   "correct": 1,
+   "explanation": "Oestrogen is produced by the ovaries; testosterone by the testes.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B2a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-b2a03",
+   "type": "single",
+   "chapter": "homeostasis",
+   "prompt": "In a reflex arc, which neurone carries impulses from a receptor to the central nervous system?",
+   "choices": [
+    "sensory neurone",
+    "motor neurone",
+    "relay neurone",
+    "effector"
+   ],
+   "correct": 0,
+   "explanation": "Receptor → sensory → relay (in CNS) → motor → effector.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B2a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-b2a04",
+   "type": "single",
+   "chapter": "inheritance",
+   "prompt": "How many chromosomes are there in a human egg or sperm cell?",
+   "choices": [
+    "23",
+    "92",
+    "46",
+    "22"
+   ],
+   "correct": 0,
+   "explanation": "Gametes have one set of 23 chromosomes; body cells have 23 pairs (46).",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B2a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-b2a05",
+   "type": "single",
+   "chapter": "inheritance",
+   "prompt": "What is an allele?",
+   "choices": [
+    "a different form of the same gene",
+    "the appearance of an organism",
+    "a type of cell division",
+    "a whole chromosome"
+   ],
+   "correct": 0,
+   "explanation": "Genes can exist in different forms called alleles.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B2a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-b2a06",
+   "type": "single",
+   "chapter": "inheritance",
+   "prompt": "Which type of cell division produces gametes?",
+   "choices": [
+    "mitosis",
+    "meiosis",
+    "fertilisation",
+    "cloning"
+   ],
+   "correct": 1,
+   "explanation": "Meiosis halves the chromosome number and produces genetically different gametes.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B2a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-b2a07",
+   "type": "single",
+   "chapter": "inheritance",
+   "prompt": "Which sex chromosomes does a human male have?",
+   "choices": [
+    "XX",
+    "XY",
+    "YY",
+    "X only"
+   ],
+   "correct": 1,
+   "explanation": "Males XY, females XX.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B2a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-b2a08",
+   "type": "single",
+   "chapter": "inheritance",
+   "prompt": "Who proposed the theory of evolution by natural selection?",
+   "choices": [
+    "Charles Darwin",
+    "Louis Pasteur",
+    "Alexander Fleming",
+    "Gregor Mendel"
+   ],
+   "correct": 0,
+   "explanation": "Darwin (On the Origin of Species, 1859). Mendel studied inheritance in pea plants.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B2a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-b2a09",
+   "type": "single",
+   "chapter": "ecology",
+   "prompt": "Which of these is an abiotic factor?",
+   "choices": [
+    "competition between species",
+    "predators",
+    "temperature",
+    "pathogens"
+   ],
+   "correct": 2,
+   "explanation": "Abiotic = non-living (light, temperature, water, CO₂, wind, soil pH); the others are biotic.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B2a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-b2a10",
+   "type": "single",
+   "chapter": "ecology",
+   "prompt": "In a food chain, what are green plants and algae called?",
+   "choices": [
+    "decomposers",
+    "apex predators",
+    "producers",
+    "primary consumers"
+   ],
+   "correct": 2,
+   "explanation": "Producers make glucose by photosynthesis; they start almost all food chains.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B2a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-b2a11",
+   "type": "single",
+   "chapter": "ecology",
+   "prompt": "Which greenhouse gas is released when fossil fuels are burned?",
+   "choices": [
+    "nitrogen",
+    "oxygen",
+    "hydrogen",
+    "carbon dioxide"
+   ],
+   "correct": 3,
+   "explanation": "Burning fossil fuels releases CO₂, contributing to global warming.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B2a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-b2a12",
+   "type": "single",
+   "chapter": "inheritance",
+   "prompt": "In the binomial name Homo sapiens, what do the two words show?",
+   "choices": [
+    "genus and species",
+    "kingdom and phylum",
+    "class and species",
+    "family and order"
+   ],
+   "correct": 0,
+   "explanation": "Linnaeus's binomial system: genus (Homo) + species (sapiens).",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B2b",
+   "difficulty": 2,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-s-b2b01",
+   "type": "numeric",
+   "chapter": "inheritance",
+   "prompt": "Cystic fibrosis is caused by a recessive allele (f). Two parents are both carriers (Ff). What is the probability, as a percentage, that their child will have cystic fibrosis?",
+   "answer": 25,
+   "explanation": "Punnett square: FF, Ff, Ff, ff — one in four offspring is ff, so 25 %.",
+   "accept": [
+    "25%",
+    "25 %",
+    "0.25",
+    "1/4",
+    "1 in 4"
+   ],
+   "numberFormat": "en"
+  },
+  {
+   "part": "B2b",
+   "difficulty": 2,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-s-b2b02",
+   "type": "numeric",
+   "chapter": "ecology",
+   "prompt": "A student placed 0.25 m² quadrats at random in a 400 m² field. The mean number of daisies per quadrat was 6. Estimate the number of daisies in the field.",
+   "answer": 9600,
+   "explanation": "6 per 0.25 m² = 24 per m²; 24 × 400 = 9,600.",
+   "accept": [
+    "9,600"
+   ],
+   "numberFormat": "en"
+  },
+  {
+   "part": "B2b",
+   "difficulty": 2,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-s-b2b03",
+   "type": "multi",
+   "chapter": "homeostasis",
+   "prompt": "Tick two statements that describe Type 1 diabetes.",
+   "choices": [
+    "The pancreas produces too little insulin.",
+    "It is caused only by obesity.",
+    "It is normally treated with insulin injections.",
+    "It is treated by diet and exercise alone."
+   ],
+   "correct": [
+    0,
+    2
+   ],
+   "explanation": "Type 2: cells stop responding to insulin; obesity is a risk factor; treated by diet and exercise.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B2b",
+   "difficulty": 2,
+   "time": 120,
+   "points": 5,
+   "id": "gb-gcse-s-b2b04",
+   "type": "open",
+   "chapter": "homeostasis",
+   "prompt": "Explain why reflex actions are important.",
+   "barem": [
+    {
+     "text": "They are automatic and rapid — they do not involve the conscious part of the brain",
+     "points": 1
+    },
+    {
+     "text": "so they protect the body from harm (e.g. pulling a hand away from a flame)",
+     "points": 1
+    }
+   ],
+   "explanation": "Reflexes are fast because they bypass conscious thought.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B2b",
+   "difficulty": 2,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-s-b2b05",
+   "type": "multi",
+   "chapter": "homeostasis",
+   "prompt": "Tick two methods of contraception that use hormones.",
+   "choices": [
+    "condom",
+    "contraceptive implant",
+    "oral contraceptive pill",
+    "diaphragm"
+   ],
+   "correct": [
+    1,
+    2
+   ],
+   "explanation": "Condoms and diaphragms are barrier methods; pills, implants, injections and patches use hormones.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B2b",
+   "difficulty": 2,
+   "time": 120,
+   "points": 5,
+   "id": "gb-gcse-s-b2b06",
+   "type": "open",
+   "chapter": "inheritance",
+   "prompt": "Describe what is meant by selective breeding.",
+   "barem": [
+    {
+     "text": "Humans choose parents with a desired characteristic and breed them together",
+     "points": 1
+    },
+    {
+     "text": "Offspring with the characteristic are bred again over many generations",
+     "points": 1
+    }
+   ],
+   "explanation": "Selective breeding (artificial selection) — e.g. disease-resistant crops, gentle dogs.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B2b",
+   "difficulty": 1,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-s-b2b07",
+   "type": "numeric",
+   "chapter": "ecology",
+   "prompt": "The lengths of five leaves from one plant were 4.2 cm, 5.0 cm, 3.8 cm, 4.6 cm and 5.4 cm. Calculate the mean length.",
+   "answer": 4.6,
+   "explanation": "(4.2 + 5.0 + 3.8 + 4.6 + 5.4) ÷ 5 = 23.0 ÷ 5 = 4.6 cm.",
+   "accept": [
+    "4.6 cm"
+   ],
+   "numberFormat": "en"
+  },
+  {
+   "part": "B2b",
+   "difficulty": 2,
+   "time": 120,
+   "points": 5,
+   "id": "gb-gcse-s-b2b08",
+   "type": "open",
+   "chapter": "inheritance",
+   "prompt": "Explain how fossils provide evidence for evolution.",
+   "barem": [
+    {
+     "text": "Fossils are the remains or traces of organisms from millions of years ago, found in rocks",
+     "points": 1
+    },
+    {
+     "text": "Fossils from rocks of different ages show how organisms have changed over time",
+     "points": 1
+    }
+   ],
+   "explanation": "The fossil record is incomplete because many early organisms were soft-bodied.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B2b",
+   "difficulty": 2,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-s-b2b09",
+   "type": "multi",
+   "chapter": "ecology",
+   "prompt": "Tick two human activities that reduce biodiversity.",
+   "choices": [
+    "creating nature reserves",
+    "deforestation",
+    "building on land",
+    "breeding programmes for endangered species"
+   ],
+   "correct": [
+    1,
+    2
+   ],
+   "explanation": "Breeding programmes and protecting habitats help to maintain biodiversity.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B2b",
+   "difficulty": 2,
+   "time": 120,
+   "points": 5,
+   "id": "gb-gcse-s-b2b10",
+   "type": "open",
+   "chapter": "homeostasis",
+   "prompt": "Describe what happens when the blood glucose concentration becomes too high.",
+   "barem": [
+    {
+     "text": "The pancreas releases insulin into the blood",
+     "points": 1
+    },
+    {
+     "text": "Glucose moves from the blood into cells; in the liver and muscles excess glucose is converted to glycogen for storage",
+     "points": 1
+    }
+   ],
+   "explanation": "Blood glucose is controlled by the pancreas.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B2c",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-gcse-s-b2c01",
+   "type": "open",
+   "chapter": "homeostasis",
+   "prompt": "Describe the pathway of a reflex action when a person touches a hot object.",
+   "barem": [
+    {
+     "text": "A receptor in the skin detects the stimulus and an impulse travels along a sensory neurone to the spinal cord",
+     "points": 1
+    },
+    {
+     "text": "The impulse passes to a relay neurone, crossing synapses by chemical transmission",
+     "points": 1
+    },
+    {
+     "text": "A motor neurone carries the impulse to an effector (muscle), which contracts and moves the hand away",
+     "points": 1
+    }
+   ],
+   "explanation": "Stimulus → receptor → sensory → relay → motor → effector → response.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B2c",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-gcse-s-b2c02",
+   "type": "open",
+   "chapter": "inheritance",
+   "prompt": "Explain how antibiotic-resistant bacteria such as MRSA develop.",
+   "barem": [
+    {
+     "text": "A random mutation gives some bacteria resistance to the antibiotic",
+     "points": 1
+    },
+    {
+     "text": "The antibiotic kills the non-resistant bacteria; the resistant ones survive",
+     "points": 1
+    },
+    {
+     "text": "The survivors reproduce, passing on the resistance gene, so the resistant population grows",
+     "points": 1
+    }
+   ],
+   "explanation": "Antibiotic resistance is evolution by natural selection happening quickly.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B2c",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-gcse-s-b2c03",
+   "type": "open",
+   "chapter": "homeostasis",
+   "prompt": "Describe the roles of FSH, LH and oestrogen in the menstrual cycle.",
+   "barem": [
+    {
+     "text": "FSH causes an egg to mature in the ovary",
+     "points": 1
+    },
+    {
+     "text": "LH stimulates the release of the egg (ovulation)",
+     "points": 1
+    },
+    {
+     "text": "Oestrogen is involved in the repair and thickening of the uterus lining",
+     "points": 1
+    }
+   ],
+   "explanation": "Progesterone maintains the lining in the second half of the cycle.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B2c",
+   "difficulty": 2,
+   "time": 240,
+   "points": 3,
+   "id": "gb-gcse-s-b2c04",
+   "type": "numeric",
+   "chapter": "ecology",
+   "prompt": "A field measures 120 m by 50 m. The mean number of buttercups in a 1 m² quadrat was 3.5. Estimate the total number of buttercups in the field.",
+   "answer": 21000,
+   "explanation": "Area = 120 × 50 = 6,000 m²; 6,000 × 3.5 = 21,000.",
+   "accept": [
+    "21,000"
+   ],
+   "numberFormat": "en"
+  },
+  {
+   "part": "B2c",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-gcse-s-b2c05",
+   "type": "open",
+   "chapter": "ecology",
+   "prompt": "Describe how carbon is returned to the atmosphere in the carbon cycle.",
+   "barem": [
+    {
+     "text": "Respiration by plants, animals and microorganisms releases carbon dioxide",
+     "points": 1
+    },
+    {
+     "text": "Decomposers break down dead organisms and waste, releasing carbon dioxide",
+     "points": 1
+    },
+    {
+     "text": "Combustion of fossil fuels and wood releases carbon dioxide",
+     "points": 1
+    }
+   ],
+   "explanation": "Photosynthesis is the process that removes CO₂ from the air.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B2c",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-gcse-s-b2c06",
+   "type": "open",
+   "chapter": "inheritance",
+   "prompt": "Give one benefit and two concerns about genetically modified (GM) crops.",
+   "barem": [
+    {
+     "text": "Benefit: resistance to insect attack or herbicides / bigger yields / added nutrients",
+     "points": 1
+    },
+    {
+     "text": "Concern: possible effects on populations of wild flowers and insects",
+     "points": 1
+    },
+    {
+     "text": "Concern: the long-term effects on human health are not yet fully known",
+     "points": 1
+    }
+   ],
+   "explanation": "GM crops contain genes from other organisms.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B2c",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-gcse-s-b2c07",
+   "type": "open",
+   "chapter": "inheritance",
+   "prompt": "Arctic foxes have white fur. Explain how this adaptation could have developed by natural selection.",
+   "barem": [
+    {
+     "text": "There was variation in fur colour, caused by mutations",
+     "points": 1
+    },
+    {
+     "text": "Foxes with white fur were better camouflaged in snow, so were more likely to survive and breed",
+     "points": 1
+    },
+    {
+     "text": "They passed on the alleles for white fur; over many generations most foxes had white fur",
+     "points": 1
+    }
+   ],
+   "explanation": "Variation → selection → inheritance over generations.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B2d",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "gb-gcse-s-b2d01",
+   "type": "open",
+   "chapter": "homeostasis",
+   "prompt": "Describe how to use a ruler-drop test to investigate the effect of a factor (e.g. caffeine) on reaction time.",
+   "barem": [
+    {
+     "text": "One person holds a ruler vertically with the zero mark between the other person's open thumb and finger",
+     "points": 1
+    },
+    {
+     "text": "The ruler is dropped without warning; the catcher grabs it and the distance is recorded",
+     "points": 1
+    },
+    {
+     "text": "Repeat several times and calculate a mean; convert distance to reaction time using a table",
+     "points": 1
+    },
+    {
+     "text": "Control variables: same hand, same person dropping, no distractions; compare before and after the factor",
+     "points": 1
+    }
+   ],
+   "explanation": "Required practical: reaction time.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B2d",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "gb-gcse-s-b2d02",
+   "type": "open",
+   "chapter": "homeostasis",
+   "prompt": "Compare the causes and treatments of Type 1 and Type 2 diabetes.",
+   "barem": [
+    {
+     "text": "Type 1: the pancreas produces too little insulin",
+     "points": 1
+    },
+    {
+     "text": "Type 1 is normally treated with insulin injections",
+     "points": 1
+    },
+    {
+     "text": "Type 2: body cells no longer respond to their own insulin; obesity is a risk factor",
+     "points": 1
+    },
+    {
+     "text": "Type 2 is treated with a carbohydrate-controlled diet and exercise",
+     "points": 1
+    }
+   ],
+   "explanation": "Give both types for each comparison.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B2d",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "gb-gcse-s-b2d03",
+   "type": "open",
+   "chapter": "ecology",
+   "prompt": "Describe how a transect could be used to investigate how the number of a plant species changes from under a tree out into an open field.",
+   "barem": [
+    {
+     "text": "Lay a tape measure in a straight line from the tree into the field",
+     "points": 1
+    },
+    {
+     "text": "Place a quadrat at regular intervals along the line",
+     "points": 1
+    },
+    {
+     "text": "Count the number of plants (or estimate percentage cover) in each quadrat",
+     "points": 1
+    },
+    {
+     "text": "Measure an abiotic factor such as light intensity at each point; repeat the transect",
+     "points": 1
+    }
+   ],
+   "explanation": "Required practical: field investigations.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B2d",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "gb-gcse-s-b2d04",
+   "type": "open",
+   "chapter": "ecology",
+   "prompt": "Explain the effects of large-scale deforestation on the environment.",
+   "barem": [
+    {
+     "text": "Fewer trees means less carbon dioxide is removed by photosynthesis",
+     "points": 1
+    },
+    {
+     "text": "Burning or decay of the wood releases carbon dioxide",
+     "points": 1
+    },
+    {
+     "text": "Higher carbon dioxide levels contribute to global warming",
+     "points": 1
+    },
+    {
+     "text": "Habitats are destroyed, so biodiversity is reduced",
+     "points": 1
+    }
+   ],
+   "explanation": "Deforestation is often for cattle, rice fields or biofuel crops.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B2e",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-s-b2e01",
+   "type": "open",
+   "chapter": "homeostasis",
+   "prompt": "Explain how the body controls the concentration of glucose in the blood. (Higher tier)",
+   "barem": [
+    {
+     "text": "Blood glucose is monitored and controlled by the pancreas",
+     "points": 1
+    },
+    {
+     "text": "If it is too high, the pancreas releases insulin",
+     "points": 1
+    },
+    {
+     "text": "Insulin causes glucose to move from the blood into cells",
+     "points": 1
+    },
+    {
+     "text": "In liver and muscle cells, excess glucose is converted to glycogen for storage",
+     "points": 1
+    },
+    {
+     "text": "If it is too low, the pancreas releases glucagon",
+     "points": 1
+    },
+    {
+     "text": "Glucagon causes glycogen to be converted back into glucose and released into the blood (negative feedback)",
+     "points": 1
+    }
+   ],
+   "explanation": "Insulin and glucagon interact in a negative feedback cycle (Higher tier).",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B2e",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-s-b2e02",
+   "type": "open",
+   "chapter": "inheritance",
+   "prompt": "Cystic fibrosis is an inherited disorder. Describe how it is inherited and evaluate the use of embryo screening.",
+   "barem": [
+    {
+     "text": "Cystic fibrosis is caused by a recessive allele",
+     "points": 1
+    },
+    {
+     "text": "A child must inherit the allele from both parents; carriers (heterozygous) have no symptoms",
+     "points": 1
+    },
+    {
+     "text": "Two carriers have a 25 % (1 in 4) chance of an affected child (Punnett square)",
+     "points": 1
+    },
+    {
+     "text": "Embryo screening can identify embryos that have the disorder",
+     "points": 1
+    },
+    {
+     "text": "Benefit: reduces suffering and the costs of care",
+     "points": 1
+    },
+    {
+     "text": "Concerns: expensive, ethical objections to destroying embryos, fears of \"designer babies\"; a judgement",
+     "points": 1
+    }
+   ],
+   "explanation": "Evaluate = arguments for and against plus a conclusion.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B2e",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-s-b2e03",
+   "type": "open",
+   "chapter": "ecology",
+   "prompt": "Describe and evaluate ways in which humans can reduce their negative effects on ecosystems and biodiversity.",
+   "barem": [
+    {
+     "text": "Breeding programmes for endangered species",
+     "points": 1
+    },
+    {
+     "text": "Protection and regeneration of rare habitats",
+     "points": 1
+    },
+    {
+     "text": "Reintroducing field margins and hedgerows in farmland",
+     "points": 1
+    },
+    {
+     "text": "Reducing deforestation and carbon dioxide emissions",
+     "points": 1
+    },
+    {
+     "text": "Recycling resources rather than dumping waste in landfill",
+     "points": 1
+    },
+    {
+     "text": "Evaluation: conflicts with the need for food, land and jobs, and the costs involved",
+     "points": 1
+    }
+   ],
+   "explanation": "Balance the benefits for biodiversity against economic and social costs.",
+   "numberFormat": "en"
+  }
+ ],
+ "version": "9ce6c592e3832d50b62bcb3ff3c9f8a2abaf1a842a09c1007c0d45513e551813"
+}
