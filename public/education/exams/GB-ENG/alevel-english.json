@@ -1,0 +1,1581 @@
+{
+ "schema": "mypocket-exam-bank/v1",
+ "country": "GB-ENG",
+ "exam": "alevel",
+ "subject": "english",
+ "language": "en",
+ "title": "A-level English Literature (AQA 7712 model)",
+ "status": "review-pending",
+ "source": "https://www.aqa.org.uk/subjects/english/a-level/english-literature-a-7712",
+ "official": [
+  {
+   "type": "page",
+   "label": "AQA 7712 specification",
+   "url": "https://www.aqa.org.uk/subjects/english/a-level/english-literature-a-7712"
+  },
+  {
+   "type": "page",
+   "label": "AQA past papers and mark schemes",
+   "url": "https://www.aqa.org.uk/find-past-papers-and-mark-schemes"
+  }
+ ],
+ "notice": "Modelled on AQA English Literature A (7712). All extracts are verbatim public-domain texts (Shakespeare, Hardy, Rossetti, Austen, Owen, Brooke) from Project Gutenberg editions. The NEA is not simulated. Essays are self-assessed against AO checklists; grades are orientative estimates.",
+ "simulation": {
+  "formulaSheet": false,
+  "office": 0,
+  "papers": [
+   {
+    "id": "paper1",
+    "label": "Paper 1 · Love through the ages · 75 marks",
+    "minutes": 180,
+    "marks": 75,
+    "total": 75,
+    "gradeScale": [
+     [
+      0,
+      "U"
+     ],
+     [
+      23,
+      "E"
+     ],
+     [
+      31,
+      "D"
+     ],
+     [
+      39,
+      "C"
+     ],
+     [
+      47,
+      "B"
+     ],
+     [
+      55,
+      "A"
+     ],
+     [
+      63,
+      "A*"
+     ]
+    ],
+    "parts": [
+     {
+      "id": "LA",
+      "label": "Section A · Shakespeare · 25 marks",
+      "take": 1,
+      "passage": true,
+      "passages": [
+       "othello13",
+       "othello33",
+       "othello52"
+      ],
+      "passageItems": 1
+     },
+     {
+      "id": "LB",
+      "label": "Section B · Unseen poetry · 25 marks",
+      "take": 1,
+      "passage": true,
+      "passages": [
+       "lovepoems"
+      ],
+      "passageItems": 1
+     },
+     {
+      "id": "LC",
+      "label": "Section C · Comparing prose and poetry · 25 marks",
+      "take": 1,
+      "passage": true,
+      "passages": [
+       "letter"
+      ],
+      "passageItems": 1
+     }
+    ]
+   },
+   {
+    "id": "paper2",
+    "label": "Paper 2A · WW1 and its aftermath · 75 marks",
+    "minutes": 150,
+    "marks": 75,
+    "total": 75,
+    "gradeScale": [
+     [
+      0,
+      "U"
+     ],
+     [
+      23,
+      "E"
+     ],
+     [
+      31,
+      "D"
+     ],
+     [
+      39,
+      "C"
+     ],
+     [
+      47,
+      "B"
+     ],
+     [
+      55,
+      "A"
+     ],
+     [
+      63,
+      "A*"
+     ]
+    ],
+    "parts": [
+     {
+      "id": "WA",
+      "label": "Section A · Set text · 25 marks",
+      "take": 1
+     },
+     {
+      "id": "WB",
+      "label": "Section B · Unseen extract · 25 marks",
+      "take": 1,
+      "passage": true,
+      "passages": [
+       "dulce",
+       "anthem"
+      ],
+      "passageItems": 1
+     },
+     {
+      "id": "WC",
+      "label": "Section C · Comparing texts · 25 marks",
+      "take": 1,
+      "passage": true,
+      "passages": [
+       "soldier"
+      ],
+      "passageItems": 1
+     }
+    ]
+   }
+  ]
+ },
+ "passages": {
+  "othello13": {
+   "kind": "literary",
+   "title": "William Shakespeare, Othello (c. 1603), Act 1, Scene 3 (extract)",
+   "text": "Othello answers Brabantio's accusation that he won Desdemona by witchcraft, before the Duke and senators of Venice.\n\nOTHELLO.\nHer father lov'd me; oft invited me;\nStill question'd me the story of my life,\nFrom year to year,--the battles, sieges, fortunes,\nThat I have pass'd.\nI ran it through, even from my boyish days\nTo the very moment that he bade me tell it:\nWherein I spake of most disastrous chances,\nOf moving accidents by flood and field;\nOf hair-breadth scapes i' the imminent deadly breach;\nOf being taken by the insolent foe,\nAnd sold to slavery; of my redemption thence,\nAnd portance in my travels' history:\nWherein of antres vast and deserts idle,\nRough quarries, rocks, and hills whose heads touch heaven,\nIt was my hint to speak,--such was the process;\nAnd of the Cannibals that each other eat,\nThe Anthropophagi, and men whose heads\nDo grow beneath their shoulders. This to hear\nWould Desdemona seriously incline:\nBut still the house affairs would draw her thence;\nWhich ever as she could with haste despatch,\nShe'd come again, and with a greedy ear\nDevour up my discourse; which I observing,\nTook once a pliant hour; and found good means\nTo draw from her a prayer of earnest heart\nThat I would all my pilgrimage dilate,\nWhereof by parcels she had something heard,\nBut not intentively; I did consent;\nAnd often did beguile her of her tears,\nWhen I did speak of some distressful stroke\nThat my youth suffer'd. My story being done,\nShe gave me for my pains a world of sighs:\nShe swore,--in faith, 'twas strange, 'twas passing strange;\n'Twas pitiful, 'twas wondrous pitiful:\nShe wish'd she had not heard it, yet she wish'd\nThat heaven had made her such a man: she thank'd me;\nAnd bade me, if I had a friend that lov'd her,\nI should but teach him how to tell my story,\nAnd that would woo her. Upon this hint I spake:\nShe lov'd me for the dangers I had pass'd;\nAnd I lov'd her that she did pity them.\nThis only is the witchcraft I have us'd:--"
+  },
+  "othello33": {
+   "kind": "literary",
+   "title": "William Shakespeare, Othello (c. 1603), Act 3, Scene 3 (extract)",
+   "text": "Iago begins to work on Othello's mind after hinting at Desdemona's closeness to Cassio.\n\nIAGO.\nGood name in man and woman, dear my lord,\nIs the immediate jewel of their souls:\nWho steals my purse steals trash; 'tis something, nothing;\n'Twas mine, 'tis his, and has been slave to thousands;\nBut he that filches from me my good name\nRobs me of that which not enriches him\nAnd makes me poor indeed.\n\nOTHELLO.\nBy heaven, I'll know thy thoughts.\n\nIAGO.\nYou cannot, if my heart were in your hand;\nNor shall not, whilst 'tis in my custody.\n\nOTHELLO.\nHa!\n\nIAGO.\nO, beware, my lord, of jealousy;\nIt is the green-ey'd monster which doth mock\nThe meat it feeds on: that cuckold lives in bliss\nWho, certain of his fate, loves not his wronger;\nBut O, what damned minutes tells he o'er\nWho dotes, yet doubts, suspects, yet strongly loves!\n\nOTHELLO.\nO misery!\n\nIAGO.\nPoor and content is rich, and rich enough;\nBut riches fineless is as poor as winter\nTo him that ever fears he shall be poor;--\nGood heaven, the souls of all my tribe defend\nFrom jealousy!\n\nOTHELLO.\nWhy, why is this?\nThink'st thou I'd make a life of jealousy,\nTo follow still the changes of the moon\nWith fresh suspicions? No; to be once in doubt\nIs once to be resolv'd: exchange me for a goat\nWhen I shall turn the business of my soul\nTo such exsufflicate and blown surmises,\nMatching thy inference. 'Tis not to make me jealous,\nTo say my wife is fair, feeds well, loves company,\nIs free of speech, sings, plays, and dances well;\nWhere virtue is, these are more virtuous:\nNor from mine own weak merits will I draw\nThe smallest fear or doubt of her revolt;\nFor she had eyes and chose me. No, Iago;\nI'll see before I doubt; when I doubt, prove;\nAnd on the proof, there is no more but this,--\nAway at once with love or jealousy!"
+  },
+  "othello52": {
+   "kind": "literary",
+   "title": "William Shakespeare, Othello (c. 1603), Act 5, Scene 2 (extract)",
+   "text": "The final scene. Othello, convinced of Desdemona's infidelity, enters her bedchamber.\n\nSCENE II. Cyprus. A Bedchamber in the castle: Desdemona in bed\nasleep; a light burning.\n\n[Enter Othello.]\n\nOTHELLO.\nIt is the cause, it is the cause, my soul,--\nLet me not name it to you, you chaste stars!--\nIt is the cause.--Yet I'll not shed her blood;\nNor scar that whiter skin of hers than snow,\nAnd smooth as monumental alabaster.\n\n[Takes off his sword.]\n\nYet she must die, else she'll betray more men.\nPut out the light, and then put out the light:\nIf I quench thee, thou flaming minister,\nI can again thy former light restore,\nShould I repent me:--but once put out thy light,\nThou cunning'st pattern of excelling nature,\nI know not where is that Promethean heat\nThat can thy light relume. When I have pluck'd thy rose,\nI cannot give it vital growth again,\nIt must needs wither:--I'll smell it on the tree.--\n\n[Kissing her.]\n\nO, balmy breath, that dost almost persuade\nJustice to break her sword!--One more, one more;--\nBe thus when thou art dead, and I will kill thee,\nAnd love thee after.--One more, and this the last;\nSo sweet was ne'er so fatal. I must weep,\nBut they are cruel tears: this sorrow's heavenly;\nIt strikes where it doth love.--She wakes."
+  },
+  "lovepoems": {
+   "kind": "literary",
+   "title": "Unseen poems · Thomas Hardy, “Neutral Tones” and Christina Rossetti, “Remember”",
+   "text": "POEM A — Thomas Hardy, “Neutral Tones” (written 1867; Wessex Poems, 1898)\n\nWE stood by a pond that winter day,\nAnd the sun was white, as though chidden of God,\nAnd a few leaves lay on the starving sod,\n   —They had fallen from an ash, and were gray.\n\nYour eyes on me were as eyes that rove\nOver tedious riddles solved years ago;\nAnd some words played between us to and fro—\n   On which lost the more by our love.\n\nThe smile on your mouth was the deadest thing\nAlive enough to have strength to die;\nAnd a grin of bitterness swept thereby\n   Like an ominous bird a-wing . . .\n\nSince then, keen lessons that love deceives,\nAnd wrings with wrong, have shaped to me\nYour face, and the God-curst sun, and a tree,\n   And a pond edged with grayish leaves.\n\n\nPOEM B — Christina Rossetti, “Remember” (Goblin Market and Other Poems, 1862)\n\nRemember me when I am gone away,\n  Gone far away into the silent land;\n  When you can no more hold me by the hand,\nNor I half turn to go yet turning stay.\nRemember me when no more day by day\n  You tell me of our future that you planned:\n  Only remember me; you understand\nIt will be late to counsel then or pray.\nYet if you should forget me for a while\n  And afterwards remember, do not grieve:\n  For if the darkness and corruption leave\n  A vestige of the thoughts that once I had,\nBetter by far you should forget and smile\n  Than that you should remember and be sad."
+  },
+  "letter": {
+   "kind": "literary",
+   "title": "Jane Austen, Persuasion (1817), chapter 23: Captain Wentworth's letter",
+   "text": "Anne Elliot, in Bath, reads a letter from Captain Frederick Wentworth, whose proposal she rejected eight years earlier on the advice of Lady Russell.\n\n\"I can listen no longer in silence. I must speak to you by such means as are within my reach. You pierce my soul. I am half agony, half hope. Tell me not that I am too late, that such precious feelings are gone for ever. I offer myself to you again with a heart even more your own than when you almost broke it, eight years and a half ago. Dare not say that man forgets sooner than woman, that his love has an earlier death. I have loved none but you. Unjust I may have been, weak and resentful I have been, but never inconstant. You alone have brought me to Bath. For you alone, I think and plan. Have you not seen this? Can you fail to have understood my wishes? I had not waited even these ten days, could I have read your feelings, as I think you must have penetrated mine. I can hardly write. I am every instant hearing something which overpowers me. You sink your voice, but I can distinguish the tones of that voice when they would be lost on others. Too good, too excellent creature! You do us justice, indeed. You do believe that there is true attachment and constancy among men. Believe it to be most fervent, most undeviating, in F. W.\n\n\"I must go, uncertain of my fate; but I shall return hither, or follow your party, as soon as possible. A word, a look, will be enough to decide whether I enter your father's house this evening or never.\""
+  },
+  "dulce": {
+   "kind": "literary",
+   "title": "Wilfred Owen, “Dulce et Decorum est” (written 1917–18; Poems, 1920)",
+   "text": "Bent double, like old beggars under sacks,\nKnock-kneed, coughing like hags, we cursed through sludge,\nTill on the haunting flares we turned our backs,\nAnd towards our distant rest began to trudge.\nMen marched asleep.  Many had lost their boots,\nBut limped on, blood-shod.  All went lame, all blind;\nDrunk with fatigue; deaf even to the hoots\nOf gas-shells dropping softly behind.\n\nGas!  GAS!  Quick, boys!--An ecstasy of fumbling\nFitting the clumsy helmets just in time,\nBut someone still was yelling out and stumbling\nAnd flound'ring like a man in fire or lime.--\nDim through the misty panes and thick green light,\nAs under a green sea, I saw him drowning.\n\nIn all my dreams before my helpless sight\nHe plunges at me, guttering, choking, drowning.\n\nIf in some smothering dreams, you too could pace\nBehind the wagon that we flung him in,\nAnd watch the white eyes writhing in his face,\nHis hanging face, like a devil's sick of sin,\nIf you could hear, at every jolt, the blood\nCome gargling from the froth-corrupted lungs\nBitter as the cud\nOf vile, incurable sores on innocent tongues,--\nMy friend, you would not tell with such high zest\nTo children ardent for some desperate glory,\nThe old Lie:  Dulce et decorum est\nPro patria mori."
+  },
+  "anthem": {
+   "kind": "literary",
+   "title": "Wilfred Owen, “Anthem for Doomed Youth” (written 1917; Poems, 1920)",
+   "text": "What passing-bells for these who die as cattle?\n   Only the monstrous anger of the guns.\n   Only the stuttering rifles' rapid rattle\nCan patter out their hasty orisons.\nNo mockeries for them; no prayers nor bells,\nNor any voice of mourning save the choirs,--\nThe shrill, demented choirs of wailing shells;\nAnd bugles calling for them from sad shires.\n\nWhat candles may be held to speed them all?\n   Not in the hands of boys, but in their eyes\nShall shine the holy glimmers of goodbyes.\n   The pallor of girls' brows shall be their pall;\nTheir flowers the tenderness of patient minds,\nAnd each slow dusk a drawing-down of blinds."
+  },
+  "soldier": {
+   "kind": "literary",
+   "title": "Rupert Brooke, “The Soldier” (1914 and Other Poems, 1915)",
+   "text": "If I should die, think only this of me:\n That there's some corner of a foreign field\nThat is for ever England.  There shall be\n In that rich earth a richer dust concealed;\nA dust whom England bore, shaped, made aware,\n Gave, once, her flowers to love, her ways to roam,\nA body of England's, breathing English air,\n Washed by the rivers, blest by suns of home.\n\nAnd think, this heart, all evil shed away,\n A pulse in the eternal mind, no less\n  Gives somewhere back the thoughts by England given;\nHer sights and sounds; dreams happy as her day;\n And laughter, learnt of friends; and gentleness,\n  In hearts at peace, under an English heaven."
+  }
+ },
+ "chapters": [
+  {
+   "id": "shakespeare",
+   "title": "Paper 1A · Shakespeare: Othello",
+   "lesson": {
+    "summary": "Section A is based on an extract from a Shakespeare play and the whole play. This course uses Othello, with verbatim extracts from the public-domain text.",
+    "keyPoints": [
+     "Analyse the extract closely, then connect it to the whole play.",
+     "Key themes: jealousy, race and otherness, reputation, storytelling, love and violence.",
+     "Use Jacobean contexts and critical or performance interpretations."
+    ],
+    "formulas": [],
+    "example": "Plan: thesis → extract analysis → whole-play links → contexts → interpretations."
+   }
+  },
+  {
+   "id": "poetry",
+   "title": "Paper 1B · Unseen love poetry",
+   "lesson": {
+    "summary": "Section B asks you to compare two unseen love poems. Practise with Hardy's “Neutral Tones” and Rossetti's “Remember”, both public-domain.",
+    "keyPoints": [
+     "Compare throughout: form, structure, language, tone.",
+     "Identify the volta in sonnets and cyclical structures.",
+     "Link to ideas about love through the ages."
+    ],
+    "formulas": [],
+    "example": "Use comparative connectives: whereas, similarly, in contrast."
+   }
+  },
+  {
+   "id": "prose",
+   "title": "Paper 1C · Comparing prose and poetry",
+   "lesson": {
+    "summary": "Section C compares a novel with poetry from the AQA pre-1900 anthology. Practise with Captain Wentworth's letter from Austen's Persuasion.",
+    "keyPoints": [
+     "Use the extract as a starting point and range across the novel.",
+     "Compare methods and contexts.",
+     "Constancy, social pressure and second chances."
+    ],
+    "formulas": [],
+    "example": "Balance your answer between the two texts."
+   }
+  },
+  {
+   "id": "ww1",
+   "title": "Paper 2A · WW1 and its aftermath",
+   "lesson": {
+    "summary": "Texts in shared contexts: set text essay, unseen extract and comparison. Practise with public-domain poems by Wilfred Owen and Rupert Brooke.",
+    "keyPoints": [
+     "Contexts: recruitment, trench warfare, gas, the home front, remembrance.",
+     "Compare idealistic (1914) and disillusioned (1917–18) writing.",
+     "Unseen texts: analyse methods and link to the period."
+    ],
+    "formulas": [],
+    "example": "Quote briefly and analyse closely."
+   }
+  },
+  {
+   "id": "methods",
+   "title": "Literary methods and assessment objectives",
+   "lesson": {
+    "summary": "The terminology and assessment objectives used in every A-level Literature answer.",
+    "keyPoints": [
+     "AO1 argument and terminology; AO2 methods; AO3 contexts; AO4 connections; AO5 interpretations.",
+     "Poetic terms: enjambment, caesura, volta, metre.",
+     "Dramatic terms: soliloquy, dramatic irony, hamartia."
+    ],
+    "formulas": [],
+    "example": "Name a method, give the quotation, explain its effect."
+   }
+  },
+  {
+   "id": "revision",
+   "title": "Practice papers",
+   "lesson": {
+    "summary": "Paper 1 is 3 hours (75 marks); Paper 2A is 2 hours 30 minutes (75 marks). Each section is a 25-mark essay.",
+    "keyPoints": [
+     "About 1 hour per essay in Paper 1, 50 minutes in Paper 2.",
+     "Plan for 5–10 minutes.",
+     "Self-assess with the AO checklists."
+    ],
+    "formulas": [],
+    "example": "The grade shown is an orientative estimate — real boundaries change every year."
+   }
+  }
+ ],
+ "items": [
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-lit-s1",
+   "type": "single",
+   "chapter": "shakespeare",
+   "prompt": "In the Act 3, Scene 3 extract, how does Iago describe jealousy?",
+   "choices": [
+    "as “the green-ey'd monster which doth mock / The meat it feeds on”",
+    "as “a pulse in the eternal mind”",
+    "as “the immediate jewel of their souls”",
+    "as “monumental alabaster”"
+   ],
+   "correct": 0,
+   "explanation": "The image of a monster that mocks its own food suggests jealousy torments the person who feels it.",
+   "passage": "othello33"
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-lit-s2",
+   "type": "single",
+   "chapter": "shakespeare",
+   "prompt": "In Act 1, Scene 3, how does Othello explain why Desdemona loved him?",
+   "choices": [
+    "“She lov'd me for the dangers I had pass'd”",
+    "because her father arranged the marriage",
+    "because he used love potions",
+    "because he was rich"
+   ],
+   "correct": 0,
+   "explanation": "He follows this with “And I lov'd her that she did pity them”, presenting their love as built on storytelling and sympathy.",
+   "passage": "othello13"
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-lit-s3",
+   "type": "single",
+   "chapter": "shakespeare",
+   "prompt": "What is Othello responding to when he says “This only is the witchcraft I have us'd”?",
+   "choices": [
+    "Brabantio's accusation that he bewitched Desdemona",
+    "Iago's claim that Cassio is disloyal",
+    "Emilia's discovery of the handkerchief",
+    "the Duke's order to go to Cyprus"
+   ],
+   "correct": 0,
+   "explanation": "He turns the accusation into a defence: his only “witchcraft” was telling his life story.",
+   "passage": "othello13"
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-lit-s4",
+   "type": "single",
+   "chapter": "shakespeare",
+   "prompt": "In the final scene, what does “Put out the light, and then put out the light” mean?",
+   "choices": [
+    "he will leave the room",
+    "he will extinguish the candle and then end Desdemona's life",
+    "he will blow out two candles",
+    "he wants to sleep"
+   ],
+   "correct": 1,
+   "explanation": "The repetition makes the candle a metaphor for life — which, unlike the candle, cannot be relit.",
+   "passage": "othello52"
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-lit-s5",
+   "type": "single",
+   "chapter": "shakespeare",
+   "prompt": "In Act 3, Scene 3, what does Iago say about losing one's reputation (“good name”)?",
+   "choices": [
+    "it “Robs me of that which not enriches him / And makes me poor indeed”",
+    "it can be bought back",
+    "it is “trash”",
+    "it does not matter"
+   ],
+   "correct": 0,
+   "explanation": "Ironically, he says “Who steals my purse steals trash” while plotting to destroy others' reputations.",
+   "passage": "othello33"
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-lit-s6",
+   "type": "single",
+   "chapter": "shakespeare",
+   "prompt": "How does Othello first respond to Iago's insinuations in the extract from Act 3, Scene 3?",
+   "choices": [
+    "he immediately attacks Cassio",
+    "he dismisses Iago",
+    "“I'll see before I doubt; when I doubt, prove”",
+    "he confronts Desdemona"
+   ],
+   "correct": 2,
+   "explanation": "Dramatic irony: the audience knows Iago will supply false “proof”.",
+   "passage": "othello33"
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-lit-s7",
+   "type": "single",
+   "chapter": "shakespeare",
+   "prompt": "Where is most of Othello set after Act 1?",
+   "choices": [
+    "Venice",
+    "Rome",
+    "Cyprus",
+    "Padua"
+   ],
+   "correct": 2,
+   "explanation": "The move from ordered Venice to a remote military outpost isolates the characters."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-lit-s8",
+   "type": "single",
+   "chapter": "shakespeare",
+   "prompt": "In the final scene, which image does Othello use for Desdemona's skin?",
+   "choices": [
+    "“smooth as monumental alabaster”",
+    "“cold as marble steps”",
+    "“white as a lily”",
+    "“pale as the moon”"
+   ],
+   "correct": 0,
+   "explanation": "Alabaster was used for tomb effigies: the image anticipates her death.",
+   "passage": "othello52"
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-lit-s9",
+   "type": "single",
+   "chapter": "shakespeare",
+   "prompt": "Which term describes the flaw that contributes to a tragic hero's downfall?",
+   "choices": [
+    "hubris only",
+    "anagnorisis",
+    "catharsis",
+    "hamartia"
+   ],
+   "correct": 3,
+   "explanation": "Anagnorisis is the moment of recognition; catharsis is the audience's emotional release."
+  },
+  {
+   "part": "LA",
+   "difficulty": 3,
+   "time": 2700,
+   "points": 5,
+   "id": "gb-alevel-lit-s91",
+   "type": "open",
+   "chapter": "shakespeare",
+   "prompt": "Explore the significance of storytelling in Othello. You must refer to the extract from Act 1, Scene 3 and the play as a whole.",
+   "barem": [
+    {
+     "text": "AO1 · A coherent, well-structured argument with accurate terminology",
+     "points": 5
+    },
+    {
+     "text": "AO2 · Analyses Shakespeare's methods in the extract (language, verse, dramatic action): the list structure of adventures, exotic imagery (“Anthropophagi”), Desdemona’s “greedy ear”, the closing couplet",
+     "points": 6
+    },
+    {
+     "text": "AO2/AO1 · Relates the extract to the whole play: Iago as a rival storyteller who rewrites Desdemona, Othello's final speech asking to be told truthfully",
+     "points": 4
+    },
+    {
+     "text": "AO3 · Uses relevant contexts (Jacobean ideas of race, gender, honour, tragedy)",
+     "points": 5
+    },
+    {
+     "text": "AO5 · Engages with different interpretations, e.g. critical or performance readings",
+     "points": 5
+    }
+   ],
+   "explanation": "Section A: link the extract carefully to the whole play.",
+   "passage": "othello13"
+  },
+  {
+   "part": "LA",
+   "difficulty": 3,
+   "time": 2700,
+   "points": 5,
+   "id": "gb-alevel-lit-s92",
+   "type": "open",
+   "chapter": "shakespeare",
+   "prompt": "“Othello is destroyed less by Iago than by his own nature.” Explore this view. You must refer to the extract from Act 3, Scene 3 and the play as a whole.",
+   "barem": [
+    {
+     "text": "AO1 · A coherent, well-structured argument with accurate terminology",
+     "points": 5
+    },
+    {
+     "text": "AO2 · Analyses Shakespeare's methods in the extract (language, verse, dramatic action): Iago's feigned reluctance, the “green-ey’d monster”, Othello's confident rhetoric of proof",
+     "points": 6
+    },
+    {
+     "text": "AO2/AO1 · Relates the extract to the whole play: the handkerchief, the epileptic fit, the final scene; Othello's outsider status",
+     "points": 4
+    },
+    {
+     "text": "AO3 · Uses relevant contexts (Jacobean ideas of race, gender, honour, tragedy)",
+     "points": 5
+    },
+    {
+     "text": "AO5 · Engages with different interpretations, e.g. critical or performance readings",
+     "points": 5
+    }
+   ],
+   "explanation": "Section A: debate the view, considering both sides.",
+   "passage": "othello33"
+  },
+  {
+   "part": "LA",
+   "difficulty": 3,
+   "time": 2700,
+   "points": 5,
+   "id": "gb-alevel-lit-s93",
+   "type": "open",
+   "chapter": "shakespeare",
+   "prompt": "Explore how Shakespeare presents the relationship between love and violence in Othello. You must refer to the extract from Act 5, Scene 2 and the play as a whole.",
+   "barem": [
+    {
+     "text": "AO1 · A coherent, well-structured argument with accurate terminology",
+     "points": 5
+    },
+    {
+     "text": "AO2 · Analyses Shakespeare's methods in the extract (language, verse, dramatic action): the light imagery, the rose metaphor, the paradox “I will kill thee, / And love thee after”",
+     "points": 6
+    },
+    {
+     "text": "AO2/AO1 · Relates the extract to the whole play: earlier love scenes in Cyprus, Othello's rage in Act 4, Emilia's defiance",
+     "points": 4
+    },
+    {
+     "text": "AO3 · Uses relevant contexts (Jacobean ideas of race, gender, honour, tragedy)",
+     "points": 5
+    },
+    {
+     "text": "AO5 · Engages with different interpretations, e.g. critical or performance readings",
+     "points": 5
+    }
+   ],
+   "explanation": "Section A: discuss how the extract shapes meaning in the whole play.",
+   "passage": "othello52"
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-lit-p1",
+   "type": "single",
+   "chapter": "poetry",
+   "prompt": "What form is Christina Rossetti's “Remember”?",
+   "choices": [
+    "a villanelle",
+    "a Petrarchan (Italian) sonnet",
+    "free verse",
+    "a ballad"
+   ],
+   "correct": 1,
+   "explanation": "Fourteen lines: an octave and a sestet, with a turn (volta) at “Yet”.",
+   "passage": "lovepoems"
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-lit-p2",
+   "type": "single",
+   "chapter": "poetry",
+   "prompt": "Where is the volta (turn) in “Remember”?",
+   "choices": [
+    "in the first line",
+    "there is no turn",
+    "at the final word",
+    "at “Yet if you should forget me for a while”"
+   ],
+   "correct": 3,
+   "explanation": "The speaker shifts from asking to be remembered to accepting being forgotten.",
+   "passage": "lovepoems"
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-lit-p3",
+   "type": "single",
+   "chapter": "poetry",
+   "prompt": "What does “the silent land” in “Remember” refer to?",
+   "choices": [
+    "a quiet garden",
+    "sleep",
+    "a foreign country",
+    "death"
+   ],
+   "correct": 3,
+   "explanation": "A euphemism for death that makes it calm rather than frightening.",
+   "passage": "lovepoems"
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-lit-p4",
+   "type": "single",
+   "chapter": "poetry",
+   "prompt": "How is “Neutral Tones” structured?",
+   "choices": [
+    "a sonnet",
+    "four quatrains, ending where it began, at the pond",
+    "a single long stanza",
+    "rhyming couplets"
+   ],
+   "correct": 1,
+   "explanation": "The cyclical structure suggests the speaker is trapped by the memory.",
+   "passage": "lovepoems"
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-lit-p5",
+   "type": "single",
+   "chapter": "poetry",
+   "prompt": "Which colour dominates the imagery of “Neutral Tones”?",
+   "choices": [
+    "grey and white — drained, neutral tones",
+    "gold",
+    "bright red",
+    "green"
+   ],
+   "correct": 0,
+   "explanation": "“the sun was white”; leaves “were gray”; “grayish leaves”.",
+   "passage": "lovepoems"
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-lit-p6",
+   "type": "single",
+   "chapter": "poetry",
+   "prompt": "In “Neutral Tones”, how is the lover's smile described?",
+   "choices": [
+    "“like the summer sun”",
+    "“a grin of joy”",
+    "“the deadest thing / Alive enough to have strength to die”",
+    "“a pulse in the eternal mind”"
+   ],
+   "correct": 2,
+   "explanation": "An oxymoron that suggests love already dead.",
+   "passage": "lovepoems"
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-lit-p7",
+   "type": "single",
+   "chapter": "poetry",
+   "prompt": "Which lesson does the final stanza of “Neutral Tones” draw?",
+   "choices": [
+    "“love deceives, / And wrings with wrong”",
+    "forgetting is better than grieving",
+    "love conquers all",
+    "love is eternal"
+   ],
+   "correct": 0,
+   "explanation": "The memory of the pond now shapes the speaker's view of all love.",
+   "passage": "lovepoems"
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-lit-p8",
+   "type": "single",
+   "chapter": "poetry",
+   "prompt": "What does Rossetti's speaker finally prefer?",
+   "choices": [
+    "to be remembered forever",
+    "to be forgotten immediately",
+    "to return from death",
+    "that the beloved should “forget and smile” rather than “remember and be sad”"
+   ],
+   "correct": 3,
+   "explanation": "The ending is selfless: the beloved's happiness matters more.",
+   "passage": "lovepoems"
+  },
+  {
+   "part": "LB",
+   "difficulty": 3,
+   "time": 2700,
+   "points": 5,
+   "id": "gb-alevel-lit-p91",
+   "type": "open",
+   "chapter": "poetry",
+   "prompt": "Compare how the poets present the end of love in Poem A and Poem B.",
+   "barem": [
+    {
+     "text": "AO1 · A coherent comparative argument with accurate terminology",
+     "points": 5
+    },
+    {
+     "text": "AO2 · Analyses methods in the first text: Hardy's bleak natural imagery, oxymoron, cyclical quatrains",
+     "points": 6
+    },
+    {
+     "text": "AO2 · Analyses methods in the second text: Rossetti's sonnet form, the volta, repetition of “Remember”, the paradox of forgetting",
+     "points": 6
+    },
+    {
+     "text": "AO4 · Explores connections and contrasts between the texts throughout",
+     "points": 4
+    },
+    {
+     "text": "AO3 · Uses relevant contexts of production and reception",
+     "points": 4
+    }
+   ],
+   "explanation": "Section B: compare throughout rather than writing about each poem separately.",
+   "passage": "lovepoems"
+  },
+  {
+   "part": "LB",
+   "difficulty": 3,
+   "time": 2700,
+   "points": 5,
+   "id": "gb-alevel-lit-p92",
+   "type": "open",
+   "chapter": "poetry",
+   "prompt": "Compare the ways in which memory is presented in Poem A and Poem B.",
+   "barem": [
+    {
+     "text": "AO1 · A coherent comparative argument with accurate terminology",
+     "points": 5
+    },
+    {
+     "text": "AO2 · Analyses methods in the first text: memory as a painful “keen lesson” returning to the pond scene",
+     "points": 6
+    },
+    {
+     "text": "AO2 · Analyses methods in the second text: memory as something the speaker gradually releases",
+     "points": 6
+    },
+    {
+     "text": "AO4 · Explores connections and contrasts between the texts throughout",
+     "points": 4
+    },
+    {
+     "text": "AO3 · Uses relevant contexts of production and reception",
+     "points": 4
+    }
+   ],
+   "explanation": "Section B: compare methods, not only content.",
+   "passage": "lovepoems"
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-lit-z1",
+   "type": "single",
+   "chapter": "prose",
+   "prompt": "Who writes the letter in this extract from Persuasion?",
+   "choices": [
+    "Lady Russell",
+    "Anne Elliot",
+    "Sir Walter Elliot",
+    "Captain Frederick Wentworth (“F. W.”)"
+   ],
+   "correct": 3,
+   "explanation": "He signs it with his initials.",
+   "passage": "letter"
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-lit-z2",
+   "type": "single",
+   "chapter": "prose",
+   "prompt": "How long ago did Anne reject Wentworth's first proposal, according to the letter?",
+   "choices": [
+    "twenty years ago",
+    "a year ago",
+    "“eight years and a half ago”",
+    "ten days ago"
+   ],
+   "correct": 2,
+   "explanation": "The novel explores second chances after a long separation.",
+   "passage": "letter"
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-lit-z3",
+   "type": "single",
+   "chapter": "prose",
+   "prompt": "Which line expresses Wentworth's conflicting emotions?",
+   "choices": [
+    "“For you alone, I think and plan.”",
+    "“I can listen no longer in silence.”",
+    "“I must go, uncertain of my fate”",
+    "“I am half agony, half hope.”"
+   ],
+   "correct": 3,
+   "explanation": "The balanced antithesis captures his uncertainty.",
+   "passage": "letter"
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-lit-z4",
+   "type": "single",
+   "chapter": "prose",
+   "prompt": "Where is the novel's final section, including this extract, set?",
+   "choices": [
+    "London",
+    "Bath",
+    "Lyme Regis",
+    "Kellynch Hall"
+   ],
+   "correct": 1,
+   "explanation": "Bath was a fashionable spa town of Regency society."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-lit-z5",
+   "type": "single",
+   "chapter": "prose",
+   "prompt": "Which quality does Wentworth claim for himself: “weak and resentful I have been, but never…”?",
+   "choices": [
+    "“proud”",
+    "“inconstant”",
+    "“unjust”",
+    "“silent”"
+   ],
+   "correct": 1,
+   "explanation": "Constancy is the central theme of the conversation he has overheard.",
+   "passage": "letter"
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-lit-z6",
+   "type": "single",
+   "chapter": "prose",
+   "prompt": "What is an epistolary passage?",
+   "choices": [
+    "a dream sequence",
+    "a passage of dialogue",
+    "a description of scenery",
+    "one written in the form of a letter"
+   ],
+   "correct": 3,
+   "explanation": "A letter gives direct access to a character's voice."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-lit-z7",
+   "type": "single",
+   "chapter": "prose",
+   "prompt": "What has Wentworth overheard before writing?",
+   "choices": [
+    "Lady Russell criticising him",
+    "Anne planning to marry Mr Elliot",
+    "Anne arguing that women love longest, when hope is gone",
+    "Captain Benwick's engagement"
+   ],
+   "correct": 2,
+   "explanation": "Anne's conversation with Captain Harville about constancy prompts the letter."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-lit-z8",
+   "type": "single",
+   "chapter": "prose",
+   "prompt": "Which narrative technique does Austen often use to show Anne's thoughts?",
+   "choices": [
+    "a frame narrative",
+    "stream of consciousness in the modernist sense",
+    "free indirect discourse",
+    "first-person narration by Anne"
+   ],
+   "correct": 2,
+   "explanation": "The narrator's voice blends with Anne's perspective."
+  },
+  {
+   "part": "LC",
+   "difficulty": 3,
+   "time": 2700,
+   "points": 5,
+   "id": "gb-alevel-lit-z91",
+   "type": "open",
+   "chapter": "prose",
+   "prompt": "Compare how love is presented as constant in this extract from Persuasion and in one poem from the pre-1900 poetry anthology you have studied.",
+   "barem": [
+    {
+     "text": "AO1 · A coherent comparative argument with accurate terminology",
+     "points": 5
+    },
+    {
+     "text": "AO2 · Analyses methods in the first text: the letter form, broken syntax, antithesis, declarations of constancy",
+     "points": 6
+    },
+    {
+     "text": "AO2 · Analyses methods in the second text: the chosen poem's form, structure and imagery",
+     "points": 6
+    },
+    {
+     "text": "AO4 · Explores connections and contrasts between the texts throughout",
+     "points": 4
+    },
+    {
+     "text": "AO3 · Uses relevant contexts of production and reception",
+     "points": 4
+    }
+   ],
+   "explanation": "Section C: compare the novel and the poem throughout.",
+   "passage": "letter"
+  },
+  {
+   "part": "LC",
+   "difficulty": 3,
+   "time": 2700,
+   "points": 5,
+   "id": "gb-alevel-lit-z92",
+   "type": "open",
+   "chapter": "prose",
+   "prompt": "“Love in literature is shaped by the restrictions of society.” Compare the ways in which two texts you have studied explore this idea. You must refer to the extract from Persuasion and one poem.",
+   "barem": [
+    {
+     "text": "AO1 · A coherent comparative argument with accurate terminology",
+     "points": 5
+    },
+    {
+     "text": "AO2 · Analyses methods in the first text: the influence of rank and persuasion (Lady Russell); the letter as private speech within a public room",
+     "points": 6
+    },
+    {
+     "text": "AO2 · Analyses methods in the second text: social or religious restrictions in the poem",
+     "points": 6
+    },
+    {
+     "text": "AO4 · Explores connections and contrasts between the texts throughout",
+     "points": 4
+    },
+    {
+     "text": "AO3 · Uses relevant contexts of production and reception",
+     "points": 4
+    }
+   ],
+   "explanation": "Section C: use both texts to build a debate.",
+   "passage": "letter"
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-lit-w1",
+   "type": "single",
+   "chapter": "ww1",
+   "prompt": "Which simile opens “Dulce et Decorum est”?",
+   "choices": [
+    "“as under a green sea”",
+    "“Bent double, like old beggars under sacks”",
+    "“like a man in fire or lime”",
+    "“like a devil's sick of sin”"
+   ],
+   "correct": 1,
+   "explanation": "The soldiers are aged and degraded, the opposite of the heroic image.",
+   "passage": "dulce"
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-lit-w2",
+   "type": "single",
+   "chapter": "ww1",
+   "prompt": "What does Owen call “Dulce et decorum est / Pro patria mori”?",
+   "choices": [
+    "“a hasty orison”",
+    "“a desperate glory”",
+    "“a richer dust”",
+    "“The old Lie”"
+   ],
+   "correct": 3,
+   "explanation": "The Latin from Horace means it is sweet and fitting to die for one's country.",
+   "passage": "dulce"
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-lit-w3",
+   "type": "single",
+   "chapter": "ww1",
+   "prompt": "What form is “Anthem for Doomed Youth”?",
+   "choices": [
+    "a ballad",
+    "free verse",
+    "a sonnet",
+    "a villanelle"
+   ],
+   "correct": 2,
+   "explanation": "The love-poetry form is used ironically for mourning.",
+   "passage": "anthem"
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-lit-w4",
+   "type": "single",
+   "chapter": "ww1",
+   "prompt": "Which sound device is used in “the stuttering rifles' rapid rattle”?",
+   "choices": [
+    "alliteration and onomatopoeia",
+    "rhyme royal",
+    "caesura only",
+    "sibilance only"
+   ],
+   "correct": 0,
+   "explanation": "The repeated r and t sounds imitate gunfire.",
+   "passage": "anthem"
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-lit-w5",
+   "type": "single",
+   "chapter": "ww1",
+   "prompt": "In “Anthem for Doomed Youth”, what replaces church funeral rituals?",
+   "choices": [
+    "flowers and hymns",
+    "letters home",
+    "silence",
+    "guns, shells and bugles"
+   ],
+   "correct": 3,
+   "explanation": "The guns “patter out their hasty orisons”; shells are “The shrill, demented choirs”.",
+   "passage": "anthem"
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-lit-w6",
+   "type": "single",
+   "chapter": "ww1",
+   "prompt": "Which image ends “Anthem for Doomed Youth”?",
+   "choices": [
+    "“a foreign field”",
+    "“the eternal mind”",
+    "“each slow dusk a drawing-down of blinds”",
+    "“the old Lie”"
+   ],
+   "correct": 2,
+   "explanation": "Drawn blinds were a sign of mourning in a house.",
+   "passage": "anthem"
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-lit-w7",
+   "type": "single",
+   "chapter": "ww1",
+   "prompt": "How does “The Soldier” present death in war?",
+   "choices": [
+    "as a gas attack",
+    "as an idealised, patriotic sacrifice that makes foreign soil “for ever England”",
+    "as horrific and pointless",
+    "as cowardice"
+   ],
+   "correct": 1,
+   "explanation": "Written in 1914, before the full horror of the war was widely known.",
+   "passage": "soldier"
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-lit-w8",
+   "type": "single",
+   "chapter": "ww1",
+   "prompt": "Who is addressed as “My friend” at the end of “Dulce et Decorum est”?",
+   "choices": [
+    "the poet's mother",
+    "those who tell children that war is glorious",
+    "a fellow soldier",
+    "the dead man"
+   ],
+   "correct": 1,
+   "explanation": "An early draft was addressed to Jessie Pope, a writer of recruiting verse.",
+   "passage": "dulce"
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-lit-w9",
+   "type": "single",
+   "chapter": "ww1",
+   "prompt": "When did Wilfred Owen die?",
+   "choices": [
+    "November 1918, a week before the Armistice",
+    "in 1914",
+    "in 1940",
+    "in 1925"
+   ],
+   "correct": 0,
+   "explanation": "Most of his poems were published after his death, in 1920."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-lit-w10",
+   "type": "single",
+   "chapter": "ww1",
+   "prompt": "Which shift in tone happens in stanza two of “Dulce et Decorum est”?",
+   "choices": [
+    "sudden urgency: “Gas! GAS! Quick, boys!”",
+    "celebration",
+    "prayer",
+    "calm reflection"
+   ],
+   "correct": 0,
+   "explanation": "Exclamations and fragmented speech convey panic.",
+   "passage": "dulce"
+  },
+  {
+   "part": "WA",
+   "difficulty": 3,
+   "time": 2700,
+   "points": 5,
+   "id": "gb-alevel-lit-w81",
+   "type": "open",
+   "chapter": "ww1",
+   "prompt": "“Literature of the First World War is more concerned with the soldiers' experience than with the reasons for war.” Explore the significance of this view in one set text you have studied.",
+   "barem": [
+    {
+     "text": "AO1 · A coherent argument that engages with the view, using accurate terminology",
+     "points": 5
+    },
+    {
+     "text": "AO2 · Analyses methods in the chosen text (structure, language, form)",
+     "points": 6
+    },
+    {
+     "text": "AO3 · Explores relevant contexts: conscription, propaganda, trench warfare, the home front",
+     "points": 6
+    },
+    {
+     "text": "AO4 · Links the text to the wider literature of the war",
+     "points": 4
+    },
+    {
+     "text": "AO5 · Considers different interpretations",
+     "points": 4
+    }
+   ],
+   "explanation": "Section A: answer on one text (e.g. Journey’s End, Regeneration or Birdsong)."
+  },
+  {
+   "part": "WA",
+   "difficulty": 3,
+   "time": 2700,
+   "points": 5,
+   "id": "gb-alevel-lit-w82",
+   "type": "open",
+   "chapter": "ww1",
+   "prompt": "Explore the significance of the home front in one set text you have studied.",
+   "barem": [
+    {
+     "text": "AO1 · A coherent argument with accurate terminology",
+     "points": 5
+    },
+    {
+     "text": "AO2 · Analyses methods used to present the home front",
+     "points": 6
+    },
+    {
+     "text": "AO3 · Explores relevant contexts: women's work, censorship, bereavement",
+     "points": 6
+    },
+    {
+     "text": "AO4 · Links the text to other writing about the war",
+     "points": 4
+    },
+    {
+     "text": "AO5 · Considers different interpretations",
+     "points": 4
+    }
+   ],
+   "explanation": "Section A: answer on one set text."
+  },
+  {
+   "part": "WA",
+   "difficulty": 3,
+   "time": 2700,
+   "points": 5,
+   "id": "gb-alevel-lit-w83",
+   "type": "open",
+   "chapter": "ww1",
+   "prompt": "“Writing about the war is always writing about memory.” Explore this view in one set text you have studied.",
+   "barem": [
+    {
+     "text": "AO1 · A coherent argument with accurate terminology",
+     "points": 5
+    },
+    {
+     "text": "AO2 · Analyses methods: narrative structure, time shifts, imagery",
+     "points": 6
+    },
+    {
+     "text": "AO3 · Explores contexts: remembrance, the aftermath, shell shock",
+     "points": 6
+    },
+    {
+     "text": "AO4 · Connects to the wider literature of the war",
+     "points": 4
+    },
+    {
+     "text": "AO5 · Considers different interpretations",
+     "points": 4
+    }
+   ],
+   "explanation": "Section A: answer on one set text."
+  },
+  {
+   "part": "WB",
+   "difficulty": 3,
+   "time": 2700,
+   "points": 5,
+   "id": "gb-alevel-lit-w91",
+   "type": "open",
+   "chapter": "ww1",
+   "prompt": "Examine the view that this poem presents war as a betrayal of the young.",
+   "barem": [
+    {
+     "text": "AO1 · A coherent, informed response with accurate terminology",
+     "points": 5
+    },
+    {
+     "text": "AO2 · Analyses methods in the unseen text: the similes of age and degradation, the gas attack, the dream stanza, the ironic Latin ending",
+     "points": 8
+    },
+    {
+     "text": "AO3 · Relates the text to contexts of WW1 and its aftermath",
+     "points": 6
+    },
+    {
+     "text": "AO4 · Connects the text to other literature of the period",
+     "points": 6
+    }
+   ],
+   "explanation": "Section B: unseen poem — analyse closely and link to contexts.",
+   "passage": "dulce"
+  },
+  {
+   "part": "WB",
+   "difficulty": 3,
+   "time": 2700,
+   "points": 5,
+   "id": "gb-alevel-lit-w92",
+   "type": "open",
+   "chapter": "ww1",
+   "prompt": "Examine the view that this poem presents grief as replacing traditional ceremony.",
+   "barem": [
+    {
+     "text": "AO1 · A coherent, informed response with accurate terminology",
+     "points": 5
+    },
+    {
+     "text": "AO2 · Analyses methods in the unseen text: rhetorical questions, the sonnet form, religious vocabulary, the octave and sestet",
+     "points": 8
+    },
+    {
+     "text": "AO3 · Relates the text to contexts of WW1 and its aftermath",
+     "points": 6
+    },
+    {
+     "text": "AO4 · Connects the text to other literature of the period",
+     "points": 6
+    }
+   ],
+   "explanation": "Section B: unseen poem — focus on how meanings are shaped.",
+   "passage": "anthem"
+  },
+  {
+   "part": "WC",
+   "difficulty": 3,
+   "time": 2700,
+   "points": 5,
+   "id": "gb-alevel-lit-w93",
+   "type": "open",
+   "chapter": "ww1",
+   "prompt": "Compare the significance of patriotism in this poem and one other text you have studied about the First World War.",
+   "barem": [
+    {
+     "text": "AO1 · A coherent comparative argument with accurate terminology",
+     "points": 5
+    },
+    {
+     "text": "AO2 · Analyses methods in the first text: the idealised England, abstract nouns, the sonnet form and its consolatory sestet",
+     "points": 6
+    },
+    {
+     "text": "AO2 · Analyses methods in the second text: the second text's presentation of patriotism and its context",
+     "points": 6
+    },
+    {
+     "text": "AO4 · Explores connections and contrasts between the texts throughout",
+     "points": 4
+    },
+    {
+     "text": "AO3 · Uses relevant contexts of production and reception",
+     "points": 4
+    }
+   ],
+   "explanation": "Section C: compare throughout.",
+   "passage": "soldier"
+  },
+  {
+   "part": "WC",
+   "difficulty": 3,
+   "time": 2700,
+   "points": 5,
+   "id": "gb-alevel-lit-w94",
+   "type": "open",
+   "chapter": "ww1",
+   "prompt": "“The war poets show a world where ideals died.” Compare this poem with one other text you have studied in the light of this view.",
+   "barem": [
+    {
+     "text": "AO1 · A coherent comparative argument with accurate terminology",
+     "points": 5
+    },
+    {
+     "text": "AO2 · Analyses methods in the first text: Brooke's 1914 idealism, imagery of English nature, eternal life",
+     "points": 6
+    },
+    {
+     "text": "AO2 · Analyses methods in the second text: a later text that challenges ideals",
+     "points": 6
+    },
+    {
+     "text": "AO4 · Explores connections and contrasts between the texts throughout",
+     "points": 4
+    },
+    {
+     "text": "AO3 · Uses relevant contexts of production and reception",
+     "points": 4
+    }
+   ],
+   "explanation": "Section C: compare and contextualise.",
+   "passage": "soldier"
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-lit-m1",
+   "type": "single",
+   "chapter": "methods",
+   "prompt": "What is enjambment?",
+   "choices": [
+    "repetition of a word at the start of lines",
+    "a sentence running on from one line of poetry to the next",
+    "a pause in the middle of a line",
+    "a rhyme within a line"
+   ],
+   "correct": 1,
+   "explanation": "A pause in the middle of a line is a caesura."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-lit-m2",
+   "type": "single",
+   "chapter": "methods",
+   "prompt": "What is iambic pentameter?",
+   "choices": [
+    "ten syllables per line with five unstressed–stressed beats",
+    "three beats per line",
+    "eight syllables with alternating stresses",
+    "a line without regular rhythm"
+   ],
+   "correct": 0,
+   "explanation": "Most of Othello's speeches are in blank verse: unrhymed iambic pentameter."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-lit-m3",
+   "type": "single",
+   "chapter": "methods",
+   "prompt": "What is dramatic irony?",
+   "choices": [
+    "a sudden change of fortune",
+    "a character says the opposite of what they mean",
+    "a speech alone on stage",
+    "the audience knows something a character does not"
+   ],
+   "correct": 3,
+   "explanation": "Othello calling Iago “honest” is a key example."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-lit-m4",
+   "type": "single",
+   "chapter": "methods",
+   "prompt": "What is a soliloquy?",
+   "choices": [
+    "a speech in which a character alone on stage reveals their thoughts",
+    "a song",
+    "a speech addressed to the audience by the chorus",
+    "a conversation between two characters"
+   ],
+   "correct": 0,
+   "explanation": "Iago's soliloquies reveal his plans."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-lit-m5",
+   "type": "single",
+   "chapter": "methods",
+   "prompt": "Which assessment objective rewards exploring connections across texts?",
+   "choices": [
+    "AO4",
+    "AO1",
+    "AO5",
+    "AO3"
+   ],
+   "correct": 0,
+   "explanation": "AO1 is argument and expression; AO2 methods; AO3 contexts; AO5 interpretations."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-lit-m6",
+   "type": "single",
+   "chapter": "methods",
+   "prompt": "Which assessment objective rewards engaging with different interpretations?",
+   "choices": [
+    "AO4",
+    "AO3",
+    "AO5",
+    "AO2"
+   ],
+   "correct": 2,
+   "explanation": "Critical views, productions and your own alternative readings all count."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-lit-m7",
+   "type": "single",
+   "chapter": "methods",
+   "prompt": "What is pathetic fallacy?",
+   "choices": [
+    "a tragic flaw",
+    "a mistake in logic",
+    "an appeal to pity",
+    "giving human feelings to nature, often to reflect mood"
+   ],
+   "correct": 3,
+   "explanation": "Hardy's “starving sod” and white sun are examples."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-lit-m8",
+   "type": "single",
+   "chapter": "methods",
+   "prompt": "What is a volta?",
+   "choices": [
+    "a type of rhyme",
+    "a long list",
+    "a turn in argument or tone, especially in a sonnet",
+    "the last line of a play"
+   ],
+   "correct": 2,
+   "explanation": "In Petrarchan sonnets it usually comes between octave and sestet."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-lit-m9",
+   "type": "single",
+   "chapter": "methods",
+   "prompt": "What does a caesura do?",
+   "choices": [
+    "creates a pause within a line",
+    "marks the end of a stanza",
+    "introduces a rhyme",
+    "links two lines"
+   ],
+   "correct": 0,
+   "explanation": "Owen's “Men marched asleep. Many had lost their boots” uses a caesura."
+  }
+ ],
+ "version": "64be75747d325192f3648c65b54fada8055fe7b250addd8047a10ba3eef4bc8a"
+}

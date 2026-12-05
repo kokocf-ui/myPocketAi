@@ -1,0 +1,1074 @@
+{
+ "schema": "mypocket-exam-bank/v1",
+ "country": "GB-ENG",
+ "exam": "gcse",
+ "subject": "art",
+ "language": "en",
+ "title": "GCSE Art and Design (AQA 8201 · knowledge and planning)",
+ "status": "review-pending",
+ "source": "https://www.aqa.org.uk/subjects/art-and-design/gcse/art-and-design-8201-8206",
+ "official": [
+  {
+   "type": "page",
+   "label": "AQA GCSE Art and Design 8201–8206",
+   "url": "https://www.aqa.org.uk/subjects/art-and-design/gcse/art-and-design-8201-8206"
+  }
+ ],
+ "notice": "GCSE Art and Design has no written exam: it is assessed through a Portfolio (60%) and an Externally set assignment (40%). These original questions train the knowledge and planning behind the practical work. The practice check is not an AQA format, and its grade is only an indication.",
+ "simulation": {
+  "formulaSheet": false,
+  "office": 0,
+  "papers": [
+   {
+    "id": "check",
+    "label": "Practice check · knowledge and planning · 50 marks (not an AQA paper)",
+    "minutes": 60,
+    "marks": 50,
+    "total": 50,
+    "gradeScale": [
+     [
+      0,
+      "U"
+     ],
+     [
+      10,
+      3
+     ],
+     [
+      15,
+      4
+     ],
+     [
+      20,
+      5
+     ],
+     [
+      25,
+      6
+     ],
+     [
+      30,
+      7
+     ],
+     [
+      35,
+      8
+     ],
+     [
+      40,
+      9
+     ]
+    ],
+    "parts": [
+     {
+      "id": "AK",
+      "label": "Knowledge · 20 marks",
+      "take": 20,
+      "points": 1,
+      "types": [
+       "single"
+      ]
+     },
+     {
+      "id": "AP",
+      "label": "Planning and analysis · 3 × 10 marks",
+      "take": 3,
+      "types": [
+       "open"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "id": "elements",
+   "title": "Visual elements and colour",
+   "lesson": {
+    "summary": "The formal elements: line, tone, colour, shape, form, texture, pattern, space and composition.",
+    "keyPoints": [
+     "Colour wheel: primary, secondary, complementary, warm and cool colours.",
+     "Tone: tints, shades, hatching, cross-hatching, stippling.",
+     "Composition, perspective and negative space."
+    ],
+    "formulas": [],
+    "example": "Use these words in annotation to analyse artworks."
+   }
+  },
+  {
+   "id": "media",
+   "title": "Media, materials and techniques",
+   "lesson": {
+    "summary": "Drawing, painting, printmaking, ceramics, sculpture, collage, photography and digital media.",
+    "keyPoints": [
+     "Relief (linocut), intaglio (etching) and screen printing.",
+     "Acrylic, watercolour, oil; impasto, glazing, sgraffito.",
+     "Clay: slip, score, coil, slab; maquettes."
+    ],
+    "formulas": [],
+    "example": "Experiment and record what each technique does."
+   }
+  },
+  {
+   "id": "history",
+   "title": "Artists and movements",
+   "lesson": {
+    "summary": "Key movements and artists you can research: Renaissance to contemporary, Western and non-Western traditions.",
+    "keyPoints": [
+     "Impressionism (Monet), Post-Impressionism (Van Gogh), Cubism (Picasso, Braque).",
+     "Surrealism (Dalí, Magritte), Pop Art (Warhol), Op Art (Riley).",
+     "Japanese ukiyo-e (Hokusai), Frida Kahlo, Matisse, Henry Moore."
+    ],
+    "formulas": [],
+    "example": "Analyse: content, form, process, mood."
+   }
+  },
+  {
+   "id": "process",
+   "title": "The creative process (AO1–AO4)",
+   "lesson": {
+    "summary": "Both components are marked against four assessment objectives worth 24 marks each: develop, refine, record, present.",
+    "keyPoints": [
+     "AO1 develop ideas from sources; AO2 refine by experimenting.",
+     "AO3 record observations and insights; AO4 present a personal response.",
+     "Portfolio 60%; Externally set assignment 40% (10 hours supervised)."
+    ],
+    "formulas": [],
+    "example": "Plan your preparatory period around all four AOs."
+   }
+  },
+  {
+   "id": "revision",
+   "title": "Practice check",
+   "lesson": {
+    "summary": "GCSE Art has no written exam. This practice check (knowledge questions and written planning tasks) is a training tool, not an AQA paper.",
+    "keyPoints": [
+     "Use the knowledge quiz to secure vocabulary.",
+     "Use the planning tasks before the Externally set assignment.",
+     "The grade shown is only an indication of knowledge, not of your practical work."
+    ],
+    "formulas": [],
+    "example": "Your real grade depends on your portfolio and the Externally set assignment."
+   }
+  }
+ ],
+ "items": [
+  {
+   "part": "AK",
+   "difficulty": 1,
+   "time": 45,
+   "points": 1,
+   "id": "gb-gcse-art-e1",
+   "type": "single",
+   "chapter": "elements",
+   "prompt": "Which pair of colours are complementary?",
+   "choices": [
+    "yellow and orange",
+    "red and green",
+    "blue and purple",
+    "red and orange"
+   ],
+   "correct": 1,
+   "explanation": "Complementary colours sit opposite each other on the colour wheel."
+  },
+  {
+   "part": "AK",
+   "difficulty": 1,
+   "time": 45,
+   "points": 1,
+   "id": "gb-gcse-art-e2",
+   "type": "single",
+   "chapter": "elements",
+   "prompt": "Which colours are the traditional primary colours in painting?",
+   "choices": [
+    "orange, green and purple",
+    "red, green and blue",
+    "red, yellow and blue",
+    "black, white and grey"
+   ],
+   "correct": 2,
+   "explanation": "Red, green and blue are the primaries of light (RGB)."
+  },
+  {
+   "part": "AK",
+   "difficulty": 1,
+   "time": 45,
+   "points": 1,
+   "id": "gb-gcse-art-e3",
+   "type": "single",
+   "chapter": "elements",
+   "prompt": "What is a 'tint'?",
+   "choices": [
+    "a colour mixed with its complementary",
+    "a colour mixed with white",
+    "a colour mixed with grey",
+    "a colour mixed with black"
+   ],
+   "correct": 1,
+   "explanation": "A shade adds black; a tone adds grey."
+  },
+  {
+   "part": "AK",
+   "difficulty": 1,
+   "time": 45,
+   "points": 1,
+   "id": "gb-gcse-art-e4",
+   "type": "single",
+   "chapter": "elements",
+   "prompt": "Which term describes the lightness or darkness of a colour or area?",
+   "choices": [
+    "form",
+    "line",
+    "tone",
+    "texture"
+   ],
+   "correct": 2,
+   "explanation": "Tonal drawing uses a range from light to dark."
+  },
+  {
+   "part": "AK",
+   "difficulty": 2,
+   "time": 45,
+   "points": 1,
+   "id": "gb-gcse-art-e5",
+   "type": "single",
+   "chapter": "elements",
+   "prompt": "What is 'negative space'?",
+   "choices": [
+    "a dark background",
+    "an empty sketchbook page",
+    "a cold colour",
+    "the space around and between objects"
+   ],
+   "correct": 3,
+   "explanation": "Drawing negative space helps proportion."
+  },
+  {
+   "part": "AK",
+   "difficulty": 2,
+   "time": 45,
+   "points": 1,
+   "id": "gb-gcse-art-e6",
+   "type": "single",
+   "chapter": "elements",
+   "prompt": "In one-point perspective, parallel lines going into the distance meet at:",
+   "choices": [
+    "a single vanishing point on the horizon line",
+    "the centre of the foreground",
+    "the edge of the paper",
+    "two points on the horizon"
+   ],
+   "correct": 0,
+   "explanation": "Two-point perspective uses two vanishing points."
+  },
+  {
+   "part": "AK",
+   "difficulty": 1,
+   "time": 45,
+   "points": 1,
+   "id": "gb-gcse-art-e7",
+   "type": "single",
+   "chapter": "elements",
+   "prompt": "Which colours are usually described as 'warm'?",
+   "choices": [
+    "purples and blues",
+    "greys and blacks",
+    "blues and greens",
+    "reds, oranges and yellows"
+   ],
+   "correct": 3,
+   "explanation": "Warm colours appear to advance; cool colours recede."
+  },
+  {
+   "part": "AK",
+   "difficulty": 1,
+   "time": 45,
+   "points": 1,
+   "id": "gb-gcse-art-e8",
+   "type": "single",
+   "chapter": "elements",
+   "prompt": "What does 'composition' mean in art?",
+   "choices": [
+    "the arrangement of elements within a work",
+    "the title of a work",
+    "the chemical make-up of paint",
+    "the size of the canvas"
+   ],
+   "correct": 0,
+   "explanation": "The rule of thirds is one compositional guide."
+  },
+  {
+   "part": "AK",
+   "difficulty": 1,
+   "time": 45,
+   "points": 1,
+   "id": "gb-gcse-art-e9",
+   "type": "single",
+   "chapter": "elements",
+   "prompt": "Which technique creates tone using lines that cross each other?",
+   "choices": [
+    "cross-hatching",
+    "stippling",
+    "blending",
+    "sgraffito"
+   ],
+   "correct": 0,
+   "explanation": "Stippling uses dots."
+  },
+  {
+   "part": "AK",
+   "difficulty": 1,
+   "time": 45,
+   "points": 1,
+   "id": "gb-gcse-art-e10",
+   "type": "single",
+   "chapter": "elements",
+   "prompt": "Which word describes how a surface feels or looks as if it would feel?",
+   "choices": [
+    "scale",
+    "texture",
+    "pattern",
+    "shape"
+   ],
+   "correct": 1,
+   "explanation": "Implied texture can be drawn; actual texture can be touched."
+  },
+  {
+   "part": "AK",
+   "difficulty": 1,
+   "time": 45,
+   "points": 1,
+   "id": "gb-gcse-art-m1",
+   "type": "single",
+   "chapter": "media",
+   "prompt": "Which printmaking technique involves cutting away the areas that should NOT print?",
+   "choices": [
+    "etching",
+    "relief printing such as linocut",
+    "monoprinting",
+    "screen printing"
+   ],
+   "correct": 1,
+   "explanation": "Raised areas take the ink in relief printing."
+  },
+  {
+   "part": "AK",
+   "difficulty": 2,
+   "time": 45,
+   "points": 1,
+   "id": "gb-gcse-art-m2",
+   "type": "single",
+   "chapter": "media",
+   "prompt": "In etching, the image is:",
+   "choices": [
+    "painted on glass",
+    "bitten into a metal plate with acid",
+    "stencilled through a mesh",
+    "cut from wood"
+   ],
+   "correct": 1,
+   "explanation": "Etching is an intaglio process."
+  },
+  {
+   "part": "AK",
+   "difficulty": 1,
+   "time": 45,
+   "points": 1,
+   "id": "gb-gcse-art-m3",
+   "type": "single",
+   "chapter": "media",
+   "prompt": "Which paint is water-based, dries quickly and can be used thickly or thinly?",
+   "choices": [
+    "fresco",
+    "oil",
+    "encaustic",
+    "acrylic"
+   ],
+   "correct": 3,
+   "explanation": "Oil paint dries slowly."
+  },
+  {
+   "part": "AK",
+   "difficulty": 1,
+   "time": 45,
+   "points": 1,
+   "id": "gb-gcse-art-m4",
+   "type": "single",
+   "chapter": "media",
+   "prompt": "What is 'collage'?",
+   "choices": [
+    "printing with a potato",
+    "carving stone",
+    "painting on wet plaster",
+    "sticking paper and other materials onto a surface"
+   ],
+   "correct": 3,
+   "explanation": "Picasso and Braque developed collage around 1912."
+  },
+  {
+   "part": "AK",
+   "difficulty": 2,
+   "time": 45,
+   "points": 1,
+   "id": "gb-gcse-art-m5",
+   "type": "single",
+   "chapter": "media",
+   "prompt": "What is 'slip' in ceramics?",
+   "choices": [
+    "a carving tool",
+    "liquid clay used to join pieces or decorate",
+    "a type of kiln",
+    "a glaze firing"
+   ],
+   "correct": 1,
+   "explanation": "Score and slip to join clay."
+  },
+  {
+   "part": "AK",
+   "difficulty": 1,
+   "time": 45,
+   "points": 1,
+   "id": "gb-gcse-art-m6",
+   "type": "single",
+   "chapter": "media",
+   "prompt": "What does 'mixed media' mean?",
+   "choices": [
+    "a digital image",
+    "a work made with more than one material or technique",
+    "a work made by several artists",
+    "a sculpture in bronze"
+   ],
+   "correct": 1,
+   "explanation": "Mixed media combines, e.g., paint, collage and print."
+  },
+  {
+   "part": "AK",
+   "difficulty": 2,
+   "time": 45,
+   "points": 1,
+   "id": "gb-gcse-art-m7",
+   "type": "single",
+   "chapter": "media",
+   "prompt": "Which technique involves scratching through a top layer to reveal a colour underneath?",
+   "choices": [
+    "impasto",
+    "sgraffito",
+    "scumbling",
+    "glazing"
+   ],
+   "correct": 1,
+   "explanation": "Impasto is thick paint."
+  },
+  {
+   "part": "AK",
+   "difficulty": 1,
+   "time": 45,
+   "points": 1,
+   "id": "gb-gcse-art-m8",
+   "type": "single",
+   "chapter": "media",
+   "prompt": "Which tool is used in digital art to work on separate parts of an image independently?",
+   "choices": [
+    "a kiln",
+    "layers",
+    "a burin",
+    "a brayer"
+   ],
+   "correct": 1,
+   "explanation": "A brayer rolls ink; a burin engraves."
+  },
+  {
+   "part": "AK",
+   "difficulty": 2,
+   "time": 45,
+   "points": 1,
+   "id": "gb-gcse-art-m9",
+   "type": "single",
+   "chapter": "media",
+   "prompt": "What is a 'maquette'?",
+   "choices": [
+    "a type of print",
+    "a sketchbook",
+    "a large painting",
+    "a small model for a larger sculpture"
+   ],
+   "correct": 3,
+   "explanation": "Henry Moore made many maquettes."
+  },
+  {
+   "part": "AK",
+   "difficulty": 1,
+   "time": 45,
+   "points": 1,
+   "id": "gb-gcse-art-h1",
+   "type": "single",
+   "chapter": "history",
+   "prompt": "Which movement is Claude Monet associated with?",
+   "choices": [
+    "Cubism",
+    "Surrealism",
+    "Impressionism",
+    "Pop Art"
+   ],
+   "correct": 2,
+   "explanation": "The name comes from his painting Impression, Sunrise (1872)."
+  },
+  {
+   "part": "AK",
+   "difficulty": 1,
+   "time": 45,
+   "points": 1,
+   "id": "gb-gcse-art-h2",
+   "type": "single",
+   "chapter": "history",
+   "prompt": "Which artists developed Cubism?",
+   "choices": [
+    "Pablo Picasso and Georges Braque",
+    "Claude Monet and Edgar Degas",
+    "Andy Warhol and Roy Lichtenstein",
+    "Salvador Dalí and René Magritte"
+   ],
+   "correct": 0,
+   "explanation": "Cubism shows objects from several viewpoints at once."
+  },
+  {
+   "part": "AK",
+   "difficulty": 1,
+   "time": 45,
+   "points": 1,
+   "id": "gb-gcse-art-h3",
+   "type": "single",
+   "chapter": "history",
+   "prompt": "Which movement explored dreams and the unconscious?",
+   "choices": [
+    "Impressionism",
+    "Surrealism",
+    "Minimalism",
+    "Pop Art"
+   ],
+   "correct": 1,
+   "explanation": "Salvador Dalí and René Magritte were Surrealists."
+  },
+  {
+   "part": "AK",
+   "difficulty": 1,
+   "time": 45,
+   "points": 1,
+   "id": "gb-gcse-art-h4",
+   "type": "single",
+   "chapter": "history",
+   "prompt": "Andy Warhol is best known as a leading figure of:",
+   "choices": [
+    "Fauvism",
+    "Baroque art",
+    "Pop Art",
+    "Cubism"
+   ],
+   "correct": 2,
+   "explanation": "He used screen printing and images from mass culture."
+  },
+  {
+   "part": "AK",
+   "difficulty": 2,
+   "time": 45,
+   "points": 1,
+   "id": "gb-gcse-art-h5",
+   "type": "single",
+   "chapter": "history",
+   "prompt": "Katsushika Hokusai's 'The Great Wave off Kanagawa' is a:",
+   "choices": [
+    "marble sculpture",
+    "oil painting",
+    "fresco",
+    "woodblock print"
+   ],
+   "correct": 3,
+   "explanation": "It belongs to the Japanese ukiyo-e tradition."
+  },
+  {
+   "part": "AK",
+   "difficulty": 2,
+   "time": 45,
+   "points": 1,
+   "id": "gb-gcse-art-h6",
+   "type": "single",
+   "chapter": "history",
+   "prompt": "Which artist made large paper cut-outs late in his career?",
+   "choices": [
+    "Rembrandt",
+    "Leonardo da Vinci",
+    "Henri Matisse",
+    "Vincent van Gogh"
+   ],
+   "correct": 2,
+   "explanation": "Matisse called it 'drawing with scissors'."
+  },
+  {
+   "part": "AK",
+   "difficulty": 2,
+   "time": 45,
+   "points": 1,
+   "id": "gb-gcse-art-h7",
+   "type": "single",
+   "chapter": "history",
+   "prompt": "Bridget Riley is associated with:",
+   "choices": [
+    "Impressionism",
+    "Surrealism",
+    "Op Art",
+    "Cubism"
+   ],
+   "correct": 2,
+   "explanation": "Op Art uses patterns to create optical effects."
+  },
+  {
+   "part": "AK",
+   "difficulty": 1,
+   "time": 45,
+   "points": 1,
+   "id": "gb-gcse-art-h8",
+   "type": "single",
+   "chapter": "history",
+   "prompt": "Which Renaissance artist painted the 'Mona Lisa'?",
+   "choices": [
+    "Michelangelo",
+    "Leonardo da Vinci",
+    "Titian",
+    "Raphael"
+   ],
+   "correct": 1,
+   "explanation": "Painted in the early 1500s."
+  },
+  {
+   "part": "AK",
+   "difficulty": 1,
+   "time": 45,
+   "points": 1,
+   "id": "gb-gcse-art-h9",
+   "type": "single",
+   "chapter": "history",
+   "prompt": "Vincent van Gogh is usually grouped with which movement?",
+   "choices": [
+    "Abstract Expressionism",
+    "Post-Impressionism",
+    "Pop Art",
+    "Cubism"
+   ],
+   "correct": 1,
+   "explanation": "His expressive brushwork influenced later Expressionism."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 120,
+   "points": 2,
+   "id": "gb-gcse-art-h10",
+   "type": "match",
+   "chapter": "history",
+   "prompt": "Match each artist to their main medium.",
+   "pairs": [
+    [
+     "Henry Moore",
+     "sculpture"
+    ],
+    [
+     "Hokusai",
+     "woodblock printing"
+    ],
+    [
+     "Andy Warhol",
+     "screen printing"
+    ],
+    [
+     "Claude Monet",
+     "oil painting"
+    ]
+   ],
+   "explanation": "Knowing an artist's techniques helps you explain their influence on your work."
+  },
+  {
+   "part": "AK",
+   "difficulty": 2,
+   "time": 45,
+   "points": 1,
+   "id": "gb-gcse-art-h11",
+   "type": "single",
+   "chapter": "history",
+   "prompt": "Frida Kahlo is best known for:",
+   "choices": [
+    "Impressionist landscapes",
+    "Pop Art screen prints",
+    "abstract colour field paintings",
+    "self-portraits drawing on her life and Mexican culture"
+   ],
+   "correct": 3,
+   "explanation": "Analyse context: identity, pain and Mexican folk art."
+  },
+  {
+   "part": "AK",
+   "difficulty": 1,
+   "time": 45,
+   "points": 1,
+   "id": "gb-gcse-art-p1",
+   "type": "single",
+   "chapter": "process",
+   "prompt": "Which assessment objective is about developing ideas through investigations informed by contextual and other sources?",
+   "choices": [
+    "AO1",
+    "AO3",
+    "AO4",
+    "AO2"
+   ],
+   "correct": 0,
+   "explanation": "AO1: develop ideas, showing critical understanding of sources."
+  },
+  {
+   "part": "AK",
+   "difficulty": 1,
+   "time": 45,
+   "points": 1,
+   "id": "gb-gcse-art-p2",
+   "type": "single",
+   "chapter": "process",
+   "prompt": "Which assessment objective is about refining work by exploring media, materials, techniques and processes?",
+   "choices": [
+    "AO1",
+    "AO4",
+    "AO2",
+    "AO3"
+   ],
+   "correct": 2,
+   "explanation": "AO2: refine through experimenting."
+  },
+  {
+   "part": "AK",
+   "difficulty": 1,
+   "time": 45,
+   "points": 1,
+   "id": "gb-gcse-art-p3",
+   "type": "single",
+   "chapter": "process",
+   "prompt": "Which assessment objective is about recording ideas, observations and insights?",
+   "choices": [
+    "AO1",
+    "AO2",
+    "AO4",
+    "AO3"
+   ],
+   "correct": 3,
+   "explanation": "AO3 includes drawing, photography and annotation."
+  },
+  {
+   "part": "AK",
+   "difficulty": 1,
+   "time": 45,
+   "points": 1,
+   "id": "gb-gcse-art-p4",
+   "type": "single",
+   "chapter": "process",
+   "prompt": "Which assessment objective is about presenting a personal and meaningful response that realises intentions?",
+   "choices": [
+    "AO3",
+    "AO4",
+    "AO1",
+    "AO2"
+   ],
+   "correct": 1,
+   "explanation": "AO4 is usually shown in the final piece."
+  },
+  {
+   "part": "AK",
+   "difficulty": 1,
+   "time": 45,
+   "points": 1,
+   "id": "gb-gcse-art-p5",
+   "type": "single",
+   "chapter": "process",
+   "prompt": "How many hours of supervised time are there for the Externally set assignment?",
+   "choices": [
+    "5 hours",
+    "2 hours",
+    "24 hours",
+    "10 hours"
+   ],
+   "correct": 3,
+   "explanation": "Students first have a preparatory period."
+  },
+  {
+   "part": "AK",
+   "difficulty": 1,
+   "time": 45,
+   "points": 1,
+   "id": "gb-gcse-art-p6",
+   "type": "single",
+   "chapter": "process",
+   "prompt": "What percentage of the GCSE is the Portfolio worth?",
+   "choices": [
+    "60%",
+    "40%",
+    "50%",
+    "100%"
+   ],
+   "correct": 0,
+   "explanation": "The Externally set assignment is worth 40%."
+  },
+  {
+   "part": "AK",
+   "difficulty": 1,
+   "time": 45,
+   "points": 1,
+   "id": "gb-gcse-art-p7",
+   "type": "single",
+   "chapter": "process",
+   "prompt": "What is the purpose of annotation in a sketchbook?",
+   "choices": [
+    "to copy text from websites",
+    "to replace drawing",
+    "to fill empty space",
+    "to explain ideas, decisions and reflections"
+   ],
+   "correct": 3,
+   "explanation": "Good annotation shows critical understanding (AO1) and recording (AO3)."
+  },
+  {
+   "part": "AK",
+   "difficulty": 2,
+   "time": 45,
+   "points": 1,
+   "id": "gb-gcse-art-p8",
+   "type": "single",
+   "chapter": "process",
+   "prompt": "Why is it important to make work in response to artists rather than just copying them?",
+   "choices": [
+    "examiners never look at artist studies",
+    "it saves time",
+    "it shows your own understanding and ideas develop from your sources",
+    "copying is not allowed in art"
+   ],
+   "correct": 2,
+   "explanation": "Artist studies should lead to your own personal response."
+  },
+  {
+   "part": "AP",
+   "difficulty": 3,
+   "time": 900,
+   "points": 5,
+   "id": "gb-gcse-art-o1",
+   "type": "open",
+   "chapter": "process",
+   "prompt": "The Externally set assignment theme is 'Reflections'. Plan how you would develop ideas (AO1): name two artists or designers you would research and explain how each could influence your work.",
+   "barem": [
+    {
+     "text": "Two relevant artists or designers named, with a clear link to the theme",
+     "points": 3
+    },
+    {
+     "text": "Analysis of their techniques, subject matter or meaning",
+     "points": 4
+    },
+    {
+     "text": "Explanation of how each will influence your own ideas",
+     "points": 3
+    }
+   ],
+   "explanation": "For example, Monet's water reflections or reflective surfaces in photography; explain what you would take from each."
+  },
+  {
+   "part": "AP",
+   "difficulty": 3,
+   "time": 900,
+   "points": 5,
+   "id": "gb-gcse-art-o2",
+   "type": "open",
+   "chapter": "process",
+   "prompt": "Explain how you would experiment with media and techniques (AO2) for a project on 'Natural forms'.",
+   "barem": [
+    {
+     "text": "At least three appropriate media or techniques, e.g. ink, clay, printmaking",
+     "points": 3
+    },
+    {
+     "text": "Explanation of what each experiment would test",
+     "points": 4
+    },
+    {
+     "text": "How you would select and refine the most successful results",
+     "points": 3
+    }
+   ],
+   "explanation": "Show progression: experiment → review → refine."
+  },
+  {
+   "part": "AP",
+   "difficulty": 3,
+   "time": 900,
+   "points": 5,
+   "id": "gb-gcse-art-o3",
+   "type": "open",
+   "chapter": "process",
+   "prompt": "Describe how you would record ideas and observations (AO3) at the start of a project on 'Urban environments'.",
+   "barem": [
+    {
+     "text": "First-hand recording: drawing from observation, own photography",
+     "points": 4
+    },
+    {
+     "text": "Variety of methods and viewpoints",
+     "points": 3
+    },
+    {
+     "text": "Written annotation explaining insights",
+     "points": 3
+    }
+   ],
+   "explanation": "First-hand sources are valued over images found online."
+  },
+  {
+   "part": "AP",
+   "difficulty": 3,
+   "time": 900,
+   "points": 5,
+   "id": "gb-gcse-art-o4",
+   "type": "open",
+   "chapter": "process",
+   "prompt": "Plan a final piece (AO4) for a project on 'Identity'. Describe the idea, the media, the scale, and how it links to your research.",
+   "barem": [
+    {
+     "text": "Clear, personal intention",
+     "points": 3
+    },
+    {
+     "text": "Appropriate media and scale justified",
+     "points": 3
+    },
+    {
+     "text": "Links to artists and development work",
+     "points": 2
+    },
+    {
+     "text": "How the piece realises your intentions",
+     "points": 2
+    }
+   ],
+   "explanation": "A strong final piece grows clearly from the preparatory work."
+  },
+  {
+   "part": "AP",
+   "difficulty": 3,
+   "time": 900,
+   "points": 5,
+   "id": "gb-gcse-art-o5",
+   "type": "open",
+   "chapter": "elements",
+   "prompt": "Analyse how an artist of your choice uses colour and composition to create mood in one named work.",
+   "barem": [
+    {
+     "text": "Named artist and work",
+     "points": 2
+    },
+    {
+     "text": "Analysis of colour: palette, contrast, temperature",
+     "points": 3
+    },
+    {
+     "text": "Analysis of composition: placement, viewpoint, balance",
+     "points": 3
+    },
+    {
+     "text": "Link to mood or meaning",
+     "points": 2
+    }
+   ],
+   "explanation": "Use subject-specific vocabulary."
+  },
+  {
+   "part": "AP",
+   "difficulty": 3,
+   "time": 900,
+   "points": 5,
+   "id": "gb-gcse-art-o6",
+   "type": "open",
+   "chapter": "history",
+   "prompt": "Compare the approaches of an Impressionist and a Cubist artist to representing the world.",
+   "barem": [
+    {
+     "text": "Impressionism: light, colour, brief moments, visible brushstrokes",
+     "points": 3
+    },
+    {
+     "text": "Cubism: multiple viewpoints, geometric forms, fragmented space",
+     "points": 3
+    },
+    {
+     "text": "Named artists and works as examples",
+     "points": 2
+    },
+    {
+     "text": "Comparison with a reasoned conclusion",
+     "points": 2
+    }
+   ],
+   "explanation": "E.g. Monet and Picasso or Braque."
+  },
+  {
+   "part": "AP",
+   "difficulty": 3,
+   "time": 900,
+   "points": 5,
+   "id": "gb-gcse-art-o7",
+   "type": "open",
+   "chapter": "media",
+   "prompt": "Explain the stages of making a reduction linocut print in two colours.",
+   "barem": [
+    {
+     "text": "Design transferred to lino; areas to stay white are cut first",
+     "points": 3
+    },
+    {
+     "text": "The first (lighter) colour is printed on all sheets",
+     "points": 2
+    },
+    {
+     "text": "More is cut away and the darker colour is printed in register",
+     "points": 3
+    },
+    {
+     "text": "Safety: cut away from the body, use a bench hook",
+     "points": 2
+    }
+   ],
+   "explanation": "Picasso used reduction linocuts."
+  },
+  {
+   "part": "AP",
+   "difficulty": 3,
+   "time": 900,
+   "points": 5,
+   "id": "gb-gcse-art-o8",
+   "type": "open",
+   "chapter": "process",
+   "prompt": "Evaluate your own final piece from a recent project: what worked, what you would change, and why.",
+   "barem": [
+    {
+     "text": "Description of the intention",
+     "points": 2
+    },
+    {
+     "text": "Strengths explained with reference to visual elements",
+     "points": 3
+    },
+    {
+     "text": "Weaknesses identified honestly",
+     "points": 2
+    },
+    {
+     "text": "Specific improvements with reasons",
+     "points": 3
+    }
+   ],
+   "explanation": "Reflection shows critical understanding."
+  }
+ ],
+ "version": "20d22dc4246083a49008bd045882fa6d864eec07a317c5f74b4201fccd582b61"
+}

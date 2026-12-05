@@ -1,0 +1,1317 @@
+{
+ "schema": "mypocket-exam-bank/v1",
+ "country": "GB-ENG",
+ "exam": "alevel",
+ "subject": "history",
+ "language": "en",
+ "title": "A-level History (AQA 7042 model · 1C Tudors and 2O Germany)",
+ "status": "review-pending",
+ "source": "https://www.aqa.org.uk/subjects/history/a-level/history-7042",
+ "official": [
+  {
+   "type": "page",
+   "label": "AQA 7042 specification",
+   "url": "https://www.aqa.org.uk/subjects/history/a-level/history-7042"
+  },
+  {
+   "type": "page",
+   "label": "AQA past papers and mark schemes",
+   "url": "https://www.aqa.org.uk/find-past-papers-and-mark-schemes"
+  }
+ ],
+ "notice": "Modelled on AQA A-level History 7042 with options 1C The Tudors and 2O Democracy and Nazism. Primary sources are verbatim public-domain texts; the interpretations are original practice texts, not by real historians. The NEA is not simulated. Grades are orientative estimates.",
+ "simulation": {
+  "formulaSheet": false,
+  "office": 0,
+  "papers": [
+   {
+    "id": "comp1",
+    "label": "Component 1 · The Tudors, 1485–1603 · 80 marks",
+    "minutes": 150,
+    "marks": 80,
+    "total": 80,
+    "gradeScale": [
+     [
+      0,
+      "U"
+     ],
+     [
+      22,
+      "E"
+     ],
+     [
+      30,
+      "D"
+     ],
+     [
+      38,
+      "C"
+     ],
+     [
+      46,
+      "B"
+     ],
+     [
+      54,
+      "A"
+     ],
+     [
+      62,
+      "A*"
+     ]
+    ],
+    "parts": [
+     {
+      "id": "TA",
+      "label": "Section A · Interpretations · 30 marks",
+      "take": 1,
+      "passage": true,
+      "passages": [
+       "henry7",
+       "eliz"
+      ],
+      "passageItems": 1
+     },
+     {
+      "id": "TB",
+      "label": "Section B · Two essays · 50 marks",
+      "take": 2
+     }
+    ]
+   },
+   {
+    "id": "comp2",
+    "label": "Component 2 · Democracy and Nazism, 1918–1945 · 80 marks",
+    "minutes": 150,
+    "marks": 80,
+    "total": 80,
+    "gradeScale": [
+     [
+      0,
+      "U"
+     ],
+     [
+      22,
+      "E"
+     ],
+     [
+      30,
+      "D"
+     ],
+     [
+      38,
+      "C"
+     ],
+     [
+      46,
+      "B"
+     ],
+     [
+      54,
+      "A"
+     ],
+     [
+      62,
+      "A*"
+     ]
+    ],
+    "parts": [
+     {
+      "id": "GA",
+      "label": "Section A · Primary sources · 30 marks",
+      "take": 1,
+      "passage": true,
+      "passages": [
+       "peace"
+      ],
+      "passageItems": 1
+     },
+     {
+      "id": "GB",
+      "label": "Section B · Two essays · 50 marks",
+      "take": 2
+     }
+    ]
+   }
+  ]
+ },
+ "passages": {
+  "henry7": {
+   "kind": "training",
+   "title": "Practice interpretations · Henry VII and the security of the throne (original texts, not by real historians)",
+   "text": "Extract A — a practice interpretation written for this course.\nHenry VII won his crown on the battlefield at Bosworth and never felt secure. His reign was a long struggle against pretenders: Lambert Simnel was defeated only at the Battle of Stoke in 1487, and Perkin Warbeck troubled the king for most of the 1490s, with support from foreign rulers. Henry's suspicion led him to rely on bonds and recognisances, which kept many nobles in debt to the Crown. This was a reign held together by fear rather than loyalty.\n\nExtract B — a practice interpretation written for this course.\nBy 1509 Henry VII had made the Tudor dynasty secure. His marriage to Elizabeth of York united the rival houses, and the birth of Prince Arthur gave the dynasty a future. The Treaty of Medina del Campo in 1489 brought Spanish recognition, while careful finance meant that Henry left a full treasury. Pretenders were dealt with firmly, and the peaceful succession of Henry VIII was the true measure of his success.\n\nExtract C — a practice interpretation written for this course.\nHenry VII's security depended on the nobility more than on any policy. He rewarded a small circle of loyal men, used the Council Learned in the Law to enforce his rights, and limited retaining. Yet the final years of the reign, after the deaths of Arthur and the queen, saw growing resentment of royal financial pressure. The dynasty was safer in 1509 than in 1485, but the cost was a narrow and unpopular regime."
+  },
+  "eliz": {
+   "kind": "training",
+   "title": "Practice interpretations · Elizabeth I and the Religious Settlement (original texts, not by real historians)",
+   "text": "Extract A — a practice interpretation written for this course.\nThe Religious Settlement of 1559 was a triumph of moderation. The Act of Supremacy made Elizabeth Supreme Governor rather than Supreme Head, which reassured those who believed a woman could not lead the Church. The Act of Uniformity restored the Prayer Book but kept vestments and some traditional ceremonies, so most parishes accepted the changes quietly.\n\nExtract B — a practice interpretation written for this course.\nElizabeth's settlement was forced through a reluctant Parliament. Every Marian bishop but one refused to accept it, and the Act of Uniformity passed the Lords by only three votes. The settlement satisfied neither committed Catholics nor the returning Protestant exiles, and it stored up religious conflict for the rest of the reign.\n\nExtract C — a practice interpretation written for this course.\nThe settlement was less a compromise than a holding position. Elizabeth's own preferences, including the crucifix in her chapel, limited further reform. Its survival owed much to time: the longer the queen reigned, the more a generation grew up knowing only the English Prayer Book."
+  },
+  "peace": {
+   "kind": "authentic",
+   "title": "Sources A–C · The peace settlement and Germany, 1918–1919",
+   "text": "SOURCE A — From President Woodrow Wilson's \"Fourteen Points\", an address to the United States Congress, 8 January 1918. Many Germans later expected a peace based on these principles.\nXIV. A general association of nations must be formed under specific covenants for the purpose of affording mutual guarantees of political independence and territorial integrity to great and small states alike.\n\nSOURCE B — Article 231 of the Treaty of Versailles, signed on 28 June 1919 by representatives of the new German Republic.\nThe Allied and Associated Governments affirm and Germany accepts the responsibility of Germany and her allies for causing all the loss and damage to which the Allied and Associated Governments and their nationals have been subjected as a consequence of the war imposed upon them by the aggression of Germany and her allies.\n\nSOURCE C — From John Maynard Keynes, The Economic Consequences of the Peace (1919). Keynes was a British Treasury official at the Paris Peace Conference; he resigned in protest in June 1919.\nThe policy of reducing Germany to servitude for a generation, of degrading the lives of millions of human beings, and of depriving a whole nation of happiness should be abhorrent and detestable,—abhorrent and detestable, even if it were possible, even if it enriched ourselves, even if it did not sow the decay of the whole civilized life of Europe. Some preach it in the name of Justice. In the great events of man's history, in the unwinding of the complex fates of nations Justice is not so simple. And if it were, nations are not authorized, by religion or by natural morals, to visit on the children of their enemies the misdoings of parents or of rulers."
+  }
+ },
+ "chapters": [
+  {
+   "id": "tudors1",
+   "title": "Component 1C · Henry VII and Henry VIII, 1485–1547",
+   "lesson": {
+    "summary": "Consolidation of the Tudor dynasty under Henry VII; Henry VIII, Wolsey and Cromwell; the break with Rome and its consequences.",
+    "keyPoints": [
+     "Pretenders, finance, nobility and foreign policy under Henry VII.",
+     "Wolsey's domestic and foreign policies.",
+     "The break with Rome, the dissolution and the Pilgrimage of Grace."
+    ],
+    "formulas": [],
+    "example": "Section A asks how convincing three interpretations are."
+   }
+  },
+  {
+   "id": "tudors2",
+   "title": "Component 1C · Mid-Tudor crisis and Elizabeth I, 1547–1603",
+   "lesson": {
+    "summary": "Edward VI and Mary I; Elizabeth's Religious Settlement, government, threats and the problems of her later years.",
+    "keyPoints": [
+     "1549 rebellions; Wyatt's rebellion; religious change and reversal.",
+     "The Religious Settlement; Catholic and Puritan challenges.",
+     "Mary, Queen of Scots; the Armada; Essex; the Poor Laws."
+    ],
+    "formulas": [],
+    "example": "Section B: two essays from three."
+   }
+  },
+  {
+   "id": "weimar",
+   "title": "Component 2O · The Weimar Republic, 1918–1933",
+   "lesson": {
+    "summary": "The establishment of the Republic, crises of 1919–23, the Stresemann years and the collapse of democracy.",
+    "keyPoints": [
+     "The constitution and Article 48; the Treaty of Versailles.",
+     "Uprisings and hyperinflation; recovery under Stresemann.",
+     "The Depression and the political intrigue that brought Hitler to power."
+    ],
+    "formulas": [],
+    "example": "Section A: assess the value of three primary sources."
+   }
+  },
+  {
+   "id": "nazi",
+   "title": "Component 2O · Nazi Germany, 1933–1945",
+   "lesson": {
+    "summary": "The consolidation of Nazi power, the economy, society, terror and propaganda, and the Holocaust.",
+    "keyPoints": [
+     "Enabling Act, Night of the Long Knives, Führer state.",
+     "Economic policy: Schacht, the Four-Year Plan, total war.",
+     "Volksgemeinschaft, persecution, the “Final Solution”."
+    ],
+    "formulas": [],
+    "example": "Use precise dates and statistics."
+   }
+  },
+  {
+   "id": "skills",
+   "title": "Historical skills: interpretations, sources and essays",
+   "lesson": {
+    "summary": "The three question types in A-level History: interpretations (30), sources (30) and essays (25), and the NEA.",
+    "keyPoints": [
+     "Interpretations: identify the argument, test it against context.",
+     "Sources: provenance, tone, content and context for the enquiry.",
+     "Essays: analysis, balance and a substantiated judgement."
+    ],
+    "formulas": [],
+    "example": "Plan for 5 minutes before each answer."
+   }
+  },
+  {
+   "id": "revision",
+   "title": "Practice papers",
+   "lesson": {
+    "summary": "Each component is 2 hours 30 minutes and 80 marks: one 30-mark question and two 25-mark essays.",
+    "keyPoints": [
+     "About 60 minutes for the 30-mark question.",
+     "About 45 minutes per essay.",
+     "Self-assess with the level-based checklists."
+    ],
+    "formulas": [],
+    "example": "The grade shown is an orientative estimate — real boundaries change every year."
+   }
+  }
+ ],
+ "items": [
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-alevel-history-a1",
+   "type": "single",
+   "chapter": "tudors1",
+   "prompt": "Which battle brought Henry Tudor to the throne in 1485?",
+   "choices": [
+    "Tewkesbury",
+    "Flodden",
+    "Stoke",
+    "Bosworth"
+   ],
+   "correct": 3,
+   "explanation": "Richard III was killed at Bosworth on 22 August 1485."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-alevel-history-a2",
+   "type": "single",
+   "chapter": "tudors1",
+   "prompt": "Which pretender claimed to be Richard, Duke of York, one of the 'Princes in the Tower'?",
+   "choices": [
+    "the Earl of Warwick",
+    "Edmund de la Pole",
+    "Lambert Simnel",
+    "Perkin Warbeck"
+   ],
+   "correct": 3,
+   "explanation": "Warbeck was captured in 1497 and executed in 1499."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-alevel-history-a3",
+   "type": "single",
+   "chapter": "tudors1",
+   "prompt": "What were bonds and recognisances?",
+   "choices": [
+    "written agreements by which nobles promised large sums of money as a guarantee of good behaviour",
+    "new taxes on wool",
+    "royal pardons",
+    "marriage alliances"
+   ],
+   "correct": 0,
+   "explanation": "They gave Henry VII financial control over the nobility."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 60,
+   "points": 1,
+   "id": "gb-alevel-history-a4",
+   "type": "single",
+   "chapter": "tudors1",
+   "prompt": "Which treaty of 1489 agreed a marriage between Prince Arthur and Catherine of Aragon?",
+   "choices": [
+    "the Treaty of Medina del Campo",
+    "the Treaty of London",
+    "the Treaty of Étaples",
+    "the Treaty of Ayton"
+   ],
+   "correct": 0,
+   "explanation": "It also brought trading benefits and Spanish recognition of the Tudors."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-alevel-history-a5",
+   "type": "single",
+   "chapter": "tudors1",
+   "prompt": "Which Act of 1534 made Henry VIII Supreme Head of the Church in England?",
+   "choices": [
+    "the Act of Succession",
+    "the Act of Supremacy",
+    "the Act in Restraint of Appeals",
+    "the Act of Six Articles"
+   ],
+   "correct": 1,
+   "explanation": "The break with Rome followed the King's 'Great Matter' — his annulment."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-alevel-history-a6",
+   "type": "single",
+   "chapter": "tudors1",
+   "prompt": "What was the Pilgrimage of Grace (1536)?",
+   "choices": [
+    "a royal tour of shrines",
+    "a northern rising against religious and government changes, including the dissolution of the monasteries",
+    "a pilgrimage organised by Cardinal Wolsey",
+    "a rebellion in Cornwall over taxation in 1497"
+   ],
+   "correct": 1,
+   "explanation": "Its leader, Robert Aske, was executed in 1537."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-alevel-history-a7",
+   "type": "single",
+   "chapter": "tudors1",
+   "prompt": "Who was the chief minister behind the dissolution of the monasteries?",
+   "choices": [
+    "Thomas Wolsey",
+    "Thomas Cromwell",
+    "Thomas More",
+    "William Cecil"
+   ],
+   "correct": 1,
+   "explanation": "Cromwell was executed in 1540 after the failure of the Cleves marriage."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-alevel-history-a8",
+   "type": "single",
+   "chapter": "tudors1",
+   "prompt": "What was the Field of the Cloth of Gold (1520)?",
+   "choices": [
+    "a battle against Scotland",
+    "a lavish meeting between Henry VIII and Francis I of France",
+    "a trade agreement with the Netherlands",
+    "a royal wedding"
+   ],
+   "correct": 1,
+   "explanation": "Organised by Wolsey; it produced little lasting peace."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-alevel-history-b1",
+   "type": "single",
+   "chapter": "tudors2",
+   "prompt": "Which rising of 1554 opposed Mary I's marriage to Philip of Spain?",
+   "choices": [
+    "Wyatt's rebellion",
+    "the Northern Rebellion",
+    "Kett's rebellion",
+    "the Western Rebellion"
+   ],
+   "correct": 0,
+   "explanation": "Princess Elizabeth was briefly imprisoned in the Tower afterwards."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-alevel-history-b2",
+   "type": "single",
+   "chapter": "tudors2",
+   "prompt": "In 1549, which rising in Norfolk focused on enclosure and local government?",
+   "choices": [
+    "the Pilgrimage of Grace",
+    "Kett's rebellion",
+    "the Prayer Book rebellion",
+    "Wyatt's rebellion"
+   ],
+   "correct": 1,
+   "explanation": "It contributed to the fall of Protector Somerset."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-alevel-history-b3",
+   "type": "single",
+   "chapter": "tudors2",
+   "prompt": "What title did Elizabeth take in the Act of Supremacy of 1559?",
+   "choices": [
+    "Supreme Head of the Church",
+    "Supreme Governor of the Church of England",
+    "Defender of the Faith only",
+    "Archbishop of Canterbury"
+   ],
+   "correct": 1,
+   "explanation": "The change reassured those uneasy about a woman as head of the Church."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-alevel-history-b4",
+   "type": "single",
+   "chapter": "tudors2",
+   "prompt": "Which conspiracy led directly to the execution of Mary, Queen of Scots, in 1587?",
+   "choices": [
+    "the Ridolfi Plot",
+    "the Babington Plot",
+    "the Gunpowder Plot",
+    "the Throckmorton Plot"
+   ],
+   "correct": 1,
+   "explanation": "Walsingham's agents intercepted coded letters."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-alevel-history-b5",
+   "type": "single",
+   "chapter": "tudors2",
+   "prompt": "In which year was the Spanish Armada defeated?",
+   "choices": [
+    "1558",
+    "1601",
+    "1588",
+    "1569"
+   ],
+   "correct": 2,
+   "explanation": "Fireships at Gravelines and storms scattered the fleet."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-alevel-history-b6",
+   "type": "single",
+   "chapter": "tudors2",
+   "prompt": "Who was Elizabeth I's Principal Secretary from 1558 and later Lord Treasurer?",
+   "choices": [
+    "the Earl of Essex",
+    "Robert Dudley",
+    "William Cecil, Lord Burghley",
+    "Francis Drake"
+   ],
+   "correct": 2,
+   "explanation": "His son Robert Cecil succeeded him as chief adviser."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-alevel-history-b7",
+   "type": "single",
+   "chapter": "tudors2",
+   "prompt": "Which rising of 1569 aimed to restore Catholicism and free Mary, Queen of Scots?",
+   "choices": [
+    "the Rising of the Northern Earls",
+    "Kett's rebellion",
+    "the Western Rebellion",
+    "Essex's rebellion"
+   ],
+   "correct": 0,
+   "explanation": "It was followed by the papal bull excommunicating Elizabeth in 1570."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 60,
+   "points": 1,
+   "id": "gb-alevel-history-b8",
+   "type": "single",
+   "chapter": "tudors2",
+   "prompt": "What did the Poor Law of 1601 do?",
+   "choices": [
+    "created workhouses nationwide",
+    "abolished vagrancy punishments",
+    "banned all begging",
+    "required each parish to look after its poor through a compulsory poor rate"
+   ],
+   "correct": 3,
+   "explanation": "It built on earlier acts of 1563, 1572 and 1597."
+  },
+  {
+   "part": "TA",
+   "difficulty": 3,
+   "time": 2400,
+   "points": 5,
+   "id": "gb-alevel-history-a91",
+   "type": "open",
+   "chapter": "tudors1",
+   "prompt": "Using your understanding of the historical context, assess how convincing the arguments in these three extracts are in relation to Henry VII's success in securing the Tudor dynasty.",
+   "barem": [
+    {
+     "text": "Extract A · identifies its argument and assesses it with precise contextual knowledge: a reign of fear — weigh Simnel and Warbeck against the security achieved by 1509",
+     "points": 8
+    },
+    {
+     "text": "Extract B · identifies its argument and assesses it with precise contextual knowledge: dynasty secured — marriage, Medina del Campo, finance; but the deaths of Arthur and Elizabeth",
+     "points": 8
+    },
+    {
+     "text": "Extract C · identifies its argument and assesses it with precise contextual knowledge: reliance on a narrow circle — Council Learned, Empson and Dudley, unpopularity after 1503",
+     "points": 8
+    },
+    {
+     "text": "A supported judgement on how convincing each extract is (no comparison between extracts is required)",
+     "points": 6
+    }
+   ],
+   "explanation": "Section A: assess each extract separately against your own knowledge.",
+   "passage": "henry7"
+  },
+  {
+   "part": "TA",
+   "difficulty": 3,
+   "time": 2400,
+   "points": 5,
+   "id": "gb-alevel-history-a92",
+   "type": "open",
+   "chapter": "tudors2",
+   "prompt": "Using your understanding of the historical context, assess how convincing the arguments in these three extracts are in relation to the Elizabethan Religious Settlement of 1559.",
+   "barem": [
+    {
+     "text": "Extract A · identifies its argument and assesses it with precise contextual knowledge: moderation — Supreme Governor, vestments, the 1559 Prayer Book",
+     "points": 8
+    },
+    {
+     "text": "Extract B · identifies its argument and assesses it with precise contextual knowledge: reluctant Parliament — Marian bishops, the Lords vote, Puritan and Catholic opposition",
+     "points": 8
+    },
+    {
+     "text": "Extract C · identifies its argument and assesses it with precise contextual knowledge: a holding position — Elizabeth's preferences, the crucifix controversy, generational change",
+     "points": 8
+    },
+    {
+     "text": "A supported judgement on how convincing each extract is (no comparison between extracts is required)",
+     "points": 6
+    }
+   ],
+   "explanation": "Section A: assess each extract separately.",
+   "passage": "eliz"
+  },
+  {
+   "part": "TB",
+   "difficulty": 3,
+   "time": 1800,
+   "points": 5,
+   "id": "gb-alevel-history-a81",
+   "type": "open",
+   "chapter": "tudors1",
+   "prompt": "'Henry VII's foreign policy was driven by the need to secure his dynasty.' Assess the validity of this view.",
+   "barem": [
+    {
+     "text": "Analysis focused on the question, with a sustained argument: security vs trade and prestige",
+     "points": 8
+    },
+    {
+     "text": "Range and depth of precise, accurate knowledge across the period: Étaples 1492, Medina del Campo, Magnus Intercursus 1496, Ayton 1502, the Burgundian support for pretenders",
+     "points": 7
+    },
+    {
+     "text": "Balance: considers alternative factors or counter-arguments",
+     "points": 4
+    },
+    {
+     "text": "A substantiated judgement, reached and supported throughout",
+     "points": 6
+    }
+   ],
+   "explanation": "Section B: 25-mark essay."
+  },
+  {
+   "part": "TB",
+   "difficulty": 3,
+   "time": 1800,
+   "points": 5,
+   "id": "gb-alevel-history-a82",
+   "type": "open",
+   "chapter": "tudors1",
+   "prompt": "'The break with Rome was caused by Henry VIII's desire for an annulment.' Assess the validity of this view.",
+   "barem": [
+    {
+     "text": "Analysis focused on the question, with a sustained argument: the Great Matter vs finance, royal power and reformist ideas",
+     "points": 8
+    },
+    {
+     "text": "Range and depth of precise, accurate knowledge across the period: Anne Boleyn, Cromwell, the Act in Restraint of Appeals 1533, the dissolution",
+     "points": 7
+    },
+    {
+     "text": "Balance: considers alternative factors or counter-arguments",
+     "points": 4
+    },
+    {
+     "text": "A substantiated judgement, reached and supported throughout",
+     "points": 6
+    }
+   ],
+   "explanation": "Section B: 25-mark essay."
+  },
+  {
+   "part": "TB",
+   "difficulty": 3,
+   "time": 1800,
+   "points": 5,
+   "id": "gb-alevel-history-a83",
+   "type": "open",
+   "chapter": "tudors2",
+   "prompt": "To what extent was there a mid-Tudor crisis in the years 1547 to 1558?",
+   "barem": [
+    {
+     "text": "Analysis focused on the question, with a sustained argument: crisis vs continuity of government",
+     "points": 8
+    },
+    {
+     "text": "Range and depth of precise, accurate knowledge across the period: the rebellions of 1549 and 1554, the coinage, Northumberland, Mary's restoration of Catholicism, the loss of Calais",
+     "points": 7
+    },
+    {
+     "text": "Balance: considers alternative factors or counter-arguments",
+     "points": 4
+    },
+    {
+     "text": "A substantiated judgement, reached and supported throughout",
+     "points": 6
+    }
+   ],
+   "explanation": "Section B: 25-mark essay."
+  },
+  {
+   "part": "TB",
+   "difficulty": 3,
+   "time": 1800,
+   "points": 5,
+   "id": "gb-alevel-history-a84",
+   "type": "open",
+   "chapter": "tudors2",
+   "prompt": "'Elizabeth I faced greater threats from Catholics than from Puritans.' Assess the validity of this view.",
+   "barem": [
+    {
+     "text": "Analysis focused on the question, with a sustained argument: Catholic plots vs Puritan challenges in Parliament and the Church",
+     "points": 8
+    },
+    {
+     "text": "Range and depth of precise, accurate knowledge across the period: the Northern Rising, Babington, Jesuits, the Armada; Grindal, prophesyings, the classical movement",
+     "points": 7
+    },
+    {
+     "text": "Balance: considers alternative factors or counter-arguments",
+     "points": 4
+    },
+    {
+     "text": "A substantiated judgement, reached and supported throughout",
+     "points": 6
+    }
+   ],
+   "explanation": "Section B: 25-mark essay."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-alevel-history-c1",
+   "type": "single",
+   "chapter": "weimar",
+   "prompt": "Which article of the Weimar Constitution allowed the President to rule by decree in an emergency?",
+   "choices": [
+    "Article 25",
+    "Article 231",
+    "Article 1",
+    "Article 48"
+   ],
+   "correct": 3,
+   "explanation": "It was used heavily by Brüning from 1930."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-alevel-history-c2",
+   "type": "single",
+   "chapter": "weimar",
+   "prompt": "Which left-wing rising in Berlin was crushed in January 1919?",
+   "choices": [
+    "the Ruhr uprising",
+    "the Munich Putsch",
+    "the Spartacist uprising",
+    "the Kapp Putsch"
+   ],
+   "correct": 2,
+   "explanation": "Rosa Luxemburg and Karl Liebknecht were murdered by the Freikorps."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-alevel-history-c3",
+   "type": "single",
+   "chapter": "weimar",
+   "prompt": "Which right-wing attempt to seize power in 1920 was defeated by a general strike?",
+   "choices": [
+    "the Beer Hall Putsch",
+    "the Spartacist uprising",
+    "the Kapp Putsch",
+    "the Night of the Long Knives"
+   ],
+   "correct": 2,
+   "explanation": "The army refused to fire on the putschists."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-alevel-history-c4",
+   "type": "single",
+   "chapter": "weimar",
+   "prompt": "Why did French and Belgian troops occupy the Ruhr in January 1923?",
+   "choices": [
+    "to remove the Nazis",
+    "to enforce the Locarno Treaties",
+    "Germany had fallen behind with reparation payments",
+    "to support the Kapp Putsch"
+   ],
+   "correct": 2,
+   "explanation": "Passive resistance worsened hyperinflation."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-alevel-history-c5",
+   "type": "single",
+   "chapter": "weimar",
+   "prompt": "What was the Dawes Plan (1924)?",
+   "choices": [
+    "a German rearmament programme",
+    "a reorganisation of reparations with American loans",
+    "a plan to abolish reparations",
+    "a treaty fixing Germany's western borders"
+   ],
+   "correct": 1,
+   "explanation": "It helped bring the 'Golden Years' of 1924–29."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-alevel-history-c6",
+   "type": "single",
+   "chapter": "weimar",
+   "prompt": "What did the Locarno Treaties (1925) do?",
+   "choices": [
+    "allowed German rearmament",
+    "ended reparations",
+    "created the League of Nations",
+    "Germany accepted its western borders with France and Belgium"
+   ],
+   "correct": 3,
+   "explanation": "Stresemann's diplomacy led to League membership in 1926."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 60,
+   "points": 1,
+   "id": "gb-alevel-history-c7",
+   "type": "single",
+   "chapter": "weimar",
+   "prompt": "What share of the vote did the Nazis win in July 1932?",
+   "choices": [
+    "about 37%",
+    "about 44%",
+    "about 2.6%",
+    "about 18%"
+   ],
+   "correct": 0,
+   "explanation": "They became the largest party but not a majority; 2.6% was their 1928 result."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-alevel-history-c8",
+   "type": "single",
+   "chapter": "weimar",
+   "prompt": "Who persuaded President Hindenburg to appoint Hitler as Chancellor in January 1933?",
+   "choices": [
+    "Gustav Stresemann",
+    "Heinrich Brüning",
+    "Ernst Röhm",
+    "Franz von Papen"
+   ],
+   "correct": 3,
+   "explanation": "Conservatives believed they could control Hitler."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-alevel-history-d1",
+   "type": "single",
+   "chapter": "nazi",
+   "prompt": "What did the Enabling Act of March 1933 allow?",
+   "choices": [
+    "the President to dismiss the Chancellor",
+    "free elections",
+    "the government to pass laws without the Reichstag for four years",
+    "trade unions to strike"
+   ],
+   "correct": 2,
+   "explanation": "It passed with Centre Party support after Communists were excluded."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-alevel-history-d2",
+   "type": "single",
+   "chapter": "nazi",
+   "prompt": "What was the Night of the Long Knives (June 1934)?",
+   "choices": [
+    "the burning of the Reichstag",
+    "the invasion of Poland",
+    "the purge of SA leaders, including Röhm, and other opponents",
+    "an attack on Jewish property"
+   ],
+   "correct": 2,
+   "explanation": "It secured army support; Hitler became Führer after Hindenburg's death in August 1934."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-alevel-history-d3",
+   "type": "single",
+   "chapter": "nazi",
+   "prompt": "What did the Nuremberg Laws of 1935 do?",
+   "choices": [
+    "introduced conscription",
+    "created the Hitler Youth",
+    "deprived Jews of citizenship and banned marriages between Jews and non-Jewish Germans",
+    "banned trade unions"
+   ],
+   "correct": 2,
+   "explanation": "They defined who counted as Jewish."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-alevel-history-d4",
+   "type": "single",
+   "chapter": "nazi",
+   "prompt": "What was Kristallnacht (November 1938)?",
+   "choices": [
+    "an army coup attempt",
+    "a nationwide pogrom in which synagogues and Jewish businesses were attacked",
+    "the Nazi seizure of power",
+    "the start of the war"
+   ],
+   "correct": 1,
+   "explanation": "About 30,000 Jewish men were sent to concentration camps afterwards."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-alevel-history-d5",
+   "type": "single",
+   "chapter": "nazi",
+   "prompt": "What was the purpose of the Wannsee Conference (January 1942)?",
+   "choices": [
+    "to negotiate with the Allies",
+    "to reorganise the economy",
+    "to plan the invasion of the USSR",
+    "to coordinate the implementation of the 'Final Solution'"
+   ],
+   "correct": 3,
+   "explanation": "It was chaired by Reinhard Heydrich."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-alevel-history-d6",
+   "type": "single",
+   "chapter": "nazi",
+   "prompt": "What was 'Strength through Joy' (KdF)?",
+   "choices": [
+    "an economic plan",
+    "a Nazi organisation providing leisure activities and holidays for workers",
+    "a propaganda film",
+    "a youth movement for girls"
+   ],
+   "correct": 1,
+   "explanation": "Part of the German Labour Front (DAF)."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-alevel-history-d7",
+   "type": "single",
+   "chapter": "nazi",
+   "prompt": "What does Volksgemeinschaft mean?",
+   "choices": [
+    "a 'people's community' united by race and loyalty to the state",
+    "the army oath",
+    "the Nazi economic plan",
+    "the secret police"
+   ],
+   "correct": 0,
+   "explanation": "Those excluded included Jews, Roma and 'asocials'."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-alevel-history-d8",
+   "type": "single",
+   "chapter": "nazi",
+   "prompt": "Who led the Four-Year Plan from 1936?",
+   "choices": [
+    "Hjalmar Schacht",
+    "Hermann Göring",
+    "Joseph Goebbels",
+    "Albert Speer"
+   ],
+   "correct": 1,
+   "explanation": "Its aim was autarky and preparation for war."
+  },
+  {
+   "part": "GA",
+   "difficulty": 3,
+   "time": 2400,
+   "points": 5,
+   "id": "gb-alevel-history-c91",
+   "type": "open",
+   "chapter": "weimar",
+   "prompt": "With reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying German reactions to the peace settlement of 1919.",
+   "barem": [
+    {
+     "text": "Source A · value assessed through provenance, tone and content, with context: Wilson's ideals, 1918 — explains German expectations of a just peace; but a statement of intent, not the treaty",
+     "points": 8
+    },
+    {
+     "text": "Source B · value assessed through provenance, tone and content, with context: the War Guilt clause — the legal basis of reparations; signed under protest; the source of the \"Diktat\" grievance",
+     "points": 8
+    },
+    {
+     "text": "Source C · value assessed through provenance, tone and content, with context: a British insider critic — powerful evidence of contemporary doubts; not a German view; polemical tone",
+     "points": 8
+    },
+    {
+     "text": "A supported judgement on the value of each source for the stated enquiry",
+     "points": 6
+    }
+   ],
+   "explanation": "Section A: assess value through provenance, tone, content and context.",
+   "passage": "peace"
+  },
+  {
+   "part": "GA",
+   "difficulty": 3,
+   "time": 2400,
+   "points": 5,
+   "id": "gb-alevel-history-c92",
+   "type": "open",
+   "chapter": "weimar",
+   "prompt": "With reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the reasons why the Weimar Republic faced opposition in the years 1919 to 1923.",
+   "barem": [
+    {
+     "text": "Source A · value assessed through provenance, tone and content, with context: raised hopes of self-determination and fairness, later disappointed",
+     "points": 8
+    },
+    {
+     "text": "Source B · value assessed through provenance, tone and content, with context: War Guilt linked to reparations, the Ruhr occupation and hyperinflation; the \"November Criminals\" myth",
+     "points": 8
+    },
+    {
+     "text": "Source C · value assessed through provenance, tone and content, with context: economic warning of hardship that fed extremism; published 1919, before the crises of 1923",
+     "points": 8
+    },
+    {
+     "text": "A supported judgement on the value of each source for the stated enquiry",
+     "points": 6
+    }
+   ],
+   "explanation": "Section A: link each source to opposition from left and right.",
+   "passage": "peace"
+  },
+  {
+   "part": "GB",
+   "difficulty": 3,
+   "time": 1800,
+   "points": 5,
+   "id": "gb-alevel-history-c81",
+   "type": "open",
+   "chapter": "weimar",
+   "prompt": "'The Weimar Republic survived the crises of 1919–1923 because of the support of the army.' Assess the validity of this view.",
+   "barem": [
+    {
+     "text": "Analysis focused on the question, with a sustained argument: army support vs other factors",
+     "points": 8
+    },
+    {
+     "text": "Range and depth of precise, accurate knowledge across the period: the Ebert–Groener pact, the Spartacists, Kapp Putsch, Munich Putsch, Stresemann and the Rentenmark",
+     "points": 7
+    },
+    {
+     "text": "Balance: considers alternative factors or counter-arguments",
+     "points": 4
+    },
+    {
+     "text": "A substantiated judgement, reached and supported throughout",
+     "points": 6
+    }
+   ],
+   "explanation": "Section B: 25-mark essay."
+  },
+  {
+   "part": "GB",
+   "difficulty": 3,
+   "time": 1800,
+   "points": 5,
+   "id": "gb-alevel-history-c82",
+   "type": "open",
+   "chapter": "weimar",
+   "prompt": "'The Nazis came to power in 1933 because of the Great Depression.' Assess the validity of this view.",
+   "barem": [
+    {
+     "text": "Analysis focused on the question, with a sustained argument: the Depression vs propaganda, Hitler's appeal and political intrigue",
+     "points": 8
+    },
+    {
+     "text": "Range and depth of precise, accurate knowledge across the period: unemployment of 6 million, Brüning's decrees, elections of 1930–32, von Papen and Schleicher",
+     "points": 7
+    },
+    {
+     "text": "Balance: considers alternative factors or counter-arguments",
+     "points": 4
+    },
+    {
+     "text": "A substantiated judgement, reached and supported throughout",
+     "points": 6
+    }
+   ],
+   "explanation": "Section B: 25-mark essay."
+  },
+  {
+   "part": "GB",
+   "difficulty": 3,
+   "time": 1800,
+   "points": 5,
+   "id": "gb-alevel-history-d81",
+   "type": "open",
+   "chapter": "nazi",
+   "prompt": "To what extent did the Nazi regime achieve a Volksgemeinschaft in the years 1933 to 1939?",
+   "barem": [
+    {
+     "text": "Analysis focused on the question, with a sustained argument: genuine support vs coercion and limited change",
+     "points": 8
+    },
+    {
+     "text": "Range and depth of precise, accurate knowledge across the period: the DAF and KdF, Hitler Youth, women's policies, the churches, the persecution of outsiders",
+     "points": 7
+    },
+    {
+     "text": "Balance: considers alternative factors or counter-arguments",
+     "points": 4
+    },
+    {
+     "text": "A substantiated judgement, reached and supported throughout",
+     "points": 6
+    }
+   ],
+   "explanation": "Section B: 25-mark essay."
+  },
+  {
+   "part": "GB",
+   "difficulty": 3,
+   "time": 1800,
+   "points": 5,
+   "id": "gb-alevel-history-d82",
+   "type": "open",
+   "chapter": "nazi",
+   "prompt": "'Terror was the main reason for the lack of opposition to the Nazi regime in the years 1933 to 1939.' Assess the validity of this view.",
+   "barem": [
+    {
+     "text": "Analysis focused on the question, with a sustained argument: terror vs propaganda, economic recovery and consent",
+     "points": 8
+    },
+    {
+     "text": "Range and depth of precise, accurate knowledge across the period: the SS and Gestapo, concentration camps, Goebbels, rearmament and falling unemployment",
+     "points": 7
+    },
+    {
+     "text": "Balance: considers alternative factors or counter-arguments",
+     "points": 4
+    },
+    {
+     "text": "A substantiated judgement, reached and supported throughout",
+     "points": 6
+    }
+   ],
+   "explanation": "Section B: 25-mark essay."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-alevel-history-k1",
+   "type": "single",
+   "chapter": "skills",
+   "prompt": "In Component 1 Section A, what are you assessing?",
+   "choices": [
+    "the accuracy of statistics",
+    "the reliability of photographs",
+    "how convincing historians' interpretations are, using contextual knowledge",
+    "the provenance of primary sources"
+   ],
+   "correct": 2,
+   "explanation": "Interpretations are judged on their arguments, not their authors."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-alevel-history-k2",
+   "type": "single",
+   "chapter": "skills",
+   "prompt": "In Component 2 Section A, which aspect of a primary source should be analysed besides content?",
+   "choices": [
+    "the historian who quotes it",
+    "only its length",
+    "provenance and tone (who, when, why, audience)",
+    "its modern spelling"
+   ],
+   "correct": 2,
+   "explanation": "Value depends on the enquiry stated in the question."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 60,
+   "points": 1,
+   "id": "gb-alevel-history-k3",
+   "type": "single",
+   "chapter": "skills",
+   "prompt": "In Component 1 Section A, are you required to compare the three extracts with one another?",
+   "choices": [
+    "Yes — a full comparison is required",
+    "Only if they agree",
+    "No — each extract is assessed separately for how convincing it is",
+    "Only extracts A and B"
+   ],
+   "correct": 2,
+   "explanation": "The mark scheme rewards assessing each extract against context."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-alevel-history-k4",
+   "type": "single",
+   "chapter": "skills",
+   "prompt": "What does 'assess the validity of this view' require?",
+   "choices": [
+    "a narrative of events",
+    "a list of causes",
+    "a balanced argument reaching a supported judgement about the statement",
+    "a description of the topic"
+   ],
+   "correct": 2,
+   "explanation": "Weigh the stated factor against others."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-alevel-history-k5",
+   "type": "single",
+   "chapter": "skills",
+   "prompt": "Which phrase best describes a 'substantiated judgement'?",
+   "choices": [
+    "a personal opinion",
+    "a quotation from a historian",
+    "a summary of the introduction",
+    "a conclusion backed by precise evidence and reasoning"
+   ],
+   "correct": 3,
+   "explanation": "Judgements should run through the essay, not appear only at the end."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-alevel-history-k6",
+   "type": "single",
+   "chapter": "skills",
+   "prompt": "A source written by a government to the public is likely to be:",
+   "choices": [
+    "neutral",
+    "persuasive, so its tone and purpose must be considered",
+    "valueless to historians",
+    "completely unreliable"
+   ],
+   "correct": 1,
+   "explanation": "Propaganda is valuable evidence of what a regime wanted people to believe."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 60,
+   "points": 1,
+   "id": "gb-alevel-history-k7",
+   "type": "single",
+   "chapter": "skills",
+   "prompt": "What is the main purpose of the NEA in A-level History?",
+   "choices": [
+    "a 3,000–3,500 word independent investigation covering about 100 years",
+    "a multiple-choice test",
+    "a timed source paper",
+    "an oral examination"
+   ],
+   "correct": 0,
+   "explanation": "It is worth 20% of the A-level."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-alevel-history-k8",
+   "type": "single",
+   "chapter": "skills",
+   "prompt": "Why is Keynes's book valuable to an historian of the peace settlement despite being a polemic?",
+   "choices": [
+    "he wrote it in 1945",
+    "he was German",
+    "he was an expert insider at the conference, and his book shaped opinion on reparations",
+    "it is an official document"
+   ],
+   "correct": 2,
+   "explanation": "Its influence on public opinion is itself significant.",
+   "passage": "peace"
+  }
+ ],
+ "version": "110ae1fb319acd325f08f71f2b11ea025f2b93f88a77e6c67224a345e3db0956"
+}

@@ -1,0 +1,1836 @@
+{
+ "schema": "mypocket-exam-bank/v1",
+ "country": "GB-ENG",
+ "exam": "alevel",
+ "subject": "foreign",
+ "language": "en",
+ "track": "french",
+ "title": "A-level French (AQA 7652 model)",
+ "status": "review-pending",
+ "source": "https://www.aqa.org.uk/subjects/languages/a-level/french-7652",
+ "official": [
+  {
+   "type": "page",
+   "label": "AQA 7652 specification",
+   "url": "https://www.aqa.org.uk/subjects/languages/a-level/french-7652"
+  },
+  {
+   "type": "page",
+   "label": "AQA past papers and mark schemes",
+   "url": "https://www.aqa.org.uk/find-past-papers-and-mark-schemes"
+  }
+ ],
+ "notice": "Original questions modelled on AQA A-level French 7652. The reading texts are original training texts. Listening (30 marks) and speaking are not simulated, so Paper 1 here is out of 70. Grades are orientative estimates.",
+ "simulation": {
+  "formulaSheet": false,
+  "office": 0,
+  "papers": [
+   {
+    "id": "paper1",
+    "label": "Paper 1 · Reading and translation · 70 marks (listening not simulated)",
+    "minutes": 105,
+    "marks": 70,
+    "total": 70,
+    "gradeScale": [
+     [
+      0,
+      "U"
+     ],
+     [
+      25,
+      "E"
+     ],
+     [
+      32,
+      "D"
+     ],
+     [
+      39,
+      "C"
+     ],
+     [
+      46,
+      "B"
+     ],
+     [
+      53,
+      "A"
+     ],
+     [
+      60,
+      "A*"
+     ]
+    ],
+    "parts": [
+     {
+      "id": "FR1",
+      "label": "Reading · society text · 16 marks",
+      "take": 8,
+      "points": 2,
+      "passage": true,
+      "passages": [
+       "benevolat",
+       "numerique"
+      ],
+      "passageItems": 8,
+      "types": [
+       "single"
+      ]
+     },
+     {
+      "id": "FR2",
+      "label": "Reading · culture or politics text · 16 marks",
+      "take": 8,
+      "points": 2,
+      "passage": true,
+      "passages": [
+       "festival",
+       "vote"
+      ],
+      "passageItems": 8,
+      "types": [
+       "single"
+      ]
+     },
+     {
+      "id": "FG",
+      "label": "Grammar and vocabulary · 18 marks",
+      "take": 18,
+      "points": 1,
+      "types": [
+       "single"
+      ]
+     },
+     {
+      "id": "FTE",
+      "label": "Translation into English · 10 marks",
+      "take": 1,
+      "types": [
+       "open"
+      ]
+     },
+     {
+      "id": "FTF",
+      "label": "Translation into French · 10 marks",
+      "take": 1,
+      "types": [
+       "open"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "paper2",
+    "label": "Paper 2 · Writing · 80 marks",
+    "minutes": 120,
+    "marks": 80,
+    "total": 80,
+    "gradeScale": [
+     [
+      0,
+      "U"
+     ],
+     [
+      28,
+      "E"
+     ],
+     [
+      36,
+      "D"
+     ],
+     [
+      44,
+      "C"
+     ],
+     [
+      52,
+      "B"
+     ],
+     [
+      60,
+      "A"
+     ],
+     [
+      68,
+      "A*"
+     ]
+    ],
+    "parts": [
+     {
+      "id": "FWA",
+      "label": "Essay 1 · literary text · 40 marks",
+      "take": 1,
+      "types": [
+       "open"
+      ]
+     },
+     {
+      "id": "FWB",
+      "label": "Essay 2 · text or film · 40 marks",
+      "take": 1,
+      "types": [
+       "open"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "passages": {
+  "benevolat": {
+   "title": "Lecture · Le bénévolat chez les jeunes (texte d'entraînement original)",
+   "kind": "training",
+   "text": "Chaque samedi matin, Inès, dix-sept ans, se lève tôt pour aider à la banque alimentaire de son quartier. Elle trie les produits, prépare les colis et discute avec les familles qui viennent chercher de l'aide. « Au début, je le faisais surtout pour mon CV », avoue-t-elle. « Maintenant, j'y vais parce que j'ai l'impression d'être utile. »\nSelon une enquête récente, de plus en plus de lycéens s'engagent comme bénévoles, mais rarement de façon régulière. Beaucoup préfèrent des missions courtes : une collecte de vêtements, un week-end de nettoyage d'une plage, une course solidaire. Les associations s'adaptent donc en proposant des engagements plus flexibles.\nLes responsables associatifs reconnaissent pourtant une difficulté : former un bénévole demande du temps, et ceux qui ne restent que quelques semaines repartent souvent au moment où ils deviennent vraiment efficaces.\nPour Inès, l'expérience a changé sa vision de la pauvreté. « Avant, je pensais que ça ne concernait que les personnes sans emploi. En réalité, beaucoup de familles qui viennent ici travaillent, mais leur salaire ne suffit pas. »"
+  },
+  "numerique": {
+   "title": "Lecture · Une semaine sans smartphone (texte d'entraînement original)",
+   "kind": "training",
+   "text": "Dans un lycée de Lyon, une classe de première a accepté un défi inhabituel : passer une semaine entière sans smartphone. L'idée venait d'un professeur de philosophie qui voulait faire réfléchir ses élèves à leur dépendance au numérique.\nLes deux premiers jours ont été les plus difficiles. Plusieurs élèves disent avoir ressenti de l'angoisse, surtout le soir, par peur de manquer une information importante ou un message de leurs amis. Certains ont dû racheter un réveil, car ils utilisaient leur téléphone pour se lever le matin.\nÀ partir du troisième jour, l'ambiance a changé. Les élèves ont commencé à discuter davantage pendant les pauses, et quelques-uns ont recommencé à lire des romans. Une élève raconte qu'elle s'endormait plus facilement et qu'elle se sentait moins fatiguée en cours.\nÀ la fin de l'expérience, personne n'a décidé d'abandonner définitivement son smartphone. En revanche, la plupart des élèves ont choisi de désactiver les notifications des réseaux sociaux et de laisser leur téléphone hors de leur chambre la nuit."
+  },
+  "festival": {
+   "title": "Lecture · Un festival qui fait revivre un village (texte d'entraînement original)",
+   "kind": "training",
+   "text": "Il y a quinze ans, le petit village de Saint-Aubin, dans le Massif central, perdait ses habitants : l'école avait fermé, le dernier café aussi, et les jeunes partaient travailler en ville. C'est alors qu'un groupe d'amis musiciens a eu une idée un peu folle : organiser un festival de musique dans une ancienne grange.\nLa première année, à peine trois cents spectateurs sont venus. Aujourd'hui, le festival attire plus de vingt mille personnes chaque été pendant quatre jours. On y entend du jazz, du rap et des musiques traditionnelles de la région, souvent jouées ensemble sur la même scène.\nLes retombées économiques sont importantes : les gîtes affichent complet, les producteurs locaux vendent leurs fromages aux festivaliers, et un nouveau café a ouvert sur la place du village. Les organisateurs insistent aussi sur la dimension culturelle : des ateliers gratuits permettent aux enfants d'apprendre la bourrée, une danse traditionnelle.\nTout le monde n'est pas enthousiaste. Certains habitants se plaignent du bruit et des voitures garées partout pendant le festival. Les organisateurs ont donc créé des navettes depuis la gare la plus proche."
+  },
+  "vote": {
+   "title": "Lecture · Faut-il voter à seize ans ? (texte d'entraînement original)",
+   "kind": "training",
+   "text": "En France, il faut avoir dix-huit ans pour voter. Pourtant, dans plusieurs pays européens, comme l'Autriche, les jeunes peuvent voter dès seize ans à toutes les élections nationales. Faut-il suivre cet exemple ?\nLes partisans de cette réforme avancent plusieurs arguments. À seize ans, on peut travailler et payer des impôts ; il serait donc logique de pouvoir choisir ceux qui décident de leur utilisation. Ils ajoutent que voter tôt pourrait créer une habitude : un jeune qui vote une première fois a plus de chances de continuer toute sa vie.\nLes opposants, eux, estiment que la plupart des adolescents ne s'intéressent pas assez à la politique et risquent d'être influencés par leurs parents ou par les réseaux sociaux. D'autres répondent que les adultes aussi sont influencés, et que l'école pourrait mieux préparer les élèves grâce à des cours d'éducation civique plus concrets.\nUn sondage réalisé auprès de lycéens montre d'ailleurs un résultat surprenant : une majorité d'entre eux ne souhaite pas voter à seize ans, car ils ne se sentent pas encore assez informés."
+  }
+ },
+ "chapters": [
+  {
+   "id": "society",
+   "title": "Aspects of French-speaking society",
+   "lesson": {
+    "summary": "Theme 1: the changing nature of family, the cyber-society and the place of voluntary work.",
+    "keyPoints": [
+     "La famille en voie de changement: mariage, PACS, familles recomposées.",
+     "La cyber-société: réseaux sociaux, dangers, dépendance.",
+     "Le bénévolat: valeur pour les bénévoles et la société."
+    ],
+    "formulas": [],
+    "example": "Learn topic vocabulary with examples from French-speaking countries."
+   }
+  },
+  {
+   "id": "culture",
+   "title": "Artistic culture in the French-speaking world",
+   "lesson": {
+    "summary": "Theme 2: heritage, francophone contemporary music and cinema as the seventh art.",
+    "keyPoints": [
+     "Une culture fière de son patrimoine.",
+     "La musique francophone contemporaine.",
+     "Cinéma: le septième art."
+    ],
+    "formulas": [],
+    "example": "Name real festivals, artists and films in your answers."
+   }
+  },
+  {
+   "id": "politics",
+   "title": "Multiculturalism and political life",
+   "lesson": {
+    "summary": "Themes 3 and 4: immigration, integration and racism; teenagers and the right to vote, demonstrations and strikes, politics and immigration.",
+    "keyPoints": [
+     "Les aspects positifs d'une société diverse; l'intégration; le racisme.",
+     "Les ados, le droit de vote et l'engagement politique.",
+     "Manifestations, grèves; la politique et l'immigration."
+    ],
+    "formulas": [],
+    "example": "Use connectives to build an argument: d'une part… d'autre part."
+   }
+  },
+  {
+   "id": "grammar",
+   "title": "Grammar for A-level French",
+   "lesson": {
+    "summary": "The structures most tested at A-level: subjunctive, conditional, past tenses, pronouns, relative pronouns, passive and participles.",
+    "keyPoints": [
+     "Subjonctif after il faut que, bien que, pour que, sans que, je ne pense pas que.",
+     "Si + imparfait → conditionnel; si + plus-que-parfait → conditionnel passé.",
+     "Agreement of the past participle with être and with a preceding direct object."
+    ],
+    "formulas": [],
+    "example": "Il faut que tu fasses tes devoirs."
+   }
+  },
+  {
+   "id": "translation",
+   "title": "Translation into English and into French",
+   "lesson": {
+    "summary": "Paper 1 includes a 10-mark translation into English and a 10-mark translation into French of about 100 words each.",
+    "keyPoints": [
+     "Translate meaning, not word by word.",
+     "Depuis + present tense = has/have been …ing.",
+     "Check tenses, agreements and articles in French."
+    ],
+    "formulas": [],
+    "example": "J'aide depuis deux ans = I have been helping for two years."
+   }
+  },
+  {
+   "id": "literature",
+   "title": "Works and films (Paper 2)",
+   "lesson": {
+    "summary": "Paper 2 requires two essays in French (about 300 words each) on a literary text and a film, or two texts; each is marked out of 40.",
+    "keyPoints": [
+     "AO4: critical and analytical response (20 marks).",
+     "AO3: accurate and varied language (20 marks).",
+     "Answer the question set; use precise references."
+    ],
+    "formulas": [],
+    "example": "Plan: introduction, three arguments with examples, conclusion."
+   }
+  },
+  {
+   "id": "revision",
+   "title": "Practice papers",
+   "lesson": {
+    "summary": "Paper 1 here: reading, grammar and two translations (70 marks; listening not simulated). Paper 2: two essays (80 marks).",
+    "keyPoints": [
+     "Read the questions before the text.",
+     "Leave time to check agreements.",
+     "Speaking (Paper 3) is not simulated."
+    ],
+    "formulas": [],
+    "example": "The grade shown is an orientative estimate — real boundaries change every year."
+   }
+  }
+ ],
+ "items": [
+  {
+   "part": "FR1",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "gb-al-fr-benevolat1",
+   "type": "single",
+   "chapter": "society",
+   "prompt": "Why did Inès first start volunteering?",
+   "choices": [
+    "to meet new friends",
+    "mainly to improve her CV",
+    "because her school required it",
+    "because her parents asked her to"
+   ],
+   "correct": 1,
+   "explanation": "\"Au début, je le faisais surtout pour mon CV.\"",
+   "passage": "benevolat"
+  },
+  {
+   "part": "FR1",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "gb-al-fr-benevolat2",
+   "type": "single",
+   "chapter": "society",
+   "prompt": "Why does she volunteer now?",
+   "choices": [
+    "she needs it for university",
+    "her friends volunteer there",
+    "she feels useful",
+    "she is paid a small amount"
+   ],
+   "correct": 2,
+   "explanation": "\"J'y vais parce que j'ai l'impression d'être utile.\"",
+   "passage": "benevolat"
+  },
+  {
+   "part": "FR1",
+   "difficulty": 2,
+   "time": 120,
+   "points": 2,
+   "id": "gb-al-fr-benevolat3",
+   "type": "single",
+   "chapter": "society",
+   "prompt": "According to the survey, how do many secondary-school students volunteer?",
+   "choices": [
+    "every weekend for several years",
+    "only during the summer holidays",
+    "less than before",
+    "more often, but rarely on a regular basis"
+   ],
+   "correct": 3,
+   "explanation": "\"De plus en plus de lycéens s'engagent… mais rarement de façon régulière.\"",
+   "passage": "benevolat"
+  },
+  {
+   "part": "FR1",
+   "difficulty": 2,
+   "time": 120,
+   "points": 2,
+   "id": "gb-al-fr-benevolat4",
+   "type": "single",
+   "chapter": "society",
+   "prompt": "How have associations responded?",
+   "choices": [
+    "by recruiting only adults",
+    "by offering more flexible commitments",
+    "by refusing short-term volunteers",
+    "by paying young volunteers"
+   ],
+   "correct": 1,
+   "explanation": "\"Les associations s'adaptent donc en proposant des engagements plus flexibles.\"",
+   "passage": "benevolat"
+  },
+  {
+   "part": "FR1",
+   "difficulty": 3,
+   "time": 120,
+   "points": 2,
+   "id": "gb-al-fr-benevolat5",
+   "type": "single",
+   "chapter": "society",
+   "prompt": "What problem do the organisers mention?",
+   "choices": [
+    "short-term volunteers often leave just as they become efficient",
+    "families do not want help from teenagers",
+    "volunteers are too young to help",
+    "there are too many volunteers"
+   ],
+   "correct": 0,
+   "explanation": "Training takes time, and those who stay only a few weeks leave when they become really effective.",
+   "passage": "benevolat"
+  },
+  {
+   "part": "FR1",
+   "difficulty": 2,
+   "time": 120,
+   "points": 2,
+   "id": "gb-al-fr-benevolat6",
+   "type": "single",
+   "chapter": "society",
+   "prompt": "What does \"une course solidaire\" refer to?",
+   "choices": [
+    "a school trip",
+    "a cookery course",
+    "a charity run",
+    "a supermarket queue"
+   ],
+   "correct": 2,
+   "explanation": "Une course solidaire is a race organised to raise money for a cause.",
+   "passage": "benevolat"
+  },
+  {
+   "part": "FR1",
+   "difficulty": 3,
+   "time": 120,
+   "points": 2,
+   "id": "gb-al-fr-benevolat7",
+   "type": "single",
+   "chapter": "society",
+   "prompt": "How has Inès's view of poverty changed?",
+   "choices": [
+    "she thinks poverty only affects unemployed people",
+    "she thinks families should not ask for help",
+    "she now knows that many families in need are in work",
+    "she believes the problem has been solved"
+   ],
+   "correct": 2,
+   "explanation": "Many families work, but their salary is not enough.",
+   "passage": "benevolat"
+  },
+  {
+   "part": "FR1",
+   "difficulty": 2,
+   "time": 120,
+   "points": 2,
+   "id": "gb-al-fr-benevolat8",
+   "type": "single",
+   "chapter": "society",
+   "prompt": "What does Inès do at the food bank?",
+   "choices": [
+    "cooks meals in a restaurant",
+    "sorts products, prepares parcels and talks to families",
+    "collects money in the street",
+    "delivers food by car"
+   ],
+   "correct": 1,
+   "explanation": "\"Elle trie les produits, prépare les colis et discute avec les familles.\"",
+   "passage": "benevolat"
+  },
+  {
+   "part": "FR1",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "gb-al-fr-numerique1",
+   "type": "single",
+   "chapter": "society",
+   "prompt": "Whose idea was the challenge?",
+   "choices": [
+    "a doctor",
+    "the students' parents",
+    "a philosophy teacher",
+    "the head teacher"
+   ],
+   "correct": 2,
+   "explanation": "\"L'idée venait d'un professeur de philosophie.\"",
+   "passage": "numerique"
+  },
+  {
+   "part": "FR1",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "gb-al-fr-numerique2",
+   "type": "single",
+   "chapter": "society",
+   "prompt": "How long did the challenge last?",
+   "choices": [
+    "two days",
+    "one week",
+    "one month",
+    "one term"
+   ],
+   "correct": 1,
+   "explanation": "\"Passer une semaine entière sans smartphone.\"",
+   "passage": "numerique"
+  },
+  {
+   "part": "FR1",
+   "difficulty": 2,
+   "time": 120,
+   "points": 2,
+   "id": "gb-al-fr-numerique3",
+   "type": "single",
+   "chapter": "society",
+   "prompt": "Why did some students feel anxious in the first days?",
+   "choices": [
+    "they were afraid of missing important information or messages",
+    "they had to go to bed earlier",
+    "their teachers gave them more tests",
+    "they could not do their homework"
+   ],
+   "correct": 0,
+   "explanation": "\"Par peur de manquer une information importante ou un message de leurs amis.\"",
+   "passage": "numerique"
+  },
+  {
+   "part": "FR1",
+   "difficulty": 2,
+   "time": 120,
+   "points": 2,
+   "id": "gb-al-fr-numerique4",
+   "type": "single",
+   "chapter": "society",
+   "prompt": "Why did some students have to buy an alarm clock?",
+   "choices": [
+    "their old clocks were broken",
+    "they wanted to arrive earlier at school",
+    "the teacher asked them to",
+    "they had been using their phone to wake up"
+   ],
+   "correct": 3,
+   "explanation": "\"Ils utilisaient leur téléphone pour se lever le matin.\"",
+   "passage": "numerique"
+  },
+  {
+   "part": "FR1",
+   "difficulty": 2,
+   "time": 120,
+   "points": 2,
+   "id": "gb-al-fr-numerique5",
+   "type": "single",
+   "chapter": "society",
+   "prompt": "What changed from the third day?",
+   "choices": [
+    "students stopped coming to school",
+    "students talked more during breaks",
+    "students used computers instead",
+    "the challenge was cancelled"
+   ],
+   "correct": 1,
+   "explanation": "\"Les élèves ont commencé à discuter davantage pendant les pauses.\"",
+   "passage": "numerique"
+  },
+  {
+   "part": "FR1",
+   "difficulty": 3,
+   "time": 120,
+   "points": 2,
+   "id": "gb-al-fr-numerique6",
+   "type": "single",
+   "chapter": "society",
+   "prompt": "What effect did one student notice?",
+   "choices": [
+    "she got better marks in philosophy",
+    "she fell asleep more easily and felt less tired",
+    "she spent more time on her computer",
+    "she felt more anxious every day"
+   ],
+   "correct": 1,
+   "explanation": "\"Elle s'endormait plus facilement et… se sentait moins fatiguée en cours.\"",
+   "passage": "numerique"
+  },
+  {
+   "part": "FR1",
+   "difficulty": 3,
+   "time": 120,
+   "points": 2,
+   "id": "gb-al-fr-numerique7",
+   "type": "single",
+   "chapter": "society",
+   "prompt": "What did most students decide at the end?",
+   "choices": [
+    "to repeat the challenge every month",
+    "to buy cheaper phones",
+    "to switch off social-media notifications and keep phones out of the bedroom at night",
+    "to give up their smartphones for good"
+   ],
+   "correct": 2,
+   "explanation": "\"Personne n'a décidé d'abandonner définitivement son smartphone. En revanche…\"",
+   "passage": "numerique"
+  },
+  {
+   "part": "FR1",
+   "difficulty": 2,
+   "time": 120,
+   "points": 2,
+   "id": "gb-al-fr-numerique8",
+   "type": "single",
+   "chapter": "society",
+   "prompt": "What does \"en revanche\" mean in the last paragraph?",
+   "choices": [
+    "on the other hand",
+    "for example",
+    "as a result",
+    "in addition"
+   ],
+   "correct": 0,
+   "explanation": "En revanche introduces a contrast.",
+   "passage": "numerique"
+  },
+  {
+   "part": "FR2",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "gb-al-fr-festival1",
+   "type": "single",
+   "chapter": "culture",
+   "prompt": "What was the situation in Saint-Aubin fifteen years ago?",
+   "choices": [
+    "it already had a famous festival",
+    "it was a large town",
+    "the village was losing its inhabitants",
+    "the village was growing fast"
+   ],
+   "correct": 2,
+   "explanation": "The school and the last café had closed, and young people were leaving.",
+   "passage": "festival"
+  },
+  {
+   "part": "FR2",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "gb-al-fr-festival2",
+   "type": "single",
+   "chapter": "culture",
+   "prompt": "Where was the first festival held?",
+   "choices": [
+    "in the school",
+    "in a city concert hall",
+    "in the church",
+    "in an old barn"
+   ],
+   "correct": 3,
+   "explanation": "\"Dans une ancienne grange.\"",
+   "passage": "festival"
+  },
+  {
+   "part": "FR2",
+   "difficulty": 2,
+   "time": 120,
+   "points": 2,
+   "id": "gb-al-fr-festival3",
+   "type": "single",
+   "chapter": "culture",
+   "prompt": "How many people attend the festival today?",
+   "choices": [
+    "fifteen thousand",
+    "four thousand",
+    "about three hundred",
+    "more than twenty thousand"
+   ],
+   "correct": 3,
+   "explanation": "\"Plus de vingt mille personnes chaque été.\"",
+   "passage": "festival"
+  },
+  {
+   "part": "FR2",
+   "difficulty": 2,
+   "time": 120,
+   "points": 2,
+   "id": "gb-al-fr-festival4",
+   "type": "single",
+   "chapter": "culture",
+   "prompt": "What is special about the music at the festival?",
+   "choices": [
+    "only jazz is played",
+    "different styles are often played together on the same stage",
+    "only famous international artists perform",
+    "it is all recorded music"
+   ],
+   "correct": 1,
+   "explanation": "Jazz, rap and traditional music are \"souvent jouées ensemble sur la même scène\".",
+   "passage": "festival"
+  },
+  {
+   "part": "FR2",
+   "difficulty": 2,
+   "time": 120,
+   "points": 2,
+   "id": "gb-al-fr-festival5",
+   "type": "single",
+   "chapter": "culture",
+   "prompt": "Which economic benefit is mentioned?",
+   "choices": [
+    "the school has reopened",
+    "local producers sell their cheese to festival-goers",
+    "house prices have fallen",
+    "a new factory has opened"
+   ],
+   "correct": 1,
+   "explanation": "\"Les producteurs locaux vendent leurs fromages aux festivaliers.\"",
+   "passage": "festival"
+  },
+  {
+   "part": "FR2",
+   "difficulty": 3,
+   "time": 120,
+   "points": 2,
+   "id": "gb-al-fr-festival6",
+   "type": "single",
+   "chapter": "culture",
+   "prompt": "What is the purpose of the free workshops?",
+   "choices": [
+    "to train new musicians for the festival",
+    "to sell local products",
+    "to teach children a traditional dance",
+    "to teach visitors French"
+   ],
+   "correct": 2,
+   "explanation": "Children learn la bourrée, a traditional dance.",
+   "passage": "festival"
+  },
+  {
+   "part": "FR2",
+   "difficulty": 2,
+   "time": 120,
+   "points": 2,
+   "id": "gb-al-fr-festival7",
+   "type": "single",
+   "chapter": "culture",
+   "prompt": "What do some residents complain about?",
+   "choices": [
+    "noise and cars parked everywhere",
+    "the lack of traditional music",
+    "the price of tickets",
+    "too few visitors"
+   ],
+   "correct": 0,
+   "explanation": "\"Certains habitants se plaignent du bruit et des voitures garées partout.\"",
+   "passage": "festival"
+  },
+  {
+   "part": "FR2",
+   "difficulty": 3,
+   "time": 120,
+   "points": 2,
+   "id": "gb-al-fr-festival8",
+   "type": "single",
+   "chapter": "culture",
+   "prompt": "How did the organisers respond to the complaints?",
+   "choices": [
+    "they moved the festival to the city",
+    "they reduced the festival to one day",
+    "they set up shuttle buses from the nearest station",
+    "they banned cars from the region"
+   ],
+   "correct": 2,
+   "explanation": "\"Les organisateurs ont donc créé des navettes depuis la gare la plus proche.\"",
+   "passage": "festival"
+  },
+  {
+   "part": "FR2",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "gb-al-fr-vote1",
+   "type": "single",
+   "chapter": "politics",
+   "prompt": "What is the voting age in France, according to the text?",
+   "choices": [
+    "twenty-one",
+    "sixteen",
+    "seventeen",
+    "eighteen"
+   ],
+   "correct": 3,
+   "explanation": "\"En France, il faut avoir dix-huit ans pour voter.\"",
+   "passage": "vote"
+  },
+  {
+   "part": "FR2",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "gb-al-fr-vote2",
+   "type": "single",
+   "chapter": "politics",
+   "prompt": "Which country is given as an example of voting at sixteen?",
+   "choices": [
+    "Austria",
+    "Belgium",
+    "Switzerland",
+    "Spain"
+   ],
+   "correct": 0,
+   "explanation": "\"Comme l'Autriche.\"",
+   "passage": "vote"
+  },
+  {
+   "part": "FR2",
+   "difficulty": 2,
+   "time": 120,
+   "points": 2,
+   "id": "gb-al-fr-vote3",
+   "type": "single",
+   "chapter": "politics",
+   "prompt": "Which argument do supporters give about sixteen-year-olds?",
+   "choices": [
+    "they know more than adults",
+    "they are all interested in politics",
+    "they already vote at school",
+    "they can work and pay taxes"
+   ],
+   "correct": 3,
+   "explanation": "\"À seize ans, on peut travailler et payer des impôts.\"",
+   "passage": "vote"
+  },
+  {
+   "part": "FR2",
+   "difficulty": 2,
+   "time": 120,
+   "points": 2,
+   "id": "gb-al-fr-vote4",
+   "type": "single",
+   "chapter": "politics",
+   "prompt": "Why could voting early be a good habit, according to supporters?",
+   "choices": [
+    "it would reduce taxes",
+    "it would make elections shorter",
+    "young people who vote once are more likely to keep voting",
+    "it would replace civic education"
+   ],
+   "correct": 2,
+   "explanation": "\"Un jeune qui vote une première fois a plus de chances de continuer.\"",
+   "passage": "vote"
+  },
+  {
+   "part": "FR2",
+   "difficulty": 2,
+   "time": 120,
+   "points": 2,
+   "id": "gb-al-fr-vote5",
+   "type": "single",
+   "chapter": "politics",
+   "prompt": "What do opponents fear?",
+   "choices": [
+    "teenagers would vote too often",
+    "elections would cost more",
+    "adults would stop voting",
+    "teenagers could be influenced by parents or social media"
+   ],
+   "correct": 3,
+   "explanation": "They fear influence from parents or social networks.",
+   "passage": "vote"
+  },
+  {
+   "part": "FR2",
+   "difficulty": 3,
+   "time": 120,
+   "points": 2,
+   "id": "gb-al-fr-vote6",
+   "type": "single",
+   "chapter": "politics",
+   "prompt": "How do others reply to the opponents?",
+   "choices": [
+    "teenagers are never influenced",
+    "adults are also influenced, and schools could prepare students better",
+    "parents should vote for their children",
+    "social media should be banned"
+   ],
+   "correct": 1,
+   "explanation": "Adults are influenced too; more concrete civic education could help.",
+   "passage": "vote"
+  },
+  {
+   "part": "FR2",
+   "difficulty": 3,
+   "time": 120,
+   "points": 2,
+   "id": "gb-al-fr-vote7",
+   "type": "single",
+   "chapter": "politics",
+   "prompt": "What was surprising about the survey of secondary-school students?",
+   "choices": [
+    "most wanted to vote at fourteen",
+    "most wanted compulsory voting",
+    "most did not want to vote at sixteen",
+    "none of them had heard of elections"
+   ],
+   "correct": 2,
+   "explanation": "A majority does not wish to vote at sixteen.",
+   "passage": "vote"
+  },
+  {
+   "part": "FR2",
+   "difficulty": 3,
+   "time": 120,
+   "points": 2,
+   "id": "gb-al-fr-vote8",
+   "type": "single",
+   "chapter": "politics",
+   "prompt": "Why did these students not want to vote yet?",
+   "choices": [
+    "their parents disagreed",
+    "they did not feel well enough informed",
+    "they distrusted all politicians",
+    "they had no time"
+   ],
+   "correct": 1,
+   "explanation": "\"Ils ne se sentent pas encore assez informés.\"",
+   "passage": "vote"
+  },
+  {
+   "part": "FG",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-al-fr-g1",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Choose the correct form: « Si j'avais le temps, je ___ plus souvent bénévole. »",
+   "choices": [
+    "suis",
+    "étais",
+    "serai",
+    "serais"
+   ],
+   "correct": 3,
+   "explanation": "Si + imparfait is followed by the conditionnel présent."
+  },
+  {
+   "part": "FG",
+   "difficulty": 2,
+   "time": 60,
+   "points": 1,
+   "id": "gb-al-fr-g2",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Choose the correct form: « Il faut que tu ___ tes devoirs avant de sortir. »",
+   "choices": [
+    "feras",
+    "faisais",
+    "fais",
+    "fasses"
+   ],
+   "correct": 3,
+   "explanation": "Il faut que is followed by the subjunctive."
+  },
+  {
+   "part": "FG",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-al-fr-g3",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Choose the correct past participle agreement: « Les lettres que j'ai ___ »",
+   "choices": [
+    "écrit",
+    "écrites",
+    "écrits",
+    "écrite"
+   ],
+   "correct": 1,
+   "explanation": "The preceding direct object (que = les lettres, feminine plural) agrees with avoir."
+  },
+  {
+   "part": "FG",
+   "difficulty": 2,
+   "time": 60,
+   "points": 1,
+   "id": "gb-al-fr-g4",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Choose the correct relative pronoun: « Le festival ___ je te parle attire beaucoup de monde. »",
+   "choices": [
+    "où",
+    "que",
+    "dont",
+    "qui"
+   ],
+   "correct": 2,
+   "explanation": "Parler de → dont."
+  },
+  {
+   "part": "FG",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-al-fr-g5",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Choose the correct form: « Hier, nous ___ au cinéma. »",
+   "choices": [
+    "sommes allés",
+    "sommes allé",
+    "avons allé",
+    "allions allé"
+   ],
+   "correct": 0,
+   "explanation": "Aller takes être; the participle agrees with nous."
+  },
+  {
+   "part": "FG",
+   "difficulty": 2,
+   "time": 60,
+   "points": 1,
+   "id": "gb-al-fr-g6",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Choose the correct form: « Quand il ___ dix-huit ans, il votera. »",
+   "choices": [
+    "a",
+    "avait",
+    "aura",
+    "aurait"
+   ],
+   "correct": 2,
+   "explanation": "After quand referring to the future, French uses the future tense."
+  },
+  {
+   "part": "FG",
+   "difficulty": 2,
+   "time": 60,
+   "points": 1,
+   "id": "gb-al-fr-g7",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Choose the correct form: « Bien qu'elle ___ fatiguée, elle continue. »",
+   "choices": [
+    "est",
+    "était",
+    "sera",
+    "soit"
+   ],
+   "correct": 3,
+   "explanation": "Bien que is followed by the subjunctive."
+  },
+  {
+   "part": "FG",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-al-fr-g8",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Which word means \"however\"?",
+   "choices": [
+    "donc",
+    "car",
+    "ainsi",
+    "cependant"
+   ],
+   "correct": 3,
+   "explanation": "Cependant introduces a contrast."
+  },
+  {
+   "part": "FG",
+   "difficulty": 2,
+   "time": 60,
+   "points": 1,
+   "id": "gb-al-fr-g9",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Choose the correct pronoun: « Tu as parlé à ta sœur ? — Oui, je ___ ai parlé. »",
+   "choices": [
+    "la",
+    "lui",
+    "y",
+    "leur"
+   ],
+   "correct": 1,
+   "explanation": "Parler à quelqu'un → indirect object pronoun lui."
+  },
+  {
+   "part": "FG",
+   "difficulty": 2,
+   "time": 60,
+   "points": 1,
+   "id": "gb-al-fr-g10",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Choose the correct form: « Je ne pense pas qu'il ___ raison. »",
+   "choices": [
+    "avait",
+    "aura",
+    "ait",
+    "a"
+   ],
+   "correct": 2,
+   "explanation": "Negative verbs of opinion are followed by the subjunctive."
+  },
+  {
+   "part": "FG",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-al-fr-g11",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Choose the correct form: « Il y a dix ans, le village ___ presque vide. »",
+   "choices": [
+    "serait",
+    "était",
+    "sera",
+    "a été"
+   ],
+   "correct": 1,
+   "explanation": "The imperfect describes a past state."
+  },
+  {
+   "part": "FG",
+   "difficulty": 3,
+   "time": 60,
+   "points": 1,
+   "id": "gb-al-fr-g12",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Choose the correct form: « Si nous avions su, nous ___ plus tôt. »",
+   "choices": [
+    "partions",
+    "sommes partis",
+    "partirions",
+    "serions partis"
+   ],
+   "correct": 3,
+   "explanation": "Si + plus-que-parfait is followed by the conditionnel passé."
+  },
+  {
+   "part": "FG",
+   "difficulty": 2,
+   "time": 60,
+   "points": 1,
+   "id": "gb-al-fr-g13",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Choose the correct passive form: « Le festival ___ par un groupe d'amis. »",
+   "choices": [
+    "avait créer",
+    "a créé",
+    "a été créé",
+    "est créant"
+   ],
+   "correct": 2,
+   "explanation": "Passive: être + past participle agreeing with the subject."
+  },
+  {
+   "part": "FG",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-al-fr-g14",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Which word means \"unemployment\"?",
+   "choices": [
+    "le salaire",
+    "le chômage",
+    "le chômeur",
+    "l'emploi"
+   ],
+   "correct": 1,
+   "explanation": "Un chômeur is an unemployed person."
+  },
+  {
+   "part": "FG",
+   "difficulty": 2,
+   "time": 60,
+   "points": 1,
+   "id": "gb-al-fr-g15",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Choose the correct form: « Après ___ le film, ils en ont discuté. »",
+   "choices": [
+    "avoir vu",
+    "vu",
+    "ayant vu",
+    "voir"
+   ],
+   "correct": 0,
+   "explanation": "Après + past infinitive."
+  },
+  {
+   "part": "FG",
+   "difficulty": 2,
+   "time": 60,
+   "points": 1,
+   "id": "gb-al-fr-g16",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Choose the correct form: « C'est la meilleure chanson que j'___ jamais entendue. »",
+   "choices": [
+    "ai",
+    "aurai",
+    "aie",
+    "avais"
+   ],
+   "correct": 2,
+   "explanation": "A superlative followed by que takes the subjunctive."
+  },
+  {
+   "part": "FG",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-al-fr-g17",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Which word means \"the right to vote\"?",
+   "choices": [
+    "le droit de vote",
+    "le scrutin",
+    "la voix",
+    "la droite"
+   ],
+   "correct": 0,
+   "explanation": "La droite is the political right."
+  },
+  {
+   "part": "FG",
+   "difficulty": 2,
+   "time": 60,
+   "points": 1,
+   "id": "gb-al-fr-g18",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Choose the correct form: « En ___ des bénévoles, l'association a pu ouvrir le samedi. »",
+   "choices": [
+    "recrutant",
+    "recruter",
+    "recruté",
+    "recrute"
+   ],
+   "correct": 0,
+   "explanation": "En + present participle (gérondif) expresses means."
+  },
+  {
+   "part": "FG",
+   "difficulty": 3,
+   "time": 60,
+   "points": 1,
+   "id": "gb-al-fr-g19",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Choose the correct form: « Il est parti sans que nous le ___ . »",
+   "choices": [
+    "saurons",
+    "savons",
+    "sachions",
+    "savions"
+   ],
+   "correct": 2,
+   "explanation": "Sans que is followed by the subjunctive."
+  },
+  {
+   "part": "FG",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-al-fr-g20",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Which word means \"integration\" in a social sense?",
+   "choices": [
+    "l'intégration",
+    "l'immigration",
+    "l'émigration",
+    "l'intégrale"
+   ],
+   "correct": 0,
+   "explanation": "L'intégration refers to becoming part of a society."
+  },
+  {
+   "part": "FG",
+   "difficulty": 2,
+   "time": 60,
+   "points": 1,
+   "id": "gb-al-fr-g21",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Choose the correct form: « Les jeunes ___ j'ai rencontrés étaient motivés. »",
+   "choices": [
+    "lesquels",
+    "dont",
+    "qui",
+    "que"
+   ],
+   "correct": 3,
+   "explanation": "Que is the direct object of ai rencontrés."
+  },
+  {
+   "part": "FG",
+   "difficulty": 2,
+   "time": 60,
+   "points": 1,
+   "id": "gb-al-fr-g22",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Choose the correct form: « Il faudrait que le gouvernement ___ des mesures. »",
+   "choices": [
+    "prend",
+    "prenne",
+    "prenait",
+    "prendra"
+   ],
+   "correct": 1,
+   "explanation": "Il faudrait que + subjunctive."
+  },
+  {
+   "part": "FTE",
+   "difficulty": 2,
+   "time": 900,
+   "points": 5,
+   "id": "gb-al-fr-te1",
+   "type": "open",
+   "chapter": "translation",
+   "prompt": "Translate into English:\n« Depuis quelques années, de nombreux jeunes Français choisissent de partir travailler à l'étranger. Ils espèrent trouver un emploi mieux payé et découvrir une autre culture, même si certains regrettent ensuite d'avoir quitté leur famille. »",
+   "barem": [
+    {
+     "text": "Accurate meaning of the first sentence",
+     "points": 2
+    },
+    {
+     "text": "Accurate meaning of the second sentence",
+     "points": 2
+    },
+    {
+     "text": "Correct rendering of tenses and verb forms",
+     "points": 2
+    },
+    {
+     "text": "Correct rendering of key vocabulary and idioms",
+     "points": 2
+    },
+    {
+     "text": "Natural, fluent English throughout",
+     "points": 2
+    }
+   ],
+   "explanation": "Model: \"For a few years, many young French people have been choosing to go and work abroad. They hope to find a better-paid job and discover another culture, even if some later regret having left their family.\" Note depuis + present = have been …ing."
+  },
+  {
+   "part": "FTE",
+   "difficulty": 2,
+   "time": 900,
+   "points": 5,
+   "id": "gb-al-fr-te2",
+   "type": "open",
+   "chapter": "translation",
+   "prompt": "Translate into English:\n« Les réseaux sociaux ont transformé la manière dont les adolescents communiquent. Bien qu'ils permettent de rester en contact avec des amis lointains, ils peuvent aussi provoquer de l'isolement. »",
+   "barem": [
+    {
+     "text": "Accurate meaning of the first sentence",
+     "points": 2
+    },
+    {
+     "text": "Accurate meaning of the second sentence",
+     "points": 2
+    },
+    {
+     "text": "Correct rendering of tenses and verb forms",
+     "points": 2
+    },
+    {
+     "text": "Correct rendering of key vocabulary and idioms",
+     "points": 2
+    },
+    {
+     "text": "Natural, fluent English throughout",
+     "points": 2
+    }
+   ],
+   "explanation": "Model: \"Social networks have transformed the way (in which) teenagers communicate. Although they make it possible to stay in touch with distant friends, they can also cause isolation.\""
+  },
+  {
+   "part": "FTE",
+   "difficulty": 2,
+   "time": 900,
+   "points": 5,
+   "id": "gb-al-fr-te3",
+   "type": "open",
+   "chapter": "translation",
+   "prompt": "Translate into English:\n« Lorsque les premiers immigrés sont arrivés dans la ville, ils ont souvent été mal accueillis. Aujourd'hui, leurs petits-enfants participent activement à la vie culturelle et politique du quartier. »",
+   "barem": [
+    {
+     "text": "Accurate meaning of the first sentence",
+     "points": 2
+    },
+    {
+     "text": "Accurate meaning of the second sentence",
+     "points": 2
+    },
+    {
+     "text": "Correct rendering of tenses and verb forms",
+     "points": 2
+    },
+    {
+     "text": "Correct rendering of key vocabulary and idioms",
+     "points": 2
+    },
+    {
+     "text": "Natural, fluent English throughout",
+     "points": 2
+    }
+   ],
+   "explanation": "Model: \"When the first immigrants arrived in the town, they were often poorly received. Today, their grandchildren take an active part in the cultural and political life of the neighbourhood.\""
+  },
+  {
+   "part": "FTE",
+   "difficulty": 2,
+   "time": 900,
+   "points": 5,
+   "id": "gb-al-fr-te4",
+   "type": "open",
+   "chapter": "translation",
+   "prompt": "Translate into English:\n« Le patrimoine n'est pas seulement composé de monuments anciens. Les traditions, les chansons et les recettes transmises de génération en génération en font aussi partie. »",
+   "barem": [
+    {
+     "text": "Accurate meaning of the first sentence",
+     "points": 2
+    },
+    {
+     "text": "Accurate meaning of the second sentence",
+     "points": 2
+    },
+    {
+     "text": "Correct rendering of tenses and verb forms",
+     "points": 2
+    },
+    {
+     "text": "Correct rendering of key vocabulary and idioms",
+     "points": 2
+    },
+    {
+     "text": "Natural, fluent English throughout",
+     "points": 2
+    }
+   ],
+   "explanation": "Model: \"Heritage is not made up only of old monuments. Traditions, songs and recipes passed down from generation to generation are also part of it.\" Note en font partie."
+  },
+  {
+   "part": "FTF",
+   "difficulty": 3,
+   "time": 900,
+   "points": 5,
+   "id": "gb-al-fr-tf1",
+   "type": "open",
+   "chapter": "translation",
+   "prompt": "Translate into French:\n\"Although many young people are interested in politics, few of them vote. If schools organised more debates, they would perhaps feel better informed.\"",
+   "barem": [
+    {
+     "text": "Accurate meaning, nothing omitted",
+     "points": 2
+    },
+    {
+     "text": "Correct verb forms and tenses (including subjunctive or conditional where needed)",
+     "points": 3
+    },
+    {
+     "text": "Correct agreements, genders and articles",
+     "points": 2
+    },
+    {
+     "text": "Correct word order and pronouns",
+     "points": 2
+    },
+    {
+     "text": "Appropriate vocabulary",
+     "points": 1
+    }
+   ],
+   "explanation": "Model: « Bien que beaucoup de jeunes s'intéressent à la politique, peu d'entre eux votent. Si les écoles organisaient plus de débats, ils se sentiraient peut-être mieux informés. » Bien que + subjunctive; si + imparfait → conditionnel."
+  },
+  {
+   "part": "FTF",
+   "difficulty": 3,
+   "time": 900,
+   "points": 5,
+   "id": "gb-al-fr-tf2",
+   "type": "open",
+   "chapter": "translation",
+   "prompt": "Translate into French:\n\"My grandparents arrived in France in 1965. They worked very hard so that their children could go to university.\"",
+   "barem": [
+    {
+     "text": "Accurate meaning, nothing omitted",
+     "points": 2
+    },
+    {
+     "text": "Correct verb forms and tenses (including subjunctive or conditional where needed)",
+     "points": 3
+    },
+    {
+     "text": "Correct agreements, genders and articles",
+     "points": 2
+    },
+    {
+     "text": "Correct word order and pronouns",
+     "points": 2
+    },
+    {
+     "text": "Appropriate vocabulary",
+     "points": 1
+    }
+   ],
+   "explanation": "Model: « Mes grands-parents sont arrivés en France en 1965. Ils ont travaillé très dur pour que leurs enfants puissent aller à l'université. » Pour que + subjunctive; arriver takes être."
+  },
+  {
+   "part": "FTF",
+   "difficulty": 3,
+   "time": 900,
+   "points": 5,
+   "id": "gb-al-fr-tf3",
+   "type": "open",
+   "chapter": "translation",
+   "prompt": "Translate into French:\n\"The festival that we visited last summer attracts thousands of tourists. It is important to protect the traditions of the region.\"",
+   "barem": [
+    {
+     "text": "Accurate meaning, nothing omitted",
+     "points": 2
+    },
+    {
+     "text": "Correct verb forms and tenses (including subjunctive or conditional where needed)",
+     "points": 3
+    },
+    {
+     "text": "Correct agreements, genders and articles",
+     "points": 2
+    },
+    {
+     "text": "Correct word order and pronouns",
+     "points": 2
+    },
+    {
+     "text": "Appropriate vocabulary",
+     "points": 1
+    }
+   ],
+   "explanation": "Model: « Le festival que nous avons visité l'été dernier attire des milliers de touristes. Il est important de protéger les traditions de la région. »"
+  },
+  {
+   "part": "FTF",
+   "difficulty": 3,
+   "time": 900,
+   "points": 5,
+   "id": "gb-al-fr-tf4",
+   "type": "open",
+   "chapter": "translation",
+   "prompt": "Translate into French:\n\"Volunteering allows young people to develop new skills. I have been helping at a food bank for two years.\"",
+   "barem": [
+    {
+     "text": "Accurate meaning, nothing omitted",
+     "points": 2
+    },
+    {
+     "text": "Correct verb forms and tenses (including subjunctive or conditional where needed)",
+     "points": 3
+    },
+    {
+     "text": "Correct agreements, genders and articles",
+     "points": 2
+    },
+    {
+     "text": "Correct word order and pronouns",
+     "points": 2
+    },
+    {
+     "text": "Appropriate vocabulary",
+     "points": 1
+    }
+   ],
+   "explanation": "Model: « Le bénévolat permet aux jeunes de développer de nouvelles compétences. J'aide dans une banque alimentaire depuis deux ans. » Depuis + present."
+  },
+  {
+   "part": "FWA",
+   "difficulty": 3,
+   "time": 3600,
+   "points": 5,
+   "id": "gb-al-fr-e1",
+   "type": "open",
+   "chapter": "literature",
+   "prompt": "Voltaire, Candide : « Analysez comment Voltaire critique l'optimisme philosophique dans Candide. » Écrivez environ 300 mots en français.",
+   "barem": [
+    {
+     "text": "AO4 · Critical and analytical response: clear, relevant argument answering the question",
+     "points": 8
+    },
+    {
+     "text": "AO4 · Detailed knowledge of the work, with precise references and examples",
+     "points": 6
+    },
+    {
+     "text": "AO4 · Evaluation of characters, themes and techniques; balanced conclusion",
+     "points": 6
+    },
+    {
+     "text": "AO3 · Range of vocabulary and complex structures",
+     "points": 10
+    },
+    {
+     "text": "AO3 · Accuracy of grammar, spelling and agreements",
+     "points": 10
+    }
+   ],
+   "explanation": "Discuss Pangloss, the disasters (Lisbon earthquake), the satire and the final message \"il faut cultiver notre jardin\"."
+  },
+  {
+   "part": "FWA",
+   "difficulty": 3,
+   "time": 3600,
+   "points": 5,
+   "id": "gb-al-fr-e2",
+   "type": "open",
+   "chapter": "literature",
+   "prompt": "Voltaire, Candide : « Dans quelle mesure Candide évolue-t-il au cours du conte ? » Écrivez environ 300 mots en français.",
+   "barem": [
+    {
+     "text": "AO4 · Critical and analytical response: clear, relevant argument answering the question",
+     "points": 8
+    },
+    {
+     "text": "AO4 · Detailed knowledge of the work, with precise references and examples",
+     "points": 6
+    },
+    {
+     "text": "AO4 · Evaluation of characters, themes and techniques; balanced conclusion",
+     "points": 6
+    },
+    {
+     "text": "AO3 · Range of vocabulary and complex structures",
+     "points": 10
+    },
+    {
+     "text": "AO3 · Accuracy of grammar, spelling and agreements",
+     "points": 10
+    }
+   ],
+   "explanation": "Trace Candide from naïve disciple to independent thinker; weigh the extent of his change."
+  },
+  {
+   "part": "FWA",
+   "difficulty": 3,
+   "time": 3600,
+   "points": 5,
+   "id": "gb-al-fr-e3",
+   "type": "open",
+   "chapter": "literature",
+   "prompt": "Molière, Le Tartuffe : « Analysez les techniques comiques utilisées par Molière pour dénoncer l'hypocrisie religieuse. » Écrivez environ 300 mots en français.",
+   "barem": [
+    {
+     "text": "AO4 · Critical and analytical response: clear, relevant argument answering the question",
+     "points": 8
+    },
+    {
+     "text": "AO4 · Detailed knowledge of the work, with precise references and examples",
+     "points": 6
+    },
+    {
+     "text": "AO4 · Evaluation of characters, themes and techniques; balanced conclusion",
+     "points": 6
+    },
+    {
+     "text": "AO3 · Range of vocabulary and complex structures",
+     "points": 10
+    },
+    {
+     "text": "AO3 · Accuracy of grammar, spelling and agreements",
+     "points": 10
+    }
+   ],
+   "explanation": "Discuss Tartuffe's delayed entrance, dramatic irony, the table scene and the role of Dorine."
+  },
+  {
+   "part": "FWA",
+   "difficulty": 3,
+   "time": 3600,
+   "points": 5,
+   "id": "gb-al-fr-e4",
+   "type": "open",
+   "chapter": "literature",
+   "prompt": "Molière, Le Tartuffe : « Orgon est-il un personnage comique ou tragique ? Justifiez votre réponse. » Écrivez environ 300 mots en français.",
+   "barem": [
+    {
+     "text": "AO4 · Critical and analytical response: clear, relevant argument answering the question",
+     "points": 8
+    },
+    {
+     "text": "AO4 · Detailed knowledge of the work, with precise references and examples",
+     "points": 6
+    },
+    {
+     "text": "AO4 · Evaluation of characters, themes and techniques; balanced conclusion",
+     "points": 6
+    },
+    {
+     "text": "AO3 · Range of vocabulary and complex structures",
+     "points": 10
+    },
+    {
+     "text": "AO3 · Accuracy of grammar, spelling and agreements",
+     "points": 10
+    }
+   ],
+   "explanation": "Consider his blindness, his authority as father and the threat to his family."
+  },
+  {
+   "part": "FWB",
+   "difficulty": 3,
+   "time": 3600,
+   "points": 5,
+   "id": "gb-al-fr-e5",
+   "type": "open",
+   "chapter": "literature",
+   "prompt": "Maupassant, Boule de suif : « Analysez la manière dont Maupassant présente l'hypocrisie de la bourgeoisie. » Écrivez environ 300 mots en français.",
+   "barem": [
+    {
+     "text": "AO4 · Critical and analytical response: clear, relevant argument answering the question",
+     "points": 8
+    },
+    {
+     "text": "AO4 · Detailed knowledge of the work, with precise references and examples",
+     "points": 6
+    },
+    {
+     "text": "AO4 · Evaluation of characters, themes and techniques; balanced conclusion",
+     "points": 6
+    },
+    {
+     "text": "AO3 · Range of vocabulary and complex structures",
+     "points": 10
+    },
+    {
+     "text": "AO3 · Accuracy of grammar, spelling and agreements",
+     "points": 10
+    }
+   ],
+   "explanation": "Discuss the passengers in the coach, their treatment of Boule de suif and the ending."
+  },
+  {
+   "part": "FWB",
+   "difficulty": 3,
+   "time": 3600,
+   "points": 5,
+   "id": "gb-al-fr-e6",
+   "type": "open",
+   "chapter": "literature",
+   "prompt": "Film La Haine (Mathieu Kassovitz, 1995) : « Analysez comment le réalisateur présente les tensions entre les jeunes de la banlieue et la police. » Écrivez environ 300 mots en français.",
+   "barem": [
+    {
+     "text": "AO4 · Critical and analytical response: clear, relevant argument answering the question",
+     "points": 8
+    },
+    {
+     "text": "AO4 · Detailed knowledge of the work, with precise references and examples",
+     "points": 6
+    },
+    {
+     "text": "AO4 · Evaluation of characters, themes and techniques; balanced conclusion",
+     "points": 6
+    },
+    {
+     "text": "AO3 · Range of vocabulary and complex structures",
+     "points": 10
+    },
+    {
+     "text": "AO3 · Accuracy of grammar, spelling and agreements",
+     "points": 10
+    }
+   ],
+   "explanation": "Refer to characters, key scenes, black-and-white cinematography and the structure built around time."
+  },
+  {
+   "part": "FWB",
+   "difficulty": 3,
+   "time": 3600,
+   "points": 5,
+   "id": "gb-al-fr-e7",
+   "type": "open",
+   "chapter": "literature",
+   "prompt": "Film Au revoir les enfants (Louis Malle, 1987) : « Analysez l'importance de l'amitié entre Julien et Jean dans le film. » Écrivez environ 300 mots en français.",
+   "barem": [
+    {
+     "text": "AO4 · Critical and analytical response: clear, relevant argument answering the question",
+     "points": 8
+    },
+    {
+     "text": "AO4 · Detailed knowledge of the work, with precise references and examples",
+     "points": 6
+    },
+    {
+     "text": "AO4 · Evaluation of characters, themes and techniques; balanced conclusion",
+     "points": 6
+    },
+    {
+     "text": "AO3 · Range of vocabulary and complex structures",
+     "points": 10
+    },
+    {
+     "text": "AO3 · Accuracy of grammar, spelling and agreements",
+     "points": 10
+    }
+   ],
+   "explanation": "Discuss how the friendship develops, the context of the Occupation and the final scene."
+  },
+  {
+   "part": "FWB",
+   "difficulty": 3,
+   "time": 3600,
+   "points": 5,
+   "id": "gb-al-fr-e8",
+   "type": "open",
+   "chapter": "literature",
+   "prompt": "Maupassant, Boule de suif : « Dans quelle mesure Boule de suif est-elle la véritable héroïne du récit ? » Écrivez environ 300 mots en français.",
+   "barem": [
+    {
+     "text": "AO4 · Critical and analytical response: clear, relevant argument answering the question",
+     "points": 8
+    },
+    {
+     "text": "AO4 · Detailed knowledge of the work, with precise references and examples",
+     "points": 6
+    },
+    {
+     "text": "AO4 · Evaluation of characters, themes and techniques; balanced conclusion",
+     "points": 6
+    },
+    {
+     "text": "AO3 · Range of vocabulary and complex structures",
+     "points": 10
+    },
+    {
+     "text": "AO3 · Accuracy of grammar, spelling and agreements",
+     "points": 10
+    }
+   ],
+   "explanation": "Weigh her patriotism and generosity against the other characters' selfishness."
+  }
+ ],
+ "version": "b808b6e82b8f23a17ca58ce1f4b8653ce5536fbc82ac9dccfa767c95adf0bfea"
+}
