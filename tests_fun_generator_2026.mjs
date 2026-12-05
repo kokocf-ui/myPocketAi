@@ -4,7 +4,7 @@ import {FUN_GENERATOR_SCRIPT} from './extra_fun_generator.mjs';
 import {EXTRA_FUN_UI_SCRIPT,EXTRA_FUN_UI_STYLE} from './extra_fun_ui.mjs';
 import {EXTRA_TOOLS_WORKSPACE_SCRIPT} from './extra_tools_workspace.mjs';
 const api=new Function(FUN_ASTRO_CORE_SCRIPT+FUN_GENERATOR_SCRIPT+
- 'return {FUN_WORDS,funGeneratePuzzle,funDailyMaxim,funDailyJoke,funDailyForecast,funDayNumber,funLocalDateKey};')();
+ 'return {FUN_WORDS,funGeneratePuzzle,funPuzzleRuns,funDailyMaxim,funDailyJoke,funDailyForecast,funDayNumber,funLocalDateKey};')();
 assert.ok(api.FUN_WORDS.length>=120,'Word bank should support varied Romanian puzzles');
 assert.equal(new Set(api.FUN_WORDS.map(x=>x[0])).size,api.FUN_WORDS.length,'Word bank words must be unique');
 for(const [word,clue] of api.FUN_WORDS){
@@ -16,11 +16,16 @@ for(const mode of ['rebus','integrame']){
  for(let seed=1;seed<=14;seed++){
   const p=api.funGeneratePuzzle(mode,seed*9173);
   assert.equal(p.mode,mode);
-  assert.ok(p.width>=5&&p.height>=5&&p.width<=11&&p.height<=11);
+  assert.ok(p.width>=5&&p.height>=5&&p.width<=12&&p.height<=12);
   assert.equal(p.grid.length,p.width*p.height);
   assert.equal(p.entries.length,20,'Default difficult level must contain twenty real clues');
-  assert.ok(p.density>=(mode==='rebus'?.88:.72),'Generated grids must not have large dead black areas');
-  assert.equal(p.grid.filter(x=>!x.letter&&!x.hint&&!x.bar&&!x.header).length,0,'Every square must be an answer, clue or purposeful separator');
+  assert.ok(p.density>=(mode==='rebus'?.42:.6),'Generated grids must not have large dead black areas');
+  assert.equal(p.grid.filter(x=>!x.letter&&!x.hint&&!x.block).length,0,'Every square must be an answer, a clue or a separator');
+  // User report 2026-12-05: columns were arbitrary stacked letters. Every horizontal AND vertical
+  // run of 2+ letters must now be exactly one real word with its own definition.
+  const key=x=>x.dir+':'+x.row+':'+x.col+':'+x.word;
+  assert.deepEqual(api.funPuzzleRuns(p).map(key).sort(),p.entries.map(key).sort(),'Every row and column run is a defined dictionary word');
+  const dict=new Set(api.FUN_WORDS.map(w=>w[0]));for(const e of p.entries)assert.ok(dict.has(e.word),'Real word: '+e.word);
   const occupied=new Map(),directions=new Set(),hints=new Set();
   for(const e of p.entries){
    assert.ok(e.word&&e.clue);
@@ -51,20 +56,20 @@ for(const mode of ['rebus','integrame']){
 {
  const api2=new Function(FUN_ASTRO_CORE_SCRIPT+FUN_GENERATOR_SCRIPT+'return {funGeneratePuzzle,FUN_HARD_CLUES,FUN_WORDS};')();
  const norm=x=>x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toUpperCase();
- const patterns=new Set(),verticalCounts=new Set();let zigzag=0;
+ const api3=new Function(FUN_ASTRO_CORE_SCRIPT+FUN_GENERATOR_SCRIPT+'return funPuzzleRuns;')();
+ const patterns=new Set(),verticalSets=new Set();
  for(let seed=1;seed<=40;seed++){
   const p=api2.funGeneratePuzzle('integrame',seed*7919,'dificil');
-  patterns.add(p.layout.splits.join(','));verticalCounts.add(p.layout.verticals.length);
-  if(new Set(p.layout.splits).size>1)zigzag++;
+  patterns.add(p.layout.separators.join(','));verticalSets.add(p.layout.verticals.map(v=>v.col+':'+v.row+':'+v.length).join('|'));
   assert.equal(p.entries.length,20);
+  assert.equal(api3(p).length,20,'No undefined letter runs');
   for(const e of p.entries){
    assert.equal(e.clue,api2.FUN_HARD_CLUES[e.word],'Difficult level uses the harder, indirect definitions');
    assert.ok(!norm(e.clue).split(/[^A-Z]+/).includes(e.word),'A definition must never contain its own answer: '+e.word);
   }
  }
- assert.ok(patterns.size>=35,'Separator positions must change from grid to grid: '+patterns.size);
- assert.ok(zigzag>=30,'Within one grid the separator must move between rows');
- assert.deepEqual([...verticalCounts].sort(),[2,4],'Both 2-vertical and 4-vertical structures appear');
+ assert.ok(patterns.size>=30,'Separator positions must change from grid to grid: '+patterns.size);
+ assert.ok(verticalSets.size>=38,'Vertical words change position and length: '+verticalSets.size);
  const medium=api2.funGeneratePuzzle('integrame',11,'mediu');
  const base=new Map(api2.FUN_WORDS.map(w=>[w[0],w[1]]));
  for(const e of medium.entries)assert.equal(e.clue,base.get(e.word),'Medium keeps the direct definitions');
@@ -74,9 +79,9 @@ for(const mode of ['rebus','integrame']){
 assert.ok(!/repeat\(4,minmax\(0,1fr\)\) 5px/.test(EXTRA_FUN_UI_SCRIPT),'Grid columns follow the puzzle width; separators are no longer a fixed column');
 for(const phrase of ['fără diacritice','Lucrează pe treceri','de exemplu','Mediu: 16 definiții'])assert.ok(EXTRA_FUN_UI_SCRIPT.includes(phrase),'Complete integrame rules: '+phrase);
 for(const phrase of ['exact o singură dată','Tehnica 1','Tehnica 2','Nu trebuie să ghicești','↶ anulează','Joc nou generează'])assert.ok(EXTRA_FUN_UI_SCRIPT.includes(phrase),'Complete Sudoku rules: '+phrase);
-const normalArrow=api.funGeneratePuzzle('integrame',2,'dificil');
-const rotatedArrow=api.funGeneratePuzzle('integrame',3,'dificil');
-assert.notEqual(normalArrow.width,rotatedArrow.width,'Arrowword clues must alternate orientation for visual variety');
+const normalArrow=api.funGeneratePuzzle('integrame',2,'mediu');
+const rotatedArrow=api.funGeneratePuzzle('integrame',3,'mediu');
+assert.notEqual(normalArrow.entries.filter(e=>e.dir==='across').length,rotatedArrow.entries.filter(e=>e.dir==='across').length,'Square arrowwords alternate word rows and word columns for visual variety');
 for(const board of [normalArrow,rotatedArrow])for(const e of board.entries){
  const cell=board.grid[e.hintRow*board.width+e.hintCol];
  assert.equal(cell.hint?.dir,e.dir,'Arrow must lead toward the proper answer');
@@ -84,7 +89,7 @@ for(const board of [normalArrow,rotatedArrow])for(const e of board.entries){
 for(const mode of ['rebus','integrame']){
  const p=api.funGeneratePuzzle(mode,321,'mediu');
  assert.equal(p.entries.length,16,'Medium level must be less complex than difficult');
- assert.ok(p.density>=(mode==='rebus'?.88:.70));
+ assert.ok(p.density>=(mode==='rebus'?.42:.58));
 }
 const base=new Date(2026,10,24,12),maxims=new Set(),jokes=new Set();
 for(let i=0;i<365;i++){

@@ -98,6 +98,7 @@ import {fetchStorybookHistory} from "./storybook_history_research.mjs";
 import {searchStorybookCommonsPhotos} from "./storybook_commons_photos.mjs";
 import {contextualResearchQuery,isConversationOnlyTurn} from "./conversation_context.mjs";
 import {planAnswerFocus} from "./answer_focus.mjs";
+import {weatherDateSpec,weatherStripDateWords,weatherResolveDates} from "./weather_dates.mjs";
 import {educationDepthInstruction,educationDepthAudit} from "./education_lesson_depth.mjs";
 import {classifyProgrammingRequest,programmingAssistantInstruction} from "./programming_assistance.mjs";
 import {isTransitJourneyRequest,correctedResearchTopic} from "./transit_intent.mjs";
@@ -1237,10 +1238,21 @@ function weatherRequest(text,previous){
  if(!explicit&&!(previous&&!topicChange&&((follow&&short)||dayOnly||pendingPlace)))return null;
  const inherited=(!explicit||follow)?previous:null;
  let period=inherited?.period||'daily',offset=inherited?.offset??0,date=inherited?.date||'';
+ let range=inherited?.range||'',count=inherited?.count||0,weekday=Number.isInteger(inherited?.weekday)?inherited.weekday:null;
  let dayFound=false;
  for(let i=0;i<WEATHER_DAYS.length;i++)if(weatherHas(text,WEATHER_DAYS[i])){offset=i===0?2:i===1?1:0;period='daily';date='';dayFound=true;break}
  if(weatherHas(text,['acum','now','currently','maintenant','jetzt','adesso','ahora','agora','nu','сейчас','teraz'])){period='current';offset=0;date='';dayFound=true}
  const iso=text.match(/\b(\d{4}-\d{2}-\d{2})\b/);if(iso){date=iso[1];period='daily';dayFound=true}
+ if(dayFound){range='';count=0;weekday=null}
+ // Weekdays, "next week", "this week", the weekend, "in N days" and dd.mm dates.
+ const spec=dayFound?null:weatherDateSpec(text,new Date().toISOString().slice(0,10));
+ if(spec&&!spec.past){
+  period='daily';offset=0;date='';range='';count=0;weekday=null;dayFound=true;
+  if(spec.range){range=spec.range;count=spec.count||0}
+  else if(Number.isInteger(spec.weekday))weekday=spec.weekday;
+  else if(Number.isInteger(spec.offset))offset=spec.offset;
+  else if(spec.date)date=spec.date;
+ }
  // Recognize location after an explicit preposition, leaving the old place behind.
  const locations=[...text.matchAll(/(?:^|\s)(?:în|in|la|pentru|for|at|en|a|à|em|w|в)\s+(.+?)(?=\s+(?:în|in|at|en|em|w|в)\s+|$)/giu)];
  const loc=locations.at(-1);let query=loc?loc[1].trim():'';
@@ -1249,14 +1261,19 @@ function weatherRequest(text,previous){
   const tokens=normalizeGeoName(query).split(' '),wt=word.split(' ');
   if(tokens.slice(-wt.length).join(' ')===word)query=query.split(/\s+/).slice(0,-wt.length).join(' ');
  }
- query=query.replace(/\b\d{4}-\d{2}-\d{2}\b/g,'').replace(/[,\s?!.]+$/g,'').trim();
+ query=query.replace(/\b\d{4}-\d{2}-\d{2}\b/g,'').replace(/(?:^|\s)\d{1,2}[./]\d{1,2}(?:[./]\d{4})?(?=\s|$)/g,' ').replace(/[,\s?!.]+$/g,'').trim();
+ query=weatherStripDateWords(query);
  const here=weatherHas(text,['aici','la mine','in zona mea','locatia mea','pozitia mea','here','near me','my location','ici','hier','qui','aqui','здесь','tutaj']);
  if(here)query='@gps';
  if(!query&&!explicit&&previous?.pending&&!dayOnly&&!dayFound){query=text.replace(/[?!.]+$/,'').trim();if(countryNameCodes.has(norm)&&previous.query&&previous.query!=='@gps')query=previous.query+', '+query}
  if(!query)query=previous?.query||'@gps';
- const unsupportedDate=!dayFound&&/(?:\b(?:luni|marti|miercuri|joi|vineri|sambata|duminica|monday|tuesday|wednesday|thursday|friday|saturday|sunday|saptamana|week|luna viitoare|next month|ieri|yesterday)\b|\b\d{1,2}[/.]\d{1,2})/i.test(norm);
- return {query:query.slice(0,160),period,offset,date,unsupportedDate,pending:false};
+ const unsupportedDate=Boolean(spec?.past)||(!dayFound&&/\b(?:luna viitoare|next month|le mois prochain|nachsten monat)\b/i.test(norm));
+ return {query:query.slice(0,160),period,offset,date,range,count,weekday,unsupportedDate,pending:false};
 }
+const addIsoDays=(iso,k)=>{const d=new Date(iso+'T12:00:00Z');d.setUTCDate(d.getUTCDate()+k);return d.toISOString().slice(0,10)};
+// WMO weather code → short sky description (daily forecasts).
+const WEATHER_SKY={ro:['senin','parțial noros','noros','ceață','burniță','ploaie','ninsoare','averse','furtună'],en:['clear','partly cloudy','cloudy','fog','drizzle','rain','snow','showers','thunderstorm'],fr:['dégagé','partiellement nuageux','nuageux','brouillard','bruine','pluie','neige','averses','orage'],de:['klar','teilweise bewölkt','bewölkt','Nebel','Nieselregen','Regen','Schnee','Schauer','Gewitter'],it:['sereno','parzialmente nuvoloso','nuvoloso','nebbia','pioviggine','pioggia','neve','rovesci','temporale'],es:['despejado','parcialmente nublado','nublado','niebla','llovizna','lluvia','nieve','chubascos','tormenta'],pt:['limpo','parcialmente nublado','nublado','nevoeiro','chuvisco','chuva','neve','aguaceiros','trovoada'],nl:['helder','half bewolkt','bewolkt','mist','motregen','regen','sneeuw','buien','onweer'],ru:['ясно','переменная облачность','облачно','туман','морось','дождь','снег','ливни','гроза'],pl:['bezchmurnie','częściowe zachmurzenie','pochmurno','mgła','mżawka','deszcz','śnieg','przelotne opady','burza']};
+function weatherSkyText(code,lang){const w=WEATHER_SKY[lang]||WEATHER_SKY.en;if(!Number.isFinite(code))return w[2];const i=code<=1?0:code===2?1:code===3?2:code<=48?3:code<=57?4:code<=67?5:code<=77?6:code<=86?(code>=85?6:7):8;return w[i]}
 const WEATHER_UI={
  ro:['Prognoză meteo','Condiții actuale estimate de model','Minimă','Maximă','Probabilitate de precipitații','Vânt maxim','Date preluate','Precizează localitatea și țara sau activează locația GPS.','Nu am putut identifica sigur localitatea. Precizează orașul și țara sau alege un număr.','Nu am putut obține date meteo verificate acum. Încearcă din nou.','Precizează data în format AAAA-LL-ZZ. Prognoza este disponibilă pentru următoarele 16 zile.','poziția GPS'],
  en:['Weather forecast','Current modelled conditions','Minimum','Maximum','Precipitation probability','Maximum wind','Retrieved','Specify the town and country or enable GPS location.','I could not identify the town uniquely. Specify town and country or choose a number.','Verified weather data is unavailable right now. Please retry.','Specify a YYYY-MM-DD date within the next 16 days.','GPS position'],
@@ -2825,7 +2842,12 @@ async function handleBackendRequest(request, env, runtime={}) {
       });
       // Stale coordinates or map context are never evidence of this turn's intent.
       // Keep explicit structured UI selections and dedicated place searches intact.
-      if(!data.quick_place_search&&!data.selected_geographic_entity&&!assistantUnderstandRequest(data.message).allowImplicitLocation){
+      // A short time follow-up to a weather answer ("dar mâine?", "și în weekend?", "vineri?") keeps the place and the GPS fix.
+      const weatherFollowUp=data.weather_context&&typeof data.weather_context==='object'&&data.message.trim().split(/\s+/).length<=6
+        &&(Boolean(weatherDateSpec(data.message,new Date().toISOString().slice(0,10)))||/^(?:dar|si|și|iar|and|but|what about|how about|et|und|e|y|pero)?\s*(?:azi|astazi|astăzi|maine|mâine|poimaine|poimâine|acum|today|tomorrow|now)\b/i.test(data.message.trim()));
+      if(weatherFollowUp){
+        data={...data,route_context:null,route_destination:null,transit_destination:null,travel_mode:null,route_profile:null,route_start:false,route_compare:false,route_via_query:null,place_context:null,distance_context:null};
+      }else if(!data.quick_place_search&&!data.selected_geographic_entity&&!assistantUnderstandRequest(data.message).allowImplicitLocation){
         data={...data,location:null,coordinates:null,location_requested:false,
           route_context:null,route_destination:null,transit_destination:null,
           travel_mode:null,route_profile:null,route_start:false,route_compare:false,
@@ -6712,8 +6734,9 @@ async function handleBackendRequest(request, env, runtime={}) {
     let priorWeather=null;
     for(const turn of userTurns)priorWeather=weatherRequest(turn,priorWeather);
     const suppliedWeather=data.weather_context;
-    if(suppliedWeather&&typeof suppliedWeather==='object'&&typeof suppliedWeather.query==='string'&&suppliedWeather.query.length<=160&&['daily','current'].includes(suppliedWeather.period)&&[0,1,2].includes(suppliedWeather.offset)&&(!suppliedWeather.date||/^\d{4}-\d{2}-\d{2}$/.test(suppliedWeather.date))){
-      priorWeather={query:suppliedWeather.query,period:suppliedWeather.period,offset:suppliedWeather.offset,date:suppliedWeather.date||'',pending:suppliedWeather.pending===true,candidates:Array.isArray(suppliedWeather.candidates)?suppliedWeather.candidates.slice(0,5):[]};
+    if(suppliedWeather&&typeof suppliedWeather==='object'&&typeof suppliedWeather.query==='string'&&suppliedWeather.query.length<=160&&['daily','current'].includes(suppliedWeather.period)&&Number.isInteger(suppliedWeather.offset)&&suppliedWeather.offset>=0&&suppliedWeather.offset<=15&&(!suppliedWeather.date||/^\d{4}-\d{2}-\d{2}$/.test(suppliedWeather.date))){
+      const sr=['nextweek','weekend','days'].includes(suppliedWeather.range)?suppliedWeather.range:'',sw=Number.isInteger(suppliedWeather.weekday)&&suppliedWeather.weekday>=0&&suppliedWeather.weekday<=6?suppliedWeather.weekday:null;
+      priorWeather={query:suppliedWeather.query,period:suppliedWeather.period,offset:suppliedWeather.offset,date:suppliedWeather.date||'',range:sr,count:sr==='days'&&Number.isInteger(suppliedWeather.count)?Math.max(1,Math.min(16,suppliedWeather.count)):0,weekday:sw,pending:suppliedWeather.pending===true,candidates:Array.isArray(suppliedWeather.candidates)?suppliedWeather.candidates.slice(0,5):[]};
     }
     let weather=weatherRequest(message,priorWeather);
     if(weather){
@@ -6765,7 +6788,7 @@ async function handleBackendRequest(request, env, runtime={}) {
         const u=new URL(env.OPEN_METEO_API_KEY?'https://customer-api.open-meteo.com/v1/forecast':'https://api.open-meteo.com/v1/forecast');
         u.searchParams.set('latitude',String(point.latitude));u.searchParams.set('longitude',String(point.longitude));
         u.searchParams.set('timezone','auto');u.searchParams.set('forecast_days','16');u.searchParams.set('temperature_unit','celsius');u.searchParams.set('wind_speed_unit','kmh');
-        u.searchParams.set('daily','temperature_2m_min,temperature_2m_max,precipitation_probability_max,wind_speed_10m_max');u.searchParams.set('hourly','temperature_2m,apparent_temperature,precipitation_probability,precipitation,weather_code,cloud_cover,wind_speed_10m');u.searchParams.set('current','temperature_2m,apparent_temperature,weather_code,cloud_cover,wind_speed_10m');
+        u.searchParams.set('daily','temperature_2m_min,temperature_2m_max,precipitation_probability_max,precipitation_sum,wind_speed_10m_max,weather_code');u.searchParams.set('hourly','temperature_2m,apparent_temperature,precipitation_probability,precipitation,weather_code,cloud_cover,wind_speed_10m');u.searchParams.set('current','temperature_2m,apparent_temperature,weather_code,cloud_cover,wind_speed_10m');
         if(env.OPEN_METEO_API_KEY)u.searchParams.set('apikey',env.OPEN_METEO_API_KEY);
         const r=await fetch(u.href,{headers:{Accept:'application/json'},signal:AbortSignal.timeout(10000)});
         if(!r.ok)throw Error('weather_provider_unavailable');
@@ -6774,7 +6797,28 @@ async function handleBackendRequest(request, env, runtime={}) {
         const now=new Date(),parts=new Intl.DateTimeFormat('en-CA',{timeZone:tz,year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(now);
         const part=k=>parts.find(p=>p.type===k).value,today=`${part('year')}-${part('month')}-${part('day')}`;
         const day=new Date(today+'T12:00:00Z');day.setUTCDate(day.getUTCDate()+weather.offset);
-        const date=weather.date||day.toISOString().slice(0,10),days=(new Date(date+'T12:00:00Z')-new Date(today+'T12:00:00Z'))/86400000;
+        const resolvedDates=weatherResolveDates(weather,today);
+        const f0=n=>new Intl.NumberFormat(lang,{maximumFractionDigits:1}).format(n);
+        if(weather.range&&weather.period!=='current'){
+          // Multi-day forecast (next week, this week, weekend, next N days) straight from provider daily values.
+          const rows=[];
+          for(const d of resolvedDates){
+            const i=forecast.daily?.time?.indexOf(d),lo=forecast.daily?.temperature_2m_min?.[i],hi=forecast.daily?.temperature_2m_max?.[i];
+            if(i==null||i<0||!Number.isFinite(lo)||!Number.isFinite(hi)||lo>hi||forecast.daily_units?.temperature_2m_min!=='°C')continue;
+            const rain=forecast.daily.precipitation_probability_max?.[i],sum=forecast.daily.precipitation_sum?.[i],wind=forecast.daily.wind_speed_10m_max?.[i],code=forecast.daily.weather_code?.[i];
+            rows.push({date:d,minimum:lo,maximum:hi,precipitation_probability:Number.isFinite(rain)?rain:null,precipitation_mm:Number.isFinite(sum)?sum:null,wind_max:Number.isFinite(wind)?wind:null,weather_code:Number.isFinite(code)?code:null});
+          }
+          if(!rows.length)return sendWeather(t[10]);
+          const wd=d=>new Intl.DateTimeFormat(lang,{timeZone:'UTC',weekday:'short',day:'2-digit',month:'2-digit'}).format(new Date(d+'T12:00:00Z'));
+          const lines=rows.map(r=>`${wd(r.date)}: ${f0(r.minimum)}…${f0(r.maximum)}°C · ${weatherSkyText(r.weather_code,lang)}`+(r.precipitation_probability!==null?` · ☔ ${f0(r.precipitation_probability)}%`+(r.precipitation_mm>=0.1?` (${f0(r.precipitation_mm)} mm)`:''):'')+(r.wind_max!==null?` · 💨 ${f0(r.wind_max)} km/h`:''));
+          const warm=rows.reduce((a,b)=>b.maximum>a.maximum?b:a),cold=rows.reduce((a,b)=>b.minimum<a.minimum?b:a),wet=rows.filter(r=>(r.precipitation_probability??0)>=50);
+          const summary=lang==='ro'?`Pe scurt: cea mai caldă zi ${wd(warm.date)} (${f0(warm.maximum)}°C), cea mai rece noapte ${wd(cold.date)} (${f0(cold.minimum)}°C). `+(wet.length?`Șanse mari de precipitații: ${wet.map(r=>wd(r.date)).join(', ')}.`:'Fără zile cu șanse mari de precipitații.')+(rows.some(r=>(r.date>addIsoDays(today,7)))?' Prognozele de peste 7 zile sunt orientative.':''):`In short: warmest day ${wd(warm.date)} (${f0(warm.maximum)}°C), coldest night ${wd(cold.date)} (${f0(cold.minimum)}°C). `+(wet.length?`Likely precipitation: ${wet.map(r=>wd(r.date)).join(', ')}.`:'No days with a high chance of precipitation.')+(rows.some(r=>(r.date>addIsoDays(today,7)))?' Forecasts beyond 7 days are indicative.':'');
+          const fetchedAtRange=now.toISOString(),retrievedRange=new Intl.DateTimeFormat(lang,{timeZone:tz,dateStyle:'short',timeStyle:'short'}).format(now);
+          const replyRange=`${t[0]} — ${point.label}\n${rows[0].date} → ${rows.at(-1).date} (${tz})\n\n${lines.join('\n')}\n\n${summary}\nOpen-Meteo · ${t[6]}: ${retrievedRange} (${tz}).\nhttps://open-meteo.com/`;
+          responseWeatherContext={query:weather.query,period:'daily',offset:0,date:'',range:weather.range,count:weather.count||0,weekday:null,pending:false};
+          return sendWeather(replyRange,{weather_ok:true,weather:{provider:'Open-Meteo',location:point.label,latitude:point.latitude,longitude:point.longitude,timezone:tz,period:'range',range:weather.range,days:rows,retrieved_at:fetchedAtRange},sources:[{title:'Open-Meteo',url:'https://open-meteo.com/',retrieved_at:fetchedAtRange}]});
+        }
+        const date=weather.date||(Number.isInteger(weather.weekday)&&resolvedDates[0])||day.toISOString().slice(0,10),days=(new Date(date+'T12:00:00Z')-new Date(today+'T12:00:00Z'))/86400000;
         if(!Number.isInteger(days)||days<0||days>15||new Date(date+'T12:00:00Z').toISOString().slice(0,10)!==date)return sendWeather(t[10]);
         const f=n=>new Intl.NumberFormat(lang,{maximumFractionDigits:1}).format(n);
         const fetchedAt=now.toISOString(),retrieved=new Intl.DateTimeFormat(lang,{timeZone:tz,dateStyle:'short',timeStyle:'short'}).format(now);
@@ -6833,7 +6877,7 @@ async function handleBackendRequest(request, env, runtime={}) {
         const practicalAdvice=weatherPracticalAdvice(adviceRows,lang);
         if(practicalAdvice.length)reply+='\n'+practicalAdvice.join('\n');
         reply+=`\nOpen-Meteo · ${t[6]}: ${retrieved} (${tz}).\nhttps://open-meteo.com/`;
-        responseWeatherContext={query:weather.query,period:weather.period,offset:weather.offset,date:weather.date||'',pending:false};
+        responseWeatherContext={query:weather.query,period:weather.period,offset:weather.offset,date:weather.date||'',range:'',count:0,weekday:Number.isInteger(weather.weekday)?weather.weekday:null,pending:false};
         return sendWeather(reply,{weather_ok:true,weather:{provider:'Open-Meteo',location:point.label,latitude:point.latitude,longitude:point.longitude,date,timezone:tz,period:weather.period,retrieved_at:fetchedAt,hourly:hourlyRows,rain_window:rainWindow,practical_advice:practicalAdvice,...values},sources:[{title:'Open-Meteo',url:'https://open-meteo.com/',retrieved_at:fetchedAt}]});
       }catch{return sendWeather(t[9]);}
     }
@@ -9661,7 +9705,8 @@ systemMessage += lang==='ro'
     if(dialogueIntent.kind==="reformat_previous")systemMessage += "\n\nREFORMAT THE PREVIOUS ANSWER: Apply the latest sentence-count or concision instruction to the previous assistant response in the conversation. Preserve its subject and verified meaning. If no preceding answer is available, ask for the text. Never interpret the instruction as a place or use GPS. "+(dialogueIntent.sentence_count?"Answer in EXACTLY "+dialogueIntent.sentence_count+" complete sentence(s).":"Be brief.");
     if(dialogueIntent.kind==="explanation" && dialogueIntent.sentence_count)systemMessage += "\n\nEXPLANATION FORMAT: Explain only the subject in the latest user message in EXACTLY "+dialogueIntent.sentence_count+" complete sentences, without an introduction, maps, or irrelevant detail.";
     if(correctedTopic)systemMessage += "\n\nTOPIC CORRECTION: The user has corrected the preceding subject. Explain the new subject in the current app language, rather than repeating the previous broad description or treating a mentioned transport system as a journey. Do not invent a route or destination. A route should be calculated only when the user explicitly asks for a journey or selects a route mode. Answer this correction directly and concisely.";
-    if (answerFocus.mode!=="standard") systemMessage += "\n\nRESPONSE SHAPE FOR THIS TURN: Give the requested information immediately in the first sentence. "+(answerFocus.mode==="focused_followup"
+    if (answerFocus.mode==="detailed") systemMessage += "\n\nDETAILED ANSWER REQUESTED: The user explicitly asked for details about the current subject (resolve the subject from the recent conversation). Give a substantial, well-structured answer: several short paragraphs or bullet points covering the main facts, names, dates, numbers, context and what remains uncertain. Synthesize from the retrieved sources first; where they are thin, add well-established general knowledge and say so. Never switch to an unrelated subject and never reply only with where to find the information.";
+    else if (answerFocus.mode!=="standard") systemMessage += "\n\nRESPONSE SHAPE FOR THIS TURN: Give the requested information immediately in the first sentence. "+(answerFocus.mode==="focused_followup"
       ?"This is a follow-up, not a request to repeat the previous explanation. Answer only the new point in 1–3 short sentences, ideally under 75 words. Refer to the prior figure only if necessary to interpret the question. If its definition or evidence is unknown, explicitly say so."
       :answerFocus.mode==="focused_fact"
       ?"This asks for a specific fact, not a long article. Give the answer, units or scope, and only the most important qualification and identifiable source when available, ideally under 110 words. Do not add unrelated background."
@@ -9887,7 +9932,7 @@ systemMessage += lang==='ro'
       // If the model hit its generation limit, finish the answer before displaying it.
       // A scrollable modal cannot recover text that the model never generated.
       const initialFinishReason=String(result?.finish_reason||result?.finishReason||result?.stop_reason||result?.stopReason||"").toLowerCase();
-      if (!recipeInstruction&&!eventResearchIntent&&answerFocus.mode==="standard"
+      if (!recipeInstruction&&!eventResearchIntent&&(answerFocus.mode==="standard"||answerFocus.mode==="detailed")
           && typeof result?.response==="string"&&result.response.trim()
           && /(?:length|max[_ -]?tokens?|token[_ -]?limit)/.test(initialFinishReason)) {
         const firstPart=result.response.trimEnd();
