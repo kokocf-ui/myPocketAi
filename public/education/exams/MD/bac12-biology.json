@@ -1,0 +1,2175 @@
+{
+ "schema": "mypocket-exam-bank/v1",
+ "country": "MD",
+ "exam": "bac12",
+ "subject": "biology",
+ "language": "ro",
+ "title": "Bacalaureat — Biologia (profil real)",
+ "status": "review-pending",
+ "source": "https://ance.gov.md/sites/default/files/12_bio_barem_r_ro_sb25.pdf",
+ "notice": "Itemi ORIGINALI după structura testului ANCE la biologie, profil real (14 itemi, 100 de puncte). Imaginile sunt descrise în text; se acceptă și alte formulări corecte. Nota se estimează cu un barem de convertire orientativ.",
+ "simulation": {
+  "minutes": 180,
+  "office": 0,
+  "total": 100,
+  "formulaSheet": false,
+  "gradeScale": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    9,
+    3
+   ],
+   [
+    17,
+    4
+   ],
+   [
+    25,
+    5
+   ],
+   [
+    42,
+    6
+   ],
+   [
+    58,
+    7
+   ],
+   [
+    74,
+    8
+   ],
+   [
+    87,
+    9
+   ],
+   [
+    96,
+    10
+   ]
+  ],
+  "parts": [
+   {
+    "id": "B1",
+    "label": "Itemul 1 · 5 puncte (clasificare)",
+    "take": 1,
+    "points": 5,
+    "types": [
+     "match"
+    ]
+   },
+   {
+    "id": "B2",
+    "label": "Itemul 2 · 6 puncte (tabel comparativ)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "B3",
+    "label": "Itemul 3 · 8 puncte (dezvoltare)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "B4",
+    "label": "Itemul 4 · 4 puncte (adaptări)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "B5",
+    "label": "Itemul 5 · 4 puncte (definiții)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "B6",
+    "label": "Itemul 6 · 7 puncte (celula, țesuturi)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "B7",
+    "label": "Itemul 7 · 10 puncte",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "B8",
+    "label": "Itemul 8 · 11 puncte",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "B9",
+    "label": "Itemul 9 · 6 puncte",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "B10",
+    "label": "Itemul 10 · 5 puncte (sănătate)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "B11",
+    "label": "Itemul 11 · 4 puncte (definiții de genetică)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "B12",
+    "label": "Itemul 12 · 9 puncte (ADN, ARN)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "B13",
+    "label": "Itemul 13 · 11 puncte (problemă de genetică)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "B14",
+    "label": "Itemul 14 · 10 puncte (ecologie)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "id": "diversity",
+   "title": "Diversitatea lumii vii și evoluția",
+   "lesson": {
+    "summary": "Primii patru itemi verifică clasificarea organismelor, compararea scheletului și a respirației, tipurile de dezvoltare și adaptările la mediu.",
+    "keyPoints": [
+     "Nevertebrate: celenterate, viermi, moluște, artropode.",
+     "Vertebrate: pești, amfibieni, reptile, păsări, mamifere.",
+     "Metamorfoză completă (cu pupă) vs. incompletă.",
+     "Caractere progresive: homeotermie, inima cu 4 camere."
+    ],
+    "formulas": [],
+    "example": "Broasca: coloana din 4 regiuni, respirație pulmonară și cutanată."
+   }
+  },
+  {
+   "id": "systems",
+   "title": "Sisteme și procese vitale",
+   "lesson": {
+    "summary": "Itemii 5–10 cer definiții, celula și țesuturile, sistemele muscular, osos și nervos, circulația, grupele sangvine, digestia, excreția și sănătatea.",
+    "keyPoints": [
+     "Patru țesuturi: epitelial, conjunctiv, muscular, nervos.",
+     "Inima: 4 camere; aorta pleacă din ventriculul stâng.",
+     "Grupele sangvine: 0, A, B, AB (antigene/aglutinine).",
+     "Anemia — hemoglobină scăzută; diabet — glicemie crescută."
+    ],
+    "formulas": [],
+    "example": "Definiție completă = gen proxim + diferență specifică."
+   }
+  },
+  {
+   "id": "genetics",
+   "title": "Bazele geneticii",
+   "lesson": {
+    "summary": "Itemii 11–13 cer definiții de genetică, procesele de replicare, transcripție și translație, și o problemă de genetică rezolvată cu grilajul lui Punnett.",
+    "keyPoints": [
+     "Complementaritate: A–T (ADN), A–U (ARN), G–C.",
+     "Replicare → ADN; transcripție → ARNm; translație → proteină.",
+     "Gene legate de X: daltonism, hemofilie.",
+     "Problema: date, părinți, gameți, grilaj, fenotipuri, calcule, răspuns."
+    ],
+    "formulas": [],
+    "example": "AaBb × aabb → 1 : 1 : 1 : 1."
+   }
+  },
+  {
+   "id": "ecology",
+   "title": "Ecologie și protecția mediului",
+   "lesson": {
+    "summary": "Itemul 14 combină definiții (ecosistem, biocenoză, lanț trofic) cu explicații despre sol, apă, păduri și protecția mediului.",
+    "keyPoints": [
+     "Ecosistem = biotop + biocenoză.",
+     "Producători, consumatori, descompunători.",
+     "Degradarea solului: eroziune, salinizare, înmlăștinire.",
+     "Arii protejate și Cartea Roșie."
+    ],
+    "formulas": [],
+    "example": "Răspunsurile argumentate primesc 2 puncte doar dacă explică „de ce”."
+   }
+  },
+  {
+   "id": "revision",
+   "title": "Teste complete",
+   "lesson": {
+    "summary": "Testul are 14 itemi, 100 de puncte, 180 de minute: diversitate (23p), sisteme (43p), genetică (24p), ecologie (10p).",
+    "keyPoints": [
+     "Problema de genetică (11p) cere toate etapele.",
+     "Se acceptă și alte formulări corecte.",
+     "Gestionează timpul: ~12 minute pe item."
+    ],
+    "formulas": [],
+    "example": "Notă estimată după un barem de convertire orientativ (100 de puncte)."
+   }
+  }
+ ],
+ "items": [
+  {
+   "part": "B1",
+   "difficulty": 1,
+   "time": 180,
+   "points": 5,
+   "id": "md-bac-b-b1a",
+   "type": "match",
+   "chapter": "diversity",
+   "prompt": "Asociază fiecare specie cu grupul sistematic din care face parte.",
+   "pairs": [
+    [
+     "Râma-de-pământ",
+     "Viermi inelați"
+    ],
+    [
+     "Melcul-de-livadă",
+     "Moluște"
+    ],
+    [
+     "Racul-de-râu",
+     "Artropode (crustacee)"
+    ],
+    [
+     "Șopârla-de-câmp",
+     "Reptile"
+    ],
+    [
+     "Bufnița",
+     "Păsări"
+    ]
+   ],
+   "explanation": "Râma — inelate; melcul — moluște; racul — crustacee (artropode); șopârla — reptile; bufnița — păsări."
+  },
+  {
+   "part": "B1",
+   "difficulty": 1,
+   "time": 180,
+   "points": 5,
+   "id": "md-bac-b-b1b",
+   "type": "match",
+   "chapter": "diversity",
+   "prompt": "Asociază fiecare organism cu încrengătura sau clasa corespunzătoare.",
+   "pairs": [
+    [
+     "Meduza",
+     "Celenterate (cnidari)"
+    ],
+    [
+     "Limbricul",
+     "Viermi cilindrici"
+    ],
+    [
+     "Albina",
+     "Artropode (insecte)"
+    ],
+    [
+     "Știuca",
+     "Pești osoși"
+    ],
+    [
+     "Tritonul",
+     "Amfibieni"
+    ]
+   ],
+   "explanation": "Meduza — cnidari; limbricul — nematode; albina — insecte; știuca — pești osoși; tritonul — amfibieni cu coadă."
+  },
+  {
+   "part": "B1",
+   "difficulty": 1,
+   "time": 180,
+   "points": 5,
+   "id": "md-bac-b-b1c",
+   "type": "match",
+   "chapter": "diversity",
+   "prompt": "Stabilește grupul sistematic pentru fiecare animal.",
+   "pairs": [
+    [
+     "Păianjenul-cu-cruce",
+     "Artropode (arahnide)"
+    ],
+    [
+     "Scoica-de-râu",
+     "Moluște"
+    ],
+    [
+     "Rechinul",
+     "Pești cartilaginoși"
+    ],
+    [
+     "Broasca-țestoasă",
+     "Reptile"
+    ],
+    [
+     "Liliacul",
+     "Mamifere"
+    ]
+   ],
+   "explanation": "Păianjenul are 4 perechi de picioare (arahnide); rechinul are schelet cartilaginos; liliacul este mamifer zburător."
+  },
+  {
+   "part": "B2",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "md-bac-b-b2a",
+   "type": "open",
+   "chapter": "diversity",
+   "prompt": "Completează tabelul pentru organismele: melcul-de-livadă, crapul, broasca-de-lac. Pentru fiecare, indică: a) o particularitate a scheletului; b) organele de respirație.",
+   "barem": [
+    {
+     "text": "Schelet — melcul-de-livadă",
+     "points": 1
+    },
+    {
+     "text": "Schelet — crapul",
+     "points": 1
+    },
+    {
+     "text": "Schelet — broasca-de-lac",
+     "points": 1
+    },
+    {
+     "text": "Respirație — melcul-de-livadă",
+     "points": 1
+    },
+    {
+     "text": "Respirație — crapul",
+     "points": 1
+    },
+    {
+     "text": "Respirație — broasca-de-lac",
+     "points": 1
+    }
+   ],
+   "explanation": "Melc: cochilie calcaroasă (exoschelet), respiră prin plămân (sac pulmonar); crap: schelet osos, coloana din 2 regiuni (trunchi, coadă), branhii; broasca: coloana din 4 regiuni (cervicală cu o vertebră), plămâni și piele (mormolocul — branhii)."
+  },
+  {
+   "part": "B2",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "md-bac-b-b2b",
+   "type": "open",
+   "chapter": "diversity",
+   "prompt": "Completează tabelul pentru organismele: racul-de-râu, șopârla, porumbelul. Pentru fiecare, indică: a) o particularitate a scheletului; b) organele de respirație.",
+   "barem": [
+    {
+     "text": "Schelet — racul-de-râu",
+     "points": 1
+    },
+    {
+     "text": "Schelet — șopârla",
+     "points": 1
+    },
+    {
+     "text": "Schelet — porumbelul",
+     "points": 1
+    },
+    {
+     "text": "Respirație — racul-de-râu",
+     "points": 1
+    },
+    {
+     "text": "Respirație — șopârla",
+     "points": 1
+    },
+    {
+     "text": "Respirație — porumbelul",
+     "points": 1
+    }
+   ],
+   "explanation": "Rac: exoschelet chitinos impregnat cu săruri de calciu, branhii; șopârla: coloana din 5 regiuni, plămâni; porumbel: oase pneumatice, stern cu carenă, plămâni cu saci aerieni."
+  },
+  {
+   "part": "B2",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "md-bac-b-b2c",
+   "type": "open",
+   "chapter": "diversity",
+   "prompt": "Completează tabelul pentru organismele: albina, rechinul, iepurele. Pentru fiecare, indică: a) o particularitate a scheletului; b) organele de respirație.",
+   "barem": [
+    {
+     "text": "Schelet — albina",
+     "points": 1
+    },
+    {
+     "text": "Schelet — rechinul",
+     "points": 1
+    },
+    {
+     "text": "Schelet — iepurele",
+     "points": 1
+    },
+    {
+     "text": "Respirație — albina",
+     "points": 1
+    },
+    {
+     "text": "Respirație — rechinul",
+     "points": 1
+    },
+    {
+     "text": "Respirație — iepurele",
+     "points": 1
+    }
+   ],
+   "explanation": "Albina: exoschelet chitinos, trahei; rechinul: schelet cartilaginos, branhii (fante branhiale); iepurele: schelet osos, coloana din 5 regiuni, plămâni alveolari."
+  },
+  {
+   "part": "B3",
+   "difficulty": 2,
+   "time": 480,
+   "points": 5,
+   "id": "md-bac-b-b3a",
+   "type": "open",
+   "chapter": "diversity",
+   "prompt": "Lăcusta și fluturele-de-varză au tipuri diferite de dezvoltare. a) Numește tipul de dezvoltare al fiecăruia. b) Ordonează etapele dezvoltării fluturelui. c) Explică două roluri ale insectelor în natură sau în agricultură.",
+   "barem": [
+    {
+     "text": "a) Lăcusta — metamorfoză incompletă",
+     "points": 1
+    },
+    {
+     "text": "a) Fluturele — metamorfoză completă",
+     "points": 1
+    },
+    {
+     "text": "b) Etapa 1: ou",
+     "points": 1
+    },
+    {
+     "text": "b) Etapa 2: larvă (omidă)",
+     "points": 1
+    },
+    {
+     "text": "b) Etapa 3: pupă (crisalidă)",
+     "points": 1
+    },
+    {
+     "text": "b) Etapa 4: adult (imago)",
+     "points": 1
+    },
+    {
+     "text": "c) Primul rol (de ex. polenizare)",
+     "points": 1
+    },
+    {
+     "text": "c) Al doilea rol (de ex. formarea solului, combaterea dăunătorilor)",
+     "points": 1
+    }
+   ],
+   "explanation": "Metamorfoza completă include stadiul de pupă; cea incompletă trece direct de la larvă (nimfă) la adult."
+  },
+  {
+   "part": "B3",
+   "difficulty": 2,
+   "time": 480,
+   "points": 5,
+   "id": "md-bac-b-b3b",
+   "type": "open",
+   "chapter": "diversity",
+   "prompt": "Broasca-de-lac se dezvoltă cu metamorfoză, iar găina — direct. a) Numește tipul de dezvoltare al fiecăreia. b) Ordonează etapele dezvoltării broaștei. c) Numește două roluri ale amfibienilor.",
+   "barem": [
+    {
+     "text": "a) Broasca — dezvoltare cu metamorfoză (indirectă)",
+     "points": 1
+    },
+    {
+     "text": "a) Găina — dezvoltare directă (din ou ies pui asemănători adultului)",
+     "points": 1
+    },
+    {
+     "text": "b) Etapa 1: ou (icre)",
+     "points": 1
+    },
+    {
+     "text": "b) Etapa 2: mormoloc cu branhii externe",
+     "points": 1
+    },
+    {
+     "text": "b) Etapa 3: mormoloc cu membre și plămâni",
+     "points": 1
+    },
+    {
+     "text": "b) Etapa 4: broasca adultă",
+     "points": 1
+    },
+    {
+     "text": "c) Primul rol (consumă insecte dăunătoare)",
+     "points": 1
+    },
+    {
+     "text": "c) Al doilea rol (verigă în lanțurile trofice)",
+     "points": 1
+    }
+   ],
+   "explanation": "Mormolocul trăiește în apă și respiră prin branhii; adultul respiră prin plămâni și piele."
+  },
+  {
+   "part": "B3",
+   "difficulty": 2,
+   "time": 480,
+   "points": 5,
+   "id": "md-bac-b-b3c",
+   "type": "open",
+   "chapter": "diversity",
+   "prompt": "Albina are metamorfoză completă, iar gândacul-de-bucătărie — incompletă. a) Explică diferența dintre cele două tipuri de dezvoltare (câte un element pentru fiecare). b) Ordonează etapele dezvoltării albinei. c) Numește două beneficii aduse de albine.",
+   "barem": [
+    {
+     "text": "a) Metamorfoza completă are stadiul de pupă",
+     "points": 1
+    },
+    {
+     "text": "a) Metamorfoza incompletă nu are stadiul de pupă (larva/nimfa seamănă cu adultul)",
+     "points": 1
+    },
+    {
+     "text": "b) Etapa 1: ou",
+     "points": 1
+    },
+    {
+     "text": "b) Etapa 2: larvă",
+     "points": 1
+    },
+    {
+     "text": "b) Etapa 3: pupă",
+     "points": 1
+    },
+    {
+     "text": "b) Etapa 4: adult",
+     "points": 1
+    },
+    {
+     "text": "c) Polenizarea plantelor",
+     "points": 1
+    },
+    {
+     "text": "c) Produse: miere, ceară, propolis",
+     "points": 1
+    }
+   ],
+   "explanation": "Albina: ou → larvă → pupă → adult; gândacul: ou → nimfă → adult."
+  },
+  {
+   "part": "B4",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "md-bac-b-b4a",
+   "type": "open",
+   "chapter": "diversity",
+   "prompt": "a) Numește două caractere progresive ale mamiferelor față de reptile. b) Numește două adaptări ale cârtiței la viața subterană.",
+   "barem": [
+    {
+     "text": "a) Primul caracter (homeotermie / inima cu 4 camere)",
+     "points": 1
+    },
+    {
+     "text": "a) Al doilea caracter (glande mamare, diafragmă, blană)",
+     "points": 1
+    },
+    {
+     "text": "b) Prima adaptare (membre anterioare săpătoare)",
+     "points": 1
+    },
+    {
+     "text": "b) A doua adaptare (ochi reduși, blană scurtă și deasă)",
+     "points": 1
+    }
+   ],
+   "explanation": "Mamiferele sunt homeoterme și au inima cu patru camere; cârtița are membre-lopată și ochi foarte mici."
+  },
+  {
+   "part": "B4",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "md-bac-b-b4b",
+   "type": "open",
+   "chapter": "diversity",
+   "prompt": "a) Numește două caractere progresive ale păsărilor față de reptile. b) Numește două adaptări ale rațelor la mediul acvatic.",
+   "barem": [
+    {
+     "text": "a) Primul caracter (homeotermie)",
+     "points": 1
+    },
+    {
+     "text": "a) Al doilea caracter (inima cu 4 camere, pene)",
+     "points": 1
+    },
+    {
+     "text": "b) Prima adaptare (membrana interdigitală)",
+     "points": 1
+    },
+    {
+     "text": "b) A doua adaptare (pene impregnate cu grăsime, cioc turtit)",
+     "points": 1
+    }
+   ],
+   "explanation": "Rațele au membrane între degete și pene unse de glanda uropigiană."
+  },
+  {
+   "part": "B4",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "md-bac-b-b4c",
+   "type": "open",
+   "chapter": "diversity",
+   "prompt": "a) Numește două deosebiri ale peștilor osoși față de cei cartilaginoși. b) Numește două adaptări ale peștilor la viața în apă.",
+   "barem": [
+    {
+     "text": "a) Prima deosebire (schelet osos)",
+     "points": 1
+    },
+    {
+     "text": "a) A doua deosebire (opercul, vezică înotătoare)",
+     "points": 1
+    },
+    {
+     "text": "b) Prima adaptare (corp hidrodinamic)",
+     "points": 1
+    },
+    {
+     "text": "b) A doua adaptare (solzi cu mucus, linia laterală, înotătoare)",
+     "points": 1
+    }
+   ],
+   "explanation": "Vezica înotătoare permite reglarea flotabilității; linia laterală percepe mișcările apei."
+  },
+  {
+   "part": "B5",
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "id": "md-bac-b-b5a",
+   "type": "open",
+   "chapter": "systems",
+   "prompt": "Definește noțiunile: hormon; țesut.",
+   "barem": [
+    {
+     "text": "Definiția noțiunii „hormon” — incompletă (1p)",
+     "points": 1
+    },
+    {
+     "text": "Definiția noțiunii „hormon” — completă (încă 1p)",
+     "points": 1
+    },
+    {
+     "text": "Definiția noțiunii „țesut” — incompletă (1p)",
+     "points": 1
+    },
+    {
+     "text": "Definiția noțiunii „țesut” — completă (încă 1p)",
+     "points": 1
+    }
+   ],
+   "explanation": "Hormon — substanță biologic activă secretată de glandele endocrine, transportată de sânge, care acționează în cantități mici asupra celulelor-țintă. Țesut — ansamblu de celule cu aceeași structură, origine și funcție."
+  },
+  {
+   "part": "B5",
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "id": "md-bac-b-b5b",
+   "type": "open",
+   "chapter": "systems",
+   "prompt": "Definește noțiunile: enzimă; organ.",
+   "barem": [
+    {
+     "text": "Definiția noțiunii „enzimă” — incompletă (1p)",
+     "points": 1
+    },
+    {
+     "text": "Definiția noțiunii „enzimă” — completă (încă 1p)",
+     "points": 1
+    },
+    {
+     "text": "Definiția noțiunii „organ” — incompletă (1p)",
+     "points": 1
+    },
+    {
+     "text": "Definiția noțiunii „organ” — completă (încă 1p)",
+     "points": 1
+    }
+   ],
+   "explanation": "Enzimă — biocatalizator de natură proteică ce accelerează reacțiile chimice din organism. Organ — parte a corpului formată din mai multe țesuturi, cu formă și funcție specifice."
+  },
+  {
+   "part": "B5",
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "id": "md-bac-b-b5c",
+   "type": "open",
+   "chapter": "systems",
+   "prompt": "Definește noțiunile: reflex; homeostazie.",
+   "barem": [
+    {
+     "text": "Definiția noțiunii „reflex” — incompletă (1p)",
+     "points": 1
+    },
+    {
+     "text": "Definiția noțiunii „reflex” — completă (încă 1p)",
+     "points": 1
+    },
+    {
+     "text": "Definiția noțiunii „homeostazie” — incompletă (1p)",
+     "points": 1
+    },
+    {
+     "text": "Definiția noțiunii „homeostazie” — completă (încă 1p)",
+     "points": 1
+    }
+   ],
+   "explanation": "Reflex — răspunsul organismului la un stimul, realizat cu participarea sistemului nervos (prin arcul reflex). Homeostazie — menținerea constantă a mediului intern al organismului."
+  },
+  {
+   "part": "B6",
+   "difficulty": 1,
+   "time": 420,
+   "points": 5,
+   "id": "md-bac-b-b6a",
+   "type": "open",
+   "chapter": "systems",
+   "prompt": "a) Indică câte o particularitate a celulei procariote, a celulei eucariote vegetale și a celei eucariote animale. b) Numește cele patru tipuri de țesuturi animale.",
+   "barem": [
+    {
+     "text": "a) Procariotă: lipsa nucleului delimitat de membrană",
+     "points": 1
+    },
+    {
+     "text": "a) Vegetală: perete celular din celuloză / cloroplaste / vacuolă mare",
+     "points": 1
+    },
+    {
+     "text": "a) Animală: lipsa peretelui celular / centrioli",
+     "points": 1
+    },
+    {
+     "text": "b) Țesut epitelial",
+     "points": 1
+    },
+    {
+     "text": "b) Țesut conjunctiv (inclusiv osos, sânge)",
+     "points": 1
+    },
+    {
+     "text": "b) Țesut muscular",
+     "points": 1
+    },
+    {
+     "text": "b) Țesut nervos",
+     "points": 1
+    }
+   ],
+   "explanation": "Bacteriile sunt procariote; plantele au perete de celuloză și plastide; animalele au centrioli."
+  },
+  {
+   "part": "B6",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "md-bac-b-b6b",
+   "type": "open",
+   "chapter": "systems",
+   "prompt": "a) Indică funcția organitelor: mitocondria, ribozomul, cloroplastul. b) Pentru fiecare tip de țesut animal (epitelial, conjunctiv, muscular, nervos) indică o funcție.",
+   "barem": [
+    {
+     "text": "a) Mitocondria — respirația celulară, producerea energiei (ATP)",
+     "points": 1
+    },
+    {
+     "text": "a) Ribozomul — sinteza proteinelor",
+     "points": 1
+    },
+    {
+     "text": "a) Cloroplastul — fotosinteza",
+     "points": 1
+    },
+    {
+     "text": "b) Epitelial — protecție / secreție",
+     "points": 1
+    },
+    {
+     "text": "b) Conjunctiv — susținere / legătură / transport (sânge)",
+     "points": 1
+    },
+    {
+     "text": "b) Muscular — contracție, mișcare",
+     "points": 1
+    },
+    {
+     "text": "b) Nervos — recepția și transmiterea impulsurilor",
+     "points": 1
+    }
+   ],
+   "explanation": "Fiecare organit și țesut are o funcție specifică; legătura structură–funcție se punctează."
+  },
+  {
+   "part": "B6",
+   "difficulty": 1,
+   "time": 420,
+   "points": 5,
+   "id": "md-bac-b-b6c",
+   "type": "open",
+   "chapter": "systems",
+   "prompt": "a) Numește trei componente comune tuturor celulelor. b) Indică pentru fiecare tip de țesut animal o localizare în corp.",
+   "barem": [
+    {
+     "text": "a) Membrana celulară",
+     "points": 1
+    },
+    {
+     "text": "a) Citoplasma",
+     "points": 1
+    },
+    {
+     "text": "a) Ribozomii (sau materialul genetic — ADN)",
+     "points": 1
+    },
+    {
+     "text": "b) Epitelial — epiderma / mucoase",
+     "points": 1
+    },
+    {
+     "text": "b) Conjunctiv — oase, cartilaje, sânge",
+     "points": 1
+    },
+    {
+     "text": "b) Muscular — mușchii scheletici, inima",
+     "points": 1
+    },
+    {
+     "text": "b) Nervos — creierul, măduva spinării, nervii",
+     "points": 1
+    }
+   ],
+   "explanation": "Membrana, citoplasma, ribozomii și ADN-ul există și la procariote, și la eucariote."
+  },
+  {
+   "part": "B7",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-b-b7a",
+   "type": "open",
+   "chapter": "systems",
+   "prompt": "Imaginea (descrisă) arată trei tipuri de fibre musculare: A — fibre ramificate, unite prin punți; B — fibre lungi, cu mai mulți nuclei periferici și striații; C — celule fusiforme cu un nucleu central. a) Numește fiecare tip și indică încă o particularitate. b) Numește proteina contractilă din filamentele groase. c) Numește proteina din filamentele subțiri. d) Ce organit asigură sinteza proteinelor musculare? e) Ce hormon tiroidian scade concentrația calciului în sânge?",
+   "barem": [
+    {
+     "text": "a) A — țesut muscular striat cardiac",
+     "points": 1
+    },
+    {
+     "text": "a) A — particularitate (contracție involuntară, ritmică)",
+     "points": 1
+    },
+    {
+     "text": "a) B — țesut muscular striat scheletic",
+     "points": 1
+    },
+    {
+     "text": "a) B — particularitate (contracție voluntară, rapidă)",
+     "points": 1
+    },
+    {
+     "text": "a) C — țesut muscular neted",
+     "points": 1
+    },
+    {
+     "text": "a) C — particularitate (contracție lentă, involuntară; pereții organelor interne)",
+     "points": 1
+    },
+    {
+     "text": "b) Miozina",
+     "points": 1
+    },
+    {
+     "text": "c) Actina",
+     "points": 1
+    },
+    {
+     "text": "d) Reticulul endoplasmatic rugos (ribozomii)",
+     "points": 1
+    },
+    {
+     "text": "e) Calcitonina",
+     "points": 1
+    }
+   ],
+   "explanation": "Miozina formează filamentele groase, actina pe cele subțiri; calcitonina scade calcemia."
+  },
+  {
+   "part": "B7",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-b-b7b",
+   "type": "open",
+   "chapter": "systems",
+   "prompt": "Despre sistemul osos: a) Numește trei tipuri de oase după formă și dă câte un exemplu. b) Ce substanță minerală dă duritate oaselor? c) Ce țesut asigură creșterea în lungime a oaselor? d) Ce vitamină este necesară fixării calciului? e) Cum se numește legătura mobilă dintre oase?",
+   "barem": [
+    {
+     "text": "a) Oase lungi",
+     "points": 1
+    },
+    {
+     "text": "a) Exemplu: femurul / humerusul",
+     "points": 1
+    },
+    {
+     "text": "a) Oase scurte",
+     "points": 1
+    },
+    {
+     "text": "a) Exemplu: oasele carpiene / vertebrele",
+     "points": 1
+    },
+    {
+     "text": "a) Oase late",
+     "points": 1
+    },
+    {
+     "text": "a) Exemplu: omoplatul / oasele craniului",
+     "points": 1
+    },
+    {
+     "text": "b) Sărurile de calciu (fosfat de calciu)",
+     "points": 1
+    },
+    {
+     "text": "c) Cartilajul de creștere (metafizar)",
+     "points": 1
+    },
+    {
+     "text": "d) Vitamina D",
+     "points": 1
+    },
+    {
+     "text": "e) Articulația (diartroza)",
+     "points": 1
+    }
+   ],
+   "explanation": "Duritatea vine din sărurile minerale, elasticitatea din oseină; vitamina D previne rahitismul."
+  },
+  {
+   "part": "B7",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-b-b7c",
+   "type": "open",
+   "chapter": "systems",
+   "prompt": "Despre sistemul nervos: a) Numește cele trei componente ale neuronului și funcția fiecăreia. b) Ce substanțe transmit impulsul în sinapsă? c) Ce parte a encefalului coordonează echilibrul? d) Care este centrul reflexelor necondiționate ale membrelor? e) Ce înveliș accelerează transmiterea impulsului de-a lungul axonului?",
+   "barem": [
+    {
+     "text": "a) Corpul celular",
+     "points": 1
+    },
+    {
+     "text": "a) Funcție: integrare, metabolism",
+     "points": 1
+    },
+    {
+     "text": "a) Dendritele",
+     "points": 1
+    },
+    {
+     "text": "a) Funcție: recepționează impulsul",
+     "points": 1
+    },
+    {
+     "text": "a) Axonul",
+     "points": 1
+    },
+    {
+     "text": "a) Funcție: conduce impulsul de la corpul celular",
+     "points": 1
+    },
+    {
+     "text": "b) Mediatorii chimici (neurotransmițătorii)",
+     "points": 1
+    },
+    {
+     "text": "c) Cerebelul",
+     "points": 1
+    },
+    {
+     "text": "d) Măduva spinării",
+     "points": 1
+    },
+    {
+     "text": "e) Teaca de mielină",
+     "points": 1
+    }
+   ],
+   "explanation": "Impulsul circulă dendrite → corp → axon; teaca de mielină îl accelerează."
+  },
+  {
+   "part": "B8",
+   "difficulty": 2,
+   "time": 720,
+   "points": 5,
+   "id": "md-bac-b-b8a",
+   "type": "open",
+   "chapter": "systems",
+   "prompt": "I. Imaginea (descrisă) arată secțiunea inimii cu cifre: 1 — vas mare care pleacă din ventriculul stâng; 2 — cameră superioară stângă; 3 — cameră inferioară stângă; 6 — vas care aduce sânge de la partea superioară a corpului. a) Numește structurile 1, 2, 3, 6. b) Numește valva dintre 2 și 3. c) Ce tip de sânge se află în 3 și în ventriculul drept (4)? II. a) Completează tabelul grupelor sangvine (antigene pe eritrocite) pentru grupele I, II, III, IV. b) Ce grupă este donator universal?",
+   "barem": [
+    {
+     "text": "I a) 1 — artera aortă",
+     "points": 1
+    },
+    {
+     "text": "I a) 2 — atriul stâng",
+     "points": 1
+    },
+    {
+     "text": "I a) 3 — ventriculul stâng",
+     "points": 1
+    },
+    {
+     "text": "I a) 6 — vena cavă superioară",
+     "points": 1
+    },
+    {
+     "text": "I b) Valva bicuspidă (mitrală)",
+     "points": 1
+    },
+    {
+     "text": "I c) 3 — sânge arterial (bogat în O₂); 4 — sânge venos (bogat în CO₂)",
+     "points": 1
+    },
+    {
+     "text": "II a) Grupa I (0) — fără antigene",
+     "points": 1
+    },
+    {
+     "text": "II a) Grupa II (A) — antigen A",
+     "points": 1
+    },
+    {
+     "text": "II a) Grupa III (B) — antigen B",
+     "points": 1
+    },
+    {
+     "text": "II a) Grupa IV (AB) — antigenele A și B",
+     "points": 1
+    },
+    {
+     "text": "II b) Grupa I (0)",
+     "points": 1
+    }
+   ],
+   "explanation": "Inima stângă pompează sânge arterial; grupa 0 nu are antigene pe eritrocite."
+  },
+  {
+   "part": "B8",
+   "difficulty": 1,
+   "time": 720,
+   "points": 5,
+   "id": "md-bac-b-b8b",
+   "type": "open",
+   "chapter": "systems",
+   "prompt": "I. a) Numește cele patru camere ale inimii. b) Ce valvă se află între atriul drept și ventriculul drept? c) Ce vas duce sângele de la ventriculul drept la plămâni? II. a) Indică funcția elementelor figurate ale sângelui: eritrocite, leucocite, trombocite, plus funcția plasmei. b) Cum se numește proteina care transportă oxigenul?",
+   "barem": [
+    {
+     "text": "I a) Atriul drept",
+     "points": 1
+    },
+    {
+     "text": "I a) Ventriculul drept",
+     "points": 1
+    },
+    {
+     "text": "I a) Atriul stâng",
+     "points": 1
+    },
+    {
+     "text": "I a) Ventriculul stâng",
+     "points": 1
+    },
+    {
+     "text": "I b) Valva tricuspidă",
+     "points": 1
+    },
+    {
+     "text": "I c) Artera pulmonară",
+     "points": 1
+    },
+    {
+     "text": "II a) Eritrocite — transportul gazelor",
+     "points": 1
+    },
+    {
+     "text": "II a) Leucocite — apărarea organismului",
+     "points": 1
+    },
+    {
+     "text": "II a) Trombocite — coagularea sângelui",
+     "points": 1
+    },
+    {
+     "text": "II a) Plasma — transportul substanțelor nutritive și al produșilor de metabolism",
+     "points": 1
+    },
+    {
+     "text": "II b) Hemoglobina",
+     "points": 1
+    }
+   ],
+   "explanation": "Artera pulmonară duce sânge venos spre plămâni; hemoglobina leagă oxigenul."
+  },
+  {
+   "part": "B8",
+   "difficulty": 2,
+   "time": 720,
+   "points": 5,
+   "id": "md-bac-b-b8c",
+   "type": "open",
+   "chapter": "systems",
+   "prompt": "I. Pentru sistemul respirator: a) Ordonează căile respiratorii: cavitatea nazală, faringe, laringe, trahee (câte 1p pentru fiecare poziție corectă). b) Unde are loc schimbul de gaze? c) Ce mușchi principal participă la inspirație? II. a) Pentru fiecare grupă sangvină (I, II, III, IV) indică aglutininele din plasmă. b) Ce factor determină sângele Rh pozitiv?",
+   "barem": [
+    {
+     "text": "I a) Poziția 1 — cavitatea nazală",
+     "points": 1
+    },
+    {
+     "text": "I a) Poziția 2 — faringe",
+     "points": 1
+    },
+    {
+     "text": "I a) Poziția 3 — laringe",
+     "points": 1
+    },
+    {
+     "text": "I a) Poziția 4 — trahee",
+     "points": 1
+    },
+    {
+     "text": "I b) În alveolele pulmonare",
+     "points": 1
+    },
+    {
+     "text": "I c) Diafragma",
+     "points": 1
+    },
+    {
+     "text": "II a) Grupa I — aglutinine α și β",
+     "points": 1
+    },
+    {
+     "text": "II a) Grupa II — aglutinina β",
+     "points": 1
+    },
+    {
+     "text": "II a) Grupa III — aglutinina α",
+     "points": 1
+    },
+    {
+     "text": "II a) Grupa IV — fără aglutinine",
+     "points": 1
+    },
+    {
+     "text": "II b) Prezența antigenului (factorului) Rh pe eritrocite",
+     "points": 1
+    }
+   ],
+   "explanation": "Aerul trece nas → faringe → laringe → trahee → bronhii → alveole; grupa AB nu are aglutinine."
+  },
+  {
+   "part": "B9",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "md-bac-b-b9a",
+   "type": "open",
+   "chapter": "systems",
+   "prompt": "Schema (descrisă) arată două circuite sangvine: A — de la ventriculul drept la plămâni și înapoi la atriul stâng; B — de la ventriculul stâng la organe și înapoi la atriul drept. a) Numește circuitele A și B. b) Descrie importanța circuitului A. c) Numește vasele 1 (pleacă din inimă) și 3 (prin pereții cărora se fac schimburile).",
+   "barem": [
+    {
+     "text": "a) A — circulația mică (pulmonară)",
+     "points": 1
+    },
+    {
+     "text": "a) B — circulația mare (sistemică)",
+     "points": 1
+    },
+    {
+     "text": "b) Schimbul de gaze în alveole: sângele cedează CO₂ și primește O₂",
+     "points": 1
+    },
+    {
+     "text": "b) Descriere completă, legată de activitatea organismului",
+     "points": 1
+    },
+    {
+     "text": "c) 1 — artere; 3 — capilare",
+     "points": 2
+    }
+   ],
+   "explanation": "Circulația mică oxigenează sângele; capilarele permit schimburile prin pereți subțiri."
+  },
+  {
+   "part": "B9",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "md-bac-b-b9b",
+   "type": "open",
+   "chapter": "systems",
+   "prompt": "Despre digestie: a) Numește două glande anexe ale tubului digestiv. b) Descrie rolul vilozităților intestinale. c) Numește enzima care începe digestia amidonului și organul în care acționează.",
+   "barem": [
+    {
+     "text": "a) Ficatul",
+     "points": 1
+    },
+    {
+     "text": "a) Pancreasul (sau glandele salivare)",
+     "points": 1
+    },
+    {
+     "text": "b) Măresc suprafața de absorbție",
+     "points": 1
+    },
+    {
+     "text": "b) Prin ele substanțele nutritive trec în sânge și limfă",
+     "points": 1
+    },
+    {
+     "text": "c) Amilaza salivară",
+     "points": 1
+    },
+    {
+     "text": "c) Cavitatea bucală",
+     "points": 1
+    }
+   ],
+   "explanation": "Vilozitățile intestinului subțire cresc mult suprafața de absorbție."
+  },
+  {
+   "part": "B9",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "md-bac-b-b9c",
+   "type": "open",
+   "chapter": "systems",
+   "prompt": "Despre excreție: a) Numește organele care formează sistemul urinar (două). b) Descrie rolul nefronului. c) Numește două substanțe eliminate prin urină.",
+   "barem": [
+    {
+     "text": "a) Rinichii",
+     "points": 1
+    },
+    {
+     "text": "a) Ureterele / vezica urinară / uretra",
+     "points": 1
+    },
+    {
+     "text": "b) Nefronul este unitatea structurală și funcțională a rinichiului",
+     "points": 1
+    },
+    {
+     "text": "b) Filtrează sângele și formează urina (filtrare, reabsorbție)",
+     "points": 1
+    },
+    {
+     "text": "c) Ureea",
+     "points": 1
+    },
+    {
+     "text": "c) Excesul de săruri și apă (acid uric, creatinină)",
+     "points": 1
+    }
+   ],
+   "explanation": "Nefronul formează urina primară prin filtrare și urina finală prin reabsorbție."
+  },
+  {
+   "part": "B10",
+   "difficulty": 1,
+   "time": 300,
+   "points": 5,
+   "id": "md-bac-b-b10a",
+   "type": "open",
+   "chapter": "systems",
+   "prompt": "Analizele unui elev arată un nivel scăzut al hemoglobinei. a) Numește afecțiunea. b) Indică două simptome. c) Propune și argumentează o măsură de prevenire.",
+   "barem": [
+    {
+     "text": "a) Anemia",
+     "points": 1
+    },
+    {
+     "text": "b) Primul simptom (slăbiciune, amețeală)",
+     "points": 1
+    },
+    {
+     "text": "b) Al doilea simptom (paloare, oboseală, ritm cardiac accelerat)",
+     "points": 1
+    },
+    {
+     "text": "c) Măsura propusă (alimentație bogată în fier)",
+     "points": 1
+    },
+    {
+     "text": "c) Argumentarea (fierul intră în structura hemoglobinei)",
+     "points": 1
+    }
+   ],
+   "explanation": "Fierul este necesar sintezei hemoglobinei din eritrocite."
+  },
+  {
+   "part": "B10",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "md-bac-b-b10b",
+   "type": "open",
+   "chapter": "systems",
+   "prompt": "Un adult are glicemia constant ridicată. a) Numește afecțiunea. b) Indică două simptome. c) Propune și argumentează o măsură de prevenire.",
+   "barem": [
+    {
+     "text": "a) Diabetul zaharat",
+     "points": 1
+    },
+    {
+     "text": "b) Primul simptom (sete intensă)",
+     "points": 1
+    },
+    {
+     "text": "b) Al doilea simptom (urinare frecventă, oboseală)",
+     "points": 1
+    },
+    {
+     "text": "c) Măsura propusă (alimentație cu puține zaharuri, mișcare)",
+     "points": 1
+    },
+    {
+     "text": "c) Argumentarea (insulina scade glicemia; excesul de zahăr suprasolicită pancreasul)",
+     "points": 1
+    }
+   ],
+   "explanation": "Insulina, secretată de pancreas, reglează glicemia."
+  },
+  {
+   "part": "B10",
+   "difficulty": 1,
+   "time": 300,
+   "points": 5,
+   "id": "md-bac-b-b10c",
+   "type": "open",
+   "chapter": "systems",
+   "prompt": "Un elev are des dureri de spate și umeri asimetrici din cauza poziției greșite la birou. a) Numește afecțiunea. b) Indică două consecințe. c) Propune și argumentează o măsură de prevenire.",
+   "barem": [
+    {
+     "text": "a) Scolioza (deviația laterală a coloanei)",
+     "points": 1
+    },
+    {
+     "text": "b) Prima consecință (dureri de spate)",
+     "points": 1
+    },
+    {
+     "text": "b) A doua consecință (afectarea respirației / a posturii)",
+     "points": 1
+    },
+    {
+     "text": "c) Măsura propusă (poziție corectă, sport, ghiozdan purtat pe ambii umeri)",
+     "points": 1
+    },
+    {
+     "text": "c) Argumentarea (încărcare uniformă a coloanei)",
+     "points": 1
+    }
+   ],
+   "explanation": "Coloana vertebrală se formează până la sfârșitul adolescenței; postura corectă previne deformările."
+  },
+  {
+   "part": "B11",
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "id": "md-bac-b-b11a",
+   "type": "open",
+   "chapter": "genetics",
+   "prompt": "Definește noțiunile: ereditate; genă.",
+   "barem": [
+    {
+     "text": "Definiția noțiunii „ereditate” — incompletă (1p)",
+     "points": 1
+    },
+    {
+     "text": "Definiția noțiunii „ereditate” — completă (încă 1p)",
+     "points": 1
+    },
+    {
+     "text": "Definiția noțiunii „genă” — incompletă (1p)",
+     "points": 1
+    },
+    {
+     "text": "Definiția noțiunii „genă” — completă (încă 1p)",
+     "points": 1
+    }
+   ],
+   "explanation": "Ereditate — proprietatea organismelor de a transmite caracterele urmașilor. Genă — segment de ADN care determină un caracter (sinteza unei proteine)."
+  },
+  {
+   "part": "B11",
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "id": "md-bac-b-b11b",
+   "type": "open",
+   "chapter": "genetics",
+   "prompt": "Definește noțiunile: genotip; fenotip.",
+   "barem": [
+    {
+     "text": "Definiția noțiunii „genotip” — incompletă (1p)",
+     "points": 1
+    },
+    {
+     "text": "Definiția noțiunii „genotip” — completă (încă 1p)",
+     "points": 1
+    },
+    {
+     "text": "Definiția noțiunii „fenotip” — incompletă (1p)",
+     "points": 1
+    },
+    {
+     "text": "Definiția noțiunii „fenotip” — completă (încă 1p)",
+     "points": 1
+    }
+   ],
+   "explanation": "Genotip — totalitatea genelor unui organism. Fenotip — totalitatea caracterelor observabile, rezultat al genotipului și al mediului."
+  },
+  {
+   "part": "B11",
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "id": "md-bac-b-b11c",
+   "type": "open",
+   "chapter": "genetics",
+   "prompt": "Definește noțiunile: mutație; alelă.",
+   "barem": [
+    {
+     "text": "Definiția noțiunii „mutație” — incompletă (1p)",
+     "points": 1
+    },
+    {
+     "text": "Definiția noțiunii „mutație” — completă (încă 1p)",
+     "points": 1
+    },
+    {
+     "text": "Definiția noțiunii „alelă” — incompletă (1p)",
+     "points": 1
+    },
+    {
+     "text": "Definiția noțiunii „alelă” — completă (încă 1p)",
+     "points": 1
+    }
+   ],
+   "explanation": "Mutație — modificare bruscă, ereditară a materialului genetic. Alelă — una dintre formele alternative ale unei gene, situate în același locus pe cromozomi omologi."
+  },
+  {
+   "part": "B12",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-b-b12a",
+   "type": "open",
+   "chapter": "genetics",
+   "prompt": "Schema (descrisă) arată procesele: A — dublarea moleculei de ADN; B — copierea informației de pe ADN pe o moleculă de ARN; C — formarea lanțului de aminoacizi pe ribozomi. a) Numește procesele A, B, C. b) Numește produsul fiecărui proces. c) Scrie ARNm complementar catenei de ADN: T A C G G A T T C A și calculează procentul nucleotidelor cu uracil (U) din ARNm.",
+   "barem": [
+    {
+     "text": "a) A — replicarea ADN",
+     "points": 1
+    },
+    {
+     "text": "a) B — transcripția",
+     "points": 1
+    },
+    {
+     "text": "a) C — translația (biosinteza proteinelor)",
+     "points": 1
+    },
+    {
+     "text": "b) A — două molecule de ADN",
+     "points": 1
+    },
+    {
+     "text": "b) B — ARN mesager",
+     "points": 1
+    },
+    {
+     "text": "b) C — proteina (polipeptidul)",
+     "points": 1
+    },
+    {
+     "text": "c) ARNm corect: A U G C C U A A G U",
+     "points": 1
+    },
+    {
+     "text": "c) Calculul și răspunsul: 3 din 10 = 30%",
+     "points": 2
+    }
+   ],
+   "explanation": "Complementaritate ADN → ARN: A→U, T→A, G→C, C→G. În ARNm sunt 3 nucleotide cu U din 10, adică 30%."
+  },
+  {
+   "part": "B12",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-b-b12b",
+   "type": "open",
+   "chapter": "genetics",
+   "prompt": "Schema (descrisă) arată procesele: A — dublarea moleculei de ADN; B — copierea informației de pe ADN pe o moleculă de ARN; C — formarea lanțului de aminoacizi pe ribozomi. a) Numește procesele A, B, C. b) Numește produsul fiecărui proces. c) Scrie ARNm complementar catenei de ADN: C A T G A A T C G T și calculează procentul nucleotidelor cu guanină (G) din ARNm.",
+   "barem": [
+    {
+     "text": "a) A — replicarea ADN",
+     "points": 1
+    },
+    {
+     "text": "a) B — transcripția",
+     "points": 1
+    },
+    {
+     "text": "a) C — translația (biosinteza proteinelor)",
+     "points": 1
+    },
+    {
+     "text": "b) A — două molecule de ADN",
+     "points": 1
+    },
+    {
+     "text": "b) B — ARN mesager",
+     "points": 1
+    },
+    {
+     "text": "b) C — proteina (polipeptidul)",
+     "points": 1
+    },
+    {
+     "text": "c) ARNm corect: G U A C U U A G C A",
+     "points": 1
+    },
+    {
+     "text": "c) Calculul și răspunsul: 2 din 10 = 20%",
+     "points": 2
+    }
+   ],
+   "explanation": "ARNm: G U A C U U A G C A — G apare de 2 ori din 10 nucleotide: 20%."
+  },
+  {
+   "part": "B12",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-b-b12c",
+   "type": "open",
+   "chapter": "genetics",
+   "prompt": "Schema (descrisă) arată procesele: A — dublarea moleculei de ADN; B — copierea informației de pe ADN pe o moleculă de ARN; C — formarea lanțului de aminoacizi pe ribozomi. a) Numește procesele A, B, C. b) Numește produsul fiecărui proces. c) Scrie ARNm complementar catenei de ADN: A A T G C C G T A T și calculează procentul nucleotidelor cu uracil (U) din ARNm.",
+   "barem": [
+    {
+     "text": "a) A — replicarea ADN",
+     "points": 1
+    },
+    {
+     "text": "a) B — transcripția",
+     "points": 1
+    },
+    {
+     "text": "a) C — translația (biosinteza proteinelor)",
+     "points": 1
+    },
+    {
+     "text": "b) A — două molecule de ADN",
+     "points": 1
+    },
+    {
+     "text": "b) B — ARN mesager",
+     "points": 1
+    },
+    {
+     "text": "b) C — proteina (polipeptidul)",
+     "points": 1
+    },
+    {
+     "text": "c) ARNm corect: U U A C G G C A U A",
+     "points": 1
+    },
+    {
+     "text": "c) Calculul și răspunsul: 3 din 10 = 30%",
+     "points": 2
+    }
+   ],
+   "explanation": "ARNm: U U A C G G C A U A — U apare de 3 ori din 10 nucleotide: 30%."
+  },
+  {
+   "part": "B13",
+   "difficulty": 2,
+   "time": 1200,
+   "points": 5,
+   "id": "md-bac-b-b13a",
+   "type": "open",
+   "chapter": "genetics",
+   "prompt": "Rezolvă problema: Hemofilia este determinată de o genă recesivă (h) situată în cromozomul X. O femeie sănătoasă, purtătoare a genei, se căsătorește cu un bărbat sănătos. Care este probabilitatea nașterii unui fiu hemofilic (din numărul total de copii)?",
+   "barem": [
+    {
+     "text": "Notarea datelor problemei (alelele)",
+     "points": 1
+    },
+    {
+     "text": "Indicarea genotipului căutat",
+     "points": 1
+    },
+    {
+     "text": "Genotipul formei parentale feminine",
+     "points": 1
+    },
+    {
+     "text": "Genotipul formei parentale masculine",
+     "points": 1
+    },
+    {
+     "text": "Gameții masculini",
+     "points": 1
+    },
+    {
+     "text": "Gameții feminini",
+     "points": 1
+    },
+    {
+     "text": "Completarea grilajului (genotipuri)",
+     "points": 1
+    },
+    {
+     "text": "Analiza fenotipurilor din grilaj",
+     "points": 1
+    },
+    {
+     "text": "Încercuirea genotipului căutat",
+     "points": 1
+    },
+    {
+     "text": "Calculele",
+     "points": 1
+    },
+    {
+     "text": "Răspunsul: 25%",
+     "points": 1
+    }
+   ],
+   "explanation": "♀ XᴴXʰ × ♂ XᴴY; gameți ♀: Xᴴ, Xʰ; ♂: Xᴴ, Y. Urmași: XᴴXᴴ, XᴴXʰ, XᴴY, XʰY — un fiu hemofilic din 4: 25%."
+  },
+  {
+   "part": "B13",
+   "difficulty": 3,
+   "time": 1200,
+   "points": 5,
+   "id": "md-bac-b-b13b",
+   "type": "open",
+   "chapter": "genetics",
+   "prompt": "Rezolvă problema: La mazăre, culoarea galbenă a semințelor (A) domină culoarea verde (a), iar forma netedă (B) domină forma zbârcită (b). Se încrucișează o plantă diheterozigotă cu una verde și zbârcită. Care este probabilitatea obținerii semințelor verzi și zbârcite?",
+   "barem": [
+    {
+     "text": "Notarea datelor problemei (alelele)",
+     "points": 1
+    },
+    {
+     "text": "Indicarea genotipului căutat",
+     "points": 1
+    },
+    {
+     "text": "Genotipul formei parentale feminine",
+     "points": 1
+    },
+    {
+     "text": "Genotipul formei parentale masculine",
+     "points": 1
+    },
+    {
+     "text": "Gameții masculini",
+     "points": 1
+    },
+    {
+     "text": "Gameții feminini",
+     "points": 1
+    },
+    {
+     "text": "Completarea grilajului (genotipuri)",
+     "points": 1
+    },
+    {
+     "text": "Analiza fenotipurilor din grilaj",
+     "points": 1
+    },
+    {
+     "text": "Încercuirea genotipului căutat",
+     "points": 1
+    },
+    {
+     "text": "Calculele",
+     "points": 1
+    },
+    {
+     "text": "Răspunsul: 25%",
+     "points": 1
+    }
+   ],
+   "explanation": "AaBb × aabb; gameți: AB, Ab, aB, ab × ab; urmași: AaBb, Aabb, aaBb, aabb — câte 1/4; verzi-zbârcite (aabb): 25%."
+  },
+  {
+   "part": "B13",
+   "difficulty": 3,
+   "time": 1200,
+   "points": 5,
+   "id": "md-bac-b-b13c",
+   "type": "open",
+   "chapter": "genetics",
+   "prompt": "Rezolvă problema: Culoarea căprui a ochilor (A) domină culoarea albastră (a); daltonismul este determinat de o genă recesivă (d) din cromozomul X. Tatăl are ochi căprui (heterozigot) și vedere normală; mama are ochi albaștri și este purtătoare a daltonismului. Care este probabilitatea nașterii unui fiu cu ochi albaștri și daltonist?",
+   "barem": [
+    {
+     "text": "Notarea datelor problemei (alelele)",
+     "points": 1
+    },
+    {
+     "text": "Indicarea genotipului căutat",
+     "points": 1
+    },
+    {
+     "text": "Genotipul formei parentale feminine",
+     "points": 1
+    },
+    {
+     "text": "Genotipul formei parentale masculine",
+     "points": 1
+    },
+    {
+     "text": "Gameții masculini",
+     "points": 1
+    },
+    {
+     "text": "Gameții feminini",
+     "points": 1
+    },
+    {
+     "text": "Completarea grilajului (genotipuri)",
+     "points": 1
+    },
+    {
+     "text": "Analiza fenotipurilor din grilaj",
+     "points": 1
+    },
+    {
+     "text": "Încercuirea genotipului căutat",
+     "points": 1
+    },
+    {
+     "text": "Calculele",
+     "points": 1
+    },
+    {
+     "text": "Răspunsul: 12,5%",
+     "points": 1
+    }
+   ],
+   "explanation": "♀ aaXᴰXᵈ × ♂ AaXᴰY; gameți ♀: aXᴰ, aXᵈ; ♂: AXᴰ, AY, aXᴰ, aY. Grilaj 2 × 4 = 8 combinații; aaXᵈY apare o dată: 1/8 = 12,5%."
+  },
+  {
+   "part": "B14",
+   "difficulty": 2,
+   "time": 720,
+   "points": 5,
+   "id": "md-bac-b-b14a",
+   "type": "open",
+   "chapter": "ecology",
+   "prompt": "I. a) Definește ecosistemul. b) Numește mediul de viață al râmei. c) Numește un factor abiotic al acestui mediu. II. a) Explică rolul plantelor și al râmelor în formarea solului. b) Numește două fenomene naturale care degradează solul. c) Argumentează cum pot contribui plantele ameliorate la protecția solului.",
+   "barem": [
+    {
+     "text": "I a) Definiția ecosistemului (biotop + biocenoză în interacțiune)",
+     "points": 2
+    },
+    {
+     "text": "I b) Solul (mediul terestru subteran)",
+     "points": 1
+    },
+    {
+     "text": "I c) Umiditatea / temperatura / aerul din sol",
+     "points": 1
+    },
+    {
+     "text": "II a) Rolul plantelor (humus, fixarea solului)",
+     "points": 1
+    },
+    {
+     "text": "II a) Rolul râmelor (aerare, amestecarea straturilor)",
+     "points": 1
+    },
+    {
+     "text": "II b) Primul fenomen (eroziunea)",
+     "points": 1
+    },
+    {
+     "text": "II b) Al doilea fenomen (salinizarea, înmlăștinirea)",
+     "points": 1
+    },
+    {
+     "text": "II c) Argument corect (mai puține chimicale, rădăcini care fixează solul, rezistență la secetă)",
+     "points": 2
+    }
+   ],
+   "explanation": "Ecosistemul = biotop + biocenoză; râmele sunt „inginerii solului”."
+  },
+  {
+   "part": "B14",
+   "difficulty": 2,
+   "time": 720,
+   "points": 5,
+   "id": "md-bac-b-b14b",
+   "type": "open",
+   "chapter": "ecology",
+   "prompt": "I. a) Definește lanțul trofic. b) Alcătuiește un lanț trofic dintr-o pădure, cu patru verigi. c) Numește nivelul trofic al plantelor. II. a) Explică rolul descompunătorilor (două idei). b) Numește două activități umane care afectează pădurile. c) Argumentează importanța ariilor protejate.",
+   "barem": [
+    {
+     "text": "I a) Definiția: succesiune de organisme în care fiecare se hrănește cu precedentul",
+     "points": 2
+    },
+    {
+     "text": "I b) Lanț corect (ex.: ghindă → șoarece → vulpe → acvilă)",
+     "points": 1
+    },
+    {
+     "text": "I c) Producători",
+     "points": 1
+    },
+    {
+     "text": "II a) Descompun materia organică moartă",
+     "points": 1
+    },
+    {
+     "text": "II a) Readuc substanțele minerale în sol",
+     "points": 1
+    },
+    {
+     "text": "II b) Prima activitate (defrișarea)",
+     "points": 1
+    },
+    {
+     "text": "II b) A doua activitate (poluarea, incendiile, braconajul)",
+     "points": 1
+    },
+    {
+     "text": "II c) Argument (păstrarea biodiversității, a speciilor rare)",
+     "points": 2
+    }
+   ],
+   "explanation": "Producători → consumatori → descompunători; descompunătorii închid circuitul materiei."
+  },
+  {
+   "part": "B14",
+   "difficulty": 2,
+   "time": 720,
+   "points": 5,
+   "id": "md-bac-b-b14c",
+   "type": "open",
+   "chapter": "ecology",
+   "prompt": "I. a) Definește biocenoza. b) Numește un ecosistem acvatic din Republica Moldova. c) Numește un factor biotic al acestuia. II. a) Explică două efecte ale poluării apelor cu îngrășăminte. b) Numește două specii acvatice din Cartea Roșie. c) Argumentează o măsură de protecție a râurilor.",
+   "barem": [
+    {
+     "text": "I a) Definiția: totalitatea populațiilor care trăiesc într-un biotop",
+     "points": 2
+    },
+    {
+     "text": "I b) Ecosistem acvatic (râul Nistru, Prut, un lac)",
+     "points": 1
+    },
+    {
+     "text": "I c) Factor biotic (algele, peștii, bacteriile)",
+     "points": 1
+    },
+    {
+     "text": "II a) Primul efect (înflorirea apei — eutrofizare)",
+     "points": 1
+    },
+    {
+     "text": "II a) Al doilea efect (lipsa oxigenului, moartea peștilor)",
+     "points": 1
+    },
+    {
+     "text": "II b) Prima specie (ex.: nisetrul / morunul)",
+     "points": 1
+    },
+    {
+     "text": "II b) A doua specie (ex.: vidra / nufărul alb)",
+     "points": 1
+    },
+    {
+     "text": "II c) Măsură argumentată (fâșii forestiere de protecție, epurarea apelor uzate)",
+     "points": 2
+    }
+   ],
+   "explanation": "Excesul de nutrienți determină înmulțirea algelor și scăderea oxigenului din apă."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-b-t01",
+   "type": "single",
+   "chapter": "diversity",
+   "prompt": "Din ce încrengătură face parte melcul?",
+   "choices": [
+    "Moluște",
+    "Artropode",
+    "Viermi inelați",
+    "Celenterate"
+   ],
+   "correct": 0,
+   "explanation": "Melcul are corp moale și cochilie — moluscă."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-b-t02",
+   "type": "single",
+   "chapter": "diversity",
+   "prompt": "Ce organe de respirație are peștele?",
+   "choices": [
+    "plămâni",
+    "branhii",
+    "piele exclusiv",
+    "trahei"
+   ],
+   "correct": 1,
+   "explanation": "Peștii respiră oxigenul dizolvat în apă prin branhii."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-b-t03",
+   "type": "single",
+   "chapter": "systems",
+   "prompt": "Ce organit realizează fotosinteza?",
+   "choices": [
+    "cloroplastul",
+    "nucleul",
+    "ribozomul",
+    "mitocondria"
+   ],
+   "correct": 0,
+   "explanation": "Cloroplastele conțin clorofilă și realizează fotosinteza."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-b-t04",
+   "type": "single",
+   "chapter": "systems",
+   "prompt": "Ce vas duce sângele de la ventriculul stâng în corp?",
+   "choices": [
+    "vena portă",
+    "artera aortă",
+    "vena cavă",
+    "artera pulmonară"
+   ],
+   "correct": 1,
+   "explanation": "Aorta pornește din ventriculul stâng — circulația mare."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-b-t05",
+   "type": "single",
+   "chapter": "genetics",
+   "prompt": "Ce bază azotată înlocuiește timina în ARN?",
+   "choices": [
+    "guanina",
+    "adenina",
+    "citozina",
+    "uracilul"
+   ],
+   "correct": 3,
+   "explanation": "ARN conține uracil în locul timinei."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-b-t06",
+   "type": "single",
+   "chapter": "genetics",
+   "prompt": "Câți cromozomi are o celulă somatică umană?",
+   "choices": [
+    "48",
+    "44",
+    "23",
+    "46"
+   ],
+   "correct": 3,
+   "explanation": "Celulele somatice sunt diploide: 2n = 46."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-b-t07",
+   "type": "single",
+   "chapter": "genetics",
+   "prompt": "Încrucișarea Aa × Aa dă în F₁ raportul fenotipic (dominanță completă):",
+   "choices": [
+    "3 : 1",
+    "9 : 3 : 3 : 1",
+    "1 : 1",
+    "1 : 2 : 1"
+   ],
+   "correct": 0,
+   "explanation": "Legea segregării: 3/4 dominant, 1/4 recesiv."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-b-t08",
+   "type": "single",
+   "chapter": "ecology",
+   "prompt": "Plantele verzi sunt, în lanțul trofic:",
+   "choices": [
+    "descompunători",
+    "producători",
+    "consumatori primari",
+    "consumatori secundari"
+   ],
+   "correct": 1,
+   "explanation": "Plantele produc substanțe organice prin fotosinteză."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-b-t09",
+   "type": "single",
+   "chapter": "ecology",
+   "prompt": "Ce gaz cu efect de seră provine în principal din arderea combustibililor fosili?",
+   "choices": [
+    "dioxidul de carbon",
+    "azotul",
+    "oxigenul",
+    "heliul"
+   ],
+   "correct": 0,
+   "explanation": "CO₂ este principalul gaz cu efect de seră de origine antropică."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-b-t10",
+   "type": "single",
+   "chapter": "ecology",
+   "prompt": "Biotopul reprezintă:",
+   "choices": [
+    "o specie ocrotită",
+    "totalitatea organismelor",
+    "mediul fizic (abiotic) al unui ecosistem",
+    "un lanț trofic"
+   ],
+   "correct": 2,
+   "explanation": "Biotop = factori abiotici; biocenoză = organisme."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-b-t11",
+   "type": "single",
+   "chapter": "ecology",
+   "prompt": "Ce organizează Cartea Roșie a Republicii Moldova?",
+   "choices": [
+    "hărțile solurilor",
+    "lista speciilor dăunătoare",
+    "lista speciilor rare și pe cale de dispariție",
+    "clasificarea rocilor"
+   ],
+   "correct": 2,
+   "explanation": "Cartea Roșie inventariază speciile amenințate care necesită protecție."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-b-t12",
+   "type": "single",
+   "chapter": "ecology",
+   "prompt": "Ce fenomen apare când un lac primește prea multe îngrășăminte?",
+   "choices": [
+    "salinizarea",
+    "eutrofizarea (înflorirea apei)",
+    "eroziunea",
+    "deșertificarea"
+   ],
+   "correct": 1,
+   "explanation": "Excesul de nitrați și fosfați stimulează algele, iar apa sărăcește în oxigen."
+  }
+ ],
+ "version": "8f728ff1cbed19184fca274ea8dfd6c40a7b744302b4e7268d0006bef7d8736a"
+}

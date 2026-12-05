@@ -209,7 +209,7 @@
    "id": "md-en9-h-i02",
    "type": "open",
    "chapter": "independence",
-   "prompt": "Sursa: Timbru poștal emis în Republica Moldova: chipul unui compozitor și o portativă; mențiunea „Eugen Doga, 1937–2025”.\nApreciază rolul personalității reprezentate pe timbru în istorie și cultură. Argumentează răspunsul.",
+   "prompt": "Sursa: Timbru poștal emis în Republica Moldova: chipul unui compozitor și o portativă; mențiunea „Eugen Doga, compozitor”.\nApreciază rolul personalității reprezentate pe timbru în istorie și cultură. Argumentează răspunsul.",
    "barem": [
     {
      "text": "Aprecierea corectă (compozitor de renume internațional, autorul unor creații celebre, membru al Academiei de Științe a Moldovei)",
@@ -1468,5 +1468,5 @@
    "explanation": "Constituția Republicii Moldova a fost adoptată la 29 iulie 1994."
   }
  ],
- "version": "2ddb6216592f8db39d15ca06db53b78602775554e3f5124c90ccfeb3dec451c1"
+ "version": "18eca727fbdcde91fc09f58572052fc15f2ffbb817b963932f0c277800f6f512"
 }

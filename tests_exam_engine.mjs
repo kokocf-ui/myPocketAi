@@ -100,6 +100,13 @@ const partPoints={
  'MD/en9-history':{I:12,II:23,III:15},
  'MD/bac12-math':{I1:5,I2:5,I3:8,I4:8,I5:8,I6:5,I7:8,I8:8,I9:5,I10a:8,I10b:8,I10c:8,I11:8,I12:8},
  'MD/bac12-romanian':{I1:4,I2:6,I3:5,I4:5,I5:5,I6:6,I7:6,I8:3,I9:4,I10:10,I11:6,I12:20,R:20},
+ 'MD/bac12-history':{I1:3,I2:2,I3:5,I4:7,I5:7,II1:2,II2:2,II3:5,II4:5,II5:6,III1:7,III2:7,III3:7,IV:35},
+ 'MD/bac12-biology':{B1:5,B2:6,B3:8,B4:4,B5:4,B6:7,B7:10,B8:11,B9:6,B10:5,B11:4,B12:9,B13:11,B14:10},
+ 'MD/bac12-chemistry':{C1:5,C2:6,C3:7,C4:6,C5:14,C6:8,C7:6,C8:6,C9:8,C10:12,C11:10,C12:12},
+ 'MD/bac12-physics':{F1:10,F2:10,F3:10,F4:4,F5:6,F6:5,F7:7,F8:9,F9:9,F10:11,F11:11,F12:8},
+ 'MD/bac12-geography':{G1:6,G2:6,G3:6,G4:6,G5:6,G6:4,G7:7,G8:6,G9:8,G10:7,G11:8,G12:6,G13:8,G14:8,G15:8},
+ 'MD/bac12-computing':{I1:9,I2:9,I3:7,II1:9,II2:8,II3:8,II4:7,III1:7,III2:15,III3:8,IV:13},
+ 'MD/bac12-foreign':{R1:4,R2:2,R3:4,R4:4,R5:6,R6:8,R7:2,W:40,C:30},
  'MD/en9-romanian':{P1:3,P2:2,P3:5,P4:5,P5:6,P6:4,P7:3,P8:2,P9:5,P10:2,P11:4,P12:4,L:5}
 };
 for(const [name,want] of Object.entries(partPoints)){

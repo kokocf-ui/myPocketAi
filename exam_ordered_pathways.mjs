@@ -779,6 +779,195 @@ export const EXAM_ORDERED_PATHWAYS={
       "Teste complete",
       "12 itemi + redactare, 100 de puncte, 180 de minute."
     ]
+  ],
+  "MD:bac12:history": [
+    [
+      "medieval",
+      "Țările Române în Evul Mediu",
+      "Surse despre istoria românilor: termeni, comparații, opinii."
+    ],
+    [
+      "universal",
+      "Istorie universală pe surse",
+      "Antichitate și Ev Mediu: Augustus, Carol cel Mare, Iustinian."
+    ],
+    [
+      "modern",
+      "Procese istorice pe hartă",
+      "Unificarea Italiei, a Germaniei, Unirea Principatelor."
+    ],
+    [
+      "contemporary",
+      "Eseul istoric",
+      "Eseu pe surse: 1859, 1918, 1991."
+    ],
+    [
+      "revision",
+      "Teste complete",
+      "4 subiecte, 100 de puncte, 180 de minute."
+    ]
+  ],
+  "MD:bac12:biology": [
+    [
+      "diversity",
+      "Diversitatea lumii vii",
+      "Clasificare, schelet și respirație, dezvoltare, adaptări."
+    ],
+    [
+      "systems",
+      "Sisteme și procese vitale",
+      "Celula, țesuturi, mușchi, oase, nervi, circulație, sânge, sănătate."
+    ],
+    [
+      "genetics",
+      "Bazele geneticii",
+      "ADN, ARN, probleme de genetică."
+    ],
+    [
+      "ecology",
+      "Ecologie și protecția mediului",
+      "Ecosisteme, lanțuri trofice, protecția solului și a apelor."
+    ],
+    [
+      "revision",
+      "Teste complete",
+      "14 itemi, 100 de puncte, 180 de minute."
+    ]
+  ],
+  "MD:bac12:chemistry": [
+    [
+      "general",
+      "Noțiuni generale",
+      "Structura atomului, legături, clase de compuși, oxido-reducere."
+    ],
+    [
+      "inorganic",
+      "Chimie anorganică",
+      "Lanțuri de transformări, identificarea ionilor, ecuații ionice."
+    ],
+    [
+      "organic",
+      "Chimie organică",
+      "Formule de structură, izomeri, reacții organice."
+    ],
+    [
+      "calculations",
+      "Probleme de calcul",
+      "Exces, formula moleculară, soluții și pH."
+    ],
+    [
+      "revision",
+      "Teste complete",
+      "12 itemi, 100 de puncte, 180 de minute."
+    ]
+  ],
+  "MD:bac12:physics": [
+    [
+      "mechanics",
+      "Mecanica",
+      "Cinematică, impuls, dinamică pe plan înclinat."
+    ],
+    [
+      "thermo",
+      "Fizica moleculară și termodinamica",
+      "Procese izo, energia internă, primul principiu."
+    ],
+    [
+      "electricity",
+      "Electricitate și magnetism",
+      "Legea lui Ohm, condensatoare."
+    ],
+    [
+      "optics",
+      "Optică și fizică cuantică",
+      "Fotoni, atomul de hidrogen, rețeaua de difracție."
+    ],
+    [
+      "revision",
+      "Teste complete",
+      "12 itemi, 100 de puncte, 180 de minute."
+    ]
+  ],
+  "MD:bac12:geography": [
+    [
+      "earth",
+      "Pământul și harta",
+      "Fuse orare, distanțe pe meridian, hărți cu izohipse, gradient termic."
+    ],
+    [
+      "physical",
+      "Geografia fizică",
+      "Climă, vegetație, soluri, zone naturale."
+    ],
+    [
+      "human",
+      "Geografia umană și economică",
+      "Populație, demografie, industrie, statele lumii."
+    ],
+    [
+      "environment",
+      "Mediul, hazardele și resursele",
+      "Hazarde naturale, poluare, resurse."
+    ],
+    [
+      "revision",
+      "Teste complete",
+      "15 itemi, 100 de puncte, 180 de minute."
+    ]
+  ],
+  "MD:bac12:computing": [
+    [
+      "data",
+      "Informația și sistemele de numerație",
+      "Volumul textelor și imaginilor, conversii între baze."
+    ],
+    [
+      "types",
+      "Logică, tipuri de date și expresii",
+      "Expresii logice, tipuri Pascal, div, mod, funcții standard."
+    ],
+    [
+      "programming",
+      "Programare: decizii, cicluri, șiruri",
+      "Caractere, coduri ASCII, urmărirea programelor, formule."
+    ],
+    [
+      "files",
+      "Fișiere, subprograme și baze de date",
+      "Fișiere text, funcții, Access și SQL."
+    ],
+    [
+      "revision",
+      "Teste complete",
+      "4 subiecte, 100 de puncte, 180 de minute."
+    ]
+  ],
+  "MD:bac12:foreign": [
+    [
+      "reading",
+      "Reading",
+      "Un text, șapte sarcini: completări, cuvinte, răspunsuri scurte, potriviri, adevărat/fals, ordinea ideilor, ideea principală."
+    ],
+    [
+      "language",
+      "Use of English",
+      "Gramatică și vocabular pentru compuneri."
+    ],
+    [
+      "writing",
+      "Writing",
+      "Eseul de 180–200 de cuvinte."
+    ],
+    [
+      "culture",
+      "Culture",
+      "Text despre o clădire dintr-o țară anglofonă."
+    ],
+    [
+      "revision",
+      "Teste complete",
+      "3 părți, 100 de puncte, 180 de minute."
+    ]
   ]
 };
 export const EXAM_GENERAL_PATHWAYS={

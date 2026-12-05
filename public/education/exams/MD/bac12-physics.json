@@ -1,0 +1,1942 @@
+{
+ "schema": "mypocket-exam-bank/v1",
+ "country": "MD",
+ "exam": "bac12",
+ "subject": "physics",
+ "language": "ro",
+ "title": "Bacalaureat — Fizica (profil real)",
+ "status": "review-pending",
+ "source": "https://ance.gov.md/sites/default/files/12_fiz_barem_r_ro_sb25.pdf",
+ "notice": "Itemi ORIGINALI după structura testului ANCE la fizică, profil real (12 itemi, 100 de puncte). Graficele și desenele sunt descrise în text; orice metodă corectă se punctează integral. Nota se estimează cu un barem de convertire orientativ.",
+ "simulation": {
+  "minutes": 180,
+  "office": 0,
+  "total": 100,
+  "formulaSheet": false,
+  "gradeScale": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    9,
+    3
+   ],
+   [
+    17,
+    4
+   ],
+   [
+    25,
+    5
+   ],
+   [
+    42,
+    6
+   ],
+   [
+    58,
+    7
+   ],
+   [
+    74,
+    8
+   ],
+   [
+    87,
+    9
+   ],
+   [
+    96,
+    10
+   ]
+  ],
+  "parts": [
+   {
+    "id": "F1",
+    "label": "Itemul 1 · 10 puncte (completări)",
+    "take": 5,
+    "points": 2,
+    "types": [
+     "single"
+    ]
+   },
+   {
+    "id": "F2",
+    "label": "Itemul 2 · 10 puncte (unități de măsură)",
+    "take": 1,
+    "points": 10,
+    "types": [
+     "match"
+    ]
+   },
+   {
+    "id": "F3",
+    "label": "Itemul 3 · 10 puncte (adevărat / fals)",
+    "take": 5,
+    "points": 2,
+    "types": [
+     "single"
+    ]
+   },
+   {
+    "id": "F4",
+    "label": "Itemul 4 · 4 puncte (fizică cuantică)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "F5",
+    "label": "Itemul 5 · 6 puncte (cinematică)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "F6",
+    "label": "Itemul 6 · 5 puncte (impuls)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "F7",
+    "label": "Itemul 7 · 7 puncte (proces izobar)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "F8",
+    "label": "Itemul 8 · 9 puncte (legea lui Ohm)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "F9",
+    "label": "Itemul 9 · 9 puncte (dinamică)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "F10",
+    "label": "Itemul 10 · 11 puncte (condensatoare)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "F11",
+    "label": "Itemul 11 · 11 puncte (termodinamică)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "F12",
+    "label": "Itemul 12 · 8 puncte (rețea de difracție)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "id": "mechanics",
+   "title": "Mecanica",
+   "lesson": {
+    "summary": "Mecanica apare în itemii 1–3 și în problemele de cinematică (5), impuls (6) și dinamică pe plan înclinat (9).",
+    "keyPoints": [
+     "a = Δv/Δt; distanța = aria de sub graficul v(t).",
+     "p = mv; conservarea impulsului în sistem închis.",
+     "Legea a II-a: ma = ΣF; F_fr = μN.",
+     "Pe plan înclinat: N = mg cos α; componenta mg sin α."
+    ],
+    "formulas": [
+     "a = (v − v₀)/t",
+     "s = (v₀ + v)/2 · t",
+     "F = Δp/Δt",
+     "a = g(sin α − μ cos α)"
+    ],
+    "example": "Corp pe plan de 30°, μ = 0,2: a ≈ 3,27 m/s²."
+   }
+  },
+  {
+   "id": "thermo",
+   "title": "Fizica moleculară și termodinamica",
+   "lesson": {
+    "summary": "Itemii 7 și 11 sunt probleme cu gaze ideale: procese izo, energia internă, lucrul mecanic și primul principiu.",
+    "keyPoints": [
+     "Izobar: V/T = const, A = pΔV = νRΔT.",
+     "Izocor: p/T = const, A = 0.",
+     "Izoterm: pV = const, ΔU = 0.",
+     "Q = ΔU + A; U = (3/2)νRT (monoatomic)."
+    ],
+    "formulas": [
+     "pV = νRT",
+     "ΔU = (3/2)νRΔT",
+     "Q = ΔU + A"
+    ],
+    "example": "2 mol, izocor, ΔT = 100 K ⇒ ΔU = 2493 J."
+   }
+  },
+  {
+   "id": "electricity",
+   "title": "Electricitate și magnetism",
+   "lesson": {
+    "summary": "Itemii 8 și 10: legea lui Ohm pentru circuitul întreg, legarea rezistoarelor, condensatoare și energia câmpului electric.",
+    "keyPoints": [
+     "Serie: R = R₁ + R₂; paralel: 1/R = 1/R₁ + 1/R₂.",
+     "I = ε/(R + r).",
+     "C = ε₀εS/d; q = CU; W = CU²/2.",
+     "Condensatoare: paralel C = C₁ + C₂; serie 1/C = 1/C₁ + 1/C₂."
+    ],
+    "formulas": [
+     "I = ε/(R + r)",
+     "P = UI",
+     "C = ε₀εS/d",
+     "W = CU²/2"
+    ],
+    "example": "3 Ω ∥ 6 Ω = 2 Ω."
+   }
+  },
+  {
+   "id": "optics",
+   "title": "Optică și fizică cuantică",
+   "lesson": {
+    "summary": "Itemii 4 și 12: energia fotonului, nivelurile atomului de hidrogen, efectul fotoelectric și rețeaua de difracție.",
+    "keyPoints": [
+     "E = hν = hc/λ.",
+     "Eₙ = −13,6 eV / n² (hidrogen).",
+     "hν = L + Ec (ecuația lui Einstein).",
+     "d sin φ = kλ; d = 1/N."
+    ],
+    "formulas": [
+     "E = hc/λ",
+     "d sin φ = kλ"
+    ],
+    "example": "500 trăsături/mm, 500 nm ⇒ ordinul maxim 3."
+   }
+  },
+  {
+   "id": "revision",
+   "title": "Teste complete",
+   "lesson": {
+    "summary": "Testul are 12 itemi, 100 de puncte, 180 de minute: 30 de puncte la itemii 1–3 și 70 de puncte la probleme.",
+    "keyPoints": [
+     "Scrie formula înainte de calcul: fiecare formulă valorează 1p.",
+     "Transformă toate mărimile în SI.",
+     "Nu uita unitatea de măsură la rezultat (1p)."
+    ],
+    "formulas": [],
+    "example": "Notă estimată după un barem de convertire orientativ (100 de puncte)."
+   }
+  }
+ ],
+ "items": [
+  {
+   "part": "F1",
+   "difficulty": 1,
+   "time": 90,
+   "points": 2,
+   "id": "md-bac-f-f1a",
+   "type": "single",
+   "chapter": "mechanics",
+   "prompt": "Completează enunțul: Mărimea fizică egală cu produsul dintre masă și viteză se numește ___.",
+   "choices": [
+    "putere",
+    "energie cinetică",
+    "impuls",
+    "forță"
+   ],
+   "correct": 2,
+   "explanation": "p = m·v — impulsul corpului."
+  },
+  {
+   "part": "F1",
+   "difficulty": 1,
+   "time": 90,
+   "points": 2,
+   "id": "md-bac-f-f1b",
+   "type": "single",
+   "chapter": "mechanics",
+   "prompt": "Completează enunțul: Mișcarea în care viteza corpului rămâne constantă în modul și direcție se numește mișcare ___.",
+   "choices": [
+    "uniform accelerată",
+    "oscilatorie",
+    "circulară uniformă",
+    "rectilinie uniformă"
+   ],
+   "correct": 3,
+   "explanation": "Viteză constantă (vector) ⇒ mișcare rectilinie uniformă."
+  },
+  {
+   "part": "F1",
+   "difficulty": 1,
+   "time": 90,
+   "points": 2,
+   "id": "md-bac-f-f1c",
+   "type": "single",
+   "chapter": "thermo",
+   "prompt": "Completează enunțul: Procesul care decurge la presiune constantă se numește ___.",
+   "choices": [
+    "izoterm",
+    "izocor",
+    "adiabatic",
+    "izobar"
+   ],
+   "correct": 3,
+   "explanation": "Izo-bar = aceeași presiune."
+  },
+  {
+   "part": "F1",
+   "difficulty": 2,
+   "time": 90,
+   "points": 2,
+   "id": "md-bac-f-f1d",
+   "type": "single",
+   "chapter": "thermo",
+   "prompt": "Completează enunțul: Energia internă a gazului ideal depinde doar de ___ lui.",
+   "choices": [
+    "temperatura",
+    "forma vasului",
+    "presiunea",
+    "volumul"
+   ],
+   "correct": 0,
+   "explanation": "Pentru gazul ideal U = (i/2)·νRT."
+  },
+  {
+   "part": "F1",
+   "difficulty": 1,
+   "time": 90,
+   "points": 2,
+   "id": "md-bac-f-f1e",
+   "type": "single",
+   "chapter": "electricity",
+   "prompt": "Completează enunțul: Raportul dintre sarcina de pe o armătură a condensatorului și tensiunea dintre armături se numește ___.",
+   "choices": [
+    "rezistență electrică",
+    "inductanță",
+    "capacitate electrică",
+    "intensitate a curentului"
+   ],
+   "correct": 2,
+   "explanation": "C = q/U, unitatea — faradul."
+  },
+  {
+   "part": "F1",
+   "difficulty": 2,
+   "time": 90,
+   "points": 2,
+   "id": "md-bac-f-f1f",
+   "type": "single",
+   "chapter": "electricity",
+   "prompt": "Completează enunțul: Fenomenul apariției curentului electric într-un contur străbătut de un flux magnetic variabil se numește ___.",
+   "choices": [
+    "efect fotoelectric",
+    "electroliză",
+    "inducție electromagnetică",
+    "autoinducție"
+   ],
+   "correct": 2,
+   "explanation": "Legea lui Faraday: e = −ΔΦ/Δt."
+  },
+  {
+   "part": "F1",
+   "difficulty": 1,
+   "time": 90,
+   "points": 2,
+   "id": "md-bac-f-f1g",
+   "type": "single",
+   "chapter": "optics",
+   "prompt": "Completează enunțul: Emisia electronilor de pe suprafața unui metal sub acțiunea luminii se numește ___.",
+   "choices": [
+    "dispersie",
+    "efect fotoelectric",
+    "interferență",
+    "difracție"
+   ],
+   "correct": 1,
+   "explanation": "Efectul fotoelectric extern, explicat de Einstein prin fotoni."
+  },
+  {
+   "part": "F1",
+   "difficulty": 1,
+   "time": 90,
+   "points": 2,
+   "id": "md-bac-f-f1h",
+   "type": "single",
+   "chapter": "optics",
+   "prompt": "Completează enunțul: Ocolirea obstacolelor de către unde se numește ___.",
+   "choices": [
+    "refracție",
+    "polarizare",
+    "reflexie",
+    "difracție"
+   ],
+   "correct": 3,
+   "explanation": "Difracția este evidentă când obstacolul are dimensiuni comparabile cu lungimea de undă."
+  },
+  {
+   "part": "F2",
+   "difficulty": 1,
+   "time": 180,
+   "points": 5,
+   "id": "md-bac-f-f2a",
+   "type": "match",
+   "chapter": "mechanics",
+   "prompt": "Asociază fiecare mărime fizică cu unitatea ei de măsură în SI.",
+   "pairs": [
+    [
+     "Forța",
+     "newton (N)"
+    ],
+    [
+     "Lucrul mecanic",
+     "joule (J)"
+    ],
+    [
+     "Puterea",
+     "watt (W)"
+    ],
+    [
+     "Presiunea",
+     "pascal (Pa)"
+    ],
+    [
+     "Impulsul",
+     "kg·m/s"
+    ]
+   ],
+   "explanation": "N, J, W, Pa sunt unități derivate; impulsul se măsoară în kg·m/s (= N·s)."
+  },
+  {
+   "part": "F2",
+   "difficulty": 1,
+   "time": 180,
+   "points": 5,
+   "id": "md-bac-f-f2b",
+   "type": "match",
+   "chapter": "electricity",
+   "prompt": "Asociază fiecare mărime electrică cu unitatea ei de măsură în SI.",
+   "pairs": [
+    [
+     "Sarcina electrică",
+     "coulomb (C)"
+    ],
+    [
+     "Tensiunea electrică",
+     "volt (V)"
+    ],
+    [
+     "Rezistența electrică",
+     "ohm (Ω)"
+    ],
+    [
+     "Capacitatea electrică",
+     "farad (F)"
+    ],
+    [
+     "Inducția magnetică",
+     "tesla (T)"
+    ]
+   ],
+   "explanation": "C, V, Ω, F, T — unități ale electromagnetismului."
+  },
+  {
+   "part": "F2",
+   "difficulty": 2,
+   "time": 180,
+   "points": 5,
+   "id": "md-bac-f-f2c",
+   "type": "match",
+   "chapter": "thermo",
+   "prompt": "Asociază fiecare mărime din fizica moleculară și oscilații cu unitatea ei de măsură în SI.",
+   "pairs": [
+    [
+     "Temperatura absolută",
+     "kelvin (K)"
+    ],
+    [
+     "Cantitatea de substanță",
+     "mol"
+    ],
+    [
+     "Căldura specifică",
+     "J/(kg·K)"
+    ],
+    [
+     "Frecvența",
+     "hertz (Hz)"
+    ],
+    [
+     "Masa molară",
+     "kg/mol"
+    ]
+   ],
+   "explanation": "K și mol sunt unități fundamentale; căldura specifică — J/(kg·K)."
+  },
+  {
+   "part": "F3",
+   "difficulty": 1,
+   "time": 90,
+   "points": 2,
+   "id": "md-bac-f-f3a",
+   "type": "single",
+   "chapter": "mechanics",
+   "prompt": "Adevărat sau fals? „Accelerația căderii libere nu depinde de masa corpului.” Alege evaluarea corectă (pentru „Fals” — cu corectarea afirmației).",
+   "choices": [
+    "Fals: corpurile mai grele cad cu accelerație mai mare",
+    "Fals: accelerația depinde de volumul corpului",
+    "Adevărat",
+    "Fals: corpurile mai ușoare cad cu accelerație mai mare"
+   ],
+   "correct": 2,
+   "explanation": "În absența rezistenței aerului toate corpurile cad cu aceeași accelerație g."
+  },
+  {
+   "part": "F3",
+   "difficulty": 1,
+   "time": 90,
+   "points": 2,
+   "id": "md-bac-f-f3b",
+   "type": "single",
+   "chapter": "mechanics",
+   "prompt": "Adevărat sau fals? „Energia cinetică a unui corp se dublează când viteza lui se dublează.” Alege evaluarea corectă (pentru „Fals” — cu corectarea afirmației).",
+   "choices": [
+    "Fals: energia cinetică se reduce la jumătate",
+    "Fals: energia cinetică rămâne aceeași",
+    "Fals: energia cinetică crește de 4 ori",
+    "Adevărat"
+   ],
+   "correct": 2,
+   "explanation": "Ec = mv²/2: la viteză dublă energia cinetică crește de 4 ori."
+  },
+  {
+   "part": "F3",
+   "difficulty": 1,
+   "time": 90,
+   "points": 2,
+   "id": "md-bac-f-f3c",
+   "type": "single",
+   "chapter": "thermo",
+   "prompt": "Adevărat sau fals? „La comprimarea izotermă a gazului ideal presiunea lui crește.” Alege evaluarea corectă (pentru „Fals” — cu corectarea afirmației).",
+   "choices": [
+    "Fals: crește temperatura, nu presiunea",
+    "Fals: presiunea rămâne constantă",
+    "Adevărat",
+    "Fals: presiunea scade"
+   ],
+   "correct": 2,
+   "explanation": "pV = const: dacă V scade, p crește (legea Boyle–Mariotte)."
+  },
+  {
+   "part": "F3",
+   "difficulty": 1,
+   "time": 90,
+   "points": 2,
+   "id": "md-bac-f-f3d",
+   "type": "single",
+   "chapter": "electricity",
+   "prompt": "Adevărat sau fals? „La legarea în serie a rezistoarelor, rezistența echivalentă este mai mică decât cea mai mică rezistență.” Alege evaluarea corectă (pentru „Fals” — cu corectarea afirmației).",
+   "choices": [
+    "Fals: în serie rezistența echivalentă este media rezistențelor",
+    "Fals: în serie rezistența echivalentă este suma rezistențelor",
+    "Adevărat",
+    "Fals: în serie rezistența echivalentă este egală cu cea mai mică rezistență"
+   ],
+   "correct": 1,
+   "explanation": "În serie rezistențele se adună; în paralel echivalentul este mai mic decât cea mai mică rezistență."
+  },
+  {
+   "part": "F3",
+   "difficulty": 2,
+   "time": 90,
+   "points": 2,
+   "id": "md-bac-f-f3e",
+   "type": "single",
+   "chapter": "electricity",
+   "prompt": "Adevărat sau fals? „Liniile câmpului magnetic al unui magnet permanent sunt curbe închise.” Alege evaluarea corectă (pentru „Fals” — cu corectarea afirmației).",
+   "choices": [
+    "Fals: ele pornesc din sarcini electrice pozitive",
+    "Fals: ele sunt drepte paralele",
+    "Adevărat",
+    "Fals: ele pornesc de la polul nord și se termină în aer"
+   ],
+   "correct": 2,
+   "explanation": "Câmpul magnetic este turbionar — liniile lui nu au început și sfârșit."
+  },
+  {
+   "part": "F3",
+   "difficulty": 1,
+   "time": 90,
+   "points": 2,
+   "id": "md-bac-f-f3f",
+   "type": "single",
+   "chapter": "optics",
+   "prompt": "Adevărat sau fals? „Viteza luminii în sticlă este mai mare decât în vid.” Alege evaluarea corectă (pentru „Fals” — cu corectarea afirmației).",
+   "choices": [
+    "Fals: în sticlă viteza luminii este mai mică, v = c/n",
+    "Adevărat",
+    "Fals: viteza luminii este aceeași în orice mediu",
+    "Fals: în sticlă lumina nu se propagă"
+   ],
+   "correct": 0,
+   "explanation": "v = c/n, iar n > 1 pentru sticlă."
+  },
+  {
+   "part": "F3",
+   "difficulty": 1,
+   "time": 90,
+   "points": 2,
+   "id": "md-bac-f-f3g",
+   "type": "single",
+   "chapter": "optics",
+   "prompt": "Adevărat sau fals? „Energia unui foton este direct proporțională cu frecvența radiației.” Alege evaluarea corectă (pentru „Fals” — cu corectarea afirmației).",
+   "choices": [
+    "Fals: energia depinde doar de intensitatea luminii",
+    "Adevărat",
+    "Fals: energia fotonului nu depinde de frecvență",
+    "Fals: energia este invers proporțională cu frecvența"
+   ],
+   "correct": 1,
+   "explanation": "Formula lui Planck: E = h·ν, deci energia crește proporțional cu frecvența."
+  },
+  {
+   "part": "F4",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "md-bac-f-f4a",
+   "type": "open",
+   "chapter": "optics",
+   "prompt": "Rezolvă: Calculează energia fotonului emis de atomul de hidrogen la trecerea electronului de pe nivelul n = 3 pe nivelul n = 2 (Eₙ = −13,6 eV / n²).",
+   "barem": [
+    {
+     "text": "Formula de bază",
+     "points": 1
+    },
+    {
+     "text": "Formula de calcul finală",
+     "points": 1
+    },
+    {
+     "text": "Valoarea numerică: ≈ 1,89",
+     "points": 1
+    },
+    {
+     "text": "Unitatea de măsură",
+     "points": 1
+    }
+   ],
+   "explanation": "E = E₃ − E₂ = 13,6·(1/4 − 1/9) = 13,6 · 5/36 ≈ 1,89 eV."
+  },
+  {
+   "part": "F4",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "md-bac-f-f4b",
+   "type": "open",
+   "chapter": "optics",
+   "prompt": "Rezolvă: Calculează lungimea de undă a fotonului cu energia de 3 eV (h = 6,63·10⁻³⁴ J·s, c = 3·10⁸ m/s, 1 eV = 1,6·10⁻¹⁹ J).",
+   "barem": [
+    {
+     "text": "Formula de bază",
+     "points": 1
+    },
+    {
+     "text": "Formula de calcul finală",
+     "points": 1
+    },
+    {
+     "text": "Valoarea numerică: ≈ 4,14·10⁻⁷ (414 nm)",
+     "points": 1
+    },
+    {
+     "text": "Unitatea de măsură",
+     "points": 1
+    }
+   ],
+   "explanation": "λ = hc/E = 6,63·10⁻³⁴ · 3·10⁸ / (3 · 1,6·10⁻¹⁹) ≈ 4,14·10⁻⁷ m."
+  },
+  {
+   "part": "F4",
+   "difficulty": 1,
+   "time": 300,
+   "points": 5,
+   "id": "md-bac-f-f4c",
+   "type": "open",
+   "chapter": "optics",
+   "prompt": "Rezolvă: Lucrul de extracție al unui metal este 2 eV. Calculează energia cinetică maximă a fotoelectronilor la iradierea cu fotoni de 3,5 eV.",
+   "barem": [
+    {
+     "text": "Formula de bază",
+     "points": 1
+    },
+    {
+     "text": "Formula de calcul finală",
+     "points": 1
+    },
+    {
+     "text": "Valoarea numerică: 1,5",
+     "points": 1
+    },
+    {
+     "text": "Unitatea de măsură",
+     "points": 1
+    }
+   ],
+   "explanation": "Ecuația lui Einstein: hν = L + Ec ⇒ Ec = 3,5 − 2 = 1,5 eV."
+  },
+  {
+   "part": "F5",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "md-bac-f-f5a",
+   "type": "open",
+   "chapter": "mechanics",
+   "prompt": "Graficul vitezei (descris): viteza unui automobil crește uniform de la 0 la 10 m/s în 5 s, apoi rămâne constantă încă 5 s. a) Calculează accelerația în primele 5 s. b) Calculează distanța parcursă în 10 s.",
+   "barem": [
+    {
+     "text": "a) Formula accelerației",
+     "points": 1
+    },
+    {
+     "text": "a) Valoarea numerică",
+     "points": 1
+    },
+    {
+     "text": "a) Unitatea de măsură",
+     "points": 1
+    },
+    {
+     "text": "b) Formula distanței (aria de sub grafic)",
+     "points": 1
+    },
+    {
+     "text": "b) Valoarea numerică",
+     "points": 1
+    },
+    {
+     "text": "b) Unitatea de măsură",
+     "points": 1
+    }
+   ],
+   "explanation": "a = Δv/Δt = 10/5 = 2 m/s²; s = 10·5/2 + 10·5 = 25 + 50 = 75 m."
+  },
+  {
+   "part": "F5",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "md-bac-f-f5b",
+   "type": "open",
+   "chapter": "mechanics",
+   "prompt": "Graficul vitezei (descris): un tren frânează uniform de la 20 m/s până la oprire în 4 s. a) Calculează accelerația. b) Calculează distanța de frânare.",
+   "barem": [
+    {
+     "text": "a) Formula accelerației",
+     "points": 1
+    },
+    {
+     "text": "a) Valoarea numerică",
+     "points": 1
+    },
+    {
+     "text": "a) Unitatea de măsură",
+     "points": 1
+    },
+    {
+     "text": "b) Formula distanței (aria de sub grafic)",
+     "points": 1
+    },
+    {
+     "text": "b) Valoarea numerică",
+     "points": 1
+    },
+    {
+     "text": "b) Unitatea de măsură",
+     "points": 1
+    }
+   ],
+   "explanation": "a = (0 − 20)/4 = −5 m/s² (modul 5 m/s²); s = (20 + 0)/2 · 4 = 40 m."
+  },
+  {
+   "part": "F5",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "md-bac-f-f5c",
+   "type": "open",
+   "chapter": "mechanics",
+   "prompt": "Graficul vitezei (descris): viteza unui biciclist crește uniform de la 4 m/s la 12 m/s în 4 s. a) Calculează accelerația. b) Calculează distanța parcursă în acest timp.",
+   "barem": [
+    {
+     "text": "a) Formula accelerației",
+     "points": 1
+    },
+    {
+     "text": "a) Valoarea numerică",
+     "points": 1
+    },
+    {
+     "text": "a) Unitatea de măsură",
+     "points": 1
+    },
+    {
+     "text": "b) Formula distanței (aria de sub grafic)",
+     "points": 1
+    },
+    {
+     "text": "b) Valoarea numerică",
+     "points": 1
+    },
+    {
+     "text": "b) Unitatea de măsură",
+     "points": 1
+    }
+   ],
+   "explanation": "a = (12 − 4)/4 = 2 m/s²; s = (4 + 12)/2 · 4 = 32 m."
+  },
+  {
+   "part": "F6",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "md-bac-f-f6a",
+   "type": "open",
+   "chapter": "mechanics",
+   "prompt": "Rezolvă: o minge de 0,2 kg care zboară cu 10 m/s este oprită de portar în 0,05 s. Calculează forța medie de frânare.",
+   "barem": [
+    {
+     "text": "Legea / formula de bază",
+     "points": 1
+    },
+    {
+     "text": "A doua formulă",
+     "points": 1
+    },
+    {
+     "text": "Formula finală",
+     "points": 1
+    },
+    {
+     "text": "Valoarea numerică",
+     "points": 1
+    },
+    {
+     "text": "Unitatea de măsură",
+     "points": 1
+    }
+   ],
+   "explanation": "Δp = m·v = 2 kg·m/s; F = Δp/Δt = 2/0,05 = 40 N."
+  },
+  {
+   "part": "F6",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "md-bac-f-f6b",
+   "type": "open",
+   "chapter": "mechanics",
+   "prompt": "Rezolvă: un glonț de 10 g iese din pușca de 4 kg cu viteza de 500 m/s. Calculează viteza de recul a puștii.",
+   "barem": [
+    {
+     "text": "Legea / formula de bază",
+     "points": 1
+    },
+    {
+     "text": "A doua formulă",
+     "points": 1
+    },
+    {
+     "text": "Formula finală",
+     "points": 1
+    },
+    {
+     "text": "Valoarea numerică",
+     "points": 1
+    },
+    {
+     "text": "Unitatea de măsură",
+     "points": 1
+    }
+   ],
+   "explanation": "Conservarea impulsului: 0 = m·v − M·V ⇒ V = m·v/M = 0,01·500/4 = 1,25 m/s."
+  },
+  {
+   "part": "F6",
+   "difficulty": 1,
+   "time": 360,
+   "points": 5,
+   "id": "md-bac-f-f6c",
+   "type": "open",
+   "chapter": "mechanics",
+   "prompt": "Rezolvă: un cărucior de 2 kg care se mișcă cu 3 m/s ciocnește un cărucior de 1 kg aflat în repaus; după ciocnire se mișcă împreună. Calculează viteza comună.",
+   "barem": [
+    {
+     "text": "Legea / formula de bază",
+     "points": 1
+    },
+    {
+     "text": "A doua formulă",
+     "points": 1
+    },
+    {
+     "text": "Formula finală",
+     "points": 1
+    },
+    {
+     "text": "Valoarea numerică",
+     "points": 1
+    },
+    {
+     "text": "Unitatea de măsură",
+     "points": 1
+    }
+   ],
+   "explanation": "m₁v₁ = (m₁ + m₂)v ⇒ v = 2·3/3 = 2 m/s."
+  },
+  {
+   "part": "F7",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-f-f7a",
+   "type": "open",
+   "chapter": "thermo",
+   "prompt": "Rezolvă: un gaz ocupă 2 L la 300 K și este încălzit izobar până la 450 K, la presiunea de 10⁵ Pa. a) Calculează volumul final. b) Calculează lucrul efectuat de gaz.",
+   "barem": [
+    {
+     "text": "a) Legea procesului",
+     "points": 1
+    },
+    {
+     "text": "a) Formula finală",
+     "points": 1
+    },
+    {
+     "text": "a) Valoarea numerică cu unitatea",
+     "points": 1
+    },
+    {
+     "text": "b) Formula lucrului mecanic",
+     "points": 1
+    },
+    {
+     "text": "b) Transformarea unităților în SI",
+     "points": 1
+    },
+    {
+     "text": "b) Valoarea numerică",
+     "points": 1
+    },
+    {
+     "text": "b) Unitatea de măsură",
+     "points": 1
+    }
+   ],
+   "explanation": "V₁/T₁ = V₂/T₂ ⇒ V₂ = 2·450/300 = 3 L; A = p·ΔV = 10⁵ · 10⁻³ = 100 J."
+  },
+  {
+   "part": "F7",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-f-f7b",
+   "type": "open",
+   "chapter": "thermo",
+   "prompt": "Rezolvă: un gaz la presiunea de 2·10⁵ Pa se dilată izobar de la 3 L la 5 L; temperatura inițială este 300 K. a) Calculează temperatura finală. b) Calculează lucrul efectuat de gaz.",
+   "barem": [
+    {
+     "text": "a) Legea procesului",
+     "points": 1
+    },
+    {
+     "text": "a) Formula finală",
+     "points": 1
+    },
+    {
+     "text": "a) Valoarea numerică cu unitatea",
+     "points": 1
+    },
+    {
+     "text": "b) Formula lucrului mecanic",
+     "points": 1
+    },
+    {
+     "text": "b) Transformarea unităților în SI",
+     "points": 1
+    },
+    {
+     "text": "b) Valoarea numerică",
+     "points": 1
+    },
+    {
+     "text": "b) Unitatea de măsură",
+     "points": 1
+    }
+   ],
+   "explanation": "T₂ = T₁·V₂/V₁ = 300·5/3 = 500 K; A = 2·10⁵ · 2·10⁻³ = 400 J."
+  },
+  {
+   "part": "F7",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "md-bac-f-f7c",
+   "type": "open",
+   "chapter": "thermo",
+   "prompt": "Rezolvă: 0,5 mol de gaz ideal sunt încălziți izobar cu 40 K (R = 8,31 J/(mol·K)). a) Scrie ecuația care leagă lucrul de variația temperaturii. b) Calculează lucrul efectuat de gaz.",
+   "barem": [
+    {
+     "text": "a) Legea procesului",
+     "points": 1
+    },
+    {
+     "text": "a) Formula finală",
+     "points": 1
+    },
+    {
+     "text": "a) Valoarea numerică cu unitatea",
+     "points": 1
+    },
+    {
+     "text": "b) Formula lucrului mecanic",
+     "points": 1
+    },
+    {
+     "text": "b) Transformarea unităților în SI",
+     "points": 1
+    },
+    {
+     "text": "b) Valoarea numerică",
+     "points": 1
+    },
+    {
+     "text": "b) Unitatea de măsură",
+     "points": 1
+    }
+   ],
+   "explanation": "A = p·ΔV = ν·R·ΔT; A = 0,5 · 8,31 · 40 = 166,2 J."
+  },
+  {
+   "part": "F8",
+   "difficulty": 2,
+   "time": 720,
+   "points": 5,
+   "id": "md-bac-f-f8a",
+   "type": "open",
+   "chapter": "electricity",
+   "prompt": "Rezolvă: o sursă cu t.e.m. 12 V și rezistența interioară 1 Ω alimentează două rezistoare de 3 Ω și 6 Ω legate în paralel. a) Rezistența exterioară. b) Intensitatea curentului din circuit. c) Puterea consumată în circuitul exterior.",
+   "barem": [
+    {
+     "text": "a) Formula rezistenței echivalente",
+     "points": 1
+    },
+    {
+     "text": "a) Valoarea cu unitatea",
+     "points": 1
+    },
+    {
+     "text": "b) Legea lui Ohm (pentru circuit / porțiune)",
+     "points": 1
+    },
+    {
+     "text": "b) Valoarea numerică",
+     "points": 1
+    },
+    {
+     "text": "b) Unitatea de măsură",
+     "points": 1
+    },
+    {
+     "text": "c) Formula cerută",
+     "points": 1
+    },
+    {
+     "text": "c) Calculul intermediar",
+     "points": 1
+    },
+    {
+     "text": "c) Valoarea numerică",
+     "points": 1
+    },
+    {
+     "text": "c) Unitatea de măsură",
+     "points": 1
+    }
+   ],
+   "explanation": "R = 3·6/(3+6) = 2 Ω; I = ε/(R + r) = 12/3 = 4 A; U = I·R = 8 V ⇒ P = U·I = 32 W."
+  },
+  {
+   "part": "F8",
+   "difficulty": 2,
+   "time": 720,
+   "points": 5,
+   "id": "md-bac-f-f8b",
+   "type": "open",
+   "chapter": "electricity",
+   "prompt": "Rezolvă: o sursă cu t.e.m. 9 V și rezistența interioară 1 Ω alimentează două rezistoare de 2 Ω și 6 Ω legate în serie. a) Rezistența exterioară. b) Intensitatea curentului. c) Tensiunea pe rezistorul de 6 Ω.",
+   "barem": [
+    {
+     "text": "a) Formula rezistenței echivalente",
+     "points": 1
+    },
+    {
+     "text": "a) Valoarea cu unitatea",
+     "points": 1
+    },
+    {
+     "text": "b) Legea lui Ohm (pentru circuit / porțiune)",
+     "points": 1
+    },
+    {
+     "text": "b) Valoarea numerică",
+     "points": 1
+    },
+    {
+     "text": "b) Unitatea de măsură",
+     "points": 1
+    },
+    {
+     "text": "c) Formula cerută",
+     "points": 1
+    },
+    {
+     "text": "c) Calculul intermediar",
+     "points": 1
+    },
+    {
+     "text": "c) Valoarea numerică",
+     "points": 1
+    },
+    {
+     "text": "c) Unitatea de măsură",
+     "points": 1
+    }
+   ],
+   "explanation": "R = 2 + 6 = 8 Ω; I = 9/(8 + 1) = 1 A; U₂ = I·R₂ = 6 V."
+  },
+  {
+   "part": "F8",
+   "difficulty": 2,
+   "time": 720,
+   "points": 5,
+   "id": "md-bac-f-f8c",
+   "type": "open",
+   "chapter": "electricity",
+   "prompt": "Rezolvă: două rezistoare de 10 Ω și 15 Ω sunt legate în paralel la tensiunea de 12 V. a) Rezistența echivalentă. b) Intensitatea curentului total. c) Intensitatea curentului prin rezistorul de 10 Ω.",
+   "barem": [
+    {
+     "text": "a) Formula rezistenței echivalente",
+     "points": 1
+    },
+    {
+     "text": "a) Valoarea cu unitatea",
+     "points": 1
+    },
+    {
+     "text": "b) Legea lui Ohm (pentru circuit / porțiune)",
+     "points": 1
+    },
+    {
+     "text": "b) Valoarea numerică",
+     "points": 1
+    },
+    {
+     "text": "b) Unitatea de măsură",
+     "points": 1
+    },
+    {
+     "text": "c) Formula cerută",
+     "points": 1
+    },
+    {
+     "text": "c) Calculul intermediar",
+     "points": 1
+    },
+    {
+     "text": "c) Valoarea numerică",
+     "points": 1
+    },
+    {
+     "text": "c) Unitatea de măsură",
+     "points": 1
+    }
+   ],
+   "explanation": "R = 10·15/25 = 6 Ω; I = 12/6 = 2 A; I₁ = U/R₁ = 1,2 A."
+  },
+  {
+   "part": "F9",
+   "difficulty": 3,
+   "time": 900,
+   "points": 5,
+   "id": "md-bac-f-f9a",
+   "type": "open",
+   "chapter": "mechanics",
+   "prompt": "Rezolvă (g = 10 m/s²): un corp de 2 kg alunecă pe un plan înclinat cu unghiul de 30° (coeficientul de frecare 0,2). Calculează accelerația corpului.",
+   "barem": [
+    {
+     "text": "Desenul forțelor (descris în cuvinte)",
+     "points": 1
+    },
+    {
+     "text": "Legea a II-a a lui Newton (vectorial)",
+     "points": 1
+    },
+    {
+     "text": "Proiecția pe axa mișcării",
+     "points": 1
+    },
+    {
+     "text": "Proiecția pe axa perpendiculară",
+     "points": 1
+    },
+    {
+     "text": "Formula forței de frecare",
+     "points": 1
+    },
+    {
+     "text": "Formula finală",
+     "points": 1
+    },
+    {
+     "text": "Calculul",
+     "points": 1
+    },
+    {
+     "text": "Valoarea numerică",
+     "points": 1
+    },
+    {
+     "text": "Unitatea de măsură",
+     "points": 1
+    }
+   ],
+   "explanation": "ma = mg sin α − μmg cos α ⇒ a = g(sin α − μ cos α) = 10(0,5 − 0,2·0,866) ≈ 3,27 m/s²."
+  },
+  {
+   "part": "F9",
+   "difficulty": 2,
+   "time": 900,
+   "points": 5,
+   "id": "md-bac-f-f9b",
+   "type": "open",
+   "chapter": "mechanics",
+   "prompt": "Rezolvă (g = 10 m/s²): un corp de 4 kg este tras pe orizontală cu o forță de 20 N (coeficientul de frecare 0,25). Calculează accelerația și viteza după 4 s, pornind din repaus.",
+   "barem": [
+    {
+     "text": "Desenul forțelor (descris în cuvinte)",
+     "points": 1
+    },
+    {
+     "text": "Legea a II-a a lui Newton (vectorial)",
+     "points": 1
+    },
+    {
+     "text": "Proiecția pe axa mișcării",
+     "points": 1
+    },
+    {
+     "text": "Proiecția pe axa perpendiculară",
+     "points": 1
+    },
+    {
+     "text": "Formula forței de frecare",
+     "points": 1
+    },
+    {
+     "text": "Formula finală",
+     "points": 1
+    },
+    {
+     "text": "Calculul",
+     "points": 1
+    },
+    {
+     "text": "Valoarea numerică",
+     "points": 1
+    },
+    {
+     "text": "Unitatea de măsură",
+     "points": 1
+    }
+   ],
+   "explanation": "N = mg = 40 N; F_fr = μN = 10 N; a = (F − F_fr)/m = 2,5 m/s²; v = a·t = 10 m/s."
+  },
+  {
+   "part": "F9",
+   "difficulty": 3,
+   "time": 900,
+   "points": 5,
+   "id": "md-bac-f-f9c",
+   "type": "open",
+   "chapter": "mechanics",
+   "prompt": "Rezolvă (g = 10 m/s²): un corp de 5 kg este ridicat uniform pe un plan înclinat cu unghiul de 30° (coeficientul de frecare 0,1) cu o forță paralelă cu planul. Calculează forța necesară.",
+   "barem": [
+    {
+     "text": "Desenul forțelor (descris în cuvinte)",
+     "points": 1
+    },
+    {
+     "text": "Legea a II-a a lui Newton (vectorial)",
+     "points": 1
+    },
+    {
+     "text": "Proiecția pe axa mișcării",
+     "points": 1
+    },
+    {
+     "text": "Proiecția pe axa perpendiculară",
+     "points": 1
+    },
+    {
+     "text": "Formula forței de frecare",
+     "points": 1
+    },
+    {
+     "text": "Formula finală",
+     "points": 1
+    },
+    {
+     "text": "Calculul",
+     "points": 1
+    },
+    {
+     "text": "Valoarea numerică",
+     "points": 1
+    },
+    {
+     "text": "Unitatea de măsură",
+     "points": 1
+    }
+   ],
+   "explanation": "Mișcare uniformă ⇒ F = mg sin α + μmg cos α = 50·0,5 + 0,1·50·0,866 ≈ 25 + 4,33 ≈ 29,3 N."
+  },
+  {
+   "part": "F10",
+   "difficulty": 3,
+   "time": 900,
+   "points": 5,
+   "id": "md-bac-f-f10a",
+   "type": "open",
+   "chapter": "electricity",
+   "prompt": "Rezolvă: un condensator plan cu aer are armături de 100 cm², la distanța de 1 mm, și este conectat la 200 V (ε₀ = 8,85·10⁻¹² F/m). a) Capacitatea. b) Sarcina. c) Intensitatea câmpului dintre armături. d) Energia condensatorului.",
+   "barem": [
+    {
+     "text": "a) Formula capacității",
+     "points": 1
+    },
+    {
+     "text": "a) Transformarea unităților",
+     "points": 1
+    },
+    {
+     "text": "a) Valoarea cu unitatea",
+     "points": 1
+    },
+    {
+     "text": "b) Formula sarcinii",
+     "points": 1
+    },
+    {
+     "text": "b) Valoarea numerică",
+     "points": 1
+    },
+    {
+     "text": "b) Unitatea de măsură",
+     "points": 1
+    },
+    {
+     "text": "c) Formula cerută",
+     "points": 1
+    },
+    {
+     "text": "c) Calculul",
+     "points": 1
+    },
+    {
+     "text": "c) Valoarea cu unitatea",
+     "points": 1
+    },
+    {
+     "text": "d) Formula energiei câmpului electric",
+     "points": 1
+    },
+    {
+     "text": "d) Valoarea cu unitatea",
+     "points": 1
+    }
+   ],
+   "explanation": "C = ε₀S/d = 8,85·10⁻¹²·10⁻²/10⁻³ = 8,85·10⁻¹¹ F; q = CU ≈ 1,77·10⁻⁸ C; E = U/d = 2·10⁵ V/m; W = CU²/2 ≈ 1,77·10⁻⁶ J."
+  },
+  {
+   "part": "F10",
+   "difficulty": 3,
+   "time": 900,
+   "points": 5,
+   "id": "md-bac-f-f10b",
+   "type": "open",
+   "chapter": "electricity",
+   "prompt": "Rezolvă: două condensatoare de 2 μF și 3 μF sunt legate în serie la 10 V. a) Capacitatea echivalentă. b) Sarcina fiecărui condensator. c) Tensiunea pe condensatorul de 2 μF. d) Energia bateriei de condensatoare.",
+   "barem": [
+    {
+     "text": "a) Formula capacității",
+     "points": 1
+    },
+    {
+     "text": "a) Transformarea unităților",
+     "points": 1
+    },
+    {
+     "text": "a) Valoarea cu unitatea",
+     "points": 1
+    },
+    {
+     "text": "b) Formula sarcinii",
+     "points": 1
+    },
+    {
+     "text": "b) Valoarea numerică",
+     "points": 1
+    },
+    {
+     "text": "b) Unitatea de măsură",
+     "points": 1
+    },
+    {
+     "text": "c) Formula cerută",
+     "points": 1
+    },
+    {
+     "text": "c) Calculul",
+     "points": 1
+    },
+    {
+     "text": "c) Valoarea cu unitatea",
+     "points": 1
+    },
+    {
+     "text": "d) Formula energiei câmpului electric",
+     "points": 1
+    },
+    {
+     "text": "d) Valoarea cu unitatea",
+     "points": 1
+    }
+   ],
+   "explanation": "1/C = 1/2 + 1/3 ⇒ C = 1,2 μF; q = CU = 12 μC (aceeași pe ambele); U₁ = q/C₁ = 6 V; W = CU²/2 = 60 μJ."
+  },
+  {
+   "part": "F10",
+   "difficulty": 3,
+   "time": 900,
+   "points": 5,
+   "id": "md-bac-f-f10c",
+   "type": "open",
+   "chapter": "electricity",
+   "prompt": "Rezolvă: două condensatoare de 2 μF și 3 μF sunt legate în paralel la 10 V. a) Capacitatea echivalentă. b) Sarcina totală. c) Sarcina condensatorului de 3 μF. d) Energia bateriei de condensatoare.",
+   "barem": [
+    {
+     "text": "a) Formula capacității",
+     "points": 1
+    },
+    {
+     "text": "a) Transformarea unităților",
+     "points": 1
+    },
+    {
+     "text": "a) Valoarea cu unitatea",
+     "points": 1
+    },
+    {
+     "text": "b) Formula sarcinii",
+     "points": 1
+    },
+    {
+     "text": "b) Valoarea numerică",
+     "points": 1
+    },
+    {
+     "text": "b) Unitatea de măsură",
+     "points": 1
+    },
+    {
+     "text": "c) Formula cerută",
+     "points": 1
+    },
+    {
+     "text": "c) Calculul",
+     "points": 1
+    },
+    {
+     "text": "c) Valoarea cu unitatea",
+     "points": 1
+    },
+    {
+     "text": "d) Formula energiei câmpului electric",
+     "points": 1
+    },
+    {
+     "text": "d) Valoarea cu unitatea",
+     "points": 1
+    }
+   ],
+   "explanation": "C = 2 + 3 = 5 μF; q = 50 μC; q₂ = C₂U = 30 μC; W = CU²/2 = 250 μJ."
+  },
+  {
+   "part": "F11",
+   "difficulty": 3,
+   "time": 900,
+   "points": 5,
+   "id": "md-bac-f-f11a",
+   "type": "open",
+   "chapter": "thermo",
+   "prompt": "Rezolvă (R = 8,31 J/(mol·K)): 2 mol de gaz ideal monoatomic sunt încălziți izocor de la 300 K la 400 K. a) Raportul presiunilor p₂/p₁. b) Variația energiei interne. c) Lucrul mecanic. d) Căldura primită.",
+   "barem": [
+    {
+     "text": "a) Ecuația / legea utilizată",
+     "points": 1
+    },
+    {
+     "text": "a) Formula finală",
+     "points": 1
+    },
+    {
+     "text": "a) Valoarea cu unitatea",
+     "points": 1
+    },
+    {
+     "text": "b) Formula variației energiei interne",
+     "points": 1
+    },
+    {
+     "text": "b) Valoarea numerică",
+     "points": 1
+    },
+    {
+     "text": "b) Unitatea de măsură",
+     "points": 1
+    },
+    {
+     "text": "c) Formula lucrului mecanic",
+     "points": 1
+    },
+    {
+     "text": "c) Valoarea cu unitatea",
+     "points": 1
+    },
+    {
+     "text": "d) Primul principiu al termodinamicii",
+     "points": 1
+    },
+    {
+     "text": "d) Valoarea numerică",
+     "points": 1
+    },
+    {
+     "text": "d) Unitatea de măsură",
+     "points": 1
+    }
+   ],
+   "explanation": "p₂/p₁ = T₂/T₁ = 4/3; ΔU = (3/2)νRΔT = 1,5·2·8,31·100 = 2493 J; A = 0 (V = const); Q = ΔU = 2493 J."
+  },
+  {
+   "part": "F11",
+   "difficulty": 3,
+   "time": 900,
+   "points": 5,
+   "id": "md-bac-f-f11b",
+   "type": "open",
+   "chapter": "thermo",
+   "prompt": "Rezolvă (R = 8,31 J/(mol·K)): 1 mol de gaz ideal monoatomic este încălzit izobar de la 300 K la 500 K. a) Raportul volumelor V₂/V₁. b) Variația energiei interne. c) Lucrul mecanic. d) Căldura primită.",
+   "barem": [
+    {
+     "text": "a) Ecuația / legea utilizată",
+     "points": 1
+    },
+    {
+     "text": "a) Formula finală",
+     "points": 1
+    },
+    {
+     "text": "a) Valoarea cu unitatea",
+     "points": 1
+    },
+    {
+     "text": "b) Formula variației energiei interne",
+     "points": 1
+    },
+    {
+     "text": "b) Valoarea numerică",
+     "points": 1
+    },
+    {
+     "text": "b) Unitatea de măsură",
+     "points": 1
+    },
+    {
+     "text": "c) Formula lucrului mecanic",
+     "points": 1
+    },
+    {
+     "text": "c) Valoarea cu unitatea",
+     "points": 1
+    },
+    {
+     "text": "d) Primul principiu al termodinamicii",
+     "points": 1
+    },
+    {
+     "text": "d) Valoarea numerică",
+     "points": 1
+    },
+    {
+     "text": "d) Unitatea de măsură",
+     "points": 1
+    }
+   ],
+   "explanation": "V₂/V₁ = 5/3; ΔU = 1,5·8,31·200 = 2493 J; A = νRΔT = 1662 J; Q = ΔU + A = 4155 J."
+  },
+  {
+   "part": "F11",
+   "difficulty": 3,
+   "time": 900,
+   "points": 5,
+   "id": "md-bac-f-f11c",
+   "type": "open",
+   "chapter": "thermo",
+   "prompt": "Rezolvă (R = 8,31 J/(mol·K)): 4 mol de gaz ideal monoatomic sunt comprimați izoterm la 250 K de la 8 L la 4 L. a) Presiunea finală dacă cea inițială este 1,04·10⁶ Pa. b) Variația energiei interne. c) Semnul lucrului efectuat de gaz. d) Relația dintre căldură și lucru în acest proces.",
+   "barem": [
+    {
+     "text": "a) Ecuația / legea utilizată",
+     "points": 1
+    },
+    {
+     "text": "a) Formula finală",
+     "points": 1
+    },
+    {
+     "text": "a) Valoarea cu unitatea",
+     "points": 1
+    },
+    {
+     "text": "b) Formula variației energiei interne",
+     "points": 1
+    },
+    {
+     "text": "b) Valoarea numerică",
+     "points": 1
+    },
+    {
+     "text": "b) Unitatea de măsură",
+     "points": 1
+    },
+    {
+     "text": "c) Formula lucrului mecanic",
+     "points": 1
+    },
+    {
+     "text": "c) Valoarea cu unitatea",
+     "points": 1
+    },
+    {
+     "text": "d) Primul principiu al termodinamicii",
+     "points": 1
+    },
+    {
+     "text": "d) Valoarea numerică",
+     "points": 1
+    },
+    {
+     "text": "d) Unitatea de măsură",
+     "points": 1
+    }
+   ],
+   "explanation": "p₂ = p₁V₁/V₂ = 2,08·10⁶ Pa; ΔU = 0 (T = const); gazul este comprimat ⇒ A < 0; Q = A — gazul cedează căldură egală cu lucrul efectuat asupra lui."
+  },
+  {
+   "part": "F12",
+   "difficulty": 3,
+   "time": 720,
+   "points": 5,
+   "id": "md-bac-f-f12a",
+   "type": "open",
+   "chapter": "optics",
+   "prompt": "Rezolvă: o rețea are 500 de trăsături pe milimetru și este iluminată cu lumină de 500 nm. Determină ordinul maxim observabil al spectrului.",
+   "barem": [
+    {
+     "text": "Formula perioadei rețelei",
+     "points": 1
+    },
+    {
+     "text": "Valoarea perioadei în SI",
+     "points": 1
+    },
+    {
+     "text": "Formula rețelei de difracție (d sin φ = kλ)",
+     "points": 1
+    },
+    {
+     "text": "Formula finală",
+     "points": 1
+    },
+    {
+     "text": "Calculul",
+     "points": 1
+    },
+    {
+     "text": "Valoarea numerică",
+     "points": 1
+    },
+    {
+     "text": "Unitatea de măsură",
+     "points": 1
+    },
+    {
+     "text": "Interpretarea / concluzia",
+     "points": 1
+    }
+   ],
+   "explanation": "d = 1/500 mm = 2·10⁻⁶ m; k_max < d/λ = 4 ⇒ maximul de ordinul 4 ar corespunde unghiului de 90°, deci ordinul maxim observabil este 3."
+  },
+  {
+   "part": "F12",
+   "difficulty": 3,
+   "time": 720,
+   "points": 5,
+   "id": "md-bac-f-f12b",
+   "type": "open",
+   "chapter": "optics",
+   "prompt": "Rezolvă: o rețea cu perioada de 0,01 mm dă maximul de ordinul 2 sub un unghi cu sin φ = 0,1. Calculează lungimea de undă.",
+   "barem": [
+    {
+     "text": "Formula perioadei rețelei",
+     "points": 1
+    },
+    {
+     "text": "Valoarea perioadei în SI",
+     "points": 1
+    },
+    {
+     "text": "Formula rețelei de difracție (d sin φ = kλ)",
+     "points": 1
+    },
+    {
+     "text": "Formula finală",
+     "points": 1
+    },
+    {
+     "text": "Calculul",
+     "points": 1
+    },
+    {
+     "text": "Valoarea numerică",
+     "points": 1
+    },
+    {
+     "text": "Unitatea de măsură",
+     "points": 1
+    },
+    {
+     "text": "Interpretarea / concluzia",
+     "points": 1
+    }
+   ],
+   "explanation": "d = 10⁻⁵ m; λ = d sin φ / k = 10⁻⁵ · 0,1 / 2 = 5·10⁻⁷ m = 500 nm (lumină verde)."
+  },
+  {
+   "part": "F12",
+   "difficulty": 3,
+   "time": 720,
+   "points": 5,
+   "id": "md-bac-f-f12c",
+   "type": "open",
+   "chapter": "optics",
+   "prompt": "Rezolvă: o rețea cu 200 de trăsături pe milimetru este iluminată cu lumină de 600 nm; ecranul se află la 1 m. Calculează distanța de la maximul central la maximul de ordinul 1 (unghiuri mici).",
+   "barem": [
+    {
+     "text": "Formula perioadei rețelei",
+     "points": 1
+    },
+    {
+     "text": "Valoarea perioadei în SI",
+     "points": 1
+    },
+    {
+     "text": "Formula rețelei de difracție (d sin φ = kλ)",
+     "points": 1
+    },
+    {
+     "text": "Formula finală",
+     "points": 1
+    },
+    {
+     "text": "Calculul",
+     "points": 1
+    },
+    {
+     "text": "Valoarea numerică",
+     "points": 1
+    },
+    {
+     "text": "Unitatea de măsură",
+     "points": 1
+    },
+    {
+     "text": "Interpretarea / concluzia",
+     "points": 1
+    }
+   ],
+   "explanation": "d = 5·10⁻⁶ m; sin φ ≈ tg φ = λ/d = 0,12; x = L·tg φ ≈ 0,12 m = 12 cm."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 90,
+   "points": 5,
+   "id": "md-bac-f-t01",
+   "type": "numeric",
+   "chapter": "mechanics",
+   "prompt": "Un corp parcurge 120 m în 20 s cu viteză constantă. Calculează viteza (m/s).",
+   "answer": 6,
+   "explanation": "v = s/t = 120/20 = 6 m/s."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-f-t02",
+   "type": "numeric",
+   "chapter": "thermo",
+   "prompt": "Transformă 27 °C în kelvini.",
+   "answer": 300,
+   "explanation": "T = t + 273 = 300 K."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-f-t03",
+   "type": "single",
+   "chapter": "thermo",
+   "prompt": "Ce lege descrie procesul izocor?",
+   "choices": [
+    "pV = const",
+    "p·T = const",
+    "p/T = const",
+    "V/T = const"
+   ],
+   "correct": 2,
+   "explanation": "La volum constant presiunea este proporțională cu temperatura absolută (legea lui Charles)."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 90,
+   "points": 5,
+   "id": "md-bac-f-t04",
+   "type": "numeric",
+   "chapter": "electricity",
+   "prompt": "Prin un rezistor de 20 Ω trece un curent de 0,5 A. Calculează tensiunea (V).",
+   "answer": 10,
+   "explanation": "U = I·R = 0,5 · 20 = 10 V."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-f-t05",
+   "type": "single",
+   "chapter": "electricity",
+   "prompt": "Unitatea de măsură a capacității electrice este:",
+   "choices": [
+    "henry",
+    "weberul",
+    "tesla",
+    "faradul"
+   ],
+   "correct": 3,
+   "explanation": "C = q/U se măsoară în farazi."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-f-t06",
+   "type": "single",
+   "chapter": "optics",
+   "prompt": "Fotonul cu frecvența cea mai mare are:",
+   "choices": [
+    "viteza cea mai mică în vid",
+    "energia cea mai mare",
+    "masa de repaus cea mai mare",
+    "lungimea de undă cea mai mare"
+   ],
+   "correct": 1,
+   "explanation": "E = hν; λ = c/ν scade când ν crește."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-f-t07",
+   "type": "single",
+   "chapter": "optics",
+   "prompt": "Indicele de refracție absolut al unui mediu este n = 1,5. Viteza luminii în acest mediu este:",
+   "choices": [
+    "1,5·10⁸ m/s",
+    "3·10⁸ m/s",
+    "4,5·10⁸ m/s",
+    "2·10⁸ m/s"
+   ],
+   "correct": 3,
+   "explanation": "v = c/n = 3·10⁸ / 1,5 = 2·10⁸ m/s."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-bac-f-t08",
+   "type": "single",
+   "chapter": "thermo",
+   "prompt": "La ce temperatură (teoretic) încetează mișcarea termică a moleculelor?",
+   "choices": [
+    "0 K",
+    "273 K",
+    "−100 °C",
+    "0 °C"
+   ],
+   "correct": 0,
+   "explanation": "Zero absolut: 0 K = −273,15 °C."
+  }
+ ],
+ "version": "04c8a3336a2b2816a33e1290996369473b8f050b9022e2cb9896472046ba5c70"
+}

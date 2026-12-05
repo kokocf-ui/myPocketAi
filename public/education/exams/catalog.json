@@ -4,11 +4,74 @@
   {
    "country": "MD",
    "exam": "bac12",
+   "subject": "biology",
+   "file": "MD/bac12-biology.json",
+   "version": "8f728ff1cbed19184fca274ea8dfd6c40a7b744302b4e7268d0006bef7d8736a",
+   "items": 54,
+   "title": "Bacalaureat — Biologia (profil real)"
+  },
+  {
+   "country": "MD",
+   "exam": "bac12",
+   "subject": "chemistry",
+   "file": "MD/bac12-chemistry.json",
+   "version": "a96caa45f4feaffc09ea8fa50ab8d2377e7a64013835d0d25c13512cb3e02621",
+   "items": 53,
+   "title": "Bacalaureat — Chimia (profil real)"
+  },
+  {
+   "country": "MD",
+   "exam": "bac12",
+   "subject": "computing",
+   "file": "MD/bac12-computing.json",
+   "version": "b4716ee4abebeb15b64875f603c3e6946e07c52f78b0f25f56cd156c1f0a4896",
+   "items": 51,
+   "title": "Bacalaureat — Informatica (profil real)"
+  },
+  {
+   "country": "MD",
+   "exam": "bac12",
+   "subject": "foreign",
+   "file": "MD/bac12-foreign.json",
+   "version": "76717fe359377304c82d84bae744fbb7b459bd6166db47dea93557ec4ebe0499",
+   "items": 58,
+   "title": "Bacalaureat — Limba engleză"
+  },
+  {
+   "country": "MD",
+   "exam": "bac12",
+   "subject": "geography",
+   "file": "MD/bac12-geography.json",
+   "version": "ffc4f1cf9b1e149f914a2f70f054bdc62a90121030e022da25fba2289ad4dea1",
+   "items": 60,
+   "title": "Bacalaureat — Geografia"
+  },
+  {
+   "country": "MD",
+   "exam": "bac12",
+   "subject": "history",
+   "file": "MD/bac12-history.json",
+   "version": "4bba4e33370ed60cd87a313121599b55716e8095d1986d797b057c5ece4fad65",
+   "items": 55,
+   "title": "Bacalaureat — Istoria românilor și universală (profil umanist)"
+  },
+  {
+   "country": "MD",
+   "exam": "bac12",
    "subject": "math",
    "file": "MD/bac12-math.json",
    "version": "bbb837608c756c3cb8d308b4ab813da1c7c0affaf2c6df8b8cc832f3fc23d05b",
    "items": 53,
    "title": "Bacalaureat — Matematica (profil real)"
+  },
+  {
+   "country": "MD",
+   "exam": "bac12",
+   "subject": "physics",
+   "file": "MD/bac12-physics.json",
+   "version": "04c8a3336a2b2816a33e1290996369473b8f050b9022e2cb9896472046ba5c70",
+   "items": 53,
+   "title": "Bacalaureat — Fizica (profil real)"
   },
   {
    "country": "MD",
@@ -24,7 +87,7 @@
    "exam": "en9",
    "subject": "history",
    "file": "MD/en9-history.json",
-   "version": "2ddb6216592f8db39d15ca06db53b78602775554e3f5124c90ccfeb3dec451c1",
+   "version": "18eca727fbdcde91fc09f58572052fc15f2ffbb817b963932f0c277800f6f512",
    "items": 50,
    "title": "Examen de absolvire a gimnaziului — Istoria românilor și universală"
   },
@@ -173,5 +236,5 @@
    "title": "Evaluarea Națională clasa a VIII-a — Limba și literatura română"
   }
  ],
- "version": "ecbe37f63202cafc8ff9e092408826152230b954b926ff225fea8d0d183fec3c"
+ "version": "f3634ff7b65779a7f45a6888124deccbba7dac278eb48d640d7e2d9e3c53ba5b"
 }
