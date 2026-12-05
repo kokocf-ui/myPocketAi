@@ -96,6 +96,7 @@ export default {
  schema:'mypocket-exam-bank/v1',country:'MD',exam:'bac12',subject:'biology',language:'ro',
  title:'Bacalaureat — Biologia (profil real)',status:'review-pending',
  source:'https://ance.gov.md/sites/default/files/12_bio_barem_r_ro_sb25.pdf',
+ official:[{type:'test',url:'https://ance.gov.md/sites/default/files/12_bio_test_r_ro_sb25.pdf'},{type:'barem',url:'https://ance.gov.md/sites/default/files/12_bio_barem_r_ro_sb25.pdf'}],
  notice:'Itemi ORIGINALI după structura testului ANCE la biologie, profil real (14 itemi, 100 de puncte). Imaginile sunt descrise în text; se acceptă și alte formulări corecte. Nota se estimează cu un barem de convertire orientativ.',
  simulation:{minutes:180,office:0,total:100,formulaSheet:false,
   gradeScale:[[0,1],[1,2],[9,3],[17,4],[25,5],[42,6],[58,7],[74,8],[87,9],[96,10]],

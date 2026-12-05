@@ -7,6 +7,12 @@
  "title": "Examen de absolvire a gimnaziului — Limba și literatura română",
  "status": "review-pending",
  "source": "https://ance.gov.md/",
+ "official": [
+  {
+   "type": "test",
+   "url": "https://ance.gov.md/sites/default/files/09_llro_test2_es25.pdf"
+  }
+ ],
  "notice": "Texte-suport și itemi ORIGINALI după structura testelor ANCE (12 itemi + 5p corectitudinea limbii = 50 de puncte). Rezumatul, opinia și compunerile se autoevaluează pe barem. Nota se estimează cu un barem de convertire orientativ.",
  "simulation": {
   "minutes": 120,
@@ -1483,5 +1489,5 @@
    "explanation": "Ordinea clasică a momentelor subiectului începe cu expozițiunea și se încheie cu deznodământul."
   }
  ],
- "version": "703e654345c9848f4f3763018161dd4f64ecdf402d0871afe68e90b7c458fdd9"
+ "version": "51962ad480ace707881a63d2ef351aead92171747643fcef956b961bab55bdda"
 }

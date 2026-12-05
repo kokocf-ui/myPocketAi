@@ -7,6 +7,16 @@
  "title": "Bacalaureat — Fizica (profil real)",
  "status": "review-pending",
  "source": "https://ance.gov.md/sites/default/files/12_fiz_barem_r_ro_sb25.pdf",
+ "official": [
+  {
+   "type": "test",
+   "url": "https://ance.gov.md/sites/default/files/12_fiz_test_r_ro_sb25.pdf"
+  },
+  {
+   "type": "barem",
+   "url": "https://ance.gov.md/sites/default/files/12_fiz_barem_r_ro_sb25.pdf"
+  }
+ ],
  "notice": "Itemi ORIGINALI după structura testului ANCE la fizică, profil real (12 itemi, 100 de puncte). Graficele și desenele sunt descrise în text; orice metodă corectă se punctează integral. Nota se estimează cu un barem de convertire orientativ.",
  "simulation": {
   "minutes": 180,
@@ -1938,5 +1948,5 @@
    "explanation": "Zero absolut: 0 K = −273,15 °C."
   }
  ],
- "version": "04c8a3336a2b2816a33e1290996369473b8f050b9022e2cb9896472046ba5c70"
+ "version": "3a35d0f61c1dcb84d16a7d9bc7c182a1b35ea9e0c441472eccf20ef1a31ee51a"
 }

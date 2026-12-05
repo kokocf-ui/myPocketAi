@@ -7,6 +7,16 @@
  "title": "Bacalaureat — Limba și literatura română (profil real)",
  "status": "review-pending",
  "source": "https://ance.gov.md/sites/default/files/12_llro_barem_r_sb25.pdf",
+ "official": [
+  {
+   "type": "test",
+   "url": "https://ance.gov.md/sites/default/files/12_llro_test_r_sb25.pdf"
+  },
+  {
+   "type": "barem",
+   "url": "https://ance.gov.md/sites/default/files/12_llro_barem_r_sb25.pdf"
+  }
+ ],
  "notice": "Texte-suport și itemi ORIGINALI după structura testului ANCE, profil real (12 itemi + redactare = 100 de puncte). Răspunsurile deschise se autoevaluează pe barem. Nota se estimează cu un barem de convertire orientativ.",
  "simulation": {
   "minutes": 180,
@@ -1796,5 +1806,5 @@
    "explanation": "Teza este ideea susținută, urmată de argumente și exemple."
   }
  ],
- "version": "5707c75291e78a771285e9af4878df0198f715ce4845082d6c54a7dbf8d1cffb"
+ "version": "d5b63c05313c8c731f68ec3580323e9d6b8f3abf4d2d49a6b28d34ad56bbc293"
 }

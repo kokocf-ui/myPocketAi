@@ -7,6 +7,16 @@
  "title": "Bacalaureat — Informatica (profil real)",
  "status": "review-pending",
  "source": "https://ance.gov.md/sites/default/files/12_inf_barem_r_ro_sb25.pdf",
+ "official": [
+  {
+   "type": "test",
+   "url": "https://ance.gov.md/sites/default/files/12_inf_test_r_ro_sb25.pdf"
+  },
+  {
+   "type": "barem",
+   "url": "https://ance.gov.md/sites/default/files/12_inf_barem_r_ro_sb25.pdf"
+  }
+ ],
  "notice": "Itemi ORIGINALI după structura testului ANCE la informatică, profil real (4 subiecte, 100 de puncte). Programele sunt în Pascal; răspunsurile se acceptă în orice limbaj studiat. Nota se estimează cu un barem de convertire orientativ.",
  "simulation": {
   "minutes": 180,
@@ -1943,5 +1953,5 @@
    "explanation": "rewrite creează (sau golește) fișierul și îl deschide pentru scriere."
   }
  ],
- "version": "b4716ee4abebeb15b64875f603c3e6946e07c52f78b0f25f56cd156c1f0a4896"
+ "version": "1cd139c8deb9ccf8beb9f918b9ff6619c18c1a17841c761b024333a99e3eab95"
 }

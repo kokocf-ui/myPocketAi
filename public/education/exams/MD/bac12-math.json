@@ -7,6 +7,16 @@
  "title": "Bacalaureat — Matematica (profil real)",
  "status": "review-pending",
  "source": "https://ance.gov.md/sites/default/files/12_mat_barem_r_ro_ss25.pdf",
+ "official": [
+  {
+   "type": "test",
+   "url": "https://ance.gov.md/sites/default/files/12_mat_test_r_ro_ss25.pdf"
+  },
+  {
+   "type": "barem",
+   "url": "https://ance.gov.md/sites/default/files/12_mat_barem_r_ro_ss25.pdf"
+  }
+ ],
  "notice": "Itemi ORIGINALI după structura testului ANCE la matematică, profil real (14 itemi, 100 de puncte). Orice metodă corectă se punctează integral. Nota se estimează cu un barem de convertire orientativ.",
  "simulation": {
   "minutes": 180,
@@ -1469,5 +1479,5 @@
    "explanation": "Fețele pare sunt 2, 4, 6: 3 din 6."
   }
  ],
- "version": "bbb837608c756c3cb8d308b4ab813da1c7c0affaf2c6df8b8cc832f3fc23d05b"
+ "version": "4cfea1a53e71951bf01518068a3badac81873d50d47cd389959f65da81ce275f"
 }

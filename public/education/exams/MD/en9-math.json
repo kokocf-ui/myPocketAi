@@ -7,6 +7,12 @@
  "title": "Examen de absolvire a gimnaziului — Matematică",
  "status": "review-pending",
  "source": "https://ance.gov.md/",
+ "official": [
+  {
+   "type": "test",
+   "url": "https://ance.gov.md/sites/default/files/09_mat_test_ro_sb25.pdf"
+  }
+ ],
  "notice": "Itemi ORIGINALI de antrenament după structura testelor ANCE (12 itemi, 50 de puncte). Nota se estimează cu un barem de convertire orientativ; ANCE stabilește baremul exact pentru fiecare sesiune.",
  "simulation": {
   "minutes": 120,
@@ -1362,5 +1368,5 @@
    "explanation": "Diagonala pătratului este l√2, deci l = 6 cm."
   }
  ],
- "version": "7fc5fb7c70d3597c2a59410bcae2bfe32454d17ebd99b10a0fe1e9b9bb565f13"
+ "version": "c737b99877982c502e3244586e6622927d92c11d7b2442300f69f70d4335156b"
 }

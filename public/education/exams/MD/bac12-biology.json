@@ -7,6 +7,16 @@
  "title": "Bacalaureat — Biologia (profil real)",
  "status": "review-pending",
  "source": "https://ance.gov.md/sites/default/files/12_bio_barem_r_ro_sb25.pdf",
+ "official": [
+  {
+   "type": "test",
+   "url": "https://ance.gov.md/sites/default/files/12_bio_test_r_ro_sb25.pdf"
+  },
+  {
+   "type": "barem",
+   "url": "https://ance.gov.md/sites/default/files/12_bio_barem_r_ro_sb25.pdf"
+  }
+ ],
  "notice": "Itemi ORIGINALI după structura testului ANCE la biologie, profil real (14 itemi, 100 de puncte). Imaginile sunt descrise în text; se acceptă și alte formulări corecte. Nota se estimează cu un barem de convertire orientativ.",
  "simulation": {
   "minutes": 180,
@@ -2171,5 +2181,5 @@
    "explanation": "Excesul de nitrați și fosfați stimulează algele, iar apa sărăcește în oxigen."
   }
  ],
- "version": "8f728ff1cbed19184fca274ea8dfd6c40a7b744302b4e7268d0006bef7d8736a"
+ "version": "ca7376efb0429789e36ac87584a786b0d5b10e99c8109c6a77e38fb566d2da20"
 }
