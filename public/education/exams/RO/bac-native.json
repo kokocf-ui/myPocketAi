@@ -1,0 +1,2255 @@
+{
+ "schema": "mypocket-exam-bank/v1",
+ "country": "RO",
+ "exam": "bac",
+ "subject": "native",
+ "language": "hu",
+ "title": "Bacalaureat — Limba și literatura maghiară maternă (Magyar nyelv és irodalom)",
+ "status": "review-pending",
+ "track": "maghiara-real-tehnologic",
+ "source": "https://subiecte.edu.ro/",
+ "notice": "EREDETI gyakorló feladatok a magyar anyanyelvi érettségi (proba E. b) – reál/technológiai profil) 2026-os modelljének szerkezete szerint. A humán/pedagógiai profil szerzői és a német vagy más anyanyelvek külön bankot kapnak.",
+ "simulation": {
+  "minutes": 180,
+  "office": 10,
+  "formulaSheet": false,
+  "parts": [
+   {
+    "id": "I",
+    "label": "I. TÉTEL · 30 pont (vers)",
+    "take": 9,
+    "passage": true,
+    "passageItems": 9,
+    "types": [
+     "single",
+     "open",
+     "match"
+    ]
+   },
+   {
+    "id": "II",
+    "label": "II. TÉTEL · 30 pont (nem irodalmi szöveg)",
+    "take": 10,
+    "passage": true,
+    "passageItems": 10,
+    "types": [
+     "single",
+     "open",
+     "match",
+     "multi"
+    ]
+   },
+   {
+    "id": "III",
+    "label": "III. TÉTEL · 30 pont (értekezés)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   }
+  ]
+ },
+ "passages": {
+  "h1": {
+   "title": "1. szöveg: Őszi állomás (eredeti vers) · 2. szöveg: Semmiből egy új, más világ (ismeretterjesztő összefoglaló)",
+   "text": "1. SZÖVEG — Őszi állomás (eredeti vers)\n\nKihalt a peron, sárga lomb pereg,\na sín két szála ködbe ér,\na padon ülök, mint egy kisgyerek,\ns várom vonatod, mely már vissza nem tér.\n\nItt búcsúztunk, s a nyár még égetett,\nkezedben kopott bőrönd, kalap,\n„Mire a lomb lehull” – így ígérted –\n„megjövök.” S azóta hull a lomb, a nap.\n\nHány ősz jött el, hány vonat ment tova,\ns hány idegen arc szállt le itt!\nCsak te nem jöttél, nem jöttél soha,\ns a menetrend sem ígér semmit.\n\nBeesteledik, a lámpa fénye sárga,\na sínre lassan leszáll a lepel;\nó, kis állomás, várakozás háza,\nhol vonat jő, de senki nem felel.\n\n2. SZÖVEG — Semmiből egy új, más világ (ismeretterjesztő összefoglaló)\n\nBolyai János 1802-ben született Kolozsvárott. Apja, Bolyai Farkas, a marosvásárhelyi református kollégium matematika- és fizikatanára volt, aki fia tehetségét korán felismerte, és maga tanította. János 1818-ban a bécsi hadmérnöki akadémiára került, ahol kiváló eredménnyel végzett.\n\nMár diákként foglalkoztatta Eukleidész párhuzamossági axiómája, amelyet kétezer éven át sokan próbáltak bebizonyítani – sikertelenül. Apja levélben óva intette: „Az Istenért kérlek, hagyj békét a paralléláknak!” Bolyai Farkas maga is évtizedeket áldozott a kérdésre, és úgy érezte, ez a probléma felemésztette az életét.\n\nJános nem hallgatott rá. 1823-ban Temesvárról írt levelében büszkén jelentette: „Semmiből egy új, más világot teremtettem.” Felismerte, hogy a párhuzamossági axióma nem bizonyítható, és felépíthető egy olyan ellentmondásmentes geometria, amelyben egy egyenesen kívüli ponton át végtelen sok párhuzamos húzható.\n\nFelfedezése 1832-ben jelent meg, apja latin nyelvű tankönyvének függelékeként – ezért nevezik ma is egyszerűen Appendixnek. Bolyai Farkas elküldte a művet Carl Friedrich Gaussnak, kora legnagyobb matematikusának. Gauss válasza lesújtó volt a fiatalember számára: azt írta, hogy ha dicsérné a munkát, önmagát dicsérné, mert ő is hasonló eredményekre jutott, csak nem publikálta. Később kiderült, hogy az orosz Lobacsevszkij is tőle függetlenül jutott ugyanerre a felfedezésre.\n\nBolyai János 1833-ban nyugdíjba vonult a hadseregtől, és visszavonultan élt. Több ezer oldalnyi kéziratot hagyott hátra, de életében nem részesült elismerésben. 1860-ban halt meg Marosvásárhelyen; temetésén alig néhányan voltak jelen. Csak évtizedekkel később, amikor a nemeuklideszi geometria a modern fizika egyik alapja lett, vált világhírűvé. Ma egyetem, utcák, iskolák viselik nevét, a Holdon kráter őrzi emlékét."
+  },
+  "h2": {
+   "title": "1. szöveg: Anyanyelv (eredeti vers) · 2. szöveg: Az építész, aki maradt (ismeretterjesztő összefoglaló)",
+   "text": "1. SZÖVEG — Anyanyelv (eredeti vers)\n\nElső szavam e nyelven szólt,\nmikor anyám fölém hajolt;\ne nyelven sírtam s nevettem,\ns a csendet is ezen értettem.\n\nSzavai, mint a kenyér, melegek,\nmegtartanak, ha jön a hideg;\nakár a patak a köveken,\núgy csobog, csillan nyelvemen.\n\nHa messze visz az út, a vágy,\ne nyelv lesz otthon, szék és ágy,\ns ha egyszer nem marad szavam,\nbenne pihen el álmom, magam.\n\nÓ, anyanyelv, te ősi fa,\ngyökered mély, lombod soha\nel nem hervad, míg él a szó –\nadd tovább, aki hallja: jó.\n\n2. SZÖVEG — Az építész, aki maradt (ismeretterjesztő összefoglaló)\n\nKós Károly 1883-ban született Temesváron. Építésznek tanult Budapesten, de fiatalon nemcsak az épületek, hanem az emberek élete is érdekelte. Bejárta Kalotaszeg falvait, lerajzolta a templomokat, kapukat, parasztházakat, és meggyőződése lett, hogy a népi építészet formáiból modern, mégis sajátos stílust lehet teremteni.\n\nBudapesten több fontos épület fűződik a nevéhez: 1909 és 1912 között Zrumeczky Dezsővel közösen tervezte az Állatkert több épületét, később pedig a Wekerle-telep főterét, amely ma az ő nevét viseli. Saját házát, a Varjúvárat Sztánán építette fel, a kalotaszegi táj közepén.\n\nAz első világháború után, amikor Erdély Romániához került, sokan elhagyták szülőföldjüket. Kós Károly maradt. 1921-ben társaival kiadta a Kiáltó Szó című röpiratot, amelyben arra biztatta az erdélyi magyarságot, hogy ne sirassa a múltat, hanem dolgozzon: szervezze meg iskoláit, gazdaságát, kulturális életét. Üzenetük röviden ennyi volt: dolgozni kell, ha élni akarunk. 1924-ben részt vett az Erdélyi Szépmíves Céh megalapításában, amely évtizedekig az erdélyi irodalom egyik legfontosabb könyvkiadója volt.\n\nKós író is volt: Varjú-nemzetség című regényében a 17. századi Erdély világát idézte meg, könyveit maga illusztrálta és tervezte. Építész, író, grafikus, politikus, szerkesztő – mintha egyetlen ember több életet élt volna.\n\nHosszú életet élt: 1977-ben, Kolozsváron halt meg. Ma iskolák, utcák viselik nevét, és az erdélyi építészek közül sokan ma is mesterüknek tekintik."
+  },
+  "h3": {
+   "title": "1. szöveg: Városi éjszaka (eredeti vers) · 2. szöveg: Egy hét telefon nélkül (publicisztikai szöveg)",
+   "text": "1. SZÖVEG — Városi éjszaka (eredeti vers)\n\nTizedik emelet.\nAz ablakban ezer másik ablak ég,\nezer ember vacsorázik, veszekszik, nevet,\nés egyik sem tudja a másik nevét.\nA lift fölzúg, megáll, elindul –\nmintha a ház sóhajtana.\nValaki zongorázik a falon túl,\nmindig ugyanazt a dallamot,\nmindig ugyanott hibázik.\nSzeretném átkiáltani:\n„Jó ez így, ne félj, folytasd!”\nDe csak hallgatok,\nés a hibázó dallam\nlassan az én dalom lesz.\nA szél szalad a szűk utcán,\nlent a villamos szikrát szór a sínekre,\ns a város, ez a nagy, álmatlan állat,\na sötétben nyalogatja sebeit.\n\n2. SZÖVEG — Egy hét telefon nélkül (publicisztikai szöveg)\n\nEgy marosvásárhelyi gimnázium tizenegyedikesei tavaly októberben szokatlan kísérletre vállalkoztak: egy héten át reggel héttől este kilencig kikapcsolták az okostelefonjukat. A kísérletet osztályfőnökük, egy biológiatanárnő javasolta, miután egy felmérésből kiderült, hogy a diákok naponta átlagosan hat órát töltenek a képernyő előtt.\n\nHétfőn a legtöbben ideges nyugtalanságot éreztek: többen bevallották, hogy óránként a zsebükhöz nyúltak, mintha a telefon rezegne. Kedden jelentkeztek az első gyakorlati gondok: nem tudták, mikor indul a busz, és egy kiránduláson papírtérképpel kellett tájékozódniuk. Szerdán valami megváltozott: a szünetekben beszélgetni kezdtek, egy fiú gitárt hozott, és az udvaron közösen énekeltek. Csütörtökön a diákok saját bevallásuk szerint mélyebben aludtak, és kevésbé voltak fáradtak az első órán. Pénteken az osztály kétharmada úgy nyilatkozott, hogy szívesen megismételné a kísérletet.\n\nA tapasztalatok persze nem egyértelműen pozitívak. Néhány diák arról panaszkodott, hogy lemaradt fontos üzenetekről, egy lány pedig – akinek a szülei külföldön dolgoznak – nagyon hiányolta az esti videohívásokat. A tanárnő szerint nem az a cél, hogy a fiatalok lemondjanak a technológiáról: „A telefon jó szolga, de rossz úr. Azt szerettük volna, ha a diákok észreveszik, mennyi időt adnak oda neki.”\n\nA kísérlet után az osztály közös szabályokat fogalmazott meg: étkezés közben és a szünetek első tíz percében nem használnak telefont, este tíz után pedig lenémítják a készüléket. Hogy betartják-e, azt egy fél év múlva tartandó újabb felmérés mutatja meg."
+  }
+ },
+ "chapters": [
+  {
+   "id": "lyric",
+   "title": "Líra és verselemzés",
+   "lesson": {
+    "summary": "Az I. tétel egy verset elemeztet: a cím értelmezése, a téma, a vershelyzet (ki, hol, mikor szól) és a versbeszéd (kinek, hogyan), a műfaj, a költői képek és alakzatok, a rímképlet és a hangulat, végül egy szakasz értelmezése. A válaszokat mindig a szövegből vett példával támaszd alá.",
+    "keyPoints": [
+     "Vershelyzet ≠ versbeszéd: helyzet vs. megszólalásmód.",
+     "Rímképletek: páros (aabb), kereszt (abab), ölelkező (abba), bokor (aaaa).",
+     "Szóképek: hasonlat, metafora, megszemélyesítés, metonímia, szinesztézia.",
+     "Alakzatok: ismétlés, felsorolás, alliteráció, anafora, oximoron.",
+     "Elégia: mérsékelt fájdalom, múlt–jelen; óda: emelkedett dicséret."
+    ],
+    "formulas": [],
+    "example": "„a menetrend sem ígér semmit” → megszemélyesítés (élettelen dolog emberi cselekvése)."
+   }
+  },
+  {
+   "id": "reading",
+   "title": "Nem irodalmi szövegek értése",
+   "lesson": {
+    "summary": "A II. tétel ismeretterjesztő vagy publicisztikai szöveghez kapcsolódik: kulcsszavak, időrend, kifejezések értelmezése, érvek kigyűjtése, részletek értelmezése, igaz–hamis állítások és rejtett (implicit) jelentések. Az explicit információt a szövegben keresd, az implicitet a szövegkörnyezetből következtesd ki.",
+    "keyPoints": [
+     "Kulcsszó: a téma szempontjából legfontosabb szó, kifejezés.",
+     "Az érveket pontosan, a szövegből idézve vagy átfogalmazva add meg.",
+     "Részlet értelmezése: jelentés + szerep a szöveg egészében.",
+     "Igaz–hamis: minden állítást vess össze a szöveggel, ne a saját tudásoddal."
+    ],
+    "formulas": [],
+    "example": "„Kós Károly maradt.” → rövid mondat, ellentét a távozókkal, a döntés súlyának kiemelése."
+   }
+  },
+  {
+   "id": "language",
+   "title": "Nyelvhasználat és stilisztika",
+   "lesson": {
+    "summary": "A tételek pontozásakor a helyes fogalom- és nyelvhasználat, valamint a helyesírás is számít. Ismerd a kommunikáció tényezőit, a nyelvi funkciókat, a nyelvváltozatokat, a stílusrétegeket és a szóképek–alakzatok különbségét.",
+    "keyPoints": [
+     "Kommunikáció: adó, vevő, üzenet, kód, csatorna, kontextus.",
+     "Nyelvi funkciók: közlő, kifejező, felhívó, kapcsolatteremtő, metanyelvi, poétikai.",
+     "Nyelvváltozatok: köznyelv, tájnyelv, csoportnyelv (szleng), szaknyelv.",
+     "Gyakori helyesírási csapda: egyelőre, muszáj, lesz, egészség."
+    ],
+    "formulas": [],
+    "example": "„Petőfit olvasom.” → metonímia: a szerző neve a műve helyett."
+   }
+  },
+  {
+   "id": "literature",
+   "title": "Irodalomtörténet és értekezés",
+   "lesson": {
+    "summary": "A III. tétel kb. kétoldalas értekezés egyetlen választott magyar szépirodalmi mű alapján. 18 pont jár az öt értelmezési szempontra (2+4+4+4+4), 12 pont a szövegválasztásra (szerző, cím, releváns mű) és a megfogalmazásra (gondolatmenet, nyelvhasználat, helyesírás, formai jegyek).",
+    "keyPoints": [
+     "Válassz olyan művet, amelyet jól ismersz, és amely illik a témához.",
+     "Pontosan nevezd meg a szerzőt és a címet (4 pont múlhat rajta).",
+     "Minden szempontot külön bekezdésben, szövegbeli példával tárgyalj.",
+     "Bevezetés – tárgyalás – befejezés; kb. két oldal."
+    ],
+    "formulas": [],
+    "example": "„A hős és a közösség viszonya” → Toldi: a hős ereje, kiközösítése, visszafogadása."
+   }
+  },
+  {
+   "id": "revision",
+   "title": "Szimuláció és ismétlés",
+   "lesson": {
+    "summary": "A szimuláció a hivatalos szerkezetet követi: I. tétel (vers, 30 pont), II. tétel (nem irodalmi szöveg, 30 pont), III. tétel (értekezés, 30 pont), 10 pont hivatalból; munkaidő 3 óra.",
+    "keyPoints": [
+     "Kb. 45 perc az I., 45 perc a II., 75–90 perc a III. tételre.",
+     "Előbb olvasd el a feladatokat, aztán a szöveget.",
+     "A végén hagyj időt a helyesírás ellenőrzésére."
+    ],
+    "formulas": [],
+    "example": "Becsült jegy = (10 + elért pontszám) / 10."
+   }
+  }
+ ],
+ "items": [
+  {
+   "part": "I",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "ro-bac-hu-h1-1",
+   "type": "open",
+   "chapter": "lyric",
+   "prompt": "Értelmezze a költemény címét! (1. szöveg)",
+   "barem": [
+    {
+     "text": "A cím a helyszínt, egy kihalt vasútállomást nevez meg, az évszak (ősz) az elmúlásra utal",
+     "points": 1
+    },
+    {
+     "text": "A cím kapcsolata a témával: az állomás a búcsú és a hiábavaló várakozás helye",
+     "points": 1
+    }
+   ],
+   "explanation": "Az „őszi” jelző az elmúlás hangulatát kelti, az „állomás” pedig a búcsú és a várakozás helye; a cím így előre jelzi a vers témáját.",
+   "passage": "h1"
+  },
+  {
+   "part": "I",
+   "difficulty": 1,
+   "time": 90,
+   "points": 2,
+   "id": "ro-bac-hu-h1-2",
+   "type": "single",
+   "chapter": "lyric",
+   "prompt": "Mi a vers témája? (1. szöveg)",
+   "choices": [
+    "a nagyvárosi élet zaja és sietsége",
+    "a hiába váró ember fájdalma egy eltávozott szeretett személy után",
+    "egy vidám nyári utazás élménye",
+    "a vasútépítés technikai nehézségei"
+   ],
+   "correct": 1,
+   "explanation": "A lírai én éveken át várja vissza azt, aki megígérte, hogy visszatér, de soha nem jött meg.",
+   "passage": "h1"
+  },
+  {
+   "part": "I",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "ro-bac-hu-h1-3",
+   "type": "open",
+   "chapter": "lyric",
+   "prompt": "Mutassa be a költemény vershelyzetének és versbeszédének egy-egy jellemzőjét! (1. szöveg)",
+   "barem": [
+    {
+     "text": "Vershelyzet: a lírai én ősszel, alkonyatkor egy kihalt állomás padján ülve várakozik",
+     "points": 2
+    },
+    {
+     "text": "Versbeszéd: vallomásos, megszólító (egyes szám első személy, a távollévő „te” és az állomás megszólítása)",
+     "points": 2
+    }
+   ],
+   "explanation": "A vershelyzet a beszélő helyzete (hol, mikor, milyen állapotban szól), a versbeszéd a megszólalás módja (kinek és hogyan beszél).",
+   "passage": "h1"
+  },
+  {
+   "part": "I",
+   "difficulty": 2,
+   "time": 90,
+   "points": 2,
+   "id": "ro-bac-hu-h1-4",
+   "type": "single",
+   "chapter": "lyric",
+   "prompt": "Melyik az elégia egyik műfaji sajátossága a versben? (1. szöveg)",
+   "choices": [
+    "egy magasztos tárgy ünnepélyes dicsőítése",
+    "a csattanóval záruló rövid, tömör forma",
+    "a múlt és a jelen fájdalmas szembeállítása",
+    "a párbeszédes, drámai cselekményvezetés"
+   ],
+   "correct": 2,
+   "explanation": "Az elégia a veszteség fölötti, mérsékelt fájdalmat fejezi ki; a vers a nyári búcsút (múlt) és az évek óta tartó várakozást (jelen) állítja szembe.",
+   "passage": "h1"
+  },
+  {
+   "part": "I",
+   "difficulty": 2,
+   "time": 90,
+   "points": 2,
+   "id": "ro-bac-hu-h1-5",
+   "type": "single",
+   "chapter": "lyric",
+   "prompt": "Milyen költői kép a következő: „s a menetrend sem ígér semmit”? (1. szöveg)",
+   "choices": [
+    "oximoron",
+    "szinesztézia",
+    "hasonlat",
+    "megszemélyesítés"
+   ],
+   "correct": 3,
+   "explanation": "Az élettelen menetrendnek emberi cselekvést (ígérni) tulajdonít a vers, ez megszemélyesítés.",
+   "passage": "h1"
+  },
+  {
+   "part": "I",
+   "difficulty": 2,
+   "time": 150,
+   "points": 4,
+   "id": "ro-bac-hu-h1-6",
+   "type": "single",
+   "chapter": "lyric",
+   "prompt": "Állapítsa meg a vers rímképletét, majd nevezze is meg! (1. szöveg)",
+   "choices": [
+    "abba – ölelkező rím",
+    "abab – keresztrím",
+    "aaaa – bokorrím",
+    "aabb – páros rím"
+   ],
+   "correct": 1,
+   "explanation": "Az 1. sor a 3.-kal (pereg–kisgyerek), a 2. a 4.-kel (ér–tér) rímel: abab, keresztrím.",
+   "passage": "h1"
+  },
+  {
+   "part": "I",
+   "difficulty": 1,
+   "time": 90,
+   "points": 2,
+   "id": "ro-bac-hu-h1-7",
+   "type": "single",
+   "chapter": "lyric",
+   "prompt": "Milyen a költemény hangulata? (1. szöveg)",
+   "choices": [
+    "melankolikus, elégikus",
+    "derűs, játékos",
+    "ironikus, gúnyos",
+    "harcias, lelkesítő"
+   ],
+   "correct": 0,
+   "explanation": "Az őszi táj, a kihalt peron és a reménytelen várakozás szomorú, elégikus hangulatot teremt.",
+   "passage": "h1"
+  },
+  {
+   "part": "I",
+   "difficulty": 2,
+   "time": 240,
+   "points": 4,
+   "id": "ro-bac-hu-h1-8",
+   "type": "match",
+   "chapter": "lyric",
+   "prompt": "Társítsa az alakzatokat/szóképeket a versből vett példákkal! (1. szöveg)",
+   "pairs": [
+    [
+     "felsorolás",
+     "kezedben kopott bőrönd, kalap"
+    ],
+    [
+     "ismétlés",
+     "nem jöttél, nem jöttél soha"
+    ],
+    [
+     "alliteráció",
+     "lassan leszáll a lepel"
+    ],
+    [
+     "metafora",
+     "várakozás háza"
+    ]
+   ],
+   "explanation": "A felsorolás azonos mondatrészek sora, az ismétlés szó vagy szerkezet visszatérése, az alliteráció azonos kezdőhangok egymásutánja, a metafora azonosításon alapuló szókép.",
+   "passage": "h1"
+  },
+  {
+   "part": "I",
+   "difficulty": 3,
+   "time": 900,
+   "points": 5,
+   "id": "ro-bac-hu-h1-9",
+   "type": "open",
+   "chapter": "lyric",
+   "prompt": "Értelmezze a költemény utolsó (4.) szakaszát! (1. szöveg)",
+   "barem": [
+    {
+     "text": "A szakasz képeinek (beesteledés, sárga lámpafény, a sínre szálló lepel) értelmezése az elmúlás, a lezárulás jelképeiként",
+     "points": 2
+    },
+    {
+     "text": "A „várakozás háza” metafora és a záró sor („senki nem felel”) jelentése: a várakozás reménytelensége",
+     "points": 2
+    },
+    {
+     "text": "Helyes fogalom- és nyelvhasználat",
+     "points": 2
+    },
+    {
+     "text": "Helyesírás",
+     "points": 2
+    }
+   ],
+   "explanation": "Az est és a „lepel” (szemfedő) a halál, az elmúlás képzetét kelti; az állomás a várakozás jelképévé válik, a válasz elmaradása a veszteség véglegességét mutatja.",
+   "passage": "h1"
+  },
+  {
+   "part": "I",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "ro-bac-hu-h2-1",
+   "type": "open",
+   "chapter": "lyric",
+   "prompt": "Értelmezze a költemény címét! (1. szöveg)",
+   "barem": [
+    {
+     "text": "A cím a vers tárgyát, az anyanyelvet nevezi meg",
+     "points": 1
+    },
+    {
+     "text": "A cím kapcsolata a témával: az anyanyelv mint otthon, identitás és örökség",
+     "points": 1
+    }
+   ],
+   "explanation": "Az egyetlen szóból álló cím a megszólított, magasztalt tárgyat nevezi meg; a vers az anyanyelvet az otthonnal és az anyával kapcsolja össze.",
+   "passage": "h2"
+  },
+  {
+   "part": "I",
+   "difficulty": 1,
+   "time": 90,
+   "points": 2,
+   "id": "ro-bac-hu-h2-2",
+   "type": "single",
+   "chapter": "lyric",
+   "prompt": "Mi a vers témája? (1. szöveg)",
+   "choices": [
+    "egy idegen nyelv megtanulásának nehézségei",
+    "az anyanyelv mint otthon, identitás és továbbadandó örökség",
+    "a gyermekkori iskolai kudarcok",
+    "egy erdei kirándulás élményei"
+   ],
+   "correct": 1,
+   "explanation": "A vers az első szótól a halálig kíséri az anyanyelv szerepét, és a továbbadás felszólításával zárul.",
+   "passage": "h2"
+  },
+  {
+   "part": "I",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "ro-bac-hu-h2-3",
+   "type": "open",
+   "chapter": "lyric",
+   "prompt": "Mutassa be a költemény vershelyzetének és versbeszédének egy-egy jellemzőjét! (1. szöveg)",
+   "barem": [
+    {
+     "text": "Vershelyzet: a lírai én visszaemlékszik gyermekkorára, majd egész életére kitekintve gondolkodik az anyanyelvről",
+     "points": 2
+    },
+    {
+     "text": "Versbeszéd: vallomásos, majd megszólító – az utolsó szakaszban közvetlenül szól az anyanyelvhez („Ó, anyanyelv”)",
+     "points": 2
+    }
+   ],
+   "explanation": "A beszélő az emlékezés helyzetéből szól, a versbeszéd vallomásból megszólításba (aposztrophé) vált.",
+   "passage": "h2"
+  },
+  {
+   "part": "I",
+   "difficulty": 2,
+   "time": 90,
+   "points": 2,
+   "id": "ro-bac-hu-h2-4",
+   "type": "single",
+   "chapter": "lyric",
+   "prompt": "Melyik az óda egyik műfaji sajátossága a versben? (1. szöveg)",
+   "choices": [
+    "a mindennapi tárgyak gúnyos bemutatása",
+    "a csattanóra épülő, kétsoros tömörség",
+    "egy történet párbeszédes, drámai előadása",
+    "egy magasztos tárgy emelkedett hangú megszólítása, dicsérete"
+   ],
+   "correct": 3,
+   "explanation": "Az óda magasztos tárgyat ünnepel emelkedett hangnemben; a vers az anyanyelvet „ősi fa”-ként szólítja meg és dicséri.",
+   "passage": "h2"
+  },
+  {
+   "part": "I",
+   "difficulty": 2,
+   "time": 90,
+   "points": 2,
+   "id": "ro-bac-hu-h2-5",
+   "type": "single",
+   "chapter": "lyric",
+   "prompt": "Milyen költői kép a következő: „Szavai, mint a kenyér, melegek”? (1. szöveg)",
+   "choices": [
+    "megszemélyesítés",
+    "szinesztézia",
+    "metonímia",
+    "hasonlat"
+   ],
+   "correct": 3,
+   "explanation": "A „mint” kötőszó két dolgot (szavak és kenyér) hasonlít össze közös tulajdonságuk (meleg, éltető) alapján: hasonlat.",
+   "passage": "h2"
+  },
+  {
+   "part": "I",
+   "difficulty": 2,
+   "time": 150,
+   "points": 4,
+   "id": "ro-bac-hu-h2-6",
+   "type": "single",
+   "chapter": "lyric",
+   "prompt": "Állapítsa meg a vers rímképletét, majd nevezze is meg! (1. szöveg)",
+   "choices": [
+    "abcb – félrím",
+    "abba – ölelkező rím",
+    "aabb – páros rím",
+    "abab – keresztrím"
+   ],
+   "correct": 2,
+   "explanation": "Az egymást követő sorok rímelnek (szólt–hajolt, nevettem–értettem): aabb, páros rím.",
+   "passage": "h2"
+  },
+  {
+   "part": "I",
+   "difficulty": 1,
+   "time": 90,
+   "points": 2,
+   "id": "ro-bac-hu-h2-7",
+   "type": "single",
+   "chapter": "lyric",
+   "prompt": "Milyen a költemény hangulata? (1. szöveg)",
+   "choices": [
+    "gúnyos, elutasító",
+    "közönyös, tárgyilagos",
+    "rémült, feszült",
+    "meghitt, ünnepélyes"
+   ],
+   "correct": 3,
+   "explanation": "A gyermekkori emlékek meghittek, a záró megszólítás ünnepélyes, emelkedett hangulatot teremt.",
+   "passage": "h2"
+  },
+  {
+   "part": "I",
+   "difficulty": 2,
+   "time": 240,
+   "points": 4,
+   "id": "ro-bac-hu-h2-8",
+   "type": "match",
+   "chapter": "lyric",
+   "prompt": "Társítsa az alakzatokat/szóképeket a versből vett példákkal! (1. szöveg)",
+   "pairs": [
+    [
+     "felsorolás",
+     "otthon, szék és ágy"
+    ],
+    [
+     "ismétlés",
+     "e nyelven sírtam … e nyelven"
+    ],
+    [
+     "alliteráció",
+     "csobog, csillan"
+    ],
+    [
+     "metafora",
+     "te ősi fa"
+    ]
+   ],
+   "explanation": "A felsorolás azonos mondatrészek sora, az ismétlés szó vagy szerkezet visszatérése, az alliteráció azonos kezdőhangok egymásutánja, a metafora azonosításon alapuló szókép.",
+   "passage": "h2"
+  },
+  {
+   "part": "I",
+   "difficulty": 3,
+   "time": 900,
+   "points": 5,
+   "id": "ro-bac-hu-h2-9",
+   "type": "open",
+   "chapter": "lyric",
+   "prompt": "Értelmezze a költemény utolsó (4.) szakaszát! (1. szöveg)",
+   "barem": [
+    {
+     "text": "A „te ősi fa” metafora értelmezése: az anyanyelv régi, mélyen gyökerező, élő örökség",
+     "points": 2
+    },
+    {
+     "text": "A záró felszólítás („add tovább”) jelentése: a nyelv megőrzése és továbbadása közösségi felelősség",
+     "points": 2
+    },
+    {
+     "text": "Helyes fogalom- és nyelvhasználat",
+     "points": 2
+    },
+    {
+     "text": "Helyesírás",
+     "points": 2
+    }
+   ],
+   "explanation": "A fa gyökere a múltat, a lomb a jelent és a jövőt jelképezi; a „míg él a szó” feltétel és az „add tovább” felszólítás a nyelv fennmaradását a használathoz köti.",
+   "passage": "h2"
+  },
+  {
+   "part": "I",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "ro-bac-hu-h3-1",
+   "type": "open",
+   "chapter": "lyric",
+   "prompt": "Értelmezze a költemény címét! (1. szöveg)",
+   "barem": [
+    {
+     "text": "A cím a helyszínt (nagyváros) és az időt (éjszaka) jelöli meg",
+     "points": 1
+    },
+    {
+     "text": "A cím kapcsolata a témával: az éjszakai városban felerősödik a magány és az elidegenedés érzése",
+     "points": 1
+    }
+   ],
+   "explanation": "A cím a vers téridejét adja meg; az éjszakai város a magány és a kapcsolódás vágyának színtere.",
+   "passage": "h3"
+  },
+  {
+   "part": "I",
+   "difficulty": 1,
+   "time": 90,
+   "points": 2,
+   "id": "ro-bac-hu-h3-2",
+   "type": "single",
+   "chapter": "lyric",
+   "prompt": "Mi a vers témája? (1. szöveg)",
+   "choices": [
+    "a nagyvárosi magány, az elidegenedés és a kapcsolódás vágya",
+    "a tavaszi természet ébredése",
+    "egy zongoraverseny győzelme",
+    "egy falusi aratás öröme"
+   ],
+   "correct": 0,
+   "explanation": "Ezer ember él egymás mellett, de „egyik sem tudja a másik nevét”; a lírai én szeretne megszólítani valakit, mégis hallgat.",
+   "passage": "h3"
+  },
+  {
+   "part": "I",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "ro-bac-hu-h3-3",
+   "type": "open",
+   "chapter": "lyric",
+   "prompt": "Mutassa be a költemény vershelyzetének és versbeszédének egy-egy jellemzőjét! (1. szöveg)",
+   "barem": [
+    {
+     "text": "Vershelyzet: a lírai én éjjel, egy tizedik emeleti lakásban figyeli a várost és a szomszédja zongorázását",
+     "points": 2
+    },
+    {
+     "text": "Versbeszéd: belső monológ, megfigyelő és vallomásos – a ki nem mondott megszólítás („Szeretném átkiáltani”)",
+     "points": 2
+    }
+   ],
+   "explanation": "A beszélő a magasból, kívülállóként figyel; versbeszéde befelé forduló, a kimondás vágyát és elmaradását rögzíti.",
+   "passage": "h3"
+  },
+  {
+   "part": "I",
+   "difficulty": 2,
+   "time": 90,
+   "points": 2,
+   "id": "ro-bac-hu-h3-4",
+   "type": "single",
+   "chapter": "lyric",
+   "prompt": "Melyik a szabadvers egyik sajátossága ebben a költeményben? (1. szöveg)",
+   "choices": [
+    "minden sor azonos szótagszáma és páros rímei",
+    "szigorúan 14 sorból álló, kötött szerkezet",
+    "kötetlen sorhossz és rendszeres rímek nélküli verselés",
+    "refrénnel tagolt, énekelhető versszakok"
+   ],
+   "correct": 2,
+   "explanation": "A vers sorai különböző hosszúságúak, nincs kötött rímképlet; a ritmust a mondatok és az ismétlések adják.",
+   "passage": "h3"
+  },
+  {
+   "part": "I",
+   "difficulty": 2,
+   "time": 90,
+   "points": 2,
+   "id": "ro-bac-hu-h3-5",
+   "type": "single",
+   "chapter": "lyric",
+   "prompt": "Milyen költői kép a következő: „a város, ez a nagy, álmatlan állat”? (1. szöveg)",
+   "choices": [
+    "alliteráció",
+    "metafora",
+    "oximoron",
+    "hasonlat"
+   ],
+   "correct": 1,
+   "explanation": "A vers a várost azonosítja egy sebzett, álmatlan állattal (a „mint” nélkül): metafora.",
+   "passage": "h3"
+  },
+  {
+   "part": "I",
+   "difficulty": 2,
+   "time": 150,
+   "points": 4,
+   "id": "ro-bac-hu-h3-6",
+   "type": "single",
+   "chapter": "lyric",
+   "prompt": "Milyen a költemény verselése? (1. szöveg)",
+   "choices": [
+    "abab keresztrímes, időmértékes vers",
+    "szabadvers: nincs kötött rímképlet és szótagszám",
+    "abba ölelkező rímes szonett",
+    "aabb páros rímes, ütemhangsúlyos vers"
+   ],
+   "correct": 1,
+   "explanation": "A soroknak nincs állandó szótagszáma és rímképlete; a vers szabadvers.",
+   "passage": "h3"
+  },
+  {
+   "part": "I",
+   "difficulty": 1,
+   "time": 90,
+   "points": 2,
+   "id": "ro-bac-hu-h3-7",
+   "type": "single",
+   "chapter": "lyric",
+   "prompt": "Milyen a költemény hangulata? (1. szöveg)",
+   "choices": [
+    "harsány, ünnepi",
+    "magányos, borongós, mégis együttérző",
+    "győzelmi, diadalmas",
+    "komikus, bohókás"
+   ],
+   "correct": 1,
+   "explanation": "Az éjszakai város képei borongósak, a hibázó dallam iránti megértés azonban együttérző, szelíd hangot ad.",
+   "passage": "h3"
+  },
+  {
+   "part": "I",
+   "difficulty": 2,
+   "time": 240,
+   "points": 4,
+   "id": "ro-bac-hu-h3-8",
+   "type": "match",
+   "chapter": "lyric",
+   "prompt": "Társítsa az alakzatokat/szóképeket a versből vett példákkal! (1. szöveg)",
+   "pairs": [
+    [
+     "felsorolás",
+     "fölzúg, megáll, elindul"
+    ],
+    [
+     "ismétlés",
+     "mindig ugyanazt … mindig ugyanott"
+    ],
+    [
+     "alliteráció",
+     "szél szalad a szűk utcán"
+    ],
+    [
+     "metafora",
+     "nagy, álmatlan állat"
+    ]
+   ],
+   "explanation": "A felsorolás azonos mondatrészek sora, az ismétlés szó vagy szerkezet visszatérése, az alliteráció azonos kezdőhangok egymásutánja, a metafora azonosításon alapuló szókép.",
+   "passage": "h3"
+  },
+  {
+   "part": "I",
+   "difficulty": 3,
+   "time": 900,
+   "points": 5,
+   "id": "ro-bac-hu-h3-9",
+   "type": "open",
+   "chapter": "lyric",
+   "prompt": "Értelmezze a költemény zárórészét („A szél szalad…” kezdetű négy sort)! (1. szöveg)",
+   "barem": [
+    {
+     "text": "A képek (szél, szikrázó villamos, sebeit nyalogató állat) értelmezése: a város fáradt, sebzett élőlényként jelenik meg",
+     "points": 2
+    },
+    {
+     "text": "Kapcsolat a vers egészével: a város magánya a lírai én és a szomszéd magányát tükrözi",
+     "points": 2
+    },
+    {
+     "text": "Helyes fogalom- és nyelvhasználat",
+     "points": 2
+    },
+    {
+     "text": "Helyesírás",
+     "points": 2
+    }
+   ],
+   "explanation": "A záróképekben a város megszemélyesített, sebzett lény; ugyanazt a fáradtságot és magányt hordozza, amelyet a lírai én és a hibázó zongorista él át.",
+   "passage": "h3"
+  },
+  {
+   "part": "II",
+   "difficulty": 1,
+   "time": 180,
+   "points": 5,
+   "id": "ro-bac-hu-h1-p1",
+   "type": "open",
+   "chapter": "reading",
+   "prompt": "Írjon ki a 2. szövegből 2 kulcsszót!",
+   "barem": [
+    {
+     "text": "Első helyes kulcsszó (pl. párhuzamossági axióma, nemeuklideszi geometria, Bolyai János)",
+     "points": 1
+    },
+    {
+     "text": "Második helyes kulcsszó (pl. Appendix, felfedezés, elismerés)",
+     "points": 1
+    }
+   ],
+   "explanation": "A kulcsszavak a szöveg fő témáját hordozzák: Bolyai János, a párhuzamossági axióma, a nemeuklideszi geometria, az Appendix.",
+   "passage": "h1"
+  },
+  {
+   "part": "II",
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "id": "ro-bac-hu-h1-p2",
+   "type": "match",
+   "chapter": "reading",
+   "prompt": "Társítsa az évszámokat/időpontokat a hozzájuk tartozó eseményekkel a 2. szöveg alapján!",
+   "pairs": [
+    [
+     "1802",
+     "megszületett Kolozsvárott"
+    ],
+    [
+     "1818",
+     "a bécsi hadmérnöki akadémiára került"
+    ],
+    [
+     "1823",
+     "levélben írta: „Semmiből egy új, más világot teremtettem.”"
+    ],
+    [
+     "1832",
+     "megjelent az Appendix"
+    ],
+    [
+     "1860",
+     "meghalt Marosvásárhelyen"
+    ]
+   ],
+   "explanation": "Az évszámok a szövegben sorrendben követik Bolyai életének fordulópontjait.",
+   "passage": "h1"
+  },
+  {
+   "part": "II",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "ro-bac-hu-h1-p3",
+   "type": "open",
+   "chapter": "reading",
+   "prompt": "Értelmezze a 2. szöveg következő kifejezéseit: „felemésztette az életét”; „lesújtó volt”; „visszavonultan élt”; „világhírűvé vált”!",
+   "barem": [
+    {
+     "text": "felemésztette az életét = minden idejét, erejét elvette, tönkretette",
+     "points": 1
+    },
+    {
+     "text": "lesújtó volt = mélyen elkeserítette, csalódást okozott",
+     "points": 1
+    },
+    {
+     "text": "visszavonultan élt = elszigetelten, a nyilvánosságtól távol élt",
+     "points": 1
+    },
+    {
+     "text": "világhírűvé vált = az egész világon ismert lett",
+     "points": 1
+    }
+   ],
+   "explanation": "Minden helyes, a szövegkörnyezethez illő értelmezés 1 pontot ér.",
+   "passage": "h1"
+  },
+  {
+   "part": "II",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "ro-bac-hu-h1-p4",
+   "type": "open",
+   "chapter": "reading",
+   "prompt": "Írjon ki a 2. szövegből 3 olyan érvet, amely alátámasztja a következő kijelentést: „Bolyai Jánost életében nem ismerték el.”",
+   "barem": [
+    {
+     "text": "Gauss nem méltatta nyilvánosan a felfedezését, hanem a saját korábbi eredményeire hivatkozott",
+     "points": 1
+    },
+    {
+     "text": "életében nem részesült elismerésben, kéziratai kiadatlanok maradtak",
+     "points": 1
+    },
+    {
+     "text": "temetésén alig néhányan voltak jelen",
+     "points": 1
+    }
+   ],
+   "explanation": "A szöveg több ponton jelzi a mellőzöttséget; a késői hírnév csak a halála után jött el.",
+   "passage": "h1"
+  },
+  {
+   "part": "II",
+   "difficulty": 3,
+   "time": 480,
+   "points": 5,
+   "id": "ro-bac-hu-h1-p5",
+   "type": "open",
+   "chapter": "reading",
+   "prompt": "Értelmezze a 2. szöveg következő részletét: „Az Istenért kérlek, hagyj békét a paralléláknak!”",
+   "barem": [
+    {
+     "text": "Az apa féltése: ő maga is évtizedeket áldozott a problémára, és ezt kudarcként élte meg",
+     "points": 2
+    },
+    {
+     "text": "A részlet szerepe: kiemeli János döntését, hogy apja intése ellenére folytatta a kutatást, és sikerrel járt",
+     "points": 2
+    }
+   ],
+   "explanation": "A felkiáltás az apa saját keserű tapasztalatából fakad; a következő bekezdés („János nem hallgatott rá”) ellentétként emeli ki a fiú kitartását.",
+   "passage": "h1"
+  },
+  {
+   "part": "II",
+   "difficulty": 1,
+   "time": 90,
+   "points": 2,
+   "id": "ro-bac-hu-h1-p6",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "Mit fedezett fel Bolyai János a 2. szöveg szerint?",
+   "choices": [
+    "a bakteriális kórokozókat",
+    "egy ellentmondásmentes geometriát, amelyben egy ponton át végtelen sok párhuzamos húzható",
+    "a párhuzamossági axióma bizonyítását",
+    "a bolygók mozgásának törvényeit"
+   ],
+   "correct": 1,
+   "explanation": "A szöveg szerint felismerte, hogy az axióma nem bizonyítható, és új, ellentmondásmentes geometriát épített fel.",
+   "passage": "h1"
+  },
+  {
+   "part": "II",
+   "difficulty": 2,
+   "time": 180,
+   "points": 4,
+   "id": "ro-bac-hu-h1-p7",
+   "type": "multi",
+   "chapter": "reading",
+   "prompt": "Melyik állítások igazak a 2. szövegre? Jelölje az összes igaz állítást!",
+   "choices": [
+    "A szöveg egy erdélyi matematikus életútját mutatja be.",
+    "Lobacsevszkij Bolyaitól függetlenül jutott hasonló eredményre.",
+    "Gauss nyilvánosan megtámadta és kigúnyolta Bolyait.",
+    "Bolyai felfedezése önálló, vaskos könyvként jelent meg."
+   ],
+   "correct": [
+    0,
+    1
+   ],
+   "explanation": "Az Appendix apja könyvének függelékeként jelent meg; Gauss magánlevélben válaszolt, nem támadta nyilvánosan.",
+   "passage": "h1"
+  },
+  {
+   "part": "II",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "ro-bac-hu-h1-p8",
+   "type": "open",
+   "chapter": "reading",
+   "prompt": "Miért lehetett Gauss válasza lesújtó Bolyai János számára? Fogalmazza meg válaszát 2 példa alapján! (2. szöveg)",
+   "barem": [
+    {
+     "text": "Gauss nem dicsérte meg a munkát, nem ismerte el nyilvánosan az eredményt",
+     "points": 1
+    },
+    {
+     "text": "Azt írta, hogy ő maga is hasonló eredményre jutott, így János elsőbbsége kétségessé vált",
+     "points": 1
+    }
+   ],
+   "explanation": "A kor legnagyobb matematikusának elismerése sokat jelentett volna; ehelyett a fiatal Bolyai úgy érezhette, felfedezése nem az övé.",
+   "passage": "h1"
+  },
+  {
+   "part": "II",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "ro-bac-hu-h1-p9",
+   "type": "open",
+   "chapter": "reading",
+   "prompt": "Mi utal arra, hogy Bolyai János szembement apja tanácsával? Említsen 2 cselekedetet a 2. szöveg alapján!",
+   "barem": [
+    {
+     "text": "Apja intése ellenére tovább foglalkozott a párhuzamosok kérdésével",
+     "points": 1
+    },
+    {
+     "text": "Felfedezését leírta és közzétette (1823-as levél, 1832-es Appendix)",
+     "points": 1
+    }
+   ],
+   "explanation": "A „János nem hallgatott rá” mondat után a szöveg a kutatás folytatását és az eredmény közlését mutatja be.",
+   "passage": "h1"
+  },
+  {
+   "part": "II",
+   "difficulty": 3,
+   "time": 120,
+   "points": 2,
+   "id": "ro-bac-hu-h1-p10",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "„Ma egyetem, utcák, iskolák viselik nevét, a Holdon kráter őrzi emlékét.” – A részletben a szerző:",
+   "choices": [
+    "a késői, de egyetemes elismerést hangsúlyozza",
+    "tényként közli, hogy Bolyai csillagász volt",
+    "azt sajnálja, hogy Bolyait ma sem ismerik",
+    "felfedezésének azonnali sikeréről beszél"
+   ],
+   "correct": 0,
+   "explanation": "A felsorolás a földi és a „kozmikus” emlékezetet állítja szembe a mellőzött élettel: a megbecsülés késve, de teljes mértékben megérkezett.",
+   "passage": "h1"
+  },
+  {
+   "part": "II",
+   "difficulty": 1,
+   "time": 180,
+   "points": 5,
+   "id": "ro-bac-hu-h2-p1",
+   "type": "open",
+   "chapter": "reading",
+   "prompt": "Írjon ki a 2. szövegből 2 kulcsszót!",
+   "barem": [
+    {
+     "text": "Első helyes kulcsszó (pl. Kós Károly, népi építészet, Kalotaszeg)",
+     "points": 1
+    },
+    {
+     "text": "Második helyes kulcsszó (pl. Kiáltó Szó, Erdélyi Szépmíves Céh, transzszilvanizmus)",
+     "points": 1
+    }
+   ],
+   "explanation": "A kulcsszavak a szöveg fő gondolatait hordozzák: Kós Károly, a népi építészet, a Kiáltó Szó, az erdélyi kulturális élet szervezése.",
+   "passage": "h2"
+  },
+  {
+   "part": "II",
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "id": "ro-bac-hu-h2-p2",
+   "type": "match",
+   "chapter": "reading",
+   "prompt": "Társítsa az évszámokat/időpontokat a hozzájuk tartozó eseményekkel a 2. szöveg alapján!",
+   "pairs": [
+    [
+     "1883",
+     "megszületett Temesváron"
+    ],
+    [
+     "1909–1912",
+     "Zrumeczky Dezsővel az Állatkert épületeit tervezte"
+    ],
+    [
+     "1921",
+     "megjelent a Kiáltó Szó című röpirat"
+    ],
+    [
+     "1924",
+     "részt vett az Erdélyi Szépmíves Céh alapításában"
+    ],
+    [
+     "1977",
+     "meghalt Kolozsváron"
+    ]
+   ],
+   "explanation": "Az időpontok Kós Károly pályájának fő állomásait jelölik a szövegben.",
+   "passage": "h2"
+  },
+  {
+   "part": "II",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "ro-bac-hu-h2-p3",
+   "type": "open",
+   "chapter": "reading",
+   "prompt": "Értelmezze a 2. szöveg következő kifejezéseit: „a nevéhez fűződik”; „röpirat”; „ne sirassa a múltat”; „mintha több életet élt volna”!",
+   "barem": [
+    {
+     "text": "a nevéhez fűződik = ő alkotta, ő tervezte",
+     "points": 1
+    },
+    {
+     "text": "röpirat = rövid, közönségnek szóló, vitázó-buzdító írás",
+     "points": 1
+    },
+    {
+     "text": "ne sirassa a múltat = ne a veszteségen keseregjen, hanem a jövőre figyeljen",
+     "points": 1
+    },
+    {
+     "text": "mintha több életet élt volna = annyi területen alkotott, amennyi több embernek is elég lenne",
+     "points": 1
+    }
+   ],
+   "explanation": "Minden helyes, a szövegkörnyezethez illő értelmezés 1 pontot ér.",
+   "passage": "h2"
+  },
+  {
+   "part": "II",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "ro-bac-hu-h2-p4",
+   "type": "open",
+   "chapter": "reading",
+   "prompt": "Írjon ki a 2. szövegből 3 olyan érvet, amely alátámasztja a következő kijelentést: „Kós Károly sokoldalú alkotó volt.”",
+   "barem": [
+    {
+     "text": "épületeket tervezett (Állatkert, Wekerle-telep, Varjúvár)",
+     "points": 1
+    },
+    {
+     "text": "regényt írt (Varjú-nemzetség)",
+     "points": 1
+    },
+    {
+     "text": "könyveit maga illusztrálta és tervezte, politikus és szerkesztő is volt",
+     "points": 1
+    }
+   ],
+   "explanation": "A szöveg külön bekezdésben sorolja fel Kós különböző szerepeit: építész, író, grafikus, politikus, szerkesztő.",
+   "passage": "h2"
+  },
+  {
+   "part": "II",
+   "difficulty": 3,
+   "time": 480,
+   "points": 5,
+   "id": "ro-bac-hu-h2-p5",
+   "type": "open",
+   "chapter": "reading",
+   "prompt": "Értelmezze a 2. szöveg következő részletét: „Kós Károly maradt.”",
+   "barem": [
+    {
+     "text": "A mondat jelentése: Kós a menekülők helyett a szülőföldön maradást választotta",
+     "points": 2
+    },
+    {
+     "text": "A rövid mondat szerepe: ellentét a távozókkal, kiemeli döntésének súlyát, és előkészíti a Kiáltó Szó üzenetét",
+     "points": 2
+    }
+   ],
+   "explanation": "A szöveg leghosszabb bekezdésében ez a legrövidebb mondat; tömörsége hangsúlyossá teszi a döntést, amelyből a közösségszervező munka következik.",
+   "passage": "h2"
+  },
+  {
+   "part": "II",
+   "difficulty": 1,
+   "time": 90,
+   "points": 2,
+   "id": "ro-bac-hu-h2-p6",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "Mi volt Kós Károly meggyőződése a 2. szöveg szerint?",
+   "choices": [
+    "hogy a falusi házakat le kell bontani",
+    "hogy a népi építészet formáiból modern, sajátos stílus teremthető",
+    "hogy csak külföldi mintákat érdemes követni",
+    "hogy az építészet független az emberek életétől"
+   ],
+   "correct": 1,
+   "explanation": "Kalotaszegi gyűjtőútjai nyomán vallotta, hogy a népi formákból modern stílus születhet.",
+   "passage": "h2"
+  },
+  {
+   "part": "II",
+   "difficulty": 2,
+   "time": 180,
+   "points": 4,
+   "id": "ro-bac-hu-h2-p7",
+   "type": "multi",
+   "chapter": "reading",
+   "prompt": "Melyik állítások igazak a 2. szövegre? Jelölje az összes igaz állítást!",
+   "choices": [
+    "A szöveg egy erdélyi építész és író életútját mutatja be.",
+    "Kós Károly saját könyveit maga illusztrálta.",
+    "Kós az első világháború után végleg Budapestre költözött.",
+    "A Varjú-nemzetség a 20. századi városi életről szól."
+   ],
+   "correct": [
+    0,
+    1
+   ],
+   "explanation": "Kós Erdélyben maradt; a Varjú-nemzetség a 17. századi Erdélyben játszódik.",
+   "passage": "h2"
+  },
+  {
+   "part": "II",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "ro-bac-hu-h2-p8",
+   "type": "open",
+   "chapter": "reading",
+   "prompt": "Miért nevezhető Kós Károly a közösség emberének? Fogalmazza meg válaszát 2 példa alapján! (2. szöveg)",
+   "barem": [
+    {
+     "text": "Erdélyben maradt, és a Kiáltó Szóban munkára, önszerveződésre biztatta az erdélyi magyarságot",
+     "points": 1
+    },
+    {
+     "text": "Részt vett az Erdélyi Szépmíves Céh alapításában, amely az erdélyi irodalmat szolgálta",
+     "points": 1
+    }
+   ],
+   "explanation": "Kós tettei nem csak saját pályáját, hanem egy egész közösség kulturális életét építették.",
+   "passage": "h2"
+  },
+  {
+   "part": "II",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "ro-bac-hu-h2-p9",
+   "type": "open",
+   "chapter": "reading",
+   "prompt": "Mi utal Kós Károly népi építészet iránti érdeklődésére? Említsen 2 cselekedetét a 2. szöveg alapján!",
+   "barem": [
+    {
+     "text": "Bejárta Kalotaszeg falvait, és lerajzolta a templomokat, kapukat, parasztházakat",
+     "points": 1
+    },
+    {
+     "text": "Saját házát, a Varjúvárat a kalotaszegi táj közepén, Sztánán építette fel",
+     "points": 1
+    }
+   ],
+   "explanation": "A gyűjtőutak és a kalotaszegi otthon egyaránt a népi hagyomány iránti elköteleződést mutatják.",
+   "passage": "h2"
+  },
+  {
+   "part": "II",
+   "difficulty": 3,
+   "time": 120,
+   "points": 2,
+   "id": "ro-bac-hu-h2-p10",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "„Építész, író, grafikus, politikus, szerkesztő – mintha egyetlen ember több életet élt volna.” – A részletben a szerző:",
+   "choices": [
+    "arra utal, hogy Kós rövid életet élt",
+    "a felsorolással és a hasonlattal Kós sokoldalúságát hangsúlyozza",
+    "tényként közli, hogy Kós több néven publikált",
+    "azt állítja, hogy Kós egyik területen sem volt sikeres"
+   ],
+   "correct": 1,
+   "explanation": "A felsorolás a szerepek sokaságát, a „mintha” kezdetű hasonlat pedig az életmű rendkívüli gazdagságát emeli ki.",
+   "passage": "h2"
+  },
+  {
+   "part": "II",
+   "difficulty": 1,
+   "time": 180,
+   "points": 5,
+   "id": "ro-bac-hu-h3-p1",
+   "type": "open",
+   "chapter": "reading",
+   "prompt": "Írjon ki a 2. szövegből 2 kulcsszót!",
+   "barem": [
+    {
+     "text": "Első helyes kulcsszó (pl. okostelefon, kísérlet, képernyőidő)",
+     "points": 1
+    },
+    {
+     "text": "Második helyes kulcsszó (pl. közös szabályok, tapasztalatok, függőség)",
+     "points": 1
+    }
+   ],
+   "explanation": "A kulcsszavak a szöveg témáját adják: egy osztály telefonmentes hetének kísérlete és tanulságai.",
+   "passage": "h3"
+  },
+  {
+   "part": "II",
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "id": "ro-bac-hu-h3-p2",
+   "type": "match",
+   "chapter": "reading",
+   "prompt": "Társítsa az évszámokat/időpontokat a hozzájuk tartozó eseményekkel a 2. szöveg alapján!",
+   "pairs": [
+    [
+     "hétfő",
+     "ideges nyugtalanság, a diákok a zsebükhöz nyúltak"
+    ],
+    [
+     "kedd",
+     "gond a busz indulásával, papírtérképes tájékozódás"
+    ],
+    [
+     "szerda",
+     "beszélgetés a szünetekben, közös éneklés"
+    ],
+    [
+     "csütörtök",
+     "mélyebb alvás, kevesebb fáradtság"
+    ],
+    [
+     "péntek",
+     "az osztály kétharmada megismételné a kísérletet"
+    ]
+   ],
+   "explanation": "A szöveg második bekezdése napról napra követi a kísérlet tapasztalatait.",
+   "passage": "h3"
+  },
+  {
+   "part": "II",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "ro-bac-hu-h3-p3",
+   "type": "open",
+   "chapter": "reading",
+   "prompt": "Értelmezze a 2. szöveg következő kifejezéseit: „jó szolga, de rossz úr”; „nem egyértelműen pozitívak”; „saját bevallásuk szerint”; „lenémítják a készüléket”!",
+   "barem": [
+    {
+     "text": "jó szolga, de rossz úr = hasznos, ha mi irányítjuk, ártalmas, ha ő irányít minket",
+     "points": 1
+    },
+    {
+     "text": "nem egyértelműen pozitívak = vannak előnyei, de hátrányai is",
+     "points": 1
+    },
+    {
+     "text": "saját bevallásuk szerint = ahogyan ők maguk elmondták",
+     "points": 1
+    },
+    {
+     "text": "lenémítják a készüléket = kikapcsolják a hangjelzést",
+     "points": 1
+    }
+   ],
+   "explanation": "Minden helyes, a szövegkörnyezethez illő értelmezés 1 pontot ér.",
+   "passage": "h3"
+  },
+  {
+   "part": "II",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "ro-bac-hu-h3-p4",
+   "type": "open",
+   "chapter": "reading",
+   "prompt": "Írjon ki a 2. szövegből 3 olyan érvet, amely alátámasztja a következő kijelentést: „A kísérlet jó hatással volt a diákokra.”",
+   "barem": [
+    {
+     "text": "a szünetekben beszélgetni kezdtek, közösen énekeltek",
+     "points": 1
+    },
+    {
+     "text": "mélyebben aludtak, kevésbé voltak fáradtak az első órán",
+     "points": 1
+    },
+    {
+     "text": "az osztály kétharmada szívesen megismételné a kísérletet",
+     "points": 1
+    }
+   ],
+   "explanation": "A szerdai, csütörtöki és pénteki tapasztalatok a kísérlet pozitív hatásait mutatják.",
+   "passage": "h3"
+  },
+  {
+   "part": "II",
+   "difficulty": 3,
+   "time": 480,
+   "points": 5,
+   "id": "ro-bac-hu-h3-p5",
+   "type": "open",
+   "chapter": "reading",
+   "prompt": "Értelmezze a 2. szöveg következő részletét: „A tapasztalatok persze nem egyértelműen pozitívak. Néhány diák arról panaszkodott, hogy lemaradt fontos üzenetekről, egy lány pedig – akinek a szülei külföldön dolgoznak – nagyon hiányolta az esti videohívásokat.”",
+   "barem": [
+    {
+     "text": "A részlet a kísérlet hátrányait mutatja be (elmaradt üzenetek, hiányzó családi kapcsolattartás)",
+     "points": 2
+    },
+    {
+     "text": "A részlet szerepe: árnyalja a képet, a szöveg kiegyensúlyozott, nem egyoldalúan dicséri a telefonmentességet",
+     "points": 2
+    }
+   ],
+   "explanation": "A „persze” szó jelzi a fordulatot: a szerző elismeri, hogy a telefon a családi kapcsolattartásban is fontos szerepet játszik.",
+   "passage": "h3"
+  },
+  {
+   "part": "II",
+   "difficulty": 1,
+   "time": 90,
+   "points": 2,
+   "id": "ro-bac-hu-h3-p6",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "Miért javasolta a tanárnő a kísérletet a 2. szöveg szerint?",
+   "choices": [
+    "mert az iskola betiltotta a telefonokat",
+    "mert egy felmérés szerint a diákok naponta átlagosan hat órát töltöttek a képernyő előtt",
+    "mert a diákok telefonjai elromlottak",
+    "mert a szülők panaszt tettek a jegyek miatt"
+   ],
+   "correct": 1,
+   "explanation": "A szöveg első bekezdése szerint a felmérés eredménye indította el a kísérletet.",
+   "passage": "h3"
+  },
+  {
+   "part": "II",
+   "difficulty": 2,
+   "time": 180,
+   "points": 4,
+   "id": "ro-bac-hu-h3-p7",
+   "type": "multi",
+   "chapter": "reading",
+   "prompt": "Melyik állítások igazak a 2. szövegre? Jelölje az összes igaz állítást!",
+   "choices": [
+    "A kísérlet után az osztály közös szabályokat alkotott.",
+    "A kísérlet minden résztvevő számára csak előnyökkel járt.",
+    "A diákok egy teljes hónapig nem használtak telefont.",
+    "A szöveg egy iskolai kísérlet tapasztalatait mutatja be."
+   ],
+   "correct": [
+    0,
+    3
+   ],
+   "explanation": "A kísérlet egy hétig tartott, és a szöveg a hátrányokat is említi.",
+   "passage": "h3"
+  },
+  {
+   "part": "II",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "ro-bac-hu-h3-p8",
+   "type": "open",
+   "chapter": "reading",
+   "prompt": "Milyen nehézségekkel szembesültek a diákok a kísérlet során? Fogalmazza meg válaszát 2 példa alapján! (2. szöveg)",
+   "barem": [
+    {
+     "text": "Gyakorlati gondok: nem tudták, mikor indul a busz, papírtérképpel kellett tájékozódniuk",
+     "points": 1
+    },
+    {
+     "text": "Kapcsolattartási gondok: lemaradtak üzenetekről, hiányoztak a családi videohívások",
+     "points": 1
+    }
+   ],
+   "explanation": "A szöveg a nyugtalanságot, a gyakorlati és a kapcsolattartási nehézségeket egyaránt megemlíti.",
+   "passage": "h3"
+  },
+  {
+   "part": "II",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "ro-bac-hu-h3-p9",
+   "type": "open",
+   "chapter": "reading",
+   "prompt": "Milyen közös szabályokat fogalmazott meg az osztály? Említsen 2 szabályt a 2. szöveg alapján!",
+   "barem": [
+    {
+     "text": "Étkezés közben és a szünetek első tíz percében nem használnak telefont",
+     "points": 1
+    },
+    {
+     "text": "Este tíz után lenémítják a készüléket",
+     "points": 1
+    }
+   ],
+   "explanation": "A szabályok a teljes tiltás helyett a tudatos, mértékletes használatot célozzák.",
+   "passage": "h3"
+  },
+  {
+   "part": "II",
+   "difficulty": 3,
+   "time": 120,
+   "points": 2,
+   "id": "ro-bac-hu-h3-p10",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "„Hogy betartják-e, azt egy fél év múlva tartandó újabb felmérés mutatja meg.” – A részletben a szerző:",
+   "choices": [
+    "biztosra veszi, hogy a diákok betartják a szabályokat",
+    "bejelenti, hogy a telefonokat végleg betiltják",
+    "nyitva hagyja a kérdést, és óvatosan ítéli meg a kísérlet tartós hatását",
+    "azt állítja, hogy a kísérlet teljes kudarc volt"
+   ],
+   "correct": 2,
+   "explanation": "A záró mondat nem mond ítéletet: a szerző jelzi, hogy a szokások tartós megváltozását csak az idő igazolhatja.",
+   "passage": "h3"
+  },
+  {
+   "part": "III",
+   "difficulty": 3,
+   "time": 5400,
+   "points": 5,
+   "id": "ro-bac-hu-e1",
+   "type": "open",
+   "chapter": "literature",
+   "prompt": "Írjon értekezést körülbelül két oldal terjedelemben „A szerelem ábrázolása egy lírai alkotásban” címmel egy ön által választott magyar szépirodalmi mű alapján! Értekezését egyetlen irodalmi alkotás alapján írja meg, figyelembe véve az alábbi értelmezési szempontokat:\n1. a választott alkotás műfaji sajátosságai (2 pont)\n2. a versben megjelenő szerelemfelfogás, értékrend (4 pont)\n3. a lírai én és a megszólított viszonya (4 pont)\n4. a szerelem kifejezését szolgáló költői képek, motívumok (4 pont)\n5. a vers szerkezete és hangulatváltásai (4 pont)",
+   "barem": [
+    {
+     "text": "a választott alkotás műfaji sajátosságai",
+     "points": 2
+    },
+    {
+     "text": "a versben megjelenő szerelemfelfogás, értékrend",
+     "points": 4
+    },
+    {
+     "text": "a lírai én és a megszólított viszonya",
+     "points": 4
+    },
+    {
+     "text": "a szerelem kifejezését szolgáló költői képek, motívumok",
+     "points": 4
+    },
+    {
+     "text": "a vers szerkezete és hangulatváltásai",
+     "points": 4
+    },
+    {
+     "text": "A szerző helyes megnevezése",
+     "points": 1
+    },
+    {
+     "text": "A cím helyes formája",
+     "points": 1
+    },
+    {
+     "text": "A téma szempontjából releváns mű választása",
+     "points": 2
+    },
+    {
+     "text": "Logikus gondolatmenet, szövegkohézió",
+     "points": 2
+    },
+    {
+     "text": "Helyes fogalom- és nyelvhasználat",
+     "points": 2
+    },
+    {
+     "text": "Helyesírás",
+     "points": 2
+    },
+    {
+     "text": "Az értekezés tartalmi és formai jegyeinek betartása (bevezetés, tárgyalás, befejezés; kb. két oldal)",
+     "points": 2
+    }
+   ],
+   "explanation": "Választható pl. Petőfi Sándor: Szeptember végén, Ady Endre: Lédával a bálban vagy Radnóti Miklós: Hetedik ecloga; minden szempontot szövegbeli példával támassz alá."
+  },
+  {
+   "part": "III",
+   "difficulty": 3,
+   "time": 5400,
+   "points": 5,
+   "id": "ro-bac-hu-e2",
+   "type": "open",
+   "chapter": "literature",
+   "prompt": "Írjon értekezést körülbelül két oldal terjedelemben „A hős és a közösség viszonya egy epikus alkotásban” címmel egy ön által választott magyar szépirodalmi mű alapján! Értekezését egyetlen irodalmi alkotás alapján írja meg, figyelembe véve az alábbi értelmezési szempontokat:\n1. a választott alkotás műfaji sajátosságai (2 pont)\n2. a hős által képviselt értékek, értékrend (4 pont)\n3. a hős jellemábrázolása (4 pont)\n4. a hős kapcsolata a közösséggel és ennek háttere (társadalmi, történelmi, személyes) (4 pont)\n5. a hős jellemfejlődése, sorsa (4 pont)",
+   "barem": [
+    {
+     "text": "a választott alkotás műfaji sajátosságai",
+     "points": 2
+    },
+    {
+     "text": "a hős által képviselt értékek, értékrend",
+     "points": 4
+    },
+    {
+     "text": "a hős jellemábrázolása",
+     "points": 4
+    },
+    {
+     "text": "a hős kapcsolata a közösséggel és ennek háttere (társadalmi, történelmi, személyes)",
+     "points": 4
+    },
+    {
+     "text": "a hős jellemfejlődése, sorsa",
+     "points": 4
+    },
+    {
+     "text": "A szerző helyes megnevezése",
+     "points": 1
+    },
+    {
+     "text": "A cím helyes formája",
+     "points": 1
+    },
+    {
+     "text": "A téma szempontjából releváns mű választása",
+     "points": 2
+    },
+    {
+     "text": "Logikus gondolatmenet, szövegkohézió",
+     "points": 2
+    },
+    {
+     "text": "Helyes fogalom- és nyelvhasználat",
+     "points": 2
+    },
+    {
+     "text": "Helyesírás",
+     "points": 2
+    },
+    {
+     "text": "Az értekezés tartalmi és formai jegyeinek betartása (bevezetés, tárgyalás, befejezés; kb. két oldal)",
+     "points": 2
+    }
+   ],
+   "explanation": "Választható pl. Arany János: Toldi, Jókai Mór: Az arany ember, Tamási Áron: Ábel a rengetegben; a hős és a közösség viszonyát konkrét jelenetekkel mutasd be."
+  },
+  {
+   "part": "III",
+   "difficulty": 3,
+   "time": 5400,
+   "points": 5,
+   "id": "ro-bac-hu-e3",
+   "type": "open",
+   "chapter": "literature",
+   "prompt": "Írjon értekezést körülbelül két oldal terjedelemben „Az idő motívuma a lírában” címmel egy ön által választott magyar szépirodalmi mű alapján! Értekezését egyetlen irodalmi alkotás alapján írja meg, figyelembe véve az alábbi értelmezési szempontokat:\n1. a választott alkotás műfaji sajátosságai (2 pont)\n2. a múlt és a jelen (vagy a jövő) viszonya a versben (4 pont)\n3. a lírai én viszonya az idő múlásához (4 pont)\n4. az időt megjelenítő költői képek, motívumok (4 pont)\n5. a vers szerkezete és hangulata (4 pont)",
+   "barem": [
+    {
+     "text": "a választott alkotás műfaji sajátosságai",
+     "points": 2
+    },
+    {
+     "text": "a múlt és a jelen (vagy a jövő) viszonya a versben",
+     "points": 4
+    },
+    {
+     "text": "a lírai én viszonya az idő múlásához",
+     "points": 4
+    },
+    {
+     "text": "az időt megjelenítő költői képek, motívumok",
+     "points": 4
+    },
+    {
+     "text": "a vers szerkezete és hangulata",
+     "points": 4
+    },
+    {
+     "text": "A szerző helyes megnevezése",
+     "points": 1
+    },
+    {
+     "text": "A cím helyes formája",
+     "points": 1
+    },
+    {
+     "text": "A téma szempontjából releváns mű választása",
+     "points": 2
+    },
+    {
+     "text": "Logikus gondolatmenet, szövegkohézió",
+     "points": 2
+    },
+    {
+     "text": "Helyes fogalom- és nyelvhasználat",
+     "points": 2
+    },
+    {
+     "text": "Helyesírás",
+     "points": 2
+    },
+    {
+     "text": "Az értekezés tartalmi és formai jegyeinek betartása (bevezetés, tárgyalás, befejezés; kb. két oldal)",
+     "points": 2
+    }
+   ],
+   "explanation": "Választható pl. Vörösmarty Mihály: Előszó, Kosztolányi Dezső: Hajnali részegség vagy Tóth Árpád: Esti sugárkoszorú; figyelj a múlt–jelen szembeállításra."
+  },
+  {
+   "part": "III",
+   "difficulty": 3,
+   "time": 5400,
+   "points": 5,
+   "id": "ro-bac-hu-e4",
+   "type": "open",
+   "chapter": "literature",
+   "prompt": "Írjon értekezést körülbelül két oldal terjedelemben „A szülőföld képe egy szépirodalmi alkotásban” címmel egy ön által választott magyar szépirodalmi mű alapján! Értekezését egyetlen irodalmi alkotás alapján írja meg, figyelembe véve az alábbi értelmezési szempontokat:\n1. a választott alkotás műfaji sajátosságai (2 pont)\n2. a szülőföldhöz kapcsolódó értékek, érzések (4 pont)\n3. a táj, a közösség és a hagyomány megjelenítése (4 pont)\n4. a szülőföldet megjelenítő képek, motívumok (4 pont)\n5. a mű szerkezete, a szülőföld szerepe a mű egészében (4 pont)",
+   "barem": [
+    {
+     "text": "a választott alkotás műfaji sajátosságai",
+     "points": 2
+    },
+    {
+     "text": "a szülőföldhöz kapcsolódó értékek, érzések",
+     "points": 4
+    },
+    {
+     "text": "a táj, a közösség és a hagyomány megjelenítése",
+     "points": 4
+    },
+    {
+     "text": "a szülőföldet megjelenítő képek, motívumok",
+     "points": 4
+    },
+    {
+     "text": "a mű szerkezete, a szülőföld szerepe a mű egészében",
+     "points": 4
+    },
+    {
+     "text": "A szerző helyes megnevezése",
+     "points": 1
+    },
+    {
+     "text": "A cím helyes formája",
+     "points": 1
+    },
+    {
+     "text": "A téma szempontjából releváns mű választása",
+     "points": 2
+    },
+    {
+     "text": "Logikus gondolatmenet, szövegkohézió",
+     "points": 2
+    },
+    {
+     "text": "Helyes fogalom- és nyelvhasználat",
+     "points": 2
+    },
+    {
+     "text": "Helyesírás",
+     "points": 2
+    },
+    {
+     "text": "Az értekezés tartalmi és formai jegyeinek betartása (bevezetés, tárgyalás, befejezés; kb. két oldal)",
+     "points": 2
+    }
+   ],
+   "explanation": "Választható pl. Reményik Sándor: Templom és iskola, Áprily Lajos egy verse vagy Sütő András: Anyám könnyű álmot ígér; a választott mű szerkezetét is értelmezd."
+  },
+  {
+   "part": "III",
+   "difficulty": 3,
+   "time": 5400,
+   "points": 5,
+   "id": "ro-bac-hu-e5",
+   "type": "open",
+   "chapter": "literature",
+   "prompt": "Írjon értekezést körülbelül két oldal terjedelemben „A konfliktus szerepe egy drámai alkotásban” címmel egy ön által választott magyar szépirodalmi mű alapján! Értekezését egyetlen irodalmi alkotás alapján írja meg, figyelembe véve az alábbi értelmezési szempontokat:\n1. a választott alkotás műfaji sajátosságai (2 pont)\n2. a konfliktus forrása, a szembenálló értékek (4 pont)\n3. a konfliktusban részt vevő szereplők jellemzése (4 pont)\n4. a cselekmény szerkezete (expozíció, bonyodalom, tetőpont, megoldás) (4 pont)\n5. a konfliktus lezárása, a hős sorsa (4 pont)",
+   "barem": [
+    {
+     "text": "a választott alkotás műfaji sajátosságai",
+     "points": 2
+    },
+    {
+     "text": "a konfliktus forrása, a szembenálló értékek",
+     "points": 4
+    },
+    {
+     "text": "a konfliktusban részt vevő szereplők jellemzése",
+     "points": 4
+    },
+    {
+     "text": "a cselekmény szerkezete (expozíció, bonyodalom, tetőpont, megoldás)",
+     "points": 4
+    },
+    {
+     "text": "a konfliktus lezárása, a hős sorsa",
+     "points": 4
+    },
+    {
+     "text": "A szerző helyes megnevezése",
+     "points": 1
+    },
+    {
+     "text": "A cím helyes formája",
+     "points": 1
+    },
+    {
+     "text": "A téma szempontjából releváns mű választása",
+     "points": 2
+    },
+    {
+     "text": "Logikus gondolatmenet, szövegkohézió",
+     "points": 2
+    },
+    {
+     "text": "Helyes fogalom- és nyelvhasználat",
+     "points": 2
+    },
+    {
+     "text": "Helyesírás",
+     "points": 2
+    },
+    {
+     "text": "Az értekezés tartalmi és formai jegyeinek betartása (bevezetés, tárgyalás, befejezés; kb. két oldal)",
+     "points": 2
+    }
+   ],
+   "explanation": "Választható pl. Katona József: Bánk bán, Madách Imre: Az ember tragédiája vagy Örkény István: Tóték; a konfliktust a dráma szerkezeti egységeihez kösd."
+  },
+  {
+   "part": "III",
+   "difficulty": 3,
+   "time": 5400,
+   "points": 5,
+   "id": "ro-bac-hu-e6",
+   "type": "open",
+   "chapter": "literature",
+   "prompt": "Írjon értekezést körülbelül két oldal terjedelemben „A gyermekkor ábrázolása egy prózai alkotásban” címmel egy ön által választott magyar szépirodalmi mű alapján! Értekezését egyetlen irodalmi alkotás alapján írja meg, figyelembe véve az alábbi értelmezési szempontokat:\n1. a választott alkotás műfaji sajátosságai (2 pont)\n2. a gyermek szereplő értékrendje, világlátása (4 pont)\n3. a gyermek szereplő jellemábrázolása (4 pont)\n4. a gyermek kapcsolatai (család, társak, felnőttek) és ezek háttere (4 pont)\n5. a gyermek szereplő jellemfejlődése, sorsa (4 pont)",
+   "barem": [
+    {
+     "text": "a választott alkotás műfaji sajátosságai",
+     "points": 2
+    },
+    {
+     "text": "a gyermek szereplő értékrendje, világlátása",
+     "points": 4
+    },
+    {
+     "text": "a gyermek szereplő jellemábrázolása",
+     "points": 4
+    },
+    {
+     "text": "a gyermek kapcsolatai (család, társak, felnőttek) és ezek háttere",
+     "points": 4
+    },
+    {
+     "text": "a gyermek szereplő jellemfejlődése, sorsa",
+     "points": 4
+    },
+    {
+     "text": "A szerző helyes megnevezése",
+     "points": 1
+    },
+    {
+     "text": "A cím helyes formája",
+     "points": 1
+    },
+    {
+     "text": "A téma szempontjából releváns mű választása",
+     "points": 2
+    },
+    {
+     "text": "Logikus gondolatmenet, szövegkohézió",
+     "points": 2
+    },
+    {
+     "text": "Helyes fogalom- és nyelvhasználat",
+     "points": 2
+    },
+    {
+     "text": "Helyesírás",
+     "points": 2
+    },
+    {
+     "text": "Az értekezés tartalmi és formai jegyeinek betartása (bevezetés, tárgyalás, befejezés; kb. két oldal)",
+     "points": 2
+    }
+   ],
+   "explanation": "Választható pl. Gárdonyi Géza: Egri csillagok, Kosztolányi Dezső: Esti Kornél egy fejezete vagy Szabó Magda: Abigél; a fejlődést a mű elejének és végének összevetésével mutasd be."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "ro-bac-hu-t01",
+   "type": "single",
+   "chapter": "lyric",
+   "prompt": "Melyik verslábat alkotja egy rövid és egy hosszú szótag (∪ –)?",
+   "choices": [
+    "daktilus",
+    "trocheus",
+    "spondeus",
+    "jambus"
+   ],
+   "correct": 3,
+   "explanation": "Jambus: ∪ –; trocheus: – ∪; daktilus: – ∪ ∪; spondeus: – –."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "ro-bac-hu-t02",
+   "type": "single",
+   "chapter": "lyric",
+   "prompt": "Hány sorból áll a szonett?",
+   "choices": [
+    "16",
+    "8",
+    "12",
+    "14"
+   ],
+   "correct": 3,
+   "explanation": "A szonett 14 sor: két négysoros és két háromsoros strófa (vagy 3×4+2)."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "ro-bac-hu-t03",
+   "type": "single",
+   "chapter": "lyric",
+   "prompt": "Mi az alliteráció?",
+   "choices": [
+    "szórendcsere a hangsúly kedvéért",
+    "két ellentétes fogalom összekapcsolása",
+    "azonos kezdőhangok ismétlődése egymás utáni szavakban",
+    "érzékterületek összekapcsolása"
+   ],
+   "correct": 2,
+   "explanation": "Pl. „szél szalad a szűk utcán” – sz-hangok ismétlődése."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 60,
+   "points": 5,
+   "id": "ro-bac-hu-t04",
+   "type": "single",
+   "chapter": "lyric",
+   "prompt": "Mi a szinesztézia?",
+   "choices": [
+    "egy élettelen dolog emberi tulajdonsággal",
+    "különböző érzékterületek összekapcsolása (pl. „lila csend”)",
+    "azonos kezdőhangok ismétlése",
+    "sorkezdő szavak ismétlése"
+   ],
+   "correct": 1,
+   "explanation": "A „lila csend” a látást és a hallást kapcsolja össze."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 60,
+   "points": 5,
+   "id": "ro-bac-hu-t05",
+   "type": "single",
+   "chapter": "lyric",
+   "prompt": "Melyik műfaj „tragédia dalban elbeszélve” (Gyulai Pál meghatározása szerint)?",
+   "choices": [
+    "óda",
+    "elégia",
+    "epigramma",
+    "ballada"
+   ],
+   "correct": 3,
+   "explanation": "A ballada a líra, az epika és a dráma vonásait egyesíti."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 60,
+   "points": 5,
+   "id": "ro-bac-hu-t06",
+   "type": "single",
+   "chapter": "lyric",
+   "prompt": "Melyik az oximoron?",
+   "choices": [
+    "élő halott",
+    "piros alma",
+    "csendes este",
+    "gyors futás"
+   ],
+   "correct": 0,
+   "explanation": "Az oximoron egymást kizáró fogalmak összekapcsolása."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "ro-bac-hu-l01",
+   "type": "single",
+   "chapter": "language",
+   "prompt": "Melyik szó helyesírása helyes?",
+   "choices": [
+    "egyelőre",
+    "egyelőre-re",
+    "egyellőre",
+    "egyenlőre"
+   ],
+   "correct": 0,
+   "explanation": "„Egyelőre” = most még, egyelőre; az „egyenlőre” egyenlő részre jelentésű."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 60,
+   "points": 5,
+   "id": "ro-bac-hu-l02",
+   "type": "single",
+   "chapter": "language",
+   "prompt": "Melyik a metonímia példája?",
+   "choices": [
+    "A szél szalad.",
+    "élő halott",
+    "Fehér, mint a hó.",
+    "Petőfit olvasom. (= Petőfi verseit)"
+   ],
+   "correct": 3,
+   "explanation": "A metonímia érintkezésen alapuló névátvitel: a szerző neve áll a mű helyett."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 60,
+   "points": 5,
+   "id": "ro-bac-hu-l03",
+   "type": "single",
+   "chapter": "language",
+   "prompt": "Melyik nyelvi funkció kerül előtérbe egy felszólító reklámszövegben („Vedd meg most!”)?",
+   "choices": [
+    "költői (poétikai)",
+    "felhívó (konatív)",
+    "kapcsolatteremtő (fatikus)",
+    "metanyelvi"
+   ],
+   "correct": 1,
+   "explanation": "A felhívó funkció a címzett cselekvésre késztetését szolgálja."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "ro-bac-hu-l04",
+   "type": "single",
+   "chapter": "language",
+   "prompt": "Melyik NEM része egy érvelő szövegnek?",
+   "choices": [
+    "rímképlet",
+    "tétel (állítás)",
+    "érvek",
+    "következtetés"
+   ],
+   "correct": 0,
+   "explanation": "Az érvelés részei: tétel, érvek (bizonyítékok), cáfolat, következtetés."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "ro-bac-hu-l05",
+   "type": "single",
+   "chapter": "language",
+   "prompt": "Mi a tájnyelv?",
+   "choices": [
+    "egy adott földrajzi terület nyelvváltozata",
+    "a fiatalok csoportnyelve",
+    "egy szakma szókincse",
+    "a hivatalos írott nyelv"
+   ],
+   "correct": 0,
+   "explanation": "Tájnyelv (dialektus): területi nyelvváltozat, pl. a székely nyelvjárás."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "ro-bac-hu-l06",
+   "type": "single",
+   "chapter": "language",
+   "prompt": "Melyik szópár homonima (azonos alakú szó)?",
+   "choices": [
+    "ház – házikó",
+    "szép – csúnya",
+    "ég (égbolt) – ég (lángol)",
+    "bátor – merész"
+   ],
+   "correct": 2,
+   "explanation": "Az azonos alakú szavak hangalakja egyezik, jelentésük független egymástól."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "ro-bac-hu-l07",
+   "type": "single",
+   "chapter": "language",
+   "prompt": "Melyik a kommunikációs folyamat tényezője?",
+   "choices": [
+    "expozíció, bonyodalom, tetőpont",
+    "adó, vevő, üzenet, kód, csatorna, kontextus",
+    "alany, állítmány, tárgy",
+    "jambus, trocheus, daktilus"
+   ],
+   "correct": 1,
+   "explanation": "Jakobson modellje szerint a kommunikáció hat tényezőből áll."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 60,
+   "points": 5,
+   "id": "ro-bac-hu-l08",
+   "type": "single",
+   "chapter": "language",
+   "prompt": "Melyik mondat stílusa hivatalos?",
+   "choices": [
+    "Tisztelettel kérem kérelmem kedvező elbírálását.",
+    "Szia, mi újság?",
+    "Hű, de klassz!",
+    "Ez tök jó volt, haver!"
+   ],
+   "correct": 0,
+   "explanation": "A hivatalos stílus udvarias, személytelen, rögzített fordulatokat használ."
+  },
+  {
+   "part": null,
+   "difficulty": 3,
+   "time": 60,
+   "points": 5,
+   "id": "ro-bac-hu-l09",
+   "type": "single",
+   "chapter": "language",
+   "prompt": "Melyik szó jövevényszó?",
+   "choices": [
+    "számítógép",
+    "iskola",
+    "szép",
+    "víz"
+   ],
+   "correct": 1,
+   "explanation": "Az „iskola” régi (latin–szláv eredetű) jövevényszó, amely teljesen beilleszkedett a nyelvbe."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 60,
+   "points": 5,
+   "id": "ro-bac-hu-l10",
+   "type": "single",
+   "chapter": "language",
+   "prompt": "Mi a különbség a szókép és az alakzat között?",
+   "choices": [
+    "az alakzat csak prózában fordul elő",
+    "nincs különbség",
+    "a szókép jelentésátvitel, az alakzat a szavak elrendezésén alapul",
+    "a szókép mindig rímel, az alakzat nem"
+   ],
+   "correct": 2,
+   "explanation": "Szóképek: metafora, hasonlat, metonímia; alakzatok: ismétlés, felsorolás, alliteráció."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "ro-bac-hu-i01",
+   "type": "single",
+   "chapter": "literature",
+   "prompt": "Ki írta Az ember tragédiáját?",
+   "choices": [
+    "Katona József",
+    "Arany János",
+    "Vörösmarty Mihály",
+    "Madách Imre"
+   ],
+   "correct": 3,
+   "explanation": "Madách Imre drámai költeménye 1861-ben készült el."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "ro-bac-hu-i02",
+   "type": "single",
+   "chapter": "literature",
+   "prompt": "Melyik mű szerzője Arany János?",
+   "choices": [
+    "János vitéz",
+    "Toldi",
+    "Egri csillagok",
+    "Bánk bán"
+   ],
+   "correct": 1,
+   "explanation": "A Toldi elbeszélő költemény; a János vitéz Petőfi, az Egri csillagok Gárdonyi, a Bánk bán Katona műve."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "ro-bac-hu-i03",
+   "type": "single",
+   "chapter": "literature",
+   "prompt": "Melyik folyóirat indult 1908-ban, és lett a modern magyar irodalom fóruma?",
+   "choices": [
+    "Erdélyi Helikon",
+    "Kiáltó Szó",
+    "Nyugat",
+    "Életjel"
+   ],
+   "correct": 2,
+   "explanation": "A Nyugat (1908–1941) köré szerveződött a 20. század első felének legtöbb jelentős írója."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "ro-bac-hu-i04",
+   "type": "single",
+   "chapter": "literature",
+   "prompt": "Kinek a kötete az Új versek (1906), amellyel a modern magyar líra kezdetét szokás jelölni?",
+   "choices": [
+    "József Attila",
+    "Babits Mihály",
+    "Juhász Gyula",
+    "Ady Endre"
+   ],
+   "correct": 3,
+   "explanation": "Ady Endre Új versek című kötete 1906-ban jelent meg."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 60,
+   "points": 5,
+   "id": "ro-bac-hu-i05",
+   "type": "single",
+   "chapter": "literature",
+   "prompt": "Ki írta a Templom és iskola című verset?",
+   "choices": [
+    "Áprily Lajos",
+    "Dsida Jenő",
+    "Szilágyi Domokos",
+    "Reményik Sándor"
+   ],
+   "correct": 3,
+   "explanation": "Reményik Sándor verse a kisebbségi lét, az anyanyelv és a hit megőrzésének üzenete."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 60,
+   "points": 5,
+   "id": "ro-bac-hu-i06",
+   "type": "single",
+   "chapter": "literature",
+   "prompt": "Melyik mű szerzője Tamási Áron?",
+   "choices": [
+    "Ábel a rengetegben",
+    "Az arany ember",
+    "Tóték",
+    "Édes Anna"
+   ],
+   "correct": 0,
+   "explanation": "Az Ábel-trilógia első része a Hargita rengetegében játszódik."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 60,
+   "points": 5,
+   "id": "ro-bac-hu-i07",
+   "type": "single",
+   "chapter": "literature",
+   "prompt": "Ki az Édes Anna című regény szerzője?",
+   "choices": [
+    "Krúdy Gyula",
+    "Móricz Zsigmond",
+    "Mikszáth Kálmán",
+    "Kosztolányi Dezső"
+   ],
+   "correct": 3,
+   "explanation": "Kosztolányi regénye 1926-ban jelent meg."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 60,
+   "points": 5,
+   "id": "ro-bac-hu-i08",
+   "type": "single",
+   "chapter": "literature",
+   "prompt": "Kinek a nevéhez fűződnek az „egyperces novellák”?",
+   "choices": [
+    "Szabó Magda",
+    "Németh László",
+    "Karinthy Frigyes",
+    "Örkény István"
+   ],
+   "correct": 3,
+   "explanation": "Örkény István groteszk, rendkívül tömör prózai darabjai."
+  }
+ ],
+ "version": "a8b0a050347b6b313d55fc8877424f867463fcddb6ce1d3d7d940ce536684acb"
+}
