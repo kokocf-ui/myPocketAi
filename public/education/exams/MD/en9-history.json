@@ -1,0 +1,1472 @@
+{
+ "schema": "mypocket-exam-bank/v1",
+ "country": "MD",
+ "exam": "en9",
+ "subject": "history",
+ "language": "ro",
+ "title": "Examen de absolvire a gimnaziului — Istoria românilor și universală",
+ "status": "review-pending",
+ "source": "https://ance.gov.md/sites/default/files/09_programa_de_examen_istoria_romanilor_si_universala_ro.pdf",
+ "notice": "Itemi și surse ORIGINALE (sinteze, nu citate din documente) după structura testelor ANCE (50 de puncte). Imaginile, hărțile și timbrele sunt descrise în text. Nota se estimează cu un barem de convertire orientativ.",
+ "simulation": {
+  "minutes": 120,
+  "office": 0,
+  "total": 50,
+  "formulaSheet": false,
+  "gradeScale": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    5,
+    3
+   ],
+   [
+    9,
+    4
+   ],
+   [
+    13,
+    5
+   ],
+   [
+    21,
+    6
+   ],
+   [
+    29,
+    7
+   ],
+   [
+    37,
+    8
+   ],
+   [
+    44,
+    9
+   ],
+   [
+    48,
+    10
+   ]
+  ],
+  "parts": [
+   {
+    "id": "I",
+    "label": "Subiectul I · 12 puncte (4 surse × 3p)",
+    "take": 4,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "II",
+    "label": "Subiectul al II-lea · 23 de puncte (temă cu surse)",
+    "take": 7,
+    "passage": true,
+    "passageItems": 7,
+    "types": [
+     "single",
+     "open"
+    ]
+   },
+   {
+    "id": "III",
+    "label": "Subiectul al III-lea · 15 puncte (text argumentativ)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   }
+  ]
+ },
+ "passages": {
+  "t1": {
+   "title": "Tema: Unirea Basarabiei cu România (1918) — surse originale de sinteză",
+   "text": "Sursa A. După prăbușirea Imperiului Rus în 1917, în Basarabia s-a format Sfatul Țării, un organ reprezentativ al populației. La 2 decembrie 1917, acesta a proclamat Republica Democratică Moldovenească.\n\nSursa B. Situația era grea: soldați dezertori de pe front, jafuri și presiunea bolșevicilor. La cererea conducerii Republicii, armata română a intrat în Basarabia în ianuarie 1918 pentru a restabili ordinea.\n\nSursa C. La 27 martie 1918, Sfatul Țării a votat Unirea cu România: 86 de voturi pentru, 3 împotrivă și 36 de abțineri. Ion Inculeț era președintele Sfatului Țării, iar Pantelimon Halippa vicepreședinte.\n\nSursa D. Actul de la Chișinău a fost urmat de Unirea Bucovinei (28 noiembrie 1918) și a Transilvaniei (1 decembrie 1918, Alba Iulia), formând România Mare."
+  },
+  "t2": {
+   "title": "Tema: Proclamarea independenței Republicii Moldova (1991) — surse originale de sinteză",
+   "text": "Sursa A. La sfârșitul anilor ’80, politica de „perestroika” a slăbit controlul de la Moscova. În RSS Moldovenească au apărut Cenaclul „Alexei Mateevici” și Frontul Popular, care cereau limbă de stat și revenirea la grafia latină.\n\nSursa B. La 31 august 1989, după Marea Adunare Națională, au fost adoptate legile privind limba de stat și trecerea la alfabetul latin. La 27 aprilie 1990 a fost adoptat tricolorul ca drapel de stat.\n\nSursa C. La 23 iunie 1990, Parlamentul a adoptat Declarația de Suveranitate. După eșecul puciului de la Moscova, la 27 august 1991, Parlamentul condus de Alexandru Moșanu a votat Declarația de Independență, aclamată de o nouă Mare Adunare Națională.\n\nSursa D. La 2 martie 1992, Republica Moldova a devenit membră a ONU. Mircea Snegur a fost primul președinte al Republicii Moldova, iar Constituția a fost adoptată la 29 iulie 1994."
+  },
+  "t3": {
+   "title": "Tema: Al Doilea Război Mondial și Basarabia (1939–1945) — surse originale de sinteză",
+   "text": "Sursa A. La 23 august 1939, Germania și URSS au semnat Pactul Ribbentrop–Molotov. Un protocol adițional secret împărțea Europa de Est în sfere de influență; Basarabia era inclusă în sfera sovietică.\n\nSursa B. La 26–28 iunie 1940, URSS a adresat României un ultimatum și a ocupat Basarabia, nordul Bucovinei și ținutul Herța. La 2 august 1940 a fost creată RSS Moldovenească.\n\nSursa C. La 13 iunie 1941 au avut loc primele deportări masive din Basarabia în Siberia și Kazahstan. La 22 iunie 1941 a început războiul germano-sovietic, iar România a intrat în război pentru recuperarea teritoriilor pierdute.\n\nSursa D. În august 1944, Armata Roșie a reocupat Basarabia, iar la 23 august 1944 România a trecut de partea Națiunilor Unite. Războiul s-a încheiat în Europa la 8–9 mai 1945, prin capitularea Germaniei."
+  }
+ },
+ "chapters": [
+  {
+   "id": "interwar",
+   "title": "Perioada interbelică și Marea Unire",
+   "lesson": {
+    "summary": "Prăbușirea imperiilor după Primul Război Mondial a permis formarea României Mari: Sfatul Țării a proclamat RDM (2 decembrie 1917) și a votat Unirea (27 martie 1918). În perioada interbelică: reforma agrară (1921), Constituția din 1923, Marea Criză (1929–1933) și ascensiunea regimurilor totalitare.",
+    "keyPoints": [
+     "27 martie 1918 — Unirea Basarabiei; 28 noiembrie — Bucovina; 1 decembrie — Transilvania.",
+     "Ion Inculeț, Pantelimon Halippa — Sfatul Țării.",
+     "1929–1933 — Marea Depresiune.",
+     "Totalitarisme: fascism (Italia), nazism (Germania), stalinism (URSS)."
+    ],
+    "formulas": [],
+    "example": "Item tipic: „Numește un eveniment…” 1p + „Argumentează” 2p (cu exemplu)."
+   }
+  },
+  {
+   "id": "ww2",
+   "title": "Al Doilea Război Mondial",
+   "lesson": {
+    "summary": "Pactul Ribbentrop–Molotov (23 august 1939) a deschis drumul războiului și al ocupării Basarabiei de URSS (28 iunie 1940). Războiul a durat între 1 septembrie 1939 și 1945, cu Holocaustul, deportările și schimbarea hărții Europei.",
+    "keyPoints": [
+     "23 august 1939 — Pactul și protocolul secret.",
+     "28 iunie 1940 — ocuparea Basarabiei; 2 august 1940 — RSSM.",
+     "22 iunie 1941 — atacul asupra URSS.",
+     "Ialta (februarie 1945); capitularea Germaniei 8–9 mai 1945; ONU 1945."
+    ],
+    "formulas": [],
+    "example": "Cauză + explicație: „Protocolul secret… a inclus Basarabia în sfera sovietică, ceea ce a permis ultimatumul din 1940.”"
+   }
+  },
+  {
+   "id": "postwar",
+   "title": "Lumea postbelică și RSS Moldovenească",
+   "lesson": {
+    "summary": "După 1945, Europa a fost divizată de „Cortina de fier”, iar lumea a intrat în Războiul Rece (NATO vs. Tratatul de la Varșovia). În RSSM au avut loc foametea din 1946–1947, deportările (1949, 1951) și colectivizarea forțată.",
+    "keyPoints": [
+     "Războiul Rece: 1947–1991.",
+     "NATO 1949; Tratatul de la Varșovia 1955.",
+     "Zidul Berlinului: 1961–1989.",
+     "RSSM: deportări, colectivizare, rusificare."
+    ],
+    "formulas": [],
+    "example": "Argument deplin = raționament + exemplu concret (dată, eveniment, personalitate)."
+   }
+  },
+  {
+   "id": "independence",
+   "title": "Renașterea națională și Republica Moldova",
+   "lesson": {
+    "summary": "Mișcarea de renaștere națională (Cenaclul „Alexei Mateevici”, Frontul Popular) a dus la legile limbii (31 august 1989), la Declarația de Suveranitate (23 iunie 1990) și la Declarația de Independență (27 august 1991). Urmează admiterea în ONU (1992) și Constituția (1994).",
+    "keyPoints": [
+     "31 august 1989 — limba de stat, grafia latină.",
+     "27 aprilie 1990 — tricolorul.",
+     "27 august 1991 — independența.",
+     "2 martie 1992 — ONU; 29 iulie 1994 — Constituția."
+    ],
+    "formulas": [],
+    "example": "Text argumentativ: introducere (teza), cuprins (3 argumente cu exemple), concluzie."
+   }
+  },
+  {
+   "id": "revision",
+   "title": "Teste complete",
+   "lesson": {
+    "summary": "Testul are 50 de puncte: Subiectul I (4 surse × 3p), Subiectul al II-lea (7 itemi pe o temă, 23p) și Subiectul al III-lea (text argumentativ cu surse, 15p); 120 de minute.",
+    "keyPoints": [
+     "Citește întâi toate sursele.",
+     "La „argumentează” dă întotdeauna un exemplu.",
+     "Lasă 30 de minute pentru textul argumentativ."
+    ],
+    "formulas": [],
+    "example": "Notă estimată după un barem de convertire orientativ."
+   }
+  }
+ ],
+ "items": [
+  {
+   "part": "I",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "md-en9-h-i01",
+   "type": "open",
+   "chapter": "ww2",
+   "prompt": "Sursa: Fotografie din februarie 1945: trei lideri — Winston Churchill, Franklin D. Roosevelt și Iosif Stalin — stau așezați în fața unui palat din Crimeea. Titlul imaginii: „Cei trei mari decid soarta Europei”.\nNumește un eveniment istoric care justifică titlul imaginii. Argumentează răspunsul.",
+   "barem": [
+    {
+     "text": "Numirea corectă a evenimentului (Conferința de la Ialta, 4–11 februarie 1945; se acceptă și Teheran sau Potsdam)",
+     "points": 1
+    },
+    {
+     "text": "Argumentare parțială, fără exemple sau dovezi",
+     "points": 1
+    },
+    {
+     "text": "Argumentare deplină, cu exemple din sursă sau din cunoștințele anterioare",
+     "points": 1
+    }
+   ],
+   "explanation": "La Ialta, liderii URSS, SUA și Marii Britanii au discutat ordinea postbelică: împărțirea Germaniei în zone, granițele Poloniei și înființarea ONU."
+  },
+  {
+   "part": "I",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "md-en9-h-i02",
+   "type": "open",
+   "chapter": "independence",
+   "prompt": "Sursa: Timbru poștal emis în Republica Moldova: chipul unui compozitor și o portativă; mențiunea „Eugen Doga, 1937–2025”.\nApreciază rolul personalității reprezentate pe timbru în istorie și cultură. Argumentează răspunsul.",
+   "barem": [
+    {
+     "text": "Aprecierea corectă (compozitor de renume internațional, autorul unor creații celebre, membru al Academiei de Științe a Moldovei)",
+     "points": 1
+    },
+    {
+     "text": "Argumentare parțială, fără exemple sau dovezi",
+     "points": 1
+    },
+    {
+     "text": "Argumentare deplină, cu exemple din sursă sau din cunoștințele anterioare",
+     "points": 1
+    }
+   ],
+   "explanation": "Eugen Doga a compus muzică de film și simfonică recunoscută internațional (de exemplu, valsul din filmul „Gingașa și tandra mea fiară”); timbrul arată prețuirea statului pentru contribuția sa culturală."
+  },
+  {
+   "part": "I",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "md-en9-h-i03",
+   "type": "open",
+   "chapter": "interwar",
+   "prompt": "Sursa: Tabel: producția industrială a României — 1924: indice 100; 1929: indice 140; 1932: indice 105; 1938: indice 160.\nFormulează o concluzie despre dezvoltarea industriei în România interbelică. Argumentează răspunsul.",
+   "barem": [
+    {
+     "text": "Formularea unei concluzii corecte (creștere de ansamblu, cu o scădere în anii crizei economice 1929–1933)",
+     "points": 1
+    },
+    {
+     "text": "Argumentare parțială, fără exemple sau dovezi",
+     "points": 1
+    },
+    {
+     "text": "Argumentare deplină, cu exemple din sursă sau din cunoștințele anterioare",
+     "points": 1
+    }
+   ],
+   "explanation": "Indicii arată creșterea până în 1929, scăderea provocată de Marea Criză și revenirea puternică până în 1938."
+  },
+  {
+   "part": "I",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "md-en9-h-i04",
+   "type": "open",
+   "chapter": "postwar",
+   "prompt": "Sursa: Afiș propagandistic sovietic din 1949: un tractor pe un câmp imens, cu inscripția „Toți în colhoz — spre viața fericită!”.\nDetermină scopul politicii reflectate în sursă. Argumentează răspunsul.",
+   "barem": [
+    {
+     "text": "Determinarea corectă (colectivizarea forțată a agriculturii, desființarea proprietății private asupra pământului)",
+     "points": 1
+    },
+    {
+     "text": "Argumentare parțială, fără exemple sau dovezi",
+     "points": 1
+    },
+    {
+     "text": "Argumentare deplină, cu exemple din sursă sau din cunoștințele anterioare",
+     "points": 1
+    }
+   ],
+   "explanation": "Colectivizarea din RSSM (încheiată în linii mari în 1949–1950) a fost însoțită de deportări și de lichidarea gospodăriilor țărănești independente."
+  },
+  {
+   "part": "I",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "md-en9-h-i05",
+   "type": "open",
+   "chapter": "interwar",
+   "prompt": "Sursa: Fotografie: sala Sfatului Țării din Chișinău, 27 martie 1918; deputații votează în picioare.\nNumește evenimentul istoric reflectat în sursă. Argumentează importanța lui.",
+   "barem": [
+    {
+     "text": "Numirea corectă (votarea Unirii Basarabiei cu România de către Sfatul Țării, 27 martie 1918)",
+     "points": 1
+    },
+    {
+     "text": "Argumentare parțială, fără exemple sau dovezi",
+     "points": 1
+    },
+    {
+     "text": "Argumentare deplină, cu exemple din sursă sau din cunoștințele anterioare",
+     "points": 1
+    }
+   ],
+   "explanation": "Unirea Basarabiei a fost primul pas al Marii Uniri, încheiate la 1 decembrie 1918."
+  },
+  {
+   "part": "I",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "md-en9-h-i06",
+   "type": "open",
+   "chapter": "ww2",
+   "prompt": "Sursa: Hartă descrisă: săgeți care pornesc din Germania spre Polonia; data „1 septembrie 1939”.\nNumește evenimentul reflectat pe hartă. Argumentează consecințele lui.",
+   "barem": [
+    {
+     "text": "Numirea corectă (atacul Germaniei asupra Poloniei — începutul celui de-Al Doilea Război Mondial)",
+     "points": 1
+    },
+    {
+     "text": "Argumentare parțială, fără exemple sau dovezi",
+     "points": 1
+    },
+    {
+     "text": "Argumentare deplină, cu exemple din sursă sau din cunoștințele anterioare",
+     "points": 1
+    }
+   ],
+   "explanation": "Marea Britanie și Franța au declarat război Germaniei la 3 septembrie 1939; conflictul a devenit mondial."
+  },
+  {
+   "part": "I",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "md-en9-h-i07",
+   "type": "open",
+   "chapter": "postwar",
+   "prompt": "Sursa: Fotografie din 1961: un zid de beton cu sârmă ghimpată desparte un oraș; soldați de pază de o parte.\nDetermină semnificația construcției din imagine pentru epoca „Războiului Rece”. Argumentează răspunsul.",
+   "barem": [
+    {
+     "text": "Determinarea corectă (Zidul Berlinului — simbol al divizării Europei și al „Cortinei de fier”)",
+     "points": 1
+    },
+    {
+     "text": "Argumentare parțială, fără exemple sau dovezi",
+     "points": 1
+    },
+    {
+     "text": "Argumentare deplină, cu exemple din sursă sau din cunoștințele anterioare",
+     "points": 1
+    }
+   ],
+   "explanation": "Zidul (1961–1989) a separat Berlinul de Est de cel de Vest; căderea lui a anunțat sfârșitul regimurilor comuniste din Europa de Est."
+  },
+  {
+   "part": "I",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "md-en9-h-i08",
+   "type": "open",
+   "chapter": "independence",
+   "prompt": "Sursa: Afiș din 1989: mulțime în Piața Victoriei din Chișinău, pancarte cu textul „Limbă, alfabet, libertate!”.\nNumește evenimentul reflectat în sursă. Argumentează importanța lui pentru mișcarea de renaștere națională.",
+   "barem": [
+    {
+     "text": "Numirea corectă (Marea Adunare Națională din 27 august 1989 / adoptarea legilor limbii din 31 august 1989)",
+     "points": 1
+    },
+    {
+     "text": "Argumentare parțială, fără exemple sau dovezi",
+     "points": 1
+    },
+    {
+     "text": "Argumentare deplină, cu exemple din sursă sau din cunoștințele anterioare",
+     "points": 1
+    }
+   ],
+   "explanation": "Legislația lingvistică din 31 august 1989 a declarat limba de stat și a revenit la grafia latină — un pas decisiv spre suveranitate."
+  },
+  {
+   "part": "II",
+   "difficulty": 1,
+   "time": 90,
+   "points": 1,
+   "id": "md-en9-h-t1-5",
+   "type": "single",
+   "chapter": "interwar",
+   "prompt": "Numește evenimentul din 27 martie 1918 descris în surse.",
+   "choices": [
+    "Declarația de Independență a Republicii Moldova",
+    "proclamarea Republicii Democratice Moldovenești",
+    "Unirea Basarabiei cu România",
+    "Unirea Transilvaniei cu România"
+   ],
+   "correct": 2,
+   "explanation": "Sursa C: la 27 martie 1918, Sfatul Țării a votat Unirea cu România.",
+   "passage": "t1"
+  },
+  {
+   "part": "II",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "md-en9-h-t1-6",
+   "type": "open",
+   "chapter": "interwar",
+   "prompt": "Explică termenul „Sfatul Țării”, utilizând sursele.",
+   "barem": [
+    {
+     "text": "Explicație parțială (preluare din surse)",
+     "points": 1
+    },
+    {
+     "text": "Explicație deplină, cu trăsăturile esențiale ale termenului",
+     "points": 1
+    }
+   ],
+   "explanation": "Sfatul Țării a fost organul reprezentativ (parlamentul) al Basarabiei în 1917–1918, care a proclamat Republica Democratică Moldovenească și a votat Unirea.",
+   "passage": "t1"
+  },
+  {
+   "part": "II",
+   "difficulty": 1,
+   "time": 180,
+   "points": 5,
+   "id": "md-en9-h-t1-7",
+   "type": "open",
+   "chapter": "interwar",
+   "prompt": "Identifică două provincii care s-au unit cu România în 1918, în afară de Basarabia.",
+   "barem": [
+    {
+     "text": "Bucovina (28 noiembrie 1918)",
+     "points": 1
+    },
+    {
+     "text": "Transilvania (1 decembrie 1918)",
+     "points": 1
+    }
+   ],
+   "explanation": "Sursa D menționează Unirea Bucovinei și a Transilvaniei.",
+   "passage": "t1"
+  },
+  {
+   "part": "II",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "md-en9-h-t1-8",
+   "type": "open",
+   "chapter": "interwar",
+   "prompt": "Formulează două cauze ale Unirii Basarabiei cu România. Explică-le.",
+   "barem": [
+    {
+     "text": "Formularea corectă a primei cauze",
+     "points": 1
+    },
+    {
+     "text": "Explicarea primei cauze",
+     "points": 1
+    },
+    {
+     "text": "Formularea corectă a celei de-a doua cauze",
+     "points": 1
+    },
+    {
+     "text": "Explicarea celei de-a doua cauze",
+     "points": 1
+    }
+   ],
+   "explanation": "Răspunsuri posibile: prăbușirea Imperiului Rus și dreptul la autodeterminare; pericolul bolșevic și anarhia; mișcarea națională a românilor basarabeni.",
+   "passage": "t1"
+  },
+  {
+   "part": "II",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "md-en9-h-t1-9",
+   "type": "open",
+   "chapter": "interwar",
+   "prompt": "Descrie contribuția Sfatului Țării și a armatei române la evenimentele din 1917–1918.",
+   "barem": [
+    {
+     "text": "Primul fapt istoric numit corect",
+     "points": 1
+    },
+    {
+     "text": "Descrierea primului fapt",
+     "points": 1
+    },
+    {
+     "text": "Al doilea fapt istoric numit corect",
+     "points": 1
+    },
+    {
+     "text": "Descrierea celui de-al doilea fapt",
+     "points": 1
+    }
+   ],
+   "explanation": "Sfatul Țării: proclamarea RDM, votul Unirii; armata română: restabilirea ordinii la cererea conducerii Republicii (ianuarie 1918).",
+   "passage": "t1"
+  },
+  {
+   "part": "II",
+   "difficulty": 3,
+   "time": 480,
+   "points": 5,
+   "id": "md-en9-h-t1-10",
+   "type": "open",
+   "chapter": "interwar",
+   "prompt": "Numește o personalitate care a contribuit la Unirea Basarabiei cu România. Formulează două argumente.",
+   "barem": [
+    {
+     "text": "Numirea corectă a personalității",
+     "points": 1
+    },
+    {
+     "text": "Primul argument (raționament)",
+     "points": 1
+    },
+    {
+     "text": "Primul argument susținut de un exemplu",
+     "points": 1
+    },
+    {
+     "text": "Al doilea argument (raționament)",
+     "points": 1
+    },
+    {
+     "text": "Al doilea argument susținut de un exemplu",
+     "points": 1
+    }
+   ],
+   "explanation": "Exemple: Ion Inculeț (președintele Sfatului Țării), Pantelimon Halippa (vicepreședinte), Ion Pelivan, Constantin Stere.",
+   "passage": "t1"
+  },
+  {
+   "part": "II",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "md-en9-h-t1-11",
+   "type": "open",
+   "chapter": "interwar",
+   "prompt": "Exprimă-ți opinia: „Unirea Basarabiei cu România a fost rezultatul voinței reprezentanților populației.” Argumentează opinia prin două argumente.",
+   "barem": [
+    {
+     "text": "Opinie formulată explicit",
+     "points": 1
+    },
+    {
+     "text": "Primul argument (raționament)",
+     "points": 1
+    },
+    {
+     "text": "Primul argument susținut de un exemplu",
+     "points": 1
+    },
+    {
+     "text": "Al doilea argument (raționament)",
+     "points": 1
+    },
+    {
+     "text": "Al doilea argument susținut de un exemplu",
+     "points": 1
+    }
+   ],
+   "explanation": "Argumente pro: votul Sfatului Țării, proclamarea anterioară a RDM; argumente contra pot invoca prezența armatei române — orice opinie argumentată se acceptă.",
+   "passage": "t1"
+  },
+  {
+   "part": "II",
+   "difficulty": 1,
+   "time": 90,
+   "points": 1,
+   "id": "md-en9-h-t2-5",
+   "type": "single",
+   "chapter": "independence",
+   "prompt": "Numește data adoptării Declarației de Independență a Republicii Moldova.",
+   "choices": [
+    "23 iunie 1990",
+    "31 august 1989",
+    "27 august 1991",
+    "29 iulie 1994"
+   ],
+   "correct": 2,
+   "explanation": "Sursa C: la 27 august 1991 Parlamentul a votat Declarația de Independență.",
+   "passage": "t2"
+  },
+  {
+   "part": "II",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "md-en9-h-t2-6",
+   "type": "open",
+   "chapter": "independence",
+   "prompt": "Explică termenul „suveranitate”, utilizând sursele.",
+   "barem": [
+    {
+     "text": "Explicație parțială (preluare din surse)",
+     "points": 1
+    },
+    {
+     "text": "Explicație deplină, cu trăsăturile esențiale ale termenului",
+     "points": 1
+    }
+   ],
+   "explanation": "Suveranitatea este dreptul unui stat de a decide singur asupra politicii interne și externe, fără subordonare față de alt stat.",
+   "passage": "t2"
+  },
+  {
+   "part": "II",
+   "difficulty": 1,
+   "time": 180,
+   "points": 5,
+   "id": "md-en9-h-t2-7",
+   "type": "open",
+   "chapter": "independence",
+   "prompt": "Identifică două simboluri de stat ale Republicii Moldova adoptate sau consacrate după 1989.",
+   "barem": [
+    {
+     "text": "Drapelul de stat (tricolorul, 27 aprilie 1990)",
+     "points": 1
+    },
+    {
+     "text": "Stema de stat (sau imnul de stat)",
+     "points": 1
+    }
+   ],
+   "explanation": "Drapelul, stema și imnul sunt simbolurile oficiale ale statului.",
+   "passage": "t2"
+  },
+  {
+   "part": "II",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "md-en9-h-t2-8",
+   "type": "open",
+   "chapter": "independence",
+   "prompt": "Formulează două cauze ale proclamării independenței Republicii Moldova. Explică-le.",
+   "barem": [
+    {
+     "text": "Formularea corectă a primei cauze",
+     "points": 1
+    },
+    {
+     "text": "Explicarea primei cauze",
+     "points": 1
+    },
+    {
+     "text": "Formularea corectă a celei de-a doua cauze",
+     "points": 1
+    },
+    {
+     "text": "Explicarea celei de-a doua cauze",
+     "points": 1
+    }
+   ],
+   "explanation": "Cauze posibile: criza și dezintegrarea URSS, mișcarea de renaștere națională, eșecul puciului de la Moscova din august 1991.",
+   "passage": "t2"
+  },
+  {
+   "part": "II",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "md-en9-h-t2-9",
+   "type": "open",
+   "chapter": "independence",
+   "prompt": "Descrie contribuția Parlamentului și a populației la proclamarea independenței.",
+   "barem": [
+    {
+     "text": "Primul fapt istoric numit corect",
+     "points": 1
+    },
+    {
+     "text": "Descrierea primului fapt",
+     "points": 1
+    },
+    {
+     "text": "Al doilea fapt istoric numit corect",
+     "points": 1
+    },
+    {
+     "text": "Descrierea celui de-al doilea fapt",
+     "points": 1
+    }
+   ],
+   "explanation": "Parlamentul: Declarația de Suveranitate și cea de Independență; poporul: Marile Adunări Naționale, mișcările civice.",
+   "passage": "t2"
+  },
+  {
+   "part": "II",
+   "difficulty": 3,
+   "time": 480,
+   "points": 5,
+   "id": "md-en9-h-t2-10",
+   "type": "open",
+   "chapter": "independence",
+   "prompt": "Numește o personalitate care a contribuit la proclamarea suveranității și independenței Republicii Moldova. Formulează două argumente.",
+   "barem": [
+    {
+     "text": "Numirea corectă a personalității",
+     "points": 1
+    },
+    {
+     "text": "Primul argument (raționament)",
+     "points": 1
+    },
+    {
+     "text": "Primul argument susținut de un exemplu",
+     "points": 1
+    },
+    {
+     "text": "Al doilea argument (raționament)",
+     "points": 1
+    },
+    {
+     "text": "Al doilea argument susținut de un exemplu",
+     "points": 1
+    }
+   ],
+   "explanation": "Exemple: Alexandru Moșanu (președintele Parlamentului), Mircea Snegur (primul președinte), membrii Frontului Popular.",
+   "passage": "t2"
+  },
+  {
+   "part": "II",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "md-en9-h-t2-11",
+   "type": "open",
+   "chapter": "independence",
+   "prompt": "Exprimă-ți opinia: „Independența Republicii Moldova a fost proclamată pe cale democratică.” Argumentează opinia prin două argumente.",
+   "barem": [
+    {
+     "text": "Opinie formulată explicit",
+     "points": 1
+    },
+    {
+     "text": "Primul argument (raționament)",
+     "points": 1
+    },
+    {
+     "text": "Primul argument susținut de un exemplu",
+     "points": 1
+    },
+    {
+     "text": "Al doilea argument (raționament)",
+     "points": 1
+    },
+    {
+     "text": "Al doilea argument susținut de un exemplu",
+     "points": 1
+    }
+   ],
+   "explanation": "Argumente: vot în Parlamentul ales în 1990, participarea largă a cetățenilor la Marea Adunare Națională, respectarea dreptului la autodeterminare.",
+   "passage": "t2"
+  },
+  {
+   "part": "II",
+   "difficulty": 1,
+   "time": 90,
+   "points": 1,
+   "id": "md-en9-h-t3-5",
+   "type": "single",
+   "chapter": "ww2",
+   "prompt": "Numește documentul semnat la 23 august 1939 de Germania și URSS.",
+   "choices": [
+    "Pactul Ribbentrop–Molotov",
+    "Carta Atlanticului",
+    "Tratatul de la Versailles",
+    "Tratatul de pace de la Paris"
+   ],
+   "correct": 0,
+   "explanation": "Sursa A: Pactul Ribbentrop–Molotov cu protocolul adițional secret.",
+   "passage": "t3"
+  },
+  {
+   "part": "II",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "md-en9-h-t3-6",
+   "type": "open",
+   "chapter": "ww2",
+   "prompt": "Explică termenul „ultimatum”, utilizând sursele.",
+   "barem": [
+    {
+     "text": "Explicație parțială (preluare din surse)",
+     "points": 1
+    },
+    {
+     "text": "Explicație deplină, cu trăsăturile esențiale ale termenului",
+     "points": 1
+    }
+   ],
+   "explanation": "Ultimatumul este o cerere categorică adresată unui stat, cu termen scurt și amenințarea folosirii forței în caz de refuz (ex.: ultimatumul sovietic din iunie 1940).",
+   "passage": "t3"
+  },
+  {
+   "part": "II",
+   "difficulty": 1,
+   "time": 180,
+   "points": 5,
+   "id": "md-en9-h-t3-7",
+   "type": "open",
+   "chapter": "ww2",
+   "prompt": "Identifică două teritorii ocupate de URSS în iunie 1940.",
+   "barem": [
+    {
+     "text": "Basarabia",
+     "points": 1
+    },
+    {
+     "text": "nordul Bucovinei (sau ținutul Herța)",
+     "points": 1
+    }
+   ],
+   "explanation": "Sursa B: URSS a ocupat Basarabia, nordul Bucovinei și ținutul Herța.",
+   "passage": "t3"
+  },
+  {
+   "part": "II",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "md-en9-h-t3-8",
+   "type": "open",
+   "chapter": "ww2",
+   "prompt": "Formulează două cauze ale pierderii Basarabiei în 1940. Explică-le.",
+   "barem": [
+    {
+     "text": "Formularea corectă a primei cauze",
+     "points": 1
+    },
+    {
+     "text": "Explicarea primei cauze",
+     "points": 1
+    },
+    {
+     "text": "Formularea corectă a celei de-a doua cauze",
+     "points": 1
+    },
+    {
+     "text": "Explicarea celei de-a doua cauze",
+     "points": 1
+    }
+   ],
+   "explanation": "Cauze: protocolul secret al Pactului Ribbentrop–Molotov; izolarea internațională a României după înfrângerea Franței în 1940.",
+   "passage": "t3"
+  },
+  {
+   "part": "II",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "md-en9-h-t3-9",
+   "type": "open",
+   "chapter": "ww2",
+   "prompt": "Descrie două consecințe ale ocupației sovietice pentru populația Basarabiei.",
+   "barem": [
+    {
+     "text": "Primul fapt istoric numit corect",
+     "points": 1
+    },
+    {
+     "text": "Descrierea primului fapt",
+     "points": 1
+    },
+    {
+     "text": "Al doilea fapt istoric numit corect",
+     "points": 1
+    },
+    {
+     "text": "Descrierea celui de-al doilea fapt",
+     "points": 1
+    }
+   ],
+   "explanation": "Consecințe: crearea RSSM (2 august 1940), deportările din 13 iunie 1941, naționalizările și represiunile.",
+   "passage": "t3"
+  },
+  {
+   "part": "II",
+   "difficulty": 3,
+   "time": 480,
+   "points": 5,
+   "id": "md-en9-h-t3-10",
+   "type": "open",
+   "chapter": "ww2",
+   "prompt": "Numește o personalitate implicată în evenimentele din 1939–1945 legate de Basarabia sau de război. Formulează două argumente.",
+   "barem": [
+    {
+     "text": "Numirea corectă a personalității",
+     "points": 1
+    },
+    {
+     "text": "Primul argument (raționament)",
+     "points": 1
+    },
+    {
+     "text": "Primul argument susținut de un exemplu",
+     "points": 1
+    },
+    {
+     "text": "Al doilea argument (raționament)",
+     "points": 1
+    },
+    {
+     "text": "Al doilea argument susținut de un exemplu",
+     "points": 1
+    }
+   ],
+   "explanation": "Exemple: Iosif Stalin, Ion Antonescu, Viaceslav Molotov, Joachim von Ribbentrop — cu argumente despre rolul lor.",
+   "passage": "t3"
+  },
+  {
+   "part": "II",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "md-en9-h-t3-11",
+   "type": "open",
+   "chapter": "ww2",
+   "prompt": "Exprimă-ți opinia: „Pactul Ribbentrop–Molotov a avut consecințe tragice pentru Basarabia.” Argumentează opinia prin două argumente.",
+   "barem": [
+    {
+     "text": "Opinie formulată explicit",
+     "points": 1
+    },
+    {
+     "text": "Primul argument (raționament)",
+     "points": 1
+    },
+    {
+     "text": "Primul argument susținut de un exemplu",
+     "points": 1
+    },
+    {
+     "text": "Al doilea argument (raționament)",
+     "points": 1
+    },
+    {
+     "text": "Al doilea argument susținut de un exemplu",
+     "points": 1
+    }
+   ],
+   "explanation": "Argumente: ocupația din 1940, deportările, instaurarea regimului sovietic; orice opinie argumentată se acceptă.",
+   "passage": "t3"
+  },
+  {
+   "part": "III",
+   "difficulty": 3,
+   "time": 1800,
+   "points": 5,
+   "id": "md-en9-h-e1",
+   "type": "open",
+   "chapter": "interwar",
+   "prompt": "Utilizează sursele A–D și redactează un text coerent (introducere, cuprins, concluzie) în care să argumentezi afirmația: „Marea Depresiune din 1929–1933 a fost o criză cu efecte economice, sociale și politice devastatoare.”\nA: În 1929, prăbușirea Bursei din New York a declanșat o criză mondială. B: Producția industrială a scăzut drastic, iar milioane de oameni și-au pierdut locurile de muncă. C: Sărăcia a provocat nemulțumiri și migrație. D: În unele state, criza a favorizat ascensiunea regimurilor totalitare.",
+   "barem": [
+    {
+     "text": "Sursele sunt valorificate corect (citate, cu trimitere la autor/tipul sursei)",
+     "points": 2
+    },
+    {
+     "text": "Introducere clar organizată",
+     "points": 1
+    },
+    {
+     "text": "Cuprins clar organizat",
+     "points": 1
+    },
+    {
+     "text": "Concluzie clar organizată",
+     "points": 1
+    },
+    {
+     "text": "Relevanța argumentelor față de afirmație",
+     "points": 1
+    },
+    {
+     "text": "Primul argument deplin (raționament și exemplu)",
+     "points": 2
+    },
+    {
+     "text": "Al doilea argument deplin (raționament și exemplu)",
+     "points": 2
+    },
+    {
+     "text": "Al treilea argument deplin (raționament și exemplu)",
+     "points": 2
+    },
+    {
+     "text": "Referințe relevante la personalități sau repere cronologice",
+     "points": 2
+    },
+    {
+     "text": "Mesaj corect din punct de vedere științific",
+     "points": 1
+    }
+   ],
+   "explanation": "Argumente: economice (scăderea producției, șomaj), sociale (sărăcie, migrație), politice (ascensiunea nazismului în Germania, intervenția statului — New Deal)."
+  },
+  {
+   "part": "III",
+   "difficulty": 3,
+   "time": 1800,
+   "points": 5,
+   "id": "md-en9-h-e2",
+   "type": "open",
+   "chapter": "ww2",
+   "prompt": "Utilizează sursele A–D și redactează un text coerent (introducere, cuprins, concluzie) în care să argumentezi afirmația: „Al Doilea Război Mondial a fost cel mai devastator conflict din istoria omenirii.”\nA: Al Doilea Război Mondial a durat din 1939 până în 1945. B: Au murit peste 50 de milioane de oameni, inclusiv civili. C: Holocaustul a însemnat exterminarea a milioane de evrei. D: După război s-a creat ONU (1945) pentru menținerea păcii.",
+   "barem": [
+    {
+     "text": "Sursele sunt valorificate corect (citate, cu trimitere la autor/tipul sursei)",
+     "points": 2
+    },
+    {
+     "text": "Introducere clar organizată",
+     "points": 1
+    },
+    {
+     "text": "Cuprins clar organizat",
+     "points": 1
+    },
+    {
+     "text": "Concluzie clar organizată",
+     "points": 1
+    },
+    {
+     "text": "Relevanța argumentelor față de afirmație",
+     "points": 1
+    },
+    {
+     "text": "Primul argument deplin (raționament și exemplu)",
+     "points": 2
+    },
+    {
+     "text": "Al doilea argument deplin (raționament și exemplu)",
+     "points": 2
+    },
+    {
+     "text": "Al treilea argument deplin (raționament și exemplu)",
+     "points": 2
+    },
+    {
+     "text": "Referințe relevante la personalități sau repere cronologice",
+     "points": 2
+    },
+    {
+     "text": "Mesaj corect din punct de vedere științific",
+     "points": 1
+    }
+   ],
+   "explanation": "Argumente: număr uriaș de victime, Holocaustul, distrugeri materiale, schimbarea hărții politice; ONU ca reacție."
+  },
+  {
+   "part": "III",
+   "difficulty": 3,
+   "time": 1800,
+   "points": 5,
+   "id": "md-en9-h-e3",
+   "type": "open",
+   "chapter": "postwar",
+   "prompt": "Utilizează sursele A–D și redactează un text coerent (introducere, cuprins, concluzie) în care să argumentezi afirmația: „Regimul sovietic din RSS Moldovenească a fost unul represiv.”\nA: În 1949, mii de familii din RSSM au fost deportate în Siberia (Operațiunea „Iug”). B: Colectivizarea a desființat gospodăriile țărănești independente. C: Foametea din 1946–1947 a făcut numeroase victime. D: Limba și istoria națională au fost supuse rusificării.",
+   "barem": [
+    {
+     "text": "Sursele sunt valorificate corect (citate, cu trimitere la autor/tipul sursei)",
+     "points": 2
+    },
+    {
+     "text": "Introducere clar organizată",
+     "points": 1
+    },
+    {
+     "text": "Cuprins clar organizat",
+     "points": 1
+    },
+    {
+     "text": "Concluzie clar organizată",
+     "points": 1
+    },
+    {
+     "text": "Relevanța argumentelor față de afirmație",
+     "points": 1
+    },
+    {
+     "text": "Primul argument deplin (raționament și exemplu)",
+     "points": 2
+    },
+    {
+     "text": "Al doilea argument deplin (raționament și exemplu)",
+     "points": 2
+    },
+    {
+     "text": "Al treilea argument deplin (raționament și exemplu)",
+     "points": 2
+    },
+    {
+     "text": "Referințe relevante la personalități sau repere cronologice",
+     "points": 2
+    },
+    {
+     "text": "Mesaj corect din punct de vedere științific",
+     "points": 1
+    }
+   ],
+   "explanation": "Argumente: deportările (1941, 1949, 1951), colectivizarea forțată, foametea organizată, rusificarea."
+  },
+  {
+   "part": "III",
+   "difficulty": 3,
+   "time": 1800,
+   "points": 5,
+   "id": "md-en9-h-e4",
+   "type": "open",
+   "chapter": "independence",
+   "prompt": "Utilizează sursele A–D și redactează un text coerent (introducere, cuprins, concluzie) în care să argumentezi afirmația: „Proclamarea independenței Republicii Moldova a fost rezultatul mișcării de renaștere națională.”\nA: În 1989, legile limbii au declarat limba de stat și grafia latină. B: În 1990 a fost adoptată Declarația de Suveranitate. C: La 27 august 1991, Parlamentul a proclamat independența. D: În 1992, Republica Moldova a devenit membră a ONU.",
+   "barem": [
+    {
+     "text": "Sursele sunt valorificate corect (citate, cu trimitere la autor/tipul sursei)",
+     "points": 2
+    },
+    {
+     "text": "Introducere clar organizată",
+     "points": 1
+    },
+    {
+     "text": "Cuprins clar organizat",
+     "points": 1
+    },
+    {
+     "text": "Concluzie clar organizată",
+     "points": 1
+    },
+    {
+     "text": "Relevanța argumentelor față de afirmație",
+     "points": 1
+    },
+    {
+     "text": "Primul argument deplin (raționament și exemplu)",
+     "points": 2
+    },
+    {
+     "text": "Al doilea argument deplin (raționament și exemplu)",
+     "points": 2
+    },
+    {
+     "text": "Al treilea argument deplin (raționament și exemplu)",
+     "points": 2
+    },
+    {
+     "text": "Referințe relevante la personalități sau repere cronologice",
+     "points": 2
+    },
+    {
+     "text": "Mesaj corect din punct de vedere științific",
+     "points": 1
+    }
+   ],
+   "explanation": "Argumente: legile limbii (1989), Frontul Popular, Marile Adunări Naționale, votul Parlamentului; recunoașterea internațională."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-en9-h-q01",
+   "type": "single",
+   "chapter": "interwar",
+   "prompt": "În ce an a fost adoptată Constituția României considerată cea mai democratică din perioada interbelică?",
+   "choices": [
+    "1918",
+    "1923",
+    "1938",
+    "1947"
+   ],
+   "correct": 1,
+   "explanation": "Constituția din 1923 a consacrat drepturi și libertăți democratice."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-en9-h-q02",
+   "type": "single",
+   "chapter": "interwar",
+   "prompt": "Reforma agrară din România interbelică a fost adoptată în:",
+   "choices": [
+    "1991",
+    "1949",
+    "1907",
+    "1921"
+   ],
+   "correct": 3,
+   "explanation": "Reforma agrară din 1921 a împroprietărit țăranii cu pământ expropriat de la marii proprietari."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 60,
+   "points": 5,
+   "id": "md-en9-h-q03",
+   "type": "single",
+   "chapter": "interwar",
+   "prompt": "Ce a proclamat Sfatul Țării la 2 decembrie 1917?",
+   "choices": [
+    "Republica Democratică Moldovenească",
+    "RSS Moldovenească",
+    "Republica Moldova",
+    "Unirea cu România"
+   ],
+   "correct": 0,
+   "explanation": "RDM a fost proclamată la 2 decembrie 1917."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-en9-h-q04",
+   "type": "single",
+   "chapter": "interwar",
+   "prompt": "Unde s-a proclamat Unirea Transilvaniei cu România la 1 decembrie 1918?",
+   "choices": [
+    "Iași",
+    "Cernăuți",
+    "Chișinău",
+    "Alba Iulia"
+   ],
+   "correct": 3,
+   "explanation": "Marea Adunare Națională de la Alba Iulia a votat Unirea."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-en9-h-q05",
+   "type": "single",
+   "chapter": "ww2",
+   "prompt": "Când a început Al Doilea Război Mondial?",
+   "choices": [
+    "23 august 1939",
+    "22 iunie 1941",
+    "1 septembrie 1939",
+    "7 decembrie 1941"
+   ],
+   "correct": 2,
+   "explanation": "Atacul Germaniei asupra Poloniei la 1 septembrie 1939 marchează începutul războiului."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 60,
+   "points": 5,
+   "id": "md-en9-h-q06",
+   "type": "single",
+   "chapter": "ww2",
+   "prompt": "Ce eveniment a avut loc la 22 iunie 1941?",
+   "choices": [
+    "debarcarea din Normandia",
+    "atacul Germaniei asupra URSS",
+    "bombardarea Hiroshimei",
+    "capitularea Germaniei"
+   ],
+   "correct": 1,
+   "explanation": "Operațiunea „Barbarossa”, la care a participat și România."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 60,
+   "points": 5,
+   "id": "md-en9-h-q07",
+   "type": "single",
+   "chapter": "ww2",
+   "prompt": "Când a fost creată RSS Moldovenească?",
+   "choices": [
+    "27 august 1991",
+    "1 decembrie 1918",
+    "2 august 1940",
+    "28 iunie 1940"
+   ],
+   "correct": 2,
+   "explanation": "RSSM a fost creată de autoritățile sovietice la 2 august 1940."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-en9-h-q08",
+   "type": "single",
+   "chapter": "ww2",
+   "prompt": "Ce organizație internațională a fost creată în 1945 pentru menținerea păcii?",
+   "choices": [
+    "ONU",
+    "Liga Națiunilor",
+    "Uniunea Europeană",
+    "NATO"
+   ],
+   "correct": 0,
+   "explanation": "ONU a fost înființată în 1945; Liga Națiunilor a fost creată după Primul Război Mondial."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-en9-h-q09",
+   "type": "single",
+   "chapter": "postwar",
+   "prompt": "În ce an a avut loc cea mai amplă deportare din RSSM, Operațiunea „Iug”?",
+   "choices": [
+    "1949",
+    "1956",
+    "1941",
+    "1989"
+   ],
+   "correct": 0,
+   "explanation": "În iulie 1949, zeci de mii de oameni au fost deportați în Siberia și Kazahstan."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 60,
+   "points": 5,
+   "id": "md-en9-h-q10",
+   "type": "single",
+   "chapter": "postwar",
+   "prompt": "Ce a fost „Războiul Rece”?",
+   "choices": [
+    "confruntarea politică, ideologică și militară dintre blocul sovietic și cel occidental",
+    "războiul din Coreea",
+    "o criză economică din anii ’30",
+    "un conflict armat direct între SUA și URSS"
+   ],
+   "correct": 0,
+   "explanation": "Războiul Rece (1947–1991) a fost o confruntare fără război direct între superputeri."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 60,
+   "points": 5,
+   "id": "md-en9-h-q11",
+   "type": "single",
+   "chapter": "postwar",
+   "prompt": "Ce reprezenta „Cortina de fier”?",
+   "choices": [
+    "o alianță militară occidentală",
+    "un sistem de apărare antiaeriană",
+    "un plan economic american",
+    "granița care despărțea Europa comunistă de cea democratică"
+   ],
+   "correct": 3,
+   "explanation": "Termenul a fost popularizat de Winston Churchill în 1946."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 60,
+   "points": 5,
+   "id": "md-en9-h-q12",
+   "type": "single",
+   "chapter": "postwar",
+   "prompt": "Ce alianță militară a fost creată în 1949 de statele occidentale?",
+   "choices": [
+    "CAER",
+    "NATO",
+    "ONU",
+    "Tratatul de la Varșovia"
+   ],
+   "correct": 1,
+   "explanation": "NATO (1949); blocul sovietic a creat Tratatul de la Varșovia în 1955."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-en9-h-q13",
+   "type": "single",
+   "chapter": "postwar",
+   "prompt": "În ce an a căzut Zidul Berlinului?",
+   "choices": [
+    "1975",
+    "1961",
+    "1991",
+    "1989"
+   ],
+   "correct": 3,
+   "explanation": "Căderea Zidului (9 noiembrie 1989) a simbolizat sfârșitul comunismului în Europa de Est."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 60,
+   "points": 5,
+   "id": "md-en9-h-q14",
+   "type": "single",
+   "chapter": "independence",
+   "prompt": "Când a fost adoptată Declarația de Suveranitate a RSS Moldovenești?",
+   "choices": [
+    "27 august 1991",
+    "23 iunie 1990",
+    "31 august 1989",
+    "2 martie 1992"
+   ],
+   "correct": 1,
+   "explanation": "Declarația de Suveranitate a precedat proclamarea independenței."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-en9-h-q15",
+   "type": "single",
+   "chapter": "independence",
+   "prompt": "Cine a fost primul președinte al Republicii Moldova?",
+   "choices": [
+    "Petru Lucinschi",
+    "Mircea Snegur",
+    "Alexandru Moșanu",
+    "Vladimir Voronin"
+   ],
+   "correct": 1,
+   "explanation": "Mircea Snegur a fost primul președinte; Alexandru Moșanu a fost președintele Parlamentului."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 60,
+   "points": 5,
+   "id": "md-en9-h-q16",
+   "type": "single",
+   "chapter": "independence",
+   "prompt": "Când a devenit Republica Moldova membră a ONU?",
+   "choices": [
+    "2 martie 1992",
+    "29 iulie 1994",
+    "1 ianuarie 2007",
+    "27 august 1991"
+   ],
+   "correct": 0,
+   "explanation": "Admiterea în ONU a confirmat recunoașterea internațională."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 60,
+   "points": 5,
+   "id": "md-en9-h-q17",
+   "type": "single",
+   "chapter": "independence",
+   "prompt": "Când a fost adoptată Constituția Republicii Moldova?",
+   "choices": [
+    "23 iunie 1990",
+    "29 iulie 1994",
+    "27 aprilie 1990",
+    "27 august 1991"
+   ],
+   "correct": 1,
+   "explanation": "Constituția Republicii Moldova a fost adoptată la 29 iulie 1994."
+  }
+ ],
+ "version": "2ddb6216592f8db39d15ca06db53b78602775554e3f5124c90ccfeb3dec451c1"
+}

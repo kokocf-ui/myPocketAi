@@ -2,6 +2,51 @@
  "schema": "mypocket-exam-catalog/v1",
  "banks": [
   {
+   "country": "MD",
+   "exam": "bac12",
+   "subject": "math",
+   "file": "MD/bac12-math.json",
+   "version": "bbb837608c756c3cb8d308b4ab813da1c7c0affaf2c6df8b8cc832f3fc23d05b",
+   "items": 53,
+   "title": "Bacalaureat — Matematica (profil real)"
+  },
+  {
+   "country": "MD",
+   "exam": "bac12",
+   "subject": "romanian",
+   "file": "MD/bac12-romanian.json",
+   "version": "5707c75291e78a771285e9af4878df0198f715ce4845082d6c54a7dbf8d1cffb",
+   "items": 49,
+   "title": "Bacalaureat — Limba și literatura română (profil real)"
+  },
+  {
+   "country": "MD",
+   "exam": "en9",
+   "subject": "history",
+   "file": "MD/en9-history.json",
+   "version": "2ddb6216592f8db39d15ca06db53b78602775554e3f5124c90ccfeb3dec451c1",
+   "items": 50,
+   "title": "Examen de absolvire a gimnaziului — Istoria românilor și universală"
+  },
+  {
+   "country": "MD",
+   "exam": "en9",
+   "subject": "math",
+   "file": "MD/en9-math.json",
+   "version": "7fc5fb7c70d3597c2a59410bcae2bfe32454d17ebd99b10a0fe1e9b9bb565f13",
+   "items": 44,
+   "title": "Examen de absolvire a gimnaziului — Matematică"
+  },
+  {
+   "country": "MD",
+   "exam": "en9",
+   "subject": "romanian",
+   "file": "MD/en9-romanian.json",
+   "version": "703e654345c9848f4f3763018161dd4f64ecdf402d0871afe68e90b7c458fdd9",
+   "items": 47,
+   "title": "Examen de absolvire a gimnaziului — Limba și literatura română"
+  },
+  {
    "country": "RO",
    "exam": "bac",
    "subject": "biology",
@@ -128,5 +173,5 @@
    "title": "Evaluarea Națională clasa a VIII-a — Limba și literatura română"
   }
  ],
- "version": "bf0c9307da6078bfbd79b364d9ea6c26af5e7f982984c3da11b8d119a1e88390"
+ "version": "ecbe37f63202cafc8ff9e092408826152230b954b926ff225fea8d0d183fec3c"
 }

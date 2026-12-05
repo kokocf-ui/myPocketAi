@@ -11,8 +11,8 @@ const {default:frontend}=await import(process.env.POCKET_BUNDLE?pathToFileURL(pa
 let html=await(await frontend.fetch(new Request('https://pocket.test/'))).text();
 const hook=String.raw`
 window.__examTest={
- open(exam,subject,grade){state.language='ro';educationCountrySelection.code='RO';educationCountrySelection.label='România';state.currentModule='learning';showView('module');pocketRevealMainApp();$('view-module').classList.add('learning-active');
-  document.querySelectorAll('dialog[open]').forEach(d=>d.close());Object.assign(examJourney,{country:'RO',exam,subject,grade,topic:null,track:'',practiceVersion:0,view:'hub'});examOpen('workspace')},
+ open(exam,subject,grade,country='RO',label='România'){state.language='ro';educationCountrySelection.code=country;educationCountrySelection.label=label;state.currentModule='learning';showView('module');pocketRevealMainApp();$('view-module').classList.add('learning-active');
+  document.querySelectorAll('dialog[open]').forEach(d=>d.close());Object.assign(examJourney,{country,exam,subject,grade,topic:null,track:'',practiceVersion:0,view:'hub'});examOpen('workspace')},
  async session(file,id){const bank=await (await fetch('/education/exams/'+file)).json();const item=bank.items.find(x=>x.id===id);
   return examHubSession({country:['RO','România'],subject:{id:bank.subject,ro:'Test',en:'Test'},sections:[[item.chapter,'Capitol']],bank,key:'test'},'training',[item])}
 };
@@ -153,10 +153,24 @@ try{
   assert.equal(await code.evaluate(n=>getComputedStyle(n).whiteSpace),'pre-wrap');await shot('10-pseudocod');
   await page.locator('dialog.exam-sheet[open]').getByRole('button',{name:'Închide'}).click();
   await page.locator('dialog.exam-session-dialog[open] .education-theory-head button').click();}
+ // 6c. Moldova EN9 Matematică: 12 items, 120 minutes, grade from the ANCE points→grade conversion table.
+ await page.evaluate(()=>window.__examTest.open('en9','math','9','MD','Republica Moldova'));
+ await page.locator('.exam-hub-card[data-view="simulation"]').click();
+ await page.getByText('Itemul 11 · 6 puncte (expresii raționale)').waitFor();
+ await page.getByRole('button',{name:'▶ Începe simularea'}).click();
+ {const sim=page.locator('dialog.exam-session-dialog[open]');await sim.locator('.exam-question').waitFor();
+  assert.equal(await sim.locator('.exam-chip').count(),12,'EN9: 12 items');
+  assert.match(await sim.locator('.exam-timer').textContent(),/⏱ 1(20:00|19:5\d)/);
+  await sim.locator('.exam-chip').last().click();await sim.getByRole('button',{name:'✓ Predă lucrarea'}).click();
+  await sim.getByText('Notă estimată: 1 (barem de convertire orientativ)').waitFor();
+  await sim.locator('.exam-barem input[type=checkbox]').first().check();
+  await sim.getByText('Notă estimată: 2 (barem de convertire orientativ)').waitFor();
+  await shot('11-md-en9-nota');
+  await page.locator('dialog.exam-session-dialog[open] .education-theory-head button').click();}
  await page.evaluate(()=>window.__examTest.open('en8','romanian','8'));await page.locator('.exam-hub-card[data-view="simulation"]').click();
  // 7. Hardware back: from a card view back to the plan, then out of the workspace.
  await page.locator('.exam-hub-back').click();await page.locator('.exam-hub-card[data-view="review"]').click();await page.locator('.exam-hub-back').waitFor();
  await page.evaluate(()=>window.pocketAndroidBack());await page.locator('.exam-hub-card').first().waitFor();
  assert.deepEqual(errors,[],'No browser runtime errors');
- console.log('PASS exam hub on mobile Chromium: 6-card plan, diagnostic priorities, micro-lesson, instant feedback, 18-item timed mock with barem grade, AI barem check, spaced repetition, Romanian bottom sheet and tap-to-match, Bacalaureat 7-part mock with monospace pseudocode');
+ console.log('PASS exam hub on mobile Chromium: 6-card plan, diagnostic priorities, micro-lesson, instant feedback, 18-item timed mock with barem grade, AI barem check, spaced repetition, Romanian bottom sheet and tap-to-match, Bacalaureat 7-part mock with monospace pseudocode, Moldova EN9 mock with points→grade conversion');
 }finally{await browser?.close();await new Promise(r=>server.close(r))}

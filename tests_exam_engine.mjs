@@ -23,6 +23,8 @@ assert.equal(E.examEngineItemPoints(open),5);assert.equal(E.examEngineGrade(open
 
 // Estimate (Romanian scale with 10 office points), priorities, spaced repetition, streak.
 assert.equal(E.examEngineEstimate(0,90,10),1);assert.equal(E.examEngineEstimate(90,90,10),10);assert.equal(E.examEngineEstimate(45,90,10),5.5);
+// Conversion tables (ANCE Moldova style): thresholds on the test total.
+{const sc=[[0,1],[1,2],[9,3],[17,4],[25,5],[42,6],[58,7],[74,8],[87,9],[96,10]];assert.equal(E.examEngineScaleGrade(0,100,sc,100),1);assert.equal(E.examEngineScaleGrade(41,100,sc,100),5);assert.equal(E.examEngineScaleGrade(42,100,sc,100),6);assert.equal(E.examEngineScaleGrade(100,100,sc,100),10);assert.equal(E.examEngineScaleGrade(5,10,sc,100),6);assert.equal(E.examEngineScaleGrade(1,0,sc,100),null)}
 const pr=E.examEnginePriorities({a:{score:1,max:4},b:{score:4,max:4}},[['a','A'],['b','B'],['c','C']]);
 assert.deepEqual(pr.map(p=>[p.id,p.level]),[['a','urgent'],['c','unknown'],['b','strong']]);
 const day=86400000,t0=Date.UTC(2026,11,4,12);
@@ -53,13 +55,14 @@ for(const entry of catalog.banks){
   if(item.passage||item.ref)assert.ok(bank.passages[item.passage||item.ref],item.id+' passage');}
  for(const c of bank.chapters)assert.ok(ids.has(c.id)&&c.lesson.summary.length>60&&c.lesson.keyPoints.length>=3,c.id+' micro-lesson');
  for(const id of ids)if(id!=='revision')assert.ok(bank.items.filter(x=>x.chapter===id).length>=8,'chapter depth '+id);
+ if(bank.simulation.gradeScale){const sc=bank.simulation.gradeScale;assert.ok(bank.simulation.total>0&&sc[0][0]===0&&sc.at(-1)[1]===10&&sc.every((r,i)=>!i||(r[0]>sc[i-1][0]&&r[1]>sc[i-1][1]))&&sc.at(-1)[0]<=bank.simulation.total,entry.file+' conversion table')}
  // Five different mocks must all follow the official structure.
  const max=bank.simulation.parts.reduce((n,p)=>n+p.take*(p.points||0),0);
  for(let seed=1;seed<=5;seed++){
   const sim=E.examEngineBuildSimulation(bank,seed);
   assert.equal(sim.length,bank.simulation.parts.reduce((n,p)=>n+p.take,0));
   assert.equal(new Set(sim.map(x=>x.id)).size,sim.length);
-  const total=sim.reduce((n,x)=>n+E.examEngineItemPoints(x),0);assert.equal(total,90,'90 points + 10 office = 100');
+  const total=sim.reduce((n,x)=>n+E.examEngineItemPoints(x),0);assert.equal(total,bank.simulation.total??90,entry.file+' mock total');
   for(const p of bank.simulation.parts)assert.ok(sim.filter(x=>x.simPart===p.id).every(x=>p.types.includes(x.type)));
   if(bank.passages){const linked=[...new Set(sim.filter(x=>x.passage).map(x=>x.passage))];assert.equal(linked.length,1,'one reading passage per mock')}
  }
@@ -92,10 +95,15 @@ const partPoints={
  'bac-philosophy':{'I':30,'II':30,'III':30},
  'bac-foreign':{'R':40,'UE':30,'W':20},
  'bac-native':{'I':30,'II':30,'III':30},
- 'en8-native':{'I.A':30,'I.B':30,'II':30}
+ 'en8-native':{'I.A':30,'I.B':30,'II':30},
+ 'MD/en9-math':{P1:3,P2:2,P3:2,P4:5,P5:5,P6:4,P7:5,P8:5,P9:5,P10:4,P11:6,P12:4},
+ 'MD/en9-history':{I:12,II:23,III:15},
+ 'MD/bac12-math':{I1:5,I2:5,I3:8,I4:8,I5:8,I6:5,I7:8,I8:8,I9:5,I10a:8,I10b:8,I10c:8,I11:8,I12:8},
+ 'MD/bac12-romanian':{I1:4,I2:6,I3:5,I4:5,I5:5,I6:6,I7:6,I8:3,I9:4,I10:10,I11:6,I12:20,R:20},
+ 'MD/en9-romanian':{P1:3,P2:2,P3:5,P4:5,P5:6,P6:4,P7:3,P8:2,P9:5,P10:2,P11:4,P12:4,L:5}
 };
 for(const [name,want] of Object.entries(partPoints)){
- const b=JSON.parse(await readFile('public/education/exams/RO/'+name+'.json','utf8'));
+ const b=JSON.parse(await readFile('public/education/exams/'+(name.includes('/')?name:'RO/'+name)+'.json','utf8'));
  for(let seed=1;seed<=8;seed++){const sim=E.examEngineBuildSimulation(b,seed*7+3);const got={};for(const x of sim)got[x.simPart]=(got[x.simPart]||0)+E.examEngineItemPoints(x);assert.deepEqual(got,want,name+' part points (seed '+seed+')')}
 }
 {const b=JSON.parse(await readFile('public/education/exams/RO/bac-physics.json','utf8'));const areas=new Set();for(let seed=1;seed<=12;seed++){const sim=E.examEngineBuildSimulation(b,seed);const x=new Set(sim.filter(i=>i.simPart.startsWith('X.')).map(i=>i.passage));assert.equal(x.size,1,'one second area per mock');areas.add([...x][0]);assert.ok(sim.filter(i=>i.simPart.startsWith('A.')).every(i=>i.chapter==='mechanics'))}assert.ok(areas.size>=2,'second area varies between mocks')}

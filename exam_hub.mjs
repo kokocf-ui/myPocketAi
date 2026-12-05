@@ -312,8 +312,10 @@ function examHubReport(ctx,mode,items,answers,seconds,body,nav,options,dialog){
  const persist=()=>{
   const score=grades.reduce((n,g)=>n+g.score,0),max=grades.reduce((n,g)=>n+g.max,0),pct=max?Math.round(100*score/max):0;
   scoreLine.textContent=examLabel('Punctaj: ','Score: ')+score+' / '+max+' ('+pct+'%). '+examLabel('Corecte: ','Correct: ')+grades.filter(g=>g.ok).length+' · '+examLabel('Greșite: ','Incorrect: ')+grades.filter(g=>!g.ok).length+'. '+examLabel('Punctaj neoficial.','Unofficial score.');
-  const estimate=mode==='simulation'&&office!==null?examEngineEstimate(score,max,office):null;
-  gradeLine.textContent=estimate!==null?examLabel('Notă estimată: ','Estimated grade: ')+estimate.toFixed(2).replace('.',',')+(office?examLabel(' (include '+office+' p din oficiu)',' (includes '+office+' office points)'):''):'';gradeLine.hidden=estimate===null;
+  const scale=ctx.bank?.simulation?.gradeScale;
+  const scaled=mode==='simulation'&&scale?examEngineScaleGrade(score,max,scale,ctx.bank.simulation.total):null;
+  const estimate=mode==='simulation'&&!scale&&office!==null?examEngineEstimate(score,max,office):null;
+  gradeLine.textContent=scaled!==null?examLabel('Notă estimată: ','Estimated grade: ')+scaled+examLabel(' (barem de convertire orientativ)',' (orientative conversion table)'):estimate!==null?examLabel('Notă estimată: ','Estimated grade: ')+estimate.toFixed(2).replace('.',',')+(office?examLabel(' (include '+office+' p din oficiu)',' (includes '+office+' office points)'):''):'';gradeLine.hidden=estimate===null&&scaled===null;
   const rows=items.map((item,i)=>({chapter:item.chapter,score:grades[i].score,max:grades[i].max,seconds:seconds[i]}));
   const stats=examEngineChapterStats(rows);chapterBox.replaceChildren(examEl('h4',examLabel('Pe capitole','By chapter')));
   for(const [id,s] of Object.entries(stats)){const p=s.max?Math.round(100*s.score/s.max):0;const row=examEl('div','','exam-report-row');row.append(examEl('span',examHubChapterTitle(ctx,id)),examEl('span',s.score+'/'+s.max+' · '+p+'%'));const bar=examEl('div','','exam-bar');bar.dataset.level=p<50?'urgent':p<75?'medium':'strong';const fill=examEl('i');fill.style.width=p+'%';bar.append(fill);chapterBox.append(row,bar)}
