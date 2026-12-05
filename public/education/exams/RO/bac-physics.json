@@ -8,6 +8,12 @@
  "status": "review-pending",
  "track": "teoretic-real",
  "source": "https://www.edu.ro/bacalaureat",
+ "official": [
+  {
+   "type": "page",
+   "url": "https://subiecte.edu.ro/"
+  }
+ ],
  "notice": "Itemi ORIGINALI de antrenament după structura publică a probei E. d) Fizică. La examen alegi două arii din patru; simularea fixează Mecanica și alege aleatoriu a doua arie.",
  "simulation": {
   "minutes": 180,
@@ -1368,5 +1374,5 @@
    "passage": "optics"
   }
  ],
- "version": "a19bbc66076dced645aa0639758355982845eb21ff06aa53c41cc59453492bfb"
+ "version": "8c2d44059b3ad7a5109ca5d111fba591026e10b3c8f13f85b71ae600ee116442"
 }

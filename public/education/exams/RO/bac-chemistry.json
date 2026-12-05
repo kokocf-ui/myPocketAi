@@ -8,6 +8,12 @@
  "status": "review-pending",
  "track": "organic",
  "source": "https://www.edu.ro/bacalaureat",
+ "official": [
+  {
+   "type": "page",
+   "url": "https://subiecte.edu.ro/"
+  }
+ ],
  "notice": "Itemi ORIGINALI de antrenament după structura publică a probei E. d) Chimie. Mase atomice: H 1, C 12, N 14, O 16, Na 23, Ca 40, Br 80; V = 22,4 L/mol (c.n.). Varianta de chimie anorganică va fi adăugată separat.",
  "simulation": {
   "minutes": 180,
@@ -1305,5 +1311,5 @@
    "explanation": "Masa molară este suma maselor atomice din formulă."
   }
  ],
- "version": "5fab4cacb79c1478b086991fa7291208d2a7c6f443624d4c83496719e5116f33"
+ "version": "bc091e3d75b2a29b38ce581f0c00576f317a35d8514a90f4f4a653cacd5fc740"
 }

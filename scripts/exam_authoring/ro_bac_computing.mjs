@@ -95,6 +95,7 @@ export default {
  schema:'mypocket-exam-bank/v1',country:'RO',exam:'bac',subject:'computing',language:'ro',
  title:'Bacalaureat — Informatică C/C++ (matematică-informatică)',status:'review-pending',track:'mate-info-cpp',
  source:'https://www.edu.ro/bacalaureat',
+ official:[{type:'page',url:'https://subiecte.edu.ro/'}],
  notice:'Itemi ORIGINALI de antrenament după structura publică a probei E. d) Informatică, limbajul C/C++, specializarea matematică-informatică. Varianta Pascal și profilul științe ale naturii au programe diferite.',
  simulation:{minutes:180,office:10,formulaSheet:false,parts:[
   {id:'I',label:'Subiectul I · 20 de puncte (5 × 4p)',points:4,take:5,types:['single']},

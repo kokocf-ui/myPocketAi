@@ -164,6 +164,7 @@ export default {
  status:'review-pending',
  track:'M_mate-info',
  source:'https://www.edu.ro/bacalaureat',
+ official:[{type:'page',url:'https://subiecte.edu.ro/'}],
  notice:'Itemi ORIGINALI de antrenament, construiți după modelul public 2026 al probei E. c) M_mate-info. Nu sunt subiecte oficiale; pentru M_științe-ale-naturii, M_tehnologic și M_pedagogic programa este mai restrânsă — verifică programa profilului tău.',
  simulation:{minutes:180,office:10,formulaSheet:false,parts:[
   {id:'I',label:'Subiectul I · 30 de puncte',points:5,take:6,types:['numeric','single']},

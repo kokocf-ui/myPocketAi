@@ -8,6 +8,12 @@
  "status": "review-pending",
  "track": "english-B1-B2",
  "source": "https://www.edu.ro/bacalaureat",
+ "official": [
+  {
+   "type": "page",
+   "url": "https://subiecte.edu.ro/"
+  }
+ ],
  "notice": "Itemi ORIGINALI de antrenament pentru limba engleză. Proba C se certifică pe niveluri CEFR (A1–B2), nu prin notă; nota estimată este orientativă. Ascultarea și proba orală nu sunt incluse; franceza, germana și alte limbi vor fi adăugate separat.",
  "simulation": {
   "minutes": 120,
@@ -47,14 +53,17 @@
  "passages": {
   "r1": {
    "title": "Reading · The town that switched off its streetlights (original text)",
+   "kind": "training",
    "text": "When the small coastal town of Kerrow decided to switch off half of its streetlights after midnight, many residents were worried. Some feared that crime would rise; others simply thought the town would feel abandoned. The council had a different concern: its electricity bill had doubled in three years, and the money was needed for the local library and the bus service.\nThe experiment began in October and was meant to last six months. To everyone's surprise, the police reported no increase in burglaries or car thefts. In fact, a few residents said they felt safer, because any light left on in the street now attracted attention. Astronomers from a nearby university were delighted: for the first time in decades, the Milky Way was clearly visible from the town centre, and they started running free stargazing evenings for schoolchildren.\nNot everyone was convinced. Shift workers who walked home late complained that some paths were too dark, and the council agreed to keep the lights on along the main route to the hospital and the train station. When the six months were over, the town voted to make the change permanent. The savings paid for longer library opening hours, and Kerrow is now applying to become an official \"dark sky community\"."
   },
   "r2": {
    "title": "Reading · Learning a language at 70 (original text)",
+   "kind": "training",
    "text": "Margaret Ellis was seventy-one when she enrolled in her first Spanish class. She had never studied a foreign language at school, and for most of her life she had believed that adults, especially older ones, simply could not learn new languages. \"I thought my brain was full,\" she jokes.\nWhat changed her mind was her granddaughter, who had moved to Valencia and married a Spanish engineer. Margaret wanted to talk to her new family without needing someone to translate every sentence. She started with a free mobile app, but soon realised she needed real conversation, so she joined a weekly group at her local community centre.\nResearchers who study adult learning say Margaret's experience is not unusual. Older learners may need more time to memorise new words, but they often compensate with better strategies: they ask more questions, make connections with what they already know and are less afraid of looking foolish. Regular practice matters far more than age.\nTwo years later, Margaret can hold simple conversations and has visited Valencia twice. She admits that her pronunciation still makes her grandchildren laugh. \"That's fine,\" she says. \"Laughing together is also a kind of language.\""
   },
   "r3": {
    "title": "Reading · Repair cafés (original text)",
+   "kind": "training",
    "text": "Every second Saturday, the community hall in Linden Street turns into a workshop. Volunteers sit behind long tables covered with screwdrivers, sewing machines and soldering irons, and visitors arrive carrying broken toasters, torn jackets and bicycles with flat tyres. This is a repair café, and the rule is simple: the volunteers do not repair things for you — they repair them with you.\nThe idea started in Amsterdam in 2009 and has since spread to thousands of places around the world. Its supporters say repair cafés reduce waste, because objects that would have been thrown away get a second life. They also save people money and help them learn practical skills that many have forgotten.\nThere are limits, of course. Some modern devices are almost impossible to open without special tools, and spare parts can be expensive or simply unavailable. Several European countries are now discussing a \"right to repair\", which would require manufacturers to make spare parts and repair manuals available for a number of years.\nFor many regular visitors, though, the main attraction is social. \"I came to fix a lamp,\" says one retired teacher, \"and stayed because of the people. We drink coffee, we talk, and sometimes the lamp even works at the end.\""
   }
  },
@@ -1321,5 +1330,5 @@
    "explanation": "A clear structure helps the examiner follow your argument."
   }
  ],
- "version": "930a39a20876ad6afc52f89495b8f02800835532c8b2e6599c48c7278b027f47"
+ "version": "0d142e63210e943d0ec94fc59e09f1210e0aa5eccd365c66b3401efc92547ac7"
 }

@@ -8,6 +8,12 @@
  "status": "review-pending",
  "track": "anatomie-XI-XII",
  "source": "https://www.edu.ro/bacalaureat",
+ "official": [
+  {
+   "type": "page",
+   "url": "https://subiecte.edu.ro/"
+  }
+ ],
  "notice": "Itemi ORIGINALI de antrenament după structura publică a probei E. d) Biologie. Varianta Biologie vegetală și animală (IX–X) va fi adăugată separat.",
  "simulation": {
   "minutes": 180,
@@ -1597,5 +1603,5 @@
    "explanation": "Riscul de nedisjuncție crește cu vârsta mamei."
   }
  ],
- "version": "819d190c3e5457b9a3d37f6a3b3f0ab6ba3574843bbe4802fe9d645d088385c8"
+ "version": "f844cc327fc82b4a24d511ea00f55138e4f236ccecc278f180abb692d96879ed"
 }

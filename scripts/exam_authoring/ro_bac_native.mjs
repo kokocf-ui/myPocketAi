@@ -7,7 +7,7 @@
 import {bankKit,lesson} from './_kit.mjs';
 const {items,S,M,N,O,MA,OR}=bankKit('ro-bac-hu-');
 
-const set=(poemTitle,poem,proseTitle,prose)=>({title:'1. szöveg: '+poemTitle+' · 2. szöveg: '+proseTitle,text:'1. SZÖVEG — '+poemTitle+'\n\n'+poem+'\n\n2. SZÖVEG — '+proseTitle+'\n\n'+prose});
+const set=(poemTitle,poem,proseTitle,prose)=>({kind:'training',title:'1. szöveg: '+poemTitle+' · 2. szöveg: '+proseTitle,text:'1. SZÖVEG — '+poemTitle+'\n\n'+poem+'\n\n2. SZÖVEG — '+proseTitle+'\n\n'+prose});
 const passages={
  h1:set('Őszi állomás (eredeti vers)',
 `Kihalt a peron, sárga lomb pereg,
@@ -245,6 +245,7 @@ export default {
  schema:'mypocket-exam-bank/v1',country:'RO',exam:'bac',subject:'native',language:'hu',
  title:'Bacalaureat — Limba și literatura maghiară maternă (Magyar nyelv és irodalom)',status:'review-pending',track:'maghiara-real-tehnologic',
  source:'https://subiecte.edu.ro/',
+ official:[{type:'page',url:'https://subiecte.edu.ro/'}],
  notice:'EREDETI gyakorló feladatok a magyar anyanyelvi érettségi (proba E. b) – reál/technológiai profil) 2026-os modelljének szerkezete szerint. A humán/pedagógiai profil szerzői és a német vagy más anyanyelvek külön bankot kapnak.',
  simulation:{minutes:180,office:10,formulaSheet:false,parts:[
   {id:'I',label:'I. TÉTEL · 30 pont (vers)',take:9,passage:true,passageItems:9,types:['single','open','match']},

@@ -129,9 +129,10 @@ try{
  assert.equal(await session.locator('.exam-chip').count(),13);
  await session.locator('.exam-passage-open').click();const sheet=page.locator('dialog.exam-sheet[open]');await sheet.waitFor();
  assert.ok((await sheet.textContent()).length>300);await shot('08-text-suport');
- assert.equal(await session.locator('.exam-passage-kind').first().textContent(),'Text de antrenament','Original passages carry a visible practice-text tag');
- await sheet.locator('.exam-passage-note').getByText(/^Text de antrenament \(original\)/).waitFor();
- assert.equal(await sheet.locator('.exam-official-links a').first().getAttribute('href'),'https://www.edu.ro/evaluare-nationala-clasa-a-viii-a','Practice texts link to the official tests');
+ {const tag=await session.locator('.exam-passage-kind').first().textContent();
+  assert.ok(['Text de antrenament','Fragment din operă'].includes(tag),'Every passage carries a visible provenance tag: '+tag);
+  await sheet.locator('.exam-passage-note').getByText(tag==='Text de antrenament'?/^Text de antrenament \(original\)/:/^Fragment literar autentic/).waitFor();}
+ assert.equal(await sheet.locator('.exam-official-links a').first().getAttribute('href'),'https://subiecte.edu.ro/','Practice texts link to the official tests');
  await sheet.getByRole('button',{name:'Închide'}).click();
  await page.locator('dialog.exam-session-dialog[open] .education-theory-head button').click();
  await page.evaluate(()=>window.__examTest.session('RO/en8-romanian.json','ro-en8-r-m02'));
@@ -200,6 +201,22 @@ try{
   await shot('13-md-bac-istorie-izvoare');
   await hs.getByRole('button',{name:'Închide'}).click();
   await page.locator('dialog.exam-session-dialog[open] .education-theory-head button').click();}
+ // 6f. Romanian literature: public-domain fragments are quoted verbatim and tagged „Fragment din operă”; originals stay „Text de antrenament”.
+ await page.evaluate(()=>window.__examTest.session('MD/bac12-romanian.json','md-bac-r-i5-amintiri'));
+ await session.locator('.exam-question').waitFor();
+ assert.equal(await session.locator('.exam-passage-kind').first().textContent(),'Fragment din operă');
+ await session.locator('.exam-passage-open').first().click();{const ls=page.locator('dialog.exam-sheet[open]');await ls.waitFor();
+  assert.match(await ls.textContent(),/Ion Creangă, „Amintiri din copilărie”, partea I \(fragment\)/);
+  assert.match(await ls.textContent(),/Nu știu alții cum sunt, dar eu, când mă gândesc la locul nașterii mele/,'Verbatim Creangă');
+  await ls.locator('.exam-passage-note').getByText(/^Fragment literar autentic, citat textual/).waitFor();
+  assert.equal(await ls.locator('.exam-official-links a').first().getAttribute('href'),'https://ance.gov.md/sites/default/files/12_llro_test_r_sb25.pdf');
+  await shot('14-md-bac-romana-creanga');
+  await ls.getByRole('button',{name:'Închide'}).click();}
+ await page.locator('dialog.exam-session-dialog[open] .education-theory-head button').click();
+ await page.evaluate(()=>window.__examTest.session('MD/bac12-romanian.json','md-bac-r-i5-atelier'));
+ await session.locator('.exam-question').waitFor();
+ assert.equal(await session.locator('.exam-passage-kind').first().textContent(),'Text de antrenament');
+ await page.locator('dialog.exam-session-dialog[open] .education-theory-head button').click();
  await page.evaluate(()=>window.__examTest.open('en8','romanian','8'));await page.locator('.exam-hub-card[data-view="simulation"]').click();
  // 7. Hardware back: from a card view back to the plan, then out of the workspace.
  await page.locator('.exam-hub-back').click();await page.locator('.exam-hub-card[data-view="review"]').click();await page.locator('.exam-hub-back').waitFor();

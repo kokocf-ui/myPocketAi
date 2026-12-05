@@ -8,7 +8,13 @@
  "status": "review-pending",
  "track": "real-tehnologic",
  "source": "https://www.edu.ro/bacalaureat",
- "notice": "Texte și itemi ORIGINALI de antrenament, construiți după modelul public 2026 al probei E. a). Nu sunt subiecte oficiale; pentru profilul umanist și pedagogic autorii de la eseu diferă — verifică programa profilului tău.",
+ "official": [
+  {
+   "type": "page",
+   "url": "https://subiecte.edu.ro/"
+  }
+ ],
+ "notice": "Itemi de antrenament construiți după modelul public 2026 al probei E. a). Texte: fragmente autentice din Ion Creangă, Ioan Slavici, Mihai Eminescu și I. L. Caragiale (domeniul public) și texte de antrenament originale, marcate ca atare. Nu sunt subiecte oficiale; pentru profilul umanist și pedagogic autorii de la eseu diferă — verifică programa profilului tău.",
  "simulation": {
   "minutes": 180,
   "office": 10,
@@ -54,28 +60,40 @@
  },
  "passages": {
   "b1": {
-   "title": "Biblioteca de pe strada Fântânii (fragment memorialistic original)",
+   "title": "Text de antrenament · „Biblioteca de pe strada Fântânii” (fragment memorialistic original)",
+   "kind": "training",
    "text": "Am intrat prima dată în biblioteca de pe strada Fântânii într-o iarnă geroasă, mai mult ca să mă încălzesc decât din dragoste de carte. Doamna Iliescu, bibliotecara, m-a privit peste ochelari și nu m-a întrebat nimic. Mi-a pus în mână o carte subțire, cu coperta ruptă, și mi-a spus doar: „Adu-o înapoi când o termini. Nu mai devreme.”\nAm râs atunci de vorbele ei. Peste o săptămână am înțeles. Cartea nu se lăsa terminată în grabă: fiecare pagină mă trimitea înapoi la cea dinainte. Când am returnat-o, doamna Iliescu a deschis un caiet gros, cu foi îngălbenite, și a scris numele meu sub alte zeci de nume. „Acum ești cititor”, a spus, fără niciun zâmbet, de parcă mi-ar fi înmânat o diplomă.\nAni la rând am primit de la ea cărți alese anume, niciodată cele pe care le ceream. Abia mai târziu am aflat că ținea în caietul acela, pentru fiecare copil, o listă cu ce citise și ce i-ar fi trebuit să citească."
   },
   "b2": {
-   "title": "O noapte la observator (jurnal de călătorie original)",
+   "title": "Text de antrenament · „O noapte la observator” (jurnal de călătorie original)",
+   "kind": "training",
    "text": "Am urcat la observator pe drumul de pământ, când soarele cobora deja după culmile împădurite. Astronomul care ne aștepta, un om scund, cu o căciulă de lână trasă pe urechi, ne-a cerut întâi să stingem telefoanele. „Ochiul are nevoie de douăzeci de minute ca să se obișnuiască cu întunericul. Un singur ecran aprins și o luați de la capăt”, ne-a explicat cu blândețe, dar și cu o fermitate care nu lăsa loc de negociere.\nCât am așteptat, ne-a povestit că lucrează acolo de treizeci de ani și că nu a văzut niciodată două nopți la fel. Apoi a deschis cupola. Prin telescop, Saturn părea o jucărie de argint atârnată în gol, iar inelele lui se vedeau atât de limpede încât cineva din grup a întrebat dacă nu e o fotografie lipită pe lentilă.\nLa coborâre, astronomul ne-a condus până la poartă cu o lanternă roșie. „Lumina roșie nu strică vederea de noapte”, a spus. „Restul lumii poate aștepta până dimineață.”"
   },
   "b3": {
-   "title": "Prima repetiție (fragment de memorii original)",
+   "title": "Text de antrenament · „Prima repetiție” (fragment de memorii original)",
+   "kind": "training",
    "text": "La prima repetiție am ajuns cu o oră mai devreme și am găsit scena goală, luminată doar de un bec atârnat de un fir lung. Regizorul stătea în sala întunecată, cu picioarele pe spătarul scaunului din față. Nu s-a ridicat când am intrat. „Spune replica de început”, mi-a cerut. Am spus-o, cu toată emoția pe care o adunasem de săptămâni.\n„Prea frumos”, a răspuns. „Personajul tău nu știe că e frumos ce spune. Mai încearcă.”\nAm încercat de nouăsprezece ori. La a douăzecea, vocea mi s-a frânt de oboseală și am rostit replica aproape în șoaptă. Abia atunci regizorul și-a dat jos picioarele de pe scaun. „Asta e. Acum ține minte cât te-a costat.”\nAm jucat rolul acela peste o sută de seri. De fiecare dată, înainte de a intra în scenă, mi-am amintit becul atârnat și cele nouăsprezece încercări greșite, pe care le socotesc și azi cea mai bună lecție de teatru pe care am primit-o."
   },
   "b4": {
-   "title": "Scrisoare către bunicul (text epistolar original)",
+   "title": "Text de antrenament · „Scrisoare către bunicul” (text epistolar original)",
+   "kind": "training",
    "text": "Dragă bunicule,\nÎți scriu din căminul studențesc, unde am învățat, în sfârșit, să fac mămăliga așa cum o făceai tu, fără cocoloașe. Mi-au trebuit trei săptămâni și câteva oale arse. Colegii de cameră râd de mine, pentru că le spun că un mălai bun trebuie turnat „ca ploaia de vară, nu ca aversa”, dar acum mănâncă toți din oala mea.\nCursurile sunt grele. La matematică, profesorul ne-a spus în prima zi că nu așteaptă să înțelegem totul imediat, ci să nu renunțăm înainte de a înțelege. M-am gândit atunci la tine și la grădina pe care o lucrai fără grabă, chiar și în anii în care grindina strica totul.\nNu-ți face griji pentru bani; am găsit de lucru la biblioteca facultății, sâmbăta. Pun cărțile la locul lor și, când nu vine nimeni, citesc. Mă întorc acasă de sărbători și îți aduc o carte despre albine, ca să vezi că și la oraș se știu lucruri despre ele.\nCu drag, nepotul tău, Andrei"
   },
   "b5": {
-   "title": "Atelierul lutierului (fragment eseistic original)",
+   "title": "Text de antrenament · „Atelierul lutierului” (fragment eseistic original)",
+   "kind": "training",
    "text": "În atelierul lutierului miroase a rășină și a lemn vechi. Pe pereți atârnă viori neterminate, fără corzi, ca niște păsări care încă nu au învățat să cânte. Meșterul lucrează la o singură vioară câteva luni. Alege lemnul de molid după inele: cu cât sunt mai dese și mai drepte, cu atât arborele a crescut mai încet, iar sunetul va fi mai curat.\n„Oamenii cred că viorile bune sunt făcute de mâini îndemânatice”, spune el, rotind în lumină o placă subțire. „De fapt, sunt făcute de răbdare. Mâinile se învață în câțiva ani. Răbdarea, toată viața.”\nCând o vioară e gata, nu o vinde imediat. O lasă să fie cântată câteva săptămâni de elevii școlii de muzică din apropiere. Spune că un instrument nou are glasul încordat, ca un om care vorbește într-o limbă străină, și că abia după ce a fost cântat își găsește vocea. Abia atunci acceptă să se despartă de el."
   },
   "b6": {
-   "title": "Antrenorul (fragment memorialistic original)",
+   "title": "Text de antrenament · „Antrenorul” (fragment memorialistic original)",
+   "kind": "training",
    "text": "Antrenoarea noastră de gimnastică nu ridica niciodată vocea. Când greșeam un element, se apropia, ne punea mâna pe umăr și spunea același lucru: „Bine. Acum știi cum nu se face.” La început ni se părea o glumă; mai târziu am înțeles că pentru ea greșeala era o informație, nu o vină.\nÎntr-un an, Irina, cea mai talentată dintre noi, a căzut la concursul național și a plâns pe bancă până la sfârșitul competiției. A doua zi nu a mai venit la sală, nici în săptămâna următoare. Antrenoarea nu a sunat-o. A pus doar, în fiecare dimineață, o sticlă cu apă și un prosop pe locul ei din vestiar.\nDupă o lună, Irina s-a întors. Nimeni nu a întrebat-o nimic. Antrenoarea i-a arătat bârna și i-a spus: „Începem de unde ai rămas.” În primăvară, Irina a câștigat medalia pe care o pierduse, iar sticla cu apă a rămas, ani la rând, pe locul ei din vestiar."
+  },
+  "b7": {
+   "title": "Ion Creangă, „Fragment de autobiografie” (extras, ortografia ediției)",
+   "kind": "literary",
+   "source": "https://ro.wikisource.org/wiki/Fragment_de_autobiografie",
+   "text": "Întăiu și-ntăiu, am început a învăța cruce-ajută, după moda veche, la școala din Humulești, o chilie făcută cu cheltuiala sătenilor, prin îndemnul și osîrdia părintelui Ioan Humulescu, care avea o mînă de învățătură, un car de minte și multă bunătate de inimă, Dumnezeu să-l ierte! Poate să fi fost de vreo unsprezece ani, cînd am început a învăța. Știu că eram atunci un băiet sfrijit, prizărit și fricos și de umbra mea.\nDascălul nostru era un holteiu frumos, zdravăn și voinic, și-l chema Vasile a Vasilcăi. El era și dascălul bisericei din sat. Un sorcovăț nemțesc plătea tata pe lună dascălului, ca să mă învețe. Și pe atunci îmi ziceau în sat și la școală Ionică a lui Ștefan a Petrei.\nPeste vrun an, vornicul prinzînd la oaste cu arcanul pe bădița Vasile, dascălul nostru, școala a rămas pustie, iară noi școlarii, cari eram peste patruzeci la număr, ne-am împrăștiat pe la casele noastre. După vrun an, iarăși s-a deschis școala. Dar dascălul Iordache, fiind cam chilaciu, a început a ne rîdica de urechi la fîrta (Ф), deasupra ușei, și a ne prea îndesi la spinare cu Sfîntul Neculai, un biciu de curele, făcut și dăruit școalei de moș Fotea, cojocariul satului. Și așa, de unde pănă atunci mă duceam cu drag la școală, am început a umbla huciu-marginea: o zi mă duceam, două nu, dar tot deprinsesem a ceti oleacă.\nTata nu știa carte de feliu, și nici mult haz nu făcea de dînsa. El cam ades îmi zicea „Logofete brînză-n cuiu, lapte acru-n călămări, cam prea te codești la treabă; mă tem că de atîta cărturărie n-a avea cine să ne tragă ciubotele”. Dar mama, luînd sama cum învățam eu, ajunsese a ceti la ceaslov mai bine decît mine și se bucura grozav, cînd vedea că mă trag la carte. Din partea tatei puteam să rămîn cum era mai bine: „Nică a lui Ștefan a Petrei”, om de treabă și gospodariu în sat la Humulești. Mama însă era în stare să toarcă-n furcă și să învăț mai departe. Dar ce să mai învăț în Humulești? Căci în biserică ceteam și cîntam pe dinafară toate troparele, ca și dascălul Iordache."
   }
  },
  "chapters": [
@@ -1473,6 +1491,223 @@
    "passage": "b6"
   },
   {
+   "id": "ro-bac-r-a71",
+   "type": "open",
+   "chapter": "reading",
+   "part": "I.A",
+   "difficulty": 1,
+   "time": 420,
+   "points": 6,
+   "prompt": "Indică sensul din text al cuvântului „sfrijit” și al secvenței „fricos și de umbra mea”.",
+   "barem": [
+    {
+     "text": "„sfrijit” — slab, firav, plăpând",
+     "points": 3
+    },
+    {
+     "text": "secvența — foarte temător, speriat de orice",
+     "points": 3
+    }
+   ],
+   "explanation": "„sfrijit” = slab, firav (alături de „prizărit”); „fricos și de umbra mea” = extrem de temător.",
+   "passage": "b7"
+  },
+  {
+   "id": "ro-bac-r-a72",
+   "type": "open",
+   "chapter": "reading",
+   "part": "I.A",
+   "difficulty": 1,
+   "time": 420,
+   "points": 6,
+   "prompt": "Menționează vârsta pe care o avea, probabil, naratorul când a început să învețe.",
+   "barem": [
+    {
+     "text": "Precizarea vârstei: vreo unsprezece ani",
+     "points": 4
+    },
+    {
+     "text": "Formularea răspunsului în enunț",
+     "points": 2
+    }
+   ],
+   "explanation": "Naratorul spune: „Poate să fi fost de vreo unsprezece ani, cînd am început a învăța.”",
+   "passage": "b7"
+  },
+  {
+   "id": "ro-bac-r-a73",
+   "type": "open",
+   "chapter": "reading",
+   "part": "I.A",
+   "difficulty": 2,
+   "time": 420,
+   "points": 6,
+   "prompt": "Precizează motivul pentru care școala din Humulești a rămas pustie.",
+   "barem": [
+    {
+     "text": "Dascălul Vasile a fost prins la oaste cu arcanul",
+     "points": 3
+    },
+    {
+     "text": "de către vornic",
+     "points": 3
+    }
+   ],
+   "explanation": "„vornicul prinzînd la oaste cu arcanul pe bădița Vasile, dascălul nostru, școala a rămas pustie”.",
+   "passage": "b7"
+  },
+  {
+   "id": "ro-bac-r-a74",
+   "type": "open",
+   "chapter": "reading",
+   "part": "I.A",
+   "difficulty": 2,
+   "time": 420,
+   "points": 6,
+   "prompt": "Explică de ce naratorul a început „a umbla huciu-marginea” la școală.",
+   "barem": [
+    {
+     "text": "Dascălul Iordache îi pedepsea pe elevi (îi ridica de urechi, îi bătea cu „Sfîntul Neculai”)",
+     "points": 3
+    },
+    {
+     "text": "Astfel, copilul și-a pierdut plăcerea de a merge la școală și o frecventa doar din când în când",
+     "points": 3
+    }
+   ],
+   "explanation": "Din cauza pedepselor aplicate de dascălul Iordache, copilul, care „pănă atunci” mergea „cu drag” la școală, a început să lipsească: „o zi mă duceam, două nu”.",
+   "passage": "b7"
+  },
+  {
+   "id": "ro-bac-r-a75",
+   "type": "open",
+   "chapter": "reading",
+   "part": "I.A",
+   "difficulty": 3,
+   "time": 420,
+   "points": 6,
+   "prompt": "Prezintă, în 30–50 de cuvinte, atitudinea mamei față de învățătura fiului, așa cum reiese din textul dat.",
+   "barem": [
+    {
+     "text": "Numirea atitudinii (sprijin, bucurie, încredere în învățătură)",
+     "points": 2
+    },
+    {
+     "text": "Ilustrarea cu o secvență din text",
+     "points": 2
+    },
+    {
+     "text": "respectarea limitei de 30–50 de cuvinte",
+     "points": 2
+    }
+   ],
+   "explanation": "Exemplu: Mama sprijină cu bucurie învățătura fiului: „se bucura grozav, cînd vedea că mă trag la carte” și „era în stare să toarcă-n furcă și să învăț mai departe”, spre deosebire de tată, care nu prețuia cartea.",
+   "passage": "b7"
+  },
+  {
+   "id": "ro-bac-r-b71",
+   "type": "open",
+   "chapter": "writing",
+   "part": "I.B",
+   "difficulty": 3,
+   "time": 1500,
+   "points": 20,
+   "prompt": "Redactează un text de minimum 150 de cuvinte, în care să argumentezi dacă sprijinul familiei este sau nu decisiv pentru parcursul școlar al unui tânăr, raportându-te atât la informațiile din fragmentul dat, cât și la experiența personală sau culturală.",
+   "barem": [
+    {
+     "text": "Formularea unei opinii față de problematica pusă în discuție",
+     "points": 1
+    },
+    {
+     "text": "Primul argument, enunțat și dezvoltat prin raportare la fragmentul dat",
+     "points": 5
+    },
+    {
+     "text": "Al doilea argument, enunțat și dezvoltat prin raportare la experiența personală sau culturală",
+     "points": 5
+    },
+    {
+     "text": "Formularea unei concluzii pertinente",
+     "points": 1
+    },
+    {
+     "text": "Utilizarea corectă a conectorilor în argumentare",
+     "points": 2
+    },
+    {
+     "text": "Respectarea normelor limbii literare (registru, vocabular, sintaxă)",
+     "points": 2
+    },
+    {
+     "text": "Ortografia",
+     "points": 2
+    },
+    {
+     "text": "Punctuația",
+     "points": 2
+    }
+   ],
+   "explanation": "Plan: opinie; argument 1 — în fragment, mama îl susține pe Ion să învețe, deși tatăl nu prețuia cartea; argument 2 — un exemplu personal/cultural; concluzie. Se acceptă și opinia contrară, dacă este argumentată.",
+   "passage": "b7"
+  },
+  {
+   "id": "ro-bac-r-r71",
+   "type": "single",
+   "chapter": "reading",
+   "part": null,
+   "difficulty": 1,
+   "time": 90,
+   "points": 5,
+   "prompt": "Fragmentul din „Fragment de autobiografie” de Ion Creangă aparține, prin conținut, textului:",
+   "choices": [
+    "publicistic de opinie",
+    "științific",
+    "memorialistic (autobiografic)",
+    "juridic"
+   ],
+   "correct": 2,
+   "explanation": "Autorul își relatează propria copilărie și școlarizare la persoana I, cu date reale (1837, Humulești) — text memorialistic.",
+   "passage": "b7"
+  },
+  {
+   "id": "ro-bac-r-r72",
+   "type": "single",
+   "chapter": "reading",
+   "part": null,
+   "difficulty": 2,
+   "time": 90,
+   "points": 5,
+   "prompt": "Replica tatălui „mă tem că de atîta cărturărie n-a avea cine să ne tragă ciubotele” arată că acesta:",
+   "choices": [
+    "voia ca fiul să devină dascăl",
+    "îl lăuda pe fiu pentru rezultate",
+    "nu știa că fiul merge la școală",
+    "se temea că învățătura îl va îndepărta pe fiu de munca și de rostul casei"
+   ],
+   "correct": 3,
+   "explanation": "Tatăl, care „nu știa carte de feliu”, vedea învățătura ca pe o pierdere de vreme față de treburile gospodăriei.",
+   "passage": "b7"
+  },
+  {
+   "id": "ro-bac-r-r73",
+   "type": "single",
+   "chapter": "reading",
+   "part": null,
+   "difficulty": 2,
+   "time": 90,
+   "points": 5,
+   "prompt": "Formele „sînt”, „mînă”, „cînd” din fragment se explică prin:",
+   "choices": [
+    "regionalisme moldovenești",
+    "forme de plural",
+    "greșeli de tipar",
+    "ortografia ediției după care este reprodus textul"
+   ],
+   "correct": 3,
+   "explanation": "Textul păstrează ortografia ediției (î din i în interiorul cuvântului); norma actuală scrie „sunt”, „mână”, „când”.",
+   "passage": "b7"
+  },
+  {
    "id": "ro-bac-r-t11",
    "type": "open",
    "chapter": "text",
@@ -1480,7 +1715,7 @@
    "difficulty": 2,
    "time": 900,
    "points": 10,
-   "prompt": "Prezintă, în minimum 50 de cuvinte, perspectiva narativă din fragmentul de mai jos.\n\n„Moara stătea de ani buni la marginea satului, iar oamenii treceau pe lângă ea fără să o mai vadă. Bătrânul Toma, morarul, știa însă fiecare scârțâit al roții și ghicea, după zgomot, dacă apa va crește peste noapte. Nevasta lui se temea de iarnă, dar nu spunea nimic, iar fiul lor se gândea deja la oraș.”",
+   "prompt": "Prezintă, în minimum 50 de cuvinte, perspectiva narativă din fragmentul de mai jos.\n\n„Moara stătea de ani buni la marginea satului, iar oamenii treceau pe lângă ea fără să o mai vadă. Bătrânul Toma, morarul, știa însă fiecare scârțâit al roții și ghicea, după zgomot, dacă apa va crește peste noapte. Nevasta lui se temea de iarnă, dar nu spunea nimic, iar fiul lor se gândea deja la oraș.”\n(Text de antrenament: fragment original, nu este citat dintr-o operă.)",
    "barem": [
     {
      "text": "Identificarea perspectivei: narator omniscient, relatare la persoana a III-a (perspectivă obiectivă)",
@@ -1517,7 +1752,7 @@
    "difficulty": 2,
    "time": 900,
    "points": 10,
-   "prompt": "Prezintă, în minimum 50 de cuvinte, rolul notațiilor autorului în fragmentul de mai jos.\n\n„MARIA (oprindu-se în prag, cu scrisoarea strânsă în pumn): Ai citit-o?\nVICTOR (fără să ridice ochii din ziar): Ce să citesc?\nMARIA (aruncând plicul pe masă, cu glas tremurat): Nu te preface. Știi foarte bine.\nVICTOR (se ridică încet, împăturește ziarul și se apropie de fereastră): Am știut de luni de zile.”",
+   "prompt": "Prezintă, în minimum 50 de cuvinte, rolul notațiilor autorului în fragmentul de mai jos.\n\n„MARIA (oprindu-se în prag, cu scrisoarea strânsă în pumn): Ai citit-o?\nVICTOR (fără să ridice ochii din ziar): Ce să citesc?\nMARIA (aruncând plicul pe masă, cu glas tremurat): Nu te preface. Știi foarte bine.\nVICTOR (se ridică încet, împăturește ziarul și se apropie de fereastră): Am știut de luni de zile.”\n(Text de antrenament: fragment original, nu este citat dintr-o operă.)",
    "barem": [
     {
      "text": "Rolul notațiilor: indică gesturile, mimica și tonul, sugerând tensiunea dintre personaje",
@@ -1554,7 +1789,7 @@
    "difficulty": 3,
    "time": 900,
    "points": 10,
-   "prompt": "Prezintă, în minimum 50 de cuvinte, relația dintre ideea poetică și mijloacele artistice din textul de mai jos.\n\n„Toamna-și leapădă haina de aur\nPe umerii goi ai pădurii,\nIar eu strâng în palme o frunză\nCa pe ultima scrisoare a verii.”",
+   "prompt": "Prezintă, în minimum 50 de cuvinte, relația dintre ideea poetică și mijloacele artistice din textul de mai jos.\n\n„Toamna-și leapădă haina de aur\nPe umerii goi ai pădurii,\nIar eu strâng în palme o frunză\nCa pe ultima scrisoare a verii.”\n(Text de antrenament: fragment original, nu este citat dintr-o operă.)",
    "barem": [
     {
      "text": "Precizarea ideii poetice: trecerea timpului, melancolia despărțirii de vară",
@@ -1591,7 +1826,7 @@
    "difficulty": 2,
    "time": 900,
    "points": 10,
-   "prompt": "Prezintă, în minimum 50 de cuvinte, două modalități de caracterizare a personajului, identificate în textul de mai jos.\n\n„Ilie era cel mai înalt om din sat și cel mai tăcut. Vecinii spuneau despre el că e «mai darnic decât pâinea caldă». Când a ars casa văduvei de la capătul uliței, a fost primul care a venit cu lemne, fără să aștepte să fie chemat.”",
+   "prompt": "Prezintă, în minimum 50 de cuvinte, două modalități de caracterizare a personajului, identificate în textul de mai jos.\n\n„Ilie era cel mai înalt om din sat și cel mai tăcut. Vecinii spuneau despre el că e «mai darnic decât pâinea caldă». Când a ars casa văduvei de la capătul uliței, a fost primul care a venit cu lemne, fără să aștepte să fie chemat.”\n(Text de antrenament: fragment original, nu este citat dintr-o operă.)",
    "barem": [
     {
      "text": "Caracterizare directă: de către narator („cel mai tăcut”) și de către alte personaje (vecinii)",
@@ -1628,7 +1863,7 @@
    "difficulty": 2,
    "time": 900,
    "points": 10,
-   "prompt": "Prezintă, în minimum 50 de cuvinte, perspectiva narativă din fragmentul de mai jos.\n\n„Nu știu de ce am ales atunci drumul prin pădure. Poate pentru că voiam să fiu singur, poate pentru că mi-era teamă să-l privesc pe tata în ochi. Pașii mei făceau un zgomot pe care nu-l mai auzisem niciodată, de parcă pădurea însăși m-ar fi ascultat.”",
+   "prompt": "Prezintă, în minimum 50 de cuvinte, perspectiva narativă din fragmentul de mai jos.\n\n„Nu știu de ce am ales atunci drumul prin pădure. Poate pentru că voiam să fiu singur, poate pentru că mi-era teamă să-l privesc pe tata în ochi. Pașii mei făceau un zgomot pe care nu-l mai auzisem niciodată, de parcă pădurea însăși m-ar fi ascultat.”\n(Text de antrenament: fragment original, nu este citat dintr-o operă.)",
    "barem": [
     {
      "text": "Identificarea perspectivei subiective: narator-personaj, relatare la persoana I",
@@ -1665,7 +1900,7 @@
    "difficulty": 2,
    "time": 900,
    "points": 10,
-   "prompt": "Prezintă, în minimum 50 de cuvinte, rolul imaginilor vizuale în textul de mai jos.\n\n„Pe dealuri, viile ard în roșu și-n cupru,\nUn nor alb se oprește deasupra fântânii,\nIar umbra plopului lung se întinde pe drum\nCa un deget ce arată spre casa bătrânii.”",
+   "prompt": "Prezintă, în minimum 50 de cuvinte, rolul imaginilor vizuale în textul de mai jos.\n\n„Pe dealuri, viile ard în roșu și-n cupru,\nUn nor alb se oprește deasupra fântânii,\nIar umbra plopului lung se întinde pe drum\nCa un deget ce arată spre casa bătrânii.”\n(Text de antrenament: fragment original, nu este citat dintr-o operă.)",
    "barem": [
     {
      "text": "Identificarea a două imagini vizuale (cromatice/de formă)",
@@ -1702,7 +1937,7 @@
    "difficulty": 3,
    "time": 900,
    "points": 10,
-   "prompt": "Prezintă, în minimum 50 de cuvinte, rolul dialogului în fragmentul de mai jos.\n\n„— Pleci mâine? a întrebat mama, fără să se întoarcă de la sobă.\n— Plec.\n— Ți-am pus în geantă borcanul cu dulceață.\n— Mamă, la oraș se găsește dulceață.\n— Nu și a noastră, a spus ea, și a mai pus un lemn pe foc.”",
+   "prompt": "Prezintă, în minimum 50 de cuvinte, rolul dialogului în fragmentul de mai jos.\n\n„— Pleci mâine? a întrebat mama, fără să se întoarcă de la sobă.\n— Plec.\n— Ți-am pus în geantă borcanul cu dulceață.\n— Mamă, la oraș se găsește dulceață.\n— Nu și a noastră, a spus ea, și a mai pus un lemn pe foc.”\n(Text de antrenament: fragment original, nu este citat dintr-o operă.)",
    "barem": [
     {
      "text": "Rolul dialogului în caracterizarea personajelor (grija mamei, distanțarea fiului)",
@@ -1739,7 +1974,7 @@
    "difficulty": 2,
    "time": 900,
    "points": 10,
-   "prompt": "Prezintă, în minimum 50 de cuvinte, relațiile temporale și spațiale din fragmentul de mai jos.\n\n„În vara lui 1937, familia Albu se mută într-o casă cu cerdac pe strada Teilor, la marginea Iașiului. Peste trei ani, din casa aceea nu mai rămăsese decât poarta, iar pe strada Teilor se deschisese o fabrică de cărămidă.”",
+   "prompt": "Prezintă, în minimum 50 de cuvinte, relațiile temporale și spațiale din fragmentul de mai jos.\n\n„În vara lui 1937, familia Albu se mută într-o casă cu cerdac pe strada Teilor, la marginea Iașiului. Peste trei ani, din casa aceea nu mai rămăsese decât poarta, iar pe strada Teilor se deschisese o fabrică de cărămidă.”\n(Text de antrenament: fragment original, nu este citat dintr-o operă.)",
    "barem": [
     {
      "text": "Relațiile temporale: datare precisă (vara lui 1937), elipsă („peste trei ani”)",
@@ -1776,7 +2011,7 @@
    "difficulty": 3,
    "time": 900,
    "points": 10,
-   "prompt": "Prezintă, în minimum 50 de cuvinte, două trăsături ale simbolismului, identificate în textul de mai jos.\n\n„Plouă monoton peste orașul cenușiu,\nFelinarele plâng galben în ceața rece;\nÎn odaia goală, un pian pustiu\nSună singur, și nimeni pe stradă nu trece.”",
+   "prompt": "Prezintă, în minimum 50 de cuvinte, două trăsături ale simbolismului, identificate în textul de mai jos.\n\n„Plouă monoton peste orașul cenușiu,\nFelinarele plâng galben în ceața rece;\nÎn odaia goală, un pian pustiu\nSună singur, și nimeni pe stradă nu trece.”\n(Text de antrenament: fragment original, nu este citat dintr-o operă.)",
    "barem": [
     {
      "text": "Prima trăsătură: corespondențe și simboluri (ploaia, cenușiul, pianul pustiu)",
@@ -1813,7 +2048,7 @@
    "difficulty": 2,
    "time": 900,
    "points": 10,
-   "prompt": "Prezintă, în minimum 50 de cuvinte, rolul descrierii în incipitul de mai jos.\n\n„Strada Morilor începea lângă gară și se pierdea în câmp, printre garduri strâmbe și salcâmi prăfuiți. Casele mici, cu ferestre înguste, păreau că se feresc una de alta. Doar la numărul 12, o casă galbenă, cu storuri trase, stătea drept, ca un om care nu vrea să fie întrebat nimic.”",
+   "prompt": "Prezintă, în minimum 50 de cuvinte, rolul descrierii în incipitul de mai jos.\n\n„Strada Morilor începea lângă gară și se pierdea în câmp, printre garduri strâmbe și salcâmi prăfuiți. Casele mici, cu ferestre înguste, păreau că se feresc una de alta. Doar la numărul 12, o casă galbenă, cu storuri trase, stătea drept, ca un om care nu vrea să fie întrebat nimic.”\n(Text de antrenament: fragment original, nu este citat dintr-o operă.)",
    "barem": [
     {
      "text": "Rolul descrierii: fixează cadrul (spațiul periferic, sărac)",
@@ -1841,6 +2076,117 @@
     }
    ],
    "explanation": "Descrierea din incipit fixează spațiul — o stradă periferică, săracă — și creează atmosfera; casa galbenă de la numărul 12, personificată („ca un om care nu vrea să fie întrebat nimic”), anticipează un mister și un posibil personaj central."
+  },
+  {
+   "id": "ro-bac-r-t21",
+   "type": "open",
+   "chapter": "text",
+   "part": "II",
+   "difficulty": 2,
+   "time": 900,
+   "points": 10,
+   "prompt": "Prezintă, în minimum 50 de cuvinte, rolul replicii bătrânei (mama Anei) în incipitul nuvelei, reprodus mai jos.\n\n„— Omul să fie mulțumit cu sărăcia sa, căci, dacă e vorba, nu bogăția, ci liniștea colibei tale te face fericit. Dar voi să faceți după cum vă trage inima, și Dumnezeu să vă ajute și să vă acopere cu aripa bunătății sale. Eu sunt acum bătrână, și fiindcă am avut și am atât de multe bucurii în viață, nu înțeleg nemulțumirile celor tineri și mă tem ca nu cumva, căutând acum la bătrânețe un noroc nou, să pierd pe acela de care am avut parte până în ziua de astăzi și să dau la sfârșitul vieții mele de amărăciunea pe care nu o cunosc decât din frică. Voi știți, voi faceți; de mine să nu ascultați.”\n(Ioan Slavici, „Moara cu noroc”)",
+   "barem": [
+    {
+     "text": "Rolul incipitului: replica fixează tema (raportul dintre liniștea sărăciei și dorința de îmbogățire) și anticipează conflictul",
+     "points": 3
+    },
+    {
+     "text": "Ilustrarea cu o secvență comentată (de exemplu: „nu bogăția, ci liniștea colibei tale te face fericit”; temerea de „un noroc nou”)",
+     "points": 3
+    },
+    {
+     "text": "Utilizarea limbii literare (minimum 50 de cuvinte)",
+     "points": 1
+    },
+    {
+     "text": "Logica înlănțuirii ideilor",
+     "points": 1
+    },
+    {
+     "text": "Ortografia",
+     "points": 1
+    },
+    {
+     "text": "Punctuația",
+     "points": 1
+    }
+   ],
+   "explanation": "Replica bătrânei are valoare de avertisment: „nu bogăția, ci liniștea colibei tale te face fericit”. Ea anticipează destinul lui Ghiță, care, căutând „un noroc nou” la Moara cu noroc, își pierde liniștea; temerea bătrânei prefigurează finalul tragic."
+  },
+  {
+   "id": "ro-bac-r-t22",
+   "type": "open",
+   "chapter": "text",
+   "part": "II",
+   "difficulty": 2,
+   "time": 900,
+   "points": 10,
+   "prompt": "Prezintă, în minimum 50 de cuvinte, rolul formulei inițiale și al comparațiilor în fragmentul de mai jos.\n\n„A fost odată ca-n povești,\nA fost ca niciodată,\nDin rude mari împărătești,\nO prea frumoasă fată.\nȘi era una la părinți\nȘi mândră-n toate cele,\nCum e Fecioara între sfinți\nȘi luna între stele.\nDin umbra falnicelor bolți\nEa pasul și-l îndreaptă\nLângă fereastră, unde-n colț\nLuceafărul așteaptă.\nPrivea în zare cum pe mări\nRăsare și străluce,\nPe mișcătoarele cărări\nCorăbii negre duce.”\n(Mihai Eminescu, „Luceafărul”)",
+   "barem": [
+    {
+     "text": "Rolul formulei „A fost odată ca-n povești” (plasarea într-un timp mitic, fabulos; cadru de basm)",
+     "points": 3
+    },
+    {
+     "text": "Rolul comparațiilor („Cum e Fecioara între sfinți / Și luna între stele”): unicitatea și frumusețea excepțională a fetei",
+     "points": 3
+    },
+    {
+     "text": "Utilizarea limbii literare (minimum 50 de cuvinte)",
+     "points": 1
+    },
+    {
+     "text": "Logica înlănțuirii ideilor",
+     "points": 1
+    },
+    {
+     "text": "Ortografia",
+     "points": 1
+    },
+    {
+     "text": "Punctuația",
+     "points": 1
+    }
+   ],
+   "explanation": "Formula de basm „A fost odată ca-n povești, / A fost ca niciodată” situează povestea într-un timp mitic, iar comparațiile „Cum e Fecioara între sfinți / Și luna între stele” subliniază unicitatea fetei de împărat, care se deosebește de restul lumii și poate aspira spre Luceafăr."
+  },
+  {
+   "id": "ro-bac-r-t23",
+   "type": "open",
+   "chapter": "text",
+   "part": "II",
+   "difficulty": 2,
+   "time": 900,
+   "points": 10,
+   "prompt": "Prezintă, în minimum 50 de cuvinte, două modalități de caracterizare a personajului Goe, identificate în fragmentul de mai jos.\n\n„Ca să nu mai rămâie repetent și anul acesta, mam' mare, mamițica și tanti Mița au promis tânărului Goe să-l ducă-n București de 10 mai.\nPuțin ne importă dacă aceste trei dame se hotărăsc a părăsi locul lor spre a veni în Capitală numai de hatârul fiului și nepoțelului lor. Destul că foarte de dimineață, dumnealor, frumos gătite, împreună cu tânărul Goe, așteaptă cu multă nerăbdare, pe peronul din urbea X, trenul accelerat care trebuie să le ducă la București. Adevărul e că, dacă se hotărăște cineva să asiste la o sărbătoare națională așa de importantă, trebuie s-o ia de dimineața. Trenul în care se vor sui ajunge în Gara de Nord la opt fără zece a.m. D. Goe este foarte impacient și, cu un ton de comandă, zice încruntat:\n– Mam' mare! de ce nu mai vine?... Eu vreau să vie!\n– Vine, vine acuma, puișorul mamii! răspunde cucoana.\nȘi sărută pe nepoțel; apoi îi potrivește pălăria.\nTânărul Goe poartă un frumos costum de marinar, pălărie de paie, cu inscripția pe pamblică: le Formidable, și sub pamblică biletul de călătorie înfipt de tanti Mița, că „așa țin bărbații biletul”.\n– Vezi ce bine-i șade lui – zice mam' mare – cu costumul de marinel?\n– Mamițo, nu ți-am spus că nu se zice marinel?\n– Da' cum?\n– Marinal...\n– Ei! ziceți voi cum știți; eu zic cum am apucat. Așa se zicea pe vremea mea, când a ieșit întâi moda asta la copii – marinel.\n– Vezi, că sunteți proaste amândouă? întrerupe tânărul Goe. Nu se zice nici marinal, nici marinel.\n– Da' cum, procopsitule? întreabă tanti Mița cu un zâmbet simpatic.\n– Mariner...\n– Apoi de! n-a învățat toată lumea carte ca d-ta! zice mam' mare, și iar sărută pe nepoțel și iar îi potrivește pălăria de mariner.\nDar nu e vreme de discuții filologice: sosește trenul – și nu stă mult.”\n(I. L. Caragiale, „D-l Goe”)",
+   "barem": [
+    {
+     "text": "Caracterizare directă de către narator („foarte impacient”, „cu un ton de comandă”) sau de alte personaje („procopsitule”)",
+     "points": 3
+    },
+    {
+     "text": "Caracterizare indirectă prin limbaj și fapte (replica „sunteți proaste amândouă”, pedanteria cu „mariner”, dorința de a porunci)",
+     "points": 3
+    },
+    {
+     "text": "Utilizarea limbii literare (minimum 50 de cuvinte)",
+     "points": 1
+    },
+    {
+     "text": "Logica înlănțuirii ideilor",
+     "points": 1
+    },
+    {
+     "text": "Ortografia",
+     "points": 1
+    },
+    {
+     "text": "Punctuația",
+     "points": 1
+    }
+   ],
+   "explanation": "Naratorul îl caracterizează direct pe Goe ca „foarte impacient”, vorbind „cu un ton de comandă”, iar tanti Mița îl numește ironic „procopsitule”. Indirect, replicile („Eu vreau să vie!”, „sunteți proaste amândouă”) și corectura greșită „mariner” arată un copil răsfățat, obraznic și incult."
   },
   {
    "id": "ro-bac-r-e11",
@@ -3385,5 +3731,5 @@
    "explanation": "Specia literară este primul reper în orice eseu de bacalaureat."
   }
  ],
- "version": "169adad3057fe5da0e7bb2f25e1c9edad8b2bc2b11486e5e9e717c28189c9e14"
+ "version": "591f214f6d10bfdfb3e0e02fa632cc6f5210c0e16486ed36d692feefa20389ac"
 }

@@ -147,6 +147,7 @@ export default {
  title:'Evaluarea Națională clasa a VIII-a — Matematică',
  status:'review-pending',
  source:'https://www.edu.ro/evaluare-nationala-clasa-a-viii-a',
+ official:[{type:'page',url:'https://subiecte.edu.ro/'}],
  notice:'Itemi ORIGINALI de antrenament, construiți după structura publică a probei. Nu sunt subiecte oficiale; punctajul și nota sunt estimări.',
  simulation:{minutes:120,office:10,formulaSheet:false,parts:[
   {id:'I',label:'Subiectul I · 30 de puncte',points:5,take:6,types:['single']},

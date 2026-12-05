@@ -7,6 +7,12 @@
  "title": "Evaluarea Națională clasa a VIII-a — Matematică",
  "status": "review-pending",
  "source": "https://www.edu.ro/evaluare-nationala-clasa-a-viii-a",
+ "official": [
+  {
+   "type": "page",
+   "url": "https://subiecte.edu.ro/"
+  }
+ ],
  "notice": "Itemi ORIGINALI de antrenament, construiți după structura publică a probei. Nu sunt subiecte oficiale; punctajul și nota sunt estimări.",
  "simulation": {
   "minutes": 120,
@@ -2498,5 +2504,5 @@
    "explanation": "Rezolvarea standard: desfacerea parantezelor, separarea termenilor, reducerea, verificarea."
   }
  ],
- "version": "abb04183b65d7e8ffaef0c98060be5b13ba80cf8d8b3ef6d8b42ccdac083e220"
+ "version": "67745c66ef619f07b4567e15535d821f6bf04db8d6b7a9cb739d427a6ff8f126"
 }

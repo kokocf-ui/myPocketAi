@@ -13,7 +13,7 @@
    "url": "https://ance.gov.md/sites/default/files/09_llro_test2_es25.pdf"
   }
  ],
- "notice": "Texte-suport și itemi ORIGINALI după structura testelor ANCE (12 itemi + 5p corectitudinea limbii = 50 de puncte). Rezumatul, opinia și compunerile se autoevaluează pe barem. Nota se estimează cu un barem de convertire orientativ.",
+ "notice": "Itemi după structura testelor ANCE (12 itemi + 5p corectitudinea limbii = 50 de puncte). Texte-suport: fragmente autentice din Ion Creangă și I. L. Caragiale (domeniul public) și texte de antrenament originale, marcate ca atare. Rezumatul, opinia și compunerile se autoevaluează pe barem. Nota se estimează cu un barem de convertire orientativ.",
  "simulation": {
   "minutes": 120,
   "office": 0,
@@ -178,16 +178,31 @@
  },
  "passages": {
   "nuc": {
-   "title": "Text-suport · „Nucul bunicului” (fragment original)",
+   "title": "Text de antrenament · „Nucul bunicului” (text original)",
+   "kind": "training",
    "text": "În primăvara în care am împlinit zece ani, bunicul m-a chemat în fundul grădinii. Ținea în palmă o nucă încă verde și o privea de parcă ar fi fost o comoară.\n— Astăzi sădim un nuc, mi-a spus. Eu n-o să-i mănânc roadele, dar tu o să le mănânci, și copiii tăi la fel.\nAm săpat împreună o groapă adâncă. Pământul mirosea a ploaie și a ceva vechi, ca un cufăr deschis după mulți ani. Bunicul a pus nuca în groapă cu grijă, a acoperit-o cu țărână și a bătut ușor pământul cu palma, ca și cum ar fi mângâiat un cap de copil.\nAni la rând am alergat dimineața să văd dacă a răsărit ceva. Când a apărut prima frunză, am strigat atât de tare, încât s-a speriat și câinele vecinului.\nAstăzi nucul e mai înalt decât casa. Bunicul nu mai este, dar de fiecare dată când culeg nucile, simt că mâna lui aspră se odihnește pe umărul meu."
   },
   "zapada": {
-   "title": "Text-suport · „Prima zăpadă” (fragment original)",
+   "title": "Text de antrenament · „Prima zăpadă” (text original)",
+   "kind": "training",
    "text": "Ana s-a trezit înaintea tuturor. Lumina din cameră era altfel: albă, moale, ca laptele cald. A dat perdeaua la o parte și a rămas cu gura căscată. Peste noapte, satul își schimbase hainele.\nGardurile purtau căciuli groase, iar fântâna din drum semăna cu un bătrân adormit sub o plapumă. Nicio urmă nu tulbura încă albul curții.\nAna s-a îmbrăcat în grabă, dar la ușă s-a oprit. I-a părut rău să strice frumusețea aceea liniștită. Apoi a văzut pe fereastra vecinilor fața lipită de geam a lui Mihai, prietenul ei mai mic, bolnav de o săptămână.\nAtunci a avut o idee. A ieșit în curte și, cu un băț, a scris în zăpadă, cu litere mari: „Te așteptăm să te faci bine!”. Lângă litere a făcut un om de zăpadă cu un fular roșu.\nCând s-a întors în casă, avea obrajii arși de ger, dar inima îi era caldă. Pe geamul vecinilor, Mihai zâmbea pentru prima dată după multe zile."
   },
   "bicicleta": {
-   "title": "Text-suport · „Bicicleta” (fragment original)",
+   "title": "Text de antrenament · „Bicicleta” (text original)",
+   "kind": "training",
    "text": "Domnul Vasile, vecinul nostru de la etajul întâi, avea o bicicletă veche, verde, pe care n-o mai scotea din beci de când i se îmbolnăvise piciorul. Într-o zi l-am auzit spunând că o va da la fier vechi.\n— Păcat, a oftat el. Cu ea am mers la lucru treizeci de ani.\nÎn vacanță, împreună cu fratele meu, am cerut voie s-o reparăm. Lanțul era ruginit, o roată era strâmbă, iar frâna nu mai prindea deloc. Am muncit două săptămâni: am curățat, am uns, am înlocuit o spiță și am vopsit cadrul. Ne-am murdărit de ulei până la coate, dar n-am renunțat.\nÎn ultima zi am urcat bicicleta în fața blocului și l-am chemat pe domnul Vasile. S-a apropiat încet, sprijinindu-se în baston, a atins ghidonul și a sunat din clopoțel. Sunetul a răsunat limpede, ca într-o dimineață de demult.\n— Acum o poate folosi nepotul meu, a spus el cu vocea tremurândă. Mi-ați dat înapoi treizeci de ani."
+  },
+  "copilul": {
+   "title": "Ion Creangă, „Amintiri din copilărie”, partea I (fragment)",
+   "kind": "literary",
+   "source": "https://ro.wikisource.org/wiki/Amintiri_din_copilărie",
+   "text": "Ce-i pasă copilului când mama și tata se gândesc la neajunsurile vieții, la ce poate să le aducă ziua de mâine, sau că-i frământă alte gânduri pline de îngrijire. Copilul, încălecat pe bățul său, gândește că se află călare pe un cal de cei mai strașnici, pe care aleargă, cu voie bună, și-l bate cu biciul și-l strunește cu tot dinadinsul, și răcnește la el din toată inima, de-ți ia auzul; și de cade jos, crede că l-a trântit calul, și pe băț își descărca mânia în toată puterea cuvântului...\nAșa eram eu la vârsta cea fericită, și așa cred că au fost toți copiii, de când îi lumea asta și pământul, măcar să zică cine ce-a zice.\nCând mama nu mai putea de obosită și se lăsa câte oleacă ziua, să se odihnească, noi, băieții, tocmai atunci ridicam casa în slăvi. Când venea tata noaptea de la pădure din Dumesnicu, înghețat de frig și plin de promoroacă, noi îl speriam sărindu-i în spate pe întuneric. Și el, cât era de ostenit, ne prindea câte pe unul, ca la „baba-oarba”, ne ridica în grindă, zicând: „'tâta mare!” și ne săruta mereu pe fiecare. Iar după ce se aprindea opaițul, și tata se punea să mănânce, noi scoteam mâțele de prin ocnițe și cotruță și le flocăiam și le șmotream dinaintea lui, de le mergea colbul; și nu puteau scăpa bietele mâțe din mâinile noastre până ce nu ne zgârâiau și ne stupeau ca pe noi."
+  },
+  "goe": {
+   "title": "I. L. Caragiale, „D-l Goe” (fragment)",
+   "kind": "literary",
+   "source": "https://ro.wikisource.org/wiki/D-l_Goe",
+   "text": "Ca să nu mai rămâie repetent și anul acesta, mam' mare, mamițica și tanti Mița au promis tânărului Goe să-l ducă-n București de 10 mai.\nPuțin ne importă dacă aceste trei dame se hotărăsc a părăsi locul lor spre a veni în Capitală numai de hatârul fiului și nepoțelului lor. Destul că foarte de dimineață, dumnealor, frumos gătite, împreună cu tânărul Goe, așteaptă cu multă nerăbdare, pe peronul din urbea X, trenul accelerat care trebuie să le ducă la București. Adevărul e că, dacă se hotărăște cineva să asiste la o sărbătoare națională așa de importantă, trebuie s-o ia de dimineața. Trenul în care se vor sui ajunge în Gara de Nord la opt fără zece a.m. D. Goe este foarte impacient și, cu un ton de comandă, zice încruntat:\n– Mam' mare! de ce nu mai vine?... Eu vreau să vie!\n– Vine, vine acuma, puișorul mamii! răspunde cucoana.\nȘi sărută pe nepoțel; apoi îi potrivește pălăria.\nTânărul Goe poartă un frumos costum de marinar, pălărie de paie, cu inscripția pe pamblică: le Formidable, și sub pamblică biletul de călătorie înfipt de tanti Mița, că „așa țin bărbații biletul”.\n– Vezi ce bine-i șade lui – zice mam' mare – cu costumul de marinel?\n– Mamițo, nu ți-am spus că nu se zice marinel?\n– Da' cum?\n– Marinal...\n– Ei! ziceți voi cum știți; eu zic cum am apucat. Așa se zicea pe vremea mea, când a ieșit întâi moda asta la copii – marinel.\n– Vezi, că sunteți proaste amândouă? întrerupe tânărul Goe. Nu se zice nici marinal, nici marinel.\n– Da' cum, procopsitule? întreabă tanti Mița cu un zâmbet simpatic.\n– Mariner...\n– Apoi de! n-a învățat toată lumea carte ca d-ta! zice mam' mare, și iar sărută pe nepoțel și iar îi potrivește pălăria de mariner.\nDar nu e vreme de discuții filologice: sosește trenul – și nu stă mult."
   }
  },
  "chapters": [
@@ -346,6 +361,58 @@
    "passage": "bicicleta"
   },
   {
+   "part": "P1",
+   "difficulty": 1,
+   "time": 300,
+   "points": 5,
+   "id": "md-en9-r-p1-copilul",
+   "type": "open",
+   "chapter": "reading",
+   "prompt": "Citește textul și răspunde în enunțuri complete la întrebările:\n1) Ce își închipuie copilul încălecat pe băț?\n2) Ce făceau băieții când venea tata noaptea de la pădure?\n3) Cum se purta tata cu băieții, deși era ostenit?",
+   "barem": [
+    {
+     "text": "Răspuns corect, formulat în enunț complet, la întrebarea 1",
+     "points": 1
+    },
+    {
+     "text": "Răspuns corect, formulat în enunț complet, la întrebarea 2",
+     "points": 1
+    },
+    {
+     "text": "Răspuns corect, formulat în enunț complet, la întrebarea 3",
+     "points": 1
+    }
+   ],
+   "explanation": "Răspunsuri: copilul își închipuie că este călare pe un cal „de cei mai strașnici”; băieții îl speriau pe tata sărindu-i în spate pe întuneric; tata îi prindea pe rând, îi ridica „în grindă” și îi săruta pe fiecare.",
+   "passage": "copilul"
+  },
+  {
+   "part": "P1",
+   "difficulty": 1,
+   "time": 300,
+   "points": 5,
+   "id": "md-en9-r-p1-goe",
+   "type": "open",
+   "chapter": "reading",
+   "prompt": "Citește textul și răspunde în enunțuri complete la întrebările:\n1) De ce au promis cele trei dame să-l ducă pe Goe la București?\n2) Ce poartă Goe în timp ce așteaptă trenul?\n3) Cum spune Goe că trebuie numit costumul lui?",
+   "barem": [
+    {
+     "text": "Răspuns corect, formulat în enunț complet, la întrebarea 1",
+     "points": 1
+    },
+    {
+     "text": "Răspuns corect, formulat în enunț complet, la întrebarea 2",
+     "points": 1
+    },
+    {
+     "text": "Răspuns corect, formulat în enunț complet, la întrebarea 3",
+     "points": 1
+    }
+   ],
+   "explanation": "Răspunsuri: ca să nu mai rămână repetent și anul acesta; un costum de marinar și o pălărie de paie cu inscripția „le Formidable” (cu biletul sub panglică); Goe spune că se zice „mariner”.",
+   "passage": "goe"
+  },
+  {
    "part": "P3",
    "difficulty": 2,
    "time": 900,
@@ -446,6 +513,74 @@
    ],
    "explanation": "Model: Domnul Vasile, un vecin bolnav, vrea să dea la fier vechi bicicleta cu care mersese la lucru treizeci de ani. Naratorul și fratele său cer voie să o repare. Timp de două săptămâni o curăță, o ung, înlocuiesc piesele și o vopsesc. Când i-o arată, bătrânul sună emoționat din clopoțel și le mulțumește, spunând că i-au redat tinerețea, iar bicicleta va fi a nepotului.",
    "passage": "bicicleta"
+  },
+  {
+   "part": "P3",
+   "difficulty": 2,
+   "time": 900,
+   "points": 5,
+   "id": "md-en9-r-p3-copilul",
+   "type": "open",
+   "chapter": "reading",
+   "prompt": "Rezumă textul în 50–55 de cuvinte.",
+   "barem": [
+    {
+     "text": "Respectarea succesiunii logice a evenimentelor",
+     "points": 1
+    },
+    {
+     "text": "Redarea ideilor principale (fără detalii nesemnificative)",
+     "points": 1
+    },
+    {
+     "text": "Utilizarea persoanei a III-a și a vorbirii indirecte",
+     "points": 1
+    },
+    {
+     "text": "Lipsa citatelor și a figurilor de stil din text",
+     "points": 1
+    },
+    {
+     "text": "Respectarea numărului de cuvinte indicat",
+     "points": 1
+    }
+   ],
+   "explanation": "Model: Naratorul își amintește că, în copilărie, nu îi păsa de grijile părinților. Se juca neobosit, închipuindu-și că bățul este un cal. Împreună cu frații, făcea gălăgie când mama se odihnea, îl speria pe tata întors de la pădure și se juca cu pisicile, care îi zgâriau.",
+   "passage": "copilul"
+  },
+  {
+   "part": "P3",
+   "difficulty": 2,
+   "time": 900,
+   "points": 5,
+   "id": "md-en9-r-p3-goe",
+   "type": "open",
+   "chapter": "reading",
+   "prompt": "Rezumă textul în 50–55 de cuvinte.",
+   "barem": [
+    {
+     "text": "Respectarea succesiunii logice a evenimentelor",
+     "points": 1
+    },
+    {
+     "text": "Redarea ideilor principale (fără detalii nesemnificative)",
+     "points": 1
+    },
+    {
+     "text": "Utilizarea persoanei a III-a și a vorbirii indirecte",
+     "points": 1
+    },
+    {
+     "text": "Lipsa citatelor și a figurilor de stil din text",
+     "points": 1
+    },
+    {
+     "text": "Respectarea numărului de cuvinte indicat",
+     "points": 1
+    }
+   ],
+   "explanation": "Model: Ca să nu mai rămână repetent, Goe este dus de bunică, mamă și mătușă la București, de 10 Mai. Pe peron, băiatul cere nerăbdător să vină trenul. Cele trei dame îl răsfață, iar el, îmbrăcat în costum de marinar, le numește proaste când ele nu știu cum se spune costumului.",
+   "passage": "goe"
   },
   {
    "part": "P5",
@@ -560,6 +695,82 @@
    ],
    "explanation": "Argumente posibile: bicicleta poartă amintirile a treizeci de ani; reparația ei înseamnă respect pentru om; reutilizarea este utilă și ecologică.",
    "passage": "bicicleta"
+  },
+  {
+   "part": "P5",
+   "difficulty": 3,
+   "time": 900,
+   "points": 5,
+   "id": "md-en9-r-p5-copilul",
+   "type": "open",
+   "chapter": "reading",
+   "prompt": "Exprimă-ți opinia, în 60–80 de cuvinte, despre afirmația: „Copilăria este cea mai fericită vârstă a omului.” Argumentează cu trei argumente, valorificând textul și experiența proprie.",
+   "barem": [
+    {
+     "text": "Atitudinea (acord/dezacord) formulată explicit",
+     "points": 1
+    },
+    {
+     "text": "Primul argument relevant",
+     "points": 1
+    },
+    {
+     "text": "Al doilea argument relevant",
+     "points": 1
+    },
+    {
+     "text": "Al treilea argument relevant",
+     "points": 1
+    },
+    {
+     "text": "Coerența textului (conectori, logică)",
+     "points": 1
+    },
+    {
+     "text": "Respectarea numărului de cuvinte",
+     "points": 1
+    }
+   ],
+   "explanation": "Argumente posibile: copilul nu cunoaște grijile adulților („Ce-i pasă copilului…”); jocul și imaginația transformă lucrurile simple (bățul devine cal); dragostea părinților îl ocrotește (tata îi sărută „pe fiecare”); se pot aduce și argumente pentru dezacord (fiecare vârstă are bucuriile ei).",
+   "passage": "copilul"
+  },
+  {
+   "part": "P5",
+   "difficulty": 3,
+   "time": 900,
+   "points": 5,
+   "id": "md-en9-r-p5-goe",
+   "type": "open",
+   "chapter": "reading",
+   "prompt": "Exprimă-ți opinia, în 60–80 de cuvinte, despre afirmația: „Copiii prea răsfățați nu învață să-i respecte pe ceilalți.” Argumentează cu trei argumente, valorificând textul și experiența proprie.",
+   "barem": [
+    {
+     "text": "Atitudinea (acord/dezacord) formulată explicit",
+     "points": 1
+    },
+    {
+     "text": "Primul argument relevant",
+     "points": 1
+    },
+    {
+     "text": "Al doilea argument relevant",
+     "points": 1
+    },
+    {
+     "text": "Al treilea argument relevant",
+     "points": 1
+    },
+    {
+     "text": "Coerența textului (conectori, logică)",
+     "points": 1
+    },
+    {
+     "text": "Respectarea numărului de cuvinte",
+     "points": 1
+    }
+   ],
+   "explanation": "Argumente posibile: Goe le jignește pe cele trei dame („sunteți proaste amândouă”), iar ele doar îl sărută; lipsa limitelor îl face poruncitor („Eu vreau să vie!”); educația cere și reguli, nu doar alint (exemple din experiența proprie).",
+   "passage": "goe"
   },
   {
    "part": "P2",
@@ -1348,6 +1559,44 @@
    "difficulty": 1,
    "time": 60,
    "points": 5,
+   "id": "md-en9-r-t21",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "Cine relatează întâmplările în fragmentul din „Amintiri din copilărie” de Ion Creangă?",
+   "choices": [
+    "naratorul-personaj, care își amintește copilăria",
+    "tata",
+    "un narator care nu participă la acțiune",
+    "mama"
+   ],
+   "correct": 0,
+   "explanation": "„Așa eram eu la vârsta cea fericită” — naratorul vorbește la persoana I despre propria copilărie.",
+   "passage": "copilul"
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
+   "id": "md-en9-r-t22",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "Ce trăsătură a lui Goe reiese din replica „Mam' mare! de ce nu mai vine?... Eu vreau să vie!”?",
+   "choices": [
+    "răbdarea",
+    "nerăbdarea și obiceiul de a porunci",
+    "modestia",
+    "timiditatea"
+   ],
+   "correct": 1,
+   "explanation": "Tonul „de comandă” și „Eu vreau” arată un copil răsfățat, nerăbdător, care dă ordine adulților.",
+   "passage": "goe"
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 60,
+   "points": 5,
    "id": "md-en9-r-t03",
    "type": "single",
    "chapter": "reading",
@@ -1489,5 +1738,5 @@
    "explanation": "Ordinea clasică a momentelor subiectului începe cu expozițiunea și se încheie cu deznodământul."
   }
  ],
- "version": "51962ad480ace707881a63d2ef351aead92171747643fcef956b961bab55bdda"
+ "version": "823cf0bdf89c49d290ef3d3de5a6f382eace7a4cc6efa4d23c3afc66b093655e"
 }
