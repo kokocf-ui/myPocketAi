@@ -23,7 +23,7 @@ export function examEngineNormalizeText(value){
 export function examEngineParseNumber(value){
  let s=String(value??'').trim().replace(/[−–]/g,'-').replace(/\s+/g,' ');
  // Units (also compound ones such as g/s, cm³/s, kJ/mol, m/s²) are ignored after the number.
- const unit='(?:cm|dm|mm|km|nm|µm|μm|um|m|kg|g|l|ml|cl|kj|j|kwh|kw|w|v|a|n|hz|pa|mol|lei|grade|°c?|%|ani|ore|min|p|h|s|litres?|metres?|grams?|minutes?|hours?|seconds?|degrees?|days?|years?|ω)(?:[²³23])?';
+ const unit='(?:cm|dm|mm|km|nm|µm|μm|um|fm|m|kg|g|l|ml|cl|mj|kj|j|kwh|kw|w|kv|v|ma|µa|μa|a|n|khz|mhz|hz|kpa|mpa|gpa|pa|mol|lei|grade|°c?|%|ani|ore|min|p|h|s|ev|kev|mev|mt|µt|μt|t|k|pc|kpc|mpc|ly|rad|mrad|µrad|μrad|litres?|metres?|grams?|minutes?|hours?|seconds?|degrees?|days?|years?|ω)(?:[²³23])?';
  s=s.replace(/^([£$€])\s*/,'').replace(new RegExp('(\\d)\\s*'+unit+'(?:\\s*/\\s*'+unit+')?\\s*$','i'),'$1').trim();
  const mixed=s.match(/^(-?)(\d+) (\d+)\/(\d+)$/);
  if(mixed){const v=Number(mixed[2])+Number(mixed[3])/Number(mixed[4]);return mixed[1]?-v:v}

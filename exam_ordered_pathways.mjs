@@ -552,6 +552,68 @@ export const EXAM_ORDERED_PATHWAYS={
       "Full mocks: three 2-hour papers of 100 marks, with orientative grades."
     ]
   ],
+  "GB-ENG:alevel:physics": [
+    [
+      "practical",
+      "Measurements, errors and practical skills",
+      "SI units, uncertainties, required practicals and data analysis (Paper 3 Section A)."
+    ],
+    [
+      "particles",
+      "Particles and radiation",
+      "Particles, antiparticles, quarks, conservation laws, photoelectric effect, energy levels, wave–particle duality."
+    ],
+    [
+      "waves",
+      "Waves",
+      "Progressive and stationary waves, interference, diffraction gratings, refraction and optical fibres."
+    ],
+    [
+      "mechanics",
+      "Mechanics and materials",
+      "Forces, moments, motion, projectiles, momentum, energy and power, materials and the Young modulus."
+    ],
+    [
+      "electricity",
+      "Electricity",
+      "Current, resistance, resistivity, circuits, potential dividers, emf and internal resistance."
+    ],
+    [
+      "periodic",
+      "Circular motion and simple harmonic motion",
+      "Circular motion, simple harmonic motion, damping and resonance."
+    ],
+    [
+      "thermal",
+      "Thermal physics",
+      "Specific heat and latent heat, gas laws, ideal gases and kinetic theory."
+    ],
+    [
+      "fields",
+      "Gravitational and electric fields, and capacitors",
+      "Gravitational and electric fields, orbits, potential, capacitors and RC discharge."
+    ],
+    [
+      "magnetic",
+      "Magnetic fields and electromagnetic induction",
+      "Forces on currents and charges, electromagnetic induction, alternating current, transformers."
+    ],
+    [
+      "nuclear",
+      "Nuclear physics",
+      "Rutherford scattering, radiation, radioactive decay, nuclear radius, binding energy, fission and fusion."
+    ],
+    [
+      "astrophysics",
+      "Option · Astrophysics",
+      "Option: telescopes, classifying stars, stellar evolution, cosmology and exoplanets."
+    ],
+    [
+      "revision",
+      "Practice papers",
+      "Timed papers: Paper 1, Paper 2 and Paper 3 (practical skills + Astrophysics)."
+    ]
+  ],
   "FR:dnb:french": [
     [
       "comprehension",
