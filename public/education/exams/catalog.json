@@ -21,6 +21,15 @@
   },
   {
    "country": "GB-ENG",
+   "exam": "gcse",
+   "subject": "science",
+   "file": "GB-ENG/gcse-science.json",
+   "version": "9ce6c592e3832d50b62bcb3ff3c9f8a2abaf1a842a09c1007c0d45513e551813",
+   "items": 77,
+   "title": "GCSE Combined Science: Trilogy (AQA 8464 model)"
+  },
+  {
+   "country": "GB-ENG",
    "exam": "ks2",
    "subject": "english",
    "file": "GB-ENG/ks2-english.json",
@@ -272,5 +281,5 @@
    "title": "Evaluarea Națională clasa a VIII-a — Limba și literatura română"
   }
  ],
- "version": "564ad69d2a339aff4ca4462e0de1783b57c8abb93e38c79be209373bc1a31937"
+ "version": "931b1fd00e16ff7a190297e97fb187203be2979bbeeaa78db1413ed85b653b27"
 }

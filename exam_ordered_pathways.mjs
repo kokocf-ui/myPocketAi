@@ -257,6 +257,48 @@ export const EXAM_ORDERED_PATHWAYS={
       "Paper 1 (non-calculator) mocks: Foundation and Higher tier, 80 marks in 1 hour 30 minutes."
     ]
   ],
+  "GB-ENG:gcse:science": [
+    [
+      "cells",
+      "Biology · Cell biology (4.1)",
+      "Paper 1: cell structure, microscopy, mitosis, stem cells, diffusion, osmosis and active transport."
+    ],
+    [
+      "organisation",
+      "Biology · Organisation (4.2)",
+      "Paper 1: digestion and enzymes, the heart and blood, non-communicable disease, plant tissues and transport."
+    ],
+    [
+      "infection",
+      "Biology · Infection and response (4.3)",
+      "Paper 1: pathogens, defences, vaccination, antibiotics and drug development."
+    ],
+    [
+      "bioenergetics",
+      "Biology · Bioenergetics (4.4)",
+      "Paper 1: photosynthesis, limiting factors, aerobic and anaerobic respiration, metabolism."
+    ],
+    [
+      "homeostasis",
+      "Biology · Homeostasis and response (4.5)",
+      "Paper 2: nervous system, reflexes, hormones, blood glucose, diabetes, reproduction and contraception."
+    ],
+    [
+      "inheritance",
+      "Biology · Inheritance, variation and evolution (4.6)",
+      "Paper 2: meiosis, DNA, genetic crosses, inherited disorders, evolution, breeding and classification."
+    ],
+    [
+      "ecology",
+      "Biology · Ecology (4.7)",
+      "Paper 2: ecosystems, adaptations, sampling, material cycles, biodiversity and human impact."
+    ],
+    [
+      "revision",
+      "Practice papers",
+      "Full mocks: 70-mark papers in 1 hour 15 minutes, with orientative double-award grades."
+    ]
+  ],
   "FR:dnb:french": [
     [
       "comprehension",
