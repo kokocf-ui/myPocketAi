@@ -96,7 +96,7 @@ export default {
  title:'Bacalaureat — Informatică C/C++ (matematică-informatică)',status:'review-pending',track:'mate-info-cpp',
  source:'https://www.edu.ro/bacalaureat',
  official:[{type:'page',url:'https://subiecte.edu.ro/'}],
- notice:'Itemi ORIGINALI de antrenament după structura publică a probei E. d) Informatică, limbajul C/C++, specializarea matematică-informatică. Varianta Pascal și profilul științe ale naturii au programe diferite.',
+ notice:'Itemi ORIGINALI de antrenament după structura publică a probei E. d) Informatică, limbajul C/C++, specializarea matematică-informatică. Varianta Pascal (aceeași programă, alt limbaj) nu este inclusă încă; profilul științe ale naturii are o programă diferită.',
  simulation:{minutes:180,office:10,formulaSheet:false,parts:[
   {id:'I',label:'Subiectul I · 20 de puncte (5 × 4p)',points:4,take:5,types:['single']},
   {id:'II.1',label:'Subiectul al II-lea · 1 · 28 de puncte (algoritm în pseudocod)',take:4,passage:true,passageItems:4,types:['numeric','open']},

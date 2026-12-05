@@ -2673,7 +2673,7 @@
    "difficulty": 3,
    "time": 3000,
    "points": 30,
-   "prompt": "Redactează un eseu de minimum 400 de cuvinte, în care să prezinți particularități de construcție a unui personaj dintr-un roman postbelic studiat.",
+   "prompt": "Redactează un eseu de minimum 400 de cuvinte, în care să prezinți particularități de construcție a unui personaj dintr-un roman interbelic studiat, aparținând lui Mihail Sadoveanu.",
    "barem": [
     {
      "text": "Prezentarea statutului social, psihologic, moral al personajului",
@@ -2684,7 +2684,7 @@
      "points": 6
     },
     {
-     "text": "Analiza a două elemente de structură, de compoziție și/sau de limbaj (conflict, modalități de caracterizare, incipit, final, timp)",
+     "text": "Analiza a două elemente de structură, de compoziție și/sau de limbaj (conflict, modalități de caracterizare, incipit, final, motto)",
      "points": 6
     },
     {
@@ -2716,7 +2716,7 @@
      "points": 1
     }
    ],
-   "explanation": "Model: Ilie Moromete din „Moromeții” de Marin Preda (vol. I, 1955), satul Siliștea-Gumești. Statut: țăran mijlocaș, capul unei familii numeroase. Trăsătura: spiritul contemplativ și ironic — discuțiile din poiana lui Iocan, scena tăierii salcâmului. Elemente: conflictul cu fiii mai mari (Paraschiv, Nilă, Achim), incipitul („se pare că timpul avea cu oamenii nesfârșită răbdare”) și finalul volumului I („Timpul nu mai avea răbdare”)."
+   "explanation": "Model: Vitoria Lipan din „Baltagul” de Mihail Sadoveanu (1930), roman interbelic de factură tradiționalistă, cu substrat mitic (motto-ul trimite la balada „Miorița”). Statut: soția oierului Nechifor Lipan, femeie de la munte, legată de rânduielile străvechi. Trăsătura: inteligența și tenacitatea — pornește cu fiul ei, Gheorghiță, pe drumul parcurs de soț, reconstituie faptele și găsește rămășițele lui Nechifor în râpa de la Suha; la praznic îi demască pe ucigași. Elemente: conflictul (exterior — cu ucigașii, interior — neliniștea și bănuiala), caracterizarea indirectă prin fapte și gânduri, incipitul cu legenda „darurilor” împărțite de Dumnezeu oamenilor."
   },
   {
    "id": "ro-bac-r-e21",
@@ -2726,10 +2726,10 @@
    "difficulty": 3,
    "time": 3000,
    "points": 30,
-   "prompt": "Redactează un eseu de minimum 400 de cuvinte, în care să prezinți particularități ale unui text poetic studiat, aparținând lui Nichita Stănescu.",
+   "prompt": "Redactează un eseu de minimum 400 de cuvinte, în care să prezinți particularități ale unui text poetic studiat, aparținând lui Ion Barbu.",
    "barem": [
     {
-     "text": "Evidențierea a două trăsături care fac posibilă încadrarea textului în neomodernism",
+     "text": "Evidențierea a două trăsături care fac posibilă încadrarea textului în modernism",
      "points": 6
     },
     {
@@ -2769,7 +2769,7 @@
      "points": 1
     }
    ],
-   "explanation": "Model: „Leoaică tânără, iubirea” (volumul „O viziune a sentimentelor”, 1964). Neomodernism: metafora surprinzătoare, ambiguitate, viziune cosmică. Tema: iubirea ca forță care transformă percepția lumii. Imagini: iubirea-leoaică ce „mi-ai sărit în față”, cercul care se strânge în jurul ființei. Elemente: titlul-metaforă, structura în trei secvențe, transfigurarea cosmosului."
+   "explanation": "Model: „Riga Crypto și lapona Enigel” (volumul „Joc secund”, 1930), baladă modernistă. Modernism: intelectualizarea emoției, limbaj ermetic/ încifrat, refacerea cultă a unei specii populare. Tema: incompatibilitatea dintre două lumi — regele-ciupercă, din lumea umedă a umbrei, și lapona care pornește spre soare (setea de cunoaștere, de lumină). Elemente: structura în ramă (cadrul nunții și povestea menestrelului), dialogul celor două personaje, antiteza umbră–soare."
   },
   {
    "id": "ro-bac-r-e22",
@@ -3446,15 +3446,15 @@
    "difficulty": 1,
    "time": 90,
    "points": 5,
-   "prompt": "Acțiunea romanului „Moromeții” (volumul I) se petrece în satul:",
+   "prompt": "În „Baltagul” de Mihail Sadoveanu, Vitoria Lipan pornește în căutarea soțului împreună cu:",
    "choices": [
-    "Mirosloveni",
-    "Siliștea-Gumești",
-    "Pripas",
-    "Humulești"
+    "ciobanul Mitrea",
+    "fiul ei, Gheorghiță",
+    "fiica ei, Minodora",
+    "preotul Daniil"
    ],
    "correct": 1,
-   "explanation": "Satul lui Ilie Moromete este Siliștea-Gumești, în Câmpia Dunării."
+   "explanation": "Vitoria îl ia cu ea pe Gheorghiță, care se maturizează pe parcursul drumului."
   },
   {
    "id": "ro-bac-r-l11",
@@ -3464,15 +3464,15 @@
    "difficulty": 2,
    "time": 90,
    "points": 5,
-   "prompt": "Poezia „Leoaică tânără, iubirea” de Nichita Stănescu face parte din curentul/orientarea:",
+   "prompt": "Balada „Riga Crypto și lapona Enigel” de Ion Barbu aparține:",
    "choices": [
-    "neomodernism",
-    "simbolism",
-    "sămănătorism",
-    "pașoptism"
+    "modernismului",
+    "romantismului",
+    "pașoptismului",
+    "sămănătorismului"
    ],
    "correct": 0,
-   "explanation": "Nichita Stănescu este reprezentativ pentru neomodernism; poezia apare în „O viziune a sentimentelor” (1964)."
+   "explanation": "Ion Barbu este poet modernist; balada face parte din volumul „Joc secund” (1930) și reinterpretează cult o specie populară."
   },
   {
    "id": "ro-bac-r-l12",
@@ -3608,15 +3608,15 @@
    "difficulty": 2,
    "time": 90,
    "points": 5,
-   "prompt": "Ilie Moromete este caracterizat mai ales prin:",
+   "prompt": "Motto-ul romanului „Baltagul” („Stăpâne, stăpâne, / Mai cheamă ș-un câine…”) trimite la:",
    "choices": [
-    "spiritul ironic și plăcerea discuțiilor din poiana lui Iocan",
-    "violență și lăcomie",
-    "naivitate totală",
-    "dorința de a pleca la oraș"
+    "balada populară „Miorița”",
+    "basmul „Povestea lui Harap-Alb”",
+    "poemul „Luceafărul”",
+    "nuvela „Moara cu noroc”"
    ],
    "correct": 0,
-   "explanation": "Moromete este contemplativ și ironic, un „spectator” al lumii; poiana lui Iocan este spațiul discuțiilor politice."
+   "explanation": "Romanul reia, într-o perspectivă nouă, motivul baladei „Miorița” (ciobanul ucis, căutarea, rânduiala înmormântării)."
   },
   {
    "id": "ro-bac-r-l20",
@@ -3683,8 +3683,8 @@
    "prompt": "Asociază fiecare operă cu autorul ei.",
    "pairs": [
     [
-     "Moromeții",
-     "Marin Preda"
+     "Baltagul",
+     "Mihail Sadoveanu"
     ],
     [
      "Plumb",
@@ -3699,7 +3699,7 @@
      "Tudor Arghezi"
     ]
    ],
-   "explanation": "Toate sunt opere din programa de bacalaureat."
+   "explanation": "Toate sunt opere ale autorilor canonici din programa de bacalaureat pentru profilul real."
   },
   {
    "id": "ro-bac-r-l24",
@@ -3731,5 +3731,5 @@
    "explanation": "Specia literară este primul reper în orice eseu de bacalaureat."
   }
  ],
- "version": "591f214f6d10bfdfb3e0e02fa632cc6f5210c0e16486ed36d692feefa20389ac"
+ "version": "2f25b224ed23571646636d0a8b4a6a198cc1ec0e9f2542756d78808d1ef1214c"
 }
