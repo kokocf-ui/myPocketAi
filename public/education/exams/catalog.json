@@ -13,6 +13,15 @@
   {
    "country": "GB-ENG",
    "exam": "gcse",
+   "subject": "history",
+   "file": "GB-ENG/gcse-history.json",
+   "version": "4ea89c55807f9807776515ff9092dce5a7f311bac2c448a973a112079cde31bc",
+   "items": 70,
+   "title": "GCSE History (AQA 8145 model)"
+  },
+  {
+   "country": "GB-ENG",
+   "exam": "gcse",
    "subject": "math",
    "file": "GB-ENG/gcse-math.json",
    "version": "db1ee8a78848ca86e43f5680dbfa07dd74781be9db8e3d364e7ad3e3b07619ba",
@@ -281,5 +290,5 @@
    "title": "Evaluarea Națională clasa a VIII-a — Limba și literatura română"
   }
  ],
- "version": "b254decc3092d8771481f8adb333b8aa42a3f6f84ea60bec9d6142eae62660a1"
+ "version": "4184c7b6103d300912033df6fab132b9d1c1c93f6a27884565185ede0036f40a"
 }
