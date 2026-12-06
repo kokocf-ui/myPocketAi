@@ -1,6 +1,8 @@
 import assert from 'node:assert/strict';
 import vm from 'node:vm';
 import frontend from './index.js';
+import {MATH_DEPTH_STAGES,MATH_DEPTH_EN_LOWER,MATH_DEPTH_EN_UNIVERSITY,ENGLAND_Y6_MATH_LESSONS,MATH_EARLY_YEAR_BANK,FRANCE_5E_MATH_UNITS} from './math_depth_courses.mjs';
+const mathDepthSandbox={MATH_DEPTH_STAGES,MATH_DEPTH_EN_LOWER,MATH_DEPTH_EN_UNIVERSITY,ENGLAND_Y6_MATH_LESSONS,MATH_EARLY_YEAR_BANK,FRANCE_5E_MATH_UNITS};
 const html=await(await frontend.fetch(new Request('https://math.test/'))).text();
 const script=[...html.matchAll(/<script[^>]*>([\s\S]*?)<\/script>/g)][0]?.[1];
 assert.ok(script);new vm.Script(script);
@@ -9,7 +11,7 @@ const end=script.indexOf('let activeLearningSubject=',start);
 assert.ok(start>0&&end>start,'level/subject navigation is isolated');
 const source=script.slice(start,end);
 const api=vm.runInNewContext(source+'\n({levels:MATH_LEVELS,subjects:MATH_TOPICS,forLevel:mathSubjectsForLevel,stages:mathStudyStagesForTopic})',
- {learningLabel:(ro)=>ro,educationCountrySelection:{code:'RO'}});
+ {learningLabel:(ro)=>ro,educationCountrySelection:{code:'RO'},...mathDepthSandbox});
 assert.deepEqual(Array.from(api.levels,x=>x.id),['beginner','intermediate','advanced']);
 assert.equal(api.levels[0].scopeRo.includes('I–VIII'),true);
 assert.ok(api.levels[2].scopeRo.includes('Universitate'));
@@ -27,7 +29,7 @@ assert.deepEqual(Array.from(api.stages(api.subjects.find(x=>x.id==='arithmetic')
 const arithmetic1=vm.runInNewContext(source+
  "\n(mathJourney.topic='arithmetic',mathJourney.schoolStage='primary',mathJourney.grade='1',educationMathTheoryList())",
  {learningLabel:ro=>ro,educationCountrySelection:{code:'RO'},educationTheoryClean:value=>String(value||'').toLowerCase(),
-  EDU_MATH_COUNTRY_YEARS:{'RO|beginner':Array.from({length:4},(_,i)=>({id:String(i+1)}))}});
+  EDU_MATH_COUNTRY_YEARS:{'RO|beginner':Array.from({length:4},(_,i)=>({id:String(i+1)}))},...mathDepthSandbox});
 assert.ok(arithmetic1.length>=3,'Primary grade 1 starts with distinct original age-appropriate lessons');
 assert.ok(arithmetic1.some(x=>/Adunare/i.test(x.title))&&arithmetic1.some(x=>/Scădere/i.test(x.title)),'Grade I contains own addition and subtraction lessons');
 assert.ok(!arithmetic1.some(x=>/Pitagora|fracții|înmulțire/i.test(x.title)),'Do not show upper-grade theory in class I');
@@ -40,9 +42,9 @@ assert.ok(script.includes("mathJourney.stage='branches';mathJourney.level=null")
 assert.ok(script.includes("mathJourney.topic=entry.id;mathJourney.chapter=null"),'branch is selected only after the school year');
 assert.ok(script.includes('if(chapterLesson){mathOpenDepthLesson(chapterLesson);return;}'),'chapter opens its own lesson, not the common editor');
 assert.ok(script.includes('className=\'secondary-btn math-practice-entry\''),'one dedicated practice entry opens the maths engine');
-const stages=vm.runInNewContext(source+'\nMATH_SCHOOL_STAGES');
+const stages=vm.runInNewContext(source+'\nMATH_SCHOOL_STAGES',{...mathDepthSandbox});
 assert.deepEqual(Array.from(stages,x=>x.id),['primary','lower','intermediate','advanced']);
-const bank=vm.runInNewContext(source+'\nMATH_CHAPTER_BANK');
+const bank=vm.runInNewContext(source+'\nMATH_CHAPTER_BANK',{...mathDepthSandbox});
 assert.ok(bank.geometry.primary.some(x=>x.ro.includes('Figuri')||x.ro.includes('Forme')));
 assert.ok(bank.geometry.lower.some(x=>x.ro.includes('teoreme')),'proofs are a secondary-school concept');
 assert.ok(bank.algebra.primary.some(x=>x.ro.includes('necunoscute')),'primary algebra means preparatory unknowns');

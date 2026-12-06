@@ -161,6 +161,6 @@ assert.ok(inline.includes('const EDU_MATH_STAGE_LABELS='));
 assert.ok(inline.includes('countryStage?learningLabel(countryStage[0],countryStage[1])'));
 assert.ok(inline.includes('Selectează anul de studiu al țării.'));
 
-assert.ok(inline.includes('const MATH_EARLY_YEAR_BANK='));
+assert.ok(inline.includes('math/depth-v1/math-depth.json'));
 assert.ok(inline.includes('phases:mathYearPosition().phases'));
 console.log('PASS',checked,'Mathematics-only European grade paths, sourced advisory status, accessible infant lessons and intact RO/England');

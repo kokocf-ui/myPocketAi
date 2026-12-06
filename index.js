@@ -56,7 +56,7 @@ import {EDUCATION_COUNTRY_UI_SCRIPT} from './education_country_ui.mjs';
 import {TRANSLATION_ENGINE_SCRIPT} from './translation_engine_ui.mjs';
 import {curriculumPackAssetPath,normalizeCurriculumPackTuple} from './curriculum_pack_protocol.mjs';
 import {MATH_GCSE_HIGHER_ONLY,mathGcseSelectTier,mathGcseLessonTier} from './math_gcse_tier_policy.mjs';
-import {MATH_DEPTH_STAGES, MATH_DEPTH_EN_LOWER, MATH_DEPTH_EN_UNIVERSITY, RO5_MATH_LESSONS, RO678_MATH_LESSONS, ENGLAND_Y6_MATH_LESSONS, MATH_EARLY_YEAR_BANK, mathEarlyYearEntries, FRANCE_5E_MATH_UNITS, franceGrade5eLessons, mathInDepthEntries, mathInDepthMaterial,mathCountryCourseEntries} from './math_depth_courses.mjs';
+import {RO5_MATH_LESSONS, RO678_MATH_LESSONS, mathEarlyYearEntries, franceGrade5eLessons, mathInDepthEntries, mathInDepthMaterial,mathCountryCourseEntries} from './math_depth_courses.mjs';
 import {EDUCATION_FIRST_USE_NOTICE_SCRIPT} from './education_first_use_notice.mjs';
 import {POCKET_LANGUAGES,POCKET_COUNTRY_LANGUAGES,pocketLanguageFromLocale,pocketLanguageFromCountry,pocketPreferredLanguage} from './language_first_install.mjs';
 import {EUROPEAN_UI_LOCALES,EUROPEAN_UI_TEXT_EXPRESSION} from './european_app_locales.mjs';
@@ -9042,6 +9042,21 @@ function scienceJourneyShowChoices(stage){
  requestAnimationFrame(()=>{document.querySelector('main.page')?.scrollTo(0,0);scienceFitViewport()});
 }
 
+// Math depth curriculum (303 KB) is fetched on demand instead of shipping in the HTML.
+// Declared before the MATH_LEVELS slice so region-isolated tests can inject the data.
+let MATH_DEPTH_STAGES={},MATH_DEPTH_EN_LOWER=[],MATH_DEPTH_EN_UNIVERSITY=[],ENGLAND_Y6_MATH_LESSONS=[],MATH_EARLY_YEAR_BANK={},FRANCE_5E_MATH_UNITS={};
+let mathDepthPromise=null;
+function mathDepthLoad(){
+ if(mathDepthPromise)return mathDepthPromise;
+ mathDepthPromise=fetch('/education/math/depth-v1/math-depth.json',{cache:'no-store'})
+  .then(response=>{if(!response.ok)throw Error('math_depth_unavailable');return response.json()})
+  .then(pack=>{if(!pack||typeof pack.stages!=='object'||!Array.isArray(pack.enLower)||!Array.isArray(pack.enUniversity)||!Array.isArray(pack.englandY6)||typeof pack.earlyYearBank!=='object'||typeof pack.france5e!=='object')throw Error('math_depth_invalid');
+   MATH_DEPTH_STAGES=pack.stages;MATH_DEPTH_EN_LOWER=pack.enLower;MATH_DEPTH_EN_UNIVERSITY=pack.enUniversity;
+   ENGLAND_Y6_MATH_LESSONS=pack.englandY6;MATH_EARLY_YEAR_BANK=pack.earlyYearBank;FRANCE_5E_MATH_UNITS=pack.france5e;return pack})
+  .catch(error=>{mathDepthPromise=null;throw error});
+ return mathDepthPromise;
+}
+try{mathDepthLoad().catch(()=>{})}catch{}
 const MATH_LEVELS=[
  {id:'beginner',ro:'Începător',en:'Beginner',scopeRo:'Primar și gimnaziu · clasele I–VIII',scopeEn:'Primary & lower secondary · grades 1–8'},
  {id:'intermediate',ro:'Mediu',en:'Intermediate',scopeRo:'Liceu · clasele IX–XII',scopeEn:'Upper secondary · grades 9–12'},
@@ -9080,19 +9095,13 @@ const educationLoadStudyPack=${educationLoadStudyPack.toString()};
 const foreignResourceKey=${foreignResourceKey.toString()};
 const foreignValidateResource=${foreignValidateResource.toString()};
 const foreignLoadResource=${foreignLoadResource.toString()};
-const MATH_DEPTH_STAGES=${JSON.stringify(MATH_DEPTH_STAGES)};
-const MATH_DEPTH_EN_LOWER=${JSON.stringify(MATH_DEPTH_EN_LOWER)};
-const MATH_DEPTH_EN_UNIVERSITY=${JSON.stringify(MATH_DEPTH_EN_UNIVERSITY)};
 const RO5_MATH_LESSONS=[];
 const RO678_MATH_LESSONS=Object.create(null);
-const ENGLAND_Y6_MATH_LESSONS=${JSON.stringify(ENGLAND_Y6_MATH_LESSONS)};
 const MATH_GCSE_HIGHER_ONLY=${JSON.stringify(MATH_GCSE_HIGHER_ONLY)};
 ${mathGcseSelectTier.toString()}
 ${mathGcseLessonTier.toString()}
 let mathGcseTier='foundation';
-const MATH_EARLY_YEAR_BANK=${JSON.stringify(MATH_EARLY_YEAR_BANK)};
 ${mathEarlyYearEntries.toString()}
-const FRANCE_5E_MATH_UNITS=${JSON.stringify(FRANCE_5E_MATH_UNITS)};
 ${franceGrade5eLessons.toString()}
 ${mathInDepthEntries.toString()}
 ${mathCountryCourseEntries.toString()}
@@ -16473,7 +16482,7 @@ function mathStartCountrySupplement(country){
 }
 function openLearningSubjectAfterCountry(key,mathSupplementReady=false){
  mathClearWorkspaceHeader();
- if(key==='math'&&!mathSupplementReady)return mathStartCountrySupplement(educationCountrySelection.code);
+ if(key==='math'&&!mathSupplementReady)return mathDepthLoad().then(()=>mathStartCountrySupplement(educationCountrySelection.code),()=>notify(learningLabel('Conținutul matematic nu a putut fi încărcat.','Mathematics content failed to load.')));
  if(key==='history'){
   hgJourney.country=educationCountrySelection.code;
   hgJourney.grade=null;hgJourney.level=null;hgJourney.topic=null;hgJourney.speciality=null;
