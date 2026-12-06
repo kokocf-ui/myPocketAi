@@ -1,8 +1,12 @@
 import {FUN_CROSSING_WORDS} from './extra_fun_crossword_words.mjs';
-import {FUN_CROSSING_LAYOUTS} from './extra_fun_crossword_layouts.mjs';
+import {FUN_MAGAZINE_LAYOUTS} from './extra_fun_crossword_magazine.mjs';
+import {FUN_ENGLISH_WORDS} from './extra_fun_crossword_en.mjs';
 export const FUN_GENERATOR_SCRIPT=String.raw`// Generative offline entertainment. Every "new puzzle" is composed afresh from definitions.
 const FUN_CROSSING_WORDS=${JSON.stringify(FUN_CROSSING_WORDS)};
-const FUN_CROSSING_LAYOUTS=${JSON.stringify(FUN_CROSSING_LAYOUTS)};
+const FUN_MAGAZINE_LAYOUTS=${JSON.stringify(FUN_MAGAZINE_LAYOUTS)};
+const FUN_ENGLISH_WORDS=${JSON.stringify(FUN_ENGLISH_WORDS)};
+function funCrosswordLanguage(language){return String(language||'ro').toLowerCase().split(/[-_]/)[0]}
+function funCrosswordSupported(language){return Object.hasOwn(FUN_MAGAZINE_LAYOUTS,funCrosswordLanguage(language))}
 const FUN_WORDS=[
 ['APA','Lichid fără culoare, necesar vieții'],['AER','Amestecul de gaze pe care îl respirăm'],['SOARE','Steaua Sistemului Solar'],['LUNA','Satelitul natural al Pământului'],['CER','Bolta pe care vedem norii'],['NOR','Masă de picături suspendate'],['PLOAIE','Apă care cade din nori'],['FULG','Cristal mic de zăpadă'],['VANT','Aer pus în mișcare'],['NINSOARE','Cădere de fulgi din nori'],['IARNA','Anotimpul zăpezii'],['VARA','Anotimpul cel mai cald'],['TOAMNA','Anotimpul recoltei'],['MARTIE','Prima lună de primăvară'],['APRILIE','Luna care urmează după martie'],['MAI','Luna dintre aprilie și iunie'],['IUNIE','Prima lună de vară'],['IULIE','Luna dintre iunie și august'],['AUGUST','Ultima lună de vară'],['OCTOMBRIE','Luna dintre septembrie și noiembrie'],
 ['CARTE','Volum cu pagini pentru lectură'],['PAGINA','O față a unei file'],['STILOU','Instrument de scris cu cerneală'],['CREION','Instrument de scris cu mină'],['CAIET','File legate pentru notițe'],['PENAR','Etui pentru instrumente de scris'],['RIGLA','Instrument pentru trasarea liniilor drepte'],['HARTA','Reprezentare a unui teritoriu'],['CLASA','Grupă de elevi care învață împreună'],['SCOALA','Instituție pentru învățământ'],['LECTIE','Unitate de învățare'],['PROFESOR','Persoană care predă la școală'],['ELEV','Copil ori tânăr care frecventează școala'],['LITERA','Semn folosit pentru a scrie un sunet'],['CIFRA','Semn pentru scrierea numerelor'],['NUMAR','Expresie a unei cantități'],['CERC','Figură rotundă delimitată de o circumferință'],['PATRAT','Figură cu patru laturi egale și unghiuri drepte'],['UNGHI','Deschidere formată de două semidrepte'],
@@ -21,7 +25,7 @@ function funTransposePuzzle(p){
  const h=p.height,w=p.width,grid=Array.from({length:p.grid.length},()=>({letter:'',hint:null}));
  for(let r=0;r<h;r++)for(let c=0;c<w;c++){
   const x=p.grid[r*w+c],y={...x};
-  if(x.hints){y.hints=x.hints.map(h=>({...h,dir:h.dir==='across'?'down':'across'}));y.hint=y.hints[0];}
+  if(x.hints){y.hints=x.hints.map(h=>({...h,dir:h.dir==='across'?'down':'across',row:h.col,col:h.row}));y.hint=y.hints[0];}
   else if(x.hint)y.hint={...x.hint,dir:x.hint.dir==='across'?'down':'across'};
   delete y.barBottom;delete y.barRight;
   if(x.barBottom)y.barRight=true;
@@ -130,7 +134,10 @@ function funLatticeFill(layout,rng){
 // Literal adjacency is the crossword contract: bars never stop a word.
 // Every 2+ run has a definition, and almost all letters belong to BOTH axes.
 let FUN_ARROW_DICTIONARY=null,FUN_ARROW_INDEX=null;
-function funArrowWords(){
+function funArrowWords(language='ro'){
+ const lang=funCrosswordLanguage(language);
+ if(!funCrosswordSupported(lang))throw Error('CROSSWORD_LANGUAGE_UNAVAILABLE');
+ if(lang==='en')return FUN_ENGLISH_WORDS;
  if(!FUN_ARROW_DICTIONARY){
   const words=new Map(FUN_WORDS.map(w=>[w[0],w]));
   for(const w of FUN_CROSSING_WORDS)if(!words.has(w[0]))words.set(w[0],w);
@@ -147,18 +154,21 @@ function funArrowSlots(template){
   for(let rr=r,cc=c;rr<H&&cc<W&&mask[rr*W+cc]==='1';rr+=dr,cc+=dc)cells.push(rr*W+cc);
   if(cells.length>1)slots.push({row:r,col:c,dir,cells,len:cells.length,hintRow:r-dr,hintCol:c-dc});
  }
+ if(template.hints){if(template.hints.length!==slots.length)throw Error('Invalid crossword clue mapping');slots.forEach((s,i)=>{s.hintRow=Math.floor(template.hints[i]/W);s.hintCol=template.hints[i]%W})}
  return slots;
 }
-function funArrowFill(slots,rng){
- if(!FUN_ARROW_INDEX){
+function funArrowFill(slots,rng,language='ro'){
+ const lang=funCrosswordLanguage(language);
+ if(!FUN_ARROW_INDEX)FUN_ARROW_INDEX={};
+ if(!FUN_ARROW_INDEX[lang]){
   const by={},at={};
-  for(const w of funArrowWords()){
+  for(const w of funArrowWords(lang)){
    (by[w[0].length]||=[]).push(w);
    for(let i=0;i<w[0].length;i++)(at[w[0].length+','+i+','+w[0][i]]||=[]).push(w);
   }
-  FUN_ARROW_INDEX={by,at};
+  FUN_ARROW_INDEX[lang]={by,at};
  }
- const {by,at}=FUN_ARROW_INDEX,grid=[],answers=[],used=new Set();let budget=1200;
+ const {by,at}=FUN_ARROW_INDEX[lang],grid=[],answers=[],used=new Set();let budget=350;
  function fits(s){
   let pool=by[s.len]||[];
   for(let i=0;i<s.cells.length;i++)if(grid[s.cells[i]]){
@@ -186,34 +196,35 @@ function funArrowFill(slots,rng){
  }
  return rec()?answers:null;
 }
-function funGenerateDenseArrow(seed){
- const rng=funRng(seed>>>0),template=FUN_CROSSING_LAYOUTS[Math.floor(rng()*FUN_CROSSING_LAYOUTS.length)];
+function funGenerateDenseArrow(seed,language='ro'){
+ const lang=funCrosswordLanguage(language);if(!funCrosswordSupported(lang))throw Error('CROSSWORD_LANGUAGE_UNAVAILABLE');
+ const layouts=FUN_MAGAZINE_LAYOUTS[lang],rng=funRng(seed>>>0),template=layouts[Math.floor(rng()*layouts.length)];
  const {width:W,height:H}=template,slots=funArrowSlots(template);
- const dictionary=new Map(funArrowWords().map(w=>[w[0],w]));
+ const dictionary=new Map(funArrowWords(lang).map(w=>[w[0],w]));
  // A bounded search varies answers. An independently validated full fill is
  // retained for every geometry: failure NEVER becomes random padding letters.
- const words=funArrowFill(slots,rng)||template.words.map(w=>dictionary.get(w));
+ const words=funArrowFill(slots,rng,lang)||template.words.map(w=>dictionary.get(w));
  const grid=Array.from({length:H*W},()=>({letter:'',hint:null}));
  grid[0].legend=true;
  const entries=slots.map((s,i)=>{
   const word=words[i];if(!word)throw Error('Missing crossword definition');
-  const clue=FUN_HARD_CLUES[word[0]]||word[1];
+  const clue=lang==='ro'?(FUN_HARD_CLUES[word[0]]||word[1]):word[1];
   s.cells.forEach((k,j)=>{if(grid[k].letter&&grid[k].letter!==word[0][j])throw Error('Crossword crossing mismatch');grid[k].letter=word[0][j]});
-  const hint={clue,dir:s.dir},cell=grid[s.hintRow*W+s.hintCol];
+  const hint={clue,dir:s.dir,entryId:i+1,row:s.row,col:s.col},cell=grid[s.hintRow*W+s.hintCol];
   (cell.hints||=[]).push(hint);cell.hint=cell.hints[0];
-  return {word:word[0],clue,row:s.row,col:s.col,dir:s.dir,hintRow:s.hintRow,hintCol:s.hintCol,number:i+1};
+  return {word:word[0],clue,row:s.row,col:s.col,dir:s.dir,hintRow:s.hintRow,hintCol:s.hintCol,number:i+1,entryId:i+1};
  });
  if(grid.some(c=>!c.letter&&!c.hint&&!c.legend||c.letter&&c.hint))throw Error('Invalid crossword cell');
- const board={mode:'integrame',seed,width:W,height:H,grid,entries,
-  density:grid.filter(c=>c.letter||c.hint).length/grid.length,style:'interlocked',
+ const board={mode:'integrame',language:lang,seed,width:W,height:H,grid,entries,
+  density:grid.filter(c=>c.letter||c.hint).length/grid.length,style:'magazine',
   layout:{mask:template.mask}};
  const key=e=>[e.row,e.col,e.dir,e.word].join(':');
  const expected=new Set(entries.map(key)),runs=funPuzzleRuns(board);
  if(runs.length!==entries.length||runs.some(e=>!expected.has(key(e))))throw Error('Undefined adjacent crossword run');
  return funModulo(seed,2)?funTransposePuzzle(board):board;
 }
-function funGeneratePuzzle(mode='rebus',seed=funPuzzleSeed(),difficulty='dificil'){
- if(mode==='integrame')return funGenerateDenseArrow(seed);
+function funGeneratePuzzle(mode='rebus',seed=funPuzzleSeed(),difficulty='dificil',language='ro'){
+ if(mode==='integrame')return funGenerateDenseArrow(seed,language);
  const arrow=mode==='integrame',medium=difficulty==='mediu',rng=funRng(seed>>>0);
  const R=medium?5:6;let W=10;
  const target=arrow?(medium?14+Math.floor(rng()*7):18+Math.floor(rng()*7)):(medium?16:20);

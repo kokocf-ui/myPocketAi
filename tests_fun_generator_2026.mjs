@@ -117,7 +117,7 @@ for(let i=0;i<31;i++){
 }
 assert.equal(readings.size,31,'Every date gets its own reading');
 sectionTexts.forEach((set,k)=>assert.ok(set.size>=18,'Section '+k+' must rotate across days, not repeat a constant text: '+set.size));
-assert.match(EXTRA_FUN_UI_SCRIPT,/funGeneratePuzzle\(mode,funPuzzleSeed\(\)\)/);
+assert.match(EXTRA_FUN_UI_SCRIPT,/funGeneratePuzzle\(mode,funPuzzleSeed\(\),\'dificil\',arrow\?language:\'ro\'\)/);
 assert.match(EXTRA_FUN_UI_SCRIPT,/funDailyMaxim\(today\)/);
 assert.match(EXTRA_FUN_UI_SCRIPT,/funDailyJoke\(today\)/);
 assert.match(EXTRA_FUN_UI_SCRIPT,/funDailyForecast\(idx,dateKey,humor\)/);

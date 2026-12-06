@@ -1,6 +1,10 @@
 # AGENTS.md — Evidența Proiectului & Continuitate între Sesiuni (`kokocf-ui/myPocketAi`)
 
 
+## Cerință nouă / candidat după fotografia de revistă — 6 decembrie 2026
+
+Utilizatorul a confirmat modelul clasic de revistă și generarea în limba aplicației, apoi a cerut implementare. CandidatulUI1.0.177 este în lucru, încă nu reprezintă livrarea publică de mai jos. **Integrame native RO/EN**, nu traduceri ale unui careu RO;3339cuvinte EN proprii,16geometriiRO/7EN plus transpunere, structură8×8minimum cu definiții interioare. Săgeți drepte și frânte de un pas, ținte explicite și ID stabil, maximum2definiții/celulă. Oracle-ul fizic păstrează cuvinte reale pe ambele axe/>=90%litere în două cuvinte/graf conectat;600bilingve+240fallbackPASS. Alte limbi indisponibile explicit; **nu sunt44limbi de integrame, nici Rebus separat în EN**. Panou/editor protejate de traducere automată; applyUiLanguage regenerează careul în loc să îi traducă răspunsurile. Test browser compilat3dimensiuni/ambele limbi/schimbare limbă cu editor deschis/unsupportedPASS; snapshot APK integralPASS. Doar teste locale simulate/rețea blocată; fără cote AI, deploy sau investigații live transport. Detalii în ultima secțiune VERSION_JOB_AUDIT.md. Vechea soluție mini-careu501997 nu mai este reperul vizual acceptat.
+
 ## Ultima livrare verificată — 6 decembrie 2026, corecție fizică integrame
 
 APK **501997 / UI1.0.176**, sursă exactă `58e13ef17ec12c7cef6edab263163ad40820fbc1`, build **47675876056 SUCCESS**, release public `education-test-47675876056`.85,279,314bytes; SHA256 din API GitHub `1d1314c0b426aef6d414bed62790479df411cbc9fec6d92a143b0dd75d4ed4ad`. Permanent signature/identity/version/snapshot verification SUCCESS în Actions. Backendul public rămânev212/b508a98a; fără redeploy sau probe AI/transport live în această lucrare. Protecția de cote e în sursa acestei ramuri, nu extinsă automat în main. Oracle-ul nou respinge explicit vechiul model cu bare501996. Nu spune că incidentul interjudețean al utilizatorului a fost reparat. Detalii și limite în `VERSION_JOB_AUDIT.md`; înregistrările de mai jos despre501996 sunt istorice.

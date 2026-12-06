@@ -348,16 +348,27 @@ function extraFunHelp(panel,title,lines){
 
 function extraFunWordGame(root,mode){
  root.replaceChildren();
- const puzzle=funGeneratePuzzle(mode,funPuzzleSeed());
- const arrow=mode==='integrame',title=arrow?'Integramă generată':'Rebus generat';
+ const arrow=mode==='integrame',language=funCrosswordLanguage((typeof state!=='undefined'&&state.language)||'ro');
+ const ro=language==='ro',text=(romanian,english)=>ro?romanian:english;
+ const title=arrow?text('Integramă · stil revistă','Magazine arrowword'):'Rebus generat';
  const panel=extraFunPanel(root,title);
+ if(arrow){
+  panel.dataset.crosswordLanguage=language;panel.setAttribute('translate','no');panel.setAttribute('lang',language);
+  if(!funCrosswordSupported(language)){
+   const unavailable={de:'Integrame sind in dieser Sprache noch nicht verfügbar. Verfügbar: Rumänisch und Englisch.',fr:'Les mots fléchés ne sont pas encore disponibles dans cette langue. Langues disponibles : roumain et anglais.',es:'Los autodefinidos aún no están disponibles en este idioma. Disponibles: rumano e inglés.',it:'Le parole crociate con definizioni nello schema non sono ancora disponibili in questa lingua. Disponibili: rumeno e inglese.',hu:'Ezen a nyelven még nem érhető el skandináv keresztrejtvény. Elérhető: román és angol.'};
+   panel.append(extraFunNode('p','extra-fun-crossword-unavailable',unavailable[language]||'Arrowwords are not available in this language yet. Available puzzle languages: Romanian and English.'));
+   return;
+  }
+ }
+ const puzzle=funGeneratePuzzle(mode,funPuzzleSeed(),'dificil',arrow?language:'ro');
  panel.classList.add('extra-fun-puzzle-panel');
  const info=extraFunNode('div','extra-fun-game-head');
- info.append(extraFunNode('span','',puzzle.entries.length+' definiții · '+puzzle.width+'×'+puzzle.height));
- const help=extraFunButton(info,'? Reguli',()=>{
-  const pop=extraFunPopup('Cum se joacă '+(arrow?'integrama':'rebusul')+'?');
+ info.append(extraFunNode('span','',puzzle.entries.length+text(' definiții · ',' clues · ')+puzzle.width+'×'+puzzle.height+ (arrow?' · '+language.toUpperCase()+' · offline':'')));
+ const help=extraFunButton(info,text('? Reguli','? Rules'),()=>{
+  const pop=extraFunPopup(text('Cum se joacă '+(arrow?'integrama':'rebusul')+'?','How to solve an arrowword'));
+  if(arrow){pop.curtain.setAttribute('translate','no');pop.curtain.dataset.crosswordDialog='true'}
   const rules=arrow?
-   ['Integrama este un careu în care definițiile stau chiar în căsuțele colorate. Săgeata arată unde se scrie răspunsul: → spre dreapta, începând cu căsuța imediat următoare; ↓ în jos, începând cu căsuța de sub definiție.',
+   ['Integrama este un careu în care definițiile stau chiar în căsuțele colorate. Săgețile drepte arată unde se scrie răspunsul: → spre dreapta, începând cu căsuța imediat următoare; ↓ în jos, începând cu căsuța de sub definiție.',
    'Fiecare șir de două sau mai multe litere alăturate, atât orizontal cât și vertical, este un cuvânt real și are definiția lui. Numai o căsuță cu definiție sau marginea careului încheie un cuvânt; nu există bare care să ascundă șiruri fără sens. O căsuță colorată poate conține două definiții, fiecare cu săgeata sa; atinge definiția dorită.',
    'Atinge o definiție: se deschide o fereastră cu textul complet, numărul de litere și modelul cu literele deja cunoscute (· = literă încă necunoscută). Scrie cuvântul întreg și apasă Aplică în careu.',
    'Se scrie fără diacritice: Ă și Â devin A, Î devine I, Ș devine S, Ț devine T. Poți tasta și cu diacritice; aplicația le transformă automat.',
@@ -370,7 +381,17 @@ function extraFunWordGame(root,mode){
    'Atinge o căsuță sau o definiție, scrie cuvântul întreg și apasă Aplică în careu. Se scrie fără diacritice (Ș → S, Ț → T, Ă/Â → A, Î → I).',
    'Cuvintele se întretaie, deci literele comune trebuie să coincidă. Începe cu definițiile sigure și folosește literele obținute pentru cele grele.',
    'Verifică colorează în roșu literele greșite; Generează alt careu aduce altă structură.'];
-  for(const line of rules)extraFunPopupLine(pop.content,'',line);
+  if(arrow){
+   rules.push(ro?'Săgețile frânte arată întâi deplasarea către prima literă, apoi direcția cuvântului: ↘↓ = o căsuță în diagonală, apoi în jos; ↓→ = o căsuță în jos, apoi spre dreapta. În fereastra definiției vezi și rândul/coloana primei litere.':'');
+   if(!ro)rules.splice(0,rules.length,
+    'Clues are inside the coloured cells, including the middle of the grid. Each clue button opens its complete text and an editor for the whole answer.',
+    'Every uninterrupted horizontal or vertical run of two or more letters is a real English answer with a clue. There are no masking bars or filler letters.',
+    'A straight arrow points to the adjacent first letter. A bent arrow first locates that letter, then shows the word direction: ↘↓ means one cell diagonally down-right, then down; ↓→ means one cell down, then right. The editor gives the starting row and column.',
+    'Crossing words share letters. Tap a shared letter again to switch between its two words. Known letters appear in the answer pattern; dots are blank letters.',
+    'Enter A–Z without spaces or punctuation, then press Apply to grid. Clues can use synonyms, descriptions, inflected words or explicitly labelled informal terms.',
+    'Check marks wrong letters red. Clear removes your entries. New grid generates another English puzzle locally, without AI or network access. The single corner legend is not a blank answer cell.');
+  }
+  for(const line of rules.filter(Boolean))extraFunPopupLine(pop.content,'',line);
  });
  help.classList.add('extra-fun-short-button');panel.append(info);
  const grid=extraFunNode('div','extra-fun-generated-grid');
@@ -387,20 +408,22 @@ function extraFunWordGame(root,mode){
   activeEntry=entry;
   for(const x of inputs.values())x.wrap.classList.remove('extra-fun-selected-word');
   const cells=entryCells(entry);for(const x of cells)x?.wrap.classList.add('extra-fun-selected-word');
-  const pop=extraFunPopup((entry.dir==='across'?'→ Orizontal':'↓ Vertical')+' · '+entry.word.length+' litere');
+  const pop=extraFunPopup((entry.dir==='across'?text('→ Orizontal','→ Across'):text('↓ Vertical','↓ Down'))+' · '+entry.word.length+text(' litere',' letters'));
+  if(arrow){pop.curtain.setAttribute('translate','no');pop.curtain.dataset.crosswordDialog='true'}
   pop.content.classList.add('extra-fun-word-editor');
-  extraFunPopupLine(pop.content,'Definiție',entry.clue);
+  extraFunPopupLine(pop.content,text('Definiție','Clue'),entry.clue);
+  pop.content.append(extraFunNode('p','extra-fun-note',text('Prima literă: rândul ','First letter: row ')+(entry.row+1)+text(', coloana ', ', column ')+(entry.col+1)));
   const form=extraFunNode('form','extra-fun-word-form');pop.content.append(form);
   const letters=cells.map(x=>x?.el.value||'·').join('');
   form.append(extraFunNode('p','extra-fun-word-pattern',letters));
-  const input=extraFunControl(form,'Răspuns întreg','text',cells.every(x=>x?.el.value)?letters:'');
+  const input=extraFunControl(form,text('Răspuns întreg','Whole answer'),'text',cells.every(x=>x?.el.value)?letters:'');
   input.classList.add('extra-fun-word-answer');input.autocapitalize='characters';input.maxLength=entry.word.length;input.spellcheck=false;
   const feedback=extraFunOutput(form);input.oninput=()=>feedback.textContent='';
-  const apply=extraFunButton(form,'Aplică în careu',()=>{});apply.type='submit';
+  const apply=extraFunButton(form,text('Aplică în careu','Apply to grid'),()=>{});apply.type='submit';
   form.onsubmit=event=>{
    event.preventDefault();
    const value=input.value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toUpperCase().replace(/[^A-Z]/g,'');
-   if(value.length!==entry.word.length){feedback.textContent='Scrie exact '+entry.word.length+' litere.';return}
+   if(value.length!==entry.word.length){feedback.textContent=text('Scrie exact ','Enter exactly ')+entry.word.length+text(' litere.',' letters.');return}
    cells.forEach((x,i)=>{x.el.value=value[i];x.wrap.classList.remove('incorrect')});pop.close();
   };
   input.focus();
@@ -409,16 +432,21 @@ function extraFunWordGame(root,mode){
  for(const e of puzzle.entries){const key=e.row+','+e.col;if(!ordinal.has(key))ordinal.set(key,e.number)}
  for(let r=0;r<puzzle.height;r++)for(let c=0;c<puzzle.width;c++){
   const cell=puzzle.grid[r*puzzle.width+c],key=r+','+c,wrap=extraFunNode('div','extra-fun-cross-cell');
-  if(cell.legend){wrap.classList.add('extra-fun-crossword-legend');wrap.textContent='→ ↓';wrap.setAttribute('aria-label','Direcțiile definițiilor: orizontal și vertical');grid.append(wrap);continue;}
+  if(cell.legend){wrap.classList.add('extra-fun-crossword-legend');wrap.textContent='→ ↓';wrap.setAttribute('aria-label',text('Direcțiile definițiilor: orizontal și vertical','Clue directions: across and down'));grid.append(wrap);continue;}
   if(cell.hint){
    wrap.classList.add('extra-fun-clue-cell');
    const hints=cell.hints||[cell.hint];
    if(hints.length>1)wrap.classList.add('extra-fun-dual-clue');
    for(const hint of hints){
-    const entry=clueEntries.get(key)?.find(e=>e.dir===hint.dir&&e.clue===hint.clue);
-    const label=(hint.dir==='across'?'→ ':'↓ ')+hint.clue;
-    const b=extraFunNode('button','extra-fun-in-grid-clue',label.slice(0,18));
-    b.type='button';b.setAttribute('aria-label',label);
+    const entry=clueEntries.get(key)?.find(e=>e.entryId===hint.entryId)||clueEntries.get(key)?.find(e=>e.dir===hint.dir&&e.clue===hint.clue);
+    const straight=entry&&(entry.dir==='across'?entry.row===r&&entry.col===c+1:entry.row===r+1&&entry.col===c);
+    const target=entry?((entry.row>r&&entry.col>c)?'↘':entry.row>r?'↓':'→'):'';
+    const arrowMark=(straight?'':target)+(hint.dir==='across'?'→':'↓');
+    const label=arrowMark+' '+hint.clue;
+    const b=extraFunNode('button','extra-fun-in-grid-clue');
+    b.append(extraFunNode('span','extra-fun-clue-arrow',arrowMark),extraFunNode('span','extra-fun-clue-preview',hint.clue));
+    b.type='button';b.setAttribute('aria-label',label);b.dataset.entryId=String(entry?.entryId||entry?.number||'');b.dataset.direction=hint.dir;
+    b.title=hint.clue;
     b.onclick=()=>{if(entry)selectEntry(entry)};wrap.append(b);
    }
    grid.append(wrap);continue;
@@ -429,7 +457,7 @@ function extraFunWordGame(root,mode){
   input.type='text';input.readOnly=true;input.tabIndex=-1;
   input.onclick=()=>{const candidates=puzzle.entries.filter(e=>Array.from({length:e.word.length},(_,i)=>(e.row+(e.dir==='down'?i:0))+','+(e.col+(e.dir==='across'?i:0))).includes(key));if(candidates.length)selectEntry(candidates.find(e=>e!==activeEntry)||candidates[0])};
   input.maxLength=1;input.autocapitalize='characters';input.autocomplete='off';input.inputMode='text';
-  input.setAttribute('aria-label','Rând '+(r+1)+' coloana '+(c+1));
+  input.setAttribute('aria-label',text('Rând ','Row ')+(r+1)+text(' coloana ',' column ')+(c+1));
   input.addEventListener('input',()=>{
    input.value=input.value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toUpperCase().replace(/[^A-Z]/g,'').slice(0,1);
    wrap.classList.remove('incorrect');
@@ -446,25 +474,31 @@ function extraFunWordGame(root,mode){
    }
   }
  }else{
-  panel.append(extraFunNode('p','extra-fun-note','Atinge o definiție → / ↓ pentru direcție și răspuns întreg. Literele comune rămân vizibile în model; atingerea unei intersecții schimbă direcția.'));
+  panel.append(extraFunNode('p','extra-fun-note',text('Atinge o definiție pentru textul complet și răspuns. Săgețile frânte indică prima literă, apoi direcția.','Tap a clue to read it in full and enter an answer. Bent arrows locate the first letter, then show the word direction.')));
  }
  const status=extraFunOutput(panel),buttons=extraFunNode('div','extra-fun-buttons');panel.append(buttons);
- const check=extraFunButton(buttons,'Verifică',()=>{
+ const check=extraFunButton(buttons,text('Verifică','Check'),()=>{
   let bad=0,empty=0;
   for(const item of inputs.values()){
    item.wrap.classList.remove('incorrect');
    if(!item.el.value)empty++;
    else if(item.el.value!==item.answer){bad++;item.wrap.classList.add('incorrect')}
   }
-  status.textContent=bad?'De corectat: '+bad+' litere.':empty?'Corect până acum. Mai lipsesc '+empty+' litere.':'Felicitări, ai rezolvat careul!';
+  status.textContent=bad?text('De corectat: ','Incorrect: ')+bad+text(' litere.',' letters.'):empty?text('Corect până acum. Mai lipsesc ','Correct so far. Missing ')+empty+text(' litere.',' letters.'):text('Felicitări, ai rezolvat careul!','Congratulations, puzzle solved!');
  });
- const clear=extraFunButton(buttons,'Șterge',()=>{
+ const clear=extraFunButton(buttons,text('Șterge','Clear'),()=>{
   for(const item of inputs.values()){item.el.value='';item.wrap.classList.remove('incorrect')}
   status.textContent='';
  });
- const fresh=extraFunButton(buttons,'Generează alt careu',()=>extraFunWordGame(root,mode));
+ const fresh=extraFunButton(buttons,text('Generează alt careu','New grid'),()=>extraFunWordGame(root,mode));
  for(const b of [check,clear,fresh])b.classList.add('extra-fun-short-button');
 }
+window.pocketFunApplyLanguage=function(){
+ for(const panel of document.querySelectorAll('[data-crossword-language]'))if(panel.dataset.crosswordLanguage!==funCrosswordLanguage(state.language)){
+  for(const dialog of document.querySelectorAll('[data-crossword-dialog]'))dialog.pocketDismiss?.();
+  if(panel.parentElement)extraFunWordGame(panel.parentElement,'integrame');
+ }
+};
 function extraFunIntegrame(root){return extraFunWordGame(root,'integrame')}
 function extraFunGames(){
  const root=extraFunScreen('Jocuri de cuvinte și Sudoku','Word games and Sudoku');
@@ -576,4 +610,13 @@ export const EXTRA_FUN_UI_STYLE=String.raw`#view-module.extra-tools-v2 .extra-fu
 
 .extra-fun-crossword-legend{display:grid;place-items:center;font-weight:800;color:#d7fff7;background:#145344}
 #view-module.extra-tools-v2 .extra-fun-generated-grid .extra-fun-dual-clue{display:flex!important;flex-direction:column!important}#view-module.extra-tools-v2 .extra-fun-generated-grid .extra-fun-dual-clue .extra-fun-in-grid-clue{position:relative!important;inset:auto!important;flex:1 1 0!important;height:50%!important;min-height:0!important;font-size:clamp(5px,1.3vw,8px)!important;line-height:1!important}#view-module.extra-tools-v2 .extra-fun-generated-grid .extra-fun-dual-clue .extra-fun-in-grid-clue+button{border-top:1px solid #a5e4e7!important}
+
+/* Magazine clues: explicit arrows, complete accessible text, no hard truncation.
+   Full text is read in the touch editor; the grid stays within phone width. */
+#view-module.extra-tools-v2 .extra-fun-generated-grid .extra-fun-in-grid-clue{display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;padding:1px!important;gap:1px!important}
+.extra-fun-clue-arrow{font-size:clamp(8px,2.2vw,12px);line-height:1;font-weight:900;flex:0 0 auto}
+.extra-fun-clue-preview{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;max-width:100%;overflow-wrap:normal;word-break:normal;line-height:1.1}
+.extra-fun-dual-clue .extra-fun-clue-preview{-webkit-line-clamp:1}
+#view-module.extra-tools-v2 .extra-fun-generated-grid .extra-fun-dual-clue .extra-fun-in-grid-clue{flex-direction:row!important;justify-content:flex-start!important;gap:2px!important}
+#view-module.extra-tools-v2 .extra-fun-generated-grid.extra-fun-arrow-layout .extra-fun-cross-cell.extra-fun-crossword-legend{color:#d7fff7!important;background:#145344!important;font-size:14px!important}
 `;
