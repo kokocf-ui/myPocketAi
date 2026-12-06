@@ -382,6 +382,9 @@ jobs:
             fi
             if ! grep -Eqi 'no healthy upstream|5(02|03|04) (Service Unavailable|Bad Gateway|Gateway Timeout)|\b(HTTP |status |-> )?(429|502|503|504)\b|rate limit(ed|ing)?|temporar(il)?y unavailable' "$log"; then
               echo "::error::Non-transient backend deploy failure; no retry."
+              # Expose only Wrangler's bounded error block through Checks when
+              # the log download host is unavailable to the coding workspace.
+              grep -A 8 -F '[ERROR]' "$log" | head -20 | sed 's/^/::error::/' || true
               rm -f "$log"
               exit "$status"
             fi
