@@ -1,6 +1,10 @@
 # AGENTS.md — Evidența Proiectului & Continuitate între Sesiuni (`kokocf-ui/myPocketAi`)
 
 
+## Candidat după feedback fizic APK 501995 — 6 decembrie 2026
+
+Lucru peste `c8407b22`, nu peste o sursă veche. Candidat UI **1.0.175**, API **v212**: diversitate mod/coridor înainte de tăierea alternativelor urbane; îmbogățire până la șase și cache pietonal per căutare; păstrarea manevrelor în prima/ultima etapă și completarea traseelor vechi fără instrucțiuni în APK. Integrame fără Complexitate, fără celule moarte, bare vizibile și două definiții acționabile unde este necesar. La această înregistrare **nepublicat**: APK public rămâne 501995/UI1.0.174, backend v211. Probele sintetice anterioare nu dovedesc alternative pe traseul fizic al utilizatorului. Vezi ultima înregistrare VERSION_JOB_AUDIT.md pentru teste, CI și rezultatul publicării; aerian/internațional rămâne separat nerezolvat.
+
 ## Stare verificată — incident transport, 6 decembrie 2026
 
 Ramura lucrării `arena/9482b559-mypocketai` (baza sesiunii a365e944). Nu reveni la această bază pentru builduri: a fost integrată fast-forward sursa APK 501994 (`ae4c9bfb`) înainte de remedieri. APK nou public **interfață 1.0.174 / Android versionCode 501995**, `education-test-47666658061`, sursa exactă `9043a5ae432f4bca0fb98439530c8de14cd3032b`. Buildul original a trecut semnarea/certificatul/browserul mobil; publicarea Actions a eșuat 403, apoi **același artefact** a fost recuperat în 47667206351 și publicat prin conexiunea GitHub a sesiunii. Nu confunda eșecul pasului de release cu un build eșuat. SHA-256 în VERSION_JOB_AUDIT.md și release.

@@ -161,6 +161,9 @@ jobs:
           node tests_android_ui_preview.mjs
           node tests_frontend_boot_syntax.mjs
           node tests_transport_incident_20261206.mjs
+          node --test tests_ro_urban_phone_feedback.mjs tests_ro_urban_walking.mjs
+          node tests_fun_generator_2026.mjs
+          node tests_extra_fun_2026.mjs
           node tests_vehicle_listing_evidence.mjs
           node tests_pistontraders_vehicle_source.mjs
           node tests_vehicle_country_scope.mjs
@@ -231,6 +234,7 @@ jobs:
           run_checked node tests_education_input_browser.mjs
           run_checked node tests_transit_viewport_browser.mjs
           run_checked node tests_route_navigation_browser.mjs
+          run_checked node tests_integrame_dense_browser.mjs
           run_checked node tests_national_transit_back_browser.mjs
       - name: Check permanent keystore and latest published APK
         env:
@@ -347,7 +351,15 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if gh release create "education-test-${GITHUB_RUN_ID}" myPocketAI-signed-education-test.apk myPocketAI-build-info.txt \
+          # A draft can be prepared through the user's GitHub connection when
+          # this repository's Actions token cannot create releases (HTTP 403).
+          # Upload only after verifying exact source and draft status. The
+          # session publishes it after all artifact/signature gates pass.
+          TAG="education-test-${GITHUB_RUN_ID}"
+          if gh release view "$TAG" --json isDraft,targetCommitish > "$RUNNER_TEMP/release-draft.json" 2>/dev/null; then
+            node --input-type=module -e 'import fs from "node:fs";const r=JSON.parse(fs.readFileSync(process.env.RUNNER_TEMP+"/release-draft.json"));if(!r.isDraft||r.targetCommitish!==process.env.GITHUB_SHA)process.exit(1)'
+            gh release upload "$TAG" myPocketAI-signed-education-test.apk myPocketAI-build-info.txt
+          elif gh release create "education-test-${GITHUB_RUN_ID}" myPocketAI-signed-education-test.apk myPocketAI-build-info.txt \
             --target "$GITHUB_SHA" --prerelease --latest=false \
             --title "myPocketAI — test interfață (${GITHUB_RUN_ID})" \
             --notes "Signed branch-test APK from ${GITHUB_SHA}; versionCode ${POCKET_VERSION_CODE}. Includes the reviewed branch UI snapshot and Education assets. The online API remains the currently deployed service; this workflow does not deploy the backend and does not confirm live translation or device behavior. Test prerelease, not the latest production release." > "$RUNNER_TEMP/release-publish.log" 2>&1; then

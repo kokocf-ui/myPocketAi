@@ -7,7 +7,7 @@ import {TRANSLATION_ENGINE_SCRIPT} from './translation_engine_ui.mjs';
 
 globalThis.crypto ??= webcrypto;
 const html=await (await frontend.fetch(new Request('https://example.test/'))).text();
-assert.ok(html.includes('Versiunea interfeței 1.0.174'));
+assert.ok(html.includes('Versiunea interfeței 1.0.175'));
 const script=[...html.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi)].map(m=>m[1]).find(s=>s.includes('function pocketEngineBoot'));
 assert.ok(script);new vm.Script(script);
 

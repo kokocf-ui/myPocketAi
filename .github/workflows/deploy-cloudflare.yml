@@ -54,6 +54,7 @@ jobs:
           node --check index.js
           node tests_frontend_boot_syntax.mjs
           node tests_transport_incident_20261206.mjs
+          node --test tests_ro_urban_phone_feedback.mjs tests_ro_urban_walking.mjs
           node tests_assistant_quick_route.mjs
           node tests_one_field_live_request.mjs
           node tests_maps_empty_route_recovery.mjs
@@ -312,6 +313,7 @@ jobs:
           node tests_mixed_ground_operator_discovery.mjs
           node tests_mixed_unified_results.mjs
           node tests_transport_incident_20261206.mjs
+          node --test tests_ro_urban_phone_feedback.mjs tests_ro_urban_walking.mjs
           node tests_mixed_existing_provider_adapters.mjs
           node tests_mixed_live_composition.mjs
           node tests_serpapi_account_status.mjs

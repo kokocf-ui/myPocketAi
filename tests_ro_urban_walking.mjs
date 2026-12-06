@@ -50,3 +50,21 @@ test('Bad or geometry-free walking results are not considered verified',async()=
  assert.equal(out.walkingAccessVerified,false);
  assert.equal(out.walkingEgressVerified,false);
 });
+test('Provider maneuvers survive first/last mile and identical paths share in-flight lookups',async()=>{
+ let calls=0;const cache=new Map();
+ const options={language:'ro',cache,fetchImpl:async url=>{
+  calls++;const u=new URL(url);assert.equal(u.searchParams.get('lang'),'ro');
+  const coordinates=u.searchParams.get('waypoints').split('|').map(pair=>pair.split(',').map(Number)).map(([lat,lon])=>[lon,lat]);
+  return Response.json({features:[{properties:{distance:330,time:350,legs:[{steps:[
+   {distance:200,instruction:{text:'Mergi înainte.',type:'StartAt',streets:['Strada A']}},
+   {distance:130,instruction:{text:'Virează la dreapta.',type:'Right'}}
+  ]}]},geometry:{type:'LineString',coordinates}}]});
+ }};
+ const results=await Promise.all(Array.from({length:6},()=>addRomanianWalkingAccess({GEOAPIFY_API_KEY:'test'},base,a,b,options)));
+ assert.equal(calls,2,'Repeated timetable departures do not consume 12 walking subrequests');
+ for(const j of results){
+  assert.equal(j.legs[0].steps[1].text,'Virează la dreapta.');
+  assert.equal(j.legs.at(-1).steps[1].maneuverType,'Right');
+  assert.equal(j.legs[0].steps[0].distanceMeters,200);
+ }
+});

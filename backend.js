@@ -1,3 +1,4 @@
+import {selectRomanianUrbanAlternatives} from './ro_urban_alternatives.mjs';
 import {pistonTradersQuery,searchPistonTraders} from './pistontraders_vehicle_source.mjs';
 import {propertyRequest,propertyDiscoveryQuery,propertyLeadRelevant,extractPropertyOffers,propertyRows,propertyReply,propertySourceAuthorized} from './property_listing_evidence.mjs';
 import {europeanListingDiscovery} from './european_listing_discovery.mjs';
@@ -1384,7 +1385,7 @@ const ROUTE_REPLY_TEXT={
 
 async function handleBackendRequest(request, env, runtime={}) {
     if(request.signal?.aborted)return Response.json({status:"error",reason:"search_timeout",transit:[]},{status:408});
-    const API_VERSION = "v211";
+    const API_VERSION = "v212";
     // The previous FP8 model took 32–55 seconds on live mobile requests.
     // Keep the supported fast 8B default; allow only a deployed, active fast model as an override.
     const allowedTextModels=["@cf/meta/llama-3.1-8b-instruct-fast","@cf/meta/llama-3.3-70b-instruct-fp8-fast"];
@@ -4696,17 +4697,18 @@ async function handleBackendRequest(request, env, runtime={}) {
               reason:'verified_line_no_timetable',
               provider_status:{ro_urban:result.status,region:result.region}});
           }
-          const journeyCandidates=await Promise.all(result.journeys.slice(0,4).map(j=>
-            addRomanianWalkingAccess(env,j,urbanFrom,urbanTo)));
+          const urbanWalkingCache=new Map();
+          const journeyCandidates=await Promise.all(selectRomanianUrbanAlternatives(result.journeys,6).map(j=>
+            addRomanianWalkingAccess(env,j,urbanFrom,urbanTo,{language:lang,cache:urbanWalkingCache})));
           // An unverified access walk remains available with a clear notice;
           // a VERIFIED but uncatchable departure is not offered.
           const requestedUrbanMs=selectedUrbanAt?Date.parse(selectedUrbanAt):Date.now();
-          const journeys=journeyCandidates.filter(j=>{
+          const journeys=selectRomanianUrbanAlternatives(journeyCandidates.filter(j=>{
             if(!j?.accessWalkVerified)return true;
             const departureMs=Date.parse(j.firstVehicleDepartureTime);
             return !Number.isFinite(departureMs)||
               departureMs >= requestedUrbanMs+(j.walkToFirstStopMinutes+5)*60000;
-          });
+          }),requestedTransitCount(message));
           if(!journeys.length){
             return json({app:'Pocket AI',version:API_VERSION,status:'success',language:lang,
               message_received:message,...await mixedExtraFields(),mixed_journey:true,romanian_urban_journey:true,

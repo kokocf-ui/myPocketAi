@@ -17,7 +17,8 @@ function funTransposePuzzle(p){
  const h=p.height,w=p.width,grid=Array.from({length:p.grid.length},()=>({letter:'',hint:null}));
  for(let r=0;r<h;r++)for(let c=0;c<w;c++){
   const x=p.grid[r*w+c],y={...x};
-  if(x.hint)y.hint={...x.hint,dir:x.hint.dir==='across'?'down':'across'};
+  if(x.hints){y.hints=x.hints.map(h=>({...h,dir:h.dir==='across'?'down':'across'}));y.hint=y.hints[0];}
+  else if(x.hint)y.hint={...x.hint,dir:x.hint.dir==='across'?'down':'across'};
   delete y.barBottom;delete y.barRight;
   if(x.barBottom)y.barRight=true;
   if(x.barRight)y.barBottom=true;
@@ -122,7 +123,72 @@ function funLatticeFill(layout,rng){
  }
  return rec()?words:null;
 }
+// Dense barred arrowwords: every cell is a real answer or one/two real
+// definitions. Thin bars separate adjacent words; never invent vertical runs.
+// Grid dimensions and all fitting entries determine the count, not a difficulty quota.
+function funGenerateDenseArrow(seed){
+ const rng=funRng(seed>>>0);let best=null;
+ for(let attempt=0;attempt<500;attempt++){
+  const H=7+Math.floor(rng()*3),W=9+Math.floor(rng()*3);
+  const separators=Array.from({length:H},()=>4+Math.floor(rng()*(W-7)));
+  const spine=separators[0];
+  for(let r=1;r<H;r++)if(separators[r]===spine){
+   const choices=Array.from({length:W-7},(_,i)=>i+4).filter(c=>c!==spine);
+   if(choices.length)separators[r]=choices[Math.floor(rng()*choices.length)];
+  }
+  if(separators.slice(1).includes(spine))continue;
+  const slots=[];
+  for(let r=0;r<H;r++){
+   const c=separators[r];
+   slots.push({row:r,col:1,len:c-1,dir:'across'},
+    {row:r,col:c+1,len:W-c-1,dir:'across'});
+  }
+  slots.push({row:1,col:spine,len:H-1,dir:'down'});
+  // Any separator may also hold a downward definition if the letters below
+  // it form a contiguous supported word; try the longest crossing first.
+  const candidates=[];
+  for(let r=1;r<H-2;r++){
+   const c=separators[r];let len=0;
+   while(r+1+len<H&&separators[r+1+len]!==c)len++;
+   for(let n=len;n>=3;n--)if(funWordsByLength()[n]?.length)candidates.push({row:r+1,col:c,len:n,dir:'down'});
+  }
+  const layout={H,W,slots};
+  let words=funLatticeFill(layout,rng);if(!words)continue;
+  const usedDown=new Set([spine]);
+  for(const extra of funShuffle(candidates,rng)){
+   if(usedDown.has(extra.col))continue;
+   const trial={H,W,slots:[...layout.slots,extra]},filled=funLatticeFill(trial,rng);
+   if(filled){layout.slots=trial.slots;words=filled;usedDown.add(extra.col);}
+  }
+  if(usedDown.size<2)continue;
+  const grid=Array.from({length:H*W},()=>({letter:'',hint:null}));
+  const entries=layout.slots.map((s,i)=>{
+   const word=words[i],clue=FUN_HARD_CLUES[word[0]]||word[1];
+   s.cells.forEach((k,j)=>grid[k].letter=word[0][j]);
+   const hintRow=s.dir==='down'?s.row-1:s.row,hintCol=s.dir==='down'?s.col:s.col-1;
+   const hint={clue,dir:s.dir};
+   const cell=grid[hintRow*W+hintCol];(cell.hints||=([])).push(hint);cell.hint=cell.hints[0];
+   return {word:word[0],clue,row:s.row,col:s.col,dir:s.dir,hintRow,hintCol,number:i+1};
+  });
+  // Bars encode actual word boundaries, including single non-word letters
+  // in the perpendicular direction. Every 2+ run still has a real definition.
+  const joins={across:new Set(),down:new Set()};
+  for(const s of layout.slots)for(let i=0;i<s.cells.length-1;i++)joins[s.dir].add(s.cells[i]);
+  grid.forEach((cell,k)=>{
+   if(!cell.letter)return;
+   if(k%W<W-1&&grid[k+1].letter&&!joins.across.has(k))cell.barRight=true;
+   if(k+W<grid.length&&grid[k+W].letter&&!joins.down.has(k))cell.barBottom=true;
+  });
+  if(grid.some(c=>!c.letter&&!c.hint))continue;
+  best={mode:'integrame',seed,width:W,height:H,grid,entries,density:1,style:'dense-barred',
+   layout:{rows:H,separators,verticals:layout.slots.filter(s=>s.dir==='down').map(s=>({col:s.col,row:s.row,length:s.len}))}};
+  break;
+ }
+ if(!best)throw Error('Dense arrowword generation failed');
+ return funModulo(seed,2)?funTransposePuzzle(best):best;
+}
 function funGeneratePuzzle(mode='rebus',seed=funPuzzleSeed(),difficulty='dificil'){
+ if(mode==='integrame')return funGenerateDenseArrow(seed);
  const arrow=mode==='integrame',medium=difficulty==='mediu',rng=funRng(seed>>>0);
  const R=medium?5:6;let W=10;
  const target=arrow?(medium?14+Math.floor(rng()*7):18+Math.floor(rng()*7)):(medium?16:20);
@@ -169,8 +235,9 @@ function funPuzzleRuns(p){
  const runs=[],at=(r,c)=>r>=0&&c>=0&&r<p.height&&c<p.width&&p.grid[r*p.width+c].letter;
  for(const dir of ['across','down'])for(let r=0;r<p.height;r++)for(let c=0;c<p.width;c++){
   const dr=dir==='down'?1:0,dc=1-dr;
-  if(!at(r,c)||at(r-dr,c-dc))continue;
-  let word='';for(let i=0;at(r+dr*i,c+dc*i);i++)word+=at(r+dr*i,c+dc*i);
+  const bar=(rr,cc)=>p.grid[rr*p.width+cc]?.[dir==='down'?'barBottom':'barRight'];
+  if(!at(r,c)||(at(r-dr,c-dc)&&!bar(r-dr,c-dc)))continue;
+  let word='';for(let i=0;at(r+dr*i,c+dc*i);i++){word+=at(r+dr*i,c+dc*i);if(bar(r+dr*i,c+dc*i))break;}
   if(word.length>1)runs.push({row:r,col:c,dir,word});
  }
  return runs;

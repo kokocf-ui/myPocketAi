@@ -5,7 +5,7 @@ function validPoint(v){
  Number.isFinite(Number(v.latitude))&&Number.isFinite(Number(v.longitude)) &&
  Math.abs(+v.latitude)<=90&&Math.abs(+v.longitude)<=180;
 }
-async function walk(env,from,to,fetchImpl){
+async function walk(env,from,to,fetchImpl,language){
  if(!validPoint(from)||!validPoint(to))return null;
  const key=String(env?.GEOAPIFY_API_KEY||'');
  if(!key)return null;
@@ -13,6 +13,7 @@ async function walk(env,from,to,fetchImpl){
  endpoint.searchParams.set('waypoints',from.latitude+','+from.longitude+'|'+to.latitude+','+to.longitude);
  endpoint.searchParams.set('mode','walk');
  endpoint.searchParams.set('type','short');
+ endpoint.searchParams.set('lang',/^[a-z]{2}$/.test(String(language))?language:'en');
  endpoint.searchParams.set('apiKey',key);
  try{
   const res=await fetchImpl(endpoint.toString(),{signal:AbortSignal.timeout(6000)});
@@ -37,8 +38,16 @@ async function walk(env,from,to,fetchImpl){
   if(metersBetween(start,from)>150||metersBetween(end,to)>150)return null;
   const direct=metersBetween(from,to);
   if(+p.distance+100<direct)return null;
+  // Keep provider maneuvers with the verified path. Geometry alone is not
+  // sufficient for spoken turn-by-turn guidance or the direction indicator.
+  const steps=(Array.isArray(p.legs)?p.legs:[]).flatMap(l=>Array.isArray(l.steps)?l.steps:[])
+   .map(step=>({text:typeof step.instruction?.text==='string'?step.instruction.text.trim().slice(0,1200):'',
+    distanceMeters:Number.isFinite(step.distance)&&step.distance>=0?step.distance:null,
+    maneuverType:typeof step.instruction?.type==='string'?step.instruction.type.slice(0,80):'',
+    streets:Array.isArray(step.instruction?.streets)?step.instruction.streets.filter(s=>typeof s==='string').slice(0,8):[]
+   })).filter(s=>s.text).slice(0,500).map((s,i)=>({...s,number:i+1}));
   return {verified:true,distanceMeters:Math.round(+p.distance),
-   durationMinutes:Math.max(1,Math.ceil(+p.time/60)),coordinates:trimmed};
+   durationMinutes:Math.max(1,Math.ceil(+p.time/60)),coordinates:trimmed,steps};
  }catch{return null}
 }
 export async function addRomanianWalkingAccess(env,journey,origin,destination,options={}){
@@ -46,7 +55,14 @@ export async function addRomanianWalkingAccess(env,journey,origin,destination,op
  if(!j)return null;
  const get=options.fetchImpl||fetch;
  const a=j.access,e=j.egress;
- const [access,egress]=await Promise.all([walk(env,origin,a,get),walk(env,e,destination,get)]);
+ // Cache only within this search; share in-flight identical stop walks.
+ const cached=(from,to)=>{
+  const key=JSON.stringify([from?.latitude,from?.longitude,to?.latitude,to?.longitude,options.language]);
+  if(!options.cache)return walk(env,from,to,get,options.language);
+  if(!options.cache.has(key))options.cache.set(key,walk(env,from,to,get,options.language));
+  return options.cache.get(key);
+ };
+ const [access,egress]=await Promise.all([cached(origin,a),cached(e,destination)]);
  j.walkToFirstStop=access;
  j.walkFromLastStop=egress;
  j.boarding_stop={label:String(a?.stop_name||''),latitude:Number(a?.latitude),longitude:Number(a?.longitude),departure_time:j.legs?.[0]?.departureTime};
@@ -81,7 +97,7 @@ export async function addRomanianWalkingAccess(env,journey,origin,destination,op
     arrivalLatLon:{lat:Number(destination.latitude),lon:Number(destination.longitude)},
     departureTime:originalArrival,arrivalTime:finalArrival,
     distanceMeters:egress.distanceMeters,durationMinutes:egress.durationMinutes,
-    coordinates:egress.coordinates,geometryAvailable:true,lineNames:[]});
+    coordinates:egress.coordinates,steps:egress.steps,geometryAvailable:true,lineNames:[]});
    j.arrivalDateTime=finalArrival;
    if(Number.isFinite(firstLegDeparture)){
     j.startDateTime=new Date(firstLegDeparture-access.durationMinutes*60000).toISOString();
@@ -117,7 +133,7 @@ export function completeRomanianUrbanAccessLeg(journey,origin){
  const start=new Date(departure-minutes*60000).toISOString();
  const leg={mode:'walking',from:String(origin?.label||'GPS'),to:String(first.from||journey.access?.stop_name||''),
   departurePoint:from,arrivalPoint:stop,departureTime:start,arrivalTime:first.departureTime,
-  durationMinutes:minutes,distanceMeters:w.distanceMeters,coordinates:w.coordinates,
+  durationMinutes:minutes,distanceMeters:w.distanceMeters,coordinates:w.coordinates,steps:Array.isArray(w.steps)?w.steps:[],
   verified:true,geometryAvailable:true,lineNames:[]};
  const end=Date.parse(journey.arrivalDateTime||'');
  return {...journey,legs:[leg,...journey.legs],startDateTime:start,
