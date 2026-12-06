@@ -1,3 +1,4 @@
+import {readFileSync} from 'node:fs';
 import {prioritizeRomanianEnrichment} from './ro_door_to_door.mjs';
 import assert from 'node:assert/strict';
 import {completeRomanianUrbanAccessLeg,addRomanianWalkingAccess} from './ro_urban_walking.mjs';
@@ -61,3 +62,9 @@ candidates.push({durationMinutes:100,legs:[{mode:'train'}]});
 const priority=prioritizeRomanianEnrichment(candidates,3);
 assert.deepEqual(priority.map(x=>x.origIdx),[0,4,1],'A slower train is enriched before a second coach');
 assert.equal(priority.length,3,'Budget is not expanded');
+
+const config=readFileSync(new URL('./wrangler-backend.toml',import.meta.url),'utf8');
+assert.ok(!/^\[limits\]/m.test(config),'Do not switch the Free Worker to paid custom limits');
+const backendSource=readFileSync(new URL('./backend.js',import.meta.url),'utf8');
+assert.ok(backendSource.includes('maxCalls:8'));
+assert.ok(backendSource.includes('maxProviderCalls:hubCandidates.length?6:2'));

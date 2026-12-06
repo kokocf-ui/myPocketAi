@@ -4644,7 +4644,9 @@ async function handleBackendRequest(request, env, runtime={}) {
       const transitOptions = [];
       const requestedOptionsCount=requestedTransitCount(message,data.transit_count);
       const transportPreference=data.transit_preference==='bus_only'?'bus_only':'all';
-      const localPointPlanner=createMixedLocalPlanner({env,dispatch:handleBackendRequest,language:lang});
+      // One request shares this cap between optional surface/airport local work.
+      // Stay on the existing Free Worker instead of adding a paid limits block.
+      const localPointPlanner=createMixedLocalPlanner({env,dispatch:handleBackendRequest,language:lang,maxCalls:8});
       const localEgress=(e,from,to,language,departureAt,options={})=>
         localPointPlanner(e,from,to,4,{...options,departureAt});
       let indicativePromise=null;
@@ -4654,7 +4656,7 @@ async function handleBackendRequest(request, env, runtime={}) {
           origin:data.journey_origin||(hasValidLocation?{latitude,longitude,label:'GPS'}:null),
           destination:data.transit_destination,departureAt:data.transit_departure_at||null,
           language:lang,cache:typeof caches!=='undefined'?caches.default:null,
-          signal:request.signal,includeFlights:data.mixed_ground_only!==true,
+          signal:request.signal,includeFlights:data.mixed_ground_only!==true,flightEnrichLimit:2,
           onProgress:fields=>runtime.onProgress?.({status:'success',mixed_journey:true,
             reply:lang==='ro'?'Variante primite; căutarea continuă.':'Options received; search continues.',
             transit_destination_point:overrides.destination||data.transit_destination,...fields}),
@@ -4816,7 +4818,7 @@ async function handleBackendRequest(request, env, runtime={}) {
             // (bounded 20 s in parallel; honest links, no invented schedules).
             includeGroundDiscovery:true,
             maxFlightQueries:3,
-            flightEnrichLimit:4,
+            flightEnrichLimit:2,
             // 2026-11-29 retest: air variants without a verified door
             // connection (check-in time included, overnight departure allowed)
             // are not displayed at all; the national RO ground composer plans
@@ -5167,7 +5169,7 @@ async function handleBackendRequest(request, env, runtime={}) {
                 const combined=await searchMixedRouteProviders({
                   origin:start,destination:end,departureAt:searchAt,
                   candidateNodes:hubCandidates,sources,
-                  maxProviderCalls:hubCandidates.length?18:2,
+                  maxProviderCalls:hubCandidates.length?6:2,
                   maxHubs:hubCandidates.length?6:0,
                   parallelDirect:true,maxResults:requestedOptionsCount,signal:request.signal,
                   now:Date.now()-90000
