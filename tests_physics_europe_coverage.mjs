@@ -101,7 +101,7 @@ assert.ok(html.includes('const physicsCountryGradePlan='),
  'WebView must embed actual country/year rule');
 assert.ok(html.includes('const physicsAdvisoryTopicLessons='),
  'WebView must embed real advisory lesson selection');
-assert.ok(html.includes('const PHYSICS_EUROPE_REFERENCES='),
+assert.ok(html.includes('let PHYSICS_EUROPE_REFERENCES;'),
  'WebView must carry verifiable source classifications');
 console.log('PASS Physics Europe: '+EDUCATION_EUROPE_COUNTRIES.length+
  ' systems; '+annual+' taught/integrated year paths, '+nativeYears+' sourced-framework years, '+

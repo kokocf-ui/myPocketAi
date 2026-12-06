@@ -51,6 +51,9 @@ assert.equal(hgGuidesAsset.schema,'mypocket-education-hg-local-guides/v1','Missi
 const hgThemeAsset=JSON.parse(readFileSync(join(root,'preview/education/hg/theme-v1/hg-theme.json'),'utf8'));
 assert.equal(hgThemeAsset.schema,'mypocket-education-hg-theme/v1','Missing lazy HG theme asset in preview');
 assert.ok(Array.isArray(hgThemeAsset.theme)&&hgThemeAsset.theme.length>=30,'HG theme anchors lost');
+const physicsAsset=JSON.parse(readFileSync(join(root,'preview/education/science/physics-v1/physics-pack.json'),'utf8'));
+assert.equal(physicsAsset.schema,'mypocket-education-physics/v1','Missing lazy physics pack asset in preview');
+assert.ok(Buffer.byteLength(JSON.stringify(physicsAsset))>350000,'Physics pack lost its data');
 console.log('DEBUG PREVIEW: branch HTML and '+packs.length+' annual Education packs bundled; online API remains remote.');
 
 for(const id of ['finance','trades','business','digital','career','daily']){

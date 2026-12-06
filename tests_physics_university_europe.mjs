@@ -82,7 +82,7 @@ const script=html.match(/<script>([\s\S]*?)<\/script>/)?.[1];
 assert.ok(script);
 new vm.Script(script);
 for(const code of [
- 'const PHYSICS_UNIVERSITY_PROFILES=','const PHYSICS_UNIVERSITY_ALL_COURSES=',
+ 'let PHYSICS_UNIVERSITY_PROFILES;','let PHYSICS_UNIVERSITY_ALL_COURSES;',
  'const physicsUniversityRoutes=','const physicsUniversityCourseChoices=',
  'const physicsUniversityStudyDocument=',
  "physicsUniversityCourseChoices({year:Number(String(scienceJourney.grade).slice(-1))",

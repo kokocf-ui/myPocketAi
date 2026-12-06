@@ -40,6 +40,6 @@ for(const [lang,catalogue] of models){
 const html=await(await app.fetch(new Request('https://physics-upper-audit.test/'))).text();
 const script=html.match(/<script>([\s\S]*?)<\/script>/)?.[1]||'';
 new vm.Script(script);
-assert.ok(script.includes('const PHYSICS_UPPER_CASES=')&&script.includes('const PHYSICS_UPPER_CASES_EN='),
+assert.ok(script.includes('let PHYSICS_UPPER_CASES;')&&script.includes('let PHYSICS_UPPER_CASES_EN;'),
  'Both bilingual cases are embedded in actual Android WebView');
 console.log('PASS upper Physics formula-before-example: 42 Romanian + 42 English original cases across 14 chapters, individual methods and symbols');

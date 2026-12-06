@@ -30,7 +30,7 @@ const script=html.match(/<script>([\s\S]*?)<\/script>/)?.[1];
 assert.ok(script,'inline frontend present');
 new vm.Script(script);
 assert.match(script,/function chemistryCurriculumOpen\(\)/);
-assert.match(script,/theoryLoad\(\)\.then\(\(\)=>scienceJourneyShowChoices\('subjects'\)/,'Science enters subject chooser after lazy theory');
+assert.match(script,/Promise\.all\(\[theoryLoad\(\),physicsPackLoad\(\)\]\)\.then\(\(\)=>scienceJourneyShowChoices\('subjects'\)/,'Science enters subject chooser after lazy theory');
 assert.match(script,/if\(chemistry\?\.open\)\{chemistry\.pocketBack\?\.\(\);return\}/);
 assert.match(script,/dialog\.addEventListener\('cancel',event=>\{event\.preventDefault\(\);back\(\)\}\)/);
 assert.match(script,/\.slice\(0,4\)\.map\(x=>x\.e\)/,'typed matches capped at four');

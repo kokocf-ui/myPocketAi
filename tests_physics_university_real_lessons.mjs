@@ -44,8 +44,8 @@ const html=await(await frontend.fetch(new Request('https://physics-university-re
 const script=html.match(/<script>([\s\S]*?)<\/script>/)?.[1]||'';
 new vm.Script(script);
 for(const marker of [
- 'const PHYSICS_UNIVERSITY_CORE_UNITS=','const physicsUniversityTopicUnits=',
- 'const physicsUniversityUnitMaterial=','const PHYSICS_UNIVERSITY_GRAPH_SPECS=',
+ 'let PHYSICS_UNIVERSITY_CORE_UNITS;','const physicsUniversityTopicUnits=',
+ 'const physicsUniversityUnitMaterial=','let PHYSICS_UNIVERSITY_GRAPH_SPECS;',
  'const physicsUniversityVisualBuild=',
  'if(scienceJourney.level===\'advanced\'&&subjectId===\'physics\')',
  'sciencePendingAssessmentSpec={subject:\'physics\',topic:topicId,stage:\'advanced\'',

@@ -84,28 +84,24 @@ import {scienceExtendedTheory,SCIENCE_GUIDES,SCIENCE_FEATURED,SCIENCE_METHOD} fr
 import {SCIENCE_GUIDES_EN} from './science_english_reference_guides.mjs';
 import {SCIENCE_UNIVERSITY_TRACK_GUIDES} from './science_university_track_guides.mjs';
 import {scienceUniversityChapter} from './science_university_chapters.mjs';
-import {PHYSICS_UNIVERSITY_STUDIES} from './physics_university_studies.mjs';
-import {PHYSICS_UNIVERSITY_CORE_UNITS,physicsUniversityTopicUnits,physicsUniversityUnitMaterial} from './physics_university_learning_units.mjs';
-import {PHYSICS_UNIVERSITY_GRAPH_SPECS,physicsUniversityDiagramSpec,physicsUniversityVisualBuild} from './physics_university_visuals.mjs';
+import {physicsUniversityTopicUnits,physicsUniversityUnitMaterial} from './physics_university_learning_units.mjs';
+import {physicsUniversityDiagramSpec,physicsUniversityVisualBuild} from './physics_university_visuals.mjs';
 import {SCIENCE_EXACT_REFERENCE,scienceCheckExactExercise} from './science_exercise_verification.mjs';
 import {SCIENCE_RO_LOWER_TOPICS,SCIENCE_RO_PHYSICS_LABELS,SCIENCE_RO_BIOLOGY_LABELS,SCIENCE_RO_LESSON_EXTRAS,SCIENCE_RO_2017_SOURCE,
  scienceRoGradeTopics,scienceSchoolTopicLessons,scienceRoAnnualCoverage} from './science_ro_course_plan.mjs';
 import {scienceSchoolLessonMaterial,scienceSchoolLessonAssessment} from './science_school_lesson_material.mjs';
 import {physicsGrade6TeacherNotes} from './physics_grade6_pedagogy.mjs';
-import {PHYSICS_GRADE6_FORMULAS,physicsGrade6Formula} from './physics_grade6_formula_notes.mjs';
-import {PHYSICS_GRADE7_GUIDES,physicsGrade7TeacherGuide} from './physics_grade7_teacher_guides.mjs';
-import {PHYSICS_GRADE8_GUIDES,physicsGrade8TeacherGuide} from './physics_grade8_teacher_guides.mjs';
+import {physicsGrade6Formula} from './physics_grade6_formula_notes.mjs';
+import {physicsGrade7TeacherGuide} from './physics_grade7_teacher_guides.mjs';
+import {physicsGrade8TeacherGuide} from './physics_grade8_teacher_guides.mjs';
 import {physicsGrade6Laboratories} from './physics_grade6_labs.mjs';
-import {PHYSICS_PRACTICAL_PROTOCOLS,physicsLaboratoryYearInvestigations} from './physics_europe_practicals.mjs';
-import {UNIVERSITY_PHYSICS_INQUIRY_BANK,physicsUniversityIndependentInvestigation} from './physics_university_independent_investigations.mjs';
-import {PHYSICS_EUROPE_REFERENCE,PHYSICS_EUROPE_REFERENCES,PHYSICS_ADVISORY_TOPIC_SEQUENCES,PHYSICS_COUNTRY_YEAR_SEQUENCES,physicsCountryGradePlan} from './physics_europe_frameworks.mjs';
-import {PHYSICS_ADVISORY_OER_SOURCES,physicsAdvisoryTopicLessons} from './physics_europe_lesson_bank.mjs';
-import {PHYSICS_EUROPE_EXTRA_LESSONS} from './physics_europe_wave_measurement.mjs';
+import {physicsLaboratoryYearInvestigations} from './physics_europe_practicals.mjs';
+import {physicsUniversityIndependentInvestigation} from './physics_university_independent_investigations.mjs';
+import {physicsCountryGradePlan} from './physics_europe_frameworks.mjs';
+import {physicsAdvisoryTopicLessons} from './physics_europe_lesson_bank.mjs';
 import {PHYSICS_LOWER_ENGLISH_LESSONS} from './physics_lower_english_lessons.mjs';
-import {PHYSICS_PRIMARY_STRANDS,PHYSICS_PRIMARY_SCAFFOLDS,physicsPrimaryYearLessons} from './physics_primary_lessons.mjs';
+import {physicsPrimaryYearLessons} from './physics_primary_lessons.mjs';
 import {physicsUpperYearLessons} from './physics_upper_course.mjs';
-import {PHYSICS_UPPER_CASES} from './physics_upper_cases.mjs';
-import {PHYSICS_UPPER_CASES_EN} from './physics_upper_cases_en.mjs';
 import {SCIENCE_ADVISORY_PROGRESSION,SCIENCE_PROGRESSION_SOURCES,SCIENCE_PRIMARY_LESSON_BANK,SCIENCE_PRIMARY_ENGLISH,SCIENCE_PRIMARY_DEPTH,scienceGradeTopicPlan,scienceGradeLessonFrame} from './science_grade_progression.mjs';
 import {scienceLowerTopicContent} from './science_lower_secondary_lessons.mjs';
 import {scienceValidateSharedPack,scienceLoadSharedPack} from './science_shared_pack_loader.mjs';
@@ -122,8 +118,7 @@ import {BIOLOGY_LAB_GUIDES,BIOLOGY_UNIVERSITY_PRACTICALS,biologySchoolLabSheet,b
 import {BIOLOGY_UNIVERSITY_DEFAULT_YEARS,BIOLOGY_UNIVERSITY_CYCLE_REFERENCE,BIOLOGY_UNIVERSITY_ADVISORY_ELECTIVES,
  biologyUniversityRoutes,biologyUniversityRoute,biologyUniversityYears,biologyUniversityCourseChoices,biologyUniversityCapstoneText} from './biology_university_years.mjs';
 import {mathAdvancedVerifiedModel} from './math_advanced_verified.mjs';
-import {PHYSICS_TOPICS,PHYSICS_SPECIALIZATIONS} from './physics_curriculum.mjs';
-import {PHYSICS_LAWS,PHYSICS_LAWS_GROUPS} from './physics_laws_reference.mjs';
+import {PHYSICS_LAWS} from './physics_laws_reference.mjs';
 import {CHEMISTRY_LAWS,CHEMISTRY_LAWS_GROUPS} from './chemistry_laws_reference.mjs';
 import {PHYSICS_UNIVERSITY_PROFILES,PHYSICS_UNIVERSITY_EHEA_SOURCE,physicsUniversityRoutes,physicsUniversityYears,physicsUniversityRoute} from './physics_university_europe.mjs';
 import {PHYSICS_UNIVERSITY_ALL_COURSES,physicsUniversityCourseChoices,physicsUniversityStudyDocument} from './physics_university_study.mjs';
@@ -9795,37 +9790,37 @@ const SCIENCE_RO_BIOLOGY_LABELS=${JSON.stringify(SCIENCE_RO_BIOLOGY_LABELS)};
 const SCIENCE_RO_LESSON_EXTRAS=Object.create(null);
 const SCIENCE_RO_2017_SOURCE=${JSON.stringify(SCIENCE_RO_2017_SOURCE)};
 const scienceRoGradeTopics=${scienceRoGradeTopics.toString()};
-const PHYSICS_ADVISORY_OER_SOURCES=${JSON.stringify(PHYSICS_ADVISORY_OER_SOURCES)};
-const PHYSICS_EUROPE_EXTRA_LESSONS=${JSON.stringify(PHYSICS_EUROPE_EXTRA_LESSONS)};
+let PHYSICS_ADVISORY_OER_SOURCES;
+let PHYSICS_EUROPE_EXTRA_LESSONS;
 const PHYSICS_LOWER_ENGLISH_LESSONS=Object.create(null);
 const physicsAdvisoryTopicLessons=${physicsAdvisoryTopicLessons.toString()};
-const PHYSICS_PRIMARY_STRANDS=${JSON.stringify(PHYSICS_PRIMARY_STRANDS)};
-const PHYSICS_PRIMARY_SCAFFOLDS=${JSON.stringify(PHYSICS_PRIMARY_SCAFFOLDS)};
+let PHYSICS_PRIMARY_STRANDS;
+let PHYSICS_PRIMARY_SCAFFOLDS;
 const physicsPrimaryYearLessons=${physicsPrimaryYearLessons.toString()};
-const PHYSICS_UPPER_CASES=${JSON.stringify(PHYSICS_UPPER_CASES)};
-const PHYSICS_UPPER_CASES_EN=${JSON.stringify(PHYSICS_UPPER_CASES_EN)};
+let PHYSICS_UPPER_CASES;
+let PHYSICS_UPPER_CASES_EN;
 const physicsUpperYearLessons=${physicsUpperYearLessons.toString()};
 const scienceSchoolTopicLessons=${scienceSchoolTopicLessons.toString()};
 const scienceRoAnnualCoverage=${scienceRoAnnualCoverage.toString()};
 const physicsGrade6TeacherNotes=${physicsGrade6TeacherNotes.toString()};
-const PHYSICS_GRADE6_FORMULAS=${JSON.stringify(PHYSICS_GRADE6_FORMULAS)};
+let PHYSICS_GRADE6_FORMULAS;
 const physicsGrade6Formula=${physicsGrade6Formula.toString()};
-const PHYSICS_GRADE7_GUIDES=${JSON.stringify(PHYSICS_GRADE7_GUIDES)};
+let PHYSICS_GRADE7_GUIDES;
 const physicsGrade7TeacherGuide=${physicsGrade7TeacherGuide.toString()};
-const PHYSICS_GRADE8_GUIDES=${JSON.stringify(PHYSICS_GRADE8_GUIDES)};
+let PHYSICS_GRADE8_GUIDES;
 const physicsGrade8TeacherGuide=${physicsGrade8TeacherGuide.toString()};
 const physicsGrade6Laboratories=${physicsGrade6Laboratories.toString()};
-const PHYSICS_PRACTICAL_PROTOCOLS=${JSON.stringify(PHYSICS_PRACTICAL_PROTOCOLS)};
+let PHYSICS_PRACTICAL_PROTOCOLS;
 const physicsLaboratoryYearInvestigations=${physicsLaboratoryYearInvestigations.toString()};
-const UNIVERSITY_PHYSICS_INQUIRY_BANK=${JSON.stringify(UNIVERSITY_PHYSICS_INQUIRY_BANK)};
+let UNIVERSITY_PHYSICS_INQUIRY_BANK;
 const physicsUniversityIndependentInvestigation=${physicsUniversityIndependentInvestigation.toString()};
 const scienceSchoolLessonMaterial=${scienceSchoolLessonMaterial.toString()};
 const scienceSchoolLessonAssessment=${scienceSchoolLessonAssessment.toString()};
 const scienceCheckExactExercise=${scienceCheckExactExercise.toString()};
-const PHYSICS_EUROPE_REFERENCE=${JSON.stringify(PHYSICS_EUROPE_REFERENCE)};
-const PHYSICS_EUROPE_REFERENCES=${JSON.stringify(PHYSICS_EUROPE_REFERENCES)};
-const PHYSICS_ADVISORY_TOPIC_SEQUENCES=${JSON.stringify(PHYSICS_ADVISORY_TOPIC_SEQUENCES)};
-const PHYSICS_COUNTRY_YEAR_SEQUENCES=${JSON.stringify(PHYSICS_COUNTRY_YEAR_SEQUENCES)};
+let PHYSICS_EUROPE_REFERENCE;
+let PHYSICS_EUROPE_REFERENCES;
+let PHYSICS_ADVISORY_TOPIC_SEQUENCES;
+let PHYSICS_COUNTRY_YEAR_SEQUENCES;
 const physicsCountryGradePlan=${physicsCountryGradePlan.toString()};
 const CHEMISTRY_EUROPE_REFERENCES=${JSON.stringify(CHEMISTRY_EUROPE_REFERENCES)};
 const CHEMISTRY_NOT_OFFERED_LOWER_YEARS=${JSON.stringify(CHEMISTRY_NOT_OFFERED_LOWER_YEARS)};
@@ -9844,19 +9839,19 @@ const biologyYearUnits=${biologyYearUnits.toString()};
 const biologyYearTopicIds=${biologyYearTopicIds.toString()};
 const SCIENCE_GRADE_TOPIC_PLAN=${scienceGradeTopicPlan.toString()};
 const SCIENCE_GRADE_LESSON_FRAME=${scienceGradeLessonFrame.toString()};
-const PHYSICS_TOPIC_DATA=${JSON.stringify(PHYSICS_TOPICS)};
+let PHYSICS_TOPIC_DATA;
 const PHYSICS_LAWS_DATA=[];
-const PHYSICS_LAW_GROUPS=${JSON.stringify(PHYSICS_LAWS_GROUPS)};
+let PHYSICS_LAW_GROUPS;
 const CHEMISTRY_LAWS_DATA=[];
 const CHEMISTRY_LAW_GROUPS=${JSON.stringify(CHEMISTRY_LAWS_GROUPS)};
 const ASTRONOMY_LAWS_DATA=[];
 const ASTRONOMY_LAW_GROUPS=${JSON.stringify(ASTRONOMY_LAWS_GROUPS)};
-const PHYSICS_UNIVERSITY_PROFILES=${JSON.stringify(PHYSICS_UNIVERSITY_PROFILES)};
-const PHYSICS_UNIVERSITY_EHEA_SOURCE=${JSON.stringify(PHYSICS_UNIVERSITY_EHEA_SOURCE)};
+let PHYSICS_UNIVERSITY_PROFILES;
+let PHYSICS_UNIVERSITY_EHEA_SOURCE;
 const physicsUniversityRoutes=${physicsUniversityRoutes.toString()};
 const physicsUniversityRoute=${physicsUniversityRoute.toString()};
 const physicsUniversityYears=${physicsUniversityYears.toString()};
-const PHYSICS_UNIVERSITY_ALL_COURSES=${JSON.stringify(PHYSICS_UNIVERSITY_ALL_COURSES)};
+let PHYSICS_UNIVERSITY_ALL_COURSES;
 const physicsUniversityCourseChoices=${physicsUniversityCourseChoices.toString()};
 const physicsUniversityStudyDocument=${physicsUniversityStudyDocument.toString()};
 const ASTRONOMY_TOPIC_DATA=${JSON.stringify(ASTRONOMY_TOPICS)};
@@ -9889,16 +9884,49 @@ const astronomyUniversityYears=${astronomyUniversityYears.toString()};
 const astronomyUniversityCourseChoices=${astronomyUniversityCourseChoices.toString()};
 const astronomyUniversityStudyText=${astronomyUniversityStudyText.toString()};
 const astronomyUniversityProjectText=${astronomyUniversityProjectText.toString()};
-const PHYSICS_SPECIALTY_DATA=${JSON.stringify(PHYSICS_SPECIALIZATIONS)};
+let PHYSICS_SPECIALTY_DATA;
 const PHYSICS_SOLVE_VERIFIED=${physicsVerifiedExercise.toString()};
 const SCIENCE_GUIDES=${JSON.stringify(SCIENCE_GUIDES)};
 const SCIENCE_GUIDES_EN=${JSON.stringify(SCIENCE_GUIDES_EN)};
 const SCIENCE_UNIVERSITY_TRACK_GUIDES=${JSON.stringify(SCIENCE_UNIVERSITY_TRACK_GUIDES)};
-const PHYSICS_UNIVERSITY_STUDIES=${JSON.stringify(PHYSICS_UNIVERSITY_STUDIES)};
-const PHYSICS_UNIVERSITY_CORE_UNITS=${JSON.stringify(PHYSICS_UNIVERSITY_CORE_UNITS)};
+let PHYSICS_UNIVERSITY_STUDIES;
+let PHYSICS_UNIVERSITY_CORE_UNITS;
 const physicsUniversityTopicUnits=${physicsUniversityTopicUnits.toString()};
 const physicsUniversityUnitMaterial=${physicsUniversityUnitMaterial.toString()};
-const PHYSICS_UNIVERSITY_GRAPH_SPECS=${JSON.stringify(PHYSICS_UNIVERSITY_GRAPH_SPECS)};
+let PHYSICS_UNIVERSITY_GRAPH_SPECS;
+function physicsPackLoad(){
+ try{
+  return fetch('/education/science/physics-v1/physics-pack.json').then(function(r){return r.json()}).then(function(pack){
+   if(pack&&typeof pack==='object'){
+   PHYSICS_ADVISORY_OER_SOURCES=pack.PHYSICS_ADVISORY_OER_SOURCES;
+   PHYSICS_EUROPE_EXTRA_LESSONS=pack.PHYSICS_EUROPE_EXTRA_LESSONS;
+   PHYSICS_PRIMARY_STRANDS=pack.PHYSICS_PRIMARY_STRANDS;
+   PHYSICS_PRIMARY_SCAFFOLDS=pack.PHYSICS_PRIMARY_SCAFFOLDS;
+   PHYSICS_UPPER_CASES=pack.PHYSICS_UPPER_CASES;
+   PHYSICS_UPPER_CASES_EN=pack.PHYSICS_UPPER_CASES_EN;
+   PHYSICS_GRADE6_FORMULAS=pack.PHYSICS_GRADE6_FORMULAS;
+   PHYSICS_GRADE7_GUIDES=pack.PHYSICS_GRADE7_GUIDES;
+   PHYSICS_GRADE8_GUIDES=pack.PHYSICS_GRADE8_GUIDES;
+   PHYSICS_PRACTICAL_PROTOCOLS=pack.PHYSICS_PRACTICAL_PROTOCOLS;
+   UNIVERSITY_PHYSICS_INQUIRY_BANK=pack.UNIVERSITY_PHYSICS_INQUIRY_BANK;
+   PHYSICS_EUROPE_REFERENCE=pack.PHYSICS_EUROPE_REFERENCE;
+   PHYSICS_EUROPE_REFERENCES=pack.PHYSICS_EUROPE_REFERENCES;
+   PHYSICS_ADVISORY_TOPIC_SEQUENCES=pack.PHYSICS_ADVISORY_TOPIC_SEQUENCES;
+   PHYSICS_COUNTRY_YEAR_SEQUENCES=pack.PHYSICS_COUNTRY_YEAR_SEQUENCES;
+   PHYSICS_TOPIC_DATA=pack.PHYSICS_TOPIC_DATA;
+   PHYSICS_LAW_GROUPS=pack.PHYSICS_LAW_GROUPS;
+   PHYSICS_SPECIALTY_DATA=pack.PHYSICS_SPECIALTY_DATA;
+   PHYSICS_UNIVERSITY_PROFILES=pack.PHYSICS_UNIVERSITY_PROFILES;
+   PHYSICS_UNIVERSITY_EHEA_SOURCE=pack.PHYSICS_UNIVERSITY_EHEA_SOURCE;
+   PHYSICS_UNIVERSITY_ALL_COURSES=pack.PHYSICS_UNIVERSITY_ALL_COURSES;
+   PHYSICS_UNIVERSITY_STUDIES=pack.PHYSICS_UNIVERSITY_STUDIES;
+   PHYSICS_UNIVERSITY_CORE_UNITS=pack.PHYSICS_UNIVERSITY_CORE_UNITS;
+   PHYSICS_UNIVERSITY_GRAPH_SPECS=pack.PHYSICS_UNIVERSITY_GRAPH_SPECS;
+   }
+  }).catch(function(){});
+ }catch(e){return Promise.resolve()}
+}
+try{physicsPackLoad().catch(()=>{})}catch(e){}
 const physicsUniversityDiagramSpec=${physicsUniversityDiagramSpec.toString()};
 const physicsUniversityVisualBuild=${physicsUniversityVisualBuild.toString()};
 let physicsUniversitySelectedLessonIndex=0;
@@ -16542,7 +16570,7 @@ function openLearningSubjectAfterCountry(key,mathSupplementReady=false){
  if(key==='exams'){Promise.all([theoryLoad(),examBankLoad()]).then(()=>examOpen('grades'),()=>notify(learningLabel('Conținutul de examene nu a putut fi încărcat.','Exam content failed to load.')));return}
  if(key==='practical'){practicalOpen('courses');return}
  if(key==='languages'){languageOpen('languages');return}
- if(key==='science'){theoryLoad().then(()=>scienceJourneyShowChoices('subjects'),()=>notify(learningLabel('Conținutul de Științe nu a putut fi încărcat.','Science content failed to load.')));return}
+ if(key==='science'){Promise.all([theoryLoad(),physicsPackLoad()]).then(()=>scienceJourneyShowChoices('subjects'),()=>notify(learningLabel('Conținutul de Științe nu a putut fi încărcat.','Science content failed to load.')));return}
  const subject=LEARNING_SUBJECTS.find(x=>x[0]===key);if(!subject)return;
  if(key==='math'&&mathJourney.stage!=='workspace'){
   // The national school year precedes the available branches; never show an

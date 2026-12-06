@@ -37,5 +37,5 @@ assert.equal(total,56);
 const html=await(await frontend.fetch(new Request('https://test-university-formula.test/'))).text();
 const inline=html.match(/<script>([\s\S]*?)<\/script>/)?.[1]||'';
 new vm.Script(inline);
-assert.ok(inline.includes('const PHYSICS_UNIVERSITY_STUDIES=')&&inline.includes('const SCIENCE_UNIVERSITY_CHAPTER='));
+assert.ok(inline.includes('let PHYSICS_UNIVERSITY_STUDIES;')&&inline.includes('const SCIENCE_UNIVERSITY_CHAPTER='));
 console.log('PASS original university Physics: 28 specialist cases in RO and EN (56), formula, symbols and method before example');
