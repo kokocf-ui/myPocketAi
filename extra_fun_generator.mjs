@@ -76,8 +76,6 @@ function funWordsByLength(){
 function funLatticeLayout(R,W,target,rng,loose){
  const vert=[],passes=new Set(),nv=target-R*2,chosen=[];
  for(const c of funShuffle(Array.from({length:W-1},(_,i)=>i+1),rng))if(!chosen.some(x=>Math.abs(x-c)<2))chosen.push(c);
- // Loose mode lets the arrow-word vary its word count (no fixed 20/16 budget) while
- // keeping a safe minimum; strict mode (rebus) stays pinned for a predictable fill.
  const minV=loose?(R===5?4:6):nv;
  for(const c of chosen.slice(0,2+Math.floor(rng()*3))){
   let s=Math.floor(rng()*2);
@@ -127,9 +125,6 @@ function funLatticeFill(layout,rng){
 function funGeneratePuzzle(mode='rebus',seed=funPuzzleSeed(),difficulty='dificil'){
  const arrow=mode==='integrame',medium=difficulty==='mediu',rng=funRng(seed>>>0);
  const R=medium?5:6;let W=10;
- // Arrow-words are no longer pinned to a fixed 20 (hard) / 16 (medium) budget: the
- // layout is filled with as many words as it comfortably holds and then cropped to the
- // content, so every arrow-word varies instead of cycling a few fixed sizes.
  const target=arrow?(medium?14+Math.floor(rng()*7):18+Math.floor(rng()*7)):(medium?16:20);
  // Several valid fills are built; the densest (fewest dark squares) is kept.
  let best=null;
@@ -151,8 +146,6 @@ function funGeneratePuzzle(mode='rebus',seed=funPuzzleSeed(),difficulty='dificil
   return ent;
  });
  for(const cell of grid)if(!cell.letter&&!cell.hint)cell.block=true;
- // Crop to the bounding box of letters + clue cells so the puzzle has no empty exterior
- // rows/columns and reads tighter (closer to a real fleches grid).
  {let rmin=grid.length,w=W,rmax=-1,cmin=w,cmax=-1;
   grid.forEach((cell,idx)=>{if(cell.letter||cell.hint){const rr=Math.floor(idx/w),cc=idx%w;if(rr<rmin)rmin=rr;if(rr>rmax)rmax=rr;if(cc<cmin)cmin=cc;if(cc>cmax)cmax=cc;}});
   if(rmax>=0){const nW=cmax-cmin+1,nH=rmax-rmin+1,ng=Array.from({length:nW*nH},()=>({letter:'',hint:null,block:false}));
@@ -182,9 +175,6 @@ function funPuzzleRuns(p){
  }
  return runs;
 }
-// The daily maxim is drawn from a fixed shuffle of the collection so the sequence does
-// not read as grouped by author (the raw list is ordered by author); each day stays
-// stable, but the order is mixed.
 const FUN_QUOTES_DAILY=funShuffle(FUN_QUOTES.slice(),funRng(20261206));
 function funDailyMaximEntry(dateKey){return FUN_QUOTES_DAILY[funModulo(funDayNumber(dateKey),FUN_QUOTES_DAILY.length)]}
 function funDailyMaxim(dateKey){return funDailyMaximEntry(dateKey).text}
