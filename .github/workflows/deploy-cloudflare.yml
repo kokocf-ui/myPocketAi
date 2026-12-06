@@ -384,7 +384,7 @@ jobs:
               echo "::error::Non-transient backend deploy failure; no retry."
               # Expose only Wrangler's bounded error block through Checks when
               # the log download host is unavailable to the coding workspace.
-              grep -A 8 -F '[ERROR]' "$log" | head -20 | sed 's/^/::error::/' || true
+              tail -35 "$log" | sed -E 's/\x1B\[[0-9;]*[mK]//g;s/^/::error::/'
               rm -f "$log"
               exit "$status"
             fi
