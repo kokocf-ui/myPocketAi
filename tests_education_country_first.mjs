@@ -233,7 +233,7 @@ for(const token of [
 "if(key==='languages')return openLearningSubjectAfterCountry(key)",
  "hgOpen('subjects'),()=>notify(",
 "if(key==='literature'){","litJourney.country=incoming",
- "theoryLoad().then(()=>examOpen('grades')",
+ "Promise.all([theoryLoad(),examBankLoad()]).then(()=>examOpen('grades')",
 "if(key==='practical'){practicalOpen('courses');return}",
  "school-plans-v1/hg-school-plans.json","const EDUCATION_SCHOOL_YEARS_DATA=",
 "function scienceTopicAllowedGrade(topic)","function educationMathAllowed(topic)",

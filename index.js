@@ -35,7 +35,6 @@ import {ACCOUNT_STYLE,ACCOUNT_HTML,ACCOUNT_SCRIPT} from './account_settings_ui.m
 import {COMMUNICATION_HTML,COMMUNICATION_STYLE,COMMUNICATION_SCRIPT} from './communication_ui.mjs';
 import {ORACLE_COMMUNICATION_SCRIPT,ORACLE_COMMUNICATION_STYLE} from './oracle_communication_ui.mjs';
 import {EXAM_SPECS,EXAM_SUBJECTS,EXAM_SESSION_YEARS} from './exam_curriculum_europe.mjs';
-import {EXAM_LOCAL_BANK} from './exam_practice_bank.mjs';
 import {EXTRA_TOOLS_WORKSPACE_SCRIPT,EXTRA_TOOLS_WORKSPACE_STYLE} from './extra_tools_workspace.mjs';
 import {EXAM_UI_SCRIPT} from './exam_ui.mjs';
 import {RECIPE_READER_PAGES_UI_SCRIPT} from './recipe_reader_pages_ui.mjs';
@@ -14184,7 +14183,16 @@ const UNIVERSITY_PROGRAM_OPTIONS_DATA=${JSON.stringify(UNIVERSITY_PROGRAM_OPTION
 const UNIVERSITY_ADMISSION_ENTRIES_DATA=${JSON.stringify(UNIVERSITY_ADMISSION_ENTRIES)};
 const EXAM_SUBJECTS_DATA=${JSON.stringify(EXAM_SUBJECTS)};
 const EXAM_SESSION_YEARS_DATA=${JSON.stringify(EXAM_SESSION_YEARS)};
-const EXAM_PRACTICE_DATA=${JSON.stringify(EXAM_LOCAL_BANK)};
+let EXAM_PRACTICE_DATA={};
+function examBankLoad(){
+ try{
+  return fetch('/education/exam/bank-v1/exam-bank.json').then(function(r){return r.json()}).then(function(pack){
+   if(pack&&typeof pack.bank==='object'&&pack.bank){EXAM_PRACTICE_DATA=pack.bank}
+   return EXAM_PRACTICE_DATA;
+  }).catch(function(){return EXAM_PRACTICE_DATA});
+ }catch(e){return Promise.resolve(EXAM_PRACTICE_DATA)}
+}
+try{examBankLoad().catch(()=>{})}catch(e){}
 let EXAM_THEORY_DATA=Object.fromEntries(['math','physics','chemistry','biology','astronomy'].map(id=>[id,(typeof EDUCATION_THEORY_DATA!=='undefined'?EDUCATION_THEORY_DATA:[]).filter(e=>e.subject===id).slice(0,40)]));
 const practicalValidatePack=${practicalValidatePack.toString()};
 const practicalLoadPack=${practicalLoadPack.toString()};
@@ -16523,7 +16531,7 @@ function openLearningSubjectAfterCountry(key,mathSupplementReady=false){
   litStartCountryProfile();return
  }
  if(key==='computing'){computingLoadCurriculum().then(()=>computingOpen('levels'),()=>notify(computingLabel('Conținutul de Informatică nu a putut fi încărcat.','Computing content failed to load.')));return}
- if(key==='exams'){theoryLoad().then(()=>examOpen('grades'),()=>notify(learningLabel('Conținutul de examene nu a putut fi încărcat.','Exam content failed to load.')));return}
+ if(key==='exams'){Promise.all([theoryLoad(),examBankLoad()]).then(()=>examOpen('grades'),()=>notify(learningLabel('Conținutul de examene nu a putut fi încărcat.','Exam content failed to load.')));return}
  if(key==='practical'){practicalOpen('courses');return}
  if(key==='languages'){languageOpen('languages');return}
  if(key==='science'){theoryLoad().then(()=>scienceJourneyShowChoices('subjects'),()=>notify(learningLabel('Conținutul de Științe nu a putut fi încărcat.','Science content failed to load.')));return}

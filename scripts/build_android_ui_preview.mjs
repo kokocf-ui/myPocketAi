@@ -43,6 +43,9 @@ const theoryEntries=JSON.parse(readFileSync(join(root,'preview/education/theory/
 assert.equal(theoryEntries.schema,'mypocket-education-theory/v1','Missing lazy theory catalog asset in preview');
 const worldwideSchemes=JSON.parse(readFileSync(join(root,'preview/education/worldwide/schemes-v1/worldwide-schemes.json'),'utf8'));
 assert.equal(worldwideSchemes.schema,'mypocket-education-worldwide/v1','Missing lazy worldwide schemes asset in preview');
+const examBankAsset=JSON.parse(readFileSync(join(root,'preview/education/exam/bank-v1/exam-bank.json'),'utf8'));
+assert.equal(examBankAsset.schema,'mypocket-education-exam-bank/v1','Missing lazy exam bank asset in preview');
+assert.ok(examBankAsset.bank&&Object.keys(examBankAsset.bank).length>10,'Exam bank asset lost its subjects');
 console.log('DEBUG PREVIEW: branch HTML and '+packs.length+' annual Education packs bundled; online API remains remote.');
 
 for(const id of ['finance','trades','business','digital','career','daily']){

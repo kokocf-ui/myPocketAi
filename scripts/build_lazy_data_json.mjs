@@ -13,6 +13,7 @@ const entries=[
  {file:'public/education/math/depth-v1/math-depth.json',schema:'mypocket-education-math-depth/v1',source:'math_depth_courses.mjs',pick:{stages:'MATH_DEPTH_STAGES',enLower:'MATH_DEPTH_EN_LOWER',enUniversity:'MATH_DEPTH_EN_UNIVERSITY',englandY6:'ENGLAND_Y6_MATH_LESSONS',earlyYearBank:'MATH_EARLY_YEAR_BANK',france5e:'FRANCE_5E_MATH_UNITS'}},
  {file:'public/education/theory/entries-v1/theory-entries.json',schema:'mypocket-education-theory/v1',source:'education_theory.mjs',pick:{entries:'THEORY_ENTRIES'}},
  {file:'public/education/worldwide/schemes-v1/worldwide-schemes.json',schema:'mypocket-education-worldwide/v1',source:'education_worldwide_paths.mjs',pick:{schemes:'EDUCATION_WORLDWIDE_SCHEMES'}},
+ {file:'public/education/exam/bank-v1/exam-bank.json',schema:'mypocket-education-exam-bank/v1',source:'exam_practice_bank.mjs',pick:{bank:'EXAM_LOCAL_BANK'}},
 ];
 const check=process.argv.includes('--check');
 for(const entry of entries){
