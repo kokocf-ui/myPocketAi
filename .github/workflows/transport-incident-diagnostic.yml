@@ -1,0 +1,23 @@
+name: Transport incident diagnostic
+on:
+  workflow_dispatch:
+    inputs:
+      cases:
+        description: 'Fixed public synthetic cases: local,mixed_local,rail,international (international may consume free flight credits)'
+        type: string
+        default: 'local,mixed_local,rail'
+permissions:
+  contents: read
+jobs:
+  diagnose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check actual public response against complete-journey contract
+        env:
+          TRANSPORT_CASES: ${{ inputs.cases }}
+        run: node scripts/diagnose_transport_incident.mjs

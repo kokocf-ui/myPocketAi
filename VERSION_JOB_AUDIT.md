@@ -589,3 +589,9 @@ Acest fișier se completează la fiecare lucrare finalizată. Intrările sunt is
 - **Total Faza 2b (A–F):** HTML **7.871.883 → 6.205.036 (−1.666.847 B)**;9 active leneșe = **1.769.501 B** în afara HTML (computing94.628 + HG școlă510.244 + math303.023 + theory238.603 + worldwide77.886 + examene74.807 + HG ghiduri33.112 + HG teme42.971 + physics394.227).
 - **Urmează:** spațiu real pentru țările noi ca pachete JSON (fără creștere HTML); eventuale pachete rămase doar dacă apare un levier nou.
 
+
+## 2026-12-06 — incident transport, diagnostic în lucru
+- Cerere: transport rutier/feroviar/aerian fără rezultate de câteva zile; APK nou, fără regresie de versiune. Ramură `arena/9482b559-mypocketai`, bază sesiune `a365e9443fe7d073b26ad7ef17eb8ae19c800aa6`.
+- Integrată fast-forward sursa exactă a ultimului APK `ae4c9bfb06bbad434719c4ceb2b2a684ea3cb776`, release `education-test-47649140049`, versionCode 501994; păstrate toate extracțiile lazy-load recente. Backend public: ultimul deploy efectiv reușit 47545900511 din baza a365e944, API v209. UI existent 1.0.173 (numărul UI nu reflectă toate buildurile Android).
+- Diagnostic public read-only 47665357778: traseu local sintetic Oradea, HTTP 200, **4 călătorii primite**, provider ro_urban ok. Flight `disabled` pentru distanță locală; cheie și cotă gratuită sunt configurate conform verificării fără consum de căutare. Nu este dovada că zborurile sunt dezactivate global. Sunt investigate incompatibilitățile dintre `legs` și validatorul strict din UI.
+- Adăugat diagnostic manual cu perechi publice fixe, fără chei/GPS utilizator sau deploy: verifică numărul primit versus acceptat și lipsa coordonatelor pe etape. Lucru nefinalizat; niciun APK nou și niciun backend publicat încă.
