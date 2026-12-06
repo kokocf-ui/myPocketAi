@@ -70,8 +70,7 @@ import {literatureTracksForGrade,hungaryAdmissionTopicsForGrade,HUNGARY_ADMISSIO
 import {LIT_OFFLINE_THEORY} from './literature_offline_theory.mjs';
 import {VERIFIED_LITERARY_AUTHORS} from './literature_verified_authors.mjs';
 import {HG_SUBJECTS,HG_LEVELS,HG_SCOPES,HG_COUNTRIES,HG_HISTORY_TOPICS,HG_GEOGRAPHY_TOPICS,HG_SPECIALISATIONS,HG_VERIFIED_MAPS} from './history_geography_curriculum.mjs';
-import {HG_LOCAL_GUIDES} from './education_hg_lessons.mjs';
-import {HG_THEME_DATA,hgThemeFold,buildHgThemeGuide} from './education_hg_theme_guides.mjs';
+import {hgThemeFold,buildHgThemeGuide} from './education_hg_theme_guides.mjs';
 import {CHEMISTRY_LEVELS, CHEMISTRY_TOPICS} from './chemistry_curriculum.mjs';
 import {CHEMISTRY_DETAILED_LESSONS} from './chemistry_detailed_lessons.mjs';
 import {CHEMISTRY_STUDY_CONCEPTS,chemistrySchoolCourseDocuments} from './chemistry_school_depth.mjs';
@@ -14253,8 +14252,17 @@ const hgSchoolPathsLoad=pocketLazyData('/education/hg/school-plans-v1/hg-school-
  HG_SCHOOL_PLANS_DATA=pack.plans;HG_SCHOOL_GENERAL_DATA=pack.general;HG_SCHOOL_SOURCES_DATA=pack.sources;
 });
 hgSchoolPathsLoad().catch(()=>{});
-const HG_LOCAL_GUIDES_DATA=${JSON.stringify(HG_LOCAL_GUIDES)};
-const HG_THEME_DATA=${JSON.stringify(HG_THEME_DATA)};
+let HG_LOCAL_GUIDES_DATA={};
+let HG_THEME_DATA=[];
+function hgGuidesLoad(){
+ try{
+  return Promise.all([
+   fetch('/education/hg/local-guides-v1/hg-local-guides.json').then(function(r){return r.json()}).then(function(pack){if(pack&&pack.guides&&typeof pack.guides==='object'){HG_LOCAL_GUIDES_DATA=pack.guides}}),
+   fetch('/education/hg/theme-v1/hg-theme.json').then(function(r){return r.json()}).then(function(pack){if(pack&&Array.isArray(pack.theme)){HG_THEME_DATA=pack.theme}})
+  ]).catch(function(){});
+ }catch(e){return Promise.resolve()}
+}
+try{hgGuidesLoad().catch(()=>{})}catch(e){}
 const hgThemeFold=${hgThemeFold.toString()};
 const buildHgThemeGuide=${buildHgThemeGuide.toString()};
 const HG_LEVEL_DATA=${JSON.stringify(HG_LEVELS)};
@@ -16520,7 +16528,7 @@ function openLearningSubjectAfterCountry(key,mathSupplementReady=false){
  if(key==='history'){
   hgJourney.country=educationCountrySelection.code;
   hgJourney.grade=null;hgJourney.level=null;hgJourney.topic=null;hgJourney.speciality=null;
-  hgSchoolPathsLoad().then(()=>hgOpen('subjects'),()=>notify(hgL('Conținutul de Istorie-Geografie nu a putut fi încărcat.','History-geography content failed to load.')));return;
+  Promise.all([hgSchoolPathsLoad(),hgGuidesLoad()]).then(()=>hgOpen('subjects'),()=>notify(hgL('Conținutul de Istorie-Geografie nu a putut fi încărcat.','History-geography content failed to load.')));return;
  }
  if(key==='literature'){
   const selected=LIT_COUNTRIES.find(x=>x[0]===educationCountrySelection.code);

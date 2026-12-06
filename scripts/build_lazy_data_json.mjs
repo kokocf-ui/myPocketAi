@@ -14,6 +14,8 @@ const entries=[
  {file:'public/education/theory/entries-v1/theory-entries.json',schema:'mypocket-education-theory/v1',source:'education_theory.mjs',pick:{entries:'THEORY_ENTRIES'}},
  {file:'public/education/worldwide/schemes-v1/worldwide-schemes.json',schema:'mypocket-education-worldwide/v1',source:'education_worldwide_paths.mjs',pick:{schemes:'EDUCATION_WORLDWIDE_SCHEMES'}},
  {file:'public/education/exam/bank-v1/exam-bank.json',schema:'mypocket-education-exam-bank/v1',source:'exam_practice_bank.mjs',pick:{bank:'EXAM_LOCAL_BANK'}},
+ {file:'public/education/hg/local-guides-v1/hg-local-guides.json',schema:'mypocket-education-hg-local-guides/v1',source:'education_hg_lessons.mjs',pick:{guides:'HG_LOCAL_GUIDES'}},
+ {file:'public/education/hg/theme-v1/hg-theme.json',schema:'mypocket-education-hg-theme/v1',source:'education_hg_theme_guides.mjs',pick:{theme:'HG_THEME_DATA'}},
 ];
 const check=process.argv.includes('--check');
 for(const entry of entries){

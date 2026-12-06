@@ -46,6 +46,11 @@ assert.equal(worldwideSchemes.schema,'mypocket-education-worldwide/v1','Missing 
 const examBankAsset=JSON.parse(readFileSync(join(root,'preview/education/exam/bank-v1/exam-bank.json'),'utf8'));
 assert.equal(examBankAsset.schema,'mypocket-education-exam-bank/v1','Missing lazy exam bank asset in preview');
 assert.ok(examBankAsset.bank&&Object.keys(examBankAsset.bank).length>10,'Exam bank asset lost its subjects');
+const hgGuidesAsset=JSON.parse(readFileSync(join(root,'preview/education/hg/local-guides-v1/hg-local-guides.json'),'utf8'));
+assert.equal(hgGuidesAsset.schema,'mypocket-education-hg-local-guides/v1','Missing lazy HG local guides asset in preview');
+const hgThemeAsset=JSON.parse(readFileSync(join(root,'preview/education/hg/theme-v1/hg-theme.json'),'utf8'));
+assert.equal(hgThemeAsset.schema,'mypocket-education-hg-theme/v1','Missing lazy HG theme asset in preview');
+assert.ok(Array.isArray(hgThemeAsset.theme)&&hgThemeAsset.theme.length>=30,'HG theme anchors lost');
 console.log('DEBUG PREVIEW: branch HTML and '+packs.length+' annual Education packs bundled; online API remains remote.');
 
 for(const id of ['finance','trades','business','digital','career','daily']){
