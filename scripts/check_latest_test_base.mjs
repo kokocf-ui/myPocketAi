@@ -7,7 +7,7 @@ import {appendFileSync} from 'node:fs';
 
 // Minimum backend source known to have been published. This is a floor, not
 // live discovery: update it after every later deploy and recheck the remote.
-export const PUBLISHED_BACKEND_FLOOR='4cf505b38da71ac770ed102fdd9139454e42d2a5';
+export const PUBLISHED_BACKEND_FLOOR='fe9aa52116c014e3ddd11fa20a88d0ddeae08935';
 
 // Test APKs the user explicitly rejected (2026-12-01): built from the defective
 // global-header redesign line arena/7548acf3 (57f7bf3…e1a8dcc), which the
