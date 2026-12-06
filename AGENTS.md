@@ -1,9 +1,13 @@
 # AGENTS.md — Evidența Proiectului & Continuitate între Sesiuni (`kokocf-ui/myPocketAi`)
 
 
-## Candidat după feedback fizic APK 501995 — 6 decembrie 2026
+## Livrare după feedback fizic APK 501995 — 6 decembrie 2026
 
-Lucru peste `c8407b22`, nu peste o sursă veche. Candidat UI **1.0.175**, API **v212**: diversitate mod/coridor înainte de tăierea alternativelor urbane; îmbogățire până la șase și cache pietonal per căutare; păstrarea manevrelor în prima/ultima etapă și completarea traseelor vechi fără instrucțiuni în APK. Integrame fără Complexitate, fără celule moarte, bare vizibile și două definiții acționabile unde este necesar. La această înregistrare **nepublicat**: APK public rămâne 501995/UI1.0.174, backend v211. Probele sintetice anterioare nu dovedesc alternative pe traseul fizic al utilizatorului. Vezi ultima înregistrare VERSION_JOB_AUDIT.md pentru teste, CI și rezultatul publicării; aerian/internațional rămâne separat nerezolvat.
+**APK public actual: UI1.0.175 / Android501996**, sursa exactă `70b7311c615fd4d36e79d8742543aa7aa923e199`, build **47671025059 SUCCESS**, release `education-test-47671025059`. Include întreaga linie a APK501995, nu doar un număr mărit. SHA-256 `27c1d753ba80526849847891c859c140f394e3507270d17ce65fbd075a05f321`. Semnătură permanentă/certificat/identitate/snapshot și browser compilat verificate. S-a prins înainte de publicare o eroare sed care reutiliza501995; parserul nou ia toate mențiunile și codul501996 este verificat prin digestul build-info. Draftul cu cod repetat a fost șters, nu livrat.
+
+**Backend public v212**, sursa `b508a98ab0bc90e37e4b63c0fd00da46bee36bb9`, deploy/verify **47669765909 SUCCESS**, floor actualizat. Corecții: până la șase candidați înaintea filtrării de acces și limitei finale; diversitate mod/coridor; cache pietonal per căutare; păstrarea manevrelor în prima/ultima etapă. APK-ul îmbogățește și traseele vechi fără instrucțiuni, fără dublarea cererii de acces. Integrame fără Complexitate/celule moarte, bare vizibile și două definiții acționabile;600 generări și browser mobil compilat trecute. Sudoku separat neschimbat.
+
+Live sintetic **47670064417** pe v212: Oradea local/mixt fiecare4/4 complete, toate4 cu autobuz,2–4 instrucțiuni pietonale per etapă. **Nu dovedește alternative pe traseul fizic al utilizatorului.** Test fizic propriu nerulat. Imaginea Oracle modificată/testată dar NEPUBLICATĂ; backendul public corectează selecția candidaților serviciului existent. Fără deploy frontend web/main merge/plan plătit. **Aerian/internațional rămâne nerezolvat**; contextul istoric de mai jos nu descrie noul APK ca testat fizic sau transportul ca reparat global. Detalii finale/run/hash/limite în ultima înregistrare VERSION_JOB_AUDIT.md.
 
 ## Stare verificată — incident transport, 6 decembrie 2026
 
