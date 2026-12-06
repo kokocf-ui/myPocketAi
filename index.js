@@ -61,7 +61,7 @@ import {EDUCATION_FIRST_USE_NOTICE_SCRIPT} from './education_first_use_notice.mj
 import {POCKET_LANGUAGES,POCKET_COUNTRY_LANGUAGES,pocketLanguageFromLocale,pocketLanguageFromCountry,pocketPreferredLanguage} from './language_first_install.mjs';
 import {EUROPEAN_UI_LOCALES,EUROPEAN_UI_TEXT_EXPRESSION} from './european_app_locales.mjs';
 import {EDUCATION_SCHOOL_YEARS} from './education_school_paths.mjs';
-import {EDUCATION_WORLDWIDE_SCHEMES,EDUCATION_WORLDWIDE_FALLBACK,worldwideSchoolYears,worldwideSchoolNotice,worldwideStudyChapters} from './education_worldwide_paths.mjs';
+import {EDUCATION_WORLDWIDE_FALLBACK,worldwideSchoolYears,worldwideSchoolNotice,worldwideStudyChapters} from './education_worldwide_paths.mjs';
 import {COMPUTING_UI_SCRIPT} from './computing_ui.mjs';
 import {COMPUTING_NATIONAL_PACKS_SCRIPT} from './computing_national_packs.mjs';
 import {MATH_NATIONAL_PACKS_SCRIPT} from './math_national_packs.mjs';
@@ -14220,7 +14220,20 @@ function pocketLazyData(url,apply){
 }
 const HG_SUBJECT_DATA=${JSON.stringify(HG_SUBJECTS)};
 const EDUCATION_SCHOOL_YEARS_DATA=${JSON.stringify(EDUCATION_SCHOOL_YEARS)};
-const EDUCATION_WORLDWIDE_SCHEMES=${JSON.stringify(EDUCATION_WORLDWIDE_SCHEMES)};
+// Worldwide school schemes (78 KB) are fetched on demand; the small ISCED
+// fallback stays inline so grade lists keep a graceful degraded path.
+let EDUCATION_WORLDWIDE_SCHEMES={};
+let worldwideSchemesPromise=null;
+function worldwideLoad(){
+ if(worldwideSchemesPromise)return worldwideSchemesPromise;
+ worldwideSchemesPromise=fetch('/education/worldwide/schemes-v1/worldwide-schemes.json',{cache:'no-store'})
+  .then(response=>{if(!response.ok)throw Error('worldwide_schemes_unavailable');return response.json()})
+  .then(pack=>{if(!pack||typeof pack.schemes!=='object')throw Error('worldwide_schemes_invalid');
+   EDUCATION_WORLDWIDE_SCHEMES=pack.schemes;return pack})
+  .catch(error=>{worldwideSchemesPromise=null;throw error});
+ return worldwideSchemesPromise;
+}
+try{worldwideLoad().catch(()=>{})}catch{}
 const fallback=${JSON.stringify(EDUCATION_WORLDWIDE_FALLBACK)};
 const worldwideSchoolYears=${worldwideSchoolYears.toString()};
 const worldwideSchoolNotice=${worldwideSchoolNotice.toString()};
@@ -16454,7 +16467,7 @@ function openLearningSubject(key){
  // entering any curriculum; otherwise the height can trap lesson navigation.
  const root=$('view-module');root?.style.removeProperty('height');root?.style.removeProperty('max-height');
  if(key==='languages')return openLearningSubjectAfterCountry(key);
- return educationCountryGate(key,()=>openLearningSubjectAfterCountry(key));
+ return worldwideLoad().catch(()=>{}).then(()=>educationCountryGate(key,()=>openLearningSubjectAfterCountry(key)));
 }
 const mathLoadCountrySupplement=${mathLoadCountrySupplement.toString()};
 function mathStartCountrySupplement(country){
