@@ -11,8 +11,8 @@ import {TOOLS_STEP_NAV_STYLE,TOOLS_STEP_NAV_SCRIPT} from './tools_step_nav_ui.mj
 //    Divertisment windows (jokes, Sudoku, Integrame) stay inside that frame with ‹.
 const html=await (await app.fetch(new Request('https://example.test/'),{})).text();
 assert.ok(Buffer.byteLength(html)<8_000_000,'offline HTML stays under 8,000,000 bytes');
-const org=html.indexOf('Organisation header: [‹ step back]');
-const style=html.indexOf('More tools header: [‹ step back] [title 💾 🖨] [✕ main screen]');
+const org=html.indexOf('html body #view-module.pocket-org-nav.active:not(#pocket-frame-a):not(#pocket-frame-b){');
+const style=html.indexOf('html body #view-module.pocket-tools-nav.active:not(#pocket-frame-a):not(#pocket-frame-b){');
 assert.ok(org>0&&style>org,'tools rules come after the Organisation rules');
 assert.equal(html.split('window.__pocketToolsStepNav=true').length,2,'tools navigation script injected exactly once');
 assert.ok(html.indexOf('window.__pocketToolsStepNav=true')>html.indexOf('window.__pocketOrgStepNav=true'),'script runs after the Organisation one');

@@ -840,8 +840,21 @@ const AVATAR_DATA = "data:image/webp;base64," +
     "tiq5p+3s/MpwfFCUOCyZ0CRMC63RepABvI6IcITbXIgzZ6vkAAAA",
   ].join("");
 
+/* The wire document serves CSS minified: comments and readability whitespace
+   are stripped from real <style> blocks only. Script bodies are skipped so
+   runtime-injected <style> strings inside JS stay byte-identical. */
+function pocketMinifyCss(doc){
+ return doc.split(/(<script\b[^>]*>[\s\S]*?<\/script>)/g).map(part=>
+  part.startsWith('<script')?part:part.replace(/<style\b[^>]*>([\s\S]*?)<\/style>/g,(tag,css)=>
+   tag.slice(0,tag.indexOf('>')+1)+css
+    .replace(/\/\*[\s\S]*?\*\//g,'')
+    .replace(/\s*\n\s*/g,' ')
+    .replace(/\s*\{\s*/g,'{')
+    .replace(/\s*\}\s*/g,'}')
+    .replace(/\s*;\s*/g,';')+'</style>')).join('');
+}
 function htmlDocument() {
-return `<!doctype html>
+return pocketMinifyCss(`<!doctype html>
 <html lang="ro" class="pocket-boot">
 <head>
 <meta charset="utf-8">
@@ -28029,7 +28042,7 @@ ${CARD_GROUP_FILL_STYLE}
 <script>${BOTTOM_NAV_STEP_SCRIPT}</script>
 <script>${WINDOW_NAV_SCRIPT}</script>
 </body>
-</html>`;
+</html>`);
 }
 /* Version changes whenever the actual frontend document changes, without
    requiring manual version bumps or APK rebuilds. */

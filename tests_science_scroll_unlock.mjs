@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import frontend from './index.js';
 const html=await(await frontend.fetch(new Request('https://science-scroll.test/'))).text();
-const rule=html.match(/\/\* Science touch\/scroll recovery \(Android WebView\)\.[\s\S]*?<\/style>/)?.[0];
+const rule=html.match(/main\.page:has\(#view-module\.learning-science\.active\)\{height:var\(--science-content-height,auto\)!important;max-height:var\(--science-content-height,none\)!important;overflow-x:hidden!important[\s\S]*?<\/style>/)?.[0];
 assert.ok(rule,'mobile science scroll recovery styles are served');
 for(const selector of ['main.page:has(#view-module.learning-science.active)','#view-module.learning-science.active','#view-module.learning-science #moduleContent','#view-module.learning-science .science-choice-panel','#view-module.learning-science .science-choice-list','#view-module.learning-science #scienceEducationWorkspace'])assert.ok(rule.includes(selector),selector);
 assert.match(rule,/overflow-y:auto!important/);
