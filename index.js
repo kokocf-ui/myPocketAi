@@ -60,7 +60,7 @@ import {MATH_DEPTH_STAGES, MATH_DEPTH_EN_LOWER, MATH_DEPTH_EN_UNIVERSITY, RO5_MA
 import {EDUCATION_FIRST_USE_NOTICE_SCRIPT} from './education_first_use_notice.mjs';
 import {POCKET_LANGUAGES,POCKET_COUNTRY_LANGUAGES,pocketLanguageFromLocale,pocketLanguageFromCountry,pocketPreferredLanguage} from './language_first_install.mjs';
 import {EUROPEAN_UI_LOCALES,EUROPEAN_UI_TEXT_EXPRESSION} from './european_app_locales.mjs';
-import {EDUCATION_SCHOOL_YEARS,HG_SCHOOL_PLANS,HG_SCHOOL_GENERAL,HG_SCHOOL_SOURCES} from './education_school_paths.mjs';
+import {EDUCATION_SCHOOL_YEARS} from './education_school_paths.mjs';
 import {EDUCATION_WORLDWIDE_SCHEMES,EDUCATION_WORLDWIDE_FALLBACK,worldwideSchoolYears,worldwideSchoolNotice,worldwideStudyChapters} from './education_worldwide_paths.mjs';
 import {COMPUTING_UI_SCRIPT} from './computing_ui.mjs';
 import {COMPUTING_NATIONAL_PACKS_SCRIPT} from './computing_national_packs.mjs';
@@ -14188,6 +14188,14 @@ function computingLoadCurriculum(){
  return computingCurriculumPromise;
 }
 try{computingLoadCurriculum().catch(()=>{})}catch{}
+function pocketLazyData(url,apply){
+ let promise=null;
+ const load=()=>promise||(promise=fetch(url,{cache:'no-store'})
+  .then(response=>{if(!response.ok)throw Error('lazy_data_unavailable');return response.json()})
+  .then(pack=>{apply(pack);return pack})
+  .catch(error=>{promise=null;throw error}));
+ return load;
+}
 const HG_SUBJECT_DATA=${JSON.stringify(HG_SUBJECTS)};
 const EDUCATION_SCHOOL_YEARS_DATA=${JSON.stringify(EDUCATION_SCHOOL_YEARS)};
 const EDUCATION_WORLDWIDE_SCHEMES=${JSON.stringify(EDUCATION_WORLDWIDE_SCHEMES)};
@@ -14195,9 +14203,13 @@ const fallback=${JSON.stringify(EDUCATION_WORLDWIDE_FALLBACK)};
 const worldwideSchoolYears=${worldwideSchoolYears.toString()};
 const worldwideSchoolNotice=${worldwideSchoolNotice.toString()};
 const worldwideStudyChapters=${worldwideStudyChapters.toString()};
-const HG_SCHOOL_PLANS_DATA=${JSON.stringify(HG_SCHOOL_PLANS)};
-const HG_SCHOOL_GENERAL_DATA=${JSON.stringify(HG_SCHOOL_GENERAL)};
-const HG_SCHOOL_SOURCES_DATA=${JSON.stringify(HG_SCHOOL_SOURCES)};
+// HG school paths (510 KB) are fetched on demand instead of shipping in the HTML.
+let HG_SCHOOL_PLANS_DATA={},HG_SCHOOL_GENERAL_DATA={},HG_SCHOOL_SOURCES_DATA={};
+const hgSchoolPathsLoad=pocketLazyData('/education/hg/school-plans-v1/hg-school-plans.json',pack=>{
+ if(!pack||!pack.plans||!pack.general||!pack.sources)throw Error('hg_school_paths_invalid');
+ HG_SCHOOL_PLANS_DATA=pack.plans;HG_SCHOOL_GENERAL_DATA=pack.general;HG_SCHOOL_SOURCES_DATA=pack.sources;
+});
+hgSchoolPathsLoad().catch(()=>{});
 const HG_LOCAL_GUIDES_DATA=${JSON.stringify(HG_LOCAL_GUIDES)};
 const HG_THEME_DATA=${JSON.stringify(HG_THEME_DATA)};
 const hgThemeFold=${hgThemeFold.toString()};
@@ -16465,7 +16477,7 @@ function openLearningSubjectAfterCountry(key,mathSupplementReady=false){
  if(key==='history'){
   hgJourney.country=educationCountrySelection.code;
   hgJourney.grade=null;hgJourney.level=null;hgJourney.topic=null;hgJourney.speciality=null;
-  hgOpen('subjects');return;
+  hgSchoolPathsLoad().then(()=>hgOpen('subjects'),()=>notify(hgL('Conținutul de Istorie-Geografie nu a putut fi încărcat.','History-geography content failed to load.')));return;
  }
  if(key==='literature'){
   const selected=LIT_COUNTRIES.find(x=>x[0]===educationCountrySelection.code);

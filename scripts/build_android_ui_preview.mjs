@@ -37,6 +37,8 @@ for(const file of ['FR/CP','HU/1','HU/2','HU/3','HU/4']){
 }
 const computingCurriculum=JSON.parse(readFileSync(join(root,'preview/education/computing/curriculum-v1/computing.json'),'utf8'));
 assert.equal(computingCurriculum.schema,'mypocket-computing-curriculum/v1','Missing lazy Computing curriculum asset in preview');
+const hgSchoolPaths=JSON.parse(readFileSync(join(root,'preview/education/hg/school-plans-v1/hg-school-plans.json'),'utf8'));
+assert.equal(hgSchoolPaths.schema,'mypocket-education-hg-school-paths/v1','Missing lazy HG school paths asset in preview');
 console.log('DEBUG PREVIEW: branch HTML and '+packs.length+' annual Education packs bundled; online API remains remote.');
 
 for(const id of ['finance','trades','business','digital','career','daily']){

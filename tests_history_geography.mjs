@@ -37,7 +37,7 @@ for(const token of [
  'const HG_SUBJECT_DATA=','const HG_COUNTRY_DATA=','function hgOpen(stage)',
  'function hgLesson(panel)','function hgHistoricalMap(panel,topic)',
  'function hgGeographyMap(panel,topic)','function hgGenerate(extra,output)',
- "hgOpen('subjects');return;"
+ "hgOpen('subjects'),()=>notify("
 ]) assert.ok(script.includes(token),token);
 assert.ok(script.includes("const HG_COUNTRY_PICKER_DATA="));
 assert.ok(script.includes("className='hg-country-matches'"));
