@@ -73,9 +73,12 @@ function funWordsByLength(){
  for(const w of FUN_WORDS)(FUN_WORDS_BY_LENGTH[w[0].length]||=[]).push(w);
  return FUN_WORDS_BY_LENGTH;
 }
-function funLatticeLayout(R,W,target,rng){
+function funLatticeLayout(R,W,target,rng,loose){
  const vert=[],passes=new Set(),nv=target-R*2,chosen=[];
  for(const c of funShuffle(Array.from({length:W-1},(_,i)=>i+1),rng))if(!chosen.some(x=>Math.abs(x-c)<2))chosen.push(c);
+ // Loose mode lets the arrow-word vary its word count (no fixed 20/16 budget) while
+ // keeping a safe minimum; strict mode (rebus) stays pinned for a predictable fill.
+ const minV=loose?(R===5?4:6):nv;
  for(const c of chosen.slice(0,2+Math.floor(rng()*3))){
   let s=Math.floor(rng()*2);
   while(s<R-1&&vert.length<nv){
@@ -85,7 +88,7 @@ function funLatticeLayout(R,W,target,rng){
    s=e+1+(rng()<.4?1:0);
   }
  }
- if(vert.length!==nv)return null;
+ if(vert.length<minV)return null;
  const across=[];
  for(let k=0;k<R;k++){
   const row=2*k+1,free=[];
@@ -123,11 +126,15 @@ function funLatticeFill(layout,rng){
 }
 function funGeneratePuzzle(mode='rebus',seed=funPuzzleSeed(),difficulty='dificil'){
  const arrow=mode==='integrame',medium=difficulty==='mediu',rng=funRng(seed>>>0);
- const R=medium?5:6,target=medium?16:20,W=10;
+ const R=medium?5:6;let W=10;
+ // Arrow-words are no longer pinned to a fixed 20 (hard) / 16 (medium) budget: the
+ // layout is filled with as many words as it comfortably holds and then cropped to the
+ // content, so every arrow-word varies instead of cycling a few fixed sizes.
+ const target=arrow?(medium?14+Math.floor(rng()*7):18+Math.floor(rng()*7)):(medium?16:20);
  // Several valid fills are built; the densest (fewest dark squares) is kept.
  let best=null;
  for(let attempt=0,found=0;attempt<900&&found<5;attempt++){
-  const layout=funLatticeLayout(R,W,target,rng);
+  const layout=funLatticeLayout(R,W,target,rng,arrow);
   const words=layout&&funLatticeFill(layout,rng);
   if(!words)continue;found++;
   const letters=new Set(layout.slots.flatMap(s=>s.cells)).size;
@@ -135,8 +142,8 @@ function funGeneratePuzzle(mode='rebus',seed=funPuzzleSeed(),difficulty='dificil
  }
  if(!best)throw Error('Crossword generation failed');
  const clueOf=w=>(!medium&&FUN_HARD_CLUES[w[0]])||w[1];
- const {layout,words}=best,H=layout.H,grid=Array.from({length:H*W},()=>({letter:'',hint:null}));
- const entries=layout.slots.map((s,i)=>{
+ const {layout,words}=best;let H=layout.H,grid=Array.from({length:H*W},()=>({letter:'',hint:null}));
+ let entries=layout.slots.map((s,i)=>{
   const w=words[i],ent={word:w[0],clue:clueOf(w),row:s.row,col:s.col,dir:s.dir,number:0};
   s.cells.forEach((k,j)=>grid[k].letter=w[0][j]);
   const hr=s.dir==='down'?s.row-1:s.row,hc=s.dir==='down'?s.col:s.col-1;
@@ -144,6 +151,14 @@ function funGeneratePuzzle(mode='rebus',seed=funPuzzleSeed(),difficulty='dificil
   return ent;
  });
  for(const cell of grid)if(!cell.letter&&!cell.hint)cell.block=true;
+ // Crop to the bounding box of letters + clue cells so the puzzle has no empty exterior
+ // rows/columns and reads tighter (closer to a real fleches grid).
+ {let rmin=grid.length,w=W,rmax=-1,cmin=w,cmax=-1;
+  grid.forEach((cell,idx)=>{if(cell.letter||cell.hint){const rr=Math.floor(idx/w),cc=idx%w;if(rr<rmin)rmin=rr;if(rr>rmax)rmax=rr;if(cc<cmin)cmin=cc;if(cc>cmax)cmax=cc;}});
+  if(rmax>=0){const nW=cmax-cmin+1,nH=rmax-rmin+1,ng=Array.from({length:nW*nH},()=>({letter:'',hint:null,block:false}));
+   for(let r=rmin;r<=rmax;r++)for(let c=cmin;c<=cmax;c++){const s=grid[r*w+c],d=ng[(r-rmin)*nW+(c-cmin)];d.letter=s.letter;d.hint=s.hint;if(!d.letter&&!d.hint)d.block=true;}
+   grid=ng;const nEntries=entries.map(e=>({...e,row:e.row-rmin,col:e.col-cmin,hintRow:e.hintRow!=null?e.hintRow-rmin:e.hintRow,hintCol:e.hintCol!=null?e.hintCol-cmin:e.hintCol}));
+   entries=nEntries;W=nW;H=nH;}}
  const numbered=new Map();
  entries.slice().sort((x,y)=>x.row-y.row||x.col-y.col||(x.dir==='across'?-1:1)).forEach(e=>{
   const k=e.row+','+e.col;
@@ -167,7 +182,11 @@ function funPuzzleRuns(p){
  }
  return runs;
 }
-function funDailyMaximEntry(dateKey){return FUN_QUOTES[funModulo(funDayNumber(dateKey),FUN_QUOTES.length)]}
+// The daily maxim is drawn from a fixed shuffle of the collection so the sequence does
+// not read as grouped by author (the raw list is ordered by author); each day stays
+// stable, but the order is mixed.
+const FUN_QUOTES_DAILY=funShuffle(FUN_QUOTES.slice(),funRng(20261206));
+function funDailyMaximEntry(dateKey){return FUN_QUOTES_DAILY[funModulo(funDayNumber(dateKey),FUN_QUOTES_DAILY.length)]}
 function funDailyMaxim(dateKey){return funDailyMaximEntry(dateKey).text}
 function funQuoteEntry(text){return FUN_QUOTES.find(q=>q.text===text)||null}
 function funDailyJoke(dateKey){
