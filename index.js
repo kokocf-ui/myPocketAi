@@ -23582,7 +23582,7 @@ async function openTransitJourneyMap(selected,resume=null){
     // than issuing the same provider lookup twice as the map opens.
     const initialAccess=job.i===0&&selected.accessCheck&&validTransitBoardingStop(journey.boarding_stop)&&
      transitDistance({latitude:job.to[0],longitude:job.to[1]},journey.boarding_stop)<120;
-    if(!verified&&initialAccess){await selected.accessCheck;
+    if(initialAccess&&(!verified||!(verified.steps||[]).some(s=>typeof s.text==='string'&&s.text.trim()))){await selected.accessCheck;
      verified=selected.accessRoute&&transitVerifiedPath(selected.accessRoute,job.from,job.to)?selected.accessRoute:null;
     }else if(!verified)verified=await transitStreetPath(job.from,job.to,job.leg.to||'',controller.signal);
     // Old API paths may have coordinates but no maneuvers. Keep that map

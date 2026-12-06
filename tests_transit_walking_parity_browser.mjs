@@ -25,7 +25,7 @@ function extraFunGames(){`);
 const point=i=>({latitude:51.48+i*.002,longitude:.3+i*.002,label:'Stop '+i});
 const at=n=>new Date(Date.now()+n*60000).toISOString();
 const journey=minutes=>({time_zone:'Europe/London',schedule_status:'scheduled',firstVehicleDepartureTime:at(minutes),startDateTime:at(0),arrivalDateTime:at(80),
- boarding_stop:{...point(1),departure_time:at(minutes)},legs:['walking','train','walking'].map((mode,i)=>({mode,from:'Stop '+i,to:'Stop '+(i+1),departurePoint:point(i),arrivalPoint:point(i+1),departureTime:at(i*20),arrivalTime:at((i+1)*20)}))});
+ boarding_stop:{...point(1),departure_time:at(minutes)},legs:['walking','train','walking'].map((mode,i)=>({mode,from:'Stop '+i,to:'Stop '+(i+1),departurePoint:point(i),arrivalPoint:point(i+1),departureTime:at(i*20),arrivalTime:at((i+1)*20),...(mode==='walking'?{coordinates:[[point(i).longitude,point(i).latitude],[point(i+1).longitude,point(i+1).latitude]],durationMinutes:10,distanceMeters:700}:{} )}))});
 const server=createServer((req,res)=>{res.setHeader('content-type','text/html;charset=utf-8');res.end(html)});
 await new Promise(ok=>server.listen(0,'127.0.0.1',ok));
 const browser=await chromium.launch({executablePath:process.env.CHROMIUM_PATH,headless:true,args:['--no-sandbox']});
@@ -79,5 +79,5 @@ try{
  await page.evaluate(()=>window.__selection);await page.waitForTimeout(300);
  assert.equal(await page.locator('.transit-full-journey-map').count(),0);assert.equal(calls,callsAtClose,'No detached transfer requests after closing');assert.ok(calls<=2,'Bounded boarding plus transfer request');
  await page.close();
- console.log('PASS walking parity: >8s response, shared request/context, alternate endpoint selection, initial path reuse, missed departure retains geometry, all transfers and cancellation at 3 phone sizes (synthetic HTTP)');
+ console.log('PASS walking parity: >8s response, shared request/context, alternate endpoint selection, coordinate-only legacy path instruction enrichment without duplicate requests, missed departure retains geometry, all transfers and cancellation at 3 phone sizes (synthetic HTTP)');
 }finally{await browser.close();await new Promise(ok=>server.close(ok))}

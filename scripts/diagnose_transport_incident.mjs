@@ -25,14 +25,14 @@ for(const name of requested){
  try{
   const r=await fetch(api+'/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload),signal:AbortSignal.timeout(85000)});
   const b=await r.json(),journeys=b.transit||[];
-  const modes=list=>Object.fromEntries(['rail','road','air'].map(kind=>[kind,list.filter(j=>(j.legs||[]).some(l=>
-   (kind==='rail'?/^(?:train|rail)$/:kind==='road'?/^(?:bus|coach|minibus)$/:/^(?:flight|airplane|plane)$/).test(String(l.mode||'')))).length]));
+  const modes=list=>Object.fromEntries(['tram','rail','road','air'].map(kind=>[kind,list.filter(j=>(j.legs||[]).some(l=>
+   (kind==='tram'?/^(?:tram|light_rail)$/:kind==='rail'?/^(?:train|rail)$/:kind==='road'?/^(?:bus|coach|minibus)$/:/^(?:flight|airplane|plane)$/).test(String(l.mode||'')))).length]));
   annotate('transport-'+name,{http:r.status,version:b.version,reason:b.reason,provider_status:b.provider_status,
    transit:journeys.length,received_modes:modes(journeys),complete_modes:modes(journeys.filter(j=>mixedCompleteGroundJourney(j,from,to))),complete:journeys.filter(j=>mixedCompleteGroundJourney(j,from,to)).length,
    compatible:journeys.map(j=>completeRomanianUrbanAccessLeg(j,from)).filter(j=>mixedCompleteGroundJourney(j,from,to)).length,
    legs:journeys.slice(0,4).map(j=>({accessVerified:j.walkingAccessVerified,egressVerified:j.walkingEgressVerified,
     legs:j.legs?.map(l=>({mode:l.mode,from:coord(l.departurePoint),to:coord(l.arrivalPoint||l.arrivalLatLon),
-     times:!!l.departureTime&&!!l.arrivalTime,verified:l.verified,geometry:l.geometryAvailable}))})),
+     instructions:Array.isArray(l.steps)?l.steps.filter(s=>s.text).length:0,times:!!l.departureTime&&!!l.arrivalTime,verified:l.verified,geometry:l.geometryAvailable}))})),
    flight_status:b.flight_search_status,flight_error:b.flight_search_error,airports:b.flight_airport_discovery_status,flight_dates:b.flight_dates_checked,flight_candidates:b.flight_candidates?.length,
    complete_air:b.flight_candidates?.filter(f=>f.itinerary?.completeDoorToDoor).length,
    air_connections:b.flight_candidates?.map(f=>({status:f.itinerary?.status,access:f.itinerary?.accessStatus,egress:f.itinerary?.egressStatus,
