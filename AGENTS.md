@@ -1,5 +1,16 @@
 # AGENTS.md — Evidența Proiectului & Continuitate între Sesiuni (`kokocf-ui/myPocketAi`)
 
+
+## Stare verificată — incident transport, 6 decembrie 2026
+
+Ramura lucrării `arena/9482b559-mypocketai` (baza sesiunii a365e944). Nu reveni la această bază pentru builduri: a fost integrată fast-forward sursa APK 501994 (`ae4c9bfb`) înainte de remedieri. APK nou public **interfață 1.0.174 / Android versionCode 501995**, `education-test-47666658061`, sursa exactă `9043a5ae432f4bca0fb98439530c8de14cd3032b`. Buildul original a trecut semnarea/certificatul/browserul mobil; publicarea Actions a eșuat 403, apoi **același artefact** a fost recuperat în 47667206351 și publicat prin conexiunea GitHub a sesiunii. Nu confunda eșecul pasului de release cu un build eșuat. SHA-256 în VERSION_JOB_AUDIT.md și release.
+
+Backend public **v211**, sursa `fe9aa52116c014e3ddd11fa20a88d0ddeae08935`, pas deploy reușit 47667644758; verificare separată **47667867248 success, verify-only, fără redeploy**. Frontendul web de producție NU a fost publicat și nu s-a făcut merge în main. Floor backend actualizat. Contul Cloudflare este **Free**, plafonul 50 subrequests rămâne: un `[limits]` custom a fost respins API 100328 și a fost eliminat, fără schimbare de abonament.
+
+Remedieri: accesul pietonal verificat se include efectiv în `legs` (și compatibilitate APK cu vechiul răspuns); transferurile GTFS legacy la același stop_id sunt validate fără coordonate inventate; accesul neverificat/cronologia imposibilă rămân respinse. Îmbogățirea RO încearcă fiecare clasă de vehicul înaintea altor variante mai rapide din aceeași clasă. AbortSignal.any nu este presupus disponibil în Workers; folosim combinatorul portabil din transit_deadline.mjs. Zborurile pentru distanțe locale sunt `not_applicable_local`, nu global `disabled`; candidații aerieni fără conexiuni nu sunt declarați inexistenți sau promovați în trasee complete.
+
+**Rezultat live final 47667828589:** local Oradea 4/4 complete; Cluj→Brașov 7 primite, **5 complete (2 rail + 3 road)**. **Aerian/internațional NEFINALIZAT:** 1 candidat, 0 conexiuni complete, `airport_time_zone_unavailable`, eroare de plafon subrequests încă prezentă; MOTIS internațional neconectat. Reducerea fan-out la 6 graph / 8 local / 2 air-enrich nu este o garanție că toate căutările încap în 50. Următorul pas necesită separarea bugetată a etapelor în invocări distincte și surse autorizate pentru conexiunile lipsă, nu activarea tacită a unui plan plătit și nu relaxarea validării. Test fizic pe telefon nerulat. Detalii, eșecuri intermediare și probe în VERSION_JOB_AUDIT.md.
+
 ## REGULĂ PRIORITARĂ — proveniență și jurnal după fiecare lucrare
 
 La începutul fiecărei lucrări citește `VERSION_JOB_AUDIT.md`, verifică ramura curentă și modificările locale (`git status`, `git log`) și compară cea mai recentă versiune APK de test publicată pe GitHub cu sursa curentă. `main` sau numele unei ramuri istorice din acest fișier nu este automat cea mai recentă versiune folosită de utilizator. Respectă ramura sesiunii, nu schimba ramura și nu suprascrie munca existentă. Dacă sursele diverg sau proveniența nu poate fi demonstrată, oprește publicarea și verifică diferențele; nu presupune că un `versionCode` mai mare dovedește cod mai nou.

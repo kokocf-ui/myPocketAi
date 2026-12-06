@@ -360,3 +360,10 @@ v146 / frontend 1.0.109 — new museum/park/zoo quick searches, combined bars/ca
 - For towns explicitly resolved to Great Britain, query the public FSA establishment directory by business name and town to obtain the named business address and recorded coordinates when the general geocoder omits it. No business/location names are hardcoded.
 - Do not expose ratings or other unrelated fields. Directory failures remain isolated and existing named-POI/web resolution continues. This directory covers UK food establishments; it is not worldwide coverage.
 - Add fixture coverage for a directory result and its coordinate/source mapping. Live validation pending deployment.
+
+## 2026-12-06 — UI 1.0.174 / APK 501995 / API v211 — transport, rezultat parțial
+- Bază APK 501994 (`ae4c9bfb`) inclusă; fără revenire la sursa main mai veche.
+- Reparat contractul etapelor pietonale/transferurilor GTFS și prioritatea îmbogățirii rail/road. Mesaje corecte pentru zboruri locale/neconectate; anulare portabilă Workers.
+- APK semnat din `9043a5ae432f4bca0fb98439530c8de14cd3032b`: https://github.com/kokocf-ui/myPocketAi/releases/download/education-test-47666658061/myPocketAI-signed-education-test.apk . Build și browser mobile trecute; recuperare release 47667206351 după 403 la crearea tagului în Actions.
+- API v211 din `fe9aa52116c014e3ddd11fa20a88d0ddeae08935`, verify-only 47667867248 success. Live: Oradea 4 complete; Cluj–Brașov 2 rail + 3 road complete.
+- Aerian/internațional încă parțial: 1 zbor candidat, 0 complete, limita Free 50 subrequests încă atinsă și MOTIS internațional neconectat. Fără abonament nou, fără promisiune de acoperire completă, fără test fizic. Detalii în VERSION_JOB_AUDIT.md / AGENTS.md.
