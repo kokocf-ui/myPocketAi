@@ -40,8 +40,7 @@ body:has(.route-unified-preview) .extra-fun-daily-banner{display:none!important}
 .route-map-window.route-unified-preview{box-sizing:border-box;min-height:0;overflow:hidden!important}
 .route-unified-preview:not(.navigating) .route-map-canvas{flex:0 0 clamp(110px,24dvh,220px)!important;height:clamp(110px,24dvh,220px)!important;min-height:0!important;max-height:28dvh!important}
 .route-unified-preview:not(.navigating) .route-directions{display:block!important;flex:1 1 0!important;min-height:0!important;height:auto!important;max-height:none!important;overflow-y:auto!important;overflow-x:hidden!important;padding:8px 12px!important;overscroll-behavior:contain;overflow-wrap:anywhere}
-.route-unified-preview .route-map-header{flex:none;padding:4px 6px!important;gap:4px;grid-template-columns:44px minmax(0,1fr) 44px 44px!important}
-.route-unified-preview .route-map-header .route-north-up{min-width:0!important;width:44px!important;padding:2px!important;font-size:13px!important}
+.route-unified-preview .route-map-header{flex:none;padding:4px 6px!important;gap:4px;grid-template-columns:44px minmax(0,1fr) 44px!important}
 .route-unified-preview .route-map-header h2{font-size:15px!important}
 .route-unified-preview .route-map-header button{min-height:40px!important}
 .route-unified-preview:not(.navigating)>.route-map-status{flex:none;font-size:12px!important;line-height:1.2!important;margin:3px 10px!important;height:auto;min-height:0;max-height:none}

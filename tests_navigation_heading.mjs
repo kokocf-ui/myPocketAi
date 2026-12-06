@@ -21,5 +21,6 @@ assert.ok((source.match(/showView\(/g)||[]).length>=3,'multiple navigation paths
 assert.match(source,/function showView\(name\)\{document\.getElementById\('pocketStandaloneChoices'\)\?\.remove\(\);state\.assistantStructuredDestination=false;closeLongChoice\(\);cancelTransitAccess\(true\);closeRouteMap\(false\);closeAnswerReader\(false\)/,'Home, Settings and other bottom navigation close weather and route overlays');
 assert.match(source,/function closeRouteMap\(restoreFocus=true\)\{[^\n]*stopRouteTracking\(current(?:,undefined,false)?\)/,'close stops tracking');
 assert.match(source,/current\.map\?\.setBearing\?\.\(0\)/,'Stopping resets actual map bearing, not only the heading animation');
-assert.match(source,/route-north-up/,'A manual north-up control remains available');
+assert.doesNotMatch(source,/route-north-up/,'User requested no north-up button in the header');
+assert.match(source,/header.append\(previous,title,returning\)/,'Route header contains only Back, title and Close');
 console.log('navigation heading, fullscreen and Home assertions passed');

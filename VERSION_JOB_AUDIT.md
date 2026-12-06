@@ -708,3 +708,10 @@ Acest fișier se completează la fiecare lucrare finalizată. Intrările sunt is
 - APK: https://github.com/kokocf-ui/myPocketAi/releases/download/education-test-47685668438/myPocketAI-signed-education-test.apk
 - Build: https://github.com/kokocf-ui/myPocketAi/actions/runs/47685668438
 - Notele releaseului precizează noua voceJava/ROEN/praguri dependente de viteză, o singură indicație per manevră apropiată, păstrarea întregii linii501999 și limita de rerutareforeground-only. Nu se confundă vocea nativă cu implementarea unei recalculări nativebackground; nu există încă aceasta. Fără testeAI/furnizor live/consum neuroni/deploy/main. Incidentul fizic din giratoriu nu a fost reprodus și vocea nu e dovedită drept cauză a devierii vizuale.
+
+
+## 2026-12-06 — eliminare N↑ din antet, fără APK/deploy nou
+- Bazăd65ab31d; ultimul release502000/sursăf1ee7e1824708ef8a7b630755690561a8d6d11e2 recitit prinAPI. Utilizatorul cere scoaterea butonuluiN↑ din antet și presupune că frontendul nu necesităAPK.
+- Eliminat elementul și handlerulN↑ din index.js, CSS dedicat și coloana suplimentară din route_navigation_ui.mjs. AntetÎnapoi/titlu/Închide pe3coloane. Nu s-au eliminat orientarea auto cu nordul în sus ori `setBearing(0)` laStop/ieșire și nu s-a schimbat voceaGPS/rerutarea.
+- PASS boot/heading/background/consimțământ și browser pe sursă+bundleWrangler la360×640/393×817/430×932/640×360 cuLeaflet real, GPS/provider/native simulate și rețea externă blocată. Asserții: exact2butoane, fărăN, toate elementele pe un rând; reset real al orientării și navigația păstrate. Catalog64466șiruri. Fără instalare/test fizic.
+- **Livrare:** schimbarea e în sursă, nu înAPK502000 și nu publicată peweb. MainActivity.shouldInterceptRequest cuBuildConfig.TOOLS_UI_PREVIEW servește paginaHTML dinAPK, iar workflowul semnat seteazăPOCKET_TOOLS_UI_PREVIEW=true. Deci actualizarea doar a frontendului web nu ar afecta acestAPK de test. Nu s-a pornit încă un build pentru acest mic buton; se poate include în următorulAPK. VersiuneaUI rămâne1.0.179 până la pregătirea unei noi livrări. Fără backend/deploy/main sau testeAI/neuron/furnizori live.

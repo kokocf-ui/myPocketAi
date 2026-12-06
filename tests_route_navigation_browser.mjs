@@ -61,6 +61,8 @@ try{
   for(const profile of ['walk','drive']){
    await page.evaluate(r=>window.__nav.open(r),{...route,profile});
    const layer=page.locator('.route-unified-preview');const list=layer.locator('.route-directions');
+   const header=layer.locator('.route-map-header');assert.equal(await header.locator('button').count(),2,'Only Back and Close in header');assert.equal(await header.locator('.route-north-up').count(),0,'No N arrow control');
+   const headerRects=await header.locator(':scope > *').evaluateAll(nodes=>nodes.map(n=>n.getBoundingClientRect().toJSON()));assert.ok(Math.max(...headerRects.map(r=>r.top))-Math.min(...headerRects.map(r=>r.top))<12,'Three-item header stays on one row');
    assert.ok((await list.boundingBox()).height>=45,'Preview leaves readable space for directions '+width+'x'+height+' '+profile+' '+JSON.stringify(await list.boundingBox()));assert.equal(await layer.locator('.route-direction-badge').isHidden(),true,'No direction overlay in preview');assert.equal(await list.locator('li').count(),4);assert.equal(await list.locator('[aria-current]').count(),0,'Preview list is static');
    const preview=await layer.locator('.route-map-canvas').boundingBox();assert.ok(preview.height<=height*.29,'Compact preview map');
    await layer.locator('.route-eva-tracking').click();
