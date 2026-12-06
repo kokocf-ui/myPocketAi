@@ -403,11 +403,18 @@ jobs:
           HASH=$(sha256sum "$APK" | cut -d' ' -f1)
           echo "::notice title=recovered-apk-sha256::$HASH"
           printf 'Source commit: 9043a5ae432f4bca0fb98439530c8de14cd3032b\nInterface version: 1.0.174\nAndroid versionCode: 501995\nOriginal signed build: https://github.com/kokocf-ui/myPocketAi/actions/runs/47666658061\nAPK SHA-256: %s\n' "$HASH" > myPocketAI-build-info.txt
-          gh release upload education-test-47666658061 "$APK" myPocketAI-build-info.txt
+          gh release upload education-test-47666658061 "$APK" myPocketAI-build-info.txt --clobber
       - name: Read prior deployment failure (no deploy or provider requests)
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
         run: |
           gh run view 47667001499 --log-failed > "$RUNNER_TEMP/previous-deploy-log"
-          sed -E 's/\x1B\[[0-9;]*[mK]//g' "$RUNNER_TEMP/previous-deploy-log" | grep -i -A 4 -E 'ERROR|code:' | head -8 | sed 's/^/::notice title=previous-deploy-error::/' || true
+          python3 - <<'PYLOG'
+          import os,re
+          lines=open(os.environ['RUNNER_TEMP']+'/previous-deploy-log').read().splitlines()
+          lines=[x for x in lines if '^[[36;' not in x and '\x1b[36;' not in x]
+          selected=[x for x in lines if re.search(r'error|subrequest|code:|limit.*plan|maximum',x,re.I)]
+          for line in selected[:8]:
+            print('::notice title=previous-deploy-error::'+line.replace('%','%25'))
+          PYLOG
