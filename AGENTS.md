@@ -1,6 +1,10 @@
 # AGENTS.md — Evidența Proiectului & Continuitate între Sesiuni (`kokocf-ui/myPocketAi`)
 
 
+## Ultima livrare — auto / mixt ascuns / indicii simple, 6 decembrie 2026
+
+**APK501999 / UI1.0.178**, sursa exactă **56954491ffa9755d5e7063577ab55b2b0171eaa7**, build **47683479527 SUCCESS**, signed job146189672390/6m14s, release public prerelease `education-test-47683479527`.85,378,162bytes, SHA256 GitHub **db99ad606820dab0a0381f4bdedd9fec6d5bafd0e96418181db866561308f8ed**. Proveniență/snapshot complet/browser compilat/cheie permanentă/certificat/identitate/versiune: toate SUCCESS în Actions și metadate recitite prin API. Mixt ascuns, mașină păstrată, GPS/rotație/recalculare foreground și numere+săgeți simple integrame RO/EN. **Recalcularea NU funcționează cu WebView absent/în fundal/ecran blocat.** Via cere recalculare manuală sigură. Fără test fizic în mers, fără verificare actualitate hărți, fără probeAI/furnizori live/deploy/main. Backendul rămânev212/b508a98a. Secțiunile „candidat” și „ultimul501998” de mai jos sunt istorice. Detalii finale în VERSION_JOB_AUDIT.md.
+
 ## Candidat după feedback fizic APK501998 — navigație auto / mixt ascuns
 
 Candidat **UI1.0.178**, pe sursa7a7332b4 care include integral APK501998/e1f0d8e6; APK nou încă nepublicat la această înregistrare. Utilizatorul a cerut ascunderea temporară a opțiunii mixte, păstrarea mașinii și repararea GPS/recalculării/hărții răsturnate; integramele sunt mai apropiate de model dar săgețile frânte derutează. `driving_tracking.mjs`: validare înaintea markerului, poziții precise/proaspete/ordonate fără salturi imposibile, aliniere limitată la geometria rutei, abaterea reală nu e ascunsă prin lipire forțată. Recalculare după3fixuri precise/6s, single-flight/timeout18s/cooldown30s/60s la eroare, coordonate explicite fără AI; păstrează destinația și actualizează sesiunea nativă. **Recalcularea este numai cu harta WebView deschisă; serviciul Android în fundal NU recalculează.** Rutele cu opriri intermediare cer oprire sigură/recalculare manuală, nu pierd opririle tacit.
