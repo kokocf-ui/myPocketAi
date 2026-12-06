@@ -22577,6 +22577,9 @@ function renderMixedUnifiedResults(data,choice){
   airNote.className='mixed-flight-search-disclosure';
   airNote.style.cssText='padding:9px 11px;border:1px solid #996273;border-radius:9px;font-size:12px;line-height:1.4;color:#e4d7dc;margin:8px 0';
   airNote.textContent=
+   ((Array.isArray(data.flight_candidates)&&data.flight_candidates.length>flights.length)||data.flights_without_door_connection>0)?
+    dialogText('✈️ Sursa a returnat zboruri, dar conexiunile până la aeroport sau de la aeroport la destinație nu sunt încă verificate. Nu le afișăm ca trasee complete.',
+     '✈️ The supplier returned flights, but connections to or from the airport are not yet verified. They are not shown as complete journeys.'):
    data.flight_search_termination==='query_budget_exhausted'?
     dialogText('✈️ Am atins limita de interogări pentru această căutare. Variantele primite sunt păstrate, dar nu toate aeroporturile/datele au fost verificate.',
      '✈️ The query limit for this search was reached. Returned options are kept, but not all airports/dates were checked.'):

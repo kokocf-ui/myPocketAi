@@ -33,3 +33,7 @@ const missing={...full,legs:[{...full.legs[0],unverifiedConnection:true},...full
 api.renderMixedUnifiedResults({transit:[missing]},choice);assert.equal(options.length,0);
 assert.match(frontend,/const onMixedProgress=\(\)=>\{\}/,'No interim options before final event');
 console.log('PASS mixed results: complete endpoint-anchored journeys only; raw city-to-city and interim options withheld');
+
+api.renderMixedUnifiedResults({flight_search_status:'candidate_results_only',flight_candidates:[{itinerary:{completeDoorToDoor:false}}]},choice);
+assert.ok(body.children.some(c=>c.className==='mixed-flight-search-disclosure'&&/Sursa a returnat zboruri/.test(c.textContent)),
+ 'Do not claim the supplier found no flights when only the ground connections are missing');
