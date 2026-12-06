@@ -18,7 +18,7 @@ for(const mode of ['rebus','integrame']){
   assert.equal(p.mode,mode);
   assert.ok(p.width>=5&&p.height>=5&&p.width<=12&&p.height<=12);
   assert.equal(p.grid.length,p.width*p.height);
-  assert.equal(p.entries.length,20,'Default difficult level must contain twenty real clues');
+  assert.ok(mode==='rebus'?p.entries.length===20:p.entries.length>=18&&p.entries.length<=24,'Arrow-words vary their word count (no fixed 20/16 budget); rebus stays at 20');
   assert.ok(p.density>=(mode==='rebus'?.42:.6),'Generated grids must not have large dead black areas');
   assert.equal(p.grid.filter(x=>!x.letter&&!x.hint&&!x.block).length,0,'Every square must be an answer, a clue or a separator');
   // User report 2026-12-05: columns were arbitrary stacked letters. Every horizontal AND vertical
@@ -61,8 +61,8 @@ for(const mode of ['rebus','integrame']){
  for(let seed=1;seed<=40;seed++){
   const p=api2.funGeneratePuzzle('integrame',seed*7919,'dificil');
   patterns.add(p.layout.separators.join(','));verticalSets.add(p.layout.verticals.map(v=>v.col+':'+v.row+':'+v.length).join('|'));
-  assert.equal(p.entries.length,20);
-  assert.equal(api3(p).length,20,'No undefined letter runs');
+  assert.ok(p.entries.length>=18&&p.entries.length<=24,'Arrow-word count varies, stays in a reliable range');
+  assert.equal(api3(p).length,p.entries.length,'No undefined letter runs');
   for(const e of p.entries){
    assert.equal(e.clue,api2.FUN_HARD_CLUES[e.word],'Difficult level uses the harder, indirect definitions');
    assert.ok(!norm(e.clue).split(/[^A-Z]+/).includes(e.word),'A definition must never contain its own answer: '+e.word);
@@ -88,7 +88,7 @@ for(const board of [normalArrow,rotatedArrow])for(const e of board.entries){
 }
 for(const mode of ['rebus','integrame']){
  const p=api.funGeneratePuzzle(mode,321,'mediu');
- assert.equal(p.entries.length,16,'Medium level must be less complex than difficult');
+ assert.ok(mode==='rebus'?p.entries.length===16:p.entries.length>=14&&p.entries.length<=20,'Medium arrow-word count varies; rebus stays at 16');
  assert.ok(p.density>=(mode==='rebus'?.42:.58));
 }
 const base=new Date(2026,10,24,12),maxims=new Set(),jokes=new Set();
