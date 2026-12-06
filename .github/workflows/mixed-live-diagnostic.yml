@@ -4,6 +4,10 @@ on:
   # No transport provider probes on unrelated deployments.
   workflow_dispatch:
     inputs:
+      incident_cases:
+        description: "Fixed synthetic transport incident cases: local,mixed_local,rail,international"
+        type: string
+        default: ""
       inspect_manufacture:
         description: 'Two UK vehicle year searches against deployed backend; no transport'
         required: false
@@ -104,6 +108,21 @@ on:
         type: boolean
 
 jobs:
+  transport-incident:
+    if: inputs.incident_cases != ''
+    permissions:
+      contents: read
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Check public responses against complete-journey contract
+        env:
+          TRANSPORT_CASES: ${{ inputs.incident_cases }}
+        run: node scripts/diagnose_transport_incident.mjs
   oradea-readonly:
     if: inputs.probe_oradea_readonly == true
     permissions:
@@ -129,7 +148,7 @@ jobs:
           retention-days: 7
           if-no-files-found: ignore
   live-mixed:
-    if: inputs.probe_oradea_readonly != true && inputs.inspect_vehicle_example != true && inputs.inspect_property_and_vehicle != true && inputs.inspect_exact_vehicle != true && inputs.inspect_dealer_schema != true && inputs.inspect_germany_vehicle != true && inputs.inspect_trellistate != true && inputs.inspect_dealermax != true && inputs.test_listing_browser != true && inputs.inspect_manufacture != true
+    if: inputs.incident_cases == '' && inputs.probe_oradea_readonly != true && inputs.inspect_vehicle_example != true && inputs.inspect_property_and_vehicle != true && inputs.inspect_exact_vehicle != true && inputs.inspect_dealer_schema != true && inputs.inspect_germany_vehicle != true && inputs.inspect_trellistate != true && inputs.inspect_dealermax != true && inputs.test_listing_browser != true && inputs.inspect_manufacture != true
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
