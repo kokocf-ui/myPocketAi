@@ -138,7 +138,7 @@ import {FOREIGN_LANGUAGES,FOREIGN_LEVELS,FOREIGN_TOPICS,FOREIGN_PHRASES,ANCIENT_
 import {MODERN_OUTCOMES,CLASSICAL_OUTCOMES,TOPIC_GOALS,foreignStudyPlan,foreignStudyRubric,foreignStudyReview,foreignStudyDue,foreignStudyPlacementQuestions,foreignStudyPlacementResult} from './foreign_languages_learning.mjs';
 import {FOREIGN_TOPIC_EXAMPLES,FOREIGN_CLASSICAL_VARIANTS} from './foreign_languages_examples.mjs';
 /**
- * myPocket AI — Frontend v1.0.178 — readable country profiles, major cities and verified tourist sights; chronological transit choices; individual event source links and dated evidence tables; identify Workers AI model in expandable latency breakdown; visible response duration and city sights; end-to-end request timing including failures; recipe intent skips GPS, frontend latency diagnostics; route count preserved, network retry, corrected inline regex; reliable GPS requests, route context and map display
+ * myPocket AI — Frontend v1.0.179 — readable country profiles, major cities and verified tourist sights; chronological transit choices; individual event source links and dated evidence tables; identify Workers AI model in expandable latency breakdown; visible response duration and city sights; end-to-end request timing including failures; recipe intent skips GPS, frontend latency diagnostics; route count preserved, network retry, corrected inline regex; reliable GPS requests, route context and map display
  * v1.0.54: language menu adds Russian and Polish; add localized UI labels. Previously: thicker raised 3D card surfaces, beveled edges, layered shadows and dimensional illustrative icon treatment; preserve existing avatar asset and behavior, navigation, localization, GPS, routing and speech capture.
  * Clean-room implementation: single Cloudflare Worker serving a self-contained mobile UI.
  * Sections: configuration, markup, styles, state, navigation, chat, speech, avatar, modules, startup.
@@ -147,7 +147,7 @@ import {FOREIGN_TOPIC_EXAMPLES,FOREIGN_CLASSICAL_VARIANTS} from './foreign_langu
  */
 const APP = Object.freeze({
   name: "myPocket AI",
-  version: "1.0.178",
+  version: "1.0.179",
   apiUrl: "/api/chat",
   defaultLanguage: "ro",
   maxMessageLength: 4000,
@@ -23952,7 +23952,7 @@ function pocketNativeRouteCommand(action,route=null,setting=null){
   const points=original.filter((p,i)=>i===0||i===original.length-1||i%stride===0);
   const destination=String(route.destination?.name||route.destination?.label||route.label||'Destinație').slice(0,160);
   const safeSteps=(route.steps||[]).slice(0,80).map(step=>({
-   text:String(step.text||'').slice(0,180),
+   text:String(step.text||'').slice(0,route.profile==='drive'?1200:180),
    distanceMeters:Math.max(0,Number(step.distanceMeters)||0),
    maneuverType:/^(?:ExitLeft|ExitRight|StayLeft|StayRight|MergeLeft|MergeRight)$/.test(String(step.maneuverType||''))?String(step.maneuverType):''
   }));

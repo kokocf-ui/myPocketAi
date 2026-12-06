@@ -170,6 +170,8 @@ jobs:
           run_checked node --check index.js
           run_checked node tests_android_ui_preview.mjs
           run_checked node tests_frontend_boot_syntax.mjs
+          run_checked node tests_android_driving_voice.mjs
+          run_checked node tests_all_route_background_navigation.mjs
           run_checked node tests_driving_phone_feedback.mjs
           run_checked node tests_driving_reroute_contract.mjs
           run_checked node tests_transport_incident_20261206.mjs

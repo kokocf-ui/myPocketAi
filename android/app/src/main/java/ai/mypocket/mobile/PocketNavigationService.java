@@ -16,7 +16,9 @@ import android.location.LocationManager;
 import android.os.Build;
 import android.os.Bundle;
 import android.os.IBinder;
+import android.os.SystemClock;
 import android.speech.tts.TextToSpeech;
+import android.speech.tts.UtteranceProgressListener;
 import androidx.core.app.NotificationCompat;
 import androidx.core.content.ContextCompat;
 import org.json.JSONArray;
@@ -29,7 +31,7 @@ import java.util.Set;
 /**
  * Explicitly started, user-visible GPS navigation session.
  * Runs independently of the WebView and keeps speaking with the screen off.
- * It never invents turns: speech comes only from verified walking route steps.
+ * It never invents turns: speech comes only from verified route steps.
  * Force-stop, OS revocation and lost positioning can still interrupt guidance.
  */
 public final class PocketNavigationService extends Service implements LocationListener, TextToSpeech.OnInitListener {
@@ -48,9 +50,10 @@ public final class PocketNavigationService extends Service implements LocationLi
     private boolean speechReady=false,muted=false,started=false;
     private final ArrayList<WalkingLeg> legs=new ArrayList<>();
     private final Set<String> announced=new HashSet<>();
+    private final DrivingVoicePolicy drivingVoice=new DrivingVoicePolicy();
+    private final NavigationSpeechGate speechGate=new NavigationSpeechGate();
     private int activeLeg=-1;
     private String destination="",language="ro",lastInstruction="",navigationMode="walk";
-    private long lastSpokenAt=0;
 
     private static final class Point {
         final double lat,lon;
@@ -75,6 +78,12 @@ public final class PocketNavigationService extends Service implements LocationLi
         super.onCreate();
         locations=(LocationManager)getSystemService(Context.LOCATION_SERVICE);
         speech=new TextToSpeech(getApplicationContext(),this);
+        speech.setOnUtteranceProgressListener(new UtteranceProgressListener(){
+            @Override public void onStart(String id){}
+            @Override public void onDone(String id){speechGate.finished(id);}
+            @Override public void onError(String id){speechGate.finished(id);}
+            @Override public void onStop(String id,boolean interrupted){speechGate.finished(id);}
+        });
         NotificationManager manager=(NotificationManager)getSystemService(NOTIFICATION_SERVICE);
         manager.createNotificationChannel(new NotificationChannel(CHANNEL,"Navigație activă",NotificationManager.IMPORTANCE_LOW));
     }
@@ -106,7 +115,7 @@ public final class PocketNavigationService extends Service implements LocationLi
             muted=intent!=null&&intent.hasExtra(EXTRA_MUTED)?
                 intent.getBooleanExtra(EXTRA_MUTED,muted):!muted;
             getSharedPreferences(PREFS,MODE_PRIVATE).edit().putBoolean("muted",muted).apply();
-            if(muted&&speech!=null)speech.stop();
+            if(muted&&speech!=null){speech.stop();speechGate.reset();}
             return START_STICKY;
         }
         if(!ACTION_START.equals(action)&&!started){
@@ -126,12 +135,14 @@ public final class PocketNavigationService extends Service implements LocationLi
             JSONObject json=new JSONObject(payload);
             JSONArray stages=json.optJSONArray("walkingLegs");
             if(stages==null||stages.length()==0||stages.length()>30)throw new IllegalArgumentException("No verified route geometry");
-            legs.clear();announced.clear();activeLeg=-1;
+            legs.clear();announced.clear();drivingVoice.reset();activeLeg=-1;
+            if(speech!=null)speech.stop();speechGate.reset();lastInstruction="";
             // A re-created service or a route change keeps the user's voice
             // preference during this active navigation, not across stopped trips.
             muted=getSharedPreferences(PREFS,MODE_PRIVATE)
                 .getBoolean("muted",json.optBoolean("muted",false));
             language=json.optString("language","ro");
+            if(speechReady)speech.setLanguage(Locale.forLanguageTag("ro".equals(language)?"ro-RO":language));
             navigationMode="drive".equals(json.optString("navigationMode"))?"drive":"walk";
             destination=json.optString("destination","").trim();
             if(destination.length()>160)destination=destination.substring(0,160);
@@ -162,7 +173,7 @@ public final class PocketNavigationService extends Service implements LocationLi
                     for(int j=0;j<instructions.length()&&j<100;j++){
                         JSONObject step=instructions.optJSONObject(j);if(step==null)continue;
                         String phrase=step.optString("text","").trim();
-                        if(!phrase.isEmpty()&&phrase.length()<=180&&along<=stage.totalMeters+80)
+                        if(!phrase.isEmpty()&&phrase.length()<=(navigationMode.equals("drive")?1200:180)&&along<=stage.totalMeters+80)
                             stage.maneuvers.add(new Maneuver(along,phrase,
                                 step.optString("maneuverType","")));
                         along+=Math.max(0,Math.min(50000,step.optDouble("distanceMeters",0)));
@@ -187,7 +198,7 @@ public final class PocketNavigationService extends Service implements LocationLi
                 locations.requestLocationUpdates(LocationManager.NETWORK_PROVIDER,2500L,6f,this);registered=true;
             }
             if(!registered)lastInstruction="GPS indisponibil. Verifică serviciile de locație.";
-            else say(language.equals("ro")?"Navigația cu Eva este activă.":"Eva navigation is active.");
+            else if(!navigationMode.equals("drive"))say(language.equals("ro")?"Navigația cu Eva este activă.":"Eva navigation is active.");
         }catch(Exception failure){
             android.util.Log.w("PocketNavigation","Navigation could not start",failure);
             shutdown();
@@ -224,34 +235,6 @@ public final class PocketNavigationService extends Service implements LocationLi
             .replaceAll("(?i)^keep right","Țineți dreapta")
             .replaceAll("(?i)^keep left","Țineți stânga");
     }
-    // Maneuver metadata describes exit/merge direction, not lane count.
-    // A preparation notice is not permission to change lanes immediately.
-    private String drivingApproach(Maneuver maneuver,int band){
-        if(band!=800||maneuver==null)return "";
-        boolean ro="ro".equals(language);
-        if(!ro&&!"en".equals(language))return "";
-        switch(maneuver.type){
-            case "ExitRight":
-                return ro?"Pregătește încadrarea pentru ieșirea spre dreapta, respectând indicatoarele. ":
-                    "Prepare for the right exit and follow road signs. ";
-            case "ExitLeft":
-                return ro?"Pregătește încadrarea pentru ieșirea spre stânga, respectând indicatoarele. ":
-                    "Prepare for the left exit and follow road signs. ";
-            case "StayRight":
-                return ro?"Pregătește-te să urmezi direcția din dreapta. ":
-                    "Prepare to keep right. ";
-            case "StayLeft":
-                return ro?"Pregătește-te să urmezi direcția din stânga. ":
-                    "Prepare to keep left. ";
-            case "MergeRight":
-                return ro?"Urmează o îmbinare spre dreapta. Verifică traficul și indicatoarele. ":
-                    "A right merge is ahead. Check traffic and road signs. ";
-            case "MergeLeft":
-                return ro?"Urmează o îmbinare spre stânga. Verifică traficul și indicatoarele. ":
-                    "A left merge is ahead. Check traffic and road signs. ";
-            default:return "";
-        }
-    }
     private String spokenRouteLengthKm(double meters){
         double km=Math.max(0,meters)/1000.0;
         int decimalPlaces=km<1?2:1;
@@ -268,14 +251,19 @@ public final class PocketNavigationService extends Service implements LocationLi
         if(text==null||text.isEmpty())return false;
         if(muted){lastInstruction=text;return true;}
         if(!speechReady)return false;
-        long now=System.currentTimeMillis();
+        long now=SystemClock.elapsedRealtime();
         // A suppressed message must not be considered delivered. Retry on
         // subsequent GPS fixes, while prioritising the nearest distance band.
-        if(now-lastSpokenAt<3500)return false;
-        int result=speech.speak(text,TextToSpeech.QUEUE_FLUSH,null,"pocket-guide-"+now);
-        if(result!=TextToSpeech.SUCCESS)return false;
+        boolean speaking=speech.isSpeaking();
+        // A synthesizer can be pending before isSpeaking() becomes true.
+        // Recover a stalled, silent engine without later playing an obsolete queue.
+        if(speechGate.stalled(now,speaking)){speech.stop();speechGate.reset();}
+        if(!speechGate.ready(now,speaking))return false;
+        String id="pocket-guide-"+now;
+        speechGate.reserve(id,now);
+        int result=speech.speak(text,TextToSpeech.QUEUE_ADD,null,id);
+        if(result!=TextToSpeech.SUCCESS){speechGate.finished(id);return false;}
         lastInstruction=text;
-        lastSpokenAt=now;
         return true;
     }
     @Override public void onLocationChanged(Location fix){
@@ -288,31 +276,26 @@ public final class PocketNavigationService extends Service implements LocationLi
             if(nearest==null||p.away<nearest.away){nearest=p;closest=leg;index=i;}
         }
         if(nearest==null||nearest.away>Math.max(50,fix.getAccuracy()*2))return;
-        if(activeLeg!=index){activeLeg=index;announced.clear();
-            say(("ro".equals(language)?
+        if(activeLeg!=index){activeLeg=index;
+            if(!navigationMode.equals("drive"))say(("ro".equals(language)?
                 (navigationMode.equals("drive")?"Urmează traseul auto către ":"Începe mersul pe jos către "):
                 (navigationMode.equals("drive")?"Follow the driving route towards ":"Start walking towards "))+closest.to+
                (". "+("ro".equals(language)?"Distanță ":"Distance ")+spokenRouteLengthKm(closest.reportedMeters)+"."));
         }
         final WalkingLeg active=closest;final double along=nearest.along;
         if(navigationMode.equals("drive")){
-            // Auto guidance only: 800m, 200m and 100m before each verified turn.
-            // Process the nearest upcoming turn. If a GPS update jumps past an
-            // earlier band, do not speak an obsolete 800m/200m announcement.
+            // No queued obsolete notices: recalculate the current cue on each
+            // fix and acknowledge it only when TTS accepts it without interruption.
             for(int j=1;j<active.maneuvers.size();j++){
                 Maneuver m=active.maneuvers.get(j);
                 double remaining=m.along-along;
                 if(remaining<=0)continue;
-                if(remaining>800)break;
-                int band=remaining<=100?100:remaining<=200?200:800;
-                if(band==100&&fix.getAccuracy()>15)break;
-                String key=index+":"+j+":auto:"+band;
-                if(!announced.contains(key)){
-                    String phrase=drivingApproach(m,band)+
-                        ("ro".equals(language)?"Peste ":"In ")+band+
-                        ("ro".equals(language)?" de metri, ":" meters, ")+localize(m.text);
-                    if(say(phrase))announced.add(key);
-                }
+                double segment=m.along-active.maneuvers.get(j-1).along;
+                double nextGap=j+1<active.maneuvers.size()?
+                    active.maneuvers.get(j+1).along-m.along:Double.POSITIVE_INFINITY;
+                DrivingVoicePolicy.Cue cue=drivingVoice.next(index+":"+j,remaining,segment,nextGap,
+                    fix.hasSpeed()?fix.getSpeed():Double.NaN,m.text,m.type,language,fix.getAccuracy()<=15);
+                if(cue!=null&&say(cue.text))drivingVoice.accepted(cue);
                 break;
             }
         }else{
@@ -332,8 +315,8 @@ public final class PocketNavigationService extends Service implements LocationLi
                 }
             }
         }
-        if(active.totalMeters-along<18&&fix.getAccuracy()<=15&&announced.add(index+":arrived"))
-            say(("ro".equals(language)?"Ai ajuns la ":"You have reached ")+active.to);
+        if(active.totalMeters-along<18&&fix.getAccuracy()<=15&&!announced.contains(index+":arrived"))
+            if(say(("ro".equals(language)?"Ai ajuns la ":"You have reached ")+active.to))announced.add(index+":arrived");
     }
     @Override public void onProviderEnabled(String provider){}
     @Override public void onProviderDisabled(String provider){}
@@ -349,7 +332,7 @@ public final class PocketNavigationService extends Service implements LocationLi
     private void shutdown(){
         started=false;
         try{if(locations!=null)locations.removeUpdates(this);}catch(SecurityException ignored){}
-        if(speech!=null)speech.stop();
+        if(speech!=null)speech.stop();speechGate.reset();
         getSharedPreferences(PREFS,MODE_PRIVATE).edit().remove("journey")
             .remove("muted").putBoolean("active",false).apply();
         stopForeground(STOP_FOREGROUND_REMOVE);stopSelf();
