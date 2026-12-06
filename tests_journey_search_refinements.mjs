@@ -764,12 +764,12 @@ function makeMockDom() {
   await new Promise(r => setImmediate(r));
   await new Promise(r => setImmediate(r));
 
-  assert.equal(confirmed.children.length, 3, 'Departure banner + Mixed transport + Driving cards must appear');
+  assert.equal(confirmed.children.length, 2, 'Departure banner + Driving only while mixed is paused');
   assert.match(confirmed.children[0].textContent, /Plecarea: Gara Oradea/);
   assert.ok(!/GPS/i.test(confirmed.children[0].textContent), 'Manual origin must be shown instead of phone GPS');
 
   // Trigger Driving mode -> verify route_context.origin & route_destination have exact Oradea coordinates
-  const driveBtn = confirmed.children[2];
+  const driveBtn = confirmed.children[1];
   driveBtn.click();
   await new Promise(r => setImmediate(r));
 
@@ -784,15 +784,7 @@ function makeMockDom() {
     { lat: 47.0462, lon: 21.9195 }
   );
 
-  // Also verify Mixed transport mode stores journeyOrigin with exact Oradea coordinates
-  const transitBtn = confirmed.children[1];
-  transitBtn.click();
-  assert.deepEqual(
-    { lat: context.state.moduleSearchCategory.journeyOrigin.latitude, lon: context.state.moduleSearchCategory.journeyOrigin.longitude },
-    { lat: 47.0684, lon: 21.9378 }
-  );
-  // Step back from departure calendar -> restores modes -> tap input -> restores "de la ... la ..."
-  assert.equal(context.backFromOneFieldJourney ? context.backFromOneFieldJourney() : true, true);
+  // Mixed journeys are intentionally hidden; road planning preserves both endpoints.
   input.click();
   assert.equal(input.value, 'de la Gara Orad la Muzeul Țării Crișurilor, Oradea');
 }

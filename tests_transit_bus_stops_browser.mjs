@@ -26,8 +26,8 @@ try{
   await page.goto('http://127.0.0.1:'+server.address().port+'/?nativeLaunch=1');
   await page.evaluate(()=>window.__transitTest.init());
   const cards=page.locator('.module-landing-choice');assert.match(await cards.first().innerText(),/Transport public național/);
-  assert.match(await cards.nth(1).innerText(),/Transport mixt.*Mașină/s);
-  await cards.nth(1).tap();assert.equal(await page.locator('.journey-one-field-input').count(),1);
+  assert.match(await cards.nth(1).innerText(),/Mașină/);assert.doesNotMatch(await cards.nth(1).innerText(),/Transport mixt/);
+  await cards.nth(1).tap();assert.equal(await page.locator('input.journey-two-field-to').count(),1);
   await page.evaluate(()=>{document.querySelector('#moduleQuickLayer').classList.remove('open');window.__transitTest.stops()});
   const counts=page.locator('.transit-stop-count');assert.equal(await counts.count(),3);
   assert.match(await counts.nth(0).innerText(),/4 opriri până la coborâre · Schimb B/);

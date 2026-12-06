@@ -59,13 +59,11 @@ try{
   assert.equal(await body.locator('.mixed-flight-search-disclosure').count(),0,'No false globally-disabled flight warning on local trips');
   const beforeWizard=external;
   await page.evaluate(()=>window.__mixed.wizard());
-  await body.getByRole('button',{name:'Transport mixt',exact:true}).tap();
-  await body.getByRole('button',{name:'Caută trasee',exact:true}).tap();
-  const selected=await page.evaluate(()=>window.__capturedMixedChoice);
-  assert.equal(selected.journeyOrigin.city,'Grays','Actual wizard retains structured origin, not an ambiguous label');
-  assert.equal(selected.transitDestination.city,'Oradea','Actual wizard retains destination city for train/coach discovery');
-  assert.equal(external,beforeWizard,'Calendar handoff does not trigger an extra search');
+  assert.equal(await body.getByRole('button',{name:'Transport mixt',exact:true}).count(),0,'Mixed entry is intentionally paused, not merely visually disabled');
+  assert.equal(await body.getByRole('button',{name:'Mașină',exact:true}).count(),1,'Car planning remains available');
+  assert.equal(await page.evaluate(()=>window.__capturedMixedChoice),undefined,'No mixed request during destination confirmation');
+  assert.equal(external,beforeWizard,'Paused mixed UI cannot trigger a provider request');
   assert.deepEqual(errors,[]);await page.close();
  }
- console.log('PASS production mobile 360/393/430: complete door-to-door fixtures only, incomplete alternatives withheld, wizard preserved');
+ console.log('PASS production mobile 360/393/430: complete door-to-door fixtures only, incomplete alternatives withheld, mixed wizard paused/car kept; underlying renderer preserved');
 }finally{await browser.close();await new Promise(ok=>server.close(ok))}

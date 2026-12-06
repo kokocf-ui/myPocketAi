@@ -1,3 +1,4 @@
+import {DRIVING_TRACKING_SCRIPT} from './driving_tracking.mjs';
 import {completeRomanianUrbanAccessLeg} from './ro_urban_walking.mjs';
 import {mixedCompleteGroundJourney} from './mixed_complete_journey.mjs';
 import {ROUTE_NAVIGATION_SCRIPT,ROUTE_NAVIGATION_STYLE} from './route_navigation_ui.mjs';
@@ -137,7 +138,7 @@ import {FOREIGN_LANGUAGES,FOREIGN_LEVELS,FOREIGN_TOPICS,FOREIGN_PHRASES,ANCIENT_
 import {MODERN_OUTCOMES,CLASSICAL_OUTCOMES,TOPIC_GOALS,foreignStudyPlan,foreignStudyRubric,foreignStudyReview,foreignStudyDue,foreignStudyPlacementQuestions,foreignStudyPlacementResult} from './foreign_languages_learning.mjs';
 import {FOREIGN_TOPIC_EXAMPLES,FOREIGN_CLASSICAL_VARIANTS} from './foreign_languages_examples.mjs';
 /**
- * myPocket AI — Frontend v1.0.177 — readable country profiles, major cities and verified tourist sights; chronological transit choices; individual event source links and dated evidence tables; identify Workers AI model in expandable latency breakdown; visible response duration and city sights; end-to-end request timing including failures; recipe intent skips GPS, frontend latency diagnostics; route count preserved, network retry, corrected inline regex; reliable GPS requests, route context and map display
+ * myPocket AI — Frontend v1.0.178 — readable country profiles, major cities and verified tourist sights; chronological transit choices; individual event source links and dated evidence tables; identify Workers AI model in expandable latency breakdown; visible response duration and city sights; end-to-end request timing including failures; recipe intent skips GPS, frontend latency diagnostics; route count preserved, network retry, corrected inline regex; reliable GPS requests, route context and map display
  * v1.0.54: language menu adds Russian and Polish; add localized UI labels. Previously: thicker raised 3D card surfaces, beveled edges, layered shadows and dimensional illustrative icon treatment; preserve existing avatar asset and behavior, navigation, localization, GPS, routing and speech capture.
  * Clean-room implementation: single Cloudflare Worker serving a self-contained mobile UI.
  * Sections: configuration, markup, styles, state, navigation, chat, speech, avatar, modules, startup.
@@ -146,7 +147,7 @@ import {FOREIGN_TOPIC_EXAMPLES,FOREIGN_CLASSICAL_VARIANTS} from './foreign_langu
  */
 const APP = Object.freeze({
   name: "myPocket AI",
-  version: "1.0.177",
+  version: "1.0.178",
   apiUrl: "/api/chat",
   defaultLanguage: "ro",
   maxMessageLength: 4000,
@@ -20085,7 +20086,7 @@ async function handleLearningPhoto(file){
  } catch {status.textContent=learningLabel('Recunoașterea automată nu este disponibilă aici. Introdu textul manual.','Automatic text recognition is not available here. Enter the text manually.')}
 }
 function openModule(key){document.querySelectorAll('#view-module .module-heading-row>.pocket-voice-info').forEach(node=>node.remove());state.mixedSearchAbort?.abort();state.mixedSearchAbort=null;state.moduleSearchGeneration++;extraToolsStop();mathVoiceStop();mathCloseResults();document.querySelector('main.page')?.classList.remove('math-keyboard-visible','science-keyboard-visible');document.querySelector('main.page')?.style.removeProperty('--math-content-height');document.querySelector('main.page')?.style.removeProperty('--science-content-height');$('view-module').classList.remove('learning-math','learning-science','science-choice-stage');document.getElementById('mathEducationReturn')?.remove();if(state.busy){notify('Așteaptă să se termine răspunsul curent.');return}mathClearWorkspaceHeader();if((state.currentView==='module'||state.currentView==='assistant')&&state.messages.length)archiveCurrentConversation();if(state.currentView==='module'||state.currentView==='assistant')resetChat();state.currentModule=key;$('view-module').classList.remove('module-landing','learning-choose','learning-active','learning-languages','learning-hg','learning-literature','learning-computing','learning-exams','learning-practical','learning-country-gate','math-choice-stage','organize-choose','organize-active','organize-chat','extra-tools-choose','extra-tools-active','extra-tools-chat','extra-tools-workspace','tasks-workspace','adaptive-workspace-view','my-documents-active');for(const p of ['height','min-height','max-height'])$('view-module').style.removeProperty(p);activeLearningSubject=null;inputEl.placeholder='';if(key==='assistant'){showView('assistant');return}const m=MODULES[key];if(!m){notify('Acest modul nu este disponibil.');return}$('moduleTitle').textContent=(UI_TEXT[state.language]?.moduleTitle?.[key]||m.title);$('moduleLead').textContent=localizedModuleLead(key);$('moduleContent').innerHTML='';$('moduleQuickLayer').classList.remove('open');$('moduleQuickLayer').setAttribute('aria-hidden','true');state.moduleSearchBusy=false;state.moduleSearchResults=[];state.moduleSearchCategory=null;state.moduleSearchReply='';showView('module');if(key==='maps'||key==='travel')renderModuleLandingChoices();if(key==='learning'){renderLearningSubjects();educationShowFirstUseNotice();}if(key==='organize')renderOrganizeChoices();if(key==='tools')renderExtraToolsChoices();}
-const MODULE_QUICK_CHOICES={maps:[{icon:'🚌',title:'Transport public național',prompt:'Transport public numai în țara verificată din GPS.',kind:'transit',nationalPublicTransport:true},{icon:'🧭',title:'Deplasare spre…',description:'Caută o călătorie cu transport mixt sau cu mașina',prompt:'',kind:'transit',mixedJourney:true},{icon:'🚶',title:'Traseu pietonal',prompt:'Vreau un traseu pietonal.',kind:'walking'},{icon:'⛽',title:'Benzinării',prompt:'Găsește benzinării în apropierea mea.',kind:'places'},{icon:'🚿',title:'Spălătorii auto',prompt:'Găsește spălătorii auto în apropierea mea.',kind:'places'},{icon:'🅿️',title:'Parcări',prompt:'Găsește parcări în apropierea mea.',kind:'places'},{icon:'🏛️',title:'Muzee',prompt:'Găsește muzee în apropierea mea.',kind:'places'},{icon:'🌳',title:'Parcuri',prompt:'Găsește parcuri în apropierea mea.',kind:'places'},{icon:'🦁',title:'Grădini zoologice',prompt:'Găsește grădini zoologice sau zoo în apropierea mea.',kind:'places'},{icon:'🚘',title:'Parcuri auto și dealeri',prompt:'Găsește parcuri auto și dealeri auto în apropierea mea.',placeCategory:'car_dealers',kind:'places',description:'Parcuri auto, reprezentanțe și vânzări de autoturisme'},{icon:'🏥',title:'Spitale',prompt:'Găsește spitale în apropierea mea.',placeCategory:'hospital_only',kind:'places',description:'Spitale și unități spitalicești'},{icon:'🏧',title:'ATM-uri',prompt:'Găsește bancomate ATM în apropierea mea.',placeCategory:'atm',kind:'places',description:'Bancomate pentru retrageri de numerar'},{icon:'🏦',title:'Bănci',prompt:'Găsește bănci în apropierea mea.',placeCategory:'bank',kind:'places',description:'Sucursale bancare'},{icon:'💱',title:'Case de schimb valutar',prompt:'Găsește case de schimb valutar în apropierea mea.',placeCategory:'currency_exchange',kind:'places',description:'Birouri de schimb valutar'},{icon:'🩺',title:'Cabinete medicale și stomatologice',prompt:'Găsește cabinete medicale și stomatologice în apropierea mea.',placeCategory:'medical_dental',kind:'places',description:'Cabinete de medicină generală și stomatologie'}],travel:[{icon:'🏨',title:'Hoteluri',prompt:'Găsește hoteluri și hosteluri în apropierea mea.',placeCategory:'hotel',kind:'places',description:'Caută hoteluri și hosteluri'},{icon:'💊',title:'Farmacii',prompt:'Caută farmacii, drogherii și magazine naturiste în apropierea mea.',placeCategory:'pharmacy',kind:'places',description:'Caută farmacii, drogherii și magazine naturiste'},{icon:'🏪',title:'Băcănii și magazine mici',prompt:'Găsește băcănii și magazine mici de proximitate în apropierea mea.',placeCategory:'corner_shop',kind:'places',description:'Magazine alimentare mici și de cartier'},{icon:'🛒',title:'Marketuri și brutării',prompt:'Caută supermarketuri, marketuri, magazine alimentare și brutării în apropierea mea.',placeCategory:'supermarket',kind:'places',description:'Caută supermarketuri, magazine alimentare și brutării'},{icon:'☕',title:'Cofetării',prompt:'Caută cofetării, patiserii, gelaterii și magazine de prăjituri în apropierea mea.',placeCategory:'confectionery',kind:'places',description:'Caută cofetării, patiserii, gelaterii și magazine de prăjituri'},{icon:'🍔',title:'Fast-food și mâncare la pachet',prompt:'Caută fast-food-uri, kebab și takeaway în apropierea mea.',placeCategory:'fast_food',kind:'places',description:'Fast-food, burger, kebab și takeaway'},{icon:'🍽️',title:'Restaurante și localuri cu mâncare',prompt:'Caută restaurante în apropierea mea.',placeCategory:'restaurant',kind:'places',description:'Caută restaurante și localuri cu servire la masă'},{icon:'🍵',title:'Baruri, ceainării și cafenele',prompt:'Caută baruri, puburi, ceainării și cafenele în apropierea mea.',placeCategory:'lounge',kind:'places',description:'Caută baruri, puburi, ceainării și cafenele'},{icon:'📍',title:'Alte puncte de interes',prompt:'Găsește alte puncte de interes în apropierea mea.',placeCategory:'poi',kind:'places',description:'Caută alte puncte de interes din apropiere'},{icon:'🛍️',title:'Shopping și modă',prompt:'Găsește centre comerciale și magazine de îmbrăcăminte, încălțăminte și accesorii în apropierea mea.',placeCategory:'shopping_fashion',kind:'places',description:'Centre comerciale, haine, încălțăminte și accesorii'},{icon:'💇',title:'Saloane de înfrumusețare',prompt:'Găsește frizerii, saloane de coafură, cosmetică, manichiură și spa în apropierea mea.',placeCategory:'beauty_services',kind:'places',description:'Frizerii, coafură, cosmetică, manichiură și spa'},{icon:'🏡',title:'Articole pentru casă',prompt:'Găsește magazine cu articole și decorațiuni pentru casă în apropierea mea.',placeCategory:'home_goods',kind:'places',description:'Menaj, decorațiuni, textile și articole pentru bucătărie'},{icon:'🔌',title:'Electrocasnice',prompt:'Găsește magazine de electrocasnice în apropierea mea.',placeCategory:'appliances',kind:'places',description:'Electrocasnice și aparatură pentru locuință'},{icon:'🛋️',title:'Mobilier',prompt:'Găsește magazine de mobilă și saltele în apropierea mea.',placeCategory:'furniture',kind:'places',description:'Mobilă, saltele și amenajări interioare'},{icon:'🛠️',title:'Bricolaj și grădinărit',prompt:'Găsește magazine de bricolaj, materiale și grădinărit în apropierea mea.',placeCategory:'diy_garden',kind:'places',description:'Unelte, bricolaj, materiale și grădinărit'}]};
+const MODULE_QUICK_CHOICES={maps:[{icon:'🚌',title:'Transport public național',prompt:'Transport public numai în țara verificată din GPS.',kind:'transit',nationalPublicTransport:true},{icon:'🧭',title:'Deplasare spre…',description:'Calculează un traseu cu mașina',prompt:'',kind:'transit',mixedJourney:true},{icon:'🚶',title:'Traseu pietonal',prompt:'Vreau un traseu pietonal.',kind:'walking'},{icon:'⛽',title:'Benzinării',prompt:'Găsește benzinării în apropierea mea.',kind:'places'},{icon:'🚿',title:'Spălătorii auto',prompt:'Găsește spălătorii auto în apropierea mea.',kind:'places'},{icon:'🅿️',title:'Parcări',prompt:'Găsește parcări în apropierea mea.',kind:'places'},{icon:'🏛️',title:'Muzee',prompt:'Găsește muzee în apropierea mea.',kind:'places'},{icon:'🌳',title:'Parcuri',prompt:'Găsește parcuri în apropierea mea.',kind:'places'},{icon:'🦁',title:'Grădini zoologice',prompt:'Găsește grădini zoologice sau zoo în apropierea mea.',kind:'places'},{icon:'🚘',title:'Parcuri auto și dealeri',prompt:'Găsește parcuri auto și dealeri auto în apropierea mea.',placeCategory:'car_dealers',kind:'places',description:'Parcuri auto, reprezentanțe și vânzări de autoturisme'},{icon:'🏥',title:'Spitale',prompt:'Găsește spitale în apropierea mea.',placeCategory:'hospital_only',kind:'places',description:'Spitale și unități spitalicești'},{icon:'🏧',title:'ATM-uri',prompt:'Găsește bancomate ATM în apropierea mea.',placeCategory:'atm',kind:'places',description:'Bancomate pentru retrageri de numerar'},{icon:'🏦',title:'Bănci',prompt:'Găsește bănci în apropierea mea.',placeCategory:'bank',kind:'places',description:'Sucursale bancare'},{icon:'💱',title:'Case de schimb valutar',prompt:'Găsește case de schimb valutar în apropierea mea.',placeCategory:'currency_exchange',kind:'places',description:'Birouri de schimb valutar'},{icon:'🩺',title:'Cabinete medicale și stomatologice',prompt:'Găsește cabinete medicale și stomatologice în apropierea mea.',placeCategory:'medical_dental',kind:'places',description:'Cabinete de medicină generală și stomatologie'}],travel:[{icon:'🏨',title:'Hoteluri',prompt:'Găsește hoteluri și hosteluri în apropierea mea.',placeCategory:'hotel',kind:'places',description:'Caută hoteluri și hosteluri'},{icon:'💊',title:'Farmacii',prompt:'Caută farmacii, drogherii și magazine naturiste în apropierea mea.',placeCategory:'pharmacy',kind:'places',description:'Caută farmacii, drogherii și magazine naturiste'},{icon:'🏪',title:'Băcănii și magazine mici',prompt:'Găsește băcănii și magazine mici de proximitate în apropierea mea.',placeCategory:'corner_shop',kind:'places',description:'Magazine alimentare mici și de cartier'},{icon:'🛒',title:'Marketuri și brutării',prompt:'Caută supermarketuri, marketuri, magazine alimentare și brutării în apropierea mea.',placeCategory:'supermarket',kind:'places',description:'Caută supermarketuri, magazine alimentare și brutării'},{icon:'☕',title:'Cofetării',prompt:'Caută cofetării, patiserii, gelaterii și magazine de prăjituri în apropierea mea.',placeCategory:'confectionery',kind:'places',description:'Caută cofetării, patiserii, gelaterii și magazine de prăjituri'},{icon:'🍔',title:'Fast-food și mâncare la pachet',prompt:'Caută fast-food-uri, kebab și takeaway în apropierea mea.',placeCategory:'fast_food',kind:'places',description:'Fast-food, burger, kebab și takeaway'},{icon:'🍽️',title:'Restaurante și localuri cu mâncare',prompt:'Caută restaurante în apropierea mea.',placeCategory:'restaurant',kind:'places',description:'Caută restaurante și localuri cu servire la masă'},{icon:'🍵',title:'Baruri, ceainării și cafenele',prompt:'Caută baruri, puburi, ceainării și cafenele în apropierea mea.',placeCategory:'lounge',kind:'places',description:'Caută baruri, puburi, ceainării și cafenele'},{icon:'📍',title:'Alte puncte de interes',prompt:'Găsește alte puncte de interes în apropierea mea.',placeCategory:'poi',kind:'places',description:'Caută alte puncte de interes din apropiere'},{icon:'🛍️',title:'Shopping și modă',prompt:'Găsește centre comerciale și magazine de îmbrăcăminte, încălțăminte și accesorii în apropierea mea.',placeCategory:'shopping_fashion',kind:'places',description:'Centre comerciale, haine, încălțăminte și accesorii'},{icon:'💇',title:'Saloane de înfrumusețare',prompt:'Găsește frizerii, saloane de coafură, cosmetică, manichiură și spa în apropierea mea.',placeCategory:'beauty_services',kind:'places',description:'Frizerii, coafură, cosmetică, manichiură și spa'},{icon:'🏡',title:'Articole pentru casă',prompt:'Găsește magazine cu articole și decorațiuni pentru casă în apropierea mea.',placeCategory:'home_goods',kind:'places',description:'Menaj, decorațiuni, textile și articole pentru bucătărie'},{icon:'🔌',title:'Electrocasnice',prompt:'Găsește magazine de electrocasnice în apropierea mea.',placeCategory:'appliances',kind:'places',description:'Electrocasnice și aparatură pentru locuință'},{icon:'🛋️',title:'Mobilier',prompt:'Găsește magazine de mobilă și saltele în apropierea mea.',placeCategory:'furniture',kind:'places',description:'Mobilă, saltele și amenajări interioare'},{icon:'🛠️',title:'Bricolaj și grădinărit',prompt:'Găsește magazine de bricolaj, materiale și grădinărit în apropierea mea.',placeCategory:'diy_garden',kind:'places',description:'Unelte, bricolaj, materiale și grădinărit'}]};
 /* Maps and hotels regain their own landing options. Keep existing search logic. */
 function renderModuleLandingChoices(){
  finishRouteSearchLoading();clearDedicatedRouteResults();
@@ -20101,7 +20102,7 @@ function renderModuleLandingChoices(){
   const emoji=document.createElement('span');emoji.className='module-landing-icon';emoji.textContent=choice.icon;
   const title=document.createElement('strong');title.textContent=localizedQuickChoiceTitle(choice);
   const note=document.createElement('small');
-  note.textContent=choice.mixedJourney?((ONE_FIELD_JOURNEY_TEXT[state.language]||ONE_FIELD_JOURNEY_TEXT.en).transit+' · '+(ONE_FIELD_JOURNEY_TEXT[state.language]||ONE_FIELD_JOURNEY_TEXT.en).drive):locale?.quickChoiceDetails?.[choice.title]||
+  note.textContent=choice.mixedJourney?(ONE_FIELD_JOURNEY_TEXT[state.language]||ONE_FIELD_JOURNEY_TEXT.en).drive:locale?.quickChoiceDetails?.[choice.title]||
    (state.language==='ro'?choice.description||'':state.language==='en'?(choice.kind==='transit'?quickUiText().descTransit:choice.kind==='walking'?quickUiText().descWalking:quickUiText().descPlaces):'');
   card.append(emoji,title);if(note.textContent)card.append(note);
   card.addEventListener('click',()=>{
@@ -20350,6 +20351,7 @@ ${MIXED_TRANSPORT_COMPARISON_SCRIPT}
 ${MIXED_PROGRESS_CLIENT_SCRIPT}
 ${TRANSIT_VIEWPORT_SCRIPT}
 ${ROUTE_NAVIGATION_SCRIPT}
+${DRIVING_TRACKING_SCRIPT}
 function showJourneyMode(choice){
  if(choice?.mixedJourney){showTwoFieldJourney(choice);return;}
  state.moduleSearchCategory=choice;
@@ -24034,6 +24036,9 @@ function stopRouteTracking(current,message,stopNative=true){
  }
  document.body.classList?.remove('pocket-navigation-fullscreen');
  current.map?.stopHeadingUp?.();
+ current.map?.setBearing?.(0);current.northUp=true;
+ current.rerouteController?.abort();current.rerouteController=null;
+ current.lastDrivingFix=null;current.offRouteCount=0;current.offRouteSince=null;
  current.resize?.();
  if(current.watchId!==null&&current.watchId!==undefined){
   navigator.geolocation?.clearWatch(current.watchId);current.watchId=null
@@ -24051,10 +24056,41 @@ function stopRouteTracking(current,message,stopNative=true){
   current.map.fitBounds?.(current.overviewBounds,{padding:[22,22],animate:false});
  }
 }
+async function requestDrivingReroute(current,fix){
+ if(activeRouteMap!==current||!current.navigating||current.route?.profile!=='drive'||!fix?.accepted||fix.accuracy>25||current.rerouteController||Date.now()<(current.rerouteNotBefore||0))return;
+ // Keep explicit via points: do not silently discard a requested waypoint.
+ const route=current.route,end=route.coordinates.at(-1),target=route.destination;
+ const destination={latitude:Number.isFinite(target?.latitude)?target.latitude:end[1],longitude:Number.isFinite(target?.longitude)?target.longitude:end[0],label:String(target?.label||target?.name||'Destination')};
+ const via=(route.via||[]).filter(p=>Number.isFinite(p.latitude)&&Number.isFinite(p.longitude));
+ if(via.length){current.maneuverText.textContent=dialogText('Traseu cu opriri: oprește în siguranță și recalculează din planificator.','Route with waypoints: stop safely and recalculate in the planner.');current.rerouteFailureMessage=current.maneuverText.textContent;current.rerouteNotBefore=Date.now()+60000;return;}
+ const controller=new AbortController();current.rerouteController=controller;current.rerouteNotBefore=Date.now()+30000;
+ const timer=setTimeout(()=>controller.abort(),18000);
+ const origin={latitude:fix.latitude,longitude:fix.longitude,label:dialogText('Poziția mea','My location')};
+ current.maneuverText.textContent=dialogText('Recalculez traseul auto…','Recalculating driving route…');
+ try{
+  const response=await fetch(CLIENT_CONFIG.apiUrl,{method:'POST',headers:{'Content-Type':'application/json'},signal:controller.signal,
+   body:JSON.stringify({message:'Driving route',language:state.language,module:'maps',route_start:true,route_profile:'drive',travel_mode:'drive',
+    route_origin:origin,route_destination:destination,location:{...origin,accuracy:fix.accuracy},coordinates:{...origin,accuracy:fix.accuracy},
+    route_context:{profile:'drive',origin,destination,destination_query:destination.label,pending:null},history:[]})});
+  if(!response.ok)throw Error('routing_unavailable');const data=await response.json(),next=data.route;
+  if(controller.signal.aborted||activeRouteMap!==current||!current.navigating)return;
+  if(data.status!=='success'||!validMapRoute(next)||next.profile!=='drive'||!next.steps?.length||!(next.distanceMeters>0)||!(drivingProjection(next,origin)?.totalMeters>5)||
+     drivingDistance({latitude:next.coordinates.at(-1)[1],longitude:next.coordinates.at(-1)[0]},destination)>100||
+     drivingProjection(next,origin)?.away>100)throw Error('invalid_reroute');
+  state.lastRoute=next;state.lastRouteOptions=[next];if(data.route_context)state.routeSearchContext=data.route_context;
+  await openRouteMap(next,current.origin,[next],true);
+  if(activeRouteMap?.route===next)activeRouteMap.rerouteNotBefore=Date.now()+30000;
+ }catch(error){
+  if(activeRouteMap===current&&current.navigating&&!controller.signal.aborted){
+   current.maneuverText.textContent=dialogText('Recalculare indisponibilă. Oprește în siguranță și reîncearcă.','Rerouting unavailable. Stop safely and try again.');
+   current.rerouteFailureMessage=current.maneuverText.textContent;current.rerouteNotBefore=Date.now()+60000;
+  }else if(activeRouteMap===current&&current.navigating){current.maneuverText.textContent=dialogText('Recalcularea a expirat. Reîncerc după confirmarea GPS.','Rerouting timed out. Will retry after GPS confirmation.');current.rerouteFailureMessage=current.maneuverText.textContent;current.rerouteNotBefore=Date.now()+60000;}
+ }finally{clearTimeout(timer);if(current.rerouteController===controller)current.rerouteController=null;}
+}
 function startRouteTracking(current,resumeNative=false){
  if(activeRouteMap!==current||!current.map||current.navigating)return;const t=routeLiveText();
  if(typeof navigator==='undefined'||!navigator.geolocation?.watchPosition){current.liveStatus.hidden=false;current.liveStatus.textContent=t[4];return}
- current.navigating=true;current.watchId=null;current.follow=true;current.firstFix=true;current.layer.classList?.add('navigating');
+ current.navigating=true;current.watchId=null;current.follow=true;current.firstFix=true;current.lastFix=null;current.lastDrivingFix=null;current.offRouteCount=0;current.offRouteSince=null;current.northUp=current.route.profile==='drive';current.layer.classList?.add('navigating');
  if(current.maneuverText)current.maneuverText.textContent=dialogText('Aștept poziția GPS…','Waiting for GPS…');if(current.directionBadge)current.directionBadge.hidden=true;if(current.followingManeuverText)current.followingManeuverText.textContent=dialogText('Confirm poziția înaintea următoarei manevre.','Confirming position before the next maneuver.');
  current.voiceMuted=window.__pocketNavigationMuted===true;
  syncDrivingVoiceControl(current);
@@ -24068,13 +24104,21 @@ function startRouteTracking(current,resumeNative=false){
  }document.body.classList?.add('pocket-navigation-fullscreen');current.resize?.();current.navigation.textContent=t[1];current.recenter.hidden=false;current.liveStatus.hidden=false;current.liveStatus.textContent=t[3];pocketSyncNavigationMap(current);
  const firstRoutePt=current.route?.coordinates?.[0];
  const routeStart=Array.isArray(firstRoutePt)&&Number.isFinite(firstRoutePt[0])&&Number.isFinite(firstRoutePt[1])?[firstRoutePt[1],firstRoutePt[0]]:null;
- const stale=()=>{clearTimeout(current.gpsTimer);current.gpsTimer=setTimeout(()=>{if(current.navigating&&activeRouteMap===current){current.liveStatus.textContent=t[8];pocketUpdateManeuver(current,null,null,Infinity,current.stepRows);if(current.turnCue){current.turnCue.hidden=true;current.turnCue.style.display='none'}current.liveMarker?.setStyle?.({opacity:.35,fillOpacity:.25})}},20000)};stale();
+ const stale=()=>{clearTimeout(current.gpsTimer);current.gpsTimer=setTimeout(()=>{if(current.navigating&&activeRouteMap===current){drivingOffRoute(current,{accepted:false});current.liveStatus.textContent=t[8];pocketUpdateManeuver(current,null,null,Infinity,current.stepRows);if(current.turnCue){current.turnCue.hidden=true;current.turnCue.style.display='none'}current.liveMarker?.setStyle?.({opacity:.35,fillOpacity:.25})}},20000)};stale();
  const success=position=>{
   if(!current.navigating||activeRouteMap!==current)return;const c=position?.coords,age=Date.now()-position?.timestamp;
-  if(!c||!Number.isFinite(c.latitude)||!Number.isFinite(c.longitude)||Math.abs(c.latitude)>90||Math.abs(c.longitude)>180||!Number.isFinite(c.accuracy)||c.accuracy<0||!Number.isFinite(age)||age>30000||age< -5000){current.liveStatus.textContent=t[8];pocketUpdateManeuver(current,null,null,Infinity,current.stepRows);return}
+  if(!c||!Number.isFinite(c.latitude)||!Number.isFinite(c.longitude)||Math.abs(c.latitude)>90||Math.abs(c.longitude)>180||!Number.isFinite(c.accuracy)||c.accuracy<0||!Number.isFinite(age)||age>30000||age< -5000){drivingOffRoute(current,{accepted:false});current.liveStatus.textContent=t[8];pocketUpdateManeuver(current,null,null,Infinity,current.stepRows);return}
   stale();
-  const projected=projectWalkingPosition(current.route,c.latitude,c.longitude);
-  if(projected.away>5000&&routeStart){
+  const driving=current.route.profile==='drive';
+  const checked=driving?drivingFix(current.route,position,current.lastDrivingFix):null;
+  if(driving&&!checked.accepted){
+   drivingOffRoute(current,{accepted:false});
+   current.liveStatus.textContent=t[7];pocketUpdateManeuver(current,null,null,Infinity,current.stepRows);
+   current.liveMarker?.setStyle?.({opacity:.35,fillOpacity:.25});return;
+  }
+  if(driving)current.lastDrivingFix=checked;
+  const projected=driving?checked.projection:projectWalkingPosition(current.route,c.latitude,c.longitude);
+  if(!driving&&projected.away>5000&&routeStart){
    current.remoteOriginPreview=true;current.lastFix=routeStart;
    if(current.liveMarker)current.liveMarker.setLatLng(routeStart);else current.liveMarker=current.leaflet.circleMarker(routeStart,{radius:8,color:'#ffffff',fillColor:'#05d6dc',fillOpacity:1,weight:3}).addTo(current.map);
    current.liveMarker?.setStyle?.({opacity:1,fillOpacity:1});
@@ -24089,28 +24133,35 @@ function startRouteTracking(current,resumeNative=false){
    return;
   }
   current.remoteOriginPreview=false;
-  const previousFix=current.lastFix;current.lastFix=[c.latitude,c.longitude];
+  const previousFix=current.lastFix;current.lastFix=driving?checked.display:[c.latitude,c.longitude];
   if(current.liveMarker)current.liveMarker.setLatLng(current.lastFix);else current.liveMarker=current.leaflet.circleMarker(current.lastFix,{radius:8,color:'#ffffff',fillColor:'#05d6dc',fillOpacity:1,weight:3}).addTo(current.map);
   current.liveMarker?.setStyle?.({opacity:1,fillOpacity:1});
   if(current.follow){if(current.firstFix){current.map.setView(current.lastFix,16,{animate:false});current.firstFix=false}else current.map.panTo(current.lastFix,{animate:false})}
   const accuracy=' ±'+Math.round(c.accuracy)+' m';
   if(c.accuracy>60){pocketUpdateManeuver(current,null,null,c.accuracy,current.stepRows);current.liveStatus.textContent=t[7]+accuracy;if(current.turnCue){current.turnCue.hidden=true;current.turnCue.style.display='none'}return}
-  let heading=Number.isFinite(c.heading)&&c.heading>=0&&c.speed>=0.5?c.heading:null;
+  let heading=driving?checked.heading:(Number.isFinite(c.heading)&&c.heading>=0&&c.speed>=0.5?c.heading:null);
   if(heading===null&&previousFix){
    const delta=Math.hypot((c.latitude-previousFix[0])*111320,(c.longitude-previousFix[1])*111320*Math.cos(c.latitude*Math.PI/180));
    if(delta>=8)heading=routeBearing(previousFix[0],previousFix[1],c.latitude,c.longitude);
   }
   if(heading===null)heading=nearestRouteBearing(current.route,c.latitude,c.longitude);
-  if(Number.isFinite(heading)){current.lastHeading=heading;current.map?.setHeading?.(heading)}
+  if(Number.isFinite(heading)){current.lastHeading=heading;if(!current.northUp)current.map?.setHeading?.(heading)}
   if(typeof saveLocation==='function')saveLocation(c);
   updateDrivingNextTurn(current,projected,c.accuracy);
   pocketUpdateManeuver(current,current.route,projected,c.accuracy,current.stepRows);
-  current.liveStatus.textContent=projected.away>Math.max(60,c.accuracy*2)?t[9]+accuracy:t[6]+': '+formatNavigationKilometers(projected.remaining,state.language)+accuracy;
+  current.liveStatus.textContent=projected.away>Math.max(45,c.accuracy*2)?dialogText('Abatere de la traseu; confirm poziția GPS…','Off route; confirming GPS position…')+accuracy:t[6]+': '+formatNavigationKilometers(projected.remaining,state.language)+accuracy;
+  if(driving){
+   if(projected.away<=Math.max(45,c.accuracy*2))current.rerouteFailureMessage='';
+   if(current.rerouteController)current.maneuverText.textContent=dialogText('Recalculez traseul auto…','Recalculating driving route…');
+   else if(current.rerouteFailureMessage&&Date.now()<current.rerouteNotBefore)current.maneuverText.textContent=current.rerouteFailureMessage;
+   if(drivingOffRoute(current,checked))void requestDrivingReroute(current,checked);
+  }
+
  };
- const failure=error=>{if(!current.navigating||activeRouteMap!==current)return;if(error?.code===1){stopRouteTracking(current,t[5]);if(typeof forgetSharedLocation==='function')forgetSharedLocation()}else{current.liveStatus.textContent=t[8];pocketUpdateManeuver(current,null,null,Infinity,current.stepRows);if(current.turnCue){current.turnCue.hidden=true;current.turnCue.style.display='none'}current.liveMarker?.setStyle?.({opacity:.35,fillOpacity:.25})}};
+ const failure=error=>{if(!current.navigating||activeRouteMap!==current)return;drivingOffRoute(current,{accepted:false});if(error?.code===1){stopRouteTracking(current,t[5]);if(typeof forgetSharedLocation==='function')forgetSharedLocation()}else{current.liveStatus.textContent=t[8];pocketUpdateManeuver(current,null,null,Infinity,current.stepRows);if(current.turnCue){current.turnCue.hidden=true;current.turnCue.style.display='none'}current.liveMarker?.setStyle?.({opacity:.35,fillOpacity:.25})}};
  try{const id=navigator.geolocation.watchPosition(success,failure,{enableHighAccuracy:true,maximumAge:0,timeout:12000});if(current.navigating)current.watchId=id;else navigator.geolocation.clearWatch(id)}catch{stopRouteTracking(current,t[4])}
 }
-function routeNavigationLink(route){const button=document.createElement('button');button.type='button';button.className='route-map-open route-eva-tracking';button.textContent=routeLiveText()[0];button.onclick=async()=>{const chosen=state.lastRouteOptions?.includes(route)&&state.lastRouteOptions.includes(state.lastRoute)?state.lastRoute:route;if(activeRouteMap?.route===chosen){activeRouteMap.navigating?stopRouteTracking(activeRouteMap):startRouteTracking(activeRouteMap)}else await openRouteMap(chosen,button,state.lastRouteOptions,true)};return button}
+function routeNavigationLink(route){const button=document.createElement('button');button.type='button';button.className='route-map-open route-eva-tracking';button.textContent=routeLiveText()[0];button.onclick=async()=>{const chosen=activeRouteMap?.navigation===button?activeRouteMap.route:(state.lastRouteOptions?.includes(route)&&state.lastRouteOptions.includes(state.lastRoute)?state.lastRoute:route);if(activeRouteMap?.route===chosen){activeRouteMap.navigating?stopRouteTracking(activeRouteMap):startRouteTracking(activeRouteMap)}else await openRouteMap(chosen,button,state.lastRouteOptions,true)};return button}
 
 function appendRouteReaderActions(host,text){
  if(state.lastTransitResponse?.reply===text)appendTransitChoiceAction(state.lastTransitResponse,host);
@@ -24137,7 +24188,7 @@ async function openRouteMap(route,origin,options=state.lastRouteOptions,startNav
  dismissSelectionKeyboard();
  if(!validMapRoute(route))return;state.lastRoute=route;closeAnswerReader(false);closeRouteMap(false);inputEl.blur();const t=routeMapText();
  const layer=document.createElement('section');layer.className='route-map-window route-unified-preview';layer.setAttribute('role','dialog');layer.setAttribute('aria-modal','true');layer.setAttribute('aria-label',t.title);
- const header=document.createElement('div');header.className='route-map-header';const title=document.createElement('h2');title.textContent=t.title;const previous=document.createElement('button');previous.type='button';previous.className='route-header-action pocket-step-back';previous.textContent=dialogText("Anterior","Previous");previous.setAttribute('aria-label',previous.textContent);previous.title=previous.textContent;previous.onclick=()=>{const transitOptions=transitOptionsForRoute(route);closeRouteMap(false);if(transitOptions?.length)showTransitChoices(transitOptions);else openWalkingRouteChoices(route,options)};const returning=document.createElement('button');returning.type='button';returning.className='route-header-action';returning.textContent=dialogText("Închide harta","Close map");returning.onclick=()=>{if(state.navigationReturnContext)returnToNavigationSource();else{closeRouteMap(false);if(state.currentView==='module')showView('module');else showView('home')}};header.append(previous,title,returning)
+ const header=document.createElement('div');header.className='route-map-header';const title=document.createElement('h2');title.textContent=t.title;const previous=document.createElement('button');previous.type='button';previous.className='route-header-action pocket-step-back';previous.textContent=dialogText("Anterior","Previous");previous.setAttribute('aria-label',previous.textContent);previous.title=previous.textContent;previous.onclick=()=>{const transitOptions=transitOptionsForRoute(route);closeRouteMap(false);if(transitOptions?.length)showTransitChoices(transitOptions);else openWalkingRouteChoices(route,options)};const returning=document.createElement('button');returning.type='button';returning.className='route-header-action';returning.textContent=dialogText("Închide harta","Close map");returning.onclick=()=>{if(state.navigationReturnContext)returnToNavigationSource();else{closeRouteMap(false);if(state.currentView==='module')showView('module');else showView('home')}};const north=document.createElement('button');north.type='button';north.className='route-header-action route-north-up';north.textContent='N ↑';north.setAttribute('aria-label',dialogText('Nordul în sus','North up'));north.onclick=()=>{const cur=activeRouteMap;if(!cur)return;cur.northUp=true;cur.map?.stopHeadingUp?.();cur.map?.setBearing?.(0)};header.append(previous,title,north,returning)
  const status=document.createElement('p');status.className='route-map-status';status.textContent=t.loading;
  const external=document.createElement('a');external.target='_blank';external.rel='noopener noreferrer';external.textContent=routeLiveText()[10];
  external.href=routeNavigationUrl(route);
@@ -24177,7 +24228,7 @@ async function openRouteMap(route,origin,options=state.lastRouteOptions,startNav
  resize();previous.focus({preventScroll:true});
  try{const L=await loadRouteMapLibrary();if(activeRouteMap!==current||!layer.isConnected)return;
   const rotateReady=await loadRouteRotationLibrary();if(activeRouteMap!==current||!layer.isConnected)return;
-  const map=L.map(host,{rotate:rotateReady});current.map=map;current.leaflet=L;requestAnimationFrame(()=>{if(activeRouteMap===current)map.invalidateSize()});map.on?.('dragstart',()=>{current.follow=false});L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(map);
+  const map=L.map(host,{rotate:rotateReady&&route.profile!=='drive',dragRotate:false,touchRotate:false});current.map=map;current.leaflet=L;requestAnimationFrame(()=>{if(activeRouteMap===current)map.invalidateSize()});map.on?.('dragstart',()=>{current.follow=false});L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(map);
   const points=route.coordinates.map(p=>[p[1],p[0]]),allPoints=[...points];
   for(const alternative of (options||[]).filter(validMapRoute)){if(alternative===route||(alternative.id&&alternative.id===route.id))continue;const grey=alternative.coordinates.map(p=>[p[1],p[0]]);allPoints.push(...grey);const other=L.polyline(grey,{color:'#647f91',weight:6,opacity:.65}).addTo(map);other.on?.('click',()=>{state.lastRoute=alternative;openRouteMap(alternative,null,options)})}
   current.overviewBounds=allPoints;
@@ -28098,6 +28149,7 @@ html body .module-places-results-head:not(#pocket-frame-a):not(#pocket-frame-b)>
 html body .route-choice-screen .answer-reader-header:not(#pocket-frame-a):not(#pocket-frame-b){display:flex!important;align-items:center!important;justify-content:flex-start!important;gap:12px!important}
 html body .route-choice-screen .answer-reader-header:not(#pocket-frame-a):not(#pocket-frame-b)>h2{flex:1 1 0!important;min-width:0!important;text-align:left!important}
 html body .route-map-header:not(#pocket-frame-a):not(#pocket-frame-b){grid-template-columns:auto minmax(0,1fr) auto!important}
+html body .route-map-header:has(.route-north-up):not(#pocket-frame-a):not(#pocket-frame-b){grid-template-columns:44px minmax(0,1fr) 44px 44px!important}
 /* The map window keeps its original 40px header-button height (more room for directions). */
 html body .route-map-header>.pocket-step-back:not(#pocket-frame-a):not(#pocket-frame-b){height:40px!important;min-height:40px!important;max-height:40px!important;border-radius:14px!important}
 

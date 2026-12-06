@@ -36,6 +36,16 @@ try{
    assert.equal(await grid.locator('button.extra-fun-in-grid-clue').count(),puzzle.entries.length,'Every word has an actionable definition');
    const ids=await grid.locator('button.extra-fun-in-grid-clue').evaluateAll(buttons=>buttons.map(b=>b.dataset.entryId));
    assert.deepEqual(ids.slice().sort(),puzzle.entries.map(e=>String(e.entryId)).sort());
+   for(const entry of puzzle.entries){
+    const direction=entry.dir==='across'?'→':'↓',mark=String(entry.entryId)+direction;
+    const clue=grid.locator('button[data-entry-id="'+entry.entryId+'"]');
+    assert.equal(await clue.locator('.extra-fun-clue-arrow').textContent(),mark,'Clue shows its ID and just one simple direction');
+    assert.doesNotMatch(await clue.locator('.extra-fun-clue-arrow').textContent(),/[↘↳↱]/,'No confusing bent arrows');
+    const first=grid.locator('.extra-fun-cross-cell').nth(entry.row*puzzle.width+entry.col).locator('.extra-fun-index');
+    assert.ok((await first.textContent()).split(' ').includes(mark),'Same unique ID and direction printed on exact first letter');
+    const rect=await first.boundingBox(),cell=await grid.locator('.extra-fun-cross-cell').nth(entry.row*puzzle.width+entry.col).boundingBox();
+    assert.ok(rect.width<=cell.width&&rect.height<=cell.height,'Start IDs fit even when two words share a start cell');
+   }
    const box=await grid.boundingBox();assert.ok(box.width<=width&&box.x>=0&&box.x+box.width<=width+1,'Full grid fits phone width');
    assert.equal(await grid.locator('.extra-fun-word-boundary-bottom,.extra-fun-word-boundary-right').count(),0,'No bars masking adjacent nonsense');
    assert.equal(await grid.locator('.extra-fun-crossword-legend').count(),1,'One explicit direction legend, no unused corner disguised as a definition');
@@ -77,5 +87,5 @@ try{
   assert.equal(await page.locator('#dense-arrow-test .extra-fun-generated-grid').count(),1,'Supported language restores a newly constructed native grid');
   assert.deepEqual(errors,[]);await page.close();
  }
- console.log('PASS compiled integrame UI: no filler or masking bars, bilingual magazine structure/interior definitions, exact bent-arrow targets, language switching/unsupported-language guard, balanced real-word axes, direction legend, no difficulty selector, dual-clue interaction/answers/transposition and regeneration at 3 phone sizes');
+ console.log('PASS compiled integrame UI: no filler or masking bars, bilingual magazine structure/interior definitions, exact matching clue/start IDs with simple arrows, language switching/unsupported-language guard, balanced real-word axes, direction legend, no difficulty selector, dual-clue interaction/answers/transposition and regeneration at 3 phone sizes');
 }finally{await browser.close();await new Promise(ok=>server.close(ok))}

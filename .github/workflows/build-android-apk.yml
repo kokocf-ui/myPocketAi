@@ -170,6 +170,8 @@ jobs:
           run_checked node --check index.js
           run_checked node tests_android_ui_preview.mjs
           run_checked node tests_frontend_boot_syntax.mjs
+          run_checked node tests_driving_phone_feedback.mjs
+          run_checked node tests_driving_reroute_contract.mjs
           run_checked node tests_transport_incident_20261206.mjs
           run_checked node --test tests_ro_urban_phone_feedback.mjs tests_ro_urban_walking.mjs
           run_checked node tests_integrame_real_crossings.mjs
@@ -246,6 +248,8 @@ jobs:
           run_checked node tests_education_input_browser.mjs
           run_checked node tests_transit_viewport_browser.mjs
           run_checked node tests_route_navigation_browser.mjs
+          run_checked node tests_driving_reroute_browser.mjs
+          run_checked node tests_driving_selector_browser.mjs
           run_checked node tests_integrame_dense_browser.mjs
           run_checked node tests_national_transit_back_browser.mjs
       - name: Check permanent keystore and latest published APK

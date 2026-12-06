@@ -10,16 +10,16 @@ const {default:app}=await import(process.env.POCKET_BUNDLE?pathToFileURL(resolve
 let html=await(await app.fetch(new Request('https://test/'))).text();
 html=html.replace('</head>','<link rel="stylesheet" href="/__leaflet.css"><script src="/__leaflet.js"></script><script src="/__rotate.js"></script></head>');
 html=html.replace('function extraFunGames(){',String.raw`
-let __fix,__error;const __commands=[];
+let __fix,__error;const __commands=[];let __gpsClock=0;const __realNow=Date.now.bind(Date);Date.now=()=>__realNow()+__gpsClock;
 Object.defineProperty(navigator,'geolocation',{value:{watchPosition(ok,err){__fix=ok;__error=err;return 1},clearWatch(){__fix=null}}});
 let __actualMap;
 loadRouteMapLibrary=async()=>({...window.L,map:(...args)=>{__actualMap=window.L.map(...args);return __actualMap}});
 loadRouteRotationLibrary=async()=>true;
 window.PocketAndroidRouteGuidance={postMessage:message=>__commands.push(JSON.parse(message))};
 window.__nav={async open(route){state.language='ro';pocketRevealMainApp();openModule('maps');state.lastRoute=route;state.lastRouteOptions=[route];await openRouteMap(route,null,[route])},
- fix(lon,accuracy=6,lat=51.48,age=0){__fix?.({timestamp:Date.now()-age,coords:{latitude:lat,longitude:lon,accuracy,heading:90,speed:1}})},
+ fix(lon,accuracy=6,lat=51.48,age=0){__gpsClock+=10000;__fix?.({timestamp:Date.now()-age,coords:{latitude:lat,longitude:lon,accuracy,heading:90,speed:1}})},
  size(){const el=__actualMap.getContainer(),size=__actualMap.getSize();return {width:el.clientWidth,height:el.clientHeight,cachedWidth:size.x,cachedHeight:size.y,tiles:el.querySelectorAll('.leaflet-tile-loaded').length}},
- fail(){__error?.({code:2})},commands(){return __commands},close(){closeRouteMap(false)},
+ inspect(){return {bearing:__actualMap.getBearing?.()||0,marker:activeRouteMap?.lastFix,route:activeRouteMap?.route,projection:activeRouteMap?.lastDrivingFix?.projection}},rotate(){__actualMap.setBearing?.(180)},fail(){__error?.({code:2})},commands(){return __commands},close(){closeRouteMap(false)},
  async transit(journey,route){state.lastTransitChoice={kind:'transit',nationalPublicTransport:true};state.lastTransitResponse={transit_destination_point:journey.legs.at(-1).arrivalPoint};
  const selected={journey,options:[journey],loading:false,error:'',timeUnverified:false,accessRoute:route};state.selectedTransitJourney=selected;await openTransitJourneyMap(selected)}
 };
@@ -61,7 +61,7 @@ try{
   for(const profile of ['walk','drive']){
    await page.evaluate(r=>window.__nav.open(r),{...route,profile});
    const layer=page.locator('.route-unified-preview');const list=layer.locator('.route-directions');
-   assert.ok((await list.boundingBox()).height>=45,'Preview leaves readable space for directions');assert.equal(await layer.locator('.route-direction-badge').isHidden(),true,'No direction overlay in preview');assert.equal(await list.locator('li').count(),4);assert.equal(await list.locator('[aria-current]').count(),0,'Preview list is static');
+   assert.ok((await list.boundingBox()).height>=45,'Preview leaves readable space for directions '+width+'x'+height+' '+profile+' '+JSON.stringify(await list.boundingBox()));assert.equal(await layer.locator('.route-direction-badge').isHidden(),true,'No direction overlay in preview');assert.equal(await list.locator('li').count(),4);assert.equal(await list.locator('[aria-current]').count(),0,'Preview list is static');
    const preview=await layer.locator('.route-map-canvas').boundingBox();assert.ok(preview.height<=height*.29,'Compact preview map');
    await layer.locator('.route-eva-tracking').click();
    assert.ok(await list.isHidden(),'Full list gives way to two-line maneuver only during navigation');
@@ -83,7 +83,8 @@ try{
    await page.evaluate(()=>window.__nav.fix(.303,6,51.48,40000));assert.match(await cue.innerText(),/GPS/,'Stale fixes do not advance instructions');assert.ok(await badge.isHidden());
    await page.evaluate(()=>window.__nav.fix(.3099));assert.match(await cue.innerText(),/Ai ajuns la Test destination/);assert.ok(await badge.isHidden(),'Arrival clears upcoming direction');
    await page.evaluate(()=>window.__nav.fail());assert.match(await cue.innerText(),/GPS/);
-   await layer.locator('.route-eva-tracking').click();assert.ok(await list.isVisible());assert.ok(await badge.isHidden(),'Stop hides the map arrow');assert.equal(await list.locator('[aria-current]').count(),0,'Stopping restores static preview');
+   await page.evaluate(()=>window.__nav.rotate());
+   await layer.locator('.route-eva-tracking').click();assert.equal((await page.evaluate(()=>window.__nav.inspect())).bearing,0,'Stop returns the actual Leaflet bearing to north');assert.ok(await list.isVisible());assert.ok(await badge.isHidden(),'Stop hides the map arrow');assert.equal(await list.locator('[aria-current]').count(),0,'Stopping restores static preview');
    assert.ok((await layer.locator('.route-map-canvas').boundingBox()).height<=height*.29);
    // Resume the saved native snapshot without a new search or a second Start.
    await layer.locator('.route-eva-tracking').click();assert.ok(await badge.isHidden(),'Restart waits for new GPS, no stale arrow');const before=await page.evaluate(()=>window.__nav.commands().length);
