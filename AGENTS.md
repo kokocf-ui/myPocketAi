@@ -1,6 +1,10 @@
 # AGENTS.md — Evidența Proiectului & Continuitate între Sesiuni (`kokocf-ui/myPocketAi`)
 
 
+## Ultima livrare verificată — 6 decembrie 2026, corecție fizică integrame
+
+APK **501997 / UI1.0.176**, sursă exactă `58e13ef17ec12c7cef6edab263163ad40820fbc1`, build **47675876056 SUCCESS**, release public `education-test-47675876056`.85,279,314bytes; SHA256 din API GitHub `1d1314c0b426aef6d414bed62790479df411cbc9fec6d92a143b0dd75d4ed4ad`. Permanent signature/identity/version/snapshot verification SUCCESS în Actions. Backendul public rămânev212/b508a98a; fără redeploy sau probe AI/transport live în această lucrare. Protecția de cote e în sursa acestei ramuri, nu extinsă automat în main. Oracle-ul nou respinge explicit vechiul model cu bare501996. Nu spune că incidentul interjudețean al utilizatorului a fost reparat. Detalii și limite în `VERSION_JOB_AUDIT.md`; înregistrările de mai jos despre501996 sunt istorice.
+
 ## Restricție explicită de cote / feedback fizic nou — 6 decembrie 2026
 
 **Nu porni teste LIVE care consumă neuroni sau cote de furnizor fără acordul explicit al utilizatorului pentru acea rulare.** Un build APK, deploy, push, PR sau o cerere generală de reparare NU este acest acord. Folosește teste offline cu fetch/AI simulate; nu executa smoke_translation_live/smoke_eva_weather_release/canary direct fără aprobare. Guardul `scripts/live_quota_approval.mjs` refuză implicit; în Actions cere workflow_dispatch + approve_live_quota=true, local cere flag explicit numai după acord uman. Workflowurile standalone live din sursa acestei ramuri sunt manual-only, post-deploy probes opt-in. **Modificările de workflow nu protejează automat main sau sursele istorice înainte de integrare/dezactivare administrativă.** Nu promite protecție globală doar pentru că aceste fișiere au fost editate pe ramură.
