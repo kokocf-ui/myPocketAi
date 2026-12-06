@@ -73,7 +73,6 @@ import {VERIFIED_LITERARY_AUTHORS} from './literature_verified_authors.mjs';
 import {HG_SUBJECTS,HG_LEVELS,HG_SCOPES,HG_COUNTRIES,HG_HISTORY_TOPICS,HG_GEOGRAPHY_TOPICS,HG_SPECIALISATIONS,HG_VERIFIED_MAPS} from './history_geography_curriculum.mjs';
 import {HG_LOCAL_GUIDES} from './education_hg_lessons.mjs';
 import {HG_THEME_DATA,hgThemeFold,buildHgThemeGuide} from './education_hg_theme_guides.mjs';
-import {THEORY_ENTRIES} from './education_theory.mjs';
 import {CHEMISTRY_LEVELS, CHEMISTRY_TOPICS} from './chemistry_curriculum.mjs';
 import {CHEMISTRY_DETAILED_LESSONS} from './chemistry_detailed_lessons.mjs';
 import {CHEMISTRY_STUDY_CONCEPTS,chemistrySchoolCourseDocuments} from './chemistry_school_depth.mjs';
@@ -9057,6 +9056,21 @@ function mathDepthLoad(){
  return mathDepthPromise;
 }
 try{mathDepthLoad().catch(()=>{})}catch{}
+// Education theory catalog (239 KB) is fetched on demand instead of shipping in the HTML.
+let EDUCATION_THEORY_DATA=[];
+let theoryEntriesPromise=null;
+function theoryLoad(){
+ if(theoryEntriesPromise)return theoryEntriesPromise;
+ theoryEntriesPromise=fetch('/education/theory/entries-v1/theory-entries.json',{cache:'no-store'})
+  .then(response=>{if(!response.ok)throw Error('theory_entries_unavailable');return response.json()})
+  .then(pack=>{if(!pack||!Array.isArray(pack.entries))throw Error('theory_entries_invalid');
+   EDUCATION_THEORY_DATA=pack.entries;
+   EXAM_THEORY_DATA=Object.fromEntries(['math','physics','chemistry','biology','astronomy'].map(id=>[id,EDUCATION_THEORY_DATA.filter(e=>e.subject===id).slice(0,40)]));
+   return pack})
+  .catch(error=>{theoryEntriesPromise=null;throw error});
+ return theoryEntriesPromise;
+}
+try{theoryLoad().catch(()=>{})}catch{}
 const MATH_LEVELS=[
  {id:'beginner',ro:'Începător',en:'Beginner',scopeRo:'Primar și gimnaziu · clasele I–VIII',scopeEn:'Primary & lower secondary · grades 1–8'},
  {id:'intermediate',ro:'Mediu',en:'Intermediate',scopeRo:'Liceu · clasele IX–XII',scopeEn:'Upper secondary · grades 9–12'},
@@ -9766,7 +9780,6 @@ function mathSubjectsForLevel(level){
  return MATH_TOPICS.filter(topic=>topic.levels.includes(level)&&educationMathAllowed(topic));
 }
 
-const EDUCATION_THEORY_DATA=${JSON.stringify(THEORY_ENTRIES)};
 const SCIENCE_ADVISORY_PROGRESSION=${JSON.stringify(SCIENCE_ADVISORY_PROGRESSION)};
 const SCIENCE_PROGRESSION_SOURCES=${JSON.stringify(SCIENCE_PROGRESSION_SOURCES)};
 const SCIENCE_PRIMARY_LESSON_BANK=${JSON.stringify(SCIENCE_PRIMARY_LESSON_BANK)};
@@ -14172,7 +14185,7 @@ const UNIVERSITY_ADMISSION_ENTRIES_DATA=${JSON.stringify(UNIVERSITY_ADMISSION_EN
 const EXAM_SUBJECTS_DATA=${JSON.stringify(EXAM_SUBJECTS)};
 const EXAM_SESSION_YEARS_DATA=${JSON.stringify(EXAM_SESSION_YEARS)};
 const EXAM_PRACTICE_DATA=${JSON.stringify(EXAM_LOCAL_BANK)};
-const EXAM_THEORY_DATA=Object.fromEntries(['math','physics','chemistry','biology','astronomy'].map(id=>[id,(typeof EDUCATION_THEORY_DATA!=='undefined'?EDUCATION_THEORY_DATA:[]).filter(e=>e.subject===id).slice(0,40)]));
+let EXAM_THEORY_DATA=Object.fromEntries(['math','physics','chemistry','biology','astronomy'].map(id=>[id,(typeof EDUCATION_THEORY_DATA!=='undefined'?EDUCATION_THEORY_DATA:[]).filter(e=>e.subject===id).slice(0,40)]));
 const practicalValidatePack=${practicalValidatePack.toString()};
 const practicalLoadPack=${practicalLoadPack.toString()};
 const practicalCheckpointCorrect=${practicalCheckpointCorrect.toString()};
@@ -16482,7 +16495,7 @@ function mathStartCountrySupplement(country){
 }
 function openLearningSubjectAfterCountry(key,mathSupplementReady=false){
  mathClearWorkspaceHeader();
- if(key==='math'&&!mathSupplementReady)return mathDepthLoad().then(()=>mathStartCountrySupplement(educationCountrySelection.code),()=>notify(learningLabel('Conținutul matematic nu a putut fi încărcat.','Mathematics content failed to load.')));
+ if(key==='math'&&!mathSupplementReady)return Promise.all([mathDepthLoad(),theoryLoad()]).then(()=>mathStartCountrySupplement(educationCountrySelection.code),()=>notify(learningLabel('Conținutul matematic nu a putut fi încărcat.','Mathematics content failed to load.')));
  if(key==='history'){
   hgJourney.country=educationCountrySelection.code;
   hgJourney.grade=null;hgJourney.level=null;hgJourney.topic=null;hgJourney.speciality=null;
@@ -16497,10 +16510,10 @@ function openLearningSubjectAfterCountry(key,mathSupplementReady=false){
   litStartCountryProfile();return
  }
  if(key==='computing'){computingLoadCurriculum().then(()=>computingOpen('levels'),()=>notify(computingLabel('Conținutul de Informatică nu a putut fi încărcat.','Computing content failed to load.')));return}
- if(key==='exams'){examOpen('grades');return}
+ if(key==='exams'){theoryLoad().then(()=>examOpen('grades'),()=>notify(learningLabel('Conținutul de examene nu a putut fi încărcat.','Exam content failed to load.')));return}
  if(key==='practical'){practicalOpen('courses');return}
  if(key==='languages'){languageOpen('languages');return}
- if(key==='science'){scienceJourneyShowChoices('subjects');return}
+ if(key==='science'){theoryLoad().then(()=>scienceJourneyShowChoices('subjects'),()=>notify(learningLabel('Conținutul de Științe nu a putut fi încărcat.','Science content failed to load.')));return}
  const subject=LEARNING_SUBJECTS.find(x=>x[0]===key);if(!subject)return;
  if(key==='math'&&mathJourney.stage!=='workspace'){
   // The national school year precedes the available branches; never show an

@@ -18,7 +18,7 @@ const html=await(await frontend.fetch(new Request('https://science-navigation-te
 const script=html.match(/<script>([\s\S]*?)<\/script>/)?.[1];
 assert.ok(script);
 new vm.Script(script);
-assert.match(script,/if\(key==='science'\)\{scienceJourneyShowChoices\('subjects'\);return\}/);
+assert.match(script,/theoryLoad\(\)\.then\(\(\)=>scienceJourneyShowChoices\('subjects'\)/);
 assert.match(script,/function scienceJourneyShowChoices\(stage\)/);
 assert.match(script,/function scienceOpenWorkspace\(\)/);
 assert.match(script,/function scienceVoiceHandleAndroid\(data\)/);

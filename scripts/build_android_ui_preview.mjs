@@ -39,6 +39,8 @@ const computingCurriculum=JSON.parse(readFileSync(join(root,'preview/education/c
 assert.equal(computingCurriculum.schema,'mypocket-computing-curriculum/v1','Missing lazy Computing curriculum asset in preview');
 const hgSchoolPaths=JSON.parse(readFileSync(join(root,'preview/education/hg/school-plans-v1/hg-school-plans.json'),'utf8'));
 assert.equal(hgSchoolPaths.schema,'mypocket-education-hg-school-paths/v1','Missing lazy HG school paths asset in preview');
+const theoryEntries=JSON.parse(readFileSync(join(root,'preview/education/theory/entries-v1/theory-entries.json'),'utf8'));
+assert.equal(theoryEntries.schema,'mypocket-education-theory/v1','Missing lazy theory catalog asset in preview');
 console.log('DEBUG PREVIEW: branch HTML and '+packs.length+' annual Education packs bundled; online API remains remote.');
 
 for(const id of ['finance','trades','business','digital','career','daily']){

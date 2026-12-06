@@ -30,13 +30,13 @@ const script=html.match(/<script>([\s\S]*?)<\/script>/)?.[1];
 assert.ok(script,'inline frontend present');
 new vm.Script(script);
 assert.match(script,/function chemistryCurriculumOpen\(\)/);
-assert.match(script,/if\(key==='science'\)\{scienceJourneyShowChoices\('subjects'\);return\}/,'Science enters subject chooser first');
+assert.match(script,/theoryLoad\(\)\.then\(\(\)=>scienceJourneyShowChoices\('subjects'\)/,'Science enters subject chooser after lazy theory');
 assert.match(script,/if\(chemistry\?\.open\)\{chemistry\.pocketBack\?\.\(\);return\}/);
 assert.match(script,/dialog\.addEventListener\('cancel',event=>\{event\.preventDefault\(\);back\(\)\}\)/);
 assert.match(script,/\.slice\(0,4\)\.map\(x=>x\.e\)/,'typed matches capped at four');
 assert.match(html,/\.chemistry-curriculum-dialog\[open\]/,'responsive bounded dialog');
 assert.match(html,/\.chemistry-curriculum-list\{/,'independent lesson scrolling');
-const catStart=script.indexOf('const EDUCATION_THEORY_DATA=');
+const catStart=script.indexOf('const SCIENCE_ADVISORY_PROGRESSION=');
 const begin=script.indexOf('function chemistryCurriculumOpen(');
 const end=script.indexOf('function mathJourneyShowChoices(',begin);
 assert.ok(catStart>0&&begin>catStart&&end>begin);
@@ -65,7 +65,7 @@ const subscripts=script.slice(catStart,script.indexOf('let educationTheoryVoiceI
  '\n'+script.slice(begin,end)+'\nchemistryCurriculumOpen';
 const preview=vm.runInNewContext(subscripts,{
  document:doc,learningLabel:(ro,en)=>ro,educationTheoryStopVoice:()=>{},eduAttachPrintAction:()=>{},
- chemistryCurriculumPreset:null,CHEMISTRY_LEVELS, CHEMISTRY_TOPICS
+ chemistryCurriculumPreset:null,CHEMISTRY_LEVELS, CHEMISTRY_TOPICS,EDUCATION_THEORY_DATA:THEORY_ENTRIES
 });
 preview();
 const dialog=doc.getElementById('chemistryCurriculumDialog');

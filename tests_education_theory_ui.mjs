@@ -21,10 +21,10 @@ assert.match(script,/if\(document.getElementById\('educationTheoryDialog'\)\?\.o
 assert.match(script,/mode:'theory'/);
 assert.match(html,/education-theory-dialog \[hidden\]\{display:none!important\}/);
 assert.doesNotMatch(script,/webkitSpeechRecognition|window\.SpeechRecognition/,'only Android voice capture in APK');
-const begin=script.indexOf('const EDUCATION_THEORY_DATA=');
+const begin=script.indexOf('const SCIENCE_ADVISORY_PROGRESSION=');
 const end=script.indexOf('function educationTheoryStopVoice()',begin);
 assert.ok(begin>0&&end>begin,'one embedded catalog and indexed search');
-const api=vm.runInNewContext(script.slice(begin,end)+'\n({find:educationTheoryFind,entries:EDUCATION_THEORY_DATA})');
+const api=vm.runInNewContext(script.slice(begin,end)+'\n({find:educationTheoryFind,entries:EDUCATION_THEORY_DATA})',{EDUCATION_THEORY_DATA:THEORY_ENTRIES});
 assert.equal(api.entries.length,THEORY_ENTRIES.length);
 assert.equal(api.find('', 'math','advanced',4).length,0,'no suggestions before first keystroke');
 assert.equal(api.find('p','math','advanced',4).length,4,'first-character lookup capped to 4');
