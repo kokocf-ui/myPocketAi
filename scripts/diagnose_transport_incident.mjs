@@ -1,4 +1,5 @@
 // Manual public synthetic requests only. Never accepts GPS, secrets or user text.
+import {completeRomanianUrbanAccessLeg} from '../ro_urban_walking.mjs';
 import {mixedCompleteGroundJourney} from '../mixed_complete_journey.mjs';
 const api='https://lifewise-ai-v2.kokocf.workers.dev';
 const point=(latitude,longitude,country_code,label)=>({latitude,longitude,country_code,label});
@@ -26,10 +27,11 @@ for(const name of requested){
   const b=await r.json(),journeys=b.transit||[];
   annotate('transport-'+name,{http:r.status,version:b.version,reason:b.reason,provider_status:b.provider_status,
    transit:journeys.length,complete:journeys.filter(j=>mixedCompleteGroundJourney(j,from,to)).length,
+   compatible:journeys.map(j=>completeRomanianUrbanAccessLeg(j,from)).filter(j=>mixedCompleteGroundJourney(j,from,to)).length,
    legs:journeys.slice(0,4).map(j=>({accessVerified:j.walkingAccessVerified,egressVerified:j.walkingEgressVerified,
     legs:j.legs?.map(l=>({mode:l.mode,from:coord(l.departurePoint),to:coord(l.arrivalPoint||l.arrivalLatLon),
      times:!!l.departureTime&&!!l.arrivalTime,verified:l.verified,geometry:l.geometryAvailable}))})),
-   flight_status:b.flight_search_status,flight_candidates:b.flight_candidates?.length,
+   flight_status:b.flight_search_status,flight_error:b.flight_search_error,airports:b.flight_airport_discovery_status,flight_dates:b.flight_dates_checked,flight_candidates:b.flight_candidates?.length,
    complete_air:b.flight_candidates?.filter(f=>f.itinerary?.completeDoorToDoor).length,
    operator_status:b.operator_discovery_status,operator_errors:b.operator_source_errors,
    operators:b.operator_options?.length,connections:b.ground_connections?.length,

@@ -1,3 +1,4 @@
+import {completeRomanianUrbanAccessLeg} from './ro_urban_walking.mjs';
 import {mixedCompleteGroundJourney} from './mixed_complete_journey.mjs';
 import {ROUTE_NAVIGATION_SCRIPT,ROUTE_NAVIGATION_STYLE} from './route_navigation_ui.mjs';
 import {TRANSIT_VIEWPORT_SCRIPT,TRANSIT_VIEWPORT_STYLE} from './transit_viewport_ui.mjs';
@@ -136,7 +137,7 @@ import {FOREIGN_LANGUAGES,FOREIGN_LEVELS,FOREIGN_TOPICS,FOREIGN_PHRASES,ANCIENT_
 import {MODERN_OUTCOMES,CLASSICAL_OUTCOMES,TOPIC_GOALS,foreignStudyPlan,foreignStudyRubric,foreignStudyReview,foreignStudyDue,foreignStudyPlacementQuestions,foreignStudyPlacementResult} from './foreign_languages_learning.mjs';
 import {FOREIGN_TOPIC_EXAMPLES,FOREIGN_CLASSICAL_VARIANTS} from './foreign_languages_examples.mjs';
 /**
- * myPocket AI — Frontend v1.0.173 — readable country profiles, major cities and verified tourist sights; chronological transit choices; individual event source links and dated evidence tables; identify Workers AI model in expandable latency breakdown; visible response duration and city sights; end-to-end request timing including failures; recipe intent skips GPS, frontend latency diagnostics; route count preserved, network retry, corrected inline regex; reliable GPS requests, route context and map display
+ * myPocket AI — Frontend v1.0.174 — readable country profiles, major cities and verified tourist sights; chronological transit choices; individual event source links and dated evidence tables; identify Workers AI model in expandable latency breakdown; visible response duration and city sights; end-to-end request timing including failures; recipe intent skips GPS, frontend latency diagnostics; route count preserved, network retry, corrected inline regex; reliable GPS requests, route context and map display
  * v1.0.54: language menu adds Russian and Polish; add localized UI labels. Previously: thicker raised 3D card surfaces, beveled edges, layered shadows and dimensional illustrative icon treatment; preserve existing avatar asset and behavior, navigation, localization, GPS, routing and speech capture.
  * Clean-room implementation: single Cloudflare Worker serving a self-contained mobile UI.
  * Sections: configuration, markup, styles, state, navigation, chat, speech, avatar, modules, startup.
@@ -145,7 +146,7 @@ import {FOREIGN_TOPIC_EXAMPLES,FOREIGN_CLASSICAL_VARIANTS} from './foreign_langu
  */
 const APP = Object.freeze({
   name: "myPocket AI",
-  version: "1.0.173",
+  version: "1.0.174",
   apiUrl: "/api/chat",
   defaultLanguage: "ro",
   maxMessageLength: 4000,
@@ -22497,6 +22498,7 @@ function appendMixedTransitComparison(host,options){
 // One consistent Results screen for all Mixed Transport outcomes. Incomplete
 // flight/coach evidence is shown as a compact operator segment, NEVER as a
 // complete door-to-door itinerary or as the old separate flight screen.
+${completeRomanianUrbanAccessLeg.toString()}
 ${mixedCompleteGroundJourney.toString()}
 function renderMixedUnifiedResults(data,choice){
  document.querySelector('.module-quick-sheet')?.classList.remove('mixed-search-waiting');
@@ -22507,7 +22509,9 @@ function renderMixedUnifiedResults(data,choice){
  const eligible=j=>mixedCompleteGroundJourney(j,origin,destination);
  const surfaceOptions=(Array.isArray(data?.scheduled_surface_options)?data.scheduled_surface_options:[])
   .filter(o=>o.completeDoorToDoor===true&&o.journey&&eligible(o.journey));
- const supplied=(Array.isArray(data?.transit)?data.transit:[]).filter(eligible);
+ const supplied=(Array.isArray(data?.transit)?data.transit:[])
+  .map(j=>j?.provider==='Romania GTFS static'&&j.scheduled===true?completeRomanianUrbanAccessLeg(j,origin):j)
+  .filter(eligible);
  const seenSurface=new Set(supplied.map(j=>j.openSurfaceCandidateId).filter(Boolean));
  // The backend verifies both airport connections and timing. An airport POI
  // still does not prove a particular terminal or an actual reservation.
@@ -22567,7 +22571,7 @@ function renderMixedUnifiedResults(data,choice){
  // word; from here on at least one variant, operator or connection exists.
  // An operator-page result must not hide a failed/empty flight search.
  // Never translate source failure into the assertion that flights do not exist.
- if(data?.flight_search_status&&(!flights.length||data.flight_search_incomplete===true)){
+ if(data?.flight_search_status&&data.flight_search_status!=='not_applicable_local'&&(!flights.length||data.flight_search_incomplete===true)){
   const status=String(data?.flight_search_status||'not_reported');
   const airNote=document.createElement('p');
   airNote.className='mixed-flight-search-disclosure';

@@ -53,10 +53,12 @@ export async function searchMixedIndicativeOptions(env,{
  const surfaceWork=(dependencies.searchSurface||searchOpenSurfaceOptions)(env,{
   origin,destination,departureAt,signal,onProgress
  },{planner:dependencies.planAccess});
+ let airFailure=null;
  const airWork=(async()=>{
   const air=includeFlights&&(international||km>=150)?await bounded(
-   ()=>discoverAir(env,{origin,destination,departureAt,maxDays:3,maxProviderQueries:maxFlightQueries,cache,cacheBaseUrl,budgetMs:22000,signal}),
-   25000,{status:'provider_unavailable',candidates:[]}):{status:'disabled',candidates:[]};
+   async()=>{try{return await discoverAir(env,{origin,destination,departureAt,maxDays:3,maxProviderQueries:maxFlightQueries,cache,cacheBaseUrl,budgetMs:22000,signal});}
+    catch(e){airFailure=e?.name==='TypeError'?'runtime_type_error':e?.name==='ReferenceError'?'runtime_reference_error':'discovery_error';throw e;}},
+   25000,{status:'provider_unavailable',candidates:[]}):{status:includeFlights?'not_applicable_local':'disabled',candidates:[]};
   let flights=Array.isArray(air?.candidates)?air.candidates.slice(0,6):[],ready=false;
   if(flights.length){
    const enrichCap=Math.max(1,Math.min(6,Number(flightEnrichLimit)||6));
@@ -114,6 +116,8 @@ export async function searchMixedIndicativeOptions(env,{
    flights_without_door_connection:flights.length-shownFlights.length}:{}),
   flight_candidates:shownFlights,flight_details_prepared:ready,
   flight_search_status:air?.status||'provider_unavailable',
+  flight_search_error:airFailure,
+  flight_airport_discovery_status:air?.airportDiscovery||null,
   flight_dates_checked:Array.isArray(air?.datesChecked)?air.datesChecked:[],
   flight_airport_candidates:air?.airportCandidates||null,
   flight_search_incomplete:air?.searchIncomplete===true,

@@ -1,3 +1,4 @@
+import {transportRequestSignals} from './transit_deadline.mjs';
 // Official operator route-page discovery for international mixed transport.
 //
 // This is a route EVIDENCE feed, not a licensed live timetable, ticket search,
@@ -412,7 +413,7 @@ export async function discoverMixedGroundOperators(env,{origin,destination,fetch
  const upstream=fetcher;
  fetcher=(url,options={})=>{
   if(signal?.aborted)return Promise.reject(new Error('ground_search_aborted'));
-  return upstream(url,{...options,...(signal?{signal:options.signal?AbortSignal.any([signal,options.signal]):signal}:{})});
+  return upstream(url,{...options,...(signal?{signal:options.signal?transportRequestSignals(signal,options.signal):signal}:{})});
  };
  const key=trim(env?.EXA_API_KEY,300);
  const braveKey=trim(env?.BRAVE_API_KEY,300);

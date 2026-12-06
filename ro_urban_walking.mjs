@@ -89,5 +89,37 @@ export async function addRomanianWalkingAccess(env,journey,origin,destination,op
    }
   }
  }
- return j;
+ return completeRomanianUrbanAccessLeg(j,origin);
+}
+// Compatibility for already-deployed GTFS responses: access was verified and
+// timed, but previously lived only in summary fields, outside `legs`.
+// Never synthesize a route from a straight line or move a vehicle departure.
+export function completeRomanianUrbanAccessLeg(journey,origin){
+ const first=journey?.legs?.[0],w=journey?.walkToFirstStop;
+ if(!first||/^(?:walk|walking|foot|pedestrian)$/i.test(String(first.mode||''))||
+    w?.verified!==true||!Array.isArray(w.coordinates)||w.coordinates.length<2)return journey;
+ const p=v=>{
+  const lat=v?.latitude??v?.lat,lon=v?.longitude??v?.lon;
+  return lat!=null&&lon!=null&&Number.isFinite(+lat)&&Number.isFinite(+lon)&&Math.abs(+lat)<=90&&Math.abs(+lon)<=180
+   ?{latitude:+lat,longitude:+lon}:null;
+ };
+ const from=p(origin),stop=p(first.departurePoint||journey.access||journey.boarding_stop);
+ const near=(a,b)=>{
+  if(!a||!b)return false;
+  const r=Math.PI/180,h=Math.sin((a.latitude-b.latitude)*r/2)**2+
+   Math.cos(a.latitude*r)*Math.cos(b.latitude*r)*Math.sin((a.longitude-b.longitude)*r/2)**2;
+  return 12742000*Math.atan2(Math.sqrt(h),Math.sqrt(Math.max(0,1-h)))<=150;
+ };
+ const coord=c=>Array.isArray(c)?p({latitude:c[1],longitude:c[0]}):null;
+ const minutes=Number(w.durationMinutes),departure=Date.parse(first.departureTime||'');
+ if(!from||!stop||!Number.isFinite(minutes)||minutes<=0||!Number.isFinite(departure)||
+    !near(coord(w.coordinates[0]),from)||!near(coord(w.coordinates.at(-1)),stop))return journey;
+ const start=new Date(departure-minutes*60000).toISOString();
+ const leg={mode:'walking',from:String(origin?.label||'GPS'),to:String(first.from||journey.access?.stop_name||''),
+  departurePoint:from,arrivalPoint:stop,departureTime:start,arrivalTime:first.departureTime,
+  durationMinutes:minutes,distanceMeters:w.distanceMeters,coordinates:w.coordinates,
+  verified:true,geometryAvailable:true,lineNames:[]};
+ const end=Date.parse(journey.arrivalDateTime||'');
+ return {...journey,legs:[leg,...journey.legs],startDateTime:start,
+  ...(Number.isFinite(end)?{durationMinutes:Math.ceil((end-Date.parse(start))/60000)}:{})};
 }
