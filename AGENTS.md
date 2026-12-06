@@ -1,6 +1,10 @@
 # AGENTS.md — Evidența Proiectului & Continuitate între Sesiuni (`kokocf-ui/myPocketAi`)
 
 
+## Ultima livrare — voce în giratorii, APK502000 / UI1.0.179
+
+Sursă exactă **f1ee7e1824708ef8a7b630755690561a8d6d11e2**, build **47685668438 SUCCESS**, job146196516015/5m12s, release public prerelease `education-test-47685668438`. **85,394,554bytes**, SHA256GitHub **b617ac91c7391c56afc0b673b5f1e64b097626b2674b71560a9603fafbced60e**. Include integral501999/56954491 și corecția vocală nativăJava: instrucțiuniRO/EN compacte, giratoriu/manevre apropiate o dată, prag în funcție de viteză, fărăQUEUE_FLUSH/repetarea fazelor vechi și fără blocarea primei manevre cu destinație lungă. Toate gateurileActions (inclusivJava/JVM1040assert, browser compilat, compilareAndroid, cheie permanentă/certificat/identitate/versiune/snapshot)SUCCESS; metadate/pași recitiți prin API. Fără dovadă fizică audio/GPS/giratoriu; nu e dovedit că vocea a provocat deriva markerului. **NecesităAPK nou**, fiindJava, nu patch de backend. Nicio probăAI/neuron/furnizor live/deploy/main. Recalcularea rămâneforeground-only, separată de vocea serviciuluiAndroid; backendv212/b508a98a neschimbat. Secțiunile „candidat” ori „ultima501999/501998” de mai jos sunt istorice; audit final în VERSION_JOB_AUDIT.md.
+
 ## Candidat după feedback vocal în giratoriu — UI1.0.179
 
 Bazăf8a53e8b, păstrează integral APK501999/56954491. Utilizatorul precizează că incidentul s-a produs în giratoriu: indicație de ieșire prea lungă, reluată trunchiat; cere anunțuri scurte și o singură dată la manevre apropiate. Identificat `QUEUE_FLUSH` cu pauză fixă3.5s, faze800/200/100 independente și `announced.clear()` la schimbarea tronsonului GPS; sunt mecanisme plauzibile, NU reproducere a incidentului fizic. Vocea nativă nu scrie în GPS/marker, deci nu susține că a provocat direct devierea vizuală. **Corecția e Java în APK, nu poate fi aplicată doar pe backend** (utilizatorul presupunea că poate nu e nevoie deAPK; i s-a explicat).
