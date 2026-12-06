@@ -6,6 +6,11 @@ on:
       - main
   workflow_dispatch:
     inputs:
+      approve_live_quota:
+        description: 'Explicit user approval for THIS run to consume shared AI/provider quota'
+        type: boolean
+        required: true
+        default: false
       backend_only:
         description: 'Explicitly authorized backend-only deployment from the selected branch (no frontend deploy or merge)'
         type: boolean
@@ -236,6 +241,7 @@ jobs:
           done
 
       - name: Live first-party POI results (real backend after deployment)
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.approve_live_quota == true }}
         run: |
           set -euo pipefail
           cat > /tmp/poi.json <<'JSON'
@@ -252,6 +258,7 @@ jobs:
           PY
 
       - name: Live Android place-details endpoint
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.approve_live_quota == true }}
         run: |
           set -euo pipefail
           curl --silent --show-error --max-time 20 --fail \
@@ -398,7 +405,7 @@ jobs:
             if [ "$attempt" -eq 1 ]; then sleep 15; else sleep 45; fi
           done
       - name: Verify same-origin UI translation and Catalan Eva LIVE
-        if: ${{ github.event_name == 'workflow_dispatch' && inputs.backend_only == true }}
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.approve_live_quota == true && (github.event_name == 'workflow_dispatch' && inputs.backend_only == true) }}
         run: |
           if ! node scripts/smoke_translation_live.mjs > "$RUNNER_TEMP/translation-live.log" 2>&1; then
             tail -15 "$RUNNER_TEMP/translation-live.log" | sed 's/^/::error::/'
@@ -406,7 +413,7 @@ jobs:
           fi
           tail -3 "$RUNNER_TEMP/translation-live.log" | sed 's/^/::notice::/'
       - name: Verify progressive mixed protocol through existing frontend (no provider query)
-        if: ${{ github.event_name == 'workflow_dispatch' && inputs.backend_only == true && inputs.skip_transport_probes != true }}
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.approve_live_quota == true && (github.event_name == 'workflow_dispatch' && inputs.backend_only == true && inputs.skip_transport_probes != true) }}
         run: node scripts/smoke_mixed_progress_protocol.mjs --allow-network
       - name: Save progressive protocol report
         if: ${{ always() && github.event_name == 'workflow_dispatch' && inputs.backend_only == true }}
@@ -416,10 +423,11 @@ jobs:
           path: mixed-progress-live-smoke.json
           if-no-files-found: warn
       - name: Verify deprecated Cloudflare communication route is closed
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.approve_live_quota == true }}
         run: |
           node --input-type=module -e "const r=await fetch('https://lifewise-ai-api.kokocf.workers.dev/api/communication',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'health'})});const d=await r.json();if(r.status!==410||d.error!=='communication_moved_to_oracle'){console.error('Unexpected legacy chat route',r.status,d);process.exit(1)}console.log('Cloudflare chat writes disabled; Oracle is the selected endpoint');"
       - name: Verify user-authorized Eva, weather and location corrections LIVE
-        if: ${{ github.event_name == 'workflow_dispatch' && inputs.backend_only == true }}
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.approve_live_quota == true && (github.event_name == 'workflow_dispatch' && inputs.backend_only == true) }}
         run: node scripts/smoke_eva_weather_release.mjs
       - name: Save authorized live verification report
         if: ${{ always() && github.event_name == 'workflow_dispatch' && inputs.backend_only == true }}
@@ -431,7 +439,7 @@ jobs:
           retention-days: 7
 
       - name: Verify authorized Finland and Estonia public transport LIVE
-        if: ${{ !cancelled() && github.event_name == 'workflow_dispatch' && inputs.backend_only == true && inputs.skip_transport_probes != true }}
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.approve_live_quota == true && (!cancelled() && github.event_name == 'workflow_dispatch' && inputs.backend_only == true && inputs.skip_transport_probes != true) }}
         run: node scripts/smoke_digitransit_worker_live.mjs --allow-network
       - name: Save Finland and Estonia verification report
         if: ${{ always() && github.event_name == 'workflow_dispatch' && inputs.backend_only == true }}

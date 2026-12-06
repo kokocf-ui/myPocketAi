@@ -2,6 +2,8 @@
 // Does not send user data and does not claim to prove broad translation quality.
 import assert from 'node:assert/strict';
 import {languageGateReply} from '../assistant_language_gate.mjs';
+import {assertLiveQuotaApproval} from './live_quota_approval.mjs';
+assertLiveQuotaApproval();
 const origin=process.env.POCKET_SMOKE_ORIGIN||'https://lifewise-ai-v2.kokocf.workers.dev';
 async function post(body){
  const r=await fetch(origin+'/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body),signal:AbortSignal.timeout(60000)});

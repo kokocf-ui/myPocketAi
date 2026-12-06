@@ -358,13 +358,13 @@ function extraFunWordGame(root,mode){
   const pop=extraFunPopup('Cum se joacă '+(arrow?'integrama':'rebusul')+'?');
   const rules=arrow?
    ['Integrama este un careu în care definițiile stau chiar în căsuțele colorate. Săgeata arată unde se scrie răspunsul: → spre dreapta, începând cu căsuța imediat următoare; ↓ în jos, începând cu căsuța de sub definiție.',
-   'Fiecare șir de două sau mai multe litere dintre liniile despărțitoare are definiția lui. Liniile mai groase marchează sfârșitul unui cuvânt. O căsuță colorată poate conține două definiții, fiecare cu săgeata sa; atinge definiția dorită.',
+   'Fiecare șir de două sau mai multe litere alăturate, atât orizontal cât și vertical, este un cuvânt real și are definiția lui. Numai o căsuță cu definiție sau marginea careului încheie un cuvânt; nu există bare care să ascundă șiruri fără sens. O căsuță colorată poate conține două definiții, fiecare cu săgeata sa; atinge definiția dorită.',
    'Atinge o definiție: se deschide o fereastră cu textul complet, numărul de litere și modelul cu literele deja cunoscute (· = literă încă necunoscută). Scrie cuvântul întreg și apasă Aplică în careu.',
    'Se scrie fără diacritice: Ă și Â devin A, Î devine I, Ș devine S, Ț devine T. Poți tasta și cu diacritice; aplicația le transformă automat.',
    'Definițiile sunt de cultură generală și pot fi indirecte: un sinonim, o descriere, o aluzie sau un exemplu. Când definiția se termină cu „de exemplu”, răspunsul este categoria (Bran, de exemplu → CASTEL); un simbol chimic (Fe, Ag) cere numele elementului.',
    'Cuvintele se intersectează: o literă comună aparține ambelor cuvinte. Atingerea unei căsuțe de intersecție comută între cele două cuvinte care trec prin ea.',
    'Lucrează pe treceri: citește întâi toate definițiile, completează ce știi sigur, apoi folosește literele obținute pentru definițiile grele. Dacă un cuvânt nu se potrivește cu literele încrucișate, unul dintre cele două este greșit.',
-   'Fiecare căsuță conține litere sau definiții: nu există spații moarte. Nu alegi un nivel sau un număr fix de cuvinte; dimensiunea și încrucișările determină numărul de definiții. Verifică colorează în roșu literele greșite, Șterge golește careul, Generează alt careu aduce altă structură.']:
+   'Nu există spații moarte între cuvinte: căsuțele conțin litere sau definiții. Colțul cu → ↓ este legenda direcțiilor, nu o literă de completat. Nu alegi un nivel sau un număr fix de cuvinte; dimensiunea și încrucișările determină numărul de definiții. Verifică colorează în roșu literele greșite, Șterge golește careul, Generează alt careu aduce altă structură.']:
    ['Rebusul are definițiile sub careu, împărțite în Orizontal și Vertical. Numărul mic din careu arată unde începe cuvântul, iar numărul din paranteză de la finalul definiției arată câte litere are.',
    'Căsuțele negre separă cuvintele. Orice șir de două sau mai multe litere, pe orizontală sau pe verticală, este un cuvânt cu definiție în listă.',
    'Atinge o căsuță sau o definiție, scrie cuvântul întreg și apasă Aplică în careu. Se scrie fără diacritice (Ș → S, Ț → T, Ă/Â → A, Î → I).',
@@ -409,8 +409,7 @@ function extraFunWordGame(root,mode){
  for(const e of puzzle.entries){const key=e.row+','+e.col;if(!ordinal.has(key))ordinal.set(key,e.number)}
  for(let r=0;r<puzzle.height;r++)for(let c=0;c<puzzle.width;c++){
   const cell=puzzle.grid[r*puzzle.width+c],key=r+','+c,wrap=extraFunNode('div','extra-fun-cross-cell');
-  if(cell.barBottom)wrap.classList.add('extra-fun-word-boundary-bottom');
-  if(cell.barRight)wrap.classList.add('extra-fun-word-boundary-right');
+  if(cell.legend){wrap.classList.add('extra-fun-crossword-legend');wrap.textContent='→ ↓';wrap.setAttribute('aria-label','Direcțiile definițiilor: orizontal și vertical');grid.append(wrap);continue;}
   if(cell.hint){
    wrap.classList.add('extra-fun-clue-cell');
    const hints=cell.hints||[cell.hint];
@@ -575,5 +574,6 @@ export const EXTRA_FUN_UI_STYLE=String.raw`#view-module.extra-tools-v2 .extra-fu
 #view-module.extra-tools-v2 .extra-fun-game-card strong{font-size:clamp(15px,4.2vw,18px)!important;line-height:1.2!important}
 #view-module.extra-tools-v2 .extra-fun-game-card small{font-size:clamp(11.5px,3.1vw,13.5px)!important;line-height:1.25!important;color:#b8d6e2!important}
 
-.extra-fun-word-boundary-bottom::after{content:'';position:absolute;z-index:4;left:0;right:0;bottom:0;height:2px;background:#123e48;pointer-events:none}.extra-fun-word-boundary-right::before{content:'';position:absolute;z-index:4;top:0;bottom:0;right:0;width:2px;background:#123e48;pointer-events:none}#view-module.extra-tools-v2 .extra-fun-generated-grid .extra-fun-dual-clue{display:flex!important;flex-direction:column!important}#view-module.extra-tools-v2 .extra-fun-generated-grid .extra-fun-dual-clue .extra-fun-in-grid-clue{position:relative!important;inset:auto!important;flex:1 1 0!important;height:50%!important;min-height:0!important;font-size:clamp(5px,1.3vw,8px)!important;line-height:1!important}#view-module.extra-tools-v2 .extra-fun-generated-grid .extra-fun-dual-clue .extra-fun-in-grid-clue+button{border-top:1px solid #a5e4e7!important}
+.extra-fun-crossword-legend{display:grid;place-items:center;font-weight:800;color:#d7fff7;background:#145344}
+#view-module.extra-tools-v2 .extra-fun-generated-grid .extra-fun-dual-clue{display:flex!important;flex-direction:column!important}#view-module.extra-tools-v2 .extra-fun-generated-grid .extra-fun-dual-clue .extra-fun-in-grid-clue{position:relative!important;inset:auto!important;flex:1 1 0!important;height:50%!important;min-height:0!important;font-size:clamp(5px,1.3vw,8px)!important;line-height:1!important}#view-module.extra-tools-v2 .extra-fun-generated-grid .extra-fun-dual-clue .extra-fun-in-grid-clue+button{border-top:1px solid #a5e4e7!important}
 `;

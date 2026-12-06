@@ -1,6 +1,12 @@
 # AGENTS.md — Evidența Proiectului & Continuitate între Sesiuni (`kokocf-ui/myPocketAi`)
 
 
+## Restricție explicită de cote / feedback fizic nou — 6 decembrie 2026
+
+**Nu porni teste LIVE care consumă neuroni sau cote de furnizor fără acordul explicit al utilizatorului pentru acea rulare.** Un build APK, deploy, push, PR sau o cerere generală de reparare NU este acest acord. Folosește teste offline cu fetch/AI simulate; nu executa smoke_translation_live/smoke_eva_weather_release/canary direct fără aprobare. Guardul `scripts/live_quota_approval.mjs` refuză implicit; în Actions cere workflow_dispatch + approve_live_quota=true, local cere flag explicit numai după acord uman. Workflowurile standalone live din sursa acestei ramuri sunt manual-only, post-deploy probes opt-in. **Modificările de workflow nu protejează automat main sau sursele istorice înainte de integrare/dezactivare administrativă.** Nu promite protecție globală doar pentru că aceste fișiere au fost editate pe ramură.
+
+Feedback telefon APK501996: interjudețean eșuat din nou; nu considera testele sintetice dovezi pentru ruta utilizatorului. Cere ruta/data/eroarea înaintea investigației specifice; nu dezactiva opțiunea fără decizia lui. Integrame: barele ascundeau șiruri arbitrare. Candidatul UI1.0.176 folosește intersecții reale, fiecare șir vizual alăturat de2+ litere pe ambele axe are definiție. >=90% dintre litere în două cuvinte, axe40–60%, graf unic conectat; fără bare. Careuri mai compacte, nu umpluturi pentru a păstra dimensiunea. Colț unic cu legenda→↓. Test independent respinge explicit fixture-ul generatorului livrat501996. La această înregistrare candidatul încă nu este publicat; versiunile publice de mai jos rămân valabile până la confirmarea buildului nou.
+
 ## Livrare după feedback fizic APK 501995 — 6 decembrie 2026
 
 **APK public actual: UI1.0.175 / Android501996**, sursa exactă `70b7311c615fd4d36e79d8742543aa7aa923e199`, build **47671025059 SUCCESS**, release `education-test-47671025059`. Include întreaga linie a APK501995, nu doar un număr mărit. SHA-256 `27c1d753ba80526849847891c859c140f394e3507270d17ce65fbd075a05f321`. Semnătură permanentă/certificat/identitate/snapshot și browser compilat verificate. S-a prins înainte de publicare o eroare sed care reutiliza501995; parserul nou ia toate mențiunile și codul501996 este verificat prin digestul build-info. Draftul cu cod repetat a fost șters, nu livrat.

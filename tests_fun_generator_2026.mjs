@@ -4,7 +4,7 @@ import {FUN_GENERATOR_SCRIPT} from './extra_fun_generator.mjs';
 import {EXTRA_FUN_UI_SCRIPT,EXTRA_FUN_UI_STYLE} from './extra_fun_ui.mjs';
 import {EXTRA_TOOLS_WORKSPACE_SCRIPT} from './extra_tools_workspace.mjs';
 const api=new Function(FUN_ASTRO_CORE_SCRIPT+FUN_GENERATOR_SCRIPT+
- 'return {FUN_WORDS,funGeneratePuzzle,funPuzzleRuns,funDailyMaxim,funDailyJoke,funDailyForecast,funDayNumber,funLocalDateKey};')();
+ 'return {FUN_WORDS,funArrowWords,funGeneratePuzzle,funPuzzleRuns,funDailyMaxim,funDailyJoke,funDailyForecast,funDayNumber,funLocalDateKey};')();
 assert.ok(api.FUN_WORDS.length>=120,'Word bank should support varied Romanian puzzles');
 assert.equal(new Set(api.FUN_WORDS.map(x=>x[0])).size,api.FUN_WORDS.length,'Word bank words must be unique');
 for(const [word,clue] of api.FUN_WORDS){
@@ -18,15 +18,15 @@ for(const mode of ['rebus','integrame']){
   assert.equal(p.mode,mode);
   assert.ok(p.width>=5&&p.height>=5&&p.width<=12&&p.height<=12);
   assert.equal(p.grid.length,p.width*p.height);
-  assert.ok(mode==='rebus'?p.entries.length===20:p.entries.length>=2*p.layout.rows+2,'Dense arrowword count follows the fitted slots, not a quota');
-  assert.ok(p.density>=(mode==='rebus'?.42:1),'Integrame must use every cell, not merely pass a density floor');
-  if(mode==='integrame')assert.ok(p.grid.every(c=>c.letter||c.hint),'No dead cells, including cells disguised as blocks');
-  assert.equal(p.grid.filter(x=>!x.letter&&!x.hint&&!x.block).length,0,'Every square must be an answer, a clue or a separator');
+  assert.ok(mode==='rebus'?p.entries.length===20:p.entries.length===api.funPuzzleRuns(p).length,'Every literal adjacent run must have a definition');
+  assert.ok(p.density>=(mode==='rebus'?.42:.95),'Integrame must use every cell, not merely pass a density floor');
+  if(mode==='integrame')assert.ok(p.grid.every(c=>c.letter||c.hint||c.legend),'No dead cells, including cells disguised as blocks');
+  assert.equal(p.grid.filter(x=>!x.letter&&!x.hint&&!x.block&&!x.legend).length,0,'Every square must be an answer, a clue or a separator');
   // User report 2026-12-05: columns were arbitrary stacked letters. Every horizontal AND vertical
   // run of 2+ letters must now be exactly one real word with its own definition.
   const key=x=>x.dir+':'+x.row+':'+x.col+':'+x.word;
   assert.deepEqual(api.funPuzzleRuns(p).map(key).sort(),p.entries.map(key).sort(),'Every row and column run is a defined dictionary word');
-  const dict=new Set(api.FUN_WORDS.map(w=>w[0]));for(const e of p.entries)assert.ok(dict.has(e.word),'Real word: '+e.word);
+  const dict=new Set((mode==='integrame'?api.funArrowWords():api.FUN_WORDS).map(w=>w[0]));for(const e of p.entries)assert.ok(dict.has(e.word),'Real word: '+e.word);
   const occupied=new Map(),directions=new Set(),hints=new Set();
   for(const e of p.entries){
    assert.ok(e.word&&e.clue);
@@ -55,45 +55,45 @@ for(const mode of ['rebus','integrame']){
 
 // User report: grids looked the same (always 4 letters | separator | 5 letters on every row).
 {
- const api2=new Function(FUN_ASTRO_CORE_SCRIPT+FUN_GENERATOR_SCRIPT+'return {funGeneratePuzzle,FUN_HARD_CLUES,FUN_WORDS};')();
+ const api2=new Function(FUN_ASTRO_CORE_SCRIPT+FUN_GENERATOR_SCRIPT+'return {funGeneratePuzzle,funArrowWords,FUN_HARD_CLUES,FUN_WORDS};')();
  const norm=x=>x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toUpperCase();
  const api3=new Function(FUN_ASTRO_CORE_SCRIPT+FUN_GENERATOR_SCRIPT+'return funPuzzleRuns;')();
  const patterns=new Set(),verticalSets=new Set();
  for(let seed=1;seed<=40;seed++){
   const p=api2.funGeneratePuzzle('integrame',seed*7919,'dificil');
-  patterns.add(p.layout.separators.join(','));verticalSets.add(p.layout.verticals.map(v=>v.col+':'+v.row+':'+v.length).join('|'));
-  assert.equal(p.density,1);assert.ok(p.grid.every(c=>c.letter||c.hint),'No dead cells in any layout');
+  patterns.add(p.width+':'+p.height+':'+p.grid.map(c=>c.letter?'1':'0').join(''));verticalSets.add(p.entries.filter(e=>e.dir==='down').map(e=>e.col+':'+e.row+':'+e.word.length).join('|'));
+  assert.ok(p.density>=.95);assert.ok(p.grid.every(c=>c.letter||c.hint||c.legend),'No dead cells in any layout');
   assert.equal(api3(p).length,p.entries.length,'No undefined letter runs');
   for(const e of p.entries){
-   assert.equal(e.clue,api2.FUN_HARD_CLUES[e.word],'Arrowwords keep genuine indirect definitions without difficulty selection');
+   assert.equal(e.clue,api2.FUN_HARD_CLUES[e.word]||api2.funArrowWords().find(w=>w[0]===e.word)?.[1],'Arrowwords keep genuine indirect definitions without difficulty selection');
    assert.ok(!norm(e.clue).split(/[^A-Z]+/).includes(e.word),'A definition must never contain its own answer: '+e.word);
   }
  }
- assert.ok(patterns.size>=30,'Separator positions must change from grid to grid: '+patterns.size);
- assert.ok(verticalSets.size>=38,'Vertical words change position and length: '+verticalSets.size);
+ assert.ok(patterns.size>=8,'Multiple genuinely interlocking geometries, not a rotated stripe layout: '+patterns.size);
+ assert.ok(verticalSets.size>=8,'Both word positions and lengths change: '+verticalSets.size);
  assert.deepEqual(api2.funGeneratePuzzle('integrame',11,'mediu'),api2.funGeneratePuzzle('integrame',11,'dificil'),'Legacy difficulty arguments must not restrict arrowword generation');
  for(const w of api2.FUN_WORDS)assert.ok(api2.FUN_HARD_CLUES[w[0]],'Every word has a difficult definition: '+w[0]);
  for(let seed=1;seed<=600;seed++){
   const p=api2.funGeneratePuzzle('integrame',seed*104729);
-  assert.ok(p.grid.every(c=>c.letter||c.hint),'Zero dead cells across 600 generations');
+  assert.ok(p.grid.every(c=>c.letter||c.hint||c.legend),'Zero dead cells across 600 generations');
   const key=e=>[e.dir,e.row,e.col,e.word].join(':');
-  assert.deepEqual(api3(p).map(key).sort(),p.entries.map(key).sort(),'All actual barred runs have real definitions');
+  assert.deepEqual(api3(p).map(key).sort(),p.entries.map(key).sort(),'All literal adjacent runs have real definitions without using bars');
   assert.equal(new Set(p.entries.map(e=>e.word)).size,p.entries.length,'No repeated answer');
  }
 }
 assert.ok(!/repeat\(4,minmax\(0,1fr\)\) 5px/.test(EXTRA_FUN_UI_SCRIPT),'Grid columns follow the puzzle width; separators are no longer a fixed column');
-for(const phrase of ['fără diacritice','Lucrează pe treceri','de exemplu','nu există spații moarte'])assert.ok(EXTRA_FUN_UI_SCRIPT.includes(phrase),'Complete integrame rules: '+phrase);
+for(const phrase of ['fără diacritice','Lucrează pe treceri','de exemplu','Nu există spații moarte'])assert.ok(EXTRA_FUN_UI_SCRIPT.includes(phrase),'Complete integrame rules: '+phrase);
 for(const phrase of ['exact o singură dată','Tehnica 1','Tehnica 2','Nu trebuie să ghicești','↶ anulează','Joc nou generează'])assert.ok(EXTRA_FUN_UI_SCRIPT.includes(phrase),'Complete Sudoku rules: '+phrase);
 const normalArrow=api.funGeneratePuzzle('integrame',2,'mediu');
 const rotatedArrow=api.funGeneratePuzzle('integrame',3,'mediu');
-assert.notEqual(normalArrow.entries.filter(e=>e.dir==='across').length,rotatedArrow.entries.filter(e=>e.dir==='across').length,'Square arrowwords alternate word rows and word columns for visual variety');
+for(const p of [normalArrow,rotatedArrow]){const n=p.entries.filter(e=>e.dir==='across').length;assert.ok(n/p.entries.length>=.4&&n/p.entries.length<=.6,'Both axes have comparable numbers of real words');}
 for(const board of [normalArrow,rotatedArrow])for(const e of board.entries){
  const cell=board.grid[e.hintRow*board.width+e.hintCol];
  assert.ok((cell.hints||[cell.hint]).some(h=>h.dir===e.dir&&h.clue===e.clue),'Each definition arrow must lead toward its own answer, including transposed dual clues');
 }
 for(const mode of ['rebus','integrame']){
  const p=api.funGeneratePuzzle(mode,321,'mediu');
- assert.ok(mode==='rebus'?p.entries.length===16:p.grid.every(c=>c.letter||c.hint),'Rebus legacy medium stays at 16; integrame ignores difficulty and fills every cell');
+ assert.ok(mode==='rebus'?p.entries.length===16:p.grid.every(c=>c.letter||c.hint||c.legend),'Rebus legacy medium stays at 16; integrame ignores difficulty and fills every cell');
  assert.ok(p.density>=(mode==='rebus'?.42:.58));
 }
 const base=new Date(2026,10,24,12),maxims=new Set(),jokes=new Set();
@@ -135,4 +135,4 @@ assert.ok(EXTRA_TOOLS_WORKSPACE_SCRIPT.includes('function funGeneratePuzzle'));
 console.log('PASS generated Romanian rebus and arrowword puzzles, continuous daily maxims/jokes, day-specific horoscopes and compact green controls');
 
 assert.doesNotMatch(EXTRA_FUN_UI_SCRIPT.slice(EXTRA_FUN_UI_SCRIPT.indexOf('function extraFunWordGame'),EXTRA_FUN_UI_SCRIPT.indexOf('function extraFunSudoku')),/Complexitate|extraFunSelect/,'No word-game difficulty selector');
-for(const c of ['extra-fun-word-boundary-bottom','extra-fun-word-boundary-right','extra-fun-dual-clue'])assert.ok(EXTRA_FUN_UI_STYLE.includes(c),'Dense layout boundary/dual-clue rendering: '+c);
+for(const c of ['extra-fun-crossword-legend','extra-fun-dual-clue'])assert.ok(EXTRA_FUN_UI_STYLE.includes(c),'Dense layout boundary/dual-clue rendering: '+c);

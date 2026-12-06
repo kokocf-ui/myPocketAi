@@ -172,6 +172,8 @@ jobs:
           run_checked node tests_frontend_boot_syntax.mjs
           run_checked node tests_transport_incident_20261206.mjs
           run_checked node --test tests_ro_urban_phone_feedback.mjs tests_ro_urban_walking.mjs
+          run_checked node tests_integrame_real_crossings.mjs
+          run_checked node tests_live_quota_consent.mjs
           run_checked node tests_fun_generator_2026.mjs
           run_checked node tests_extra_fun_2026.mjs
           run_checked node tests_vehicle_listing_evidence.mjs

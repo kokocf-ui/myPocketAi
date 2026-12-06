@@ -1,4 +1,8 @@
+import {FUN_CROSSING_WORDS} from './extra_fun_crossword_words.mjs';
+import {FUN_CROSSING_LAYOUTS} from './extra_fun_crossword_layouts.mjs';
 export const FUN_GENERATOR_SCRIPT=String.raw`// Generative offline entertainment. Every "new puzzle" is composed afresh from definitions.
+const FUN_CROSSING_WORDS=${JSON.stringify(FUN_CROSSING_WORDS)};
+const FUN_CROSSING_LAYOUTS=${JSON.stringify(FUN_CROSSING_LAYOUTS)};
 const FUN_WORDS=[
 ['APA','Lichid fără culoare, necesar vieții'],['AER','Amestecul de gaze pe care îl respirăm'],['SOARE','Steaua Sistemului Solar'],['LUNA','Satelitul natural al Pământului'],['CER','Bolta pe care vedem norii'],['NOR','Masă de picături suspendate'],['PLOAIE','Apă care cade din nori'],['FULG','Cristal mic de zăpadă'],['VANT','Aer pus în mișcare'],['NINSOARE','Cădere de fulgi din nori'],['IARNA','Anotimpul zăpezii'],['VARA','Anotimpul cel mai cald'],['TOAMNA','Anotimpul recoltei'],['MARTIE','Prima lună de primăvară'],['APRILIE','Luna care urmează după martie'],['MAI','Luna dintre aprilie și iunie'],['IUNIE','Prima lună de vară'],['IULIE','Luna dintre iunie și august'],['AUGUST','Ultima lună de vară'],['OCTOMBRIE','Luna dintre septembrie și noiembrie'],
 ['CARTE','Volum cu pagini pentru lectură'],['PAGINA','O față a unei file'],['STILOU','Instrument de scris cu cerneală'],['CREION','Instrument de scris cu mină'],['CAIET','File legate pentru notițe'],['PENAR','Etui pentru instrumente de scris'],['RIGLA','Instrument pentru trasarea liniilor drepte'],['HARTA','Reprezentare a unui teritoriu'],['CLASA','Grupă de elevi care învață împreună'],['SCOALA','Instituție pentru învățământ'],['LECTIE','Unitate de învățare'],['PROFESOR','Persoană care predă la școală'],['ELEV','Copil ori tânăr care frecventează școala'],['LITERA','Semn folosit pentru a scrie un sunet'],['CIFRA','Semn pentru scrierea numerelor'],['NUMAR','Expresie a unei cantități'],['CERC','Figură rotundă delimitată de o circumferință'],['PATRAT','Figură cu patru laturi egale și unghiuri drepte'],['UNGHI','Deschidere formată de două semidrepte'],
@@ -123,69 +127,90 @@ function funLatticeFill(layout,rng){
  }
  return rec()?words:null;
 }
-// Dense barred arrowwords: every cell is a real answer or one/two real
-// definitions. Thin bars separate adjacent words; never invent vertical runs.
-// Grid dimensions and all fitting entries determine the count, not a difficulty quota.
-function funGenerateDenseArrow(seed){
- const rng=funRng(seed>>>0);let best=null;
- for(let attempt=0;attempt<500;attempt++){
-  const H=7+Math.floor(rng()*3),W=9+Math.floor(rng()*3);
-  const separators=Array.from({length:H},()=>4+Math.floor(rng()*(W-7)));
-  const spine=separators[0];
-  for(let r=1;r<H;r++)if(separators[r]===spine){
-   const choices=Array.from({length:W-7},(_,i)=>i+4).filter(c=>c!==spine);
-   if(choices.length)separators[r]=choices[Math.floor(rng()*choices.length)];
-  }
-  if(separators.slice(1).includes(spine))continue;
-  const slots=[];
-  for(let r=0;r<H;r++){
-   const c=separators[r];
-   slots.push({row:r,col:1,len:c-1,dir:'across'},
-    {row:r,col:c+1,len:W-c-1,dir:'across'});
-  }
-  slots.push({row:1,col:spine,len:H-1,dir:'down'});
-  // Any separator may also hold a downward definition if the letters below
-  // it form a contiguous supported word; try the longest crossing first.
-  const candidates=[];
-  for(let r=1;r<H-2;r++){
-   const c=separators[r];let len=0;
-   while(r+1+len<H&&separators[r+1+len]!==c)len++;
-   for(let n=len;n>=3;n--)if(funWordsByLength()[n]?.length)candidates.push({row:r+1,col:c,len:n,dir:'down'});
-  }
-  const layout={H,W,slots};
-  let words=funLatticeFill(layout,rng);if(!words)continue;
-  const usedDown=new Set([spine]);
-  for(const extra of funShuffle(candidates,rng)){
-   if(usedDown.has(extra.col))continue;
-   const trial={H,W,slots:[...layout.slots,extra]},filled=funLatticeFill(trial,rng);
-   if(filled){layout.slots=trial.slots;words=filled;usedDown.add(extra.col);}
-  }
-  if(usedDown.size<2)continue;
-  const grid=Array.from({length:H*W},()=>({letter:'',hint:null}));
-  const entries=layout.slots.map((s,i)=>{
-   const word=words[i],clue=FUN_HARD_CLUES[word[0]]||word[1];
-   s.cells.forEach((k,j)=>grid[k].letter=word[0][j]);
-   const hintRow=s.dir==='down'?s.row-1:s.row,hintCol=s.dir==='down'?s.col:s.col-1;
-   const hint={clue,dir:s.dir};
-   const cell=grid[hintRow*W+hintCol];(cell.hints||=([])).push(hint);cell.hint=cell.hints[0];
-   return {word:word[0],clue,row:s.row,col:s.col,dir:s.dir,hintRow,hintCol,number:i+1};
-  });
-  // Bars encode actual word boundaries, including single non-word letters
-  // in the perpendicular direction. Every 2+ run still has a real definition.
-  const joins={across:new Set(),down:new Set()};
-  for(const s of layout.slots)for(let i=0;i<s.cells.length-1;i++)joins[s.dir].add(s.cells[i]);
-  grid.forEach((cell,k)=>{
-   if(!cell.letter)return;
-   if(k%W<W-1&&grid[k+1].letter&&!joins.across.has(k))cell.barRight=true;
-   if(k+W<grid.length&&grid[k+W].letter&&!joins.down.has(k))cell.barBottom=true;
-  });
-  if(grid.some(c=>!c.letter&&!c.hint))continue;
-  best={mode:'integrame',seed,width:W,height:H,grid,entries,density:1,style:'dense-barred',
-   layout:{rows:H,separators,verticals:layout.slots.filter(s=>s.dir==='down').map(s=>({col:s.col,row:s.row,length:s.len}))}};
-  break;
+// Literal adjacency is the crossword contract: bars never stop a word.
+// Every 2+ run has a definition, and almost all letters belong to BOTH axes.
+let FUN_ARROW_DICTIONARY=null,FUN_ARROW_INDEX=null;
+function funArrowWords(){
+ if(!FUN_ARROW_DICTIONARY){
+  const words=new Map(FUN_WORDS.map(w=>[w[0],w]));
+  for(const w of FUN_CROSSING_WORDS)if(!words.has(w[0]))words.set(w[0],w);
+  FUN_ARROW_DICTIONARY=[...words.values()];
  }
- if(!best)throw Error('Dense arrowword generation failed');
- return funModulo(seed,2)?funTransposePuzzle(best):best;
+ return FUN_ARROW_DICTIONARY;
+}
+function funArrowSlots(template){
+ const {width:W,height:H,mask}=template,slots=[];
+ for(const dir of ['across','down'])for(let r=1;r<H;r++)for(let c=1;c<W;c++){
+  const dr=dir==='down'?1:0,dc=1-dr;
+  if(mask[r*W+c]!=='1'||mask[(r-dr)*W+c-dc]==='1')continue;
+  const cells=[];
+  for(let rr=r,cc=c;rr<H&&cc<W&&mask[rr*W+cc]==='1';rr+=dr,cc+=dc)cells.push(rr*W+cc);
+  if(cells.length>1)slots.push({row:r,col:c,dir,cells,len:cells.length,hintRow:r-dr,hintCol:c-dc});
+ }
+ return slots;
+}
+function funArrowFill(slots,rng){
+ if(!FUN_ARROW_INDEX){
+  const by={},at={};
+  for(const w of funArrowWords()){
+   (by[w[0].length]||=[]).push(w);
+   for(let i=0;i<w[0].length;i++)(at[w[0].length+','+i+','+w[0][i]]||=[]).push(w);
+  }
+  FUN_ARROW_INDEX={by,at};
+ }
+ const {by,at}=FUN_ARROW_INDEX,grid=[],answers=[],used=new Set();let budget=1200;
+ function fits(s){
+  let pool=by[s.len]||[];
+  for(let i=0;i<s.cells.length;i++)if(grid[s.cells[i]]){
+   const list=at[s.len+','+i+','+grid[s.cells[i]]]||[];
+   if(list.length<pool.length)pool=list;
+  }
+  return pool.filter(w=>!used.has(w[0])&&s.cells.every((k,i)=>!grid[k]||grid[k]===w[0][i]));
+ }
+ function rec(){
+  if(--budget<0)return false;
+  let best=-1,list=null;
+  for(let i=0;i<slots.length;i++)if(!answers[i]){
+   const f=fits(slots[i]);if(!f.length)return false;
+   if(!list||f.length<list.length){best=i;list=f;if(f.length===1)break;}
+  }
+  if(best<0)return true;
+  const slot=slots[best];
+  for(const word of funShuffle(list,rng)){
+   const prev=slot.cells.map(k=>grid[k]);
+   slot.cells.forEach((k,i)=>grid[k]=word[0][i]);used.add(word[0]);answers[best]=word;
+   if(rec())return true;
+   slot.cells.forEach((k,i)=>grid[k]=prev[i]);used.delete(word[0]);answers[best]=null;
+  }
+  return false;
+ }
+ return rec()?answers:null;
+}
+function funGenerateDenseArrow(seed){
+ const rng=funRng(seed>>>0),template=FUN_CROSSING_LAYOUTS[Math.floor(rng()*FUN_CROSSING_LAYOUTS.length)];
+ const {width:W,height:H}=template,slots=funArrowSlots(template);
+ const dictionary=new Map(funArrowWords().map(w=>[w[0],w]));
+ // A bounded search varies answers. An independently validated full fill is
+ // retained for every geometry: failure NEVER becomes random padding letters.
+ const words=funArrowFill(slots,rng)||template.words.map(w=>dictionary.get(w));
+ const grid=Array.from({length:H*W},()=>({letter:'',hint:null}));
+ grid[0].legend=true;
+ const entries=slots.map((s,i)=>{
+  const word=words[i];if(!word)throw Error('Missing crossword definition');
+  const clue=FUN_HARD_CLUES[word[0]]||word[1];
+  s.cells.forEach((k,j)=>{if(grid[k].letter&&grid[k].letter!==word[0][j])throw Error('Crossword crossing mismatch');grid[k].letter=word[0][j]});
+  const hint={clue,dir:s.dir},cell=grid[s.hintRow*W+s.hintCol];
+  (cell.hints||=[]).push(hint);cell.hint=cell.hints[0];
+  return {word:word[0],clue,row:s.row,col:s.col,dir:s.dir,hintRow:s.hintRow,hintCol:s.hintCol,number:i+1};
+ });
+ if(grid.some(c=>!c.letter&&!c.hint&&!c.legend||c.letter&&c.hint))throw Error('Invalid crossword cell');
+ const board={mode:'integrame',seed,width:W,height:H,grid,entries,
+  density:grid.filter(c=>c.letter||c.hint).length/grid.length,style:'interlocked',
+  layout:{mask:template.mask}};
+ const key=e=>[e.row,e.col,e.dir,e.word].join(':');
+ const expected=new Set(entries.map(key)),runs=funPuzzleRuns(board);
+ if(runs.length!==entries.length||runs.some(e=>!expected.has(key(e))))throw Error('Undefined adjacent crossword run');
+ return funModulo(seed,2)?funTransposePuzzle(board):board;
 }
 function funGeneratePuzzle(mode='rebus',seed=funPuzzleSeed(),difficulty='dificil'){
  if(mode==='integrame')return funGenerateDenseArrow(seed);
@@ -235,9 +260,8 @@ function funPuzzleRuns(p){
  const runs=[],at=(r,c)=>r>=0&&c>=0&&r<p.height&&c<p.width&&p.grid[r*p.width+c].letter;
  for(const dir of ['across','down'])for(let r=0;r<p.height;r++)for(let c=0;c<p.width;c++){
   const dr=dir==='down'?1:0,dc=1-dr;
-  const bar=(rr,cc)=>p.grid[rr*p.width+cc]?.[dir==='down'?'barBottom':'barRight'];
-  if(!at(r,c)||(at(r-dr,c-dc)&&!bar(r-dr,c-dc)))continue;
-  let word='';for(let i=0;at(r+dr*i,c+dc*i);i++){word+=at(r+dr*i,c+dc*i);if(bar(r+dr*i,c+dc*i))break;}
+  if(!at(r,c)||at(r-dr,c-dc))continue;
+  let word='';for(let i=0;at(r+dr*i,c+dc*i);i++)word+=at(r+dr*i,c+dc*i);
   if(word.length>1)runs.push({row:r,col:c,dir,word});
  }
  return runs;

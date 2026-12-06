@@ -1,6 +1,8 @@
 // Authorized post-deployment probes. Synthetic conversation/location, no account data.
 import assert from 'node:assert/strict';
 import {writeFileSync,readFileSync} from 'node:fs';
+import {assertLiveQuotaApproval} from './live_quota_approval.mjs';
+assertLiveQuotaApproval();
 const expectedVersion=/const API_VERSION = "(v[0-9]+)"/.exec(readFileSync(new URL('../backend.js',import.meta.url),'utf8'))?.[1];
 assert.ok(expectedVersion,'Expected API version must be read from the candidate source');
 const origin=process.env.POCKET_SMOKE_ORIGIN||'https://lifewise-ai-api.kokocf.workers.dev';

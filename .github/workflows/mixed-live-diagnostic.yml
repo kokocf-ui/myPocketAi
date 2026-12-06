@@ -4,6 +4,11 @@ on:
   # No transport provider probes on unrelated deployments.
   workflow_dispatch:
     inputs:
+      approve_live_quota:
+        description: 'Explicit user approval for THIS run to consume shared AI/provider quota'
+        type: boolean
+        required: true
+        default: false
       incident_cases:
         description: "Fixed synthetic transport incident cases: local,mixed_local,rail,international"
         type: string
@@ -109,7 +114,7 @@ on:
 
 jobs:
   transport-incident:
-    if: inputs.incident_cases != ''
+    if: github.event_name == 'workflow_dispatch' && inputs.approve_live_quota == true && (inputs.incident_cases != '')
     permissions:
       contents: read
     runs-on: ubuntu-latest
@@ -124,7 +129,7 @@ jobs:
           TRANSPORT_CASES: ${{ inputs.incident_cases }}
         run: node scripts/diagnose_transport_incident.mjs
   oradea-readonly:
-    if: inputs.probe_oradea_readonly == true
+    if: github.event_name == 'workflow_dispatch' && inputs.approve_live_quota == true && (inputs.probe_oradea_readonly == true)
     permissions:
       contents: read
     runs-on: ubuntu-latest
@@ -148,7 +153,7 @@ jobs:
           retention-days: 7
           if-no-files-found: ignore
   live-mixed:
-    if: inputs.incident_cases == '' && inputs.probe_oradea_readonly != true && inputs.inspect_vehicle_example != true && inputs.inspect_property_and_vehicle != true && inputs.inspect_exact_vehicle != true && inputs.inspect_dealer_schema != true && inputs.inspect_germany_vehicle != true && inputs.inspect_trellistate != true && inputs.inspect_dealermax != true && inputs.test_listing_browser != true && inputs.inspect_manufacture != true
+    if: github.event_name == 'workflow_dispatch' && inputs.approve_live_quota == true && (inputs.incident_cases == '' && inputs.probe_oradea_readonly != true && inputs.inspect_vehicle_example != true && inputs.inspect_property_and_vehicle != true && inputs.inspect_exact_vehicle != true && inputs.inspect_dealer_schema != true && inputs.inspect_germany_vehicle != true && inputs.inspect_trellistate != true && inputs.inspect_dealermax != true && inputs.test_listing_browser != true && inputs.inspect_manufacture != true)
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -320,7 +325,7 @@ jobs:
           PY
 
   public-vehicle-example:
-    if: inputs.inspect_vehicle_example == true
+    if: github.event_name == 'workflow_dispatch' && inputs.approve_live_quota == true && (inputs.inspect_vehicle_example == true)
     permissions:
       contents: read
     runs-on: ubuntu-latest
@@ -333,7 +338,7 @@ jobs:
         run: node scripts/diagnose_vehicle_publisher.mjs --allow-network
 
   property-vehicle-diagnostic:
-    if: inputs.inspect_property_and_vehicle == true
+    if: github.event_name == 'workflow_dispatch' && inputs.approve_live_quota == true && (inputs.inspect_property_and_vehicle == true)
     permissions:
       contents: read
     runs-on: ubuntu-latest
@@ -346,7 +351,7 @@ jobs:
         run: node scripts/diagnose_vehicle_live.mjs --allow-network
 
   exact-vehicle-diagnostic:
-    if: inputs.inspect_exact_vehicle == true
+    if: github.event_name == 'workflow_dispatch' && inputs.approve_live_quota == true && (inputs.inspect_exact_vehicle == true)
     permissions:
       contents: read
     runs-on: ubuntu-latest
@@ -366,7 +371,7 @@ jobs:
         run: node scripts/diagnose_vehicle_live.mjs --allow-network --four-variants
 
   germany-vehicle-diagnostic:
-    if: inputs.inspect_germany_vehicle == true
+    if: github.event_name == 'workflow_dispatch' && inputs.approve_live_quota == true && (inputs.inspect_germany_vehicle == true)
     permissions:
       contents: read
     runs-on: ubuntu-latest
@@ -380,7 +385,7 @@ jobs:
         run: node scripts/diagnose_vehicle_germany.mjs --allow-network
 
   dealer-schema-diagnostic:
-    if: inputs.inspect_dealer_schema == true
+    if: github.event_name == 'workflow_dispatch' && inputs.approve_live_quota == true && (inputs.inspect_dealer_schema == true)
     permissions:
       contents: read
     runs-on: ubuntu-latest
@@ -391,7 +396,7 @@ jobs:
         run: node scripts/diagnose_vehicle_dealer_schema.mjs --allow-network
 
   trellistate-diagnostic:
-    if: inputs.inspect_trellistate == true
+    if: github.event_name == 'workflow_dispatch' && inputs.approve_live_quota == true && (inputs.inspect_trellistate == true)
     permissions:
       contents: read
     runs-on: ubuntu-latest
@@ -405,7 +410,7 @@ jobs:
         run: node scripts/diagnose_trellistate.mjs --allow-network
 
   dealermax-diagnostic:
-    if: inputs.inspect_dealermax == true
+    if: github.event_name == 'workflow_dispatch' && inputs.approve_live_quota == true && (inputs.inspect_dealermax == true)
     permissions:
       contents: read
     runs-on: ubuntu-latest
@@ -440,7 +445,7 @@ jobs:
           node tests_assistant_vehicle_export_browser.mjs
 
   manufacture-live-test:
-    if: inputs.inspect_manufacture == true
+    if: github.event_name == 'workflow_dispatch' && inputs.approve_live_quota == true && (inputs.inspect_manufacture == true)
     permissions:
       contents: read
     runs-on: ubuntu-latest
