@@ -35,6 +35,8 @@ for(const file of ['FR/CP','HU/1','HU/2','HU/3','HU/4']){
  const data=JSON.parse(readFileSync(join(root,'preview/education/literature/authored',file+'.json'),'utf8'));
  assert.equal(data.schema,'mypocket-literature-authored/v2','Unexpected authored pack schema '+file);
 }
+const computingCurriculum=JSON.parse(readFileSync(join(root,'preview/education/computing/curriculum-v1/computing.json'),'utf8'));
+assert.equal(computingCurriculum.schema,'mypocket-computing-curriculum/v1','Missing lazy Computing curriculum asset in preview');
 console.log('DEBUG PREVIEW: branch HTML and '+packs.length+' annual Education packs bundled; online API remains remote.');
 
 for(const id of ['finance','trades','business','digital','career','daily']){

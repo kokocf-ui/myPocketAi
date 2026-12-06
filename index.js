@@ -62,7 +62,6 @@ import {POCKET_LANGUAGES,POCKET_COUNTRY_LANGUAGES,pocketLanguageFromLocale,pocke
 import {EUROPEAN_UI_LOCALES,EUROPEAN_UI_TEXT_EXPRESSION} from './european_app_locales.mjs';
 import {EDUCATION_SCHOOL_YEARS,HG_SCHOOL_PLANS,HG_SCHOOL_GENERAL,HG_SCHOOL_SOURCES} from './education_school_paths.mjs';
 import {EDUCATION_WORLDWIDE_SCHEMES,EDUCATION_WORLDWIDE_FALLBACK,worldwideSchoolYears,worldwideSchoolNotice,worldwideStudyChapters} from './education_worldwide_paths.mjs';
-import {COMPUTING_LEVELS,COMPUTING_PATHS,COMPUTING_TOPICS} from './computing_curriculum.mjs';
 import {COMPUTING_UI_SCRIPT} from './computing_ui.mjs';
 import {COMPUTING_NATIONAL_PACKS_SCRIPT} from './computing_national_packs.mjs';
 import {MATH_NATIONAL_PACKS_SCRIPT} from './math_national_packs.mjs';
@@ -14176,9 +14175,19 @@ const PRACTICAL_GUIDES_DATA={};
 const PRACTICAL_SYLLABI_DATA=[];
 const PRACTICAL_DEPTH_DATA={};
 const PRACTICAL_LEVELS_DATA=${JSON.stringify(PRACTICAL_LEVELS)};
-const COMPUTING_LEVELS_DATA=${JSON.stringify(COMPUTING_LEVELS)};
-const COMPUTING_PATHS_DATA=${JSON.stringify(COMPUTING_PATHS)};
-const COMPUTING_TOPICS_DATA=${JSON.stringify(COMPUTING_TOPICS)};
+// Computing curriculum (94 KB) is fetched on demand instead of shipping in the HTML.
+let COMPUTING_LEVELS_DATA=[],COMPUTING_PATHS_DATA=[],COMPUTING_TOPICS_DATA=[];
+let computingCurriculumPromise=null;
+function computingLoadCurriculum(){
+ if(computingCurriculumPromise)return computingCurriculumPromise;
+ computingCurriculumPromise=fetch('/education/computing/curriculum-v1/computing.json',{cache:'no-store'})
+  .then(response=>{if(!response.ok)throw Error('computing_curriculum_unavailable');return response.json()})
+  .then(pack=>{if(!pack||!Array.isArray(pack.levels)||!Array.isArray(pack.paths)||!Array.isArray(pack.topics))throw Error('computing_curriculum_invalid');
+   COMPUTING_LEVELS_DATA=pack.levels;COMPUTING_PATHS_DATA=pack.paths;COMPUTING_TOPICS_DATA=pack.topics;return pack})
+  .catch(error=>{computingCurriculumPromise=null;throw error});
+ return computingCurriculumPromise;
+}
+try{computingLoadCurriculum().catch(()=>{})}catch{}
 const HG_SUBJECT_DATA=${JSON.stringify(HG_SUBJECTS)};
 const EDUCATION_SCHOOL_YEARS_DATA=${JSON.stringify(EDUCATION_SCHOOL_YEARS)};
 const EDUCATION_WORLDWIDE_SCHEMES=${JSON.stringify(EDUCATION_WORLDWIDE_SCHEMES)};
@@ -16466,7 +16475,7 @@ function openLearningSubjectAfterCountry(key,mathSupplementReady=false){
   if(selected?.[3]&&LIT_LANGUAGES.some(x=>x[0]===selected[3]))litJourney.language=selected[3];
   litStartCountryProfile();return
  }
- if(key==='computing'){computingOpen('levels');return}
+ if(key==='computing'){computingLoadCurriculum().then(()=>computingOpen('levels'),()=>notify(computingLabel('Conținutul de Informatică nu a putut fi încărcat.','Computing content failed to load.')));return}
  if(key==='exams'){examOpen('grades');return}
  if(key==='practical'){practicalOpen('courses');return}
  if(key==='languages'){languageOpen('languages');return}
