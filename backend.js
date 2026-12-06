@@ -4681,7 +4681,7 @@ async function handleBackendRequest(request, env, runtime={}) {
          (!data.national_public_transport||authorizedNationalProvider==='ro_urban_gtfs')){
         const selectedUrbanAt=typeof data.transit_departure_at==='string'?data.transit_departure_at.trim():'';
         const result=await planRomanianUrbanViaOracle(env,{
-          from:urbanFrom,to:urbanTo,departureAt:selectedUrbanAt||null,limit:requestedOptionsCount,verifiedCountry:verifiedNationalCountry
+          from:urbanFrom,to:urbanTo,departureAt:selectedUrbanAt||null,limit:6,verifiedCountry:verifiedNationalCountry
         });
         if(result.journeys.length){
           // Universal presentation contract: show confirmed lines even when
@@ -4708,7 +4708,7 @@ async function handleBackendRequest(request, env, runtime={}) {
             const departureMs=Date.parse(j.firstVehicleDepartureTime);
             return !Number.isFinite(departureMs)||
               departureMs >= requestedUrbanMs+(j.walkToFirstStopMinutes+5)*60000;
-          }),requestedTransitCount(message));
+          }),requestedOptionsCount);
           if(!journeys.length){
             return json({app:'Pocket AI',version:API_VERSION,status:'success',language:lang,
               message_received:message,...await mixedExtraFields(),mixed_journey:true,romanian_urban_journey:true,

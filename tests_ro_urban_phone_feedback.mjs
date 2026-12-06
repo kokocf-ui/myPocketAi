@@ -35,7 +35,7 @@ test('Worker retains sixth bus after walking feasibility rejects first tram, pre
    message:'Transport mixt din Centru spre Gară Oradea',language:'ro',history:[],module:'maps',mixed_journey:true,
    journey_origin:origin,transit_destination:target,transit_departure_at:t(0)
   })}),{RO_URBAN_API_TOKEN:'0123456789abcdef0123456789abcdef0123456789abcdef',
-   RO_URBAN_VPC:{fetch:async()=>Response.json({status:'success',journeys:fixtures})},GEOAPIFY_API_KEY:'test',AI:{run:async()=>({response:'mock'})}});
+   RO_URBAN_VPC:{fetch:async(url,opts)=>{assert.equal(JSON.parse(opts.body).maxResults,6,'Fetch six provider candidates before feasibility, regardless of display limit');return Response.json({status:'success',journeys:fixtures})}},GEOAPIFY_API_KEY:'test',AI:{run:async()=>({response:'mock'})}});
   const data=await response.json();
   assert.equal(data.transit_available,true,JSON.stringify(data).slice(0,500));
   assert.equal(data.transit.length,4,'Refill feasible alternatives rather than collapse to one tram');
