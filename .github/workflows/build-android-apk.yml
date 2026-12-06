@@ -2,6 +2,10 @@ name: Build myPocket AI Android APK
 on:
   workflow_dispatch:
     inputs:
+      publish_existing_run:
+        description: 'Recover a verified signed APK artifact after release-publication failure (run ID; no rebuild)'
+        type: string
+        default: ''
       publish_signed_apk:
         description: 'Publish this signed branch-test APK as a prerelease with a direct download link (no production deploy)'
         type: boolean
@@ -129,7 +133,7 @@ jobs:
     # Manual only; optional prerelease artifact, never a production deployment.
     permissions:
       contents: write
-    if: github.event_name == 'workflow_dispatch' && github.ref != 'refs/heads/main'
+    if: github.event_name == 'workflow_dispatch' && github.ref != 'refs/heads/main' && inputs.publish_existing_run == ''
     # Playwright 1.56 supports Ubuntu 24.04, not the new ubuntu-latest 26.04.
     runs-on: ubuntu-24.04
     timeout-minutes: 30
@@ -356,3 +360,54 @@ jobs:
       - name: Remove temporary key and reference APK
         if: always()
         run: rm -f "$RUNNER_TEMP/pocket-preview-release.jks" "$RUNNER_TEMP/check.csr" "$RUNNER_TEMP/published/myPocketAI-signed-release.apk"
+
+  recover-signed-artifact:
+    if: github.event_name == 'workflow_dispatch' && inputs.publish_existing_run != ''
+    runs-on: ubuntu-24.04
+    permissions:
+      actions: read
+      contents: write
+    steps:
+      - name: Verify original build gates and source
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          ORIGINAL_RUN: ${{ inputs.publish_existing_run }}
+        run: |
+          test "$ORIGINAL_RUN" = '47666658061'
+          gh api "repos/$GH_REPO/actions/runs/$ORIGINAL_RUN/jobs" > "$RUNNER_TEMP/original-jobs.json"
+          python3 - <<'PYVERIFY'
+          import json,os
+          jobs=json.load(open(os.environ['RUNNER_TEMP']+'/original-jobs.json'))['jobs']
+          steps=next(j for j in jobs if j['name']=='signed-branch-preview')['steps']
+          required=['Validate and bundle branch snapshot','Verify compiled mobile walking and handwriting removal before signing','Build permanent-key signed branch APK','Verify signing certificate, identity, version and snapshots']
+          assert all(next(s for s in steps if s['name']==name)['conclusion']=='success' for name in required)
+          PYVERIFY
+          test "$(gh api "repos/$GH_REPO/actions/runs/$ORIGINAL_RUN" --jq .head_sha)" = '9043a5ae432f4bca0fb98439530c8de14cd3032b'
+      - uses: actions/download-artifact@v4
+        with:
+          name: myPocketAI-signed-education-test
+          run-id: ${{ inputs.publish_existing_run }}
+          github-token: ${{ github.token }}
+          path: recovered-apk
+      - name: Upload original APK to owner-created draft (no new tag)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          APK=recovered-apk/myPocketAI-signed-education-test.apk
+          test -s "$APK"
+          "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify "$APK"
+          "$ANDROID_HOME/build-tools/35.0.0/aapt" dump badging "$APK" > "$RUNNER_TEMP/recovered-badging"
+          grep -F "package: name='ai.mypocket.mobile' versionCode='501995'" "$RUNNER_TEMP/recovered-badging"
+          HASH=$(sha256sum "$APK" | cut -d' ' -f1)
+          echo "::notice title=recovered-apk-sha256::$HASH"
+          printf 'Source commit: 9043a5ae432f4bca0fb98439530c8de14cd3032b\nInterface version: 1.0.174\nAndroid versionCode: 501995\nOriginal signed build: https://github.com/kokocf-ui/myPocketAi/actions/runs/47666658061\nAPK SHA-256: %s\n' "$HASH" > myPocketAI-build-info.txt
+          gh release upload education-test-47666658061 "$APK" myPocketAI-build-info.txt
+      - name: Read prior deployment failure (no deploy or provider requests)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          gh run view 47667001499 --log-failed > "$RUNNER_TEMP/previous-deploy-log"
+          sed -E 's/\x1B\[[0-9;]*[mK]//g' "$RUNNER_TEMP/previous-deploy-log" | grep -i -A 4 -E 'ERROR|code:' | head -8 | sed 's/^/::notice title=previous-deploy-error::/' || true
