@@ -1,3 +1,4 @@
+import {prioritizeRomanianEnrichment} from './ro_door_to_door.mjs';
 import assert from 'node:assert/strict';
 import {completeRomanianUrbanAccessLeg,addRomanianWalkingAccess} from './ro_urban_walking.mjs';
 import {mixedCompleteGroundJourney as complete} from './mixed_complete_journey.mjs';
@@ -54,3 +55,9 @@ const local=await searchMixedIndicativeOptions({}, {origin,destination}, {
  discoverAir:async()=>{flightCalls++;return {}},searchSurface:async()=>({})});
 assert.equal(local.flight_search_status,'not_applicable_local');assert.equal(flightCalls,0,'Local trip consumes no flight credits');
 console.log('PASS transport incident: real legacy GTFS shape, access/egress, transfers, chronology, nonmutation, old backend compatibility, portable aborts and local flight status');
+
+const candidates=[10,20,30,40].map(durationMinutes=>({durationMinutes,legs:[{mode:'bus'}]}));
+candidates.push({durationMinutes:100,legs:[{mode:'train'}]});
+const priority=prioritizeRomanianEnrichment(candidates,3);
+assert.deepEqual(priority.map(x=>x.origIdx),[0,4,1],'A slower train is enriched before a second coach');
+assert.equal(priority.length,3,'Budget is not expanded');

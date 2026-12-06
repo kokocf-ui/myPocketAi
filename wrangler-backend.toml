@@ -25,6 +25,14 @@ SERPAPI_FLIGHTS_TERMS_REVIEWED = "true"
 # urban gaps when the Oracle feed is unavailable (HTTP 503 feed_not_loaded).
 RO_OSM_URBAN_FALLBACK = "true"
 
+# Mixed searches run several bounded independent discovery and door-connection
+# branches. The default 50-fetch ceiling cut off flight/rail enrichment in the
+# live Dec 6 diagnostic. This is a safety ceiling on the EXISTING Worker, not a
+# new provider, subscription, or permission to use paid flight plans. Individual
+# search, free-quota, timeout and per-branch budgets remain unchanged.
+[limits]
+subrequests = 200
+
 [ai]
 binding = "AI"
 

@@ -1,6 +1,7 @@
 // Synthetic end-to-end check of the same-origin Android WebView API path.
 // Does not send user data and does not claim to prove broad translation quality.
 import assert from 'node:assert/strict';
+import {languageGateReply} from '../assistant_language_gate.mjs';
 const origin=process.env.POCKET_SMOKE_ORIGIN||'https://lifewise-ai-v2.kokocf.workers.dev';
 async function post(body){
  const r=await fetch(origin+'/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body),signal:AbortSignal.timeout(60000)});
@@ -13,6 +14,6 @@ const text=translated.reply.replace(/^```(?:json)?\s*|\s*```$/gi,'');const json=
 assert.equal(typeof json.label,'string');assert.ok(json.label.trim()&&json.label!=='Place details','UI translation must not be an echo');
 console.log('Translation API through frontend OK:',JSON.stringify(json));
 const chat=await post({module:'assistant',language:'ca',history:[],message:'Ce faci?'});
-assert.equal(chat.language_mismatch,true);assert.equal(chat.detected_language,'ro');assert.match(chat.reply,/romanès.*Configuració/i);
-const second=await post({module:'assistant',language:'ro',message:'How are you?'});assert.equal(second.language_mismatch,true);assert.equal(second.detected_language,'en');assert.match(second.reply,/engleză.*Setări/i);
+assert.equal(chat.language_mismatch,true);assert.equal(chat.detected_language,'ro');assert.equal(chat.reply,languageGateReply('ca','ro'));assert.match(chat.reply,/Mesajul tău.*Configuració/u);
+const second=await post({module:'assistant',language:'ro',message:'How are you?'});assert.equal(second.language_mismatch,true);assert.equal(second.detected_language,'en');assert.equal(second.reply,languageGateReply('ro','en'));assert.match(second.reply,/Your message.*Setări/u);
 console.log('Live screenshot language gates OK:',chat.reply,second.reply);
