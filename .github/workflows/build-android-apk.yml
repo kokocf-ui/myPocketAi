@@ -154,7 +154,7 @@ jobs:
       - name: Verify candidate contains latest signed test source
         env:
           GH_TOKEN: ${{ github.token }}
-        run: node tests_release_provenance.mjs && node scripts/check_latest_test_base.mjs
+        run: node tests_release_provenance.mjs && node tests_published_apk_version_codes.mjs && node scripts/check_latest_test_base.mjs
       - name: Validate and bundle branch snapshot
         run: |
           run_checked() {
@@ -280,7 +280,7 @@ jobs:
           PREVIEW_NOTES=$(gh api "repos/${GITHUB_REPOSITORY}/releases?per_page=100" --jq '.[] | select(.prerelease == true and (.tag_name | startswith("education-test-"))) | .body')
           while read -r PREVIEW_CODE; do
             if [[ "$PREVIEW_CODE" =~ ^[0-9]+$ ]] && test "$PREVIEW_CODE" -gt "$MAX_CODE"; then MAX_CODE=$PREVIEW_CODE; fi
-          done < <(printf '%s\n' "$PREVIEW_NOTES" | sed -nE 's/.*(versionCode|APK)[[:space:]]*([0-9]{5,10}).*/\2/p')
+          done < <(printf '%s\n' "$PREVIEW_NOTES" | node scripts/published_apk_version_codes.mjs)
           test "$MAX_CODE" -lt 2100000000
           echo "POCKET_VERSION_CODE=$((MAX_CODE + 1))" >> "$GITHUB_ENV"
           echo "POCKET_KEY_ALIAS=mypocketai-release" >> "$GITHUB_ENV"
