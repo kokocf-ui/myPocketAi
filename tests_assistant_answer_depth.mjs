@@ -53,6 +53,33 @@ assert.match(ANSWER_PAGES_UI_SCRIPT,/Pagina '\+\(active\+1\)\+' din '\+pages\.le
 assert.match(ANSWER_PAGES_UI_SCRIPT,/renderPage\(body,page\.text\)/,'pages render through the injected renderer');
 assert.match(ANSWER_PAGES_UI_SCRIPT,/aria-pressed/,'page buttons expose pressed state');
 
+// ── 5b. The in-page script actually EXECUTES (the device bug of 2026-12-07: a
+// toString()-built script referenced module constants that never serialized,
+// crashing openAnswerReader for every plain-text reply) ──
+{
+ const vm=await import('node:vm');
+ const makeEl=tag=>{const el={tagName:tag,children:[],style:{},attrs:{},type:'',textContent:'',title:'',disabled:false,className:'',scrollTop:0,
+  setAttribute(k,v){this.attrs[k]=String(v)},getAttribute(k){return k in this.attrs?this.attrs[k]:null},
+  append(...nodes){this.children.push(...nodes)},
+  insertBefore(node,ref){const i=this.children.indexOf(ref);this.children.splice(i<0?this.children.length:i,0,node)},
+  replaceChildren(...nodes){this.children=[...nodes]},
+  scrollIntoView(){}};return el};
+ const sandbox={document:{createElement:makeEl},String,Math};
+ vm.createContext(sandbox);
+ new vm.Script(ANSWER_PAGES_UI_SCRIPT).runInContext(sandbox);
+ assert.equal(typeof sandbox.parseAnswerPages,'function','in-page parser is defined');
+ assert.equal(typeof sandbox.renderAnswerPages,'function','in-page renderer is defined');
+ const layer=makeEl('section'),body=makeEl('div');
+ let rendered=null;
+ const ok=sandbox.renderAnswerPages(layer,body,longAnswer,(host,text)=>{rendered=text;host.append(makeEl('p'))});
+ assert.equal(ok,true,'long answer paginates inside the page');
+ assert.ok(rendered&&rendered.length>100,'page 1 rendered through the callback');
+ assert.ok(layer.children.length===1&&layer.children[0].className==='answer-reader-pages-nav','nav inserted above body');
+ assert.ok(body.children.length>=1,'body has rendered content and footer');
+ const shortLayer=makeEl('section'),shortBody=makeEl('div');
+ assert.equal(sandbox.renderAnswerPages(shortLayer,shortBody,'Un răspuns scurt.',()=>{}),false,'short answers skip pagination at runtime');
+}
+
 // ── 6. Answer focus: product/comparison questions open the research budget ──
 const report=planAnswerFocus('Vreau să compar două mașini de familie, un BMW X3 și un Audi Q5, care merită cumpărată și de ce',{});
 assert.equal(report.mode,'research_report','comparison question gets the research report mode');
@@ -89,5 +116,5 @@ assert.match(frontend,/ANSWER_PAGES_UI_SCRIPT/,'answer pages script is imported 
 assert.match(frontend,/answerPaged=renderAnswerPages\(/,'reader pages long answers');
 assert.match(frontend,/!recipePaged&&!answerPaged&&!appendRecipeReaderText/,'unpaginated fallback preserved');
 assert.match(frontend,/!recipePaged&&!answerPaged&&!/,'paged answers disable auto-scroll');
-assert.match(frontend,/version: "1\.0\.190"/,'UI version bumped');
+assert.match(frontend,/version: "1\.0\.191"/,'UI version bumped');
 console.log('PASS: assistant answers are deep, tabular, honest and paginated');

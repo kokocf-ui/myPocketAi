@@ -97,7 +97,7 @@ console.log('5. answer reader save icon');
   assert.ok(frontend.includes("Salvează în Documentele mele"),'RO save label');
   assert.ok(frontend.includes("header.append(title,saveBtn,close)"),'save icon sits in the window header');
   assert.ok(frontend.includes("[saveBtn,close,"),'save icon keyboard reachable');
-  assert.match(frontend,/version: "1\.0\.190"/,'UI version bumped');
+  assert.match(frontend,/version: "1\.0\.191"/,'UI version bumped');
 }
 
 console.log('PASS: property repaired, lists indexed, save icon, no mechanical refusals');
