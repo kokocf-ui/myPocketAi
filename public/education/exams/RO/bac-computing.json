@@ -240,8 +240,8 @@
    "type": "numeric",
    "chapter": "algorithms",
    "prompt": "Scrieți cel mai mic număr natural de trei cifre care poate fi citit astfel încât, în urma executării algoritmului, să se afișeze 0.",
-   "answer": 111,
-   "explanation": "Se afișează 0 dacă numărul nu are nicio cifră pară; cel mai mic număr de trei cifre cu toate cifrele impare este 111.",
+   "answer": 100,
+   "explanation": "Zero este cifră pară, dar contribuie cu 0 la sumă. Pentru 100, cifrele 0 și 0 nu modifică suma, iar 1 este impară: se afișează 0. Cum 100 este primul număr de trei cifre, acesta este minimul, nu 111.",
    "passage": "a1"
   },
   {
@@ -283,8 +283,9 @@
      "points": 1
     }
    ],
-   "explanation": "int n,s=0,c; cin>>n; while(n>0){ c=n%10; if(c%2==0) s=s+c; n=n/10; } cout<<s;",
-   "passage": "a1"
+   "explanation": "Extragem ultima cifră prin n%10, o adunăm numai dacă este pară și eliminăm cifra prin n/10. Pentru 52381: s devine 0, 8, 8, 10, 10. Pentru n=0 bucla nu pornește și se afișează 0.",
+   "passage": "a1",
+   "referenceCode": "#include <iostream>\n#include <fstream>\n#include <cstring>\nusing namespace std;\nint main(){\n    int n, s=0;\n    cin>>n;\n    while(n>0){\n        int c=n%10;\n        if(c%2==0) s+=c;\n        n/=10;\n    }\n    cout<<s;\n    return 0;\n}"
   },
   {
    "part": "II.1",
@@ -377,8 +378,9 @@
      "points": 1
     }
    ],
-   "explanation": "int a,b; cin>>a>>b; while(a!=b){ if(a>b) a=a-b; else b=b-a; } cout<<a;",
-   "passage": "a2"
+   "explanation": "La fiecare pas scădem numărul mai mic din cel mai mare; cmmdc rămâne neschimbat. Pentru 24 și 36: (24,36) → (24,12) → (12,12). La egalitate afișăm 12. Datele sunt strict pozitive; dacă sunt egale de la început, bucla nu pornește.",
+   "passage": "a2",
+   "referenceCode": "#include <iostream>\n#include <fstream>\n#include <cstring>\nusing namespace std;\nint main(){\n    int a,b;\n    cin>>a>>b;\n    while(a!=b){\n        if(a>b) a-=b;\n        else b-=a;\n    }\n    cout<<a;\n    return 0;\n}"
   },
   {
    "part": "II.1",
@@ -471,8 +473,9 @@
      "points": 1
     }
    ],
-   "explanation": "int n,k=0; cin>>n; for(int i=1;i<=n;i++) if(n%i==0) k++; if(k==2) cout<<\"DA\"; else cout<<\"NU\";",
-   "passage": "a3"
+   "explanation": "Numărăm divizorii i pentru care n%i=0. Pentru 12 avem 1,2,3,4,6,12, deci k=6 și răspunsul NU. Un număr n≥2 este prim exact când k=2 (divizorii 1 și n); pentru 2 afișăm DA.",
+   "passage": "a3",
+   "referenceCode": "#include <iostream>\n#include <fstream>\n#include <cstring>\nusing namespace std;\nint main(){\n    int n,k=0;\n    cin>>n;\n    for(int i=1;i<=n;i++)\n        if(n%i==0) k++;\n    if(k==2) cout<<\"DA\";\n    else cout<<\"NU\";\n    return 0;\n}"
   },
   {
    "part": "II.1",
@@ -745,7 +748,8 @@
      "points": 2
     }
    ],
-   "explanation": "struct produs{ int cod; float pret; }; produs p[100]; p[0].pret += 10;"
+   "explanation": "Definim tipul produs și tabloul p indexat de la 0. Prima componentă este p[0]; câmpul pret se accesează cu punct. Secvența folosește un tablou inițializat cu zero, astfel încât prețul modificat devine 10, fără citirea unei valori neinițializate.",
+   "referenceCode": "#include <iostream>\n#include <fstream>\n#include <cstring>\nusing namespace std;\nint main(){\n    struct produs{ int cod; double pret; };\n    produs p[100]={};\n    p[0].pret=p[0].pret+10;\n    return 0;\n}"
   },
   {
    "part": "II.3",
@@ -770,7 +774,8 @@
      "points": 2
     }
    ],
-   "explanation": "for(int i=0; s[i]; i++) if(strchr(\"aeiou\", s[i])) s[i] = s[i] - 32;"
+   "explanation": "Parcurgem caracterele până la terminatorul nul. Dacă strchr găsește litera în aeiou, o transformăm în majusculă folosind diferența ASCII dintre a și A. Pentru bacalaureat obținem bAcAlAUrEAt; consoanele nu se schimbă.",
+   "referenceCode": "#include <iostream>\n#include <fstream>\n#include <cstring>\nusing namespace std;\nint main(){\n    char s[21];\n    cin>>s;\n    for(int i=0;s[i];i++)\n        if(strchr(\"aeiou\",s[i])) s[i]=s[i]-'a'+'A';\n    cout<<s;\n    return 0;\n}"
   },
   {
    "part": "II.3",
@@ -799,7 +804,8 @@
      "points": 1
     }
    ],
-   "explanation": "for(i) for(j) a[i][j] = (i==j ? 0 : (i<j ? 1 : 2));"
+   "explanation": "Indexăm liniile și coloanele de la 0. Dacă i=j punem 0, dacă i<j punem 1, altfel 2. Pentru n=2 rezultă liniile 0 1 și 2 0. Construirea și afișarea necesită O(n²) operații.",
+   "referenceCode": "#include <iostream>\n#include <fstream>\n#include <cstring>\nusing namespace std;\nint main(){\n    int n,a[20][20];\n    cin>>n;\n    for(int i=0;i<n;i++){\n        for(int j=0;j<n;j++){\n            if(i==j) a[i][j]=0;\n            else if(i<j) a[i][j]=1;\n            else a[i][j]=2;\n            cout<<a[i][j]<<' ';\n        }\n        cout<<'\\n';\n    }\n    return 0;\n}"
   },
   {
    "part": "II.3",
@@ -809,7 +815,7 @@
    "id": "ro-bac-i-ii-count",
    "type": "open",
    "chapter": "arrays",
-   "prompt": "Scrieți un program C/C++ care citește un număr natural n (2 ≤ n ≤ 50) și apoi n numere întregi, memorate într-un tablou unidimensional, și afișează numărul de elemente ale tabloului care sunt strict mai mari decât media aritmetică a tuturor elementelor.",
+   "prompt": "Scrieți un program C/C++ care citește un număr natural n (2 ≤ n ≤ 50) și apoi n numere întregi pe 32 de biți, memorate într-un tablou unidimensional, și afișează numărul de elemente ale tabloului care sunt strict mai mari decât media aritmetică a tuturor elementelor.",
    "barem": [
     {
      "text": "Citirea tabloului",
@@ -828,7 +834,8 @@
      "points": 1
     }
    ],
-   "explanation": "Se compară x[i]*n > suma, pentru a evita împărțirea întreagă."
+   "explanation": "Memorăm valorile și suma în long long. Pentru n pozitiv, x[i]>suma/n este echivalent cu x[i]*n>suma, fără împărțire întreagă. De exemplu, 1 și 2 au suma 3: numai 2*2>3, deci răspunsul este 1. Datele sunt întregi pe 32 de biți; produsele și suma a cel mult 50 de astfel de valori încap în long long.",
+   "referenceCode": "#include <iostream>\n#include <fstream>\n#include <cstring>\nusing namespace std;\nint main(){\n    int n,k=0;\n    long long x[50],suma=0;\n    cin>>n;\n    for(int i=0;i<n;i++){ cin>>x[i]; suma+=x[i]; }\n    for(int i=0;i<n;i++) if(x[i]*n>suma) k++;\n    cout<<k;\n    return 0;\n}"
   },
   {
    "part": "III.1",
@@ -857,7 +864,8 @@
      "points": 2
     }
    ],
-   "explanation": "int nrpare(int n){ int k=0; do{ if(n%10%2==0) k++; n/=10; } while(n); return k; } — structura cu test final tratează corect n = 0."
+   "explanation": "O cifră c este pară când c%2=0, inclusiv cifra 0. Extragem cifrele cu n%10 și n/=10; do...while prelucrează și numărul 0 o singură dată. Pentru 24051 numărăm 0,4,2: rezultatul este 3; pentru 0 rezultatul este 1.",
+   "referenceCode": "int nrpare(int n){\n    int k=0;\n    do{\n        if((n%10)%2==0) k++;\n        n/=10;\n    }while(n);\n    return k;\n}"
   },
   {
    "part": "III.1",
@@ -886,7 +894,8 @@
      "points": 2
     }
    ],
-   "explanation": "Pentru p prim, p² are divizorii 1, p, p². Se parcurg p cu p² ≤ b și se numără cei cu p² ≥ a și p prim."
+   "explanation": "Un număr are exact trei divizori dacă și numai dacă este pătratul unui număr prim p: 1,p,p². Parcurgem p≥2 cu p²≤b, verificăm p²≥a și primalitatea lui p prin divizori până la √p. În [1,30] numărăm 4,9,25. Valoarea 1 nu intră în numărătoare.",
+   "referenceCode": "int trei(int a,int b){\n    int k=0;\n    for(int p=2;p*p<=b;p++){\n        bool prim=true;\n        for(int d=2;d*d<=p;d++)\n            if(p%d==0) prim=false;\n        if(prim && p*p>=a) k++;\n    }\n    return k;\n}"
   },
   {
    "part": "III.2",
@@ -923,7 +932,8 @@
      "points": 1
     }
    ],
-   "explanation": "char *p = strtok(s, \" \"); while(p){ if(p[0]==p[strlen(p)-1]) { cout<<p<<\"\\n\"; gasit=1; } p = strtok(NULL, \" \"); }"
+   "explanation": "Citim linia completă cu getline, apoi separăm cuvintele cu strtok. Comparăm prima literă cu cea de la strlen(p)-1; pentru un cuvânt de o literă sunt aceeași poziție. Afișăm ana și o, fiecare pe linie. Dacă nu s-a afișat nimic, scriem nu exista.",
+   "referenceCode": "#include <iostream>\n#include <fstream>\n#include <cstring>\nusing namespace std;\nint main(){\n    char s[101];\n    cin.getline(s,101);\n    bool gasit=false;\n    char *p=strtok(s,\" \");\n    while(p){\n        if(p[0]==p[strlen(p)-1]){\n            cout<<p<<'\\n';\n            gasit=true;\n        }\n        p=strtok(nullptr,\" \");\n    }\n    if(!gasit) cout<<\"nu exista\";\n    return 0;\n}"
   },
   {
    "part": "III.2",
@@ -933,7 +943,7 @@
    "id": "ro-bac-i-iii-columns",
    "type": "open",
    "chapter": "arrays",
-   "prompt": "Scrieți un program C/C++ care citește numerele naturale m și n (2 ≤ m, n ≤ 20) și elementele unui tablou bidimensional cu m linii și n coloane, numere naturale de cel mult patru cifre, și afișează indicii coloanelor care au toate elementele pare, separați prin câte un spațiu, sau mesajul nu exista.",
+   "prompt": "Scrieți un program C/C++ care citește numerele naturale m și n (2 ≤ m, n ≤ 20) și elementele unui tablou bidimensional cu m linii și n coloane, numere naturale de cel mult patru cifre, și afișează indicii coloanelor (numerotate de la 1 la n) care au toate elementele pare, separați prin câte un spațiu, sau mesajul nu exista.",
    "barem": [
     {
      "text": "Citirea tabloului",
@@ -956,7 +966,8 @@
      "points": 2
     }
    ],
-   "explanation": "for(j) { ok=1; for(i) if(a[i][j]%2) ok=0; if(ok) cout<<j<<\" \"; }"
+   "explanation": "Indexăm coloanele de la 1, ca indicii afișați. Pentru fiecare coloană pornim cu ok=true; orice element impar schimbă ok în false. Afișăm numai coloanele rămase valide. Dacă nu există, scriem nu exista. Parcurgem fiecare element o dată: O(m·n).",
+   "referenceCode": "#include <iostream>\n#include <fstream>\n#include <cstring>\nusing namespace std;\nint main(){\n    int m,n,a[21][21];\n    cin>>m>>n;\n    for(int i=1;i<=m;i++)\n        for(int j=1;j<=n;j++) cin>>a[i][j];\n    bool gasit=false;\n    for(int j=1;j<=n;j++){\n        bool ok=true;\n        for(int i=1;i<=m;i++) if(a[i][j]%2!=0) ok=false;\n        if(ok){ cout<<j<<' '; gasit=true; }\n    }\n    if(!gasit) cout<<\"nu exista\";\n    return 0;\n}"
   },
   {
    "part": "III.3",
@@ -989,7 +1000,8 @@
      "points": 3
     }
    ],
-   "explanation": "int f[101]={0},x; while(fin>>x) f[x]++; for(int v=1; v<=100; v++) if(f[v]>=2) cout<<v<<\" \";"
+   "explanation": "Inițializăm f[1..100] cu 0. Citim bac.txt o singură dată și incrementăm f[x]. Parcurgem apoi valorile 1..100 și afișăm o singură dată fiecare valoare cu f[v]≥2, deci în ordine crescătoare. Pentru 5 2 5 2 9 afișăm 2 5. Timp O(N+100), memorie O(100), independentă de lungimea fișierului; pentru fișier gol nu afișăm valori.",
+   "referenceCode": "#include <iostream>\n#include <fstream>\n#include <cstring>\nusing namespace std;\nint main(){\n    ifstream fin(\"bac.txt\");\n    int f[101]={0},x;\n    while(fin>>x) f[x]++;\n    for(int v=1;v<=100;v++) if(f[v]>=2) cout<<v<<' ';\n    return 0;\n}"
   },
   {
    "part": "III.3",
@@ -1022,7 +1034,8 @@
      "points": 3
     }
    ],
-   "explanation": "while(fin>>x){ if(x%2==0){ L++; if(L>Lmax) Lmax=L; } else L=0; } cout<<Lmax;"
+   "explanation": "Menținem lungimea L a secvenței pare care se termină la valoarea curentă și maximul Lmax. La par creștem L și actualizăm maximul; la impar resetăm L la 0. Pentru 2 4 1 0 6 8 maximul evoluează 1,2,2,2,2,3. Inițializarea cu 0 acoperă fișierul gol sau fără valori pare. Timp O(N), memorie O(1).",
+   "referenceCode": "#include <iostream>\n#include <fstream>\n#include <cstring>\nusing namespace std;\nint main(){\n    ifstream fin(\"bac.txt\");\n    long long x;\n    int L=0,Lmax=0;\n    while(fin>>x){\n        if(x%2==0){\n            L++;\n            if(L>Lmax) Lmax=L;\n        }else L=0;\n    }\n    cout<<Lmax;\n    return 0;\n}"
   },
   {
    "part": null,
@@ -1032,9 +1045,9 @@
    "id": "ro-bac-i-t01",
    "type": "numeric",
    "chapter": "arrays",
-   "prompt": "Un tablou unidimensional sortat crescător are 1000 de elemente. Care este numărul maxim de comparații efectuate de căutarea binară?",
+   "prompt": "Un tablou sortat crescător are 1000 de elemente. Care este numărul maxim de elemente mediane examinate de căutarea binară clasică (inclusiv ultima examinare)?",
    "answer": 10,
-   "explanation": "Căutarea binară înjumătățește intervalul: 2¹⁰ = 1024 ≥ 1000, deci cel mult 10 comparații."
+   "explanation": "Numărăm o examinare a elementului median pe iterație, nu separat testele de egalitate și ordine. Intervalele au cel mult 1000, 500, 250, 125, 62, 31, 15, 7, 3, 1 elemente: maximum 10 examinări."
   },
   {
    "part": null,
@@ -1369,7 +1382,103 @@
    "prompt": "Pentru tabloul (4, 7, 2, 9, 5), care este poziția (indexare de la 1) a elementului maxim?",
    "answer": 4,
    "explanation": "Maximul este 9, aflat pe poziția 4."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "id": "ro-bac-i-t25",
+   "type": "numeric",
+   "chapter": "algorithms",
+   "prompt": "Algoritmul 1 (suma cifrelor pare) se execută pentru n=100. Ce valoare afișează?",
+   "answer": 0,
+   "explanation": "Cifrele prelucrate sunt 0, 0 și 1. Cele două zerouri sunt pare, dar adaugă 0; cifra 1 nu se adună. Suma finală este 0."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "id": "ro-bac-i-t26",
+   "type": "numeric",
+   "chapter": "subprograms",
+   "prompt": "Subprogramul nrpare numără cifrele pare ale unui număr natural, inclusiv cifra 0. Ce valoare trebuie să returneze pentru n=0?",
+   "answer": 1,
+   "explanation": "Reprezentarea zecimală a lui 0 conține o cifră, chiar 0, care este pară. O buclă while(n>0) ar omite-o; do...while o prelucrează o dată."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "ro-bac-i-t27",
+   "type": "numeric",
+   "chapter": "subprograms",
+   "prompt": "Câte numere din intervalul [4,49] au exact trei divizori naturali?",
+   "answer": 4,
+   "explanation": "Sunt pătratele numerelor prime 2,3,5,7: 4,9,25,49. Pătratul lui 4, adică 16, nu se califică: are divizorii 1,2,4,8,16."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "id": "ro-bac-i-t28",
+   "type": "numeric",
+   "chapter": "arrays",
+   "prompt": "Pentru tabloul (1,2), câte elemente sunt strict mai mari decât media aritmetică?",
+   "answer": 1,
+   "explanation": "Suma este 3, media este 1,5. Numai 2 este mai mare. Compararea exactă x[i]*2>3 evită trunchierea mediei la 1."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "id": "ro-bac-i-t29",
+   "type": "numeric",
+   "chapter": "arrays",
+   "prompt": "Fișierul bac.txt conține, în ordine, 2 4 1 0 6 8. Care este lungimea maximă a unei secvențe de valori pare consecutive?",
+   "answer": 3,
+   "explanation": "Secvențele pare sunt (2,4), de lungime 2, și (0,6,8), de lungime 3. Numărul impar 1 întrerupe prima secvență; 0 este par."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "id": "ro-bac-i-t30",
+   "type": "numeric",
+   "chapter": "arrays",
+   "prompt": "Fișierul bac.txt conține 5 2 5 2 9. Câte valori DISTINCTE trebuie afișate dacă cerem valorile care apar de cel puțin două ori?",
+   "answer": 2,
+   "explanation": "Frecvențele sunt f[2]=2, f[5]=2, f[9]=1. Se afișează o singură dată 2 și 5, în ordine crescătoare, deci două valori distincte."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "id": "ro-bac-i-t31",
+   "type": "numeric",
+   "chapter": "graphs",
+   "prompt": "Un arbore are vectorul de tați (0,1,1,2,2), cu nodurile numerotate de la 1. Câte frunze are?",
+   "answer": 3,
+   "explanation": "Rădăcina este 1. Nodul 1 are fiii 2 și 3, iar 2 are fiii 4 și 5. Nodurile 3,4,5 nu au fii: trei frunze."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "ro-bac-i-t32",
+   "type": "numeric",
+   "chapter": "backtracking",
+   "prompt": "Se generează în ordine lexicografică submulțimile cu două elemente ale mulțimii {1,2,3,4}, fiecare pereche fiind scrisă crescător. Scrie perechea a patra ca număr de două cifre.",
+   "answer": 23,
+   "explanation": "Perechile sunt 12,13,14,23,24,34. A patra este 23; nu generăm și 32, deoarece ordinea din fiecare pereche este crescătoare."
   }
  ],
- "version": "0f927408b3b75a20c3dec6daed72313a7941e787146c71644a721ed3f277b10b"
+ "version": "d28672223df8e00bf60372d9d9eaf3e200e04f55285809fdb9710a5b15b10f2d"
 }

@@ -737,3 +737,41 @@ Acest fișier se completează la fiecare lucrare finalizată. Intrările sunt is
 - APK: https://github.com/kokocf-ui/myPocketAi/releases/download/education-test-47828859033/myPocketAI-signed-education-test.apk
 - Build: https://github.com/kokocf-ui/myPocketAi/actions/runs/47828859033
 - Notele releaseului precizează pornirea vocală laGPSvalid/inclusivstaționar, prioritate manevrăimediată, retryTTSlimitat, păstrarea compactării/antiîntreruperii, scoatereN↑, toate sursele502000 și limita de recalculareforeground. Backendv212/b508a98a neschimbat. Nicio probăAI/neuron/furnizor live ori deployment/main. Nu se pretinde validare audio pe dispozitiv ori repararea tuturor incidentelor în mers.
+
+## Educație — continuare România — BAC Informatică C/C++ (2026-12-06)
+
+Utilizatorul a ales **România — completări** după revizuirea jurnalului. Primul lot:
+consolidarea băncii existente `RO/bac-computing`, matematică-informatică, fără refacerea hubului.
+
+### Inventar reconciliat
+Înaintea acestui lot: **45 de bănci / 3.921 de itemi** (RO 14, MD 12, GB-ENG 19).
+Băncile Angliei există deja în sursa curentă, deși etapele precedente ale acestui jurnal nu le descriu.
+După lot: **45 de bănci / 3.929 de itemi**. Inventarul nu este o certificare curriculară.
+
+### Implementare
+- `a1b`: minimul corect este **100**, nu 111. Zero este cifră pară, dar contribuie cu zero la sumă.
+- 13 referințe de cod complete pentru algoritmii din pseudocod, structuri, vocale, matrice,
+  media aritmetică, cifre pare, trei divizori, cuvinte, coloane și cele două probleme de fișier.
+  Explicațiile descriu calculul concret, verificarea și cazurile-limită; codul este în helperul
+  `_ro_bac_computing_solutions.mjs` și ajunge în JSON prin câmpul opțional `referenceCode`.
+- Codul apare ca text inert, monospațiat și cu linii păstrate, alături de barem: după „Verifică”
+  la antrenament și numai după predare în simulare. Nu există compilator sau execuție C++ în aplicație.
+- 8 itemi noi de antrenament (`t25`–`t32`): zero, trei divizori, medie fracționară, secvențe,
+  frecvențe, frunze și ordinea generării. Banca **58 → 66**; structura simulării rămâne
+  20/40/30 + 10 oficiu, 180 minute. Itemii noi nu intră în simulări.
+- Precizate indexarea coloanelor de la 1, întregii pe 32 de biți și unitatea de numărare
+  la căutarea binară (examinări ale medianei, nu testele relaționale individuale).
+- Corectat `examHubRefresh`: evenimentul de închidere al sesiunii vechi nu mai șterge o sesiune
+  nouă deja deschisă. Regresia se manifesta inclusiv la „Repetă greșelile” din raport.
+
+### Verificări și limite
+- `npm run test:exams`: PASS; 100 simulări, 13 referințe C++ compilate, 143 execuții
+  (inclusiv 1.003 cazuri pentru cifrele pare), plus validarea tuturor celor 45 de bănci.
+- `tests_exam_hub_browser.mjs`: PASS pe sursă și pe bundle Wrangler nou;
+  cod identic cu JSON, text inert, 360/390/430 px, barem și punctaj, fără soluții în simularea
+  activă, tranziție reală raport → repetarea greșelilor. API/AI simulate local, rețea externă blocată.
+- Boot, preview Android, review educație, nume browser, catalog UI și snapshot Android: PASS local.
+- UI candidat **1.0.181**, bază APK502001 integral păstrată. APK nou încă nepublicat la această înregistrare.
+- **Nu** este audit oficial nou al programei, nu acoperă Pascal sau științe ale naturii;
+  `status: review-pending` se păstrează. Verificarea curriculară item cu item MD și profilurile RO
+  lipsă rămân restanțe. Nu au fost apelate AI/furnizori live și nu s-a făcut deploy backend/frontend.

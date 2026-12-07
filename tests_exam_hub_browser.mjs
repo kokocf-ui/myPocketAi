@@ -157,6 +157,43 @@ try{
   assert.equal(await code.evaluate(n=>getComputedStyle(n).whiteSpace),'pre-wrap');await shot('10-pseudocod');
   await page.locator('dialog.exam-sheet[open]').getByRole('button',{name:'Închide'}).click();
   await page.locator('dialog.exam-session-dialog[open] .education-theory-head button').click();}
+ // 6b.1 RO computing: code is revealed only on checking, inert and readable on mobile.
+ for(const width of [360,390,430]){
+  await page.setViewportSize({width,height:844});
+  await page.evaluate(()=>window.__examTest.session('RO/bac-computing.json','ro-bac-i-ii-matrix'));
+  const sim=page.locator('dialog.exam-session-dialog[open]');
+  assert.equal(await sim.locator('.exam-reference-code').count(),0,'No reference before checking');
+  await sim.getByRole('button',{name:'Verifică',exact:true}).click();
+  const reference=sim.locator('pre.exam-reference-code');await reference.waitFor();
+  assert.equal(await reference.textContent(),JSON.parse(await readFile('public/education/exams/RO/bac-computing.json','utf8')).items.find(q=>q.id==='ro-bac-i-ii-matrix').referenceCode);
+  assert.equal(await reference.locator('iostream').count(),0,'C++ includes rendered as text, not HTML');
+  assert.equal(await reference.evaluate(n=>getComputedStyle(n).whiteSpace),'pre-wrap');
+  assert.ok(await sim.evaluate(n=>n.scrollWidth<=n.clientWidth+1),'No horizontal overflow at '+width);
+  await sim.locator('.exam-barem input[type=checkbox]').first().check();
+  await sim.getByText('Punctaj: 1 / 6 puncte',{exact:true}).waitFor();
+  await shot('10b-ro-computing-reference-'+width);
+  await sim.locator('.education-theory-head button').click();
+ }
+ await page.setViewportSize({width:390,height:844});
+ // Mock code is available after submission, never alongside a live question.
+ await page.evaluate(()=>window.__examTest.open('bac','computing','12'));
+ await page.locator('.exam-hub-card[data-view="simulation"]').click();
+ await page.getByRole('button',{name:'▶ Începe simularea'}).click();
+ {const sim=page.locator('dialog.exam-session-dialog[open]');
+  await sim.locator('.exam-chip').nth(7).click();
+  assert.equal(await sim.locator('.exam-reference-code').count(),0);
+  assert.equal(await sim.locator('.exam-barem').count(),0);
+  await sim.locator('.exam-chip').nth(5).click();
+  await sim.locator('.exam-numeric').fill('999999'); // deliberate wrong answer for the review transition
+  await sim.locator('.exam-chip').last().click();
+  await sim.getByRole('button',{name:'✓ Predă lucrarea'}).click();
+  await sim.locator('.exam-reference-code').first().waitFor();
+  await sim.getByRole('button',{name:/🔁 Repetă greșelile/}).click();
+  const review=page.locator('dialog.exam-session-dialog[open][data-mode="review"]');
+  await review.locator('.exam-question').waitFor();
+  // The previous dialog's queued close/refresh must not erase the new review.
+  await review.getByRole('button',{name:'Verifică',exact:true}).waitFor();
+  await review.locator('.education-theory-head button').click();}
  // 6c. Moldova EN9 Matematică: 12 items, 120 minutes, grade from the ANCE points→grade conversion table.
  await page.evaluate(()=>window.__examTest.open('en9','math','9','MD','Republica Moldova'));
  await page.locator('.exam-hub-card[data-view="simulation"]').click();

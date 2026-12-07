@@ -192,6 +192,7 @@ jobs:
           run_checked node tests_assistant_listing_cards.mjs
           run_checked node tests_journey_search_refinements.mjs
           run_checked node tests_education_exercise_tutor.mjs
+          run_checked npm run test:exams
           run_checked node tests_education_review_2026.mjs
           run_checked node tests_education_input_tools.mjs
           run_checked node tests_walking_address_arrival.mjs
@@ -248,6 +249,7 @@ jobs:
           run_checked node tests_mixed_progress_browser.mjs
           run_checked node tests_transit_walking_parity_browser.mjs
           run_checked node tests_education_input_browser.mjs
+          run_checked node tests_exam_hub_browser.mjs
           run_checked node tests_transit_viewport_browser.mjs
           run_checked node tests_route_navigation_browser.mjs
           run_checked node tests_driving_reroute_browser.mjs

@@ -303,8 +303,8 @@
    "exam": "bac",
    "subject": "computing",
    "file": "RO/bac-computing.json",
-   "version": "0f927408b3b75a20c3dec6daed72313a7941e787146c71644a721ed3f277b10b",
-   "items": 58,
+   "version": "d28672223df8e00bf60372d9d9eaf3e200e04f55285809fdb9710a5b15b10f2d",
+   "items": 66,
    "title": "Bacalaureat — Informatică C/C++ (matematică-informatică)"
   },
   {
@@ -407,5 +407,5 @@
    "title": "Evaluarea Națională clasa a VIII-a — Limba și literatura română"
   }
  ],
- "version": "9d62f87e91b353c1efbbad2004dcbbc63c0297272f304c95a7d11eb996133957"
+ "version": "ebf87fe97b1a21fbc6a17f7ebeb8eb06bacf9904c87626343c9ab917d53384df"
 }

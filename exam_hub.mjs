@@ -55,7 +55,8 @@ function examHubStyles(){
   '.exam-order-row button{min-width:44px;min-height:40px}',
   '.exam-feedback{margin:10px 0;padding:10px;border-radius:10px;background:rgba(255,255,255,.05);white-space:pre-line}',
   '.exam-ok{color:#8ff0b0}.exam-bad{color:#ffb3a7}',
-  '.exam-barem{margin:8px 0;padding:10px;border:1px dashed #6fb3c4;border-radius:10px}.exam-barem label{display:flex;gap:10px;align-items:flex-start;padding:7px 0}',
+  '.exam-barem{margin:8px 0;padding:10px;border:1px dashed #6fb3c4;border-radius:10px;min-width:0}.exam-barem label{display:flex;gap:10px;align-items:flex-start;padding:7px 0}',
+  '.exam-reference-code{white-space:pre-wrap;overflow-wrap:anywhere;overflow-x:auto;max-width:100%;box-sizing:border-box;padding:10px;border-radius:10px;background:#06192a;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.9rem;line-height:1.5;text-align:left}',
   '.exam-sheet{position:fixed;inset:auto 0 0 0;margin:0;width:100%;max-width:100%;max-height:72dvh;border:1px solid #3fabc2;border-radius:18px 18px 0 0;background:#0b2a3f;color:#eef7ff;overflow-y:auto;padding:14px 16px calc(24px + env(safe-area-inset-bottom));box-sizing:border-box}',
   '.exam-confirm-actions{display:flex;gap:10px;justify-content:flex-end}.exam-confirm-actions button{min-height:48px;flex:1 1 0}',
   '.exam-sheet::backdrop{background:#03111c99}.exam-passage-kind{display:inline-block;margin:2px 0 6px;padding:2px 8px;border-radius:999px;background:#ffe9a8;color:#3d2c00;font-size:.78rem;font-weight:600}.exam-sheet .exam-passage-note{font-size:.85rem;background:#173f5a;border-left:3px solid #ffd257;padding:6px 10px;border-radius:6px}.exam-official-links{font-size:.85rem}.exam-official-links a{text-decoration:underline}.exam-sheet .exam-official-links a{color:#7fd8ff}.exam-sheet p{white-space:pre-line;line-height:1.6}.exam-sheet pre.exam-code{white-space:pre-wrap;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.9rem;line-height:1.5;margin:0;padding:10px;border-radius:10px;background:#06192a;overflow-x:auto}',
@@ -243,7 +244,9 @@ function examHubBarem(ctx,item,host,initial,onScore){
  const update=()=>{const g=examEngineGrade(item,[...ticks]);total.textContent=examLabel('Punctaj: ','Score: ')+g.score+' / '+g.max+examLabel(' puncte',' points');onScore?.([...ticks],g)};
  item.barem.forEach((b,i)=>{const label=examEl('label');const input=examEl('input');input.type='checkbox';input.checked=ticks.has(i);input.onchange=()=>{input.checked?ticks.add(i):ticks.delete(i);update()};label.append(input,document.createTextNode(b.text+' — '+b.points+' p'));wrap.append(label)});
  wrap.append(total);
- if(item.explanation)wrap.append(examEl('p',examLabel('Rezolvare de referință: ','Reference solution: ')+item.explanation));
+ if(item.explanation){const explanation=examEl('p',examLabel('Rezolvare de referință: ','Reference solution: ')+item.explanation);explanation.style.whiteSpace='pre-line';wrap.append(explanation)}
+ // Code is inert text, revealed only with the marking scheme (never during a mock).
+ if(item.referenceCode){const code=examEl('pre',item.referenceCode,'exam-reference-code');code.tabIndex=0;wrap.append(code)}
  const ai=examBtn(examLabel('🤖 Verificare AI (opțional)','🤖 AI check (optional)'),()=>examHubAiCheck(ctx,item,host,ai),'secondary-btn exam-ai-check');wrap.append(ai);
  host.append(wrap);update();return wrap;
 }
@@ -390,7 +393,12 @@ function examHubStartReview(ctx){
  if(!items.length){examStatus(examLabel('Nu ai greșeli de repetat azi.','No mistakes due today.'));return}
  return examHubSession(ctx,'review',items,{onClose:()=>examHubRefresh()});
 }
-function examHubRefresh(){if(examJourney.stage==='workspace'&&$('moduleContent')?.querySelector('.exam-hub-root'))examOpen('workspace')}
+function examHubRefresh(){
+ // A queued close event from the previous session must not remove a newly opened
+ // session (for example, the report's “Review mistakes” action).
+ if(document.querySelector('dialog.exam-session-dialog[open]'))return;
+ if(examJourney.stage==='workspace'&&$('moduleContent')?.querySelector('.exam-hub-root'))examOpen('workspace');
+}
 function examHubOpenView(view){examJourney.view=view;examOpen('workspace');requestAnimationFrame(()=>{document.querySelector('main.page')?.scrollTo(0,0);$('moduleContent')?.querySelector('.exam-hub-viewhead')?.scrollIntoView({block:'start'})})}
 function examHubCards(panel,ctx){
  examHubStyles();const entry=examHubEntry(),meta=examHubMeta(),day=examEngineDayKey(Date.now());

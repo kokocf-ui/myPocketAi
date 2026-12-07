@@ -1,6 +1,19 @@
 # AGENTS.md — Evidența Proiectului & Continuitate între Sesiuni (`kokocf-ui/myPocketAi`)
 
 
+## Educație în lucru — România, BAC Informatică C/C++, UI1.0.181
+
+Utilizatorul a ales România pentru continuarea „Pregătire pentru examene”. Lot implementat:
+RO/bac-computing 58→66 itemi; minimul pentru suma cifrelor pare zero corectat111→100;
+13 referințe C++ complete, explicate și compilate/rulate local; codul afișat inert lângă barem,
+ascuns până la verificare/predare. Corecție race close/refresh la raport→repetarea greșelilor.
+45bănci/3929itemi total (RO14,MD12,GB-ENG19); jurnalul anterior nu inventaria Anglia.
+`npm run test:exams` PASS, 100simulări/13compilări/143execuții; browser hub sursă+bundle
+nou PASS (360/390/430, barem, cod, simulare, review transition), boot/preview/snapshotPASS.
+Detalii și restanțe în `EXAM_HUB_2026-12-04.md`, secțiunea2026-12-06. Nu pretinde audit
+oficial nou, Pascal, toate profilurile sau test fizic. Fără AI/cote live/deploy. APK candidat
+încă nepublicat; ultima livrare confirmată mai jos rămâne502001 până la verificarea noului build.
+
 ## Ultima livrare — APK502001 / UI1.0.180, voce la pornire + N↑ eliminat
 
 Sursă exactă **6e78f492c3c5de058ee045d221514c4880a1064e**, build **47828859033 SUCCESS**, signed job146662140444/5m22s; release public prerelease `education-test-47828859033`/ID472331054. APK **85,394,414bytes**, SHA256GitHub **2392b9d288ac6d20f992c551c600820eaeb604bb594671d6cc77649253ec47b9**. GateurileProveniență/snapshot complet/JVM1257/browser compilat/compilareAndroid/keystore permanent/certificat/identitate/versiuneSUCCESS, metadate recitite prin API. Restabilește distanța+prima manevră dupăGPSvalid și la staționare; prioritate virajimediat și retryTTSinițial limitat. Include eliminareaN↑ și toate sursele502000, fără a readuce vocea lungă/QUEUE_FLUSH. Fără test fizic audio/GPS sauAI/furnizori live, fărădeploy/backend/main. Recalcularea rămâneforeground-only. Secțiunilecandidat/Nnepublicat/ultimul502000 de mai jos sunt istorice, acum depășite de această livrare. Rularea47827345156 a eșuat pe izolarea traducerii automate înfixture, nu a publicatAPK; noulbuild a trecut întregulgate cu mockoffline explicit pentru traducere. Detalii la finalulVERSION_JOB_AUDIT.md.
