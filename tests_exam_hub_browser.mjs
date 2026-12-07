@@ -98,7 +98,7 @@ try{
  // 4. Mock exam: official structure 6 + 6 + 6, 120-minute timer, estimated grade, barem self-assessment.
  await page.locator('.exam-hub-back').click();await page.locator('.exam-hub-card[data-view="simulation"]').click();
  await page.getByText('Subiectul al III-lea · 30 de puncte (rezolvări complete)').waitFor();
- await page.getByRole('button',{name:'▶ Începe simularea'}).click();await session.locator('.exam-question').waitFor();
+ await page.locator('.exam-hub-start').first().click();await session.locator('.exam-question').waitFor();
  assert.equal(await session.locator('.exam-chip').count(),18);
  assert.match(await session.locator('.exam-timer').textContent(),/⏱ 1(20:00|19:5\d)/);
  assert.equal(await session.getByRole('button',{name:'Verifică',exact:true}).count(),0,'No answers during the mock exam');
@@ -125,7 +125,7 @@ try{
  // 6. Romanian: long passages open in a bottom sheet; tap-to-match grading.
  await page.evaluate(()=>window.__examTest.open('en8','romanian','8'));
  await page.locator('.exam-hub-card[data-view="simulation"]').click();
- await page.getByRole('button',{name:'▶ Începe simularea'}).click();await session.locator('.exam-question').waitFor();
+ await page.locator('.exam-hub-start').first().click();await session.locator('.exam-question').waitFor();
  assert.equal(await session.locator('.exam-chip').count(),18);
  await session.locator('.exam-passage-open').click();const sheet=page.locator('dialog.exam-sheet[open]');await sheet.waitFor();
  assert.ok((await sheet.textContent()).length>300);await shot('08-text-suport');
@@ -140,7 +140,7 @@ try{
   await page.setViewportSize({width,height:844});
   await page.evaluate(()=>window.__examTest.open('en8','romanian','8'));
   await page.locator('.exam-hub-card[data-view="simulation"]').click();
-  await page.getByRole('button',{name:'▶ Începe simularea'}).click();
+  await page.locator('.exam-hub-start').first().click();
   await session.locator('.exam-question').waitFor();
   assert.equal(await session.locator('.exam-chip').count(),18);
   assert.match(await session.locator('.exam-timer').innerText(),/(120:00|119:5\d)/);
@@ -171,7 +171,7 @@ try{
  await page.evaluate(()=>window.__examTest.open('bac','computing','12'));
  await page.locator('.exam-hub-card[data-view="simulation"]').click();
  await page.getByText('Subiectul al II-lea · 1 · 28 de puncte (algoritm în pseudocod)').waitFor();
- await page.getByRole('button',{name:'▶ Începe simularea'}).click();
+ await page.locator('.exam-hub-start').first().click();
  {const sim=page.locator('dialog.exam-session-dialog[open]');await sim.locator('.exam-question').waitFor();
   assert.equal(await sim.locator('.exam-chip').count(),14,'5 + 4 + 1 + 1 + 3 items');
   assert.match(await sim.locator('.exam-timer').textContent(),/⏱ 1(80:00|79:5\d)/);
@@ -202,7 +202,7 @@ try{
  // Mock code is available after submission, never alongside a live question.
  await page.evaluate(()=>window.__examTest.open('bac','computing','12'));
  await page.locator('.exam-hub-card[data-view="simulation"]').click();
- await page.getByRole('button',{name:'▶ Începe simularea'}).click();
+ await page.locator('.exam-hub-start').first().click();
  {const sim=page.locator('dialog.exam-session-dialog[open]');
   await sim.locator('.exam-chip').nth(7).click();
   assert.equal(await sim.locator('.exam-reference-code').count(),0);
@@ -222,7 +222,7 @@ try{
  await page.evaluate(()=>window.__examTest.open('en9','math','9','MD','Republica Moldova'));
  await page.locator('.exam-hub-card[data-view="simulation"]').click();
  await page.getByText('Itemul 11 · 6 puncte (expresii raționale)').waitFor();
- await page.getByRole('button',{name:'▶ Începe simularea'}).click();
+ await page.locator('.exam-hub-start').first().click();
  {const sim=page.locator('dialog.exam-session-dialog[open]');await sim.locator('.exam-question').waitFor();
   assert.equal(await sim.locator('.exam-chip').count(),12,'EN9: 12 items');
   assert.match(await sim.locator('.exam-timer').textContent(),/⏱ 1(20:00|19:5\d)/);
@@ -236,7 +236,7 @@ try{
  await page.evaluate(()=>window.__examTest.open('bac12','foreign','12','MD','Republica Moldova'));
  await page.locator('.exam-hub-card[data-view="simulation"]').click();
  await page.getByText('Reading VI · 8 puncte (ordinea ideilor)').waitFor();
- await page.getByRole('button',{name:'▶ Începe simularea'}).click();
+ await page.locator('.exam-hub-start').first().click();
  {const sim=page.locator('dialog.exam-session-dialog[open]');await sim.locator('.exam-question').waitFor();
   assert.equal(await sim.locator('.exam-chip').count(),13,'MD BAC English: 13 items');
   assert.match(await sim.locator('.exam-timer').textContent(),/⏱ 1(80:00|79:5\d)/);
@@ -251,7 +251,7 @@ try{
  await page.locator('.exam-hub-card[data-view="simulation"]').click();
  await page.locator('.exam-official-links a',{hasText:'Test oficial (PDF)'}).waitFor();
  assert.equal(await page.locator('.exam-official-links a',{hasText:'Barem oficial (PDF)'}).getAttribute('href'),'https://ance.gov.md/sites/default/files/12_ist_barem_u_ro_sb25.pdf');
- await page.getByRole('button',{name:'▶ Începe simularea'}).click();
+ await page.locator('.exam-hub-start').first().click();
  {const sim=page.locator('dialog.exam-session-dialog[open]');await sim.locator('.exam-question').waitFor();
   assert.equal(await sim.locator('.exam-chip').count(),14,'MD BAC history: 14 items');
   assert.equal(await sim.locator('.exam-passage-kind').first().textContent(),'Izvoare autentice + note de antrenament');
