@@ -50,7 +50,9 @@
    "enMethodology": "https://isj.vs.edu.ro/download/Ordin-Nr.-5.815-2026-Metodologie-si-calendar-Evaluare-Nationala-2027-Monitorul-Oficial-Partea-I-nr.-872.pdf",
    "enModel": "https://cdn.edupedu.ro/wp-content/uploads/2026/11/EN_VIII_2027_Limba_si_literatura_romana_var_model.pdf",
    "enMarking": "https://cdn.edupedu.ro/wp-content/uploads/2026/11/EN_VIII_2027_Limba_si_literatura_romana_bar_model.pdf",
-   "bacOrder": "https://www.cnhurmuzachi.ro/wp-content/uploads/2026/09/ORDIN-Nr.-5.211-2026-Calendar-Bacalaureat-2027-organizarea-si-sefasurarea-examnului-de-bacalaureat-2027-Monitorul-Oficial-Partea-I-nr.-758.pdf"
+   "bacOrder": "https://www.cnhurmuzachi.ro/wp-content/uploads/2026/09/ORDIN-Nr.-5.211-2026-Calendar-Bacalaureat-2027-organizarea-si-sefasurarea-examnului-de-bacalaureat-2027-Monitorul-Oficial-Partea-I-nr.-758.pdf",
+   "bacHuModel": "https://cdn.edupedu.ro/wp-content/uploads/2026/11/E_a_romana_pentru_minoritatea_maghiara_var_model_teoretic_real_2027.pdf",
+   "bacHuProgramme": "https://isjmm.ro/download/bacalaureat/2026-bacalaureat/legislatie/2024-08-22-6177-ome-aprobare-programe-bac-romana-sectia-maghiara.pdf"
   },
   "coverage": "scoped-training-two-papers",
   "unsupported": [
@@ -6935,5 +6937,5 @@
    ]
   }
  ],
- "version": "9555bf438ea621e88d311c1de31d6fccceb74951dfd31ea0884ec3a5ec3e2d78"
+ "version": "be79278a0a3bea478438a2779ccbd5cf53d494b8c4e8929c89fd79531232fe96"
 }

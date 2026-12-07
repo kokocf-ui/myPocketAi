@@ -1552,6 +1552,23 @@ export const EXAM_ORDERED_PATHWAYS={
       "Model de grilă cronometrat după structura probei P2 Fizică."
     ]
   ],
+  "RO:bac:romanian-hu": [
+    [
+      "comprehension",
+      "I — Text nonliterar",
+      "Grilă, A/F, reconstrucția textului, completare cu cuvinte date."
+    ],
+    [
+      "writing",
+      "II–III — Text literar, argumentare și eseu",
+      "Temă și perspectivă narativă; argumentare de minimum 100 de cuvinte; eseu structurat de minimum 300 de cuvinte pe teme din programa oficială."
+    ],
+    [
+      "revision",
+      "Recapitulare",
+      "Grile de vocabular și gramatică pentru diagnostic rapid."
+    ]
+  ],
   "RO:university:biology": [
     [
       "cells",

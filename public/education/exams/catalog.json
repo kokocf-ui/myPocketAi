@@ -375,9 +375,18 @@
    "exam": "bac",
    "subject": "romanian",
    "file": "RO/bac-romanian.json",
-   "version": "9555bf438ea621e88d311c1de31d6fccceb74951dfd31ea0884ec3a5ec3e2d78",
+   "version": "be79278a0a3bea478438a2779ccbd5cf53d494b8c4e8929c89fd79531232fe96",
    "items": 159,
    "title": "Bacalaureat — Limba și literatura română (real/tehnologic și umanist/pedagogic)"
+  },
+  {
+   "country": "RO",
+   "exam": "bac",
+   "subject": "romanian-hu",
+   "file": "RO/bac-romanian-hu.json",
+   "version": "f762d360946998011e1e916fec7b35fc0f68e542c21485b03ef4fbcdd2f66501",
+   "items": 28,
+   "title": "Limba și literatura română pentru secțiile cu predare în limba maghiară — BAC 2027 (două lucrări fixe)"
   },
   {
    "country": "RO",
@@ -411,8 +420,8 @@
    "exam": "university",
    "subject": "biology",
    "file": "RO/university-biology.json",
-   "version": "9568750f195f3c6a53e7d1bb6539f7d8d81146cd9073abf32eaa7035cd044c8c",
-   "items": 40,
+   "version": "2051ea9131942ec377de8850770fc6af69ec462d053e2278f5717b00b9e81f71",
+   "items": 48,
    "title": "Biologie — Admitere (grilă: model UMF Cluj, Iași și Carol Davila)"
   },
   {
@@ -420,8 +429,8 @@
    "exam": "university",
    "subject": "chemistry",
    "file": "RO/university-chemistry.json",
-   "version": "a74821a86462e1420ffe6a1fd5a5e40f70fd3cb9a98c37ede87b465700a15917",
-   "items": 40,
+   "version": "5f0fa0d712df3492638bb4c28c839d7aca2bc9bf3181cf10da5f071a5b6d15ab",
+   "items": 48,
    "title": "Chimie organică — Admitere (grilă: model UMF Cluj, Iași și Carol Davila)"
   },
   {
@@ -429,8 +438,8 @@
    "exam": "university",
    "subject": "computing",
    "file": "RO/university-computing.json",
-   "version": "51b08f7c8e099b7b4f473123c87a3c26175519408f3802b2144ad344fd9947a7",
-   "items": 32,
+   "version": "3d3330f9fc1647d6e81aefce1e2a930929be023ccfd1f72674a62d5303443bf6",
+   "items": 48,
    "title": "Informatică — Admitere (grilă C/C++: model UAIC și UVT 2026)"
   },
   {
@@ -438,8 +447,8 @@
    "exam": "university",
    "subject": "philosophy",
    "file": "RO/university-philosophy.json",
-   "version": "7d5b1a63ac6a0cddec6a99de1e9920705119d02d51aaeb504ba97623c77e5554",
-   "items": 32,
+   "version": "4080d5acfcce5134be95b319efb8192c4ddd00392743f51bc8fe46c07a39f707",
+   "items": 48,
    "title": "Raționament logic — Admitere Drept UBB (model de antrenament 2026)"
   },
   {
@@ -447,8 +456,8 @@
    "exam": "university",
    "subject": "math",
    "file": "RO/university-math.json",
-   "version": "dcd2c1da9578b7d26b4ea923d69c87f4c27d5104b2d7c6c662c95dbca309234e",
-   "items": 32,
+   "version": "2204e05e600052665d5c84bdb3aa575dd4d4c61e5af67d01a8f7d25e3457f4f1",
+   "items": 48,
    "title": "Matematică — Admitere (grilă: model UAIC și P1 UPB 2026)"
   },
   {
@@ -456,10 +465,10 @@
    "exam": "university",
    "subject": "physics",
    "file": "RO/university-physics.json",
-   "version": "dc2b49535d4399670a27d0fae02a4ce0820541ecda80cde60e65a9021e50e291",
-   "items": 32,
+   "version": "050e8fe245c71882de0e28c2ade44a6a3d6831ca9d6236da37a1455c298bee80",
+   "items": 48,
    "title": "Fizică — Admitere (proba P2 UPB, model Fizică F 2026)"
   }
  ],
- "version": "70344d5e70f1cda5005ac8b623d40648446ec5e80b24b1b4dbad86ab40b386fb"
+ "version": "babc5eb2e8825165ea2e73eb52a78c8835cfe417e1d5397fe0ad1c342864d8ca"
 }

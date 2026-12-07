@@ -17,11 +17,12 @@
    "url": "https://admitere.uaic.ro/avada_portfolio/informatica-admitere-licenta-nou/"
   }
  ],
- "notice": "Itemi ORIGINALI de antrenament după tiparele subiectelor publicate: UAIC — test scris grilă de 3 ore, părți de cod în C/C++, Subiectul I 30p din grile; UVT — grilă cu 20–30 de probleme pe programa bacalaureatului din anul curent, 3 ore; UPB P2 Informatică este alternativa la Fizică, cu programă analitică în regulament. Aici: model redus de 24 de itemi dintr-un bazin de 32. Subiectele oficiale rămân reperul; verifică paginile facultăților pentru sesiunea curentă.",
+ "notice": "Itemi ORIGINALI de antrenament după tiparele subiectelor publicate: UAIC — test scris grilă de 3 ore, părți de cod în C/C++, Subiectul I 30p din grile; UVT — grilă cu 20–30 de probleme pe programa bacalaureatului din anul curent, 3 ore; UPB P2 Informatică este alternativa la Fizică, cu programă analitică în regulament. Aici: două modele fixe de lucru, câte 24 de itemi fiecare, dintr-un bazin de 48. Subiectele oficiale rămân reperul; verifică paginile facultăților pentru sesiunea curentă.",
  "simulation": {
   "minutes": 45,
   "office": 0,
   "total": 24,
+  "marks": 24,
   "formulaSheet": false,
   "gradeScale": [
    [
@@ -68,8 +69,202 @@
   "parts": [
    {
     "id": "G",
-    "label": "Grilă de antrenament — 24 de itemi",
-    "take": 24
+    "label": "Modelul 1 — grilă, 24 de itemi",
+    "take": 24,
+    "itemIds": [
+     "ro-uni-info-b1",
+     "ro-uni-info-b2",
+     "ro-uni-info-b3",
+     "ro-uni-info-b4",
+     "ro-uni-info-b5",
+     "ro-uni-info-b6",
+     "ro-uni-info-c1",
+     "ro-uni-info-c2",
+     "ro-uni-info-c3",
+     "ro-uni-info-c4",
+     "ro-uni-info-c5",
+     "ro-uni-info-c6",
+     "ro-uni-info-a1",
+     "ro-uni-info-a2",
+     "ro-uni-info-a3",
+     "ro-uni-info-a4",
+     "ro-uni-info-a5",
+     "ro-uni-info-a6",
+     "ro-uni-info-d1",
+     "ro-uni-info-d2",
+     "ro-uni-info-d3",
+     "ro-uni-info-d4",
+     "ro-uni-info-d5",
+     "ro-uni-info-d6"
+    ]
+   }
+  ],
+  "papers": [
+   {
+    "id": "model-1",
+    "label": "Modelul 1 — grilă, 24 de itemi",
+    "minutes": 45,
+    "office": 0,
+    "marks": 24,
+    "total": 24,
+    "gradeScale": [
+     [
+      0,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      8,
+      4
+     ],
+     [
+      11,
+      5
+     ],
+     [
+      14,
+      6
+     ],
+     [
+      17,
+      7
+     ],
+     [
+      20,
+      8
+     ],
+     [
+      22,
+      9
+     ],
+     [
+      23,
+      10
+     ]
+    ],
+    "parts": [
+     {
+      "id": "G",
+      "label": "Grilă — 24 de itemi",
+      "take": 24,
+      "itemIds": [
+       "ro-uni-info-b1",
+       "ro-uni-info-b2",
+       "ro-uni-info-b3",
+       "ro-uni-info-b4",
+       "ro-uni-info-b5",
+       "ro-uni-info-b6",
+       "ro-uni-info-c1",
+       "ro-uni-info-c2",
+       "ro-uni-info-c3",
+       "ro-uni-info-c4",
+       "ro-uni-info-c5",
+       "ro-uni-info-c6",
+       "ro-uni-info-a1",
+       "ro-uni-info-a2",
+       "ro-uni-info-a3",
+       "ro-uni-info-a4",
+       "ro-uni-info-a5",
+       "ro-uni-info-a6",
+       "ro-uni-info-d1",
+       "ro-uni-info-d2",
+       "ro-uni-info-d3",
+       "ro-uni-info-d4",
+       "ro-uni-info-d5",
+       "ro-uni-info-d6"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "model-2",
+    "label": "Modelul 2 — grilă, 24 de itemi",
+    "minutes": 45,
+    "office": 0,
+    "marks": 24,
+    "total": 24,
+    "gradeScale": [
+     [
+      0,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      8,
+      4
+     ],
+     [
+      11,
+      5
+     ],
+     [
+      14,
+      6
+     ],
+     [
+      17,
+      7
+     ],
+     [
+      20,
+      8
+     ],
+     [
+      22,
+      9
+     ],
+     [
+      23,
+      10
+     ]
+    ],
+    "parts": [
+     {
+      "id": "G",
+      "label": "Grilă — 24 de itemi",
+      "take": 24,
+      "itemIds": [
+       "ro-uni-info-b7",
+       "ro-uni-info-b8",
+       "ro-uni-info-x1",
+       "ro-uni-info-x2",
+       "ro-uni-info-x3",
+       "ro-uni-info-x4",
+       "ro-uni-info-c7",
+       "ro-uni-info-c8",
+       "ro-uni-info-x5",
+       "ro-uni-info-x6",
+       "ro-uni-info-x7",
+       "ro-uni-info-x8",
+       "ro-uni-info-a7",
+       "ro-uni-info-a8",
+       "ro-uni-info-x9",
+       "ro-uni-info-x10",
+       "ro-uni-info-x11",
+       "ro-uni-info-x12",
+       "ro-uni-info-d7",
+       "ro-uni-info-d8",
+       "ro-uni-info-x13",
+       "ro-uni-info-x14",
+       "ro-uni-info-x15",
+       "ro-uni-info-x16"
+      ]
+     }
+    ]
    }
   ]
  },
@@ -726,7 +921,295 @@
    ],
    "correct": 0,
    "explanation": "n devine 32, 16, 8, 4, 2, 1 — 6 iterații până la n = 1."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-info-x1",
+   "type": "single",
+   "chapter": "basics",
+   "prompt": "Ce afișează printf(\"%d\", 10/3*3); în C?",
+   "choices": [
+    "9.9",
+    "10",
+    "9",
+    "3"
+   ],
+   "correct": 2,
+   "explanation": "10/3 = 3 (împărțire întreagă), apoi 3*3 = 9."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-info-x2",
+   "type": "single",
+   "chapter": "basics",
+   "prompt": "Ce valoare are expresia 'B' - 'A' + 1 în C?",
+   "choices": [
+    "2",
+    "1",
+    "66",
+    "67"
+   ],
+   "correct": 0,
+   "explanation": "Codurile ASCII: 'B' = 66, 'A' = 65; 66 − 65 + 1 = 2."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-info-x3",
+   "type": "single",
+   "chapter": "basics",
+   "prompt": "Care este valoarea expresiei !0 + 1 în C?",
+   "choices": [
+    "1",
+    "2",
+    "0",
+    "-1"
+   ],
+   "correct": 1,
+   "explanation": "!0 este 1 (adevărat); 1 + 1 = 2."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-info-x4",
+   "type": "single",
+   "chapter": "basics",
+   "prompt": "Ce valoare are expresia 7 & 3 în C (pe biți)?",
+   "choices": [
+    "4",
+    "3",
+    "7",
+    "1"
+   ],
+   "correct": 1,
+   "explanation": "7 = 0111 și 3 = 0011 pe biți; ȘI pe biți dă 0011 = 3."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-info-x5",
+   "type": "single",
+   "chapter": "control",
+   "prompt": "Fie int s = 0; for (int i = 0; i < 4; i++) if (i % 2 == 0) s += i;. Ce valoare are s?",
+   "choices": [
+    "2",
+    "4",
+    "6",
+    "0"
+   ],
+   "correct": 0,
+   "explanation": "Pentru i = 0, 1, 2, 3 se adaugă doar valorile pare din buclă: 0 + 2 = 2."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-info-x6",
+   "type": "single",
+   "chapter": "control",
+   "prompt": "Fie int f(int n) { return n == 0 ? 0 : 1 + f(n / 10); }. Ce returnează f(1234)?",
+   "choices": [
+    "1234",
+    "10",
+    "3",
+    "4"
+   ],
+   "correct": 3,
+   "explanation": "Funcția numără cifrele: fiecare apel taie ultima cifră; 1234 are 4 cifre."
+  },
+  {
+   "part": "G",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-info-x7",
+   "type": "single",
+   "chapter": "control",
+   "prompt": "Fie int s = 0; while (s < 10) s += 3;. Câte iterații execută bucla?",
+   "choices": [
+    "3",
+    "5",
+    "10",
+    "4"
+   ],
+   "correct": 3,
+   "explanation": "s devine 3, 6, 9, 12 — a patra iterație depășește 10 și oprește bucla."
+  },
+  {
+   "part": "G",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-info-x8",
+   "type": "single",
+   "chapter": "control",
+   "prompt": "Câte iterații execută for (i = 1; i <= 3; i++) for (j = i; j <= 3; j++) n++;?",
+   "choices": [
+    "6",
+    "3",
+    "9",
+    "4"
+   ],
+   "correct": 0,
+   "explanation": "Pentru i = 1: j = 1, 2, 3 (3); i = 2: j = 2, 3 (2); i = 3: j = 3 (1); total 6."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-info-x9",
+   "type": "single",
+   "chapter": "arrays",
+   "prompt": "Fie int v[5] = {1, 2, 3};. Ce valoare are v[4]?",
+   "choices": [
+    "0",
+    "1",
+    "Eroare",
+    "3"
+   ],
+   "correct": 0,
+   "explanation": "Inițializarea parțială setează elementele rămase la 0: v[3] = v[4] = 0."
+  },
+  {
+   "part": "G",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-info-x10",
+   "type": "single",
+   "chapter": "arrays",
+   "prompt": "Ce întoarce strlen(\"a\\nb\") în C?",
+   "choices": [
+    "2",
+    "3",
+    "4",
+    "1"
+   ],
+   "correct": 1,
+   "explanation": "Șirul conține trei caractere: 'a', '\\n' (un singur caracter de control) și 'b'."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-info-x11",
+   "type": "single",
+   "chapter": "arrays",
+   "prompt": "O matrice int m[3][4] are câte elemente?",
+   "choices": [
+    "7",
+    "3",
+    "12",
+    "16"
+   ],
+   "correct": 2,
+   "explanation": "O matrice 3×4 are 3 · 4 = 12 elemente."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-info-x12",
+   "type": "single",
+   "chapter": "arrays",
+   "prompt": "Într-un vector sortat crescător cu n elemente (indexare de la 0), v[n-1] conține:",
+   "choices": [
+    "Un element oarecare",
+    "Cel mai mic element",
+    "Cel mai mare element",
+    "Elementul din mijloc"
+   ],
+   "correct": 2,
+   "explanation": "Sortarea crescătoare plasează cel mai mare element pe ultima poziție: indexul n−1."
+  },
+  {
+   "part": "G",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-info-x13",
+   "type": "single",
+   "chapter": "algorithms",
+   "prompt": "Care este complexitatea în timp a sortării prin inserție în cel mai defavorabil caz?",
+   "choices": [
+    "O(n²)",
+    "O(n log n)",
+    "O(n)",
+    "O(log n)"
+   ],
+   "correct": 0,
+   "explanation": "Pentru fiecare element se face o inserție care poate parcurge toată lista sortată: 1+2+…+(n−1) comparații → O(n²)."
+  },
+  {
+   "part": "G",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-info-x14",
+   "type": "single",
+   "chapter": "algorithms",
+   "prompt": "Care este cel mai mare divizor comun al numerelor 84 și 30 (algoritmul lui Euclid)?",
+   "choices": [
+    "18",
+    "12",
+    "3",
+    "6"
+   ],
+   "correct": 3,
+   "explanation": "84 = 2 · 30 + 24; 30 = 1 · 24 + 6; 24 = 4 · 6 + 0 → c.m.m.d.c. = 6."
+  },
+  {
+   "part": "G",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-info-x15",
+   "type": "single",
+   "chapter": "algorithms",
+   "prompt": "Câte comparații face căutarea binară în cel mai rău caz într-un vector sortat cu 15 elemente?",
+   "choices": [
+    "4",
+    "3",
+    "5",
+    "15"
+   ],
+   "correct": 0,
+   "explanation": "Fiecare comparație înjumătățește intervalul: ⌈log₂(16)⌉ = 4 pași maximi."
+  },
+  {
+   "part": "G",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-info-x16",
+   "type": "single",
+   "chapter": "algorithms",
+   "prompt": "Fie f(1) = 1 și f(n) = 2 · f(n - 1) pentru n ≥ 2. Ce valoare are f(5)?",
+   "choices": [
+    "16",
+    "32",
+    "10",
+    "8"
+   ],
+   "correct": 0,
+   "explanation": "Progresie geometrică de rație 2: f(2) = 2, f(3) = 4, f(4) = 8, f(5) = 16."
   }
  ],
- "version": "51b08f7c8e099b7b4f473123c87a3c26175519408f3802b2144ad344fd9947a7"
+ "version": "3d3330f9fc1647d6e81aefce1e2a930929be023ccfd1f72674a62d5303443bf6"
 }

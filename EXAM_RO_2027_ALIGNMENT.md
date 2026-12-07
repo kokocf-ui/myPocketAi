@@ -1,5 +1,25 @@
 # România — completări EN / BAC 2027 și bibliografii universitare
 
+## Lot nou — 7 decembrie 2026 (4): două modele fixe per admitere + secțiile maghiare (sursă, UI 1.0.186)
+
+### Două modele fixe pentru fiecare din cele șase bănci de admitere
+Toate băncile `RO/university-{computing,math,physics,philosophy,biology,chemistry}` au acum **48 de itemi** (logică/computing/math/physics: 4 capitole × 12; biology/chemistry: 4 capitole × 10 + recapitulare 8) și `simulation.papers` cu două lucrări fixe — **Modelul 1** și **Modelul 2** — a câte **24 de itemi fiecare** (grilă, 60 de minute, 24 de puncte, barem 0→1 … 23→10), împărțite în mod echilibrat pe capitole (prima jumătate din fiecare capitol în Modelul 1, a doua jumătate în Modelul 2). Fiecare lucrare este un `paper` cu `parts[].itemIds` fixe (contractul `examEngineBuildSimulation` cu `paper`), iar antrenamentul aleatoriu rămâne disponibil cu aceleași 24 de puncte. Băncile de biologie și chimie păstrează notele de izolare (UMF Carol Davila = biologie + chimie organică; UMF Cluj = grilă biologie SAU chimie).
+
+### BAC română pentru secțiile cu predare în limba maghiară (`RO/bac-romanian-hu`)
+Bancă nouă, două lucrări fixe („Lucrarea 1” și „Lucrarea 2”), construite strict după **modelul oficial CNCE publicat de Edupedu** (sursă principală în bibliografie, `bac-hu-model-2027`) și **programa OM 6.177/2024, anexa 2** (real/vocațional non-pedagogic; valabilă în 2027 prin OMEC 5.211/2026, art. 3(5)–(7), `bac-hu-programme`):
+- **Subiectul I (30p)** — text nonliterar: grilă 6p, enunțuri A/F 8p, reconstrucția textului (4 fragmente) 8p, completare cu cuvinte date 8p;
+- **Subiectul al II-lea (30p)** — text literar: temă din programă justificată 6p, perspectivă narativă min. 30 de cuvinte 6p, argumentare min. 100 de cuvinte 18p (14 conținut + 4 redactare);
+- **Subiectul al III-lea (30p)** — eseu structurat min. 300 de cuvinte: 22p conținut + 8p redactare, pe teme din cele **șapte teme oficiale** ale programei (stil de viață sănătos; imaginea de sine în adolescență; orientarea în carieră; mediul înconjurător; experiențele fundamentale ale existenței; subiect și alteritate; tradiție și modernitate). Eseurile folosesc „Tradiție și modernitate” (Lucrarea 1) și „Experiențele fundamentale ale existenței” (Lucrarea 2). Textele-pilot sunt creații originale de antrenament, nu extrase literare.
+- 180 de minute, 10 puncte din oficiu, barem 90→10 identic cu româna standard; 12 grile de recapitulare vocabular/gramatică (diagnostic) în capitolul `revision`.
+- Pathway `RO:bac:romanian-hu` (comprehension → writing → revision) cu micro-lecții.
+
+### Ce NU s-a făcut (limite)
+- **Varianta de română pentru secțiile maghiare la EN** (`OMEC 5757/2026` anexa 2, sesiunea 24 iunie 2027, 120 de minute) — structura probei nu a fost confirmată dintr-o sursă oficială citibilă; **nu s-a inventat** nicio variantă. Rămâne prima poziție de urmărit.
+- Metodologia UMFCD 2027 (admitere.umfcd.ro indisponibil la fetch), Anexa XI UPB (PDF-ul de regulament sare peste limita de 30 de pagini a parserului), tematica UBB proprie-zisă (confirmată doar culegerea oficială de grile mate 2026 și pagina de informatică — adăugate în bibliografie, `ubb-fmi-math-2026`, `ubb-fmi-info-2026`).
+
+### Verificări locale
+`npm run test:exams` — 6 suite, **52 de bănci / ~4.400 de itemi**; `build_exam_banks.mjs --check` 53 de fișiere; `build_lazy_data_json.mjs --check` 8; `build_ui_literal_catalog.mjs --check`; `tests_exam_bibliography` (60 de resurse), `tests_university_admissions`, `tests_frontend_boot_syntax`, `tests_literature_ro_alignment` PASS; `check_android_ro_exam_assets` PASS (UI 1.0.186, cele două profiluri BAC cu câte două lucrări fixe).
+
 ## Lot nou — 7 decembrie 2026 (3): finalizare RO — băncile UMF și intrările de medicină (sursă, UI 1.0.185)
 
 Lotul anterior a lăsat domeniul Medicină fără material și UMF-urile fără intrări de bibliografie. Acum: **șase bănci de admitere în total**, toate cele șase domenii aprobate au material de probe sau criterii confruntate. Fără APK nou, fără AI live, fără deploy; ultimul APK livrat rămâne **502003 / UI 1.0.182**.

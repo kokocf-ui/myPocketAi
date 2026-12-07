@@ -60,15 +60,35 @@ S('r6','revision','Care structură a plantei conduce seva brută (apă și miner
 S('r7','revision','În molecula de ADN, complementaritatea bazelor înseamnă că adenina se leagă cu:',['Timina','Guanina','Citozina','Uracil'],0,'A–T și G–C sunt perechile complementare; uracilul apare în ARN în locul timinei.',P('G',{points:1,difficulty:1}));
 S('r8','revision','Care dintre următoarele asigură schimbul de gaze în plămâni?',['Alveolele pulmonare','Bronhiile','Traheea','Pleura'],0,'Alveolele sunt terminațiile saciforme ale căilor respiratorii unde are loc difuzia gazelor cu sângele.',P('G',{points:1,difficulty:1}));
 
+// ── Extindere bazin (2 modele fixe): itemi noi ──
+S('x1','cells','Câte perechi de cromozomi are o celulă umană somatică?',['23','46','22','24'],0,'Celulele umane somatice au 23 de perechi (46 de cromozomi); gametii au 23.',P('G',{points:1,difficulty:1}));
+S('x2','cells','Trecerea apei printr-o membrană semipermeabilă dintr-o soluție diluată într-una concentrată se numește:',['Osmoză','Difuzie','Fotosinteză','Hemoliză'],0,'Osmoza este mișcarea apei din soluția mai diluată spre cea mai concentrată, prin membrană semipermeabilă.',P('G',{points:1,difficulty:1}));
+S('x3','genetics','La încrucișarea unei plante cu flori roșii (Aa) cu o plantă cu flori albe (aa), raportul fenotipic al descendenței este:',['1:1','3:1','1:2:1','Toate roșii'],0,'Aa × aa dă Aa și aa în proporții egale: 1 roșu : 1 alb.',P('G',{points:1,difficulty:2}));
+S('x4','genetics','Un triplet de baze din ARN-ul mesager conține:',['Trei baze azotate','Două baze azotate','Patru aminoacizi','O genă'],0,'Codonul = triplet de nucleotide; fiecare triplet specifică un aminoacid sau semnalul de stop.',P('G',{points:1,difficulty:1}));
+S('x5','anatomy','Plămânul drept are:',['Trei lobi','Doi lobi','Un lob','Patru lobi'],0,'Plămânul drept are trei lobi, cel stâng doi (spațiu pentru inimă).',P('G',{points:1,difficulty:2}));
+S('x6','anatomy','Sistemul nervos central este format din:',['Creier și măduva spinării','Inimă și vase','Nervi și ganglioni','Plămâni și bronhii'],0,'SNC = encefalul (creierul) + măduva spinării; nervii și ganglionii formează sistemul nervos periferic.',P('G',{points:1,difficulty:1}));
+S('x7','ecology','În lanțul trofic iarbă → iepure → vulpe, vulpea este consumator de ordinul:',['Doi','Unu','Trei','Zero'],0,'Iarba = producător; iepurele = consumator primar; vulpea = consumator secundar (ordinul doi).',P('G',{points:1,difficulty:2}));
+S('x8','ecology','Relația dintre o căpușă și câinele pe care trăiește și se hrănește este:',['Parazitism','Simbioză mutualistă','Competiție','Prădăciune'],0,'Căpușa (parazitul) se hrănește în detrimentul gazdei.',P('G',{points:1,difficulty:1}));
+
+// ── Două modele fixe de lucru (24 + 24, disjuncte, din bazinul de 48) ──
+const groups=['cells','genetics','anatomy','ecology','revision'].map(id=>items.filter(x=>x.chapter===id).map(x=>x.id));
+const model1Ids=[],model2Ids=[];
+groups.forEach(ids=>{const mid=Math.ceil(ids.length/2);model1Ids.push(...ids.slice(0,mid));model2Ids.push(...ids.slice(mid));});
+const grade=[[0,1],[2,2],[5,3],[8,4],[11,5],[14,6],[17,7],[20,8],[22,9],[23,10]];
+
 export default {
  schema:'mypocket-exam-bank/v1',country:'RO',exam:'university',subject:'biology',language:'ro',
  title:'Biologie — Admitere (grilă: model UMF Cluj, Iași și Carol Davila)',status:'review-pending',
  source:'https://umfcd.ro/general/comunicat-de-presa-admitere-umf-carol-davila2026-record-absolut-6-916-de-candidati-inscrisi/',
  official:[{type:'methodology',url:'https://umfcluj.ro/'},{type:'methodology',url:'https://admitere.umfiasi.ro/'}],
- notice:'Itemi ORIGINALI de antrenament după tiparele probelor UMF 2026: UMF Cluj — teză unică de 2 ore cu biologie și chimie organică obligatorii, grilă cu variante A–E, corectare computerizată; UMF Iași — biologie (din manualul de clasa a XII-a) plus chimie organică sau fizică; UMF Carol Davila — probă scrisă 26.07.2026 (comunicat oficial), materiile se confirmă din metodologia proprie. Aici: model de 24 de itemi dintr-un bazin de 40, pe programa de bacalaureat. Nu sunt subiecte oficiale; verifică metodologiile pentru sesiunea curentă.',
- simulation:{minutes:40,office:0,total:24,formulaSheet:false,
-  gradeScale:[[0,1],[2,2],[5,3],[8,4],[11,5],[14,6],[17,7],[20,8],[22,9],[23,10]],
-  parts:[{id:'G',label:'Grilă de antrenament — 24 de itemi',take:24}]},
+ notice:'Itemi ORIGINALI de antrenament după tiparele probelor UMF 2026: UMF Cluj — teză unică de 2 ore cu biologie și chimie organică obligatorii, grilă cu variante A–E, corectare computerizată; UMF Iași — biologie (din manualul de clasa a XII-a) plus chimie organică sau fizică; UMF Carol Davila — probă scrisă 26.07.2026 (comunicat oficial), materiile se confirmă din metodologia proprie. Aici: două modele fixe de lucru, câte 24 de itemi fiecare, dintr-un bazin de 48, pe programa de bacalaureat. Nu sunt subiecte oficiale; verifică metodologiile pentru sesiunea curentă.',
+ simulation:{minutes:40,office:0,total:24,marks:24,formulaSheet:false,
+  gradeScale:grade,
+  parts:[{id:'G',label:'Modelul 1 — grilă, 24 de itemi',take:24,itemIds:model1Ids}],
+  papers:[
+   {id:'model-1',label:'Modelul 1 — grilă, 24 de itemi',minutes:40,office:0,marks:24,total:24,gradeScale:grade,parts:[{id:'G',label:'Grilă — 24 de itemi',take:24,itemIds:model1Ids}]},
+   {id:'model-2',label:'Modelul 2 — grilă, 24 de itemi',minutes:40,office:0,marks:24,total:24,gradeScale:grade,parts:[{id:'G',label:'Grilă — 24 de itemi',take:24,itemIds:model2Ids}]}
+  ]},
  chapters:[
   {id:'cells',title:'Celula: structură, diviziuni, metabolism',lesson:lesson('Celula este unitatea de bază a vieții: nucleul poartă informația genetică, mitocondria produce energie, cloroplastul face fotosinteza. Mitotica dublează și împarte materialul genetic identic (2 celule); meioza reduce la jumătate numărul de cromozomi (4 celule haploide). Fazele diviziunii se memorează în ordine: profază, metafază, anafază, telofază.',['Metafază = cromozomii aliniați în planul ecuatorial.','Mitoza = 2 celule identice; meioza = 4 celule haploide.','Fotosinteza: fază de lumină + ciclul Calvin (fără lumină directă).','Lizozomul digera în interiorul celulei; ribozomul sintetizează proteine.'],[],'Exemplu: o celulă cu 2n = 8 cromozomi → meioză → 4 celule cu n = 4.')},
   {id:'genetics',title:'Genetică: ereditate, ADN, mutații',lesson:lesson('Legile lui Mendel se citesc pe încrucișări: Aa × Aa dă raport fenotipic 3:1, iar trăsătura recesivă apare numai la aa. ADN-ul este o scară dublă cu perechi complementare A–T și G–C; informația se copiază în ARN mesager (transcriere) și se traduce în proteine pe tripleturi de coduri. Mutațiile modifică genele; anomaliile cromozomiale (trisomia 21) modifică numărul de cromozomi.',['Heterozigot = Aa; homozigot = AA sau aa.','Tripletul de ARN mesager codifică un aminoacid.','A–T și G–C sunt perechile complementare din ADN.','Trisomia 21 = trei copii ale cromozomului 21.'],[],'Exemplu: Aa × Aa → 1 AA : 2 Aa : 1 aa → fenotipic 3 dominant : 1 recesiv.')},

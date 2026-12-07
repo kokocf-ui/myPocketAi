@@ -48,15 +48,43 @@ S('m6','matrices','Ce se obține la înmulțirea oricărei matrice A cu matricea
 S('m7','matrices','Fie A = [[1, 1], [0, 1]]. Care este elementul din prima linie și a doua coloană a lui A²?',['2','1','0','3'],0,'A² = [[1, 1], [0, 1]] · [[1, 1], [0, 1]] = [[1, 2], [0, 1]]; (A²)[0][1] = 2.',P('G',{points:1,difficulty:1}));
 S('m8','matrices','Care sunt coordonatele mijlocului segmentului AB pentru A(0, 0) și B(6, 8)?',['(3, 4)','(6, 8)','(3, 8)','(2, 3)'],0,'Mijlocul are coordonatele mediilor: ((0+6)/2, (0+8)/2) = (3, 4).',P('G',{points:1,difficulty:1}));
 
+// ── Extindere bazin (2 modele fixe): itemi noi ──
+S('x1','algebra','Care este valoarea lui (1 + i)², unde i² = −1?',['2i','1 + i','−2','2'],0,'(1+i)² = 1 + 2i + i² = 1 + 2i − 1 = 2i.',P('G',{points:1,difficulty:1}));
+S('x2','algebra','Care este valoarea lui log₂32?',['5','6','16','32'],0,'2⁵ = 32, deci log₂32 = 5.',P('G',{points:1,difficulty:1}));
+S('x3','algebra','Care este discriminantul ecuației x² − 4x + 3 = 0?',['4','−4','16','2'],0,'Δ = b² − 4ac = 16 − 12 = 4.',P('G',{points:1,difficulty:1}));
+S('x4','algebra','Care este modulul numărului complex 3 − 7i?',['√58','4','10','√10'],0,'|a + bi| = √(a² + b²) = √(9 + 49) = √58.',P('G',{points:1,difficulty:2}));
+S('x5','functions','Fie f(x) = 2x − 1. Care este valoarea lui f(3)?',['5','6','7','2'],0,'f(3) = 2 · 3 − 1 = 5.',P('G',{points:1,difficulty:1}));
+S('x6','functions','Care este domeniul funcției f(x) = 1/(x − 2)?',['ℝ ∖ {2}','ℝ','(−∞, 2)','(2, +∞)'],0,'Fracția nu are sens numitor zero: x − 2 ≠ 0 → x ≠ 2.',P('G',{points:1,difficulty:1}));
+S('x7','functions','Funcția f(x) = x² este:',['Pară','Impară','Nici pară, nici imară','Constantă'],0,'f(−x) = (−x)² = x² = f(x) pentru orice x → funcție pară.',P('G',{points:1,difficulty:1}));
+S('x8','functions','Care sunt coordonatele vârfului parabolei y = x² − 4x + 3?',['(2, −3)','(−2, 3)','(2, 3)','(4, 3)'],0,'xv = −b/(2a) = 4/2 = 2; yv = 4 − 8 + 3 = −3.',P('G',{points:1,difficulty:2}));
+S('x9','analysis','Care este limita lui (3x² + 1)/(x² + 2) când x → ∞?',['3','1','∞','0'],0,'Împărțim cu x²: (3 + 1/x²)/(1 + 2/x²) → 3/1 = 3.',P('G',{points:1,difficulty:2}));
+S('x10','analysis','Care este derivata funcției f(x) = x³?',['3x²','x²','3x','x³/3'],0,'(xⁿ)′ = n·xⁿ⁻¹; pentru n = 3: 3x².',P('G',{points:1,difficulty:1}));
+S('x11','analysis','Care este limita lui (2x + 1)/x când x → ∞?',['2','0','∞','1'],0,'(2x+1)/x = 2 + 1/x → 2 + 0 = 2.',P('G',{points:1,difficulty:2}));
+S('x12','analysis','Care este derivata funcției f(x) = ln(x²) (x > 0)?',['2/x','1/x','x/2','2x'],0,'ln(x²) = 2·ln x pentru x > 0, iar (ln x)′ = 1/x → derivata este 2/x.',P('G',{points:1,difficulty:2}));
+S('x13','matrices','Care este determinantul matricei [[2, 1], [1, 3]]?',['5','6','7','1'],0,'det = 2 · 3 − 1 · 1 = 5.',P('G',{points:1,difficulty:1}));
+S('x14','matrices','Care este determinantul matricei [[3, 0], [0, 3]]?',['9','0','3','6'],0,'Pentru o matrice diagonală, determinantul este produsul elementelor de pe diagonală: 3 · 3 = 9.',P('G',{points:1,difficulty:1}));
+S('x15','matrices','Care este mijlocul segmentului cu extremitățile A(1, 2) și B(5, 6)?',['(3, 4)','(2, 3)','(4, 4)','(6, 8)'],0,'Mijlocul: ((1+5)/2, (2+6)/2) = (3, 4).',P('G',{points:1,difficulty:1}));
+S('x16','matrices','Care este produsul scalar al vectorilor (2, 1) și (3, 4)?',['10','6','4','24'],0,'Produsul scalar: 2 · 3 + 1 · 4 = 10.',P('G',{points:1,difficulty:1}));
+
+// ── Două modele fixe de lucru (24 + 24, disjuncte, din bazinul de 48) ──
+const groups=['algebra','functions','analysis','matrices'].map(id=>items.filter(x=>x.chapter===id).map(x=>x.id));
+const model1Ids=[],model2Ids=[];
+groups.forEach(ids=>{const mid=Math.ceil(ids.length/2);model1Ids.push(...ids.slice(0,mid));model2Ids.push(...ids.slice(mid));});
+const grade=[[0,1],[2,2],[5,3],[8,4],[11,5],[14,6],[17,7],[20,8],[22,9],[23,10]];
+
 export default {
  schema:'mypocket-exam-bank/v1',country:'RO',exam:'university',subject:'math',language:'ro',
  title:'Matematică — Admitere (grilă: model UAIC și P1 UPB 2026)',status:'review-pending',
  source:'https://admitere.uaic.ro/avada_portfolio/informatica-admitere-licenta-nou/',
  official:[{type:'test',url:'https://cdn-1.info.uaic.ro/info-uaic-ro/admitere/2026/licenta/subiecte/2026-subiect-mate-iul-ro.pdf'},{type:'methodology',url:'https://acs.pub.ro/admitere/licenta/'}],
- notice:'Itemi ORIGINALI de antrenament după tiparele subiectelor oficiale: UAIC — test scris grilă de 3 ore la alegere Matematică sau Informatică, 10p din oficiu, Subiectul I 30p din grile (complexe, logaritmi, funcții, vectori, matrice, analiză); UPB — proba P1 „Algebră și Elemente de Analiză Matematică”, cu programă analitică în regulamentul de admitere; UVT — grilă cu 20–30 de probleme pe programa bacalaureatului. Aici: model redus de 24 de itemi dintr-un bazin de 32. Reperul rămâne subiectul oficial publicat; verifică pagina facultății pentru sesiunea curentă.',
- simulation:{minutes:45,office:0,total:24,formulaSheet:true,
-  gradeScale:[[0,1],[2,2],[5,3],[8,4],[11,5],[14,6],[17,7],[20,8],[22,9],[23,10]],
-  parts:[{id:'G',label:'Grilă de antrenament — 24 de itemi',take:24}]},
+ notice:'Itemi ORIGINALI de antrenament după tiparele subiectelor oficiale: UAIC — test scris grilă de 3 ore la alegere Matematică sau Informatică, 10p din oficiu, Subiectul I 30p din grile (complexe, logaritmi, funcții, vectori, matrice, analiză); UPB — proba P1 „Algebră și Elemente de Analiză Matematică”, cu programă analitică în regulamentul de admitere; UVT — grilă cu 20–30 de probleme pe programa bacalaureatului. Aici: două modele fixe de lucru, câte 24 de itemi fiecare, dintr-un bazin de 48. Reperul rămâne subiectul oficial publicat; verifică pagina facultății pentru sesiunea curentă.',
+ simulation:{minutes:45,office:0,total:24,marks:24,formulaSheet:true,
+  gradeScale:grade,
+  parts:[{id:'G',label:'Modelul 1 — grilă, 24 de itemi',take:24,itemIds:model1Ids}],
+  papers:[
+   {id:'model-1',label:'Modelul 1 — grilă, 24 de itemi',minutes:45,office:0,marks:24,total:24,gradeScale:grade,parts:[{id:'G',label:'Grilă — 24 de itemi',take:24,itemIds:model1Ids}]},
+   {id:'model-2',label:'Modelul 2 — grilă, 24 de itemi',minutes:45,office:0,marks:24,total:24,gradeScale:grade,parts:[{id:'G',label:'Grilă — 24 de itemi',take:24,itemIds:model2Ids}]}
+  ]},
  chapters:[
   {id:'algebra',title:'Algebră: complexe, puteri, logaritmi',lesson:lesson('Numerele complexe se aduc în forma a + bi, iar puterile lui i se reduc cu ciclul i, −1, −i, 1. Logaritmii folosesc log₂2ᵏ = k și transformarea logaritmilor pe baze diferite. Radicalii se simplifică scoțând pătrații perfecți, iar ecuațiile de gradul II se rezolvă prin factorizare sau formule.',['i² = −1 și ciclul puterilor lui i se repetă la fiecare 4.','logₐ(aᵏ) = k; log₂8 + log₂4 = 3 + 2.','√(a²b) = a√b pentru a ≥ 0.','Suma și produsul rădăcinilor lui x² − px + q = 0 sunt p și q.'],[],'Exemplu: (1+i)² = 2i, deci (1+i)⁴ = (2i)² = −4.')},
   {id:'functions',title:'Funcții: proprietăți și grafice',lesson:lesson('O funcție se citește prin domeniu, valori particulare și simetrii. Funcția este pară dacă f(−x) = f(x) și impară dacă f(−x) = −f(x). Valorile particulare se obțin prin substituție directă, iar domeniul exclude valorile care anulează numitorii sau radicalii negativi.',['Înlocuiește direct valoarea cerută și calculează pas cu pas.','Domeniul: numitor ≠ 0 pentru fracții, x ≥ 0 pentru √x.','f pară ⇔ graficul este simetric față de axa Oy.','Vârful parabolei y = ax² + bx + c este în x = −b/2a.'],[],'Exemplu: f(x) = x² − 1 → f(3) − f(2) = 8 − 3 = 5.')},

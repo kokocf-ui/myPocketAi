@@ -17,11 +17,12 @@
    "url": "https://acs.pub.ro/admitere/licenta/"
   }
  ],
- "notice": "Itemi ORIGINALI de antrenament după tiparele subiectelor oficiale: UAIC — test scris grilă de 3 ore la alegere Matematică sau Informatică, 10p din oficiu, Subiectul I 30p din grile (complexe, logaritmi, funcții, vectori, matrice, analiză); UPB — proba P1 „Algebră și Elemente de Analiză Matematică”, cu programă analitică în regulamentul de admitere; UVT — grilă cu 20–30 de probleme pe programa bacalaureatului. Aici: model redus de 24 de itemi dintr-un bazin de 32. Reperul rămâne subiectul oficial publicat; verifică pagina facultății pentru sesiunea curentă.",
+ "notice": "Itemi ORIGINALI de antrenament după tiparele subiectelor oficiale: UAIC — test scris grilă de 3 ore la alegere Matematică sau Informatică, 10p din oficiu, Subiectul I 30p din grile (complexe, logaritmi, funcții, vectori, matrice, analiză); UPB — proba P1 „Algebră și Elemente de Analiză Matematică”, cu programă analitică în regulamentul de admitere; UVT — grilă cu 20–30 de probleme pe programa bacalaureatului. Aici: două modele fixe de lucru, câte 24 de itemi fiecare, dintr-un bazin de 48. Reperul rămâne subiectul oficial publicat; verifică pagina facultății pentru sesiunea curentă.",
  "simulation": {
   "minutes": 45,
   "office": 0,
   "total": 24,
+  "marks": 24,
   "formulaSheet": true,
   "gradeScale": [
    [
@@ -68,8 +69,202 @@
   "parts": [
    {
     "id": "G",
-    "label": "Grilă de antrenament — 24 de itemi",
-    "take": 24
+    "label": "Modelul 1 — grilă, 24 de itemi",
+    "take": 24,
+    "itemIds": [
+     "ro-uni-mate-a1",
+     "ro-uni-mate-a2",
+     "ro-uni-mate-a3",
+     "ro-uni-mate-a4",
+     "ro-uni-mate-a5",
+     "ro-uni-mate-a6",
+     "ro-uni-mate-f1",
+     "ro-uni-mate-f2",
+     "ro-uni-mate-f3",
+     "ro-uni-mate-f4",
+     "ro-uni-mate-f5",
+     "ro-uni-mate-f6",
+     "ro-uni-mate-n1",
+     "ro-uni-mate-n2",
+     "ro-uni-mate-n3",
+     "ro-uni-mate-n4",
+     "ro-uni-mate-n5",
+     "ro-uni-mate-n6",
+     "ro-uni-mate-m1",
+     "ro-uni-mate-m2",
+     "ro-uni-mate-m3",
+     "ro-uni-mate-m4",
+     "ro-uni-mate-m5",
+     "ro-uni-mate-m6"
+    ]
+   }
+  ],
+  "papers": [
+   {
+    "id": "model-1",
+    "label": "Modelul 1 — grilă, 24 de itemi",
+    "minutes": 45,
+    "office": 0,
+    "marks": 24,
+    "total": 24,
+    "gradeScale": [
+     [
+      0,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      8,
+      4
+     ],
+     [
+      11,
+      5
+     ],
+     [
+      14,
+      6
+     ],
+     [
+      17,
+      7
+     ],
+     [
+      20,
+      8
+     ],
+     [
+      22,
+      9
+     ],
+     [
+      23,
+      10
+     ]
+    ],
+    "parts": [
+     {
+      "id": "G",
+      "label": "Grilă — 24 de itemi",
+      "take": 24,
+      "itemIds": [
+       "ro-uni-mate-a1",
+       "ro-uni-mate-a2",
+       "ro-uni-mate-a3",
+       "ro-uni-mate-a4",
+       "ro-uni-mate-a5",
+       "ro-uni-mate-a6",
+       "ro-uni-mate-f1",
+       "ro-uni-mate-f2",
+       "ro-uni-mate-f3",
+       "ro-uni-mate-f4",
+       "ro-uni-mate-f5",
+       "ro-uni-mate-f6",
+       "ro-uni-mate-n1",
+       "ro-uni-mate-n2",
+       "ro-uni-mate-n3",
+       "ro-uni-mate-n4",
+       "ro-uni-mate-n5",
+       "ro-uni-mate-n6",
+       "ro-uni-mate-m1",
+       "ro-uni-mate-m2",
+       "ro-uni-mate-m3",
+       "ro-uni-mate-m4",
+       "ro-uni-mate-m5",
+       "ro-uni-mate-m6"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "model-2",
+    "label": "Modelul 2 — grilă, 24 de itemi",
+    "minutes": 45,
+    "office": 0,
+    "marks": 24,
+    "total": 24,
+    "gradeScale": [
+     [
+      0,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      8,
+      4
+     ],
+     [
+      11,
+      5
+     ],
+     [
+      14,
+      6
+     ],
+     [
+      17,
+      7
+     ],
+     [
+      20,
+      8
+     ],
+     [
+      22,
+      9
+     ],
+     [
+      23,
+      10
+     ]
+    ],
+    "parts": [
+     {
+      "id": "G",
+      "label": "Grilă — 24 de itemi",
+      "take": 24,
+      "itemIds": [
+       "ro-uni-mate-a7",
+       "ro-uni-mate-a8",
+       "ro-uni-mate-x1",
+       "ro-uni-mate-x2",
+       "ro-uni-mate-x3",
+       "ro-uni-mate-x4",
+       "ro-uni-mate-f7",
+       "ro-uni-mate-f8",
+       "ro-uni-mate-x5",
+       "ro-uni-mate-x6",
+       "ro-uni-mate-x7",
+       "ro-uni-mate-x8",
+       "ro-uni-mate-n7",
+       "ro-uni-mate-n8",
+       "ro-uni-mate-x9",
+       "ro-uni-mate-x10",
+       "ro-uni-mate-x11",
+       "ro-uni-mate-x12",
+       "ro-uni-mate-m7",
+       "ro-uni-mate-m8",
+       "ro-uni-mate-x13",
+       "ro-uni-mate-x14",
+       "ro-uni-mate-x15",
+       "ro-uni-mate-x16"
+      ]
+     }
+    ]
    }
   ]
  },
@@ -726,7 +921,295 @@
    ],
    "correct": 2,
    "explanation": "Mijlocul are coordonatele mediilor: ((0+6)/2, (0+8)/2) = (3, 4)."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-mate-x1",
+   "type": "single",
+   "chapter": "algebra",
+   "prompt": "Care este valoarea lui (1 + i)², unde i² = −1?",
+   "choices": [
+    "2i",
+    "−2",
+    "2",
+    "1 + i"
+   ],
+   "correct": 0,
+   "explanation": "(1+i)² = 1 + 2i + i² = 1 + 2i − 1 = 2i."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-mate-x2",
+   "type": "single",
+   "chapter": "algebra",
+   "prompt": "Care este valoarea lui log₂32?",
+   "choices": [
+    "5",
+    "6",
+    "32",
+    "16"
+   ],
+   "correct": 0,
+   "explanation": "2⁵ = 32, deci log₂32 = 5."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-mate-x3",
+   "type": "single",
+   "chapter": "algebra",
+   "prompt": "Care este discriminantul ecuației x² − 4x + 3 = 0?",
+   "choices": [
+    "16",
+    "4",
+    "2",
+    "−4"
+   ],
+   "correct": 1,
+   "explanation": "Δ = b² − 4ac = 16 − 12 = 4."
+  },
+  {
+   "part": "G",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-mate-x4",
+   "type": "single",
+   "chapter": "algebra",
+   "prompt": "Care este modulul numărului complex 3 − 7i?",
+   "choices": [
+    "√58",
+    "√10",
+    "4",
+    "10"
+   ],
+   "correct": 0,
+   "explanation": "|a + bi| = √(a² + b²) = √(9 + 49) = √58."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-mate-x5",
+   "type": "single",
+   "chapter": "functions",
+   "prompt": "Fie f(x) = 2x − 1. Care este valoarea lui f(3)?",
+   "choices": [
+    "7",
+    "6",
+    "5",
+    "2"
+   ],
+   "correct": 2,
+   "explanation": "f(3) = 2 · 3 − 1 = 5."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-mate-x6",
+   "type": "single",
+   "chapter": "functions",
+   "prompt": "Care este domeniul funcției f(x) = 1/(x − 2)?",
+   "choices": [
+    "ℝ",
+    "(−∞, 2)",
+    "ℝ ∖ {2}",
+    "(2, +∞)"
+   ],
+   "correct": 2,
+   "explanation": "Fracția nu are sens numitor zero: x − 2 ≠ 0 → x ≠ 2."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-mate-x7",
+   "type": "single",
+   "chapter": "functions",
+   "prompt": "Funcția f(x) = x² este:",
+   "choices": [
+    "Impară",
+    "Pară",
+    "Nici pară, nici imară",
+    "Constantă"
+   ],
+   "correct": 1,
+   "explanation": "f(−x) = (−x)² = x² = f(x) pentru orice x → funcție pară."
+  },
+  {
+   "part": "G",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-mate-x8",
+   "type": "single",
+   "chapter": "functions",
+   "prompt": "Care sunt coordonatele vârfului parabolei y = x² − 4x + 3?",
+   "choices": [
+    "(2, 3)",
+    "(2, −3)",
+    "(−2, 3)",
+    "(4, 3)"
+   ],
+   "correct": 1,
+   "explanation": "xv = −b/(2a) = 4/2 = 2; yv = 4 − 8 + 3 = −3."
+  },
+  {
+   "part": "G",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-mate-x9",
+   "type": "single",
+   "chapter": "analysis",
+   "prompt": "Care este limita lui (3x² + 1)/(x² + 2) când x → ∞?",
+   "choices": [
+    "1",
+    "0",
+    "3",
+    "∞"
+   ],
+   "correct": 2,
+   "explanation": "Împărțim cu x²: (3 + 1/x²)/(1 + 2/x²) → 3/1 = 3."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-mate-x10",
+   "type": "single",
+   "chapter": "analysis",
+   "prompt": "Care este derivata funcției f(x) = x³?",
+   "choices": [
+    "x²",
+    "3x",
+    "x³/3",
+    "3x²"
+   ],
+   "correct": 3,
+   "explanation": "(xⁿ)′ = n·xⁿ⁻¹; pentru n = 3: 3x²."
+  },
+  {
+   "part": "G",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-mate-x11",
+   "type": "single",
+   "chapter": "analysis",
+   "prompt": "Care este limita lui (2x + 1)/x când x → ∞?",
+   "choices": [
+    "1",
+    "2",
+    "0",
+    "∞"
+   ],
+   "correct": 1,
+   "explanation": "(2x+1)/x = 2 + 1/x → 2 + 0 = 2."
+  },
+  {
+   "part": "G",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-mate-x12",
+   "type": "single",
+   "chapter": "analysis",
+   "prompt": "Care este derivata funcției f(x) = ln(x²) (x > 0)?",
+   "choices": [
+    "2/x",
+    "2x",
+    "x/2",
+    "1/x"
+   ],
+   "correct": 0,
+   "explanation": "ln(x²) = 2·ln x pentru x > 0, iar (ln x)′ = 1/x → derivata este 2/x."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-mate-x13",
+   "type": "single",
+   "chapter": "matrices",
+   "prompt": "Care este determinantul matricei [[2, 1], [1, 3]]?",
+   "choices": [
+    "5",
+    "6",
+    "1",
+    "7"
+   ],
+   "correct": 0,
+   "explanation": "det = 2 · 3 − 1 · 1 = 5."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-mate-x14",
+   "type": "single",
+   "chapter": "matrices",
+   "prompt": "Care este determinantul matricei [[3, 0], [0, 3]]?",
+   "choices": [
+    "9",
+    "6",
+    "3",
+    "0"
+   ],
+   "correct": 0,
+   "explanation": "Pentru o matrice diagonală, determinantul este produsul elementelor de pe diagonală: 3 · 3 = 9."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-mate-x15",
+   "type": "single",
+   "chapter": "matrices",
+   "prompt": "Care este mijlocul segmentului cu extremitățile A(1, 2) și B(5, 6)?",
+   "choices": [
+    "(2, 3)",
+    "(6, 8)",
+    "(4, 4)",
+    "(3, 4)"
+   ],
+   "correct": 3,
+   "explanation": "Mijlocul: ((1+5)/2, (2+6)/2) = (3, 4)."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-mate-x16",
+   "type": "single",
+   "chapter": "matrices",
+   "prompt": "Care este produsul scalar al vectorilor (2, 1) și (3, 4)?",
+   "choices": [
+    "10",
+    "4",
+    "24",
+    "6"
+   ],
+   "correct": 0,
+   "explanation": "Produsul scalar: 2 · 3 + 1 · 4 = 10."
   }
  ],
- "version": "dcd2c1da9578b7d26b4ea923d69c87f4c27d5104b2d7c6c662c95dbca309234e"
+ "version": "2204e05e600052665d5c84bdb3aa575dd4d4c61e5af67d01a8f7d25e3457f4f1"
 }

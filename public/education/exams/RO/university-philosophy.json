@@ -17,11 +17,12 @@
    "url": "https://law.ubbcluj.ro/stiri/informatii-administrative/admitere-licenta-2026/"
   }
  ],
- "notice": "Itemi ORIGINALI de antrenament după tiparele subiectelor publicate de Facultatea de Drept UBB (test grilă, 60 de întrebări în 60 de minute la sesiunea 2026, pondere 50% în admitere). Aici: model redus de 24 de itemi dintr-un bazin de 32, cu grile cu un singur răspuns corect pe raționament analitic și logică deductivă. Subiectele și baremele din anii precedenți sunt orientative; verifică pagina facultății pentru sesiunea curentă.",
+ "notice": "Itemi ORIGINALI de antrenament după tiparele subiectelor publicate de Facultatea de Drept UBB (test grilă, 60 de întrebări în 60 de minute la sesiunea 2026, pondere 50% în admitere). Aici: două modele fixe de lucru, câte 24 de itemi fiecare, dintr-un bazin de 48, cu grile cu un singur răspuns corect pe raționament analitic și logică deductivă. Subiectele și baremele din anii precedenți sunt orientative; verifică pagina facultății pentru sesiunea curentă.",
  "simulation": {
   "minutes": 32,
   "office": 0,
   "total": 24,
+  "marks": 24,
   "formulaSheet": false,
   "gradeScale": [
    [
@@ -68,8 +69,202 @@
   "parts": [
    {
     "id": "G",
-    "label": "Grilă de antrenament — 24 de itemi",
-    "take": 24
+    "label": "Modelul 1 — grilă, 24 de itemi",
+    "take": 24,
+    "itemIds": [
+     "ro-uni-logic-g1",
+     "ro-uni-logic-g2",
+     "ro-uni-logic-g3",
+     "ro-uni-logic-g4",
+     "ro-uni-logic-g5",
+     "ro-uni-logic-g6",
+     "ro-uni-logic-p1",
+     "ro-uni-logic-p2",
+     "ro-uni-logic-p3",
+     "ro-uni-logic-p4",
+     "ro-uni-logic-p5",
+     "ro-uni-logic-p6",
+     "ro-uni-logic-d1",
+     "ro-uni-logic-d2",
+     "ro-uni-logic-d3",
+     "ro-uni-logic-d4",
+     "ro-uni-logic-d5",
+     "ro-uni-logic-d6",
+     "ro-uni-logic-s1",
+     "ro-uni-logic-s2",
+     "ro-uni-logic-s3",
+     "ro-uni-logic-s4",
+     "ro-uni-logic-s5",
+     "ro-uni-logic-s6"
+    ]
+   }
+  ],
+  "papers": [
+   {
+    "id": "model-1",
+    "label": "Modelul 1 — grilă, 24 de itemi",
+    "minutes": 32,
+    "office": 0,
+    "marks": 24,
+    "total": 24,
+    "gradeScale": [
+     [
+      0,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      8,
+      4
+     ],
+     [
+      11,
+      5
+     ],
+     [
+      14,
+      6
+     ],
+     [
+      17,
+      7
+     ],
+     [
+      20,
+      8
+     ],
+     [
+      22,
+      9
+     ],
+     [
+      23,
+      10
+     ]
+    ],
+    "parts": [
+     {
+      "id": "G",
+      "label": "Grilă — 24 de itemi",
+      "take": 24,
+      "itemIds": [
+       "ro-uni-logic-g1",
+       "ro-uni-logic-g2",
+       "ro-uni-logic-g3",
+       "ro-uni-logic-g4",
+       "ro-uni-logic-g5",
+       "ro-uni-logic-g6",
+       "ro-uni-logic-p1",
+       "ro-uni-logic-p2",
+       "ro-uni-logic-p3",
+       "ro-uni-logic-p4",
+       "ro-uni-logic-p5",
+       "ro-uni-logic-p6",
+       "ro-uni-logic-d1",
+       "ro-uni-logic-d2",
+       "ro-uni-logic-d3",
+       "ro-uni-logic-d4",
+       "ro-uni-logic-d5",
+       "ro-uni-logic-d6",
+       "ro-uni-logic-s1",
+       "ro-uni-logic-s2",
+       "ro-uni-logic-s3",
+       "ro-uni-logic-s4",
+       "ro-uni-logic-s5",
+       "ro-uni-logic-s6"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "model-2",
+    "label": "Modelul 2 — grilă, 24 de itemi",
+    "minutes": 32,
+    "office": 0,
+    "marks": 24,
+    "total": 24,
+    "gradeScale": [
+     [
+      0,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      8,
+      4
+     ],
+     [
+      11,
+      5
+     ],
+     [
+      14,
+      6
+     ],
+     [
+      17,
+      7
+     ],
+     [
+      20,
+      8
+     ],
+     [
+      22,
+      9
+     ],
+     [
+      23,
+      10
+     ]
+    ],
+    "parts": [
+     {
+      "id": "G",
+      "label": "Grilă — 24 de itemi",
+      "take": 24,
+      "itemIds": [
+       "ro-uni-logic-g7",
+       "ro-uni-logic-g8",
+       "ro-uni-logic-x1",
+       "ro-uni-logic-x2",
+       "ro-uni-logic-x3",
+       "ro-uni-logic-x4",
+       "ro-uni-logic-p7",
+       "ro-uni-logic-p8",
+       "ro-uni-logic-x5",
+       "ro-uni-logic-x6",
+       "ro-uni-logic-x7",
+       "ro-uni-logic-x8",
+       "ro-uni-logic-d7",
+       "ro-uni-logic-d8",
+       "ro-uni-logic-x9",
+       "ro-uni-logic-x10",
+       "ro-uni-logic-x11",
+       "ro-uni-logic-x12",
+       "ro-uni-logic-s7",
+       "ro-uni-logic-s8",
+       "ro-uni-logic-x13",
+       "ro-uni-logic-x14",
+       "ro-uni-logic-x15",
+       "ro-uni-logic-x16"
+      ]
+     }
+    ]
    }
   ]
  },
@@ -726,7 +921,295 @@
    ],
    "correct": 1,
    "explanation": "În „fie…fie” (alternativă), dacă una dintre posibilități cade (meciul nu se anulează), rămâne cealaltă: plouă."
+  },
+  {
+   "part": "G",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-logic-x1",
+   "type": "single",
+   "chapter": "games",
+   "prompt": "Patru copii — Ana, Bianca, Călin și Doru — stau pe o bancă, câte unul pe loc. Doru stă primul, Ana stă imediat înaintea Biancăi, iar Călin stă ultimul. Cine stă pe locul al treilea?",
+   "choices": [
+    "Călin",
+    "Doru",
+    "Bianca",
+    "Ana"
+   ],
+   "correct": 2,
+   "explanation": "Doru (1) și Călin (4) sunt fixați; perechea Ana–Bianca ocupă locurile 2 și 3, deci Bianca este a treia."
+  },
+  {
+   "part": "G",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-logic-x2",
+   "type": "single",
+   "chapter": "games",
+   "prompt": "Într-o cursă, mașina roșie a terminat înaintea celei albastre, dar după cea verde. Mașina albă a terminat imediat după cea verde, iar cea neagră a terminat ultima. Care mașină a câștigat cursa?",
+   "choices": [
+    "Cea albastră",
+    "Cea roșie",
+    "Cea albă",
+    "Cea verde"
+   ],
+   "correct": 3,
+   "explanation": "Verde < albă (imediat), verde < roșie < albastră, neagră ultima: verde 1, albă 2, roșie 3, albastră 4, neagră 5."
+  },
+  {
+   "part": "G",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-logic-x3",
+   "type": "single",
+   "chapter": "games",
+   "prompt": "Trei librării — P, Q și R — se deschid luni, marți și miercuri, câte una pe zi. R se deschide luni, Q nu se deschide marți, iar P se deschide înaintea lui Q. Când se deschide P?",
+   "choices": [
+    "Luni",
+    "Miercuri",
+    "Nu se poate determina",
+    "Marți"
+   ],
+   "correct": 3,
+   "explanation": "R = luni; Q nu marți → Q = miercuri; P înaintea lui Q și nu luni (ocupat) → P = marți."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-logic-x4",
+   "type": "single",
+   "chapter": "games",
+   "prompt": "Andrei, Bogdan și Cătălin poartă căciuli roșie, albastră și verde, fiecare altă culoare. Bogdan poartă verde, iar Andrei nu poartă roșie. Ce culoare are căciula lui Andrei?",
+   "choices": [
+    "Roșie",
+    "Albă",
+    "Verde",
+    "Albastră"
+   ],
+   "correct": 3,
+   "explanation": "Bogdan = verde; Andrei ≠ roșie → Andrei = albastră, iar Cătălin = roșie."
+  },
+  {
+   "part": "G",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-logic-x5",
+   "type": "single",
+   "chapter": "grouping",
+   "prompt": "Dintr-un grup de 6 persoane se alege o comisie formată din 2 persoane. Câte comisii distincte se pot forma?",
+   "choices": [
+    "12",
+    "10",
+    "15",
+    "30"
+   ],
+   "correct": 2,
+   "explanation": "Combinări de 6 luate câte 2: 6 · 5 / 2 = 15."
+  },
+  {
+   "part": "G",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-logic-x6",
+   "type": "single",
+   "chapter": "grouping",
+   "prompt": "Un club alege 2 discipline dintre 5 disponibile. Dacă fotbalul și tenisul nu pot fi alese împreună, câte alegeri sunt posibile?",
+   "choices": [
+    "10",
+    "20",
+    "9",
+    "8"
+   ],
+   "correct": 2,
+   "explanation": "Total C(5,2) = 10 alegeri; se exclude exact una (fotbal + tenis) → 9."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-logic-x7",
+   "type": "single",
+   "chapter": "grouping",
+   "prompt": "Trei prieteni comandă deserturi diferite: înghețată, plăcintă și tort. Bogdan comandă înghețată, iar Ana nu comandă tort. Ce comandă Ana?",
+   "choices": [
+    "Plăcintă",
+    "Tort",
+    "Înghețată",
+    "Nimic"
+   ],
+   "correct": 0,
+   "explanation": "Bogdan = înghețată; Ana ≠ tort → Ana = plăcintă, iar al treilea = tort."
+  },
+  {
+   "part": "G",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-logic-x8",
+   "type": "single",
+   "chapter": "grouping",
+   "prompt": "Într-o cutie sunt 4 bile roșii și 2 bile albastre. Câte perechi de bile roșii se pot alege (ordinea nu contează)?",
+   "choices": [
+    "6",
+    "4",
+    "12",
+    "8"
+   ],
+   "correct": 0,
+   "explanation": "C(4,2) = 4 · 3 / 2 = 6."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-logic-x9",
+   "type": "single",
+   "chapter": "deductive",
+   "prompt": "Toți câinii sunt animale. Toate animalele sunt ființe. Care concluzie este necesară?",
+   "choices": [
+    "Toți câinii sunt ființe",
+    "Toate ființele sunt câini",
+    "Nicio concluzie",
+    "Unii câini nu sunt animale"
+   ],
+   "correct": 0,
+   "explanation": "Silogism în Barbara: dacă toți A sunt B și toți B sunt C, atunci toți A sunt C."
+  },
+  {
+   "part": "G",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-logic-x10",
+   "type": "single",
+   "chapter": "deductive",
+   "prompt": "Niciun poet nu este contabil. Unii contabili sunt călători. Care concluzie este necesară?",
+   "choices": [
+    "Unii călători sunt poeți",
+    "Toți călătorii sunt contabili",
+    "Nicio concluzie",
+    "Unii călători nu sunt poeți"
+   ],
+   "correct": 3,
+   "explanation": "Contabilii-călători nu pot fi poeți (niciun poet nu este contabil) → cel puțin unii călători nu sunt poeți."
+  },
+  {
+   "part": "G",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-logic-x11",
+   "type": "single",
+   "chapter": "deductive",
+   "prompt": "Toate cărțile din raft sunt vechi. Unele lucruri vechi sunt valoroase. Care concluzie este necesară?",
+   "choices": [
+    "Nicio concluzie necesară",
+    "Unele cărți din raft sunt valoroase",
+    "Nicio carte nu este valoroasă",
+    "Toate lucrurile vechi sunt cărți"
+   ],
+   "correct": 0,
+   "explanation": "„Unele lucruri vechi” pot fi altele decât cărțile din raft — nu se poate deduce nimic despre cărți."
+  },
+  {
+   "part": "G",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-logic-x12",
+   "type": "single",
+   "chapter": "deductive",
+   "prompt": "Dacă plouă, terenul este ud. Terenul este ud. Care concluzie este necesară?",
+   "choices": [
+    "Nicio concluzie necesară",
+    "Terenul este uscat",
+    "Nu a plouat",
+    "A plouat"
+   ],
+   "correct": 0,
+   "explanation": "Afirmarea consecventei (ud) nu confirmă ipoteza (ploaia) — terenul poate fi ud din altă cauză."
+  },
+  {
+   "part": "G",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-logic-x13",
+   "type": "single",
+   "chapter": "statements",
+   "prompt": "Fie A: „2 + 2 = 4” și B: „3 este număr par”. Care este valoarea de adevăr a propoziției (A și B) sau (nu A)?",
+   "choices": [
+    "Fără sens",
+    "Indeterminat",
+    "Adevărat",
+    "Fals"
+   ],
+   "correct": 3,
+   "explanation": "A este adevărat, B fals → (A ∧ B) fals și (¬A) fals → disjuncția este falsă."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-logic-x14",
+   "type": "single",
+   "chapter": "statements",
+   "prompt": "Propoziția „Dacă un număr este divizibil cu 6, atunci este divizibil cu 3” este:",
+   "choices": [
+    "Falsă",
+    "Adevărată numai pentru numere pare",
+    "Adevărată",
+    "Indeterminată"
+   ],
+   "correct": 2,
+   "explanation": "6 = 2 · 3; orice multiplu de 6 este și multiplu de 3."
+  },
+  {
+   "part": "G",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-logic-x15",
+   "type": "single",
+   "chapter": "statements",
+   "prompt": "Care propoziție este echivalentă cu „Nu toate florile sunt roșii”?",
+   "choices": [
+    "Toate florile sunt roșii",
+    "Există flori roșii",
+    "Există flori care nu sunt roșii",
+    "Nicio floare nu este roșie"
+   ],
+   "correct": 2,
+   "explanation": "Negarea universalului „toate” dă existențialul negativ: „unele nu” = „există care nu”."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-logic-x16",
+   "type": "single",
+   "chapter": "statements",
+   "prompt": "Care este negarea exactă a propoziției „Toți elevii au promovat”?",
+   "choices": [
+    "Cel puțin un elev nu a promovat",
+    "Niciun elev nu a promovat",
+    "Unii elevi au promovat",
+    "Toți elevii au picat"
+   ],
+   "correct": 0,
+   "explanation": "Negarea lui ∀ este ∃¬: „există cel puțin un elev care nu a promovat”."
   }
  ],
- "version": "7d5b1a63ac6a0cddec6a99de1e9920705119d02d51aaeb504ba97623c77e5554"
+ "version": "4080d5acfcce5134be95b319efb8192c4ddd00392743f51bc8fe46c07a39f707"
 }

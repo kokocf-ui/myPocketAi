@@ -34,14 +34,14 @@ O stare nu certifică sesiunea viitoare: documentele 2026 rămân istorice pentr
 
 ## Materiale de pregătire implementate (7 decembrie 2026, 2 loturi)
 
-Șase bănci de antrenament originale (`public/education/exams/RO/university-*.json`, în fluxul Admitere → domeniu → program → universitate → materie), cu micro-lecții pe capitole și modele de lucru cronometrate:
+Șase bănci de antrenament originale (`public/education/exams/RO/university-*.json`, în fluxul Admitere → domeniu → program → universitate → materie), cu micro-lecții pe capitole și **două modele de lucru fixe (Modelul 1 și Modelul 2) a câte 24 de itemi fiecare**, dintr-un bazin de 48 de itemi per bancă (prima jumătate din fiecare capitol în Modelul 1, a doua în Modelul 2):
 
-- **`university-philosophy` — Raționament logic (Admitere Drept UBB)**: 32 de itemi grilă pe cele două tipare din subiectele publicate (jocuri logice/ordonare, grupări, silogisme, propoziții); model redus de 24 de itemi/32 de minute față de reperul oficial 60/60.
-- **`university-computing` — Informatică (UAIC/UVT)**: 32 de itemi C/C++ (expresii, control, vectori, complexități); reper oficial: grilă 3h cu cod C/C++ (UAIC) sau 20–30 grile pe programa BAC (UVT).
-- **`university-math` — Matematică (UAIC/UPB P1/UVT)**: 32 de itemi pe tiparele subiectului oficial UAIC 2026 (complexe, logaritmi, funcții, matrice/vectori, limite, derivate) și ai probei P1 UPB (Algebră și Analiză).
-- **`university-physics` — Fizică (UPB P2)**: 32 de itemi pe temele variantelor „Fizică F” (mecanică, termodinamică, electricitate, optică); P2 se dă la alegere în locul Informatică.
-- **`university-biology` — Biologie (probele UMF Cluj/Iași/Carol Davila)**: 40 de itemi pe programa de bacalaureat (celulă, genetică, anatomie, ecologie/botanică), model de 24/40 de minute; reper oficial: UMF Iași 120 itemi/120 min (biologie obligatorie 80), UMF Cluj teză unică 2h cu chimie organică.
-- **`university-chemistry` — Chimie organică (probele UMF Cluj/Iași/Carol Davila)**: 40 de itemi (hidrocarburi, compuși cu oxigen/azot, polimeri/glucide), model de 24/40 de minute; reper oficial: UMF Iași manual cl. X (40 itemi la alegere între chimie organică și fizică), UMF Cluj teză unică 2h cu biologie.
+- **`university-philosophy` — Raționament logic (Admitere Drept UBB)**: 48 de itemi grilă pe cele două tipare din subiectele publicate (jocuri logice/ordonare, grupări, silogisme, propoziții); model redus de 24 de itemi/32 de minute față de reperul oficial 60/60.
+- **`university-computing` — Informatică (UAIC/UVT)**: 48 de itemi C/C++ (expresii, control, vectori, algoritmi, complexități); reper oficial: grilă 3h cu cod C/C++ (UAIC) sau 20–30 grile pe programa BAC (UVT).
+- **`university-math` — Matematică (UAIC/UPB P1/UVT)**: 48 de itemi pe tiparele subiectului oficial UAIC 2026 (complexe, logaritmi, funcții, matrice/vectori, limite, derivate) și ai probei P1 UPB (Algebră și Analiză).
+- **`university-physics` — Fizică (UPB P2)**: 48 de itemi pe temele variantelor „Fizică F” (mecanică, termodinamică, electricitate, optică); P2 se dă la alegere în locul Informatică.
+- **`university-biology` — Biologie (probele UMF Cluj/Iași/Carol Davila)**: 48 de itemi pe programa de bacalaureat (celulă, genetică, anatomie, ecologie/botanică + recapitulare); modele de 24/40 de minute; reper oficial: UMF Iași 120 itemi/120 min (biologie obligatorie 80), UMF Cluj teză unică 2h cu chimie organică.
+- **`university-chemistry` — Chimie organică (probele UMF Cluj/Iași/Carol Davila)**: 48 de itemi (hidrocarburi, compuși cu oxigen/azot, polimeri/glucide + recapitulare); modele de 24/40 de minute; reper oficial: UMF Iași manual cl. X (40 itemi la alegere între chimie organică și fizică), UMF Cluj teză unică 2h cu biologie.
 
 Toate băncile sunt marcate `review-pending`, cu itemi ORIGINALI, legături către paginile oficiale și subiectele publicate, și avertisment explicit că nu sunt subiecte oficiale și nu certifică sesiunea 2027.
 
@@ -60,4 +60,4 @@ Toate băncile sunt marcate `review-pending`, cu itemi ORIGINALI, legături căt
 2. Programele analitice detaliate ale probelor: Anexa XI a regulamentului UPB (AAM, Fizică, Informatică) există în PDF-ul oficial, dar paginile anexelor nu au putut fi extrase la verificare (limita de pagini a instrumentului); tematica logică UBB rămâne de completat din subiectele publicate. Reperul oficial publicat rămâne lege.
 3. Extinderea la alte programe economice (Cibernetică, Contabilitate, Marketing) numai după identificarea programului și a cerințelor.
 4. Actualizarea la regulamentele 2027 la publicare; starea „material implementat/testat” se acordă numai după conținut efectiv în aplicație și teste (acordată la 7 decembrie 2026 pentru cele patru contexte cu bănci de antrenament din primul lot; cele două contexte UMF au material, dar rămân la stările „sursă identificată”/„candidat”).
-5. Variante fixe suplimentare pentru probele de admitere (acum: un model de lucru per bancă; bazine: 32 de itemi la primele patru bănci, 40 la băncile UMF). Modelul dublu (ca la MD/EN) cere bazine duble sau bancă-variantă — lot dedicat.
+5. ~~Variante fixe suplimentare pentru probele de admitere (acum: un model de lucru per bancă; bazine: 32 de itemi la primele patru bănci, 40 la băncile UMF).~~ **REZOLVAT 2026-12-07 (lot 4)**: toate cele șase bănci au acum două modele fixe (Modelul 1/Modelul 2, 24+24 itemi) dintr-un bazin de 48; culegerea oficială de grile mate UBB 2026 și pagina de informatică sunt în bibliografie (`ubb-fmi-math-2026`, `ubb-fmi-info-2026`).

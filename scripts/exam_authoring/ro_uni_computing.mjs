@@ -49,15 +49,43 @@ S('d6','algorithms','Fie int f(int n) { if (n == 0) return 0; return 1 + f(n - 1
 S('d7','algorithms','Care este cel mai mare divizor comun al numerelor 12 și 18 (algoritmul lui Euclid)?',['6','3','12','9'],0,'18 = 12 · 1 + 6; 12 = 6 · 2 + 0 → c.m.m.d.c. = 6.',P('G',{points:1,difficulty:1}));
 S('d8','algorithms','Câte iterații execută while (n > 1) { n /= 2; } pentru n = 64 (împărțire întreagă)?',['6','7','5','64'],0,'n devine 32, 16, 8, 4, 2, 1 — 6 iterații până la n = 1.',P('G',{points:1,difficulty:1}));
 
+// ── Extindere bazin (2 modele fixe): itemi noi ──
+S('x1','basics','Ce afișează printf("%d", 10/3*3); în C?',['9','10','3','9.9'],0,'10/3 = 3 (împărțire întreagă), apoi 3*3 = 9.',P('G',{points:1,difficulty:1}));
+S('x2','basics','Ce valoare are expresia \'B\' - \'A\' + 1 în C?',['2','1','66','67'],0,'Codurile ASCII: \'B\' = 66, \'A\' = 65; 66 − 65 + 1 = 2.',P('G',{points:1,difficulty:1}));
+S('x3','basics','Care este valoarea expresiei !0 + 1 în C?',['2','1','0','-1'],0,'!0 este 1 (adevărat); 1 + 1 = 2.',P('G',{points:1,difficulty:1}));
+S('x4','basics','Ce valoare are expresia 7 & 3 în C (pe biți)?',['3','4','1','7'],0,'7 = 0111 și 3 = 0011 pe biți; ȘI pe biți dă 0011 = 3.',P('G',{points:1,difficulty:1}));
+S('x5','control','Fie int s = 0; for (int i = 0; i < 4; i++) if (i % 2 == 0) s += i;. Ce valoare are s?',['2','0','6','4'],0,'Pentru i = 0, 1, 2, 3 se adaugă doar valorile pare din buclă: 0 + 2 = 2.',P('G',{points:1,difficulty:1}));
+S('x6','control','Fie int f(int n) { return n == 0 ? 0 : 1 + f(n / 10); }. Ce returnează f(1234)?',['4','3','10','1234'],0,'Funcția numără cifrele: fiecare apel taie ultima cifră; 1234 are 4 cifre.',P('G',{points:1,difficulty:1}));
+S('x7','control','Fie int s = 0; while (s < 10) s += 3;. Câte iterații execută bucla?',['4','3','5','10'],0,'s devine 3, 6, 9, 12 — a patra iterație depășește 10 și oprește bucla.',P('G',{points:1,difficulty:2}));
+S('x8','control','Câte iterații execută for (i = 1; i <= 3; i++) for (j = i; j <= 3; j++) n++;?',['6','9','3','4'],0,'Pentru i = 1: j = 1, 2, 3 (3); i = 2: j = 2, 3 (2); i = 3: j = 3 (1); total 6.',P('G',{points:1,difficulty:2}));
+S('x9','arrays','Fie int v[5] = {1, 2, 3};. Ce valoare are v[4]?',['0','3','1','Eroare'],0,'Inițializarea parțială setează elementele rămase la 0: v[3] = v[4] = 0.',P('G',{points:1,difficulty:1}));
+S('x10','arrays','Ce întoarce strlen("a\\nb") în C?',['3','2','4','1'],0,'Șirul conține trei caractere: \'a\', \'\\n\' (un singur caracter de control) și \'b\'.',P('G',{points:1,difficulty:2}));
+S('x11','arrays','O matrice int m[3][4] are câte elemente?',['12','7','16','3'],0,'O matrice 3×4 are 3 · 4 = 12 elemente.',P('G',{points:1,difficulty:1}));
+S('x12','arrays','Într-un vector sortat crescător cu n elemente (indexare de la 0), v[n-1] conține:',['Cel mai mare element','Cel mai mic element','Elementul din mijloc','Un element oarecare'],0,'Sortarea crescătoare plasează cel mai mare element pe ultima poziție: indexul n−1.',P('G',{points:1,difficulty:1}));
+S('x13','algorithms','Care este complexitatea în timp a sortării prin inserție în cel mai defavorabil caz?',['O(n²)','O(n)','O(log n)','O(n log n)'],0,'Pentru fiecare element se face o inserție care poate parcurge toată lista sortată: 1+2+…+(n−1) comparații → O(n²).',P('G',{points:1,difficulty:2}));
+S('x14','algorithms','Care este cel mai mare divizor comun al numerelor 84 și 30 (algoritmul lui Euclid)?',['6','12','3','18'],0,'84 = 2 · 30 + 24; 30 = 1 · 24 + 6; 24 = 4 · 6 + 0 → c.m.m.d.c. = 6.',P('G',{points:1,difficulty:2}));
+S('x15','algorithms','Câte comparații face căutarea binară în cel mai rău caz într-un vector sortat cu 15 elemente?',['4','3','15','5'],0,'Fiecare comparație înjumătățește intervalul: ⌈log₂(16)⌉ = 4 pași maximi.',P('G',{points:1,difficulty:2}));
+S('x16','algorithms','Fie f(1) = 1 și f(n) = 2 · f(n - 1) pentru n ≥ 2. Ce valoare are f(5)?',['16','8','32','10'],0,'Progresie geometrică de rație 2: f(2) = 2, f(3) = 4, f(4) = 8, f(5) = 16.',P('G',{points:1,difficulty:2}));
+
+// ── Două modele fixe de lucru (24 + 24, disjuncte, din bazinul de 48) ──
+const groups=['basics','control','arrays','algorithms'].map(id=>items.filter(x=>x.chapter===id).map(x=>x.id));
+const model1Ids=[],model2Ids=[];
+groups.forEach(ids=>{const mid=Math.ceil(ids.length/2);model1Ids.push(...ids.slice(0,mid));model2Ids.push(...ids.slice(mid));});
+const grade=[[0,1],[2,2],[5,3],[8,4],[11,5],[14,6],[17,7],[20,8],[22,9],[23,10]];
+
 export default {
  schema:'mypocket-exam-bank/v1',country:'RO',exam:'university',subject:'computing',language:'ro',
  title:'Informatică — Admitere (grilă C/C++: model UAIC și UVT 2026)',status:'review-pending',
  source:'https://info.uaic.ro/admitere-licenta/',
  official:[{type:'test',url:'https://admitere.uvt.ro/wp-content/uploads/listing-uploads/modele-subiecte-prob-admitere-su/2023/05/Admitere2022-Informatica-subiectebarem.pdf'},{type:'methodology',url:'https://admitere.uaic.ro/avada_portfolio/informatica-admitere-licenta-nou/'}],
- notice:'Itemi ORIGINALI de antrenament după tiparele subiectelor publicate: UAIC — test scris grilă de 3 ore, părți de cod în C/C++, Subiectul I 30p din grile; UVT — grilă cu 20–30 de probleme pe programa bacalaureatului din anul curent, 3 ore; UPB P2 Informatică este alternativa la Fizică, cu programă analitică în regulament. Aici: model redus de 24 de itemi dintr-un bazin de 32. Subiectele oficiale rămân reperul; verifică paginile facultăților pentru sesiunea curentă.',
- simulation:{minutes:45,office:0,total:24,formulaSheet:false,
-  gradeScale:[[0,1],[2,2],[5,3],[8,4],[11,5],[14,6],[17,7],[20,8],[22,9],[23,10]],
-  parts:[{id:'G',label:'Grilă de antrenament — 24 de itemi',take:24}]},
+ notice:'Itemi ORIGINALI de antrenament după tiparele subiectelor publicate: UAIC — test scris grilă de 3 ore, părți de cod în C/C++, Subiectul I 30p din grile; UVT — grilă cu 20–30 de probleme pe programa bacalaureatului din anul curent, 3 ore; UPB P2 Informatică este alternativa la Fizică, cu programă analitică în regulament. Aici: două modele fixe de lucru, câte 24 de itemi fiecare, dintr-un bazin de 48. Subiectele oficiale rămân reperul; verifică paginile facultăților pentru sesiunea curentă.',
+ simulation:{minutes:45,office:0,total:24,marks:24,formulaSheet:false,
+  gradeScale:grade,
+  parts:[{id:'G',label:'Modelul 1 — grilă, 24 de itemi',take:24,itemIds:model1Ids}],
+  papers:[
+   {id:'model-1',label:'Modelul 1 — grilă, 24 de itemi',minutes:45,office:0,marks:24,total:24,gradeScale:grade,parts:[{id:'G',label:'Grilă — 24 de itemi',take:24,itemIds:model1Ids}]},
+   {id:'model-2',label:'Modelul 2 — grilă, 24 de itemi',minutes:45,office:0,marks:24,total:24,gradeScale:grade,parts:[{id:'G',label:'Grilă — 24 de itemi',take:24,itemIds:model2Ids}]}
+  ]},
  chapters:[
   {id:'basics',title:'Tipuri de date, operatori, expresii',lesson:lesson('La grila de admitere, expresiile C/C++ se evaluează cu reguli fixe: împărțirea întreagă taie fracția, % dă restul, iar valorile booleene devin 1 sau 0. Ordinea de evaluare și conversiile implicite (int → double) produc adesea capcane. Execută fiecare pas pe hârtie în ordinea priorității operatorilor.',['7/2 = 3, iar 7.0/2 = 3.5 — tipul operanzilor decide.','a % b dă restul; pentru negative, rezultatul are semnul lui a.','Comparațiile întregi valorează 1 sau 0 și pot fi adunate.','Deplasarea x >> 1 echivalează cu x/2 pentru numere pozitive.'],[],'Exemplu: 5/2*2 + 5%2 = 2*2 + 1 = 5.')},
   {id:'control',title:'Structuri de control și funcții',lesson:lesson('Bucla for se citește prin valorile pe care le ia variabila de control (inițializare, condiție, pas), iar apelurile recursive se desfășoară până la cazul de oprire. În C, argumentele funcțiilor se transmit prin valoare: schimbările din interior nu se văd afară. Numără iterațiile enumerând explicit valorile.',['Scrie valorile variabilei de control: adesea se evită o greșeală de limită.','Bucla i *= 2 generează o progresie geometrică, nu aritmetică.','Recursivitatea are nevoie de un caz de bază care oprește apelurile.','Parametrii funcțiilor C sunt copii — „swap-ul” clasic nu schimbă variabilele apelantului.'],[],'Exemplu: for (i = 1; i <= 4; i *= 2) → i = 1, 2, 4 → 3 iterații.')},

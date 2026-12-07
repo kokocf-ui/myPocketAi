@@ -17,11 +17,12 @@
    "url": "https://admitere.umfiasi.ro/"
   }
  ],
- "notice": "Itemi ORIGINALI de antrenament după tiparele probelor UMF 2026: UMF Cluj — teză unică de 2 ore cu biologie și chimie organică obligatorii (grilă A–E, corectare computerizată); UMF Iași — chimie organică din manualul de clasa a X-a, la alegere între chimie organică și fizică, 120 de itemi în 120 de minute; UMF Carol Davila — probă scrisă 26.07.2026 (comunicat oficial). Aici: model de 24 de itemi dintr-un bazin de 40, pe programa de bacalaureat. Nu sunt subiecte oficiale; verifică metodologiile pentru sesiunea curentă.",
+ "notice": "Itemi ORIGINALI de antrenament după tiparele probelor UMF 2026: UMF Cluj — teză unică de 2 ore cu biologie și chimie organică obligatorii (grilă A–E, corectare computerizată); UMF Iași — chimie organică din manualul de clasa a X-a, la alegere între chimie organică și fizică, 120 de itemi în 120 de minute; UMF Carol Davila — probă scrisă 26.07.2026 (comunicat oficial). Aici: două modele fixe de lucru, câte 24 de itemi fiecare, dintr-un bazin de 48, pe programa de bacalaureat. Nu sunt subiecte oficiale; verifică metodologiile pentru sesiunea curentă.",
  "simulation": {
   "minutes": 40,
   "office": 0,
   "total": 24,
+  "marks": 24,
   "formulaSheet": false,
   "gradeScale": [
    [
@@ -68,8 +69,202 @@
   "parts": [
    {
     "id": "G",
-    "label": "Grilă de antrenament — 24 de itemi",
-    "take": 24
+    "label": "Modelul 1 — grilă, 24 de itemi",
+    "take": 24,
+    "itemIds": [
+     "ro-uni-chim-h1",
+     "ro-uni-chim-h2",
+     "ro-uni-chim-h3",
+     "ro-uni-chim-h4",
+     "ro-uni-chim-h5",
+     "ro-uni-chim-o1",
+     "ro-uni-chim-o2",
+     "ro-uni-chim-o3",
+     "ro-uni-chim-o4",
+     "ro-uni-chim-o5",
+     "ro-uni-chim-n1",
+     "ro-uni-chim-n2",
+     "ro-uni-chim-n3",
+     "ro-uni-chim-n4",
+     "ro-uni-chim-n5",
+     "ro-uni-chim-p1",
+     "ro-uni-chim-p2",
+     "ro-uni-chim-p3",
+     "ro-uni-chim-p4",
+     "ro-uni-chim-p5",
+     "ro-uni-chim-r1",
+     "ro-uni-chim-r2",
+     "ro-uni-chim-r3",
+     "ro-uni-chim-r4"
+    ]
+   }
+  ],
+  "papers": [
+   {
+    "id": "model-1",
+    "label": "Modelul 1 — grilă, 24 de itemi",
+    "minutes": 40,
+    "office": 0,
+    "marks": 24,
+    "total": 24,
+    "gradeScale": [
+     [
+      0,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      8,
+      4
+     ],
+     [
+      11,
+      5
+     ],
+     [
+      14,
+      6
+     ],
+     [
+      17,
+      7
+     ],
+     [
+      20,
+      8
+     ],
+     [
+      22,
+      9
+     ],
+     [
+      23,
+      10
+     ]
+    ],
+    "parts": [
+     {
+      "id": "G",
+      "label": "Grilă — 24 de itemi",
+      "take": 24,
+      "itemIds": [
+       "ro-uni-chim-h1",
+       "ro-uni-chim-h2",
+       "ro-uni-chim-h3",
+       "ro-uni-chim-h4",
+       "ro-uni-chim-h5",
+       "ro-uni-chim-o1",
+       "ro-uni-chim-o2",
+       "ro-uni-chim-o3",
+       "ro-uni-chim-o4",
+       "ro-uni-chim-o5",
+       "ro-uni-chim-n1",
+       "ro-uni-chim-n2",
+       "ro-uni-chim-n3",
+       "ro-uni-chim-n4",
+       "ro-uni-chim-n5",
+       "ro-uni-chim-p1",
+       "ro-uni-chim-p2",
+       "ro-uni-chim-p3",
+       "ro-uni-chim-p4",
+       "ro-uni-chim-p5",
+       "ro-uni-chim-r1",
+       "ro-uni-chim-r2",
+       "ro-uni-chim-r3",
+       "ro-uni-chim-r4"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "model-2",
+    "label": "Modelul 2 — grilă, 24 de itemi",
+    "minutes": 40,
+    "office": 0,
+    "marks": 24,
+    "total": 24,
+    "gradeScale": [
+     [
+      0,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      8,
+      4
+     ],
+     [
+      11,
+      5
+     ],
+     [
+      14,
+      6
+     ],
+     [
+      17,
+      7
+     ],
+     [
+      20,
+      8
+     ],
+     [
+      22,
+      9
+     ],
+     [
+      23,
+      10
+     ]
+    ],
+    "parts": [
+     {
+      "id": "G",
+      "label": "Grilă — 24 de itemi",
+      "take": 24,
+      "itemIds": [
+       "ro-uni-chim-h6",
+       "ro-uni-chim-h7",
+       "ro-uni-chim-h8",
+       "ro-uni-chim-x1",
+       "ro-uni-chim-x2",
+       "ro-uni-chim-o6",
+       "ro-uni-chim-o7",
+       "ro-uni-chim-o8",
+       "ro-uni-chim-x3",
+       "ro-uni-chim-x4",
+       "ro-uni-chim-n6",
+       "ro-uni-chim-n7",
+       "ro-uni-chim-n8",
+       "ro-uni-chim-x5",
+       "ro-uni-chim-x6",
+       "ro-uni-chim-p6",
+       "ro-uni-chim-p7",
+       "ro-uni-chim-p8",
+       "ro-uni-chim-x7",
+       "ro-uni-chim-x8",
+       "ro-uni-chim-r5",
+       "ro-uni-chim-r6",
+       "ro-uni-chim-r7",
+       "ro-uni-chim-r8"
+      ]
+     }
+    ]
    }
   ]
  },
@@ -870,7 +1065,151 @@
    ],
    "correct": 1,
    "explanation": "Fotosinteza fixează CO₂ în glucoză și eliberează oxigen; glucoza este substanța organică stocată."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-chim-x1",
+   "type": "single",
+   "chapter": "hydrocarbons",
+   "prompt": "Care este formula moleculară a propinei?",
+   "choices": [
+    "C2H4",
+    "C3H4",
+    "C3H6",
+    "C3H8"
+   ],
+   "correct": 1,
+   "explanation": "Propina are trei atomi de carbon și o legătură triplă: C3H4 (CnH2n−2 pentru alchine)."
+  },
+  {
+   "part": "G",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-chim-x2",
+   "type": "single",
+   "chapter": "hydrocarbons",
+   "prompt": "Ciclohexanul (C6H12) este:",
+   "choices": [
+    "Un alcan ciclic satura",
+    "O alchenă",
+    "O alchină",
+    "O hidrocarbură aromatică"
+   ],
+   "correct": 0,
+   "explanation": "Ciclohexanul are un inel și numai legături simple — este satura (CnH2n pentru cicloalcani)."
+  },
+  {
+   "part": "G",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-chim-x3",
+   "type": "single",
+   "chapter": "oxygen-compounds",
+   "prompt": "Produsul complet oxidat al etanolului este:",
+   "choices": [
+    "Etanalul",
+    "Eterul etilic",
+    "Etanul",
+    "Acidul acetic"
+   ],
+   "correct": 3,
+   "explanation": "Oxidarea etanolului: etanol → etanal → acid acetic."
+  },
+  {
+   "part": "G",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-chim-x4",
+   "type": "single",
+   "chapter": "oxygen-compounds",
+   "prompt": "Care dintre următoarele are cel mai mare punct de fierbere: metanolul (CH3OH), etanul (C2H6) sau dimetil-eterul (CH3OCH3)?",
+   "choices": [
+    "Dimetil-eterul",
+    "Etanul",
+    "Metanolul",
+    "Toate la fel"
+   ],
+   "correct": 2,
+   "explanation": "Metanolul formează legături de hidrogen între molecule; etanul și eterul nu."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-chim-x5",
+   "type": "single",
+   "chapter": "nitrogen-compounds",
+   "prompt": "Hidroliza completă a unei dipeptide produce:",
+   "choices": [
+    "Un aminoacid și un alcool",
+    "O proteină",
+    "Două acizi",
+    "Doi aminoacizi"
+   ],
+   "correct": 3,
+   "explanation": "Dipeptida conține o legătură peptidică; hidroliza o rupe și eliberează cei doi aminoacizi."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-chim-x6",
+   "type": "single",
+   "chapter": "nitrogen-compounds",
+   "prompt": "Care dintre următoarele conține azot în moleculă: glucoza (C6H12O6), alanina (C3H7NO2) sau etanolul (C2H5OH)?",
+   "choices": [
+    "Niciuna",
+    "Glucoza",
+    "Etanolul",
+    "Alanina"
+   ],
+   "correct": 3,
+   "explanation": "Alanina este un aminoacid și conține grupa -NH2; glucoza și etanolul au numai C, H, O."
+  },
+  {
+   "part": "G",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-chim-x7",
+   "type": "single",
+   "chapter": "polymers-analysis",
+   "prompt": "Monomerul cauciucului natural este:",
+   "choices": [
+    "Clorura de vinil",
+    "Izoprenul (2-metilbutadiena)",
+    "Etena",
+    "Stirenul"
+   ],
+   "correct": 1,
+   "explanation": "Cauciucul natural este polimerul izoprenului (2-metil-1,3-butadiena)."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-chim-x8",
+   "type": "single",
+   "chapter": "polymers-analysis",
+   "prompt": "Care polimer se obține prin polimerizarea stirenului?",
+   "choices": [
+    "PVC-ul",
+    "Polistirenul",
+    "Polietilena",
+    "Buna"
+   ],
+   "correct": 1,
+   "explanation": "Stirenul (vinilbenzenul) polimerizează în polistiren."
   }
  ],
- "version": "a74821a86462e1420ffe6a1fd5a5e40f70fd3cb9a98c37ede87b465700a15917"
+ "version": "5f0fa0d712df3492638bb4c28c839d7aca2bc9bf3181cf10da5f071a5b6d15ab"
 }

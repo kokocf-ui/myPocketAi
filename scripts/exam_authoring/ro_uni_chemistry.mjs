@@ -60,15 +60,35 @@ S('r6','revision','Care polimer este natural și se găsește în pereții celul
 S('r7','revision','În seria omologă a alcoolilor, formula generală este:',['CnH2n+1OH','CnH2n+2','CnH2n','CnH2n-2'],0,'Alcoolii monohidroxilați derivați de alcani: CnH2n+1OH (ex.: metanol CH3OH).',P('G',{points:1,difficulty:2}));
 S('r8','revision','Care este produsul principal al fotosintezei, folosit ca „energie stocată” în plante?',['Glucoza','Dioxidul de carbon','Apa','Oxigenul'],0,'Fotosinteza fixează CO₂ în glucoză și eliberează oxigen; glucoza este substanța organică stocată.',P('G',{points:1,difficulty:1}));
 
+// ── Extindere bazin (2 modele fixe): itemi noi ──
+S('x1','hydrocarbons','Care este formula moleculară a propinei?',['C3H4','C3H6','C3H8','C2H4'],0,'Propina are trei atomi de carbon și o legătură triplă: C3H4 (CnH2n−2 pentru alchine).',P('G',{points:1,difficulty:1}));
+S('x2','hydrocarbons','Ciclohexanul (C6H12) este:',['Un alcan ciclic satura','O alchenă','O hidrocarbură aromatică','O alchină'],0,'Ciclohexanul are un inel și numai legături simple — este satura (CnH2n pentru cicloalcani).',P('G',{points:1,difficulty:2}));
+S('x3','oxygen-compounds','Produsul complet oxidat al etanolului este:',['Acidul acetic','Etanalul','Eterul etilic','Etanul'],0,'Oxidarea etanolului: etanol → etanal → acid acetic.',P('G',{points:1,difficulty:2}));
+S('x4','oxygen-compounds','Care dintre următoarele are cel mai mare punct de fierbere: metanolul (CH3OH), etanul (C2H6) sau dimetil-eterul (CH3OCH3)?',['Metanolul','Etanul','Dimetil-eterul','Toate la fel'],0,'Metanolul formează legături de hidrogen între molecule; etanul și eterul nu.',P('G',{points:1,difficulty:2}));
+S('x5','nitrogen-compounds','Hidroliza completă a unei dipeptide produce:',['Doi aminoacizi','Un aminoacid și un alcool','Două acizi','O proteină'],0,'Dipeptida conține o legătură peptidică; hidroliza o rupe și eliberează cei doi aminoacizi.',P('G',{points:1,difficulty:1}));
+S('x6','nitrogen-compounds','Care dintre următoarele conține azot în moleculă: glucoza (C6H12O6), alanina (C3H7NO2) sau etanolul (C2H5OH)?',['Alanina','Glucoza','Etanolul','Niciuna'],0,'Alanina este un aminoacid și conține grupa -NH2; glucoza și etanolul au numai C, H, O.',P('G',{points:1,difficulty:1}));
+S('x7','polymers-analysis','Monomerul cauciucului natural este:',['Izoprenul (2-metilbutadiena)','Etena','Clorura de vinil','Stirenul'],0,'Cauciucul natural este polimerul izoprenului (2-metil-1,3-butadiena).',P('G',{points:1,difficulty:2}));
+S('x8','polymers-analysis','Care polimer se obține prin polimerizarea stirenului?',['Polistirenul','Polietilena','PVC-ul','Buna'],0,'Stirenul (vinilbenzenul) polimerizează în polistiren.',P('G',{points:1,difficulty:1}));
+
+// ── Două modele fixe de lucru (24 + 24, disjuncte, din bazinul de 48) ──
+const groups=['hydrocarbons','oxygen-compounds','nitrogen-compounds','polymers-analysis','revision'].map(id=>items.filter(x=>x.chapter===id).map(x=>x.id));
+const model1Ids=[],model2Ids=[];
+groups.forEach(ids=>{const mid=Math.ceil(ids.length/2);model1Ids.push(...ids.slice(0,mid));model2Ids.push(...ids.slice(mid));});
+const grade=[[0,1],[2,2],[5,3],[8,4],[11,5],[14,6],[17,7],[20,8],[22,9],[23,10]];
+
 export default {
  schema:'mypocket-exam-bank/v1',country:'RO',exam:'university',subject:'chemistry',language:'ro',
  title:'Chimie organică — Admitere (grilă: model UMF Cluj, Iași și Carol Davila)',status:'review-pending',
  source:'https://umfcd.ro/general/comunicat-de-presa-admitere-umf-carol-davila2026-record-absolut-6-916-de-candidati-inscrisi/',
  official:[{type:'methodology',url:'https://umfcluj.ro/'},{type:'methodology',url:'https://admitere.umfiasi.ro/'}],
- notice:'Itemi ORIGINALI de antrenament după tiparele probelor UMF 2026: UMF Cluj — teză unică de 2 ore cu biologie și chimie organică obligatorii (grilă A–E, corectare computerizată); UMF Iași — chimie organică din manualul de clasa a X-a, la alegere între chimie organică și fizică, 120 de itemi în 120 de minute; UMF Carol Davila — probă scrisă 26.07.2026 (comunicat oficial). Aici: model de 24 de itemi dintr-un bazin de 40, pe programa de bacalaureat. Nu sunt subiecte oficiale; verifică metodologiile pentru sesiunea curentă.',
- simulation:{minutes:40,office:0,total:24,formulaSheet:false,
-  gradeScale:[[0,1],[2,2],[5,3],[8,4],[11,5],[14,6],[17,7],[20,8],[22,9],[23,10]],
-  parts:[{id:'G',label:'Grilă de antrenament — 24 de itemi',take:24}]},
+ notice:'Itemi ORIGINALI de antrenament după tiparele probelor UMF 2026: UMF Cluj — teză unică de 2 ore cu biologie și chimie organică obligatorii (grilă A–E, corectare computerizată); UMF Iași — chimie organică din manualul de clasa a X-a, la alegere între chimie organică și fizică, 120 de itemi în 120 de minute; UMF Carol Davila — probă scrisă 26.07.2026 (comunicat oficial). Aici: două modele fixe de lucru, câte 24 de itemi fiecare, dintr-un bazin de 48, pe programa de bacalaureat. Nu sunt subiecte oficiale; verifică metodologiile pentru sesiunea curentă.',
+ simulation:{minutes:40,office:0,total:24,marks:24,formulaSheet:false,
+  gradeScale:grade,
+  parts:[{id:'G',label:'Modelul 1 — grilă, 24 de itemi',take:24,itemIds:model1Ids}],
+  papers:[
+   {id:'model-1',label:'Modelul 1 — grilă, 24 de itemi',minutes:40,office:0,marks:24,total:24,gradeScale:grade,parts:[{id:'G',label:'Grilă — 24 de itemi',take:24,itemIds:model1Ids}]},
+   {id:'model-2',label:'Modelul 2 — grilă, 24 de itemi',minutes:40,office:0,marks:24,total:24,gradeScale:grade,parts:[{id:'G',label:'Grilă — 24 de itemi',take:24,itemIds:model2Ids}]}
+  ]},
  chapters:[
   {id:'hydrocarbons',title:'Hidrocarburi: alcani, alchene, alchine, aromatice',lesson:lesson('Hidrocarburile se clasifică după tipul legăturilor: alcani (numai simple, CnH2n+2), alchene (o dublă, CnH2n), alchine (o triplă, CnH2n−2) și aromatice (inel benzenic). Legăturile multiple reacționează prin adiție (apa de brom se decolorează), pe când alcanii reacționează prin substituție. Izomerii de structură au aceeași formulă moleculară, dar catene diferite.',['Alcani: CnH2n+2, numai legături simple.','Alchenele și alchinele decolorează apa de brom.','Butanul (C4H10) are 2 izomeri de catenă.','Benzenul (C6H6) este hidrocarbura aromatică de bază.'],[],'Exemplu: C2H4 + H2 → C2H6 (adiție de hidrogen la etenă).')},
   {id:'oxygen-compounds',title:'Compuși cu oxigen: alcooli, aldehide, acizi, esteri, eteri',lesson:lesson('Grupa funcțională decide clasa și reacțiile: -OH la alcooli, -CHO la aldehide, -COOH la acizi, puntea -O- la eteri. Alcoolii formează legături de hidrogen (puncte de fierbere mari); oxidarea alcoolilor primari dă întâi aldehide, apoi acizi. Esterificarea (acid + alcool) produce esteri parfumați și apă.',['-OH = alcool; -CHO = aldehidă; -COOH = acid carboxilic.','Oxidare: alcool → aldehidă → acid.','Esterificare: acid + alcool ⇌ ester + apă.','Eterii au puntea -O- între două catene.'],[],'Exemplu: CH3COOH + C2H5OH → CH3COOC2H5 + H2O.')},

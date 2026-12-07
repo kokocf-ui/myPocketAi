@@ -17,11 +17,12 @@
    "url": "https://admitere.umfiasi.ro/"
   }
  ],
- "notice": "Itemi ORIGINALI de antrenament după tiparele probelor UMF 2026: UMF Cluj — teză unică de 2 ore cu biologie și chimie organică obligatorii, grilă cu variante A–E, corectare computerizată; UMF Iași — biologie (din manualul de clasa a XII-a) plus chimie organică sau fizică; UMF Carol Davila — probă scrisă 26.07.2026 (comunicat oficial), materiile se confirmă din metodologia proprie. Aici: model de 24 de itemi dintr-un bazin de 40, pe programa de bacalaureat. Nu sunt subiecte oficiale; verifică metodologiile pentru sesiunea curentă.",
+ "notice": "Itemi ORIGINALI de antrenament după tiparele probelor UMF 2026: UMF Cluj — teză unică de 2 ore cu biologie și chimie organică obligatorii, grilă cu variante A–E, corectare computerizată; UMF Iași — biologie (din manualul de clasa a XII-a) plus chimie organică sau fizică; UMF Carol Davila — probă scrisă 26.07.2026 (comunicat oficial), materiile se confirmă din metodologia proprie. Aici: două modele fixe de lucru, câte 24 de itemi fiecare, dintr-un bazin de 48, pe programa de bacalaureat. Nu sunt subiecte oficiale; verifică metodologiile pentru sesiunea curentă.",
  "simulation": {
   "minutes": 40,
   "office": 0,
   "total": 24,
+  "marks": 24,
   "formulaSheet": false,
   "gradeScale": [
    [
@@ -68,8 +69,202 @@
   "parts": [
    {
     "id": "G",
-    "label": "Grilă de antrenament — 24 de itemi",
-    "take": 24
+    "label": "Modelul 1 — grilă, 24 de itemi",
+    "take": 24,
+    "itemIds": [
+     "ro-uni-bio-b1",
+     "ro-uni-bio-b2",
+     "ro-uni-bio-b3",
+     "ro-uni-bio-b4",
+     "ro-uni-bio-b5",
+     "ro-uni-bio-g1",
+     "ro-uni-bio-g2",
+     "ro-uni-bio-g3",
+     "ro-uni-bio-g4",
+     "ro-uni-bio-g5",
+     "ro-uni-bio-a1",
+     "ro-uni-bio-a2",
+     "ro-uni-bio-a3",
+     "ro-uni-bio-a4",
+     "ro-uni-bio-a5",
+     "ro-uni-bio-e1",
+     "ro-uni-bio-e2",
+     "ro-uni-bio-e3",
+     "ro-uni-bio-e4",
+     "ro-uni-bio-e5",
+     "ro-uni-bio-r1",
+     "ro-uni-bio-r2",
+     "ro-uni-bio-r3",
+     "ro-uni-bio-r4"
+    ]
+   }
+  ],
+  "papers": [
+   {
+    "id": "model-1",
+    "label": "Modelul 1 — grilă, 24 de itemi",
+    "minutes": 40,
+    "office": 0,
+    "marks": 24,
+    "total": 24,
+    "gradeScale": [
+     [
+      0,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      8,
+      4
+     ],
+     [
+      11,
+      5
+     ],
+     [
+      14,
+      6
+     ],
+     [
+      17,
+      7
+     ],
+     [
+      20,
+      8
+     ],
+     [
+      22,
+      9
+     ],
+     [
+      23,
+      10
+     ]
+    ],
+    "parts": [
+     {
+      "id": "G",
+      "label": "Grilă — 24 de itemi",
+      "take": 24,
+      "itemIds": [
+       "ro-uni-bio-b1",
+       "ro-uni-bio-b2",
+       "ro-uni-bio-b3",
+       "ro-uni-bio-b4",
+       "ro-uni-bio-b5",
+       "ro-uni-bio-g1",
+       "ro-uni-bio-g2",
+       "ro-uni-bio-g3",
+       "ro-uni-bio-g4",
+       "ro-uni-bio-g5",
+       "ro-uni-bio-a1",
+       "ro-uni-bio-a2",
+       "ro-uni-bio-a3",
+       "ro-uni-bio-a4",
+       "ro-uni-bio-a5",
+       "ro-uni-bio-e1",
+       "ro-uni-bio-e2",
+       "ro-uni-bio-e3",
+       "ro-uni-bio-e4",
+       "ro-uni-bio-e5",
+       "ro-uni-bio-r1",
+       "ro-uni-bio-r2",
+       "ro-uni-bio-r3",
+       "ro-uni-bio-r4"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "model-2",
+    "label": "Modelul 2 — grilă, 24 de itemi",
+    "minutes": 40,
+    "office": 0,
+    "marks": 24,
+    "total": 24,
+    "gradeScale": [
+     [
+      0,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      8,
+      4
+     ],
+     [
+      11,
+      5
+     ],
+     [
+      14,
+      6
+     ],
+     [
+      17,
+      7
+     ],
+     [
+      20,
+      8
+     ],
+     [
+      22,
+      9
+     ],
+     [
+      23,
+      10
+     ]
+    ],
+    "parts": [
+     {
+      "id": "G",
+      "label": "Grilă — 24 de itemi",
+      "take": 24,
+      "itemIds": [
+       "ro-uni-bio-b6",
+       "ro-uni-bio-b7",
+       "ro-uni-bio-b8",
+       "ro-uni-bio-x1",
+       "ro-uni-bio-x2",
+       "ro-uni-bio-g6",
+       "ro-uni-bio-g7",
+       "ro-uni-bio-g8",
+       "ro-uni-bio-x3",
+       "ro-uni-bio-x4",
+       "ro-uni-bio-a6",
+       "ro-uni-bio-a7",
+       "ro-uni-bio-a8",
+       "ro-uni-bio-x5",
+       "ro-uni-bio-x6",
+       "ro-uni-bio-e6",
+       "ro-uni-bio-e7",
+       "ro-uni-bio-e8",
+       "ro-uni-bio-x7",
+       "ro-uni-bio-x8",
+       "ro-uni-bio-r5",
+       "ro-uni-bio-r6",
+       "ro-uni-bio-r7",
+       "ro-uni-bio-r8"
+      ]
+     }
+    ]
    }
   ]
  },
@@ -870,7 +1065,151 @@
    ],
    "correct": 2,
    "explanation": "Alveolele sunt terminațiile saciforme ale căilor respiratorii unde are loc difuzia gazelor cu sângele."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-bio-x1",
+   "type": "single",
+   "chapter": "cells",
+   "prompt": "Câte perechi de cromozomi are o celulă umană somatică?",
+   "choices": [
+    "22",
+    "46",
+    "24",
+    "23"
+   ],
+   "correct": 3,
+   "explanation": "Celulele umane somatice au 23 de perechi (46 de cromozomi); gametii au 23."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-bio-x2",
+   "type": "single",
+   "chapter": "cells",
+   "prompt": "Trecerea apei printr-o membrană semipermeabilă dintr-o soluție diluată într-una concentrată se numește:",
+   "choices": [
+    "Osmoză",
+    "Difuzie",
+    "Hemoliză",
+    "Fotosinteză"
+   ],
+   "correct": 0,
+   "explanation": "Osmoza este mișcarea apei din soluția mai diluată spre cea mai concentrată, prin membrană semipermeabilă."
+  },
+  {
+   "part": "G",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-bio-x3",
+   "type": "single",
+   "chapter": "genetics",
+   "prompt": "La încrucișarea unei plante cu flori roșii (Aa) cu o plantă cu flori albe (aa), raportul fenotipic al descendenței este:",
+   "choices": [
+    "Toate roșii",
+    "1:2:1",
+    "3:1",
+    "1:1"
+   ],
+   "correct": 3,
+   "explanation": "Aa × aa dă Aa și aa în proporții egale: 1 roșu : 1 alb."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-bio-x4",
+   "type": "single",
+   "chapter": "genetics",
+   "prompt": "Un triplet de baze din ARN-ul mesager conține:",
+   "choices": [
+    "Trei baze azotate",
+    "Două baze azotate",
+    "O genă",
+    "Patru aminoacizi"
+   ],
+   "correct": 0,
+   "explanation": "Codonul = triplet de nucleotide; fiecare triplet specifică un aminoacid sau semnalul de stop."
+  },
+  {
+   "part": "G",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-bio-x5",
+   "type": "single",
+   "chapter": "anatomy",
+   "prompt": "Plămânul drept are:",
+   "choices": [
+    "Trei lobi",
+    "Doi lobi",
+    "Un lob",
+    "Patru lobi"
+   ],
+   "correct": 0,
+   "explanation": "Plămânul drept are trei lobi, cel stâng doi (spațiu pentru inimă)."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-bio-x6",
+   "type": "single",
+   "chapter": "anatomy",
+   "prompt": "Sistemul nervos central este format din:",
+   "choices": [
+    "Creier și măduva spinării",
+    "Inimă și vase",
+    "Nervi și ganglioni",
+    "Plămâni și bronhii"
+   ],
+   "correct": 0,
+   "explanation": "SNC = encefalul (creierul) + măduva spinării; nervii și ganglionii formează sistemul nervos periferic."
+  },
+  {
+   "part": "G",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-bio-x7",
+   "type": "single",
+   "chapter": "ecology",
+   "prompt": "În lanțul trofic iarbă → iepure → vulpe, vulpea este consumator de ordinul:",
+   "choices": [
+    "Zero",
+    "Doi",
+    "Unu",
+    "Trei"
+   ],
+   "correct": 1,
+   "explanation": "Iarba = producător; iepurele = consumator primar; vulpea = consumator secundar (ordinul doi)."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-bio-x8",
+   "type": "single",
+   "chapter": "ecology",
+   "prompt": "Relația dintre o căpușă și câinele pe care trăiește și se hrănește este:",
+   "choices": [
+    "Prădăciune",
+    "Competiție",
+    "Simbioză mutualistă",
+    "Parazitism"
+   ],
+   "correct": 3,
+   "explanation": "Căpușa (parazitul) se hrănește în detrimentul gazdei."
   }
  ],
- "version": "9568750f195f3c6a53e7d1bb6539f7d8d81146cd9073abf32eaa7035cd044c8c"
+ "version": "2051ea9131942ec377de8850770fc6af69ec462d053e2278f5717b00b9e81f71"
 }

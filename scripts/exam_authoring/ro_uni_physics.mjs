@@ -48,15 +48,43 @@ S('o6','optics','Care este viteza luminii în vid, aproximativ?',['3 · 10⁸ m/
 S('o7','optics','Lumina trece din apă spre aer. Când se produce reflexia totală?',['Când unghiul de incidență depășește unghiul limită','Doar la incidență normală','Niciodată la apă–aer','Când lumina vine din aer în apă'],0,'Reflexia totală apare la trecerea dintr-un mediu mai dens într-unul mai puțin dens, pentru unghiuri peste unghiul limită.',P('G',{points:1,difficulty:1}));
 S('o8','optics','Care este puterea unei lentile cu distanța focală de 0,2 m?',['5 dioptrii','2 dioptrii','0,2 dioptrii','20 dioptrii'],0,'P = 1/f = 1/0,2 = 5 dioptrii.',P('G',{points:1,difficulty:1}));
 
+// ── Extindere bazin (2 modele fixe): itemi noi ──
+S('x1','mechanics','Un corp cade liber (v₀ = 0) timp de 2 s (g = 10 m/s²). Ce distanță parcurge?',['20 m','10 m','40 m','4 m'],0,'h = g·t²/2 = 10 · 4/2 = 20 m.',P('G',{points:1,difficulty:1}));
+S('x2','mechanics','Un corp de 2 kg are accelerația 3 m/s². Care este forța rezultantă?',['6 N','5 N','1,5 N','2 N'],0,'Legea a II-a a lui Newton: F = m·a = 2 · 3 = 6 N.',P('G',{points:1,difficulty:1}));
+S('x3','mechanics','Care este lucrul mecanic al unei forțe de 10 N care deplasează un corp 3 m în direcția forței?',['30 J','13 J','3 J','300 J'],0,'W = F·s = 10 · 3 = 30 J.',P('G',{points:1,difficulty:1}));
+S('x4','mechanics','O mașină efectuează 100 J de lucru mecanic în 5 s. Care este puterea?',['20 W','500 W','5 W','95 W'],0,'P = W/t = 100/5 = 20 W.',P('G',{points:1,difficulty:1}));
+S('x5','thermodynamics','Câtă căldură este necesară pentru a încălzi 2 kg de apă (c = 4200 J/(kg·K)) cu 10 K?',['84 000 J','8 400 J','42 000 J','21 000 J'],0,'Q = m·c·ΔT = 2 · 4200 · 10 = 84 000 J.',P('G',{points:1,difficulty:2}));
+S('x6','thermodynamics','Care este temperatura de 27 °C exprimată în kelvini?',['300 K','273 K','297 K','27 K'],0,'T(K) = t(°C) + 273 = 27 + 273 = 300 K.',P('G',{points:1,difficulty:1}));
+S('x7','thermodynamics','La o transformare izotermă a unui gaz perfect, dacă presiunea crește, volumul:',['Scade','Crește','Rămâne constant','Crește pătratic'],0,'Legea Boyle–Mariotte: p·V = constant la temperatură constantă; dacă p crește, V scade.',P('G',{points:1,difficulty:2}));
+S('x8','thermodynamics','În timpul topirii gheții la 0 °C, temperatura amestecului:',['Rămâne constantă la 0 °C','Crește','Scade','Devine negativă'],0,'În timpul schimbării de fază, căldura latentă nu schimbă temperatura.',P('G',{points:1,difficulty:1}));
+S('x9','electricity','O diferență de potențial de 12 V este aplicată peste o rezistență de 4 Ω. Care este intensitatea curentului?',['3 A','48 A','0,33 A','16 A'],0,'Legea lui Ohm: I = U/R = 12/4 = 3 A.',P('G',{points:1,difficulty:1}));
+S('x10','electricity','Două rezistențe de 6 Ω fiecare, legate în paralel, au rezistența echivalentă:',['3 Ω','12 Ω','6 Ω','36 Ω'],0,'Două rezistențe egale R în paralel: Req = R/2 = 3 Ω.',P('G',{points:1,difficulty:2}));
+S('x11','electricity','Care este puterea unui aparat alimentat la 220 V prin care trece un curent de 2 A?',['440 W','222 W','110 W','2 200 W'],0,'P = U·I = 220 · 2 = 440 W.',P('G',{points:1,difficulty:1}));
+S('x12','electricity','La o tensiune constantă, dacă rezistența unui circuit se dublează, intensitatea curentului:',['Se înjumătățește','Se dublează','Rămâne aceeași','Se cvadruplează'],0,'I = U/R; dacă R se dublează, I devine jumătate.',P('G',{points:1,difficulty:1}));
+S('x13','optics','Un fascicul de lumină lovește o oglindă plană cu unghiul de incidență 30°. Care este unghiul de reflexie?',['30°','60°','90°','15°'],0,'Legea reflexiei: unghiul de incidență = unghiul de reflexie.',P('G',{points:1,difficulty:1}));
+S('x14','optics','Reflexia totală internă poate avea loc atunci când lumina trece:',['Dintr-un mediu mai dens optic într-unul mai puțin dens','Dintr-un mediu mai puțin dens optic într-unul mai dens','Întotdeauna la trecerea prin sticlă','Numai în vid'],0,'Reflexia totală cere trecerea din mediu mai dens în mai puțin dens și depășirea unghiului critic.',P('G',{points:1,difficulty:2}));
+S('x15','optics','Care este puterea unei lentile cu distanța focală 0,5 m?',['2 dioptrii','5 dioptrii','0,5 dioptrii','50 dioptrii'],0,'P = 1/f (metri) = 1/0,5 = 2 dioptrii.',P('G',{points:1,difficulty:2}));
+S('x16','optics','La trecerea luminii din aer în sticlă, viteza ei:',['Scade','Crește','Rămâne constantă','Devine zero'],0,'Indicele de refracție al sticlei (n > 1) înseamnă v = c/n < c.',P('G',{points:1,difficulty:1}));
+
+// ── Două modele fixe de lucru (24 + 24, disjuncte, din bazinul de 48) ──
+const groups=['mechanics','thermodynamics','electricity','optics'].map(id=>items.filter(x=>x.chapter===id).map(x=>x.id));
+const model1Ids=[],model2Ids=[];
+groups.forEach(ids=>{const mid=Math.ceil(ids.length/2);model1Ids.push(...ids.slice(0,mid));model2Ids.push(...ids.slice(mid));});
+const grade=[[0,1],[2,2],[5,3],[8,4],[11,5],[14,6],[17,7],[20,8],[22,9],[23,10]];
+
 export default {
  schema:'mypocket-exam-bank/v1',country:'RO',exam:'university',subject:'physics',language:'ro',
  title:'Fizică — Admitere (proba P2 UPB, model Fizică F 2026)',status:'review-pending',
  source:'https://acs.pub.ro/admitere/licenta/',
  official:[{type:'test',url:'http://www.physics.pub.ro/Admitere/subiecte.html'},{type:'methodology',url:'https://admitere.pub.ro/docs/Regulament_admitere_licenta_2026.pdf'}],
- notice:'Itemi ORIGINALI de antrenament după tiparele subiectelor publicate de UPB (variantele „Fizică F” din anii precedenți: mecanică, termodinamică, electricitate, optică). La admiterea 2026 proba P2 este Fizică SAU Informatică, la alegere, iar programa analitică este anexată regulamentului de admitere. Aici: model redus de 24 de itemi dintr-un bazin de 32; se folosește g = 10 m/s². Subiectele oficiale rămân reperul; verifică pagina facultății pentru sesiunea curentă.',
- simulation:{minutes:40,office:0,total:24,formulaSheet:true,
-  gradeScale:[[0,1],[2,2],[5,3],[8,4],[11,5],[14,6],[17,7],[20,8],[22,9],[23,10]],
-  parts:[{id:'G',label:'Grilă de antrenament — 24 de itemi',take:24}]},
+ notice:'Itemi ORIGINALI de antrenament după tiparele subiectelor publicate de UPB (variantele „Fizică F” din anii precedenți: mecanică, termodinamică, electricitate, optică). La admiterea 2026 proba P2 este Fizică SAU Informatică, la alegere, iar programa analitică este anexată regulamentului de admitere. Aici: două modele fixe de lucru, câte 24 de itemi fiecare, dintr-un bazin de 48; se folosește g = 10 m/s². Subiectele oficiale rămân reperul; verifică pagina facultății pentru sesiunea curentă.',
+ simulation:{minutes:40,office:0,total:24,marks:24,formulaSheet:true,
+  gradeScale:grade,
+  parts:[{id:'G',label:'Modelul 1 — grilă, 24 de itemi',take:24,itemIds:model1Ids}],
+  papers:[
+   {id:'model-1',label:'Modelul 1 — grilă, 24 de itemi',minutes:40,office:0,marks:24,total:24,gradeScale:grade,parts:[{id:'G',label:'Grilă — 24 de itemi',take:24,itemIds:model1Ids}]},
+   {id:'model-2',label:'Modelul 2 — grilă, 24 de itemi',minutes:40,office:0,marks:24,total:24,gradeScale:grade,parts:[{id:'G',label:'Grilă — 24 de itemi',take:24,itemIds:model2Ids}]}
+  ]},
  chapters:[
   {id:'mechanics',title:'Mecanică',lesson:lesson('Mecanica de admitere pornește de la mișcarea rectilinie uniformă (v = s/t), căderea liberă (v = g·t, h = g·t²/2) și legile lui Newton (F = m·a). Energia cinetică este m·v²/2, impulsul m·v, iar lucrul mecanic al unei forțe constante F·s. Desenează mereu schema forțelor înainte de calcul.',['v = s/t; a = Δv/Δt.','Cădere liberă: v = g·t, h = g·t²/2 (v₀ = 0).','F = m·a; G = m·g; p = m·v.','E_c = m·v²/2; L = F·s pentru forță constantă.'],[],'Exemplu: 100 m în 20 s → v = 5 m/s.')},
   {id:'thermodynamics',title:'Termodinamică',lesson:lesson('Calculul căldurii folosește Q = m·c·ΔT pentru încălzire și Q = m·L pentru schimbări de fază. Presiunea este forța pe unitatea de suprafață (P = F/A), iar gazele perfecte respectă P·V = constant la transformări izoterme. Temperaturile se convertesc: T[K] = t[°C] + 273.',['Q = m·c·ΔT; Q = m·L pentru topire/evaporare.','T[K] = t[°C] + 273; zero absolut = 0 K ≈ −273 °C.','P = F/A; ρ = m/V.','Izoterm: P·V = constant (legea Boyle–Mariotte).'],[],'Exemplu: 2 kg apă, ΔT = 10 K → Q = 2·4200·10 = 84 000 J.')},
