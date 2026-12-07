@@ -782,3 +782,18 @@ Build47837594922, sursa198745184bfdf9e2f118e706b6f281d37cdb34fc, oprit înaintea
 Actualizate cele două aserțiuni explicite de versiune (traduceri și cont); fără relaxarea testelor.
 Întregul gate „Validate and bundle branch snapshot” rerulat local după corecție: PASS (~98s),
 inclusivJVM1257 și noua suită examene/C++. Test contPASS. Nicio probă live sau APK publicat de rularea eșuată.
+
+## Livrare verificată — APK502002 / UI1.0.181, examene România
+
+- Sursă exactă **8488b485cdfa083e25f932bba29f924b3c07c6a7**, build **47838415684 SUCCESS**,
+  job146695371819/5m55s. Proveniență, snapshot integral (inclusiv noua suită C++), browser pe bundle
+  compilat (inclusiv hubul examene), compilare Android, keystore permanent, certificat, identitate,
+  versiune și conținut snapshot: toateSUCCESS; pașii și metadatele release recitite prin API GitHub.
+- Release public prerelease **education-test-47838415684**, ID472398449, draft=false.
+  APK **85.397.254 bytes**, SHA256GitHub **a17f86c77c4fd4885d2436a290f221122f8df303af0ffb2c4bbf647efb844283**.
+  Build-info657bytes, SHA256 **aeec8695a593e3bd464102fdcc1a8f7a92ead731a2d5c24fc2ced81547eb97a6**.
+- APK: https://github.com/kokocf-ui/myPocketAi/releases/download/education-test-47838415684/myPocketAI-signed-education-test.apk
+- Include lotul BAC Informatică C/C++ documentat mai sus și integralAPK502001/6e78f49;
+  backendv212/b508a98a neschimbat. Notele release precizează conținutul, testele și limitele.
+- Fără descărcare/rehash local alAPK sau instalare pe telefon; fără probe AI/cote live ori deploy.
+  Rularea47837594922 a eșuat înaintea semnării pe aserțiunea de versiune veche, nu a livratAPK.
