@@ -17,7 +17,7 @@
    "url": "https://admitere.pub.ro/docs/Regulament_admitere_licenta_2026.pdf"
   }
  ],
- "notice": "Itemi ORIGINALI de antrenament după tiparele subiectelor publicate de UPB (variantele „Fizică F” din anii precedenți: mecanică, termodinamică, electricitate, optică). La admiterea 2026 proba P2 este Fizică SAU Informatică, la alegere, iar programa analitică este anexată regulamentului de admitere. Aici: două modele fixe de lucru, câte 24 de itemi fiecare, dintr-un bazin de 48; se folosește g = 10 m/s². Subiectele oficiale rămân reperul; verifică pagina facultății pentru sesiunea curentă.",
+ "notice": "Itemi ORIGINALI de antrenament după tiparele subiectelor publicate de UPB (variantele „Fizică F” din anii precedenți: mecanică, termodinamică, electricitate, optică). La admiterea 2026 proba P2 este Fizică SAU Informatică, la alegere, iar programa analitică este anexa XI-2 la regulamentul de admitere (cuprinsul Anexei XI confirmat în regulamentul 2026). Aici: două modele fixe de lucru, câte 24 de itemi fiecare, dintr-un bazin de 48; se folosește g = 10 m/s². Subiectele oficiale rămân reperul; verifică pagina facultății pentru sesiunea curentă.",
  "simulation": {
   "minutes": 40,
   "office": 0,
@@ -1211,5 +1211,5 @@
    "explanation": "Indicele de refracție al sticlei (n > 1) înseamnă v = c/n < c."
   }
  ],
- "version": "050e8fe245c71882de0e28c2ade44a6a3d6831ca9d6236da37a1455c298bee80"
+ "version": "814111382419c5290029a4677c40d387b5c60b7352aef4b579403b32ef1991e5"
 }

@@ -389,3 +389,9 @@ v146 / frontend 1.0.109 — new museum/park/zoo quick searches, combined bars/ca
 - Bancă nouă `RO/bac-romanian-hu` — BAC română pentru secțiile cu predare în limba maghiară: două lucrări fixe după modelul oficial CNCE (Edupedu, 180 min, 30+30+30+10p) și programa OM 6.177/2024 anexa 2 (cele șapte teme oficiale); 28 de itemi (16 eseuri + 12 grile recapitulare); pathway `RO:bac:romanian-hu`.
 - Bibliografie: 60 de resurse — `bac-hu-model-2027`, `bac-hu-programme` (OM 6.177/2024), `ubb-fmi-math-2026` (culegerea oficială de grile mate, PDF gratuit), `ubb-fmi-info-2026`. Varianta EN pentru secțiile maghiare rămâne nestructurată din sursă → nefăcută explicit.
 - 52 de bănci în test:exams (6 suite PASS); gate-uri build/lazy/ui-catalog/admissions/literature/boot/Android (UI 1.0.186) PASS. Fără AI/deploy/APK. Detalii: EXAM_RO_2027_ALIGNMENT.md.
+
+## 2026-12-07 — UI 1.0.186 (continuare) / API v212 neschimbat — UMFCD + Anexa XI UPB REZOLVATE, EN hu renunțat
+- **UMFCD rezolvat**: Regulamentul de admitere (Senat 22.01.2026) + Tematica oficială a Facultății de Medicină 2026 confruntate direct din umfcd.ro și integrate (Biologie obligatorie manual cl. XI Corint + Fizică SAU Chimie organică 60+40 grile; bibliografia de chimie exactă). Resurse `umfcd-tematica-2026`, `umfcd-regulament-2026`; `umfcd-medicina` → „cerințe confruntate”.
+- **Anexa XI UPB rezolvată**: Anexa XI-4 (Informatică) confruntată integral (11 capitole, Pascal sau C, grafuri; programa = bac OMECTS 4800/2010) — resursă `upb-anexa-xi-info`; cuprinsul Anexei XI confirmat în regulamentul 2026; notate în băncile computing/math/physics.
+- **Varianta EN pentru secțiile maghiare: renunțare definitivă la cererea utilizatorului (2026-12-07)** — nu se implementează, nu se mai raportează ca restanță.
+- Bibliografie **63 de resurse**; gate-uri re-verify complet (test:exams 6 suite, bibliography/admissions/literature/boot/lazy/Android PASS).

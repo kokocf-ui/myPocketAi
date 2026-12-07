@@ -13,9 +13,16 @@ Bancă nouă, două lucrări fixe („Lucrarea 1” și „Lucrarea 2”), const
 - 180 de minute, 10 puncte din oficiu, barem 90→10 identic cu româna standard; 12 grile de recapitulare vocabular/gramatică (diagnostic) în capitolul `revision`.
 - Pathway `RO:bac:romanian-hu` (comprehension → writing → revision) cu micro-lecții.
 
+### Actualizare — 7 decembrie 2026 (4b): UMFCD și Anexa XI UPB REZOLVATE; EN hu — renunțare la cererea utilizatorului
+- **UMFCD**: Regulamentul de admitere (avizat CA 19.01.2026, aprobat Senat 22.01.2026) și **Tematica oficială a Facultății de Medicină 2026** au fost confruntate direct de pe umfcd.ro și integrate: Biologie obligatorie (manual cl. XI, Corint, OMEC 4742/2006, cu excluderile din tematică) + Fizică SAU Chimie organică la alegere (60+40 de întrebări grilă); bibliografia de chimie exactă (Vlădescu cl. X cap. 1–4 + Alexandrescu C1 cl. XI cap. 1–5). Resurse `umfcd-tematica-2026` + `umfcd-regulament-2026`; intrarea `umfcd-medicina` a urcat la „cerințe confruntate”.
+- **UPB Anexa XI**: **Anexa XI-4 (Informatică)** confruntată integral (11 capitole, Pascal sau C la alegere, grafuri; programa = bac OMECTS 4800/2010 anexa 2) — resursă `upb-anexa-xi-info`; cuprinsul Anexei XI (XI-1 AAM, XI-2 Fizică, XI-3/XI-4 Informatică, XI-4 BAFU) confirmat în regulamentul 2026. Băncile computing/math/physics au notate programele în `notice`.
+- **Varianta EN pentru secțiile maghiare: RENUNȚARE DEFINITIVĂ la cererea utilizatorului (2026-12-07)** — nu se va implementa și nu se mai raportează ca restanță.
+- Bibliografie **63 de resurse**; toate gate-urile re-verify (test:exams 6 suite, bibliography/admissions/literature/boot/lazy/Android PASS).
+
 ### Ce NU s-a făcut (limite)
-- **Varianta de română pentru secțiile maghiare la EN** (`OMEC 5757/2026` anexa 2, sesiunea 24 iunie 2027, 120 de minute) — structura probei nu a fost confirmată dintr-o sursă oficială citibilă; **nu s-a inventat** nicio variantă. Rămâne prima poziție de urmărit.
-- Metodologia UMFCD 2027 (admitere.umfcd.ro indisponibil la fetch), Anexa XI UPB (PDF-ul de regulament sare peste limita de 30 de pagini a parserului), tematica UBB proprie-zisă (confirmată doar culegerea oficială de grile mate 2026 și pagina de informatică — adăugate în bibliografie, `ubb-fmi-math-2026`, `ubb-fmi-info-2026`).
+- **Varianta de română pentru secțiile maghiare la EN** (`OMEC 5757/2026` anexa 2) — **renunțată definitiv la cererea utilizatorului (2026-12-07)**; structura nu fusese confirmată din sursă, dar decizia nu mai depinde de asta.
+- ~~Metodologia UMFCD 2027~~ — rezolvată (vezi actualizarea 4b). ~~Anexa XI UPB~~ — rezolvată (XI-4 confruntată). ~~Tematica UBB~~ — culegerea oficială confirmată; rămâne doar tematica logică Drept din subiectele publicate.
+- UMF Cluj rămâne „candidat” (umfcluj.ro și cdn.umfcluj.ro indisponibile la verificare).
 
 ### Verificări locale
 `npm run test:exams` — 6 suite, **52 de bănci / ~4.400 de itemi**; `build_exam_banks.mjs --check` 53 de fișiere; `build_lazy_data_json.mjs --check` 8; `build_ui_literal_catalog.mjs --check`; `tests_exam_bibliography` (60 de resurse), `tests_university_admissions`, `tests_frontend_boot_syntax`, `tests_literature_ro_alignment` PASS; `check_android_ro_exam_assets` PASS (UI 1.0.186, cele două profiluri BAC cu câte două lucrări fixe).

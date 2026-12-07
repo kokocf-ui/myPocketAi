@@ -15,9 +15,17 @@
   {
    "type": "methodology",
    "url": "https://admitere.umfiasi.ro/"
+  },
+  {
+   "type": "syllabus",
+   "url": "https://umfcd.ro/wp-content/uploads/2026/ADMITERE_2026/TEMATICI_BIBLIOGRAFII_CONTINUT_CONCURS/Facultatea%20de%20Medicina%20-%20Tematica%20si%20Bibliografie%20-%20Admitere%202026.pdf"
+  },
+  {
+   "type": "methodology",
+   "url": "https://umfcd.ro/wp-content/uploads/2026/ADMITERE_2026/REGULAMENTUL_DE_ADMITERE/UMFCD_Regulament%20admitere%20licenta%202026_SENAT%2022.01.2026.pdf"
   }
  ],
- "notice": "Itemi ORIGINALI de antrenament după tiparele probelor UMF 2026: UMF Cluj — teză unică de 2 ore cu biologie și chimie organică obligatorii, grilă cu variante A–E, corectare computerizată; UMF Iași — biologie (din manualul de clasa a XII-a) plus chimie organică sau fizică; UMF Carol Davila — probă scrisă 26.07.2026 (comunicat oficial), materiile se confirmă din metodologia proprie. Aici: două modele fixe de lucru, câte 24 de itemi fiecare, dintr-un bazin de 48, pe programa de bacalaureat. Nu sunt subiecte oficiale; verifică metodologiile pentru sesiunea curentă.",
+ "notice": "Itemi ORIGINALI de antrenament după tiparele probelor UMF 2026: UMF Cluj — teză unică de 2 ore cu biologie și chimie organică obligatorii, grilă cu variante A–E, corectare computerizată; UMF Iași — biologie (din manualul de clasa a XII-a) plus chimie organică sau fizică; UMF Carol Davila — tematica oficială 2026 confruntată: Biologie obligatorie din manualul de clasa a XI-a (Cristescu, Sălăvăstru, Voiculescu, Niculescu, Cârmaciu, Corint, OMEC 4742/2006) cu excluderile din tematică, plus Fizică sau Chimie organică la alegere (60+40 de întrebări, probă grilă). Aici: două modele fixe de lucru, câte 24 de itemi fiecare, dintr-un bazin de 48, pe programa de bacalaureat. Nu sunt subiecte oficiale; verifică metodologiile pentru sesiunea curentă.",
  "simulation": {
   "minutes": 40,
   "office": 0,
@@ -1211,5 +1219,5 @@
    "explanation": "Căpușa (parazitul) se hrănește în detrimentul gazdei."
   }
  ],
- "version": "2051ea9131942ec377de8850770fc6af69ec462d053e2278f5717b00b9e81f71"
+ "version": "757803fd82a21b37e9a6aeacd4144ad504761c0fee2547c908e7d828e7a186a2"
 }

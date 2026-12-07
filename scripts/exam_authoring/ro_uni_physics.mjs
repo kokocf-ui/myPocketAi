@@ -77,7 +77,7 @@ export default {
  title:'Fizică — Admitere (proba P2 UPB, model Fizică F 2026)',status:'review-pending',
  source:'https://acs.pub.ro/admitere/licenta/',
  official:[{type:'test',url:'http://www.physics.pub.ro/Admitere/subiecte.html'},{type:'methodology',url:'https://admitere.pub.ro/docs/Regulament_admitere_licenta_2026.pdf'}],
- notice:'Itemi ORIGINALI de antrenament după tiparele subiectelor publicate de UPB (variantele „Fizică F” din anii precedenți: mecanică, termodinamică, electricitate, optică). La admiterea 2026 proba P2 este Fizică SAU Informatică, la alegere, iar programa analitică este anexată regulamentului de admitere. Aici: două modele fixe de lucru, câte 24 de itemi fiecare, dintr-un bazin de 48; se folosește g = 10 m/s². Subiectele oficiale rămân reperul; verifică pagina facultății pentru sesiunea curentă.',
+ notice:'Itemi ORIGINALI de antrenament după tiparele subiectelor publicate de UPB (variantele „Fizică F” din anii precedenți: mecanică, termodinamică, electricitate, optică). La admiterea 2026 proba P2 este Fizică SAU Informatică, la alegere, iar programa analitică este anexa XI-2 la regulamentul de admitere (cuprinsul Anexei XI confirmat în regulamentul 2026). Aici: două modele fixe de lucru, câte 24 de itemi fiecare, dintr-un bazin de 48; se folosește g = 10 m/s². Subiectele oficiale rămân reperul; verifică pagina facultății pentru sesiunea curentă.',
  simulation:{minutes:40,office:0,total:24,marks:24,formulaSheet:true,
   gradeScale:grade,
   parts:[{id:'G',label:'Modelul 1 — grilă, 24 de itemi',take:24,itemIds:model1Ids}],

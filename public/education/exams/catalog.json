@@ -420,7 +420,7 @@
    "exam": "university",
    "subject": "biology",
    "file": "RO/university-biology.json",
-   "version": "2051ea9131942ec377de8850770fc6af69ec462d053e2278f5717b00b9e81f71",
+   "version": "757803fd82a21b37e9a6aeacd4144ad504761c0fee2547c908e7d828e7a186a2",
    "items": 48,
    "title": "Biologie — Admitere (grilă: model UMF Cluj, Iași și Carol Davila)"
   },
@@ -429,7 +429,7 @@
    "exam": "university",
    "subject": "chemistry",
    "file": "RO/university-chemistry.json",
-   "version": "5f0fa0d712df3492638bb4c28c839d7aca2bc9bf3181cf10da5f071a5b6d15ab",
+   "version": "37300230144a22c6db7ba9958e297546917a40abba2464cac0923fbdaa837701",
    "items": 48,
    "title": "Chimie organică — Admitere (grilă: model UMF Cluj, Iași și Carol Davila)"
   },
@@ -438,7 +438,7 @@
    "exam": "university",
    "subject": "computing",
    "file": "RO/university-computing.json",
-   "version": "3d3330f9fc1647d6e81aefce1e2a930929be023ccfd1f72674a62d5303443bf6",
+   "version": "008e31c879db4dc45266d0e50cf0c5fee8af086f0c5c19cfc0f4b00240a3093f",
    "items": 48,
    "title": "Informatică — Admitere (grilă C/C++: model UAIC și UVT 2026)"
   },
@@ -456,7 +456,7 @@
    "exam": "university",
    "subject": "math",
    "file": "RO/university-math.json",
-   "version": "2204e05e600052665d5c84bdb3aa575dd4d4c61e5af67d01a8f7d25e3457f4f1",
+   "version": "af1106408d50fa2e7d200d9110d7aaa119cee0205535aa61fdb9f0c0dbdb0632",
    "items": 48,
    "title": "Matematică — Admitere (grilă: model UAIC și P1 UPB 2026)"
   },
@@ -465,10 +465,10 @@
    "exam": "university",
    "subject": "physics",
    "file": "RO/university-physics.json",
-   "version": "050e8fe245c71882de0e28c2ade44a6a3d6831ca9d6236da37a1455c298bee80",
+   "version": "814111382419c5290029a4677c40d387b5c60b7352aef4b579403b32ef1991e5",
    "items": 48,
    "title": "Fizică — Admitere (proba P2 UPB, model Fizică F 2026)"
   }
  ],
- "version": "babc5eb2e8825165ea2e73eb52a78c8835cfe417e1d5397fe0ad1c342864d8ca"
+ "version": "224742d1d3889326ad4a73b7dbd9be2a5af4441de0682085154d6cd055b0d2d3"
 }
