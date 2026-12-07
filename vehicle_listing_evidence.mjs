@@ -196,7 +196,11 @@ export function matchingVehicleListings(request,sources,{requestedCountry='',cou
  const uk=/\b(?:uk|united kingdom|great britain|britain|england|anglia|regne unit|regatul unit)\b/i.test(q);
  const result=[],seen=new Set(),cap=listingPriceConstraint(request);
  for(const source of sources||[])for(const row of source.vehicleListings||[]){
-  if(cap.kind==='unsupported'||cap.kind==='max'&&(row.currency!==cap.currency||!Number.isFinite(row.price)||row.price>cap.value))continue;
+  // USER RULE 2026-12-07: price bounds are hard filters (max/min/range); an
+  // ambiguous bound never drops every row — rows pass and prices stay visible.
+  if(cap.kind==='max'&&(row.currency!==cap.currency||!Number.isFinite(row.price)||row.price>cap.value))continue;
+  if(cap.kind==='min'&&(row.currency!==cap.currency||!Number.isFinite(row.price)||row.price<cap.value))continue;
+  if(cap.kind==='range'&&(row.currency!==cap.currency||!Number.isFinite(row.price)||row.price<cap.min||row.price>cap.max))continue;
   const hay=normalize([row.title,row.brand,row.model].filter(Boolean).join(' '));
   if(brand&&!hay.includes(brand))continue;
   if(/\b(?:diesel|motorina)\b/.test(q)&&!/\bdiesel\b/.test(normalize(row.fuel)))continue;
@@ -220,7 +224,8 @@ export function matchingVehicleListings(request,sources,{requestedCountry='',cou
   if(target==='GB'&&country&&!countryCode)continue;
   const key=urlKey(row.url,row.url);if(!key||seen.has(key))continue;seen.add(key);result.push({...row,countryUnconfirmed:!!target&&!countryCode,requestedCountry:target});
  }
- return result.sort((a,b)=>(a.year??Infinity)-(b.year??Infinity)||a.currency.localeCompare(b.currency)||a.price-b.price).slice(0,30);
+ // USER RULE 2026-12-07: results are indexed by price (ascending), then year.
+ return result.sort((a,b)=>(a.currency||'').localeCompare(b.currency||'')||(a.price??Infinity)-(b.price??Infinity)||(a.year??Infinity)-(b.year??Infinity)).slice(0,30);
 }
 export function vehicleListingsReply(rows,language='en',translatedLabels=null){
  const labels={ro:{empty:'Nu am putut verifica anunțuri individuale care corespund cererii în paginile accesibile. Nu voi inventa mașini, prețuri sau date de contact. Poți încerca din nou ori extinde căutarea.',intro:'Am găsit anunțurile individuale de mai jos în paginile accesibile. Datele sunt cele publicate de vânzători și se pot schimba. Verifică în fiecare anunț toate criteriile cerute, disponibilitatea și contactul; monedele nu sunt convertite.',unknown:'Nespecificat',headers:['An','Model','Preț','Kilometraj','Combustibil','Cutie','Vânzător','Adresă','Telefon','Email','Anunț']},

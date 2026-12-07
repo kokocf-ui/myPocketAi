@@ -148,7 +148,7 @@ import {FOREIGN_TOPIC_EXAMPLES,FOREIGN_CLASSICAL_VARIANTS} from './foreign_langu
  */
 const APP = Object.freeze({
   name: "myPocket AI",
-    version: "1.0.189",
+    version: "1.0.190",
   apiUrl: "/api/chat",
   defaultLanguage: "ro",
   maxMessageLength: 4000,
@@ -24855,7 +24855,8 @@ function openAnswerReader(text,origin,fileRequest){
  const listingData=assistantListingData(text);
  const readerTitle=listingData?dialogText('Lista de rezultate','Results list'):displayingNews?({ro:"Știri și detalii",en:"News and details",fr:"Actualités et détails",de:"Nachrichten und Details",it:"Notizie e dettagli",es:"Noticias y detalles",pt:"Notícias e detalhes",nl:"Nieuws en details",ru:"Новости и подробности",pl:"Wiadomości i szczegóły"}[state.language]||"News and details"):t.title;
  title.textContent=readerTitle;
- const close=document.createElement('button');close.type='button';close.className='answer-reader-close';close.textContent=dialogText("Revenire","Return");close.setAttribute('aria-label',close.textContent);close.onclick=()=>closeAnswerReader();header.append(title,close);
+ const saveBtn=document.createElement('button');saveBtn.type='button';saveBtn.className='answer-reader-close answer-reader-save';saveBtn.textContent='💾';const saveLabel=dialogText('Salvează în Documentele mele','Save to My documents');saveBtn.setAttribute('aria-label',saveLabel);saveBtn.title=saveLabel;saveBtn.onclick=()=>eduOpenPrint('save',{title:readerTitle,text:String(text)});
+ const close=document.createElement('button');close.type='button';close.className='answer-reader-close';close.textContent=dialogText("Revenire","Return");close.setAttribute('aria-label',close.textContent);close.onclick=()=>closeAnswerReader();header.append(title,saveBtn,close);
  const controls=document.createElement('div');controls.className='answer-reader-controls';
  const pause=document.createElement('button');pause.type='button';
  const restart=document.createElement('button');restart.type='button';restart.textContent=t.restart;
@@ -24890,7 +24891,7 @@ function openAnswerReader(text,origin,fileRequest){
  const keydown=e=>{
   if(e.key==='Escape'){e.preventDefault();closeAnswerReader();return}
   if(e.key==='Tab'){
-   const focusable=[close,...(controls.style.display==='none'?[]:[pause,restart,speed]),...(fileActions?[...fileActions.querySelectorAll('button')]:[]),body,...body.querySelectorAll('a')];const i=focusable.indexOf(document.activeElement);
+   const focusable=[saveBtn,close,...(controls.style.display==='none'?[]:[pause,restart,speed]),...(fileActions?[...fileActions.querySelectorAll('button')]:[]),body,...body.querySelectorAll('a')];const i=focusable.indexOf(document.activeElement);
    if(e.shiftKey&&(i<=0)){e.preventDefault();focusable.at(-1).focus()}else if(!e.shiftKey&&(i===focusable.length-1||i<0)){e.preventDefault();close.focus()}
   }
  };
