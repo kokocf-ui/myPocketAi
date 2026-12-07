@@ -1,6 +1,6 @@
 # AGENTS.md — Evidența Proiectului & Continuitate între Sesiuni (`kokocf-ui/myPocketAi`)
 
-## Stare curentă — 7 decembrie 2026, cinci loturi sursă (UI 1.0.187 / API v213, fără APK nou)
+## Stare curentă — 7 decembrie 2026, șase loturi sursă (UI 1.0.188 / API v214, fără APK nou)
 
 - Sincronizat cu ultimele implementări (fast-forward până la 5ac56f1, inclusiv livrarea APK 502003/UI 1.0.182 de mai jos). Lucrat pe versiunile corecte: **backend v212** (`backend.js` API_VERSION) și frontend din sursa curentă; pachetele de conținut rămân în JSON-urile lazy (Faza 2b), fără dependențe noi și fără conținut reîncărcat în bundle.
 - **Lot 1 — a doua lucrare fixă per profil BAC** (150 → 159 itemi) și **a doua lucrare fixă EN** (110 → 128 itemi): texte originale noi + fragmente autentice noi (*Moara cu noroc*, *Bubico*), bareme identice cu structura auditată, trepte 0/1/3/6 păstrate. **Inventar universitar extins** (`UNIVERSITY_RO_INVENTORY_2026-12-07.md`): 5 contexte noi confruntate (UBB Drept/Litere, UAIC, UPB ACS/CTI, UVT), bibliografie cu `reviewStatus` afișat în UI.

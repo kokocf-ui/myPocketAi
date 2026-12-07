@@ -6,6 +6,12 @@ export function planAnswerFocus(message,options={}){
  const text=normalized(message);
  const standard={mode:"standard",max_tokens:768};
  if(!text||options.recipeInstruction||options.eventResearchIntent)return standard;
+ // USER RULE 2026-12-07: intent triggers (table, "toate...", price/criteria filters,
+ // comparison) detected from NATURAL phrasing force a full research-report answer.
+ // The user never has to phrase things a special way — see assistant_intent_triggers.mjs.
+ const directives=options.directives;
+ if(directives&&(directives.forceTable||directives.exhaustive||directives.hasCriteria||directives.compare))
+  return {mode:"research_report",max_tokens:directives.exhaustive?2600:2300};
  // Product/comparison/research-report questions need room for a complete,
  // structured, evidence-backed answer (tables, sections), not a teaser.
  const productResearch=/\b(?:ma[sș]in\w*|autoturism\w*|car\b|cars\b|vehicle|vehicul\w*|telefon\w*|smartphone|laptop\w*|tablet\w*|electroni\w*|electrocasnic\w*|aparat\w*|biciclet\w*|produs\w*|product\w*|model\b)\b/.test(text);

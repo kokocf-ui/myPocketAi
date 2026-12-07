@@ -99,6 +99,7 @@ import {fetchStorybookHistory} from "./storybook_history_research.mjs";
 import {searchStorybookCommonsPhotos} from "./storybook_commons_photos.mjs";
 import {contextualResearchQuery,isConversationOnlyTurn} from "./conversation_context.mjs";
 import {planAnswerFocus} from "./answer_focus.mjs";
+import {detectAnswerDirectives,directivePromptBlock,criteriaSearchFragment} from "./assistant_intent_triggers.mjs";
 import {weatherDateSpec,weatherStripDateWords,weatherResolveDates} from "./weather_dates.mjs";
 import {educationDepthInstruction,educationDepthAudit} from "./education_lesson_depth.mjs";
 import {classifyProgrammingRequest,programmingAssistantInstruction} from "./programming_assistance.mjs";
@@ -114,6 +115,7 @@ import {telegramDirectReady,telegramOwnerAuthorized,searchTelegramDirect} from "
 import {readNewsArticleDetail,translateUserSuppliedTelegramText} from "./news_article_detail.mjs";
 /*
  * v213: amplified bounded research queries for product/comparison/commerce questions (specifications + prices/offers), research_report answer budget, and answer-depth/table/honesty system instructions (markdown tables with |---|, no invented product figures, no filler).
+ * v214: natural-language intent triggers (assistant_intent_triggers.mjs) — "tabel", "toate...", price/year criteria, comparison detected from any phrasing; automatic table/exhaustive/hard-filter directives in the system prompt and criteria-filtered search queries.
  * v177: clean culinary output, one-dish source selection and structured publisher recipe rendering.
  * v176: real culinary source research and no dish-specific hardcoded responses.
  * v175: authentic traditional balmoș and scalable, complete multi-recipe answers.
@@ -1386,7 +1388,7 @@ const ROUTE_REPLY_TEXT={
 
 async function handleBackendRequest(request, env, runtime={}) {
     if(request.signal?.aborted)return Response.json({status:"error",reason:"search_timeout",transit:[]},{status:408});
-    const API_VERSION = "v213";
+    const API_VERSION = "v214";
     // The previous FP8 model took 32–55 seconds on live mobile requests.
     // Keep the supported fast 8B default; allow only a deployed, active fast model as an override.
     const allowedTextModels=["@cf/meta/llama-3.1-8b-instruct-fast","@cf/meta/llama-3.3-70b-instruct-fp8-fast"];
@@ -8902,10 +8904,14 @@ async function handleBackendRequest(request, env, runtime={}) {
     const contextualSearch=contextualResearchQuery(message,history);
     const correctedTopic=correctedResearchTopic(message);
     const programmingIntent=classifyProgrammingRequest(message,history);
+    // USER RULE 2026-12-07: intent triggers — table, "toate...", price/year
+    // criteria, comparison — are detected from ANY natural phrasing (no keyword
+    // dialog). The directives drive focus, search filtering and presentation.
+    const answerDirectives=detectAnswerDirectives(message);
     const answerFocus=(dialogueIntent.kind==="reformat_previous" || (dialogueIntent.kind==="explanation" && dialogueIntent.sentence_count))
       ? {mode:"format_constrained",max_tokens:220}
       : creativeIntent.requested?{mode:"standard",max_tokens:creativeIntent.long?3000:1750}
-      : planAnswerFocus(message,{contextApplied:contextualSearch.context_applied||Boolean(correctedTopic),dialogueOnly:dialogueOnlyIntent,recipeInstruction,eventResearchIntent,priceResearch,individualCommerceSearch,individualVehicleSearch,propertySearch});
+      : planAnswerFocus(message,{contextApplied:contextualSearch.context_applied||Boolean(correctedTopic),dialogueOnly:dialogueOnlyIntent,recipeInstruction,eventResearchIntent,priceResearch,individualCommerceSearch,individualVehicleSearch,propertySearch,directives:answerDirectives});
     const searchQuery = (telegramExternalResearchQuery(voluntaryTelegramLink)|| (sourceBackedNewsRequested?newsSearchQuery(message,searchLanguage):(eventResearchIntent?(eventSearchText.replace(/\s*(?:[,.;:]?\s*(?:prezint[aă]|afișează|afiseaza|listează|listeaza|ordonează|ordoneaza)\b[^?.]*)[?.]?\s*$/iu,'').trim()||eventSearchText):recipeInstruction?culinarySearchQuery(message,searchLanguage):((correctedTopic||contextualSearch.query)+(legalResearch?" Prefer current official government or regulator sources for the stated jurisdiction.":""))))).slice(0,550);
     // Practical assistance runs a SECOND targeted query (materials/tools/steps
     // or detailed specifications) so the answer has concrete evidence to draw
@@ -8922,8 +8928,9 @@ async function handleBackendRequest(request, env, runtime={}) {
     if(assistanceDetailQuery)researchDetailQueries.push(assistanceDetailQuery);
     else if(shouldSearchWeb&&(priceResearch||individualCommerceSearch||individualVehicleSearch||propertySearch||answerFocus.mode==='research_report')){
       const depthBase=String(correctedTopic||contextualSearch.query||message).slice(0,300).trim();
-      if(depthBase)researchDetailQueries.push(depthBase+' '+(searchLanguage==='en'?'detailed specifications data comparison':'specificații tehnice date detaliate comparație'));
-      if(depthBase&&(priceResearch||individualCommerceSearch||individualVehicleSearch))researchDetailQueries.push(depthBase+' '+(searchLanguage==='en'?'prices offers reviews':'prețuri oferte recenzii păreri'));
+      const criteriaFragment=criteriaSearchFragment(answerDirectives,searchLanguage==='en'?'en':'ro');
+      if(depthBase)researchDetailQueries.push(depthBase+(criteriaFragment?' '+criteriaFragment:'')+' '+(searchLanguage==='en'?'detailed specifications data comparison':'specificații tehnice date detaliate comparație'));
+      if(depthBase&&(priceResearch||individualCommerceSearch||individualVehicleSearch))researchDetailQueries.push(depthBase+(criteriaFragment?' '+criteriaFragment:'')+' '+(searchLanguage==='en'?'prices offers reviews':'prețuri oferte recenzii păreri'));
     }
     const safeSourceUrl = value => {
       try {
@@ -9806,6 +9813,10 @@ systemMessage += lang==='ro'
         ? "\n\nVERIFICARE FACTUALĂ: Utilizatorul cere verificarea unei afirmații, NU o listă de știri. Răspunde în limba română, cu o concluzie explicită (confirmat / parțial confirmat / neconfirmat / insuficiente dovezi), apoi arată ce afirmă fiecare sursă relevantă și linkul său. Distinge declarațiile unei părți de confirmarea independentă. Două publicații care preiau aceeași agenție sau declarație NU sunt două confirmări independente. Nu inventa verificări sau surse; dacă dovezile nu permit concluzia, spune asta. Precizează data și dacă un articol este vechi față de eveniment. Nu transforma răspunsul într-un tabel de titluri."
         : "\n\nFACT VERIFICATION: The user requests an evidence-based verdict, not a news headline collection. Give an explicit confirmed/partially confirmed/unconfirmed/insufficient-evidence conclusion with source links and dates. Distinguish a party's claims from independent confirmation. Syndicated copies of one wire story are not independent confirmations. Never invent verification or sources. Do not return a bare headline list.";
     }
+    // USER RULE 2026-12-07: intent triggers from natural phrasing (table, "toate...",
+    // price/year criteria, comparison) are honored automatically — the user is
+    // never asked to rephrase or to use special keywords.
+    if(answerDirectives.any)systemMessage+=directivePromptBlock(answerDirectives,lang==="ro"?"ro":"en");
 
     function countSentences(text) {
       return (text.match(/[^.!?]+[.!?]+(?:[”’"')\]]*)|[^.!?]+$/g) || [])

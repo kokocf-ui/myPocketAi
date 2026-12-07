@@ -48,6 +48,6 @@
 
 ## Limite explicite
 
-- **Fără rulări AI live** (cota de neuroni rămâne blocată la cererea anterioară a utilizatorului): comportamentul de generare (căutări ample efective, tabele, absența invențiilor) este instruit și testat structural; verificarea pe dispozitiv se face la următorul test autorizat.
+- **Regula de testare (corectată după precizarea utilizatorului):** interzise sunt rulările automate, independente, fără acceptul nostru (CI automat, cron, background) — testele locale rulate în loturi sunt permise. Verificarea efectivă pe generare (căutări ample în practică, tabele, absența invențiilor) se face la următorul test pe dispozitiv cu AI, cu acceptul pentru acel lot.
 - Ferestrele paginate acoperă răspunsurile generale și cele cu tabele; fluxurile specializate (listări vehicule, știri, hărți) își păstrează prezentările proprii.
 - Tabelele foarte late derulează orizontal în bulă (limita de lățime a ecranului).

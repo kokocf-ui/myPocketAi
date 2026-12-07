@@ -76,7 +76,7 @@ assert.match(backend,/Never complete an unknown cell to look thorough/,'anti-fab
 assert.match(backend,/Never invent prices, model years, trims/,'anti-fabrication for products is explicit');
 assert.match(backend,/researchDetailQueries\.length\?10:6/,'Exa widens results when depth queries are active');
 assert.match(backend,/extraDepthQueries\.map\(q=>tavilyFetch\(q\)\)/,'Tavily runs the bounded depth queries');
-assert.match(backend,/const API_VERSION = "v213"/,'API version bumped for the assistant upgrade');
+assert.match(backend,/const API_VERSION = "v214"/,'API version bumped for the assistant upgrade');
 
 // ── 8. Frontend wiring: paginated reader for long answers ──
 const frontend=readFileSync(new URL('./index.js',import.meta.url),'utf8');
@@ -84,5 +84,5 @@ assert.match(frontend,/ANSWER_PAGES_UI_SCRIPT/,'answer pages script is imported 
 assert.match(frontend,/answerPaged=renderAnswerPages\(/,'reader pages long answers');
 assert.match(frontend,/!recipePaged&&!answerPaged&&!appendRecipeReaderText/,'unpaginated fallback preserved');
 assert.match(frontend,/!recipePaged&&!answerPaged&&!/,'paged answers disable auto-scroll');
-assert.match(frontend,/version: "1\.0\.187"/,'UI version bumped');
+assert.match(frontend,/version: "1\.0\.188"/,'UI version bumped');
 console.log('PASS: assistant answers are deep, tabular, honest and paginated');
