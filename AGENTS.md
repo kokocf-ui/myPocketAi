@@ -15,6 +15,13 @@
 
 ## Livrare curentă — APK `education-test-47935527107` / UI 1.0.191 / API v216 DEPLOYAT — SUCCESS (2026-12-07)
 
+### ⚠️ PENTRU MÂINE (2026-12-08) — rămas de la testarea pe device seara
+- ✅ CONFIRMAT din capturi (22:45): fereastra „Răspuns complet” se deschide (bug-ul reparat), 💾 e în antetul din dreapta; backend v216 deployed răspunde.
+- ❌ **PROBLEMA DESCHISĂ: listele de anunțuri rămân GOALE** — query „Tabel cu mașini de vânzare în UK mai ieftine de 2000 de lire sterline” → „Căutarea a returnat 24 surse; 7 pagini au putut fi citite” → **0 anunțuri extrase** (`vehicle_listing_evidence.mjs:270` `vehicleEmptySearchDetails`). Două cauze:
+  1. **REPARAT azi-noapte (în sursă, NEDEPLOYAT):** `listing_price_constraint.mjs` nu pricepea „mai ieftine de X de lire”, „nu mai mult de X”, „less/cheaper than X” (→ `kind:'none'`) — marker-e adăugate + 5 teste (`tests_listing_price_constraint` §final). **Necesită deploy backend** (modulele sunt importate doar de `backend.js`) — acceptul utilizatorului pentru un nou deploy.
+  2. **NEDIAGNOSTICAT — 0 anunțuri din 7 pagini citite**: extragerea de anunțuri (`vehicle_listing_evidence.mjs` / `listingEvidenceFromText`) nu recunoaște anunțurile din paginile reale citite (format site-uri). Pași mâine: (a) cere utilizatorului screenshot la butonul „detalii” din răspuns (arată sursele/paginile citite) SAU (b) întărește semnăturile de anunțuri pentru formatele reale (AutoTrader/Motors/Mobile.de/OLX: rând cu titlu+preț+link în apropiere); testele de extragere rămân mock-based.
+- Utilizatorul a încheiat ziua 2026-12-07 („continuăm mâine”); nu mai rula nimic neîntrebat până la acceptul lui.
+
 - **Backend v216 deployat pe producție** (accept explicit utilizator; run `47935507484`) — toate fixările sunt ACTIVE în aplicație: imobiliare, filtre preț (max/min/interval), fără refuzuri mecanice, onestitatea listelor, prompt nou.
 - **APK de test (UI 1.0.191, fereastra „Răspuns complet” reparată):** https://github.com/kokocf-ui/myPocketAi/releases/tag/education-test-47935527107 (`myPocketAI-signed-education-test.apk`, 85,5 MB).
 - Livrări precedente: `education-test-47931838928` (UI 1.0.190, a revelat bug-ul ferestrei); APK 502003 / UI 1.0.182 tag `education-test-47857065692`.

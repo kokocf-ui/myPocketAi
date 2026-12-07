@@ -23,3 +23,12 @@ assert.deepEqual(sourcedCommerceRows('Caută bicicleta electrica sub £1500',[{c
 import {matchingVehicleListings} from './vehicle_listing_evidence.mjs';
 const cars=[{url:'https://car.example/1',title:'BMW 5 Series',price:4000,currency:'GBP',year:2014},{url:'https://car.example/2',title:'BMW 5 Series',price:6000,currency:'GBP',year:2015}];
 assert.equal(matchingVehicleListings('BMW seria 5 între 2012 și 2017 cu buget maxim £5000',[{vehicleListings:cars}]).length,1);
+
+// Device capture 2026-12-07: comparative/limit phrasings parse as MAX, never kind:'none'
+assert.deepEqual(price('Tabel cu mașini de vânzare în UK mai ieftine de 2000 de lire sterline'),{kind:'max',value:2000,currency:'GBP'},'"mai ieftine de X de lire" = max GBP');
+assert.deepEqual(price('garsoniere mai ieftin de 1500 lei'),{kind:'max',value:1500,currency:'RON'},'"mai ieftin de X lei" = max RON');
+assert.deepEqual(price('apartamente nu mai mult de 500 de euro'),{kind:'max',value:500,currency:'EUR'},'"nu mai mult de X euro" = max EUR');
+assert.deepEqual(price('mașini cheaper than 2000 pounds'),{kind:'max',value:2000,currency:'GBP'},'"cheaper than X pounds" = max GBP');
+assert.deepEqual(price('chirii less than 2500 de lire sterline'),{kind:'max',value:2500,currency:'GBP'},'"less than X de lire sterline" = max GBP');
+assert.deepEqual(price('Tabel cu mașini de vânzare în UK între anii 2020 și 2024'),{kind:'none'},'year intervals stay out of the price parser');
+console.log('PASS comparative price phrasings (device capture)');
