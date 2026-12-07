@@ -1,6 +1,10 @@
 # AGENTS.md — Evidența Proiectului & Continuitate între Sesiuni (`kokocf-ui/myPocketAi`)
 
 
+## Ultima livrare — APK502001 / UI1.0.180, voce la pornire + N↑ eliminat
+
+Sursă exactă **6e78f492c3c5de058ee045d221514c4880a1064e**, build **47828859033 SUCCESS**, signed job146662140444/5m22s; release public prerelease `education-test-47828859033`/ID472331054. APK **85,394,414bytes**, SHA256GitHub **2392b9d288ac6d20f992c551c600820eaeb604bb594671d6cc77649253ec47b9**. GateurileProveniență/snapshot complet/JVM1257/browser compilat/compilareAndroid/keystore permanent/certificat/identitate/versiuneSUCCESS, metadate recitite prin API. Restabilește distanța+prima manevră dupăGPSvalid și la staționare; prioritate virajimediat și retryTTSinițial limitat. Include eliminareaN↑ și toate sursele502000, fără a readuce vocea lungă/QUEUE_FLUSH. Fără test fizic audio/GPS sauAI/furnizori live, fărădeploy/backend/main. Recalcularea rămâneforeground-only. Secțiunilecandidat/Nnepublicat/ultimul502000 de mai jos sunt istorice, acum depășite de această livrare. Rularea47827345156 a eșuat pe izolarea traducerii automate înfixture, nu a publicatAPK; noulbuild a trecut întregulgate cu mockoffline explicit pentru traducere. Detalii la finalulVERSION_JOB_AUDIT.md.
+
 ## Candidat UI1.0.180 — confirmare vocală la pornire, inclusiv staționare
 
 Utilizatorul nu a plecat încă; raportează căAPK502000 nu spune distanța și prima manevră laStart. **Regresie introdusă de eliminarea introducerii auto în corecția anterioară**, nu dovadă nouă de eșecTTS/giratoriu. Bază25cd733 (toate fișierele restaurate comparate prin hash cuHEADremote înaintea editării, apoi metadateleGit realiniate fără schimbarea fișierelor). Include integralAPK502000/f1ee7e18 și eliminareaN↑ nepublicată.
