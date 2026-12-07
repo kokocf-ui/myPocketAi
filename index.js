@@ -24855,7 +24855,7 @@ function openAnswerReader(text,origin,fileRequest){
  const listingData=assistantListingData(text);
  const readerTitle=listingData?dialogText('Lista de rezultate','Results list'):displayingNews?({ro:"Știri și detalii",en:"News and details",fr:"Actualités et détails",de:"Nachrichten und Details",it:"Notizie e dettagli",es:"Noticias y detalles",pt:"Notícias e detalhes",nl:"Nieuws en details",ru:"Новости и подробности",pl:"Wiadomości i szczegóły"}[state.language]||"News and details"):t.title;
  title.textContent=readerTitle;
- const saveBtn=document.createElement('button');saveBtn.type='button';saveBtn.className='answer-reader-close answer-reader-save';saveBtn.textContent='💾';const saveLabel=dialogText('Salvează în Documentele mele','Save to My documents');saveBtn.setAttribute('aria-label',saveLabel);saveBtn.title=saveLabel;saveBtn.onclick=()=>eduOpenPrint('save',{title:readerTitle,text:String(text)});
+ const saveBtn=document.createElement('button');saveBtn.type='button';saveBtn.className='answer-reader-save-btn';saveBtn.textContent='💾';const saveLabel=dialogText('Salvează în Documentele mele','Save to My documents');saveBtn.setAttribute('aria-label',saveLabel);saveBtn.title=saveLabel;saveBtn.onclick=()=>eduOpenPrint('save',{title:readerTitle,text:String(text)});
  const close=document.createElement('button');close.type='button';close.className='answer-reader-close';close.textContent=dialogText("Revenire","Return");close.setAttribute('aria-label',close.textContent);close.onclick=()=>closeAnswerReader();header.append(title,saveBtn,close);
  const controls=document.createElement('div');controls.className='answer-reader-controls';
  const pause=document.createElement('button');pause.type='button';
@@ -26390,6 +26390,7 @@ setTimeout(()=>{if(pocketFirstEntrance&&!pocketGreetingActive){pocketRevealMainA
 }
 /* Answer reader return matches the Acasă red and fits localized text. */
 .answer-reader-header .answer-reader-close{width:auto!important;min-width:108px!important;padding:7px 12px!important;font-size:14px!important;line-height:1.2!important;background:linear-gradient(155deg,#ef5a47,#b82735 58%,#841d34)!important;color:#fff!important;border:2px solid #ffc1a9!important;border-radius:18px!important;box-shadow:0 4px 0 #38101b,0 0 16px #ff665c55!important;font-weight:800!important}
+.answer-reader-header .answer-reader-save-btn{flex:0 0 44px;width:44px!important;min-width:44px!important;min-height:42px;padding:0!important;font-size:20px!important;line-height:1!important;background:linear-gradient(155deg,#2b8a6e,#145744 58%,#0c3a2d)!important;color:#fff!important;border:2px solid #9fe8d2!important;border-radius:14px!important;box-shadow:0 3px 0 #072b22,0 0 14px #59d9b044!important;cursor:pointer}
 /* v1.0.111: match the existing red Quick selections button exactly. */
 #view-assistant .assistant-actions > .back-btn,
 #view-module .module-actions-row > .module-home-btn,

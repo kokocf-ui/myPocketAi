@@ -92,7 +92,7 @@ console.log('4. backend wiring');
 console.log('5. answer reader save icon');
 {
   const frontend=readFileSync(new URL('./index.js',import.meta.url),'utf8');
-  assert.ok(frontend.includes("answer-reader-save"),'save icon class present');
+  assert.ok(frontend.includes("answer-reader-save-btn"),'save icon class present');
   assert.ok(frontend.includes("eduOpenPrint('save',{title:readerTitle,text:String(text)})")||frontend.includes('eduOpenPrint("save"'),'save icon writes to My Documents');
   assert.ok(frontend.includes("Salvează în Documentele mele"),'RO save label');
   assert.ok(frontend.includes("header.append(title,saveBtn,close)"),'save icon sits in the window header');
