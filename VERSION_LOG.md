@@ -395,3 +395,10 @@ v146 / frontend 1.0.109 — new museum/park/zoo quick searches, combined bars/ca
 - **Anexa XI UPB rezolvată**: Anexa XI-4 (Informatică) confruntată integral (11 capitole, Pascal sau C, grafuri; programa = bac OMECTS 4800/2010) — resursă `upb-anexa-xi-info`; cuprinsul Anexei XI confirmat în regulamentul 2026; notate în băncile computing/math/physics.
 - **Varianta EN pentru secțiile maghiare: renunțare definitivă la cererea utilizatorului (2026-12-07)** — nu se implementează, nu se mai raportează ca restanță.
 - Bibliografie **63 de resurse**; gate-uri re-verify complet (test:exams 6 suite, bibliography/admissions/literature/boot/lazy/Android PASS).
+
+## 2026-12-07 — UI 1.0.187 / API v213 — Asistentul Personal: research amplu, răspunsuri structurate, tabele, paginare
+- **Căutare amplificată (bounded)**: `researchDetailQueries` (maxim 2 interogări extra: specificații/date + prețuri/oferte/recenzii) pentru produse, comparații, comerț și prețuri; Tavily le rulează în paralel cu query-ul principal (merge+dedupe); Exa 6→10 rezultate când adâncimea e activă.
+- **Buget `research_report`** (2.300 tokens) în `answer_focus.mjs` pentru întrebări de produs/comparație/preț — răspunsul complet primește spațiu.
+- **Prompt „ANSWER DEPTH, TABLES AND HONESTY” (ro+en)**: structură completă (răspuns direct → secțiuni bolduite → concluzie), **tabel markdown `| ... |` + `|---|`** pentru date tabulare, celule necunoscute = „neconfirmat”, interdicție explicită de a inventa prețuri/ani/versiuni/dotări/specificații/surse, fără umplutură.
+- **Ferestre paginate**: modul nou `assistant_answer_pages_ui.mjs` — răspunsurile lungi (≥1.600 caractere) se împart în pagini pe blocuri (tabelul întreg nedespărțit), navigare „← Anterioara / Următoarea →” + „Pagina X din Y” + butoane de secțiuni în answer-reader; auto-scroll dezactivat la paginare.
+- Teste: `tests_assistant_answer_depth.mjs` (nou, 8 grupuri) + regresii complete: 20 de teste assistant, recipe pagination, response quality/intent, boot, window nav, UI polish, translation engine (reparat), exam engine, Android (UI 1.0.187) — PASS. Fără AI live/deploy/APK.

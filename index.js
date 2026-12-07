@@ -40,6 +40,7 @@ import {EXAM_SPECS,EXAM_SUBJECTS,EXAM_SESSION_YEARS} from './exam_curriculum_eur
 import {EXTRA_TOOLS_WORKSPACE_SCRIPT,EXTRA_TOOLS_WORKSPACE_STYLE} from './extra_tools_workspace.mjs';
 import {EXAM_UI_SCRIPT} from './exam_ui.mjs';
 import {RECIPE_READER_PAGES_UI_SCRIPT} from './recipe_reader_pages_ui.mjs';
+import {ANSWER_PAGES_UI_SCRIPT} from './assistant_answer_pages_ui.mjs';
 import {LITERATURE_TASK_UI_SCRIPT} from './literature_task_ui.mjs';
 import {EDUCATION_NATIONAL_SUBJECT_PACKS_SCRIPT} from './education_national_subject_packs.mjs';
 import {literatureLoadCountryProfile} from './literature_profile_loader.mjs';
@@ -147,7 +148,7 @@ import {FOREIGN_TOPIC_EXAMPLES,FOREIGN_CLASSICAL_VARIANTS} from './foreign_langu
  */
 const APP = Object.freeze({
   name: "myPocket AI",
-  version: "1.0.186",
+  version: "1.0.187",
   apiUrl: "/api/chat",
   defaultLanguage: "ro",
   maxMessageLength: 4000,
@@ -24839,6 +24840,7 @@ function closeAnswerReader(restoreFocus=true){
  if(restoreFocus&&reader.origin?.isConnected)reader.origin.focus({preventScroll:true});
 }
 ${RECIPE_READER_PAGES_UI_SCRIPT}
+${ANSWER_PAGES_UI_SCRIPT}
 ${ASSISTANT_CURRENT_LOCATION_UI_SCRIPT}
 function openAnswerReader(text,origin,fileRequest){
  dismissSelectionKeyboard();
@@ -24860,7 +24862,7 @@ function openAnswerReader(text,origin,fileRequest){
  const speedLabel=document.createElement('label');speedLabel.textContent=t.speed+' ';
  const speed=document.createElement('select');speed.setAttribute('aria-label',t.speed);
  for(const value of [.5,1,1.5]){const option=document.createElement('option');option.value=String(value);option.textContent=String(value)+'×';speed.append(option)}speed.value='1';speedLabel.append(speed);controls.append(pause,restart,speedLabel);
- const body=document.createElement('div');body.className='answer-reader-body';body.tabIndex=0;body.setAttribute('aria-label',readerTitle);layer.append(header,controls);const fileActions=assistantFileExportRow(String(text),fileRequest);if(fileActions){fileActions.style.padding='0 14px 10px';layer.append(fileActions)}layer.append(body);if(listingData)controls.style.display='none';let recipePaged=false;if(!appendAssistantListingCards(body,listingData)&&!(state.lastPresentationResponse?.reply===String(text).trim()&&appendAdaptivePresentation(body,state.lastPresentationResponse))&&!(state.lastStructuredResponse?.reply===String(text).trim()&&appendStructuredCollectionTable(body,state.lastStructuredResponse))&&!(typeof appendTravelModeOverview==='function'&&appendTravelModeOverview(body,String(text)))&&!(typeof appendTransitOverview==='function'&&appendTransitOverview(body,String(text)))){if(typeof appendRouteReaderActions==='function')appendRouteReaderActions(body,String(text));recipePaged=renderRecipePages(layer,body,String(text),appendRecipeReaderText,appendAnswerText);if(!recipePaged&&!appendRecipeReaderText(body,String(text))&&!appendAnswerCodeBlocks(body,String(text)))appendAnswerText(body,String(text));}
+ const body=document.createElement('div');body.className='answer-reader-body';body.tabIndex=0;body.setAttribute('aria-label',readerTitle);layer.append(header,controls);const fileActions=assistantFileExportRow(String(text),fileRequest);if(fileActions){fileActions.style.padding='0 14px 10px';layer.append(fileActions)}layer.append(body);if(listingData)controls.style.display='none';let recipePaged=false,answerPaged=false;if(!appendAssistantListingCards(body,listingData)&&!(state.lastPresentationResponse?.reply===String(text).trim()&&appendAdaptivePresentation(body,state.lastPresentationResponse))&&!(state.lastStructuredResponse?.reply===String(text).trim()&&appendStructuredCollectionTable(body,state.lastStructuredResponse))&&!(typeof appendTravelModeOverview==='function'&&appendTravelModeOverview(body,String(text)))&&!(typeof appendTransitOverview==='function'&&appendTransitOverview(body,String(text)))){if(typeof appendRouteReaderActions==='function')appendRouteReaderActions(body,String(text));recipePaged=renderRecipePages(layer,body,String(text),appendRecipeReaderText,appendAnswerText);if(!recipePaged){const renderPagedBlock=(host,pageText)=>{if(!appendRecipeReaderText(host,pageText)&&!appendAnswerCodeBlocks(host,pageText))appendAnswerText(host,pageText)};answerPaged=renderAnswerPages(layer,body,String(text),renderPagedBlock);}if(!recipePaged&&!answerPaged&&!appendRecipeReaderText(body,String(text))&&!appendAnswerCodeBlocks(body,String(text)))appendAnswerText(body,String(text));}
  const geoRecord=state.lastLocationAnswer?.reply===String(text).trim()?state.lastLocationAnswer:null;
  if(geoRecord){
   // A location result is an address and a map, not a scrolling article.
@@ -24878,7 +24880,7 @@ function openAnswerReader(text,origin,fileRequest){
  const geoCleanup=geoRecord?appendCurrentLocationMap(body,geoRecord):null;
  document.body.append(layer);
  const reader={layer,origin,frame:0,cleanup:()=>{geoCleanup?.()}};activeAnswerReader=reader;
- let running=!listingData&&!geoRecord&&!recipePaged&&!(state.lastPresentationResponse?.reply===String(text).trim()&&state.lastPresentationResponse.plan?.blocks?.[0]?.kind==='interactive_article_table')&&!(state.lastStructuredResponse?.reply===String(text).trim()&&state.lastStructuredResponse.list?.type==='news'),lastTime=null,startAt=performance.now()+800,position=0;
+ let running=!listingData&&!geoRecord&&!recipePaged&&!answerPaged&&!(state.lastPresentationResponse?.reply===String(text).trim()&&state.lastPresentationResponse.plan?.blocks?.[0]?.kind==='interactive_article_table')&&!(state.lastStructuredResponse?.reply===String(text).trim()&&state.lastStructuredResponse.list?.type==='news'),lastTime=null,startAt=performance.now()+800,position=0;
  const update=()=>{pause.textContent=running?t.pause:t.play;pause.setAttribute('aria-pressed',String(running))};
  const stop=()=>{running=false;update()};
  const play=()=>{if(body.scrollTop>=body.scrollHeight-body.clientHeight-1)body.scrollTop=0;position=body.scrollTop;running=true;lastTime=null;startAt=performance.now()+900;update()};

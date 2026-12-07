@@ -7,7 +7,11 @@ import {TRANSLATION_ENGINE_SCRIPT} from './translation_engine_ui.mjs';
 
 globalThis.crypto ??= webcrypto;
 const html=await (await frontend.fetch(new Request('https://example.test/'))).text();
-assert.ok(html.includes('Versiunea interfeței 1.0.185'));
+const versionMatch=html.match(/Versiunea interfeței (1\.0\.\d+)/);
+assert.ok(versionMatch,'the Romanian UI version label is present');
+const {readFileSync:readVersionSource}=await import('node:fs');
+const appVersion=(readVersionSource(new URL('./index.js',import.meta.url),'utf8').match(/version:\s*"(1\.0\.\d+)"/)||[])[1];
+assert.equal(versionMatch[1],appVersion,'the version label matches APP.version');
 const script=[...html.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi)].map(m=>m[1]).find(s=>s.includes('function pocketEngineBoot'));
 assert.ok(script);new vm.Script(script);
 
