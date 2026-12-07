@@ -71,6 +71,8 @@ console.log('5. directive prompt block contract');
   assert.ok(block.includes('nu îl include nici măcar cu mențiuni'),'filter excludes from answer');
   assert.ok(block.includes('fără să inventezi rânduri'),'anti-invention');
   assert.ok(block.includes('fără să-i ceri reformulări'),'never asks to rephrase');
+  assert.ok(block.includes('an necunoscut')||block.includes('prețuri identice'),'uniform-price fabrication red flag in exhaustive block');
+  assert.ok(block.includes('tabel markdown compact'),'exhaustive comparison lists use a table');
   const enBlock=directivePromptBlock(detectAnswerDirectives('all models under 5000 euro in a table'),'en');
   assert.ok(enBlock.includes('USER DIRECTIVES')&&enBlock.includes('throw out EVERY result'),'EN block');
   assert.equal(directivePromptBlock(detectAnswerDirectives('bună ziua'),'ro'),'','no block without triggers');
@@ -110,9 +112,9 @@ console.log('8. backend and version wiring');
   assert.ok(backend.includes('directives:answerDirectives'),'directives drive the focus plan');
   assert.ok(backend.includes('criteriaSearchFragment(answerDirectives'),'search queries are criteria-filtered');
   assert.ok(backend.includes('if(answerDirectives.any)systemMessage+=directivePromptBlock('),'directives reach the system prompt');
-  assert.match(backend,/const API_VERSION = "v214"/,'API version bumped');
+  assert.match(backend,/const API_VERSION = "v215"/,'API version bumped');
   const frontend=readFileSync(new URL('./index.js',import.meta.url),'utf8');
-  assert.match(frontend,/version: "1\.0\.188"/,'UI version bumped');
+  assert.match(frontend,/version: "1\.0\.189"/,'UI version bumped');
 }
 
 console.log('PASS: intent triggers work from natural phrasing (table, all, filters)');

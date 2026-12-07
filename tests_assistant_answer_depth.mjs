@@ -74,9 +74,14 @@ assert.match(backend,/prețuri oferte recenzii păreri/,'Romanian prices/offers 
 assert.match(backend,/header row and a \|---\| separator row/,'markdown table contract is instructed');
 assert.match(backend,/Never complete an unknown cell to look thorough/,'anti-fabrication for table cells is explicit');
 assert.match(backend,/Never invent prices, model years, trims/,'anti-fabrication for products is explicit');
+assert.match(backend,/never pad a list to look complete/,'list padding is forbidden (live-test fix)');
+assert.match(backend,/fabrication red flags/,'uniform repeated prices flagged as fabrication');
+assert.match(backend,/Never reference app buttons, downloads, PDF exports/,'no fake UI references (live-test fix)');
+assert.match(backend,/prices may vary/,'boilerplate phrases explicitly forbidden');
+assert.match(backend,/shorten earlier sections rather than cut mid-sentence/,'complete final sentence rule');
 assert.match(backend,/researchDetailQueries\.length\?10:6/,'Exa widens results when depth queries are active');
 assert.match(backend,/extraDepthQueries\.map\(q=>tavilyFetch\(q\)\)/,'Tavily runs the bounded depth queries');
-assert.match(backend,/const API_VERSION = "v214"/,'API version bumped for the assistant upgrade');
+assert.match(backend,/const API_VERSION = "v215"/,'API version bumped for the assistant upgrade');
 
 // ── 8. Frontend wiring: paginated reader for long answers ──
 const frontend=readFileSync(new URL('./index.js',import.meta.url),'utf8');
@@ -84,5 +89,5 @@ assert.match(frontend,/ANSWER_PAGES_UI_SCRIPT/,'answer pages script is imported 
 assert.match(frontend,/answerPaged=renderAnswerPages\(/,'reader pages long answers');
 assert.match(frontend,/!recipePaged&&!answerPaged&&!appendRecipeReaderText/,'unpaginated fallback preserved');
 assert.match(frontend,/!recipePaged&&!answerPaged&&!/,'paged answers disable auto-scroll');
-assert.match(frontend,/version: "1\.0\.188"/,'UI version bumped');
+assert.match(frontend,/version: "1\.0\.189"/,'UI version bumped');
 console.log('PASS: assistant answers are deep, tabular, honest and paginated');

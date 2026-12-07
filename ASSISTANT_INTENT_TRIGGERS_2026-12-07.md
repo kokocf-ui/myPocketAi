@@ -43,3 +43,20 @@ Hartă declarativă de trigger-e, cu sinonime bogate, tolerante la diacritice ș
 - **Interzis:** orice test/rulare automată, independentă, fără acceptul nostru explicit (workflow-uri CI automate, cron, rulări programate în background).
 - **Normal și necesar:** testele locale, rulate de noi în loturi, anunțate în raport — cum s-a făcut în acest lot.
 - Fără APK/deploy fără cerere explicită (neschimbat).
+
+## Fix-uri din capturile live de pe dispozitiv (7 dec. 2026, 21:02–21:05) — API v215
+
+Utilizatorul a testat live (APK 502003 / UI 1.0.182 + backend vechi deployed) și a trimis 6 capturi cu două căutări de mașini UK. Problemele observate și fixate în sursă:
+
+| Problema din capturi | Fix (v215) |
+|---|---|
+| Lista 2: 20 de modele faimoase (BMW/Mercedes/Audi…) toate cu **exact 2.500£** și „anul de producție necunoscut” — umplere inventată a unei liste exhaustive | **List honesty:** „never pad a list to look complete”; un element = listare reală verificată, nu nume de model gol; **prețuri identice repetate = semnal de fabricație** → rândurile se șterg; „unknown year” masiv = fabricație |
+| Lista 1: 9 din 10 prețuri la exact 1.200£ | Fiecare rând trebuie să aibă criteriul (prețul propriu) **verificat individual**, nu un preț uniform repetat |
+| Text de umplutură („prețurile pot varia”, „contactați vânzătorul”, „înainte de a prezenta lista…”) | Boilerplate interzis **explicit**, cu aceste fraze incluse pe lista neagră |
+| „Puteți descărca lista… butonul Descarcă PDF” — buton inventat | **Fără referințe la butoane/descărcări/funcții UI** care nu există în răspuns |
+| Descrieri în engleză într-un răspuns românesc („Timing belt changed”) | Răspuns **integral în limba conversației**, valorile citate din surse se traduc |
+| Final tăiat („Vă rog să…”) | „Încheie cu o propoziție întreagă: scurtează secțiunile anterioare în loc să tai la mijloc” |
+| Listă în proză numerotată, fără tabel | La liste comparative produse/mașini/prețuri: **tabel markdown compact** (Model \| An \| Specificații \| Preț \| Sursă) — adăugat în blocul de directive |
+| Fără paginare în fereastră | Paginarea există în cod (UI 1.0.187+) dar **nu e pe dispozitiv** — capturile confirmă APK vechi; e nevoie de build APK nou + deploy backend (cu acceptul utilizatorului) pentru verificarea efectivă |
+
+Teste: `tests_assistant_intent_triggers` (extins: red-flag prețuri uniforme, tabel compact la exhaustive) + `tests_assistant_answer_depth` (extins: 6 regex-uri pentru noile reguli) + regresie completă 24 de teste + catalog + Android (UI 1.0.189) — PASS.
