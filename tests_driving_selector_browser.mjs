@@ -1,3 +1,4 @@
+import {mockOfflineUiTranslation} from './tests_browser_fixture_network.mjs';
 // Real destination UI with verified synthetic endpoints; external requests blocked.
 import assert from 'node:assert/strict';
 import {createServer} from 'node:http';
@@ -21,6 +22,7 @@ try{
   const page=await browser.newPage({viewport:{width,height:817},isMobile:true,hasTouch:true}),errors=[],posts=[];
   page.on('pageerror',e=>errors.push(e.message));
   await page.route('**/*',r=>{if(r.request().method()==='POST')posts.push(r.request().url());return r.request().url().startsWith('http://127.0.0.1:')?r.continue():r.abort()});
+  await mockOfflineUiTranslation(page);
   await page.goto('http://127.0.0.1:'+server.address().port+'/?nativeLaunch=1');
   for(const language of ['ro','en']){
    await page.evaluate(l=>window.__drivingSelector.open(l),language);

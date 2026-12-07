@@ -1,3 +1,4 @@
+import {mockOfflineUiTranslation} from './tests_browser_fixture_network.mjs';
 // Real UI and real Leaflet/rotation renderer, local synthetic tiles + controlled GPS/native.
 // Not a physical background GPS test.
 import assert from 'node:assert/strict';
@@ -37,6 +38,7 @@ try{
   const page=await browser.newPage({viewport:{width,height},isMobile:true,hasTouch:true}),errors=[];let searches=0;
   page.on('pageerror',e=>errors.push(e.message));
   await page.route('**/*',r=>{if(r.request().url().includes('tile.openstreetmap.org'))return r.fulfill({contentType:'image/svg+xml',body:'<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256"><rect width="256" height="256" fill="#aacdde"/></svg>'});if(r.request().method()==='POST'){searches++;return r.fulfill({status:503,body:'{}'})}return r.request().url().startsWith('http://127.0.0.1:')?r.continue():r.abort()});
+  await mockOfflineUiTranslation(page);
   await page.goto('http://127.0.0.1:'+server.address().port+'/?nativeLaunch=1');
   const navigationGeometry=async()=>{
    const viewportHeight=page.viewportSize().height;

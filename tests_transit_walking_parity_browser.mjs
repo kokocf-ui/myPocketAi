@@ -1,3 +1,4 @@
+import {mockOfflineUiTranslation} from './tests_browser_fixture_network.mjs';
 // Regression for the user's phone report: standalone walking works but transit
 // boarding aborted at 8s, and a missed vehicle discarded valid walking geometry.
 // Actual app/map flow with synthetic HTTP responses, not live route coverage.
@@ -48,6 +49,7 @@ try{
    const entrance={...base,coordinates:[[start.longitude,start.latitude],[end.longitude+.02,end.latitude]],destination:{...end,longitude:end.longitude+.02}};
    try{await r.fulfill({contentType:'application/json',body:JSON.stringify({status:'success',reply:'Walking route',route_available:true,route:entrance,routes:[entrance,base]})})}catch{}
   });
+  await mockOfflineUiTranslation(page);
   await page.goto('http://127.0.0.1:'+server.address().port+'/?nativeLaunch=1');
   await page.evaluate(j=>{window.__selection=window.__walkingParity.init(j)},journey(minutes));
   const layer=page.locator('.transit-full-journey-map');await layer.waitFor();
@@ -72,7 +74,8 @@ try{
   if(r.request().method()!=='POST')return r.request().url().startsWith('http://127.0.0.1:')?r.continue():r.abort();
   calls++;await new Promise(ok=>setTimeout(ok,250));try{await r.fulfill({status:503,body:'{}'})}catch{}
  });
- await page.goto('http://127.0.0.1:'+server.address().port+'/?nativeLaunch=1');
+ await mockOfflineUiTranslation(page);
+  await page.goto('http://127.0.0.1:'+server.address().port+'/?nativeLaunch=1');
  await page.evaluate(j=>{window.__selection=window.__walkingParity.init(j)},journey(60));
  await page.waitForFunction(()=>document.querySelector('.transit-full-journey-map'));
  await page.evaluate(()=>window.__walkingParity.close());const callsAtClose=calls;
