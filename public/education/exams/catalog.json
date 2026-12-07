@@ -409,6 +409,24 @@
   {
    "country": "RO",
    "exam": "university",
+   "subject": "biology",
+   "file": "RO/university-biology.json",
+   "version": "9568750f195f3c6a53e7d1bb6539f7d8d81146cd9073abf32eaa7035cd044c8c",
+   "items": 40,
+   "title": "Biologie — Admitere (grilă: model UMF Cluj, Iași și Carol Davila)"
+  },
+  {
+   "country": "RO",
+   "exam": "university",
+   "subject": "chemistry",
+   "file": "RO/university-chemistry.json",
+   "version": "a74821a86462e1420ffe6a1fd5a5e40f70fd3cb9a98c37ede87b465700a15917",
+   "items": 40,
+   "title": "Chimie organică — Admitere (grilă: model UMF Cluj, Iași și Carol Davila)"
+  },
+  {
+   "country": "RO",
+   "exam": "university",
    "subject": "computing",
    "file": "RO/university-computing.json",
    "version": "51b08f7c8e099b7b4f473123c87a3c26175519408f3802b2144ad344fd9947a7",
@@ -443,5 +461,5 @@
    "title": "Fizică — Admitere (proba P2 UPB, model Fizică F 2026)"
   }
  ],
- "version": "6fbd02b982ab8e9b55f4e925fca9287831c3394c0773962605aaf1bd312e8591"
+ "version": "70344d5e70f1cda5005ac8b623d40648446ec5e80b24b1b4dbad86ab40b386fb"
 }

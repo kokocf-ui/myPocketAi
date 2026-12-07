@@ -42,8 +42,8 @@ const math=select({...base,subject:'math'});assert.ok(!math.resources.some(r=>r.
 const en=select({...base,exam:'en8'});assert.ok(en.resources.some(r=>r.id==='creanga'));assert.ok(!en.resources.some(r=>r.id==='bac-real'||r.id==='slavici'));
 assert.equal(en.hasSessionMismatch,false);assert.ok(en.resources.some(r=>r.id==='en-marking-ro-2027'));
 assert.ok(!select({...base,exam:'en8',session:2026}).resources.some(r=>r.id==='en-model-ro-2027'));
-const cluj=entries.find(r=>r.country==='RO'&&r.name.includes('Iuliu')&&r.program==='medicine-general');
-const gap=select({...base,exam:'university',programme:'medicine-general',admissionRecord:cluj});assert.equal(gap.institution,null);assert.equal(gap.resources.length,0,'Never substitute Iași bibliography for Cluj');
+const cluj=entries.find(r=>r.country==='RO'&&r.name.includes('Iuliu')&&r.program==='medicine-general'&&r.bibliographyId==='umfcluj-medicina');
+const gap=select({...base,exam:'university',programme:'medicine-general',admissionRecord:cluj});assert.ok(gap.institution&&gap.institution.id==='umfcluj-medicina','Cluj UMF is selectable from its own bibliography row');assert.ok(!gap.resources.some(r=>r.id.startsWith('iasi-')),'Never substitute Iași bibliography for Cluj');assert.ok(!gap.resources.some(r=>r.id==='umfcd-home'),'Cluj does not borrow Carol Davila sources either');
 const ase=entries.find(r=>r.bibliographyId==='ase-afaceri');
 assert.equal(select({...base,exam:'university',programme:'economics',admissionRecord:ase}).resources.length,0,'Same institution URL cannot bypass programme identity');
 assert.equal(select({...base,exam:'university',programme:'law',institution:'Facultate introdusă manual',admissionRecord:null}).resources.length,0);

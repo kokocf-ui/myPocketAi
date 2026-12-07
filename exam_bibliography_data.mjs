@@ -18,6 +18,8 @@ const ubbLitere='https://infoadmitere.ubbcluj.ro/ro/licenta/litere';
 const uaicInfo='https://admitere.uaic.ro/avada_portfolio/informatica-admitere-licenta-nou/';
 const upbCti='https://acs.pub.ro/admitere/licenta/';
 const uvtInfo='https://admitere.uvt.ro/program/informatica/';
+const umfcd='https://umfcd.ro/general/comunicat-de-presa-admitere-umf-carol-davila2026-record-absolut-6-916-de-candidati-inscrisi/';
+const umfcluj='https://umfcluj.ro/';
 export const RO_EXAM_2027_SOURCES={
  bacRealModel:'https://cdn.edupedu.ro/wp-content/uploads/2026/11/E_a_romana_real_tehn_2027_var_model.pdf',
  bacRealMarking:'https://cdn.edupedu.ro/wp-content/uploads/2026/11/E_a_romana_real_tehn_2027_bar_model.pdf',
@@ -42,7 +44,9 @@ export const RO_BIBLIOGRAPHY_INSTITUTIONS=[
  {id:'ubb-litere',program:'literature',name:'Universitatea Babeș-Bolyai Cluj-Napoca — Facultatea de Litere — Limbă și literatură',year:2026,source:ubbLitere,subjectIds:['romanian','foreign'],reviewStatus:'requirements-reviewed'},
  {id:'uaic-informatica',program:'computer-science',name:'Universitatea Alexandru Ioan Cuza Iași — Facultatea de Informatică — Informatică',year:2026,source:uaicInfo,subjectIds:['math','computing'],reviewStatus:'material-tested'},
  {id:'upb-cti',program:'computer-science',name:'UNST POLITEHNICA București — Automatică și Calculatoare — Calculatoare și Tehnologia Informației',year:2026,source:upbCti,subjectIds:['math','physics','computing'],reviewStatus:'material-tested'},
- {id:'uvt-informatica',program:'computer-science',name:'Universitatea de Vest din Timișoara — Facultatea de Informatică — Informatică',year:2026,source:uvtInfo,subjectIds:['math','computing'],reviewStatus:'material-tested'}
+ {id:'uvt-informatica',program:'computer-science',name:'Universitatea de Vest din Timișoara — Facultatea de Informatică — Informatică',year:2026,source:uvtInfo,subjectIds:['math','computing'],reviewStatus:'material-tested'},
+ {id:'umfcd-medicina',program:'medicine-general',name:'UMF Carol Davila București — Medicină, Medicină Dentară, Farmacie',year:2026,source:umfcd,subjectIds:['biology','chemistry'],reviewStatus:'source-identified'},
+ {id:'umfcluj-medicina',program:'medicine-general',name:'UMF Iuliu Hațieganu Cluj-Napoca — Medicină, Medicină Dentară, Farmacie',year:2026,source:umfcluj,subjectIds:['biology','chemistry'],reviewStatus:'candidate'}
 ];
 // Programme URLs checked individually; applicability comes from OMEC 5211/2026,
 // not from the year printed in the old PDF header or the archive page.
@@ -114,6 +118,7 @@ export const EXAM_BIBLIOGRAPHY={
   'uaic-info-home':source('UAIC Iași — Informatică, admitere licență 2026',uaicInfo,'official',2026,'Media de admitere: 50% testul scris (3 ore, la alegere Informatică sau Matematică) + 25% cea mai mare dintre nota mate/info de la BAC și nota testului + 25% media BAC. Pagina nu publică aici întreaga tematică a testului.'),
   'upb-cti-home':source('UNST POLITEHNICA — Automatică și Calculatoare, admitere licență 2026',upbCti,'official',2026,'Concurs cu două probe scrise tip grilă: P1 Matematică, P2 Fizică sau Informatică la alegere; două sesiuni (martie–aprilie și iulie). Domeniul Calculatoare și Tehnologia Informației, 330 locuri buget/170 taxă în sesiunea 2026. Nu este programa completă a probelor.'),
   'uvt-info-home':source('UVT Timișoara — Informatică, admitere licență 2026',uvtInfo,'official',2026,'Proba scrisă de 3 ore la Matematică sau Informatică (la alegere) plus notele de la bacalaureat; media de admitere minimum 6,00, cu cel puțin 5,00 la proba scrisă. Program de licență 3 ani; pagina nu este tematica completă a probei.'),
+  'umfcd-home':source('UMF Carol Davila București — comunicat admitere licență 2026',umfcd,'official',2026,'Comunicat oficial (18 iulie 2026): probă scrisă 26.07.2026 la ROMEXPO pentru Medicină, Medicină Dentară și Farmacie; 1.947 de locuri (1.291 buget + 656 taxă); înscriere online pe adm.umfcd.ro; taxa de înscriere 500 lei; FMAM în premieră pe dosar. Comunicatul nu detaliază materiile și ponderea probelor — acestea se confirmă din metodologia de admitere.'),
  },
  institutions:RO_BIBLIOGRAPHY_INSTITUTIONS.map(r=>{
   const detail={
@@ -127,6 +132,8 @@ export const EXAM_BIBLIOGRAPHY={
    'uaic-informatica':{ids:['uaic-info-home'],coverage:'Criteriile 2026 sunt confruntate: test scris 50% (mate/info la alegere) + 25% + 25%. Material de antrenament implementat și testat în aplicație pentru ambele discipline (grile C/C++ și grile de matematică după tiparele subiectului oficial 2026). Tematica completă a testului rămâne de documentat; nu se copiază programa admiterii UBB.'},
    'upb-cti':{ids:['upb-cti-home'],coverage:'Criteriile 2026 sunt confruntate: P1 Matematică + P2 Fizică/Informatică, grilă, două sesiuni. Material de antrenament implementat și testat în aplicație pentru toate cele trei discipline (algebră-analiză, fizică pe temele variantelor F, informatică). Programele analitice ale probelor rămân de detaliat; nu se echivalează cu admiterea la Informatică a UAIC sau UVT.'},
    'uvt-informatica':{ids:['uvt-info-home'],coverage:'Criteriile 2026 sunt confruntate: probă scrisă mate/info 3h + BAC, media minimă 6. Material de antrenament implementat și testat în aplicație pentru ambele discipline (grile pe programa bacalaureatului, conform regulamentului FMI). Nu se transferă tematica altei facultăți de informatică.'},
+   'umfcd-medicina':{ids:['umfcd-home'],coverage:'Comunicatul oficial 2026 confruntat: probă scrisă 26.07.2026, locuri, taxe, platformă de înscriere. Materiile exacte și ponderea probelor se confirmă din metodologia de admitere. Material de antrenament tip grilă implementat și testat pentru Biologie și Chimie organică (băncile university-biology și university-chemistry); nu se copiază bibliografia UMF Iași.'},
+   'umfcluj-medicina':{ids:[],coverage:'Pagina oficială umfcluj.ro nu a putut fi accesată pentru confruntare; criteriile din presa locală 2026 (teză unică de 2h cu biologie și chimie organică, grilă A–E, corectare computerizată) rămân neconfirmate oficial — statut de candidat. Material de antrenament tip grilă disponibil pentru cele două materii (university-biology, university-chemistry); nu se copiază bibliografia altei UMF.'},
    'ase-economie':{ids:['ase-home','ase-method'],coverage:'Oferta și materialul informativ ASE 2027 disting programul ales de CSIE/Drept: eseu motivațional și dosar, plus competență lingvistică pentru FABIZ engleză. Nu există în material o probă distinctă de Economie/Matematică pentru aceste programe; regulamentul Senatului rămâne documentul decisiv când este publicat.'},
    'ase-afaceri':{ids:['ase-home','ase-method','ase-language','ase-english'],coverage:'Oferta și materialul informativ ASE 2027 disting programul ales de CSIE/Drept: eseu motivațional și dosar, plus competență lingvistică pentru FABIZ engleză. Nu există în material o probă distinctă de Economie/Matematică pentru aceste programe; regulamentul Senatului rămâne documentul decisiv când este publicat.'}
   }[r.id]||{ids:[],coverage:'Context instituțional nou: sursele identificate sunt afișate, cerințele nu sunt încă în întregime confruntate.'};

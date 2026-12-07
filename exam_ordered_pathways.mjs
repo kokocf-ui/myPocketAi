@@ -1552,6 +1552,60 @@ export const EXAM_ORDERED_PATHWAYS={
       "Model de grilă cronometrat după structura probei P2 Fizică."
     ]
   ],
+  "RO:university:biology": [
+    [
+      "cells",
+      "Celula: structură, diviziuni, metabolism",
+      "Organite, mitoză și meioză, fotosinteză, respirație celulară."
+    ],
+    [
+      "genetics",
+      "Genetică: ereditate, ADN, mutații",
+      "Mendel, perechi complementare, cod genetic, mutații."
+    ],
+    [
+      "anatomy",
+      "Anatomie: sisteme de organe",
+      "Circulație, respirație, digestie, sistem nervos, homeostazie."
+    ],
+    [
+      "ecology",
+      "Ecologie și botanică",
+      "Țesuturi vegetale, lanțuri trofice, cicluri, polenizare."
+    ],
+    [
+      "revision",
+      "Recapitulare",
+      "Model de grilă cronometrat după structura probelor UMF."
+    ]
+  ],
+  "RO:university:chemistry": [
+    [
+      "hydrocarbons",
+      "Hidrocarburi",
+      "Alcani, alchene, alchine, aromatice, izomerie, adiție."
+    ],
+    [
+      "oxygen-compounds",
+      "Compuși cu oxigen",
+      "Alcooli, aldehide, cetone, acizi, esteri, eteri."
+    ],
+    [
+      "nitrogen-compounds",
+      "Compuși cu azot",
+      "Amine, aminoacizi, proteine, legături peptidice."
+    ],
+    [
+      "polymers-analysis",
+      "Polimeri, glucide și identificare",
+      "Polimerizare, celuloză, testul iodului, apa de brom."
+    ],
+    [
+      "revision",
+      "Recapitulare",
+      "Model de grilă cronometrat după structura probelor UMF."
+    ]
+  ],
   "MD:en9:math": [
     [
       "numbers",

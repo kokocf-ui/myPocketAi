@@ -29,17 +29,19 @@ O stare nu certifică sesiunea viitoare: documentele 2026 rămân istorice pentr
 | UAIC Iași — Informatică | **material implementat/testat** | test grilă 3h mate SAU info (C/C++), 50% + 25% + 25%; subiecte+bareme oficiale 2026 | uaic-info-home |
 | UNST POLITEHNICA — ACS, CTI | **material implementat/testat** | P1 Matematică + P2 Fizică/Informatică, grilă; sesiuni martie/iulie; programe analitice în regulament | upb-cti-home |
 | UVT Timișoara — Informatică | **material implementat/testat** | probă scrisă mate/info 3h, grilă 20–30 probleme pe programa BAC; media ≥ 6, proba ≥ 5 | uvt-info-home |
-| UMF Iuliu Hațieganu Cluj — Medicină | **candidat** | (presă secundară: grilă Biologie + Chimie organică; pagina oficială umfcluj.ro nu a putut fi confruntată la data consultării) | — |
-| UMF Carol Davila București — Medicină | **candidat** | sursă de identificat în etapa următoare | — |
+| UMF Iuliu Hațieganu Cluj — Medicină | **candidat** (material de antrenament disponibil) | presă secundară 2026: teză unică 2h Biologie + Chimie organică, grilă A–E, computerizat; pagina oficială umfcluj.ro nu a putut fi confruntată; nu i se atribuie resurse „confruntate” | — |
+| UMF Carol Davila București — Medicină | **sursă identificată** (material de antrenament disponibil) | comunicat oficial umfcd.ro confruntat: probă scrisă 26.07.2026 ROMEXPO, 1.947 locuri, înscriere adm.umfcd.ro, taxă 500 lei; materiile și ponderea se confirmă din metodologie | umfcd-home |
 
-## Materiale de pregătire implementate (7 decembrie 2026)
+## Materiale de pregătire implementate (7 decembrie 2026, 2 loturi)
 
-Patru bănci de antrenament originale (`public/education/exams/RO/university-*.json`, în fluxul Admitere → domeniu → program → universitate → materie), cu micro-lecții pe capitole și modele de lucru cronometrate:
+Șase bănci de antrenament originale (`public/education/exams/RO/university-*.json`, în fluxul Admitere → domeniu → program → universitate → materie), cu micro-lecții pe capitole și modele de lucru cronometrate:
 
 - **`university-philosophy` — Raționament logic (Admitere Drept UBB)**: 32 de itemi grilă pe cele două tipare din subiectele publicate (jocuri logice/ordonare, grupări, silogisme, propoziții); model redus de 24 de itemi/32 de minute față de reperul oficial 60/60.
 - **`university-computing` — Informatică (UAIC/UVT)**: 32 de itemi C/C++ (expresii, control, vectori, complexități); reper oficial: grilă 3h cu cod C/C++ (UAIC) sau 20–30 grile pe programa BAC (UVT).
 - **`university-math` — Matematică (UAIC/UPB P1/UVT)**: 32 de itemi pe tiparele subiectului oficial UAIC 2026 (complexe, logaritmi, funcții, matrice/vectori, limite, derivate) și ai probei P1 UPB (Algebră și Analiză).
 - **`university-physics` — Fizică (UPB P2)**: 32 de itemi pe temele variantelor „Fizică F” (mecanică, termodinamică, electricitate, optică); P2 se dă la alegere în locul Informatică.
+- **`university-biology` — Biologie (probele UMF Cluj/Iași/Carol Davila)**: 40 de itemi pe programa de bacalaureat (celulă, genetică, anatomie, ecologie/botanică), model de 24/40 de minute; reper oficial: UMF Iași 120 itemi/120 min (biologie obligatorie 80), UMF Cluj teză unică 2h cu chimie organică.
+- **`university-chemistry` — Chimie organică (probele UMF Cluj/Iași/Carol Davila)**: 40 de itemi (hidrocarburi, compuși cu oxigen/azot, polimeri/glucide), model de 24/40 de minute; reper oficial: UMF Iași manual cl. X (40 itemi la alegere între chimie organică și fizică), UMF Cluj teză unică 2h cu biologie.
 
 Toate băncile sunt marcate `review-pending`, cu itemi ORIGINALI, legături către paginile oficiale și subiectele publicate, și avertisment explicit că nu sunt subiecte oficiale și nu certifică sesiunea 2027.
 
@@ -54,8 +56,8 @@ Toate băncile sunt marcate `review-pending`, cu itemi ORIGINALI, legături căt
 
 ## Ce rămâne de făcut
 
-1. Confruntarea paginilor oficiale UMF Cluj și UMF Carol Davila când sunt accesibile; apoi resurse proprii și starea „cerințe confruntate”.
-2. Programele analitice detaliate ale probelor (programa P1/P2 UPB din regulament, tematica logică UBB) — completări ale băncilor existente; reperul oficial publicat rămâne lege.
+1. Confruntarea paginii oficiale UMF Cluj când este accesibilă (umfcluj.ro nu a putut fi deschisă la verificare); apoi resurse proprii și starea „cerințe confruntate”. UMF Carol Davila: confruntarea materiilor și a ponderii din metodologia de admitere (comunicatul oficial confirmă doar forma și calendarul probei).
+2. Programele analitice detaliate ale probelor: Anexa XI a regulamentului UPB (AAM, Fizică, Informatică) există în PDF-ul oficial, dar paginile anexelor nu au putut fi extrase la verificare (limita de pagini a instrumentului); tematica logică UBB rămâne de completat din subiectele publicate. Reperul oficial publicat rămâne lege.
 3. Extinderea la alte programe economice (Cibernetică, Contabilitate, Marketing) numai după identificarea programului și a cerințelor.
-4. Actualizarea la regulamentele 2027 la publicare; starea „material implementat/testat” se acordă numai după conținut efectiv în aplicație și teste (acordată la 7 decembrie 2026 pentru cele patru contexte cu bănci de antrenament).
-5. Variante fixe suplimentare pentru probele de admitere (acum: un model de lucru per bancă, cu bazin de 32 de itemi).
+4. Actualizarea la regulamentele 2027 la publicare; starea „material implementat/testat” se acordă numai după conținut efectiv în aplicație și teste (acordată la 7 decembrie 2026 pentru cele patru contexte cu bănci de antrenament din primul lot; cele două contexte UMF au material, dar rămân la stările „sursă identificată”/„candidat”).
+5. Variante fixe suplimentare pentru probele de admitere (acum: un model de lucru per bancă; bazine: 32 de itemi la primele patru bănci, 40 la băncile UMF). Modelul dublu (ca la MD/EN) cere bazine duble sau bancă-variantă — lot dedicat.

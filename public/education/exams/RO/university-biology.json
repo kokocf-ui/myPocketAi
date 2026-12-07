@@ -1,0 +1,876 @@
+{
+ "schema": "mypocket-exam-bank/v1",
+ "country": "RO",
+ "exam": "university",
+ "subject": "biology",
+ "language": "ro",
+ "title": "Biologie — Admitere (grilă: model UMF Cluj, Iași și Carol Davila)",
+ "status": "review-pending",
+ "source": "https://umfcd.ro/general/comunicat-de-presa-admitere-umf-carol-davila2026-record-absolut-6-916-de-candidati-inscrisi/",
+ "official": [
+  {
+   "type": "methodology",
+   "url": "https://umfcluj.ro/"
+  },
+  {
+   "type": "methodology",
+   "url": "https://admitere.umfiasi.ro/"
+  }
+ ],
+ "notice": "Itemi ORIGINALI de antrenament după tiparele probelor UMF 2026: UMF Cluj — teză unică de 2 ore cu biologie și chimie organică obligatorii, grilă cu variante A–E, corectare computerizată; UMF Iași — biologie (din manualul de clasa a XII-a) plus chimie organică sau fizică; UMF Carol Davila — probă scrisă 26.07.2026 (comunicat oficial), materiile se confirmă din metodologia proprie. Aici: model de 24 de itemi dintr-un bazin de 40, pe programa de bacalaureat. Nu sunt subiecte oficiale; verifică metodologiile pentru sesiunea curentă.",
+ "simulation": {
+  "minutes": 40,
+  "office": 0,
+  "total": 24,
+  "formulaSheet": false,
+  "gradeScale": [
+   [
+    0,
+    1
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    5,
+    3
+   ],
+   [
+    8,
+    4
+   ],
+   [
+    11,
+    5
+   ],
+   [
+    14,
+    6
+   ],
+   [
+    17,
+    7
+   ],
+   [
+    20,
+    8
+   ],
+   [
+    22,
+    9
+   ],
+   [
+    23,
+    10
+   ]
+  ],
+  "parts": [
+   {
+    "id": "G",
+    "label": "Grilă de antrenament — 24 de itemi",
+    "take": 24
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "id": "cells",
+   "title": "Celula: structură, diviziuni, metabolism",
+   "lesson": {
+    "summary": "Celula este unitatea de bază a vieții: nucleul poartă informația genetică, mitocondria produce energie, cloroplastul face fotosinteza. Mitotica dublează și împarte materialul genetic identic (2 celule); meioza reduce la jumătate numărul de cromozomi (4 celule haploide). Fazele diviziunii se memorează în ordine: profază, metafază, anafază, telofază.",
+    "keyPoints": [
+     "Metafază = cromozomii aliniați în planul ecuatorial.",
+     "Mitoza = 2 celule identice; meioza = 4 celule haploide.",
+     "Fotosinteza: fază de lumină + ciclul Calvin (fără lumină directă).",
+     "Lizozomul digera în interiorul celulei; ribozomul sintetizează proteine."
+    ],
+    "formulas": [],
+    "example": "Exemplu: o celulă cu 2n = 8 cromozomi → meioză → 4 celule cu n = 4."
+   }
+  },
+  {
+   "id": "genetics",
+   "title": "Genetică: ereditate, ADN, mutații",
+   "lesson": {
+    "summary": "Legile lui Mendel se citesc pe încrucișări: Aa × Aa dă raport fenotipic 3:1, iar trăsătura recesivă apare numai la aa. ADN-ul este o scară dublă cu perechi complementare A–T și G–C; informația se copiază în ARN mesager (transcriere) și se traduce în proteine pe tripleturi de coduri. Mutațiile modifică genele; anomaliile cromozomiale (trisomia 21) modifică numărul de cromozomi.",
+    "keyPoints": [
+     "Heterozigot = Aa; homozigot = AA sau aa.",
+     "Tripletul de ARN mesager codifică un aminoacid.",
+     "A–T și G–C sunt perechile complementare din ADN.",
+     "Trisomia 21 = trei copii ale cromozomului 21."
+    ],
+    "formulas": [],
+    "example": "Exemplu: Aa × Aa → 1 AA : 2 Aa : 1 aa → fenotipic 3 dominant : 1 recesiv."
+   }
+  },
+  {
+   "id": "anatomy",
+   "title": "Anatomie: sisteme de organe",
+   "lesson": {
+    "summary": "Sistemele de organe lucrează împreună pentru homeostazie: inima pompează sângele prin artere/vene, plămânii fac schimbul de gaze în alveole, rinichii filtrează sângele în nefroni, pancreasul reglează glicemia prin insulină, iar cerebelul coordonează echilibrul. Digestia începe în gură cu amilaza salivară și continuă în stomac și intestin.",
+    "keyPoints": [
+     "Schimbul de gaze = alveole, nu bronhii.",
+     "Insulina scade glicemia; este produsă de pancreas.",
+     "Arterele duc sângele de la inimă; venele îl aduc înapoi.",
+     "Hemoglobina din hematii transportă oxigenul."
+    ],
+    "formulas": [],
+    "example": "Exemplu: digestia amidonului începe în gură (amilaza salivară) și se termină în intestin."
+   }
+  },
+  {
+   "id": "ecology",
+   "title": "Ecologie și botanică",
+   "lesson": {
+    "summary": "Plantele au țesuturi specializate: xilemul conduce apa, floemul transportă substanțele organice, mezofilul asimilator face fotosinteza. În ecosisteme, energia curge de la producători la consumatori și scade la fiecare treaptă (regula 10%); descompunătorii închid ciclul materiei. Florile se transformă: ovarul devine fruct, ovulele devin semințe.",
+    "keyPoints": [
+     "Xilem = apă în sus; floem = substanțe organice.",
+     "Producătorii = plantele verzi; descompunătorii = bacterii și ciuperci.",
+     "Energia scade pe treptele trofice; producătorii au cel mai mult.",
+     "Ovarul → fruct; ovulul → sămânță."
+    ],
+    "formulas": [],
+    "example": "Exemplu: lanțul iarbă → iepure → vulpe: 1 producător + 2 consumatori."
+   }
+  },
+  {
+   "id": "revision",
+   "title": "Recapitulare",
+   "lesson": {
+    "summary": "La grila de biologie, citește atent condiția („corect” sau „greșit”) și elimină variantele contradictorii. Itemii de sinteză combină teme: diviziunea celulară cu genetica, anatomia cu homeostazia, botanica cu ecologia. Lucrează în 40 de minute modelul de 24 de itemi și verifică răspunsurile pornind de la definiții.",
+    "keyPoints": [
+     "Elimină mai întâi variantele imposibile.",
+     "Mitoză vs meioză este cel mai frecvent testat contrast.",
+     "Verifică dacă întrebarea cere structura, procesul sau rezultatul.",
+     "Proba oficială UMF este adesea o teză comună biologie + chimie organică."
+    ],
+    "formulas": [],
+    "example": "Modelul de lucru din această bancă: 24 de itemi în 40 de minute."
+   }
+  }
+ ],
+ "items": [
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-bio-b1",
+   "type": "single",
+   "chapter": "cells",
+   "prompt": "Câte celule-fiice rezultă dintr-o diviziune mitotică a unei celule?",
+   "choices": [
+    "3",
+    "2",
+    "1",
+    "4"
+   ],
+   "correct": 1,
+   "explanation": "Mitotica produce două celule-fiice identice cu celula-mamă."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-bio-b2",
+   "type": "single",
+   "chapter": "cells",
+   "prompt": "În ce fază a mitozei cromozomii se aliniază în planul ecuatorial al celulei?",
+   "choices": [
+    "Metafază",
+    "Anafază",
+    "Telofază",
+    "Profază"
+   ],
+   "correct": 0,
+   "explanation": "În metafază cromozomii se așază în planul ecuatorial; în anafază cromatidele se separă spre poli."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-bio-b3",
+   "type": "single",
+   "chapter": "cells",
+   "prompt": "Câte celule haploide rezultă dintr-o meioză completă?",
+   "choices": [
+    "2",
+    "4",
+    "8",
+    "1"
+   ],
+   "correct": 1,
+   "explanation": "Meioza cuprinde două diviziuni și produce patru celule haploide cu jumătate din numărul de cromozomi."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-bio-b4",
+   "type": "single",
+   "chapter": "cells",
+   "prompt": "În ce organit are loc fotosinteza la plantele verzi?",
+   "choices": [
+    "Cloroplast",
+    "Mitocondrie",
+    "Ribozom",
+    "Lizozom"
+   ],
+   "correct": 0,
+   "explanation": "Cloroplastele conțin clorofilă și realizează fotosinteza; mitocondria produce energie prin respirație."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-bio-b5",
+   "type": "single",
+   "chapter": "cells",
+   "prompt": "Care organit celular produce cea mai mare parte a ATP-ului prin respirația celulară?",
+   "choices": [
+    "Aparatul Golgi",
+    "Mitocondria",
+    "Nucleul",
+    "Cloroplastul"
+   ],
+   "correct": 1,
+   "explanation": "Mitocondria este „centrala energetică” a celulei: aici se desfășoară ciclul Krebs și fosforilarea oxidativă."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-bio-b6",
+   "type": "single",
+   "chapter": "cells",
+   "prompt": "Ce organit conține enzime hidrolitice pentru digestia intracelulară?",
+   "choices": [
+    "Ribozomul",
+    "Centriolul",
+    "Vacuola",
+    "Lizozomul"
+   ],
+   "correct": 3,
+   "explanation": "Lizozomii conțin enzime care descompun moleculele uzate sau pătrunse în celulă."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-bio-b7",
+   "type": "single",
+   "chapter": "cells",
+   "prompt": "ARN-ul mesager se sintetizează în urma procesului de transcriere care are loc în:",
+   "choices": [
+    "Mitocondrie",
+    "Cloroplast",
+    "Citoplasmă",
+    "Nucleu"
+   ],
+   "correct": 3,
+   "explanation": "Transcrierea informației din ADN în ARN mesager are loc în nucleu; traducerea în proteine are loc pe ribozomi."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-bio-b8",
+   "type": "single",
+   "chapter": "cells",
+   "prompt": "Care fază a fotosintezei se desfășoară fără participarea directă a luminii?",
+   "choices": [
+    "Faza de lumină (fotoliza apei)",
+    "Transpirația",
+    "Ciclul Calvin (faza de sinteză)",
+    "Absorbția clorofilei"
+   ],
+   "correct": 2,
+   "explanation": "Faza de lumină produce ATP și NADPH, pe care ciclul Calvin le folosește la sinteza glucozei independent de lumină."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-bio-g1",
+   "type": "single",
+   "chapter": "genetics",
+   "prompt": "La încrucișarea a două organisme heterozigote Aa × Aa, raportul fenotipic al descendenței este:",
+   "choices": [
+    "1:2:1",
+    "3:1",
+    "1:1",
+    "9:3:3:1"
+   ],
+   "correct": 1,
+   "explanation": "Încrucișarea Aa × Aa dă AA, Aa, Aa, aa — trei descendenți cu trăsătura dominantă și unul cu cea recesivă: 3:1."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-bio-g2",
+   "type": "single",
+   "chapter": "genetics",
+   "prompt": "Un individ care manifestă o trăsătură recesivă are genotipul:",
+   "choices": [
+    "AA",
+    "XAY",
+    "aa",
+    "Aa"
+   ],
+   "correct": 2,
+   "explanation": "Trăsătura recesivă se manifestă numai în stare homozigotă recesivă (aa)."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-bio-g3",
+   "type": "single",
+   "chapter": "genetics",
+   "prompt": "Unitatea de bază a informației ereditare care codifică o trăsătură este:",
+   "choices": [
+    "Nucleotida",
+    "Ribozomul",
+    "Cromozomul",
+    "Gena"
+   ],
+   "correct": 3,
+   "explanation": "Gena este o secvență de ADN care poartă informația pentru o trăsătură; nucleotidele sunt „literele” ei."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-bio-g4",
+   "type": "single",
+   "chapter": "genetics",
+   "prompt": "Un triplet de baze azotate din ARN-ul mesager codifică:",
+   "choices": [
+    "O genă întreagă",
+    "Un aminoacid",
+    "O proteină",
+    "Un cromozom"
+   ],
+   "correct": 1,
+   "explanation": "Codul genetic funcționează pe triplete de nucleotide: fiecare triplet (codon) specifică un aminoacid sau semnalul de stop."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-bio-g5",
+   "type": "single",
+   "chapter": "genetics",
+   "prompt": "În molecula de ADN, timina se leagă prin punți de hidrogen cu:",
+   "choices": [
+    "Citozina",
+    "Adenina",
+    "Uracilul",
+    "Guanina"
+   ],
+   "correct": 1,
+   "explanation": "Perechile complementare din ADN sunt A–T și G–C; în ARN, timina este înlocuită de uracil."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-bio-g6",
+   "type": "single",
+   "chapter": "genetics",
+   "prompt": "ARN-ul de transport (ARNt) are rolul de a:",
+   "choices": [
+    "Forma perechile de bază",
+    "Stoca informația genetică",
+    "Descompune proteinele",
+    "Transporta aminoacizii la ribozom"
+   ],
+   "correct": 3,
+   "explanation": "ARNt-ul aduce aminoacidul potrivit la ribozom, recunoscând codonul din ARN-ul mesager."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-bio-g7",
+   "type": "single",
+   "chapter": "genetics",
+   "prompt": "O modificare a structurii chimice a unei gene se numește:",
+   "choices": [
+    "Mutație genetică",
+    "Recombinare",
+    "Diferențiere",
+    "Diviziune celulară"
+   ],
+   "correct": 0,
+   "explanation": "Mutația genetică schimbă secvența de nucleotide a unei gene și poate modifica produsul ei."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-bio-g8",
+   "type": "single",
+   "chapter": "genetics",
+   "prompt": "Sindromul Down este cauzat de:",
+   "choices": [
+    "O mutație a genei pentru insulină",
+    "Trisomia cromozomului 18",
+    "Absența cromozomului X",
+    "Trisomia cromozomului 21"
+   ],
+   "correct": 3,
+   "explanation": "Persoanele cu sindrom Down au trei copii ale cromozomului 21 în loc de două."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-bio-a1",
+   "type": "single",
+   "chapter": "anatomy",
+   "prompt": "Organul central al sistemului circulator este:",
+   "choices": [
+    "Rinichiul",
+    "Inima",
+    "Ficatul",
+    "Plămânul"
+   ],
+   "correct": 1,
+   "explanation": "Inima pompează sângele prin vase; ficatul metabolizează, plămânii fac schimbul de gaze."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-bio-a2",
+   "type": "single",
+   "chapter": "anatomy",
+   "prompt": "Schimbul de gaze dintre aer și sânge are loc la nivelul:",
+   "choices": [
+    "Bronhiilor",
+    "Diafragmei",
+    "Alveolelor pulmonare",
+    "Traheei"
+   ],
+   "correct": 2,
+   "explanation": "Alveolele au pereți subțiri și o rețea bogată de capilare, permițând difuzia oxigenului și a dioxidului de carbon."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-bio-a3",
+   "type": "single",
+   "chapter": "anatomy",
+   "prompt": "Enzima din salivă care începe digestia amidonului este:",
+   "choices": [
+    "Tripsina",
+    "Pepsina",
+    "Lipaza",
+    "Amilaza salivară"
+   ],
+   "correct": 3,
+   "explanation": "Amilaza salivară (ptialina) descompune amidonul în maltoză; pepsina acționează în stomac."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-bio-a4",
+   "type": "single",
+   "chapter": "anatomy",
+   "prompt": "Insulina, hormonul care scade glicemia, este secretă de:",
+   "choices": [
+    "Suprarenale",
+    "Tiroidă",
+    "Pancreas",
+    "Hipofiză"
+   ],
+   "correct": 2,
+   "explanation": "Insulina este produsă de celulele beta din insulele Langerhans ale pancreasului."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-bio-a5",
+   "type": "single",
+   "chapter": "anatomy",
+   "prompt": "Partea creierului care coordonează echilibrul și mișcările fine este:",
+   "choices": [
+    "Hipotalamusul",
+    "Emisfera dreaptă",
+    "Cerebelul",
+    "Bulbul rahidian"
+   ],
+   "correct": 2,
+   "explanation": "Cerebelul reglează tonusul muscular, echilibrul și coordonarea mișcărilor."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-bio-a6",
+   "type": "single",
+   "chapter": "anatomy",
+   "prompt": "Filtrarea sângelui și formarea urinei au loc în:",
+   "choices": [
+    "Sinapse",
+    "Vilozitățile intestinale",
+    "Alveolele pulmonare",
+    "Nefronii rinichilor"
+   ],
+   "correct": 3,
+   "explanation": "Fiecare rinichi conține peste un milion de nefroni, unde sângele este filtrat și urina se formează prin reabsorbție."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-bio-a7",
+   "type": "single",
+   "chapter": "anatomy",
+   "prompt": "Vasele de sânge care transportă sângele de la inimă spre țesuturi sunt:",
+   "choices": [
+    "Venele",
+    "Limfaticele",
+    "Capilarele",
+    "Arterele"
+   ],
+   "correct": 3,
+   "explanation": "Arterele duc sângele de la inimă la țesuturi; venele îl aduc înapoi; capilarele fac schimbul."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-bio-a8",
+   "type": "single",
+   "chapter": "anatomy",
+   "prompt": "Substanța din hematii care transportă oxigenul este:",
+   "choices": [
+    "Insulina",
+    "Colagenul",
+    "Hemoglobina",
+    "Bilirubina"
+   ],
+   "correct": 2,
+   "explanation": "Hemoglobina leagă oxigenul în plămâni și îl eliberează în țesuturi; dioxidul de carbon este transportat și ca bicarbonat."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-bio-e1",
+   "type": "single",
+   "chapter": "ecology",
+   "prompt": "Țesutul vegetal care conduce apa de la rădăcină spre frunze este:",
+   "choices": [
+    "Mezofilul",
+    "Xilemul",
+    "Epiderma",
+    "Floemul"
+   ],
+   "correct": 1,
+   "explanation": "Xilemul conduce apa și sărurile minerale în sus; floemul transportă substanțele organice."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-bio-e2",
+   "type": "single",
+   "chapter": "ecology",
+   "prompt": "Țesutul frunzei în care are loc fotosinteza se numește:",
+   "choices": [
+    "Epidermă",
+    "Țesut de conducere",
+    "Țesut mecanic",
+    "Țesut asimilator"
+   ],
+   "correct": 3,
+   "explanation": "Mezofilul frunzei conține celule cu cloroplaste — țesutul asimilator."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-bio-e3",
+   "type": "single",
+   "chapter": "ecology",
+   "prompt": "În lanțul trofic iarbă → iepure → vulpe, producătorul este:",
+   "choices": [
+    "Iarba",
+    "Toate trei",
+    "Iepurele",
+    "Vulpea"
+   ],
+   "correct": 0,
+   "explanation": "Producătorii sunt plantele verzi care transformă energia solară în substanțe organice; iepurele este consumator primar, vulpea — secundar."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-bio-e4",
+   "type": "single",
+   "chapter": "ecology",
+   "prompt": "Organismele care descompun materia organică moartă în substanțe minerale se numesc:",
+   "choices": [
+    "Consumatori primari",
+    "Producători",
+    "Descompunători",
+    "Fitoplancton"
+   ],
+   "correct": 2,
+   "explanation": "Bacteriile și ciupercile descompunătoare reîntorc substanțele minerale în circuitul materiei."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-bio-e5",
+   "type": "single",
+   "chapter": "ecology",
+   "prompt": "Prin fotosinteză, plantele preiau din atmosferă:",
+   "choices": [
+    "Dioxid de carbon",
+    "Hidrogen",
+    "Metan",
+    "Azot"
+   ],
+   "correct": 0,
+   "explanation": "Plantele fixează CO₂-ul în substanțe organice și eliberează oxigen."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-bio-e6",
+   "type": "single",
+   "chapter": "ecology",
+   "prompt": "Fructul se dezvoltă din următoarea parte a florii:",
+   "choices": [
+    "Stamină",
+    "Petala",
+    "Sepală",
+    "Ovar"
+   ],
+   "correct": 3,
+   "explanation": "După fecundare, peretele ovarului devine pericarpul fructului, iar ovulele devin semințe."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-bio-e7",
+   "type": "single",
+   "chapter": "ecology",
+   "prompt": "Într-un ecosistem, cea mai mare cantitate de energie se găsește la nivelul:",
+   "choices": [
+    "Producătorilor",
+    "Descompunătorilor",
+    "Consumatorilor secundari",
+    "Consumatorilor primari"
+   ],
+   "correct": 0,
+   "explanation": "Energia scade la fiecare treaptă trofică (regula 10%): producătorii captează energia solară disponibilă."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-bio-e8",
+   "type": "single",
+   "chapter": "ecology",
+   "prompt": "Polenizarea constă în transferul polenului de la:",
+   "choices": [
+    "Stamină la stigmat",
+    "Frunză la tulpină",
+    "Ovar la rădăcină",
+    "Sămânță la fruct"
+   ],
+   "correct": 0,
+   "explanation": "Polenul se transferă de pe anteră (stamină) pe stigmatul pistilului; fecundarea urmează polenizării."
+  },
+  {
+   "part": "G",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-bio-r1",
+   "type": "single",
+   "chapter": "revision",
+   "prompt": "Care este diferența esențială dintre mitoză și meioză?",
+   "choices": [
+    "Ambele produc celule haploide",
+    "Meioza are loc numai la plante",
+    "Mitoza produce 2 celule identice diploide, meioza — 4 celule haploide",
+    "Mitoza produce 4 celule, meioza — 2"
+   ],
+   "correct": 2,
+   "explanation": "Mitoza = diviziune de creștere/întreținere (2 celule identice); meioza = formarea gametilor (4 celule haploide cu recombinare)."
+  },
+  {
+   "part": "G",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-bio-r2",
+   "type": "single",
+   "chapter": "revision",
+   "prompt": "Procesul de copiere a informației din ADN în ARN mesager se numește:",
+   "choices": [
+    "Fermentație",
+    "Traducere",
+    "Transcriere",
+    "Replicare"
+   ],
+   "correct": 2,
+   "explanation": "Transcrierea are loc în nucleu; traducerea (ARN → proteină) are loc pe ribozomii din citoplasmă."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-bio-r3",
+   "type": "single",
+   "chapter": "revision",
+   "prompt": "Un genotip heterozigot pentru o genă A se notează:",
+   "choices": [
+    "AA",
+    "Aa",
+    "aa",
+    "2A"
+   ],
+   "correct": 1,
+   "explanation": "Heterozigot = două altele diferite (Aa); homozigot = AA sau aa."
+  },
+  {
+   "part": "G",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-bio-r4",
+   "type": "single",
+   "chapter": "revision",
+   "prompt": "Ce se întâmplă cu glicemia după o masă bogată în glucide, la o persoană sănătoasă?",
+   "choices": [
+    "Scade permanent",
+    "Crește, apoi scade sub acțiunea insulinei",
+    "Crește fără limită",
+    "Rămâne neschimbată"
+   ],
+   "correct": 1,
+   "explanation": "Glicemia crește după masă; insulina secretă de pancreas favorizează intrarea glucozei în celule și revenirea la normal."
+  },
+  {
+   "part": "G",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-bio-r5",
+   "type": "single",
+   "chapter": "revision",
+   "prompt": "Care este legătura chimică prin care se unesc doi aminoacizi într-o proteină?",
+   "choices": [
+    "Legătura glicozidică",
+    "Puntea de hidrogen",
+    "Legătura ionică",
+    "Legătura peptidică"
+   ],
+   "correct": 3,
+   "explanation": "Grupa -COOH a unui aminoacid reacționează cu grupa -NH2 a altuia, eliberând apă și formând o legătură peptidică."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-bio-r6",
+   "type": "single",
+   "chapter": "revision",
+   "prompt": "Care structură a plantei conduce seva brută (apă și minerale)?",
+   "choices": [
+    "Floemul",
+    "Rădăcina",
+    "Florile",
+    "Xilemul"
+   ],
+   "correct": 3,
+   "explanation": "Seva brută urcă prin xilem de la rădăcină spre frunze; seva elaborată circulă prin floem."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-bio-r7",
+   "type": "single",
+   "chapter": "revision",
+   "prompt": "În molecula de ADN, complementaritatea bazelor înseamnă că adenina se leagă cu:",
+   "choices": [
+    "Citozina",
+    "Timina",
+    "Guanina",
+    "Uracil"
+   ],
+   "correct": 1,
+   "explanation": "A–T și G–C sunt perechile complementare; uracilul apare în ARN în locul timinei."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-bio-r8",
+   "type": "single",
+   "chapter": "revision",
+   "prompt": "Care dintre următoarele asigură schimbul de gaze în plămâni?",
+   "choices": [
+    "Traheea",
+    "Pleura",
+    "Alveolele pulmonare",
+    "Bronhiile"
+   ],
+   "correct": 2,
+   "explanation": "Alveolele sunt terminațiile saciforme ale căilor respiratorii unde are loc difuzia gazelor cu sângele."
+  }
+ ],
+ "version": "9568750f195f3c6a53e7d1bb6539f7d8d81146cd9073abf32eaa7035cd044c8c"
+}

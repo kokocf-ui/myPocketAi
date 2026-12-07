@@ -20,11 +20,14 @@ for(const item of UNIVERSITY_ADMISSION_ENTRIES){
  const id=item.country+'|'+item.program+'|'+item.name+'|'+item.year;assert.ok(!records.has(id),'Duplicate institution '+id);records.add(id);
 }
 const iasi=universityAdmissionsFor('RO','medicine-general').find(x=>x.name.includes('Iași'));
-const cluj=universityAdmissionsFor('RO','medicine-general').find(x=>x.name.includes('Cluj'));
+const cluj=universityAdmissionsFor('RO','medicine-general').find(x=>x.name.includes('Cluj')&&x.status==='verified-historical');
+const clujDir=universityAdmissionsFor('RO','medicine-general').find(x=>x.bibliographyId==='umfcluj-medicina');
 assert.ok(iasi&&cluj,'Must distinguish medical school rules');
 assert.deepEqual(iasi.required,['Anatomia și fiziologia omului']);
 assert.deepEqual(iasi.optional,[['Chimie organică','Fizică']]);
 assert.deepEqual(cluj.required,['Biologie','Chimie']);
+assert.ok(clujDir&&clujDir.status==='directory','Cluj bibliography row stays a directory, not invented requirements');
+assert.ok(clujDir.required.length===0,'Directory rows never claim unconfirmed exam subjects');
 assert.equal(universityEntryIsCurrent(iasi,2027),false,'Historical 2026 tests are not 2027 regulations');
 assert.equal(universityAdmissionsFor('FR','medicine-general').length,0,'Never invent a French faculty');
 assert.match(EXAM_UI_SCRIPT,/universityPrograms/,'Programme step required');

@@ -1,5 +1,34 @@
 # România — completări EN / BAC 2027 și bibliografii universitare
 
+## Lot nou — 7 decembrie 2026 (3): finalizare RO — băncile UMF și intrările de medicină (sursă, UI 1.0.185)
+
+Lotul anterior a lăsat domeniul Medicină fără material și UMF-urile fără intrări de bibliografie. Acum: **șase bănci de admitere în total**, toate cele șase domenii aprobate au material de probe sau criterii confruntate. Fără APK nou, fără AI live, fără deploy; ultimul APK livrat rămâne **502003 / UI 1.0.182**.
+
+### Două bănci noi pentru probele UMF (`RO/university-biology`, `RO/university-chemistry`)
+
+- **Biologie** (`university-biology`): 40 de itemi grilă pe programa de bacalaureat — celulă (organite, mitoză/meioză, fotosinteză), genetică (Mendel, ADN/ARN, mutații), anatomie (circulație, respirație, digestie, nervos), ecologie/botanică (țesuturi, lanțuri trofice, polenizare); model de 24/40 de minute.
+- **Chimie organică** (`university-chemistry`): 40 de itemi — hidrocarburi (formule generale, adiție, izomerie), compuși cu oxigen (alcooli/aldehide/acizi/esteri), compuși cu azot (amine, aminoacizi, legături peptidice), polimeri și testul de identificare; model de 24/40 de minute.
+- Repere verificate 2026: **UMF Iași** — biologie (manual cl. XII) obligatorie + chimie organică (manual cl. X) sau fizică, grilă A–E, 120 itemi/120 min (pagină confruntată anterior); **UMF Cluj** — teză unică de 2h cu biologie + chimie organică, grilă A–E, corectare computerizată (presă secundară, oficialul neconfruntat); **UMF Carol Davila** — probă scrisă 26.07.2026 ROMEXPO (comunicat oficial umfcd.ro, 18 iulie 2026: 1.947 locuri, înscriere adm.umfcd.ro, taxă 500 lei, FMAM în premieră pe dosar; materiile rămân de confruntat din metodologie).
+
+### Intrări de bibliografie pentru ambele UMF
+
+- `umfcd-medicina` („sursă identificată”): resursa `umfcd-home` = comunicatul oficial confruntat; coverage onest despre ce confirmă comunicatul și ce nu.
+- `umfcluj-medicina` („candidat”): fără resurse atribuite (pagina oficială inaccesibilă), coverage cu detaliile din presă marcate ca atare; **nu i se copiază bibliografia Iași** — izolarea e verificată de teste.
+- Ambele intrări sunt selectabile în fluxul Admitere pe `subjectIds:['biology','chemistry']`; testele existente de izolare („Never substitute Iași bibliography for Cluj”) au fost întărite, nu slăbite: select întoarce instituția proprie cu resursele ei, fără resurse Iași sau Carol Davila.
+
+### Ce NU s-a făcut (limite)
+
+- Programele analitice UPB (Anexa XI: AAM, Fizică, Informatică) există în regulamentul oficial, dar paginile anexelor depășesc limita de extragere a instrumentului — rămân de detaliat; tematica logică UBB rămâne de completat din subiectele publicate.
+- UMF Cluj rămâne „candidat” (oficialul neconfruntat); UMF Carol Davila rămâne „sursă identificată” (materiile/poderea din metodologie).
+- Un singur model de lucru per bancă (bazine: 32 itemi la primele 4, 40 la UMF); modelul dublu fix ca la MD/EN cere bazine duble — lot dedicat.
+- **Școala profesională + ucenicie**: scoasă din plan la decizia utilizatorului (2026-12-07) — nu se mai raportează ca restanță și nu se lucrează la ea.
+
+### Verificări locale
+
+- `npm run test:exams` 6 suite PASS: **51 de bănci / 4.196 itemi** (university-biology 40 + university-chemistry 40 incluse automat în contractul motorului), RO 2027, informatică RO, căi europene (26 examene), scope universitar, bibliografie (**56 resurse / 14 mapări**, izolare Cluj/Iași/Carol Davila verificată).
+- `build_exam_banks.mjs` 52 fișiere `--write`/`--check`; `build_lazy_data_json.mjs --check` PASS; catalog UI regenerat și `--check` PASS.
+- Snapshot Android generat + `check_android_ro_exam_assets.mjs` PASS (UI 1.0.185); `tests_university_admissions` (distinge rândul istoric Cluj de rândul directory), `tests_exam_bibliography`, `tests_frontend_boot_syntax`, `tests_literature_ro_alignment` PASS. Suitele browser rămân pe CI. Fără AI live, deploy sau APK.
+
 ## Lot nou — 7 decembrie 2026 (2): materiale pentru probele de admitere (sursă, UI 1.0.184)
 
 Restanța „tematici de conținut pentru probele inventariate” primește material concret, nu avertisment. Fără APK nou, fără AI live, fără deploy; ultimul APK livrat rămâne **502003 / UI 1.0.182**.
