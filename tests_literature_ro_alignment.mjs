@@ -57,6 +57,6 @@ await assert.rejects(sandbox.examRoLiteratureLoad(['unknown']),/Unmapped study/)
 assert.equal(sandbox.examRoLiteratureText(lessons[0]),examRoLiteratureText(lessons[0]));
 const bank=JSON.parse(await readFile('public/education/exams/RO/bac-romanian.json','utf8'));
 assert.equal(bank.curriculum.referenceSession,2027);assert.deepEqual(bank.curriculum.canonicalAuthors,authors);
-assert.equal(bank.curriculum.coverage,'scoped-training');assert.equal(bank.items.length,150);
+assert.equal(bank.curriculum.coverage,'scoped-training-two-papers');assert.equal(bank.items.length,159);
 assert.doesNotMatch(bank.notice,/autorii de la eseu diferă/);
 console.log('PASS RO Literature alignment: 17 canonical authors, 6 authentic-excerpt guides, exact quotations, 7 installed lessons, topic/profile/session guards, explicit gaps and paged-reader text');

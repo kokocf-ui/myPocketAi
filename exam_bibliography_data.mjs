@@ -13,6 +13,11 @@ const archReg='https://admitere.uauim.ro/f/2/Regulament%20admitere%20UAUIM%20202
 const ubb='https://www.cs.ubbcluj.ro/start-la-consultatiile-gratuite-pentru-liceeni-pregatim-admiterea-2027/';
 const letters='https://litere.ro/admitere/licenta/';
 const ase='https://ase.ro/admitere/licenta/';
+const ubbDrept='https://law.ubbcluj.ro/stiri/informatii-administrative/admitere-licenta-2026/';
+const ubbLitere='https://infoadmitere.ubbcluj.ro/ro/licenta/litere';
+const uaicInfo='https://admitere.uaic.ro/avada_portfolio/informatica-admitere-licenta-nou/';
+const upbCti='https://acs.pub.ro/admitere/licenta/';
+const uvtInfo='https://admitere.uvt.ro/program/informatica/';
 export const RO_EXAM_2027_SOURCES={
  bacRealModel:'https://cdn.edupedu.ro/wp-content/uploads/2026/11/E_a_romana_real_tehn_2027_var_model.pdf',
  bacRealMarking:'https://cdn.edupedu.ro/wp-content/uploads/2026/11/E_a_romana_real_tehn_2027_bar_model.pdf',
@@ -26,13 +31,18 @@ export const RO_EXAM_2027_SOURCES={
 };
 // These are selectable source directories, not newly verified examination rules.
 export const RO_BIBLIOGRAPHY_INSTITUTIONS=[
- {id:'ubb-informatica',program:'computer-science',name:'UBB Cluj-Napoca — Facultatea de Matematică și Informatică — Informatică',year:2027,source:ubb,subjectIds:['math','computing']},
- {id:'ub-drept',program:'law',name:'Universitatea din București — Facultatea de Drept — IF, limba română',year:2026,source:law,subjectIds:['romanian','philosophy']},
- {id:'umf-iasi-medicina',program:'medicine-general',name:'UMF Grigore T. Popa Iași – Medicină',year:2026,source:iasi,subjectIds:['biology','chemistry','physics']},
- {id:'uauim-arhitectura',program:'architecture',name:'UAUIM București — Arhitectură, limba română',year:2026,source:arch,subjectIds:['art']},
- {id:'ub-litere',program:'literature',name:'Universitatea din București — Litere — Limba și literatura română / limbă modernă',year:2026,source:letters,subjectIds:['romanian','foreign']},
- {id:'ase-economie',program:'economics',name:'ASE București — Economie și comunicare economică în afaceri',year:2027,source:ase,subjectIds:['math','foreign']},
- {id:'ase-afaceri',program:'business',name:'ASE București — FABIZ — Administrarea afacerilor, limba engleză',year:2027,source:ase,subjectIds:['foreign']}
+ {id:'ubb-informatica',program:'computer-science',name:'UBB Cluj-Napoca — Facultatea de Matematică și Informatică — Informatică',year:2027,source:ubb,subjectIds:['math','computing'],reviewStatus:'requirements-reviewed'},
+ {id:'ub-drept',program:'law',name:'Universitatea din București — Facultatea de Drept — IF, limba română',year:2026,source:law,subjectIds:['romanian','philosophy'],reviewStatus:'requirements-reviewed'},
+ {id:'umf-iasi-medicina',program:'medicine-general',name:'UMF Grigore T. Popa Iași – Medicină',year:2026,source:iasi,subjectIds:['biology','chemistry','physics'],reviewStatus:'requirements-reviewed'},
+ {id:'uauim-arhitectura',program:'architecture',name:'UAUIM București — Arhitectură, limba română',year:2026,source:arch,subjectIds:['art'],reviewStatus:'requirements-reviewed'},
+ {id:'ub-litere',program:'literature',name:'Universitatea din București — Litere — Limba și literatura română / limbă modernă',year:2026,source:letters,subjectIds:['romanian','foreign'],reviewStatus:'requirements-reviewed'},
+ {id:'ase-economie',program:'economics',name:'ASE București — Economie și comunicare economică în afaceri',year:2027,source:ase,subjectIds:['math','foreign'],reviewStatus:'requirements-reviewed'},
+ {id:'ase-afaceri',program:'business',name:'ASE București — FABIZ — Administrarea afacerilor, limba engleză',year:2027,source:ase,subjectIds:['foreign'],reviewStatus:'requirements-reviewed'},
+ {id:'ubb-drept',program:'law',name:'Universitatea Babeș-Bolyai Cluj-Napoca — Facultatea de Drept — Drept, IF',year:2026,source:ubbDrept,subjectIds:['philosophy','romanian'],reviewStatus:'requirements-reviewed'},
+ {id:'ubb-litere',program:'literature',name:'Universitatea Babeș-Bolyai Cluj-Napoca — Facultatea de Litere — Limbă și literatură',year:2026,source:ubbLitere,subjectIds:['romanian','foreign'],reviewStatus:'requirements-reviewed'},
+ {id:'uaic-informatica',program:'computer-science',name:'Universitatea Alexandru Ioan Cuza Iași — Facultatea de Informatică — Informatică',year:2026,source:uaicInfo,subjectIds:['math','computing'],reviewStatus:'requirements-reviewed'},
+ {id:'upb-cti',program:'computer-science',name:'UNST POLITEHNICA București — Automatică și Calculatoare — Calculatoare și Tehnologia Informației',year:2026,source:upbCti,subjectIds:['math','physics','computing'],reviewStatus:'requirements-reviewed'},
+ {id:'uvt-informatica',program:'computer-science',name:'Universitatea de Vest din Timișoara — Facultatea de Informatică — Informatică',year:2026,source:uvtInfo,subjectIds:['math','computing'],reviewStatus:'requirements-reviewed'}
 ];
 // Programme URLs checked individually; applicability comes from OMEC 5211/2026,
 // not from the year printed in the old PDF header or the archive page.
@@ -50,6 +60,12 @@ export const RO_BAC_SUBJECT_BIBLIOGRAPHY={
 const subjectResources=Object.fromEntries(Object.entries(RO_BAC_SUBJECT_BIBLIOGRAPHY).map(([id,[name,file,article,note]])=>['bac-subject-'+id,source('Programa BAC — '+name,'https://www.edu.ro/sites/default/files/'+file,'official',2027,'Aplicabilitate 2027: OMEC 5211/2026 art. '+article+'. '+note,'free-document')]));
 export const EXAM_BIBLIOGRAPHY={
  schema:'mypocket-exam-bibliography/v1',checkedAt,
+ reviewLabels:{
+  'candidate':['candidat — surse de identificat','candidate — sources to identify'],
+  'source-identified':['sursă identificată','source identified'],
+  'requirements-reviewed':['cerințe confruntate','requirements reviewed'],
+  'material-tested':['material implementat și testat','material implemented and tested']
+ },
  resources:{
   ...subjectResources,
   'bac-order-2027':source('BAC 2027 — OMEC 5211/27.08.2026, art. 3(4)',RO_EXAM_2027_SOURCES.bacOrder,'official',2027,'Ordin publicat în Monitorul Oficial 758/7.09.2026, copie pe site-ul CN Eudoxiu Hurmuzachi. Art. 3(4) menține programa de română din anexa 2 la OMEN 4923/2013; variantele pentru secțiile maghiare sunt distincte la art. 3(5)–(7).','free-document'),
@@ -93,10 +109,30 @@ export const EXAM_BIBLIOGRAPHY={
   'ase-english':source('ASE — model de test de competență lingvistică, engleză','https://mefc.ase.ro/wp-content/uploads/2026/05/ENG.pdf','recommended',2026,'Model public cu completări de text, vocabular și gramatică, cu răspunsuri, publicat în mai 2026. Pregătire pentru FABIZ engleză; nu o bibliografie de examen de economie și nu certificare a formei finale 2027.','free-document'),
   'letters-home':source('Litere UB — admitere licență 2026, ghid și regulament',letters,'official',2026,'Pagina distinge licența de masterat și trimite către ghid. Ghidul 2026 legat de pagină confirmă concurs de dosare; nu impune o listă de romane pentru o probă separată de admitere.'),
   'ase-home':source('ASE — admitere licență: oferta și documentele publicate',ase,'official',2027,'Pagina consultată anunță 2027–2028, dar spune că informațiile despre concurs se publică după aprobarea regulamentului. Nu este confirmată aici o bibliografie de examen pentru fiecare program.'),
+  'ubb-drept-home':source('UBB Drept — admitere licență 2026, criterii de selecție',ubbDrept,'official',2026,'Proba scrisă de verificare a raționamentului logic are pondere 50% în media de admitere, media BAC 50%; departajare: nota la proba scrisă, apoi nota la română din BAC. Pagina facultății pentru anul universitar 2026–2027; nu certifică sesiunea 2027 și nu publică aici tematica de conținut a probei.'),
+  'ubb-litere-home':source('UBB Litere — admitere licență, criterii de selecție',ubbLitere,'official',2026,'Probă de aptitudini — scrisoare de intenție, notată Admis/Respins; media de admitere 50% media BAC + 50% media anilor de liceu. Nu există probă scrisă de literatură cu listă de opere. Criteriile sunt cele publicate pentru admiterea 2026–2027; verifică regulamentul noului an.'),
+  'uaic-info-home':source('UAIC Iași — Informatică, admitere licență 2026',uaicInfo,'official',2026,'Media de admitere: 50% testul scris (3 ore, la alegere Informatică sau Matematică) + 25% cea mai mare dintre nota mate/info de la BAC și nota testului + 25% media BAC. Pagina nu publică aici întreaga tematică a testului.'),
+  'upb-cti-home':source('UNST POLITEHNICA — Automatică și Calculatoare, admitere licență 2026',upbCti,'official',2026,'Concurs cu două probe scrise tip grilă: P1 Matematică, P2 Fizică sau Informatică la alegere; două sesiuni (martie–aprilie și iulie). Domeniul Calculatoare și Tehnologia Informației, 330 locuri buget/170 taxă în sesiunea 2026. Nu este programa completă a probelor.'),
+  'uvt-info-home':source('UVT Timișoara — Informatică, admitere licență 2026',uvtInfo,'official',2026,'Proba scrisă de 3 ore la Matematică sau Informatică (la alegere) plus notele de la bacalaureat; media de admitere minimum 6,00, cu cel puțin 5,00 la proba scrisă. Program de licență 3 ani; pagina nu este tematica completă a probei.'),
  },
- institutions:RO_BIBLIOGRAPHY_INSTITUTIONS.map(r=>({...r,
-  admissionSource:r.id==='ub-litere'?'https://drive.google.com/file/d/1-Y5UZquUNpXtwjxw-kVk7Mdr29vP2AYl/view':r.id.startsWith('ase-')?'https://ase.ro/app/uploads/2026/10/detalii-modalitate-de-concurs-admitere-2027.pdf':r.source,
-  resourceIds:r.id==='ubb-informatica'?['ubb-prep','ubb-vectors','ubb-syllabus','ubb-computing-book','ubb-math-book']:r.id==='ub-drept'?['law-home','law-ro','law-econ','law-logic','doom']:r.id==='umf-iasi-medicina'?['iasi-rules','iasi-biology','iasi-chemistry','iasi-physics']:r.id==='uauim-arhitectura'?['arch-home','arch-rules','arch-books']:r.id==='ub-litere'?['letters-home','letters-guide','letters-reading']:r.id==='ase-afaceri'?['ase-home','ase-method','ase-language','ase-english']:['ase-home','ase-method'],
-  coverage:r.id==='ubb-informatica'?'Bibliografie selectivă în tematica 2025, culegeri oficiale gratuite 2026 pentru cele două alternative și consultații 2027. Anii sunt distincți; regulamentul viitoarei sesiuni prevalează.':r.id==='ub-litere'?'Ghidul 2026 confirmă admiterea pe dosar, fără probă scrisă separată sau bibliografie literară de concurs. Lectura suplimentară este pentru BAC/analiză, nu cerință de admitere. Pentru 2027 verifică noul ghid.':r.id.startsWith('ase-')?'Oferta și materialul informativ ASE 2027 disting programul ales de CSIE/Drept: eseu motivațional și dosar, plus competență lingvistică pentru FABIZ engleză. Nu există în material o probă distinctă de Economie/Matematică pentru aceste programe; regulamentul Senatului rămâne documentul decisiv când este publicat.':r.id==='ub-drept'?'Tematici și bibliografii confruntate pentru 2026. Modulul nu oferă încă pregătire completă de Economie.':r.id==='umf-iasi-medicina'?'Anatomie obligatorie și alternativa Chimie organică/Fizică: referințe distincte, cu ediții și excluderi în documentul instituției pentru admiterea 2026. Nu substitui programa BAC sau bibliografia altei UMF.':'Regulamentul și sugestiile din anexa 3 sunt referințe pentru 2026, nu confirmare pentru 2027.'
- }))
+ institutions:RO_BIBLIOGRAPHY_INSTITUTIONS.map(r=>{
+  const detail={
+   'ubb-informatica':{ids:['ubb-prep','ubb-vectors','ubb-syllabus','ubb-computing-book','ubb-math-book'],coverage:'Bibliografie selectivă în tematica 2025, culegeri oficiale gratuite 2026 pentru cele două alternative și consultații 2027. Anii sunt distincți; regulamentul viitoarei sesiuni prevalează.'},
+   'ub-litere':{ids:['letters-home','letters-guide','letters-reading'],coverage:'Ghidul 2026 confirmă admiterea pe dosar, fără probă scrisă separată sau bibliografie literară de concurs. Lectura suplimentară este pentru BAC/analiză, nu cerință de admitere. Pentru 2027 verifică noul ghid.'},
+   'ub-drept':{ids:['law-home','law-ro','law-econ','law-logic','doom'],coverage:'Tematici și bibliografii confruntate pentru 2026. Modulul nu oferă încă pregătire completă de Economie.'},
+   'umf-iasi-medicina':{ids:['iasi-rules','iasi-biology','iasi-chemistry','iasi-physics'],coverage:'Anatomie obligatorie și alternativa Chimie organică/Fizică: referințe distincte, cu ediții și excluderi în documentul instituției pentru admiterea 2026. Nu substitui programa BAC sau bibliografia altei UMF.'},
+   'uauim-arhitectura':{ids:['arch-home','arch-rules','arch-books'],coverage:'Regulamentul și sugestiile din anexa 3 sunt referințe pentru 2026, nu confirmare pentru 2027.'},
+   'ubb-drept':{ids:['ubb-drept-home'],coverage:'Criteriile 2026 sunt confruntate: raționament logic 50% + media BAC 50%, departajare pe proba scrisă și română. Tematica de conținut a probei de logică rămâne de completat; nu se transferă bibliografia Drept UB.'},
+   'ubb-litere':{ids:['ubb-litere-home'],coverage:'Criteriile 2026 sunt confruntate: scrisoare de intenție Admis/Respins + 50% media BAC + 50% anii de liceu. Nu există probă de literatură cu listă de opere; nu se inventează una.'},
+   'uaic-informatica':{ids:['uaic-info-home'],coverage:'Criteriile 2026 sunt confruntate: test scris 50% (mate/info la alegere) + 25% + 25%. Tematica completă a testului rămâne de documentat; nu se copiază programa admiterii UBB.'},
+   'upb-cti':{ids:['upb-cti-home'],coverage:'Criteriile 2026 sunt confruntate: P1 Matematică + P2 Fizică/Informatică, grilă, două sesiuni. Programele probelor rămân de detaliat; nu se echivalează cu admiterea la Informatică a UAIC sau UVT.'},
+   'uvt-informatica':{ids:['uvt-info-home'],coverage:'Criteriile 2026 sunt confruntate: probă scrisă mate/info 3h + BAC, media minimă 6. Nu se transferă tematica altei facultăți de informatică.'},
+   'ase-economie':{ids:['ase-home','ase-method'],coverage:'Oferta și materialul informativ ASE 2027 disting programul ales de CSIE/Drept: eseu motivațional și dosar, plus competență lingvistică pentru FABIZ engleză. Nu există în material o probă distinctă de Economie/Matematică pentru aceste programe; regulamentul Senatului rămâne documentul decisiv când este publicat.'},
+   'ase-afaceri':{ids:['ase-home','ase-method','ase-language','ase-english'],coverage:'Oferta și materialul informativ ASE 2027 disting programul ales de CSIE/Drept: eseu motivațional și dosar, plus competență lingvistică pentru FABIZ engleză. Nu există în material o probă distinctă de Economie/Matematică pentru aceste programe; regulamentul Senatului rămâne documentul decisiv când este publicat.'}
+  }[r.id]||{ids:[],coverage:'Context instituțional nou: sursele identificate sunt afișate, cerințele nu sunt încă în întregime confruntate.'};
+  return {...r,
+   admissionSource:r.id==='ub-litere'?'https://drive.google.com/file/d/1-Y5UZquUNpXtwjxw-kVk7Mdr29vP2AYl/view':r.id.startsWith('ase-')?'https://ase.ro/app/uploads/2026/10/detalii-modalitate-de-concurs-admitere-2027.pdf':r.source,
+   resourceIds:detail.ids,coverage:detail.coverage
+  };
+ })
 };

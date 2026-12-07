@@ -367,3 +367,10 @@ v146 / frontend 1.0.109 — new museum/park/zoo quick searches, combined bars/ca
 - APK semnat din `9043a5ae432f4bca0fb98439530c8de14cd3032b`: https://github.com/kokocf-ui/myPocketAi/releases/download/education-test-47666658061/myPocketAI-signed-education-test.apk . Build și browser mobile trecute; recuperare release 47667206351 după 403 la crearea tagului în Actions.
 - API v211 din `fe9aa52116c014e3ddd11fa20a88d0ddeae08935`, verify-only 47667867248 success. Live: Oradea 4 complete; Cluj–Brașov 2 rail + 3 road complete.
 - Aerian/internațional încă parțial: 1 zbor candidat, 0 complete, limita Free 50 subrequests încă atinsă și MOTIS internațional neconectat. Fără abonament nou, fără promisiune de acoperire completă, fără test fizic. Detalii în VERSION_JOB_AUDIT.md / AGENTS.md.
+
+## 2026-12-07 — UI 1.0.183 / fără APK nou / API v212 neschimbat — a doua lucrare fixă BAC/EN + inventar universitar
+- Sincronizare: fast-forward pe ramura de lucru peste ultimele implementări (inclusiv livrarea APK 502003/UI 1.0.182). Lucrat pe versiunile corecte: backend v212, frontend sursă curentă; conținutul de date rămâne în JSON-urile lazy (Faza 2b), fără pachete noi în bundle.
+- BAC română: a doua pereche de lucrări fixe per profil („Vocea din cabinetul de radio” original / *Moara cu noroc* autentic; III: Bacovia real, comedie umanist), 150 → 159 itemi, `simulation.papers` cu două carduri per profil.
+- EN română: a doua lucrare fixă („Bubico” autentic / „Muzeul din sertar” original), 110 → 128 itemi, 38+32+20+10 / 120 min.
+- Inventar universitar RO: UBB Drept/Litere, UAIC Informatică, UPB ACS/CTI, UVT Informatică adăugate cu criterii confruntate (2026) și stări explicite; bibliografie 55 resurse, 12 mapări; „Stadiu inventar” în UI. UMF Cluj/Carol Davila candidați fără resurse.
+- Teste: test:exams (45 bănci / 3.988 itemi, mocks 100 p pe toate lucrările), literatură, pachete, boot, profil, traducere, universitate, bibliografie, snapshot Android + paritate APK gate — PASS local. Catalog UI 64.905 șiruri regenerat. Fără AI live/deploy/APK; browser suites pe CI. Detalii: EXAM_RO_2027_ALIGNMENT.md / UNIVERSITY_RO_INVENTORY_2026-12-07.md.

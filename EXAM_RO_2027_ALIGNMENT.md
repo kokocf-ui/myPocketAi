@@ -1,5 +1,45 @@
 # România — completări EN / BAC 2027 și bibliografii universitare
 
+## Lot nou — 7 decembrie 2026: a doua lucrare fixă per profil + inventar universitar (sursă, UI 1.0.183)
+
+Restanța „restul acoperirii BAC/variantă umanistă” primește material, nu avertizare. Fără APK nou, fără AI live, fără deploy; ultimul APK livrat rămâne **502003 / UI 1.0.182**.
+
+### A doua lucrare fixă BAC română (per profil)
+
+- **9 sarcini noi** (`ro-bac-r-2027b-*`), structură identică auditată: I.A 5×6 p, I.B 20 p (14+6), II 10 p (6+4), III 30 p (18+12), 30+20+10+30+10 / 180 min.
+- I: text original nou, „Vocea din cabinetul de radio” (atelier de radio școlar: voce, exercițiu, repararea unei greșeli în direct). I.B argumentează rolul exercițiului repetat în încrederea în sine.
+- II: fragment autentic nou — incipitul *Moara cu noroc* (Slavici), cu sursa indicată; caracterizarea bătrânei prin două modalități (direct/indirect).
+- III real: text poetic studiat de **George Bacovia**; III umanist: personaj într-o **comedie** studiată (reper: Ștefan Tipătescu, „O scrisoare pierdută”), cu aceleași trepte fixe de statut 0/1/3/6 și `rubricGroups` validat de motor.
+- Fiecare profil are acum `papers: [Varianta 1, Varianta 2]` în `simulation`; UI-ul afișează câte un card per lucrare. Cele două lucrări nu împart niciun ID de sarcină; progresul rămâne separat.
+
+### A doua lucrare fixă EN română
+
+- **18 sarcini noi** (`ro-en8-r-2027b-*`): 9 lectură (38 p), 8 limbă (32 p), compunere 20 p (12+8), 120 min, aceleași praguri.
+- Textul 1: fragment autentic **Bubico** (Caragiale, domeniu public, corpus Wikisource); textul 2: „Muzeul din sertar” (explicativ original).
+- Compunerea pe Bubico (mesaj/semnificație, două elemente narative, două secvențe, emoție justificată); barem identic cu lucrarea 1.
+- Banca EN: **110 → 128 itemi**; BAC: **150 → 159 itemi**. Total 45 bănci / **3.988 itemi**.
+
+### Inventar universitar extins (vezi `UNIVERSITY_RO_INVENTORY_2026-12-07.md`)
+
+- 5 contexte noi cu pagini oficiale confruntate la 2026-12-07: **UBB Drept** (logică 50% + BAC 50%), **UBB Litere** (scrisoare de intenție + 50/50), **UAIC Informatică** (test 50% + 25% + 25%), **UPB ACS/CTI** (P1 mate + P2 fizică/info), **UVT Informatică** (proba scrisă + BAC, media ≥ 6).
+- Bibliografia: **50 → 55 resurse / 50 URL-uri** (5 pagini noi, toate conținut confruntat); **7 → 12 mapări instituție/program** în cele 6 domenii.
+- Fiecare instituție are `reviewStatus` explicit („cerințe confruntate” pentru toate cele 12); UI-ul afișează „Stadiu inventar” în „Bibliografie și aprofundare”.
+- UMF Cluj (Iuliu Hațieganu) și UMF Carol Davila rămân **candidați** fără resurse: pagina oficială UMF Cluj nu a putut fi confruntată (site indisponibil la verificare); nu se copiază bibliografia Iași.
+
+### Verificări locale
+
+- `npm run test:exams` (6 suite): engine 45 bănci/3.988 itemi cu mocks valide pe fiecare lucrare, RO 2027 (două lucrări EN × 4 semințe, patru lucrări BAC × 3 semințe, bareme/trepte/paritate serializată), informatică RO, căi europene, scope, bibliografie — PASS.
+- `tests_literature_ro_alignment.mjs`, `tests_education_pack_service.mjs`, `tests_frontend_boot_syntax.mjs`, `tests_account_profile.mjs`, `tests_translation_engine_current.mjs` — PASS.
+- Snapshot Android generat local (`build_android_ui_preview.mjs`, HTML sub bugetul de 7,5 MB); `scripts/check_android_ro_exam_assets.mjs` PASS: paritate exactă 10 JSON-uri, 2×2 lucrări BAC, EN 128, UI 1.0.183.
+- Catalog UI static regenerat (64.905 șiruri) și verificat cu `--check`; `build_lazy_data_json.mjs --check` PASS (conținutul rămâne în JSON lazy, nu în bundle).
+- Suitele browser (hub, bibliografie, literatură) rămân pentru CI/Chromium; aici nu s-a rulat un browser. Fără AI live, fără deploy, fără build APK.
+
+### Limite păstrate
+
+- Două lucrări fixe per profil nu înseamnă colecție exhaustivă de variante; baremele deschise rămân autoevaluate manual.
+- Tema III (Arghezi/Bacovia, dramă/comedie) este familie de antrenament după model, nu predicție de examen.
+- Programa 2027 și model/barem EN oficial rămân de urmărit la publicare; stările de inventar nu certifică sesiunea 2027.
+
 ## Livrare APK confirmată
 
 **APK502003 / UI1.0.182**, sursă exactă `a7b869e03b553445448ab7a6196a62885fab82bf`, build [47857065692](https://github.com/kokocf-ui/myPocketAi/actions/runs/47857065692) **SUCCESS** în5m39s. Include sursaAPK502002 integral. [Descarcă APK semnat](https://github.com/kokocf-ui/myPocketAi/releases/download/education-test-47857065692/myPocketAI-signed-education-test.apk).

@@ -52,7 +52,7 @@
    "enMarking": "https://cdn.edupedu.ro/wp-content/uploads/2026/11/EN_VIII_2027_Limba_si_literatura_romana_bar_model.pdf",
    "bacOrder": "https://www.cnhurmuzachi.ro/wp-content/uploads/2026/09/ORDIN-Nr.-5.211-2026-Calendar-Bacalaureat-2027-organizarea-si-sefasurarea-examnului-de-bacalaureat-2027-Monitorul-Oficial-Partea-I-nr.-758.pdf"
   },
-  "coverage": "scoped-training",
+  "coverage": "scoped-training-two-papers",
   "unsupported": [
    "secții cu predare în limba maghiară",
    "sesiuni după 2027 neverificate"
@@ -77,13 +77,13 @@
    "Marin Sorescu"
   ]
  },
- "notice": "Antrenament original raportat la programele și modelele CNCE 2027, nu subiect oficial. O variantă fixă pentru real/tehnologic și una pentru umanist/pedagogic: I.A 30 p, I.B 20 p, II 10 p, III 30 p, plus 10 p din oficiu; 180 minute. Selecția profilului schimbă efectiv eseul și baremul III. Textul de la I este original, fragmentul de la II este autentic din D-l Goe, cu sursa indicată. Pragurile sunt 150/50/400 cuvinte. Corectarea deschisă este autoevaluare manuală, nu notă oficială. Exercițiile mai vechi sunt antrenament separat și nu intră în această simulare. Variantele pentru secțiile maghiare și sesiunile după 2027 nu sunt mapate.",
+ "notice": "Antrenament original raportat la programele și modelele CNCE 2027, nu subiect oficial. Două lucrări fixe pentru fiecare profil standard (real/tehnologic și umanist/pedagogic): I.A 30 p, I.B 20 p, II 10 p, III 30 p, plus 10 p din oficiu; 180 minute. Selecția profilului schimbă efectiv eseul și baremul III; fiecare lucrare are textul propriu de la I și fragmentul propriu de la II (D-l Goe sau Moara cu noroc), cu sursa indicată. Pragurile sunt 150/50/400 cuvinte. Corectarea deschisă este autoevaluare manuală, nu notă oficială. Exercițiile mai vechi sunt antrenament separat și nu intră în aceste simulări. Variantele pentru secțiile maghiare și sesiunile după 2027 nu sunt mapate.",
  "simulation": {
   "minutes": 180,
   "office": 10,
   "formulaSheet": false,
   "referenceSession": 2027,
-  "coverage": "one-original-training-paper-per-profile",
+  "coverage": "two-original-training-papers-per-profile",
   "parts": [
    {
     "id": "I.A",
@@ -122,14 +122,56 @@
     ]
    }
   ],
-  "profiles": {
-   "real": {
+  "papers": [
+   {
+    "id": "v1-real",
+    "label": "Varianta 1 · Real / tehnologic — atelier de scriere / D-l Goe / Arghezi",
     "minutes": 180,
     "office": 10,
-    "formulaSheet": false,
-    "referenceSession": 2027,
-    "coverage": "one-original-training-paper-per-profile",
-    "label": "Real / tehnologic",
+    "marks": 90,
+    "total": 90,
+    "gradeScale": [
+     [
+      0,
+      1
+     ],
+     [
+      10,
+      2
+     ],
+     [
+      20,
+      3
+     ],
+     [
+      30,
+      4
+     ],
+     [
+      40,
+      5
+     ],
+     [
+      50,
+      6
+     ],
+     [
+      60,
+      7
+     ],
+     [
+      70,
+      8
+     ],
+     [
+      80,
+      9
+     ],
+     [
+      85,
+      10
+     ]
+    ],
     "parts": [
      {
       "id": "I.A",
@@ -169,12 +211,326 @@
      }
     ]
    },
+   {
+    "id": "v2-real",
+    "label": "Varianta 2 · Real / tehnologic — radio școlar / Moara cu noroc / Bacovia",
+    "minutes": 180,
+    "office": 10,
+    "marks": 90,
+    "total": 90,
+    "gradeScale": [
+     [
+      0,
+      1
+     ],
+     [
+      10,
+      2
+     ],
+     [
+      20,
+      3
+     ],
+     [
+      30,
+      4
+     ],
+     [
+      40,
+      5
+     ],
+     [
+      50,
+      6
+     ],
+     [
+      60,
+      7
+     ],
+     [
+      70,
+      8
+     ],
+     [
+      80,
+      9
+     ],
+     [
+      85,
+      10
+     ]
+    ],
+    "parts": [
+     {
+      "id": "I.A",
+      "label": "I.A · 5 cerințe · 30 p",
+      "take": 5,
+      "itemIds": [
+       "ro-bac-r-2027b-a1",
+       "ro-bac-r-2027b-a2",
+       "ro-bac-r-2027b-a3",
+       "ro-bac-r-2027b-a4",
+       "ro-bac-r-2027b-a5"
+      ]
+     },
+     {
+      "id": "I.B",
+      "label": "I.B · Argumentare, minimum 150 cuvinte · 20 p",
+      "take": 1,
+      "itemIds": [
+       "ro-bac-r-2027b-b"
+      ]
+     },
+     {
+      "id": "II",
+      "label": "II · Analiză de fragment, minimum 50 cuvinte · 10 p",
+      "take": 1,
+      "itemIds": [
+       "ro-bac-r-2027b-ii"
+      ]
+     },
+     {
+      "id": "III",
+      "label": "III · Eseu, minimum 400 cuvinte · 30 p",
+      "take": 1,
+      "itemIds": [
+       "ro-bac-r-2027b-iii-real"
+      ]
+     }
+    ]
+   }
+  ],
+  "profiles": {
+   "real": {
+    "minutes": 180,
+    "office": 10,
+    "formulaSheet": false,
+    "referenceSession": 2027,
+    "coverage": "two-original-training-papers-per-profile",
+    "label": "Real / tehnologic",
+    "parts": [
+     {
+      "id": "I.A",
+      "label": "I.A · 5 cerințe · 30 p",
+      "take": 5,
+      "itemIds": [
+       "ro-bac-r-2027-a1",
+       "ro-bac-r-2027-a2",
+       "ro-bac-r-2027-a3",
+       "ro-bac-r-2027-a4",
+       "ro-bac-r-2027-a5"
+      ]
+     },
+     {
+      "id": "I.B",
+      "label": "I.B · Argumentare, minimum 150 cuvinte · 20 p",
+      "take": 1,
+      "itemIds": [
+       "ro-bac-r-2027-b"
+      ]
+     },
+     {
+      "id": "II",
+      "label": "II · Analiză de fragment, minimum 50 cuvinte · 10 p",
+      "take": 1,
+      "itemIds": [
+       "ro-bac-r-2027-ii"
+      ]
+     },
+     {
+      "id": "III",
+      "label": "III · Eseu, minimum 400 cuvinte · 30 p",
+      "take": 1,
+      "itemIds": [
+       "ro-bac-r-2027-iii-real"
+      ]
+     }
+    ],
+    "papers": [
+     {
+      "id": "v1-real",
+      "label": "Varianta 1 · Real / tehnologic — atelier de scriere / D-l Goe / Arghezi",
+      "minutes": 180,
+      "office": 10,
+      "marks": 90,
+      "total": 90,
+      "gradeScale": [
+       [
+        0,
+        1
+       ],
+       [
+        10,
+        2
+       ],
+       [
+        20,
+        3
+       ],
+       [
+        30,
+        4
+       ],
+       [
+        40,
+        5
+       ],
+       [
+        50,
+        6
+       ],
+       [
+        60,
+        7
+       ],
+       [
+        70,
+        8
+       ],
+       [
+        80,
+        9
+       ],
+       [
+        85,
+        10
+       ]
+      ],
+      "parts": [
+       {
+        "id": "I.A",
+        "label": "I.A · 5 cerințe · 30 p",
+        "take": 5,
+        "itemIds": [
+         "ro-bac-r-2027-a1",
+         "ro-bac-r-2027-a2",
+         "ro-bac-r-2027-a3",
+         "ro-bac-r-2027-a4",
+         "ro-bac-r-2027-a5"
+        ]
+       },
+       {
+        "id": "I.B",
+        "label": "I.B · Argumentare, minimum 150 cuvinte · 20 p",
+        "take": 1,
+        "itemIds": [
+         "ro-bac-r-2027-b"
+        ]
+       },
+       {
+        "id": "II",
+        "label": "II · Analiză de fragment, minimum 50 cuvinte · 10 p",
+        "take": 1,
+        "itemIds": [
+         "ro-bac-r-2027-ii"
+        ]
+       },
+       {
+        "id": "III",
+        "label": "III · Eseu, minimum 400 cuvinte · 30 p",
+        "take": 1,
+        "itemIds": [
+         "ro-bac-r-2027-iii-real"
+        ]
+       }
+      ]
+     },
+     {
+      "id": "v2-real",
+      "label": "Varianta 2 · Real / tehnologic — radio școlar / Moara cu noroc / Bacovia",
+      "minutes": 180,
+      "office": 10,
+      "marks": 90,
+      "total": 90,
+      "gradeScale": [
+       [
+        0,
+        1
+       ],
+       [
+        10,
+        2
+       ],
+       [
+        20,
+        3
+       ],
+       [
+        30,
+        4
+       ],
+       [
+        40,
+        5
+       ],
+       [
+        50,
+        6
+       ],
+       [
+        60,
+        7
+       ],
+       [
+        70,
+        8
+       ],
+       [
+        80,
+        9
+       ],
+       [
+        85,
+        10
+       ]
+      ],
+      "parts": [
+       {
+        "id": "I.A",
+        "label": "I.A · 5 cerințe · 30 p",
+        "take": 5,
+        "itemIds": [
+         "ro-bac-r-2027b-a1",
+         "ro-bac-r-2027b-a2",
+         "ro-bac-r-2027b-a3",
+         "ro-bac-r-2027b-a4",
+         "ro-bac-r-2027b-a5"
+        ]
+       },
+       {
+        "id": "I.B",
+        "label": "I.B · Argumentare, minimum 150 cuvinte · 20 p",
+        "take": 1,
+        "itemIds": [
+         "ro-bac-r-2027b-b"
+        ]
+       },
+       {
+        "id": "II",
+        "label": "II · Analiză de fragment, minimum 50 cuvinte · 10 p",
+        "take": 1,
+        "itemIds": [
+         "ro-bac-r-2027b-ii"
+        ]
+       },
+       {
+        "id": "III",
+        "label": "III · Eseu, minimum 400 cuvinte · 30 p",
+        "take": 1,
+        "itemIds": [
+         "ro-bac-r-2027b-iii-real"
+        ]
+       }
+      ]
+     }
+    ]
+   },
    "human": {
     "minutes": 180,
     "office": 10,
     "formulaSheet": false,
     "referenceSession": 2027,
-    "coverage": "one-original-training-paper-per-profile",
+    "coverage": "two-original-training-papers-per-profile",
     "label": "Umanist / pedagogic",
     "parts": [
      {
@@ -211,6 +567,184 @@
       "take": 1,
       "itemIds": [
        "ro-bac-r-2027-iii-human"
+      ]
+     }
+    ],
+    "papers": [
+     {
+      "id": "v1-human",
+      "label": "Varianta 1 · Umanist / pedagogic — atelier de scriere / D-l Goe / dramă",
+      "minutes": 180,
+      "office": 10,
+      "marks": 90,
+      "total": 90,
+      "gradeScale": [
+       [
+        0,
+        1
+       ],
+       [
+        10,
+        2
+       ],
+       [
+        20,
+        3
+       ],
+       [
+        30,
+        4
+       ],
+       [
+        40,
+        5
+       ],
+       [
+        50,
+        6
+       ],
+       [
+        60,
+        7
+       ],
+       [
+        70,
+        8
+       ],
+       [
+        80,
+        9
+       ],
+       [
+        85,
+        10
+       ]
+      ],
+      "parts": [
+       {
+        "id": "I.A",
+        "label": "I.A · 5 cerințe · 30 p",
+        "take": 5,
+        "itemIds": [
+         "ro-bac-r-2027-a1",
+         "ro-bac-r-2027-a2",
+         "ro-bac-r-2027-a3",
+         "ro-bac-r-2027-a4",
+         "ro-bac-r-2027-a5"
+        ]
+       },
+       {
+        "id": "I.B",
+        "label": "I.B · Argumentare, minimum 150 cuvinte · 20 p",
+        "take": 1,
+        "itemIds": [
+         "ro-bac-r-2027-b"
+        ]
+       },
+       {
+        "id": "II",
+        "label": "II · Analiză de fragment, minimum 50 cuvinte · 10 p",
+        "take": 1,
+        "itemIds": [
+         "ro-bac-r-2027-ii"
+        ]
+       },
+       {
+        "id": "III",
+        "label": "III · Eseu, minimum 400 cuvinte · 30 p",
+        "take": 1,
+        "itemIds": [
+         "ro-bac-r-2027-iii-human"
+        ]
+       }
+      ]
+     },
+     {
+      "id": "v2-human",
+      "label": "Varianta 2 · Umanist / pedagogic — radio școlar / Moara cu noroc / comedie",
+      "minutes": 180,
+      "office": 10,
+      "marks": 90,
+      "total": 90,
+      "gradeScale": [
+       [
+        0,
+        1
+       ],
+       [
+        10,
+        2
+       ],
+       [
+        20,
+        3
+       ],
+       [
+        30,
+        4
+       ],
+       [
+        40,
+        5
+       ],
+       [
+        50,
+        6
+       ],
+       [
+        60,
+        7
+       ],
+       [
+        70,
+        8
+       ],
+       [
+        80,
+        9
+       ],
+       [
+        85,
+        10
+       ]
+      ],
+      "parts": [
+       {
+        "id": "I.A",
+        "label": "I.A · 5 cerințe · 30 p",
+        "take": 5,
+        "itemIds": [
+         "ro-bac-r-2027b-a1",
+         "ro-bac-r-2027b-a2",
+         "ro-bac-r-2027b-a3",
+         "ro-bac-r-2027b-a4",
+         "ro-bac-r-2027b-a5"
+        ]
+       },
+       {
+        "id": "I.B",
+        "label": "I.B · Argumentare, minimum 150 cuvinte · 20 p",
+        "take": 1,
+        "itemIds": [
+         "ro-bac-r-2027b-b"
+        ]
+       },
+       {
+        "id": "II",
+        "label": "II · Analiză de fragment, minimum 50 cuvinte · 10 p",
+        "take": 1,
+        "itemIds": [
+         "ro-bac-r-2027b-ii"
+        ]
+       },
+       {
+        "id": "III",
+        "label": "III · Eseu, minimum 400 cuvinte · 30 p",
+        "take": 1,
+        "itemIds": [
+         "ro-bac-r-2027b-iii-human"
+        ]
+       }
       ]
      }
     ]
@@ -1271,6 +1805,19 @@
    "source": "https://ro.wikisource.org/wiki/D-l_Goe",
    "author": "I. L. Caragiale",
    "work": "D-l Goe"
+  },
+  "bac2027-writing-b": {
+   "title": "Text de antrenament original — Vocea din cabinetul de radio",
+   "kind": "training",
+   "text": "În ultimul an de gimnaziu, diriginta a anunțat că școala va deschide un cabinet de radio și că se caută elevi care să pregătească emisiuni scurte de dimineață. Eu mă obișnuisem să răspund în șoaptă, cu ochii în bancă, deși îmi plăcea să ascult vocile prezentatorilor de la postul local. M-am înscris totuși, pentru că anunțul spunea că este nevoie și de cineva care să aleagă muzica și să scrie știri despre viața școlii.\nÎn prima săptămână, profesorul de fizică, cel care ne ajuta cu aparatele, ne-a pus să citim pe rând câteva rânduri în microfon. Când mi-a venit rândul, am simțit că încăperea alăturată a amuțit, deși știam că acolo se ținea o altă oră. Vocea mi-a ieșit subțire, cu o pauză lungă între cuvinte. „Nu-i nimic”, a spus el. „Microfonul nu se sperie; se sperie doar primul gând.”\nA doua zi am repetat singur, după-amiază, în cabinetul gol. Am descoperit că, dacă privesc ceasul de pe perete și nu firele aparatului, pauzele mele devin mai scurte. Când am terminat, am rămas încă puțin, pentru că îmi plăcea liniștea de după propria voce.\nPrima emisiune adevărată am făcut-o într-o vineri, cu știri despre meciul de handbal și despre un târg de carte. Colega care prezenta cu mine a uitat ordinea textelor, așa că am schimbat eu finalul, pe loc, fără să anunț. Nimeni nu s-a supărat; diriginta mi-a spus doar că omul care repară o greșeală în direct a învățat mai mult decât cel care citește fără greșeală.\nDe atunci nu mai vorbesc în șoaptă. Nu am devenit un om de radio, dar am înțeles că vocea se deprinde ca mersul pe bicicletă: la început te uiți la roți, apoi la drum."
+  },
+  "bac2027-moara": {
+   "title": "II. Ioan Slavici — Moara cu noroc (fragment autentic)",
+   "kind": "literary",
+   "text": "— Omul să fie mulțumit cu sărăcia sa, căci, dacă e vorba, nu bogăția, ci liniștea colibei tale te face fericit. Dar voi să faceți după cum vă trage inima, și Dumnezeu să vă ajute și să vă acopere cu aripa bunătății sale. Eu sunt acum bătrână, și fiindcă am avut și am atât de multe bucurii în viață, nu înțeleg nemulțumirile celor tineri și mă tem ca nu cumva, căutând acum la bătrânețe un noroc nou, să pierd pe acela de care am avut parte până în ziua de astăzi și să dau la sfârșitul vieții mele de amărăciunea pe care nu o cunosc decât din frică. Voi știți, voi faceți; de mine să nu ascultați.\n\nIoan Slavici, Moara cu noroc, capitolul I. Fragment citat textual. Sursa: https://ro.wikisource.org/wiki/Moara_cu_noroc",
+   "source": "https://ro.wikisource.org/wiki/Moara_cu_noroc",
+   "author": "Ioan Slavici",
+   "work": "Moara cu noroc"
   }
  },
  "chapters": [
@@ -5816,7 +6363,577 @@
      ]
     }
    ]
+  },
+  {
+   "id": "ro-bac-r-2027b-a1",
+   "type": "open",
+   "chapter": "reading",
+   "part": "I.A",
+   "difficulty": 3,
+   "time": 420,
+   "prompt": "I.A.1. Indică în enunțuri sensurile din text ale cuvintelor „amuțit” și „pe loc”.",
+   "barem": [
+    {
+     "text": "„amuțit”: a tăcea brusc, a nu mai scoate niciun sunet.",
+     "points": 2
+    },
+    {
+     "text": "„pe loc”: imediat, în momentul acela, fără pregătire prealabilă.",
+     "points": 2
+    },
+    {
+     "text": "Răspuns formulat în enunț(uri), dacă dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Exprimare, ortografie și punctuație corecte; numai dacă răspunsul dezvoltă subiectul, chiar incomplet sau incorect.",
+     "points": 1
+    }
+   ],
+   "points": 6,
+   "explanation": "Se acceptă echivalente semantice adecvate contextului. „Pe loc” nu înseamnă „într-un loc anume”, ci „imediat”, cum arată schimbarea finalului în timpul emisiunii.",
+   "passage": "bac2027-writing-b"
+  },
+  {
+   "id": "ro-bac-r-2027b-a2",
+   "type": "open",
+   "chapter": "reading",
+   "part": "I.A",
+   "difficulty": 3,
+   "time": 420,
+   "prompt": "I.A.2. Menționează cine îl încurajează pe narator după prima citire la microfon.",
+   "barem": [
+    {
+     "text": "Profesorul de fizică, cel care îi ajuta cu aparatele.",
+     "points": 4
+    },
+    {
+     "text": "Răspuns formulat în enunț(uri), dacă dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Exprimare, ortografie și punctuație corecte; numai dacă răspunsul dezvoltă subiectul, chiar incomplet sau incorect.",
+     "points": 1
+    }
+   ],
+   "points": 6,
+   "explanation": "Informația este explicită în text; profesorul de fizică este numit drept cel care se ocupă de aparate, nu diriginta.",
+   "passage": "bac2027-writing-b"
+  },
+  {
+   "id": "ro-bac-r-2027b-a3",
+   "type": "open",
+   "chapter": "reading",
+   "part": "I.A",
+   "difficulty": 3,
+   "time": 420,
+   "prompt": "I.A.3. Precizează ce metodă folosește naratorul ca să-și scurteze pauzele și justific-o printr-o secvență din text.",
+   "barem": [
+    {
+     "text": "Metoda: se uită la ceasul de pe perete, nu la firele aparatului.",
+     "points": 2
+    },
+    {
+     "text": "Secvența repetării singure în cabinetul gol, a doua zi după-amiază.",
+     "points": 2
+    },
+    {
+     "text": "Răspuns formulat în enunț(uri), dacă dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Exprimare, ortografie și punctuație corecte; numai dacă răspunsul dezvoltă subiectul, chiar incomplet sau incorect.",
+     "points": 1
+    }
+   ],
+   "points": 6,
+   "explanation": "Metoda este observarea ceasului; secvența-suport este repetarea individuală din cabinetul gol, când descoperă că pauzele devin mai scurte.",
+   "passage": "bac2027-writing-b"
+  },
+  {
+   "id": "ro-bac-r-2027b-a4",
+   "type": "open",
+   "chapter": "reading",
+   "part": "I.A",
+   "difficulty": 3,
+   "time": 420,
+   "prompt": "I.A.4. Explică de ce schimbarea finalului în timpul emisiunii este prezentată ca o reușită.",
+   "barem": [
+    {
+     "text": "Motiv: repararea pe loc a unei probleme reale dovedește stăpânirea situației, nu citirea perfectă.",
+     "points": 2
+    },
+    {
+     "text": "Dezvoltarea nuanțată a explicației, prin observația diriginței despre învățarea din greșeală (pentru încercare: doar punctul anterior).",
+     "points": 2
+    },
+    {
+     "text": "Răspuns formulat în enunț(uri), dacă dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Exprimare, ortografie și punctuație corecte; numai dacă răspunsul dezvoltă subiectul, chiar incomplet sau incorect.",
+     "points": 1
+    }
+   ],
+   "points": 6,
+   "explanation": "Diriginta judecă fapta: cel care repară o greșeală în direct a învățat mai mult decât cel care citește fără greșeală. Nu confunda schimbarea finalului cu o citire greșită.",
+   "passage": "bac2027-writing-b"
+  },
+  {
+   "id": "ro-bac-r-2027b-a5",
+   "type": "open",
+   "chapter": "reading",
+   "part": "I.A",
+   "difficulty": 3,
+   "time": 420,
+   "prompt": "I.A.5. Prezintă în 30–50 de cuvinte cum se schimbă atitudinea naratorului față de propria voce de la începutul textului până la final.",
+   "barem": [
+    {
+     "text": "Precizarea schimbării: de la voce în șoaptă și ezitare la încredere și voce obișnuită.",
+     "points": 2
+    },
+    {
+     "text": "O secvență relevantă: repetarea singură, liniștea de după propria voce ori finalul despre bicicletă.",
+     "points": 1
+    },
+    {
+     "text": "Dezvoltarea adecvată și nuanțată a prezentării (pentru încercare: numai punctul anterior).",
+     "points": 1
+    },
+    {
+     "text": "Respectarea intervalului 30–50 de cuvinte.",
+     "points": 1
+    },
+    {
+     "text": "Exprimare, ortografie și punctuație corecte; numai dacă răspunsul dezvoltă subiectul, chiar incomplet sau incorect.",
+     "points": 1
+    }
+   ],
+   "points": 6,
+   "explanation": "Schimbarea este susținută de contrastul dintre vocea „subțire, cu o pauză lungă” de la început și concluzia finală. Răspunsul trebuie dezvoltat, nu redus la această indicație.",
+   "passage": "bac2027-writing-b"
+  },
+  {
+   "id": "ro-bac-r-2027b-b",
+   "type": "open",
+   "chapter": "writing",
+   "part": "I.B",
+   "difficulty": 3,
+   "time": 1800,
+   "prompt": "I.B. Redactează minimum 150 de cuvinte în care argumentezi dacă exercițiul repetat al unei abilități (de exemplu vorbitul în public, mersul pe bicicletă, cântatul la un instrument) poate schimba încrederea în sine. Raportează-te la text și la experiența personală sau culturală.",
+   "barem": [
+    {
+     "text": "Opinie clară. Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Primul argument: enunțare relevantă (încercare). Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Primul argument: enunțare clară și adecvată opiniei (numai împreună cu treapta anterioară). Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Primul argument: o dezvoltare relevantă. Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Primul argument: dezvoltare clară și nuanțată (numai cu treapta anterioară). Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Al doilea argument: enunțare relevantă (încercare). Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Al doilea argument: enunțare clară și adecvată opiniei (numai împreună cu treapta anterioară). Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Al doilea argument: o dezvoltare relevantă. Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Al doilea argument: dezvoltare clară și nuanțată (numai cu treapta anterioară). Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Valorificarea textului: cel puțin citare relevantă. Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Valorificarea textului: explicarea exemplului, nu doar citare (numai cu treapta anterioară). Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Valorificarea textului: integrarea adecvată în argument (pentru valorificare deplină, toate cele trei puncte). Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Raportarea la experiență personală sau culturală în dezvoltarea unui argument. Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Concluzie pertinentă. Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Conectori: utilizare cel puțin parțial adecvată. Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Conectori: utilizare corectă (numai cu treapta anterioară). Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Limba literară: maximum o greșeală lexicală/morfosintactică. Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Ortografie și punctuație: maximum o greșeală în total. Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Așezare în pagină și lizibilitate. Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Minimum 150 de cuvinte. Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    }
+   ],
+   "points": 20,
+   "explanation": "Plan posibil: exercițiul repetat reduce teama pentru că situația devine cunoscută, iar schimbarea se vede în fapte (participarea la prima emisiune). Dezvoltă două argumente distincte, unul valorificând textul, altul o experiență personală/culturală reală. Se acceptă altă opinie argumentată.",
+   "passage": "bac2027-writing-b"
+  },
+  {
+   "id": "ro-bac-r-2027b-ii",
+   "type": "open",
+   "chapter": "text",
+   "part": "II",
+   "difficulty": 3,
+   "time": 900,
+   "prompt": "II. Prezintă în minimum 50 de cuvinte două modalități de caracterizare a bătrânei din fragmentul autentic dat.",
+   "barem": [
+    {
+     "text": "Prima modalitate identificată și numită corect.",
+     "points": 1
+    },
+    {
+     "text": "Prima modalitate ilustrată printr-o secvență reală.",
+     "points": 1
+    },
+    {
+     "text": "Explicarea efectului primei modalități asupra portretului.",
+     "points": 1
+    },
+    {
+     "text": "A doua modalitate identificată și numită corect.",
+     "points": 1
+    },
+    {
+     "text": "A doua modalitate ilustrată printr-o secvență reală.",
+     "points": 1
+    },
+    {
+     "text": "Explicarea efectului celei de-a doua modalități.",
+     "points": 1
+    },
+    {
+     "text": "Utilizarea limbii literare. Numai la minimum 50 de cuvinte și dezvoltarea subiectului.",
+     "points": 1
+    },
+    {
+     "text": "Logica înlănțuirii ideilor. Numai la minimum 50 de cuvinte și dezvoltarea subiectului.",
+     "points": 1
+    },
+    {
+     "text": "Ortografie: cel mult o greșeală. Numai la minimum 50 de cuvinte și dezvoltarea subiectului.",
+     "points": 1
+    },
+    {
+     "text": "Punctuație: cel mult o greșeală. Numai la minimum 50 de cuvinte și dezvoltarea subiectului.",
+     "points": 1
+    }
+   ],
+   "points": 10,
+   "explanation": "Direct: bătrâna este numită „bătrână” și i se atribuie gândul despre mulțumirea cu sărăcia. Indirect: sfatul lăsat tinerilor („Voi știți, voi faceți”) și teama de a pierde norocul cunoscut arată experiența și rezerva față de schimbare. Replica îi aparține bătrânei, nu autorului. Barem de antrenament 6+4, nu barem oficial pentru acest fragment.",
+   "passage": "bac2027-moara"
+  },
+  {
+   "id": "ro-bac-r-2027b-iii-real",
+   "type": "open",
+   "chapter": "literary",
+   "part": "III",
+   "difficulty": 3,
+   "time": 3600,
+   "prompt": "III · REAL/TEHNOLOGIC. Redactează minimum 400 de cuvinte despre particularitățile unui text poetic studiat de George Bacovia. Evidențiază două trăsături de încadrare literară, comentează două imagini/idei relevante pentru temă și analizează două elemente de compoziție/limbaj. Ordinea reperelor este liberă.",
+   "barem": [
+    {
+     "text": "Precizarea perioadei, curentului sau orientării tematice.",
+     "points": 2
+    },
+    {
+     "text": "Numirea primei trăsături.",
+     "points": 1
+    },
+    {
+     "text": "Numirea celei de-a doua trăsături.",
+     "points": 1
+    },
+    {
+     "text": "Evidențierea primei trăsături prin text.",
+     "points": 1
+    },
+    {
+     "text": "Evidențierea celei de-a doua trăsături prin text.",
+     "points": 1
+    },
+    {
+     "text": "Precizarea temei.",
+     "points": 2
+    },
+    {
+     "text": "Prima imagine/idee poetică: încercare relevantă de comentare.",
+     "points": 1
+    },
+    {
+     "text": "Prima imagine/idee poetică: comentare adecvată (numai cu treapta anterioară).",
+     "points": 1
+    },
+    {
+     "text": "A doua imagine/idee poetică: încercare relevantă de comentare.",
+     "points": 1
+    },
+    {
+     "text": "A doua imagine/idee poetică: comentare adecvată (numai cu treapta anterioară).",
+     "points": 1
+    },
+    {
+     "text": "Primul element de compoziție/limbaj: abordare schematică relevantă.",
+     "points": 1
+    },
+    {
+     "text": "Primul element: analiză (numai cu treapta anterioară).",
+     "points": 1
+    },
+    {
+     "text": "Primul element: justificarea relevanței (toate cele trei puncte).",
+     "points": 1
+    },
+    {
+     "text": "Al doilea element de compoziție/limbaj: abordare schematică relevantă.",
+     "points": 1
+    },
+    {
+     "text": "Al doilea element: analiză (numai cu treapta anterioară).",
+     "points": 1
+    },
+    {
+     "text": "Al doilea element: justificarea relevanței (toate cele trei puncte).",
+     "points": 1
+    },
+    {
+     "text": "Redactare: Introducere, cuprins, încheiere. Numai dacă eseul are minimum 400 de cuvinte și dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: Înlănțuire logică a ideilor. Numai dacă eseul are minimum 400 de cuvinte și dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: Analiză/argumentare cel puțin schematică. Numai dacă eseul are minimum 400 de cuvinte și dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: Relații cel puțin parțial adecvate între idei și argumente (numai cu treapta anterioară). Numai dacă eseul are minimum 400 de cuvinte și dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: Analiză și argumentare relevante, adecvate în totalitate (toate cele trei puncte). Numai dacă eseul are minimum 400 de cuvinte și dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: Limbă literară: vocabular cel puțin adecvat, deși restrâns. Numai dacă eseul are minimum 400 de cuvinte și dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: Stil, lexic variat și sintaxă adecvate (numai cu treapta anterioară). Numai dacă eseul are minimum 400 de cuvinte și dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: Ortografie: cel mult două greșeli. Numai dacă eseul are minimum 400 de cuvinte și dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: Ortografie: cel mult o greșeală (numai cu treapta anterioară). Numai dacă eseul are minimum 400 de cuvinte și dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: Punctuație: cel mult două greșeli. Numai dacă eseul are minimum 400 de cuvinte și dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: Punctuație: cel mult o greșeală (numai cu treapta anterioară). Numai dacă eseul are minimum 400 de cuvinte și dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: Așezare în pagină și lizibilitate. Numai dacă eseul are minimum 400 de cuvinte și dezvoltă subiectul.",
+     "points": 1
+    }
+   ],
+   "points": 30,
+   "explanation": "Pentru Plumb poți analiza atmosfera de închidere și împuținare, motivul spațiului apăsător, corespondența dintre titlu și imagini (plumbul sicriului, al florilor), repetarea și muzicalitatea grea. Consultă textul integral într-o ediție legală; nu inventa citate. Aceste repere sunt comentariu original, nu textul poeziei."
+  },
+  {
+   "id": "ro-bac-r-2027b-iii-human",
+   "type": "open",
+   "chapter": "literary",
+   "part": "III",
+   "difficulty": 3,
+   "time": 3600,
+   "prompt": "III · UMANIST/PEDAGOGIC. Redactează minimum 400 de cuvinte despre particularitățile de construcție a unui personaj într-o comedie studiată: statut, o trăsătură prin două scene comentate, două componente de structură/limbaj relevante. Ordinea reperelor este liberă.",
+   "barem": [
+    {
+     "text": "Statut social/psihologic/moral: încercare relevantă. Autoevaluare pe treptele oficiale: încercare 1 p, prezentare ezitantă 3 p, adecvată și nuanțată 6 p; bifează numai primele 1, 3 sau toate 6 trepte.",
+     "points": 1
+    },
+    {
+     "text": "Statut: dezvoltarea primei observații. Autoevaluare pe treptele oficiale: încercare 1 p, prezentare ezitantă 3 p, adecvată și nuanțată 6 p; bifează numai primele 1, 3 sau toate 6 trepte.",
+     "points": 1
+    },
+    {
+     "text": "Statut: prima dimensiune explicată. Autoevaluare pe treptele oficiale: încercare 1 p, prezentare ezitantă 3 p, adecvată și nuanțată 6 p; bifează numai primele 1, 3 sau toate 6 trepte.",
+     "points": 1
+    },
+    {
+     "text": "Statut: a doua dimensiune relevantă. Autoevaluare pe treptele oficiale: încercare 1 p, prezentare ezitantă 3 p, adecvată și nuanțată 6 p; bifează numai primele 1, 3 sau toate 6 trepte.",
+     "points": 1
+    },
+    {
+     "text": "Statut: corelarea dimensiunilor cu textul. Autoevaluare pe treptele oficiale: încercare 1 p, prezentare ezitantă 3 p, adecvată și nuanțată 6 p; bifează numai primele 1, 3 sau toate 6 trepte.",
+     "points": 1
+    },
+    {
+     "text": "Statut: prezentare nuanțată în ansamblu. Autoevaluare pe treptele oficiale: încercare 1 p, prezentare ezitantă 3 p, adecvată și nuanțată 6 p; bifează numai primele 1, 3 sau toate 6 trepte.",
+     "points": 1
+    },
+    {
+     "text": "Numirea unei trăsături a personajului.",
+     "points": 2
+    },
+    {
+     "text": "Prima scenă: numire relevantă sau rezumare.",
+     "points": 1
+    },
+    {
+     "text": "Prima scenă: comentare care evidențiază trăsătura (numai cu treapta anterioară).",
+     "points": 1
+    },
+    {
+     "text": "A doua scenă: numire relevantă sau rezumare.",
+     "points": 1
+    },
+    {
+     "text": "A doua scenă: comentare care evidențiază trăsătura (numai cu treapta anterioară).",
+     "points": 1
+    },
+    {
+     "text": "Prima componentă de structură/limbaj: abordare schematică.",
+     "points": 1
+    },
+    {
+     "text": "Prima componentă: analiză (numai cu treapta anterioară).",
+     "points": 1
+    },
+    {
+     "text": "Prima componentă: justificarea relevanței pentru personaj (toate cele trei puncte).",
+     "points": 1
+    },
+    {
+     "text": "A doua componentă de structură/limbaj: abordare schematică.",
+     "points": 1
+    },
+    {
+     "text": "A doua componentă: analiză (numai cu treapta anterioară).",
+     "points": 1
+    },
+    {
+     "text": "A doua componentă: justificarea relevanței pentru personaj (toate cele trei puncte).",
+     "points": 1
+    },
+    {
+     "text": "Redactare: Introducere, cuprins, încheiere. Numai dacă eseul are minimum 400 de cuvinte și dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: Înlănțuire logică a ideilor. Numai dacă eseul are minimum 400 de cuvinte și dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: Analiză/argumentare cel puțin schematică. Numai dacă eseul are minimum 400 de cuvinte și dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: Relații cel puțin parțial adecvate între idei și argumente (numai cu treapta anterioară). Numai dacă eseul are minimum 400 de cuvinte și dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: Analiză și argumentare relevante, adecvate în totalitate (toate cele trei puncte). Numai dacă eseul are minimum 400 de cuvinte și dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: Limbă literară: vocabular cel puțin adecvat, deși restrâns. Numai dacă eseul are minimum 400 de cuvinte și dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: Stil, lexic variat și sintaxă adecvate (numai cu treapta anterioară). Numai dacă eseul are minimum 400 de cuvinte și dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: Ortografie: cel mult două greșeli. Numai dacă eseul are minimum 400 de cuvinte și dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: Ortografie: cel mult o greșeală (numai cu treapta anterioară). Numai dacă eseul are minimum 400 de cuvinte și dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: Punctuație: cel mult două greșeli. Numai dacă eseul are minimum 400 de cuvinte și dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: Punctuație: cel mult o greșeală (numai cu treapta anterioară). Numai dacă eseul are minimum 400 de cuvinte și dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: Așezare în pagină și lizibilitate. Numai dacă eseul are minimum 400 de cuvinte și dezvoltă subiectul.",
+     "points": 1
+    }
+   ],
+   "points": 30,
+   "explanation": "De exemplu, Ștefan Tipătescu din „O scrisoare pierdută” de I. L. Caragiale: prefectul orașului, împărțit între loialitatea politică și relația cu Zoe; o trăsătură (șovăiala morală) se poate ilustra în discuția despre scrisoare și în confruntarea cu Catavencu; replicile, didascaliile și ironia narativă sunt componente de structură/limbaj. Analizează scene reale din opera citită legal, fără a confunda comedia cu proza. Sunt acceptate și alte comedii studiate.",
+   "rubricGroups": [
+    {
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "allowed": [
+      0,
+      1,
+      3,
+      6
+     ]
+    }
+   ]
   }
  ],
- "version": "9ea8d9836ecd2e521926093147f2927480c8bb60d2adf7c796883b3f02425f4d"
+ "version": "9555bf438ea621e88d311c1de31d6fccceb74951dfd31ea0884ec3a5ec3e2d78"
 }

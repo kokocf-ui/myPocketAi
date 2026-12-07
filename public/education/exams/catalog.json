@@ -375,8 +375,8 @@
    "exam": "bac",
    "subject": "romanian",
    "file": "RO/bac-romanian.json",
-   "version": "9ea8d9836ecd2e521926093147f2927480c8bb60d2adf7c796883b3f02425f4d",
-   "items": 150,
+   "version": "9555bf438ea621e88d311c1de31d6fccceb74951dfd31ea0884ec3a5ec3e2d78",
+   "items": 159,
    "title": "Bacalaureat — Limba și literatura română (real/tehnologic și umanist/pedagogic)"
   },
   {
@@ -402,10 +402,10 @@
    "exam": "en8",
    "subject": "romanian",
    "file": "RO/en8-romanian.json",
-   "version": "de4d64ac379ef8b118cdb746c248718b69ddbd7a24a843c061b922a3fd7258f8",
-   "items": 110,
+   "version": "a3e9a08701e1fa210d8a657fa944403dd50effa841d0fa70e2f0ca688765224a",
+   "items": 128,
    "title": "Evaluarea Națională clasa a VIII-a — Limba și literatura română"
   }
  ],
- "version": "713f80fb09d24c316df1e0db478dd0679854c73658559165fa865345d26faf7a"
+ "version": "5284f528c4431b52682242d65f6e2b04994f53a298466cea1d8b25e66c981714"
 }

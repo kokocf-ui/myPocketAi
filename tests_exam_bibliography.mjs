@@ -20,11 +20,16 @@ for(const [id,r] of Object.entries(data.resources)){
 for(const institution of data.institutions){
  const record=entries.find(r=>r.country==='RO'&&r.program===institution.program&&(r.bibliographyId===institution.id||r.source===institution.source));
  assert.ok(record,'Selectable institution missing: '+institution.id);
+ assert.ok(['candidate','source-identified','requirements-reviewed','material-tested'].includes(institution.reviewStatus),institution.id+' review status');
  for(const id of institution.resourceIds)assert.ok(data.resources[id],id);
  const ctx=select({country:'RO',exam:'university',programme:institution.program,session:2027,admissionRecord:record});
  assert.equal(ctx.institution.id,institution.id);
  assert.deepEqual(ctx.resources.map(r=>r.id),institution.resourceIds);
  assert.ok(ctx.note.length>40);
+}
+for(const id of ['ubb-drept','ubb-litere','uaic-informatica','upb-cti','uvt-informatica']){
+ const row=data.institutions.find(r=>r.id===id);assert.ok(row,'New inventory row '+id);
+ assert.ok(row.resourceIds.length>=1,id+' ships reviewed sources');
 }
 const base={country:'RO',exam:'bac',subject:'romanian',session:2027,track:'umanist'};
 assert.equal(select({...base,country:'MD'}),null);
@@ -46,4 +51,4 @@ const arch=data.resources['arch-books'];assert.equal(arch.kind,'recommended');as
 const text=examBibliographyText(en);assert.match(text,/Sesiunea selectată: 2027/);assert.ok(text.includes('https://doom.lingv.ro/'));
 const sandbox={};vm.createContext(sandbox);vm.runInContext(EXAM_BIBLIOGRAPHY_SCRIPT,sandbox);assert.equal(sandbox.examBibliographyContext(base).resources.length,human.resources.length);
 assert.match(EXAM_UI_SCRIPT,/examBibliographyButton\(panel,\{\.\.\.examJourney\}\)/);
-console.log('PASS exam bibliography: '+Object.keys(data.resources).length+' dated resources; 7 institution/programme mappings across 6 priority domains; profile/year/subject isolation, legal-access labels and explicit gaps; no network or AI');
+console.log('PASS exam bibliography: '+Object.keys(data.resources).length+' dated resources; '+data.institutions.length+' institution/programme mappings across 6 priority domains with explicit review statuses; profile/year/subject isolation, legal-access labels and explicit gaps; no network or AI');

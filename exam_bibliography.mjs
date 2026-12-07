@@ -27,7 +27,8 @@ export function examBibliographyContext(j){
  return {exam:j.exam,institution,note,resources,session:Number(j.session),hasSessionMismatch:resources.some(r=>r.year&&!(r.years||[r.year]).includes(Number(j.session)))};
 }
 export function examBibliographyText(ctx){
- return '# Bibliografie și aprofundare\n\n'+(ctx.institution?ctx.institution.name+'\n':'')+'Sesiunea selectată: '+ctx.session+'\n'+ctx.note+
+ const status=ctx.institution?.reviewStatus?(EXAM_BIBLIOGRAPHY.reviewLabels?.[ctx.institution.reviewStatus]?.[0]||ctx.institution.reviewStatus):'';
+ return '# Bibliografie și aprofundare\n\n'+(ctx.institution?ctx.institution.name+'\n'+(status?'Stadiu inventar: '+status+'\n':''):'')+'Sesiunea selectată: '+ctx.session+'\n'+ctx.note+
   '\n\nLegăturile au fost consultate la data indicată. Disponibilitatea viitoare și aplicabilitatea la altă sesiune nu sunt garantate. O trimitere bibliografică nu oferă automat cartea integrală.\n\n'+ctx.resources.map(r=>r.title+'\nTip: '+r.kind+' · an: '+(r.years?r.years.join(', '):(r.year||'instrument general'))+' · consultat: '+r.checkedAt+'\n'+r.note+'\n'+r.url+'\nAcces: '+r.access).join('\n\n');
 }
 export function examBibliographyOpen(j){
@@ -39,6 +40,7 @@ export function examBibliographyOpen(j){
  const body=examEl('section','','exam-bibliography-body');body.style.cssText='padding:12px;min-width:0;';
  body.append(examEl('p',ctx.institution?.name||examLabel('Surse pentru examenul ales','Sources for the selected examination')),examEl('p',examLabel('Sesiunea selectată: ','Selected sitting: ')+ctx.session));
  body.append(examEl('p',ctx.note,'exam-bibliography-scope'));
+ if(ctx.institution?.reviewStatus){const labels=EXAM_BIBLIOGRAPHY.reviewLabels?.[ctx.institution.reviewStatus];body.append(examEl('p',examLabel('Stadiu inventar: '+(labels?.[0]||ctx.institution.reviewStatus),'Inventory stage: '+(labels?.[1]||ctx.institution.reviewStatus)),'exam-bibliography-status'));}
  if(ctx.hasSessionMismatch)body.append(examEl('p',examLabel('Unele documente sunt pentru alt an. Nu confirmă cerințele sesiunii selectate.','Some documents refer to another year. They do not confirm requirements for the selected sitting.'),'exam-bibliography-year-warning'));
  body.append(examEl('p',examLabel('Data consultării indică verificarea paginii, nu o garanție permanentă a linkului. Linkurile se deschid online; lista nu descarcă automat cărți și nu folosește AI.','The review date records a page check, not a permanent link guarantee. Links open online; this list does not download books automatically or use AI.')));
  if(typeof navigator!=='undefined'&&navigator.onLine===false)body.append(examEl('p',examLabel('Ești offline: lista rămâne vizibilă, dar paginile externe necesită internet.','You are offline: the list remains visible, but external pages need internet.')));

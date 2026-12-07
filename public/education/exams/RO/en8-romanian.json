@@ -37,13 +37,13 @@
    "sesiuni ulterioare neverificate"
   ]
  },
- "notice": "Antrenament, nu subiect oficial. O singură variantă fixă, raportată la modelul CNCE 2027: două texte-suport, 9 cerințe de lectură (38 p), 8 de limbă (32 p), redactare 20 p și 10 p din oficiu; 120 minute. Fragmentul D-l Goe este autentic; al doilea text este explicativ original. Răspunsurile deschise sunt autoevaluate după baremul de antrenament, nu corectate automat. Exercițiile vechi de redactare de 30 p rămân numai în antrenament, nu în simulare. Acoperire parțială; varianta pentru secțiile maghiare și alte sesiuni nu sunt certificate.",
+ "notice": "Antrenament, nu subiect oficial. Două lucrări fixe, raportate la modelul CNCE 2027: două texte-suport, 9 cerințe de lectură (38 p), 8 de limbă (32 p), redactare 20 p și 10 p din oficiu; 120 minute. În fiecare lucrare primul fragment este autentic (D-l Goe, respectiv Bubico), iar al doilea text este explicativ original. Răspunsurile deschise sunt autoevaluate după baremul de antrenament, nu corectate automat. Exercițiile vechi de redactare de 30 p rămân numai în antrenament, nu în simulare. Acoperire parțială; varianta pentru secțiile maghiare și alte sesiuni nu sunt certificate.",
  "simulation": {
   "minutes": 120,
   "office": 10,
   "formulaSheet": false,
   "referenceSession": 2027,
-  "coverage": "one-original-training-paper",
+  "coverage": "two-original-training-papers",
   "parts": [
    {
     "id": "I.A",
@@ -82,6 +82,190 @@
     "take": 1,
     "itemIds": [
      "ro-en8-r-2027-s2"
+    ]
+   }
+  ],
+  "papers": [
+   {
+    "id": "v1",
+    "label": "Lucrarea 1 · D-l Goe / Învățarea prin verificare",
+    "minutes": 120,
+    "office": 10,
+    "marks": 90,
+    "total": 90,
+    "gradeScale": [
+     [
+      0,
+      1
+     ],
+     [
+      10,
+      2
+     ],
+     [
+      20,
+      3
+     ],
+     [
+      30,
+      4
+     ],
+     [
+      40,
+      5
+     ],
+     [
+      50,
+      6
+     ],
+     [
+      60,
+      7
+     ],
+     [
+      70,
+      8
+     ],
+     [
+      80,
+      9
+     ],
+     [
+      85,
+      10
+     ]
+    ],
+    "parts": [
+     {
+      "id": "I.A",
+      "label": "Subiectul I · Partea I · Lectură · 38 p",
+      "take": 9,
+      "itemIds": [
+       "ro-en8-r-2027-a1",
+       "ro-en8-r-2027-a2",
+       "ro-en8-r-2027-a3",
+       "ro-en8-r-2027-a4",
+       "ro-en8-r-2027-a5",
+       "ro-en8-r-2027-a6",
+       "ro-en8-r-2027-a7",
+       "ro-en8-r-2027-a8",
+       "ro-en8-r-2027-a9"
+      ]
+     },
+     {
+      "id": "I.B",
+      "label": "Subiectul I · Partea a II-a · Limbă · 32 p",
+      "take": 8,
+      "itemIds": [
+       "ro-en8-r-2027-b1",
+       "ro-en8-r-2027-b2",
+       "ro-en8-r-2027-b3",
+       "ro-en8-r-2027-b4",
+       "ro-en8-r-2027-b5",
+       "ro-en8-r-2027-b6",
+       "ro-en8-r-2027-b7",
+       "ro-en8-r-2027-b8"
+      ]
+     },
+     {
+      "id": "II",
+      "label": "Subiectul al II-lea · Redactare · 20 p",
+      "take": 1,
+      "itemIds": [
+       "ro-en8-r-2027-s2"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "v2",
+    "label": "Lucrarea 2 · Bubico / Muzeul din sertar",
+    "minutes": 120,
+    "office": 10,
+    "marks": 90,
+    "total": 90,
+    "gradeScale": [
+     [
+      0,
+      1
+     ],
+     [
+      10,
+      2
+     ],
+     [
+      20,
+      3
+     ],
+     [
+      30,
+      4
+     ],
+     [
+      40,
+      5
+     ],
+     [
+      50,
+      6
+     ],
+     [
+      60,
+      7
+     ],
+     [
+      70,
+      8
+     ],
+     [
+      80,
+      9
+     ],
+     [
+      85,
+      10
+     ]
+    ],
+    "parts": [
+     {
+      "id": "I.A",
+      "label": "Subiectul I · Partea I · Lectură · 38 p",
+      "take": 9,
+      "itemIds": [
+       "ro-en8-r-2027b-a1",
+       "ro-en8-r-2027b-a2",
+       "ro-en8-r-2027b-a3",
+       "ro-en8-r-2027b-a4",
+       "ro-en8-r-2027b-a5",
+       "ro-en8-r-2027b-a6",
+       "ro-en8-r-2027b-a7",
+       "ro-en8-r-2027b-a8",
+       "ro-en8-r-2027b-a9"
+      ]
+     },
+     {
+      "id": "I.B",
+      "label": "Subiectul I · Partea a II-a · Limbă · 32 p",
+      "take": 8,
+      "itemIds": [
+       "ro-en8-r-2027b-b1",
+       "ro-en8-r-2027b-b2",
+       "ro-en8-r-2027b-b3",
+       "ro-en8-r-2027b-b4",
+       "ro-en8-r-2027b-b5",
+       "ro-en8-r-2027b-b6",
+       "ro-en8-r-2027b-b7",
+       "ro-en8-r-2027b-b8"
+      ]
+     },
+     {
+      "id": "II",
+      "label": "Subiectul al II-lea · Redactare · 20 p",
+      "take": 1,
+      "itemIds": [
+       "ro-en8-r-2027b-s2"
+      ]
+     }
     ]
    }
   ]
@@ -123,6 +307,25 @@
     {
      "kind": "training",
      "title": "Învățarea prin verificare",
+     "rights": "original-training"
+    }
+   ]
+  },
+  "en2027-pair-b": {
+   "title": "Două texte pentru antrenament — Bubico / Muzeul din sertar",
+   "kind": "mixed",
+   "text": "TEXTUL 1 — fragment autentic, I. L. Caragiale, Bubico (operă în domeniul public)\nNouă ceasuri și nouă minute... Peste șase minute pleacă trenul. Un minut încă și se-nchide casa. Repede-mi iau biletul, ies pe peron, alerg la tren, sunt în vagon... Trec de colo până colo prin coridor, să văz în care compartiment aș găsi un loc mai comod... Aci. O damă singură, și fumează, atât mai bine! Intru și salut, când auz o mârâitură și văz apărând dintr-un paneraș de lângă cocoana capul unui cățel lățos, plin de funde de panglici roșii și albastre, care-ncepe să mă latre ca pe un făcător de rele intrat noaptea în iatacul stăpânii-si.\n– Bubico! zice cocoana... șezi mumos, mamă!\n„Norocul meu, gândesc eu, să trăiesc bine!... Lua-te-ar dracul de javră!”\nBubico se liniștește puțin; nu mai latră; își retrage capul în paneraș, unde i-l acopere iar cocoana cu un tărtănaș de lână roșie; dar tot mârâie înfundat... Eu, foarte plictisit, mă lungesc pe canapeaua din fața cocoanii și-nchiz ochii. Trenul a pornit... Prin coridor umblă pasajeri și vorbesc. Bubico mârâie arțăgos.\n[...]\nCocoana își învelește favoritul mângâindu-l „mumos”; eu mă lungesc la loc închizând ochii, pe când Bubico mârâie înfundat ca tunetul care se tot depărtează după trecerea unei grozave furtuni. Acum nu se mai aude de loc. Dar auz hârșâitul unui chibrit: cocoana își aprinde o țigaretă... Încă nu mi-e somn. De ce n-aș aprinde și eu una? A! de degrabă să nu pierz trenul, am uitat să-mi iau chibrituri. Dar nu face nimic... S-o rog pe mamița lui Bubico... Scot o țigaretă, mă ridic și dau să m-apropiu de cocoana. Dar n-apuc să fac bine o mișcare, și Bubico scoate capul lătrându-mă mai furios decât pe conductor; latră și chelălăie și tușește și...\n– Bubico – zice cocoana – șezi mumos, mamițico!\n„Lovi-te-ar jigodia, potaia dracului!” zic în gândul meu. N-am văzut de când sunt o javră mai antipatică și mai scârboasă... Dacă aș putea, i-aș rupe gâtul.\nÎn zbieretele desperate ale lui Bubico, mamițica îmi dă s-aprind. Îi mulțumesc și m-așez în locul cel mai depărtat din compartiment, de teamă că n-am să mai pot rezista pornirii și am să-i trag la cap când și l-o mai scoate din paner.\n– Frumușel cățel aveți, zic eu cocoanii, după câteva momente de tăcere; da' rău!\n– Aș! nu e rău, zice cocoana; până se-nvață cu omul; dar nu știți ce cuminte și fidel este, și deștept! Ei bine! e ca un om, frate! doar că nu vorbește...\nSursa: https://ro.wikisource.org/wiki/Bubico\nFragment din corpusul public, cu omisiuni marcate prin [...]; nu este o ediție critică.\n\nTEXTUL 2 — Muzeul din sertar. Text explicativ original pentru antrenament, nu fragment atribuit unui autor literar.\nÎntr-o clasă de gimnaziu, un profesor de istorie a propus un experiment: fiecare elev să aducă un obiect mic, încăput într-un sertar de birou, care să spună o poveste din viața familiei lui. Sertarul a fost golit, curățat și transformat într-o vitrină, cu o singură etichetă scrisă de mână pentru fiecare obiect.\nLa început, obiectele au părut mărunte: un chepeng de ceainic, un bilet de tren păstrat într-o carte, o mănușă de lucru de mărimea unei palme de copil. Fiecare etichetă avea însă două rânduri: ce este obiectul și de ce a fost ales. Când vizitatorii — elevi de la alte clase și părinți — citeau acele două rânduri, obiectele își schimbau înțelesul. Un bilet de tren devenea o călătorie; o mănușă devenea o meserie.\nMuzeul nu are încălzire proprie, paznic sau casă de bilete. Are un registru în care fiecare vizitator scrie ce obiect a privit mai mult timp. La sfârșitul lunii, clasa citește registrul și discută de ce unele povești rămân în minte mai mult decât altele. Astfel, muzeul din sertar nu colectează obiecte, ci felul în care oamenii le privesc.",
+   "components": [
+    {
+     "kind": "literary",
+     "author": "I. L. Caragiale",
+     "work": "Bubico",
+     "source": "https://ro.wikisource.org/wiki/Bubico",
+     "rights": "public-domain-work"
+    },
+    {
+     "kind": "training",
+     "title": "Muzeul din sertar",
      "rights": "original-training"
     }
    ]
@@ -2798,7 +3001,563 @@
    ],
    "points": 20,
    "explanation": "O direcție posibilă: educația nu se reduce la laudă și indulgență. Analizează contrastul dintre situația școlară a copilului și recompensa promisă, dialogul și corecturile greșite. Nerăbdarea este susținută de tonul de comandă; nu inventa citate. Barem de antrenament pentru autoevaluare, nu corectare automată sau notă oficială."
+  },
+  {
+   "id": "ro-en8-r-2027b-a1",
+   "type": "single",
+   "chapter": "reading",
+   "part": "I.A",
+   "difficulty": 2,
+   "time": 150,
+   "points": 2,
+   "passage": "en2027-pair-b",
+   "prompt": "I.A.1. Completează: călătorul urcă în tren la ora ___ , iar cățelul se numește ___ .",
+   "choices": [
+    "șase minute / Rex",
+    "nouă ceasuri și nouă minute / Bubico",
+    "opt fără zece / Bobi",
+    "zece și jumătate / Azorel"
+   ],
+   "correct": 1,
+   "explanation": "Textul 1 deschide cu „Nouă ceasuri și nouă minute... Peste șase minute pleacă trenul”, iar numele cățelului este repetat de cocoană."
+  },
+  {
+   "id": "ro-en8-r-2027b-a2",
+   "type": "single",
+   "chapter": "reading",
+   "part": "I.A",
+   "difficulty": 2,
+   "time": 150,
+   "points": 2,
+   "passage": "en2027-pair-b",
+   "prompt": "I.A.2. Ce face călătorul imediat ce intră în vagon?",
+   "choices": [
+    "Îl întreabă pe conductor despre orar.",
+    "Își aprinde o țigaretă.",
+    "Deschide panerașul cocoanei.",
+    "Trece prin coridor, căutând un compartiment comod."
+   ],
+   "correct": 3,
+   "explanation": "„Trec de colo până colo prin coridor, să văz în care compartiment aș găsi un loc mai comod” — căutarea locului precede orice altă acțiune."
+  },
+  {
+   "id": "ro-en8-r-2027b-a3",
+   "type": "single",
+   "chapter": "reading",
+   "part": "I.A",
+   "difficulty": 2,
+   "time": 150,
+   "points": 2,
+   "passage": "en2027-pair-b",
+   "prompt": "I.A.3. Unde păstrează cocoana cățelul când acesta se liniștește?",
+   "choices": [
+    "În bagajul de pe raft.",
+    "Într-o cușcă de metal.",
+    "Sub scaunul din față.",
+    "Într-un paneraș lângă ea, acoperit cu un tărtănaș de lână."
+   ],
+   "correct": 3,
+   "explanation": "„își retrage capul în paneraș, unde i-l acopere iar cocoana cu un tărtănaș de lână roșie” — locul și acoperământul sunt explicite."
+  },
+  {
+   "id": "ro-en8-r-2027b-a4",
+   "type": "single",
+   "chapter": "reading",
+   "part": "I.A",
+   "difficulty": 2,
+   "time": 150,
+   "points": 2,
+   "passage": "en2027-pair-b",
+   "prompt": "I.A.4. De ce are nevoie călătorul de chibrituri?",
+   "choices": [
+    "Vrea să se uite la ceasul de perete.",
+    "Vrea să aprindă lampa compartimentului.",
+    "Vrea să-și aprindă o țigaretă și a uitat chibriturile acasă.",
+    "Vrea să scrie o scrisoare în tren."
+   ],
+   "correct": 2,
+   "explanation": "„am uitat să-mi iau chibrituri” — îi trebuie ca să-și aprindă țigarea, după ce vede că își aprinde și cocoana."
+  },
+  {
+   "id": "ro-en8-r-2027b-a5",
+   "type": "open",
+   "chapter": "reading",
+   "part": "I.A",
+   "difficulty": 2,
+   "time": 300,
+   "passage": "en2027-pair-b",
+   "prompt": "I.A.5. Notează A sau F pentru fiecare afirmație: (1) Trenul pleacă la șase minute după ce călătorul își ia biletul. (2) Cocoana îl mustră aspru pe Bubico când latră. (3) Bubico reacționează când călătorul se apropie de cocoană. (4) Cocoana spune despre Bubico că este deștept. (5) În textul 2, muzeul este găzduit de o sală de expoziție a orașului. (6) Fiecare obiect din muzeu are o etichetă cu două rânduri.",
+   "barem": [
+    {
+     "text": "(1) A",
+     "points": 1
+    },
+    {
+     "text": "(2) F",
+     "points": 1
+    },
+    {
+     "text": "(3) A",
+     "points": 1
+    },
+    {
+     "text": "(4) A",
+     "points": 1
+    },
+    {
+     "text": "(5) F",
+     "points": 1
+    },
+    {
+     "text": "(6) A",
+     "points": 1
+    }
+   ],
+   "points": 6,
+   "explanation": "Cheia este A, F, A, A, F, A. Cocoana îl alintă („șezi mumos”), nu îl mustră; muzeul stă într-un sertar de birou din clasă, nu într-o sală a orașului. Un singur răspuns pentru fiecare afirmație; două variante la aceeași afirmație: 0 p."
+  },
+  {
+   "id": "ro-en8-r-2027b-a6",
+   "type": "open",
+   "chapter": "reading",
+   "part": "I.A",
+   "difficulty": 2,
+   "time": 300,
+   "passage": "en2027-pair-b",
+   "prompt": "I.A.6. Precizează, în minimum două enunțuri, o trăsătură a cocoanei și ilustreaz-o cu o secvență din text.",
+   "barem": [
+    {
+     "text": "Precizarea trăsăturii: de exemplu atașamentul exagerat față de cățel sau lipsa de observație față de ceilalți călători.",
+     "points": 2
+    },
+    {
+     "text": "Ilustrare printr-o secvență reală relevantă: alintarea cu „mumos”, acoperirea cățelului sau vorbirea despre el ca despre un om.",
+     "points": 2
+    },
+    {
+     "text": "Cel mult o greșeală de ortografie/punctuație.",
+     "points": 1
+    },
+    {
+     "text": "Minimum două enunțuri.",
+     "points": 1
+    }
+   ],
+   "points": 6,
+   "explanation": "Se acceptă orice trăsătură susținută de o secvență efectiv prezentă. Nu confunda autorul cu naratorul care o ironizează pe cocoană."
+  },
+  {
+   "id": "ro-en8-r-2027b-a7",
+   "type": "open",
+   "chapter": "reading",
+   "part": "I.A",
+   "difficulty": 2,
+   "time": 300,
+   "passage": "en2027-pair-b",
+   "prompt": "I.A.7. Compară, în minimum 30 de cuvinte, atitudinea călătorului față de Bubico (textul 1) cu cea a elevilor față de obiectele mărunte (textul 2), valorificând câte o secvență din fiecare text.",
+   "barem": [
+    {
+     "text": "O asemănare sau o deosebire explicită între atitudini.",
+     "points": 2
+    },
+    {
+     "text": "Prezentarea atitudinii din textul 1, prin secvență relevantă.",
+     "points": 1
+    },
+    {
+     "text": "Prezentarea atitudinii din textul 2, prin secvență relevantă.",
+     "points": 1
+    },
+    {
+     "text": "Norme de exprimare, punctuație și ortografie: cel mult o greșeală; numai dacă este îndeplinită cerința de conținut.",
+     "points": 1
+    },
+    {
+     "text": "Minimum 30 de cuvinte; se punctează numai dacă există comparare.",
+     "points": 1
+    }
+   ],
+   "points": 6,
+   "explanation": "Călătorul respinge cățelul („javră”, „antipatic”); elevii acordă atenție obiectelor mărunte și le redau povestea. Parafrazarea adecvată este acceptată: citarea nu este obligatorie."
+  },
+  {
+   "id": "ro-en8-r-2027b-a8",
+   "type": "open",
+   "chapter": "reading",
+   "part": "I.A",
+   "difficulty": 2,
+   "time": 300,
+   "passage": "en2027-pair-b",
+   "prompt": "I.A.8. Crezi că obiectele mărunte pot păstra amintiri? Motivează în 50–100 de cuvinte, valorificând textul 2.",
+   "barem": [
+    {
+     "text": "Un răspuns clar la întrebare.",
+     "points": 1
+    },
+    {
+     "text": "Motivarea răspunsului printr-un argument adecvat.",
+     "points": 1
+    },
+    {
+     "text": "Valorificarea adecvată a textului: prima observație relevantă.",
+     "points": 1
+    },
+    {
+     "text": "Dezvoltarea valorificării (de exemplu eticheta cu două rânduri sau registrul vizitatorilor); pentru încercare: doar punctul anterior.",
+     "points": 1
+    },
+    {
+     "text": "Norme de exprimare, punctuație și ortografie: cel mult o greșeală; numai dacă este îndeplinită cerința de conținut.",
+     "points": 1
+    },
+    {
+     "text": "50–100 de cuvinte, numai dacă se răspunde la întrebare.",
+     "points": 1
+    }
+   ],
+   "points": 6,
+   "explanation": "Un răspuns posibil leagă amintirea de povestea atașată obiectului (biletul devine o călătorie); sunt acceptate și alte opinii motivate."
+  },
+  {
+   "id": "ro-en8-r-2027b-a9",
+   "type": "open",
+   "chapter": "reading",
+   "part": "I.A",
+   "difficulty": 2,
+   "time": 300,
+   "passage": "en2027-pair-b",
+   "prompt": "I.A.9. Asociază textul 2 cu un text literar citit, prezentând în 50–100 de cuvinte o valoare comună, prin câte o secvență relevantă din fiecare text.",
+   "barem": [
+    {
+     "text": "Numirea unei valori din textul dat, de exemplu atenția pentru lucrurile mărunte.",
+     "points": 1
+    },
+    {
+     "text": "Titlul și autorul unui text literar ales pertinent.",
+     "points": 1
+    },
+    {
+     "text": "O referire relevantă la textul dat, care susține valoarea.",
+     "points": 1
+    },
+    {
+     "text": "O referire relevantă la textul literar, legată de aceeași valoare; dacă prezentarea este doar încercată: cel mult unul dintre aceste două puncte.",
+     "points": 1
+    },
+    {
+     "text": "Norme de exprimare, punctuație și ortografie: cel mult o greșeală; numai dacă este îndeplinită cerința de conținut.",
+     "points": 1
+    },
+    {
+     "text": "50–100 de cuvinte, numai dacă este dezvoltat subiectul.",
+     "points": 1
+    }
+   ],
+   "points": 6,
+   "explanation": "Poți asocia textul cu o povestire despre obiecte și amintiri dintr-o operă citită, de exemplu un episod din Amintiri din copilărie, dacă susții valoarea comună pe secvențe reale. Nu se impune un titlu unic."
+  },
+  {
+   "id": "ro-en8-r-2027b-b1",
+   "type": "single",
+   "chapter": "grammar",
+   "part": "I.B",
+   "difficulty": 2,
+   "time": 150,
+   "points": 2,
+   "passage": "en2027-pair-b",
+   "prompt": "I.B.1. În care serie ambele cuvinte conțin diftong?",
+   "choices": [
+    "„bilet”, „mănușă”",
+    "„muzeu”, „etichetă”",
+    "„registru”, „vitrină”",
+    "„fereastră”, „ceainic”"
+   ],
+   "correct": 3,
+   "explanation": "În „fereastră” apare diftongul „ea”, iar în „ceainic” pe „ai”. În „etichetă”, „i” din „ti” este vocală în silabă proprie, nu semivocală în diftong."
+  },
+  {
+   "id": "ro-en8-r-2027b-b2",
+   "type": "single",
+   "chapter": "vocabulary",
+   "part": "I.B",
+   "difficulty": 2,
+   "time": 150,
+   "points": 2,
+   "passage": "en2027-pair-b",
+   "prompt": "I.B.2. Cuvintele „expoziție” și „etichetare” sunt formate prin:",
+   "choices": [
+    "derivare, apoi compunere",
+    "compunere, ambele",
+    "conversiune, ambele",
+    "derivare, ambele"
+   ],
+   "correct": 3,
+   "explanation": "„Expoziție” se formează de la verbul „a expune” cu sufixul -iție; „etichetare” de la substantivul „etichetă” cu sufixul -are. Ambele sunt derivate."
+  },
+  {
+   "id": "ro-en8-r-2027b-b3",
+   "type": "single",
+   "chapter": "vocabulary",
+   "part": "I.B",
+   "difficulty": 2,
+   "time": 150,
+   "points": 2,
+   "passage": "en2027-pair-b",
+   "prompt": "I.B.3. În context, „obiectele își schimbau înțelesul” înseamnă:",
+   "choices": [
+    "își schimbă culoarea în timp",
+    "sunt mutate într-o altă vitrină",
+    "sunt vândute la un târg de carte",
+    "capătă semnificație nouă prin povestea scrisă pe etichetă"
+   ],
+   "correct": 3,
+   "explanation": "Textul explică: când vizitatorii citesc cele două rânduri, „un bilet de tren devenea o călătorie; o mănușă devenea o meserie”."
+  },
+  {
+   "id": "ro-en8-r-2027b-b4",
+   "type": "single",
+   "chapter": "vocabulary",
+   "part": "I.B",
+   "difficulty": 2,
+   "time": 150,
+   "points": 2,
+   "passage": "en2027-pair-b",
+   "prompt": "I.B.4. În care pereche cuvintele evidențiate sunt omonime?",
+   "choices": [
+    "Am citit POVESTEA. / Am scris POVESTEA.",
+    "Un text LUNG. / Un text SCURT.",
+    "Am scris la BANCĂ în clasă. / Am depus banii la BANCĂ.",
+    "Un copil CALM. / Un elev LINIȘTIT."
+   ],
+   "correct": 2,
+   "explanation": "„Bancă” (pupitru școlar) și „bancă” (instituție financiară) au aceeași formă și sensuri fără legătură. Celelalte perechi sunt sinonime sau contexte ale aceluiași sens."
+  },
+  {
+   "id": "ro-en8-r-2027b-b5",
+   "type": "open",
+   "chapter": "grammar",
+   "part": "I.B",
+   "difficulty": 2,
+   "time": 300,
+   "passage": "en2027-pair-b",
+   "prompt": "I.B.5. Precizează valoarea morfologică a verbului „a fi” în: (1) „Trenul este în mers.” (2) „Eticheta este scrisă de mână.” (3) „Ar fi rămas în cabinet.”",
+   "barem": [
+    {
+     "text": "(1) verb predicativ — sensul „se află”.",
+     "points": 2
+    },
+    {
+     "text": "(2) verb copulativ — intră în predicatul nominal.",
+     "points": 2
+    },
+    {
+     "text": "(3) verb auxiliar — intră în condiționalul-optativ perfect.",
+     "points": 2
+    }
+   ],
+   "points": 6,
+   "explanation": "Nu este suficient răspunsul generic „verb”; trebuie precizată fiecare valoare. Cele trei enunțuri sunt exemple originale, nu citate din Caragiale."
+  },
+  {
+   "id": "ro-en8-r-2027b-b6",
+   "type": "open",
+   "chapter": "grammar",
+   "part": "I.B",
+   "difficulty": 2,
+   "time": 300,
+   "passage": "en2027-pair-b",
+   "prompt": "I.B.6. Scrie (1) o propoziție negativă cu un pronume personal, persoana a III-a plural, în dativ și (2) un enunț exclamativ în care „de acolo” este complement circumstanțial de loc.",
+   "barem": [
+    {
+     "text": "(1) Propoziție negativă.",
+     "points": 1
+    },
+    {
+     "text": "(1) Pronume personal III plural în dativ.",
+     "points": 1
+    },
+    {
+     "text": "(1) Exprimare, ortografie și punctuație fără greșeli; numai dacă ambele cerințe sunt respectate.",
+     "points": 1
+    },
+    {
+     "text": "(2) Enunț exclamativ.",
+     "points": 1
+    },
+    {
+     "text": "(2) „de acolo” este complement circumstanțial de loc.",
+     "points": 1
+    },
+    {
+     "text": "(2) Exprimare, ortografie și punctuație fără greșeli; numai dacă ambele cerințe sunt respectate.",
+     "points": 1
+    }
+   ],
+   "points": 6,
+   "explanation": "Exemple originale: „Nu li s-a spus încă elevilor nimic.” și „Ce frumos se vede lacul de acolo!”. Sunt acceptate alte enunțuri corecte."
+  },
+  {
+   "id": "ro-en8-r-2027b-b7",
+   "type": "open",
+   "chapter": "grammar",
+   "part": "I.B",
+   "difficulty": 2,
+   "time": 300,
+   "passage": "en2027-pair-b",
+   "prompt": "I.B.7. Din enunțul original „Când am citit etichetele, am înțeles de ce colegii mei aleseseră tocmai acele obiecte.”, transcrie două subordonate de feluri diferite și precizează felul fiecăreia.",
+   "barem": [
+    {
+     "text": "„Când am citit etichetele” — transcrierea delimitată corect.",
+     "points": 1
+    },
+    {
+     "text": "Propoziție subordonată circumstanțială de timp.",
+     "points": 2
+    },
+    {
+     "text": "„de ce colegii mei aleseseră tocmai acele obiecte” — transcrierea corectă.",
+     "points": 1
+    },
+    {
+     "text": "Propoziție subordonată completivă directă (interogativ indirectă).",
+     "points": 2
+    }
+   ],
+   "points": 6,
+   "explanation": "Temporala indică momentul înțelegerii; completivă directă răspunde la întrebarea „am înțeles ce?”, cu formă interogativă indirectă."
+  },
+  {
+   "id": "ro-en8-r-2027b-b8",
+   "type": "open",
+   "chapter": "grammar",
+   "part": "I.B",
+   "difficulty": 2,
+   "time": 300,
+   "passage": "en2027-pair-b",
+   "prompt": "I.B.8. Alege formele corecte și rescrie enunțul: „Nu mai muta / mută etichetele acestea / acestor de pe obiectele pe care le / li le-am numerotat, pentru că registrul cel mai / cea mai nou / nouă s-ar putea / s-a putut încurca!”",
+   "barem": [
+    {
+     "text": "muta",
+     "points": 1
+    },
+    {
+     "text": "acestea",
+     "points": 1
+    },
+    {
+     "text": "le-am",
+     "points": 1
+    },
+    {
+     "text": "cel mai",
+     "points": 1
+    },
+    {
+     "text": "nou",
+     "points": 1
+    },
+    {
+     "text": "s-ar putea",
+     "points": 1
+    }
+   ],
+   "points": 6,
+   "explanation": "Cheie: „Nu mai muta etichetele acestea de pe obiectele pe care le-am numerotat, pentru că registrul cel mai nou s-ar putea încurca!”. Se verifică infinitivul după „nu mai”, pronumele demonstrativ, acordul în genitive și condiționalul."
+  },
+  {
+   "id": "ro-en8-r-2027b-s2",
+   "type": "open",
+   "chapter": "writing",
+   "part": "II",
+   "difficulty": 2,
+   "time": 2400,
+   "passage": "en2027-pair-b",
+   "prompt": "II. Scrie minimum 150 de cuvinte despre un mesaj/o semnificație a fragmentului Bubico. Precizează mesajul și tema, prezintă două elemente narative, interpretează două secvențe și justifică o emoție a unui personaj. Fără titlu sau motto.",
+   "barem": [
+    {
+     "text": "Precizarea mesajului sau a semnificației.",
+     "points": 1
+    },
+    {
+     "text": "Precizarea temei.",
+     "points": 1
+    },
+    {
+     "text": "Prezentarea primului element narativ: observație relevantă.",
+     "points": 1
+    },
+    {
+     "text": "Dezvoltarea primului element narativ (pentru prezentare schematică: numai punctul anterior).",
+     "points": 1
+    },
+    {
+     "text": "Prezentarea celui de-al doilea element narativ: observație relevantă.",
+     "points": 1
+    },
+    {
+     "text": "Dezvoltarea celui de-al doilea element narativ (pentru prezentare schematică: numai punctul anterior).",
+     "points": 1
+    },
+    {
+     "text": "Interpretarea primei secvențe: observație relevantă.",
+     "points": 1
+    },
+    {
+     "text": "Dezvoltarea interpretării primei secvențe (pentru încercare: numai punctul anterior).",
+     "points": 1
+    },
+    {
+     "text": "Interpretarea celei de-a doua secvențe: observație relevantă.",
+     "points": 1
+    },
+    {
+     "text": "Dezvoltarea interpretării celei de-a doua secvențe (pentru încercare: numai punctul anterior).",
+     "points": 1
+    },
+    {
+     "text": "Menționarea unei emoții/unui sentiment al personajului.",
+     "points": 1
+    },
+    {
+     "text": "Justificarea emoției/sentimentului pe text.",
+     "points": 1
+    },
+    {
+     "text": "Paragrafe marcate corect. Numai dacă textul are minimum 150 de cuvinte și dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Coerență în totalitate. Numai dacă textul are minimum 150 de cuvinte și dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Proprietatea termenilor: cel mult două greșeli. Numai dacă textul are minimum 150 de cuvinte și dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Corectitudine gramaticală: cel mult o greșeală. Numai dacă textul are minimum 150 de cuvinte și dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Claritate a ideilor în totalitate. Numai dacă textul are minimum 150 de cuvinte și dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Ortografie: cel mult o greșeală. Numai dacă textul are minimum 150 de cuvinte și dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Punctuație: cel mult două greșeli. Numai dacă textul are minimum 150 de cuvinte și dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Lizibilitate. Numai dacă textul are minimum 150 de cuvinte și dezvoltă subiectul.",
+     "points": 1
+    }
+   ],
+   "points": 20,
+   "explanation": "O direcție posibilă: aparențele înșală — tandrețea cocoanei conviețuiește cu disconfortul celorlalți călători. Analizează contrastul dintre alintarea cățelului și furia naratorului, dialogul comic și monologul interior. Emoția (exasperarea naratorului ori atașamentul cocoanei) se justifică prin secvențe reale. Nu inventa citate. Barem de antrenament pentru autoevaluare, nu corectare automată sau notă oficială."
   }
  ],
- "version": "de4d64ac379ef8b118cdb746c248718b69ddbd7a24a843c061b922a3fd7258f8"
+ "version": "a3e9a08701e1fa210d8a657fa944403dd50effa841d0fa70e2f0ca688765224a"
 }

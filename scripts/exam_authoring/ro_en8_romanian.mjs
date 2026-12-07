@@ -2,7 +2,7 @@
 // Texte-suport: un fragment AUTENTIC din Ion Creangă (domeniul public, _ro_fragments.mjs, kind:'literary')
 // și texte de antrenament originale (kind:'training'), etichetate ca atare în aplicație.
 // Simularea fixă nouă urmează structura modelului 2027; itemii vechi rămân antrenament separat.
-import {en2027Passage,en2027Items,en2027Simulation,en2027Curriculum} from './_ro_en8_2027.mjs';
+import {en2027Passage,en2027PassageB,en2027Items,en2027Simulation,en2027Curriculum} from './_ro_en8_2027.mjs';
 import {roPassage} from './_ro_fragments.mjs';
 const items=[];
 function single(id,chapter,part,difficulty,prompt,choices,correct,explanation,extra={}){
@@ -140,7 +140,7 @@ const chapters=[
  {id:'revision',title:'Subiecte integrate și recapitulare',lesson:{summary:'Recapitularea amestecă textele-suport, limba și redactarea. Exersează gestionarea timpului: aproximativ 60 de minute pentru Subiectul I și 45 de minute pentru compunere, cu 15 minute de verificare.',keyPoints:['Citește întâi toate cerințele, apoi textul.','Răspunde scurt și exact la itemii de limbă.','Fă un plan de 3 minute înainte de compunere.','Numără cuvintele și recitește pentru ortografie.'],formulas:[],example:'Strategie: lectură 10 min → itemi 50 min → plan + compunere 45 min → verificare 15 min.'}}
 ];
 
-passages['en2027-pair']=en2027Passage;
+passages['en2027-pair']=en2027Passage;passages['en2027-pair-b']=en2027PassageB;
 // Legacy 30-point writing exercises are not drawn into the 20-point paper.
 items.forEach(item=>{if(item.type==='open')item.practiceOnly=true});
 items.push(...en2027Items);
@@ -152,7 +152,7 @@ export default {
  source:en2027Curriculum.programme,
  official:[{type:'page',label:'Programa oficială 2027 — copie ISJ Vaslui',url:en2027Curriculum.programme},{type:'test',label:'Model CNCE 2027 — copie Edupedu',url:en2027Curriculum.model},{type:'barem',label:'Barem CNCE 2027 — copie Edupedu',url:en2027Curriculum.marking}],
  curriculum:en2027Curriculum,
- notice:'Antrenament, nu subiect oficial. O singură variantă fixă, raportată la modelul CNCE 2027: două texte-suport, 9 cerințe de lectură (38 p), 8 de limbă (32 p), redactare 20 p și 10 p din oficiu; 120 minute. Fragmentul D-l Goe este autentic; al doilea text este explicativ original. Răspunsurile deschise sunt autoevaluate după baremul de antrenament, nu corectate automat. Exercițiile vechi de redactare de 30 p rămân numai în antrenament, nu în simulare. Acoperire parțială; varianta pentru secțiile maghiare și alte sesiuni nu sunt certificate.',
+ notice:'Antrenament, nu subiect oficial. Două lucrări fixe, raportate la modelul CNCE 2027: două texte-suport, 9 cerințe de lectură (38 p), 8 de limbă (32 p), redactare 20 p și 10 p din oficiu; 120 minute. În fiecare lucrare primul fragment este autentic (D-l Goe, respectiv Bubico), iar al doilea text este explicativ original. Răspunsurile deschise sunt autoevaluate după baremul de antrenament, nu corectate automat. Exercițiile vechi de redactare de 30 p rămân numai în antrenament, nu în simulare. Acoperire parțială; varianta pentru secțiile maghiare și alte sesiuni nu sunt certificate.',
  simulation:en2027Simulation,
  passages,chapters,items
 };

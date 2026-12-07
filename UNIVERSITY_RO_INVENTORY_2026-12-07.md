@@ -1,0 +1,49 @@
+# Inventar universitar România — instituții mari, stări explicite
+
+Dată: 2026-12-07 (ceas UTC al instrumentului de consultare, sesiunea 2026-12-07).
+Delimitarea de domenii rămâne cea aprobată în `UNIVERSITY_RO_PRIORITY_SCOPE_2026-12-06.md`:
+Informatică, Drept, Medicină, Arhitectură, Litere/Literatură, Studii economice.
+
+## Stările folosite
+
+- **candidat** — instituție propusă în selecția de instituții mari; sursa nu este încă identificată/confruntată.
+- **sursă identificată** — pagina oficială există și a fost găsită; conținutul nu a fost confruntat cerință cu cerință.
+- **cerințe confruntate** — criteriile de selecție publicate au fost citite și confruntate (pondere probe, acte, calendar); tematica de conținut poate rămâne incompletă.
+- **material implementat/testat** — conținut de pregătire pentru contextul respectiv există în aplicație și este testat.
+
+O stare nu certifică sesiunea viitoare: documentele 2026 rămân istorice pentru 2027 până la publicarea regulamentelor noi.
+
+## Inventarul curent (12 contexte selectabile + 2 candidați)
+
+| Instituție / program | Stare | Cerințe confruntate (rezumat) | Resurse în bibliografie |
+|---|---|---|---|
+| UBB Cluj — FMI — Informatică | cerințe confruntate | tematica 2025 (anexa 3B), culegeri 2026 gratuite, consultații 2027 | ubb-prep, ubb-vectors, ubb-syllabus, ubb-computing-book, ubb-math-book |
+| UB București — Drept IF română | cerințe confruntate | tematici/bibliografii 2026: Română, Economie, Gândire critică | law-home, law-ro, law-econ, law-logic, doom |
+| UMF Iași — Medicină | cerințe confruntate | metodologie 2026: Anatomie + Chimie organică/Fizică, ediții și excluderi | iasi-rules, iasi-biology, iasi-chemistry, iasi-physics |
+| UAUIM București — Arhitectură | cerințe confruntate | regulament 2026, anexa 3 bibliografie orientativă | arch-home, arch-rules, arch-books |
+| UB București — Litere LLR | cerințe confruntate | ghid 2026: dosar, (BAC + română)/2, fără probă de literatură | letters-home, letters-guide, letters-reading |
+| ASE — Economie și comunicare | cerințe confruntate | metodă informativă 2027: eseu + 70/30; fără probă Economie/Matematică | ase-home, ase-method |
+| ASE — FABIZ engleză | cerințe confruntate | aceeași metodă + competență lingvistică; modele MEFC | ase-home, ase-method, ase-language, ase-english |
+| UBB Cluj — Drept IF | cerințe confruntate (2026) | probă raționament logic 50% + media BAC 50%; departajare: probă, română | ubb-drept-home |
+| UBB Cluj — Litere | cerințe confruntate (2026) | scrisoare de intenție Admis/Respins + 50% BAC + 50% liceu | ubb-litere-home |
+| UAIC Iași — Informatică | cerințe confruntate (2026) | test scris 50% (mate/info la alegere) + 25% + 25% | uaic-info-home |
+| UNST POLITEHNICA — ACS, CTI | cerințe confruntate (2026) | P1 Matematică + P2 Fizică/Informatică, grilă; sesiuni martie/iulie | upb-cti-home |
+| UVT Timișoara — Informatică | cerințe confruntate (2026) | probă scrisă mate/info 3h + BAC; media ≥ 6, proba ≥ 5 | uvt-info-home |
+| UMF Iuliu Hațieganu Cluj — Medicină | **candidat** | (presă secundară: grilă Biologie + Chimie organică; pagina oficială umfcluj.ro nu a putut fi confruntată la data consultării) | — |
+| UMF Carol Davila București — Medicină | **candidat** | sursă de identificat în etapa următoare | — |
+
+## Reguli păstrate
+
+- Fiecare context are resursele lui; nu se transferă bibliografia Iași la Cluj sau a UBB la UAIC/UPB/UVT.
+- Admiterea rămâne distinctă de examenele de curs și de licență; un criteriu de selecție citat nu este tematica completă a probei.
+- Paginile noi (UBB Drept/Litere, UAIC, UPB, UVT) au conținutul confruntat la 2026-12-07 (cerințe: pondere probe, acte, calendar); nu se promite disponibilitatea permanentă a linkurilor.
+- UMF Cluj rămâne „candidat” fiindcă pagina oficială nu a putut fi deschisă la verificare; nu i se atribuie resurse „conținut confruntat” și nu i se copiază bibliografia Iași.
+- Stările sunt afișate în „Bibliografie și aprofundare” („Stadiu inventar”), cu sursa și anul fiecărui document.
+- Nu se inventează rankinguri, tematici de concurs sau aplicabilitate 2027; materialele ASE/UBB rămân informative până la regulamentele noi.
+
+## Ce rămâne de făcut
+
+1. Confruntarea paginilor oficiale UMF Cluj și UMF Carol Davila când sunt accesibile; apoi resurse proprii și starea „cerințe confruntate”.
+2. Tematicile de conținut ale probelor (logică UBB Drept, testul UAIC/UPB/UVT) — documente separate de criteriile de selecție.
+3. Extinderea la alte programe economice (Cibernetică, Contabilitate, Marketing) numai după identificarea programului și a cerințelor.
+4. Actualizarea la regulamentele 2027 la publicare; starea „material implementat/testat” se acordă numai după conținut efectiv în aplicație și teste.

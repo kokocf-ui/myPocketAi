@@ -12,7 +12,7 @@
 // itemii t21–t23 folosesc fragmente autentice (Slavici, Eminescu, Caragiale), citate textual cu autorul și opera;
 // t11–t20 rămân fragmente de antrenament originale. Nu se reproduc subiecte oficiale (doar linkuri către ele).
 import {RO_BAC_AUTHOR_GUIDES} from './_ro_bac_author_guides.mjs';
-import {bac2027Items,bac2027Passage,bac2027CharacterPassage,bac2027Simulation,bac2027Curriculum} from './_ro_bac_2027.mjs';
+import {bac2027Items,bac2027Passage,bac2027PassageB,bac2027CharacterPassage,bac2027CharacterPassageB,bac2027Simulation,bac2027Curriculum} from './_ro_bac_2027.mjs';
 import {RO_FRAGMENTS,roPassage} from './_ro_fragments.mjs';
 import {RO_BAC_CANONICAL_AUTHORS,RO_LITERATURE_SOURCES} from './_ro_literature_study.mjs';
 const items=[];
@@ -222,6 +222,7 @@ const chapters=[
 ];
 
 passages['bac2027-writing']=bac2027Passage;passages['bac2027-goe']=bac2027CharacterPassage;
+passages['bac2027-writing-b']=bac2027PassageB;passages['bac2027-moara']=bac2027CharacterPassageB;
 items.forEach(x=>{x.practiceOnly=true});items.push(...bac2027Items);
 export default {
  schema:'mypocket-exam-bank/v1',country:'RO',exam:'bac',subject:'romanian',language:'ro',
@@ -231,7 +232,7 @@ export default {
  source:'https://www.edu.ro/bacalaureat',
  official:[{type:'page',url:'https://subiecte.edu.ro/'},{type:'page',url:RO_LITERATURE_SOURCES.order.url},{type:'page',url:RO_LITERATURE_SOURCES.real.url}],
  curriculum:{...bac2027Curriculum,canonicalAuthors:RO_BAC_CANONICAL_AUTHORS},
- notice:'Antrenament original raportat la programele și modelele CNCE 2027, nu subiect oficial. O variantă fixă pentru real/tehnologic și una pentru umanist/pedagogic: I.A 30 p, I.B 20 p, II 10 p, III 30 p, plus 10 p din oficiu; 180 minute. Selecția profilului schimbă efectiv eseul și baremul III. Textul de la I este original, fragmentul de la II este autentic din D-l Goe, cu sursa indicată. Pragurile sunt 150/50/400 cuvinte. Corectarea deschisă este autoevaluare manuală, nu notă oficială. Exercițiile mai vechi sunt antrenament separat și nu intră în această simulare. Variantele pentru secțiile maghiare și sesiunile după 2027 nu sunt mapate.',
+ notice:'Antrenament original raportat la programele și modelele CNCE 2027, nu subiect oficial. Două lucrări fixe pentru fiecare profil standard (real/tehnologic și umanist/pedagogic): I.A 30 p, I.B 20 p, II 10 p, III 30 p, plus 10 p din oficiu; 180 minute. Selecția profilului schimbă efectiv eseul și baremul III; fiecare lucrare are textul propriu de la I și fragmentul propriu de la II (D-l Goe sau Moara cu noroc), cu sursa indicată. Pragurile sunt 150/50/400 cuvinte. Corectarea deschisă este autoevaluare manuală, nu notă oficială. Exercițiile mai vechi sunt antrenament separat și nu intră în aceste simulări. Variantele pentru secțiile maghiare și sesiunile după 2027 nu sunt mapate.',
  simulation:bac2027Simulation,
  authorGuides:RO_BAC_AUTHOR_GUIDES,
  passages,chapters,items

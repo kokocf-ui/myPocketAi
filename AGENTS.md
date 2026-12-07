@@ -1,5 +1,12 @@
 # AGENTS.md — Evidența Proiectului & Continuitate între Sesiuni (`kokocf-ui/myPocketAi`)
 
+## Stare curentă — 7 decembrie 2026, lot sursă UI 1.0.183 (fără APK nou)
+
+- Sincronizat cu ultimele implementări (fast-forward până la 5ac56f1, inclusiv livrarea APK 502003/UI 1.0.182 de mai jos). Lucrat pe versiunile corecte: **backend v212** (`backend.js` API_VERSION) și frontend din sursa curentă; pachetele de conținut rămân în JSON-urile lazy (Faza 2b), fără dependențe noi și fără conținut reîncărcat în bundle.
+- **A doua lucrare fixă per profil BAC** (150 → 159 itemi) și **a doua lucrare fixă EN** (110 → 128 itemi): texte originale noi + fragmente autentice noi (*Moara cu noroc*, *Bubico*), bareme identice cu structura auditată, trepte 0/1/3/6 păstrate. `simulation.papers` cu două carduri per profil în hub.
+- **Inventar universitar extins** (`UNIVERSITY_RO_INVENTORY_2026-12-07.md`): 5 contexte noi confruntate (UBB Drept/Litere, UAIC, UPB ACS/CTI, UVT), bibliografie 55 resurse / 12 mapări cu `reviewStatus` afișat în UI. UMF Cluj/Carol Davila = candidați fără resurse.
+- UI **1.0.183** din sursa actuală (catalog regenerat, aserțiuni actualizate). `test:exams` 6 suite PASS (45 bănci / 3.988 itemi), literatură/pachete/boot/profil/traducere/universitate/bibliografie PASS, snapshot Android + `check_android_ro_exam_assets` PASS local, buget HTML respectat. Fără AI live/deploy/workflow/APK nou — build-ul de APK cere acord explicit. Suitele browser rămân pe CI înaintea oricărei livrări.
+
 ## Livrare curentă — APK502003 / UI1.0.182 — SUCCESS
 
 - Autorizată explicit de utilizator: construire/publicare GitHub fărăAI live. Build **47857065692 SUCCESS**, job146760792347,5m39s; sursă exactă **a7b869e03b553445448ab7a6196a62885fab82bf**, include integral sursaAPK502002. Commitul documentar ulterior nu schimbă executabilul.
