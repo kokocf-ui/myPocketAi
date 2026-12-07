@@ -22,7 +22,8 @@ Bancă nouă, două lucrări fixe („Lucrarea 1” și „Lucrarea 2”), const
 ### Ce NU s-a făcut (limite)
 - **Varianta de română pentru secțiile maghiare la EN** (`OMEC 5757/2026` anexa 2) — **renunțată definitiv la cererea utilizatorului (2026-12-07)**; structura nu fusese confirmată din sursă, dar decizia nu mai depinde de asta.
 - ~~Metodologia UMFCD 2027~~ — rezolvată (vezi actualizarea 4b). ~~Anexa XI UPB~~ — rezolvată (XI-4 confruntată). ~~Tematica UBB~~ — culegerea oficială confirmată; rămâne doar tematica logică Drept din subiectele publicate.
-- UMF Cluj rămâne „candidat” (umfcluj.ro și cdn.umfcluj.ro indisponibile la verificare).
+- **UMF Cluj: RENUNȚARE DEFINITIVĂ la cererea utilizatorului (2026-12-07)** — pagina oficială nu a putut fi confruntată vreodată (umfcluj.ro și cdn.umfcluj.ro indisponibile), deci obiectivul avea lipsuri și a fost închis ca renunțare, nu ca finalizare. Intrarea `umfcluj-medicina` rămâne în bibliografie cu starea reală „candidat”.
+- **Pagina de subiecte UPB (physics.pub.ro): RENUNȚARE DEFINITIVĂ la cererea utilizatorului (2026-12-07)** — fără HTTPS funcțional, nu putea fi adăugată ca resursă verificată; obiectivul, închis ca renunțare.
 
 ### Verificări locale
 `npm run test:exams` — 6 suite, **52 de bănci / ~4.400 de itemi**; `build_exam_banks.mjs --check` 53 de fișiere; `build_lazy_data_json.mjs --check` 8; `build_ui_literal_catalog.mjs --check`; `tests_exam_bibliography` (60 de resurse), `tests_university_admissions`, `tests_frontend_boot_syntax`, `tests_literature_ro_alignment` PASS; `check_android_ro_exam_assets` PASS (UI 1.0.186, cele două profiluri BAC cu câte două lucrări fixe).
