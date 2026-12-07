@@ -126,15 +126,39 @@ try{
  await page.evaluate(()=>window.__examTest.open('en8','romanian','8'));
  await page.locator('.exam-hub-card[data-view="simulation"]').click();
  await page.getByRole('button',{name:'▶ Începe simularea'}).click();await session.locator('.exam-question').waitFor();
- assert.equal(await session.locator('.exam-chip').count(),13);
+ assert.equal(await session.locator('.exam-chip').count(),18);
  await session.locator('.exam-passage-open').click();const sheet=page.locator('dialog.exam-sheet[open]');await sheet.waitFor();
  assert.ok((await sheet.textContent()).length>300);await shot('08-text-suport');
  {const tag=await session.locator('.exam-passage-kind').first().textContent();
-  assert.ok(['Text de antrenament','Fragment din operă'].includes(tag),'Every passage carries a visible provenance tag: '+tag);
-  await sheet.locator('.exam-passage-note').getByText(tag==='Text de antrenament'?/^Text de antrenament \(original\)/:/^Fragment literar autentic/).waitFor();}
- assert.equal(await sheet.locator('.exam-official-links a').first().getAttribute('href'),'https://subiecte.edu.ro/','Practice texts link to the official tests');
+  assert.ok(['Text de antrenament','Fragment din operă','Izvoare autentice + note de antrenament'].includes(tag),'Every passage carries a visible provenance tag: '+tag);
+  await sheet.locator('.exam-passage-note').getByText(tag==='Text de antrenament'?/^Text de antrenament \(original\)/:tag==='Fragment din operă'?/^Fragment literar autentic/:/^Fragmente autentice citate textual/).waitFor();}
+ assert.equal(await sheet.locator('.exam-official-links a').first().getAttribute('href'),'https://isj.vs.edu.ro/download/OMEC-5757_aprobarea-programelor_EN_VIII_2026-2027.pdf','Practice texts link to the reviewed official programme');
  await sheet.getByRole('button',{name:'Închide'}).click();
  await page.locator('dialog.exam-session-dialog[open] .education-theory-head button').click();
+ // The complete EN 2027 training paper stays coherent/readable on narrow phones.
+ for(const width of [360,390,430]){
+  await page.setViewportSize({width,height:844});
+  await page.evaluate(()=>window.__examTest.open('en8','romanian','8'));
+  await page.locator('.exam-hub-card[data-view="simulation"]').click();
+  await page.getByRole('button',{name:'▶ Începe simularea'}).click();
+  await session.locator('.exam-question').waitFor();
+  assert.equal(await session.locator('.exam-chip').count(),18);
+  assert.match(await session.locator('.exam-timer').innerText(),/(120:00|119:5\d)/);
+  for(let i=0;i<18;i++){
+   await session.locator('.exam-chip').nth(i).click();
+   assert.equal(await session.locator('.exam-question').count(),1);
+   assert.equal(await session.locator('.exam-barem').count(),0,'No solutions during the mock');
+   assert.ok(await session.evaluate(n=>n.scrollWidth<=n.clientWidth+1),'EN item '+(i+1)+' fits '+width);
+  }
+  assert.match(await session.locator('.exam-question legend').innerText(),/minimum 150/);
+  assert.match(await session.locator('.exam-session-progress').innerText(),/20 p/);
+  await session.locator('.exam-passage-open').click();await sheet.waitFor();
+  assert.match(await sheet.innerText(),/TEXTUL 1.*fragment autentic/s);
+  assert.match(await sheet.innerText(),/TEXTUL 2.*original/s);
+  await sheet.getByRole('button',{name:'Închide'}).click();
+  await session.locator('.education-theory-head button').click();
+ }
+ await page.setViewportSize({width:390,height:844});
  await page.evaluate(()=>window.__examTest.session('RO/en8-romanian.json','ro-en8-r-m02'));
  await session.locator('.exam-match').waitFor();
  const pairs=await session.locator('.exam-match button[data-right]').count();

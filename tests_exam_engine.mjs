@@ -68,7 +68,7 @@ for(const entry of catalog.banks){
    const total=sim.reduce((n,x)=>n+E.examEngineItemPoints(x),0);assert.equal(total,papers?cfg.marks:(bank.simulation.total??90),entry.file+' mock total '+(cfg.id||''));
    for(const p of cfg.parts)assert.ok(sim.filter(x=>x.simPart===p.id).every(x=>!p.types||p.types.includes(x.type)));
    if(papers){for(const p of cfg.parts.filter(p=>p.passage)){const linked=[...new Set(sim.filter(x=>x.simPart===p.id&&x.passage).map(x=>x.passage))];assert.equal(linked.length,1,'one text per reading part '+p.id);assert.ok(!p.passages||p.passages.includes(linked[0]))}}
-   else if(bank.passages){const linked=[...new Set(sim.filter(x=>x.passage).map(x=>x.passage))];assert.equal(linked.length,1,'one reading passage per mock')}
+   else if(bank.passages){const linked=[...new Set(sim.filter(x=>x.passage).map(x=>x.passage))];assert.equal(linked.length,bank.country==='RO'&&bank.exam==='bac'&&bank.subject==='romanian'?2:1,'coherent reading passages per mock');for(const id of linked)assert.ok(bank.passages[id],'reading passage exists')}
   }
  }
  const diag=E.examEngineDiagnostic(bank.items,[...ids].filter(x=>x!=='revision'),2,3);assert.ok(diag.length>=8&&diag.every(x=>x.type!=='open'));
@@ -77,7 +77,7 @@ const math=JSON.parse(await readFile('public/education/exams/RO/en8-math.json','
 for(const type of ['single','numeric','match','order','open'])assert.ok(math.items.some(x=>x.type===type),'math has '+type);
 assert.ok(math.items.filter(x=>x.part==='III').every(x=>x.type==='open'&&E.examEngineItemPoints(x)===5),'Subiectul III: 5 points per problem, barem steps');
 const ro=JSON.parse(await readFile('public/education/exams/RO/en8-romanian.json','utf8'));
-assert.ok(ro.items.filter(x=>x.type==='open').every(x=>E.examEngineItemPoints(x)===30),'Romanian essays: 30-point barem');
+assert.ok(ro.items.filter(x=>x.type==='open'&&x.practiceOnly).every(x=>E.examEngineItemPoints(x)===30),'Legacy practice essays remain 30-point, excluded from the fixed mock');
 for(const kind of ['Rezumă','caracteriz','argumentativ','compari'])assert.ok(ro.items.some(x=>x.type==='open'&&x.prompt.includes(kind)||x.type==='open'&&x.explanation.includes(kind)),'essay template '+kind);
 for(const meta of catalog.banks){const b=JSON.parse(await readFile('public/education/exams/'+meta.file,'utf8'));const s=b.items.filter(x=>x.type==='single');if(s.length>=8){const h=[0,0,0,0];s.forEach(x=>h[x.correct]++);assert.ok(Math.max(...h)<=s.length*0.5,meta.file+': correct choice position is shuffled '+h)}}
 const bacM=JSON.parse(await readFile('public/education/exams/RO/bac-math.json','utf8'));

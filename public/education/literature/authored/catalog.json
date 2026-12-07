@@ -1,6 +1,6 @@
 {
  "schema": "mypocket-literature-authored-catalog/v1",
- "version": "c917c5dc083084736adfccf69a5070ac39839b298b7a17e93c19b818eca7a280",
+ "version": "093d60c6d7d77a7641a6b3735dbc460097f7d7701a466c2ed6c03c685e095ca3",
  "years": [
   {
    "country": "AD",
@@ -1439,7 +1439,7 @@
      "lang": "ro",
      "name": "Română",
      "file": "ro-uni-ba-1",
-     "version": "73fabff7391eaa28a6ff013d92a2eea15c093efdc71314548a84d2ebe9925cd4"
+     "version": "f415a37159d5391ca96b27529813c5531d584aca515ad1d31ad6ba5a4e07a431"
     }
    ]
   },
@@ -1569,7 +1569,7 @@
      "lang": "ro",
      "name": "Română",
      "file": "ro-8",
-     "version": "ce1eefe0a923d2d2719857044aa3710499486b91961bdb885f78f3309243c54a"
+     "version": "a56f963c217813dbb6eebb810e0d09420f78f69b16e2187b5dc541617aaf92c8"
     }
    ]
   },
@@ -1582,7 +1582,7 @@
      "lang": "ro",
      "name": "Română",
      "file": "ro-9",
-     "version": "91ca96b731048669860d0e83ac86b64594c0af0917e8bc2bc622a0ea356193f8"
+     "version": "0186fca009a2cb8a4e699b48ba7da1dbc99800f79bcc0acc5d96c36cd3fb4d4b"
     }
    ]
   },
@@ -1595,7 +1595,7 @@
      "lang": "ro",
      "name": "Română",
      "file": "ro-10",
-     "version": "1d0b62c719baa0c02375ade85489d168b88f055fb867f29e27ee30ff459be9d5"
+     "version": "9e0ac1284c6f6bf6977c1ff0f18de117cc29d182ad5cb78a4e345f0711d6c7b3"
     }
    ]
   },
@@ -1608,7 +1608,7 @@
      "lang": "ro",
      "name": "Română",
      "file": "ro-11",
-     "version": "aa802223501244ac00baeb0848fb72abd2fe33df0419cde657aec7a09ef34865"
+     "version": "366a169810ce1917316dcf4c3e6409c347420bbf813843ab055fa233d616f934"
     }
    ]
   },

@@ -1,5 +1,54 @@
 # AGENTS.md — Evidența Proiectului & Continuitate între Sesiuni (`kokocf-ui/myPocketAi`)
 
+## APK pentru completările RO — construire autorizată
+
+Utilizatorul a răspuns „Da, de acord” la pornirea fluxului GitHub pentru construire/publicare APK, fără teste AI live. UI actualizată din sursa curentă la **1.0.182** (nu peste o sursă veche). Verificările locale de snapshot includ acum `scripts/check_android_ro_exam_assets.mjs`: paritate exactă a celor 9 JSON-uri relevante, ambele profile BAC, 17 fișe, EN și funcțiile de bibliografie/progres. Același gate rulează și pe APK înainte de publicare; CI include și cele două suite browser noi. Build-ul și publicarea nu sunt încă confirmate în această înregistrare; secțiunile de mai jos descriu starea anterioară autorizării. Ultima livrare verificată rămâne502002 până la succesul noii rulări. Fără deploy producție sau probe AI live.
+
+## Starea curentă — completări EN/BAC 2027 și bibliografii (sursă, nu APK nou)
+
+- Evidența actuală: `EXAM_RO_2027_ALIGNMENT.md`; înlocuiește concluziile istorice de mai jos despre 2027, lipsa variantei umaniste și admiterea Litere/ASE necunoscută.
+- Bibliografie: **50 referințe / 45 URL-uri**, 7 contexte instituție/program în cele 6 domenii aprobate. Consultare UTC raportată de instrument **2026-12-07**, distinctă de data sesiunii. Fără garanție permanentă a linkurilor.
+- EN: programa/metodologia 2027 + model/barem CNCE în copii publice etichetate; **110 itemi**, o lucrare originală fixă cu **18 sarcini**, 38+32+20+10 p / 120 min, fragment autentic + text original, nu subiect oficial.
+- BAC: **150 itemi**, 9 sarcini noi alcătuiesc **două lucrări fixe de câte 8**, real/tehnologic vs. umanist/pedagogic: I–II comune, III/criteriile distincte, 30+20+10+30+10 / 180 min. I.B 14+6, II 6+4, III 18+12; praguri 150/50/400 explicite. Criteriul umanist de statut folosește numai 0/1/3/6 p. Restul băncii rămâne antrenament separat, nu reauditat integral. Motorul păstrează `part.itemIds`, validează rubrici/grupuri și ordine/punctaje; paritate serializată testată.
+- **17 fișe originale de comentariu și studiu**, câte una pe autor canonic: teză, 2 repere, analiză, metodă, 5 întrebări/răspunsuri, exerciții și capcană; pentru critici cerințe de text argumentativ, nu personaje. Cititor paginat/export; nu fragmente literare inventate și nu înlocuiesc edițiile integrale legale. Păstrate cele 6 ghiduri autentice/7 lecții instalate în pachetele naționale.
+- Profil BAC necunoscut sau secții maghiare: nu primește varianta standard ca substitut. Progres BAC română separat după profil/sesiune; anul neverificat afișează avertizare.
+- Bibliografie adăugată pentru **9 discipline BAC**, cu profiluri/variante/proba C distincte și baza anuală OMEC5211/2026 art3(1)–(10) confruntată. UB Litere2026: dosar și formulă, fără probă separată sau romane obligatorii; ASE2027: metodă informativă eseu+70/30, FABIZengleză+competență, fără transplant CSIE/Drept; UBBtematică2025/culegeri2026/consultații2027 separate; UMFIași alternativa Fizică are bibliografie proprie.
+- Teste locale PASS: `test:exams` (45 bănci/3961 itemi), RO2027/bibliografie/literatură/admitere/pachete/review/boot; Chromium pebundle compilat **6.356.780 caractere**, nameguardPASS: bibliografie/hub/literatură la360/390/430px, toate18sarcinileEN și8BAC×2profiluri,17fișe/progresizolat, fărăAI live. Răspunsurile API de regresie sunt locale simulate, nu probe de cotă.
+- **Limite:** nu toate495lecțiile literare, nu toate cursurile/licențele universitare, nu toate limbile moderne/secțiile maghiare, nu modul complet EconomieUBDrept și nu colecție exhaustivă de variante. Baremul este autoevaluat manual, nu notă oficială.
+- Fărăcommit/push/deploy/workflowGitHub/buildAndroid/APKnou. UltimulAPK livrat **502002/UI1.0.181** nu include modificările prezente. Nu modifica versiunea peste surse vechi și nu porni rutine GitHub/AI care consumă cote fără acordul cerut de utilizator.
+
+### Înregistrări anterioare (cifrele/datele depășite sunt istorice)
+
+
+## Bibliografii RO — implementare în sursă, fără APK nou
+
+Cerere nouă: bibliografii cu linkuri valabile pentru admitere după facultatea/programul ales, și pentru BAC/EN. Vezi `EXAM_BIBLIOGRAPHY_2026-12-06.md`.
+- `exam_bibliography_data.mjs` / `exam_bibliography.mjs`:23referințe/20URL-uri cu conținut consultat la2026-12-06; buton înworkspace RO și în admitere după alegerea facultății. Grupe:documente oficiale / bibliografie indicată / recomandări / aprofundare. Data/anul/limitele/accesul legal afișate; sursa bibliografiei nu este cartea integrală.
+- Prima selecție:UBBInformatică,UBDreptIFromână,UMFIașiMedicină,UAUIMArhitectură,UBLitereLLR,ASEEconomieșicomunicareeconomicăînafaceri,ASEFABIZAdministrareaafacerilorînengleză. Șapte combinații instituție/program, nu șapte universități distincte. Noile intrări sunt directoare de surse, nu reguli de concurs certificate.
+- Admiterea se mapează prin program + sursa înregistrării selectate (+idbibliografie); nu după un nume introdus liber și nu transferă bibliografiaIași laCluj. Sursele UB/UAUIM/Iași2026 sunt istorice; ASE2027 are regulamentul de confruntat după publicare; UBB2027 oferă materiale, nu bibliografie completă. Litere:nu inventa listă de romane de admitere. Bibliografia de curs/licență rămâne separată de admitere.
+- BAC/EN:surse generale; laRomână și programeprofil/DOOM3/lecturi suplimentare. Pentru celelalte materii bibliografia pe capitole rămâne incompletă. IndexBAC2024 etichetat ca arhivă, nu certificat2027. Nu închide remediereaEN/BAC.
+- Excluse din noile linkuriverificate:URLDreptcuids149(ducearevistă),manuale.edu.ro(500),rutele demodele subiecte.edu.ro(fetchnereușit),PDFbroșurăASE(extragerenereușită). PaginaASElicență afost consultatăefectiv. Nu pretinde că linkurilevechi din alte module aufost reverificate.
+- Unit/admissions/scope/examroutes/boot/literaturealignment/reviewPASS. Dry-runbundle+nume browserPASS. Chromium pebundle:bibliografie360/390/430px, literatură și hubPASS; bibliografie0cereriAI. FărăAI/neuronlive/deploy/buildAndroid/APKnou. Sursa curentă păstrează toate modificările anterioare.
+
+## Domeniu universitar România — decizie confirmată a utilizatorului
+
+- **Șase domenii:** Informatică, Drept, Medicină, Arhitectură, Litere/Literatură, Studii economice. Ultimele două au fost adăugate explicit și lista finală a fost confirmată.
+- O selecție de instituții mari și programe relevante din țară, nu toate specializările. Utilizatorul a delegat selecția; **nu îi cere din nou o singură facultate personală** ca premisă a întregii etape.
+- `UNIVERSITY_RO_PRIORITY_SCOPE_2026-12-06.md`: limita aprobată și criteriile următoarei selecții. `university_ro_scope.mjs` filtrează acum selectorul de admitere RO pe cele șase domenii și programele aferente deja existente; alte țări/catalogul global sunt păstrate. Instituțiile mari nu sunt încă selectate/verificate integral.
+- Separă admiterea / examenele de curs / licența și cerințele instituției/programului/cohortei. Un domeniu afișat nu dovedește curriculum verificat. Nu inventa rankinguri sau aplicabilitate2027.
+- Testele locale scope/admissions/examroutes/boot/literaturealignment:PASS, fără AI/network/cote. Fără APK/build/deploy nou. Continuă și restanțele de literatură EN/BAC, nu le declara închise.
+
+## Literatură România — remediere parțială implementată, 6 decembrie 2026
+
+Utilizatorul a aprobat remedierea de conținut, nu doar etichete. Raportul actualizat:
+`LITERATURE_RO_EXAM_ALIGNMENT_AUDIT_2026-12-06.md` (include inventarul inițial separat de implementare).
+- BAC2026: OMEC6059/2025 art.3(4) → OMEN4923/2013. **17 autori canonici în ambele profile**; lista veche de12 și excluderea Preda/Stănescu/Sorescu erau eronate și sunt corectate. Nu afirma validitate2027.
+- `_ro_literature_study.mjs`:6ghiduri pe4opere autentice, comentarii/metode/teste/răspunsuri originale; instalate în7lecții din5pachete RO. Structură/proveniență/limite; nu opere sau programe integrale.
+- `exam_ro_literature_alignment.mjs`:recapitulare/teste scrise mapate pe teme; lipsurile sunt afișate, nu umplute automat cuIX–XII. Ghidurile se încarcă din aceleași pachete versionate, fără fragmente/comentarii înHTML. Rendererul/workspace afișează proveniența; AI primește fragmentul doar la acțiune explicită.
+- Banca BAC136→141itemi; corectată și confuzia persoanaIII=omnisciență. Blochează prezentarea simulării real drept umanistă; avertisment2027.
+- Teste locale de conținut/mapare, pachete, examengine, rutare, cititor, boot:PASS. Chromium pe bundle dry-run:flux nou la360/390/430px + regresii workspace/hubPASS, toateAPI simulate; fluxul nou local are0cereriAI.
+- Staging4537activePASS după corectarea restricțieiGB-ENG înservice/stager. Fără publicare/deploy/AIlive/neuron/buildAndroid/APKnou; ultimulAPK rămâne502002/UI1.0.181.
+- **NEÎNCHEIAT:**programa2027, model/baremEN(fără a certifica12grile+redactare), restul acopeririiBAC/variantăumanistă, universitate pefișa facultății/programului/anului/disciplinei. Nu declara modulul complet și nu livraAPK peste surse vechi. Următorulpas:documentele și materialul lipsă, nu încă un simpluavertisment.
 
 ## Livrare verificată — APK502002 / UI1.0.181, examene România
 

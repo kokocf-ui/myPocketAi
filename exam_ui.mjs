@@ -1,6 +1,8 @@
+import {EXAM_BIBLIOGRAPHY_SCRIPT} from './exam_bibliography.mjs';
+import {UNIVERSITY_RO_SCOPE_SCRIPT} from './university_ro_scope.mjs';
 import {EXAM_LESSON_PRACTICE_SCRIPT} from './exam_lesson_practice.mjs';
 import {EXAM_HUB_SCRIPT} from './exam_hub.mjs';
-export const EXAM_UI_SCRIPT = EXAM_LESSON_PRACTICE_SCRIPT+EXAM_HUB_SCRIPT+String.raw`
+export const EXAM_UI_SCRIPT = EXAM_BIBLIOGRAPHY_SCRIPT+UNIVERSITY_RO_SCOPE_SCRIPT+EXAM_LESSON_PRACTICE_SCRIPT+EXAM_HUB_SCRIPT+String.raw`
 // Exam preparation: country -> class -> examination -> subject -> preparation workspace.
 let examJourney={stage:'countries',country:null,grade:'',exam:null,subject:null,topic:null,session:2027,track:'',region:'',board:'',institution:'',programme:'',domain:null,practiceVersion:0,aiQuestions:null,aiContext:'',busy:false,serial:0,controller:null,voice:false,view:'hub',ocrTarget:null,aiPrefill:''};
 function examEl(tag,value='',cls=''){const node=document.createElement(tag);node.textContent=value;if(cls)node.className=cls;return node}
@@ -223,22 +225,23 @@ function examOpen(stage){
   const admission=examCatalog().find(x=>x.universityAdmission);
   if(!admission){examOpen('grades');return}
   panel.append(examEl('p',examLabel('Selectează domeniul de pregătire. Materiile sugerate nu sunt automat probe obligatorii pentru orice universitate.','Choose the preparation field. Suggested subjects are not mandatory tests at every university.')));
-  examList(panel,UNIVERSITY_DOMAINS_DATA.map(d=>({id:d.id,ro:d.ro,en:d.en})),selection=>{
+  if(examJourney.country==='RO')panel.append(examEl('p',examLabel('Etapa România: șase domenii prioritare, cu o selecție de programe la instituții mari. Prezența în listă nu certifică programa sau sesiunea.','Romania stage: six priority fields, with selected programmes at major institutions. A listed field does not certify a syllabus or sitting.')));
+  examList(panel,universityScopedDomains(examJourney.country,UNIVERSITY_DOMAINS_DATA).map(d=>({id:d.id,ro:d.ro,en:d.en})),selection=>{
     examJourney.domain=selection.id;examJourney.grade='Universitate';examJourney.exam='university';examJourney.subject=null;examJourney.programme='';examJourney.institution='';examJourney.admissionRecord=null;examJourney.practiceVersion=0;examJourney.aiQuestions=null;examOpen('universityPrograms');
   });
   return;
  }
  if(stage==='universityPrograms'){
-  const chosen=UNIVERSITY_DOMAINS_DATA.find(x=>x.id===examJourney.domain);
+  const chosen=universityScopedDomains(examJourney.country,UNIVERSITY_DOMAINS_DATA).find(x=>x.id===examJourney.domain);
   if(!chosen){examOpen('universityDomains');return}
   panel.append(examEl('p',examLabel('Domeniu: ','Field: ')+examLabel(chosen.ro,chosen.en)+'. '+examLabel('Selectează programul exact înaintea facultății.','Select the exact degree programme before the faculty.')));
-  const programs=UNIVERSITY_PROGRAM_OPTIONS_DATA.filter(x=>x.domain===chosen.id);
+  const programs=universityScopedPrograms(examJourney.country,chosen.id,UNIVERSITY_PROGRAM_OPTIONS_DATA);
   examList(panel,programs.map(x=>({id:x.id,ro:x.ro,en:x.en})),selection=>{
    examJourney.programme=selection.id;examJourney.institution='';examJourney.admissionRecord=null;examOpen('universityInstitutions')
   });return;
  }
  if(stage==='universityInstitutions'){
-  const program=UNIVERSITY_PROGRAM_OPTIONS_DATA.find(x=>x.id===examJourney.programme);
+  const program=universityScopedPrograms(examJourney.country,examJourney.domain,UNIVERSITY_PROGRAM_OPTIONS_DATA).find(x=>x.id===examJourney.programme);
   if(!program){examOpen('universityPrograms');return}
   panel.append(examEl('p',examLabel(program.ro,program.en)+'. '+examLabel('Instituțiile de mai jos au surse identificate pentru un anumit an. Nu generaliza probele între universități.','The institutions below have documented sources for a particular year. Entry requirements are not universal.')));
   const matches=UNIVERSITY_ADMISSION_ENTRIES_DATA.filter(x=>x.country===examJourney.country&&x.program===program.id);
@@ -272,11 +275,13 @@ function examOpen(stage){
       const referenceOnly=record.status==='reference-current'||record.status==='directory';
       panel.append(examEl('h4',historical?examLabel('Exemplu istoric, anul ','Historical example, year ')+record.year:referenceOnly?examLabel('Sursă orientativă, anul ','Advisory source, year ')+record.year:examLabel('Cerințe publicate pentru ','Published requirements for ')+record.year));
       panel.append(examEl('p',record.mode));
+      if(record.studyPurpose)panel.append(examEl('p',record.studyPurpose,'exam-admission-study-purpose'));
       if(record.required.length)panel.append(examEl('p',examLabel('Obligatorii în sursa citată: ','Required in the cited source: ')+record.required.join(' + ')));
       record.optional.forEach(group=>panel.append(examEl('p',examLabel('Alegere între: ','Choose between: ')+group.join(' / '))));
       if(historical||referenceOnly)panel.append(examEl('p',examLabel('Atenție: informațiile nu confirmă probele exacte pentru sesiunea aleasă. Verifică pagina instituției.','Warning: these details do not confirm exact requirements for your selected sitting. Check the institution’s official page.')));
       const source=examEl('a',examLabel('Regulamentul / catalogul publicat','Published requirements'));source.href=record.source;source.target='_blank';source.rel='noopener noreferrer';panel.append(source);
     }else panel.append(examEl('p',examLabel('Probele facultății nu sunt verificate. Materialele următoare sunt doar de pregătire generală.','This faculty’s admission requirements have not been verified. The following material is for general preparation only.')));
+    examBibliographyButton(panel,{...examJourney});
     panel.append(examEl('h3',examLabel('Domeniu: ','Field: ')+examLabel(university.ro,university.en)));
     panel.append(examEl('p',university.focus));
     panel.append(examEl('p',examLabel('Materiile de mai jos reprezintă direcții de pregătire, nu o confirmare că toate se dau la admitere. ','These subjects are study directions, not proof that every one is tested. ')+university.caution));
@@ -339,6 +344,7 @@ function examWorkspace(panel){
  const headline=examEl('div','','exam-head');
  headline.append(examEl('h3',examLabel(subject.ro,subject.en)),examEl('span',exam?examLabel(exam.ro,exam.en):[examLabel('Pregătire orientativă','Advisory preparation'),examJourney.grade].filter(Boolean).join(' · '),'exam-head-meta'));
  panel.append(headline);
+ examBibliographyButton(panel,{...examJourney});
  const specialKey=examJourney.country+':'+(exam?.id||'advisory')+':'+subject.id;
  const spec=EXAM_ORDERED_DATA[specialKey]||null;
  const sections=spec||(EXAM_GENERAL_DATA[subject.area]||EXAM_GENERAL_DATA.humanities);
@@ -383,8 +389,11 @@ function examWorkspace(panel){
  else if(view==='simulation')withBank(slot,()=>examHubSimulationView(slot,ctx));
  else if(view==='progress')withBank(slot,()=>examHubProgressView(slot,ctx));
  else if(view==='review'){
-  withBank(slot,()=>{examHubLesson(slot,ctx);slot.append(examBtn(examLabel('⚡ 5 exerciții rapide pe acest capitol','⚡ 5 quick exercises on this chapter'),()=>examHubStartTraining(ctx,5),'primary-btn exam-hub-start'))});
+  const authenticStudy=examRoLiteratureStudy(slot,{...examJourney});
+  if(examJourney.country==='RO'&&examJourney.exam==='bac'&&subject.id==='romanian')withBank(slot,()=>examHubAuthorGuides(slot,ctx));
+  if(!authenticStudy)withBank(slot,()=>{examHubLesson(slot,ctx);slot.append(examBtn(examLabel('⚡ 5 exerciții rapide pe acest capitol','⚡ 5 quick exercises on this chapter'),()=>examHubStartTraining(ctx,5),'primary-btn exam-hub-start'))});
   const more=examEl('details','','exam-more');more.append(examEl('summary',examLabel('📎 Materiale suplimentare','📎 Extra study material')));
+  if(authenticStudy){more.append(examEl('p','Resurse generale și exerciții suplimentare, nemapate individual la programa sesiunii. Nu înlocuiesc studiul operei.'));withBank(more,()=>examHubLesson(more,ctx))}
   if(subject.id==='biology')examBiologyResources(more,printable);
   else if(subject.id==='romanian')examRomanianResources(more,printable);
   else examUniversalResources(more,printable,subject,sections);

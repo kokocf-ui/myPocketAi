@@ -4,60 +4,1224 @@
  "exam": "bac",
  "subject": "romanian",
  "language": "ro",
- "title": "Bacalaureat — Limba și literatura română (profil real / tehnologic)",
+ "title": "Bacalaureat — Limba și literatura română (real/tehnologic și umanist/pedagogic)",
  "status": "review-pending",
- "track": "real-tehnologic",
+ "track": "profile-specific",
  "source": "https://www.edu.ro/bacalaureat",
  "official": [
   {
    "type": "page",
    "url": "https://subiecte.edu.ro/"
+  },
+  {
+   "type": "page",
+   "url": "https://www.edu.ro/sites/default/files/_fi%C8%99iere/Legislatie/2025/OMEC_6059_2025.pdf"
+  },
+  {
+   "type": "page",
+   "url": "https://www.edu.ro/sites/default/files/Programa_Bac_2014_Lb_si_literatura_romana_profil_real.pdf"
   }
  ],
- "notice": "Itemi de antrenament construiți după modelul public 2026 al probei E. a). Texte: fragmente autentice din Ion Creangă, Ioan Slavici, Mihai Eminescu și I. L. Caragiale (domeniul public) și texte de antrenament originale, marcate ca atare. Nu sunt subiecte oficiale; pentru profilul umanist și pedagogic autorii de la eseu diferă — verifică programa profilului tău.",
+ "curriculum": {
+  "referenceSession": 2027,
+  "verifiedProgrammeSessions": [
+   2026,
+   2027
+  ],
+  "simulationStructureSession": 2027,
+  "order": {
+   "title": "OMEC 5211/2026, art. 3 alin. (4) — BAC 2027",
+   "url": "https://www.cnhurmuzachi.ro/wp-content/uploads/2026/09/ORDIN-Nr.-5.211-2026-Calendar-Bacalaureat-2027-organizarea-si-sefasurarea-examnului-de-bacalaureat-2027-Monitorul-Oficial-Partea-I-nr.-758.pdf"
+  },
+  "programme": {
+   "title": "OMEN 4923/2013, anexa 2 — română, real/tehnologic/vocațional fără pedagogic",
+   "url": "https://www.edu.ro/sites/default/files/Programa_Bac_2014_Lb_si_literatura_romana_profil_real.pdf"
+  },
+  "humanProgramme": {
+   "title": "OMEN 4923/2013, anexa 2 — română, umanist/pedagogic",
+   "url": "https://www.edu.ro/sites/default/files/Programa_Bac_2014_Lb_si_literatura_romana_profil_uman.pdf"
+  },
+  "modelSources": {
+   "bacRealModel": "https://cdn.edupedu.ro/wp-content/uploads/2026/11/E_a_romana_real_tehn_2027_var_model.pdf",
+   "bacRealMarking": "https://cdn.edupedu.ro/wp-content/uploads/2026/11/E_a_romana_real_tehn_2027_bar_model.pdf",
+   "bacHumanModel": "https://cdn.edupedu.ro/wp-content/uploads/2026/11/E_a_romana_uman_ped_2027_var_model.pdf",
+   "bacHumanMarking": "https://cdn.edupedu.ro/wp-content/uploads/2026/11/E_a_romana_uman_ped_2027_bar_model.pdf",
+   "enProgramme": "https://isj.vs.edu.ro/download/OMEC-5757_aprobarea-programelor_EN_VIII_2026-2027.pdf",
+   "enMethodology": "https://isj.vs.edu.ro/download/Ordin-Nr.-5.815-2026-Metodologie-si-calendar-Evaluare-Nationala-2027-Monitorul-Oficial-Partea-I-nr.-872.pdf",
+   "enModel": "https://cdn.edupedu.ro/wp-content/uploads/2026/11/EN_VIII_2027_Limba_si_literatura_romana_var_model.pdf",
+   "enMarking": "https://cdn.edupedu.ro/wp-content/uploads/2026/11/EN_VIII_2027_Limba_si_literatura_romana_bar_model.pdf",
+   "bacOrder": "https://www.cnhurmuzachi.ro/wp-content/uploads/2026/09/ORDIN-Nr.-5.211-2026-Calendar-Bacalaureat-2027-organizarea-si-sefasurarea-examnului-de-bacalaureat-2027-Monitorul-Oficial-Partea-I-nr.-758.pdf"
+  },
+  "coverage": "scoped-training",
+  "unsupported": [
+   "secții cu predare în limba maghiară",
+   "sesiuni după 2027 neverificate"
+  ],
+  "canonicalAuthors": [
+   "Mihai Eminescu",
+   "Ion Creangă",
+   "I. L. Caragiale",
+   "Titu Maiorescu",
+   "Ioan Slavici",
+   "George Bacovia",
+   "Lucian Blaga",
+   "Tudor Arghezi",
+   "Ion Barbu",
+   "Mihail Sadoveanu",
+   "Liviu Rebreanu",
+   "Camil Petrescu",
+   "George Călinescu",
+   "Eugen Lovinescu",
+   "Marin Preda",
+   "Nichita Stănescu",
+   "Marin Sorescu"
+  ]
+ },
+ "notice": "Antrenament original raportat la programele și modelele CNCE 2027, nu subiect oficial. O variantă fixă pentru real/tehnologic și una pentru umanist/pedagogic: I.A 30 p, I.B 20 p, II 10 p, III 30 p, plus 10 p din oficiu; 180 minute. Selecția profilului schimbă efectiv eseul și baremul III. Textul de la I este original, fragmentul de la II este autentic din D-l Goe, cu sursa indicată. Pragurile sunt 150/50/400 cuvinte. Corectarea deschisă este autoevaluare manuală, nu notă oficială. Exercițiile mai vechi sunt antrenament separat și nu intră în această simulare. Variantele pentru secțiile maghiare și sesiunile după 2027 nu sunt mapate.",
  "simulation": {
   "minutes": 180,
   "office": 10,
   "formulaSheet": false,
+  "referenceSession": 2027,
+  "coverage": "one-original-training-paper-per-profile",
   "parts": [
    {
     "id": "I.A",
-    "label": "Subiectul I · A · 30 de puncte (text la prima vedere)",
+    "label": "I.A · 5 cerințe · 30 p",
     "take": 5,
-    "passage": true,
-    "passageItems": 5,
-    "types": [
-     "open"
+    "itemIds": [
+     "ro-bac-r-2027-a1",
+     "ro-bac-r-2027-a2",
+     "ro-bac-r-2027-a3",
+     "ro-bac-r-2027-a4",
+     "ro-bac-r-2027-a5"
     ]
    },
    {
     "id": "I.B",
-    "label": "Subiectul I · B · 20 de puncte (text argumentativ)",
+    "label": "I.B · Argumentare, minimum 150 cuvinte · 20 p",
     "take": 1,
-    "passage": true,
-    "passageItems": 1,
-    "types": [
-     "open"
+    "itemIds": [
+     "ro-bac-r-2027-b"
     ]
    },
    {
     "id": "II",
-    "label": "Subiectul al II-lea · 10 puncte",
+    "label": "II · Analiză de fragment, minimum 50 cuvinte · 10 p",
     "take": 1,
-    "types": [
-     "open"
+    "itemIds": [
+     "ro-bac-r-2027-ii"
     ]
    },
    {
     "id": "III",
-    "label": "Subiectul al III-lea · 30 de puncte (eseu)",
+    "label": "III · Eseu, minimum 400 cuvinte · 30 p",
     "take": 1,
-    "types": [
-     "open"
+    "itemIds": [
+     "ro-bac-r-2027-iii-real"
     ]
    }
-  ]
+  ],
+  "profiles": {
+   "real": {
+    "minutes": 180,
+    "office": 10,
+    "formulaSheet": false,
+    "referenceSession": 2027,
+    "coverage": "one-original-training-paper-per-profile",
+    "label": "Real / tehnologic",
+    "parts": [
+     {
+      "id": "I.A",
+      "label": "I.A · 5 cerințe · 30 p",
+      "take": 5,
+      "itemIds": [
+       "ro-bac-r-2027-a1",
+       "ro-bac-r-2027-a2",
+       "ro-bac-r-2027-a3",
+       "ro-bac-r-2027-a4",
+       "ro-bac-r-2027-a5"
+      ]
+     },
+     {
+      "id": "I.B",
+      "label": "I.B · Argumentare, minimum 150 cuvinte · 20 p",
+      "take": 1,
+      "itemIds": [
+       "ro-bac-r-2027-b"
+      ]
+     },
+     {
+      "id": "II",
+      "label": "II · Analiză de fragment, minimum 50 cuvinte · 10 p",
+      "take": 1,
+      "itemIds": [
+       "ro-bac-r-2027-ii"
+      ]
+     },
+     {
+      "id": "III",
+      "label": "III · Eseu, minimum 400 cuvinte · 30 p",
+      "take": 1,
+      "itemIds": [
+       "ro-bac-r-2027-iii-real"
+      ]
+     }
+    ]
+   },
+   "human": {
+    "minutes": 180,
+    "office": 10,
+    "formulaSheet": false,
+    "referenceSession": 2027,
+    "coverage": "one-original-training-paper-per-profile",
+    "label": "Umanist / pedagogic",
+    "parts": [
+     {
+      "id": "I.A",
+      "label": "I.A · 5 cerințe · 30 p",
+      "take": 5,
+      "itemIds": [
+       "ro-bac-r-2027-a1",
+       "ro-bac-r-2027-a2",
+       "ro-bac-r-2027-a3",
+       "ro-bac-r-2027-a4",
+       "ro-bac-r-2027-a5"
+      ]
+     },
+     {
+      "id": "I.B",
+      "label": "I.B · Argumentare, minimum 150 cuvinte · 20 p",
+      "take": 1,
+      "itemIds": [
+       "ro-bac-r-2027-b"
+      ]
+     },
+     {
+      "id": "II",
+      "label": "II · Analiză de fragment, minimum 50 cuvinte · 10 p",
+      "take": 1,
+      "itemIds": [
+       "ro-bac-r-2027-ii"
+      ]
+     },
+     {
+      "id": "III",
+      "label": "III · Eseu, minimum 400 cuvinte · 30 p",
+      "take": 1,
+      "itemIds": [
+       "ro-bac-r-2027-iii-human"
+      ]
+     }
+    ]
+   }
+  }
  },
+ "authorGuides": [
+  {
+   "id": "bac-author-1",
+   "author": "Mihai Eminescu",
+   "work": "Luceafărul",
+   "genre": "poem romantic",
+   "kind": "original-commentary",
+   "title": "Mihai Eminescu — Luceafărul",
+   "scope": "Titlu ales pentru studiu, nu singura operă obligatorie și nu predicție de examen. Comentariu original fără fragmente literare inventate. Pentru textul integral folosește o ediție legală; în cazul criticilor urmărește textul argumentativ, nu o schemă de caracterizare.",
+   "sourceIds": [
+    "bac-real",
+    "bac-human"
+   ],
+   "sources": [
+    {
+     "title": "OMEN 4923/2013, anexa 2 — română, real/tehnologic/vocațional fără pedagogic",
+     "url": "https://www.edu.ro/sites/default/files/Programa_Bac_2014_Lb_si_literatura_romana_profil_real.pdf"
+    },
+    {
+     "title": "OMEN 4923/2013, anexa 2 — română, umanist/pedagogic",
+     "url": "https://www.edu.ro/sites/default/files/Programa_Bac_2014_Lb_si_literatura_romana_profil_uman.pdf"
+    }
+   ],
+   "requirements": "Eseu: încadrare, două secvențe/imagini comentate, două elemente de structură/compoziție/limbaj; după cerință, statut și trăsături de personaj/relație.",
+   "theory": "Condiția excepțională a ființei care nu se poate integra într-o fericire comună trebuie demonstrată prin opoziția dintre planul cosmic și cel terestru, nu redusă la biografia poetului.\n\nCompoziția în tablouri și antiteza finit/infinit leagă povestea de iubire de meditația despre cunoaștere.",
+   "evidence": [
+    "Chemările fetei și întrupările astrului construiesc distanța dintre două moduri de existență.",
+    "Călătoria spre Demiurg și revenirea finală pun dorința individuală în raport cu o ordine care o depășește."
+   ],
+   "worked": "Afirmație de analiză: Condiția excepțională a ființei care nu se poate integra într-o fericire comună trebuie demonstrată prin opoziția dintre planul cosmic și cel terestru, nu redusă la biografia poetului.\nPrimul reper de verificat în opera citită: Chemările fetei și întrupările astrului construiesc distanța dintre două moduri de existență.\nAl doilea reper: Călătoria spre Demiurg și revenirea finală pun dorința individuală în raport cu o ordine care o depășește.\nLegătura cu forma: Compoziția în tablouri și antiteza finit/infinit leagă povestea de iubire de meditația despre cunoaștere.\nAceste indicații nu sunt citate. Completează analiza prin secvențele efective din ediția citită și explică rolul lor; nu memora formularea ca eseu universal.",
+   "steps": [
+    "Citește opera sau studiul critic integral; notează ediția și locul celor două repere.",
+    "Separă informația despre operă de interpretarea proprie.",
+    "Construiește două paragrafe: afirmație, dovadă reală, explicație.",
+    "Analizează două elemente formale și relevanța lor pentru cerința exactă.",
+    "Revizuiește concluzia, exprimarea și eventualele citate."
+   ],
+   "test": [
+    "Formulează o teză de analiză pentru Luceafărul.",
+    "Explică rolul primului reper, fără a inventa un citat.",
+    "Comentează al doilea reper în relație cu teza.",
+    "Leagă un element de construcție de semnificație.",
+    "Identifică și corectează o interpretare riscantă."
+   ],
+   "answers": [
+    "Condiția excepțională a ființei care nu se poate integra într-o fericire comună trebuie demonstrată prin opoziția dintre planul cosmic și cel terestru, nu redusă la biografia poetului.",
+    "Chemările fetei și întrupările astrului construiesc distanța dintre două moduri de existență.",
+    "Călătoria spre Demiurg și revenirea finală pun dorința individuală în raport cu o ordine care o depășește.",
+    "Compoziția în tablouri și antiteza finit/infinit leagă povestea de iubire de meditația despre cunoaștere.",
+    "Nu identifica automat Cătălina cu o persoană reală și nu numi orice voce din poem eu liric al autorului."
+   ],
+   "exercises": [
+    "Scrie un paragraf de 80–120 de cuvinte pornind de la teză și o secvență reală.",
+    "Construiește un al doilea paragraf pe reperul rămas; evită rezumatul.",
+    "Analizează două elemente de compoziție/limbaj și explică relevanța fiecăruia.",
+    "Compară interpretarea proprie cu o notă critică dintr-o ediție sau bibliografie legal consultată.",
+    "Redactează eseul cerut, minimum 400 de cuvinte când este sarcină de tip III; pentru critici urmează cerința concretă, nu inventa personaje."
+   ],
+   "trap": "Nu identifica automat Cătălina cu o persoană reală și nu numi orice voce din poem eu liric al autorului."
+  },
+  {
+   "id": "bac-author-2",
+   "author": "Ion Creangă",
+   "work": "Povestea lui Harap-Alb",
+   "genre": "basm cult",
+   "kind": "original-commentary",
+   "title": "Ion Creangă — Povestea lui Harap-Alb",
+   "scope": "Titlu ales pentru studiu, nu singura operă obligatorie și nu predicție de examen. Comentariu original fără fragmente literare inventate. Pentru textul integral folosește o ediție legală; în cazul criticilor urmărește textul argumentativ, nu o schemă de caracterizare.",
+   "sourceIds": [
+    "bac-real",
+    "bac-human"
+   ],
+   "sources": [
+    {
+     "title": "OMEN 4923/2013, anexa 2 — română, real/tehnologic/vocațional fără pedagogic",
+     "url": "https://www.edu.ro/sites/default/files/Programa_Bac_2014_Lb_si_literatura_romana_profil_real.pdf"
+    },
+    {
+     "title": "OMEN 4923/2013, anexa 2 — română, umanist/pedagogic",
+     "url": "https://www.edu.ro/sites/default/files/Programa_Bac_2014_Lb_si_literatura_romana_profil_uman.pdf"
+    }
+   ],
+   "requirements": "Eseu: încadrare, două secvențe/imagini comentate, două elemente de structură/compoziție/limbaj; după cerință, statut și trăsături de personaj/relație.",
+   "theory": "Maturizarea eroului se construiește prin experiențe care îl obligă să învețe limitele, cooperarea și responsabilitatea. Fantasticul este individualizat de limbajul și comportamentele personajelor.\n\nNumele eroului, formulele narative și contrastul dintre aparență și esență susțin scenariul inițierii.",
+   "evidence": [
+    "Coborârea în fântână schimbă identitatea și raportul de putere dintre fiul craiului și Spân.",
+    "Probele de la Împăratul Roș arată că reușita depinde de ajutoare și de relații reciproce, nu numai de forță."
+   ],
+   "worked": "Afirmație de analiză: Maturizarea eroului se construiește prin experiențe care îl obligă să învețe limitele, cooperarea și responsabilitatea. Fantasticul este individualizat de limbajul și comportamentele personajelor.\nPrimul reper de verificat în opera citită: Coborârea în fântână schimbă identitatea și raportul de putere dintre fiul craiului și Spân.\nAl doilea reper: Probele de la Împăratul Roș arată că reușita depinde de ajutoare și de relații reciproce, nu numai de forță.\nLegătura cu forma: Numele eroului, formulele narative și contrastul dintre aparență și esență susțin scenariul inițierii.\nAceste indicații nu sunt citate. Completează analiza prin secvențele efective din ediția citită și explică rolul lor; nu memora formularea ca eseu universal.",
+   "steps": [
+    "Citește opera sau studiul critic integral; notează ediția și locul celor două repere.",
+    "Separă informația despre operă de interpretarea proprie.",
+    "Construiește două paragrafe: afirmație, dovadă reală, explicație.",
+    "Analizează două elemente formale și relevanța lor pentru cerința exactă.",
+    "Revizuiește concluzia, exprimarea și eventualele citate."
+   ],
+   "test": [
+    "Formulează o teză de analiză pentru Povestea lui Harap-Alb.",
+    "Explică rolul primului reper, fără a inventa un citat.",
+    "Comentează al doilea reper în relație cu teza.",
+    "Leagă un element de construcție de semnificație.",
+    "Identifică și corectează o interpretare riscantă."
+   ],
+   "answers": [
+    "Maturizarea eroului se construiește prin experiențe care îl obligă să învețe limitele, cooperarea și responsabilitatea. Fantasticul este individualizat de limbajul și comportamentele personajelor.",
+    "Coborârea în fântână schimbă identitatea și raportul de putere dintre fiul craiului și Spân.",
+    "Probele de la Împăratul Roș arată că reușita depinde de ajutoare și de relații reciproce, nu numai de forță.",
+    "Numele eroului, formulele narative și contrastul dintre aparență și esență susțin scenariul inițierii.",
+    "Nu transforma Spânul într-un ajutor moral pozitiv: rolul în formarea eroului nu anulează înșelăciunea și abuzul."
+   ],
+   "exercises": [
+    "Scrie un paragraf de 80–120 de cuvinte pornind de la teză și o secvență reală.",
+    "Construiește un al doilea paragraf pe reperul rămas; evită rezumatul.",
+    "Analizează două elemente de compoziție/limbaj și explică relevanța fiecăruia.",
+    "Compară interpretarea proprie cu o notă critică dintr-o ediție sau bibliografie legal consultată.",
+    "Redactează eseul cerut, minimum 400 de cuvinte când este sarcină de tip III; pentru critici urmează cerința concretă, nu inventa personaje."
+   ],
+   "trap": "Nu transforma Spânul într-un ajutor moral pozitiv: rolul în formarea eroului nu anulează înșelăciunea și abuzul."
+  },
+  {
+   "id": "bac-author-3",
+   "author": "I. L. Caragiale",
+   "work": "O scrisoare pierdută",
+   "genre": "comedie",
+   "kind": "original-commentary",
+   "title": "I. L. Caragiale — O scrisoare pierdută",
+   "scope": "Titlu ales pentru studiu, nu singura operă obligatorie și nu predicție de examen. Comentariu original fără fragmente literare inventate. Pentru textul integral folosește o ediție legală; în cazul criticilor urmărește textul argumentativ, nu o schemă de caracterizare.",
+   "sourceIds": [
+    "bac-real",
+    "bac-human"
+   ],
+   "sources": [
+    {
+     "title": "OMEN 4923/2013, anexa 2 — română, real/tehnologic/vocațional fără pedagogic",
+     "url": "https://www.edu.ro/sites/default/files/Programa_Bac_2014_Lb_si_literatura_romana_profil_real.pdf"
+    },
+    {
+     "title": "OMEN 4923/2013, anexa 2 — română, umanist/pedagogic",
+     "url": "https://www.edu.ro/sites/default/files/Programa_Bac_2014_Lb_si_literatura_romana_profil_uman.pdf"
+    }
+   ],
+   "requirements": "Eseu: încadrare, două secvențe/imagini comentate, două elemente de structură/compoziție/limbaj; după cerință, statut și trăsături de personaj/relație.",
+   "theory": "Conflictul politic este declanșat de un document privat, iar negocierile dezvăluie interesele care subordonează principiile declarate. Comicul trebuie explicat prin mecanism, nu prin simpla etichetă hazliu.\n\nCirculația scrisorii organizează conflictul, iar limbajul și numele individualizează personajele.",
+   "evidence": [
+    "Confruntarea lui Tipătescu cu Cațavencu pune în mișcare șantajul și ofertele politice.",
+    "Finalul electoral reunește adversarii într-o împăcare oportunistă, fără să repare mediul social."
+   ],
+   "worked": "Afirmație de analiză: Conflictul politic este declanșat de un document privat, iar negocierile dezvăluie interesele care subordonează principiile declarate. Comicul trebuie explicat prin mecanism, nu prin simpla etichetă hazliu.\nPrimul reper de verificat în opera citită: Confruntarea lui Tipătescu cu Cațavencu pune în mișcare șantajul și ofertele politice.\nAl doilea reper: Finalul electoral reunește adversarii într-o împăcare oportunistă, fără să repare mediul social.\nLegătura cu forma: Circulația scrisorii organizează conflictul, iar limbajul și numele individualizează personajele.\nAceste indicații nu sunt citate. Completează analiza prin secvențele efective din ediția citită și explică rolul lor; nu memora formularea ca eseu universal.",
+   "steps": [
+    "Citește opera sau studiul critic integral; notează ediția și locul celor două repere.",
+    "Separă informația despre operă de interpretarea proprie.",
+    "Construiește două paragrafe: afirmație, dovadă reală, explicație.",
+    "Analizează două elemente formale și relevanța lor pentru cerința exactă.",
+    "Revizuiește concluzia, exprimarea și eventualele citate."
+   ],
+   "test": [
+    "Formulează o teză de analiză pentru O scrisoare pierdută.",
+    "Explică rolul primului reper, fără a inventa un citat.",
+    "Comentează al doilea reper în relație cu teza.",
+    "Leagă un element de construcție de semnificație.",
+    "Identifică și corectează o interpretare riscantă."
+   ],
+   "answers": [
+    "Conflictul politic este declanșat de un document privat, iar negocierile dezvăluie interesele care subordonează principiile declarate. Comicul trebuie explicat prin mecanism, nu prin simpla etichetă hazliu.",
+    "Confruntarea lui Tipătescu cu Cațavencu pune în mișcare șantajul și ofertele politice.",
+    "Finalul electoral reunește adversarii într-o împăcare oportunistă, fără să repare mediul social.",
+    "Circulația scrisorii organizează conflictul, iar limbajul și numele individualizează personajele.",
+    "Nu confunda replica unui personaj cu opinia autorului și nu afirma că triumful final este al meritului."
+   ],
+   "exercises": [
+    "Scrie un paragraf de 80–120 de cuvinte pornind de la teză și o secvență reală.",
+    "Construiește un al doilea paragraf pe reperul rămas; evită rezumatul.",
+    "Analizează două elemente de compoziție/limbaj și explică relevanța fiecăruia.",
+    "Compară interpretarea proprie cu o notă critică dintr-o ediție sau bibliografie legal consultată.",
+    "Redactează eseul cerut, minimum 400 de cuvinte când este sarcină de tip III; pentru critici urmează cerința concretă, nu inventa personaje."
+   ],
+   "trap": "Nu confunda replica unui personaj cu opinia autorului și nu afirma că triumful final este al meritului."
+  },
+  {
+   "id": "bac-author-4",
+   "author": "Titu Maiorescu",
+   "work": "O cercetare critică asupra poeziei române de la 1867",
+   "genre": "critică literară",
+   "kind": "original-commentary",
+   "title": "Titu Maiorescu — O cercetare critică asupra poeziei române de la 1867",
+   "scope": "Titlu ales pentru studiu, nu singura operă obligatorie și nu predicție de examen. Comentariu original fără fragmente literare inventate. Pentru textul integral folosește o ediție legală; în cazul criticilor urmărește textul argumentativ, nu o schemă de caracterizare.",
+   "sourceIds": [
+    "bac-real",
+    "bac-human"
+   ],
+   "sources": [
+    {
+     "title": "OMEN 4923/2013, anexa 2 — română, real/tehnologic/vocațional fără pedagogic",
+     "url": "https://www.edu.ro/sites/default/files/Programa_Bac_2014_Lb_si_literatura_romana_profil_real.pdf"
+    },
+    {
+     "title": "OMEN 4923/2013, anexa 2 — română, umanist/pedagogic",
+     "url": "https://www.edu.ro/sites/default/files/Programa_Bac_2014_Lb_si_literatura_romana_profil_uman.pdf"
+    }
+   ],
+   "requirements": "Text critic: concepte, teză, argumente, context cultural.",
+   "theory": "Studiul critic discută condițiile poeziei și distinge exigența estetică de simpla bună intenție. Un răspuns trebuie să reconstruiască o idee și raționamentul ei, nu să trateze criticul ca personaj de roman.\n\nDefinește conceptele în contextul studiului și observă felul în care exemplele susțin judecata de valoare.",
+   "evidence": [
+    "Distincția dintre condiția materială și cea ideală a poeziei organizează demonstrația.",
+    "Exemplele literare sunt invocate pentru a explica raportul dintre imaginea sensibilă și trăirea exprimată."
+   ],
+   "worked": "Afirmație de analiză: Studiul critic discută condițiile poeziei și distinge exigența estetică de simpla bună intenție. Un răspuns trebuie să reconstruiască o idee și raționamentul ei, nu să trateze criticul ca personaj de roman.\nPrimul reper de verificat în opera citită: Distincția dintre condiția materială și cea ideală a poeziei organizează demonstrația.\nAl doilea reper: Exemplele literare sunt invocate pentru a explica raportul dintre imaginea sensibilă și trăirea exprimată.\nLegătura cu forma: Definește conceptele în contextul studiului și observă felul în care exemplele susțin judecata de valoare.\nAceste indicații nu sunt citate. Completează analiza prin secvențele efective din ediția citită și explică rolul lor; nu memora formularea ca eseu universal.",
+   "steps": [
+    "Citește opera sau studiul critic integral; notează ediția și locul celor două repere.",
+    "Separă informația despre operă de interpretarea proprie.",
+    "Construiește două paragrafe: afirmație, dovadă reală, explicație.",
+    "Analizează două elemente formale și relevanța lor pentru cerința exactă.",
+    "Revizuiește concluzia, exprimarea și eventualele citate."
+   ],
+   "test": [
+    "Formulează o teză de analiză pentru O cercetare critică asupra poeziei române de la 1867.",
+    "Explică rolul primului reper, fără a inventa un citat.",
+    "Comentează al doilea reper în relație cu teza.",
+    "Leagă un element de construcție de semnificație.",
+    "Identifică și corectează o interpretare riscantă."
+   ],
+   "answers": [
+    "Studiul critic discută condițiile poeziei și distinge exigența estetică de simpla bună intenție. Un răspuns trebuie să reconstruiască o idee și raționamentul ei, nu să trateze criticul ca personaj de roman.",
+    "Distincția dintre condiția materială și cea ideală a poeziei organizează demonstrația.",
+    "Exemplele literare sunt invocate pentru a explica raportul dintre imaginea sensibilă și trăirea exprimată.",
+    "Definește conceptele în contextul studiului și observă felul în care exemplele susțin judecata de valoare.",
+    "Nu folosi teza formelor fără fond ca explicație universală pentru orice pagină maioresciană; ea trebuie raportată la studiul potrivit."
+   ],
+   "exercises": [
+    "Scrie un paragraf de 80–120 de cuvinte pornind de la teză și o secvență reală.",
+    "Construiește un al doilea paragraf pe reperul rămas; evită rezumatul.",
+    "Analizează două elemente de compoziție/limbaj și explică relevanța fiecăruia.",
+    "Compară interpretarea proprie cu o notă critică dintr-o ediție sau bibliografie legal consultată.",
+    "Redactează eseul cerut, minimum 400 de cuvinte când este sarcină de tip III; pentru critici urmează cerința concretă, nu inventa personaje."
+   ],
+   "trap": "Nu folosi teza formelor fără fond ca explicație universală pentru orice pagină maioresciană; ea trebuie raportată la studiul potrivit."
+  },
+  {
+   "id": "bac-author-5",
+   "author": "Ioan Slavici",
+   "work": "Moara cu noroc",
+   "genre": "nuvelă realistă și psihologică",
+   "kind": "original-commentary",
+   "title": "Ioan Slavici — Moara cu noroc",
+   "scope": "Titlu ales pentru studiu, nu singura operă obligatorie și nu predicție de examen. Comentariu original fără fragmente literare inventate. Pentru textul integral folosește o ediție legală; în cazul criticilor urmărește textul argumentativ, nu o schemă de caracterizare.",
+   "sourceIds": [
+    "bac-real",
+    "bac-human"
+   ],
+   "sources": [
+    {
+     "title": "OMEN 4923/2013, anexa 2 — română, real/tehnologic/vocațional fără pedagogic",
+     "url": "https://www.edu.ro/sites/default/files/Programa_Bac_2014_Lb_si_literatura_romana_profil_real.pdf"
+    },
+    {
+     "title": "OMEN 4923/2013, anexa 2 — română, umanist/pedagogic",
+     "url": "https://www.edu.ro/sites/default/files/Programa_Bac_2014_Lb_si_literatura_romana_profil_uman.pdf"
+    }
+   ],
+   "requirements": "Eseu: încadrare, două secvențe/imagini comentate, două elemente de structură/compoziție/limbaj; după cerință, statut și trăsături de personaj/relație.",
+   "theory": "Dorința de prosperitate se transformă într-un conflict moral atunci când Ghiță acceptă dependența de Lică. Analiza urmărește treptele compromisului și efectul lor asupra familiei.\n\nConflictul interior, caracterizarea prin fapte și simetria incipit/final susțin degradarea morală.",
+   "evidence": [
+    "Avertismentul bătrânei din incipit introduce problema raportului dintre avere și liniște.",
+    "Relația cu Lică și mărturia de la proces arată reducerea libertății interioare a lui Ghiță."
+   ],
+   "worked": "Afirmație de analiză: Dorința de prosperitate se transformă într-un conflict moral atunci când Ghiță acceptă dependența de Lică. Analiza urmărește treptele compromisului și efectul lor asupra familiei.\nPrimul reper de verificat în opera citită: Avertismentul bătrânei din incipit introduce problema raportului dintre avere și liniște.\nAl doilea reper: Relația cu Lică și mărturia de la proces arată reducerea libertății interioare a lui Ghiță.\nLegătura cu forma: Conflictul interior, caracterizarea prin fapte și simetria incipit/final susțin degradarea morală.\nAceste indicații nu sunt citate. Completează analiza prin secvențele efective din ediția citită și explică rolul lor; nu memora formularea ca eseu universal.",
+   "steps": [
+    "Citește opera sau studiul critic integral; notează ediția și locul celor două repere.",
+    "Separă informația despre operă de interpretarea proprie.",
+    "Construiește două paragrafe: afirmație, dovadă reală, explicație.",
+    "Analizează două elemente formale și relevanța lor pentru cerința exactă.",
+    "Revizuiește concluzia, exprimarea și eventualele citate."
+   ],
+   "test": [
+    "Formulează o teză de analiză pentru Moara cu noroc.",
+    "Explică rolul primului reper, fără a inventa un citat.",
+    "Comentează al doilea reper în relație cu teza.",
+    "Leagă un element de construcție de semnificație.",
+    "Identifică și corectează o interpretare riscantă."
+   ],
+   "answers": [
+    "Dorința de prosperitate se transformă într-un conflict moral atunci când Ghiță acceptă dependența de Lică. Analiza urmărește treptele compromisului și efectul lor asupra familiei.",
+    "Avertismentul bătrânei din incipit introduce problema raportului dintre avere și liniște.",
+    "Relația cu Lică și mărturia de la proces arată reducerea libertății interioare a lui Ghiță.",
+    "Conflictul interior, caracterizarea prin fapte și simetria incipit/final susțin degradarea morală.",
+    "Nu prezenta sărăcia ca unicul mesaj al operei și nu susține întreaga evoluție prin citarea incipitului singur."
+   ],
+   "exercises": [
+    "Scrie un paragraf de 80–120 de cuvinte pornind de la teză și o secvență reală.",
+    "Construiește un al doilea paragraf pe reperul rămas; evită rezumatul.",
+    "Analizează două elemente de compoziție/limbaj și explică relevanța fiecăruia.",
+    "Compară interpretarea proprie cu o notă critică dintr-o ediție sau bibliografie legal consultată.",
+    "Redactează eseul cerut, minimum 400 de cuvinte când este sarcină de tip III; pentru critici urmează cerința concretă, nu inventa personaje."
+   ],
+   "trap": "Nu prezenta sărăcia ca unicul mesaj al operei și nu susține întreaga evoluție prin citarea incipitului singur."
+  },
+  {
+   "id": "bac-author-6",
+   "author": "George Bacovia",
+   "work": "Plumb",
+   "genre": "poezie simbolistă",
+   "kind": "original-commentary",
+   "title": "George Bacovia — Plumb",
+   "scope": "Titlu ales pentru studiu, nu singura operă obligatorie și nu predicție de examen. Comentariu original fără fragmente literare inventate. Pentru textul integral folosește o ediție legală; în cazul criticilor urmărește textul argumentativ, nu o schemă de caracterizare.",
+   "sourceIds": [
+    "bac-real",
+    "bac-human"
+   ],
+   "sources": [
+    {
+     "title": "OMEN 4923/2013, anexa 2 — română, real/tehnologic/vocațional fără pedagogic",
+     "url": "https://www.edu.ro/sites/default/files/Programa_Bac_2014_Lb_si_literatura_romana_profil_real.pdf"
+    },
+    {
+     "title": "OMEN 4923/2013, anexa 2 — română, umanist/pedagogic",
+     "url": "https://www.edu.ro/sites/default/files/Programa_Bac_2014_Lb_si_literatura_romana_profil_uman.pdf"
+    }
+   ],
+   "requirements": "Eseu: încadrare, două secvențe/imagini comentate, două elemente de structură/compoziție/limbaj; după cerință, statut și trăsături de personaj/relație.",
+   "theory": "Textul construiește o stare de închidere și apăsare prin repetiție, sugestie și corespondența dintre decor și trăirea vocii poetice. Sensul nu rezultă dintr-un dicționar fix de simboluri.\n\nSimetria celor două catrene și repetarea simbolului titular produc o experiență a captivității.",
+   "evidence": [
+    "Prima strofă configurează un spațiu funerar închis, dominat de materialitatea apăsătoare.",
+    "A doua strofă transferă apăsarea asupra iubirii și a imposibilității de desprindere."
+   ],
+   "worked": "Afirmație de analiză: Textul construiește o stare de închidere și apăsare prin repetiție, sugestie și corespondența dintre decor și trăirea vocii poetice. Sensul nu rezultă dintr-un dicționar fix de simboluri.\nPrimul reper de verificat în opera citită: Prima strofă configurează un spațiu funerar închis, dominat de materialitatea apăsătoare.\nAl doilea reper: A doua strofă transferă apăsarea asupra iubirii și a imposibilității de desprindere.\nLegătura cu forma: Simetria celor două catrene și repetarea simbolului titular produc o experiență a captivității.\nAceste indicații nu sunt citate. Completează analiza prin secvențele efective din ediția citită și explică rolul lor; nu memora formularea ca eseu universal.",
+   "steps": [
+    "Citește opera sau studiul critic integral; notează ediția și locul celor două repere.",
+    "Separă informația despre operă de interpretarea proprie.",
+    "Construiește două paragrafe: afirmație, dovadă reală, explicație.",
+    "Analizează două elemente formale și relevanța lor pentru cerința exactă.",
+    "Revizuiește concluzia, exprimarea și eventualele citate."
+   ],
+   "test": [
+    "Formulează o teză de analiză pentru Plumb.",
+    "Explică rolul primului reper, fără a inventa un citat.",
+    "Comentează al doilea reper în relație cu teza.",
+    "Leagă un element de construcție de semnificație.",
+    "Identifică și corectează o interpretare riscantă."
+   ],
+   "answers": [
+    "Textul construiește o stare de închidere și apăsare prin repetiție, sugestie și corespondența dintre decor și trăirea vocii poetice. Sensul nu rezultă dintr-un dicționar fix de simboluri.",
+    "Prima strofă configurează un spațiu funerar închis, dominat de materialitatea apăsătoare.",
+    "A doua strofă transferă apăsarea asupra iubirii și a imposibilității de desprindere.",
+    "Simetria celor două catrene și repetarea simbolului titular produc o experiență a captivității.",
+    "Nu afirma mecanic că orice culoare înseamnă același lucru în toate poeziile și nu înlocui analiza cu diagnosticul medical al autorului."
+   ],
+   "exercises": [
+    "Scrie un paragraf de 80–120 de cuvinte pornind de la teză și o secvență reală.",
+    "Construiește un al doilea paragraf pe reperul rămas; evită rezumatul.",
+    "Analizează două elemente de compoziție/limbaj și explică relevanța fiecăruia.",
+    "Compară interpretarea proprie cu o notă critică dintr-o ediție sau bibliografie legal consultată.",
+    "Redactează eseul cerut, minimum 400 de cuvinte când este sarcină de tip III; pentru critici urmează cerința concretă, nu inventa personaje."
+   ],
+   "trap": "Nu afirma mecanic că orice culoare înseamnă același lucru în toate poeziile și nu înlocui analiza cu diagnosticul medical al autorului."
+  },
+  {
+   "id": "bac-author-7",
+   "author": "Lucian Blaga",
+   "work": "Eu nu strivesc corola de minuni a lumii",
+   "genre": "artă poetică modernistă",
+   "kind": "original-commentary",
+   "title": "Lucian Blaga — Eu nu strivesc corola de minuni a lumii",
+   "scope": "Titlu ales pentru studiu, nu singura operă obligatorie și nu predicție de examen. Comentariu original fără fragmente literare inventate. Pentru textul integral folosește o ediție legală; în cazul criticilor urmărește textul argumentativ, nu o schemă de caracterizare.",
+   "sourceIds": [
+    "bac-real",
+    "bac-human"
+   ],
+   "sources": [
+    {
+     "title": "OMEN 4923/2013, anexa 2 — română, real/tehnologic/vocațional fără pedagogic",
+     "url": "https://www.edu.ro/sites/default/files/Programa_Bac_2014_Lb_si_literatura_romana_profil_real.pdf"
+    },
+    {
+     "title": "OMEN 4923/2013, anexa 2 — română, umanist/pedagogic",
+     "url": "https://www.edu.ro/sites/default/files/Programa_Bac_2014_Lb_si_literatura_romana_profil_uman.pdf"
+    }
+   ],
+   "requirements": "Eseu: încadrare, două secvențe/imagini comentate, două elemente de structură/compoziție/limbaj; după cerință, statut și trăsături de personaj/relație.",
+   "theory": "Vocea poetică își definește relația cu misterul prin refuzul unei cunoașteri care ar epuiza sensurile lumii. Creația apare ca potențare a necunoscutului, nu ca lipsă de înțelegere.\n\nTitlul-incipit, metafora corolei, antiteza și versul liber susțin arta poetică.",
+   "evidence": [
+    "Opoziția dintre modul propriu de a cunoaște și cunoașterea altora structurează argumentul liric.",
+    "Analogia luminii lunii explică paradoxul unui act care luminează și sporește misterul."
+   ],
+   "worked": "Afirmație de analiză: Vocea poetică își definește relația cu misterul prin refuzul unei cunoașteri care ar epuiza sensurile lumii. Creația apare ca potențare a necunoscutului, nu ca lipsă de înțelegere.\nPrimul reper de verificat în opera citită: Opoziția dintre modul propriu de a cunoaște și cunoașterea altora structurează argumentul liric.\nAl doilea reper: Analogia luminii lunii explică paradoxul unui act care luminează și sporește misterul.\nLegătura cu forma: Titlul-incipit, metafora corolei, antiteza și versul liber susțin arta poetică.\nAceste indicații nu sunt citate. Completează analiza prin secvențele efective din ediția citită și explică rolul lor; nu memora formularea ca eseu universal.",
+   "steps": [
+    "Citește opera sau studiul critic integral; notează ediția și locul celor două repere.",
+    "Separă informația despre operă de interpretarea proprie.",
+    "Construiește două paragrafe: afirmație, dovadă reală, explicație.",
+    "Analizează două elemente formale și relevanța lor pentru cerința exactă.",
+    "Revizuiește concluzia, exprimarea și eventualele citate."
+   ],
+   "test": [
+    "Formulează o teză de analiză pentru Eu nu strivesc corola de minuni a lumii.",
+    "Explică rolul primului reper, fără a inventa un citat.",
+    "Comentează al doilea reper în relație cu teza.",
+    "Leagă un element de construcție de semnificație.",
+    "Identifică și corectează o interpretare riscantă."
+   ],
+   "answers": [
+    "Vocea poetică își definește relația cu misterul prin refuzul unei cunoașteri care ar epuiza sensurile lumii. Creația apare ca potențare a necunoscutului, nu ca lipsă de înțelegere.",
+    "Opoziția dintre modul propriu de a cunoaște și cunoașterea altora structurează argumentul liric.",
+    "Analogia luminii lunii explică paradoxul unui act care luminează și sporește misterul.",
+    "Titlul-incipit, metafora corolei, antiteza și versul liber susțin arta poetică.",
+    "Nu confunda termenii filosofici cu etichete fără explicație și nu presupune că orice text al lui Blaga este expresionist în același mod."
+   ],
+   "exercises": [
+    "Scrie un paragraf de 80–120 de cuvinte pornind de la teză și o secvență reală.",
+    "Construiește un al doilea paragraf pe reperul rămas; evită rezumatul.",
+    "Analizează două elemente de compoziție/limbaj și explică relevanța fiecăruia.",
+    "Compară interpretarea proprie cu o notă critică dintr-o ediție sau bibliografie legal consultată.",
+    "Redactează eseul cerut, minimum 400 de cuvinte când este sarcină de tip III; pentru critici urmează cerința concretă, nu inventa personaje."
+   ],
+   "trap": "Nu confunda termenii filosofici cu etichete fără explicație și nu presupune că orice text al lui Blaga este expresionist în același mod."
+  },
+  {
+   "id": "bac-author-8",
+   "author": "Tudor Arghezi",
+   "work": "Testament",
+   "genre": "artă poetică modernistă",
+   "kind": "original-commentary",
+   "title": "Tudor Arghezi — Testament",
+   "scope": "Titlu ales pentru studiu, nu singura operă obligatorie și nu predicție de examen. Comentariu original fără fragmente literare inventate. Pentru textul integral folosește o ediție legală; în cazul criticilor urmărește textul argumentativ, nu o schemă de caracterizare.",
+   "sourceIds": [
+    "bac-real",
+    "bac-human"
+   ],
+   "sources": [
+    {
+     "title": "OMEN 4923/2013, anexa 2 — română, real/tehnologic/vocațional fără pedagogic",
+     "url": "https://www.edu.ro/sites/default/files/Programa_Bac_2014_Lb_si_literatura_romana_profil_real.pdf"
+    },
+    {
+     "title": "OMEN 4923/2013, anexa 2 — română, umanist/pedagogic",
+     "url": "https://www.edu.ro/sites/default/files/Programa_Bac_2014_Lb_si_literatura_romana_profil_uman.pdf"
+    }
+   ],
+   "requirements": "Eseu: încadrare, două secvențe/imagini comentate, două elemente de structură/compoziție/limbaj; după cerință, statut și trăsături de personaj/relație.",
+   "theory": "Creația este o moștenire spirituală care transformă experiența și munca înaintașilor în limbaj artistic. Modernitatea presupune prelucrare, tensiune și valorizarea unor materii considerate nepoetice.\n\nMetaforele cărții și transformării, titlul și registrele lexicale explică estetica urâtului.",
+   "evidence": [
+    "Adresarea către urmaș organizează relația dintre generații și statutul cărții.",
+    "Transformările dintre uneltele muncii și cele ale scrisului leagă efortul colectiv de creație."
+   ],
+   "worked": "Afirmație de analiză: Creația este o moștenire spirituală care transformă experiența și munca înaintașilor în limbaj artistic. Modernitatea presupune prelucrare, tensiune și valorizarea unor materii considerate nepoetice.\nPrimul reper de verificat în opera citită: Adresarea către urmaș organizează relația dintre generații și statutul cărții.\nAl doilea reper: Transformările dintre uneltele muncii și cele ale scrisului leagă efortul colectiv de creație.\nLegătura cu forma: Metaforele cărții și transformării, titlul și registrele lexicale explică estetica urâtului.\nAceste indicații nu sunt citate. Completează analiza prin secvențele efective din ediția citită și explică rolul lor; nu memora formularea ca eseu universal.",
+   "steps": [
+    "Citește opera sau studiul critic integral; notează ediția și locul celor două repere.",
+    "Separă informația despre operă de interpretarea proprie.",
+    "Construiește două paragrafe: afirmație, dovadă reală, explicație.",
+    "Analizează două elemente formale și relevanța lor pentru cerința exactă.",
+    "Revizuiește concluzia, exprimarea și eventualele citate."
+   ],
+   "test": [
+    "Formulează o teză de analiză pentru Testament.",
+    "Explică rolul primului reper, fără a inventa un citat.",
+    "Comentează al doilea reper în relație cu teza.",
+    "Leagă un element de construcție de semnificație.",
+    "Identifică și corectează o interpretare riscantă."
+   ],
+   "answers": [
+    "Creația este o moștenire spirituală care transformă experiența și munca înaintașilor în limbaj artistic. Modernitatea presupune prelucrare, tensiune și valorizarea unor materii considerate nepoetice.",
+    "Adresarea către urmaș organizează relația dintre generații și statutul cărții.",
+    "Transformările dintre uneltele muncii și cele ale scrisului leagă efortul colectiv de creație.",
+    "Metaforele cărții și transformării, titlul și registrele lexicale explică estetica urâtului.",
+    "Nu reduce estetica urâtului la cuvinte neplăcute și nu afirma că poemul exprimă dispreț pentru înaintași."
+   ],
+   "exercises": [
+    "Scrie un paragraf de 80–120 de cuvinte pornind de la teză și o secvență reală.",
+    "Construiește un al doilea paragraf pe reperul rămas; evită rezumatul.",
+    "Analizează două elemente de compoziție/limbaj și explică relevanța fiecăruia.",
+    "Compară interpretarea proprie cu o notă critică dintr-o ediție sau bibliografie legal consultată.",
+    "Redactează eseul cerut, minimum 400 de cuvinte când este sarcină de tip III; pentru critici urmează cerința concretă, nu inventa personaje."
+   ],
+   "trap": "Nu reduce estetica urâtului la cuvinte neplăcute și nu afirma că poemul exprimă dispreț pentru înaintași."
+  },
+  {
+   "id": "bac-author-9",
+   "author": "Ion Barbu",
+   "work": "Riga Crypto și lapona Enigel",
+   "genre": "baladă modernistă",
+   "kind": "original-commentary",
+   "title": "Ion Barbu — Riga Crypto și lapona Enigel",
+   "scope": "Titlu ales pentru studiu, nu singura operă obligatorie și nu predicție de examen. Comentariu original fără fragmente literare inventate. Pentru textul integral folosește o ediție legală; în cazul criticilor urmărește textul argumentativ, nu o schemă de caracterizare.",
+   "sourceIds": [
+    "bac-real",
+    "bac-human"
+   ],
+   "sources": [
+    {
+     "title": "OMEN 4923/2013, anexa 2 — română, real/tehnologic/vocațional fără pedagogic",
+     "url": "https://www.edu.ro/sites/default/files/Programa_Bac_2014_Lb_si_literatura_romana_profil_real.pdf"
+    },
+    {
+     "title": "OMEN 4923/2013, anexa 2 — română, umanist/pedagogic",
+     "url": "https://www.edu.ro/sites/default/files/Programa_Bac_2014_Lb_si_literatura_romana_profil_uman.pdf"
+    }
+   ],
+   "requirements": "Eseu: încadrare, două secvențe/imagini comentate, două elemente de structură/compoziție/limbaj; după cerință, statut și trăsături de personaj/relație.",
+   "theory": "Întâlnirea pune în opoziție două moduri de existență și de raportare la cunoaștere. Incompatibilitatea se demonstrează prin alegerile și limitele personajelor simbolice, nu doar prin asemănarea cu Luceafărul.\n\nPovestirea în ramă, simbolurile luminii și antitezele organizează lectura alegorică.",
+   "evidence": [
+    "Dialogul dintre Crypto și Enigel opune invitația la stagnare orientării spre lumină.",
+    "Deznodământul destinului lui Crypto arată efectul depășirii unei limite proprii."
+   ],
+   "worked": "Afirmație de analiză: Întâlnirea pune în opoziție două moduri de existență și de raportare la cunoaștere. Incompatibilitatea se demonstrează prin alegerile și limitele personajelor simbolice, nu doar prin asemănarea cu Luceafărul.\nPrimul reper de verificat în opera citită: Dialogul dintre Crypto și Enigel opune invitația la stagnare orientării spre lumină.\nAl doilea reper: Deznodământul destinului lui Crypto arată efectul depășirii unei limite proprii.\nLegătura cu forma: Povestirea în ramă, simbolurile luminii și antitezele organizează lectura alegorică.\nAceste indicații nu sunt citate. Completează analiza prin secvențele efective din ediția citită și explică rolul lor; nu memora formularea ca eseu universal.",
+   "steps": [
+    "Citește opera sau studiul critic integral; notează ediția și locul celor două repere.",
+    "Separă informația despre operă de interpretarea proprie.",
+    "Construiește două paragrafe: afirmație, dovadă reală, explicație.",
+    "Analizează două elemente formale și relevanța lor pentru cerința exactă.",
+    "Revizuiește concluzia, exprimarea și eventualele citate."
+   ],
+   "test": [
+    "Formulează o teză de analiză pentru Riga Crypto și lapona Enigel.",
+    "Explică rolul primului reper, fără a inventa un citat.",
+    "Comentează al doilea reper în relație cu teza.",
+    "Leagă un element de construcție de semnificație.",
+    "Identifică și corectează o interpretare riscantă."
+   ],
+   "answers": [
+    "Întâlnirea pune în opoziție două moduri de existență și de raportare la cunoaștere. Incompatibilitatea se demonstrează prin alegerile și limitele personajelor simbolice, nu doar prin asemănarea cu Luceafărul.",
+    "Dialogul dintre Crypto și Enigel opune invitația la stagnare orientării spre lumină.",
+    "Deznodământul destinului lui Crypto arată efectul depășirii unei limite proprii.",
+    "Povestirea în ramă, simbolurile luminii și antitezele organizează lectura alegorică.",
+    "Nu numi textul doar poveste de dragoste nefericită și nu atribui automat lui Enigel o victorie sentimentală."
+   ],
+   "exercises": [
+    "Scrie un paragraf de 80–120 de cuvinte pornind de la teză și o secvență reală.",
+    "Construiește un al doilea paragraf pe reperul rămas; evită rezumatul.",
+    "Analizează două elemente de compoziție/limbaj și explică relevanța fiecăruia.",
+    "Compară interpretarea proprie cu o notă critică dintr-o ediție sau bibliografie legal consultată.",
+    "Redactează eseul cerut, minimum 400 de cuvinte când este sarcină de tip III; pentru critici urmează cerința concretă, nu inventa personaje."
+   ],
+   "trap": "Nu numi textul doar poveste de dragoste nefericită și nu atribui automat lui Enigel o victorie sentimentală."
+  },
+  {
+   "id": "bac-author-10",
+   "author": "Mihail Sadoveanu",
+   "work": "Baltagul",
+   "genre": "roman tradițional, realist și mitic",
+   "kind": "original-commentary",
+   "title": "Mihail Sadoveanu — Baltagul",
+   "scope": "Titlu ales pentru studiu, nu singura operă obligatorie și nu predicție de examen. Comentariu original fără fragmente literare inventate. Pentru textul integral folosește o ediție legală; în cazul criticilor urmărește textul argumentativ, nu o schemă de caracterizare.",
+   "sourceIds": [
+    "bac-real",
+    "bac-human"
+   ],
+   "sources": [
+    {
+     "title": "OMEN 4923/2013, anexa 2 — română, real/tehnologic/vocațional fără pedagogic",
+     "url": "https://www.edu.ro/sites/default/files/Programa_Bac_2014_Lb_si_literatura_romana_profil_real.pdf"
+    },
+    {
+     "title": "OMEN 4923/2013, anexa 2 — română, umanist/pedagogic",
+     "url": "https://www.edu.ro/sites/default/files/Programa_Bac_2014_Lb_si_literatura_romana_profil_uman.pdf"
+    }
+   ],
+   "requirements": "Eseu: încadrare, două secvențe/imagini comentate, două elemente de structură/compoziție/limbaj; după cerință, statut și trăsături de personaj/relație.",
+   "theory": "Căutarea lui Nechifor Lipan unește restabilirea adevărului cu împlinirea unei rânduieli. Vitoria este analizată prin inteligența practică, perseverență și raportarea la comunitate, nu numai prin intuiție.\n\nDrumul, relația mamă-fiu și scenariul căutării leagă planul realist de cel simbolic.",
+   "evidence": [
+    "Pregătirea drumului arată decizia Vitoriei și rolurile stabilite pentru Gheorghiță.",
+    "Reconstituirea crimei la praznic transformă observațiile adunate în confruntare publică."
+   ],
+   "worked": "Afirmație de analiză: Căutarea lui Nechifor Lipan unește restabilirea adevărului cu împlinirea unei rânduieli. Vitoria este analizată prin inteligența practică, perseverență și raportarea la comunitate, nu numai prin intuiție.\nPrimul reper de verificat în opera citită: Pregătirea drumului arată decizia Vitoriei și rolurile stabilite pentru Gheorghiță.\nAl doilea reper: Reconstituirea crimei la praznic transformă observațiile adunate în confruntare publică.\nLegătura cu forma: Drumul, relația mamă-fiu și scenariul căutării leagă planul realist de cel simbolic.\nAceste indicații nu sunt citate. Completează analiza prin secvențele efective din ediția citită și explică rolul lor; nu memora formularea ca eseu universal.",
+   "steps": [
+    "Citește opera sau studiul critic integral; notează ediția și locul celor două repere.",
+    "Separă informația despre operă de interpretarea proprie.",
+    "Construiește două paragrafe: afirmație, dovadă reală, explicație.",
+    "Analizează două elemente formale și relevanța lor pentru cerința exactă.",
+    "Revizuiește concluzia, exprimarea și eventualele citate."
+   ],
+   "test": [
+    "Formulează o teză de analiză pentru Baltagul.",
+    "Explică rolul primului reper, fără a inventa un citat.",
+    "Comentează al doilea reper în relație cu teza.",
+    "Leagă un element de construcție de semnificație.",
+    "Identifică și corectează o interpretare riscantă."
+   ],
+   "answers": [
+    "Căutarea lui Nechifor Lipan unește restabilirea adevărului cu împlinirea unei rânduieli. Vitoria este analizată prin inteligența practică, perseverență și raportarea la comunitate, nu numai prin intuiție.",
+    "Pregătirea drumului arată decizia Vitoriei și rolurile stabilite pentru Gheorghiță.",
+    "Reconstituirea crimei la praznic transformă observațiile adunate în confruntare publică.",
+    "Drumul, relația mamă-fiu și scenariul căutării leagă planul realist de cel simbolic.",
+    "Nu prezenta romanul ca simplă transcriere a Mioriței și nu confunda presimțirea cu singura metodă de aflare a adevărului."
+   ],
+   "exercises": [
+    "Scrie un paragraf de 80–120 de cuvinte pornind de la teză și o secvență reală.",
+    "Construiește un al doilea paragraf pe reperul rămas; evită rezumatul.",
+    "Analizează două elemente de compoziție/limbaj și explică relevanța fiecăruia.",
+    "Compară interpretarea proprie cu o notă critică dintr-o ediție sau bibliografie legal consultată.",
+    "Redactează eseul cerut, minimum 400 de cuvinte când este sarcină de tip III; pentru critici urmează cerința concretă, nu inventa personaje."
+   ],
+   "trap": "Nu prezenta romanul ca simplă transcriere a Mioriței și nu confunda presimțirea cu singura metodă de aflare a adevărului."
+  },
+  {
+   "id": "bac-author-11",
+   "author": "Liviu Rebreanu",
+   "work": "Ion",
+   "genre": "roman realist obiectiv",
+   "kind": "original-commentary",
+   "title": "Liviu Rebreanu — Ion",
+   "scope": "Titlu ales pentru studiu, nu singura operă obligatorie și nu predicție de examen. Comentariu original fără fragmente literare inventate. Pentru textul integral folosește o ediție legală; în cazul criticilor urmărește textul argumentativ, nu o schemă de caracterizare.",
+   "sourceIds": [
+    "bac-real",
+    "bac-human"
+   ],
+   "sources": [
+    {
+     "title": "OMEN 4923/2013, anexa 2 — română, real/tehnologic/vocațional fără pedagogic",
+     "url": "https://www.edu.ro/sites/default/files/Programa_Bac_2014_Lb_si_literatura_romana_profil_real.pdf"
+    },
+    {
+     "title": "OMEN 4923/2013, anexa 2 — română, umanist/pedagogic",
+     "url": "https://www.edu.ro/sites/default/files/Programa_Bac_2014_Lb_si_literatura_romana_profil_uman.pdf"
+    }
+   ],
+   "requirements": "Eseu: încadrare, două secvențe/imagini comentate, două elemente de structură/compoziție/limbaj; după cerință, statut și trăsături de personaj/relație.",
+   "theory": "Conflictul pentru pământ se intersectează cu iubirea și statutul social. Personajul trebuie analizat prin mijloacele alese pentru atingerea scopului și prin efectele lor asupra celorlalți.\n\nStructura celor două părți, naratorul și simetria drumului construiesc perspectiva asupra comunității.",
+   "evidence": [
+    "Hora inițială pune în evidență ierarhiile satului și poziția lui Ion.",
+    "Scena sărutării pământului concentrează legătura dintre posesie, dorință și putere."
+   ],
+   "worked": "Afirmație de analiză: Conflictul pentru pământ se intersectează cu iubirea și statutul social. Personajul trebuie analizat prin mijloacele alese pentru atingerea scopului și prin efectele lor asupra celorlalți.\nPrimul reper de verificat în opera citită: Hora inițială pune în evidență ierarhiile satului și poziția lui Ion.\nAl doilea reper: Scena sărutării pământului concentrează legătura dintre posesie, dorință și putere.\nLegătura cu forma: Structura celor două părți, naratorul și simetria drumului construiesc perspectiva asupra comunității.\nAceste indicații nu sunt citate. Completează analiza prin secvențele efective din ediția citită și explică rolul lor; nu memora formularea ca eseu universal.",
+   "steps": [
+    "Citește opera sau studiul critic integral; notează ediția și locul celor două repere.",
+    "Separă informația despre operă de interpretarea proprie.",
+    "Construiește două paragrafe: afirmație, dovadă reală, explicație.",
+    "Analizează două elemente formale și relevanța lor pentru cerința exactă.",
+    "Revizuiește concluzia, exprimarea și eventualele citate."
+   ],
+   "test": [
+    "Formulează o teză de analiză pentru Ion.",
+    "Explică rolul primului reper, fără a inventa un citat.",
+    "Comentează al doilea reper în relație cu teza.",
+    "Leagă un element de construcție de semnificație.",
+    "Identifică și corectează o interpretare riscantă."
+   ],
+   "answers": [
+    "Conflictul pentru pământ se intersectează cu iubirea și statutul social. Personajul trebuie analizat prin mijloacele alese pentru atingerea scopului și prin efectele lor asupra celorlalți.",
+    "Hora inițială pune în evidență ierarhiile satului și poziția lui Ion.",
+    "Scena sărutării pământului concentrează legătura dintre posesie, dorință și putere.",
+    "Structura celor două părți, naratorul și simetria drumului construiesc perspectiva asupra comunității.",
+    "Nu confunda obiectivitatea perspectivei cu neutralitatea morală a faptelor și nu o deduce numai din persoana a III-a."
+   ],
+   "exercises": [
+    "Scrie un paragraf de 80–120 de cuvinte pornind de la teză și o secvență reală.",
+    "Construiește un al doilea paragraf pe reperul rămas; evită rezumatul.",
+    "Analizează două elemente de compoziție/limbaj și explică relevanța fiecăruia.",
+    "Compară interpretarea proprie cu o notă critică dintr-o ediție sau bibliografie legal consultată.",
+    "Redactează eseul cerut, minimum 400 de cuvinte când este sarcină de tip III; pentru critici urmează cerința concretă, nu inventa personaje."
+   ],
+   "trap": "Nu confunda obiectivitatea perspectivei cu neutralitatea morală a faptelor și nu o deduce numai din persoana a III-a."
+  },
+  {
+   "id": "bac-author-12",
+   "author": "Camil Petrescu",
+   "work": "Ultima noapte de dragoste, întâia noapte de război",
+   "genre": "roman modern subiectiv",
+   "kind": "original-commentary",
+   "title": "Camil Petrescu — Ultima noapte de dragoste, întâia noapte de război",
+   "scope": "Titlu ales pentru studiu, nu singura operă obligatorie și nu predicție de examen. Comentariu original fără fragmente literare inventate. Pentru textul integral folosește o ediție legală; în cazul criticilor urmărește textul argumentativ, nu o schemă de caracterizare.",
+   "sourceIds": [
+    "bac-real",
+    "bac-human"
+   ],
+   "sources": [
+    {
+     "title": "OMEN 4923/2013, anexa 2 — română, real/tehnologic/vocațional fără pedagogic",
+     "url": "https://www.edu.ro/sites/default/files/Programa_Bac_2014_Lb_si_literatura_romana_profil_real.pdf"
+    },
+    {
+     "title": "OMEN 4923/2013, anexa 2 — română, umanist/pedagogic",
+     "url": "https://www.edu.ro/sites/default/files/Programa_Bac_2014_Lb_si_literatura_romana_profil_uman.pdf"
+    }
+   ],
+   "requirements": "Eseu: încadrare, două secvențe/imagini comentate, două elemente de structură/compoziție/limbaj; după cerință, statut și trăsături de personaj/relație.",
+   "theory": "Experiențele iubirii și războiului sunt filtrate de conștiința lui Ștefan Gheorghidiu. Incertitudinea face parte din construcția perspectivei și nu poate fi eliminată printr-un verdict exterior neargumentat.\n\nTitlul bipartit, introspecția și timpul subiectiv susțin raportul dintre experiență și cunoaștere.",
+   "evidence": [
+    "Discuția de la popotă declanșează rememorarea și trecerea între planurile temporale.",
+    "Excursia de la Odobești este prezentată prin sensibilitatea geloasă a naratorului-personaj."
+   ],
+   "worked": "Afirmație de analiză: Experiențele iubirii și războiului sunt filtrate de conștiința lui Ștefan Gheorghidiu. Incertitudinea face parte din construcția perspectivei și nu poate fi eliminată printr-un verdict exterior neargumentat.\nPrimul reper de verificat în opera citită: Discuția de la popotă declanșează rememorarea și trecerea între planurile temporale.\nAl doilea reper: Excursia de la Odobești este prezentată prin sensibilitatea geloasă a naratorului-personaj.\nLegătura cu forma: Titlul bipartit, introspecția și timpul subiectiv susțin raportul dintre experiență și cunoaștere.\nAceste indicații nu sunt citate. Completează analiza prin secvențele efective din ediția citită și explică rolul lor; nu memora formularea ca eseu universal.",
+   "steps": [
+    "Citește opera sau studiul critic integral; notează ediția și locul celor două repere.",
+    "Separă informația despre operă de interpretarea proprie.",
+    "Construiește două paragrafe: afirmație, dovadă reală, explicație.",
+    "Analizează două elemente formale și relevanța lor pentru cerința exactă.",
+    "Revizuiește concluzia, exprimarea și eventualele citate."
+   ],
+   "test": [
+    "Formulează o teză de analiză pentru Ultima noapte de dragoste, întâia noapte de război.",
+    "Explică rolul primului reper, fără a inventa un citat.",
+    "Comentează al doilea reper în relație cu teza.",
+    "Leagă un element de construcție de semnificație.",
+    "Identifică și corectează o interpretare riscantă."
+   ],
+   "answers": [
+    "Experiențele iubirii și războiului sunt filtrate de conștiința lui Ștefan Gheorghidiu. Incertitudinea face parte din construcția perspectivei și nu poate fi eliminată printr-un verdict exterior neargumentat.",
+    "Discuția de la popotă declanșează rememorarea și trecerea între planurile temporale.",
+    "Excursia de la Odobești este prezentată prin sensibilitatea geloasă a naratorului-personaj.",
+    "Titlul bipartit, introspecția și timpul subiectiv susțin raportul dintre experiență și cunoaștere.",
+    "Nu afirma ca fapt sigur infidelitatea Elei doar pe baza interpretărilor lui Gheorghidiu și nu identifica naratorul cu autorul."
+   ],
+   "exercises": [
+    "Scrie un paragraf de 80–120 de cuvinte pornind de la teză și o secvență reală.",
+    "Construiește un al doilea paragraf pe reperul rămas; evită rezumatul.",
+    "Analizează două elemente de compoziție/limbaj și explică relevanța fiecăruia.",
+    "Compară interpretarea proprie cu o notă critică dintr-o ediție sau bibliografie legal consultată.",
+    "Redactează eseul cerut, minimum 400 de cuvinte când este sarcină de tip III; pentru critici urmează cerința concretă, nu inventa personaje."
+   ],
+   "trap": "Nu afirma ca fapt sigur infidelitatea Elei doar pe baza interpretărilor lui Gheorghidiu și nu identifica naratorul cu autorul."
+  },
+  {
+   "id": "bac-author-13",
+   "author": "George Călinescu",
+   "work": "Enigma Otiliei",
+   "genre": "roman realist de factură balzaciană",
+   "kind": "original-commentary",
+   "title": "George Călinescu — Enigma Otiliei",
+   "scope": "Titlu ales pentru studiu, nu singura operă obligatorie și nu predicție de examen. Comentariu original fără fragmente literare inventate. Pentru textul integral folosește o ediție legală; în cazul criticilor urmărește textul argumentativ, nu o schemă de caracterizare.",
+   "sourceIds": [
+    "bac-real",
+    "bac-human"
+   ],
+   "sources": [
+    {
+     "title": "OMEN 4923/2013, anexa 2 — română, real/tehnologic/vocațional fără pedagogic",
+     "url": "https://www.edu.ro/sites/default/files/Programa_Bac_2014_Lb_si_literatura_romana_profil_real.pdf"
+    },
+    {
+     "title": "OMEN 4923/2013, anexa 2 — română, umanist/pedagogic",
+     "url": "https://www.edu.ro/sites/default/files/Programa_Bac_2014_Lb_si_literatura_romana_profil_uman.pdf"
+    }
+   ],
+   "requirements": "Eseu: încadrare, două secvențe/imagini comentate, două elemente de structură/compoziție/limbaj; după cerință, statut și trăsături de personaj/relație.",
+   "theory": "Moștenirea și formarea tânărului Felix organizează relațiile unei lumi dominate de interese. Otilia se construiește din acțiuni și perspective multiple, nu dintr-o definiție finală unică.\n\nDescrierea mediului, tipologiile și reflectarea Otiliei prin alte personaje susțin construcția realistă.",
+   "evidence": [
+    "Sosirea lui Felix în casa lui Costache deschide descrierea mediului și a relațiilor.",
+    "Episodul furtului banilor de către Stănică arată efectele interesului material asupra destinelor."
+   ],
+   "worked": "Afirmație de analiză: Moștenirea și formarea tânărului Felix organizează relațiile unei lumi dominate de interese. Otilia se construiește din acțiuni și perspective multiple, nu dintr-o definiție finală unică.\nPrimul reper de verificat în opera citită: Sosirea lui Felix în casa lui Costache deschide descrierea mediului și a relațiilor.\nAl doilea reper: Episodul furtului banilor de către Stănică arată efectele interesului material asupra destinelor.\nLegătura cu forma: Descrierea mediului, tipologiile și reflectarea Otiliei prin alte personaje susțin construcția realistă.\nAceste indicații nu sunt citate. Completează analiza prin secvențele efective din ediția citită și explică rolul lor; nu memora formularea ca eseu universal.",
+   "steps": [
+    "Citește opera sau studiul critic integral; notează ediția și locul celor două repere.",
+    "Separă informația despre operă de interpretarea proprie.",
+    "Construiește două paragrafe: afirmație, dovadă reală, explicație.",
+    "Analizează două elemente formale și relevanța lor pentru cerința exactă.",
+    "Revizuiește concluzia, exprimarea și eventualele citate."
+   ],
+   "test": [
+    "Formulează o teză de analiză pentru Enigma Otiliei.",
+    "Explică rolul primului reper, fără a inventa un citat.",
+    "Comentează al doilea reper în relație cu teza.",
+    "Leagă un element de construcție de semnificație.",
+    "Identifică și corectează o interpretare riscantă."
+   ],
+   "answers": [
+    "Moștenirea și formarea tânărului Felix organizează relațiile unei lumi dominate de interese. Otilia se construiește din acțiuni și perspective multiple, nu dintr-o definiție finală unică.",
+    "Sosirea lui Felix în casa lui Costache deschide descrierea mediului și a relațiilor.",
+    "Episodul furtului banilor de către Stănică arată efectele interesului material asupra destinelor.",
+    "Descrierea mediului, tipologiile și reflectarea Otiliei prin alte personaje susțin construcția realistă.",
+    "Nu transforma titlul într-o invitație de a găsi un diagnostic al Otiliei și nu confunda autorul critic literar cu naratorul romanului."
+   ],
+   "exercises": [
+    "Scrie un paragraf de 80–120 de cuvinte pornind de la teză și o secvență reală.",
+    "Construiește un al doilea paragraf pe reperul rămas; evită rezumatul.",
+    "Analizează două elemente de compoziție/limbaj și explică relevanța fiecăruia.",
+    "Compară interpretarea proprie cu o notă critică dintr-o ediție sau bibliografie legal consultată.",
+    "Redactează eseul cerut, minimum 400 de cuvinte când este sarcină de tip III; pentru critici urmează cerința concretă, nu inventa personaje."
+   ],
+   "trap": "Nu transforma titlul într-o invitație de a găsi un diagnostic al Otiliei și nu confunda autorul critic literar cu naratorul romanului."
+  },
+  {
+   "id": "bac-author-14",
+   "author": "Eugen Lovinescu",
+   "work": "Istoria literaturii române contemporane",
+   "genre": "critică și istorie literară",
+   "kind": "original-commentary",
+   "title": "Eugen Lovinescu — Istoria literaturii române contemporane",
+   "scope": "Titlu ales pentru studiu, nu singura operă obligatorie și nu predicție de examen. Comentariu original fără fragmente literare inventate. Pentru textul integral folosește o ediție legală; în cazul criticilor urmărește textul argumentativ, nu o schemă de caracterizare.",
+   "sourceIds": [
+    "bac-real",
+    "bac-human"
+   ],
+   "sources": [
+    {
+     "title": "OMEN 4923/2013, anexa 2 — română, real/tehnologic/vocațional fără pedagogic",
+     "url": "https://www.edu.ro/sites/default/files/Programa_Bac_2014_Lb_si_literatura_romana_profil_real.pdf"
+    },
+    {
+     "title": "OMEN 4923/2013, anexa 2 — română, umanist/pedagogic",
+     "url": "https://www.edu.ro/sites/default/files/Programa_Bac_2014_Lb_si_literatura_romana_profil_uman.pdf"
+    }
+   ],
+   "requirements": "Text critic: concepte, teză, argumente, context cultural.",
+   "theory": "Judecata critică trebuie raportată la modernizarea literaturii și la schimbarea sensibilității și a formelor. Conceptele sunt instrumente de interpretare istorică, nu formule care înlocuiesc lectura.\n\nReconstruiește teza, definește conceptele și arată rolul exemplului literar în demonstrație.",
+   "evidence": [
+    "Sincronismul pune literatura română în relație cu evoluția europeană.",
+    "Mutația valorilor estetice explică dimensiunea istorică a receptării și evaluării."
+   ],
+   "worked": "Afirmație de analiză: Judecata critică trebuie raportată la modernizarea literaturii și la schimbarea sensibilității și a formelor. Conceptele sunt instrumente de interpretare istorică, nu formule care înlocuiesc lectura.\nPrimul reper de verificat în opera citită: Sincronismul pune literatura română în relație cu evoluția europeană.\nAl doilea reper: Mutația valorilor estetice explică dimensiunea istorică a receptării și evaluării.\nLegătura cu forma: Reconstruiește teza, definește conceptele și arată rolul exemplului literar în demonstrație.\nAceste indicații nu sunt citate. Completează analiza prin secvențele efective din ediția citită și explică rolul lor; nu memora formularea ca eseu universal.",
+   "steps": [
+    "Citește opera sau studiul critic integral; notează ediția și locul celor două repere.",
+    "Separă informația despre operă de interpretarea proprie.",
+    "Construiește două paragrafe: afirmație, dovadă reală, explicație.",
+    "Analizează două elemente formale și relevanța lor pentru cerința exactă.",
+    "Revizuiește concluzia, exprimarea și eventualele citate."
+   ],
+   "test": [
+    "Formulează o teză de analiză pentru Istoria literaturii române contemporane.",
+    "Explică rolul primului reper, fără a inventa un citat.",
+    "Comentează al doilea reper în relație cu teza.",
+    "Leagă un element de construcție de semnificație.",
+    "Identifică și corectează o interpretare riscantă."
+   ],
+   "answers": [
+    "Judecata critică trebuie raportată la modernizarea literaturii și la schimbarea sensibilității și a formelor. Conceptele sunt instrumente de interpretare istorică, nu formule care înlocuiesc lectura.",
+    "Sincronismul pune literatura română în relație cu evoluția europeană.",
+    "Mutația valorilor estetice explică dimensiunea istorică a receptării și evaluării.",
+    "Reconstruiește teza, definește conceptele și arată rolul exemplului literar în demonstrație.",
+    "Nu echivala sincronismul cu simpla copiere a unui model și nu confunda sensul istoric al modernismului cu orice noutate."
+   ],
+   "exercises": [
+    "Scrie un paragraf de 80–120 de cuvinte pornind de la teză și o secvență reală.",
+    "Construiește un al doilea paragraf pe reperul rămas; evită rezumatul.",
+    "Analizează două elemente de compoziție/limbaj și explică relevanța fiecăruia.",
+    "Compară interpretarea proprie cu o notă critică dintr-o ediție sau bibliografie legal consultată.",
+    "Redactează eseul cerut, minimum 400 de cuvinte când este sarcină de tip III; pentru critici urmează cerința concretă, nu inventa personaje."
+   ],
+   "trap": "Nu echivala sincronismul cu simpla copiere a unui model și nu confunda sensul istoric al modernismului cu orice noutate."
+  },
+  {
+   "id": "bac-author-15",
+   "author": "Marin Preda",
+   "work": "Moromeții",
+   "genre": "roman postbelic",
+   "kind": "original-commentary",
+   "title": "Marin Preda — Moromeții",
+   "scope": "Titlu ales pentru studiu, nu singura operă obligatorie și nu predicție de examen. Comentariu original fără fragmente literare inventate. Pentru textul integral folosește o ediție legală; în cazul criticilor urmărește textul argumentativ, nu o schemă de caracterizare.",
+   "sourceIds": [
+    "bac-real",
+    "bac-human"
+   ],
+   "sources": [
+    {
+     "title": "OMEN 4923/2013, anexa 2 — română, real/tehnologic/vocațional fără pedagogic",
+     "url": "https://www.edu.ro/sites/default/files/Programa_Bac_2014_Lb_si_literatura_romana_profil_real.pdf"
+    },
+    {
+     "title": "OMEN 4923/2013, anexa 2 — română, umanist/pedagogic",
+     "url": "https://www.edu.ro/sites/default/files/Programa_Bac_2014_Lb_si_literatura_romana_profil_uman.pdf"
+    }
+   ],
+   "requirements": "Eseu: încadrare, două secvențe/imagini comentate, două elemente de structură/compoziție/limbaj; după cerință, statut și trăsături de personaj/relație.",
+   "theory": "Viața familiei și a comunității este pusă sub presiunea schimbărilor istorice și economice. Autoritatea lui Ilie Moromete se urmărește în relații și gesturi, nu doar în replici memorabile.\n\nScenele colective, timpul și relația dintre familie și istorie organizează perspectiva romanului.",
+   "evidence": [
+    "Scena cinei face vizibile ierarhiile și tensiunile din familie.",
+    "Tăierea salcâmului concentrează presiunea materială și schimbarea echilibrului gospodăriei."
+   ],
+   "worked": "Afirmație de analiză: Viața familiei și a comunității este pusă sub presiunea schimbărilor istorice și economice. Autoritatea lui Ilie Moromete se urmărește în relații și gesturi, nu doar în replici memorabile.\nPrimul reper de verificat în opera citită: Scena cinei face vizibile ierarhiile și tensiunile din familie.\nAl doilea reper: Tăierea salcâmului concentrează presiunea materială și schimbarea echilibrului gospodăriei.\nLegătura cu forma: Scenele colective, timpul și relația dintre familie și istorie organizează perspectiva romanului.\nAceste indicații nu sunt citate. Completează analiza prin secvențele efective din ediția citită și explică rolul lor; nu memora formularea ca eseu universal.",
+   "steps": [
+    "Citește opera sau studiul critic integral; notează ediția și locul celor două repere.",
+    "Separă informația despre operă de interpretarea proprie.",
+    "Construiește două paragrafe: afirmație, dovadă reală, explicație.",
+    "Analizează două elemente formale și relevanța lor pentru cerința exactă.",
+    "Revizuiește concluzia, exprimarea și eventualele citate."
+   ],
+   "test": [
+    "Formulează o teză de analiză pentru Moromeții.",
+    "Explică rolul primului reper, fără a inventa un citat.",
+    "Comentează al doilea reper în relație cu teza.",
+    "Leagă un element de construcție de semnificație.",
+    "Identifică și corectează o interpretare riscantă."
+   ],
+   "answers": [
+    "Viața familiei și a comunității este pusă sub presiunea schimbărilor istorice și economice. Autoritatea lui Ilie Moromete se urmărește în relații și gesturi, nu doar în replici memorabile.",
+    "Scena cinei face vizibile ierarhiile și tensiunile din familie.",
+    "Tăierea salcâmului concentrează presiunea materială și schimbarea echilibrului gospodăriei.",
+    "Scenele colective, timpul și relația dintre familie și istorie organizează perspectiva romanului.",
+    "Precizează volumul analizat; nu amesteca etapele istorice și deznodămintele celor două volume ca și cum ar fi simultane."
+   ],
+   "exercises": [
+    "Scrie un paragraf de 80–120 de cuvinte pornind de la teză și o secvență reală.",
+    "Construiește un al doilea paragraf pe reperul rămas; evită rezumatul.",
+    "Analizează două elemente de compoziție/limbaj și explică relevanța fiecăruia.",
+    "Compară interpretarea proprie cu o notă critică dintr-o ediție sau bibliografie legal consultată.",
+    "Redactează eseul cerut, minimum 400 de cuvinte când este sarcină de tip III; pentru critici urmează cerința concretă, nu inventa personaje."
+   ],
+   "trap": "Precizează volumul analizat; nu amesteca etapele istorice și deznodămintele celor două volume ca și cum ar fi simultane."
+  },
+  {
+   "id": "bac-author-16",
+   "author": "Nichita Stănescu",
+   "work": "Leoaică tânără, iubirea",
+   "genre": "poezie neomodernistă",
+   "kind": "original-commentary",
+   "title": "Nichita Stănescu — Leoaică tânără, iubirea",
+   "scope": "Titlu ales pentru studiu, nu singura operă obligatorie și nu predicție de examen. Comentariu original fără fragmente literare inventate. Pentru textul integral folosește o ediție legală; în cazul criticilor urmărește textul argumentativ, nu o schemă de caracterizare.",
+   "sourceIds": [
+    "bac-real",
+    "bac-human"
+   ],
+   "sources": [
+    {
+     "title": "OMEN 4923/2013, anexa 2 — română, real/tehnologic/vocațional fără pedagogic",
+     "url": "https://www.edu.ro/sites/default/files/Programa_Bac_2014_Lb_si_literatura_romana_profil_real.pdf"
+    },
+    {
+     "title": "OMEN 4923/2013, anexa 2 — română, umanist/pedagogic",
+     "url": "https://www.edu.ro/sites/default/files/Programa_Bac_2014_Lb_si_literatura_romana_profil_uman.pdf"
+    }
+   ],
+   "requirements": "Eseu: încadrare, două secvențe/imagini comentate, două elemente de structură/compoziție/limbaj; după cerință, statut și trăsături de personaj/relație.",
+   "theory": "Întâlnirea cu iubirea este prezentată ca o transformare a percepției și a identității. Metafora inițială nu este decor, ci declanșează o nouă ordine a lumii trăite.\n\nMetafora centrală, dinamica imaginilor și versul liber configurează universul liric.",
+   "evidence": [
+    "Întâlnirea fulgerătoare cu iubirea activează o experiență corporală și afectivă intensă.",
+    "Reorganizarea spațiului și schimbarea raportului cu propriul corp exprimă metamorfoza subiectului."
+   ],
+   "worked": "Afirmație de analiză: Întâlnirea cu iubirea este prezentată ca o transformare a percepției și a identității. Metafora inițială nu este decor, ci declanșează o nouă ordine a lumii trăite.\nPrimul reper de verificat în opera citită: Întâlnirea fulgerătoare cu iubirea activează o experiență corporală și afectivă intensă.\nAl doilea reper: Reorganizarea spațiului și schimbarea raportului cu propriul corp exprimă metamorfoza subiectului.\nLegătura cu forma: Metafora centrală, dinamica imaginilor și versul liber configurează universul liric.\nAceste indicații nu sunt citate. Completează analiza prin secvențele efective din ediția citită și explică rolul lor; nu memora formularea ca eseu universal.",
+   "steps": [
+    "Citește opera sau studiul critic integral; notează ediția și locul celor două repere.",
+    "Separă informația despre operă de interpretarea proprie.",
+    "Construiește două paragrafe: afirmație, dovadă reală, explicație.",
+    "Analizează două elemente formale și relevanța lor pentru cerința exactă.",
+    "Revizuiește concluzia, exprimarea și eventualele citate."
+   ],
+   "test": [
+    "Formulează o teză de analiză pentru Leoaică tânără, iubirea.",
+    "Explică rolul primului reper, fără a inventa un citat.",
+    "Comentează al doilea reper în relație cu teza.",
+    "Leagă un element de construcție de semnificație.",
+    "Identifică și corectează o interpretare riscantă."
+   ],
+   "answers": [
+    "Întâlnirea cu iubirea este prezentată ca o transformare a percepției și a identității. Metafora inițială nu este decor, ci declanșează o nouă ordine a lumii trăite.",
+    "Întâlnirea fulgerătoare cu iubirea activează o experiență corporală și afectivă intensă.",
+    "Reorganizarea spațiului și schimbarea raportului cu propriul corp exprimă metamorfoza subiectului.",
+    "Metafora centrală, dinamica imaginilor și versul liber configurează universul liric.",
+    "Nu povesti atacul unui animal ca eveniment literal și nu identifica vocea poetică cu un episod biografic nedovedit."
+   ],
+   "exercises": [
+    "Scrie un paragraf de 80–120 de cuvinte pornind de la teză și o secvență reală.",
+    "Construiește un al doilea paragraf pe reperul rămas; evită rezumatul.",
+    "Analizează două elemente de compoziție/limbaj și explică relevanța fiecăruia.",
+    "Compară interpretarea proprie cu o notă critică dintr-o ediție sau bibliografie legal consultată.",
+    "Redactează eseul cerut, minimum 400 de cuvinte când este sarcină de tip III; pentru critici urmează cerința concretă, nu inventa personaje."
+   ],
+   "trap": "Nu povesti atacul unui animal ca eveniment literal și nu identifica vocea poetică cu un episod biografic nedovedit."
+  },
+  {
+   "id": "bac-author-17",
+   "author": "Marin Sorescu",
+   "work": "Iona",
+   "genre": "dramă modernă, parabolă dramatică",
+   "kind": "original-commentary",
+   "title": "Marin Sorescu — Iona",
+   "scope": "Titlu ales pentru studiu, nu singura operă obligatorie și nu predicție de examen. Comentariu original fără fragmente literare inventate. Pentru textul integral folosește o ediție legală; în cazul criticilor urmărește textul argumentativ, nu o schemă de caracterizare.",
+   "sourceIds": [
+    "bac-real",
+    "bac-human"
+   ],
+   "sources": [
+    {
+     "title": "OMEN 4923/2013, anexa 2 — română, real/tehnologic/vocațional fără pedagogic",
+     "url": "https://www.edu.ro/sites/default/files/Programa_Bac_2014_Lb_si_literatura_romana_profil_real.pdf"
+    },
+    {
+     "title": "OMEN 4923/2013, anexa 2 — română, umanist/pedagogic",
+     "url": "https://www.edu.ro/sites/default/files/Programa_Bac_2014_Lb_si_literatura_romana_profil_uman.pdf"
+    }
+   ],
+   "requirements": "Eseu: încadrare, două secvențe/imagini comentate, două elemente de structură/compoziție/limbaj; după cerință, statut și trăsături de personaj/relație.",
+   "theory": "Captivitatea și căutarea unei ieșiri pun în discuție singurătatea și identitatea. Drama modernă se explică prin situația simbolică și prin forma comunicării scenice, nu prin rezumarea unei aventuri marine.\n\nMonologul dialogat, didascaliile și succesiunea spațiilor închise susțin construcția personajului.",
+   "evidence": [
+    "Situația pescarului devenit captiv inversează raportul dintre om și ceea ce încerca să stăpânească.",
+    "Ieșirile succesive care dezvăluie alte limite problematizează sensul eliberării."
+   ],
+   "worked": "Afirmație de analiză: Captivitatea și căutarea unei ieșiri pun în discuție singurătatea și identitatea. Drama modernă se explică prin situația simbolică și prin forma comunicării scenice, nu prin rezumarea unei aventuri marine.\nPrimul reper de verificat în opera citită: Situația pescarului devenit captiv inversează raportul dintre om și ceea ce încerca să stăpânească.\nAl doilea reper: Ieșirile succesive care dezvăluie alte limite problematizează sensul eliberării.\nLegătura cu forma: Monologul dialogat, didascaliile și succesiunea spațiilor închise susțin construcția personajului.\nAceste indicații nu sunt citate. Completează analiza prin secvențele efective din ediția citită și explică rolul lor; nu memora formularea ca eseu universal.",
+   "steps": [
+    "Citește opera sau studiul critic integral; notează ediția și locul celor două repere.",
+    "Separă informația despre operă de interpretarea proprie.",
+    "Construiește două paragrafe: afirmație, dovadă reală, explicație.",
+    "Analizează două elemente formale și relevanța lor pentru cerința exactă.",
+    "Revizuiește concluzia, exprimarea și eventualele citate."
+   ],
+   "test": [
+    "Formulează o teză de analiză pentru Iona.",
+    "Explică rolul primului reper, fără a inventa un citat.",
+    "Comentează al doilea reper în relație cu teza.",
+    "Leagă un element de construcție de semnificație.",
+    "Identifică și corectează o interpretare riscantă."
+   ],
+   "answers": [
+    "Captivitatea și căutarea unei ieșiri pun în discuție singurătatea și identitatea. Drama modernă se explică prin situația simbolică și prin forma comunicării scenice, nu prin rezumarea unei aventuri marine.",
+    "Situația pescarului devenit captiv inversează raportul dintre om și ceea ce încerca să stăpânească.",
+    "Ieșirile succesive care dezvăluie alte limite problematizează sensul eliberării.",
+    "Monologul dialogat, didascaliile și succesiunea spațiilor închise susțin construcția personajului.",
+    "Nu prezenta finalul ca o evadare fizică fericită și nu echivala personajul cu figura biblică fără a discuta transformarea modernă."
+   ],
+   "exercises": [
+    "Scrie un paragraf de 80–120 de cuvinte pornind de la teză și o secvență reală.",
+    "Construiește un al doilea paragraf pe reperul rămas; evită rezumatul.",
+    "Analizează două elemente de compoziție/limbaj și explică relevanța fiecăruia.",
+    "Compară interpretarea proprie cu o notă critică dintr-o ediție sau bibliografie legal consultată.",
+    "Redactează eseul cerut, minimum 400 de cuvinte când este sarcină de tip III; pentru critici urmează cerința concretă, nu inventa personaje."
+   ],
+   "trap": "Nu prezenta finalul ca o evadare fizică fericită și nu echivala personajul cu figura biblică fără a discuta transformarea modernă."
+  }
+ ],
  "passages": {
   "b1": {
    "title": "Text de antrenament · „Biblioteca de pe strada Fântânii” (fragment memorialistic original)",
@@ -94,6 +1258,19 @@
    "kind": "literary",
    "source": "https://ro.wikisource.org/wiki/Fragment_de_autobiografie",
    "text": "Întăiu și-ntăiu, am început a învăța cruce-ajută, după moda veche, la școala din Humulești, o chilie făcută cu cheltuiala sătenilor, prin îndemnul și osîrdia părintelui Ioan Humulescu, care avea o mînă de învățătură, un car de minte și multă bunătate de inimă, Dumnezeu să-l ierte! Poate să fi fost de vreo unsprezece ani, cînd am început a învăța. Știu că eram atunci un băiet sfrijit, prizărit și fricos și de umbra mea.\nDascălul nostru era un holteiu frumos, zdravăn și voinic, și-l chema Vasile a Vasilcăi. El era și dascălul bisericei din sat. Un sorcovăț nemțesc plătea tata pe lună dascălului, ca să mă învețe. Și pe atunci îmi ziceau în sat și la școală Ionică a lui Ștefan a Petrei.\nPeste vrun an, vornicul prinzînd la oaste cu arcanul pe bădița Vasile, dascălul nostru, școala a rămas pustie, iară noi școlarii, cari eram peste patruzeci la număr, ne-am împrăștiat pe la casele noastre. După vrun an, iarăși s-a deschis școala. Dar dascălul Iordache, fiind cam chilaciu, a început a ne rîdica de urechi la fîrta (Ф), deasupra ușei, și a ne prea îndesi la spinare cu Sfîntul Neculai, un biciu de curele, făcut și dăruit școalei de moș Fotea, cojocariul satului. Și așa, de unde pănă atunci mă duceam cu drag la școală, am început a umbla huciu-marginea: o zi mă duceam, două nu, dar tot deprinsesem a ceti oleacă.\nTata nu știa carte de feliu, și nici mult haz nu făcea de dînsa. El cam ades îmi zicea „Logofete brînză-n cuiu, lapte acru-n călămări, cam prea te codești la treabă; mă tem că de atîta cărturărie n-a avea cine să ne tragă ciubotele”. Dar mama, luînd sama cum învățam eu, ajunsese a ceti la ceaslov mai bine decît mine și se bucura grozav, cînd vedea că mă trag la carte. Din partea tatei puteam să rămîn cum era mai bine: „Nică a lui Ștefan a Petrei”, om de treabă și gospodariu în sat la Humulești. Mama însă era în stare să toarcă-n furcă și să învăț mai departe. Dar ce să mai învăț în Humulești? Căci în biserică ceteam și cîntam pe dinafară toate troparele, ca și dascălul Iordache."
+  },
+  "bac2027-writing": {
+   "title": "Text de antrenament original — Un atelier de scriere",
+   "kind": "training",
+   "text": "În ultimul an de liceu am participat la un atelier de scriere organizat de bibliotecă. Îmi închipuiam că un autor trebuie să călătorească necontenit pentru a avea ce povesti. Invitata noastră era o scriitoare care lucra în același oraș de mulți ani. A venit cu un caiet uzat și un creion, fără fotografii din țări îndepărtate.\nBibliotecara mi-a spus că invitata rescria uneori aceeași pagină de zece ori. Am privit-o cu uimire și am întrebat-o de unde ia ideile. Mi-a explicat că observă oamenii din jur, ascultă felul în care vorbesc și își pune întrebări despre motivele lor. O viață obișnuită nu exclude o imaginație bogată.\nNe-a cerut să descriem o întâmplare măruntă din dimineața aceea. Am ales drumul spre bibliotecă. În prima variantă am înșirat numele străzilor. După discuția cu ea, am adăugat ezitarea mea în fața ușii și zgomotul tramvaiului. Am înțeles că nu destinația neobișnuită dă întotdeauna valoare unei povestiri, ci atenția cu care privești și felul în care alegi detaliile.\nColegii au ascultat a doua variantă cu mai mult interes. Unul mi-a spus că recunoscuse locul după sunete, deși nu îl numisem. Nu devenisem scriitor într-o oră, dar aveam acum un motiv să mă întorc la pagina mea."
+  },
+  "bac2027-goe": {
+   "title": "I. L. Caragiale — D-l Goe (fragment autentic)",
+   "kind": "literary",
+   "text": "Ca să nu mai rămâie repetent și anul acesta, mam' mare, mamițica și tanti Mița au promis tânărului Goe să-l ducă-n București de 10 mai.\nPuțin ne importă dacă aceste trei dame se hotărăsc a părăsi locul lor spre a veni în Capitală numai de hatârul fiului și nepoțelului lor. Destul că foarte de dimineață, dumnealor, frumos gătite, împreună cu tânărul Goe, așteaptă cu multă nerăbdare, pe peronul din urbea X, trenul accelerat care trebuie să le ducă la București. Adevărul e că, dacă se hotărăște cineva să asiste la o sărbătoare națională așa de importantă, trebuie s-o ia de dimineața. Trenul în care se vor sui ajunge în Gara de Nord la opt fără zece a.m. D. Goe este foarte impacient și, cu un ton de comandă, zice încruntat:\n– Mam' mare! de ce nu mai vine?... Eu vreau să vie!\n– Vine, vine acuma, puișorul mamii! răspunde cucoana.\nȘi sărută pe nepoțel; apoi îi potrivește pălăria.\nTânărul Goe poartă un frumos costum de marinar, pălărie de paie, cu inscripția pe pamblică: le Formidable, și sub pamblică biletul de călătorie înfipt de tanti Mița, că „așa țin bărbații biletul”.\n– Vezi ce bine-i șade lui – zice mam' mare – cu costumul de marinel?\n– Mamițo, nu ți-am spus că nu se zice marinel?\n– Da' cum?\n– Marinal...\n– Ei! ziceți voi cum știți; eu zic cum am apucat. Așa se zicea pe vremea mea, când a ieșit întâi moda asta la copii – marinel.\n– Vezi, că sunteți proaste amândouă? întrerupe tânărul Goe. Nu se zice nici marinal, nici marinel.\n– Da' cum, procopsitule? întreabă tanti Mița cu un zâmbet simpatic.\n– Mariner...\n– Apoi de! n-a învățat toată lumea carte ca d-ta! zice mam' mare, și iar sărută pe nepoțel și iar îi potrivește pălăria de mariner.\nDar nu e vreme de discuții filologice: sosește trenul – și nu stă mult.\n\nI. L. Caragiale, D-l Goe. Fragment citat textual. Sursa: https://ro.wikisource.org/wiki/D-l_Goe",
+   "source": "https://ro.wikisource.org/wiki/D-l_Goe",
+   "author": "I. L. Caragiale",
+   "work": "D-l Goe"
   }
  },
  "chapters": [
@@ -122,7 +1299,7 @@
    "lesson": {
     "summary": "Subiectul al II-lea (10 puncte) cere minimum 50 de cuvinte despre un element al unui fragment literar: perspectiva narativă, rolul notațiilor autorului, modalitățile de caracterizare, imaginile artistice. Conținutul valorează 6 puncte, redactarea 4.",
     "keyPoints": [
-     "Perspectivă obiectivă: narator omniscient, persoana a III-a; subiectivă: narator-personaj, persoana I.",
+     "Separă vocea narativă de focalizare: persoana a III-a nu dovedește singură omnisciența; justifică perspectiva prin accesul la informații și interioritate.",
      "Notațiile autorului (didascaliile) indică gesturi, ton, decor — rolul lor este caracterizarea și construirea conflictului.",
      "Caracterizare directă (narator, alte personaje, autocaracterizare) și indirectă (fapte, limbaj, gesturi).",
      "Figurile de stil se numesc corect și se leagă de ideea poetică.",
@@ -180,7 +1357,7 @@
      "Împarte timpul: aproximativ 50 de minute pentru Subiectul I, 20 pentru al II-lea, 90 pentru eseu, 20 pentru recitire.",
      "Scrie planul eseului înainte de redactare.",
      "Numără cuvintele la textul argumentativ și la eseu.",
-     "Profilul umanist are alte autori la eseu; verifică programa profilului tău.",
+     "Realul și umanistul au aceiași 17 autori canonici, dar și conținuturi sau niveluri de aprofundare diferite; verifică programa și cerința profilului.",
      "Ortografia și punctuația se punctează la toate subiectele."
     ],
     "example": "Nota estimată = (punctaj + 10) / 10; de exemplu 66 de puncte din 90 ⇒ nota 7,60."
@@ -208,7 +1385,8 @@
     }
    ],
    "explanation": "„geroasă” = foarte friguroasă; „nu se lăsa terminată în grabă” = cartea nu putea fi citită repede, impunea întoarceri și reflecție.",
-   "passage": "b1"
+   "passage": "b1",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-a12",
@@ -230,7 +1408,8 @@
     }
    ],
    "explanation": "A intrat „mai mult ca să mă încălzesc decât din dragoste de carte”.",
-   "passage": "b1"
+   "passage": "b1",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-a13",
@@ -252,7 +1431,8 @@
     }
    ],
    "explanation": "Ținea, pentru fiecare copil, o listă cu lecturile făcute și cu cele recomandate.",
-   "passage": "b1"
+   "passage": "b1",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-a14",
@@ -274,7 +1454,8 @@
     }
    ],
    "explanation": "Cartea părea subțire și ușoară, deci recomandarea de a nu o returna „mai devreme” i s-a părut de prisos; abia citind-o a înțeles că lectura atentă cere timp.",
-   "passage": "b1"
+   "passage": "b1",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-a15",
@@ -300,7 +1481,8 @@
     }
    ],
    "explanation": "Exemplu: Doamna Iliescu este discretă și atentă la fiecare copil: nu pune întrebări, dar notează într-un caiet ce a citit fiecare și ce ar trebui să citească, alegându-le cărți potrivite, nu pe cele cerute.",
-   "passage": "b1"
+   "passage": "b1",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-b11",
@@ -346,7 +1528,8 @@
     }
    ],
    "explanation": "Plan orientativ: opinie (de exemplu, da, îi poate influența); argument 1 din text — doamna Iliescu alege cărți potrivite și îl transformă pe narator în „cititor”; argument 2 — experiență personală/culturală (un profesor, un club de lectură); concluzie care reia opinia. Folosește conectori: în primul rând, de asemenea, prin urmare.",
-   "passage": "b1"
+   "passage": "b1",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-r11",
@@ -365,7 +1548,8 @@
    ],
    "correct": 0,
    "explanation": "Textul relatează întâmplări în ordine (prima vizită, returnarea cărții, anii următori), deci predomină narațiunea; dialogul apare doar în replici scurte.",
-   "passage": "b1"
+   "passage": "b1",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-r12",
@@ -384,7 +1568,8 @@
    ],
    "correct": 3,
    "explanation": "Ghilimelele redau exact cuvintele rostite de doamna Iliescu (stil direct).",
-   "passage": "b1"
+   "passage": "b1",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-r13",
@@ -403,7 +1588,8 @@
    ],
    "correct": 3,
    "explanation": "Comparația subliniază solemnitatea momentului: devenirea ca „cititor” e trăită ca o recunoaștere oficială.",
-   "passage": "b1"
+   "passage": "b1",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-a21",
@@ -425,7 +1611,8 @@
     }
    ],
    "explanation": "„culmile” = vârfurile munților; „nu lăsa loc de negociere” = cerința era fermă, nu putea fi ocolită.",
-   "passage": "b2"
+   "passage": "b2",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-a22",
@@ -447,7 +1634,8 @@
     }
    ],
    "explanation": "Ochiul are nevoie de douăzeci de minute ca să se obișnuiască cu întunericul.",
-   "passage": "b2"
+   "passage": "b2",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-a23",
@@ -469,7 +1657,8 @@
     }
    ],
    "explanation": "De exemplu: este un om scund, cu căciulă de lână; lucrează la observator de treizeci de ani; nu a văzut niciodată două nopți la fel.",
-   "passage": "b2"
+   "passage": "b2",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-a24",
@@ -491,7 +1680,8 @@
     }
    ],
    "explanation": "Lumina roșie nu anulează adaptarea ochiului la întuneric, despre care astronomul vorbise la început.",
-   "passage": "b2"
+   "passage": "b2",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-a25",
@@ -517,7 +1707,8 @@
     }
    ],
    "explanation": "Exemplu: Astronomul își iubește meseria: după treizeci de ani spune că nu a văzut două nopți la fel, își explică răbdător regulile vizitatorilor, iar replica finală „Restul lumii poate aștepta” arată că observarea cerului are pentru el prioritate.",
-   "passage": "b2"
+   "passage": "b2",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-b21",
@@ -563,7 +1754,8 @@
     }
    ],
    "explanation": "Plan orientativ: opinie; argument 1 din text — telefoanele stinse permit observarea cerului (adaptarea ochiului); argument 2 — o drumeție, o lectură, o conversație fără ecrane; concluzie.",
-   "passage": "b2"
+   "passage": "b2",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-r21",
@@ -582,7 +1774,8 @@
    ],
    "correct": 2,
    "explanation": "Relatarea la persoana I a unei vizite, cu impresii personale, este specifică jurnalului de călătorie.",
-   "passage": "b2"
+   "passage": "b2",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-r22",
@@ -601,7 +1794,8 @@
    ],
    "correct": 2,
    "explanation": "Imaginea plastică transmite uimirea în fața clarității; întrebarea despre „fotografia lipită” confirmă efectul.",
-   "passage": "b2"
+   "passage": "b2",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-r23",
@@ -620,7 +1814,8 @@
    ],
    "correct": 2,
    "explanation": "Ghilimelele încadrează vorbele astronomului (stil direct inclus în narațiune).",
-   "passage": "b2"
+   "passage": "b2",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-a31",
@@ -642,7 +1837,8 @@
     }
    ],
    "explanation": "„emoția” = stare afectivă intensă; „vocea mi s-a frânt” = vocea a cedat, s-a întrerupt.",
-   "passage": "b3"
+   "passage": "b3",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-a32",
@@ -664,7 +1860,8 @@
     }
    ],
    "explanation": "A încercat de nouăsprezece ori fără succes; a douăzecea încercare a fost acceptată.",
-   "passage": "b3"
+   "passage": "b3",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-a33",
@@ -686,7 +1883,8 @@
     }
    ],
    "explanation": "Regizorul consideră replica „prea frumoasă”: personajul nu are conștiința frumuseții vorbelor sale.",
-   "passage": "b3"
+   "passage": "b3",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-a34",
@@ -708,7 +1906,8 @@
     }
    ],
    "explanation": "Varianta bună a fost obținută cu efort; regizorul îi cere să-și amintească prețul ei, ca s-o poată reproduce.",
-   "passage": "b3"
+   "passage": "b3",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-a35",
@@ -734,7 +1933,8 @@
     }
    ],
    "explanation": "Exemplu: Regizorul este exigent: nu se mulțumește cu o replică „prea frumoasă”, cere nouăsprezece reluări și acceptă varianta doar când sună autentic, iar îndemnul final arată că urmărește formarea actorului, nu doar spectacolul.",
-   "passage": "b3"
+   "passage": "b3",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-b31",
@@ -780,7 +1980,8 @@
     }
    ],
    "explanation": "Plan: opinie; argument 1 — cele nouăsprezece încercări greșite duc la varianta autentică; argument 2 — un exemplu din sport, știință (inventatori), învățare; concluzie.",
-   "passage": "b3"
+   "passage": "b3",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-r31",
@@ -799,7 +2000,8 @@
    ],
    "correct": 0,
    "explanation": "Memoriile evocă experiențe trăite de autor, la persoana I.",
-   "passage": "b3"
+   "passage": "b3",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-r32",
@@ -818,7 +2020,8 @@
    ],
    "correct": 3,
    "explanation": "Lumina săracă și scena goală creează o atmosferă de muncă austeră, fără strălucirea spectacolului.",
-   "passage": "b3"
+   "passage": "b3",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-r33",
@@ -837,7 +2040,8 @@
    ],
    "correct": 0,
    "explanation": "Naratorul își amintește de fiecare dată becul și încercările greșite și le consideră „cea mai bună lecție de teatru”.",
-   "passage": "b3"
+   "passage": "b3",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-a41",
@@ -859,7 +2063,8 @@
     }
    ],
    "explanation": "„cocoloașe” = grămăjoare mici, neamestecate; „nu-ți face griji” = nu te îngrijora.",
-   "passage": "b4"
+   "passage": "b4",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-a42",
@@ -881,7 +2086,8 @@
     }
    ],
    "explanation": "I-au trebuit trei săptămâni (și câteva oale arse).",
-   "passage": "b4"
+   "passage": "b4",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-a43",
@@ -903,7 +2109,8 @@
     }
    ],
    "explanation": "Profesorul nu cere înțelegere imediată, ci perseverență până la înțelegere.",
-   "passage": "b4"
+   "passage": "b4",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-a44",
@@ -925,7 +2132,8 @@
     }
    ],
    "explanation": "Sfatul de a nu renunța îi amintește de bunicul care continua să lucreze grădina, deși grindina strica uneori totul: aceeași răbdare și perseverență.",
-   "passage": "b4"
+   "passage": "b4",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-a45",
@@ -951,7 +2159,8 @@
     }
    ],
    "explanation": "Exemplu: Andrei este responsabil și independent: învață să gătească după trei săptămâni de încercări, își găsește de lucru sâmbăta la bibliotecă și îl liniștește pe bunic în privința banilor, păstrând totodată o legătură afectuoasă cu el.",
-   "passage": "b4"
+   "passage": "b4",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-b41",
@@ -997,7 +2206,8 @@
     }
    ],
    "explanation": "Plan: opinie; argument 1 — Andrei folosește rețeta și răbdarea bunicului în viața de student; argument 2 — experiență personală sau culturală; concluzie.",
-   "passage": "b4"
+   "passage": "b4",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-r41",
@@ -1016,7 +2226,8 @@
    ],
    "correct": 3,
    "explanation": "Formula „Dragă bunicule” și semnătura finală sunt mărci ale scrisorii.",
-   "passage": "b4"
+   "passage": "b4",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-r42",
@@ -1035,7 +2246,8 @@
    ],
    "correct": 0,
    "explanation": "Mălaiul trebuie turnat încet și uniform, nu dintr-odată.",
-   "passage": "b4"
+   "passage": "b4",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-r43",
@@ -1054,7 +2266,8 @@
    ],
    "correct": 0,
    "explanation": "Adresarea către bunic, tonul cald și detaliile cotidiene indică registrul familiar.",
-   "passage": "b4"
+   "passage": "b4",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-a51",
@@ -1076,7 +2289,8 @@
     }
    ],
    "explanation": "„îndemânatice” = dibace; „să se despartă de el” = să-l cedeze, să-l vândă.",
-   "passage": "b5"
+   "passage": "b5",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-a52",
@@ -1098,7 +2312,8 @@
     }
    ],
    "explanation": "Alege lemnul după inele — cât mai dese și mai drepte.",
-   "passage": "b5"
+   "passage": "b5",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-a53",
@@ -1120,7 +2335,8 @@
     }
    ],
    "explanation": "O dă spre a fi cântată câteva săptămâni de elevii școlii de muzică.",
-   "passage": "b5"
+   "passage": "b5",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-a54",
@@ -1142,7 +2358,8 @@
     }
    ],
    "explanation": "Meșterul consideră că tehnica se dobândește relativ repede, dar răbdarea — o vioară cere luni de lucru — se cultivă toată viața.",
-   "passage": "b5"
+   "passage": "b5",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-a55",
@@ -1168,7 +2385,8 @@
     }
    ],
    "explanation": "Exemplu: Lutierul tratează viorile ca pe niște ființe: le lasă să fie cântate până își „găsesc vocea” și abia atunci acceptă să se despartă de ele, ceea ce arată grijă și atașament față de creația sa.",
-   "passage": "b5"
+   "passage": "b5",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-b51",
@@ -1214,7 +2432,8 @@
     }
    ],
    "explanation": "Plan: opinie; argument 1 — opinia lutierului („Mâinile se învață în câțiva ani. Răbdarea, toată viața.”); argument 2 — un exemplu cultural sau personal; concluzie.",
-   "passage": "b5"
+   "passage": "b5",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-r51",
@@ -1233,7 +2452,8 @@
    ],
    "correct": 2,
    "explanation": "Viorile nefinisate „nu cântă” încă, ca puii de pasăre.",
-   "passage": "b5"
+   "passage": "b5",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-r52",
@@ -1252,7 +2472,8 @@
    ],
    "correct": 1,
    "explanation": "Mirosul de rășină, viorile neterminate de pe pereți creează atmosfera unui loc al răbdării.",
-   "passage": "b5"
+   "passage": "b5",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-r53",
@@ -1271,7 +2492,8 @@
    ],
    "correct": 3,
    "explanation": "Instrumentul primește o însușire omenească (glas încordat), deci personificare.",
-   "passage": "b5"
+   "passage": "b5",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-a61",
@@ -1293,7 +2515,8 @@
     }
    ],
    "explanation": "„vină” = culpă; „nu ridica niciodată vocea” = nu țipa, vorbea calm.",
-   "passage": "b6"
+   "passage": "b6",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-a62",
@@ -1315,7 +2538,8 @@
     }
    ],
    "explanation": "Antrenoarea spunea: „Bine. Acum știi cum nu se face.”",
-   "passage": "b6"
+   "passage": "b6",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-a63",
@@ -1337,7 +2561,8 @@
     }
    ],
    "explanation": "Lăsa zilnic o sticlă cu apă și un prosop pe locul Irinei.",
-   "passage": "b6"
+   "passage": "b6",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-a64",
@@ -1359,7 +2584,8 @@
     }
    ],
    "explanation": "Antrenoarea respectă suferința Irinei și nu o presează; prin sticla cu apă și prosop îi transmite discret că locul ei o așteaptă.",
-   "passage": "b6"
+   "passage": "b6",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-a65",
@@ -1385,7 +2611,8 @@
     }
    ],
    "explanation": "Exemplu: Antrenoarea este empatică: tratează greșeala ca pe o informație, nu o certă pe Irina după eșec și îi păstrează zilnic locul în vestiar, iar replica „Începem de unde ai rămas” arată încrederea ei.",
-   "passage": "b6"
+   "passage": "b6",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-b61",
@@ -1431,7 +2658,8 @@
     }
    ],
    "explanation": "Plan: opinie; argument 1 — Irina cade la concurs, revine și câștigă medalia; argument 2 — un exemplu personal/cultural; concluzie.",
-   "passage": "b6"
+   "passage": "b6",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-r61",
@@ -1450,7 +2678,8 @@
    ],
    "correct": 3,
    "explanation": "Pentru ea, greșeala era „o informație, nu o vină”.",
-   "passage": "b6"
+   "passage": "b6",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-r62",
@@ -1469,7 +2698,8 @@
    ],
    "correct": 0,
    "explanation": "Gestul repetat devine simbolul încrederii antrenoarei.",
-   "passage": "b6"
+   "passage": "b6",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-r63",
@@ -1488,7 +2718,8 @@
    ],
    "correct": 1,
    "explanation": "Formulele „noastră”, „noi” arată un narator din grup, martor la întâmplări.",
-   "passage": "b6"
+   "passage": "b6",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-a71",
@@ -1510,7 +2741,8 @@
     }
    ],
    "explanation": "„sfrijit” = slab, firav (alături de „prizărit”); „fricos și de umbra mea” = extrem de temător.",
-   "passage": "b7"
+   "passage": "b7",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-a72",
@@ -1532,7 +2764,8 @@
     }
    ],
    "explanation": "Naratorul spune: „Poate să fi fost de vreo unsprezece ani, cînd am început a învăța.”",
-   "passage": "b7"
+   "passage": "b7",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-a73",
@@ -1554,7 +2787,8 @@
     }
    ],
    "explanation": "„vornicul prinzînd la oaste cu arcanul pe bădița Vasile, dascălul nostru, școala a rămas pustie”.",
-   "passage": "b7"
+   "passage": "b7",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-a74",
@@ -1576,7 +2810,8 @@
     }
    ],
    "explanation": "Din cauza pedepselor aplicate de dascălul Iordache, copilul, care „pănă atunci” mergea „cu drag” la școală, a început să lipsească: „o zi mă duceam, două nu”.",
-   "passage": "b7"
+   "passage": "b7",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-a75",
@@ -1602,7 +2837,8 @@
     }
    ],
    "explanation": "Exemplu: Mama sprijină cu bucurie învățătura fiului: „se bucura grozav, cînd vedea că mă trag la carte” și „era în stare să toarcă-n furcă și să învăț mai departe”, spre deosebire de tată, care nu prețuia cartea.",
-   "passage": "b7"
+   "passage": "b7",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-b71",
@@ -1648,7 +2884,8 @@
     }
    ],
    "explanation": "Plan: opinie; argument 1 — în fragment, mama îl susține pe Ion să învețe, deși tatăl nu prețuia cartea; argument 2 — un exemplu personal/cultural; concluzie. Se acceptă și opinia contrară, dacă este argumentată.",
-   "passage": "b7"
+   "passage": "b7",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-r71",
@@ -1667,7 +2904,8 @@
    ],
    "correct": 2,
    "explanation": "Autorul își relatează propria copilărie și școlarizare la persoana I, cu date reale (1837, Humulești) — text memorialistic.",
-   "passage": "b7"
+   "passage": "b7",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-r72",
@@ -1686,7 +2924,8 @@
    ],
    "correct": 3,
    "explanation": "Tatăl, care „nu știa carte de feliu”, vedea învățătura ca pe o pierdere de vreme față de treburile gospodăriei.",
-   "passage": "b7"
+   "passage": "b7",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-r73",
@@ -1705,7 +2944,8 @@
    ],
    "correct": 3,
    "explanation": "Textul păstrează ortografia ediției (î din i în interiorul cuvântului); norma actuală scrie „sunt”, „mână”, „când”.",
-   "passage": "b7"
+   "passage": "b7",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-t11",
@@ -1742,7 +2982,8 @@
      "points": 1
     }
    ],
-   "explanation": "Perspectiva este obiectivă, auctorială: naratorul extradiegetic relatează la persoana a III-a și este omniscient — cunoaște gândurile și temerile bătrânului, ale nevestei și ale fiului."
+   "explanation": "Perspectiva este obiectivă, auctorială: naratorul extradiegetic relatează la persoana a III-a și este omniscient — cunoaște gândurile și temerile bătrânului, ale nevestei și ale fiului.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-t12",
@@ -1779,7 +3020,8 @@
      "points": 1
     }
    ],
-   "explanation": "Notațiile scenice (didascaliile) arată starea interioară a personajelor: Maria e agitată („cu glas tremurat”, „aruncând plicul”), Victor evită confruntarea („fără să ridice ochii”), iar gestul lent de la final pregătește mărturisirea. Ele construiesc conflictul și ritmul scenei."
+   "explanation": "Notațiile scenice (didascaliile) arată starea interioară a personajelor: Maria e agitată („cu glas tremurat”, „aruncând plicul”), Victor evită confruntarea („fără să ridice ochii”), iar gestul lent de la final pregătește mărturisirea. Ele construiesc conflictul și ritmul scenei.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-t13",
@@ -1816,7 +3058,8 @@
      "points": 1
     }
    ],
-   "explanation": "Ideea poetică — melancolia trecerii timpului — este susținută de personificarea toamnei care „își leapădă haina”, de metafora „haina de aur” (frunzele) și de comparația frunzei cu „ultima scrisoare a verii”, care transformă un obiect banal într-un semn al despărțirii."
+   "explanation": "Ideea poetică — melancolia trecerii timpului — este susținută de personificarea toamnei care „își leapădă haina”, de metafora „haina de aur” (frunzele) și de comparația frunzei cu „ultima scrisoare a verii”, care transformă un obiect banal într-un semn al despărțirii.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-t14",
@@ -1853,7 +3096,8 @@
      "points": 1
     }
    ],
-   "explanation": "Ilie este caracterizat direct de narator („cel mai tăcut”) și de vecini („mai darnic decât pâinea caldă”), dar și indirect, prin fapte: vine primul cu lemne la casa arsă, fără să fie chemat — ceea ce confirmă generozitatea."
+   "explanation": "Ilie este caracterizat direct de narator („cel mai tăcut”) și de vecini („mai darnic decât pâinea caldă”), dar și indirect, prin fapte: vine primul cu lemne la casa arsă, fără să fie chemat — ceea ce confirmă generozitatea.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-t15",
@@ -1890,7 +3134,8 @@
      "points": 1
     }
    ],
-   "explanation": "Perspectiva este subiectivă: naratorul-personaj relatează la persoana I, cu viziune limitată („Nu știu de ce”, „poate”), centrată pe trăirile sale (teama, nevoia de singurătate)."
+   "explanation": "Perspectiva este subiectivă: naratorul-personaj relatează la persoana I, cu viziune limitată („Nu știu de ce”, „poate”), centrată pe trăirile sale (teama, nevoia de singurătate).",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-t16",
@@ -1927,7 +3172,8 @@
      "points": 1
     }
    ],
-   "explanation": "Imaginile vizuale — viile „în roșu și-n cupru”, norul alb, umbra plopului — compun un tablou de toamnă; comparația umbrei cu „un deget” orientează privirea spre casa bătrânei, sugerând întoarcerea spre amintire."
+   "explanation": "Imaginile vizuale — viile „în roșu și-n cupru”, norul alb, umbra plopului — compun un tablou de toamnă; comparația umbrei cu „un deget” orientează privirea spre casa bătrânei, sugerând întoarcerea spre amintire.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-t17",
@@ -1964,7 +3210,8 @@
      "points": 1
     }
    ],
-   "explanation": "Replicile scurte transmit emoția nespusă a despărțirii; grija mamei se vede în detaliul borcanului, iar replica „Nu și a noastră” rezumă atașamentul față de casă. Dialogul caracterizează indirect personajele și dinamizează scena."
+   "explanation": "Replicile scurte transmit emoția nespusă a despărțirii; grija mamei se vede în detaliul borcanului, iar replica „Nu și a noastră” rezumă atașamentul față de casă. Dialogul caracterizează indirect personajele și dinamizează scena.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-t18",
@@ -2001,7 +3248,8 @@
      "points": 1
     }
    ],
-   "explanation": "Timpul este precizat (1937), iar elipsa „peste trei ani” accelerează narațiunea; spațiul este real și concret (strada Teilor, Iași), iar transformarea lui (fabrica) sugerează schimbarea lumii, specifică prozei realiste."
+   "explanation": "Timpul este precizat (1937), iar elipsa „peste trei ani” accelerează narațiunea; spațiul este real și concret (strada Teilor, Iași), iar transformarea lui (fabrica) sugerează schimbarea lumii, specifică prozei realiste.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-t19",
@@ -2038,7 +3286,8 @@
      "points": 1
     }
    ],
-   "explanation": "Textul ilustrează simbolismul prin sugestia stărilor sufletești (melancolia, singurătatea) cu ajutorul simbolurilor (ploaia monotonă, orașul cenușiu, pianul pustiu) și prin muzicalitate și sinestezie („felinarele plâng galben”)."
+   "explanation": "Textul ilustrează simbolismul prin sugestia stărilor sufletești (melancolia, singurătatea) cu ajutorul simbolurilor (ploaia monotonă, orașul cenușiu, pianul pustiu) și prin muzicalitate și sinestezie („felinarele plâng galben”).",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-t20",
@@ -2075,7 +3324,8 @@
      "points": 1
     }
    ],
-   "explanation": "Descrierea din incipit fixează spațiul — o stradă periferică, săracă — și creează atmosfera; casa galbenă de la numărul 12, personificată („ca un om care nu vrea să fie întrebat nimic”), anticipează un mister și un posibil personaj central."
+   "explanation": "Descrierea din incipit fixează spațiul — o stradă periferică, săracă — și creează atmosfera; casa galbenă de la numărul 12, personificată („ca un om care nu vrea să fie întrebat nimic”), anticipează un mister și un posibil personaj central.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-t21",
@@ -2112,7 +3362,8 @@
      "points": 1
     }
    ],
-   "explanation": "Replica bătrânei are valoare de avertisment: „nu bogăția, ci liniștea colibei tale te face fericit”. Ea anticipează destinul lui Ghiță, care, căutând „un noroc nou” la Moara cu noroc, își pierde liniștea; temerea bătrânei prefigurează finalul tragic."
+   "explanation": "Replica bătrânei are valoare de avertisment: „nu bogăția, ci liniștea colibei tale te face fericit”. Ea anticipează destinul lui Ghiță, care, căutând „un noroc nou” la Moara cu noroc, își pierde liniștea; temerea bătrânei prefigurează finalul tragic.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-t22",
@@ -2149,7 +3400,8 @@
      "points": 1
     }
    ],
-   "explanation": "Formula de basm „A fost odată ca-n povești, / A fost ca niciodată” situează povestea într-un timp mitic, iar comparațiile „Cum e Fecioara între sfinți / Și luna între stele” subliniază unicitatea fetei de împărat, care se deosebește de restul lumii și poate aspira spre Luceafăr."
+   "explanation": "Formula de basm „A fost odată ca-n povești, / A fost ca niciodată” situează povestea într-un timp mitic, iar comparațiile „Cum e Fecioara între sfinți / Și luna între stele” subliniază unicitatea fetei de împărat, care se deosebește de restul lumii și poate aspira spre Luceafăr.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-t23",
@@ -2186,7 +3438,8 @@
      "points": 1
     }
    ],
-   "explanation": "Naratorul îl caracterizează direct pe Goe ca „foarte impacient”, vorbind „cu un ton de comandă”, iar tanti Mița îl numește ironic „procopsitule”. Indirect, replicile („Eu vreau să vie!”, „sunteți proaste amândouă”) și corectura greșită „mariner” arată un copil răsfățat, obraznic și incult."
+   "explanation": "Naratorul îl caracterizează direct pe Goe ca „foarte impacient”, vorbind „cu un ton de comandă”, iar tanti Mița îl numește ironic „procopsitule”. Indirect, replicile („Eu vreau să vie!”, „sunteți proaste amândouă”) și corectura greșită „mariner” arată un copil răsfățat, obraznic și incult.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-e11",
@@ -2239,7 +3492,8 @@
      "points": 1
     }
    ],
-   "explanation": "Model: „Povestea lui Harap-Alb” de Ion Creangă (1877, „Convorbiri literare”). Basm cult: formule inițiale și finale („Amu cică era odată…”), cifra simbolică trei, ajutoare supranaturale (Sfânta Duminică, cei cinci tovarăși). Tema: maturizarea/inițierea mezinului craiului. Episoade: coborârea în fântână și pierderea identității în fața Spânului; probele de la Împăratul Roș. Elemente: titlul (numele dat de Spân), finalul ironic („cine are bani bea și mănâncă…”), umanizarea fantasticului."
+   "explanation": "Model: „Povestea lui Harap-Alb” de Ion Creangă (1877, „Convorbiri literare”). Basm cult: formule inițiale și finale („Amu cică era odată…”), cifra simbolică trei, ajutoare supranaturale (Sfânta Duminică, cei cinci tovarăși). Tema: maturizarea/inițierea mezinului craiului. Episoade: coborârea în fântână și pierderea identității în fața Spânului; probele de la Împăratul Roș. Elemente: titlul (numele dat de Spân), finalul ironic („cine are bani bea și mănâncă…”), umanizarea fantasticului.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-e12",
@@ -2292,7 +3546,8 @@
      "points": 1
     }
    ],
-   "explanation": "Model: Ghiță din „Moara cu noroc” de Ioan Slavici (1881, „Novele din popor”). Statut: cizmar sărac devenit cârciumar la Moara cu noroc; psihologic — dorința de înavuțire. Trăsătura: lăcomia care duce la degradare morală — tovărășia cu Lică Sămădăul, mărturia falsă la proces, aruncarea Anei în brațele lui Lică. Elemente: conflictul interior, caracterizarea indirectă, cuvintele bătrânei din incipit („Omul să fie mulțumit cu sărăcia sa…”) și din final."
+   "explanation": "Model: Ghiță din „Moara cu noroc” de Ioan Slavici (1881, „Novele din popor”). Statut: cizmar sărac devenit cârciumar la Moara cu noroc; psihologic — dorința de înavuțire. Trăsătura: lăcomia care duce la degradare morală — tovărășia cu Lică Sămădăul, mărturia falsă la proces, aruncarea Anei în brațele lui Lică. Elemente: conflictul interior, caracterizarea indirectă, cuvintele bătrânei din incipit („Omul să fie mulțumit cu sărăcia sa…”) și din final.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-e13",
@@ -2345,7 +3600,8 @@
      "points": 1
     }
    ],
-   "explanation": "Model: „Luceafărul” (1883, Almanahul „România Jună”, Viena). Romantism: antiteza, motivul geniului, fantasticul, cadrul cosmic. Tema: condiția omului de geniu, incapabil să fie fericit în lumea muritorilor. Imagini: chemarea Cătălinei („Cobori în jos, luceafăr blând…”), zborul cosmic spre Demiurg. Elemente: compoziția în patru tablouri, simetria primului și ultimului tablou, finalul „Nemuritor și rece”."
+   "explanation": "Model: „Luceafărul” (1883, Almanahul „România Jună”, Viena). Romantism: antiteza, motivul geniului, fantasticul, cadrul cosmic. Tema: condiția omului de geniu, incapabil să fie fericit în lumea muritorilor. Imagini: chemarea Cătălinei („Cobori în jos, luceafăr blând…”), zborul cosmic spre Demiurg. Elemente: compoziția în patru tablouri, simetria primului și ultimului tablou, finalul „Nemuritor și rece”.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-e14",
@@ -2398,7 +3654,8 @@
      "points": 1
     }
    ],
-   "explanation": "Model: Ștefan Tipătescu și Nae Cațavencu din „O scrisoare pierdută” de I. L. Caragiale (1884). Statut: prefectul județului și avocatul ambițios, șeful opoziției. Relația: adversitate politică — Cațavencu îl șantajează cu scrisoarea de amor a lui Tipătescu către Zoe; Tipătescu încearcă să-l aresteze, apoi îi oferă funcții. Elemente: conflictul comic generat de scrisoare, comicul de situație și de limbaj, numele personajelor."
+   "explanation": "Model: Ștefan Tipătescu și Nae Cațavencu din „O scrisoare pierdută” de I. L. Caragiale (1884). Statut: prefectul județului și avocatul ambițios, șeful opoziției. Relația: adversitate politică — Cațavencu îl șantajează cu scrisoarea de amor a lui Tipătescu către Zoe; Tipătescu încearcă să-l aresteze, apoi îi oferă funcții. Elemente: conflictul comic generat de scrisoare, comicul de situație și de limbaj, numele personajelor.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-e15",
@@ -2451,7 +3708,8 @@
      "points": 1
     }
    ],
-   "explanation": "Model: „Ion” de Liviu Rebreanu (1920). Roman realist obiectiv: narator omniscient, veridicitate, structură circulară. Tema: lupta țăranului pentru pământ. Episoade: hora din Pripas (conflictul cu Vasile Baciu și George), scena în care Ion sărută pământul. Elemente: cele două părți („Glasul pământului”, „Glasul iubirii”), simetria incipit–final prin imaginea drumului."
+   "explanation": "Model: „Ion” de Liviu Rebreanu (1920). Roman realist obiectiv: narator omniscient, veridicitate, structură circulară. Tema: lupta țăranului pentru pământ. Episoade: hora din Pripas (conflictul cu Vasile Baciu și George), scena în care Ion sărută pământul. Elemente: cele două părți („Glasul pământului”, „Glasul iubirii”), simetria incipit–final prin imaginea drumului.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-e16",
@@ -2504,7 +3762,8 @@
      "points": 1
     }
    ],
-   "explanation": "Model: „Ultima noapte de dragoste, întâia noapte de război” de Camil Petrescu (1930). Roman modernist, subiectiv: narator-personaj Ștefan Gheorghidiu, introspecție, timp psihologic. Tema: iubirea și războiul ca experiențe ale cunoașterii. Episoade: discuția de la popotă despre dragoste; excursia de la Odobești (gelozia). Elemente: titlul și cele două părți, incipitul in medias res (1916, Piatra Craiului), memoria involuntară."
+   "explanation": "Model: „Ultima noapte de dragoste, întâia noapte de război” de Camil Petrescu (1930). Roman modernist, subiectiv: narator-personaj Ștefan Gheorghidiu, introspecție, timp psihologic. Tema: iubirea și războiul ca experiențe ale cunoașterii. Episoade: discuția de la popotă despre dragoste; excursia de la Odobești (gelozia). Elemente: titlul și cele două părți, incipitul in medias res (1916, Piatra Craiului), memoria involuntară.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-e17",
@@ -2557,7 +3816,8 @@
      "points": 1
     }
    ],
-   "explanation": "Model: „Plumb” (volumul „Plumb”, 1916). Simbolism: simbolul, sugestia, muzicalitatea, cromatica. Tema: condiția poetului într-o lume apăsătoare, fără ieșire. Imagini: „Dormeau adânc sicriele de plumb”, „amorul meu de plumb”. Elemente: simetria celor două catrene, repetiția cuvântului „plumb”, titlul ca simbol al greutății și al morții."
+   "explanation": "Model: „Plumb” (volumul „Plumb”, 1916). Simbolism: simbolul, sugestia, muzicalitatea, cromatica. Tema: condiția poetului într-o lume apăsătoare, fără ieșire. Imagini: „Dormeau adânc sicriele de plumb”, „amorul meu de plumb”. Elemente: simetria celor două catrene, repetiția cuvântului „plumb”, titlul ca simbol al greutății și al morții.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-e18",
@@ -2610,7 +3870,8 @@
      "points": 1
     }
    ],
-   "explanation": "Model: „Eu nu strivesc corola de minuni a lumii” („Poemele luminii”, 1919) — artă poetică. Modernism: vers liber, metafora revelatorie, lirism subiectiv. Tema: cunoașterea poetică (luciferică) a misterului. Imagini: „corola de minuni a lumii”, „lumina mea” opusă „luminii altora”. Elemente: antiteza eu/alții, titlul-incipit."
+   "explanation": "Model: „Eu nu strivesc corola de minuni a lumii” („Poemele luminii”, 1919) — artă poetică. Modernism: vers liber, metafora revelatorie, lirism subiectiv. Tema: cunoașterea poetică (luciferică) a misterului. Imagini: „corola de minuni a lumii”, „lumina mea” opusă „luminii altora”. Elemente: antiteza eu/alții, titlul-incipit.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-e19",
@@ -2663,7 +3924,8 @@
      "points": 1
     }
    ],
-   "explanation": "Model: „Testament” („Cuvinte potrivite”, 1927). Artă poetică modernistă, estetica urâtului: „Din bube, mucegaiuri și noroi / Iscat-am frumuseți și prețuri noi”. Tema: creația ca moștenire spirituală. Imagini: „cartea” ca „treaptă”; transformarea „sapei” în „condei”. Elemente: titlul, adresarea către „fiul”, metafora."
+   "explanation": "Model: „Testament” („Cuvinte potrivite”, 1927). Artă poetică modernistă, estetica urâtului: „Din bube, mucegaiuri și noroi / Iscat-am frumuseți și prețuri noi”. Tema: creația ca moștenire spirituală. Imagini: „cartea” ca „treaptă”; transformarea „sapei” în „condei”. Elemente: titlul, adresarea către „fiul”, metafora.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-e20",
@@ -2716,7 +3978,8 @@
      "points": 1
     }
    ],
-   "explanation": "Model: Vitoria Lipan din „Baltagul” de Mihail Sadoveanu (1930), roman interbelic de factură tradiționalistă, cu substrat mitic (motto-ul trimite la balada „Miorița”). Statut: soția oierului Nechifor Lipan, femeie de la munte, legată de rânduielile străvechi. Trăsătura: inteligența și tenacitatea — pornește cu fiul ei, Gheorghiță, pe drumul parcurs de soț, reconstituie faptele și găsește rămășițele lui Nechifor în râpa de la Suha; la praznic îi demască pe ucigași. Elemente: conflictul (exterior — cu ucigașii, interior — neliniștea și bănuiala), caracterizarea indirectă prin fapte și gânduri, incipitul cu legenda „darurilor” împărțite de Dumnezeu oamenilor."
+   "explanation": "Model: Vitoria Lipan din „Baltagul” de Mihail Sadoveanu (1930), roman interbelic de factură tradiționalistă, cu substrat mitic (motto-ul trimite la balada „Miorița”). Statut: soția oierului Nechifor Lipan, femeie de la munte, legată de rânduielile străvechi. Trăsătura: inteligența și tenacitatea — pornește cu fiul ei, Gheorghiță, pe drumul parcurs de soț, reconstituie faptele și găsește rămășițele lui Nechifor în râpa de la Suha; la praznic îi demască pe ucigași. Elemente: conflictul (exterior — cu ucigașii, interior — neliniștea și bănuiala), caracterizarea indirectă prin fapte și gânduri, incipitul cu legenda „darurilor” împărțite de Dumnezeu oamenilor.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-e21",
@@ -2769,7 +4032,8 @@
      "points": 1
     }
    ],
-   "explanation": "Model: „Riga Crypto și lapona Enigel” (volumul „Joc secund”, 1930), baladă modernistă. Modernism: intelectualizarea emoției, limbaj ermetic/ încifrat, refacerea cultă a unei specii populare. Tema: incompatibilitatea dintre două lumi — regele-ciupercă, din lumea umedă a umbrei, și lapona care pornește spre soare (setea de cunoaștere, de lumină). Elemente: structura în ramă (cadrul nunții și povestea menestrelului), dialogul celor două personaje, antiteza umbră–soare."
+   "explanation": "Model: „Riga Crypto și lapona Enigel” (volumul „Joc secund”, 1930), baladă modernistă. Modernism: intelectualizarea emoției, limbaj ermetic/ încifrat, refacerea cultă a unei specii populare. Tema: incompatibilitatea dintre două lumi — regele-ciupercă, din lumea umedă a umbrei, și lapona care pornește spre soare (setea de cunoaștere, de lumină). Elemente: structura în ramă (cadrul nunții și povestea menestrelului), dialogul celor două personaje, antiteza umbră–soare.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-e22",
@@ -2822,7 +4086,208 @@
      "points": 1
     }
    ],
-   "explanation": "Model: Felix Sima și Otilia Mărculescu din „Enigma Otiliei” de G. Călinescu (1938), roman realist de factură balzaciană. Statut: Felix — orfan, student la Medicină; Otilia — fiica vitregă a lui moș Costache. Relația: iubire adolescentină, Otilia alege în final căsătoria cu Pascalopol pentru a nu-i încurca viitorul lui Felix. Elemente: incipitul (iulie 1909, casa din strada Antim), titlul — misterul Otiliei."
+   "explanation": "Model: Felix Sima și Otilia Mărculescu din „Enigma Otiliei” de G. Călinescu (1938), roman realist de factură balzaciană. Statut: Felix — orfan, student la Medicină; Otilia — fiica vitregă a lui moș Costache. Relația: iubire adolescentină, Otilia alege în final căsătoria cu Pascalopol pentru a nu-i încurca viitorul lui Felix. Elemente: incipitul (iulie 1909, casa din strada Antim), titlul — misterul Otiliei.",
+   "practiceOnly": true
+  },
+  {
+   "id": "ro-bac-r-e23",
+   "type": "open",
+   "chapter": "literary",
+   "part": "III",
+   "difficulty": 3,
+   "time": 3000,
+   "points": 30,
+   "prompt": "Redactează un eseu de minimum 400 de cuvinte despre construcția unui personaj dintr-un roman postbelic studiat, aparținând lui Marin Preda.",
+   "barem": [
+    {
+     "text": "Prezentarea statutului social, psihologic și moral al personajului",
+     "points": 6
+    },
+    {
+     "text": "Comentarea unei trăsături prin două episoade relevante",
+     "points": 6
+    },
+    {
+     "text": "Analiza a două elemente de structură, compoziție sau limbaj",
+     "points": 6
+    },
+    {
+     "text": "Redactare: existența părților componente — introducere, cuprins, încheiere",
+     "points": 1
+    },
+    {
+     "text": "Redactare: logica înlănțuirii ideilor",
+     "points": 1
+    },
+    {
+     "text": "Redactare: abilități de analiză și de argumentare",
+     "points": 3
+    },
+    {
+     "text": "Redactare: utilizarea limbii literare",
+     "points": 2
+    },
+    {
+     "text": "Redactare: ortografia",
+     "points": 2
+    },
+    {
+     "text": "Redactare: punctuația",
+     "points": 2
+    },
+    {
+     "text": "Redactare: așezarea în pagină, lizibilitatea",
+     "points": 1
+    }
+   ],
+   "explanation": "Repere, nu eseu complet: Ilie Moromete din Moromeții, volumul I (1955). Statut: țăran din Siliștea-Gumești, tată și autoritate a familiei, preocupat să păstreze pământul și unitatea casei. Scena cinei evidențiază ierarhia și tensiunile familiei; tăierea salcâmului poate fi comentată ca semn al destrămării unui echilibru. Se analizează relația individ–familie și timpul istoric, pe baza ediției citite. Nu amesteca întâmplările celor două volume fără precizare; nu inventa replici. Sunt necesare două scene efectiv comentate și două elemente legate de personaj, nu simplul rezumat.",
+   "practiceOnly": true
+  },
+  {
+   "id": "ro-bac-r-e24",
+   "type": "open",
+   "chapter": "literary",
+   "part": "III",
+   "difficulty": 3,
+   "time": 3000,
+   "points": 30,
+   "prompt": "Redactează un eseu de minimum 400 de cuvinte despre particularitățile unui text poetic studiat, aparținând lui Nichita Stănescu.",
+   "barem": [
+    {
+     "text": "Încadrarea textului prin două trăsături argumentate",
+     "points": 6
+    },
+    {
+     "text": "Comentarea a două imagini sau idei poetice relevante pentru temă",
+     "points": 6
+    },
+    {
+     "text": "Analiza a două elemente de compoziție sau limbaj",
+     "points": 6
+    },
+    {
+     "text": "Redactare: existența părților componente — introducere, cuprins, încheiere",
+     "points": 1
+    },
+    {
+     "text": "Redactare: logica înlănțuirii ideilor",
+     "points": 1
+    },
+    {
+     "text": "Redactare: abilități de analiză și de argumentare",
+     "points": 3
+    },
+    {
+     "text": "Redactare: utilizarea limbii literare",
+     "points": 2
+    },
+    {
+     "text": "Redactare: ortografia",
+     "points": 2
+    },
+    {
+     "text": "Redactare: punctuația",
+     "points": 2
+    },
+    {
+     "text": "Redactare: așezarea în pagină, lizibilitatea",
+     "points": 1
+    }
+   ],
+   "explanation": "Repere, nu eseu complet: Leoaică tânără, iubirea, din volumul O viziune a sentimentelor (1964). Metafora centrală asociază iubirea cu o apariție animalieră puternică; experiența schimbă percepția spațiului și raportarea vocii lirice la sine. Pentru neomodernism se discută înnoirea limbajului și ambiguitatea imaginilor, cu dovezi din poemul citit. Se aleg două imagini distincte și se explică legătura lor cu transformarea produsă de iubire. Nu se inventează versuri și nu se identifică automat vocea lirică cu biografia poetului.",
+   "practiceOnly": true
+  },
+  {
+   "id": "ro-bac-r-e25",
+   "type": "open",
+   "chapter": "literary",
+   "part": "III",
+   "difficulty": 3,
+   "time": 3000,
+   "points": 30,
+   "prompt": "Redactează un eseu de minimum 400 de cuvinte despre particularitățile unui text dramatic postbelic studiat, aparținând lui Marin Sorescu.",
+   "barem": [
+    {
+     "text": "Prezentarea a două particularități ale textului dramatic alese și argumentate",
+     "points": 6
+    },
+    {
+     "text": "Comentarea a două secvențe relevante pentru temă",
+     "points": 6
+    },
+    {
+     "text": "Analiza a două elemente de structură, compoziție sau limbaj",
+     "points": 6
+    },
+    {
+     "text": "Redactare: existența părților componente — introducere, cuprins, încheiere",
+     "points": 1
+    },
+    {
+     "text": "Redactare: logica înlănțuirii ideilor",
+     "points": 1
+    },
+    {
+     "text": "Redactare: abilități de analiză și de argumentare",
+     "points": 3
+    },
+    {
+     "text": "Redactare: utilizarea limbii literare",
+     "points": 2
+    },
+    {
+     "text": "Redactare: ortografia",
+     "points": 2
+    },
+    {
+     "text": "Redactare: punctuația",
+     "points": 2
+    },
+    {
+     "text": "Redactare: așezarea în pagină, lizibilitatea",
+     "points": 1
+    }
+   ],
+   "explanation": "Repere, nu eseu complet: Iona (1968), text dramatic în patru tablouri, cu dimensiune parabolică. Singurătatea și căutarea unei ieșiri se discută prin situația pescarului captiv și succesiunea spațiilor închise. Monologul dialogat și indicațiile scenice construiesc relația personajului cu sine și cu spațiul. Finalul se interpretează argumentat în raport cu întregul text, nu ca o aventură realistă de pescuit. Se folosesc două secvențe identificate în ediția consultată; nu se inventează replici și nici o unică interpretare obligatorie.",
+   "practiceOnly": true
+  },
+  {
+   "id": "ro-bac-r-l25",
+   "type": "single",
+   "chapter": "literary",
+   "part": null,
+   "difficulty": 2,
+   "time": 90,
+   "points": 5,
+   "prompt": "Titu Maiorescu este asociat cu:",
+   "choices": [
+    "neomodernismul anilor 60",
+    "romanul postbelic Moromeții",
+    "criticismul junimist și exigența valorii estetice",
+    "teoria sincronismului formulată la Sburătorul"
+   ],
+   "correct": 2,
+   "explanation": "Maiorescu este un reprezentant al Junimii și al criticii de direcție. Nu trebuie confundat cu Eugen Lovinescu, asociat modernismului și sincronismului.",
+   "practiceOnly": true
+  },
+  {
+   "id": "ro-bac-r-l26",
+   "type": "single",
+   "chapter": "literary",
+   "part": null,
+   "difficulty": 2,
+   "time": 90,
+   "points": 5,
+   "prompt": "Eugen Lovinescu este asociat cu:",
+   "choices": [
+    "scrierea poemului Luceafărul",
+    "autorul nuvelei Moara cu noroc",
+    "Sburătorul și teoria sincronismului",
+    "fondarea Junimii alături de Titu Maiorescu"
+   ],
+   "correct": 2,
+   "explanation": "Eugen Lovinescu susține modernismul prin activitatea cenaclului și revistei Sburătorul și prin teoria sincronismului; nu este autorul operelor lui Slavici sau Eminescu.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-x01",
@@ -2840,7 +4305,8 @@
     "Vecina și-a uitat s-a umbrelă."
    ],
    "correct": 2,
-   "explanation": "„S-a” (pronume reflexiv + auxiliar) apare înaintea unui verb la perfect compus: „s-a întors”; „sa” este adjectiv posesiv („umbrela sa”)."
+   "explanation": "„S-a” (pronume reflexiv + auxiliar) apare înaintea unui verb la perfect compus: „s-a întors”; „sa” este adjectiv posesiv („umbrela sa”).",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-x02",
@@ -2858,7 +4324,8 @@
     "Nui-am spus nimic."
    ],
    "correct": 1,
-   "explanation": "Pronumele „i” se leagă prin cratimă de auxiliarul „am”: „i-am spus”."
+   "explanation": "Pronumele „i” se leagă prin cratimă de auxiliarul „am”: „i-am spus”.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-x03",
@@ -2876,7 +4343,8 @@
     "a șovăi"
    ],
    "correct": 3,
-   "explanation": "„A ezita” = a șovăi, a nu se putea hotărî."
+   "explanation": "„A ezita” = a șovăi, a nu se putea hotărî.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-x04",
@@ -2894,7 +4362,8 @@
     "fragil"
    ],
    "correct": 2,
-   "explanation": "„Efemer” = de scurtă durată; antonim: durabil, trainic."
+   "explanation": "„Efemer” = de scurtă durată; antonim: durabil, trainic.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-x05",
@@ -2912,7 +4381,8 @@
     "epitetul"
    ],
    "correct": 3,
-   "explanation": "„grea” determină substantivul „tăcerea”, atribuindu-i o însușire expresivă: epitet."
+   "explanation": "„grea” determină substantivul „tăcerea”, atribuindu-i o însușire expresivă: epitet.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-x06",
@@ -2930,7 +4400,8 @@
     "o comparație"
    ],
    "correct": 0,
-   "explanation": "Ochii sunt numiți direct „stele”, fără termen comparativ („ca”), deci metaforă."
+   "explanation": "Ochii sunt numiți direct „stele”, fără termen comparativ („ca”), deci metaforă.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-x07",
@@ -2948,7 +4419,8 @@
     "o hiperbolă"
    ],
    "correct": 3,
-   "explanation": "Exagerarea duratei („o veșnicie”) este o hiperbolă."
+   "explanation": "Exagerarea duratei („o veșnicie”) este o hiperbolă.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-x08",
@@ -2966,7 +4438,8 @@
     "oximoron"
    ],
    "correct": 1,
-   "explanation": "Enumerarea momentelor și repetarea conjuncției „și” (polisindet) intensifică așteptarea."
+   "explanation": "Enumerarea momentelor și repetarea conjuncției „și” (polisindet) intensifică așteptarea.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-x09",
@@ -2984,7 +4457,8 @@
     "o pauză în vorbirea directă"
    ],
    "correct": 2,
-   "explanation": "Exclamarea exprimă afectivitatea vorbitorului (admirație)."
+   "explanation": "Exclamarea exprimă afectivitatea vorbitorului (admirație).",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-x10",
@@ -3002,7 +4476,8 @@
     "o explicație"
    ],
    "correct": 3,
-   "explanation": "Linia de pauză marchează aici o explicație a afirmației anterioare."
+   "explanation": "Linia de pauză marchează aici o explicație a afirmației anterioare.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-x11",
@@ -3020,7 +4495,8 @@
     "argotic"
    ],
    "correct": 2,
-   "explanation": "Formula „Subsemnatul… solicit” aparține stilului administrativ."
+   "explanation": "Formula „Subsemnatul… solicit” aparține stilului administrativ.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-x12",
@@ -3038,7 +4514,8 @@
     "comparație"
    ],
    "correct": 0,
-   "explanation": "Determinant al substantivului, care exprimă o culoare: epitet cromatic."
+   "explanation": "Determinant al substantivului, care exprimă o culoare: epitet cromatic.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-x13",
@@ -3056,7 +4533,8 @@
     "cireșe"
    ],
    "correct": 3,
-   "explanation": "Pluralul este „cireșe” (alternanța ea/e); „cireși” este pluralul pomului (cireș)."
+   "explanation": "Pluralul este „cireșe” (alternanța ea/e); „cireși” este pluralul pomului (cireș).",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-x14",
@@ -3074,7 +4552,8 @@
     "Nu fii trist!"
    ],
    "correct": 1,
-   "explanation": "Imperativul negativ al verbului „a fi” la persoana a II-a singular este „nu fi”."
+   "explanation": "Imperativul negativ al verbului „a fi” la persoana a II-a singular este „nu fi”.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-x15",
@@ -3103,7 +4582,8 @@
      "Te-am așteptat o mie de ani."
     ]
    ],
-   "explanation": "Personificarea atribuie însușiri omenești; comparația folosește un termen comparativ; epitetul determină expresiv; hiperbola exagerează."
+   "explanation": "Personificarea atribuie însușiri omenești; comparația folosește un termen comparativ; epitetul determină expresiv; hiperbola exagerează.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-x16",
@@ -3120,7 +4600,8 @@
     "Ilustrează-l cu una–două secvențe din text",
     "Încheie cu o propoziție care leagă elementul de sensul fragmentului"
    ],
-   "explanation": "Răspunsul trebuie să aibă introducere, dezvoltare cu exemple din text și o încheiere; redactarea valorează 4 puncte."
+   "explanation": "Răspunsul trebuie să aibă introducere, dezvoltare cu exemple din text și o încheiere; redactarea valorează 4 puncte.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-w01",
@@ -3138,7 +4619,8 @@
     "după al doilea argument"
    ],
    "correct": 2,
-   "explanation": "Ipoteza deschide textul și este susținută apoi de argumente."
+   "explanation": "Ipoteza deschide textul și este susținută apoi de argumente.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-w02",
@@ -3156,7 +4638,8 @@
     "prin urmare"
    ],
    "correct": 2,
-   "explanation": "„De asemenea” adaugă un argument; „prin urmare” și „în concluzie” introduc concluzia; „deși” exprimă o concesie."
+   "explanation": "„De asemenea” adaugă un argument; „prin urmare” și „în concluzie” introduc concluzia; „deși” exprimă o concesie.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-w03",
@@ -3174,7 +4657,8 @@
     "ambele la experiența personală"
    ],
    "correct": 2,
-   "explanation": "Cerința impune raportarea atât la fragmentul dat, cât și la experiența personală sau culturală."
+   "explanation": "Cerința impune raportarea atât la fragmentul dat, cât și la experiența personală sau culturală.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-w04",
@@ -3192,7 +4676,8 @@
     "contrazică opinia inițială"
    ],
    "correct": 2,
-   "explanation": "Concluzia confirmă ipoteza, fără argumente noi."
+   "explanation": "Concluzia confirmă ipoteza, fără argumente noi.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-w05",
@@ -3210,7 +4695,8 @@
     "Unii citesc, alții nu."
    ],
    "correct": 2,
-   "explanation": "Opinia exprimă poziția autorului față de problemă („Consider că…”)."
+   "explanation": "Opinia exprimă poziția autorului față de problemă („Consider că…”).",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-w06",
@@ -3228,7 +4714,8 @@
     "enunțarea argumentului și susținerea lui cu explicații și exemple"
    ],
    "correct": 3,
-   "explanation": "Baremul punctează enunțarea și dezvoltarea (explicație, exemplu, raportare)."
+   "explanation": "Baremul punctează enunțarea și dezvoltarea (explicație, exemplu, raportare).",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-w07",
@@ -3245,7 +4732,8 @@
     "Al doilea argument, din experiența personală sau culturală",
     "Concluzia"
    ],
-   "explanation": "Structura clasică: ipoteză – argumente – concluzie, legate prin conectori."
+   "explanation": "Structura clasică: ipoteză – argumente – concluzie, legate prin conectori.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-w08",
@@ -3274,7 +4762,8 @@
      "introduce o concesie/opoziție"
     ]
    ],
-   "explanation": "Conectorii punctează logica argumentării (2 puncte la Subiectul I B)."
+   "explanation": "Conectorii punctează logica argumentării (2 puncte la Subiectul I B).",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-l01",
@@ -3292,7 +4781,8 @@
     "o nuvelă istorică"
    ],
    "correct": 0,
-   "explanation": "Este un basm cult (1877), cu autor cunoscut și elemente ale basmului popular reinterpretate."
+   "explanation": "Este un basm cult (1877), cu autor cunoscut și elemente ale basmului popular reinterpretate.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-l02",
@@ -3310,7 +4800,8 @@
     "1866"
    ],
    "correct": 1,
-   "explanation": "A apărut în 1883, în Almanahul Societății Academice Social-Literare „România Jună” de la Viena."
+   "explanation": "A apărut în 1883, în Almanahul Societății Academice Social-Literare „România Jună” de la Viena.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-l03",
@@ -3328,7 +4819,8 @@
     "Momente și schițe"
    ],
    "correct": 0,
-   "explanation": "„Moara cu noroc” apare în volumul „Novele din popor” (1881)."
+   "explanation": "„Moara cu noroc” apare în volumul „Novele din popor” (1881).",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-l04",
@@ -3346,7 +4838,8 @@
     "războiul de independență"
    ],
    "correct": 1,
-   "explanation": "Conflictul se desfășoară în timpul alegerilor de deputat, într-o capitală de județ."
+   "explanation": "Conflictul se desfășoară în timpul alegerilor de deputat, într-o capitală de județ.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-l05",
@@ -3364,7 +4857,8 @@
     "„Glasul pământului” și „Glasul iubirii”"
    ],
    "correct": 3,
-   "explanation": "Titlurile celor două părți reflectă cele două patimi ale lui Ion."
+   "explanation": "Titlurile celor două părți reflectă cele două patimi ale lui Ion.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-l06",
@@ -3382,7 +4876,8 @@
     "obiectivă, cu narator omniscient"
    ],
    "correct": 0,
-   "explanation": "Romanul este relatat la persoana I de Ștefan Gheorghidiu."
+   "explanation": "Romanul este relatat la persoana I de Ștefan Gheorghidiu.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-l07",
@@ -3400,7 +4895,8 @@
     "realism"
    ],
    "correct": 2,
-   "explanation": "Simbolul plumbului, sugestia și muzicalitatea sunt trăsături simboliste; volumul „Plumb” a apărut în 1916."
+   "explanation": "Simbolul plumbului, sugestia și muzicalitatea sunt trăsături simboliste; volumul „Plumb” a apărut în 1916.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-l08",
@@ -3418,7 +4914,8 @@
     "Pe Argeș în sus"
    ],
    "correct": 0,
-   "explanation": "Este poemul-manifest al volumului de debut al lui Lucian Blaga, „Poemele luminii” (1919)."
+   "explanation": "Este poemul-manifest al volumului de debut al lui Lucian Blaga, „Poemele luminii” (1919).",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-l09",
@@ -3436,7 +4933,8 @@
     "simbolismul bacovian"
    ],
    "correct": 2,
-   "explanation": "Transformarea urâtului în valoare estetică este specifică poeziei argheziene („Testament”, „Cuvinte potrivite”, 1927)."
+   "explanation": "Transformarea urâtului în valoare estetică este specifică poeziei argheziene („Testament”, „Cuvinte potrivite”, 1927).",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-l10",
@@ -3454,7 +4952,8 @@
     "preotul Daniil"
    ],
    "correct": 1,
-   "explanation": "Vitoria îl ia cu ea pe Gheorghiță, care se maturizează pe parcursul drumului."
+   "explanation": "Vitoria îl ia cu ea pe Gheorghiță, care se maturizează pe parcursul drumului.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-l11",
@@ -3472,7 +4971,8 @@
     "sămănătorismului"
    ],
    "correct": 0,
-   "explanation": "Ion Barbu este poet modernist; balada face parte din volumul „Joc secund” (1930) și reinterpretează cult o specie populară."
+   "explanation": "Ion Barbu este poet modernist; balada face parte din volumul „Joc secund” (1930) și reinterpretează cult o specie populară.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-l12",
@@ -3490,7 +4990,8 @@
     "Costache Giurgiuveanu"
    ],
    "correct": 3,
-   "explanation": "Orfanul Felix este primit în casa tutorelui său, moș Costache, pe strada Antim."
+   "explanation": "Orfanul Felix este primit în casa tutorelui său, moș Costache, pe strada Antim.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-l13",
@@ -3508,7 +5009,8 @@
     "Împăratul Roș"
    ],
    "correct": 0,
-   "explanation": "Spânul îl închide în fântână și îl obligă să-i devină slugă, dându-i numele Harap-Alb."
+   "explanation": "Spânul îl închide în fântână și îl obligă să-i devină slugă, dându-i numele Harap-Alb.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-l14",
@@ -3526,7 +5028,8 @@
     "șeful porcarilor și al turmelor, un om temut"
    ],
    "correct": 3,
-   "explanation": "Lică este sămădăul (șeful porcarilor), personaj malefic care îl atrage pe Ghiță în afaceri necinstite."
+   "explanation": "Lică este sămădăul (șeful porcarilor), personaj malefic care îl atrage pe Ghiță în afaceri necinstite.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-l15",
@@ -3544,7 +5047,8 @@
     "geniul, incapabil să fie fericit în lumea muritorilor"
    ],
    "correct": 3,
-   "explanation": "Hyperion întruchipează condiția omului de geniu, nemuritor și singur."
+   "explanation": "Hyperion întruchipează condiția omului de geniu, nemuritor și singur.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-l16",
@@ -3562,7 +5066,8 @@
     "a publica un roman"
    ],
    "correct": 0,
-   "explanation": "Cațavencu șantajează: scrisoarea în schimbul sprijinului pentru candidatura sa."
+   "explanation": "Cațavencu șantajează: scrisoarea în schimbul sprijinului pentru candidatura sa.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-l17",
@@ -3580,7 +5085,8 @@
     "drumului care intră și iese din satul Pripas"
    ],
    "correct": 3,
-   "explanation": "Romanul se deschide și se închide cu descrierea drumului, structură circulară."
+   "explanation": "Romanul se deschide și se închide cu descrierea drumului, structură circulară.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-l18",
@@ -3598,7 +5104,8 @@
     "căsniciei lui Ștefan Gheorghidiu cu Ela"
    ],
    "correct": 3,
-   "explanation": "Cartea I evocă iubirea și gelozia lui Gheorghidiu; cartea a II-a, războiul."
+   "explanation": "Cartea I evocă iubirea și gelozia lui Gheorghidiu; cartea a II-a, războiul.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-l19",
@@ -3616,7 +5123,8 @@
     "nuvela „Moara cu noroc”"
    ],
    "correct": 0,
-   "explanation": "Romanul reia, într-o perspectivă nouă, motivul baladei „Miorița” (ciobanul ucis, căutarea, rânduiala înmormântării)."
+   "explanation": "Romanul reia, într-o perspectivă nouă, motivul baladei „Miorița” (ciobanul ucis, căutarea, rânduiala înmormântării).",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-l20",
@@ -3634,7 +5142,8 @@
     "clasicismul"
    ],
    "correct": 1,
-   "explanation": "Modernismul interbelic aduce înnoirea limbajului poetic."
+   "explanation": "Modernismul interbelic aduce înnoirea limbajului poetic.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-l21",
@@ -3652,7 +5161,8 @@
     "1920"
    ],
    "correct": 2,
-   "explanation": "Romanul a fost publicat în 1938."
+   "explanation": "Romanul a fost publicat în 1938.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-l22",
@@ -3670,7 +5180,8 @@
     "tradiționalism"
    ],
    "correct": 3,
-   "explanation": "„Aci sosi pe vremuri” (volumul „Pe Argeș în sus”, 1923) ilustrează tradiționalismul: evocarea trecutului, a casei bunicilor."
+   "explanation": "„Aci sosi pe vremuri” (volumul „Pe Argeș în sus”, 1923) ilustrează tradiționalismul: evocarea trecutului, a casei bunicilor.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-l23",
@@ -3699,7 +5210,8 @@
      "Tudor Arghezi"
     ]
    ],
-   "explanation": "Toate sunt opere ale autorilor canonici din programa de bacalaureat pentru profilul real."
+   "explanation": "Toate sunt opere ale autorilor canonici din programa de bacalaureat pentru profilul real.",
+   "practiceOnly": true
   },
   {
    "id": "ro-bac-r-l24",
@@ -3728,8 +5240,583 @@
      "poem romantic"
     ]
    ],
-   "explanation": "Specia literară este primul reper în orice eseu de bacalaureat."
+   "explanation": "Specia literară este primul reper în orice eseu de bacalaureat.",
+   "practiceOnly": true
+  },
+  {
+   "id": "ro-bac-r-2027-a1",
+   "type": "open",
+   "chapter": "reading",
+   "part": "I.A",
+   "difficulty": 3,
+   "time": 420,
+   "prompt": "I.A.1. Indică în enunțuri sensurile din text ale cuvintelor „uzat” și „necontenit”.",
+   "barem": [
+    {
+     "text": "„uzat”: folosit mult, învechit prin folosire.",
+     "points": 2
+    },
+    {
+     "text": "„necontenit”: continuu, mereu, fără încetare.",
+     "points": 2
+    },
+    {
+     "text": "Răspuns formulat în enunț(uri), dacă dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Exprimare, ortografie și punctuație corecte; numai dacă răspunsul dezvoltă subiectul, chiar incomplet sau incorect.",
+     "points": 1
+    }
+   ],
+   "points": 6,
+   "explanation": "Se acceptă echivalente semantice adecvate contextului, nu orice sens al cuvintelor.",
+   "passage": "bac2027-writing"
+  },
+  {
+   "id": "ro-bac-r-2027-a2",
+   "type": "open",
+   "chapter": "reading",
+   "part": "I.A",
+   "difficulty": 3,
+   "time": 420,
+   "prompt": "I.A.2. Menționează de la cine află naratorul că scriitoarea rescria uneori o pagină de zece ori.",
+   "barem": [
+    {
+     "text": "Bibliotecara îi oferă informația.",
+     "points": 4
+    },
+    {
+     "text": "Răspuns formulat în enunț(uri), dacă dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Exprimare, ortografie și punctuație corecte; numai dacă răspunsul dezvoltă subiectul, chiar incomplet sau incorect.",
+     "points": 1
+    }
+   ],
+   "points": 6,
+   "explanation": "Informația este oferită de bibliotecară, nu direct de scriitoare; răspunde într-un enunț.",
+   "passage": "bac2027-writing"
+  },
+  {
+   "id": "ro-bac-r-2027-a3",
+   "type": "open",
+   "chapter": "reading",
+   "part": "I.A",
+   "difficulty": 3,
+   "time": 420,
+   "prompt": "I.A.3. Precizează o atitudine a naratorului în timpul atelierului și justific-o printr-o secvență semnificativă din text.",
+   "barem": [
+    {
+     "text": "Atitudine adecvată: uimire sau curiozitate.",
+     "points": 2
+    },
+    {
+     "text": "Secvență justificativă: de exemplu privirea uimită sau întrebarea despre idei.",
+     "points": 2
+    },
+    {
+     "text": "Răspuns formulat în enunț(uri), dacă dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Exprimare, ortografie și punctuație corecte; numai dacă răspunsul dezvoltă subiectul, chiar incomplet sau incorect.",
+     "points": 1
+    }
+   ],
+   "points": 6,
+   "explanation": "Uimirea este explicită; curiozitatea se poate justifica prin întrebarea despre originea ideilor. Nu inventa o replică.",
+   "passage": "bac2027-writing"
+  },
+  {
+   "id": "ro-bac-r-2027-a4",
+   "type": "open",
+   "chapter": "reading",
+   "part": "I.A",
+   "difficulty": 3,
+   "time": 420,
+   "prompt": "I.A.4. Explică de ce invitata nu corespunde imaginii inițiale a naratorului despre un autor.",
+   "barem": [
+    {
+     "text": "Motiv: autorul era imaginat călătorind mereu, dar invitata locuia în același oraș.",
+     "points": 2
+    },
+    {
+     "text": "O primă explicație relevantă a contrastului dintre așteptare și realitate.",
+     "points": 1
+    },
+    {
+     "text": "Dezvoltarea nuanțată a explicației (pentru încercare: doar punctul anterior).",
+     "points": 1
+    },
+    {
+     "text": "Răspuns formulat în enunț(uri), dacă dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Exprimare, ortografie și punctuație corecte; numai dacă răspunsul dezvoltă subiectul, chiar incomplet sau incorect.",
+     "points": 1
+    }
+   ],
+   "points": 6,
+   "explanation": "Naratorul confundase experiența geografică spectaculoasă cu sursa necesară a literaturii; invitata valorifică observația și imaginația.",
+   "passage": "bac2027-writing"
+  },
+  {
+   "id": "ro-bac-r-2027-a5",
+   "type": "open",
+   "chapter": "reading",
+   "part": "I.A",
+   "difficulty": 3,
+   "time": 420,
+   "prompt": "I.A.5. Prezintă în 30–50 de cuvinte reacția colegilor la a doua variantă a povestirii.",
+   "barem": [
+    {
+     "text": "Precizarea reacției: interes sporit.",
+     "points": 2
+    },
+    {
+     "text": "O observație relevantă despre reacția colegului care recunoaște locul.",
+     "points": 1
+    },
+    {
+     "text": "Dezvoltarea adecvată și nuanțată a prezentării (pentru încercare: numai punctul anterior).",
+     "points": 1
+    },
+    {
+     "text": "Respectarea intervalului 30–50 de cuvinte.",
+     "points": 1
+    },
+    {
+     "text": "Exprimare, ortografie și punctuație corecte; numai dacă răspunsul dezvoltă subiectul, chiar incomplet sau incorect.",
+     "points": 1
+    }
+   ],
+   "points": 6,
+   "explanation": "Colegii devin mai interesați când relatarea valorifică detalii senzoriale; unul recunoaște locul după sunete. Răspunsul trebuie dezvoltat, nu redus la această indicație.",
+   "passage": "bac2027-writing"
+  },
+  {
+   "id": "ro-bac-r-2027-b",
+   "type": "open",
+   "chapter": "writing",
+   "part": "I.B",
+   "difficulty": 3,
+   "time": 1800,
+   "prompt": "I.B. Redactează minimum 150 de cuvinte în care argumentezi dacă întâlnirile cu oameni care practică o meserie pot influența alegerile tinerilor. Raportează-te la text și la experiența personală sau culturală.",
+   "barem": [
+    {
+     "text": "Opinie clară. Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Primul argument: enunțare relevantă (încercare). Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Primul argument: enunțare clară și adecvată opiniei (numai împreună cu treapta anterioară). Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Primul argument: o dezvoltare relevantă. Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Primul argument: dezvoltare clară și nuanțată (numai cu treapta anterioară). Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Al doilea argument: enunțare relevantă (încercare). Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Al doilea argument: enunțare clară și adecvată opiniei (numai împreună cu treapta anterioară). Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Al doilea argument: o dezvoltare relevantă. Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Al doilea argument: dezvoltare clară și nuanțată (numai cu treapta anterioară). Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Valorificarea textului: cel puțin citare relevantă. Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Valorificarea textului: explicarea exemplului, nu doar citare (numai cu treapta anterioară). Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Valorificarea textului: integrarea adecvată în argument (pentru valorificare deplină, toate cele trei puncte). Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Raportarea la experiență personală sau culturală în dezvoltarea unui argument. Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Concluzie pertinentă. Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Conectori: utilizare cel puțin parțial adecvată. Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Conectori: utilizare corectă (numai cu treapta anterioară). Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Limba literară: maximum o greșeală lexicală/morfosintactică. Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Ortografie și punctuație: maximum o greșeală în total. Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Așezare în pagină și lizibilitate. Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Minimum 150 de cuvinte. Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    }
+   ],
+   "points": 20,
+   "explanation": "Plan posibil: întâlnirea corectează o prejudecată despre profesie și oferă metode concrete de lucru. Dezvoltă două argumente distincte, unul valorificând atelierul, altul o experiență personală/culturală reală. Se acceptă altă opinie argumentată.",
+   "passage": "bac2027-writing"
+  },
+  {
+   "id": "ro-bac-r-2027-ii",
+   "type": "open",
+   "chapter": "text",
+   "part": "II",
+   "difficulty": 3,
+   "time": 900,
+   "prompt": "II. Prezintă în minimum 50 de cuvinte două modalități de caracterizare a lui Goe din fragmentul autentic dat.",
+   "barem": [
+    {
+     "text": "Prima modalitate identificată și numită corect.",
+     "points": 1
+    },
+    {
+     "text": "Prima modalitate ilustrată printr-o secvență reală.",
+     "points": 1
+    },
+    {
+     "text": "Explicarea efectului primei modalități asupra portretului.",
+     "points": 1
+    },
+    {
+     "text": "A doua modalitate identificată și numită corect.",
+     "points": 1
+    },
+    {
+     "text": "A doua modalitate ilustrată printr-o secvență reală.",
+     "points": 1
+    },
+    {
+     "text": "Explicarea efectului celei de-a doua modalități.",
+     "points": 1
+    },
+    {
+     "text": "Utilizarea limbii literare. Numai la minimum 50 de cuvinte și dezvoltarea subiectului.",
+     "points": 1
+    },
+    {
+     "text": "Logica înlănțuirii ideilor. Numai la minimum 50 de cuvinte și dezvoltarea subiectului.",
+     "points": 1
+    },
+    {
+     "text": "Ortografie: cel mult o greșeală. Numai la minimum 50 de cuvinte și dezvoltarea subiectului.",
+     "points": 1
+    },
+    {
+     "text": "Punctuație: cel mult o greșeală. Numai la minimum 50 de cuvinte și dezvoltarea subiectului.",
+     "points": 1
+    }
+   ],
+   "points": 10,
+   "explanation": "Direct: naratorul îl prezintă nerăbdător, cu ton de comandă. Indirect: insulta adresată adultelor și corectura greșită arată lipsa de respect și pretenția de superioritate. Eticheta tanti Miței nu trebuie confundată cu judecata sigură a autorului. Barem de antrenament 6+4, nu barem oficial pentru acest fragment.",
+   "passage": "bac2027-goe"
+  },
+  {
+   "id": "ro-bac-r-2027-iii-real",
+   "type": "open",
+   "chapter": "literary",
+   "part": "III",
+   "difficulty": 3,
+   "time": 3600,
+   "prompt": "III · REAL/TEHNOLOGIC. Redactează minimum 400 de cuvinte despre particularitățile unui text poetic studiat de Tudor Arghezi. Evidențiază două trăsături de încadrare literară, comentează două imagini/idei relevante pentru temă și analizează două elemente de compoziție/limbaj. Ordinea reperelor este liberă.",
+   "barem": [
+    {
+     "text": "Precizarea perioadei, curentului sau orientării tematice.",
+     "points": 2
+    },
+    {
+     "text": "Numirea primei trăsături.",
+     "points": 1
+    },
+    {
+     "text": "Numirea celei de-a doua trăsături.",
+     "points": 1
+    },
+    {
+     "text": "Evidențierea primei trăsături prin text.",
+     "points": 1
+    },
+    {
+     "text": "Evidențierea celei de-a doua trăsături prin text.",
+     "points": 1
+    },
+    {
+     "text": "Precizarea temei.",
+     "points": 2
+    },
+    {
+     "text": "Prima imagine/idee poetică: încercare relevantă de comentare.",
+     "points": 1
+    },
+    {
+     "text": "Prima imagine/idee poetică: comentare adecvată (numai cu treapta anterioară).",
+     "points": 1
+    },
+    {
+     "text": "A doua imagine/idee poetică: încercare relevantă de comentare.",
+     "points": 1
+    },
+    {
+     "text": "A doua imagine/idee poetică: comentare adecvată (numai cu treapta anterioară).",
+     "points": 1
+    },
+    {
+     "text": "Primul element de compoziție/limbaj: abordare schematică relevantă.",
+     "points": 1
+    },
+    {
+     "text": "Primul element: analiză (numai cu treapta anterioară).",
+     "points": 1
+    },
+    {
+     "text": "Primul element: justificarea relevanței (toate cele trei puncte).",
+     "points": 1
+    },
+    {
+     "text": "Al doilea element de compoziție/limbaj: abordare schematică relevantă.",
+     "points": 1
+    },
+    {
+     "text": "Al doilea element: analiză (numai cu treapta anterioară).",
+     "points": 1
+    },
+    {
+     "text": "Al doilea element: justificarea relevanței (toate cele trei puncte).",
+     "points": 1
+    },
+    {
+     "text": "Redactare: Introducere, cuprins, încheiere. Numai dacă eseul are minimum 400 de cuvinte și dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: Înlănțuire logică a ideilor. Numai dacă eseul are minimum 400 de cuvinte și dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: Analiză/argumentare cel puțin schematică. Numai dacă eseul are minimum 400 de cuvinte și dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: Relații cel puțin parțial adecvate între idei și argumente (numai cu treapta anterioară). Numai dacă eseul are minimum 400 de cuvinte și dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: Analiză și argumentare relevante, adecvate în totalitate (toate cele trei puncte). Numai dacă eseul are minimum 400 de cuvinte și dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: Limbă literară: vocabular cel puțin adecvat, deși restrâns. Numai dacă eseul are minimum 400 de cuvinte și dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: Stil, lexic variat și sintaxă adecvate (numai cu treapta anterioară). Numai dacă eseul are minimum 400 de cuvinte și dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: Ortografie: cel mult două greșeli. Numai dacă eseul are minimum 400 de cuvinte și dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: Ortografie: cel mult o greșeală (numai cu treapta anterioară). Numai dacă eseul are minimum 400 de cuvinte și dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: Punctuație: cel mult două greșeli. Numai dacă eseul are minimum 400 de cuvinte și dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: Punctuație: cel mult o greșeală (numai cu treapta anterioară). Numai dacă eseul are minimum 400 de cuvinte și dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: Așezare în pagină și lizibilitate. Numai dacă eseul are minimum 400 de cuvinte și dezvoltă subiectul.",
+     "points": 1
+    }
+   ],
+   "points": 30,
+   "explanation": "Pentru Testament poți analiza creația ca moștenire spirituală, legătura dintre munca înaintașilor și scris, transformarea materiei nepoetice în artă, adresarea și titlul. Consultă textul integral într-o ediție legală; nu inventa citate. Aceste repere sunt comentariu original, nu textul poeziei."
+  },
+  {
+   "id": "ro-bac-r-2027-iii-human",
+   "type": "open",
+   "chapter": "literary",
+   "part": "III",
+   "difficulty": 3,
+   "time": 3600,
+   "prompt": "III · UMANIST/PEDAGOGIC. Redactează minimum 400 de cuvinte despre particularitățile de construcție a unui personaj într-o dramă studiată: statut, o trăsătură prin două scene comentate, două componente de structură/limbaj relevante. Ordinea reperelor este liberă.",
+   "barem": [
+    {
+     "text": "Statut social/psihologic/moral: încercare relevantă. Autoevaluare pe treptele oficiale: încercare 1 p, prezentare ezitantă 3 p, adecvată și nuanțată 6 p; bifează numai primele 1, 3 sau toate 6 trepte.",
+     "points": 1
+    },
+    {
+     "text": "Statut: dezvoltarea primei observații. Autoevaluare pe treptele oficiale: încercare 1 p, prezentare ezitantă 3 p, adecvată și nuanțată 6 p; bifează numai primele 1, 3 sau toate 6 trepte.",
+     "points": 1
+    },
+    {
+     "text": "Statut: prima dimensiune explicată. Autoevaluare pe treptele oficiale: încercare 1 p, prezentare ezitantă 3 p, adecvată și nuanțată 6 p; bifează numai primele 1, 3 sau toate 6 trepte.",
+     "points": 1
+    },
+    {
+     "text": "Statut: a doua dimensiune relevantă. Autoevaluare pe treptele oficiale: încercare 1 p, prezentare ezitantă 3 p, adecvată și nuanțată 6 p; bifează numai primele 1, 3 sau toate 6 trepte.",
+     "points": 1
+    },
+    {
+     "text": "Statut: corelarea dimensiunilor cu textul. Autoevaluare pe treptele oficiale: încercare 1 p, prezentare ezitantă 3 p, adecvată și nuanțată 6 p; bifează numai primele 1, 3 sau toate 6 trepte.",
+     "points": 1
+    },
+    {
+     "text": "Statut: prezentare nuanțată în ansamblu. Autoevaluare pe treptele oficiale: încercare 1 p, prezentare ezitantă 3 p, adecvată și nuanțată 6 p; bifează numai primele 1, 3 sau toate 6 trepte.",
+     "points": 1
+    },
+    {
+     "text": "Numirea unei trăsături a personajului.",
+     "points": 2
+    },
+    {
+     "text": "Prima scenă: numire relevantă sau rezumare.",
+     "points": 1
+    },
+    {
+     "text": "Prima scenă: comentare care evidențiază trăsătura (numai cu treapta anterioară).",
+     "points": 1
+    },
+    {
+     "text": "A doua scenă: numire relevantă sau rezumare.",
+     "points": 1
+    },
+    {
+     "text": "A doua scenă: comentare care evidențiază trăsătura (numai cu treapta anterioară).",
+     "points": 1
+    },
+    {
+     "text": "Prima componentă de structură/limbaj: abordare schematică.",
+     "points": 1
+    },
+    {
+     "text": "Prima componentă: analiză (numai cu treapta anterioară).",
+     "points": 1
+    },
+    {
+     "text": "Prima componentă: justificarea relevanței pentru personaj (toate cele trei puncte).",
+     "points": 1
+    },
+    {
+     "text": "A doua componentă de structură/limbaj: abordare schematică.",
+     "points": 1
+    },
+    {
+     "text": "A doua componentă: analiză (numai cu treapta anterioară).",
+     "points": 1
+    },
+    {
+     "text": "A doua componentă: justificarea relevanței pentru personaj (toate cele trei puncte).",
+     "points": 1
+    },
+    {
+     "text": "Redactare: Introducere, cuprins, încheiere. Numai dacă eseul are minimum 400 de cuvinte și dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: Înlănțuire logică a ideilor. Numai dacă eseul are minimum 400 de cuvinte și dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: Analiză/argumentare cel puțin schematică. Numai dacă eseul are minimum 400 de cuvinte și dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: Relații cel puțin parțial adecvate între idei și argumente (numai cu treapta anterioară). Numai dacă eseul are minimum 400 de cuvinte și dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: Analiză și argumentare relevante, adecvate în totalitate (toate cele trei puncte). Numai dacă eseul are minimum 400 de cuvinte și dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: Limbă literară: vocabular cel puțin adecvat, deși restrâns. Numai dacă eseul are minimum 400 de cuvinte și dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: Stil, lexic variat și sintaxă adecvate (numai cu treapta anterioară). Numai dacă eseul are minimum 400 de cuvinte și dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: Ortografie: cel mult două greșeli. Numai dacă eseul are minimum 400 de cuvinte și dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: Ortografie: cel mult o greșeală (numai cu treapta anterioară). Numai dacă eseul are minimum 400 de cuvinte și dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: Punctuație: cel mult două greșeli. Numai dacă eseul are minimum 400 de cuvinte și dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: Punctuație: cel mult o greșeală (numai cu treapta anterioară). Numai dacă eseul are minimum 400 de cuvinte și dezvoltă subiectul.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: Așezare în pagină și lizibilitate. Numai dacă eseul are minimum 400 de cuvinte și dezvoltă subiectul.",
+     "points": 1
+    }
+   ],
+   "points": 30,
+   "explanation": "De exemplu, Iona din drama omonimă de Marin Sorescu: pescarul devenit captiv și căutător al unei ieșiri; singurătatea și nevoia dialogului; succesiunea spațiilor închise, monologul dialogat și simbolurile. Analizează două scene reale din opera citită legal, nu confunda drama cu o comedie sau cu biografia autorului. Sunt acceptate alte drame studiate.",
+   "rubricGroups": [
+    {
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "allowed": [
+      0,
+      1,
+      3,
+      6
+     ]
+    }
+   ]
   }
  ],
- "version": "2f25b224ed23571646636d0a8b4a6a198cc1ec0e9f2542756d78808d1ef1214c"
+ "version": "9ea8d9836ecd2e521926093147f2927480c8bb60d2adf7c796883b3f02425f4d"
 }

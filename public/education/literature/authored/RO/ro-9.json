@@ -3,7 +3,7 @@
  "country": "RO",
  "stage": "medium",
  "grade": "9",
- "version": "91ca96b731048669860d0e83ac86b64594c0af0917e8bc2bc622a0ea356193f8",
+ "version": "0186fca009a2cb8a4e699b48ba7da1dbc99800f79bcc0acc5d96c36cd3fb4d4b",
  "source": "https://www.edu.ro/",
  "sourceTitle": "Ministerul Educației și Cercetării — Programa școlară Limba și literatura română, clasa a IX-a, trunchi comun (aprobată în februarie 2026, publicată în Monitorul Oficial nr. 141 bis/2026, în vigoare din anul școlar 2026–2027; planuri-cadru OMEC 4350/2025): Literatură — Reflecții despre literatură; Începuturile scrisului în limba română (sec. XVI–XVII); Afirmarea conștiinței culturale (sec. XVIII – începutul sec. XIX); Modernizarea formelor literare în prima parte a sec. XIX; Maturizarea formelor culturale și literare în a doua parte a sec. XIX; Limba română — limbă standard și variație regională, evoluția limbii române, construcția textului (coeziune și coerență), comunicare scrisă și orală, utilizarea responsabilă a mediilor digitale și a inteligenței artificiale; ordinea modulelor din programă (manualele noi nu erau încă aprobate la începutul anului școlar); lecții originale, fără text copiat",
  "status": "partial-original-material-independent-review-pending",
@@ -797,36 +797,53 @@
   "eu-year-ro-medium-9-l21": {
    "ro": {
     "title": "Nuvela realistă: Moara cu noroc",
-    "theory": "Moara cu noroc de Ioan Slavici (1881) este o nuvelă realistă psihologică. Ghiță, un cizmar sărac, ia în arendă un han izolat, la răscruce. Întâlnirea cu Lică Sămădăul, un om periculos, îi pune la încercare cinstea. Dorința de îmbogățire îl schimbă: se îndepărtează de soția sa, Ana, și ajunge la tragedie. Avertismentul de la început al bătrânei (mulțumirea cu puțin aduce liniștea) anunță tema.",
-    "sample": "Rezumat original al conflictului interior: Ghiță vrea să rămână om cinstit, dar vrea și bani mulți; fiecare compromis îl apropie de Lică și îl îndepărtează de familie, până când nu mai are drum de întoarcere.",
-    "worked": "Conflictul interior (cinstea și lăcomia) și cel exterior (Ghiță și Lică) se împletesc. Analiza psihologică arată transformarea treptată a personajului. Finalul tragic confirmă avertismentul inițial: setea de bani distruge.",
+    "theory": "Ioan Slavici publică nuvela Moara cu noroc în 1881. Incipitul reprodus începe prin vorbirea directă a bătrânei, nu printr-o maximă enunțată explicit de un narator. Replica propune o scară de valori: liniștea familiei este pusă înaintea bogăției. Într-un comentariu se poate susține funcția de avertisment a replicii, dar trebuie deosebită vocea personajului de judecata autorului.\n\nAntiteza dintre „bogăția” și „liniștea colibei” formulează tensiunea morală care va deveni relevantă pentru parcursul lui Ghiță. Verbele fricii și ipoteza pierderii unui noroc deja existent construiesc o anticipare, nu rezumă acțiunea întregii nuvele. Pentru eseul despre operă trebuie citite și analizate separat relația cu Lică, degradarea relației cu Ana și finalul; un singur paragraf nu dovedește toate trăsăturile nuvelei psihologice.\n\nMetoda de examen este: numește procedeul sau rolul, identifică secvența și explică efectul asupra temei ori a compoziției. Evită catalogul de termeni fără dovadă și afirmația că dorința de prosperitate este, în sine și în orice context, condamnată de text.",
+    "sample": "— Omul să fie mulțumit cu sărăcia sa, căci, dacă e vorba, nu bogăția, ci liniștea colibei tale te face fericit. Dar voi să faceți după cum vă trage inima, și Dumnezeu să vă ajute și să vă acopere cu aripa bunătății sale. Eu sunt acum bătrână, și fiindcă am avut și am atât de multe bucurii în viață, nu înțeleg nemulțumirile celor tineri și mă tem ca nu cumva, căutând acum la bătrânețe un noroc nou, să pierd pe acela de care am avut parte până în ziua de astăzi și să dau la sfârșitul vieții mele de amărăciunea pe care nu o cunosc decât din frică. Voi știți, voi faceți; de mine să nu ascultați.",
+    "worked": "Teză: incipitul funcționează ca avertisment moral. Secvența „nu bogăția, ci liniștea colibei tale te face fericit” opune câștigul material echilibrului familial. Formularea „mă tem ca nu cumva” introduce posibilitatea unei pierderi, iar expresia „un noroc nou” pune sub semnul întrebării schimbarea dorită de cei tineri.\n\nExplicație: bătrâna nu interzice alegerea, ci le lasă decizia („Voi știți, voi faceți”), deși exprimă teama consecințelor. Incipitul deschide astfel o problemă de responsabilitate. Într-un eseu de minimum 400 de cuvinte despre nuvelă, acest paragraf este o secvență analizată, nu eseul complet: se adaugă o a doua scenă verificată și elementele cerute de enunț.",
     "exercises": [
-     "Prezintă conflictele din nuvelă.",
-     "Caracterizează-l pe Ghiță prin două trăsături și dovezi.",
-     "Explică rolul avertismentului de la început.",
-     "Compară-l pe Ghiță cu morarul din nuvela rezumată în clasa a VIII-a.",
-     "Analizează rolul hanului izolat ca spațiu."
+     "Redactează minimum 50 de cuvinte despre rolul incipitului, folosind două secvențe scurte.",
+     "Explică diferența dintre avertisment și interdicție în replica bătrânei.",
+     "După lectura integrală, compară incipitul cu finalul și notează locurile din ediția consultată.",
+     "Alege o afirmație din comentariu și arată secvența exactă din fragment care o susține.",
+     "Revizuiește un paragraf propriu: marchează citatele și separă interpretările de informațiile explicite."
     ],
     "test": [
-     "Cine a scris Moara cu noroc?",
-     "Ce meserie avea Ghiță la început?",
-     "Cine este Lică Sămădăul?",
-     "Care este tema nuvelei?",
-     "Ce fel de nuvelă este?"
+     "Cine rostește replica din incipit și ce două valori pune în opoziție?",
+     "Explică rolul expresiei „mă tem ca nu cumva” în construirea incipitului.",
+     "Ce nu poate demonstra singur acest fragment într-un eseu despre întreaga nuvelă?",
+     "Ce sugerează formularea „Voi știți, voi faceți” despre alegerea celor tineri?",
+     "Explică de ce „un noroc nou” nu este prezentat ca o certitudine a fericirii."
     ],
     "steps": [
-     "Identifică personajul central și dorințele lui opuse.",
-     "Urmărește etapele transformării lui.",
-     "Leagă finalul de avertismentul inițial.",
-     "Greșeala frecventă: să-l vezi pe Ghiță doar ca victimă a lui Lică; transformarea vine și din propriile alegeri."
+     "Atribuie corect replica personajului care vorbește.",
+     "Identifică antiteza și vocabularul temerii.",
+     "Leagă observațiile de rolul incipitului, fără a inventa scene.",
+     "Greșeala frecventă: să înlocuiești dovada din operă cu o formulare inventată sau să prezinți acest fragment drept opera integrală."
     ],
     "answers": [
-     "Ioan Slavici.",
-     "Cizmar.",
-     "Un om periculos, care îl atrage pe Ghiță în fapte necinstite.",
-     "Efectele distrugătoare ale setei de bani.",
-     "Realistă, psihologică."
-    ]
+     "Bătrâna, mama Anei; bogăția și liniștea familiei, exprimată prin imaginea colibei.",
+     "Exprimă o teamă și anticipează posibilitatea pierderii echilibrului; interpretarea se sprijină pe formularea ipotetică.",
+     "Nu dovedește singur evoluția completă a lui Ghiță, raportul cu Lică sau deznodământul; pentru acestea se citesc și se comentează alte secvențe.",
+     "Bătrâna își exprimă rezerva, dar le lasă decizia și responsabilitatea celor tineri.",
+     "Expresia este integrată în teama de a pierde norocul existent; schimbarea este o posibilitate nesigură, nu o garanție."
+    ],
+    "provenance": {
+     "kind": "literary",
+     "author": "Ioan Slavici",
+     "work": "Moara cu noroc",
+     "source": "https://ro.wikisource.org/wiki/Moara_cu_noroc",
+     "extent": "Capitolul I, prima replică a bătrânei, de la „Omul să fie mulțumit” până la „de mine să nu ascultați”.",
+     "rights": "public-domain-work",
+     "editorial": "Fragment din corpusul existent, cu ajustări de transcriere descrise în fișierul-sursă; nu este o ediție critică. Omisiunile sunt marcate prin [...]. Comentariul și exercițiile sunt redactate pentru studiu, nu sunt subiecte oficiale."
+    },
+    "alignment": {
+     "studyId": "moara",
+     "studyTitle": "Moara cu noroc — incipit, valori și anticiparea conflictului",
+     "requirements": [
+      "BAC: 2.1 — temă; 2.2 — compoziție, conflict și personaje; 4.2 — argumentare"
+     ],
+     "scope": "partial-fragment-study"
+    }
    }
   },
   "eu-year-ro-medium-9-l22": {

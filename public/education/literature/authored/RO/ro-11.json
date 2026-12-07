@@ -3,7 +3,7 @@
  "country": "RO",
  "stage": "medium",
  "grade": "11",
- "version": "aa802223501244ac00baeb0848fb72abd2fe33df0419cde657aec7a09ef34865",
+ "version": "366a169810ce1917316dcf4c3e6409c347420bbf813843ab055fa233d616f934",
  "source": "https://programe.ise.ro/",
  "sourceTitle": "Ministerul Educației — Programa școlară Limba și literatura română, clasa a XI-a, ciclul superior al liceului (OMEdC nr. 3252/13.02.2006), în vigoare până la intrarea în vigoare a noii programe: Fundamente ale culturii române (originile limbii, latinitate și dacism, literatura populară), Perioada veche (dimensiunea religioasă a existenței, formarea conștiinței istorice, umanismul și iluminismul), Perioada modernă — secolul al XIX-lea și începutul secolului al XX-lea (pașoptismul, Junimea, marii clasici, romantismul, realismul, simbolismul, prelungiri ale romantismului și clasicismului), perioada interbelică (orientări tematice și modele epice în roman); literatura și pictura; Limbă și comunicare (norma și variantele literare libere, fonetica, vocabularul, morfosintaxa, structurile discursive, argumentarea, dezbaterea); ordinea obișnuită a manualelor aprobate; lecții originale, fără text copiat din opere sau manuale",
  "status": "partial-original-material-independent-review-pending",
@@ -655,36 +655,53 @@
   "eu-year-ro-medium-11-l17": {
    "ro": {
     "title": "Luceafărul: poem romantic",
-    "theory": "Luceafărul de Mihai Eminescu (1883) este un poem alegoric și filozofic, construit pe un motiv de basm, despre condiția geniului. Are patru părți: povestea fetei de împărat și a Luceafărului; idila Cătălin–Cătălina; călătoria lui Hyperion la Demiurg; revenirea și decizia finală. Hyperion, nemuritor, nu poate trăi în lumea oamenilor; geniul rămâne singur, rece și nemuritor.",
-    "sample": "Analiză originală a finalului: după ce Demiurgul îi arată că omul este supus norocului și efemerității, Hyperion privește de sus perechea fericită și se retrage în lumea lui, neînțeles, dar împăcat cu menirea.",
-    "worked": "Finalul confirmă antiteza dintre lumea geniului (eternă, rece) și lumea omului (efemeră, fericită în limitele ei). Alegoria vorbește despre condiția creatorului.",
+    "theory": "Poemul Luceafărul de Mihai Eminescu a apărut în 1883. Cele patru strofe reproduse deschid o poveste despre o fată de împărat și astrul pe care îl privește. Formula de început și originea împărătească situează episodul în imaginarul basmului; timpul nu este o dată istorică precisă.\n\nPortretul folosește superlativul și comparația pentru a construi unicitatea fetei. Referințele la Fecioară, sfinți, lună și stele măresc scara imaginii. O interpretare corectă explică termenii comparației și efectul lor, nu se limitează la eticheta „figură de stil”. Fereastra marchează în acest incipit un punct de întâlnire vizuală între interiorul castelului și exteriorul cosmic; aceasta este o interpretare a cadrului textual, nu un fapt biografic.\n\nRomantismul se argumentează aici prin fabulos și idealizare. Condiția geniului și incompatibilitatea dintre lumi cer analiza poemului în întregime, inclusiv alte secvențe; nu trebuie prezentate ca fiind demonstrate integral de aceste patru strofe. Pentru un eseu, delimitează observația asupra incipitului de interpretarea globală și evită identificarea vocii poetice cu persoana biografică a lui Eminescu.",
+    "sample": "A fost odată ca-n povești,\nA fost ca niciodată,\nDin rude mari împărătești,\nO prea frumoasă fată.\nȘi era una la părinți\nȘi mândră-n toate cele,\nCum e Fecioara între sfinți\nȘi luna între stele.\nDin umbra falnicelor bolți\nEa pasul și-l îndreaptă\nLângă fereastră, unde-n colț\nLuceafărul așteaptă.\nPrivea în zare cum pe mări\nRăsare și străluce,\nPe mișcătoarele cărări\nCorăbii negre duce.",
+    "worked": "Observație: „A fost odată ca-n povești” introduce un timp nedeterminat și convenția basmului. Comparațiile „Cum e Fecioara între sfinți / Și luna între stele” nu sunt două personaje noi din acțiune; ele amplifică excepționalitatea fetei prin raportarea la repere sacre și cosmice.\n\nArgument: aceste procedee susțin idealizarea romantică. Explicația este legată de expresii reale, nu de versuri scrise pentru a semăna cu Eminescu. Pentru o a doua secvență dintr-un eseu despre întregul poem trebuie ales un alt pasaj din ediția consultată; nu inventăm replica lui Hyperion și nu pretindem că ea apare în incipitul reprodus.",
     "exercises": [
-     "Rezumă cele patru părți ale poemului.",
-     "Explică alegoria condiției geniului.",
-     "Caracterizează-l pe Hyperion.",
-     "Compară cuplul Hyperion–Cătălina cu cuplul Cătălin–Cătălina.",
-     "Interpretează finalul."
+     "Scrie minimum 50 de cuvinte despre rolul comparațiilor în portret.",
+     "Explică raportul dintre spațiul castelului și cel cosmic în strofele 3–4.",
+     "După lectura integrală, construiește un plan de eseu cu două secvențe distincte și două elemente de compoziție.",
+     "Alege o afirmație din comentariu și arată secvența exactă din fragment care o susține.",
+     "Revizuiește un paragraf propriu: marchează citatele și separă interpretările de informațiile explicite."
     ],
     "test": [
-     "Cine a scris Luceafărul?",
-     "În ce an a fost publicat?",
-     "Câte părți are?",
-     "Cine este Demiurgul?",
-     "Ce condiție exprimă alegoria?"
+     "Explică rolul formulei de început, citând-o exact.",
+     "Identifică o comparație și explică ce trăsătură a fetei pune în valoare.",
+     "Argumentează o trăsătură romantică printr-o dovadă din acest fragment.",
+     "Prin ce expresie se precizează originea socială a fetei?",
+     "Ce element al cadrului leagă interiorul bolților de vederea astrului?"
     ],
     "steps": [
-     "Identifică părțile și planurile (cosmic și terestru).",
-     "Urmărește antiteza dintre geniu și omul comun.",
-     "Formulează sensul alegoric al finalului.",
-     "Greșeala frecventă: să citești poemul doar ca pe o poveste de dragoste."
+     "Separă cadrul povestirii de procedeele portretului.",
+     "Citează exact și explică termenii comparației.",
+     "Leagă procedeul de interpretare și precizează limita fragmentului.",
+     "Greșeala frecventă: să înlocuiești dovada din operă cu o formulare inventată sau să prezinți acest fragment drept opera integrală."
     ],
     "answers": [
-     "Mihai Eminescu.",
-     "1883.",
-     "Patru.",
-     "Creatorul lumii, căruia îi cere Hyperion să-l facă muritor.",
-     "Condiția geniului."
-    ]
+     "„A fost odată ca-n povești” introduce un timp nedeterminat și un cadru fabulos, apropiat basmului.",
+     "„Cum e Fecioara între sfinți / Și luna între stele” subliniază unicitatea și idealizarea fetei.",
+     "Fabulosul este susținut de formula de basm; idealizarea, de portret și comparațiile cu repere sacre/cosmice. Se acceptă interpretări motivate textual.",
+     "„Din rude mari împărătești” indică originea împărătească a fetei.",
+     "Fereastra este locul către care se îndreaptă fata și de unde poate privi astrul; se explică rolul de legătură vizuală."
+    ],
+    "provenance": {
+     "kind": "literary",
+     "author": "Mihai Eminescu",
+     "work": "Luceafărul",
+     "source": "https://ro.wikisource.org/wiki/Luceafărul_(Eminescu)",
+     "extent": "Primele patru strofe, de la „A fost odată ca-n povești” până la „Corăbii negre duce”.",
+     "rights": "public-domain-work",
+     "editorial": "Fragment din corpusul existent, cu ajustări de transcriere descrise în fișierul-sursă; nu este o ediție critică. Omisiunile sunt marcate prin [...]. Comentariul și exercițiile sunt redactate pentru studiu, nu sunt subiecte oficiale."
+    },
+    "alignment": {
+     "studyId": "luceafarul",
+     "studyTitle": "Luceafărul — incipit romantic și portret idealizat",
+     "requirements": [
+      "BAC: 2.1 — temă; 2.4 — imagini, compoziție și limbaj; 3.1 — romantism"
+     ],
+     "scope": "partial-fragment-study"
+    }
    }
   },
   "eu-year-ro-medium-11-l18": {

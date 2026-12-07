@@ -1,0 +1,69 @@
+import {EXAM_BIBLIOGRAPHY} from './exam_bibliography_data.mjs';
+export function examBibliographyContext(j){
+ if(j.country!=='RO'||!['bac','en8','university'].includes(j.exam))return null;
+ let ids=[],institution=null,note='';
+ if(j.exam==='university'){
+  const record=j.admissionRecord;
+  institution=record&&record.country===j.country&&record.program===j.programme?EXAM_BIBLIOGRAPHY.institutions.find(r=>r.program===j.programme&&(r.source===record.source||r.admissionSource===record.source)&&(!record.bibliographyId||r.id===record.bibliographyId))||null:null;
+  ids=institution?.resourceIds||[];
+  note=institution?institution.coverage:'Nu există încă bibliografie confruntată pentru facultatea și programul alese. Nu preluăm lista altei instituții și nu transformăm pregătirea generală în cerință oficială.';
+ }else{
+  ids=j.exam==='bac'?(Number(j.session)===2027?['bac-order-2027',...(EXAM_BIBLIOGRAPHY.resources['bac-subject-'+j.subject]?['bac-subject-'+j.subject]:j.subject==='romanian'?[]:['bac-archive'])]:['bac-home','bac-archive']):(Number(j.session)===2027?['en-methodology-2027','en-programme-2027']:['en-home']);
+  if(j.exam==='en8'&&j.subject==='romanian'&&Number(j.session)===2027)ids.push('en-model-ro-2027','en-marking-ro-2027');
+  if(j.subject==='romanian'){
+   if(j.exam==='bac'){
+    const track=String(j.track||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
+    const human=/^(uman|umanist|pedagogic|filologie|stiinte sociale)$/.test(track);
+    const real=/^(real|tehnologic|mate-info|matematica-informatica|stiinte ale naturii|stiinte naturale)$/.test(track);
+    ids.push(...(human?['bac-human']:real?['bac-real']:['bac-real','bac-human']));
+    if(Number(j.session)===2027)ids.push(...(human?['bac-human-model-2027','bac-human-marking-2027']:real?['bac-real-model-2027','bac-real-marking-2027']:['bac-real-model-2027','bac-real-marking-2027','bac-human-model-2027','bac-human-marking-2027']));
+    if(!human&&!real)note='Profil neprecizat sau variantă nemapată: compară domeniul de aplicare al documentelor; nu presupunem automat ruta standard.';
+   }
+   ids.push('doom','caragiale');if(j.exam==='bac')ids.push('slavici');else ids.push('creanga');
+  }else note='Sursă generală a examenului. Bibliografia pe capitole pentru această materie rămâne de completat; pagina oficială nu ține loc de manual sau de programă individuală.';
+  if(j.exam==='bac'&&j.subject!=='romanian'&&EXAM_BIBLIOGRAPHY.resources['bac-subject-'+j.subject])note='Programa disciplinei este separată de bibliografia unei admiteri universitare. Folosește secțiunea profilului/variantei tale și manuale aprobate pentru acele conținuturi, nu o listă impusă de o altă facultate.';
+ }
+ const resources=ids.map(id=>({id,...EXAM_BIBLIOGRAPHY.resources[id]}));
+ return {exam:j.exam,institution,note,resources,session:Number(j.session),hasSessionMismatch:resources.some(r=>r.year&&!(r.years||[r.year]).includes(Number(j.session)))};
+}
+export function examBibliographyText(ctx){
+ return '# Bibliografie și aprofundare\n\n'+(ctx.institution?ctx.institution.name+'\n':'')+'Sesiunea selectată: '+ctx.session+'\n'+ctx.note+
+  '\n\nLegăturile au fost consultate la data indicată. Disponibilitatea viitoare și aplicabilitatea la altă sesiune nu sunt garantate. O trimitere bibliografică nu oferă automat cartea integrală.\n\n'+ctx.resources.map(r=>r.title+'\nTip: '+r.kind+' · an: '+(r.years?r.years.join(', '):(r.year||'instrument general'))+' · consultat: '+r.checkedAt+'\n'+r.note+'\n'+r.url+'\nAcces: '+r.access).join('\n\n');
+}
+export function examBibliographyOpen(j){
+ const ctx=examBibliographyContext(j);if(!ctx)return;
+ document.querySelectorAll('dialog.exam-bibliography-dialog').forEach(d=>{d.close();d.remove()});
+ const dialog=examEl('dialog','','education-theory-dialog exam-bibliography-dialog');
+ dialog.style.cssText='width:min(720px,calc(100vw - 20px));max-width:calc(100vw - 20px);max-height:90dvh;box-sizing:border-box;overflow:auto;overflow-wrap:anywhere;';
+ const header=examEl('header','','education-theory-head');header.append(examEl('h2',examLabel('Bibliografie și aprofundare','Bibliography and further study')),examBtn(examLabel('← Înapoi','← Back'),()=>dialog.close()));dialog.append(header);
+ const body=examEl('section','','exam-bibliography-body');body.style.cssText='padding:12px;min-width:0;';
+ body.append(examEl('p',ctx.institution?.name||examLabel('Surse pentru examenul ales','Sources for the selected examination')),examEl('p',examLabel('Sesiunea selectată: ','Selected sitting: ')+ctx.session));
+ body.append(examEl('p',ctx.note,'exam-bibliography-scope'));
+ if(ctx.hasSessionMismatch)body.append(examEl('p',examLabel('Unele documente sunt pentru alt an. Nu confirmă cerințele sesiunii selectate.','Some documents refer to another year. They do not confirm requirements for the selected sitting.'),'exam-bibliography-year-warning'));
+ body.append(examEl('p',examLabel('Data consultării indică verificarea paginii, nu o garanție permanentă a linkului. Linkurile se deschid online; lista nu descarcă automat cărți și nu folosește AI.','The review date records a page check, not a permanent link guarantee. Links open online; this list does not download books automatically or use AI.')));
+ if(typeof navigator!=='undefined'&&navigator.onLine===false)body.append(examEl('p',examLabel('Ești offline: lista rămâne vizibilă, dar paginile externe necesită internet.','You are offline: the list remains visible, but external pages need internet.')));
+ const kinds=[['official','Documente oficiale și tematici','Official documents and syllabi'],['prescribed','Bibliografie indicată de instituție','Bibliography specified by the institution'],['recommended','Recomandări ale instituției','Institution recommendations'],['supplement','Aprofundare suplimentară — nu listă obligatorie','Further study — not a compulsory reading list']];
+ for(const [kind,ro,en] of kinds){
+  const rows=ctx.resources.filter(r=>r.kind===kind);if(!rows.length)continue;
+  const group=examEl('section','','exam-bibliography-group');group.dataset.kind=kind;group.append(examEl('h3',examLabel(ro,en)));
+  for(const row of rows){
+   const card=examEl('article','','exam-bibliography-item');card.dataset.resourceId=row.id;card.style.cssText='border-bottom:1px solid #79acbd;padding:10px 0;min-width:0;';
+   const link=examEl('a',row.title);link.href=row.url;link.target='_blank';link.rel='noopener noreferrer';link.style.cssText='display:block;overflow-wrap:anywhere;min-height:44px;';
+   card.append(link,examEl('p',row.note),examEl('small',examLabel('Conținut consultat: ','Content reviewed: ')+row.checkedAt+(row.years?' · '+row.years.join(' / '):(row.year?' · '+row.year:''))));
+   card.append(examEl('p',row.access==='citation-only'?examLabel('Link către sursa bibliografiei, nu către cartea integrală. Caută ediția indicată într-o bibliotecă sau prin acces legal.','Link to the bibliography source, not the full book. Use a library or other lawful access to the specified edition.'):row.access==='free-document'?examLabel('Document public; titlurile citate nu sunt neapărat disponibile integral gratuit.','Public document; cited books are not necessarily available in full for free.'):examLabel('Pagină publică online.','Public online page.')));
+   group.append(card);
+  }
+  body.append(group);
+ }
+ if(!ctx.resources.length)body.append(examEl('p',examLabel('Bibliografie instituțională de completat.','Institution bibliography to be added.'),'exam-bibliography-gap'));
+ body.append(examBtn(examLabel('📄 Deschide lista în cititor / export','📄 Open list in reader / export'),()=>educationOpenPagedLesson(examLabel('Bibliografie și aprofundare','Bibliography and further study'),examBibliographyText(ctx),{sourceLanguage:'ro'})));
+ dialog.append(body);dialog.addEventListener('close',()=>dialog.remove());document.body.append(dialog);dialog.showModal();
+}
+export function examBibliographyButton(host,j){
+ if(!examBibliographyContext(j))return null;
+ const snapshot={...j,admissionRecord:j.admissionRecord?{...j.admissionRecord}:null};
+ const button=examBtn(examLabel('📚 Bibliografie și aprofundare','📚 Bibliography and further study'),()=>examBibliographyOpen(snapshot),'secondary-btn exam-bibliography-open');host.append(button);return button;
+}
+export const EXAM_BIBLIOGRAPHY_SCRIPT='var EXAM_BIBLIOGRAPHY='+JSON.stringify(EXAM_BIBLIOGRAPHY)+';\n'+[
+ ['examBibliographyContext',examBibliographyContext],['examBibliographyText',examBibliographyText],['examBibliographyOpen',examBibliographyOpen],['examBibliographyButton',examBibliographyButton]
+].map(([name,fn])=>'var '+name+'='+fn.toString()+';').join('\n')+'\n';

@@ -1,3 +1,4 @@
+import {EXAM_RO_LITERATURE_SCRIPT} from './exam_ro_literature_alignment.mjs';
 // Reuse single-source authored lessons as written practice. Admission and
 // university course examinations are deliberately separate contexts.
 // Native-language exam subjects map onto the national Literature pack lane;
@@ -30,6 +31,7 @@ export function examLessonPractice(host){
  return void examWrittenPractice(host,j,route,subject);
 }
 async function romanianPractice(host,j,subject,stage,grades,course,bac){
+ if(subject==='literature'&&examRoLiteratureStudy(host,j))return;
  const box=examEl('section','','exam-written-practice');box.style.cssText='margin:14px 0;padding:12px;border:1px solid #79acbd;border-radius:12px;min-width:0;';
  box.append(examEl('h3',examLabel('✍️ Teste cu rezolvare scrisă','✍️ Written practice tests')),
   examEl('p',examLabel('Alege o lecție, apoi cerința. Scrie pașii tăi înainte de a consulta reperul. Asistentul verifică rezolvarea și, dacă este greșită, explică metoda și rezolvarea pas cu pas. Evaluare orientativă, nu barem oficial.','Choose a lesson and a task. Write your working before viewing the reference. The assistant checks it and explains the method and a step-by-step solution when it is wrong. Advisory assessment, not official marking.')));
@@ -87,7 +89,7 @@ export async function examExplainMistakes(questions,selections,host){
   const body=examEl('div',String(data.reply));body.style.cssText='white-space:pre-wrap;overflow-wrap:anywhere;';host.append(body);
  }catch{if(host.isConnected)status.textContent=examLabel('Asistentul nu este disponibil. Răspunsurile și explicațiile locale de mai sus rămân accesibile; poți reîncerca verificarea în fereastra de lucru.','Assistant unavailable. Local answers and explanations above remain accessible; retry assessment in the work area.');}
 }
-export const EXAM_LESSON_PRACTICE_SCRIPT='var EXAM_NATIVE_LANES='+JSON.stringify(EXAM_NATIVE_LANES)+';var EXAM_CORE_SUBJECTS='+JSON.stringify(EXAM_CORE_SUBJECTS)+';var EXAM_WRITTEN_ROUTES='+JSON.stringify(EXAM_WRITTEN_ROUTES)+';\n'+[['examLessonPractice',examLessonPractice],['examExplainMistakes',examExplainMistakes],['examWrittenPractice',examWrittenPractice],['romanianPractice',romanianPractice]].map(([n,f])=>'var '+n+'='+f.toString()+';').join('\n');
+export const EXAM_LESSON_PRACTICE_SCRIPT=EXAM_RO_LITERATURE_SCRIPT+'\nvar EXAM_NATIVE_LANES='+JSON.stringify(EXAM_NATIVE_LANES)+';var EXAM_CORE_SUBJECTS='+JSON.stringify(EXAM_CORE_SUBJECTS)+';var EXAM_WRITTEN_ROUTES='+JSON.stringify(EXAM_WRITTEN_ROUTES)+';\n'+[['examLessonPractice',examLessonPractice],['examExplainMistakes',examExplainMistakes],['examWrittenPractice',examWrittenPractice],['romanianPractice',romanianPractice]].map(([n,f])=>'var '+n+'='+f.toString()+';').join('\n');
 
 // Generic country written practice: the authored national pack for the exam
 // year and language. Original advisory content, never an official paper.

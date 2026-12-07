@@ -3,7 +3,7 @@
  "country": "RO",
  "stage": "medium",
  "grade": "10",
- "version": "1d0b62c719baa0c02375ade85489d168b88f055fb867f29e27ee30ff459be9d5",
+ "version": "9e0ac1284c6f6bf6977c1ff0f18de117cc29d182ad5cb78a4e345f0711d6c7b3",
  "source": "https://programe.ise.ro/",
  "sourceTitle": "Ministerul Educației — Programa școlară Limba și literatura română, clasa a X-a, ciclul inferior al liceului (OMECI nr. 5099/09.09.2009), aplicată până la intrarea în vigoare a noii programe pentru clasa a X-a (anunțată pentru 2027–2028): Literatură — proza scurtă (basmul cult, povestirea, nuvela), romanul (acțiune și personaje, perspectivă narativă, tehnici narative, evoluția prozei), poezia (minimum 6 texte, aspecte ale genului și ale evoluției lui), textul dramatic, literatura și alte arte; Limbă și comunicare — registre stilistice, stilul direct, indirect și indirect liber, argumentarea orală și scrisă, rezumatul, caracterizarea, eseul, recenzia, norma limbii; ordinea obișnuită a manualelor aprobate; lecții originale, fără text copiat din opere sau manuale",
  "status": "partial-original-material-independent-review-pending",
@@ -298,36 +298,53 @@
   "eu-year-ro-medium-10-l07": {
    "ro": {
     "title": "Nuvela psihologică: Moara cu noroc (analiză)",
-    "theory": "Nuvela psihologică urmărește transformările interioare ale personajului. În Moara cu noroc de Ioan Slavici, analiza psihologică folosește monologul interior, stilul indirect liber, gesturile și detaliile semnificative. Ghiță trece de la dorința de a-și asigura familia la complicitate cu Lică Sămădăul, apoi la remușcare și violență; avertismentul bătrânei (mulțumirea cu puțin) încadrează simetric nuvela.",
-    "sample": "Fragment original în stil indirect liber: Ghiță se uita la bani. Ce-ar fi dacă ar mai păstra doar o lună? Nimeni n-ar afla. Și apoi, n-ar fi pentru el, ci pentru copii...",
-    "worked": "Gândurile personajului sunt redate fără verbe de declarație și fără ghilimele, la persoana a III-a, dar cu întrebările și justificările lui: stil indirect liber. Tehnica dezvăluie autoiluzionarea care pregătește căderea morală.",
+    "theory": "Ioan Slavici publică nuvela Moara cu noroc în 1881. Incipitul reprodus începe prin vorbirea directă a bătrânei, nu printr-o maximă enunțată explicit de un narator. Replica propune o scară de valori: liniștea familiei este pusă înaintea bogăției. Într-un comentariu se poate susține funcția de avertisment a replicii, dar trebuie deosebită vocea personajului de judecata autorului.\n\nAntiteza dintre „bogăția” și „liniștea colibei” formulează tensiunea morală care va deveni relevantă pentru parcursul lui Ghiță. Verbele fricii și ipoteza pierderii unui noroc deja existent construiesc o anticipare, nu rezumă acțiunea întregii nuvele. Pentru eseul despre operă trebuie citite și analizate separat relația cu Lică, degradarea relației cu Ana și finalul; un singur paragraf nu dovedește toate trăsăturile nuvelei psihologice.\n\nMetoda de examen este: numește procedeul sau rolul, identifică secvența și explică efectul asupra temei ori a compoziției. Evită catalogul de termeni fără dovadă și afirmația că dorința de prosperitate este, în sine și în orice context, condamnată de text.",
+    "sample": "— Omul să fie mulțumit cu sărăcia sa, căci, dacă e vorba, nu bogăția, ci liniștea colibei tale te face fericit. Dar voi să faceți după cum vă trage inima, și Dumnezeu să vă ajute și să vă acopere cu aripa bunătății sale. Eu sunt acum bătrână, și fiindcă am avut și am atât de multe bucurii în viață, nu înțeleg nemulțumirile celor tineri și mă tem ca nu cumva, căutând acum la bătrânețe un noroc nou, să pierd pe acela de care am avut parte până în ziua de astăzi și să dau la sfârșitul vieții mele de amărăciunea pe care nu o cunosc decât din frică. Voi știți, voi faceți; de mine să nu ascultați.",
+    "worked": "Teză: incipitul funcționează ca avertisment moral. Secvența „nu bogăția, ci liniștea colibei tale te face fericit” opune câștigul material echilibrului familial. Formularea „mă tem ca nu cumva” introduce posibilitatea unei pierderi, iar expresia „un noroc nou” pune sub semnul întrebării schimbarea dorită de cei tineri.\n\nExplicație: bătrâna nu interzice alegerea, ci le lasă decizia („Voi știți, voi faceți”), deși exprimă teama consecințelor. Incipitul deschide astfel o problemă de responsabilitate. Într-un eseu de minimum 400 de cuvinte despre nuvelă, acest paragraf este o secvență analizată, nu eseul complet: se adaugă o a doua scenă verificată și elementele cerute de enunț.",
     "exercises": [
-     "Găsește un exemplu de stil indirect liber.",
-     "Urmărește etapele transformării lui Ghiță.",
-     "Explică rolul simetriei început–final.",
-     "Analizează un gest semnificativ al personajului.",
-     "Compară-l pe Ghiță cu Lică."
+     "Redactează minimum 50 de cuvinte despre rolul incipitului, folosind două secvențe scurte.",
+     "Explică diferența dintre avertisment și interdicție în replica bătrânei.",
+     "După lectura integrală, compară incipitul cu finalul și notează locurile din ediția consultată.",
+     "Alege o afirmație din comentariu și arată secvența exactă din fragment care o susține.",
+     "Revizuiește un paragraf propriu: marchează citatele și separă interpretările de informațiile explicite."
     ],
     "test": [
-     "Ce urmărește nuvela psihologică?",
-     "Ce tehnică redă gândurile personajului în exemplu?",
-     "Ce încadrează simetric nuvela?",
-     "Ce justificare își dă Ghiță?",
-     "Ce relație se formează între Ghiță și Lică?"
+     "Cine rostește replica din incipit și ce două valori pune în opoziție?",
+     "Explică rolul expresiei „mă tem ca nu cumva” în construirea incipitului.",
+     "Ce nu poate demonstra singur acest fragment într-un eseu despre întreaga nuvelă?",
+     "Ce sugerează formularea „Voi știți, voi faceți” despre alegerea celor tineri?",
+     "Explică de ce „un noroc nou” nu este prezentat ca o certitudine a fericirii."
     ],
     "steps": [
-     "Identifică momentele de cumpănă ale personajului.",
-     "Caută tehnicile analizei: monolog interior, stil indirect liber, gesturi.",
-     "Formulează evoluția psihologică.",
-     "Greșeala frecventă: să rezumi acțiunea fără a analiza viața interioară."
+     "Atribuie corect replica personajului care vorbește.",
+     "Identifică antiteza și vocabularul temerii.",
+     "Leagă observațiile de rolul incipitului, fără a inventa scene.",
+     "Greșeala frecventă: să înlocuiești dovada din operă cu o formulare inventată sau să prezinți acest fragment drept opera integrală."
     ],
     "answers": [
-     "Transformările interioare ale personajului.",
-     "Stilul indirect liber.",
-     "Avertismentul bătrânei.",
-     "Că banii ar fi pentru copii.",
-     "O relație de complicitate."
-    ]
+     "Bătrâna, mama Anei; bogăția și liniștea familiei, exprimată prin imaginea colibei.",
+     "Exprimă o teamă și anticipează posibilitatea pierderii echilibrului; interpretarea se sprijină pe formularea ipotetică.",
+     "Nu dovedește singur evoluția completă a lui Ghiță, raportul cu Lică sau deznodământul; pentru acestea se citesc și se comentează alte secvențe.",
+     "Bătrâna își exprimă rezerva, dar le lasă decizia și responsabilitatea celor tineri.",
+     "Expresia este integrată în teama de a pierde norocul existent; schimbarea este o posibilitate nesigură, nu o garanție."
+    ],
+    "provenance": {
+     "kind": "literary",
+     "author": "Ioan Slavici",
+     "work": "Moara cu noroc",
+     "source": "https://ro.wikisource.org/wiki/Moara_cu_noroc",
+     "extent": "Capitolul I, prima replică a bătrânei, de la „Omul să fie mulțumit” până la „de mine să nu ascultați”.",
+     "rights": "public-domain-work",
+     "editorial": "Fragment din corpusul existent, cu ajustări de transcriere descrise în fișierul-sursă; nu este o ediție critică. Omisiunile sunt marcate prin [...]. Comentariul și exercițiile sunt redactate pentru studiu, nu sunt subiecte oficiale."
+    },
+    "alignment": {
+     "studyId": "moara",
+     "studyTitle": "Moara cu noroc — incipit, valori și anticiparea conflictului",
+     "requirements": [
+      "BAC: 2.1 — temă; 2.2 — compoziție, conflict și personaje; 4.2 — argumentare"
+     ],
+     "scope": "partial-fragment-study"
+    }
    }
   },
   "eu-year-ro-medium-10-l08": {

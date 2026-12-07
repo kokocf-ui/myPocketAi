@@ -212,6 +212,7 @@ jobs:
           run_checked node tests_practical_workshops.mjs
           run_checked node tests_foreign_language_resources.mjs
           run_checked node scripts/build_android_ui_preview.mjs
+          run_checked node scripts/check_android_ro_exam_assets.mjs
       - name: Verify compiled mobile walking and handwriting removal before signing
         env:
           WRANGLER_SEND_METRICS: 'false'
@@ -250,6 +251,8 @@ jobs:
           run_checked node tests_transit_walking_parity_browser.mjs
           run_checked node tests_education_input_browser.mjs
           run_checked node tests_exam_hub_browser.mjs
+          run_checked node tests_exam_bibliography_browser.mjs
+          run_checked node tests_literature_ro_alignment_browser.mjs
           run_checked node tests_transit_viewport_browser.mjs
           run_checked node tests_route_navigation_browser.mjs
           run_checked node tests_driving_reroute_browser.mjs
@@ -337,6 +340,7 @@ jobs:
           grep -F 'assets/preview/education/languages/resources-v1/en-GB.json' "$RUNNER_TEMP/preview-files.txt"
           grep -F 'assets/preview/education/ui-label-catalog-v1.json' "$RUNNER_TEMP/preview-files.txt"
           test "$(grep -c 'assets/preview/packs/p-.*\.json' "$RUNNER_TEMP/preview-files.txt")" -ge 3494
+          node scripts/check_android_ro_exam_assets.mjs "$APK"
           cp "$APK" myPocketAI-signed-education-test.apk
           sha256sum myPocketAI-signed-education-test.apk
       - uses: actions/upload-artifact@v4
