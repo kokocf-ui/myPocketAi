@@ -7,7 +7,7 @@ assert.deepEqual(price('buget 1.500 euro'),{kind:'max',value:1500,currency:'EUR'
 assert.deepEqual(price('până la 99,99 EUR'),{kind:'max',value:99.99,currency:'EUR'});
 assert.deepEqual(price('cu preț și vânzător'),{kind:'none'});
 assert.equal(price('buget 1500').kind,'unsupported');
-assert.equal(price('între 100 și 500 lire').kind,'unsupported');
+assert.deepEqual(price('între 100 și 500 lire'),{kind:'range',min:100,max:500,currency:'GBP'},'USER RULE 2026-12-07: ranges are filters, not refusals');
 assert.equal(price('BMW seria 5 între 2012 și 2017').kind,'none');
 assert.deepEqual(price('BMW seria 5 între 2012 și 2017 cu buget maxim £5000'),{kind:'max',value:5000,currency:'GBP'});
 assert.equal(price('buget £1500 euro').kind,'unsupported');

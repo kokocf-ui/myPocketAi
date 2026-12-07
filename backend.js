@@ -9160,13 +9160,16 @@ async function handleBackendRequest(request, env, runtime={}) {
         // Amplified research questions search multiple bounded queries: the
         // base query plus targeted depth queries (specifications, prices,
         // materials/steps), merged and deduplicated.
+        const tavilyBaseQuery=individualVehicleSearch?(localVehicleTavilyQuery||vehicleTavilyQuery(message)):newsIntent&&newsDiscoveryPlan.broadWorld?newsDiscoveryPlan.generalQuery:propertySearch?(localPropertyQuery||commerceQuery):commerceQuery;
         const extraDepthQueries=researchDetailQueries.filter(q=>typeof q==='string'&&q.length>40).slice(0,2);
         if(extraDepthQueries.length){
-          const attempts=await Promise.allSettled([tavilyFetch(searchQuery),...extraDepthQueries.map(q=>tavilyFetch(q))]);
+          const attempts=await Promise.allSettled([tavilyFetch(tavilyBaseQuery),...extraDepthQueries.map(q=>tavilyFetch(q))]);
           const merged=[],seen=new Set();
           for(const outcome of attempts){
             if(outcome.status!=="fulfilled")continue;
-            for(const item of outcome.value){
+            // tavilyFetch resolves to a Response — parse it before iterating.
+            const items=await tavilyParse(outcome.value);
+            for(const item of items){
               const key=String(item.url||item.title||'').toLowerCase();
               if(key&&seen.has(key))continue;
               if(key)seen.add(key);
@@ -9177,7 +9180,7 @@ async function handleBackendRequest(request, env, runtime={}) {
           if(!merged.length&&rejected)throw rejected.reason;
           return {provider:"Tavily",elapsedMs:Date.now()-started,results:merged};
         }
-        const response=await tavilyFetch(individualVehicleSearch?(localVehicleTavilyQuery||vehicleTavilyQuery(message)):newsIntent&&newsDiscoveryPlan.broadWorld?newsDiscoveryPlan.generalQuery:propertySearch?(localPropertyQuery||commerceQuery):commerceQuery);
+        const response=await tavilyFetch(tavilyBaseQuery);
         const results=await tavilyParse(response);
         return {provider:"Tavily",elapsedMs:Date.now()-started,results};
       })().then(value=>({status:"fulfilled",value,provider:"Tavily"})).catch(error=>({status:"rejected",provider:"Tavily",error:String(error&&error.message||error).slice(0,140)})));

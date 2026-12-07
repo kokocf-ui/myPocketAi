@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import {propertyRequest,propertyDiscoveryQuery,extractPropertyOffers,propertyRows,propertyReply} from './property_listing_evidence.mjs';
 const noFilter='Apartament sau flat de închiriat în zona Grays, prezintă-le într-un tabel pdf';
-assert.deepEqual(propertyRequest(noFilter),{mode:'rent',kind:'flat',bedrooms:null,minimum:false,location:'grays',budget:null});
+assert.deepEqual(propertyRequest(noFilter),{mode:'rent',kind:'flat',bedrooms:null,minimum:false,bedroomsMax:null,bedroomsMin:null,location:'grays',budget:null});
 const min='Apartament sau flat de închiriat în zona grays, cu 2 sau mai multe dormitoare, prezintă-le într-un tabel pdf';
 assert.equal(propertyRequest(min).bedrooms,2);assert.equal(propertyRequest(min).minimum,true);
 assert.equal(propertyRequest('Case de vânzare în zona grays, prezintă-le într-un tabel pdf').mode,'sale');
@@ -16,7 +16,7 @@ assert.deepEqual(propertyRows(noFilter,sources).map(x=>x.bedrooms),[1,2,3],'no b
 assert.deepEqual(propertyRows(min,sources).map(x=>x.bedrooms),[2,3]);
 const budget='Apartament de închiriat în zona Grays cu buget maxim £1500 pe lună';
 assert.deepEqual(propertyRows(budget,sources).map(x=>x.bedrooms),[1,2]);
-assert.equal(propertyRows('Apartament de închiriat în zona Grays cu buget 1500',sources).length,0,'unknown currency cannot become assumed GBP');
+assert.equal(propertyRows('Apartament de închiriat în zona Grays cu buget 1500',sources).length,3,'USER RULE 2026-12-07: a budget without currency is not applied as a filter — matching rows (mode+location) and prices stay visible, never an empty list');
 assert.match(propertyReply(propertyRows(noFilter,sources),'ro'),/Agent 1.*01234567890/);
 // Country names in the request and schema may be in different languages.
 const de=listing(6,2,1200);de.name='Wohnung mieten Berlin';de.itemOffered.address={addressLocality:'Berlin',addressCountry:'DE'};
@@ -47,12 +47,13 @@ globalThis.fetch=async(input,opts)=>{const u=typeof input==='string'?input:input
 };
 const ask=async(message,env)=>{const r=await worker.fetch(new Request('https://example.test/api/chat',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({module:'assistant',language:'ro',message})}),{...env,AI:{run:async()=>{ai++;return {response:'invented'}}}});return r.json()};
 try{
- let data=await ask(noFilter,{});assert.equal(data.commerce_listing_count,0,JSON.stringify(data));assert.equal(data.commerce_listing_evidence,'source_not_configured');assert.equal(count,0);assert.match(data.reply,/sursă imobiliară autorizată/);
+ let data=await ask(noFilter,{});assert.ok(!data.commerce_listing_count,'no structured rows without an approved host — the research route answers instead');assert.notEqual(data.commerce_listing_evidence,'source_not_configured','the refusal marker is gone');assert.equal(count,0);assert.doesNotMatch(data.reply,/sursă imobiliară autorizată/,'no mechanical refusal');assert.equal(ai,1,'the research fallback made exactly one model call');
  const env={EXA_API_KEY:'test',PROPERTY_APPROVED_HOSTS:'homes.example'};
- data=await ask(noFilter,env);assert.equal(data.commerce_listing_count,3,JSON.stringify(data));assert.match(data.reply,/Agent 1/);assert.match(data.reply,/Agent 3/);assert.equal(ai,0);
+ const aiBefore=ai;
+ data=await ask(noFilter,env);assert.equal(data.commerce_listing_count,3,JSON.stringify(data));assert.match(data.reply,/Agent 1/);assert.match(data.reply,/Agent 3/);assert.equal(ai,aiBefore,'the structured rows answer deterministically — no extra model call');
  data=await ask(min,env);assert.equal(data.commerce_listing_count,2,JSON.stringify(data));assert.doesNotMatch(data.reply,/Agent 1/);
  data=await ask('Apartament de închiriat în zona Grays cu buget maxim £1,500 pe lună',env);assert.equal(data.commerce_listing_count,2,JSON.stringify(data));assert.doesNotMatch(data.reply,/Agent 3/);
- data=await ask('Apartament de închiriat în zona Grays cu buget 1500 pe lună',env);assert.equal(data.commerce_listing_count,0,JSON.stringify(data));assert.match(data.reply,/moneda/);
+ data=await ask('Apartament de închiriat în zona Grays cu buget 1500 pe lună',env);assert.equal(data.commerce_listing_count,3,JSON.stringify(data),'USER RULE 2026-12-07: a budget without currency is not applied as a filter — rows and prices stay visible, never an empty list or a clarification request');
 }finally{globalThis.fetch=previous}
 console.log('PASS Worker property routing, approved host policy, optional bedrooms and budget');
 
@@ -63,7 +64,7 @@ console.log('PASS Worker property routing, approved host policy, optional bedroo
   if(u==='https://homes.example/robots.txt')return new Response('User-agent: *\nDisallow: /listing/');
   if(u===url(1)){pageReads++;return new Response(html(pages[0]))}throw Error('unexpected '+u);
  };
- try{const data=await ask(noFilter,{EXA_API_KEY:'test',PROPERTY_APPROVED_HOSTS:'homes.example'});assert.equal(data.commerce_listing_count,0);assert.equal(pageReads,0);}finally{globalThis.fetch=prior}
+ try{const data=await ask(noFilter,{EXA_API_KEY:'test',PROPERTY_APPROVED_HOSTS:'homes.example'});assert.ok(!data.commerce_listing_count,'robots-forbidden pages yield no rows — the research route answers instead of an empty reply');assert.equal(pageReads,0);}finally{globalThis.fetch=prior}
 }
 console.log('PASS approved hostname still respects robots');
 

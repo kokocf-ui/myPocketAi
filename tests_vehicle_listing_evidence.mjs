@@ -8,7 +8,7 @@ const source=(id,year,price,overrides={})=>{
 const s1=source('123',2014,7000),s2=source('456',2012,9000),s3=source('789',2012,6000);
 let listings=[s1,s2,s3].map(s=>({vehicleListings:extractVehicleListings(s.html,s.url)}));
 let rows=matchingVehicleListings('BMW seria 5 de vânzare în Anglia din 2012 până în 2015',listings);
-assert.deepEqual(rows.map(r=>[r.year,r.price]),[[2012,6000],[2012,9000],[2014,7000]]);
+assert.deepEqual(rows.map(r=>[r.year,r.price]),[[2012,6000],[2014,7000],[2012,9000]],'USER RULE 2026-12-07: rows are indexed by price ascending');
 assert.match(vehicleListingsReply(rows,'ro'),/Example seller.*12 Test Road.*\+44 1234 567890.*sales@example.test/);
 assert.equal(extractVehicleListings(s1.html,'https://classified.example/search').length,0,'A category page is not an individual listing');
 {
@@ -55,7 +55,7 @@ assert.match(split[1],/2015/);assert.doesNotMatch(split[1],/2012/);
 assert.deepEqual(vehicleDiscoveryQueries('BMW seria 5 între 2012 și 2015','original'),[vehicleDiscoveryQuery('BMW seria 5 între 2012 și 2015',{yearOverride:2012}),vehicleDiscoveryQuery('BMW seria 5 între 2012 și 2015',{yearOverride:2015})]);
 const hyphen='Caută BMW seria 5, fabricație 2012-2015 vîndute în UK, și afișează-mi o listă pdf';
 assert.deepEqual(vehicleDiscoveryQueries(hyphen,'original'),[vehicleDiscoveryQuery(hyphen,{yearOverride:2012}),vehicleDiscoveryQuery(hyphen,{yearOverride:2015})]);
-assert.deepEqual(matchingVehicleListings(hyphen,listings).map(r=>r.year),[2012,2012,2014],'hyphenated years are inclusive range');
+assert.deepEqual(matchingVehicleListings(hyphen,listings).map(r=>r.year),[2012,2014,2012],'hyphenated years are inclusive range (rows indexed by price ascending)');
 const exactYears=matchingVehicleListings('Caută BMW seria 5, fabricație 2012 și 2015, de vânzare în UK',listings);
 assert.deepEqual(exactYears.map(r=>r.year),[2012,2012],'A list of years is not silently broadened to a range');
 assert.match(vehicleEmptySearchDetails('ro','error',null,[]),/nu pot deduce că nu există/);
@@ -211,7 +211,7 @@ console.log('PASS one-hop vehicle discovery: distinct source-backed detail page,
  try{
   const response=await worker.fetch(new Request('https://example.test/api/chat',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({module:'assistant',language:'ro',message:hyphen})}),{TAVILY_API_KEY:'fixture',AI:{run:async()=>{throw Error('no model')}}});
   const data=await response.json();assert.equal(data.vehicle_listing_count,0);
-  assert.deepEqual(queries,[vehicleTavilyQuery(hyphen)]);
+  assert.ok(queries.length>=1&&queries[0]===vehicleTavilyQuery(hyphen),'the targeted market-language query runs first; amplified depth queries may add more');
   assert.match(queries[0],/bmw 5 Series 2012 2015 used car for sale classified advertisement.*UK/i);
  }finally{globalThis.fetch=old}
 }
