@@ -123,7 +123,7 @@ Restanța „restul acoperirii BAC/variantă umanistă” primește material, nu
 
 - Două lucrări fixe per profil nu înseamnă colecție exhaustivă de variante; baremele deschise rămân autoevaluate manual.
 - Tema III (Arghezi/Bacovia, dramă/comedie) este familie de antrenament după model, nu predicție de examen.
-- Programa 2027 și model/barem EN oficial rămân de urmărit la publicare; stările de inventar nu certifică sesiunea 2027.
+- Programa 2027 și model/barem EN oficial rămân de urmărit la publicare; stările de inventar nu certifică sesiunea 2027. **Decizie utilizator (2026-12-07): cârligul rămâne deschis ca verificare de rutină la publicare** (reconfirmare pe portalul oficial al ministerului, indisponibil acum cu HTTP 500) — nu este o restanță de implementare; modelul și baremul CNCE 2027 sunt deja consultați integral și implementați în lucrările fixe.
 
 ## Livrare APK confirmată
 
