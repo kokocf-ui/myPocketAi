@@ -86,7 +86,7 @@ try{
   await page.setViewportSize({width,height:844});
   for(const [profile,pattern] of [['real',/Tudor Arghezi/],['umanist',/personaj într-o dramă/]]){
    await page.evaluate(profile=>window.__examTest.literature('bac',profile,2027,null,'simulation'),profile);
-   await page.getByRole('button',{name:'▶ Începe simularea',exact:true}).click();
+   await page.locator('.exam-hub-start').first().click();
    const session=page.locator('dialog.exam-session-dialog[open]');await session.locator('.exam-question').waitFor();
    assert.equal(await session.locator('.exam-chip').count(),8);
    for(let i=0;i<8;i++){
