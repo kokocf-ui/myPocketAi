@@ -1,5 +1,33 @@
 # România — completări EN / BAC 2027 și bibliografii universitare
 
+## Lot nou — 7 decembrie 2026 (2): materiale pentru probele de admitere (sursă, UI 1.0.184)
+
+Restanța „tematici de conținut pentru probele inventariate” primește material concret, nu avertisment. Fără APK nou, fără AI live, fără deploy; ultimul APK livrat rămâne **502003 / UI 1.0.182**.
+
+### Patru bănci de antrenament pentru admitere (`RO/university-*`)
+
+Fluxul existent Admitere → domeniu → program → universitate → materie se completează cu conținut efectiv: băncile `RO/university-philosophy|computing|math|physics` (32 de itemi fiecare, 128 în total, toți ORIGINALI, `review-pending`), cu micro-lecții pe 4 capitole + recapitulare și un model de lucru cronometrat (24 de itemi din bazinul de 32, conversie orientativă de notă).
+
+- **Raționament logic — UBB Drept** (`university-philosophy`): tiparele din subiectele publicate de facultate (jocuri logice/ordonare, grupări, silogisme, propoziții); reper verificat 2026: grilă, 60 întrebări/60 minute, pondere 50%, subiecte+bareme din anii precedenți.
+- **Informatică — UAIC/UVT** (`university-computing`): grile C/C++ (expresii, control, vectori/matrice, complexități); repere verificate: UAIC — grilă 3h cu cod C/C++, Subiectul I 30p; UVT — 20–30 grile pe programa BAC, 3h.
+- **Matematică — UAIC/UPB P1/UVT** (`university-math`): complexe, logaritmi, funcții, limite/derivate, matrice și vectori — după tiparele subiectului oficial UAIC iulie 2026 (publicat cu barem) și ale probei P1 UPB „Algebră și Elemente de Analiză Matematică”.
+- **Fizică — UPB P2** (`university-physics`): mecanică, termodinamică, electricitate, optică — temele variantelor „Fizică F” publicate de catedră; P2 se alege împotriva Informaticii.
+
+Căile de capitole (`RO:university:*`) sunt înregistrate în `exam_ordered_pathways.mjs`; hub-ul le încarcă automat pe cheia `RO|university|<materie>`, iar materiile recomandate vin din `subjectIds`-ul fiecărei instituții din inventar. Stările de inventar ale celor patru contexte urcă la „material implementat/testat”.
+
+### Ce NU s-a făcut (limite)
+
+- Itemii sunt material de antrenament ORIGINAL după tiparele structurii publicate — nu sunt subiecte oficiale și nu substituie programa analitică (UPB) sau tematica facultății (UBB), care rămân de completat din documentele instituționale.
+- Un singur model de lucru per bancă; baremele deschise (absente aici — doar grile) rămân autoevaluate.
+- UMF Cluj/Carol Davila rămân candidați fără material (pagină neconfruntată, resurse neinventate).
+- **Școala profesională + ucenicie**: scoasă din plan la decizia utilizatorului (2026-12-07) — nu se mai raportează ca restanță și nu se lucrează la ea.
+
+### Verificări locale
+
+- `npm run test:exams` 6 suite PASS: **49 de bănci / 4.116 itemi** (cele 4 noi incluse automat în contractul motorului: mocks 24p cu total fix la orice seed, capitole ≥8 itemi, lecții valide, histogramă de variante, unicitate prompturi), RO 2027, informatică RO, căi europene (26 examene), scope universitar, bibliografie (55 resurse/12 mapări cu stările actualizate).
+- `build_exam_banks.mjs --write` 50 fișiere; `build_lazy_data_json.mjs --check` PASS; catalog UI regenerat (64.948 șiruri) și `--check` PASS.
+- Snapshot Android generat + `check_android_ro_exam_assets.mjs` PASS (paritate 10 JSON, UI 1.0.184); `tests_university_admissions`, `tests_frontend_boot_syntax`, `tests_literature_ro_alignment` PASS. Suitele browser rămân pe CI. Fără AI live, deploy sau APK.
+
 ## Lot nou — 7 decembrie 2026: a doua lucrare fixă per profil + inventar universitar (sursă, UI 1.0.183)
 
 Restanța „restul acoperirii BAC/variantă umanistă” primește material, nu avertizare. Fără APK nou, fără AI live, fără deploy; ultimul APK livrat rămâne **502003 / UI 1.0.182**.

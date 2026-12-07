@@ -1,0 +1,732 @@
+{
+ "schema": "mypocket-exam-bank/v1",
+ "country": "RO",
+ "exam": "university",
+ "subject": "computing",
+ "language": "ro",
+ "title": "Informatică — Admitere (grilă C/C++: model UAIC și UVT 2026)",
+ "status": "review-pending",
+ "source": "https://info.uaic.ro/admitere-licenta/",
+ "official": [
+  {
+   "type": "test",
+   "url": "https://admitere.uvt.ro/wp-content/uploads/listing-uploads/modele-subiecte-prob-admitere-su/2023/05/Admitere2022-Informatica-subiectebarem.pdf"
+  },
+  {
+   "type": "methodology",
+   "url": "https://admitere.uaic.ro/avada_portfolio/informatica-admitere-licenta-nou/"
+  }
+ ],
+ "notice": "Itemi ORIGINALI de antrenament după tiparele subiectelor publicate: UAIC — test scris grilă de 3 ore, părți de cod în C/C++, Subiectul I 30p din grile; UVT — grilă cu 20–30 de probleme pe programa bacalaureatului din anul curent, 3 ore; UPB P2 Informatică este alternativa la Fizică, cu programă analitică în regulament. Aici: model redus de 24 de itemi dintr-un bazin de 32. Subiectele oficiale rămân reperul; verifică paginile facultăților pentru sesiunea curentă.",
+ "simulation": {
+  "minutes": 45,
+  "office": 0,
+  "total": 24,
+  "formulaSheet": false,
+  "gradeScale": [
+   [
+    0,
+    1
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    5,
+    3
+   ],
+   [
+    8,
+    4
+   ],
+   [
+    11,
+    5
+   ],
+   [
+    14,
+    6
+   ],
+   [
+    17,
+    7
+   ],
+   [
+    20,
+    8
+   ],
+   [
+    22,
+    9
+   ],
+   [
+    23,
+    10
+   ]
+  ],
+  "parts": [
+   {
+    "id": "G",
+    "label": "Grilă de antrenament — 24 de itemi",
+    "take": 24
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "id": "basics",
+   "title": "Tipuri de date, operatori, expresii",
+   "lesson": {
+    "summary": "La grila de admitere, expresiile C/C++ se evaluează cu reguli fixe: împărțirea întreagă taie fracția, % dă restul, iar valorile booleene devin 1 sau 0. Ordinea de evaluare și conversiile implicite (int → double) produc adesea capcane. Execută fiecare pas pe hârtie în ordinea priorității operatorilor.",
+    "keyPoints": [
+     "7/2 = 3, iar 7.0/2 = 3.5 — tipul operanzilor decide.",
+     "a % b dă restul; pentru negative, rezultatul are semnul lui a.",
+     "Comparațiile întregi valorează 1 sau 0 și pot fi adunate.",
+     "Deplasarea x >> 1 echivalează cu x/2 pentru numere pozitive."
+    ],
+    "formulas": [],
+    "example": "Exemplu: 5/2*2 + 5%2 = 2*2 + 1 = 5."
+   }
+  },
+  {
+   "id": "control",
+   "title": "Structuri de control și funcții",
+   "lesson": {
+    "summary": "Bucla for se citește prin valorile pe care le ia variabila de control (inițializare, condiție, pas), iar apelurile recursive se desfășoară până la cazul de oprire. În C, argumentele funcțiilor se transmit prin valoare: schimbările din interior nu se văd afară. Numără iterațiile enumerând explicit valorile.",
+    "keyPoints": [
+     "Scrie valorile variabilei de control: adesea se evită o greșeală de limită.",
+     "Bucla i *= 2 generează o progresie geometrică, nu aritmetică.",
+     "Recursivitatea are nevoie de un caz de bază care oprește apelurile.",
+     "Parametrii funcțiilor C sunt copii — „swap-ul” clasic nu schimbă variabilele apelantului."
+    ],
+    "formulas": [],
+    "example": "Exemplu: for (i = 1; i <= 4; i *= 2) → i = 1, 2, 4 → 3 iterații."
+   }
+  },
+  {
+   "id": "arrays",
+   "title": "Șiruri, vectori și matrice",
+   "lesson": {
+    "summary": "Vectorii C se indexează de la 0, iar matricele se citesc linie cu linie. Șirurile de caractere sunt vectori de char terminați cu '\\0': strlen numără caracterele fără terminator, iar sizeof include terminatorul. Pentru matrice, m[i][j] înseamnă linia i, coloana j, ambele numerotate de la 0.",
+    "keyPoints": [
+     "Primul element are indexul 0, ultimul n−1.",
+     "sizeof(\"abc\") = 4 (include '\\0'), strlen(\"abc\") = 3.",
+     "O matrice m[a][b] are a · b elemente.",
+     "Diagonala principală = elementele m[i][i]."
+    ],
+    "formulas": [],
+    "example": "Exemplu: v = {1, 2, 3, 4} → v[2] = 3."
+   }
+  },
+  {
+   "id": "algorithms",
+   "title": "Algoritmi, complexitate, recursivitate",
+   "lesson": {
+    "summary": "Complexitatea descrie cum crește timpul odată cu dimensiunea n: căutarea secvențială este O(n), căutarea binară O(log n), sortarea prin bule O(n²). Algoritmul lui Euclid pentru c.m.m.d.c. repetă împărțirea cu rest până la rest 0. Funcțiile recursive se evaluează urcând din cazul de bază.",
+    "keyPoints": [
+     "Căutarea binară cere vector sortat și taie intervalul la fiecare pas.",
+     "log₂n pași pentru n = 16 → 4 comparații.",
+     "Euclid: c.m.m.d.c.(a, b) = c.m.m.d.c.(b, a % b).",
+     "O funcție recursivă fără caz de bază produce apeluri infinite."
+    ],
+    "formulas": [],
+    "example": "Exemplu: f(0)=1, f(n)=f(n−1)+2 → 1, 3, 5, 7."
+   }
+  },
+  {
+   "id": "revision",
+   "title": "Recapitulare",
+   "lesson": {
+    "summary": "Pentru grila de informatică, lucrează în pași mici și verificabil: scrie fiecare atribuire intermediară, notează valorile variabilelor de control și verifică indexurile. Timpul oficial este de 3 ore pentru un subiect întreg; acest model de 24 de itemi se rezolvă în aproximativ 45 de minute. Rezolvă întâi itemii direcți (valori, complexități), apoi pe cei cu urmărire de cod.",
+    "keyPoints": [
+     "Rezolvă mai întâi itemii de calcul direct și de complexitate.",
+     "Pentru urmărirea codului, tabelul cu variabile elimină erorile.",
+     "Verifică întotdeauna limitele buclelor (i < n vs i <= n).",
+     "Împărțirea întreagă și restul sunt cele mai frecvente capcane."
+    ],
+    "formulas": [],
+    "example": "Modelul de lucru din această bancă: 24 de itemi în 45 de minute."
+   }
+  }
+ ],
+ "items": [
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-info-b1",
+   "type": "single",
+   "chapter": "basics",
+   "prompt": "Ce afișează instrucțiunea printf(\"%d\", 7/2); în C?",
+   "choices": [
+    "3.5",
+    "4",
+    "3",
+    "3,5"
+   ],
+   "correct": 2,
+   "explanation": "Împărțirea a două numere întregi produce un rezultat întreg: 7/2 = 3 (fracția se taie)."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-info-b2",
+   "type": "single",
+   "chapter": "basics",
+   "prompt": "Care este valoarea expresiei 5/2*2 + 5%2 în C (numere întregi)?",
+   "choices": [
+    "5",
+    "4",
+    "5.5",
+    "6"
+   ],
+   "correct": 0,
+   "explanation": "5/2 = 2; 2*2 = 4; 5%2 = 1; 4+1 = 5. Împărțirea și înmulțirea au prioritate înaintea adunării."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-info-b3",
+   "type": "single",
+   "chapter": "basics",
+   "prompt": "Ce valoare are expresia de tip int 'C' - 'A' în C?",
+   "choices": [
+    "3",
+    "67",
+    "2",
+    "1"
+   ],
+   "correct": 2,
+   "explanation": "Valorile codului ASCII: 'C' = 67, 'A' = 65; diferența este 2."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-info-b4",
+   "type": "single",
+   "chapter": "basics",
+   "prompt": "Fie int x = 10;. Ce afișează printf(\"%d\", x >> 1);?",
+   "choices": [
+    "10",
+    "2",
+    "5",
+    "4"
+   ],
+   "correct": 2,
+   "explanation": "Deplasarea la dreaptă cu 1 bit echivalează cu împărțirea la 2: 10 devine 5."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-info-b5",
+   "type": "single",
+   "chapter": "basics",
+   "prompt": "Care este valoarea expresiei (3 > 2) + (2 > 3) în C?",
+   "choices": [
+    "0",
+    "1",
+    "5",
+    "Eroare"
+   ],
+   "correct": 1,
+   "explanation": "Comparațiile întregi produc 1 (adevărat) sau 0 (fals): 1 + 0 = 1."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-info-b6",
+   "type": "single",
+   "chapter": "basics",
+   "prompt": "Fie double d = 7/2;. Ce valoare are d?",
+   "choices": [
+    "4",
+    "2,5",
+    "3,5",
+    "3"
+   ],
+   "correct": 3,
+   "explanation": "Mai întâi se evaluează 7/2 ca împărțire întreagă (3), apoi rezultatul se convertește în double: 3.0."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-info-b7",
+   "type": "single",
+   "chapter": "basics",
+   "prompt": "Fie int a = 12, b = 5;. Ce afișează printf(\"%d\", a % b);?",
+   "choices": [
+    "0",
+    "1",
+    "3",
+    "2"
+   ],
+   "correct": 3,
+   "explanation": "Operatorul % dă restul împărțirii: 12 = 2 · 5 + 2, deci restul este 2."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-info-b8",
+   "type": "single",
+   "chapter": "basics",
+   "prompt": "Ce afișează printf(\"%d\", -7/2); în C99 și ulterior?",
+   "choices": [
+    "3",
+    "-3",
+    "-4",
+    "-3.5"
+   ],
+   "correct": 1,
+   "explanation": "Împărțirea întreagă trunchiază spre zero: −7/2 = −3 (nu −4)."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-info-c1",
+   "type": "single",
+   "chapter": "control",
+   "prompt": "Ce valoare are s după for (int i = 1; i <= 5; i++) s += i; (pornind de la s = 0)?",
+   "choices": [
+    "20",
+    "5",
+    "10",
+    "15"
+   ],
+   "correct": 3,
+   "explanation": "Suma 1+2+3+4+5 = 15."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-info-c2",
+   "type": "single",
+   "chapter": "control",
+   "prompt": "Fie int s = 0, i = 1; while (i < 5) { s += i; i++; }. Ce valoare are s?",
+   "choices": [
+    "5",
+    "6",
+    "15",
+    "10"
+   ],
+   "correct": 3,
+   "explanation": "Bucla adună 1+2+3+4 (i = 5 oprește): s = 10."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-info-c3",
+   "type": "single",
+   "chapter": "control",
+   "prompt": "Câte iterații execută for (int i = 0; i < 3; i++) for (int j = 0; j < 2; j++) n++;?",
+   "choices": [
+    "3",
+    "8",
+    "6",
+    "5"
+   ],
+   "correct": 2,
+   "explanation": "Bucla interioară se execută de 2 ori pentru fiecare dintre cele 3 iterații exterioare: 3 · 2 = 6."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-info-c4",
+   "type": "single",
+   "chapter": "control",
+   "prompt": "Funcția void schimba(int a, int b) { int t = a; a = b; b = t; } este apelată cu schimba(x, y). Ce se întâmplă cu x și y în C?",
+   "choices": [
+    "Programul se blochează",
+    "Se resetează la zero",
+    "Se schimbă între ele",
+    "Rămân neschimbate — argumentele se transmit prin valoare"
+   ],
+   "correct": 3,
+   "explanation": "În C argumentele se transmit prin valoare: funcția schimbă doar copiile locale a și b."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-info-c5",
+   "type": "single",
+   "chapter": "control",
+   "prompt": "Fie int x = -3, y; if (x > 0) y = 1; else y = 2;. Ce valoare are y?",
+   "choices": [
+    "0",
+    "2",
+    "-3",
+    "1"
+   ],
+   "correct": 1,
+   "explanation": "Condiția x > 0 este falsă pentru x = −3, deci se execută ramura else: y = 2."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-info-c6",
+   "type": "single",
+   "chapter": "control",
+   "prompt": "Fie int f(int n) { return n <= 1 ? 1 : n * f(n - 1); }. Ce returnează f(4)?",
+   "choices": [
+    "24",
+    "4",
+    "1",
+    "10"
+   ],
+   "correct": 0,
+   "explanation": "f(4) = 4 · f(3) = 4 · 3 · f(2) = 4 · 3 · 2 · f(1) = 24."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-info-c7",
+   "type": "single",
+   "chapter": "control",
+   "prompt": "Câte iterații execută for (int i = 1; i <= 4; i *= 2) c++;?",
+   "choices": [
+    "5",
+    "2",
+    "4",
+    "3"
+   ],
+   "correct": 3,
+   "explanation": "i ia valorile 1, 2, 4 — trei iterații (următoarea valoare, 8, depășește 4)."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-info-c8",
+   "type": "single",
+   "chapter": "control",
+   "prompt": "Fie int s = 0; for (int i = 1; i <= 10; i++) if (i % 3 == 0) s += i;. Ce valoare are s?",
+   "choices": [
+    "18",
+    "15",
+    "12",
+    "21"
+   ],
+   "correct": 0,
+   "explanation": "Multiplii lui 3 din intervalul 1…10 sunt 3, 6, 9; suma lor este 18."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-info-a1",
+   "type": "single",
+   "chapter": "arrays",
+   "prompt": "Fie int v[] = {1, 2, 3, 4};. Ce afișează printf(\"%d\", v[2]);?",
+   "choices": [
+    "3",
+    "4",
+    "2",
+    "1"
+   ],
+   "correct": 0,
+   "explanation": "Indexarea începe de la 0: v[0]=1, v[1]=2, v[2]=3."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-info-a2",
+   "type": "single",
+   "chapter": "arrays",
+   "prompt": "Care este suma elementelor vectorului int v[] = {2, 4, 6, 8};?",
+   "choices": [
+    "20",
+    "18",
+    "24",
+    "16"
+   ],
+   "correct": 0,
+   "explanation": "2 + 4 + 6 + 8 = 20."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-info-a3",
+   "type": "single",
+   "chapter": "arrays",
+   "prompt": "Fie matricea int m[2][2] = {{1, 2}, {3, 4}};. Care este suma elementelor de pe diagonala principală?",
+   "choices": [
+    "5",
+    "6",
+    "4",
+    "7"
+   ],
+   "correct": 0,
+   "explanation": "Elementele de pe diagonala principală sunt m[0][0] = 1 și m[1][1] = 4; suma este 5."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-info-a4",
+   "type": "single",
+   "chapter": "arrays",
+   "prompt": "Fie char s[] = \"info\";. Ce valoare are expresia sizeof(s) - 1?",
+   "choices": [
+    "3",
+    "5",
+    "6",
+    "4"
+   ],
+   "correct": 3,
+   "explanation": "„info” are 4 caractere, plus terminatorul '\\0' → sizeof(s) = 5; 5 − 1 = 4."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-info-a5",
+   "type": "single",
+   "chapter": "arrays",
+   "prompt": "Fie int v[] = {5, 10, 15, 20};. Ce afișează printf(\"%d\", v[v[0] / 5]);?",
+   "choices": [
+    "20",
+    "15",
+    "5",
+    "10"
+   ],
+   "correct": 3,
+   "explanation": "v[0] = 5; 5/5 = 1; v[1] = 10."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-info-a6",
+   "type": "single",
+   "chapter": "arrays",
+   "prompt": "Care este valoarea maximă din vectorul int v[] = {3, 9, 4, 9};?",
+   "choices": [
+    "3",
+    "9",
+    "12",
+    "4"
+   ],
+   "correct": 1,
+   "explanation": "Elementele sunt 3, 9, 4, 9; maximul este 9 (apare de două ori, dar valoarea este unică)."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-info-a7",
+   "type": "single",
+   "chapter": "arrays",
+   "prompt": "Câte elemente are matricea int m[2][3];?",
+   "choices": [
+    "8",
+    "6",
+    "5",
+    "2"
+   ],
+   "correct": 1,
+   "explanation": "O matrice cu 2 linii și 3 coloane are 2 · 3 = 6 elemente."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-info-a8",
+   "type": "single",
+   "chapter": "arrays",
+   "prompt": "Fie char s[] = \"bac\";. Ce returnează strlen(s)?",
+   "choices": [
+    "6",
+    "3",
+    "2",
+    "4"
+   ],
+   "correct": 1,
+   "explanation": "„bac” are 3 caractere; strlen nu numără terminatorul '\\0'."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-info-d1",
+   "type": "single",
+   "chapter": "algorithms",
+   "prompt": "Câte comparații maxim face căutarea binară pe un vector sortat cu 16 elemente?",
+   "choices": [
+    "16",
+    "2",
+    "8",
+    "4"
+   ],
+   "correct": 3,
+   "explanation": "Căutarea binară împarte intervalul la fiecare pas: log₂16 = 4 comparații în cel mai defavorabil caz."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-info-d2",
+   "type": "single",
+   "chapter": "algorithms",
+   "prompt": "Care este complexitatea în timp a căutării secvențiale într-un vector neordonat?",
+   "choices": [
+    "O(1)",
+    "O(n²)",
+    "O(log n)",
+    "O(n)"
+   ],
+   "correct": 3,
+   "explanation": "Căutarea secvențială poate parcurge toate cele n elemente → O(n)."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-info-d3",
+   "type": "single",
+   "chapter": "algorithms",
+   "prompt": "Care este complexitatea în timp a căutării binare pe un vector sortat?",
+   "choices": [
+    "O(1)",
+    "O(n log n)",
+    "O(log n)",
+    "O(n)"
+   ],
+   "correct": 2,
+   "explanation": "La fiecare pas intervalul se înjumătățește → log₂n pași."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-info-d4",
+   "type": "single",
+   "chapter": "algorithms",
+   "prompt": "Care este complexitatea în timp a algoritmului de sortare prin bule (bubble sort)?",
+   "choices": [
+    "O(log n)",
+    "O(n log n)",
+    "O(n²)",
+    "O(n)"
+   ],
+   "correct": 2,
+   "explanation": "Sortarea prin bule compară toate perechile în cel mai defavorabil caz: n(n−1)/2 comparații → O(n²)."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-info-d5",
+   "type": "single",
+   "chapter": "algorithms",
+   "prompt": "Fie f(0) = 1 și f(n) = f(n - 1) + 2 pentru n ≥ 1. Ce valoare are f(3)?",
+   "choices": [
+    "5",
+    "7",
+    "6",
+    "9"
+   ],
+   "correct": 1,
+   "explanation": "f(1) = 3, f(2) = 5, f(3) = 7."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-info-d6",
+   "type": "single",
+   "chapter": "algorithms",
+   "prompt": "Fie int f(int n) { if (n == 0) return 0; return 1 + f(n - 1); }. Ce returnează f(5)?",
+   "choices": [
+    "0",
+    "5",
+    "6",
+    "1"
+   ],
+   "correct": 1,
+   "explanation": "Fiecare apel adaugă 1 până la n = 0: f(5) = 5."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-info-d7",
+   "type": "single",
+   "chapter": "algorithms",
+   "prompt": "Care este cel mai mare divizor comun al numerelor 12 și 18 (algoritmul lui Euclid)?",
+   "choices": [
+    "6",
+    "3",
+    "9",
+    "12"
+   ],
+   "correct": 0,
+   "explanation": "18 = 12 · 1 + 6; 12 = 6 · 2 + 0 → c.m.m.d.c. = 6."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-info-d8",
+   "type": "single",
+   "chapter": "algorithms",
+   "prompt": "Câte iterații execută while (n > 1) { n /= 2; } pentru n = 64 (împărțire întreagă)?",
+   "choices": [
+    "6",
+    "5",
+    "64",
+    "7"
+   ],
+   "correct": 0,
+   "explanation": "n devine 32, 16, 8, 4, 2, 1 — 6 iterații până la n = 1."
+  }
+ ],
+ "version": "51b08f7c8e099b7b4f473123c87a3c26175519408f3802b2144ad344fd9947a7"
+}

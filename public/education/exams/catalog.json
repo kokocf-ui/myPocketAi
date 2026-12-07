@@ -405,7 +405,43 @@
    "version": "a3e9a08701e1fa210d8a657fa944403dd50effa841d0fa70e2f0ca688765224a",
    "items": 128,
    "title": "Evaluarea Națională clasa a VIII-a — Limba și literatura română"
+  },
+  {
+   "country": "RO",
+   "exam": "university",
+   "subject": "computing",
+   "file": "RO/university-computing.json",
+   "version": "51b08f7c8e099b7b4f473123c87a3c26175519408f3802b2144ad344fd9947a7",
+   "items": 32,
+   "title": "Informatică — Admitere (grilă C/C++: model UAIC și UVT 2026)"
+  },
+  {
+   "country": "RO",
+   "exam": "university",
+   "subject": "philosophy",
+   "file": "RO/university-philosophy.json",
+   "version": "7d5b1a63ac6a0cddec6a99de1e9920705119d02d51aaeb504ba97623c77e5554",
+   "items": 32,
+   "title": "Raționament logic — Admitere Drept UBB (model de antrenament 2026)"
+  },
+  {
+   "country": "RO",
+   "exam": "university",
+   "subject": "math",
+   "file": "RO/university-math.json",
+   "version": "dcd2c1da9578b7d26b4ea923d69c87f4c27d5104b2d7c6c662c95dbca309234e",
+   "items": 32,
+   "title": "Matematică — Admitere (grilă: model UAIC și P1 UPB 2026)"
+  },
+  {
+   "country": "RO",
+   "exam": "university",
+   "subject": "physics",
+   "file": "RO/university-physics.json",
+   "version": "dc2b49535d4399670a27d0fae02a4ce0820541ecda80cde60e65a9021e50e291",
+   "items": 32,
+   "title": "Fizică — Admitere (proba P2 UPB, model Fizică F 2026)"
   }
  ],
- "version": "5284f528c4431b52682242d65f6e2b04994f53a298466cea1d8b25e66c981714"
+ "version": "6fbd02b982ab8e9b55f4e925fca9287831c3394c0773962605aaf1bd312e8591"
 }

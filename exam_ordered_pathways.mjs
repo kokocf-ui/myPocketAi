@@ -1444,6 +1444,114 @@ export const EXAM_ORDERED_PATHWAYS={
       "Két tétel, 2 óra, javítókulcs."
     ]
   ],
+  "RO:university:philosophy": [
+    [
+      "games",
+      "Jocuri logice și ordonare",
+      "Raționament analitic: ordonări, poziții, programe, constrângeri."
+    ],
+    [
+      "grouping",
+      "Grupări și selecții",
+      "Distribuiri pe echipe, categorii și zile cu condiții de excludere."
+    ],
+    [
+      "deductive",
+      "Logică deductivă — silogisme",
+      "Premise de tip toți/unii/niciunul și concluzii valabile obligatoriu."
+    ],
+    [
+      "statements",
+      "Propoziții, adevăr și condiționali",
+      "De Morgan, contrapusa, condiții necesare și suficiente."
+    ],
+    [
+      "revision",
+      "Recapitulare",
+      "Model de grilă cronometrat după structura probei de raționament logic."
+    ]
+  ],
+  "RO:university:computing": [
+    [
+      "basics",
+      "Tipuri de date, operatori, expresii",
+      "Evaluarea expresiilor C/C++: împărțire întreagă, rest, conversii."
+    ],
+    [
+      "control",
+      "Structuri de control și funcții",
+      "Buclă for/while, recursivitate, transmiterea argumentelor prin valoare."
+    ],
+    [
+      "arrays",
+      "Șiruri, vectori și matrice",
+      "Indexare de la 0, sizeof/strlen, matrice și diagonale."
+    ],
+    [
+      "algorithms",
+      "Algoritmi, complexitate, recursivitate",
+      "Căutare secvențială și binară, sortare, Euclid, complexități."
+    ],
+    [
+      "revision",
+      "Recapitulare",
+      "Model de grilă cronometrat după structura probelor de Informatică."
+    ]
+  ],
+  "RO:university:math": [
+    [
+      "algebra",
+      "Algebră: complexe, puteri, logaritmi",
+      "Forma a + bi, puterile lui i, logaritmi, radicali, ecuații."
+    ],
+    [
+      "functions",
+      "Funcții: proprietăți și grafice",
+      "Domeniu, valori particulare, simetrii, vârful parabolei."
+    ],
+    [
+      "analysis",
+      "Analiză: limite, derivate, asimptote",
+      "Limite la 0 și infinit, derivate de putere, asimptote."
+    ],
+    [
+      "matrices",
+      "Matrice și vectori în plan",
+      "Determinanți 2×2, suma matricelor, vectori și mijloc."
+    ],
+    [
+      "revision",
+      "Recapitulare",
+      "Model de grilă cronometrat după structura probelor de Matematică."
+    ]
+  ],
+  "RO:university:physics": [
+    [
+      "mechanics",
+      "Mecanică",
+      "Mișcare, forțe, energie, impuls, lucru mecanic."
+    ],
+    [
+      "thermodynamics",
+      "Termodinamică",
+      "Căldură, temperaturi absolute, presiune, gaze perfecte."
+    ],
+    [
+      "electricity",
+      "Electricitate",
+      "Legea lui Ohm, circuite serie/paralel, putere, sarcină."
+    ],
+    [
+      "optics",
+      "Optică",
+      "Reflexie, refracție, reflexie totală, puterea lentilelor."
+    ],
+    [
+      "revision",
+      "Recapitulare",
+      "Model de grilă cronometrat după structura probei P2 Fizică."
+    ]
+  ],
   "MD:en9:math": [
     [
       "numbers",

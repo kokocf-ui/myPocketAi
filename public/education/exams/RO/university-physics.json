@@ -1,0 +1,732 @@
+{
+ "schema": "mypocket-exam-bank/v1",
+ "country": "RO",
+ "exam": "university",
+ "subject": "physics",
+ "language": "ro",
+ "title": "Fizică — Admitere (proba P2 UPB, model Fizică F 2026)",
+ "status": "review-pending",
+ "source": "https://acs.pub.ro/admitere/licenta/",
+ "official": [
+  {
+   "type": "test",
+   "url": "http://www.physics.pub.ro/Admitere/subiecte.html"
+  },
+  {
+   "type": "methodology",
+   "url": "https://admitere.pub.ro/docs/Regulament_admitere_licenta_2026.pdf"
+  }
+ ],
+ "notice": "Itemi ORIGINALI de antrenament după tiparele subiectelor publicate de UPB (variantele „Fizică F” din anii precedenți: mecanică, termodinamică, electricitate, optică). La admiterea 2026 proba P2 este Fizică SAU Informatică, la alegere, iar programa analitică este anexată regulamentului de admitere. Aici: model redus de 24 de itemi dintr-un bazin de 32; se folosește g = 10 m/s². Subiectele oficiale rămân reperul; verifică pagina facultății pentru sesiunea curentă.",
+ "simulation": {
+  "minutes": 40,
+  "office": 0,
+  "total": 24,
+  "formulaSheet": true,
+  "gradeScale": [
+   [
+    0,
+    1
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    5,
+    3
+   ],
+   [
+    8,
+    4
+   ],
+   [
+    11,
+    5
+   ],
+   [
+    14,
+    6
+   ],
+   [
+    17,
+    7
+   ],
+   [
+    20,
+    8
+   ],
+   [
+    22,
+    9
+   ],
+   [
+    23,
+    10
+   ]
+  ],
+  "parts": [
+   {
+    "id": "G",
+    "label": "Grilă de antrenament — 24 de itemi",
+    "take": 24
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "id": "mechanics",
+   "title": "Mecanică",
+   "lesson": {
+    "summary": "Mecanica de admitere pornește de la mișcarea rectilinie uniformă (v = s/t), căderea liberă (v = g·t, h = g·t²/2) și legile lui Newton (F = m·a). Energia cinetică este m·v²/2, impulsul m·v, iar lucrul mecanic al unei forțe constante F·s. Desenează mereu schema forțelor înainte de calcul.",
+    "keyPoints": [
+     "v = s/t; a = Δv/Δt.",
+     "Cădere liberă: v = g·t, h = g·t²/2 (v₀ = 0).",
+     "F = m·a; G = m·g; p = m·v.",
+     "E_c = m·v²/2; L = F·s pentru forță constantă."
+    ],
+    "formulas": [],
+    "example": "Exemplu: 100 m în 20 s → v = 5 m/s."
+   }
+  },
+  {
+   "id": "thermodynamics",
+   "title": "Termodinamică",
+   "lesson": {
+    "summary": "Calculul căldurii folosește Q = m·c·ΔT pentru încălzire și Q = m·L pentru schimbări de fază. Presiunea este forța pe unitatea de suprafață (P = F/A), iar gazele perfecte respectă P·V = constant la transformări izoterme. Temperaturile se convertesc: T[K] = t[°C] + 273.",
+    "keyPoints": [
+     "Q = m·c·ΔT; Q = m·L pentru topire/evaporare.",
+     "T[K] = t[°C] + 273; zero absolut = 0 K ≈ −273 °C.",
+     "P = F/A; ρ = m/V.",
+     "Izoterm: P·V = constant (legea Boyle–Mariotte)."
+    ],
+    "formulas": [],
+    "example": "Exemplu: 2 kg apă, ΔT = 10 K → Q = 2·4200·10 = 84 000 J."
+   }
+  },
+  {
+   "id": "electricity",
+   "title": "Electricitate",
+   "lesson": {
+    "summary": "Legea lui Ohm (U = R·I) stă la baza tuturor problemelor de circuit. Rezistențele în serie se adună, cele în paralel se adună invers: 1/R = 1/R₁ + 1/R₂. Puterea electrică se scrie P = U·I = I²·R = U²/R, iar sarcina Q = I·t.",
+    "keyPoints": [
+     "U = R·I; I = U/R; R = U/I.",
+     "Serie: R = R₁ + R₂; paralel: R = R₁R₂/(R₁+R₂).",
+     "P = U·I = I²·R = U²/R.",
+     "Q = I·t (sarcina în coulombi)."
+    ],
+    "formulas": [],
+    "example": "Exemplu: 6 Ω și 3 Ω în paralel → R = 18/9 = 2 Ω."
+   }
+  },
+  {
+   "id": "optics",
+   "title": "Optică",
+   "lesson": {
+    "summary": "Reflexia respectă egalitatea unghiurilor de incidență și reflexie. La refracție, lumina încetinește în mediile mai dense, iar reflexia totală apare la trecerea din mediu dens într-unul rar, peste unghiul limită. Puterea unei lentile este 1/f (f în metri), în dioptrii.",
+    "keyPoints": [
+     "Unghi de incidență = unghi de reflexie.",
+     "Viteza luminii scade în medii optice dense.",
+     "P = 1/f, cu f în metri (dioptrii).",
+     "Oglinda plană: imagine virtuală, dreaptă, egală."
+    ],
+    "formulas": [],
+    "example": "Exemplu: f = 0,5 m → P = 1/0,5 = 2 dioptrii."
+   }
+  },
+  {
+   "id": "revision",
+   "title": "Recapitulare",
+   "lesson": {
+    "summary": "Grila de fizică se rezolvă prin identificarea legii potrivite, înlocuirea în unități SI și calculul numeric. Timpul oficial de concurs este stabilit de regulament (proba P2 în cadrul concursului UPB); acest model de 24 de itemi se rezolvă în circa 40 de minute. Rezolvă mai întâi itemii de formule directe, apoi pe cei cu scheme.",
+    "keyPoints": [
+     "Convertește totul în unități SI înainte de calcul.",
+     "Desenează schema (forțe, circuit) pentru fiecare problemă.",
+     "Verifică ordinul de mărime al rezultatului.",
+     "Ține cont de datele din enunț (g = 10 m/s² aici)."
+    ],
+    "formulas": [],
+    "example": "Modelul de lucru din această bancă: 24 de itemi în 40 de minute."
+   }
+  }
+ ],
+ "items": [
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-fiz-m1",
+   "type": "single",
+   "chapter": "mechanics",
+   "prompt": "Un parcurge 100 m în 20 s. Care este viteza medie?",
+   "choices": [
+    "10 m/s",
+    "2 m/s",
+    "20 m/s",
+    "5 m/s"
+   ],
+   "correct": 3,
+   "explanation": "v = s/t = 100/20 = 5 m/s."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-fiz-m2",
+   "type": "single",
+   "chapter": "mechanics",
+   "prompt": "Un corp cade liber (viteza inițială zero) de la înălțimea de 20 m (g = 10 m/s²). Cât durează căderea?",
+   "choices": [
+    "4 s",
+    "2 s",
+    "1 s",
+    "20 s"
+   ],
+   "correct": 1,
+   "explanation": "h = g·t²/2 → 20 = 5·t² → t² = 4 → t = 2 s."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-fiz-m3",
+   "type": "single",
+   "chapter": "mechanics",
+   "prompt": "Ce forță imprimă o accelerație de 3 m/s² unui corp de masă 2 kg?",
+   "choices": [
+    "6 N",
+    "1,5 N",
+    "9 N",
+    "5 N"
+   ],
+   "correct": 0,
+   "explanation": "F = m·a = 2 · 3 = 6 N."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-fiz-m4",
+   "type": "single",
+   "chapter": "mechanics",
+   "prompt": "Care este energia cinetică a unui corp de masă 2 kg care se mișcă cu 3 m/s?",
+   "choices": [
+    "12 J",
+    "6 J",
+    "18 J",
+    "9 J"
+   ],
+   "correct": 3,
+   "explanation": "E_c = m·v²/2 = 2 · 9/2 = 9 J."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-fiz-m5",
+   "type": "single",
+   "chapter": "mechanics",
+   "prompt": "Care este mărimea impulsului unui corp de masă 3 kg care se mișcă cu 4 m/s?",
+   "choices": [
+    "24 kg·m/s",
+    "12 kg·m/s",
+    "1,33 kg·m/s",
+    "7 kg·m/s"
+   ],
+   "correct": 1,
+   "explanation": "p = m·v = 3 · 4 = 12 kg·m/s."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-fiz-m6",
+   "type": "single",
+   "chapter": "mechanics",
+   "prompt": "Ce lucru mecanic efectuează o forță constantă de 10 N care deplasează un corp pe 5 m în direcția forței?",
+   "choices": [
+    "50 J",
+    "15 J",
+    "2 J",
+    "100 J"
+   ],
+   "correct": 0,
+   "explanation": "L = F·s = 10 · 5 = 50 J."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-fiz-m7",
+   "type": "single",
+   "chapter": "mechanics",
+   "prompt": "Un corp cade liber (g = 10 m/s²). Ce viteză are după 2 s?",
+   "choices": [
+    "20 m/s",
+    "10 m/s",
+    "5 m/s",
+    "2 m/s"
+   ],
+   "correct": 0,
+   "explanation": "v = g·t = 10 · 2 = 20 m/s."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-fiz-m8",
+   "type": "single",
+   "chapter": "mechanics",
+   "prompt": "Care este greutatea unui corp de masă 5 kg (g = 10 m/s²)?",
+   "choices": [
+    "50 N",
+    "10 N",
+    "5 N",
+    "0,5 N"
+   ],
+   "correct": 0,
+   "explanation": "G = m·g = 5 · 10 = 50 N."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-fiz-t1",
+   "type": "single",
+   "chapter": "thermodynamics",
+   "prompt": "Câtă căldură este necesară pentru a încălzi 2 kg de apă (c = 4200 J/kg·K) cu 10 K?",
+   "choices": [
+    "84 000 J",
+    "21 000 J",
+    "42 000 J",
+    "8 400 J"
+   ],
+   "correct": 0,
+   "explanation": "Q = m·c·ΔT = 2 · 4200 · 10 = 84 000 J."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-fiz-t2",
+   "type": "single",
+   "chapter": "thermodynamics",
+   "prompt": "Ce temperatură în kelvini corespunde temperaturii de 27 °C?",
+   "choices": [
+    "246 K",
+    "300 K",
+    "273 K",
+    "27 K"
+   ],
+   "correct": 1,
+   "explanation": "T = 27 + 273 = 300 K."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-fiz-t3",
+   "type": "single",
+   "chapter": "thermodynamics",
+   "prompt": "O forță de 200 N acționează uniform pe o suprafață de 4 m². Ce presiune se exercită?",
+   "choices": [
+    "25 Pa",
+    "800 Pa",
+    "50 Pa",
+    "400 Pa"
+   ],
+   "correct": 2,
+   "explanation": "P = F/A = 200/4 = 50 Pa."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-fiz-t4",
+   "type": "single",
+   "chapter": "thermodynamics",
+   "prompt": "Care este masa unui corp cu volumul de 250 cm³ și densitatea de 2 g/cm³?",
+   "choices": [
+    "2 g",
+    "125 g",
+    "500 g",
+    "250 g"
+   ],
+   "correct": 2,
+   "explanation": "m = ρ·V = 2 · 250 = 500 g."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-fiz-t5",
+   "type": "single",
+   "chapter": "thermodynamics",
+   "prompt": "Un gaz perfect suferă o transformare izotermă în timp ce volumul i se dublează. Ce se întâmplă cu presiunea?",
+   "choices": [
+    "Rămâne constantă",
+    "Crește de 4 ori",
+    "Se dublează",
+    "Se înjumătățește"
+   ],
+   "correct": 3,
+   "explanation": "Legea Boyle–Mariotte: P·V = constant la temperatură constantă; dacă V se dublează, P se înjumătățește."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-fiz-t6",
+   "type": "single",
+   "chapter": "thermodynamics",
+   "prompt": "Câtă căldură se consumă pentru topirea a 3 kg de gheață (căldura latentă de topire L = 330 kJ/kg)?",
+   "choices": [
+    "1 000 kJ",
+    "990 kJ",
+    "110 kJ",
+    "330 kJ"
+   ],
+   "correct": 1,
+   "explanation": "Q = m·L = 3 · 330 = 990 kJ."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-fiz-t7",
+   "type": "single",
+   "chapter": "thermodynamics",
+   "prompt": "Ce temperatură în grade Celsius corespunde temperaturii absolute de 0 K?",
+   "choices": [
+    "0 °C",
+    "−100 °C",
+    "−273 °C",
+    "273 °C"
+   ],
+   "correct": 2,
+   "explanation": "0 K ≈ −273,15 °C — zero absolut."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-fiz-t8",
+   "type": "single",
+   "chapter": "thermodynamics",
+   "prompt": "Câtă căldură primește o masă de apă de 0,5 kg (c = 4200 J/kg·K) care se încălzește cu 4 K?",
+   "choices": [
+    "16 800 J",
+    "8 400 J",
+    "4 200 J",
+    "2 100 J"
+   ],
+   "correct": 1,
+   "explanation": "Q = m·c·ΔT = 0,5 · 4200 · 4 = 8 400 J."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-fiz-e1",
+   "type": "single",
+   "chapter": "electricity",
+   "prompt": "Ce tensiune apare la capetele unei rezistențe de 5 Ω străbătută de un curent de 2 A?",
+   "choices": [
+    "10 V",
+    "20 V",
+    "7 V",
+    "2,5 V"
+   ],
+   "correct": 0,
+   "explanation": "Legea lui Ohm: U = R·I = 5 · 2 = 10 V."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-fiz-e2",
+   "type": "single",
+   "chapter": "electricity",
+   "prompt": "Ce curent străbate o rezistență de 4 Ω legată la o tensiune de 12 V?",
+   "choices": [
+    "48 A",
+    "0,33 A",
+    "8 A",
+    "3 A"
+   ],
+   "correct": 3,
+   "explanation": "I = U/R = 12/4 = 3 A."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-fiz-e3",
+   "type": "single",
+   "chapter": "electricity",
+   "prompt": "Care este puterea electrică a unui receptor la care U = 12 V și I = 2 A?",
+   "choices": [
+    "48 W",
+    "10 W",
+    "6 W",
+    "24 W"
+   ],
+   "correct": 3,
+   "explanation": "P = U·I = 12 · 2 = 24 W."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-fiz-e4",
+   "type": "single",
+   "chapter": "electricity",
+   "prompt": "Care este rezistența echivalentă a două rezistențe de 3 Ω și 7 Ω legate în serie?",
+   "choices": [
+    "4 Ω",
+    "10 Ω",
+    "2,1 Ω",
+    "21 Ω"
+   ],
+   "correct": 1,
+   "explanation": "În serie se adună: R = 3 + 7 = 10 Ω."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-fiz-e5",
+   "type": "single",
+   "chapter": "electricity",
+   "prompt": "Care este rezistența echivalentă a două rezistențe de 6 Ω și 3 Ω legate în paralel?",
+   "choices": [
+    "4,5 Ω",
+    "9 Ω",
+    "18 Ω",
+    "2 Ω"
+   ],
+   "correct": 3,
+   "explanation": "În paralel: R = (6 · 3)/(6 + 3) = 18/9 = 2 Ω."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-fiz-e6",
+   "type": "single",
+   "chapter": "electricity",
+   "prompt": "Un receptor de 3 Ω este legat la 6 V. Ce curent îl străbate?",
+   "choices": [
+    "18 A",
+    "2 A",
+    "9 A",
+    "0,5 A"
+   ],
+   "correct": 1,
+   "explanation": "I = U/R = 6/3 = 2 A."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-fiz-e7",
+   "type": "single",
+   "chapter": "electricity",
+   "prompt": "Ce sarcină electrică trece printr-un conductor în 10 s la un curent constant de 2 A?",
+   "choices": [
+    "5 C",
+    "0,2 C",
+    "12 C",
+    "20 C"
+   ],
+   "correct": 3,
+   "explanation": "Q = I·t = 2 · 10 = 20 C."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-fiz-e8",
+   "type": "single",
+   "chapter": "electricity",
+   "prompt": "Care este puterea disipată pe o rezistență de 4 Ω străbătută de un curent de 3 A?",
+   "choices": [
+    "12 W",
+    "72 W",
+    "16 W",
+    "36 W"
+   ],
+   "correct": 3,
+   "explanation": "P = I²·R = 9 · 4 = 36 W."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-fiz-o1",
+   "type": "single",
+   "chapter": "optics",
+   "prompt": "Un fascicul de lumină cade pe o oglindă plană cu unghiul de incidență de 35°. Care este unghiul de reflexie?",
+   "choices": [
+    "55°",
+    "70°",
+    "17,5°",
+    "35°"
+   ],
+   "correct": 3,
+   "explanation": "Legea reflexiei: unghiul de incidență este egal cu unghiul de reflexie."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-fiz-o2",
+   "type": "single",
+   "chapter": "optics",
+   "prompt": "Ce se întâmplă cu viteza luminii atunci când trece din aer în apă?",
+   "choices": [
+    "Rămâne aceeași",
+    "Crește",
+    "Devine zero",
+    "Scade"
+   ],
+   "correct": 3,
+   "explanation": "În mediile optice mai dense (apa) viteza luminii este mai mică decât în aer."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-fiz-o3",
+   "type": "single",
+   "chapter": "optics",
+   "prompt": "Care este puterea unei lentile cu distanța focală de 0,5 m?",
+   "choices": [
+    "50 dioptrii",
+    "0,5 dioptrii",
+    "5 dioptrii",
+    "2 dioptrii"
+   ],
+   "correct": 3,
+   "explanation": "P = 1/f (f în metri) = 1/0,5 = 2 dioptrii."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-fiz-o4",
+   "type": "single",
+   "chapter": "optics",
+   "prompt": "Ce fel de imagine formează o oglindă plană a unui obiect real?",
+   "choices": [
+    "Reală, dreaptă",
+    "Reală, răsturnată, mărită",
+    "Virtuală, dreaptă, de aceeași mărime",
+    "Virtuală, răsturnată"
+   ],
+   "correct": 2,
+   "explanation": "Oglinda plană dă o imagine virtuală, dreaptă și egală cu obiectul."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-fiz-o5",
+   "type": "single",
+   "chapter": "optics",
+   "prompt": "Care dintre culorile spectrului vizibil are cea mai mare frecvență?",
+   "choices": [
+    "Galben",
+    "Albastru",
+    "Roșu",
+    "Portocaliu"
+   ],
+   "correct": 1,
+   "explanation": "Frecvența crește de la roșu spre violet; dintre variante, albastrul are frecvența cea mai mare."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-fiz-o6",
+   "type": "single",
+   "chapter": "optics",
+   "prompt": "Care este viteza luminii în vid, aproximativ?",
+   "choices": [
+    "3 · 10¹⁰ m/s",
+    "3 · 10⁶ m/s",
+    "3 · 10⁵ m/s",
+    "3 · 10⁸ m/s"
+   ],
+   "correct": 3,
+   "explanation": "c ≈ 299 792 458 m/s ≈ 3 · 10⁸ m/s."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-fiz-o7",
+   "type": "single",
+   "chapter": "optics",
+   "prompt": "Lumina trece din apă spre aer. Când se produce reflexia totală?",
+   "choices": [
+    "Când lumina vine din aer în apă",
+    "Doar la incidență normală",
+    "Când unghiul de incidență depășește unghiul limită",
+    "Niciodată la apă–aer"
+   ],
+   "correct": 2,
+   "explanation": "Reflexia totală apare la trecerea dintr-un mediu mai dens într-unul mai puțin dens, pentru unghiuri peste unghiul limită."
+  },
+  {
+   "part": "G",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "ro-uni-fiz-o8",
+   "type": "single",
+   "chapter": "optics",
+   "prompt": "Care este puterea unei lentile cu distanța focală de 0,2 m?",
+   "choices": [
+    "2 dioptrii",
+    "5 dioptrii",
+    "20 dioptrii",
+    "0,2 dioptrii"
+   ],
+   "correct": 1,
+   "explanation": "P = 1/f = 1/0,2 = 5 dioptrii."
+  }
+ ],
+ "version": "dc2b49535d4399670a27d0fae02a4ce0820541ecda80cde60e65a9021e50e291"
+}

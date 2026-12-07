@@ -24,13 +24,24 @@ O stare nu certifică sesiunea viitoare: documentele 2026 rămân istorice pentr
 | UB București — Litere LLR | cerințe confruntate | ghid 2026: dosar, (BAC + română)/2, fără probă de literatură | letters-home, letters-guide, letters-reading |
 | ASE — Economie și comunicare | cerințe confruntate | metodă informativă 2027: eseu + 70/30; fără probă Economie/Matematică | ase-home, ase-method |
 | ASE — FABIZ engleză | cerințe confruntate | aceeași metodă + competență lingvistică; modele MEFC | ase-home, ase-method, ase-language, ase-english |
-| UBB Cluj — Drept IF | cerințe confruntate (2026) | probă raționament logic 50% + media BAC 50%; departajare: probă, română | ubb-drept-home |
+| UBB Cluj — Drept IF | **material implementat/testat** | probă raționament logic 50% + media BAC 50%; 60 grile/60 min; subiecte+bareme publicate (orientativ) | ubb-drept-home |
 | UBB Cluj — Litere | cerințe confruntate (2026) | scrisoare de intenție Admis/Respins + 50% BAC + 50% liceu | ubb-litere-home |
-| UAIC Iași — Informatică | cerințe confruntate (2026) | test scris 50% (mate/info la alegere) + 25% + 25% | uaic-info-home |
-| UNST POLITEHNICA — ACS, CTI | cerințe confruntate (2026) | P1 Matematică + P2 Fizică/Informatică, grilă; sesiuni martie/iulie | upb-cti-home |
-| UVT Timișoara — Informatică | cerințe confruntate (2026) | probă scrisă mate/info 3h + BAC; media ≥ 6, proba ≥ 5 | uvt-info-home |
+| UAIC Iași — Informatică | **material implementat/testat** | test grilă 3h mate SAU info (C/C++), 50% + 25% + 25%; subiecte+bareme oficiale 2026 | uaic-info-home |
+| UNST POLITEHNICA — ACS, CTI | **material implementat/testat** | P1 Matematică + P2 Fizică/Informatică, grilă; sesiuni martie/iulie; programe analitice în regulament | upb-cti-home |
+| UVT Timișoara — Informatică | **material implementat/testat** | probă scrisă mate/info 3h, grilă 20–30 probleme pe programa BAC; media ≥ 6, proba ≥ 5 | uvt-info-home |
 | UMF Iuliu Hațieganu Cluj — Medicină | **candidat** | (presă secundară: grilă Biologie + Chimie organică; pagina oficială umfcluj.ro nu a putut fi confruntată la data consultării) | — |
 | UMF Carol Davila București — Medicină | **candidat** | sursă de identificat în etapa următoare | — |
+
+## Materiale de pregătire implementate (7 decembrie 2026)
+
+Patru bănci de antrenament originale (`public/education/exams/RO/university-*.json`, în fluxul Admitere → domeniu → program → universitate → materie), cu micro-lecții pe capitole și modele de lucru cronometrate:
+
+- **`university-philosophy` — Raționament logic (Admitere Drept UBB)**: 32 de itemi grilă pe cele două tipare din subiectele publicate (jocuri logice/ordonare, grupări, silogisme, propoziții); model redus de 24 de itemi/32 de minute față de reperul oficial 60/60.
+- **`university-computing` — Informatică (UAIC/UVT)**: 32 de itemi C/C++ (expresii, control, vectori, complexități); reper oficial: grilă 3h cu cod C/C++ (UAIC) sau 20–30 grile pe programa BAC (UVT).
+- **`university-math` — Matematică (UAIC/UPB P1/UVT)**: 32 de itemi pe tiparele subiectului oficial UAIC 2026 (complexe, logaritmi, funcții, matrice/vectori, limite, derivate) și ai probei P1 UPB (Algebră și Analiză).
+- **`university-physics` — Fizică (UPB P2)**: 32 de itemi pe temele variantelor „Fizică F” (mecanică, termodinamică, electricitate, optică); P2 se dă la alegere în locul Informatică.
+
+Toate băncile sunt marcate `review-pending`, cu itemi ORIGINALI, legături către paginile oficiale și subiectele publicate, și avertisment explicit că nu sunt subiecte oficiale și nu certifică sesiunea 2027.
 
 ## Reguli păstrate
 
@@ -44,6 +55,7 @@ O stare nu certifică sesiunea viitoare: documentele 2026 rămân istorice pentr
 ## Ce rămâne de făcut
 
 1. Confruntarea paginilor oficiale UMF Cluj și UMF Carol Davila când sunt accesibile; apoi resurse proprii și starea „cerințe confruntate”.
-2. Tematicile de conținut ale probelor (logică UBB Drept, testul UAIC/UPB/UVT) — documente separate de criteriile de selecție.
+2. Programele analitice detaliate ale probelor (programa P1/P2 UPB din regulament, tematica logică UBB) — completări ale băncilor existente; reperul oficial publicat rămâne lege.
 3. Extinderea la alte programe economice (Cibernetică, Contabilitate, Marketing) numai după identificarea programului și a cerințelor.
-4. Actualizarea la regulamentele 2027 la publicare; starea „material implementat/testat” se acordă numai după conținut efectiv în aplicație și teste.
+4. Actualizarea la regulamentele 2027 la publicare; starea „material implementat/testat” se acordă numai după conținut efectiv în aplicație și teste (acordată la 7 decembrie 2026 pentru cele patru contexte cu bănci de antrenament).
+5. Variante fixe suplimentare pentru probele de admitere (acum: un model de lucru per bancă, cu bazin de 32 de itemi).
