@@ -775,3 +775,10 @@ După lot: **45 de bănci / 3.929 de itemi**. Inventarul nu este o certificare c
 - **Nu** este audit oficial nou al programei, nu acoperă Pascal sau științe ale naturii;
   `status: review-pending` se păstrează. Verificarea curriculară item cu item MD și profilurile RO
   lipsă rămân restanțe. Nu au fost apelate AI/furnizori live și nu s-a făcut deploy backend/frontend.
+
+### Gate APK — ajustare așteptări versiune
+Build47837594922, sursa198745184bfdf9e2f118e706b6f281d37cdb34fc, oprit înaintea semnării/publicării:
+`tests_translation_engine_current.mjs` încă așteptaUI1.0.180, deși candidatul este1.0.181.
+Actualizate cele două aserțiuni explicite de versiune (traduceri și cont); fără relaxarea testelor.
+Întregul gate „Validate and bundle branch snapshot” rerulat local după corecție: PASS (~98s),
+inclusivJVM1257 și noua suită examene/C++. Test contPASS. Nicio probă live sau APK publicat de rularea eșuată.
