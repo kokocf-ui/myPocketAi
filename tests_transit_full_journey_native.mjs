@@ -40,8 +40,8 @@ assert.match(activity,/WebViewCompat\.addWebMessageListener\(web,"PocketAndroidR
 assert.match(activity,/Collections\.singleton\("https:\/\/"\+APP_HOST\)/,'Restricted to trusted origin');
 assert.match(native,/startForeground\(NOTIFICATION_ID,notification\(\),ServiceInfo\.FOREGROUND_SERVICE_TYPE_LOCATION\)/);
 assert.match(native,/locations\.requestLocationUpdates/);
-assert.match(native,/DrivingVoicePolicy.Cue cue=drivingVoice.next/,'Driving: speed-aware short/roundabout speech policy, not repeated fixed-distance bands');
-assert.match(native,/m.text,m.type,language,fix.getAccuracy\(\)<=15/,'Driving final warning requires accurate GPS');
+assert.match(native,/DrivingVoicePolicy.Cue cue=drivingVoice.guidance/,'Driving: speed-aware short/roundabout speech policy, not repeated fixed-distance bands');
+assert.match(native,/m.text,m.type,language,fix.getAccuracy\(\)<=15,distanceClause/,'Driving final warning requires accurate GPS');
 assert.match(native,/remaining>70&&remaining<=500/,'Walking early warning unchanged');
 assert.match(native,/remaining>=0&&remaining<=20&&fix\.getAccuracy\(\)<=15/,'Walking close warning requires accurate GPS');
 assert.match(native,/ACTION_STOP/,'Explicit stop');

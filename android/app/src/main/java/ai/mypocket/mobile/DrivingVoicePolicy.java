@@ -11,13 +11,55 @@ final class DrivingVoicePolicy {
     static final class Cue {
         final String key,text;
         final int stage;
-        Cue(String key,int stage,String text){this.key=key;this.stage=stage;this.text=text;}
+        final boolean startup,distanceSummary;
+        Cue(String key,int stage,String text){this(key,stage,text,false,false);}
+        Cue(String key,int stage,String text,boolean startup,boolean distanceSummary){
+            this.key=key;this.stage=stage;this.text=text;this.startup=startup;this.distanceSummary=distanceSummary;
+        }
     }
     // Highest accepted stage per maneuver: backwards GPS jitter cannot replay an
     // earlier band. Entries live for the route session, not the current GPS leg.
     private final Map<String,Integer> delivered=new HashMap<>();
-    void reset(){delivered.clear();}
-    void accepted(Cue cue){delivered.put(cue.key,cue.stage);}
+    private boolean startupAccepted=false,distanceAccepted=false;
+    void reset(){delivered.clear();startupAccepted=false;distanceAccepted=false;}
+    boolean needsStartup(){return !startupAccepted;}
+    void accepted(Cue cue){
+        if(cue.key!=null&&cue.stage>0)delivered.put(cue.key,Math.max(delivered.getOrDefault(cue.key,0),cue.stage));
+        startupAccepted|=cue.startup;distanceAccepted|=cue.distanceSummary;
+    }
+
+    // Called only after a valid, on-route fix, including while the car is stationary.
+    // Never acknowledge here: unavailable/busy TTS must retry the freshest position.
+    Cue guidance(String key,double remaining,double segmentMeters,double nextGap,double speed,
+                 String text,String type,String language,boolean accurate,String distanceClause){
+        boolean hasTurn=key!=null&&text!=null&&!text.trim().isEmpty()&&Double.isFinite(remaining)&&remaining>0&&Double.isFinite(segmentMeters);
+        Cue normal=hasTurn?next(key,remaining,segmentMeters,nextGap,speed,text,type,language,accurate):null;
+        if(!"ro".equals(language)&&!"en".equals(language))return normal;
+        boolean stopped=Double.isFinite(speed)&&speed>=0&&speed<0.8;
+        double velocity=Double.isFinite(speed)&&speed>=0?Math.min(speed,55):13.9;
+        // Close or imminent maneuver first; do not delay it with the trip summary.
+        boolean safeSummary=!hasTurn||(remaining>=30&&stopped)||
+            (remaining>=120&&remaining/Math.max(velocity,1)>=8);
+        boolean includeDistance=!distanceAccepted&&safeSummary&&distanceClause!=null&&!distanceClause.isEmpty();
+        if(!startupAccepted){
+            if(hasTurn&&remaining<=120&&!accurate){
+                if(includeDistance)return new Cue(null,0,distanceClause,false,true);
+                return normal;
+            }
+            boolean shortTurn=segmentMeters<180||nextGap<100||isRoundabout(fold(text));
+            String instruction=hasTurn?instruction(remaining,shortTurn,text,type,language):"";
+            int phase=hasTurn?(shortTurn&&remaining<=120?3:normal!=null?normal.stage:1):0;
+            String phrase=(includeDistance?distanceClause:"")+
+                (includeDistance&&!instruction.isEmpty()?" ":"")+instruction;
+            if(phrase.isEmpty())return normal;
+            return new Cue(hasTurn?key:null,phase,phrase,true,includeDistance);
+        }
+        // Prioritize any newly due turn. A deferred distance is spoken only in
+        // a safe gap; never queue it behind the immediate turn as stale speech.
+        if(normal!=null)return normal;
+        if(includeDistance)return new Cue(null,0,distanceClause,false,true);
+        return null;
+    }
 
     Cue next(String key,double remaining,double segmentMeters,double nextGap,
              double speed,String text,String type,String language,boolean accurate){
@@ -33,15 +75,19 @@ final class DrivingVoicePolicy {
         int stage=shortTurn?3:remaining<=near?3:remaining<=approach?2:1;
         if(stage==3&&!accurate)return null;
         if(delivered.getOrDefault(key,0)>=stage)return null;
+        String phrase=instruction(remaining,shortTurn,text,type,language);
+        return phrase.isEmpty()?null:new Cue(key,stage,phrase);
+    }
+    private static String instruction(double remaining,boolean shortTurn,String text,String type,String language){
         String brief=compact(text,type,language);
-        if(brief.isEmpty())return null;
-        if(shortTurn&&roundabout)brief=brief.replace("la giratoriu, ","").replace("at the roundabout, ","");
+        if(brief.isEmpty())return "";
+        if(shortTurn&&isRoundabout(fold(text)))brief=brief.replace("la giratoriu, ","").replace("at the roundabout, ","");
         boolean ro="ro".equals(language),en="en".equals(language);
         // Use the actual remaining distance, never say "100 m" when only 8 m remain.
         long distance=Math.max(10,Math.round(remaining/10)*10);
         String prefix=remaining<=20?(ro?"Acum, ":en?"Now, ":""):
             ro?"Peste "+distance+" de metri, ":en?"In "+distance+" meters, ":"";
-        return new Cue(key,stage,prefix+brief);
+        return prefix+brief;
     }
     static String fold(String text){
         return Normalizer.normalize(text==null?"":text,Normalizer.Form.NFD)

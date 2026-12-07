@@ -15,6 +15,11 @@ assert.match(service,/cue!=null&&say\(cue\.text\)\)drivingVoice\.accepted\(cue\)
 assert.match(service,/fix\.hasSpeed\(\)\?fix\.getSpeed\(\):Double\.NaN/);
 assert.doesNotMatch(service,/activeLeg=index;announced.clear/,'GPS leg switching cannot reset delivered instructions');
 assert.match(service,/if\(!navigationMode.equals\("drive"\)\)say/,'No long destination/route-length recital blocks the first driving turn');
+assert.match(service,/drivingVoice.guidance\(/,'Startup is part of actual GPS guidance, not a disconnected helper');
+assert.match(service,/lastGuidanceFix=new Location\(fix\)/);
+assert.match(service,/startupRetryAttempts>=12/,'TTS startup retry is bounded');
+assert.match(service,/startupHandler.postDelayed\(startupRetry,1000\)/,'Stationary GPS is retried locally if TTS initializes after the first fix');
+assert.match(service,/Math.abs\(System.currentTimeMillis\(\)-fix.getTime\(\)\)>30000/,'Retry never makes old GPS fresh');
 // The bridge must not chop off a roundabout exit appearing after character 180.
 const frontend=readFileSync('index.js','utf8');
 const start=frontend.indexOf('function pocketNativeRouteCommand('),end=frontend.indexOf('// Compact translucent turn cue',start);

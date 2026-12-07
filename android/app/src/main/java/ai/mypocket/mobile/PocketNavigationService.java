@@ -16,6 +16,8 @@ import android.location.LocationManager;
 import android.os.Build;
 import android.os.Bundle;
 import android.os.IBinder;
+import android.os.Handler;
+import android.os.Looper;
 import android.os.SystemClock;
 import android.speech.tts.TextToSpeech;
 import android.speech.tts.UtteranceProgressListener;
@@ -52,8 +54,22 @@ public final class PocketNavigationService extends Service implements LocationLi
     private final Set<String> announced=new HashSet<>();
     private final DrivingVoicePolicy drivingVoice=new DrivingVoicePolicy();
     private final NavigationSpeechGate speechGate=new NavigationSpeechGate();
-    private int activeLeg=-1;
     private String destination="",language="ro",lastInstruction="",navigationMode="walk";
+    private final Handler startupHandler=new Handler(Looper.getMainLooper());
+    private Location lastGuidanceFix;
+    private int startupRetryAttempts=0;
+    private final Runnable startupRetry=()->{
+        if(!started||!"drive".equals(navigationMode)||!drivingVoice.needsStartup()||
+            lastGuidanceFix==null||startupRetryAttempts>=12)return;
+        startupRetryAttempts++;
+        onLocationChanged(new Location(lastGuidanceFix));
+    };
+    private void scheduleStartupRetry(){
+        startupHandler.removeCallbacks(startupRetry);
+        if(started&&"drive".equals(navigationMode)&&drivingVoice.needsStartup()&&
+            lastGuidanceFix!=null&&startupRetryAttempts<12)startupHandler.postDelayed(startupRetry,1000);
+    }
+    private int activeLeg=-1;
 
     private static final class Point {
         final double lat,lon;
@@ -136,6 +152,7 @@ public final class PocketNavigationService extends Service implements LocationLi
             JSONArray stages=json.optJSONArray("walkingLegs");
             if(stages==null||stages.length()==0||stages.length()>30)throw new IllegalArgumentException("No verified route geometry");
             legs.clear();announced.clear();drivingVoice.reset();activeLeg=-1;
+            startupHandler.removeCallbacks(startupRetry);lastGuidanceFix=null;startupRetryAttempts=0;
             if(speech!=null)speech.stop();speechGate.reset();lastInstruction="";
             // A re-created service or a route change keeps the user's voice
             // preference during this active navigation, not across stopped trips.
@@ -276,6 +293,7 @@ public final class PocketNavigationService extends Service implements LocationLi
             if(nearest==null||p.away<nearest.away){nearest=p;closest=leg;index=i;}
         }
         if(nearest==null||nearest.away>Math.max(50,fix.getAccuracy()*2))return;
+        if("drive".equals(navigationMode))lastGuidanceFix=new Location(fix);
         if(activeLeg!=index){activeLeg=index;
             if(!navigationMode.equals("drive"))say(("ro".equals(language)?
                 (navigationMode.equals("drive")?"Urmează traseul auto către ":"Începe mersul pe jos către "):
@@ -286,6 +304,10 @@ public final class PocketNavigationService extends Service implements LocationLi
         if(navigationMode.equals("drive")){
             // No queued obsolete notices: recalculate the current cue on each
             // fix and acknowledge it only when TTS accepts it without interruption.
+            double routeRemaining=active.reportedMeters*Math.max(0,1-along/active.totalMeters);
+            String distanceClause=routeRemaining>18?
+                ("ro".equals(language)?"Traseu de ":"Route length ")+spokenRouteLengthKm(routeRemaining)+".":"";
+            boolean upcoming=false;
             for(int j=1;j<active.maneuvers.size();j++){
                 Maneuver m=active.maneuvers.get(j);
                 double remaining=m.along-along;
@@ -293,11 +315,17 @@ public final class PocketNavigationService extends Service implements LocationLi
                 double segment=m.along-active.maneuvers.get(j-1).along;
                 double nextGap=j+1<active.maneuvers.size()?
                     active.maneuvers.get(j+1).along-m.along:Double.POSITIVE_INFINITY;
-                DrivingVoicePolicy.Cue cue=drivingVoice.next(index+":"+j,remaining,segment,nextGap,
-                    fix.hasSpeed()?fix.getSpeed():Double.NaN,m.text,m.type,language,fix.getAccuracy()<=15);
+                upcoming=true;
+                DrivingVoicePolicy.Cue cue=drivingVoice.guidance(index+":"+j,remaining,segment,nextGap,
+                    fix.hasSpeed()?fix.getSpeed():Double.NaN,m.text,m.type,language,fix.getAccuracy()<=15,distanceClause);
                 if(cue!=null&&say(cue.text))drivingVoice.accepted(cue);
                 break;
             }
+            if(!upcoming&&routeRemaining>18){
+                DrivingVoicePolicy.Cue cue=drivingVoice.guidance(null,0,0,0,Double.NaN,null,"",language,true,distanceClause);
+                if(cue!=null&&say(cue.text))drivingVoice.accepted(cue);
+            }
+            scheduleStartupRetry();
         }else{
             // Keep existing pedestrian distances and GPS-accuracy requirements.
             for(int j=1;j<active.maneuvers.size();j++){
@@ -327,10 +355,12 @@ public final class PocketNavigationService extends Service implements LocationLi
             Locale locale=Locale.forLanguageTag("ro".equals(language)?"ro-RO":language);
             speech.setLanguage(locale);
             speech.setSpeechRate(.95f);
+            startupHandler.post(()->scheduleStartupRetry());
         }
     }
     private void shutdown(){
         started=false;
+        startupHandler.removeCallbacks(startupRetry);lastGuidanceFix=null;
         try{if(locations!=null)locations.removeUpdates(this);}catch(SecurityException ignored){}
         if(speech!=null)speech.stop();speechGate.reset();
         getSharedPreferences(PREFS,MODE_PRIVATE).edit().remove("journey")
@@ -338,6 +368,7 @@ public final class PocketNavigationService extends Service implements LocationLi
         stopForeground(STOP_FOREGROUND_REMOVE);stopSelf();
     }
     @Override public void onDestroy(){
+        startupHandler.removeCallbacks(startupRetry);lastGuidanceFix=null;
         if(locations!=null){try{locations.removeUpdates(this);}catch(SecurityException ignored){}}
         if(speech!=null){speech.stop();speech.shutdown();}
         super.onDestroy();

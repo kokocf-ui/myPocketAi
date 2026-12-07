@@ -1,6 +1,14 @@
 # AGENTS.md — Evidența Proiectului & Continuitate între Sesiuni (`kokocf-ui/myPocketAi`)
 
 
+## Candidat UI1.0.180 — confirmare vocală la pornire, inclusiv staționare
+
+Utilizatorul nu a plecat încă; raportează căAPK502000 nu spune distanța și prima manevră laStart. **Regresie introdusă de eliminarea introducerii auto în corecția anterioară**, nu dovadă nouă de eșecTTS/giratoriu. Bază25cd733 (toate fișierele restaurate comparate prin hash cuHEADremote înaintea editării, apoi metadateleGit realiniate fără schimbarea fișierelor). Include integralAPK502000/f1ee7e18 și eliminareaN↑ nepublicată.
+
+`DrivingVoicePolicy.guidance`: dupăGPS valid/on-route, un singur mesaj scurt cu distanța rămasă și prima manevră, și la viteză0, fără a aștepta pragul de apropiere. Manevra scurtă apropiată din mesajul inițial contează ca rostită, nu se repetă la fixuri staționare/oscilații. Pentru prima manevră depărtată, previewul inițial nu suprimă atenționarea finală. La manevră imediată în mers se prioritizează indicația și se amână distanța până la un interval sigur. DacăGPS apropiat e imprecis, se poate spune doar distanța, nu un viraj neverificat. Fără pași se spune distanța cunoscută fără inventarea unei manevre. Funcția explicitRO/EN, restul păstrează politica precedentă.
+
+TTS se poate inițializa după primulfix când mașina stă; serviciul păstrează copia fixului și are maximum12reîncercări locale la1s, fără a reîmprospăta timestampul (fix>30s respins). Retry oprit după acceptarea mesajului/Stop/shutdown; relansarea nu dublează vocea. Gateul antiîntrerupere/QUEUE_ADD și compactarea giratoriilor rămân. SnapshotAPK complet localPASS (~85s), JVM1257assertPASS (inclusiv1000oscilații existente, pornire staționară/fix înainte deTTS/mesaj o dată/prioritate imediată/ROEN). Nu este test audio sau instalare pe telefon; build/semnare urmează separat, fără probeAI/furnizori live/deploybackend.
+
 ## Schimbare nepublicată — eliminare buton N↑ din antet
 
 După captura utilizatorului, butonulN↑ eliminat din `openRouteMap`, stilurile cu patru coloane eliminate/refăcute la3; antetul are doarÎnapoi/titlu/Închide. Se păstrează north-up auto și resetul real al rotației laStop/ieșire. Teste sursă și bundleWrangler/Leaflet real/rețea blocată la4viewporturiPASS, inclusiv două butoane și un singur rând. Catalog64466șiruri regenerat; fără versiune nouă/build/deploy/probeAI sau furnizori live. **Nu este încă în APK502000.** Deși schimbarea e frontend, APK-urile de test folosesc `TOOLS_UI_PREVIEW=true`: MainActivity interceptează pagina principală și servește `tools-ui-preview.html` dinAPK, nu frontendul web curent. Un deploy web nu o poate elimina dinAPK instalat; păstrată pentru următorulAPK, fără pornirea automată a încă unui build doar pentru acest buton. UltimulAPK public rămâne502000/f1ee7e18; această cerere nu autorizează ocolirea snapshotului cu hotpatch remote.

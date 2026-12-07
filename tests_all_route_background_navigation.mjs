@@ -44,7 +44,7 @@ assert.match(service,/notification\(\)/);
 assert.match(service,/ServiceInfo.FOREGROUND_SERVICE_TYPE_LOCATION/);
 assert.match(service,/START_STICKY/);
 // Driving speech is short, speed-aware and once for close/roundabout maneuvers.
-assert.match(service,/DrivingVoicePolicy.Cue cue=drivingVoice.next/);
+assert.match(service,/DrivingVoicePolicy.Cue cue=drivingVoice.guidance/);
 assert.match(service,/cue!=null&&say\(cue.text\)\)drivingVoice.accepted\(cue\)/);
 assert.match(service,/speechGate.ready\(now,speaking\)/);
 const turnUI=snippet('function pocketDrivingTurnIcon(', 'function stopRouteTracking(');
