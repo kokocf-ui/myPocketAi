@@ -1,5 +1,14 @@
 # AGENTS.md — Evidența Proiectului & Continuitate între Sesiuni (`kokocf-ui/myPocketAi`)
 
+## Livrare curentă — APK502003 / UI1.0.182 — SUCCESS
+
+- Autorizată explicit de utilizator: construire/publicare GitHub fărăAI live. Build **47857065692 SUCCESS**, job146760792347,5m39s; sursă exactă **a7b869e03b553445448ab7a6196a62885fab82bf**, include integral sursaAPK502002. Commitul documentar ulterior nu schimbă executabilul.
+- APK: https://github.com/kokocf-ui/myPocketAi/releases/download/education-test-47857065692/myPocketAI-signed-education-test.apk ; release472526529;85.455.650bytes;digestGitHubSHA256 **3045f5e93cd2bc471088aa67ce1bbbed0ab4841abcf02d190c9ec9f909513f42**. Pagina: https://github.com/kokocf-ui/myPocketAi/releases/tag/education-test-47857065692 .
+- Include completările de mai jos: EN110itemi/18sarcini, BAC150itemi/două variante8sarcini standard,17fișe de autori, bibliografie50referințe/45URL-uri și actualizările instituționale. UI1.0.182 din sursa actuală, nu simplu version-bump peste sursă veche.
+- Fluxul a trecut validările snapshot/bundle/mobile (inclusiv noile două suite), compilareaAndroid, certificatul permanent, identitatea/versiunea și paritatea exactă peAPK cu10activeJSON+sursăUI. ProbeleAI sunt simulate local; fărăAI live/probe de neuroni, fărădeployproducție, fărăinstalare/testfizicpe telefon.
+- Prima rulare47856582160 a eșuat înainte de semnare/publicare pe catalogulUI static neregenerat. Corectat și verificat; rularea de succes de mai sus este cea livrată. Descărcarea locală a fișei build a fost blocată de hostul redirectului release-assets; proveniența se bazează pe gate-urileCI și metadateleGitHub, nu pe o inspecție locală pretinsă a APK-ului.
+- Secțiunile următoare sunt istoricul implementării și al autorizării; afirmațiile lor „fărăAPKnou” se referă la momentul respectiv și sunt înlocuite de această livrare.
+
 ## APK pentru completările RO — construire autorizată
 
 Utilizatorul a răspuns „Da, de acord” la pornirea fluxului GitHub pentru construire/publicare APK, fără teste AI live. UI actualizată din sursa curentă la **1.0.182** (nu peste o sursă veche). Verificările locale de snapshot includ acum `scripts/check_android_ro_exam_assets.mjs`: paritate exactă a celor 10 JSON-uri relevante, ambele profile BAC, 17 fișe, EN și funcțiile de bibliografie/progres. Același gate rulează și pe APK înainte de publicare; CI include și cele două suite browser noi. Build-ul și publicarea nu sunt încă confirmate în această înregistrare; secțiunile de mai jos descriu starea anterioară autorizării. Ultima livrare verificată rămâne502002 până la succesul noii rulări. Fără deploy producție sau probe AI live.

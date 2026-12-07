@@ -1,5 +1,13 @@
 # România — completări EN / BAC 2027 și bibliografii universitare
 
+## Livrare APK confirmată
+
+**APK502003 / UI1.0.182**, sursă exactă `a7b869e03b553445448ab7a6196a62885fab82bf`, build [47857065692](https://github.com/kokocf-ui/myPocketAi/actions/runs/47857065692) **SUCCESS** în5m39s. Include sursaAPK502002 integral. [Descarcă APK semnat](https://github.com/kokocf-ui/myPocketAi/releases/download/education-test-47857065692/myPocketAI-signed-education-test.apk).
+
+85.455.650bytes; digestSHA256 raportat deGitHub: `3045f5e93cd2bc471088aa67ce1bbbed0ab4841abcf02d190c9ec9f909513f42`. Fluxul a trecut snapshot/bundle/browsermobil (inclusiv noile suite bibliografie/literatură), compilareaAndroid, semnătura permanentă, identitatea/versiunea și gate-ul de paritate exactă a10activeJSON și aUI dinAPK cu sursa. Prima încercare47856582160 s-a oprit pe catalogulstaticUI neregenerat, înainte de semnare/publicare; catalogul a fost regenerat fărăAI, apoi rularea de mai sus a trecut integral.
+
+Publicare autorizată explicit de utilizator. FărăAI live/probe de neuroni sau deployproducție; API-ul online este serviciul existent. Nu a fost instalat/testat pe telefon aici. Descărcarea locală a fișei de proveniență a fost blocată de redirectul către release-assets; nu se pretinde inspecție locală suplimentară aAPK. Stările „fărăAPKnou” de mai jos sunt istorice, anterioare acestei livrări.
+
 ## Construire APK autorizată ulterior
 
 După încheierea implementării, utilizatorul a autorizat explicit construirea și publicarea APK-ului prin GitHub, fără AI live. UI **1.0.182** reflectă această sursă, cu toate completările de mai jos. Gate nou `scripts/check_android_ro_exam_assets.mjs`, verificat local pe snapshot: identitate exactă cu 10 JSON-uri din sursă, două profiluri BAC și 17 fișe, EN și funcțiile UI; același gate este obligatoriu pe APK-ul semnat. Cele două suite browser noi sunt incluse în fluxul Android. Rezultatul noii rulări nu este încă înregistrat aici. Starea de mai jos este cea de la încheierea implementării, înaintea acestei autorizări.
