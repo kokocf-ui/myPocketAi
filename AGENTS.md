@@ -2,7 +2,9 @@
 
 ## APK pentru completările RO — construire autorizată
 
-Utilizatorul a răspuns „Da, de acord” la pornirea fluxului GitHub pentru construire/publicare APK, fără teste AI live. UI actualizată din sursa curentă la **1.0.182** (nu peste o sursă veche). Verificările locale de snapshot includ acum `scripts/check_android_ro_exam_assets.mjs`: paritate exactă a celor 9 JSON-uri relevante, ambele profile BAC, 17 fișe, EN și funcțiile de bibliografie/progres. Același gate rulează și pe APK înainte de publicare; CI include și cele două suite browser noi. Build-ul și publicarea nu sunt încă confirmate în această înregistrare; secțiunile de mai jos descriu starea anterioară autorizării. Ultima livrare verificată rămâne502002 până la succesul noii rulări. Fără deploy producție sau probe AI live.
+Utilizatorul a răspuns „Da, de acord” la pornirea fluxului GitHub pentru construire/publicare APK, fără teste AI live. UI actualizată din sursa curentă la **1.0.182** (nu peste o sursă veche). Verificările locale de snapshot includ acum `scripts/check_android_ro_exam_assets.mjs`: paritate exactă a celor 10 JSON-uri relevante, ambele profile BAC, 17 fișe, EN și funcțiile de bibliografie/progres. Același gate rulează și pe APK înainte de publicare; CI include și cele două suite browser noi. Build-ul și publicarea nu sunt încă confirmate în această înregistrare; secțiunile de mai jos descriu starea anterioară autorizării. Ultima livrare verificată rămâne502002 până la succesul noii rulări. Fără deploy producție sau probe AI live.
+
+Prima rulare APK `47856582160` s-a oprit înainte de semnare/publicare: catalogul static al etichetelor UI nu fusese regenerat după noile texte. Catalogul a fost regenerat local, fără AI, și adăugat verificării de paritate pe APK. Următoarea rulare trebuie confirmată separat; nu este publicat un APK din rularea eșuată.
 
 ## Starea curentă — completări EN/BAC 2027 și bibliografii (sursă, nu APK nou)
 

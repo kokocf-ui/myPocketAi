@@ -7,7 +7,7 @@ import {join} from 'node:path';
 const target=process.argv[2]||'android/app/build/generated/pocket-preview-assets';
 const apk=target.endsWith('.apk');
 const read=asset=>apk?execFileSync('unzip',['-p',target,'assets/'+asset],{maxBuffer:24*1024*1024}):readFileSync(join(target,asset));
-const files=['exams/RO/bac-romanian.json','exams/RO/en8-romanian.json','exams/catalog.json',...['8','9','10','11','uni-ba-1'].map(g=>'literature/authored/RO/ro-'+g+'.json'),'literature/authored/catalog.json'];
+const files=['exams/RO/bac-romanian.json','exams/RO/en8-romanian.json','exams/catalog.json',...['8','9','10','11','uni-ba-1'].map(g=>'literature/authored/RO/ro-'+g+'.json'),'literature/authored/catalog.json','ui-label-catalog-v1.json'];
 for(const file of files)assert.ok(read('preview/education/'+file).equals(readFileSync('public/education/'+file)),'Packaged source mismatch: '+file);
 const bac=JSON.parse(read('preview/education/exams/RO/bac-romanian.json'));
 assert.equal(bac.curriculum.referenceSession,2027);

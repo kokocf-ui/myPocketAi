@@ -2,7 +2,7 @@
 
 ## Construire APK autorizată ulterior
 
-După încheierea implementării, utilizatorul a autorizat explicit construirea și publicarea APK-ului prin GitHub, fără AI live. UI **1.0.182** reflectă această sursă, cu toate completările de mai jos. Gate nou `scripts/check_android_ro_exam_assets.mjs`, verificat local pe snapshot: identitate exactă cu 9 JSON-uri din sursă, două profiluri BAC și 17 fișe, EN și funcțiile UI; același gate este obligatoriu pe APK-ul semnat. Cele două suite browser noi sunt incluse în fluxul Android. Rezultatul noii rulări nu este încă înregistrat aici. Starea de mai jos este cea de la încheierea implementării, înaintea acestei autorizări.
+După încheierea implementării, utilizatorul a autorizat explicit construirea și publicarea APK-ului prin GitHub, fără AI live. UI **1.0.182** reflectă această sursă, cu toate completările de mai jos. Gate nou `scripts/check_android_ro_exam_assets.mjs`, verificat local pe snapshot: identitate exactă cu 10 JSON-uri din sursă, două profiluri BAC și 17 fișe, EN și funcțiile UI; același gate este obligatoriu pe APK-ul semnat. Cele două suite browser noi sunt incluse în fluxul Android. Rezultatul noii rulări nu este încă înregistrat aici. Starea de mai jos este cea de la încheierea implementării, înaintea acestei autorizări.
 
 ## Starea implementării și livrării
 
