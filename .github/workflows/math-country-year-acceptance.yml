@@ -14,6 +14,7 @@ on:
       - 'scripts/build_curriculum_packs.mjs'
       - 'scripts/build_math_country_supplements.mjs'
       - 'public/education/math/supplements/**'
+      - 'public/education/math/authored/**'
       - '.github/workflows/math-country-year-acceptance.yml'
   push:
     branches: [main]
@@ -28,6 +29,7 @@ on:
       - 'scripts/build_curriculum_packs.mjs'
       - 'scripts/build_math_country_supplements.mjs'
       - 'public/education/math/supplements/**'
+      - 'public/education/math/authored/**'
       - '.github/workflows/math-country-year-acceptance.yml'
 permissions:
   contents: read

@@ -108,6 +108,17 @@ assert.deepEqual(Array.from(lit.f('DE','beginner')),span(1,4));
 assert.deepEqual(Array.from(lit.f('DE','lower')),span(5,10));
 assert.deepEqual(Array.from(lit.f('DE','medium')),span(11,13));
 assert.deepEqual(Array.from(lit.f('RO','advanced')),['Universitate / cercetare']);
+// A loaded country literature profile is authoritative when worldwide schemes
+// are unavailable/offline; the authored-year filter still hides unwritten grades.
+const huOffline={
+ worldwideSchoolYears:()=>[{id:'P1'},{id:'P2'}],
+ LIT_EUROPE_PROGRAMS:{HU:{grades:{beginner:['1','2','3','4'],lower:['5','6','7','8']}}}
+};
+vm.runInNewContext(EDUCATION_TEACHING_YEARS_SCRIPT+index.slice(ls,le)+'\nthis.f=litGradeIdsFor;',huOffline);
+assert.deepEqual(Array.from(huOffline.f('HU','beginner')),span(1,4),
+ 'Hungarian authored primary lessons stay reachable even when worldwide data is unavailable');
+assert.deepEqual(Array.from(huOffline.f('HU','lower')),[],
+ 'Profile grades without authored literature packs remain hidden');
 console.log('education teaching years: OK');
 
 // Authored literature files kept outside the catalog are part of the registry.

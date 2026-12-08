@@ -48,7 +48,8 @@ try{
  const browserScript=html.match(/<script>([\s\S]*?)<\/script>/)?.[1]||'';
  assert.ok(browserScript.includes('function appendConversationChoices(data,host)'));
  assert.ok(browserScript.includes("option.value||option.query||option.label"));
- assert.ok(browserScript.includes('place_context:state.placeSearchContext||null'));
+ assert.ok(browserScript.includes('place_context:assistantGeoAllowed?(state.placeSearchContext||null):null'),
+  'The resumed assistant request must preserve the selected place context only on a geo-enabled route');
  new vm.Script(browserScript);
  const candidate=first.destination_candidates.find(x=>x.country_code==='FR');
  assert.ok(candidate);

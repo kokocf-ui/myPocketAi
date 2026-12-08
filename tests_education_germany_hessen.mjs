@@ -116,7 +116,7 @@ for(const [subject,grades] of Object.entries(expected)){
   assert.ok(frameworkBand,subject+'/'+grade+' belongs to a documented framework band');
   assert.equal(pack.source,frameworkBand.source,subject+'/'+grade+' pack source matches the framework-band link');
   if(subject==='geography'&&Number(grade)>=11)
-   assert.match(pack.sourceTitle,/Kerncurriculum Gymnasiale Oberstufe Geographie \(KCGO, Ausgabe 2024\)/);
+   assert.match(pack.sourceTitle,/Kerncurriculum gymnasiale Oberstufe Geographie \(KCGO, Ausgabe 2024/i);
   if(subject==='chemistry'&&Number(grade)>=11)
    assert.match(pack.sourceTitle,/Kerncurriculum Chemie gymnasiale Oberstufe \(KCGO, Ausgabe April 2026\)/);
   if(subject==='literature'&&Number(grade)<=4)
@@ -126,6 +126,85 @@ for(const [subject,grades] of Object.entries(expected)){
   assert.equal(sourceUrl.hostname,'kultus.hessen.de',
    subject+'/'+grade+' curriculum source is hosted by the official Hessian ministry');
  }
+}
+
+// Verify the exact quarter headings directly against the current official
+// KCGO PDFs (Ausgabe 2024, Stand 01.08.2025). Authored packs remain supplements,
+// not a claim of a complete or certified school timetable.
+const hessenPack=(subject,grade)=>JSON.parse(fs.readFileSync(
+ `public/education/${subject}/authored/DE/de-${grade}.json`,'utf8'));
+const hessenKey=(grade,n)=>`eu-year-de-medium-${grade}-l${String(n).padStart(2,'0')}`;
+const hessenTitle=(pack,grade,n)=>pack.chapters[hessenKey(grade,n)]?.de?.title;
+const geography11=hessenPack('geography','11');
+const geography12=hessenPack('geography','12');
+const geography13=hessenPack('geography','13');
+assert.match(geography11.sourceTitle,/Einführungsphase E1\/E2: Mensch-Umwelt-System Erde/);
+assert.match(geography11.sourceTitle,/E\.1 Tourismus in Europa.*E\.2 Mensch-Umwelt-Beziehungen in den Tropen.*E\.4 Klimawandel.*E\.5 Vulkanismus\/Erdbeben/);
+assert.match(geography12.sourceTitle,/Q1: Nutzung von Rohstoffen; Q2: Nachhaltige Siedlungsentwicklung und Raumordnung in Deutschland und Europa im 21\. Jahrhundert/);
+assert.match(geography12.sourceTitle,/benachbarten Halbjahren verschoben werden/,
+ 'The quarter grouping is an orientation, not a fixed timetable');
+const geoQ1=geography12.units.find(x=>x.title.startsWith('Q1:'));
+assert.equal(geography12.units[0],geoQ1,'The authored display order follows the official Q1 then Q2 sequence');
+assert.deepEqual(geoQ1.keys,[10,11,12].map(n=>hessenKey('12',n)),
+ 'Geography grade 12 Q1 is the KCGO raw-materials unit, including energy and water resources');
+assert.ok(geography12.units.some(x=>x.title.includes('Q2')&&x.keys.includes(hessenKey('12',25))),
+ 'The authored grade-12 supplement now explicitly covers sustainable rural settlement and regional development');
+assert.ok(!geography12.units.some(x=>x.title==='Q1: Raumordnungen im Wandel'||x.title==='Q2: Ressourcen und Geopolitik'),
+ 'Do not reverse the official Q1 raw-materials and Q2 settlement/spatial-planning sequence');
+assert.match(geography13.sourceTitle,/Q3: Globalisierte Wirtschaft und nachhaltige Entwicklung im 21\. Jahrhundert/);
+assert.match(geography13.sourceTitle,/Q4: Nachhaltige Zukunftsgestaltung in einer globalisierten Welt/);
+assert.match(geography13.sourceTitle,/benachbarten Halbjahren verschoben werden/,
+ 'The quarter grouping is an orientation, not a fixed timetable');
+const geoQ3=geography13.units.find(x=>x.title.startsWith('Q3:'));
+const geoQ4=geography13.units.find(x=>x.title.startsWith('Q4:'));
+assert.equal(geography13.units[0],geoQ3);
+assert.equal(geography13.units[1],geoQ4,'Q3 is displayed before Q4');
+assert.deepEqual(geoQ3.keys,[25,26,27,28,7].map(n=>hessenKey('13',n)));
+assert.deepEqual(geoQ4.keys,[29,30,31].map(n=>hessenKey('13',n)));
+assert.match(hessenTitle(geography13,'13',25),/Wertschöpfungsketten/);
+assert.match(hessenTitle(geography13,'13',26),/Entwicklungszusammenarbeit und Agenda 2030/);
+assert.match(hessenTitle(geography13,'13',27),/Landwirtschaft in Industrieländern/);
+assert.match(hessenTitle(geography13,'13',28),/Strukturwandel und Industrie 4\.0/);
+assert.match(hessenTitle(geography13,'13',7),/Q3: Europas Regionen im Umbruch/);
+assert.match(hessenTitle(geography13,'13',29),/Europäischen Union/);
+assert.match(hessenTitle(geography13,'13',30),/Bevölkerung und Migration/);
+assert.match(hessenTitle(geography13,'13',31),/Nahrungsmittelproduktion/);
+assert.match(geography12.status,/review-pending/);
+assert.match(geography13.status,/review-pending/);
+
+const physics11=hessenPack('physics','11');
+const physics12=hessenPack('physics','12');
+const physics13=hessenPack('physics','13');
+assert.match(physics11.sourceTitle,/Einführungsphase E1\/E2 Mechanik/);
+assert.match(physics12.sourceTitle,/Q1: Elektrisches und magnetisches Feld; Q2: Schwingungen, Induktion und mechanische Wellen/);
+assert.match(physics12.sourceTitle,/benachbarten Halbjahren verschoben werden/);
+assert.deepEqual(physics12.units.at(-1).keys,[19,20,21,22,23,24,25].map(n=>hessenKey('12',n)));
+assert.ok(!Object.values(physics12.chapters).some(x=>/Elektromagnetische Wellen/i.test(x.de?.title||'')),
+ 'Electromagnetic waves are no longer incorrectly placed in the Q1/Q2 grade-12 pack');
+assert.match(physics13.sourceTitle,/Q3: Elektromagnetische Wellen und Quantenphysik/);
+assert.match(physics13.sourceTitle,/verbindlichen Themenfelds Q4\.1 Quantenobjekte/);
+assert.match(physics13.sourceTitle,/benachbarten Halbjahren verschoben werden/);
+assert.equal(hessenTitle(physics13,'13',26),'Elektromagnetische Wellen');
+assert.match(physics13.chapters[hessenKey('13',26)].de.theory,/elektromagnetische Wellen/i);
+const physicsQ31=physics13.units.find(x=>x.title.startsWith('Q3.1:'));
+const physicsQ3233=physics13.units.find(x=>x.title.startsWith('Q3.2/Q3.3:'));
+const physicsQ41=physics13.units.find(x=>x.title.startsWith('Q4.1:'));
+const physicsQ4=physics13.units.find(x=>x.title.startsWith('Q4:'));
+assert.deepEqual(physics13.units,[physicsQ31,physicsQ3233,physicsQ41,physicsQ4],
+ 'Hessen Physics grade 13 is displayed in Q3.1, Q3.2/Q3.3, Q4.1 and Q4 order');
+assert.deepEqual(physicsQ31.keys,[26,27,28,29].map(n=>hessenKey('13',n)),
+ 'The official Q3.1 electromagnetic-waves sequence is present in grade 13');
+assert.deepEqual(physicsQ3233.keys,[1,2,3,7,8,9,10,11,12].map(n=>hessenKey('13',n)));
+assert.deepEqual(physicsQ41.keys,[4,5,6].map(n=>hessenKey('13',n)),
+ 'The required Q4.1 quantum-object lessons are identified separately');
+assert.deepEqual(physicsQ4.keys,Array.from({length:13},(_,i)=>hessenKey('13',i+13)));
+assert.match(physics12.status,/review-pending/);
+assert.match(physics13.status,/review-pending/);
+for(const pack of [geography12,geography13,physics13]){
+ const groupedKeys=pack.units.flatMap(unit=>unit.keys),chapterKeys=Object.keys(pack.chapters);
+ assert.equal(groupedKeys.length,chapterKeys.length,'Each authored chapter belongs to one curriculum unit');
+ assert.equal(new Set(groupedKeys).size,chapterKeys.length,'No authored chapter is duplicated between units');
+ assert.ok(chapterKeys.every(key=>groupedKeys.includes(key)),'Unit grouping covers every stable lesson key');
 }
 
 // Existing History/Geography authored plans remain grade-specific and cite the

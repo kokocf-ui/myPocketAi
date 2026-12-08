@@ -212,13 +212,18 @@ export async function collectNationalPacks(){
    const textbook=pack.units!==undefined;
    let parts=NATIONAL_PACK_PARTS;
    if(textbook){
-    // Lessons follow the official programme/textbook sequence; the selector
-    // takes them from the pack, so they need not exist in the profile.
+    // Chapter ids stay stable (l01..lNN) for learner history; units define the
+    // curriculum's presentation order, which may differ when quarters are
+    // grouped more accurately than the original lesson-key sequence.
     if(!(keys.length>=TEXTBOOK_PACK_MIN_LESSONS&&keys.length<=TEXTBOOK_PACK_MAX_LESSONS))fail('textbook pack needs '+TEXTBOOK_PACK_MIN_LESSONS+'-'+TEXTBOOK_PACK_MAX_LESSONS+' lessons, found '+keys.length);
     parts=keys.map(k=>k.slice(prefix.length));
     if(!keys.every((k,i)=>k===prefix+'l'+String(i+1).padStart(2,'0')))fail('textbook lesson keys must be '+prefix+'l01.. in order');
     if(!(Array.isArray(pack.units)&&pack.units.length>=2&&pack.units.every(u=>u&&typeof u.title==='string'&&u.title.trim().length>=4&&Array.isArray(u.keys)&&u.keys.length)))fail('units');
-    else if(pack.units.flatMap(u=>u.keys).join('|')!==keys.join('|'))fail('units must cover every lesson once, in order');
+    else{
+     const unitKeys=pack.units.flatMap(u=>u.keys),chapterKeys=new Set(keys);
+     if(unitKeys.length!==keys.length||new Set(unitKeys).size!==keys.length||unitKeys.some(k=>!chapterKeys.has(k)))
+      fail('units must cover every lesson exactly once');
+    }
     if(new Set((pack.units||[]).map(u=>u.title)).size!==(pack.units||[]).length)fail('duplicated unit title');
    }else if(keys.length!==NATIONAL_PACK_PARTS.length)fail('expected 10 chapters, found '+keys.length);
    const samples=new Set(),titles=new Set();

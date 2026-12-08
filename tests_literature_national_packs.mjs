@@ -6,7 +6,7 @@ import {EDUCATION_COUNTRY_UI_SCRIPT} from './education_country_ui.mjs';
 import {LITERATURE_TASK_UI_SCRIPT} from './literature_task_ui.mjs';
 import {literatureLoadAuthoredCatalog,literatureLoadNationalYear} from './literature_authored_pack_loader.mjs';
 import {literatureNationalYearMaterial} from './literature_national_authored_material.mjs';
-import {NATIONAL_PACK_PARTS,collectNationalPacks,displayedYears,slugOf} from './scripts/build_literature_national_packs.mjs';
+import {NATIONAL_PACK_PARTS,collectNationalPacks,displayedYears,packVersion,slugOf} from './scripts/build_literature_national_packs.mjs';
 import frontend from './index.js';
 import service from './education_pack_service.mjs';
 
@@ -106,15 +106,22 @@ for(const path of ['/education/literature/authored/catalog.json','/education/lit
 assert.equal((await service.fetch(new Request('https://e.test/education/literature/authored/gb/en-y1.json'),{ASSETS:assets})).status,404);
 assert.equal((await service.fetch(new Request('https://e.test/education/literature/authored/catalog.js'),{ASSETS:assets})).status,404);
 
-// 8. Textbook-sequence packs (TR year 1): units cover every lesson in order,
-// the loader keeps units/source and rejects broken unit lists.
+// 8. Textbook-sequence packs (TR year 1): units define display order and cover
+// every lesson exactly once; the loader keeps units/source and rejects broken lists.
 const trEntry=catalog.years.find(y=>y.country==='TR'&&y.grade==='1');
 const tr=await read('TR/tr-1.json');
 assert.ok(Array.isArray(tr.units)&&tr.units.length>=8&&Object.keys(tr.chapters).length>=30,'TR year 1 follows the textbook sequence');
 assert.deepEqual(tr.units.flatMap(u=>u.keys),Object.keys(tr.chapters));
 let trp=await literatureLoadNationalYear(trEntry,'tr',{storage:null,fetcher:ok(tr)});
 assert.deepEqual(trp.units,tr.units);assert.equal(trp.source,tr.source);
-const broken=structuredClone(tr);broken.units[0].keys.push(broken.units[1].keys[0]);
+// Display order may follow curriculum quarters while stable chapter IDs stay
+// unchanged; the loader still requires exact, duplicate-free chapter coverage.
+const regrouped=structuredClone(tr);regrouped.units.reverse();regrouped.version=packVersion(regrouped);
+const regroupedEntry={...trEntry,languages:trEntry.languages.map(lang=>({...lang,version:regrouped.version}))};
+const regroupedPack=await literatureLoadNationalYear(regroupedEntry,'tr',{storage:null,fetcher:ok(regrouped)});
+assert.deepEqual(regroupedPack.units,regrouped.units);
+assert.deepEqual([...regroupedPack.units.flatMap(unit=>unit.keys)].sort(),Object.keys(regrouped.chapters).sort());
+const broken=structuredClone(tr);broken.units[0].keys[0]=broken.units[1].keys[0];
 await assert.rejects(literatureLoadNationalYear(trEntry,'tr',{storage:null,fetcher:ok(broken)}),/unavailable/,'a lesson may belong to one unit only');
 for(const key of Object.keys(tr.chapters))assert.ok(literatureNationalYearMaterial({pack:trp,country:'TR',stage:'beginner',grade:'1',topicKey:key,mode:'lesson'})?.text.includes(tr.chapters[key].tr.sample));
 // Tutor layer: every textbook lesson explains step by step (lesson mode) and the

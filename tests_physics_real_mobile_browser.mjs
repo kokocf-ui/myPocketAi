@@ -120,6 +120,7 @@ try{
  assert.ok(await specialties.count()>=7,'Physics university requires multiple distinct specialisations');
  await open(specialties.first());
  const universityChapters=page.locator('#view-module .science-choice-list > .science-choice-row');
+ await universityChapters.first().waitFor({state:'attached',timeout:15000});
  assert.ok(await universityChapters.count()>=3,'A university study year must contain multiple chapters');
  await open(universityChapters.first());
  const universityActions=page.locator('#view-module .chemistry-section-tile');

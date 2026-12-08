@@ -3,9 +3,9 @@
  "country": "DE",
  "stage": "medium",
  "grade": "12",
- "version": "d91711bcf31f9b5eed01c638957eec072f849201df60ffe519588fbdc6d8956a",
+ "version": "654020492ead49aca070260f0e0607be2fcc0c03601a1b0d6e5b41c91133822d",
  "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2025-10/kernkurriculum_gymnasiale_oberstufe-physik.pdf",
- "sourceTitle": "Hessisches Kerncurriculum gymnasiale Oberstufe Physik (ab 2024/25), Qualifikationsphase Q1/Q2: elektrisches und magnetisches Feld, Bewegung geladener Teilchen, elektromagnetische Induktion, Schwingungen und Wellen, Interferenz; eigene Materialien, kein Text aus einem Schulbuch",
+ "sourceTitle": "Hessisches Kerncurriculum gymnasiale Oberstufe Physik (KCGO, Ausgabe 2024, Stand 01.08.2025), Q1: Elektrisches und magnetisches Feld; Q2: Schwingungen, Induktion und mechanische Wellen. Die Halbjahreszuordnung ist eine thematische Orientierung; je nach Länge und Kursstruktur kann die konkrete Behandlung zwischen benachbarten Halbjahren verschoben werden. Die eigenen Materialien sind eine Ergänzung und keine vollständige oder verbindliche Kursfolge; kein Text aus einem Schulbuch.",
  "status": "partial-original-material-independent-review-pending",
  "sourceLanguage": "de",
  "labels": [
@@ -21,18 +21,13 @@
  ],
  "units": [
   {
-   "title": "Das elektrische Feld",
+   "title": "Q1: Elektrisches und magnetisches Feld",
    "keys": [
     "eu-year-de-medium-12-l01",
     "eu-year-de-medium-12-l02",
     "eu-year-de-medium-12-l03",
     "eu-year-de-medium-12-l04",
-    "eu-year-de-medium-12-l05"
-   ]
-  },
-  {
-   "title": "Geladene Teilchen in Feldern",
-   "keys": [
+    "eu-year-de-medium-12-l05",
     "eu-year-de-medium-12-l06",
     "eu-year-de-medium-12-l07",
     "eu-year-de-medium-12-l08",
@@ -42,24 +37,19 @@
    ]
   },
   {
-   "title": "Elektromagnetische Induktion",
+   "title": "Q2: Induktion und elektromagnetische Schwingungen",
    "keys": [
     "eu-year-de-medium-12-l12",
     "eu-year-de-medium-12-l13",
     "eu-year-de-medium-12-l14",
-    "eu-year-de-medium-12-l15"
-   ]
-  },
-  {
-   "title": "Schwingungen",
-   "keys": [
+    "eu-year-de-medium-12-l15",
     "eu-year-de-medium-12-l16",
     "eu-year-de-medium-12-l17",
     "eu-year-de-medium-12-l18"
    ]
   },
   {
-   "title": "Wellen",
+   "title": "Q2: Mechanische Wellen",
    "keys": [
     "eu-year-de-medium-12-l19",
     "eu-year-de-medium-12-l20",
@@ -774,106 +764,106 @@
   },
   "eu-year-de-medium-12-l21": {
    "de": {
-    "title": "Licht am Doppelspalt",
-    "theory": "Young zeigte 1802 mit dem Doppelspalt, dass Licht Welleneigenschaften hat. Hinter zwei engen Spalten entsteht auf einem Schirm ein Muster aus hellen und dunklen Streifen. Für helle Streifen gilt der Gangunterschied Δs = k · λ; für kleine Winkel folgt λ = d · a_k : (k · e), mit Spaltabstand d, Streifenabstand a_k und Schirmabstand e.",
-    "sample": "Rotes Laserlicht fällt auf einen Doppelspalt mit d = 0,2 mm; der Schirm ist 3 m entfernt, der erste helle Streifen liegt 1 cm neben der Mitte.",
-    "worked": "Es ergibt sich λ = 0,2 · 10⁻³ · 0,01 : 3 m ≈ 667 nm. Das passt zu rotem Licht.",
+    "title": "Wellengeschwindigkeit, Frequenz und Wellenlänge",
+    "theory": "Eine mechanische Welle breitet eine Störung und Energie aus, während das Material im Mittel nicht mit der Welle wandert. Die Frequenz f wird durch die Quelle bestimmt; die Wellenlänge λ beschreibt den Abstand gleicher Phasen. Bei gleichförmiger Ausbreitung gilt v = f · λ. Einheiten müssen zusammenpassen: m/s, Hz und m.",
+    "sample": "Auf einer Wasseroberfläche beträgt der Abstand zweier aufeinanderfolgender Wellenberge 0,40 m. Die gemessene Frequenz der Quelle ist 2,0 Hz.",
+    "worked": "Setze λ = 0,40 m und f = 2,0 Hz in v = f · λ ein. Die Ausbreitungsgeschwindigkeit beträgt 0,80 m/s. Prüfe die Einheit: Hz · m = s⁻¹ · m = m/s.",
     "exercises": [
-     "Bestimme die Wellenlänge eines grünen Lasers aus Messdaten.",
-     "Wie ändert sich das Muster bei kleinerem Spaltabstand?",
-     "Leite die Bedingung für helle Streifen her.",
-     "Warum braucht man kohärentes Licht?",
-     "Was bewies Youngs Experiment historisch?"
+     "Was beschreibt die Wellenlänge?",
+     "Wie hängt die Frequenz einer Welle mit ihrer Quelle zusammen?",
+     "Berechne v bei f = 5 Hz und λ = 0,60 m.",
+     "Was passiert mit λ, wenn sich v ändert, die Quelle aber dieselbe Frequenz behält?",
+     "Warum muss die Einheit des Ergebnisses geprüft werden?"
     ],
     "test": [
-     "Wer führte den Doppelspaltversuch zuerst durch?",
-     "Welches Muster entsteht am Doppelspalt?",
-     "Welche Wellenlänge ergibt das Beispiel?",
-     "Welche Bedingung gilt für helle Streifen?",
-     "Was zeigte der Versuch über die Natur des Lichts?"
+     "Wie lautet die Beziehung zwischen v, f und λ?",
+     "Welche Einheit hat die Frequenz?",
+     "Welche Geschwindigkeit ergibt sich aus f = 2 Hz und λ = 0,5 m?",
+     "Was transportiert eine mechanische Welle?",
+     "Warum wandert das Material nicht dauerhaft mit der Welle?"
     ],
     "steps": [
-     "Miss Spaltabstand, Schirmabstand und Streifenabstand.",
-     "Wende die Näherung für kleine Winkel an.",
-     "Danach: Berechne die Wellenlänge λ.",
-     "Zum Schluss: Ordne die Farbe zu."
+     "Notiere Frequenz und Wellenlänge in passenden SI-Einheiten.",
+     "Wähle v = f · λ und setze die Größen mit Einheiten ein.",
+     "Berechne das Produkt und vereinfache die Einheit.",
+     "Prüfe, ob die Annahme gleichförmiger Ausbreitung zur Aufgabe passt."
     ],
     "answers": [
-     "Thomas Young",
-     "helle und dunkle Streifen",
-     "etwa 667 nm",
-     "Δs = k · λ",
-     "es hat Welleneigenschaften"
+     "Abstand gleicher Phasenpunkte, zum Beispiel zweier Wellenberge.",
+     "Sie bestimmt die Frequenz der ankommenden Welle.",
+     "3,0 m/s.",
+     "Die Wellenlänge passt sich an die neue Ausbreitungsgeschwindigkeit an.",
+     "Damit einheitenbedingte Rechenfehler auffallen."
     ]
    }
   },
   "eu-year-de-medium-12-l22": {
    "de": {
-    "title": "Das optische Gitter und Spektren",
-    "theory": "Ein optisches Gitter besteht aus sehr vielen äquidistanten Spalten. Die hellen Maxima sind schärfer und heller als beim Doppelspalt. Es gilt d · sin α_k = k · λ. Weißes Licht wird in ein Spektrum zerlegt, weil jede Wellenlänge unter einem anderen Winkel abgelenkt wird. Gitterspektrometer bestimmen so Wellenlängen sehr genau.",
-    "sample": "Ein Gitter mit 500 Strichen pro mm wird mit Licht von 589 nm beleuchtet.",
-    "worked": "Mit d = 2 µm gilt sin α₁ = 589 nm : 2000 nm ≈ 0,29, also α₁ ≈ 17°. Das zweite Maximum liegt bei etwa 36°.",
+    "title": "Reflexion und Brechung mechanischer Wellen",
+    "theory": "Mechanische Wellen können an einer Grenze reflektiert oder in einen Bereich mit anderer Ausbreitungsgeschwindigkeit übertragen werden. Bei Reflexion gilt für idealisierte ebene Wellen Einfallswinkel gleich Reflexionswinkel. Bei Brechung bleibt die Frequenz an einer ruhenden Grenze durch die Quelle festgelegt; wenn sich die Geschwindigkeit ändert, ändert sich auch die Wellenlänge. Die Richtung hängt von den Ausbreitungseigenschaften beider Bereiche ab.",
+    "sample": "Wasserwellen treffen schräg auf einen flacheren Bereich. Hinter der Grenze laufen sie langsamer und ihre Wellenfront dreht sich.",
+    "worked": "Zeichne zuerst die Grenzlinie und das Lot. Markiere die einlaufende und reflektierte Richtung und prüfe beim übertragenen Strahl, wie die geänderte Geschwindigkeit bei gleichbleibender Frequenz die Wellenlänge beeinflusst.",
     "exercises": [
-     "Berechne den Winkel des ersten Maximums für 450 nm an diesem Gitter.",
-     "Bis zu welcher Ordnung sieht man Maxima?",
-     "Erkläre, warum eine CD in Regenbogenfarben schimmert.",
-     "Vergleiche Gitter- und Prismenspektrum.",
-     "Bestimme die Wellenlängen einer Quecksilberdampflampe."
+     "Was ist eine Reflexion einer Welle?",
+     "Wie wird der Reflexionswinkel bei einer idealen ebenen Welle gemessen?",
+     "Welche Größe bleibt an einer ruhenden Grenze durch die Quelle festgelegt?",
+     "Wie ändert sich die Wellenlänge bei kleinerer Ausbreitungsgeschwindigkeit und gleicher Frequenz?",
+     "Warum zeichnet man bei einer Grenzfläche ein Lot?"
     ],
     "test": [
-     "Woraus besteht ein optisches Gitter?",
-     "Wie lautet die Gittergleichung?",
-     "Unter welchem Winkel liegt das erste Maximum im Beispiel?",
-     "Warum entsteht aus weißem Licht ein Spektrum?",
-     "Wodurch unterscheiden sich Gittermaxima von Doppelspaltmaxima?"
+     "Was wird an einer Grenzfläche reflektiert?",
+     "Wie verhalten sich Einfalls- und Reflexionswinkel im idealen Modell?",
+     "Nenne eine Ursache für die Brechung einer Welle.",
+     "Was geschieht mit λ, wenn v sinkt und f konstant bleibt?",
+     "Welche Skizzenlinie steht senkrecht auf der Grenzfläche?"
     ],
     "steps": [
-     "Bestimme die Gitterkonstante d.",
-     "Setze in d · sin α = k · λ ein.",
-     "Berechne den Winkel.",
-     "Prüfe, ob sin α kleiner als 1 ist."
+     "Zeichne die Grenzfläche und konstruiere das Lot am Auftreffpunkt.",
+     "Trage Einfalls- und Reflexionswinkel zum Lot ein.",
+     "Vergleiche die Wellengeschwindigkeiten in beiden Bereichen.",
+     "Leite bei gleichbleibender Frequenz die Änderung der Wellenlänge ab."
     ],
     "answers": [
-     "aus vielen äquidistanten Spalten",
-     "d · sin α_k = k · λ",
-     "etwa 17°",
-     "jede Wellenlänge wird anders abgelenkt",
-     "sie sind schärfer und heller"
+     "Ein Teil der Welle kehrt in den ursprünglichen Bereich zurück.",
+     "Sie sind gleich groß und werden zum Lot gemessen.",
+     "Eine Änderung der Ausbreitungsgeschwindigkeit im neuen Medium.",
+     "Sie wird kleiner, weil v = f · λ und f gleich bleibt.",
+     "Das Lot definiert die Winkelrichtung unabhängig von der Oberfläche."
     ]
    }
   },
   "eu-year-de-medium-12-l23": {
    "de": {
-    "title": "Elektromagnetische Wellen",
-    "theory": "Ein Schwingkreis mit offener Bauform, der Hertzsche Dipol, strahlt elektromagnetische Wellen ab. Elektrisches und magnetisches Feld schwingen senkrecht zueinander und zur Ausbreitungsrichtung; die Wellen sind transversal und polarisierbar. Sie breiten sich im Vakuum mit c ≈ 3 · 10⁸ m/s aus. Maxwell sagte sie theoretisch voraus, Hertz wies sie 1886 nach.",
-    "sample": "Ein UKW-Sender strahlt auf 100 MHz.",
-    "worked": "Die Wellenlänge beträgt λ = 3 · 10⁸ : 10⁸ m = 3 m. Eine passende Dipolantenne ist etwa 1,5 m lang.",
+    "title": "Dopplereffekt bei Schallwellen",
+    "theory": "Bewegt sich eine Schallquelle relativ zu einer ruhenden Beobachtung, ändern sich die Abstände der ankommenden Wellenfronten. Beim Annähern treffen sie häufiger ein, beim Entfernen seltener. Für eine ruhende Beobachtung und eine Quelle, die sich entlang der Verbindungslinie bewegt, gilt näherungsweise f_beob = f_0 · c/(c − v_s) beim Annähern. Die Formel setzt gleichförmige Bewegung und v_s < c voraus.",
+    "sample": "Ein gleichmäßig fahrendes Einsatzfahrzeug sendet einen gleichbleibenden Ton aus. Vorbeigehende Menschen hören vor dem Vorbeifahren eine höhere und danach eine niedrigere Tonhöhe.",
+    "worked": "Erst lege die Bewegungsrichtung fest. Für eine nähernde Quelle ist der Abstand zwischen aufeinanderfolgenden Wellenfronten kleiner, also steigt die beobachtete Frequenz. Für eine quantitative Rechnung nutze die passende Formel und dokumentiere die Näherung für c.",
     "exercises": [
-     "Berechne die Wellenlänge eines WLAN-Signals mit 5 GHz.",
-     "Zeige die Polarisation von Mikrowellen mit einem Gitter.",
-     "Wer sagte elektromagnetische Wellen voraus?",
-     "Warum hat eine Dipolantenne die halbe Wellenlänge?",
-     "Beschreibe stehende Mikrowellen vor einer Metallplatte."
+     "Was verursacht den Dopplereffekt bei einer bewegten Schallquelle?",
+     "Wie verändert sich die gehörte Tonhöhe beim Annähern?",
+     "Warum ändert sich die Frequenz nach dem Vorbeifahren?",
+     "Welche Größen müssen für die vereinfachte Formel bekannt sein?",
+     "Warum gilt die Formel nicht, wenn die Quelle schneller als Schall ist?"
     ],
     "test": [
-     "Was strahlt elektromagnetische Wellen ab?",
-     "Wie schwingen E- und B-Feld?",
-     "Welche Wellenlänge hat der UKW-Sender?",
-     "Wer wies elektromagnetische Wellen nach?",
-     "Sind elektromagnetische Wellen polarisierbar?"
+     "Was beschreibt f_0 in der Formel?",
+     "Was bedeutet c?",
+     "Was passiert mit der Wellenlänge vor dem Fahrzeug?",
+     "Welche Beobachtung hört man beim Entfernen der Quelle?",
+     "Nenne eine Annahme des vereinfachten Modells."
     ],
     "steps": [
-     "Bestimme die Frequenz.",
-     "Danach: Wende λ = c : f an.",
-     "Bestimme die Antennenlänge.",
-     "Prüfe den Spektralbereich."
+     "Bestimme, ob sich Quelle und Beobachtung annähern oder entfernen.",
+     "Wähle das dazu passende Vorzeichen in der Modellformel.",
+     "Setze Frequenz, Schallgeschwindigkeit und Quellgeschwindigkeit mit Einheiten ein.",
+     "Prüfe die Bedingungen des Modells und interpretiere die Frequenzänderung."
     ],
     "answers": [
-     "ein Hertzscher Dipol",
-     "senkrecht zueinander und zur Ausbreitung",
-     "3 m",
-     "Heinrich Hertz",
-     "ja, weil sie transversal sind"
+     "Die relative Bewegung verändert die zeitlichen Abstände der eintreffenden Wellenfronten.",
+     "Sie steigt.",
+     "Nach dem Passieren entfernt sich die Quelle, sodass die Frequenz sinkt.",
+     "f_0, c und v_s sowie die Bewegungsrichtung.",
+     "Die hergeleitete Näherung setzt eine Quelle unterhalb der Schallgeschwindigkeit voraus."
     ]
    }
   },
@@ -914,36 +904,36 @@
   },
   "eu-year-de-medium-12-l25": {
    "de": {
-    "title": "Interferenz an dünnen Schichten",
-    "theory": "Fällt Licht auf eine dünne Schicht, etwa eine Seifenhaut oder einen Ölfilm, wird es an der Ober- und an der Unterseite reflektiert. Die beiden Teilwellen haben einen Gangunterschied, der von Schichtdicke, Brechzahl und Wellenlänge abhängt. Je nach Dicke verstärken oder schwächen sich bestimmte Farben. Entspiegelte Brillengläser nutzen destruktive Interferenz.",
-    "sample": "Eine Seifenblase schillert in wechselnden Farben, kurz vor dem Platzen wird sie oben dunkel.",
-    "worked": "Die Schichtdicke ändert sich ständig, damit auch die verstärkten Farben. Ist sie sehr dünn, löschen sich die reflektierten Wellen aus.",
+    "title": "Schallintensität und Dezibelpegel",
+    "theory": "Die Schallintensität beschreibt die übertragene Schallleistung pro Fläche. Der Pegel in Dezibel ist logarithmisch definiert: L = 10 · log₁₀(I/I₀), wobei I₀ eine festgelegte Referenzintensität ist. Eine zehnfache Intensität entspricht einer Pegeländerung von 10 dB. Der Pegel ist keine lineare Skala; Aussagen über Wahrnehmung benötigen zusätzliche Bedingungen wie Frequenz und Messsituation.",
+    "sample": "Zwei Messungen erfolgen unter vergleichbaren Bedingungen. In der zweiten Messung ist die Intensität zehnmal so groß wie in der ersten.",
+    "worked": "Setze das Verhältnis I₂/I₁ = 10 in die Pegeländerung ΔL = 10 · log₁₀(I₂/I₁) ein. Es folgt ΔL = 10 dB. Daraus allein folgt nicht, dass die Lautheit subjektiv exakt verdoppelt wahrgenommen wird.",
     "exercises": [
-     "Erkläre die Farben einer Seifenhaut.",
-     "Warum schillert ein Ölfilm auf einer Pfütze?",
-     "Wie funktioniert eine Entspiegelungsschicht?",
-     "Wie dick muss eine Schicht mit n = 1,38 für 550 nm Entspiegelung sein?",
-     "Untersuche Interferenzfarben an einer Seifenhaut im Drahtrahmen."
+     "Wie ist Schallintensität definiert?",
+     "Warum ist der Dezibelpegel logarithmisch?",
+     "Wie groß ist die Pegeländerung bei zehnfacher Intensität?",
+     "Warum lässt sich aus dem Pegel nicht ohne Weiteres die subjektive Lautheit ableiten?",
+     "Welche Bedingungen sollte man bei zwei Messungen vergleichbar halten?"
     ],
     "test": [
-     "Wo wird das Licht an einer dünnen Schicht reflektiert?",
-     "Wovon hängt der Gangunterschied ab?",
-     "Warum wird die Seifenblase kurz vor dem Platzen dunkel?",
-     "Welche Interferenz nutzt eine Entspiegelung?",
-     "Warum ändern sich die Farben der Seifenblase?"
+     "Welche Einheit kann für Intensität verwendet werden?",
+     "Was bedeutet eine zehnfache Intensität im idealen Pegelvergleich?",
+     "Ist die Dezibelskala linear?",
+     "Nenne eine Einflussgröße auf die Wahrnehmung von Schall.",
+     "Warum ist ein Messort im Vergleich zu dokumentieren?"
     ],
     "steps": [
-     "Bestimme Schichtdicke und Brechzahl.",
-     "Berechne den Gangunterschied.",
-     "Berücksichtige Phasensprünge bei der Reflexion.",
-     "Entscheide über Verstärkung oder Auslöschung."
+     "Notiere die Intensitäten und bilde das Verhältnis I₂/I₁.",
+     "Berechne ΔL = 10 · log₁₀(I₂/I₁).",
+     "Prüfe, ob Messbedingungen und Frequenzbereich vergleichbar sind.",
+     "Trenne den physikalischen Pegelwert von Aussagen über subjektive Wahrnehmung."
     ],
     "answers": [
-     "an der Ober- und Unterseite",
-     "von Dicke, Brechzahl und Wellenlänge",
-     "die Wellen löschen sich aus",
-     "destruktive Interferenz",
-     "die Schichtdicke ändert sich"
+     "Leistung des Schalls je Fläche, zum Beispiel in W/m².",
+     "Sie bildet große Intensitätsverhältnisse in handlichen Pegeländerungen ab.",
+     "10 dB.",
+     "Wahrnehmung hängt auch von Frequenz, Dauer und Bedingungen ab.",
+     "Abstand, Raum, Messgerät und Frequenzbereich."
     ]
    }
   }

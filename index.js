@@ -15827,9 +15827,18 @@ function litGradeIdsFor(country,stage){
  if(stage==='advanced')return ['Universitate / cercetare'];
  const localYears=country==='DE'&&typeof EDUCATION_SCHOOL_YEARS_DATA!=='undefined'?
   EDUCATION_SCHOOL_YEARS_DATA.DE?.[stage]:null;
- const globalGrades=localYears?.length?localYears:worldwideSchoolYears(country,stage,'literature');
- const grades=known[country]?.[stage]||globalGrades.map(x=>x.id)||profile?.grades?.[stage]||
-  (stage==='lower'?['Secundar inferior — studiu general']:stage==='medium'?['Secundar superior — studiu general']:['Primar — studiu general']);
+ const globalGrades=localYears?.length?localYears.map(x=>String(x.id)):
+  worldwideSchoolYears(country,stage,'literature').map(x=>String(x.id));
+ const profileGrades=Array.isArray(profile?.grades?.[stage])?
+  profile.grades[stage].map(x=>String(x)):[];
+ const knownGrades=known[country]?.[stage]||[];
+ // Country literature profiles are loaded before this picker and often carry
+ // a more precise year sequence than the generic worldwide fallback. Prefer
+ // them, then let the authored-year gate below hide years without real packs.
+ // Do not let an empty fallback array suppress those country-specific grades.
+ const grades=knownGrades.length?knownGrades:profileGrades.length?profileGrades:
+  globalGrades.length?globalGrades:
+   (stage==='lower'?['Secundar inferior — studiu general']:stage==='medium'?['Secundar superior — studiu general']:['Primar — studiu general']);
  if(typeof eduSubjectYearVisible!=='function')return grades;
  return grades.filter(g=>eduSubjectYearVisible(country,'literature',g));
 }
