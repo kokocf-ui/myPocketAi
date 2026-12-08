@@ -115,7 +115,15 @@
      "cifra: n%10, eliminare: n/10",
      "oglindit: y = y*10 + n%10"
     ],
-    "example": "52381 → cifrele pare 8 și 2 → 10."
+    "example": "52381 → cifrele pare 8 și 2 → 10.",
+    "advanced": {
+     "points": [
+      "Pseudocodul: atribuire (←), ramificare (Dacă… Altfel), ciclare (Cât timp / Pentru); fiecare instrucțiune are un singur efect.",
+      "Algoritmi elementari: suma/maximul unui șir, numărarea par/impar, verificarea primei; complexitatea se numără prin execuții de bază.",
+      "Parcurgerea unui vector: pentru i de la 1 la n — indexarea corectă (1-based în pseudocodul clasic) evită erorile de limită."
+     ],
+     "example": "Exemplu avansat: pentru vectorul 3, 7, 2, 9: s ← 0; pentru i ← 1,4: s ← s + v[i] → s = 21; maximul se menține într-o variabilă m ← v[1], actualizată la fiecare pas."
+    }
    }
   },
   {
@@ -132,7 +140,15 @@
     "formulas": [
      "Căutare binară: O(log n)"
     ],
-    "example": "Valori în [1, 100]: f[x]++ și apoi parcurgerea lui f."
+    "example": "Valori în [1, 100]: f[x]++ și apoi parcurgerea lui f.",
+    "advanced": {
+     "points": [
+      "Căutarea secvențială O(n); cea binară O(log n) numai pe vector sortat — verifică întâi sortarea.",
+      "Sortarea prin inserție O(n²) este stabilă; cea prin selecție minimizează schimburile; interclasarea O(n log n) folosește doi vectori ordonați.",
+      "Vectorii indexați de la 1: v[1..n]; numărul de elemente = n; parcurgerile parțiale (v[2..n-1]) cer atenție la limite."
+     ],
+     "example": "Exemplu avansat: căutarea binară a lui 7 în 1, 3, 5, 7, 9: interval [1,5] → mijloc 3 (valoare 5 < 7) → [4,5] → mijloc 4 (7 găsit) — 2 comparații, nu 4."
+    }
    }
   },
   {
@@ -147,7 +163,15 @@
      "struct: eticheta, câmpurile, apoi variabilele."
     ],
     "formulas": [],
-    "example": "„ana are o cana rosie”: cuvintele cu aceeași primă și ultimă literă sunt ana și o."
+    "example": "„ana are o cana rosie”: cuvintele cu aceeași primă și ultimă literă sunt ana și o.",
+    "advanced": {
+     "points": [
+      "Șirurile de caractere: strlen numără fără terminator, strcpy copiază cu tot cu „\u0000”, strcmp compară lexicografic.",
+      "Parcurgerea unui șir: pentru i de la 0 la strlen(s)−1; extragerea de subșiruri și numărarea aparițiilor unui caracter sunt teme frecvente.",
+      "Structurile (înregistrări): câmpuri de tipuri diferite; vectorii de înregistrări modelează tabele (elevi, produse)."
+     ],
+     "example": "Exemplu avansat: pentru s = „bacalaureat”, numărul aparițiilor lui „a”: 4 (pozițiile 1, 3, 7, 9) — parcurgere cu contor, fiecare „a” incrementat."
+    }
    }
   },
   {
@@ -162,7 +186,15 @@
      "Numerele cu exact trei divizori sunt pătrate de numere prime."
     ],
     "formulas": [],
-    "example": "f(1234) = 1 + 2 + 3 + 4 = 10 pentru suma recursivă a cifrelor."
+    "example": "f(1234) = 1 + 2 + 3 + 4 = 10 pentru suma recursivă a cifrelor.",
+    "advanced": {
+     "points": [
+      "Funcțiile întorc o valoare (return), procedurile execută acțiuni; parametrii se transmit prin valoare (copie) sau prin referință (adresă).",
+      "Recursivitatea: cazul de bază + pasul recursiv; f(n) = n·f(n−1) pentru factorial; fără bază → apeluri infinite.",
+      "Stiva de apeluri: fiecare apel își păstrează variabilele locale; revenirea se face în ordine inversă."
+     ],
+     "example": "Exemplu avansat: fib(5) recursiv: fib(5) = fib(4) + fib(3) = … = 5; arborele de apeluri are 15 noduri — numără-le pentru a înțelege costul O(2^n)."
+    }
    }
   },
   {
@@ -179,7 +211,15 @@
     "formulas": [
      "m_max = n(n − 1)/2"
     ],
-    "example": "Vectorul (2, 0, 2, 1, 1, 3, 6, 6, 3): rădăcina 2, frunzele 4, 5, 7, 8, 9."
+    "example": "Vectorul (2, 0, 2, 1, 1, 3, 6, 6, 3): rădăcina 2, frunzele 4, 5, 7, 8, 9.",
+    "advanced": {
+     "points": [
+      "Un graf G = (V, E) poate fi reprezentat prin matrice de adiacență (O(n²) memorie) sau liste de vecini (O(n + m)).",
+      "Parcurgerea în adâncime (DFS) folosește stiva/recursivitatea; în lățime (BFS) coada — BFS dă drumurile cele mai scurte în grafuri neponderate.",
+      "Un arbore este graf conex fără cicluri: n vârfuri, n−1 muchii; parcurgerile: preordine, inordine, postordine."
+     ],
+     "example": "Exemplu avansat: într-un arbore cu 7 noduri sunt 6 muchii; parcurgerea BFS dintr-un vârf vizitează nivelurile în ordine — distanțele în număr de muchii."
+    }
    }
   },
   {
@@ -198,7 +238,15 @@
      "A(n,k) = n!/(n−k)!",
      "C(n,k) = n!/(k!(n−k)!)"
     ],
-    "example": "Permutările lui {1, 2, 3}: 123, 132, 213, 231, 312, 321."
+    "example": "Permutările lui {1, 2, 3}: 123, 132, 213, 231, 312, 321.",
+    "advanced": {
+     "points": [
+      "Backtracking = căutare sistematică cu revenire: construiești pas cu pas, iar când condiția eșuează, dai înapoi.",
+      "Modelul: pentru fiecare variantă posibilă → dacă acceptabil → adaugă → continuă; altfel renunță (backtrack).",
+      "Permutările, aranjamentele și submulțimile se generează astfel; complexitatea O(n!) cere limite mici la examen."
+     ],
+     "example": "Exemplu avansat: permutările lui {1, 2, 3}: 123, 132, 213, 231, 312, 321 (6 = 3!); arborele de backtracking are niveluri = poziții, ramuri = elemente neutilizate."
+    }
    }
   },
   {
@@ -213,7 +261,15 @@
      "Declară variabilele cu tipuri suficient de mari (long long pentru produse)."
     ],
     "formulas": [],
-    "example": "Nota estimată = (punctaj + 10) / 10."
+    "example": "Nota estimată = (punctaj + 10) / 10.",
+    "advanced": {
+     "points": [
+      "Subiectul I cere algoritmi elementari; subiectul II — eficiență și structuri; subiectul III — grafuri/backtracking — alocă timp descrescător.",
+      "La pseudocod, execută manual pe un exemplu mic (n = 3–4) înainte de a răspunde.",
+      "Verifică indexurile (0 vs 1), condițiile de oprire și tipurile (întreg vs real)."
+     ],
+     "example": "Exemplu avansat: pentru o întrebare despre complexitate, rulează mental algoritmul pe n = 4: dacă execuțiile sunt 10 ≈ n²/2 + …, răspunsul este O(n²) — compară cu variantele date."
+    }
    }
   }
  ],
@@ -1480,5 +1536,5 @@
    "explanation": "Perechile sunt 12,13,14,23,24,34. A patra este 23; nu generăm și 32, deoarece ordinea din fiecare pereche este crescătoare."
   }
  ],
- "version": "d28672223df8e00bf60372d9d9eaf3e200e04f55285809fdb9710a5b15b10f2d"
+ "version": "696a0859e9ace9562c075d039e385fd8ed1e536f08da9f4984553e9eb9f1c9d2"
 }

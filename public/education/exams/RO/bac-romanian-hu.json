@@ -303,7 +303,15 @@
      "La completare, verifică acordul: „succesul lor”, „răspunsurile lui”."
     ],
     "formulas": [],
-    "example": "Exemplu: „Proiectul la care a lucrat” — prepoziție + pronume relativ."
+    "example": "Exemplu: „Proiectul la care a lucrat” — prepoziție + pronume relativ.",
+    "advanced": {
+     "points": [
+      "A nem irodalmi szöveg grilái: a főállítás, a részletek és az összefüggések külön kategóriák; az igaz/hamis (A/F) tételeknél minden állítás külön ellenőrzendő.",
+      "A szókincsbővítés eszközei: képzés (elő-, utótag), összetétel, átvétel; a mondatbővítés módjai (alá- és mellérendelés).",
+      "A hiányzó mondat pótlása: a kötőszavak (ezért, továbbá, ugyanakkor) és a hivatkozószavak jelzik a helyet."
+     ],
+     "example": "Példa haladó szinten: egy bekezdésben az „Ezért” kötőszó ok-okozati kapcsolatra utal — a hiányzó mondat következtetés lesz; az ellenőrzés: olvasd végig a szöveget a pótlással, és ellenőrizd a koherenciát."
+    }
    }
   },
   {
@@ -318,7 +326,15 @@
      "Eseul: introducere, cuprins cu cele patru repere oficiale, închidere; minimum 300 de cuvinte."
     ],
     "formulas": [],
-    "example": "Structură eseu: introducere → textul studiat (încadrare + secvență) → textul dat (încadrare + secvență) → comparație + experiență culturală → concluzie."
+    "example": "Structură eseu: introducere → textul studiat (încadrare + secvență) → textul dat (încadrare + secvență) → comparație + experiență culturală → concluzie.",
+    "advanced": {
+     "points": [
+      "Az érvelő fogalmazás: tézis, érvek (2–3, példákkal), ellenérv és cáfolat, összegzés; a kötőszavak (először, másodszor, végül) adják a szerkezetet.",
+      "A szépirodalmi szöveg elemzése: téma, motivumok, képek, alakzatok, hangulat, a mű mondanivalója; az esszé a szövegre épül, nem mellébeszél.",
+      "A nyelvhelyesség: ragozás, szórend, írásjelek; a fogalmazás terjedelme a feladat szerint."
+     ],
+     "example": "Példa haladó szinten: egy József Attila-vershez írt esszében: tézis (az elmagányosodás), érvek (a képek: „tenger”, „part”), példák (verssorok idézése), összegzés (a vers mai aktualitása) — négy blokk."
+    }
    }
   },
   {
@@ -333,7 +349,15 @@
      "Acordul: „prietenii mei” — articolul hotărât se acordă cu posesivul."
     ],
     "formulas": [],
-    "example": "Exemplu: „a sta o vreme” = o perioadă scurtă de timp, nu anotimpul."
+    "example": "Exemplu: „a sta o vreme” = o perioadă scurtă de timp, nu anotimpul.",
+    "advanced": {
+     "points": [
+      "A szótárhasználat és az időbeosztás (10 perc terv, 50 perc írás, 10 perc ellenőrzés) a siker alapja.",
+      "A gyakorlás: korábbi tételek, önellenőrzés; a hibák (ragok, írásjelek) jegyzéke és javítása.",
+      "A fogalmazás vázlata: bevezetés, törzs, befejezés — minden bekezdés egy gondolat."
+     ],
+     "example": "Példa haladó szinten: egy érettségi tételnél a vázlat 5 perc alatt készül el; a bekezdések a vázlat szerint íródnak; az ellenőrzés a ragozásra és az írásjelekre koncentrál."
+    }
    }
   }
  ],
@@ -1219,5 +1243,5 @@
    "explanation": "Expresia înseamnă „a fi curajos, a nu se teme”."
   }
  ],
- "version": "f762d360946998011e1e916fec7b35fc0f68e542c21485b03ef4fbcdd2f66501"
+ "version": "32f363d367f40bae272282af9d843030b279d7af715f58449c7e24cb678dbdf5"
 }

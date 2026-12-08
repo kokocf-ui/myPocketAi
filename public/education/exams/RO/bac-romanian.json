@@ -1839,7 +1839,15 @@
      "Răspuns = informație din text + formulare proprie",
      "Trăsătură = numire + secvență-suport + explicație"
     ],
-    "example": "„Indică sensul secvenței «nu se lăsa terminată în grabă»” → Cartea cerea o lectură lentă și atentă."
+    "example": "„Indică sensul secvenței «nu se lăsa terminată în grabă»” → Cartea cerea o lectură lentă și atentă.",
+    "advanced": {
+     "points": [
+      "Lectura: ideea principală se deduce din titlu, repetiții și final; informațiile explicite se localizează, cele implicite se deduc.",
+      "Textul nonliterar: structură (introducere, cuprins, concluzie), mijloacele de îmbogățire a vocabularului (derivare, compunere, împrumuturi).",
+      "Strategii de citire rapidă: sublinierea cuvintelor-cheie, întrebările (cine, ce, când, de ce), rezumatul oral."
+     ],
+     "example": "Exemplu avansat: la un text despre schimbările climatice, notează: tema (clima), datele (temperaturi, emisii), cauzele, soluțiile — cele patru categorii acoperă orice întrebare de înțelegere."
+    }
    }
   },
   {
@@ -1857,7 +1865,15 @@
     "formulas": [
      "Răspuns = termen de specialitate + explicație + secvență din text"
     ],
-    "example": "„MARIA (cu glas tremurat)” — notația arată emoția personajului și tensiunea scenei."
+    "example": "„MARIA (cu glas tremurat)” — notația arată emoția personajului și tensiunea scenei.",
+    "advanced": {
+     "points": [
+      "Limba și stilul: registrele (elevat, colocvial, de specialitate), figurile de stil (metaforă, comparație, personificare, hiperbolă), mijloacele de expresivitate.",
+      "Morfologie: părțile de vorbire flexibile și neflexibile; sintaxa: propoziții, fraze, relații (subiect-predicat, atribute).",
+      "Ortografie și punctuație: cratima, virgula între propoziții, ghilimelele, cratima în compuse („la 15 ani”)."
+     ],
+     "example": "Exemplu avansat: „Timpul este un râu care curge” — metaforă (timp = râu), personificare (curge), fără instrument de comparație; clasificarea figurilor se face după criterii (sens, structură)."
+    }
    }
   },
   {
@@ -1875,7 +1891,15 @@
     "formulas": [
      "Opinie (1p) + 2 argumente (5p + 5p) + concluzie (1p) + redactare (8p)"
     ],
-    "example": "„Consider că un eșec poate deveni un punct de plecare. În primul rând, în fragment, Irina…”"
+    "example": "„Consider că un eșec poate deveni un punct de plecare. În primul rând, în fragment, Irina…”",
+    "advanced": {
+     "points": [
+      "Textul argumentativ: teză → argumente (2–3, cu exemple) → concluzie; conectorii logici (în primul rând, în plus, prin urmare) structurează discursul.",
+      "Argumentarea: deducție (premise → conclucție), inducție (cazuri → regulă), abducție (cea mai bună explicație); exemplul și contraexemplul.",
+      "Eseul liber: coerență (idei în ordine), coeziune (conectori), adecvarea la temă; lungimea respectă cerința."
+     ],
+     "example": "Exemplu avansat: la tema „Importanța lecturii”: teza (lectura formează gândirea), argumente (vocabular, empatie — cu exemple din experiență), concluzie (recomandarea cititului zilnic) — structura în 3 pași."
+    }
    }
   },
   {
@@ -1894,7 +1918,15 @@
      "Eseu = încadrare + 2 secvențe comentate + 2 elemente de structură/limbaj",
      "Redactare: 1 + 1 + 3 + 2 + 2 + 2 + 1 = 12 puncte"
     ],
-    "example": "„Ion” (1920): roman realist obiectiv; simetria incipit–final prin imaginea drumului."
+    "example": "„Ion” (1920): roman realist obiectiv; simetria incipit–final prin imaginea drumului.",
+    "advanced": {
+     "points": [
+      "Analiza unui text liric: tema, motivele (iubirea, natura, timpul), structura (strofe, versuri), imagini artistice (vizuale, auditive), figuri de stil, viziunea despre lume.",
+      "Eseul despre operă: date despre autor și curent (realism, romantism, modernism), momente ale subiectului (la epic), personaje (la epic/dramatic), semnificația titlului.",
+      "Curente: romantism (Eminescu — „Luceafărul”), realism (Creangă, Caragiale), modernism (Arghezi, Barbu, Bacovia) — trăsături + reprezentanți."
+     ],
+     "example": "Exemplu avansat: pentru „Plumb” (Bacovia): tema (izolarea, moartea), motivele (plumbul, sicriul, florile de plumb), imagini (vizuale — gri, auditive — clopotul), viziune (sămănătorist? nu — expresionist), titlul (materialul greu = apăsarea sufletească)."
+    }
    }
   },
   {
@@ -1909,7 +1941,15 @@
      "Realul și umanistul au aceiași 17 autori canonici, dar și conținuturi sau niveluri de aprofundare diferite; verifică programa și cerința profilului.",
      "Ortografia și punctuația se punctează la toate subiectele."
     ],
-    "example": "Nota estimată = (punctaj + 10) / 10; de exemplu 66 de puncte din 90 ⇒ nota 7,60."
+    "example": "Nota estimată = (punctaj + 10) / 10; de exemplu 66 de puncte din 90 ⇒ nota 7,60.",
+    "advanced": {
+     "points": [
+      "Structurile standard: argumentativ (teză-argumente-concluzie), analitic (elemente + semnificație), comparativ (2 opere) — învață schemele.",
+      "Termenii critici (metaforă, personaj, curent, viziune) se definesc o dată și se folosesc corect.",
+      "Timpul: 20 minute plan, 60 minute redactare, 10 minute verificare la proba de română."
+     ],
+     "example": "Exemplu avansat: la un eseu despre Ion (Rebreanu): teza (realismul psihologic), personajul (Ion — obsesia pământului), scenele-cheie (arta moștenirii), semnificația titlului (numele = tip uman) — patru blocuri standard."
+    }
    }
   }
  ],
@@ -6937,5 +6977,5 @@
    ]
   }
  ],
- "version": "be79278a0a3bea478438a2779ccbd5cf53d494b8c4e8929c89fd79531232fe96"
+ "version": "cc74e6890e6c38dd872a62d5cf39981b37473955006b607d29bcc1b5e022a246"
 }

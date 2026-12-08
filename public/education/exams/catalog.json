@@ -285,7 +285,7 @@
    "exam": "bac",
    "subject": "biology",
    "file": "RO/bac-biology.json",
-   "version": "f844cc327fc82b4a24d511ea00f55138e4f236ccecc278f180abb692d96879ed",
+   "version": "e6b927ecf3d8072071ac6792e37cbbc550e82c0da548b7f8e7c2d43b79458739",
    "items": 68,
    "title": "Bacalaureat — Biologie: Anatomie și fiziologie umană, genetică și ecologie umană"
   },
@@ -294,7 +294,7 @@
    "exam": "bac",
    "subject": "chemistry",
    "file": "RO/bac-chemistry.json",
-   "version": "bc091e3d75b2a29b38ce581f0c00576f317a35d8514a90f4f4a653cacd5fc740",
+   "version": "dbd6018ef8898f3866bf5e28cb442d6f7453b5d50ec064d073d4d04b6da2f393",
    "items": 56,
    "title": "Bacalaureat — Chimie organică"
   },
@@ -303,7 +303,7 @@
    "exam": "bac",
    "subject": "computing",
    "file": "RO/bac-computing.json",
-   "version": "d28672223df8e00bf60372d9d9eaf3e200e04f55285809fdb9710a5b15b10f2d",
+   "version": "696a0859e9ace9562c075d039e385fd8ed1e536f08da9f4984553e9eb9f1c9d2",
    "items": 66,
    "title": "Bacalaureat — Informatică C/C++ (matematică-informatică)"
   },
@@ -312,7 +312,7 @@
    "exam": "bac",
    "subject": "foreign",
    "file": "RO/bac-foreign.json",
-   "version": "0d142e63210e943d0ec94fc59e09f1210e0aa5eccd365c66b3401efc92547ac7",
+   "version": "8658e08402223ab7aeb07915172617a64e14db359a3778f105daaacf58ec5d77",
    "items": 59,
    "title": "Bacalaureat — Proba C: limba engleză (B1–B2, citire și scriere)"
   },
@@ -321,7 +321,7 @@
    "exam": "bac",
    "subject": "geography",
    "file": "RO/bac-geography.json",
-   "version": "ed394ad1ffb175749f8097e14b7cbedd52c0c043644067b87b8e77637f9d269b",
+   "version": "1da9237f241eb234d7c7441b040dbe0dd528cae22098696f47e5aaaa63d429e3",
    "items": 59,
    "title": "Bacalaureat — Geografie: Europa, România, Uniunea Europeană"
   },
@@ -330,7 +330,7 @@
    "exam": "bac",
    "subject": "history",
    "file": "RO/bac-history.json",
-   "version": "b4328da8fc5696232694085dc31edcd394f89b06debc161f299fdaac2af4c467",
+   "version": "35556a85900ad86005a51c94b11c84d6eece84433f810b3377610445770d15de",
    "items": 81,
    "title": "Bacalaureat — Istorie (profil umanist / pedagogic)"
   },
@@ -339,7 +339,7 @@
    "exam": "bac",
    "subject": "math",
    "file": "RO/bac-math.json",
-   "version": "78e17e74c8f21340c6a4940323d9b392ae873403f9561c8bdeefb9284f69c9a0",
+   "version": "ac8dcd2c70e1ee50e602e732138366a0a3486e80acfb6f565c5cb89fa335f77c",
    "items": 114,
    "title": "Bacalaureat — Matematică M_mate-info"
   },
@@ -348,7 +348,7 @@
    "exam": "bac",
    "subject": "native",
    "file": "RO/bac-native.json",
-   "version": "afd732bf1a579341e3d077edb23742f80c5e243b927df3f79ac1f65ecd19aa22",
+   "version": "34fd9f4137ed8b2590198ecc594e9d4111154c6166bc64f3b1c31cf772c440a4",
    "items": 87,
    "title": "Bacalaureat — Limba și literatura maghiară maternă (Magyar nyelv és irodalom)"
   },
@@ -357,7 +357,7 @@
    "exam": "bac",
    "subject": "philosophy",
    "file": "RO/bac-philosophy.json",
-   "version": "db4924e6ef14a37fc5b1a11838c0ae56a49cea9eb50b4e08a6cd4b4ed735cf34",
+   "version": "3947d5db80e3f4cda0b881dfdede69b7bd0d4088d710b434dfc589b428fdc2e2",
    "items": 58,
    "title": "Bacalaureat — Filosofie (profil umanist)"
   },
@@ -366,7 +366,7 @@
    "exam": "bac",
    "subject": "physics",
    "file": "RO/bac-physics.json",
-   "version": "8c2d44059b3ad7a5109ca5d111fba591026e10b3c8f13f85b71ae600ee116442",
+   "version": "53041a7fdca201cf4c899164fbdfb49f0783b24199ee39a1905371450762cf07",
    "items": 61,
    "title": "Bacalaureat — Fizică (filiera teoretică, profil real)"
   },
@@ -375,7 +375,7 @@
    "exam": "bac",
    "subject": "romanian",
    "file": "RO/bac-romanian.json",
-   "version": "be79278a0a3bea478438a2779ccbd5cf53d494b8c4e8929c89fd79531232fe96",
+   "version": "cc74e6890e6c38dd872a62d5cf39981b37473955006b607d29bcc1b5e022a246",
    "items": 159,
    "title": "Bacalaureat — Limba și literatura română (real/tehnologic și umanist/pedagogic)"
   },
@@ -384,7 +384,7 @@
    "exam": "bac",
    "subject": "romanian-hu",
    "file": "RO/bac-romanian-hu.json",
-   "version": "f762d360946998011e1e916fec7b35fc0f68e542c21485b03ef4fbcdd2f66501",
+   "version": "32f363d367f40bae272282af9d843030b279d7af715f58449c7e24cb678dbdf5",
    "items": 28,
    "title": "Limba și literatura română pentru secțiile cu predare în limba maghiară — BAC 2027 (două lucrări fixe)"
   },
@@ -470,5 +470,5 @@
    "title": "Fizică — Admitere (proba P2 UPB, model Fizică F 2026)"
   }
  ],
- "version": "f692bef1b0989b84844a687e6d4ac9adc02733d27b28d85588e08351d4dd37e6"
+ "version": "ffe8d6801a37741cc6d97c1b749fd328f548518f969f6e05ec4e46e267bb9bde"
 }

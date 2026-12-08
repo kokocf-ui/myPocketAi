@@ -80,7 +80,15 @@
      "Ideea principală se verifică pe tot textul, nu pe o singură frază."
     ],
     "formulas": [],
-    "example": "„The experiment was meant to last six months” → planned duration: six months."
+    "example": "„The experiment was meant to last six months” → planned duration: six months.",
+    "advanced": {
+     "points": [
+      "Identifică tema din titlu și prima frază; întrebările „main idea” cer mesajul global, „detail” — o informație explicită, „inference” — o deducție.",
+      "Vocabularul din context: prefixele (un-, re-, dis-), sufixele (-ment, -ness) și sinonimele ajută la înțelegerea cuvintelor necunoscute.",
+      "Textele argumentative: opinia autorului se găsește în thesis statement (prima/ultima frază a paragrafului)."
+     ],
+     "example": "Exemplu avansat: „The unprecedented rise in temperatures…” — „un-” (negare) + „precedented” (precedent) = fără precedent; deducția din prefixe evită dicționarul."
+    }
    }
   },
   {
@@ -96,7 +104,15 @@
      "„Don't have to” ≠ „mustn't”."
     ],
     "formulas": [],
-    "example": "If I had more time, I would learn another language."
+    "example": "If I had more time, I would learn another language.",
+    "advanced": {
+     "points": [
+      "Timpurile: Present Simple (rutină), Present Continuous (acum), Past Simple (acțiune terminată), Present Perfect (experiență fără moment precis), Future (will/going to).",
+      "Condiționalul: Type 1 (posibil: If + prezent, will + infinitiv), Type 2 (ipotetic: If + past, would + infinitiv).",
+      "Vozile: activă vs pasivă (be + participiu); vorbirea directă/indirectă (schimbarea timpelor și a pronumelor)."
+     ],
+     "example": "Exemplu avansat: „If I had studied, I would have passed” — Type 3 (trecut ipotetic): If + Past Perfect, would + have + participiu; greșeala frecventă: „would had”."
+    }
    }
   },
   {
@@ -111,7 +127,15 @@
      "Clasa gramaticală cerută de context: substantiv, adjectiv, adverb."
     ],
     "formulas": [],
-    "example": "The meeting was put off until next week."
+    "example": "The meeting was put off until next week.",
+    "advanced": {
+     "points": [
+      "Colocațiile: make a decision (nu do), take place, heavy rain, strong coffee — învață perechile, nu cuvintele izolat.",
+      "Falsii prieteni: „actually” (de fapt, nu actualmente), „eventually” (în cele din urmă), „library” (bibliotecă, nu librărie).",
+      "Prepozițiile: interested IN, good AT, afraid OF; phrasal verbs: give up, take off, look after — sensul se schimbă cu particula."
+     ],
+     "example": "Exemplu avansat: „He gave up smoking” (s-a lăsat) vs „He gave out the leaflets” (a împărțit) — aceeași verb, particule diferite, sensuri diferite; contextul decide."
+    }
    }
   },
   {
@@ -126,7 +150,15 @@
      "Recitește pentru ortografie și punctuație."
     ],
     "formulas": [],
-    "example": "Email: Hi Alex, … Write soon, Ana."
+    "example": "Email: Hi Alex, … Write soon, Ana.",
+    "advanced": {
+     "points": [
+      "Emailul/eseul: formule de adresare (Dear Sir/Madam), introducere (scopul), corpul (2 paragrafe), încheiere (formula de politețe); ton formal vs informal.",
+      "Eseul argumentativ: teză, 2 argumente cu exemple, concluzie; conectorii (Moreover, However, In conclusion) dau coeziune.",
+      "Verifică: timpul verbal consecvent, acordul subiect-verb, ortografia cuvintelor-cheie; respectă numărul de cuvinte."
+     ],
+     "example": "Exemplu avansat: la un email formal de cerere: „I am writing to enquire about…” (introducere) → detaliile → „I look forward to your reply” (încheiere) — formulele standard economisesc timp și puncte."
+    }
    }
   },
   {
@@ -141,7 +173,15 @@
      "Aceeași structură se aplică, adaptat, și altor limbi."
     ],
     "formulas": [],
-    "example": "Punctaj de 70/90 ≈ nivel B1–B2 la scris și citit (orientativ)."
+    "example": "Punctaj de 70/90 ≈ nivel B1–B2 la scris și citit (orientativ).",
+    "advanced": {
+     "points": [
+      "Nivelurile CEFR: B1 (mesaje simple), B2 (texte clare pe teme variate), C1 (texte complexe, fluent) — țintește B2 la bac.",
+      "Timpul: 30 min lectură, 20 min gramatică/vocabular, 70 min writing; lasă 10 min verificare.",
+      "Ascultarea: notează cuvintele-cheie în timp ce asculți; nu încerca să înțelegi fiecare cuvânt."
+     ],
+     "example": "Exemplu avansat: pentru un eseu de 150 de cuvinte, schița în 5 minute (teză + 2 argumente + concluzie) previne depășirea și repetițiile — structura contează mai mult decât cuvintele rare."
+    }
    }
   }
  ],
@@ -1330,5 +1370,5 @@
    "explanation": "A clear structure helps the examiner follow your argument."
   }
  ],
- "version": "0d142e63210e943d0ec94fc59e09f1210e0aa5eccd365c66b3401efc92547ac7"
+ "version": "8658e08402223ab7aeb07915172617a64e14db359a3778f105daaacf58ec5d77"
 }
