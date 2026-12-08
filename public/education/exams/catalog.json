@@ -87,7 +87,7 @@
    "exam": "gcse",
    "subject": "art",
    "file": "GB-ENG/gcse-art.json",
-   "version": "20d22dc4246083a49008bd045882fa6d864eec07a317c5f74b4201fccd582b61",
+   "version": "b0f0a41228ee1460182e12431fa0a0d4ef41a2c6d1312fec37b72e494cdb5d32",
    "items": 46,
    "title": "GCSE Art and Design (AQA 8201 · knowledge and planning)"
   },
@@ -96,7 +96,7 @@
    "exam": "gcse",
    "subject": "computing",
    "file": "GB-ENG/gcse-computing.json",
-   "version": "5cc3141deffd14a86ce50d3177478b227c5ad8536df4eccd5a68086baadee894",
+   "version": "e48f255a1c93b4897da6b9e6efbfb39232c26fb6177722a26198fd6b992affa7",
    "items": 151,
    "title": "GCSE Computer Science (AQA 8525 model)"
   },
@@ -105,7 +105,7 @@
    "exam": "gcse",
    "subject": "english",
    "file": "GB-ENG/gcse-english.json",
-   "version": "3ee34b4288a01fa99eb04b2d5ffa68d9b8e6df6951361af183c53ac149ca95ff",
+   "version": "e0e76b852b71eeb31a1ff64c365b41c4972d5500600cefd39e7d1acce3d4e0dc",
    "items": 95,
    "title": "GCSE English Language (AQA 8700 model)"
   },
@@ -114,7 +114,7 @@
    "exam": "gcse",
    "subject": "foreign",
    "file": "GB-ENG/gcse-foreign.json",
-   "version": "ff81de36e30adb146115a1300473840818285ede0453345114910bad995002af",
+   "version": "544cfed51e86aeca3cb67810bd7754e5720d592a3b0c79284761683109b2384b",
    "items": 62,
    "title": "GCSE French (AQA 8652 model, Higher tier)"
   },
@@ -123,7 +123,7 @@
    "exam": "gcse",
    "subject": "geography",
    "file": "GB-ENG/gcse-geography.json",
-   "version": "b9b6a38e1860f002e9eb83dc1209772fe745375a55cad21ae5497e27ca6c7433",
+   "version": "767067eb0a8bc5246236d6d8824e26f730ca5003b7c6d564d833c1f9ab833b13",
    "items": 147,
    "title": "GCSE Geography (AQA 8035 model)"
   },
@@ -132,7 +132,7 @@
    "exam": "gcse",
    "subject": "history",
    "file": "GB-ENG/gcse-history.json",
-   "version": "4ea89c55807f9807776515ff9092dce5a7f311bac2c448a973a112079cde31bc",
+   "version": "7d80d9291908e13c282a5ac964c68d5cdc86600c76d4413ec9fb10121e3c855e",
    "items": 70,
    "title": "GCSE History (AQA 8145 model)"
   },
@@ -141,7 +141,7 @@
    "exam": "gcse",
    "subject": "math",
    "file": "GB-ENG/gcse-math.json",
-   "version": "db1ee8a78848ca86e43f5680dbfa07dd74781be9db8e3d364e7ad3e3b07619ba",
+   "version": "658ec90a1f9054f620553cb4e1b626421dea36b870506dbd52306da83654b0f1",
    "items": 96,
    "title": "GCSE Mathematics (AQA 8300 model)"
   },
@@ -150,7 +150,7 @@
    "exam": "gcse",
    "subject": "science",
    "file": "GB-ENG/gcse-science.json",
-   "version": "88561f4461e63d57bd1e22a14ba50efa17bca5a5088aedfa63a4761eca072497",
+   "version": "5ef019aa085b80b3428cf1cd2171c181348e78ff5fb4810c669016ec60ea11a1",
    "items": 252,
    "title": "GCSE Combined Science: Trilogy (AQA 8464 model)"
   },
@@ -470,5 +470,5 @@
    "title": "Fizică — Admitere (proba P2 UPB, model Fizică F 2026)"
   }
  ],
- "version": "a3c8bb8274f067c10adc341021f69ca9b26de5fc3d659e33b2821c1fa3ae46cc"
+ "version": "e5f502b90b0a72fba3a106c0491274758970f85b4f55030ef685a05956a6726a"
 }
