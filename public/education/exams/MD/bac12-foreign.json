@@ -190,7 +190,15 @@
      "Ideea principală a textului acoperă toate paragrafele."
     ],
     "formulas": [],
-    "example": "Sarcina V: „FALSE — “Publishers were surprised.””"
+    "example": "Sarcina V: „FALSE — “Publishers were surprised.””",
+    "advanced": {
+     "points": [
+      "La adevărat/fals/nu se menționează, „Not given\" înseamnă că informația nu apare deloc în text — nu că este falsă; diferența se decide doar din text.",
+      "Sensul cuvintelor se deduce din context: propozițiile dinainte și după oferă sinonime, antonime sau exemple care explică termenul necunoscut.",
+      "Pentru ideea principală, se ignoră exemplele și detaliile și se întreabă: „Ce ar spune autorul într-o singură propoziție despre subiect?\""
+     ],
+     "example": "Într-un text despre volunteering, propoziția „However, not all students can afford to work without pay\" marchează o contra-idee — cuvântul „however\" semnalează că argumentul anterior se nuanțează."
+    }
    }
   },
   {
@@ -205,7 +213,15 @@
      "Vorbirea indirectă: ordinea cuvintelor ca în enunț."
     ],
     "formulas": [],
-    "example": "“If I had more time, I would travel more.”"
+    "example": "“If I had more time, I would travel more.”",
+    "advanced": {
+     "points": [
+      "Second conditional: if + past simple, would + infinitive („If I studied more, I would pass\") — situații ipotice în prezent; third conditional: if + past perfect, would + have + past participle — regret în trecut.",
+      "Colocațiile se învață ca unități: „make a decision\" (nu do „a decision\"), „heavy rain\" (nu strong rain); apar frecvent la Use of English.",
+      "Vorbirea indirectă schimbă timpul verbelor cu un pas în trecut („I am tired\" → He said he was tired) și adverbele (now → then, today → that day)."
+     ],
+     "example": "Transformare: „If I had known, I would have called you\" (third conditional) exprimă regretul că nu am știut — structura se recunoaște după „would have\" + participiu trecut."
+    }
    }
   },
   {
@@ -220,7 +236,15 @@
      "Opinie + justificare; concluzie."
     ],
     "formulas": [],
-    "example": "Folosește conectori: however, moreover, therefore, for example."
+    "example": "Folosește conectori: however, moreover, therefore, for example.",
+    "advanced": {
+     "points": [
+      "Eseul (250 cuvinte) cere structură: introducere cu thesis, 2–3 paragrafe de argument (topic sentence + dezvoltare + exemplu), concluzie; organizarea se punctează separat.",
+      "Conectorii ridică nota: „moreover\", „on the other hand\", „for instance\", „in conclusion\"; evită repetarea lui „and\" la începutul fiecărei propoziții.",
+      "Registru: în eseu se folosește formal („It is widely believed that...\"), nu colocvial („a lot of guys think...\"); timpul prezent și perfectul sunt predominante."
+     ],
+     "example": "Paragraf model: topic sentence („Remote work has clear advantages for companies.\") + dezvoltare (costuri mai mici, acces la talente) + exemplu („A 2024 survey showed that 60% of firms reduced office costs.\") — o idee per paragraf."
+    }
    }
   },
   {
@@ -235,7 +259,15 @@
      "Respectă volumul: 90–100 de cuvinte."
     ],
     "formulas": [],
-    "example": "The Sydney Opera House, Australia — sail-shaped roofs, UNESCO World Heritage Site."
+    "example": "The Sydney Opera House, Australia — sail-shaped roofs, UNESCO World Heritage Site.",
+    "advanced": {
+     "points": [
+      "Partea de cultură generală cere cunoștințe despre țările vorbitoare: sistemele de educație, sărbătorile, valorile (punctualitate, egalitate) și evenimentele istorice majore.",
+      "Comparația culturilor: se răspunde prin exemple concrete din ambele țări („In the UK..., while in Moldova...\"), nu prin generalități.",
+      "Diferențele de politețe (formulări indirecte în engleză: „Could you...?\" vs „Give me...\") sunt subiecte frecvente de interviuri și eseuri."
+     ],
+     "example": "Într-o comparație a examenelor, în UK GCSE se susține la 16 ani, iar în Moldova BAC-ul la 18–19 ani — diferența de structură și vârstă este un exemplu concret de răspuns cultural."
+    }
    }
   },
   {
@@ -249,7 +281,15 @@
      "Numără cuvintele la final."
     ],
     "formulas": [],
-    "example": "Notă estimată după un barem de convertire orientativ (100 de puncte)."
+    "example": "Notă estimată după un barem de convertire orientativ (100 de puncte).",
+    "advanced": {
+     "points": [
+      "Strategie: partea de reading se citește prima oară rapid (skimming), apoi se caută răspunsurile la întrebări (scanning); esențial este timpul — 30 min reading, 45 min writing.",
+      "La writing, primele 5 minute se fac planul (idei + conectori); ultimele 5 minute verifică timpurile, articolul și ortografia.",
+      "Erori frecvente: confuzia „affect/effect\", „since/for\", omiterea articolului („the most important\") și propozițiile fără verb finit."
+     ],
+     "example": "Simulare completă: un text de 400 cuvinte cu 7 sarcini + un eseu de 250 cuvinte în 75 de minute; autoverificarea cu checklist (structură, timpuri, conectori, greșeli frecvente) aduce puncte „gratis\"."
+    }
    }
   }
  ],
@@ -1662,5 +1702,5 @@
    "explanation": "Trinity College Dublin houses the Old Library and the Book of Kells."
   }
  ],
- "version": "4abe46fda7007154657fa03a0cd3cf4e117684b7d50a2cf1e3a3b7d2eaaba0c1"
+ "version": "78d6fb69406423d3944eb3c81519a9597b9756378b02e73e36e2624bbc06d86a"
 }

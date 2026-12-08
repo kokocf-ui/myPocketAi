@@ -125,7 +125,15 @@
      "Totalitarisme: fascism (Italia), nazism (Germania), stalinism (URSS)."
     ],
     "formulas": [],
-    "example": "Item tipic: „Numește un eveniment…” 1p + „Argumentează” 2p (cu exemplu)."
+    "example": "Item tipic: „Numește un eveniment…” 1p + „Argumentează” 2p (cu exemplu).",
+    "advanced": {
+     "points": [
+      "România Mare (1918–1940): reforma agrară (1921), votul universal (1918), industrializarea și Marea Criză (1929–1933) care a afectat agricultura.",
+      "Basarabia în perioada interbelică a fost parte a României; administrația, școala și viața culturală românească s-au extins în regiune.",
+      "Politica europeană: Societatea Națiunilor, pactele (Locarno, Kellogg-Briand) și crizele care au dus spre al Doilea Război Mondial."
+     ],
+     "example": "Reforma agrară din 1921 a împroprietărit țăranii fără pământ — un răspuns social la promisiunea din 1917, cu efecte asupra structurii satului românesc."
+    }
    }
   },
   {
@@ -140,7 +148,15 @@
      "Ialta (februarie 1945); capitularea Germaniei 8–9 mai 1945; ONU 1945."
     ],
     "formulas": [],
-    "example": "Cauză + explicație: „Protocolul secret… a inclus Basarabia în sfera sovietică, ceea ce a permis ultimatumul din 1940.”"
+    "example": "Cauză + explicație: „Protocolul secret… a inclus Basarabia în sfera sovietică, ceea ce a permis ultimatumul din 1940.”",
+    "advanced": {
+     "points": [
+      "Al Doilea Război Mondial (1939–1945): cauze (Tratatul de la Versailles, expansiunea Germaniei), etape (Blitzkrieg, Barbarossa, debarcarea din Normandia) și consecințe (70 de milioane de victime, ONU).",
+      "România: neutralitate (1939–1940), pierderile teritoriale (1940 — ultimatumul sovietic, Dictatul de la Viena), participarea la război, 23 august 1944 (ieșirea din alianța cu Germania).",
+      "Basarabia în război: deportări, lupte, eliberarea (1944) și reinstalarea administrației sovietice."
+     ],
+     "example": "La 23 august 1944, România a trecut de partea Aliaților; data marchează ieșirea din războiul împotriva URSS și scurtarea războiului în Europa de Sud-Est."
+    }
    }
   },
   {
@@ -155,7 +171,15 @@
      "RSSM: deportări, colectivizare, rusificare."
     ],
     "formulas": [],
-    "example": "Argument deplin = raționament + exemplu concret (dată, eveniment, personalitate)."
+    "example": "Argument deplin = raționament + exemplu concret (dată, eveniment, personalitate).",
+    "advanced": {
+     "points": [
+      "RSS Moldovenească (1940–1991): colectivizarea agriculturii, industrializarea, migrația și politica de rusificare (limba rusă în administrație și școală).",
+      "Rezistența anticomunistă: grupurile de partizani din Codru și Nord, deportările (1941, 1949, 1951) — memoria victimelor este subiect de studiu și comemorare.",
+      "Războiul Rece (1947–1991): două blocuri (NATO, Tratatul de la Varșovia), crize (Berlin, Cuba) și efecte asupra statelor din Europa de Est."
+     ],
+     "example": "Deportarea din 1949 („Iug\") a vizat familiile de „chiaburi\" și „culaci\"; cunoașterea acestor evenimente explică demografia și memoria colectivă a Republicii Moldova."
+    }
    }
   },
   {
@@ -170,7 +194,15 @@
      "2 martie 1992 — ONU; 29 iulie 1994 — Constituția."
     ],
     "formulas": [],
-    "example": "Text argumentativ: introducere (teza), cuprins (3 argumente cu exemple), concluzie."
+    "example": "Text argumentativ: introducere (teza), cuprins (3 argumente cu exemple), concluzie.",
+    "advanced": {
+     "points": [
+      "Mișcarea de Renaștere Națională (1988–1989): Frontul Popular, adunările publice, revenirea la grafia latină și declararea limbii române ca limbă de stat (1989).",
+      "27 august 1991: Declarația de Independență a Republicii Moldova — actul suveranității, urmat de recunoașterea internațională și admiterea la ONU (1992).",
+      "Anii ’90: tranziția economică, războiul de pe Nistru (1992), primele alegeri libere și primele reforme — începuturile statului independent."
+     ],
+     "example": "Limba română, grafia latină și tricolorul (1989–1991) sunt simbolurile revenirii la identitatea națională — fără ele, declararea independenței din 1991 nu ar fi fost posibilă."
+    }
    }
   },
   {
@@ -184,7 +216,15 @@
      "Lasă 30 de minute pentru textul argumentativ."
     ],
     "formulas": [],
-    "example": "Notă estimată după un barem de convertire orientativ."
+    "example": "Notă estimată după un barem de convertire orientativ.",
+    "advanced": {
+     "points": [
+      "Strategie Evaluare Națională: subiectele de istorie cer cronologie (anii evenimentelor), cauze–consecințe și exemple concrete; grilele se verifică prin eliminare.",
+      "Repere de memorat: 1918 (unirea), 1940 (ultimatumul), 1944 (23 august), 1949 (deportările), 1989 (limba română), 1991 (independența).",
+      "Erori frecvente: confuzia RSSM cu Republica Moldova, a Frontului Popular cu partidele de guvernământ și anii 1989/1991 (evenimente diferite, legate)."
+     ],
+     "example": "Exercițiu de recapitulare: se construiește o cronologie a Basarabiei 1918–1991 cu cinci repere; legăturile cauzale dintre ele (de ce independența a urmat în 1991?) demonstrează înțelegerea, nu doar memorarea."
+    }
    }
   }
  ],
@@ -1481,5 +1521,5 @@
    "explanation": "Constituția Republicii Moldova a fost adoptată la 29 iulie 1994."
   }
  ],
- "version": "2d3585799e9d84411dee4b88e7cc464e0ea66ef3342b3b52165d211ffe04f0cf"
+ "version": "9deb5297192fd8e96bb5195328821510aeffe17e9cc857236b2edf81b7f20773"
 }

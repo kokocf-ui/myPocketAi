@@ -177,7 +177,15 @@
      "aᵐ · aⁿ = aᵐ⁺ⁿ",
      "√a · √a = a"
     ],
-    "example": "Reducere de 675 din 4 500 → 675/4 500 · 100 % = 15 %."
+    "example": "Reducere de 675 din 4 500 → 675/4 500 · 100 % = 15 %.",
+    "advanced": {
+     "points": [
+      "Puteri și radicali: aᵐ·aⁿ = aᵐ⁺ⁿ, (aᵐ)ⁿ = aᵐⁿ, √a·√b = √(ab); pentru a negative, √(a²) = |a|, nu a.",
+      "Ordinea operațiilor: paranteze → puteri → înmulțiri/împărțiri → adunări/scăderi; procentele se aplică prin înmulțire (20% din x = 0,2x), nu prin împărțire.",
+      "Numerele raționale: fracțiile se adună prin numitor comun, iar compararea se face prin aducere la același numitor sau prin zecimale."
+     ],
+     "example": "Pentru 3/4 + 5/6: numitorul comun este 12, deci 9/12 + 10/12 = 19/12 = 1,58(3); verificarea cu zecimale (0,75 + 0,8(3) ≈ 1,58) confirmă rezultatul."
+    }
    }
   },
   {
@@ -195,7 +203,15 @@
      "Δ = b² − 4ac",
      "a² − b² = (a − b)(a + b)"
     ],
-    "example": "x² − 9 / (x² + 3x) = (x − 3)/x, cu x ≠ 0 și x ≠ −3."
+    "example": "x² − 9 / (x² + 3x) = (x − 3)/x, cu x ≠ 0 și x ≠ −3.",
+    "advanced": {
+     "points": [
+      "Ecuații cu radicali: √(x+3) = 5 ⇒ x + 3 = 25 ⇒ x = 22; soluția se verifică prin înlocuire (verificarea este obligatorie — radicalul cere x + 3 ≥ 0).",
+      "Inegalități: la înmulțirea cu un număr negativ, sensul inegalității se inversează (−2x > 6 ⇒ x < −3); eroarea clasică este uitarea inversării.",
+      "Probleme cu ecuații: se notează necunoscuta, se traduce textul în ecuație („un număr mărit cu 5\" = x + 5), se rezolvă și se verifică răspunsul în enunț."
+     ],
+     "example": "„Un număr mărit cu 5, apoi împărțit la 2 dă 8\": (x + 5)/2 = 8 ⇒ x + 5 = 16 ⇒ x = 11; verificare: (11 + 5)/2 = 8 ✓."
+    }
    }
   },
   {
@@ -214,7 +230,15 @@
      "A_trapez = (B + b)·h/2",
      "V_cilindru = πr²h"
     ],
-    "example": "Catete 6 și 8 → ipotenuza 10, înălțimea 6 · 8 / 10 = 4,8."
+    "example": "Catete 6 și 8 → ipotenuza 10, înălțimea 6 · 8 / 10 = 4,8.",
+    "advanced": {
+     "points": [
+      "Teorema înălțimii și teorema catetei în triunghiul dreptunghic; ariile: triunghi (b·h/2), paralelogram (b·h), trapez ((B+b)·h/2), cerc (πR²).",
+      "Unghiuri: în triunghi suma este 180°; unghiul exterior = suma celor două interioare opuse; unghiurile în jurul unui punct = 360°.",
+      "Pitagora: a² + b² = c²; se folosește și pentru distanțe în sistemul de coordonate (două puncte = ipotenuza unui triunghi dreptunghic)."
+     ],
+     "example": "Un triunghi dreptunghic cu catetele 9 și 12 are ipotenuza 15 (81 + 144 = 225); aria este 9·12/2 = 54 — același triunghi verifică ambele formule deodată."
+    }
    }
   },
   {
@@ -232,7 +256,15 @@
      "x_v = −b/2a",
      "y_v = −Δ/4a"
     ],
-    "example": "f(x) = x² − 6x + 5: vârful (3; −4)."
+    "example": "f(x) = x² − 6x + 5: vârful (3; −4).",
+    "advanced": {
+     "points": [
+      "Funcția liniară f(x) = ax + b: graficul este o dreaptă cu panta a și ordonata la origine b; a > 0 ⇔ creștere.",
+      "Funcția de gradul II f(x) = ax² + bx + c: graficul este o parabolă; vârful are x = −b/(2a); dacă a > 0, parabola este orientată în sus.",
+      "Interpretarea graficelor: punctul de intersecție cu axa Ox este soluția f(x) = 0; intersecția a două grafice este soluția sistemului."
+     ],
+     "example": "Pentru f(x) = x² − 4x + 3, vârful este la x = 2, f(2) = −1; rădăcinile (x = 1 și x = 3) sunt intersecțiile cu axa Ox — graficul verifică toate calculele."
+    }
    }
   },
   {
@@ -246,7 +278,15 @@
      "Verifică DVA și unitățile de măsură."
     ],
     "formulas": [],
-    "example": "50 de puncte: 48–50 → nota 10; 13–20 → nota 5 (orientativ)."
+    "example": "50 de puncte: 48–50 → nota 10; 13–20 → nota 5 (orientativ).",
+    "advanced": {
+     "points": [
+      "Strategie Evaluare Națională: subiectul I (grile), II (probleme scurte), III (problemă de sinteză); fiecare subiect are cerințe progresive — se rezolvă în ordine.",
+      "Verificarea: răspunsul se întoarce în enunț (ecuația se verifică prin înlocuire, geometria prin formule alternative); 5 minute de verificare „costă\" mai puțin decât o eroare.",
+      "Erori frecvente: radicali fără modul, inegalități fără inversarea sensului, arii cu formule greșite (bază × înălțime doar la paralelogram) și uitarea unităților (cm, cm², cm³)."
+     ],
+     "example": "Simulare: 120 de minute pentru 3 subiecte; se rezervă ultimele 10 minute pentru verificarea condițiilor (x ≥ 0 la radical), a unităților și a calculelor de bază (scăderi și împărțiri)."
+    }
    }
   }
  ],
@@ -1368,5 +1408,5 @@
    "explanation": "Diagonala pătratului este l√2, deci l = 6 cm."
   }
  ],
- "version": "c737b99877982c502e3244586e6622927d92c11d7b2442300f69f70d4335156b"
+ "version": "205310dfd184ea2b230c7cb70fd90c6587d7344b7019e675fa0e3542181626ee"
 }

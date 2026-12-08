@@ -177,7 +177,7 @@
    "exam": "bac12",
    "subject": "biology",
    "file": "MD/bac12-biology.json",
-   "version": "ca7376efb0429789e36ac87584a786b0d5b10e99c8109c6a77e38fb566d2da20",
+   "version": "d6318cd8ca1d5fa3acc6a7bd1dfaeb3346b58a05f47207a6090573b21511b07e",
    "items": 54,
    "title": "Bacalaureat — Biologia (profil real)"
   },
@@ -186,7 +186,7 @@
    "exam": "bac12",
    "subject": "chemistry",
    "file": "MD/bac12-chemistry.json",
-   "version": "846e6d3ed3bfc4af0fe40dd3ca1378638d8496544f06949f8f0746aa9825e83c",
+   "version": "8ae8066d3582678ab2e5432dc82bfdc11c819970cce57fbb3ffe8fc75e985f23",
    "items": 53,
    "title": "Bacalaureat — Chimia (profil real)"
   },
@@ -195,7 +195,7 @@
    "exam": "bac12",
    "subject": "computing",
    "file": "MD/bac12-computing.json",
-   "version": "b4cf0ac16201ed238b7b46f5ab16bb438c445698dec3880083d75db04ae205c7",
+   "version": "a7ddf76b1fbeb60dd2ad844af5de7fefc750974ba50b8fbc855960ce75a8b1e4",
    "items": 66,
    "title": "Bacalaureat — Informatica (profil real)"
   },
@@ -204,7 +204,7 @@
    "exam": "bac12",
    "subject": "foreign",
    "file": "MD/bac12-foreign.json",
-   "version": "4abe46fda7007154657fa03a0cd3cf4e117684b7d50a2cf1e3a3b7d2eaaba0c1",
+   "version": "78d6fb69406423d3944eb3c81519a9597b9756378b02e73e36e2624bbc06d86a",
    "items": 58,
    "title": "Bacalaureat — Limba engleză"
   },
@@ -213,7 +213,7 @@
    "exam": "bac12",
    "subject": "geography",
    "file": "MD/bac12-geography.json",
-   "version": "dfed1c9bcf533c8a3d02d6cffd5f012e9f42a6f962d30d99894e2b88fd0cd9e9",
+   "version": "f86836174e36cfda1c9569ca375e3a2cc8df4cdbc37df371aafd2b0748abcb27",
    "items": 60,
    "title": "Bacalaureat — Geografia"
   },
@@ -222,7 +222,7 @@
    "exam": "bac12",
    "subject": "history",
    "file": "MD/bac12-history.json",
-   "version": "d99d4824e3a3b5dbdd44b99fe35ee9448253ae92ad5eba67a75e2f4552ae3f5b",
+   "version": "83e47d011952163a46a3d3469ecaeedb8a1326462f448ebc619567f1f62e529c",
    "items": 55,
    "title": "Bacalaureat — Istoria românilor și universală (profil umanist)"
   },
@@ -231,7 +231,7 @@
    "exam": "bac12",
    "subject": "math",
    "file": "MD/bac12-math.json",
-   "version": "4cfea1a53e71951bf01518068a3badac81873d50d47cd389959f65da81ce275f",
+   "version": "853f69950bdfe9784837e626b18745ab2517ab60e62b12dd9c279d34cd5bf7f0",
    "items": 53,
    "title": "Bacalaureat — Matematica (profil real)"
   },
@@ -240,7 +240,7 @@
    "exam": "bac12",
    "subject": "physics",
    "file": "MD/bac12-physics.json",
-   "version": "3a35d0f61c1dcb84d16a7d9bc7c182a1b35ea9e0c441472eccf20ef1a31ee51a",
+   "version": "0988e63db6f3733a9eadedc5e3c9131ecc4f489ff1f2adab7522b2bde0ff0135",
    "items": 53,
    "title": "Bacalaureat — Fizica (profil real)"
   },
@@ -249,7 +249,7 @@
    "exam": "bac12",
    "subject": "romanian",
    "file": "MD/bac12-romanian.json",
-   "version": "8b1cac09bb4af20816f207bcba0947974aa815cae6f2fa3a82cfa9b4dec48068",
+   "version": "5f68a99e449c80962fc03e489f236b7bdd86a3f7ffdaa2f520fc483bcfbe5a49",
    "items": 76,
    "title": "Bacalaureat — Limba și literatura română (profil real)"
   },
@@ -258,7 +258,7 @@
    "exam": "en9",
    "subject": "history",
    "file": "MD/en9-history.json",
-   "version": "2d3585799e9d84411dee4b88e7cc464e0ea66ef3342b3b52165d211ffe04f0cf",
+   "version": "9deb5297192fd8e96bb5195328821510aeffe17e9cc857236b2edf81b7f20773",
    "items": 50,
    "title": "Examen de absolvire a gimnaziului — Istoria românilor și universală"
   },
@@ -267,7 +267,7 @@
    "exam": "en9",
    "subject": "math",
    "file": "MD/en9-math.json",
-   "version": "c737b99877982c502e3244586e6622927d92c11d7b2442300f69f70d4335156b",
+   "version": "205310dfd184ea2b230c7cb70fd90c6587d7344b7019e675fa0e3542181626ee",
    "items": 44,
    "title": "Examen de absolvire a gimnaziului — Matematică"
   },
@@ -276,7 +276,7 @@
    "exam": "en9",
    "subject": "romanian",
    "file": "MD/en9-romanian.json",
-   "version": "cdb7dcb5d4c28d922e344a073cf4dfb8bd02707a5756871963ef03110596590b",
+   "version": "3857231dc8e2705c747e5d54cd9825139eb13d6612242aaf41046f00f114f380",
    "items": 55,
    "title": "Examen de absolvire a gimnaziului — Limba și literatura română"
   },
@@ -470,5 +470,5 @@
    "title": "Fizică — Admitere (proba P2 UPB, model Fizică F 2026)"
   }
  ],
- "version": "a6ed4806268e38c968d34450ae90a4f9c3fb5144cfa003a849d6a842cac8b42c"
+ "version": "a3c8bb8274f067c10adc341021f69ca9b26de5fc3d659e33b2821c1fa3ae46cc"
 }

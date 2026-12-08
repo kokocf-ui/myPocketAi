@@ -206,7 +206,15 @@
      "d = Δφ · 111 km",
      "ΔT = Δh/100 · 0,6 °C"
     ],
-    "example": "Chișinău 14:00 (+2) ⇒ Londra 12:00."
+    "example": "Chișinău 14:00 (+2) ⇒ Londra 12:00.",
+    "advanced": {
+     "points": [
+      "Fusurile orare: Pământul are 24 de fusuri a 15° longitudine; ora locală se calculează față de Greenwich (UTC), iar o oră echivalează cu 15°.",
+      "Clima depinde de latitudine, altitudine, curenți oceanici și poziție față de masele de aer; tipurile principale sunt ecuatorială, tropicală, temperată, polară și montană.",
+      "Mișcările Pământului: rotația (zi/noapte, 24h) și revoluția (anotimpuri, 365 zile) — înclinarea axei (23,5°) provoacă variația duratei zilei."
+     ],
+     "example": "În Republica Moldova (circa 47°N), ziua de vară are circa 16 ore, iar cea de iarnă circa 8 — consecință directă a înclinării axei la revoluție."
+    }
    }
   },
   {
@@ -221,7 +229,15 @@
      "Zonele naturale urmează latitudinea: tundră, taiga, stepă, deșert, savană."
     ],
     "formulas": [],
-    "example": "Ianuarie −4 °C, iulie +22 °C ⇒ amplitudine 26 °C."
+    "example": "Ianuarie −4 °C, iulie +22 °C ⇒ amplitudine 26 °C.",
+    "advanced": {
+     "points": [
+      "Relief: podișuri, câmpii, dealuri; solurile (cernoziomuri) și resursele (calcar, nisip) influențează economia locală.",
+      "Rețeaua hidrografică: Nistrul și Prutul sunt râurile principale; regimul lor depinde de precipitații și topirea zăpezii (viituri de primăvară).",
+      "Riscuri naturale: inundații, secete, alunecări de teren — gestionarea lor presupune baraje, perdele forestiere și monitorizare."
+     ],
+     "example": "Cernoziomul, sol fertil specific stepelor, explică ponderea agriculturii (grâu, floarea-soarelui, viță-de-vie) în economia și peisajul Republicii Moldova."
+    }
    }
   },
   {
@@ -238,7 +254,15 @@
     "formulas": [
      "N = n / P · 1000"
     ],
-    "example": "25 000 născuți la 2,5 mil. ⇒ 10‰."
+    "example": "25 000 născuți la 2,5 mil. ⇒ 10‰.",
+    "advanced": {
+     "points": [
+      "Indicatori demografici: natalitatea, mortalitatea, sporul natural; migrația (externă masivă în RM) schimbă structura populației și forța de muncă.",
+      "Urbanizarea: ponderea populației urbane crește odată cu industrializarea; în RM, Chișinăul concentrează circa 1/3 din populația urbană.",
+      "Așezările urbane se clasifică după funcții (industrială, comercială, turistică, administrativă); amplasarea depinde de apă, drumuri, relief."
+     ],
+     "example": "Dacă natalitatea este 10‰ și mortalitatea 12‰, sporul natural este −2‰ (spor negativ); fără migrație pozitivă, populația scade — o problemă actuală în multe state europene."
+    }
    }
   },
   {
@@ -253,7 +277,15 @@
      "Măsurile trebuie argumentate concret."
     ],
     "formulas": [],
-    "example": "Alunecări de teren: cauze — ploi, defrișări; măsură — împădurirea versanților."
+    "example": "Alunecări de teren: cauze — ploi, defrișări; măsură — împădurirea versanților.",
+    "advanced": {
+     "points": [
+      "Poluarea: aer (emisii industriale), apă (nitrați, pesticide), sol (deșeuri); consecințele sunt sănătatea publică și pierderea biodiversității.",
+      "Ariile protejate (rezervații, parcuri naționale) păstrează ecosisteme; în RM, rezervațiile „Codru\" și „Prutul de Jos\" sunt exemple.",
+      "Dezvoltarea durabilă = nevoile prezentului fără a compromite generațiile viitoare: energie regenerabilă, reciclare, agricultură ecologică."
+     ],
+     "example": "Trecerea la panouri fotovoltaice într-o localitate reduce emisiile și factura energetică pe termen lung — un exemplu de măsură de dezvoltare durabilă cu efect economic și ecologic."
+    }
    }
   },
   {
@@ -267,7 +299,15 @@
      "Se acceptă și alte formulări corecte."
     ],
     "formulas": [],
-    "example": "Notă estimată după un barem de convertire orientativ (100 de puncte)."
+    "example": "Notă estimată după un barem de convertire orientativ (100 de puncte).",
+    "advanced": {
+     "points": [
+      "Strategie BAC la geografie: hărțile cer citirea legendei și a scării; se răspunde cu unități de măsură și cifre din hartă (nu aproximări).",
+      "Problemele de calcul (distanță pe hartă, fus orar, densitate) se rezolvă în pași: formula, înlocuirea, răspunsul cu unitate.",
+      "Erori frecvente: confuzia reliefului cu clima, a natalității cu mortalitatea, uitarea scării hărții și răspunsurile fără date concrete."
+     ],
+     "example": "Exercițiu integrat: pe o hartă cu scară 1:1 000 000, 3 cm = 30 km; dacă un oraș este la 45°N și 28°E, fusul orar este UTC+2 — unirea celor două tipuri de date este tipică subiectelor BAC."
+    }
    }
   }
  ],
@@ -2175,5 +2215,5 @@
    "explanation": "Rusia are peste 17 milioane km²."
   }
  ],
- "version": "dfed1c9bcf533c8a3d02d6cffd5f012e9f42a6f962d30d99894e2b88fd0cd9e9"
+ "version": "f86836174e36cfda1c9569ca375e3a2cc8df4cdbc37df371aafd2b0748abcb27"
 }
