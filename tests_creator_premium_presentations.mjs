@@ -5,7 +5,8 @@ import {CREATOR_PREMIUM_SCRIPT,CREATOR_PREMIUM_STYLE} from './creator_premium_pr
 new vm.Script(EXTRA_TOOLS_WORKSPACE_SCRIPT,{filename:'creator-premium-combined.js'});
 assert.ok(EXTRA_TOOLS_WORKSPACE_SCRIPT.includes(CREATOR_PREMIUM_SCRIPT));
 assert.ok(EXTRA_TOOLS_WORKSPACE_STYLE.includes(CREATOR_PREMIUM_STYLE));
-const site=new Function(EXTRA_TOOLS_WORKSPACE_SCRIPT+';return {make:extraCreatorLocalHtml,templates:extraCreatorPremiumTemplates,styles:extraCreatorVisualStyles,meta:extraCreatorPremiumMeta};')();
+const browserWindow={},browserDocument={};
+const site=new Function('window','document',EXTRA_TOOLS_WORKSPACE_SCRIPT+';return {make:extraCreatorLocalHtml,templates:extraCreatorPremiumTemplates,styles:extraCreatorVisualStyles,meta:extraCreatorPremiumMeta};')(browserWindow,browserDocument);
 assert.equal(site.templates.length,12);
 assert.equal(new Set(site.templates.map(t=>t[4])).size,12,'Every marketed layout must have its own composition family');
 assert.equal(new Set(site.templates.map(t=>t[0])).size,12);
