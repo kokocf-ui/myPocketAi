@@ -918,3 +918,8 @@ inclusivJVM1257 și noua suită examene/C++. Test contPASS. Nicio probă live sa
 - **ACOPERIRE 70/70:** math 8 · physics 5 · biology 7 · chemistry 6 · computing 7 · geography 6 · history 8 · philosophy 5 · romanian 5 · foreign 5 (RO, despre examenul de EN) · native 5 (**în maghiară**, ca lecțiile) · romanian_hu 3. Modulele ro_bac folosesc `lesson:{...}` literal (nu helper) — patch-ul suportă ambele stiluri (`lesson(...)` argument și obiect literal).
 - **VERIFICAT:** fiecare bloc `advanced` validat (≥2 puncte >15 caractere, exemplu >20); `npm run test:exams` complet PASS (engine + contract advanced, quiz DOM mock, computing, ro2027, curriculum, scope, bibliography); gate chain (catalog `--check`, preview, `check_android_ro_exam_assets`) PASS. Conținutul istoric/geografic/factic = reper verificabil (Constituții 1866/1923/1991, evenimente 1600/1859/1877/1918/1989/2004/2007 etc.), fără invenții.
 - **STARE SERII:** 106/343 lecții completate (seria 1: 36 RO university; seria 2: 70 RO bac). Rămân: RO en8 (16), MD (60), GB-ENG (161) = 237.
+
+## 8 decembrie 2026 (15) — Lecții hard + teste HTML, seria 3: RO en8 (16 lecții)
+- **CONTINUARE:** seria 3 — băncile `RO/en8-*` (evaluare națională cl. a VIII-a): `ro_en8_math` 6 lecții, `ro_en8_native` 5 (**în maghiară**, ca lecțiile), `ro_en8_romanian` 5. Toate cu bloc `advanced` (2–3 metode + exemplu), pe mecanismul existent (quiz interactiv per lecție din itemii capitolului).
+- **VERIFICAT:** 16/16 blocuri validate (≥2 puncte >15 caractere, exemplu >20); `npm run test:exams` 7/7 PASS; gate chain (catalog `--check`, preview, `check_android_ro_exam_assets`) PASS.
+- **STARE SERII:** 122/343 lecții completate (RO university 36 + RO bac 70 + RO en8 16). Rămân: MD (60), GB-ENG (161) = 221.

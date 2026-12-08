@@ -393,7 +393,7 @@
    "exam": "en8",
    "subject": "math",
    "file": "RO/en8-math.json",
-   "version": "67745c66ef619f07b4567e15535d821f6bf04db8d6b7a9cb739d427a6ff8f126",
+   "version": "98de6102c7c4a855d2e045e5ce81150bf1a857eb5b3d259b8e03fa1a809176d1",
    "items": 108,
    "title": "Evaluarea Națională clasa a VIII-a — Matematică"
   },
@@ -402,7 +402,7 @@
    "exam": "en8",
    "subject": "native",
    "file": "RO/en8-native.json",
-   "version": "6ba1badc4a8b867901315fae644948309e90c60a6fb0939254f5699f239cd228",
+   "version": "0df393b22e97cad76dce6400fcf4a301b383a57150a5df302d04874a14f14ed6",
    "items": 69,
    "title": "Evaluarea Națională — Limba și literatura maghiară maternă (Magyar nyelv és irodalom)"
   },
@@ -411,7 +411,7 @@
    "exam": "en8",
    "subject": "romanian",
    "file": "RO/en8-romanian.json",
-   "version": "a3e9a08701e1fa210d8a657fa944403dd50effa841d0fa70e2f0ca688765224a",
+   "version": "01f9c06dca42cd2a2323015f6b5311da7e7d3b6fa31bd537cc51ed58ec04a5a8",
    "items": 128,
    "title": "Evaluarea Națională clasa a VIII-a — Limba și literatura română"
   },
@@ -470,5 +470,5 @@
    "title": "Fizică — Admitere (proba P2 UPB, model Fizică F 2026)"
   }
  ],
- "version": "ffe8d6801a37741cc6d97c1b749fd328f548518f969f6e05ec4e46e267bb9bde"
+ "version": "a6ed4806268e38c968d34450ae90a4f9c3fb5144cfa003a849d6a842cac8b42c"
 }

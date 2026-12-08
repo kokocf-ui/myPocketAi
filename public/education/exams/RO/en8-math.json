@@ -67,7 +67,15 @@
      "a/√b = a√b / b",
      "mg = √(a · b)"
     ],
-    "example": "Exemplu: 15% din 80 = 15 · 80 / 100 = 12, deci după ieftinire prețul este 80 − 12 = 68 de lei."
+    "example": "Exemplu: 15% din 80 = 15 · 80 / 100 = 12, deci după ieftinire prețul este 80 − 12 = 68 de lei.",
+    "advanced": {
+     "points": [
+      "Procente compuse: scădere 20% după creștere 25% = efect net 0% (1,25·0,8 = 1); se calculează multiplicativ, nu prin adunarea procentelor.",
+      "Scala hărții (1:50 000) înseamnă 1 cm = 500 m; distanța reală = distanța pe hartă × factorul scării.",
+      "Proporționalitate compusă: dacă A depinde direct de B și invers de C, atunci A = k·B/C; se determină k dintr-un caz dat."
+     ],
+     "example": "Trei muncitori termină o lucrare în 8 zile. În câte zile o termină 5 muncitori de aceeași viteză? Lucrez cu produsul muncă × zile constant: 3×8 = 24; 24:5 = 4,8 zile."
+    }
    }
   },
   {
@@ -88,7 +96,15 @@
      "a² − b² = (a − b)(a + b)",
      "f(x) = ax + b: graficul este o dreaptă"
     ],
-    "example": "Exemplu: 3x − 5 = 16 ⇒ 3x = 21 ⇒ x = 7. Verificare: 3 · 7 − 5 = 16."
+    "example": "Exemplu: 3x − 5 = 16 ⇒ 3x = 21 ⇒ x = 7. Verificare: 3 · 7 − 5 = 16.",
+    "advanced": {
+     "points": [
+      "Ecuația cu modul |x − a| = b are soluțiile x = a + b și x = a − b (b ≥ 0); |x − a| < b echivalează cu a − b < x < a + b.",
+      "În sisteme liniare, interpretarea grafică: două drepte se intersectează într-un punct (soluție unică), sunt paralele (fără soluție) sau coincidente (infinit de soluții).",
+      "Problemele cu parametru se rezolvă impunând condițiile cerute (rădăcină reală ⇒ Δ ≥ 0; soluție pozitivă ⇒ x₁·x₂ > 0 și x₁+x₂ > 0)."
+     ],
+     "example": "Să se determine k astfel încât ecuația x² − 4x + k = 0 să aibă două rădăcini reale egale. Condiția este Δ = 0: 16 − 4k = 0, deci k = 4; atunci x = 2."
+    }
    }
   },
   {
@@ -111,7 +127,15 @@
      "A romb = d₁ · d₂ / 2",
      "L cerc = 2πr; A disc = πr²"
     ],
-    "example": "Exemplu: catete 9 și 12 ⇒ ipotenuza 15; înălțimea pe ipotenuză = 9 · 12 / 15 = 7,2 cm."
+    "example": "Exemplu: catete 9 și 12 ⇒ ipotenuza 15; înălțimea pe ipotenuză = 9 · 12 / 15 = 7,2 cm.",
+    "advanced": {
+     "points": [
+      "Într-un cerc, unghiul la centru este dublul unghiului la circumferință care subîntinde același arc; unghiul înscris în semicerc este unghi drept.",
+      "Teorema lui Thales: o paralelă la o latură a triunghiului împarte proporțional celelalte două laturi; reciprocă este criteriul de paralelism.",
+      "Aria unui sector circular este (n/360)·πR², iar lungimea arcului (n/360)·2πR, unde n este măsura unghiului la centru."
+     ],
+     "example": "ABC triunghi isoscel cu AB = AC = 10 cm și unghiul din vârf 120°. Înălțimea din A împarte baza în două segmente egale de 10·cos30° = 5√3 cm, deci BC = 10√3 cm."
+    }
    }
   },
   {
@@ -134,7 +158,15 @@
      "Con: V = πR²h / 3",
      "Sferă: V = 4πR³ / 3"
     ],
-    "example": "Exemplu: piramidă patrulateră regulată cu latura 12 și înălțimea 8 ⇒ apb = 6, ap = 10, Al = 48 · 10 / 2 = 240 cm²."
+    "example": "Exemplu: piramidă patrulateră regulată cu latura 12 și înălțimea 8 ⇒ apb = 6, ap = 10, Al = 48 · 10 / 2 = 240 cm².",
+    "advanced": {
+     "points": [
+      "La scalarea unui corp cu factor k, aria totală se înmulțește cu k², iar volumul cu k³; raportul ariilor este pătratul raportului liniar.",
+      "Secțiunile prismei cu un plan paralel cu baza sunt congruente cu baza; secțiunea axială a cilindrului este un dreptunghi cu laturile 2R și h.",
+      "Corpurile compuse se împart în figuri cunoscute; volumele se adună (sau se scad pentru goluri), iar aria totală NU include fețele interioare lipite."
+     ],
+     "example": "Un cilindru de rază 3 cm și înălțime 10 cm are un cilindru gol de rază 2 cm forat axial. Volumul materialului este π·h·(R² − r²) = π·10·(9 − 4) = 50π cm³."
+    }
    }
   },
   {
@@ -152,7 +184,15 @@
      "ma = (a₁ + … + aₙ) / n",
      "P = favorabile / posibile"
     ],
-    "example": "Exemplu: 4 bile albe și 6 negre ⇒ P(albă) = 4/10 = 2/5."
+    "example": "Exemplu: 4 bile albe și 6 negre ⇒ P(albă) = 4/10 = 2/5.",
+    "advanced": {
+     "points": [
+      "Media ponderată: dacă grupele au mărimi diferite, media generală = Σ(valoare × efectiv) / Σ efective; media aritmetică simplă dă greșit la grupe inegale.",
+      "În diagrama arborelor, probabilitatea unui traseu este produsul probabilităților de pe ramuri; traseele finale care conțin evenimentul cerut se adună.",
+      "Procentele din statistici se citesc corect doar cu baza lor: „20% din fete\" și „20% din total\" sunt procente diferite."
+     ],
+     "example": "Într-o clasă, media fetelor este 8,4 (12 fete), a băieților 7,8 (18 băieți). Media clasei: (8,4·12 + 7,8·18)/30 = (100,8 + 140,4)/30 = 8,04."
+    }
    }
   },
   {
@@ -166,7 +206,15 @@
      "Rezervă ultimele 10 minute pentru verificare."
     ],
     "formulas": [],
-    "example": "Strategie: Subiectul I în 20 de minute, Subiectul II în 25, Subiectul III în 60, verificare 15."
+    "example": "Strategie: Subiectul I în 20 de minute, Subiectul II în 25, Subiectul III în 60, verificare 15.",
+    "advanced": {
+     "points": [
+      "Strategie pe subiect: subiectul I (grile) se rezolvă prin verificarea fiecărei variante; subiectul II (probleme) cere demonstrație scrisă — se acordă puncte pentru raionament, nu doar răspuns.",
+      "Controlul timpului: 120 de minute la evaluare; se rezervă ultimele 10 minute pentru verificarea calculelor și a unităților de măsură.",
+      "Erorile frecvente: încurcarea razelor cu diametrele, uitarea unităților, proporții scrise invers și procente aplicate la baza greșită."
+     ],
+     "example": "Simulare: 30 de minute pentru subiectul I, 70 pentru subiectul II, 20 pentru verificare. La fiecare problemă se scrie întâi formula, apoi înlocuirea, apoi răspunsul cu unitate."
+    }
    }
   }
  ],
@@ -2504,5 +2552,5 @@
    "explanation": "Rezolvarea standard: desfacerea parantezelor, separarea termenilor, reducerea, verificarea."
   }
  ],
- "version": "67745c66ef619f07b4567e15535d821f6bf04db8d6b7a9cb739d427a6ff8f126"
+ "version": "98de6102c7c4a855d2e045e5ce81150bf1a857eb5b3d259b8e03fa1a809176d1"
 }

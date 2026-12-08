@@ -348,7 +348,15 @@
      "Răspuns complet = idee + citat + explicație",
      "Mod de expunere: narațiune / descriere / dialog"
     ],
-    "example": "„strălucind ca o picătură de rouă” → comparație: rotița este asemănată cu o picătură de rouă, ceea ce sugerează bucuria găsirii ei."
+    "example": "„strălucind ca o picătură de rouă” → comparație: rotița este asemănată cu o picătură de rouă, ceea ce sugerează bucuria găsirii ei.",
+    "advanced": {
+     "points": [
+      "Citirea atentă cere distincția între ideea principală și detaliile de sprijin; tema se deduce din repetiții și din finalul textului.",
+      "În textele nonliterare (articol, reportaj, infografic), structura este: enunț – dovezi – concluzie; cifrele și citatele sunt argumente.",
+      "Inferențele trebuie justificate din text: orice concluzie despre un personaj sau un autor se leagă de o secvență concretă."
+     ],
+     "example": "Într-un reportaj despre o competiție școlară, ideea principală nu este scorul, ci efortul echipei — dedus din finalul articolului și din interviul cu antrenorul."
+    }
    }
   },
   {
@@ -367,7 +375,15 @@
      "s-a = se + a (verb); sa = adjectiv posesiv",
      "i-a = i (lui) + a; ia = verbul a lua"
     ],
-    "example": "„El s-a dus” (se + a dus) ≠ „casa sa” (adjectiv posesiv)."
+    "example": "„El s-a dus” (se + a dus) ≠ „casa sa” (adjectiv posesiv).",
+    "advanced": {
+     "points": [
+      "Câmpul lexical se organizează în jurul unui nucleu de sens (familia „a scrie\": scriere, scriitor, însemnare); derivarea cu prefixe schimbă sensul (rescriere = scriere din nou).",
+      "Sensul contextual al unui cuvânt polisemantic se stabilește din propoziția în care apare, nu din dicționarul generic.",
+      "Figurile de stil cu efect lexical (epitetul, comparația, personificarea) se identifică după rolul lor expresiv, nu doar după formă."
+     ],
+     "example": "În versul „luna albă râde-n geam\", verbul „râde\" este personificare — atribuie lunii o însușire omenească, creând un cadru feeric."
+    }
    }
   },
   {
@@ -386,7 +402,15 @@
      "Timpuri: prezent, imperfect, perfect compus, perfect simplu, mai-mult-ca-perfect, viitor",
      "Moduri: indicativ, conjunctiv (să), condițional-optativ (aș), imperativ"
     ],
-    "example": "„Știu că vei reuși.” — 2 predicate ⇒ 2 propoziții; „că vei reuși” răspunde la „ce știu?” ⇒ completivă directă."
+    "example": "„Știu că vei reuși.” — 2 predicate ⇒ 2 propoziții; „că vei reuși” răspunde la „ce știu?” ⇒ completivă directă.",
+    "advanced": {
+     "points": [
+      "Analiza frazei cere identificarea propozițiilor și a funcțiilor lor: subordonata completivă directă răspunde la „ce?\" („văd că plouă\"), atributiva la „care?\"",
+      "Acordul subiect–predicat: cu „majoritatea elevilor\" predicatul se acordă cu substantivul de după („majoritatea elevilor au venit\"), regula genitivului.",
+      "Părțile de propoziție se identifică prin întrebări și prin poziție: „astăzi\" poate fi complement de timp („vin astăzi\") sau determinant temporal."
+     ],
+     "example": "În fraza „Cred că Ion a plecat ieri\", „că Ion a plecat ieri\" este subordonată completivă directă, iar „ieri\" complement de timp în subordonată."
+    }
    }
   },
   {
@@ -405,7 +429,15 @@
      "Opinie → Argument 1 + exemplu → Argument 2 + exemplu → Concluzie",
      "Statut → Trăsătura 1 + secvență → Trăsătura 2 + secvență → Concluzie"
     ],
-    "example": "„Consider că lectura ne face mai buni. În primul rând, … De exemplu, … În al doilea rând, … Așadar, …”"
+    "example": "„Consider că lectura ne face mai buni. În primul rând, … De exemplu, … În al doilea rând, … Așadar, …”",
+    "advanced": {
+     "points": [
+      "Eseul argumentativ cere: ipoteză clară, 2 argumente cu exemple, contraargument și respingere, concluzie — structura se punctează separat.",
+      "Coeziunea textului se realizează prin conectori („de asemenea\", „pe de altă parte\", „în concluzie\") și prin repetiții controlate ale cuvintelor-cheie.",
+      "Narațiunea la persoana I cere consecvență în timpul verbelor (trecut) și detalii senzoriale pentru autenticitate."
+     ],
+     "example": "Argumentare pe tema „lectura modelează personalitatea\": ipoteză, două argumente (empatie, vocabular), contraargument (concurența ecranului) cu respingere, concluzie — 5 paragrafe, fiecare cu rol clar."
+    }
    }
   },
   {
@@ -420,7 +452,15 @@
      "Numără cuvintele și recitește pentru ortografie."
     ],
     "formulas": [],
-    "example": "Strategie: lectură 10 min → itemi 50 min → plan + compunere 45 min → verificare 15 min."
+    "example": "Strategie: lectură 10 min → itemi 50 min → plan + compunere 45 min → verificare 15 min.",
+    "advanced": {
+     "points": [
+      "Strategie pe subiect: subiectul A (gramatică) se rezolvă mecanic, subiectul B (text) cere citire atentă, subiectul C (eseu) cere plan înainte de redactare.",
+      "Timp recomandat: 25 min subiect A, 30 min subiect B, 50 min subiect C, 15 min verificare.",
+      "Erorile frecvente: confundarea subordonatelor, acordul greșit cu „majoritatea\", eseul fără concluzie și verbele la timpuri amestecate în narațiune."
+     ],
+     "example": "Simulare: se începe cu subiectul A (cel mai sigur), se lasă eseul pentru a doua parte a timpului, iar ultimele 15 minute verifică ortografia și punctuația."
+    }
    }
   }
  ],
@@ -3559,5 +3599,5 @@
    "explanation": "O direcție posibilă: aparențele înșală — tandrețea cocoanei conviețuiește cu disconfortul celorlalți călători. Analizează contrastul dintre alintarea cățelului și furia naratorului, dialogul comic și monologul interior. Emoția (exasperarea naratorului ori atașamentul cocoanei) se justifică prin secvențe reale. Nu inventa citate. Barem de antrenament pentru autoevaluare, nu corectare automată sau notă oficială."
   }
  ],
- "version": "a3e9a08701e1fa210d8a657fa944403dd50effa841d0fa70e2f0ca688765224a"
+ "version": "01f9c06dca42cd2a2323015f6b5311da7e7d3b6fa31bd537cc51ed58ec04a5a8"
 }
