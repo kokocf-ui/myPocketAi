@@ -3,6 +3,7 @@ import {createServer} from 'node:http';
 import {pathToFileURL} from 'node:url';
 import path from 'node:path';
 import {addRomanianWalkingAccess} from './ro_urban_walking.mjs';
+import {mockOfflineUiTranslation} from './tests_browser_fixture_network.mjs';
 import {chromium} from 'playwright-core';
 const {default:app}=await import(process.env.POCKET_BUNDLE?pathToFileURL(path.resolve(process.env.POCKET_BUNDLE)).href:'./index.js');
 let html=await(await app.fetch(new Request('https://test.local/'))).text();
@@ -37,13 +38,17 @@ const localTrip=await addRomanianWalkingAccess({GEOAPIFY_API_KEY:'fixture'},{
  return Response.json({features:[{properties:{distance:500,time:300},geometry:{type:'LineString',coordinates:coords}}]});
 }});
 const localData={test_origin:localOrigin,transit:[{...localTrip,legs:localTrip.legs.slice(1)}],flight_search_status:'not_applicable_local'};
-const server=createServer((req,res)=>{res.setHeader('content-type','text/html;charset=utf-8');res.end(html)});await new Promise(ok=>server.listen(0,'127.0.0.1',ok));
+const server=createServer((req,res)=>{
+ if(req.method==='POST'){res.writeHead(503,{'content-type':'application/json'});res.end(JSON.stringify({status:'error'}));return}
+ res.setHeader('content-type','text/html;charset=utf-8');res.end(html);
+});await new Promise(ok=>server.listen(0,'127.0.0.1',ok));
 const browser=await chromium.launch({executablePath:process.env.CHROMIUM_PATH,headless:true,args:['--no-sandbox']});
 try{
  for(const width of [360,393,430]){
   const page=await browser.newPage({viewport:{width,height:817},isMobile:true,hasTouch:true}),errors=[];let external=0;
   page.on('pageerror',e=>errors.push(e.message));
   await page.route('**/*',route=>{if(route.request().url().startsWith('http://127.0.0.1:'))return route.continue();external++;return route.abort()});
+  await mockOfflineUiTranslation(page);
   await page.goto('http://127.0.0.1:'+server.address().port+'/?nativeLaunch=1');await page.evaluate(d=>window.__mixed.init(d),data);
   const body=page.locator('#moduleLayerBody');
   assert.equal(await body.locator('.transit-journey-choice').count(),1,'Only the complete endpoint-anchored fixture is shown');
@@ -54,7 +59,17 @@ try{
   await page.evaluate(d=>window.__mixed.init(d),{...data,transit:[{...data.transit[0],legs:[{...data.transit[0].legs[0],unverifiedConnection:true},data.transit[0].legs[1]]}]});
   assert.equal(await body.locator('.transit-journey-choice').count(),0,'An unverified first stage is not presented as a journey');
   await page.evaluate(d=>window.__mixed.init(d),localData);
-  assert.equal(await body.locator('.transit-journey-choice').count(),1,'Legacy urban result survives the real browser renderer');
+  const localChoices=await body.locator('.transit-journey-choice').count();
+  if(localChoices!==1){
+   console.error('LOCAL_DATA_DIAG:',JSON.stringify(await page.evaluate(d=>{
+    const origin=state.lastTransitChoice?.journeyOrigin,destination=state.lastTransitChoice?.transitDestination;
+    const raw=d?.transit?.[0],restored=raw?completeRomanianUrbanAccessLeg(raw,origin):null;
+    const elig=restored?mixedCompleteGroundJourney(restored,origin,destination):false;
+    const feas=restored?feasibleTransitChoices([restored]).length:0;
+    return {errors:window.__diagErrors||[],width:window.innerWidth,origin,destination,hasRaw:Boolean(raw),restoredLegs:restored?.legs?.length,elig,feas,bodyHtml:document.getElementById('moduleLayerBody')?.innerHTML?.slice(0,500),view:state.currentView,module:state.currentModule,quickOpen:document.getElementById('moduleQuickLayer')?.classList.contains('open')};
+   },localData)),'PAGEERRORS:',JSON.stringify(errors));
+  }
+  assert.equal(localChoices,1,'Legacy urban result survives the real browser renderer');
   assert.equal(await body.locator('.mixed-no-routes-note').count(),0);
   assert.equal(await body.locator('.mixed-flight-search-disclosure').count(),0,'No false globally-disabled flight warning on local trips');
   const beforeWizard=external;
