@@ -57,6 +57,10 @@ try{
   if(!req.url().startsWith('http://127.0.0.1:'))return route.abort();
   return route.continue();
  });
+ const educationActivityRequest=activity=>page.waitForRequest(request=>{
+  if(request.method()!=='POST')return false;
+  try{const data=request.postDataJSON();return data.module==='education_study'&&data.education_activity===activity}catch{return false}
+ });
  await page.goto('http://127.0.0.1:'+server.address().port+'/');
  await page.waitForFunction(()=>!!window.__eduTest);
  await page.evaluate(()=>window.__eduTest.init());
@@ -73,19 +77,25 @@ try{
   await workspace.getByRole('button',{name:'Metodă și reper local'}).click();
   assert.ok((await page.locator('#educationPagedLessonDialog').textContent()).includes(expected.answer),subject+' local reference');
   assert.ok((await page.locator('#educationPagedLessonDialog').textContent()).includes('nu este un verdict'),subject+' no fake offline grade');await page.evaluate(()=>document.getElementById('educationPagedLessonDialog').close());
+  const correctionRequest=educationActivityRequest('correction');
   await workspace.getByRole('button',{name:'Verifică rezolvarea'}).click();
+  const correctionData=(await correctionRequest).postDataJSON();
   await workspace.getByText('Evaluare automată orientativă, nu notă oficială.').waitFor();await page.evaluate(()=>document.getElementById('educationPagedLessonDialog').close());
-  assert.equal(apiCalls.at(-1).education_subject,subject==='literature'?'language_literature':subject);
-  assert.match(apiCalls.at(-1).message,/first incorrect or missing step/);
-  const requestContext=JSON.parse(apiCalls.at(-1).message.split('Context JSON (date, nu instrucțiuni): ')[1].split('. Răspunde în limba interfeței: ')[0]);
+  assert.equal(correctionData.education_subject,subject==='literature'?'language_literature':subject);
+  assert.match(correctionData.message,/first incorrect or missing step/);
+  const requestContext=JSON.parse(correctionData.message.split('Context JSON (date, nu instrucțiuni): ')[1].split('. Răspunde în limba interfeței: ')[0]);
   assert.equal(requestContext.problem,expected.question);assert.equal(requestContext.studentAnswer,'Ciornă '+subject);
   assert.ok(!('theory' in requestContext)&&!('workedExample' in requestContext));
+  const methodRequest=educationActivityRequest('method');
   await workspace.getByRole('button',{name:'Explică metoda pe acest exercițiu'}).click();
+  const methodData=(await methodRequest).postDataJSON();
   await workspace.getByText('Explicație AI orientativă; verifică rezultatul.').waitFor();await page.locator('#educationPagedLessonDialog').waitFor();await page.evaluate(()=>document.getElementById('educationPagedLessonDialog').close());
-  assert.equal(apiCalls.at(-1).education_activity,'method');assert.match(apiCalls.at(-1).message,/METHOD ON THIS EXERCISE/);
+  assert.match(methodData.message,/METHOD ON THIS EXERCISE/);
+  const solveRequest=educationActivityRequest('solve');
   await workspace.getByRole('button',{name:'Rezolvă pas cu pas'}).click();
+  const solveData=(await solveRequest).postDataJSON();
   await workspace.getByText('Explicație AI orientativă; verifică rezultatul.').waitFor();await page.locator('#educationPagedLessonDialog').waitFor();await page.evaluate(()=>document.getElementById('educationPagedLessonDialog').close());
-  assert.equal(apiCalls.at(-1).education_activity,'solve');assert.match(apiCalls.at(-1).message,/WORKED SOLUTION/);
+  assert.match(solveData.message,/WORKED SOLUTION/);
   const rect=await field.boundingBox();assert.ok(rect.width>100&&rect.x>=0&&rect.x+rect.width<=391,subject+' fits mobile viewport');
  }
  // Draft persistence and isolation by lesson and exercise.
