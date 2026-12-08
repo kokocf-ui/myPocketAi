@@ -99,7 +99,11 @@ console.log('PASS actual Worker uses classified discovery and directly sourced i
   const body=await response.json();
   assert.equal(body.vehicle_listing_count,0,JSON.stringify(body));
   assert.match(body.reply,/1 surse; 0 pagini/);
-  assert.doesNotMatch(body.reply,/https:/);
+  // DEVICE RULE 2026-12-08: an honest empty result hands the user unverified
+  // lead links (labelled NEVERIFICATE) instead of a bare refusal.
+  assert.match(body.reply,/NEVERIFICATE/);
+  assert.match(body.reply,/classified\.example\/cars\/123/);
+  assert.doesNotMatch(body.reply,/GBP|£[0-9]/,'leads never carry price claims');
   assert.equal(count,2,'Existing two bounded searches, no retries');
  }finally{globalThis.fetch=old}
 }
@@ -119,7 +123,7 @@ console.log('PASS vehicle failure path: blocked page is disclosed with unverifie
  try{
   const r=await worker.fetch(new Request('https://example.test/api/chat',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({module:'assistant',language:'ro',message:'Caută BMW seria 5, fabricație 2012 și 2015, de vânzare în UK și prezintă-mi o listă pregătită pentru descărcare'})}),{EXA_API_KEY:'fixture',AI:{run:async()=>{throw Error('no model needed')}}});
   const body=await r.json();assert.equal(body.vehicle_listing_count,0,JSON.stringify(body));assert.equal(robotsReads,1);assert.equal(badPageReads,0);
-  assert.doesNotMatch(body.reply,/https:/);
+  assert.doesNotMatch(body.reply,/https:/,'robots-disallowed and irrelevant pages are not even leads');
  }finally{globalThis.fetch=old}
 }
 console.log('PASS Worker does not read disallowed/irrelevant vehicle pages and does not surface manuals');
@@ -233,7 +237,9 @@ console.log('PASS Tavily-only search uses one targeted market-language query');
  const generic=matchingVehicleListings('BMW seria 5 2012-2015 de vânzare în UK',[{vehicleListings:rows}]);
  assert.equal(generic.length,1);assert.match(vehicleListingsReply(generic,'ro'),/an în anunț, fabricație neconfirmată 2013/);
  assert.match(vehicleListingsReply(generic,'ro'),/Example seller/);
- assert.equal(extractVehicleListings(html,'https://classified.example/buy/cars/bmw-5-series').length,0,'listing URL must match source');
+ const catRows=extractVehicleListings(html,'https://classified.example/buy/cars/bmw-5-series');
+ assert.equal(catRows.length,1,'DEVICE RULE 2026-12-08: category-page schema describing an individual advert is kept');
+ assert.equal(catRows[0].url,child,'the row links the individual advert; the category page never becomes the source link');
  const book={...obj,name:'BMW 5 Series 2013 workshop manual'};
  assert.equal(extractVehicleListings(`<script type="application/ld+json">${JSON.stringify(book)}</script>`,child).length,0);
 }
@@ -315,3 +321,47 @@ for(const v of ['2014bad','2014-13-01','2014-02-30','01/2014']){const p=source('
 assert.equal(extractVehicleListings('<html><title>cars for sale under £4,000</title><body><h1>cars for sale under £4,000</h1><div>£4,000</div></body></html>','https://www.autotrader.co.uk/car/9999999').length,0,'category pages never yield advert rows');
 assert.equal(vehicleDetailLinks('<a href="/cars-for-sale-under-4000">x</a><a href="/car/1234567"><h3>2019 Ford Focus</h3></a>','https://www.autotrader.co.uk/x','Tabel cu mașini în UK').filter(l=>l.url.endsWith('/car/1234567')).length,1,'category links are skipped, advert links kept');
 console.log('PASS category-page guard (device capture morning)');
+
+// DEVICE CAPTURE 2026-12-08 (fix round 2): 'Tabel cu masini de vanzare in UK
+// sub 4000 de lire sterline' returned a bare refusal. Listing cards on a
+// category page are individual adverts (own URL + publisher-visible price);
+// price bounds stay hard filters; promo tails like /used-cars/under-4000 are
+// never advert URLs; an honest empty result carries NEVERIFICATE lead links.
+{
+ const category='https://classified.example/used-cars/under-4000';
+ const html=`<h1>Used cars for sale under \u00a34,000</h1>
+  <a href="https://classified.example/itm/1111111111"><h3>2012 Ford Focus 1.6 Zetec</h3><p>\u00a33,450 \u00b7 89,000 miles \u00b7 diesel \u00b7 manual</p></a>
+  <a href="https://classified.example/itm/2222222222"><h3>2013 Vauxhall Corsa 1.2</h3><p>\u00a34,500 \u00b7 61,000 miles \u00b7 petrol</p></a>
+  <a href="https://classified.example/itm/3333333333">Used cars for sale under \u00a34,000</a>
+  <a href="/used-cars/under-4000">cheap used cars under 4000 offers page</a>`;
+ const rows=extractVehicleListings(html,category);
+ assert.equal(rows.length,2,'each priced card with its own advert URL becomes a row; promo cards never do');
+ assert.equal(rows[0].url,'https://classified.example/itm/1111111111');
+ assert.equal(rows[0].title,'2012 Ford Focus 1.6 Zetec','card title is cut at its price; no redundant tail');
+ assert.equal(rows[0].advertisedYear,2012);
+ assert.equal(rows[0].mileage,'89,000 miles');
+ assert.ok(rows.every(r=>r.url!==category),'the category page never becomes a row source');
+ const matches=matchingVehicleListings('Tabel cu ma\u0219ini de v\u00e2nzare \u00een UK sub 4000 de lire sterline',[{vehicleListings:rows}]);
+ assert.deepEqual(matches.map(r=>r.price),[3450],'price cap is a hard filter; \u00a34,500 is out');
+ const reply=vehicleListingsReply(matches,'ro');
+ assert.match(reply,/\u00a33,450/);
+ assert.doesNotMatch(reply,/\u00a34,500/);
+ assert.match(reply,/\[classified\.example\]\(https:\/\/classified\.example\/itm\/1111111111\)/,'the Anunt cell is an active markdown link');
+ // A category page with a page-level offer is still never one advert row.
+ const promo='<html><h1>Used cars for sale under \u00a34,000</h1><p>Browse 200 cars. \u00a34,000</p></html>';
+ assert.equal(extractVehicleListings(promo,'https://classified.example/used-cars/under-4000').length,0,'4-digit promo tail is not an advert URL');
+ // Honest empty result = unverified lead links, never price claims.
+ const empty=vehicleEmptySearchDetails('ro','success',{sourceCount:32,pagesFetched:15},
+   [{url:'https://classified.example/used-cars',title:'Used cars for sale in Essex',snippets:[],pageFetchStatus:'fetched'},
+    {url:'https://classified.example/cars/123',title:'2012 BMW 5 Series 520d',snippets:[],pageFetchStatus:'not_fetched'},
+    {url:'https://classified.example/blocked-x',title:'2012 BMW 5 Series 520d cheap',snippets:[],pageFetchStatus:'robots_denied_or_unavailable'},
+    {url:'https://classified.example/search',title:'',snippets:[]}],
+   'Tabel cu ma\u0219ini de v\u00e2nzare \u00een UK sub 4000 de lire sterline');
+ assert.match(empty,/32 surse; 15 pagini/);
+ assert.match(empty,/NEVERIFICATE/);
+ assert.match(empty,/classified\.example\/cars\/123/);
+ assert.doesNotMatch(empty,/blocked-x/,'robots-denied pages are not leads');
+ assert.doesNotMatch(empty,/GBP|\u00a3[0-9]/,'leads never carry price claims');
+}
+console.log('PASS device capture 2026-12-08: card rows with own links, hard price cap, honest unverified leads');
+

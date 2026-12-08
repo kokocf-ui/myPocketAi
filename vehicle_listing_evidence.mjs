@@ -56,13 +56,14 @@ function pistonHeadsSpecs(html,url){
 // A detail page without JSON-LD is still an individual advert on its own URL:
 // extract the visible advert (title, main price, advertised year, specs) as one
 // row sourced to this exact page. Search-result/category URLs never enter here.
-function isVehicleAdvertUrl(u){try{const p=new URL(u).pathname;return /(?:^|[\\/])(?:listing|advert|ad|vehicle|car|cars|auto|classified|stock|deal|a|dp|itm|offers?|used-cars?)[\\/](?:[a-z0-9-]{0,40}[-_])?[0-9]{4,}[\\/]?$/i.test(p)||/[\\/][0-9]{5,}[\\/]?$/i.test(p)}catch{return false}}
+function isVehicleAdvertUrl(u){try{const p=new URL(u).pathname;return /(?:^|[\\/])(?:listing|advert|ad|vehicle|car|cars|auto|classified|stock|deal|a|dp|itm|offers?|used-cars?)[\\/](?:[a-z0-9-]{0,40}[-_])?[0-9]{5,}[\\/]?$/i.test(p)||/[\\/][0-9]{5,}[\\/]?$/i.test(p)}catch{return false}}
+const isCategoryTitle=value=>/for sale (?:under|over|from|between)|cars? (?:for sale|under|over|from|deals?)|search results|used cars? for sale|cheap cars|best cars|cars? to (?:buy|avoid)|deals? \u00a3?\d|offers? page/i.test(String(value||''));
 function extractVehicleAdvert(html,sourceUrl){
  const raw=String(html||'').slice(0,350000);
  const visible=raw.replace(/<script\b[^>]*>[\s\S]*?<\/script\s*>/gi,' ').replace(/<style\b[^>]*>[\s\S]*?<\/style\s*>/gi,' ').replace(/<[^>]+>/g,' ').replace(/&nbsp;|&#160;/gi,' ').replace(/&amp;/g,'&').replace(/&#39;|&apos;/g,"'").replace(/&quot;/g,'"').replace(/\s+/g,' ').trim();
  const h1=(raw.match(/<h1\b[^>]*>([\s\S]*?)<\/h1\s*>/i)||[])[1]||'';
  const titleRaw=(h1||(raw.match(/<title\b[^>]*>([\s\S]*?)<\/title\s*>/i)||[])[1]||'').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim();
- if(/for sale (?:under|over|from|between)|cars? (?:for sale|under|over|from|deals?)|search results|used cars? for sale|cheap cars|best cars|cars? to (?:buy|avoid)|deals? \u00a3?\d|offers? page/i.test(titleRaw))return null;
+  if(isCategoryTitle(titleRaw))return null;
  const title=titleRaw.split(/\s+[|·–-]{1,2}\s+(?:AutoTrader|Motors|Gumtree|eBay|PistonHeads|Cazoo|AA Cars|CarGurus|Exchange and Mart)\b/i)[0].trim();
  if(!title||title.length<6)return null;
  const priceMatch=[...visible.matchAll(/(?:^|[^0-9])([£€$])\s?([0-9][0-9,.]{2,})(?:\.[0-9]{2})?(?![0-9])/g)]
@@ -98,8 +99,18 @@ export function extractVehicleListings(html,sourceUrl){
    const offer=one(item.offers);if(!offer||typeof offer!=='object'||/aggregateoffer/i.test(String(offer['@type']||'')))continue;
    if(/outofstock|soldout|discontinued/i.test(String(offer.availability||'')))continue;
    const itemUrl=text(item.url)||text(offer.url)||text(item.mainEntityOfPage?.['@id']);
-   // A search-results page must not become the source link for every car.
-   if(!itemUrl||urlKey(itemUrl,sourceUrl)!==urlKey(sourceUrl,sourceUrl))continue;
+   // DEVICE FIX 2026-12-08: a row always links the individual advert itself.
+   // A search/category page never becomes the source link for its cars; when
+   // the page schema describes an advert with its own listing URL, that URL
+   // keeps the attribution (the page is evidence, the advert link is the row).
+   let rowUrl='';
+   if(itemUrl){try{const abs=new URL(itemUrl,sourceUrl);
+    if(abs.protocol==='https:'&&!abs.username&&!abs.password){
+     const selfKey=urlKey(abs.href,sourceUrl),pageKey=urlKey(sourceUrl,sourceUrl);
+     if(selfKey&&selfKey===pageKey)rowUrl=sourceUrl;
+     else if(isVehicleAdvertUrl(abs.href)){abs.search='';abs.hash='';rowUrl=abs.href;}
+    }}catch{}}
+   if(!rowUrl||isCategoryTitle(text(item.name)))continue;
    const price=Number(offer.price??offer.priceSpecification?.price),currency=text(offer.priceCurrency||offer.priceSpecification?.priceCurrency).toUpperCase();
    // Model/registration year is not proof of the manufacturing year.
    const parseYear=v=>{const n=Number(String(v||'').slice(0,4));return Number.isInteger(n)&&n>=1900&&n<=2100?n:null};
@@ -134,7 +145,7 @@ export function extractVehicleListings(html,sourceUrl){
    const sellerName=seller&&typeof seller==='object'?text(seller.name):'';
    const contact=pistonHeadsSellerContact(html,sourceUrl,sellerName);
    const specs=pistonHeadsSpecs(html,sourceUrl);
-   found.push({url:sourceUrl,title,brand,model,year,modelYear,advertisedYear,registrationYear,price,currency,mileage:mileage||specs.mileage||'',
+   found.push({url:rowUrl,title,brand,model,year,modelYear,advertisedYear,registrationYear,price,currency,mileage:mileage||specs.mileage||'',
     fuel:text(item.fuelType)||specs.fuel||'',transmission:text(item.vehicleTransmission)||specs.transmission||'',
     seller:sellerName,address:addressText||contact.location||'',addressIsLocalityOnly:!addressText&&!!contact.location,country:country||contact.country||'',
     phone:(seller&&typeof seller==='object'?text(seller.telephone):'')||contact.phone||'',email:seller&&typeof seller==='object'?text(seller.email):''});
@@ -143,6 +154,45 @@ export function extractVehicleListings(html,sourceUrl){
  if(!found.length&&isVehicleAdvertUrl(sourceUrl)){
   const advert=extractVehicleAdvert(html,sourceUrl);
   if(advert)found.push(advert);
+ }
+ // DEVICE FIX 2026-12-08: listing cards on category pages are individual
+ // adverts (own URL + publisher-visible price). They become rows only when
+ // the card shows its own price text; promo/category links never do.
+ if(!found.length)found.push(...extractVehicleCards(html,sourceUrl));
+ return found;
+}
+const cardJunk=/^(?:view|see|show|browse|load|more|details?|contact|call|email|text|book|reserve|compare|home|next|prev(?:ious)?|back|close|read|learn|apply|check|find|search|watch|play|share|save|print|download|get|request|start|click|tap|open|go|sold|reserved)\b/i;
+function extractVehicleCards(rawHtml,sourceUrl){
+ const found=[],seen=new Set(),pageKey=urlKey(sourceUrl,sourceUrl);
+ const html=String(rawHtml||'').slice(0,350000);
+ for(const m of html.matchAll(/<a\b[^>]*\bhref\s*=\s*["']([^"']+)["'][^>]*>([\s\S]*?)<\/a\s*>/gi)){
+  if(found.length>=15)break;
+  let u;try{u=new URL(m[1].replace(/&amp;/g,'&'),sourceUrl)}catch{continue}
+  if(u.protocol!=='https:'||u.username||u.password||!isVehicleAdvertUrl(u.origin+u.pathname))continue;
+  u.search='';u.hash='';
+  const key=urlKey(u.href,sourceUrl);if(!key||seen.has(key)||key===pageKey)continue;
+  const title=m[2].replace(/<[^>]+>/g,' ').replace(/&nbsp;|&#160;/gi,' ').replace(/&amp;/g,'&').replace(/&#39;|&apos;/g,"'").replace(/&quot;/g,'"').replace(/\s+/g,' ').trim().slice(0,220);
+  if(title.length<6||cardJunk.test(title)||isCategoryTitle(title))continue;
+  const priceCut=title.search(/[£€$]\s?[0-9]/);
+  const clean=(priceCut>=6?title.slice(0,priceCut).replace(/\s+/g,' ').trim():title)||title;
+  const windowText=html.slice(m.index,m.index+1800).replace(/<[^>]+>/g,' ').replace(/&nbsp;|&#160;/gi,' ').replace(/&amp;/g,'&').replace(/\s+/g,' ');
+  const cardText=windowText.slice(0,700);
+  const priceMatch=[...windowText.matchAll(/(?:^|[^0-9])([\u00a3\u20ac$])\s?([0-9][0-9,.]{2,})(?:\.[0-9]{2})?(?![0-9])/g)]
+   .map(p=>({currency:p[1]==='\u00a3'?'GBP':p[1]==='\u20ac'?'EUR':'USD',value:Number(p[2].replace(/[, ]/g,''))}))
+   .find(p=>Number.isFinite(p.value)&&p.value>=200);
+  if(!priceMatch)continue;
+  if(/\b(?:sold|reserved|out of stock)\b/i.test(title+' '+cardText))continue;
+  const yearMatch=clean.match(/\b((?:19|20)\d{2})\b/)||cardText.match(/\b((?:19|20)\d{2})\b/);
+  const mileage=(cardText.match(/\b([0-9][0-9,]{2,})\s*(?:miles?|mi\b)/i)||[])[1]||'';
+  const fuel=(cardText.match(/\b(petrol|diesel|hybrid|electric|plug-?in)\b/i)||[])[1]||'';
+  const transmission=(cardText.match(/\b(manual|automatic|semi-?automatic|auto)\b/i)||[])[1]||'';
+  const brands=['BMW','Audi','Mercedes','Toyota','Ford','Volkswagen','Volvo','Vauxhall','Opel','Renault','Peugeot','Skoda','Tesla','Nissan','Honda','Kia','Hyundai'];
+  const brand=brands.find(b=>new RegExp('\\b'+b+'\\b','i').test(clean))||'';
+  seen.add(key);
+  found.push({url:u.href,title:clean,brand,model:'',year:null,modelYear:null,
+   advertisedYear:yearMatch?Number(yearMatch[1]):null,registrationYear:null,
+   price:priceMatch.value,currency:priceMatch.currency,mileage:mileage?mileage+' miles':'',
+   fuel:fuel,transmission:transmission,seller:'',address:'',addressIsLocalityOnly:false,country:'',phone:'',email:''});
  }
  return found;
 }
@@ -163,7 +213,7 @@ export function vehicleDetailLinks(html,sourceUrl,request){
   const leaf=u.pathname.split('/').filter(Boolean).at(-1)||'';
   let context=leaf.replace(/[-_]/g,' ');
   let y=leaf.match(/(?:^|[-_])((?:19|20)\d{2})(?:[-_]|$)/);
-  const numericListing=/(?:^|\x2f)(?:listing|advert|ad|vehicle|car|cars|auto|classified|stock|deal|a|dp|itm|offers?|used-cars?)\x2f(?:[a-z0-9-]{0,40}[-_])?[0-9]{4,}\x2f?$/i.test(u.pathname)||/\x2f[0-9]{5,}\x2f?$/.test(u.pathname);
+  const numericListing=/(?:^|\x2f)(?:listing|advert|ad|vehicle|car|cars|auto|classified|stock|deal|a|dp|itm|offers?|used-cars?)\x2f(?:[a-z0-9-]{0,40}[-_])?[0-9]{5,}\x2f?$/i.test(u.pathname)||/\x2f[0-9]{5,}\x2f?$/.test(u.pathname);
   if(numericListing){
    const start=m.index+m[0].length,end=htmlPrefix.indexOf('</a>',start);
    if(end<0||end-start>20000)continue;
@@ -304,5 +354,15 @@ export function vehicleEmptySearchDetails(language,status,diagnostics,leads=[],r
   en:failed?'Search sources are unavailable or denied access; this does not mean listings do not exist.':`Search returned ${sources} sources; ${pages} pages were readable. A readable page does not guarantee an individual listing could be extracted.`,
   ca:failed?'Les fonts de cerca no estan disponibles o han denegat l’accés; això no significa que no hi hagi anuncis.':`La cerca ha retornat ${sources} fonts; s’han pogut llegir ${pages} pàgines. Una pàgina llegible no garanteix l’extracció d’un anunci individual.`
  };
- return messages[language];
+ // DEVICE FIX 2026-12-08: an honest empty result still hands the user the
+ // most promising pages to continue on their own. Leads are NEVER listings:
+ // they are labelled unverified and never carry a price claim.
+ const picks=(Array.isArray(leads)?leads:[])
+  .map(lead=>({lead,score:vehicleLeadScore(request,lead)}))
+  .filter(x=>x.score>=0&&x.lead&&!/^(?:robots_denied_or_unavailable|irrelevant|source_not_authorized)$/.test(String(x.lead.pageFetchStatus||''))&&/^https:\/\//i.test(String(x.lead.url||''))&&String(x.lead.title||'').trim().length>=6)
+  .sort((a,b)=>b.score-a.score).slice(0,8);
+ const leadIntro={ro:'\n\nPagini promi\u021b\u0103toare g\u0103site (linkuri NEVERIFICATE \u2014 pre\u021burile \u0219i disponibilitatea nu sunt confirmate; deschide fiecare anun\u021b pentru detalii):',
+  en:'\n\nPromising pages found (UNVERIFIED links \u2014 prices and availability are not confirmed; open each listing for details):',
+  ca:'\n\nP\u00e0gines prometedores trobades (enlla\u00e7os NO VERIFICATS \u2014 els preus i la disponibilitat no estan confirmats; obre cada anunci per a detalls):'}[language]||'';
+ return messages[language]+(picks.length?leadIntro+'\n'+picks.map(x=>'- ['+String(x.lead.title).replace(/\[/g,'(').replace(/\]/g,')')+']('+x.lead.url+')').join('\n'):'');
 }

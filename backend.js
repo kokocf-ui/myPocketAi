@@ -1391,7 +1391,7 @@ const ROUTE_REPLY_TEXT={
 
 async function handleBackendRequest(request, env, runtime={}) {
     if(request.signal?.aborted)return Response.json({status:"error",reason:"search_timeout",transit:[]},{status:408});
-    const API_VERSION = "v218";
+    const API_VERSION = "v219";
     // The previous FP8 model took 32–55 seconds on live mobile requests.
     // Keep the supported fast 8B default; allow only a deployed, active fast model as an override.
     const allowedTextModels=["@cf/meta/llama-3.1-8b-instruct-fast","@cf/meta/llama-3.3-70b-instruct-fp8-fast"];
@@ -9322,6 +9322,18 @@ async function handleBackendRequest(request, env, runtime={}) {
                   response=await fetch(url,{...opts,signal:AbortSignal.timeout(3000)});
               }
             }
+            if((individualVehicleSearch||individualCommerceSearch)&&[301,302,303,307,308].includes(response.status)){
+              const target=response.headers.get("location");
+              if(target){
+                // DEVICE FIX 2026-12-08: classified item pages (eBay /itm/ ...)
+                // answer with a canonical redirect; follow only same-host.
+                const resolved=new URL(target,source.url);
+                const url=safeSourceUrl(resolved.toString());
+                const host=new URL(source.url).hostname.replace(/^www\./,'');
+                if(url&&resolved.hostname.replace(/^www\./,'')===host)
+                  response=await fetch(url,{...opts,signal:AbortSignal.timeout(3000)});
+              }
+            }
             const type=response.headers.get("content-type")||"";
             if(!response.ok||response.status>=300||!/(?:text\/html|application\/xhtml\+xml|text\/plain)/i.test(type)){source.pageFetchStatus="not_fetched";return;}
             let body=(await response.text()).slice(0,350000);
@@ -9355,7 +9367,16 @@ async function handleBackendRequest(request, env, runtime={}) {
             if(!safeSourceUrl(source.url)||!await vehicleRobots(source.url))return null;
             vehicleDetailAttempted++;
             try{
-              const response=await fetch(source.url,{headers:{'Accept':'text/html,application/xhtml+xml','User-Agent':'PocketAIBot'},redirect:'manual',signal:AbortSignal.timeout(3000)});
+              let response=await fetch(source.url,{headers:{'Accept':'text/html,application/xhtml+xml','User-Agent':'PocketAIBot'},redirect:'manual',signal:AbortSignal.timeout(3000)});
+              if([301,302,303,307,308].includes(response.status)){
+                const target=response.headers.get('location');
+                if(target){
+                  const resolved=new URL(target,source.url);
+                  const host=new URL(source.url).hostname.replace(/^www\./,'');
+                  if(safeSourceUrl(resolved.toString())&&resolved.hostname.replace(/^www\./,'')===host)
+                    response=await fetch(resolved.toString(),{headers:{'Accept':'text/html,application/xhtml+xml','User-Agent':'PocketAIBot'},redirect:'manual',signal:AbortSignal.timeout(3000)});
+                }
+              }
               if(!response.ok||response.status>=300||!/text\/html|xhtml/i.test(response.headers.get('content-type')||''))return null;
               const body=(await response.text()).slice(0,350000);vehicleDetailFetched++;
               const listings=extractVehicleListings(body,source.url);
