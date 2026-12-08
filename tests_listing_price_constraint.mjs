@@ -32,3 +32,8 @@ assert.deepEqual(price('mașini cheaper than 2000 pounds'),{kind:'max',value:200
 assert.deepEqual(price('chirii less than 2500 de lire sterline'),{kind:'max',value:2500,currency:'GBP'},'"less than X de lire sterline" = max GBP');
 assert.deepEqual(price('Tabel cu mașini de vânzare în UK între anii 2020 și 2024'),{kind:'none'},'year intervals stay out of the price parser');
 console.log('PASS comparative price phrasings (device capture)');
+
+// Device capture 2026-12-08 (morning): two-word currency units in ranges
+assert.deepEqual(price('Tabel cu mașini de vânzare în UK între 2500 de lire sterline și 3500 de lire sterline'),{kind:'range',min:2500,max:3500,currency:'GBP'},'"între X de lire sterline și Y de lire sterline" = range GBP');
+assert.deepEqual(price('între 2500 de lire și 3500 de lire'),{kind:'range',min:2500,max:3500,currency:'GBP'},'unit after the first bound parses too');
+console.log('PASS sterling ranges (device capture morning)');

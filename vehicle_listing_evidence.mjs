@@ -62,6 +62,7 @@ function extractVehicleAdvert(html,sourceUrl){
  const visible=raw.replace(/<script\b[^>]*>[\s\S]*?<\/script\s*>/gi,' ').replace(/<style\b[^>]*>[\s\S]*?<\/style\s*>/gi,' ').replace(/<[^>]+>/g,' ').replace(/&nbsp;|&#160;/gi,' ').replace(/&amp;/g,'&').replace(/&#39;|&apos;/g,"'").replace(/&quot;/g,'"').replace(/\s+/g,' ').trim();
  const h1=(raw.match(/<h1\b[^>]*>([\s\S]*?)<\/h1\s*>/i)||[])[1]||'';
  const titleRaw=(h1||(raw.match(/<title\b[^>]*>([\s\S]*?)<\/title\s*>/i)||[])[1]||'').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim();
+ if(/for sale (?:under|over|from|between)|cars? (?:for sale|under|over|from|deals?)|search results|used cars? for sale|cheap cars|best cars|cars? to (?:buy|avoid)|deals? \u00a3?\d|offers? page/i.test(titleRaw))return null;
  const title=titleRaw.split(/\s+[|·–-]{1,2}\s+(?:AutoTrader|Motors|Gumtree|eBay|PistonHeads|Cazoo|AA Cars|CarGurus|Exchange and Mart)\b/i)[0].trim();
  if(!title||title.length<6)return null;
  const priceMatch=[...visible.matchAll(/(?:^|[^0-9])([£€$])\s?([0-9][0-9,.]{2,})(?:\.[0-9]{2})?(?![0-9])/g)]
@@ -168,7 +169,7 @@ export function vehicleDetailLinks(html,sourceUrl,request){
    if(end<0||end-start>20000)continue;
    context=htmlPrefix.slice(start,end).replace(/<[^>]+>/g,' ').replace(/&nbsp;|&#160;/gi,' ').replace(/\s+/g,' ').trim();
    const match=context.match(/\b((?:19|20)\d{2})\b/);y=match;
-  }else if(leaf.length<12||!/[a-z]/i.test(leaf))continue;
+  }else if(leaf.length<12||!/[a-z]/i.test(leaf)||/(?:for-sale|search|under-|over-|used-cars|deals?|offers?|cheap|best-|reviews?|news)/i.test(leaf))continue;
   if(!y&&years.length)continue;
   const n=y?Number(y[1]):null,range=requestedYearRange(q);
   if(years.length>=2&&n!==null&&(range?(n<Math.min(...years)||n>Math.max(...years)):!years.includes(n)))continue;
@@ -271,7 +272,7 @@ export function vehicleListingsReply(rows,language='en',translatedLabels=null){
  const indexed=rows.some(r=>r.evidenceProvider==='PistonTraders')?(language==='ro'?' Unele oferte provin din PistonTraders, motor independent care indexează stocurile dealerilor UK; prețul, disponibilitatea și anul afișat trebuie confirmate la dealer. Anul afișat nu confirmă fabricația.':language==='ca'?' Algunes ofertes provenen de PistonTraders, un índex independent de concessionaris del Regne Unit; confirma preu, disponibilitat i any al concessionari.':' Some listings come from PistonTraders, an independent index of UK dealers; confirm price, availability and year with the dealer. The advertised year does not confirm manufacture.') : '';
  const line=values=>'| '+values.map(v=>safe(v)||labels.unknown).join(' | ')+' |';
  const lines=[labels.intro+unconfirmed+indexed,'',line(labels.headers),line(labels.headers.map(()=>'---'))];
- for(const r of rows)lines.push(line([r.year?String(r.year):labels.unknown+(r.modelYear?' ('+(language==='ro'?'an model':language==='ca'?'any model':'model year')+' '+r.modelYear+')':r.advertisedYear?' ('+(language==='ro'?'an în anunț, fabricație neconfirmată':language==='ca'?'any anunciat, fabricació no confirmada':'advertised year, manufacture unconfirmed')+' '+r.advertisedYear+')':r.registrationYear?' ('+(language==='ro'?'prima înmatriculare':language==='ca'?'primera matriculació':'first registration')+' '+r.registrationYear+')':''),r.title,r.currency+' '+String(r.price),r.mileage,r.fuel,r.transmission,r.seller,r.address+(r.addressIsLocalityOnly?(language==='ro'?' (localitate; adresa completă nespecificată)':language==='ca'?' (localitat; adreça completa no indicada)':' (locality; full address not stated)'):''),r.phone,r.email,(function(u){try{return '['+new URL(String(u)).hostname.replace(/^www\./,'')+']('+String(u)+')'}catch{return String(u||'')}})(r.url)]));
+ for(const r of rows)lines.push(line([r.year?String(r.year):labels.unknown+(r.modelYear?' ('+(language==='ro'?'an model':language==='ca'?'any model':'model year')+' '+r.modelYear+')':r.advertisedYear?' ('+(language==='ro'?'an în anunț, fabricație neconfirmată':language==='ca'?'any anunciat, fabricació no confirmada':'advertised year, manufacture unconfirmed')+' '+r.advertisedYear+')':r.registrationYear?' ('+(language==='ro'?'prima înmatriculare':language==='ca'?'primera matriculació':'first registration')+' '+r.registrationYear+')':''),r.title,(r.currency==='GBP'?'£':r.currency==='EUR'?'€':r.currency==='USD'?'$':r.currency+' ')+String(r.price).replace(/\B(?=(\d{3})+(?!\d))/g,','),r.mileage,r.fuel,r.transmission,r.seller,r.address+(r.addressIsLocalityOnly?(language==='ro'?' (localitate; adresa completă nespecificată)':language==='ca'?' (localitat; adreça completa no indicada)':' (locality; full address not stated)'):''),r.phone,r.email,(function(u){try{return '['+new URL(String(u)).hostname.replace(/^www\./,'')+']('+String(u)+')'}catch{return String(u||'')}})(r.url)]));
  return lines.join('\n');
 }
 

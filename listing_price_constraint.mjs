@@ -11,16 +11,18 @@ export function listingPriceConstraint(message){
  const marker=/\b(?:buget(?:ul)?|budget|maximum|maxim|max|pana la|sub|under|up to|at most|cel mult|mai ieftin(?:e)? de|nu mai mult de|no more than|not more than|(?:less|fewer|cheaper) than|pret(?:ul)?(?: maxim| de cel mult)?|price(?: cap| limit| maximum)?)\b/;
  const priceContext=/£|€|\$|\b(?:pret|pretul|price|buget|budget|lire|euro|lei|gbp|eur|usd|ron)\b/.test(q);
  const num=raw=>{let s=String(raw).replace(/ /g,'');if(/^[\d]{1,3}(?:[,.]\d{3})+$/.test(s))s=s.replace(/[,.]/g,'');else if(s.includes(',')&&s.includes('.')){const d=Math.max(s.lastIndexOf(','),s.lastIndexOf('.'));s=s.slice(0,d).replace(/[,.]/g,'')+'.'+s.slice(d+1)}else s=s.replace(',','.');const n=Number(s);return Number.isFinite(n)&&n>0?n:null};
- const cur=token=>/^(?:£|gbp|lire|pounds?)$/.test(token||'')?'GBP':/^(?:€|eur|euro)$/.test(token||'')?'EUR':/^(?:\$|usd|dollars?)$/.test(token||'')?'USD':/^(?:ron|lei)$/.test(token||'')?'RON':'';
- const unit='(?:£|€|\\$|gbp|eur|usd|ron|lei|lire|euro|dollars?|pounds?)';
+ const cur=token=>/^(?:£|gbp|lire|lire sterline|sterline|sterling|pounds?|pounds? sterling)$/i.test(token||'')?'GBP':/^(?:€|eur|euro)$/i.test(token||'')?'EUR':/^(?:\\$|usd|dollars?)$/i.test(token||'')?'USD':/^(?:ron|lei)$/i.test(token||'')?'RON':'';
+ const unit='(?:£|€|\\$|gbp|eur|usd|ron|lei|lire\\s+sterline|sterline|sterling|lire|euro|dollars?|pounds?\\s+sterling|pounds?)';
  // Range: "între 2500 și 3000 de lire" / "between 500 and 700 euro" / "2500-3000 lei".
- const ranges=[...q.matchAll(new RegExp('\\b(?:intre|between)\\s*(\\d[\\d.,]*)\\s*(?:si|and|-|–|to)\\s*(\\d[\\d.,]*)\\s*(?:(?:de|in)\\s+)?('+unit+')?','g'))]
-  .concat([...q.matchAll(new RegExp('(\\d[\\d.,]*)\\s*'+unit+'\\s*(?:si|and|-|–|to)\\s*(\\d[\\d.,]*)\\s*(?:'+unit+')?','g'))].map(m=>[m[0],m[1],m[3],m[2]]));
- const realRange=ranges.find(m=>!(/^(?:19|20)\d{2}$/.test(m[1])&&/^(?:19|20)\d{2}$/.test(m[2])));
+ // Range: "între 2500 și 3000 de lire" / "între 2500 de lire sterline și 3500 de lire sterline" / "2500-3000 lei".
+ const rangeRe=new RegExp('\\b(?:intre|between)\\s*(\\d[\\d.,]*)\\s*(?:(?:de|in)\\s+)?('+unit+')?\\s*(?:si|and|-|–|to)\\s*(\\d[\\d.,]*)\\s*(?:(?:de|in)\\s+)?('+unit+')?','g');
+ const ranges=[...q.matchAll(rangeRe)].map(m=>({min:m[1],max:m[3],unit:(m[2]||m[4]||'').toLowerCase()}))
+  .concat([...q.matchAll(new RegExp('(\\d[\\d.,]*)\\s*'+unit+'\\s*(?:si|and|-|–|to)\\s*(\\d[\\d.,]*)\\s*(?:'+unit+')?','g'))].map(m=>({min:m[1],max:m[3],unit:(m[2]||'').toLowerCase()})));
+ const realRange=ranges.find(r=>!(/^(?:19|20)\d{2}$/.test(r.min)&&/^(?:19|20)\d{2}$/.test(r.max)));
  if(priceContext&&realRange){
-  const min=num(realRange[1]),max=num(realRange[2]);
-  let currency=cur((realRange[3]||'').toLowerCase());
-  if(!currency){const u=q.match(/£|€|\$|\b(?:gbp|eur|usd|ron|lei|lire|euro|dollars?|pounds?)\b/);currency=cur(u?u[0].toLowerCase():'')}
+  const min=num(realRange.min),max=num(realRange.max);
+  let currency=cur(realRange.unit);
+  if(!currency){const u=q.match(/£|€|\$|\b(?:gbp|eur|usd|ron|lei|lire\s+sterline|sterline|sterling|lire|euro|dollars?|pounds?)\b/);currency=cur(u?u[0].toLowerCase():'')}
   if(min!==null&&max!==null&&max>min&&currency)return {kind:'range',min,max,currency};
  }
  // Minimum: "peste 2000 de lei", "de la 2500 lire", "minim 3000€", "at least 2500".
@@ -28,7 +30,7 @@ export function listingPriceConstraint(message){
  const priceMinimum=minimums.find(m=>!/^(?:dormitoare?|bedrooms?|beds?|camere?|rooms?)$/.test(m[2]||''));
  if(priceContext&&priceMinimum){
   const value=num(priceMinimum[1]);let currency=cur((priceMinimum[2]||'').toLowerCase());
-  if(!currency){const u=q.match(/£|€|\$|\b(?:gbp|eur|usd|ron|lei|lire|euro|dollars?|pounds?)\b/);currency=cur(u?u[0].toLowerCase():'')}
+  if(!currency){const u=q.match(/£|€|\$|\b(?:gbp|eur|usd|ron|lei|lire\s+sterline|sterline|sterling|lire|euro|dollars?|pounds?)\b/);currency=cur(u?u[0].toLowerCase():'')}
   if(value!==null&&currency)return {kind:'min',value,currency};
  }
  if(!marker.test(q))return {kind:'none'};

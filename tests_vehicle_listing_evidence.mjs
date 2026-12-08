@@ -78,7 +78,7 @@ globalThis.fetch=async (input,opts)=>{
 try{
  const response=await worker.fetch(new Request('https://example.test/api/chat',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({module:'assistant',language:'ro',message:'Caută BMW seria 5 de vânzare în Anglia între 2012 și 2015 și fă un PDF.'})}),{EXA_API_KEY:'fixture',AI:{run:async()=>{modelCalls++;return {response:'Invented'}}}});
  const body=await response.json();assert.equal(response.status,200);assert.equal(body.vehicle_listing_count,3,JSON.stringify(body));
- assert.equal(modelCalls,0);assert.ok(searchCalls>=1);assert.ok(searchQueries.some(q=>q.includes('5 Series 2012 used car')));assert.ok(searchQueries.some(q=>q.includes('5 Series 2015 used car')));assert.ok(body.reply.indexOf('GBP 6000')<body.reply.indexOf('GBP 9000'));
+ assert.equal(modelCalls,0);assert.ok(searchCalls>=1);assert.ok(searchQueries.some(q=>q.includes('5 Series 2012 used car')));assert.ok(searchQueries.some(q=>q.includes('5 Series 2015 used car')));assert.ok(body.reply.indexOf('£6,000')>=0&&body.reply.indexOf('£6,000')<body.reply.indexOf('£9,000'),'device capture 2026-12-08: prices are £-formatted and price-ordered');
  assert.match(body.reply,/\+44 1234 567890/);assert.doesNotMatch(body.reply,/Invented/);
 }finally{globalThis.fetch=original}
 console.log('PASS actual Worker uses classified discovery and directly sourced individual facts');
@@ -147,7 +147,7 @@ console.log('PASS Worker does not read disallowed/irrelevant vehicle pages and d
   const data=await r.json();assert.equal(data.vehicle_listing_count,1,JSON.stringify(data));
   assert.equal(queries.length,2);assert.ok(queries.some(q=>q.includes('2012')&&!q.includes('2015')));
   assert.ok(queries.some(q=>q.includes('2015')&&!q.includes('2012')));
-  assert.match(data.reply,/GBP 4000/);assert.doesNotMatch(data.reply,/GBP 7000/);
+  assert.match(data.reply,/£4,000/);assert.doesNotMatch(data.reply,/£7,000/);
   assert.ok(data.reply.includes(a.url)&&!data.reply.includes(b.url));
  }finally{globalThis.fetch=old}
 }
@@ -193,7 +193,7 @@ console.log('PASS exact reported vîndute wording: evidence gate, no generative 
   const response=await worker.fetch(new Request('https://example.test/api/chat',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({module:'assistant',language:'ro',message:request,vehicle_diagnostic:true})}),{EXA_API_KEY:'fixture',AI:{run:async()=>{throw Error('no model')}}});
   const data=await response.json();assert.equal(data.vehicle_listing_count,1,JSON.stringify(data));
   assert.equal(searches,2);assert.equal(reads,1);assert.equal(data.web_search_diagnostics.vehicleDetailAttempted,1);assert.ok(data.vehicle_diagnostic.some(x=>x.host==='classified.example'&&x.candidates===2));
-  assert.match(data.reply,/GBP 7995/);assert.match(data.reply,/Nespecificat \(an model 2014\)/);assert.match(data.reply,/Example Cars/);
+  assert.match(data.reply,/£7,995/);assert.match(data.reply,/Nespecificat \(an model 2014\)/);assert.match(data.reply,/Example Cars/);
   assert.ok(data.reply.includes(child));assert.ok(!data.reply.includes(blocked));
  }finally{globalThis.fetch=old}
 }
@@ -310,3 +310,8 @@ for(const v of ['2014bad','2014-13-01','2014-02-30','01/2014']){const p=source('
  assert.deepEqual(links.map(l=>l.url.split('/').pop()),['1111111','2222222'],'no-brand year-range query discovers the right advert links');
  assert.equal(vehicleDetailLinks(listHtml,'https://www.autotrader.co.uk/car-search?make=any','Tabel cu mașini de vânzare în UK').length,3,'unfiltered query discovers every advert link');
 }
+
+// Device capture 2026-12-08 (morning): category/search pages are never adverts
+assert.equal(extractVehicleListings('<html><title>cars for sale under £4,000</title><body><h1>cars for sale under £4,000</h1><div>£4,000</div></body></html>','https://www.autotrader.co.uk/car/9999999').length,0,'category pages never yield advert rows');
+assert.equal(vehicleDetailLinks('<a href="/cars-for-sale-under-4000">x</a><a href="/car/1234567"><h3>2019 Ford Focus</h3></a>','https://www.autotrader.co.uk/x','Tabel cu mașini în UK').filter(l=>l.url.endsWith('/car/1234567')).length,1,'category links are skipped, advert links kept');
+console.log('PASS category-page guard (device capture morning)');
