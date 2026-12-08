@@ -148,7 +148,7 @@ import {FOREIGN_TOPIC_EXAMPLES,FOREIGN_CLASSICAL_VARIANTS} from './foreign_langu
  */
 const APP = Object.freeze({
   name: "myPocket AI",
-    version: "1.0.191",
+    version: "1.0.192",
   apiUrl: "/api/chat",
   defaultLanguage: "ro",
   maxMessageLength: 4000,
@@ -24589,6 +24589,20 @@ async function loadSourceBasedNewsDetail(target,url,language,indexExcerpt=''){
   }else target.textContent=messages.unavailable;
  }catch{target.textContent=messages.unavailable;}
 }
+function compactTablesForNarrowScreens(host){
+ for(const table of host.querySelectorAll('table')){
+  const headerRow=table.querySelector('thead tr')||table.querySelector('tr');
+  if(!headerRow)continue;
+  const header=[...headerRow.children].map(th=>String(th.textContent||'').trim());
+  if(header.length<2)continue;
+  table.classList.add('answer-table-compactable');
+  for(const tr of table.querySelectorAll('tr')){
+   const cells=[...tr.children].filter(c=>c.tagName==='TD');
+   cells.forEach((td,i)=>{if(!td.dataset.label)td.dataset.label=header[i]||''});
+  }
+ }
+}
+
 function appendStructuredCollectionTable(host,record){
  if(appendNewsCollectionTable(host,record))return true;
  if(!record||record.list?.type!=='events'||!Array.isArray(record.list.rows))return false;
@@ -24660,18 +24674,23 @@ function appendAnswerInline(host,text){
    host.append(strong);
    continue;
   }
-  const pattern=/https?:\\/\\/[^\\s<>"']+/g;let offset=0;
+  // Markdown links [label](https://url) render as real anchors; bare URLs
+  // are auto-linked. Device capture 2026-12-08: the listing Source cell must
+  // be a tappable link, not plain text.
+  const pattern=/\\\[([^\\\]\\n]+)\\\]\\\((https?:\\/\\/[^)\\s]+)\\\)|(https?:\\/\\/[^\\s<>"']+)/g;let offset=0;
   for(const match of piece.matchAll(pattern)){
-   const url=match[0].replace(/[.,;!?)]+$/,'');
+   const url=(match[2]||match[3]||'').replace(/[.,;!?)]+$/,'');
+   if(!url)continue;
    host.append(document.createTextNode(piece.slice(offset,match.index)));
    const link=document.createElement('a');
    link.href=url;link.target='_blank';link.rel='noopener noreferrer';
-   link.textContent=url;host.append(link);
-   offset=match.index+url.length;
+   link.textContent=match[1]||url;host.append(link);
+   offset=match.index+match[0].length;
   }
   host.append(document.createTextNode(piece.slice(offset)));
  }
 }
+
 // Fenced source code stays selectable and copyable in the full-answer reader.
 function appendAnswerCodeBlocks(host,raw){
  const original=String(raw||''),fence=String.fromCharCode(96).repeat(3);
@@ -24863,7 +24882,7 @@ function openAnswerReader(text,origin,fileRequest){
  const speedLabel=document.createElement('label');speedLabel.textContent=t.speed+' ';
  const speed=document.createElement('select');speed.setAttribute('aria-label',t.speed);
  for(const value of [.5,1,1.5]){const option=document.createElement('option');option.value=String(value);option.textContent=String(value)+'×';speed.append(option)}speed.value='1';speedLabel.append(speed);controls.append(pause,restart,speedLabel);
- const body=document.createElement('div');body.className='answer-reader-body';body.tabIndex=0;body.setAttribute('aria-label',readerTitle);layer.append(header,controls);const fileActions=assistantFileExportRow(String(text),fileRequest);if(fileActions){fileActions.style.padding='0 14px 10px';layer.append(fileActions)}layer.append(body);if(listingData)controls.style.display='none';let recipePaged=false,answerPaged=false;if(!appendAssistantListingCards(body,listingData)&&!(state.lastPresentationResponse?.reply===String(text).trim()&&appendAdaptivePresentation(body,state.lastPresentationResponse))&&!(state.lastStructuredResponse?.reply===String(text).trim()&&appendStructuredCollectionTable(body,state.lastStructuredResponse))&&!(typeof appendTravelModeOverview==='function'&&appendTravelModeOverview(body,String(text)))&&!(typeof appendTransitOverview==='function'&&appendTransitOverview(body,String(text)))){if(typeof appendRouteReaderActions==='function')appendRouteReaderActions(body,String(text));recipePaged=renderRecipePages(layer,body,String(text),appendRecipeReaderText,appendAnswerText);if(!recipePaged){const renderPagedBlock=(host,pageText)=>{if(!appendRecipeReaderText(host,pageText)&&!appendAnswerCodeBlocks(host,pageText))appendAnswerText(host,pageText)};answerPaged=renderAnswerPages(layer,body,String(text),renderPagedBlock);}if(!recipePaged&&!answerPaged&&!appendRecipeReaderText(body,String(text))&&!appendAnswerCodeBlocks(body,String(text)))appendAnswerText(body,String(text));}
+ const body=document.createElement('div');body.className='answer-reader-body';body.tabIndex=0;body.setAttribute('aria-label',readerTitle);layer.append(header,controls);const fileActions=assistantFileExportRow(String(text),fileRequest);if(fileActions){fileActions.style.padding='0 14px 10px';layer.append(fileActions)}layer.append(body);if(listingData)controls.style.display='none';let recipePaged=false,answerPaged=false;if(!appendAssistantListingCards(body,listingData)&&!(state.lastPresentationResponse?.reply===String(text).trim()&&appendAdaptivePresentation(body,state.lastPresentationResponse))&&!(state.lastStructuredResponse?.reply===String(text).trim()&&appendStructuredCollectionTable(body,state.lastStructuredResponse))&&!(typeof appendTravelModeOverview==='function'&&appendTravelModeOverview(body,String(text)))&&!(typeof appendTransitOverview==='function'&&appendTransitOverview(body,String(text)))){if(typeof appendRouteReaderActions==='function')appendRouteReaderActions(body,String(text));recipePaged=renderRecipePages(layer,body,String(text),appendRecipeReaderText,appendAnswerText);if(!recipePaged){const renderPagedBlock=(host,pageText)=>{if(!appendRecipeReaderText(host,pageText)&&!appendAnswerCodeBlocks(host,pageText))appendAnswerText(host,pageText)};answerPaged=renderAnswerPages(layer,body,String(text),renderPagedBlock);}if(!recipePaged&&!answerPaged&&!appendRecipeReaderText(body,String(text))&&!appendAnswerCodeBlocks(body,String(text)))appendAnswerText(body,String(text));compactTablesForNarrowScreens(body);}
  const geoRecord=state.lastLocationAnswer?.reply===String(text).trim()?state.lastLocationAnswer:null;
  if(geoRecord){
   // A location result is an address and a map, not a scrolling article.
@@ -26391,6 +26410,18 @@ setTimeout(()=>{if(pocketFirstEntrance&&!pocketGreetingActive){pocketRevealMainA
 /* Answer reader return matches the Acasă red and fits localized text. */
 .answer-reader-header .answer-reader-close{width:auto!important;min-width:108px!important;padding:7px 12px!important;font-size:14px!important;line-height:1.2!important;background:linear-gradient(155deg,#ef5a47,#b82735 58%,#841d34)!important;color:#fff!important;border:2px solid #ffc1a9!important;border-radius:18px!important;box-shadow:0 4px 0 #38101b,0 0 16px #ff665c55!important;font-weight:800!important}
 .answer-reader-header .answer-reader-save-btn{flex:0 0 44px;width:44px!important;min-width:44px!important;min-height:42px;padding:0!important;font-size:20px!important;line-height:1!important;background:linear-gradient(155deg,#2b8a6e,#145744 58%,#0c3a2d)!important;color:#fff!important;border:2px solid #9fe8d2!important;border-radius:14px!important;box-shadow:0 3px 0 #072b22,0 0 14px #59d9b044!important;cursor:pointer}
+/* Compact tables: on phones every listing table becomes stacked cards so all facts fit one screen without horizontal scrolling (device capture 2026-12-08). */
+.answer-table-compactable{width:100%}
+@media (max-width:760px){
+.answer-table-compactable{display:block!important;min-width:0!important}
+.answer-table-compactable thead{display:none}
+.answer-table-compactable tbody,.answer-table-compactable tr{display:block;width:100%}
+.answer-table-compactable tr{margin:10px 0;padding:10px 12px;border:1px solid #38788c;border-radius:12px;background:#0e2c3e;box-sizing:border-box}
+.answer-table-compactable td{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:4px 0;border:none!important;text-align:left;word-break:break-word}
+.answer-table-compactable td:empty{display:none}
+.answer-table-compactable td::before{content:attr(data-label);font-weight:700;color:#9fd8e6;flex:0 0 44%;max-width:44%}
+.answer-table-compactable td a{word-break:break-all}
+}
 /* v1.0.111: match the existing red Quick selections button exactly. */
 #view-assistant .assistant-actions > .back-btn,
 #view-module .module-actions-row > .module-home-btn,

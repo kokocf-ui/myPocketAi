@@ -110,8 +110,9 @@ export function propertyReply(rows,lang,request=null){
  let intro=ro?'Detalii publicate în paginile individuale; verifică la sursă disponibilitatea și toate condițiile cerute. Lista nu acoperă întreaga piață; localitatea este potrivită după adresa publicată.':ca?'Dades dels anuncis individuals; comprova la disponibilitat i les condicions a la font.':'Details from individual listings; check availability and all terms at the source.';
  if(q?.mode==='rent'&&q.budget?.periodInferred)intro+=ro?' Bugetul fără perioadă a fost tratat ca lunar.':ca?' El pressupost sense període s’ha interpretat mensualment.':' A budget without a period was interpreted as monthly.';
  const headers=ro?['Proprietate','Adresă','Dormitoare','Băi','Preț','Agent / vânzător','Telefon','Email','Sursă']:ca?['Propietat','Adreça','Dormitoris','Banys','Preu','Agent','Telèfon','Correu','Font']:['Property','Address','Bedrooms','Bathrooms','Price','Agent / seller','Phone','Email','Source'];
+ const linkCell=u=>{try{const h=new URL(String(u)).hostname.replace(/^www\./,'');return '['+h+']('+String(u)+')'}catch{return String(u||'')}};
  const line=a=>'| '+a.map(x=>clean(String(x??'')).replace(/[|\r\n]/g,' ')||'—').join(' | ')+' |';
- return [intro,'',line(headers),line(headers.map(()=> '---')),...rows.map(r=>line([r.title,r.address,r.bedrooms,r.bathrooms,r.currency+' '+r.price+(r.period?'/'+r.period:''),r.seller,r.phone,r.email,r.url]))].join('\n');
+ return [intro,'',line(headers),line(headers.map(()=> '---')),...rows.map(r=>line([r.title,r.address,r.bedrooms,r.bathrooms,r.currency+' '+r.price+(r.period?'/'+r.period:''),r.seller,r.phone,r.email,linkCell(r.url)]))].join('\n');
 }
 
 // A robots Allow is not a content licence. Only explicitly reviewed hostnames

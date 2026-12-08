@@ -293,3 +293,20 @@ console.log('PASS exact user range: restored v198 discovery, inclusive matching 
 console.log('PASS explicit manufacture never uses registration, model or advertised year');
 
 for(const v of ['2014bad','2014-13-01','2014-02-30','01/2014']){const p=source('bad-prod',2014,1000,{productionDate:v});assert.equal(extractVehicleListings(p.html,p.url)[0].year,null,v)}
+
+// ── Device capture 2026-12-08: detail-link discovery and advert fallback ──
+{
+ const {vehicleDetailLinks,extractVehicleListings}=await import('./vehicle_listing_evidence.mjs');
+ const advertHtml='<html><head><title>2019 Ford Focus 1.5 TDCi ST-Line 5dr | AutoTrader</title></head><body><h1>2019 Ford Focus 1.5 TDCi ST-Line 5dr</h1><div class="price">£9,995</div><p>45,000 miles · Diesel · Manual</p></body></html>';
+ const r=extractVehicleListings(advertHtml,'https://www.autotrader.co.uk/car/12345678');
+ assert.equal(r.length,1,'detail page without JSON-LD still yields its advert');
+ assert.equal(r[0].price,9995,'fallback reads the main price');
+ assert.equal(r[0].currency,'GBP','fallback reads GBP');
+ assert.equal(r[0].advertisedYear,2019,'fallback keeps the advertised year');
+ assert.equal(r[0].url,'https://www.autotrader.co.uk/car/12345678','row is sourced to the advert URL');
+ assert.equal(extractVehicleListings(advertHtml,'https://www.autotrader.co.uk/car-search?make=ford').length,0,'search URLs never become advert rows');
+ const listHtml='<html><body><a href="/car/1111111"><h3>2019 Ford Focus 1.5 TDCi</h3></a><a href="/car/2222222"><h3>2018 Vauxhall Corsa 1.4</h3></a><a href="/car/3333333"><h3>2021 BMW 3 Series</h3></a></body></html>';
+ const links=vehicleDetailLinks(listHtml,'https://www.autotrader.co.uk/car-search?make=any','Tabel cu mașini de vânzare în UK, fabricate între anii 2018 și 2020');
+ assert.deepEqual(links.map(l=>l.url.split('/').pop()),['1111111','2222222'],'no-brand year-range query discovers the right advert links');
+ assert.equal(vehicleDetailLinks(listHtml,'https://www.autotrader.co.uk/car-search?make=any','Tabel cu mașini de vânzare în UK').length,3,'unfiltered query discovers every advert link');
+}

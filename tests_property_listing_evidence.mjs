@@ -18,6 +18,7 @@ const budget='Apartament de închiriat în zona Grays cu buget maxim £1500 pe l
 assert.deepEqual(propertyRows(budget,sources).map(x=>x.bedrooms),[1,2]);
 assert.equal(propertyRows('Apartament de închiriat în zona Grays cu buget 1500',sources).length,3,'USER RULE 2026-12-07: a budget without currency is not applied as a filter — matching rows (mode+location) and prices stay visible, never an empty list');
 assert.match(propertyReply(propertyRows(noFilter,sources),'ro'),/Agent 1.*01234567890/);
+assert.match(propertyReply(propertyRows(noFilter,sources),'ro'),/\[homes\.example\]\(https:\/\/homes\.example\/listing\/1\)/,'device capture 2026-12-08: the Source cell is a markdown link [host](url)');
 // Country names in the request and schema may be in different languages.
 const de=listing(6,2,1200);de.name='Wohnung mieten Berlin';de.itemOffered.address={addressLocality:'Berlin',addressCountry:'DE'};
 const fr=listing(7,2,1200);fr.name='Appartement à louer Paris';fr.itemOffered.address={addressLocality:'Paris',addressCountry:'France'};

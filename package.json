@@ -52,7 +52,10 @@
     "test:literature-ro-alignment:browser": "node tests_literature_ro_alignment_browser.mjs"
   },
   "dependencies": {
-    "franc": "6.2.0",
-    "teleproto": "1.232.1"
+    "franc": "^6.2.0",
+    "playwright": "^1.56.1",
+    "playwright-core": "^1.56.1",
+    "teleproto": "^1.232.1",
+    "wrangler": "^4.168.0"
   }
 }
