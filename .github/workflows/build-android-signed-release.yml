@@ -172,6 +172,13 @@ on:
       - 'education_worldwide_paths.mjs'
       - 'tests_seven_europe_literature.mjs'
       - 'education_school_paths.mjs'
+      - 'education_germany_hessen.mjs'
+      - 'education_teaching_years.mjs'
+      - 'tests_education_germany_hessen.mjs'
+      - 'tests_education_teaching_years.mjs'
+      - 'scripts/national_pack_authoring/au/de_*_meta.py'
+      - 'public/education/*/authored/DE/**'
+      - 'public/education/hg/school-plans-v1/hg-school-plans.json'
       - 'computing_*.mjs'
       - 'literature_curriculum_europe.mjs'
       - 'literature_verified_authors.mjs'
@@ -393,6 +400,8 @@ jobs:
           node tests_literature_seven_country_library.mjs
           node tests_history_geography.mjs
           node tests_education_country_first.mjs
+          npm run test:education-hessen
+          node scripts/build_lazy_data_json.mjs --check
           node tests_education_content_navigation.mjs
           node tests_science_navigation.mjs
           node tests_science_year_cards.mjs

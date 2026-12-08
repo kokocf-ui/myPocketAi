@@ -1391,7 +1391,7 @@ const ROUTE_REPLY_TEXT={
 
 async function handleBackendRequest(request, env, runtime={}) {
     if(request.signal?.aborted)return Response.json({status:"error",reason:"search_timeout",transit:[]},{status:408});
-    const API_VERSION = "v219";
+    const API_VERSION = "v220";
     // The previous FP8 model took 32–55 seconds on live mobile requests.
     // Keep the supported fast 8B default; allow only a deployed, active fast model as an override.
     const allowedTextModels=["@cf/meta/llama-3.1-8b-instruct-fast","@cf/meta/llama-3.3-70b-instruct-fp8-fast"];
@@ -6658,7 +6658,7 @@ async function handleBackendRequest(request, env, runtime={}) {
       const sameCategory=inherited&&previous.category.key===category.key;
       return {category,destination:destination||(nearby?"":inherited?previous.destination:""),
         stars:category.key==="hotel"?(clearStars?null:stars||(sameCategory?previous.stars:null)):null,
-        central:centralCriterion(text)||(category.key==='hotel'&&Boolean(destination)&&!nearby&&!/(?:\bsuburb\b|\bdistrict\b|\bneighborhood\b|\bcartier\b|\bperiferie\b|\baeroport\b)/.test(normalized))||(sameCategory&&!nearby&&previous.central),inherited,
+        central:centralCriterion(text)||(sameCategory&&!nearby&&previous.central),inherited,
         needsDestination:Boolean(follow&&!previous&&!destination&&!nearby)};
     };
     const userTurns=Array.isArray(data.history)?data.history.filter(t=>t&&t.role==="user"&&typeof t.content==="string").map(t=>t.content.trim()).filter(Boolean).slice(-8):[];

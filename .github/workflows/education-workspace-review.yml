@@ -18,6 +18,14 @@ on:
       - 'education_mobile_containment.mjs'
       - 'tests_education_compact_workspace_browser.mjs'
       - 'education_pack_service.mjs'
+      - 'education_germany_hessen.mjs'
+      - 'education_school_paths.mjs'
+      - 'education_teaching_years.mjs'
+      - 'tests_education_germany_hessen.mjs'
+      - 'tests_education_teaching_years.mjs'
+      - 'scripts/national_pack_authoring/au/de_*_meta.py'
+      - 'public/education/*/authored/DE/**'
+      - 'public/education/hg/school-plans-v1/hg-school-plans.json'
       - 'tests_exam_curriculum_europe.mjs'
       - 'exam*.mjs'
       - 'university_admissions_verified.mjs'
@@ -56,6 +64,8 @@ jobs:
           node tests_education_exercise_tutor.mjs
           node tests_education_review_2026.mjs
           node tests_education_national_reader.mjs
+          npm run test:education-hessen
+          node scripts/build_lazy_data_json.mjs --check
           node tests_exam_curriculum_europe.mjs
           node scripts/build_exam_banks.mjs --check
           node tests_exam_engine.mjs

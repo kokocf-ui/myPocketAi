@@ -8757,6 +8757,7 @@ function scienceJourneyShowChoices(stage){
   stage==='years'?
   educationCountrySelection.label+' · '+
    learningLabel('Selectează clasa sau anul pentru materia aleasă.','Choose the grade or school year for the selected subject.')+
+   (typeof eduCountryCurriculumNote==='function'?' '+eduCountryCurriculumNote(educationCountrySelection.code):'')+
    (scienceJourney.subject==='astronomy'?
     ' '+learningLabel('Astronomia poate fi integrată în alte discipline; o programă mai veche nu încetează automat să fie valabilă.','Astronomy can be taught within other subjects; older programmes do not automatically expire.'):'')+
    (educationCountrySelection.code!=='RO'?
@@ -8889,7 +8890,7 @@ function scienceJourneyShowChoices(stage){
     for(const [position,year] of years.entries()){
      const tile=document.createElement('button');tile.type='button';
      tile.className='secondary-btn science-year-tile';
-     tile.textContent=learningLabel(year.ro,year.en);
+     tile.textContent=typeof learningLabelNative==='function'?learningLabelNative(year.ro,year.en,year.native,year.nativeLang):learningLabel(year.ro,year.en);
     if(scienceJourney.subject==='physics'&&group.schoolStage==='lower'){
      const countryPlan=SCIENCE_GRADE_TOPIC_PLAN({
       country:educationCountrySelection.code,subject:'physics',stage:'lower',
@@ -13629,6 +13630,10 @@ function learningLabel(ro,en){
  }
  return en||ro;
 }
+function learningLabelNative(ro,en,native='',nativeLang=''){
+ if(native&&nativeLang===(state.language||'ro'))return native;
+ return learningLabel(ro,en);
+}
 function renderLearningSubjects(){
  // Discard the old page scroll inherited from the previous subject screen.
  const educationPage=document.querySelector('main.page');
@@ -14877,7 +14882,7 @@ function languageOpen(stage){
 
 // History & Geography: independent curriculum pathway, country and region.
 let hgJourney={stage:'subjects',subject:null,scope:'world',country:null,region:'',level:null,grade:null,speciality:null,topic:null,year:null,mapType:'political',busy:false,showSolutions:false};
-const hgL=(ro,en)=>learningLabel(ro,en);
+const hgL=(ro,en,native,nativeLang)=>learningLabelNative(ro,en,native,nativeLang);
 function hgBtn(label,fn,cls='secondary-btn'){const b=document.createElement('button');b.type='button';b.className=cls;b.textContent=label;b.onclick=fn;return b}
 function hgCountry(){return hgCountryOptions().find(x=>x.id===hgJourney.country)}
 function hgSubject(){return HG_SUBJECT_DATA.find(x=>x.id===hgJourney.subject)}
@@ -14997,7 +15002,7 @@ function hgOpen(stage){
  }[stage]||''));
  host.append(panel);
  const list=(items,callback)=>{const holder=document.createElement('div');holder.className='hg-choice-list';
-  for(const opt of items){const btn=hgBtn((opt.icon||'')+' '+hgL(opt.ro,opt.en),()=>callback(opt),'secondary-btn hg-choice');if(stage==='chapters'&&hgJourney.subject==='history')btn.style.whiteSpace='pre-line';holder.append(btn)}
+  for(const opt of items){const btn=hgBtn((opt.icon||'')+' '+hgL(opt.ro,opt.en,opt.native,opt.nativeLang),()=>callback(opt),'secondary-btn hg-choice');if(stage==='chapters'&&hgJourney.subject==='history')btn.style.whiteSpace='pre-line';holder.append(btn)}
   panel.append(holder);
  };
  if(stage==='subjects'){
@@ -15065,9 +15070,11 @@ function hgOpen(stage){
  if(stage==='years'){
   const country=educationCountrySelection.code;
   const intro=document.createElement('p');
+  const hessenNote=country==='DE'&&typeof EDU_DE_HESSEN_PROFILE_NOTE!=='undefined'?EDU_DE_HESSEN_PROFILE_NOTE:null;
   intro.textContent=educationCountrySelection.label+' · '+
    hgL('Selectează clasa sau anul de studiu pentru materia aleasă.',
        'Choose the grade or school year for the selected subject.')+
+   (hessenNote?' '+hgL(hessenNote.ro,hessenNote.en,hessenNote.de,'de'):'')+
    (!['RO','GB-ENG'].includes(country)?' '+hgL(
     'Unde programa locală nu este verificată, conținutul este orientativ.',
     'Where the local curriculum is unverified, content is advisory.'):'');
@@ -15080,7 +15087,7 @@ function hgOpen(stage){
    const heading=hgText('h3',hgL(group.ro,group.en));
    const tiles=document.createElement('div');tiles.className='hg-year-tiles';
    for(const year of group.years){
-    const btn=hgBtn(hgL(year.ro,year.en),()=>{
+    const btn=hgBtn(hgL(year.ro,year.en,year.native,year.nativeLang),()=>{
      hgJourney.country=country;hgJourney.level=group.level;hgJourney.grade=year.id;
      hgJourney.topic=null;hgJourney.speciality=null;
      const nextStage=group.level==='advanced'?'specialties':'chapters';
@@ -15797,8 +15804,13 @@ function litBack(){
 // Romanian years read as at school: "Clasa a IX-a", "Universitate · anul I".
 function litGradeChoiceLabel(country,id){
  const roman=['','I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII'];
- const v=String(id);
- if(String(country||'').toUpperCase()==='RO'){
+ const v=String(id),code=String(country||'').toUpperCase();
+ if(code==='DE'&&typeof EDUCATION_SCHOOL_YEARS_DATA!=='undefined'){
+  const rows=Object.values(EDUCATION_SCHOOL_YEARS_DATA.DE||{}).flat();
+  const local=rows.find(row=>String(row.id)===v);
+  if(local)return {...local};
+ }
+ if(code==='RO'){
   if(/^(?:[1-9]|1[0-2])$/.test(v))return {id:v,ro:(v==='1'?'Clasa I':'Clasa a '+roman[+v]+'-a'),en:'Grade '+v};
   const u=v.match(/^universitate-anul-([1-3])$/);
   if(u)return {id:v,ro:'Universitate · anul '+roman[+u[1]],en:'University · year '+u[1]};
@@ -15813,7 +15825,9 @@ function litGradeIdsFor(country,stage){
   'FR':{beginner:['CP','CE1','CE2','CM1','CM2'],lower:['6e','5e','4e','3e'],medium:['2nde','1re']}
  };
  if(stage==='advanced')return ['Universitate / cercetare'];
- const globalGrades=worldwideSchoolYears(country,stage,'literature');
+ const localYears=country==='DE'&&typeof EDUCATION_SCHOOL_YEARS_DATA!=='undefined'?
+  EDUCATION_SCHOOL_YEARS_DATA.DE?.[stage]:null;
+ const globalGrades=localYears?.length?localYears:worldwideSchoolYears(country,stage,'literature');
  const grades=known[country]?.[stage]||globalGrades.map(x=>x.id)||profile?.grades?.[stage]||
   (stage==='lower'?['Secundar inferior — studiu general']:stage==='medium'?['Secundar superior — studiu general']:['Primar — studiu general']);
  if(typeof eduSubjectYearVisible!=='function')return grades;
@@ -15837,9 +15851,9 @@ function litOpen(stage){
    box.replaceChildren();
    const fold=value=>String(value||'').normalize('NFD').split('').filter(c=>{const n=c.charCodeAt(0);return n<768||n>879}).join('').toLowerCase();
    const q=fold(query).trim();
-   const shown=(searchable?choices.filter(c=>fold(c.ro).includes(q)||fold(c.en).includes(q)).slice(0,4):choices);
+   const shown=(searchable?choices.filter(c=>fold(c.ro).includes(q)||fold(c.en).includes(q)||fold(c.native).includes(q)).slice(0,4):choices);
    for(const choice of shown){
-    const card=litBtn(learningLabel(choice.ro,choice.en),()=>cb(choice),'secondary-btn lit-option lit-choice-card');
+    const card=litBtn(learningLabelNative(choice.ro,choice.en,choice.native,choice.nativeLang),()=>cb(choice),'secondary-btn lit-option lit-choice-card');
     if(choice.noteRo){const subtitle=litText('small',learningLabel(choice.noteRo,choice.noteEn));subtitle.className='lit-choice-description';card.append(subtitle)}
     box.append(card);
    }
@@ -15896,6 +15910,10 @@ function litOpen(stage){
  if(stage==='grades'){
   const grades=litGradeIdsFor(litJourney.country,litJourney.level);
   panel.append(litText('p',learningLabel('Clasele disponibile sunt organizate după sistemul selectat. Lipsa unei verificări pentru o clasă va fi semnalată explicit.','Grades follow the selected system. Unverified classes are explicitly marked.')));
+  if(litJourney.country==='DE'&&typeof EDU_DE_HESSEN_PROFILE_NOTE!=='undefined'){
+   const note=EDU_DE_HESSEN_PROFILE_NOTE;
+   panel.append(litText('p',learningLabelNative(note.ro,note.en,note.de,'de')));
+  }
   list(grades.map(v=>litGradeChoiceLabel(litJourney.country,v)),c=>{
     litJourney.grade=c.id;litJourney.region='';
     // A school-profile lookup must never prevent selection of a class,
@@ -20087,7 +20105,7 @@ async function handleLearningPhoto(file){
  } catch {status.textContent=learningLabel('Recunoașterea automată nu este disponibilă aici. Introdu textul manual.','Automatic text recognition is not available here. Enter the text manually.')}
 }
 function openModule(key){document.querySelectorAll('#view-module .module-heading-row>.pocket-voice-info').forEach(node=>node.remove());state.mixedSearchAbort?.abort();state.mixedSearchAbort=null;state.moduleSearchGeneration++;extraToolsStop();mathVoiceStop();mathCloseResults();document.querySelector('main.page')?.classList.remove('math-keyboard-visible','science-keyboard-visible');document.querySelector('main.page')?.style.removeProperty('--math-content-height');document.querySelector('main.page')?.style.removeProperty('--science-content-height');$('view-module').classList.remove('learning-math','learning-science','science-choice-stage');document.getElementById('mathEducationReturn')?.remove();if(state.busy){notify('Așteaptă să se termine răspunsul curent.');return}mathClearWorkspaceHeader();if((state.currentView==='module'||state.currentView==='assistant')&&state.messages.length)archiveCurrentConversation();if(state.currentView==='module'||state.currentView==='assistant')resetChat();state.currentModule=key;$('view-module').classList.remove('module-landing','learning-choose','learning-active','learning-languages','learning-hg','learning-literature','learning-computing','learning-exams','learning-practical','learning-country-gate','math-choice-stage','organize-choose','organize-active','organize-chat','extra-tools-choose','extra-tools-active','extra-tools-chat','extra-tools-workspace','tasks-workspace','adaptive-workspace-view','my-documents-active');for(const p of ['height','min-height','max-height'])$('view-module').style.removeProperty(p);activeLearningSubject=null;inputEl.placeholder='';if(key==='assistant'){showView('assistant');return}const m=MODULES[key];if(!m){notify('Acest modul nu este disponibil.');return}$('moduleTitle').textContent=(UI_TEXT[state.language]?.moduleTitle?.[key]||m.title);$('moduleLead').textContent=localizedModuleLead(key);$('moduleContent').innerHTML='';$('moduleQuickLayer').classList.remove('open');$('moduleQuickLayer').setAttribute('aria-hidden','true');state.moduleSearchBusy=false;state.moduleSearchResults=[];state.moduleSearchCategory=null;state.moduleSearchReply='';showView('module');if(key==='maps'||key==='travel')renderModuleLandingChoices();if(key==='learning'){renderLearningSubjects();educationShowFirstUseNotice();}if(key==='organize')renderOrganizeChoices();if(key==='tools')renderExtraToolsChoices();}
-const MODULE_QUICK_CHOICES={maps:[{icon:'🚌',title:'Transport public național',prompt:'Transport public numai în țara verificată din GPS.',kind:'transit',nationalPublicTransport:true},{icon:'🧭',title:'Deplasare spre…',description:'Calculează un traseu cu mașina',prompt:'',kind:'transit',mixedJourney:true},{icon:'🚶',title:'Traseu pietonal',prompt:'Vreau un traseu pietonal.',kind:'walking'},{icon:'⛽',title:'Benzinării',prompt:'Găsește benzinării în apropierea mea.',kind:'places'},{icon:'🚿',title:'Spălătorii auto',prompt:'Găsește spălătorii auto în apropierea mea.',kind:'places'},{icon:'🅿️',title:'Parcări',prompt:'Găsește parcări în apropierea mea.',kind:'places'},{icon:'🏛️',title:'Muzee',prompt:'Găsește muzee în apropierea mea.',kind:'places'},{icon:'🌳',title:'Parcuri',prompt:'Găsește parcuri în apropierea mea.',kind:'places'},{icon:'🦁',title:'Grădini zoologice',prompt:'Găsește grădini zoologice sau zoo în apropierea mea.',kind:'places'},{icon:'🚘',title:'Parcuri auto și dealeri',prompt:'Găsește parcuri auto și dealeri auto în apropierea mea.',placeCategory:'car_dealers',kind:'places',description:'Parcuri auto, reprezentanțe și vânzări de autoturisme'},{icon:'🏥',title:'Spitale',prompt:'Găsește spitale în apropierea mea.',placeCategory:'hospital_only',kind:'places',description:'Spitale și unități spitalicești'},{icon:'🏧',title:'ATM-uri',prompt:'Găsește bancomate ATM în apropierea mea.',placeCategory:'atm',kind:'places',description:'Bancomate pentru retrageri de numerar'},{icon:'🏦',title:'Bănci',prompt:'Găsește bănci în apropierea mea.',placeCategory:'bank',kind:'places',description:'Sucursale bancare'},{icon:'💱',title:'Case de schimb valutar',prompt:'Găsește case de schimb valutar în apropierea mea.',placeCategory:'currency_exchange',kind:'places',description:'Birouri de schimb valutar'},{icon:'🩺',title:'Cabinete medicale și stomatologice',prompt:'Găsește cabinete medicale și stomatologice în apropierea mea.',placeCategory:'medical_dental',kind:'places',description:'Cabinete de medicină generală și stomatologie'}],travel:[{icon:'🏨',title:'Hoteluri',prompt:'Găsește hoteluri și hosteluri în apropierea mea.',placeCategory:'hotel',kind:'places',description:'Caută hoteluri și hosteluri'},{icon:'💊',title:'Farmacii',prompt:'Caută farmacii, drogherii și magazine naturiste în apropierea mea.',placeCategory:'pharmacy',kind:'places',description:'Caută farmacii, drogherii și magazine naturiste'},{icon:'🏪',title:'Băcănii și magazine mici',prompt:'Găsește băcănii și magazine mici de proximitate în apropierea mea.',placeCategory:'corner_shop',kind:'places',description:'Magazine alimentare mici și de cartier'},{icon:'🛒',title:'Marketuri și brutării',prompt:'Caută supermarketuri, marketuri, magazine alimentare și brutării în apropierea mea.',placeCategory:'supermarket',kind:'places',description:'Caută supermarketuri, magazine alimentare și brutării'},{icon:'☕',title:'Cofetării',prompt:'Caută cofetării, patiserii, gelaterii și magazine de prăjituri în apropierea mea.',placeCategory:'confectionery',kind:'places',description:'Caută cofetării, patiserii, gelaterii și magazine de prăjituri'},{icon:'🍔',title:'Fast-food și mâncare la pachet',prompt:'Caută fast-food-uri, kebab și takeaway în apropierea mea.',placeCategory:'fast_food',kind:'places',description:'Fast-food, burger, kebab și takeaway'},{icon:'🍽️',title:'Restaurante și localuri cu mâncare',prompt:'Caută restaurante în apropierea mea.',placeCategory:'restaurant',kind:'places',description:'Caută restaurante și localuri cu servire la masă'},{icon:'🍵',title:'Baruri, ceainării și cafenele',prompt:'Caută baruri, puburi, ceainării și cafenele în apropierea mea.',placeCategory:'lounge',kind:'places',description:'Caută baruri, puburi, ceainării și cafenele'},{icon:'📍',title:'Alte puncte de interes',prompt:'Găsește alte puncte de interes în apropierea mea.',placeCategory:'poi',kind:'places',description:'Caută alte puncte de interes din apropiere'},{icon:'🛍️',title:'Shopping și modă',prompt:'Găsește centre comerciale și magazine de îmbrăcăminte, încălțăminte și accesorii în apropierea mea.',placeCategory:'shopping_fashion',kind:'places',description:'Centre comerciale, haine, încălțăminte și accesorii'},{icon:'💇',title:'Saloane de înfrumusețare',prompt:'Găsește frizerii, saloane de coafură, cosmetică, manichiură și spa în apropierea mea.',placeCategory:'beauty_services',kind:'places',description:'Frizerii, coafură, cosmetică, manichiură și spa'},{icon:'🏡',title:'Articole pentru casă',prompt:'Găsește magazine cu articole și decorațiuni pentru casă în apropierea mea.',placeCategory:'home_goods',kind:'places',description:'Menaj, decorațiuni, textile și articole pentru bucătărie'},{icon:'🔌',title:'Electrocasnice',prompt:'Găsește magazine de electrocasnice în apropierea mea.',placeCategory:'appliances',kind:'places',description:'Electrocasnice și aparatură pentru locuință'},{icon:'🛋️',title:'Mobilier',prompt:'Găsește magazine de mobilă și saltele în apropierea mea.',placeCategory:'furniture',kind:'places',description:'Mobilă, saltele și amenajări interioare'},{icon:'🛠️',title:'Bricolaj și grădinărit',prompt:'Găsește magazine de bricolaj, materiale și grădinărit în apropierea mea.',placeCategory:'diy_garden',kind:'places',description:'Unelte, bricolaj, materiale și grădinărit'}]};
+const MODULE_QUICK_CHOICES={maps:[{icon:'🚌',title:'Transport public național',prompt:'Transport public numai în țara verificată din GPS.',kind:'transit',nationalPublicTransport:true},{icon:'🧭',title:'Deplasare spre…',description:'Calculează un traseu cu transport mixt sau cu mașina',prompt:'',kind:'transit',mixedJourney:true},{icon:'🚶',title:'Traseu pietonal',prompt:'Vreau un traseu pietonal.',kind:'walking'},{icon:'⛽',title:'Benzinării',prompt:'Găsește benzinării în apropierea mea.',kind:'places'},{icon:'🚿',title:'Spălătorii auto',prompt:'Găsește spălătorii auto în apropierea mea.',kind:'places'},{icon:'🅿️',title:'Parcări',prompt:'Găsește parcări în apropierea mea.',kind:'places'},{icon:'🏛️',title:'Muzee',prompt:'Găsește muzee în apropierea mea.',kind:'places'},{icon:'🌳',title:'Parcuri',prompt:'Găsește parcuri în apropierea mea.',kind:'places'},{icon:'🦁',title:'Grădini zoologice',prompt:'Găsește grădini zoologice sau zoo în apropierea mea.',kind:'places'},{icon:'🚘',title:'Parcuri auto și dealeri',prompt:'Găsește parcuri auto și dealeri auto în apropierea mea.',placeCategory:'car_dealers',kind:'places',description:'Parcuri auto, reprezentanțe și vânzări de autoturisme'},{icon:'🏥',title:'Spitale',prompt:'Găsește spitale în apropierea mea.',placeCategory:'hospital_only',kind:'places',description:'Spitale și unități spitalicești'},{icon:'🏧',title:'ATM-uri',prompt:'Găsește bancomate ATM în apropierea mea.',placeCategory:'atm',kind:'places',description:'Bancomate pentru retrageri de numerar'},{icon:'🏦',title:'Bănci',prompt:'Găsește bănci în apropierea mea.',placeCategory:'bank',kind:'places',description:'Sucursale bancare'},{icon:'💱',title:'Case de schimb valutar',prompt:'Găsește case de schimb valutar în apropierea mea.',placeCategory:'currency_exchange',kind:'places',description:'Birouri de schimb valutar'},{icon:'🩺',title:'Cabinete medicale și stomatologice',prompt:'Găsește cabinete medicale și stomatologice în apropierea mea.',placeCategory:'medical_dental',kind:'places',description:'Cabinete de medicină generală și stomatologie'}],travel:[{icon:'🏨',title:'Hoteluri',prompt:'Găsește hoteluri și hosteluri în apropierea mea.',placeCategory:'hotel',kind:'places',description:'Caută hoteluri și hosteluri'},{icon:'💊',title:'Farmacii',prompt:'Caută farmacii, drogherii și magazine naturiste în apropierea mea.',placeCategory:'pharmacy',kind:'places',description:'Caută farmacii, drogherii și magazine naturiste'},{icon:'🏪',title:'Băcănii și magazine mici',prompt:'Găsește băcănii și magazine mici de proximitate în apropierea mea.',placeCategory:'corner_shop',kind:'places',description:'Magazine alimentare mici și de cartier'},{icon:'🛒',title:'Marketuri și brutării',prompt:'Caută supermarketuri, marketuri, magazine alimentare și brutării în apropierea mea.',placeCategory:'supermarket',kind:'places',description:'Caută supermarketuri, magazine alimentare și brutării'},{icon:'☕',title:'Cofetării',prompt:'Caută cofetării, patiserii, gelaterii și magazine de prăjituri în apropierea mea.',placeCategory:'confectionery',kind:'places',description:'Caută cofetării, patiserii, gelaterii și magazine de prăjituri'},{icon:'🍔',title:'Fast-food și mâncare la pachet',prompt:'Caută fast-food-uri, kebab și takeaway în apropierea mea.',placeCategory:'fast_food',kind:'places',description:'Fast-food, burger, kebab și takeaway'},{icon:'🍽️',title:'Restaurante și localuri cu mâncare',prompt:'Caută restaurante în apropierea mea.',placeCategory:'restaurant',kind:'places',description:'Caută restaurante și localuri cu servire la masă'},{icon:'🍵',title:'Baruri, ceainării și cafenele',prompt:'Caută baruri, puburi, ceainării și cafenele în apropierea mea.',placeCategory:'lounge',kind:'places',description:'Caută baruri, puburi, ceainării și cafenele'},{icon:'📍',title:'Alte puncte de interes',prompt:'Găsește alte puncte de interes în apropierea mea.',placeCategory:'poi',kind:'places',description:'Caută alte puncte de interes din apropiere'},{icon:'🛍️',title:'Shopping și modă',prompt:'Găsește centre comerciale și magazine de îmbrăcăminte, încălțăminte și accesorii în apropierea mea.',placeCategory:'shopping_fashion',kind:'places',description:'Centre comerciale, haine, încălțăminte și accesorii'},{icon:'💇',title:'Saloane de înfrumusețare',prompt:'Găsește frizerii, saloane de coafură, cosmetică, manichiură și spa în apropierea mea.',placeCategory:'beauty_services',kind:'places',description:'Frizerii, coafură, cosmetică, manichiură și spa'},{icon:'🏡',title:'Articole pentru casă',prompt:'Găsește magazine cu articole și decorațiuni pentru casă în apropierea mea.',placeCategory:'home_goods',kind:'places',description:'Menaj, decorațiuni, textile și articole pentru bucătărie'},{icon:'🔌',title:'Electrocasnice',prompt:'Găsește magazine de electrocasnice în apropierea mea.',placeCategory:'appliances',kind:'places',description:'Electrocasnice și aparatură pentru locuință'},{icon:'🛋️',title:'Mobilier',prompt:'Găsește magazine de mobilă și saltele în apropierea mea.',placeCategory:'furniture',kind:'places',description:'Mobilă, saltele și amenajări interioare'},{icon:'🛠️',title:'Bricolaj și grădinărit',prompt:'Găsește magazine de bricolaj, materiale și grădinărit în apropierea mea.',placeCategory:'diy_garden',kind:'places',description:'Unelte, bricolaj, materiale și grădinărit'}]};
 /* Maps and hotels regain their own landing options. Keep existing search logic. */
 function renderModuleLandingChoices(){
  finishRouteSearchLoading();clearDedicatedRouteResults();

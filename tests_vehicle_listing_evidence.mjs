@@ -364,4 +364,3 @@ console.log('PASS category-page guard (device capture morning)');
  assert.doesNotMatch(empty,/GBP|\u00a3[0-9]/,'leads never carry price claims');
 }
 console.log('PASS device capture 2026-12-08: card rows with own links, hard price cap, honest unverified leads');
-

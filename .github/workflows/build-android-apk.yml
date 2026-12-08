@@ -54,6 +54,13 @@ on:
       - 'literature_curriculum_europe.mjs'
       - 'education_worldwide_paths.mjs'
       - 'education_country_ui.mjs'
+      - 'education_germany_hessen.mjs'
+      - 'education_school_paths.mjs'
+      - 'education_teaching_years.mjs'
+      - 'tests_education_germany_hessen.mjs'
+      - 'tests_education_teaching_years.mjs'
+      - 'public/education/*/authored/DE/**'
+      - 'public/education/hg/school-plans-v1/hg-school-plans.json'
       - 'tests_seven_europe_literature.mjs'
       - 'backend.js'
       - 'tests_pdf_library_bulk_preview.mjs'
@@ -239,7 +246,7 @@ jobs:
           run_checked node tests_window_nav_20261202.mjs
           run_checked node tests_assistant_social_turns.mjs
           run_checked node tests_card_group_fill_20261202.mjs
-          run_checked node tests_education_teaching_years.mjs
+          run_checked npm run test:education-hessen
           run_checked node tests_austria_education.mjs
           run_checked node tests_assistant_preflight.mjs
           run_checked node tests_assistant_table_render.mjs

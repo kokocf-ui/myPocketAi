@@ -6,6 +6,7 @@ import {FR_GRADE_LESSONS} from './education_grade_lessons_fr.mjs';
 import {IT_GRADE_LESSONS} from './education_grade_lessons_it.mjs';
 import {PL_GRADE_LESSONS} from './education_grade_lessons_pl.mjs';
 import {DE_GRADE_LESSONS} from './education_grade_lessons_de.mjs';
+import {DE_HESSEN_G9_SCHOOL_YEARS} from './education_germany_hessen.mjs';
 import {UNIVERSITY_HG_LESSONS,UNIVERSITY_HG_YEARS} from './education_university_hg_europe.mjs';
 // Explicit country and grade mapping; only marked official where curriculum source is verified.
 export const EDUCATION_SCHOOL_YEARS={
@@ -20,7 +21,11 @@ export const EDUCATION_SCHOOL_YEARS={
   lower:Array.from({length:3},(_,i)=>({id:'Y'+(i+7),ro:'Year '+(i+7),en:'Year '+(i+7)})),
   medium:Array.from({length:4},(_,i)=>({id:'Y'+(i+10),ro:'Year '+(i+10),en:'Year '+(i+10)})),
   advanced:UNIVERSITY_HG_YEARS['GB-ENG']
- }
+ },
+ // Hessen is a representative German Land: Grundschule 1–4, Gymnasium G9
+ // Sekundarstufe I 5–10, Oberstufe 11–13 (E/Q phases). Other Länder and
+ // school types are not implied by this regional map.
+ DE:{...DE_HESSEN_G9_SCHOOL_YEARS,advanced:UNIVERSITY_HG_YEARS['DE']}
 };
 export const HG_SCHOOL_PLANS={
   "RO": {
@@ -781,9 +786,10 @@ for(const [subject,levels] of Object.entries(HG_GENERAL_GRADE_LESSONS)){
 
 // Per-grade official documents. gradeSources overrides the default source for
 // specific years: Romania's liceum programmes live under the edu.ro approved
-// manuals page, England's KS4/KS5 follow the published exam-board
+// manuals page; England's KS4/KS5 follow the published exam-board
 // specifications (AQA GCSE 8145/8035, A-level 7042/7037) because the
-// National Curriculum is disapplied at Key Stage 4 and 5.
+// National Curriculum is disapplied at Key Stage 4 and 5; Hessen History and
+// Geography link their Sek-I and current KCGO PDFs directly by grade.
 export const HG_SCHOOL_SOURCES={
  RO:{
   history:{grades:['5','6','7','8','9','10','11','12'],
@@ -848,10 +854,10 @@ export const HG_SCHOOL_SOURCES={
   // Kerncurriculum gymnasiale Oberstufe (KCGO, in force 2024/25 E-phase).
   history:{grades:['6','7','8','9','10','11','12','13'],
    source:'https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-07/kerncurriculum_geschichte_gymnasium.pdf',
-   gradeSources:{'6':'https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-06/g9-geschichte.pdf','7':'https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-06/g9-geschichte.pdf','8':'https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-06/g9-geschichte.pdf','9':'https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-06/g9-geschichte.pdf','10':'https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-06/g9-geschichte.pdf','11':'https://kultus.hessen.de/sites/kultus.hessen.de/files/2024-11/kerncurriculum_gymnasiale_oberstufe-geschichte.pdf','12':'https://kultus.hessen.de/sites/kultus.hessen.de/files/2024-11/kerncurriculum_gymnasiale_oberstufe-geschichte.pdf','13':'https://kultus.hessen.de/sites/kultus.hessen.de/files/2024-11/kerncurriculum_gymnasiale_oberstufe-geschichte.pdf'}},
+   gradeSources:{'6':'https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-07/kerncurriculum_geschichte_gymnasium.pdf','7':'https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-07/kerncurriculum_geschichte_gymnasium.pdf','8':'https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-07/kerncurriculum_geschichte_gymnasium.pdf','9':'https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-07/kerncurriculum_geschichte_gymnasium.pdf','10':'https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-07/kerncurriculum_geschichte_gymnasium.pdf','11':'https://kultus.hessen.de/sites/kultus.hessen.de/files/2025-10/kerncurriculum_gymnasiale_oberstufe-geschichte.pdf','12':'https://kultus.hessen.de/sites/kultus.hessen.de/files/2025-10/kerncurriculum_gymnasiale_oberstufe-geschichte.pdf','13':'https://kultus.hessen.de/sites/kultus.hessen.de/files/2025-10/kerncurriculum_gymnasiale_oberstufe-geschichte.pdf'}},
   geography:{grades:['5','6','7','8','9','10','11','12','13'],
-   source:'https://kultusministerium.hessen.de/Unterricht/Sekundarstufe-I-Kerncurricula',
-   gradeSources:{'11':'https://kultus.hessen.de/unterricht/kerncurricula-und-lehrplaene/kerncurricula/gymnasiale-oberstufe-ab-schuljahr-20242025-kerncurricula','12':'https://kultus.hessen.de/unterricht/kerncurricula-und-lehrplaene/kerncurricula/gymnasiale-oberstufe-ab-schuljahr-20242025-kerncurricula','13':'https://kultus.hessen.de/unterricht/kerncurricula-und-lehrplaene/kerncurricula/gymnasiale-oberstufe-ab-schuljahr-20242025-kerncurricula'}}
+   source:'https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-06/kerncurriculum_erdkunde_gymnasium.pdf',
+   gradeSources:{'5':'https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-06/kerncurriculum_erdkunde_gymnasium.pdf','6':'https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-06/kerncurriculum_erdkunde_gymnasium.pdf','7':'https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-06/kerncurriculum_erdkunde_gymnasium.pdf','8':'https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-06/kerncurriculum_erdkunde_gymnasium.pdf','9':'https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-06/kerncurriculum_erdkunde_gymnasium.pdf','10':'https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-06/kerncurriculum_erdkunde_gymnasium.pdf','11':'https://kultus.hessen.de/sites/kultus.hessen.de/files/2025-10/kernkurriculum_gymnasiale_oberstufe-geographie.pdf','12':'https://kultus.hessen.de/sites/kultus.hessen.de/files/2025-10/kernkurriculum_gymnasiale_oberstufe-geographie.pdf','13':'https://kultus.hessen.de/sites/kultus.hessen.de/files/2025-10/kernkurriculum_gymnasiale_oberstufe-geographie.pdf'}}
  },
  'GB-ENG':{
   history:{grades:['Y1','Y2','Y3','Y4','Y5','Y6','Y7','Y8','Y9','Y10','Y11','Y12','Y13'],

@@ -151,7 +151,8 @@ jobs:
           node tests_window_nav_20261202.mjs
           node tests_assistant_social_turns.mjs
           node tests_card_group_fill_20261202.mjs
-          node tests_education_teaching_years.mjs
+          npm run test:education-hessen
+          node scripts/build_lazy_data_json.mjs --check
           node tests_austria_education.mjs
           node tests_assistant_preflight.mjs
           node tests_assistant_table_render.mjs

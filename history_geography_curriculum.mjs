@@ -22,7 +22,10 @@ export const HG_COUNTRIES=[
  {id:'GB-NIR',ro:'Irlanda de Nord',en:'Northern Ireland',parent:'GB',source:'https://ccea.org.uk/'},
  {id:'RO',ro:'România',en:'Romania',parent:'RO',source:'https://www.edu.ro/'},
  {id:'FR',ro:'Franța',en:'France',parent:'FR',source:'https://www.education.gouv.fr/'},
- {id:'DE',ro:'Germania',en:'Germany',parent:'DE',source:'https://www.kmk.org/'},
+ // This app's Germany school-year map is explicitly a representative Hessen
+ // Gymnasium G9 profile, not a national curriculum; use the Land's curriculum
+ // landing page here, with grade-specific PDFs in education_school_paths.mjs.
+ {id:'DE',ro:'Germania',en:'Germany',parent:'DE',source:'https://kultus.hessen.de/unterricht/kerncurricula-und-lehrplaene'},
  {id:'IT',ro:'Italia',en:'Italy',parent:'IT',source:'https://www.mim.gov.it/'},
  {id:'ES',ro:'Spania',en:'Spain',parent:'ES',source:'https://educagob.educacionfpydeportes.gob.es/'},
  {id:'OTHER',ro:'Altă țară (introdu manual)',en:'Other country (enter manually)',parent:null,source:null}

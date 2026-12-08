@@ -74,8 +74,9 @@ const sandbox={
  state:{language:'ro'},
  scienceSchoolTopicLessons,scienceRoAnnualCoverage,
  LEARNING_SUBJECTS:[['science','⚛️','Științe','Sciences']],
- learningLabel:(ro,en)=>ro,
- eduAttachPrintAction:()=>{},
+  learningLabel:(ro,en)=>ro,
+  learningLabelNative:(ro,en)=>ro,
+  eduAttachPrintAction:()=>{},
  educationCountrySelection:{code:'GB-ENG',label:'Anglia'},
  eduYearOptions:(country,level,moduleKey)=>(
   ['lower','beginner'].includes(level)?[{id:'Y7',ro:'Year 7',en:'Year 7'},{id:'Y8',ro:'Year 8',en:'Year 8'}]:
