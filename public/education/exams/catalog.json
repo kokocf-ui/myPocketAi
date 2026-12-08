@@ -420,7 +420,7 @@
    "exam": "university",
    "subject": "biology",
    "file": "RO/university-biology.json",
-   "version": "757803fd82a21b37e9a6aeacd4144ad504761c0fee2547c908e7d828e7a186a2",
+   "version": "4c70f3012853e3cd3b32147ecb31ca8a568de7bf8aa1b14712dede4b8f7b05c6",
    "items": 48,
    "title": "Biologie — Admitere (grilă: model UMF Cluj, Iași și Carol Davila)"
   },
@@ -429,7 +429,7 @@
    "exam": "university",
    "subject": "chemistry",
    "file": "RO/university-chemistry.json",
-   "version": "37300230144a22c6db7ba9958e297546917a40abba2464cac0923fbdaa837701",
+   "version": "155398fee0dca4c30e124292e754f4ea63dab38ff342a2556e88ab6a5a82f600",
    "items": 48,
    "title": "Chimie organică — Admitere (grilă: model UMF Cluj, Iași și Carol Davila)"
   },
@@ -438,7 +438,7 @@
    "exam": "university",
    "subject": "computing",
    "file": "RO/university-computing.json",
-   "version": "008e31c879db4dc45266d0e50cf0c5fee8af086f0c5c19cfc0f4b00240a3093f",
+   "version": "99932f162c05c304c0b288be6e9ba96b5a8072dd516516a51fc5226bf99e1930",
    "items": 48,
    "title": "Informatică — Admitere (grilă C/C++: model UAIC și UVT 2026)"
   },
@@ -447,7 +447,7 @@
    "exam": "university",
    "subject": "philosophy",
    "file": "RO/university-philosophy.json",
-   "version": "797a308c2d3d243cfb92df9d3c94127efa3561972a6547e030303734de302137",
+   "version": "ed9169f10fe9d94166201cb6b084327a671052487b324853504489b8b5efadaa",
    "items": 96,
    "title": "Raționament logic — admitere Drept UBB Cluj (după tipurile din subiectele publicate 2021–2025)"
   },
@@ -456,7 +456,7 @@
    "exam": "university",
    "subject": "math",
    "file": "RO/university-math.json",
-   "version": "af1106408d50fa2e7d200d9110d7aaa119cee0205535aa61fdb9f0c0dbdb0632",
+   "version": "be2ca2e035f73c85d8c9c1766fcf590fd9f7befb2e1e1d522881ce5b004178f4",
    "items": 48,
    "title": "Matematică — Admitere (grilă: model UAIC și P1 UPB 2026)"
   },
@@ -465,10 +465,10 @@
    "exam": "university",
    "subject": "physics",
    "file": "RO/university-physics.json",
-   "version": "814111382419c5290029a4677c40d387b5c60b7352aef4b579403b32ef1991e5",
+   "version": "668b53ce0fc65b76b1cb81e61ebc244d470c36f2dda53b24c211d908c30a65c9",
    "items": 48,
    "title": "Fizică — Admitere (proba P2 UPB, model Fizică F 2026)"
   }
  ],
- "version": "77107234404a3d9c10bd27ccf73006df5a468ce96761907b0c953a27a03cc2a7"
+ "version": "f692bef1b0989b84844a687e6d4ac9adc02733d27b28d85588e08351d4dd37e6"
 }

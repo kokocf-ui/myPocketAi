@@ -289,7 +289,15 @@
      "Benzenul (C6H6) este hidrocarbura aromatică de bază."
     ],
     "formulas": [],
-    "example": "Exemplu: C2H4 + H2 → C2H6 (adiție de hidrogen la etenă)."
+    "example": "Exemplu: C2H4 + H2 → C2H6 (adiție de hidrogen la etenă).",
+    "advanced": {
+     "points": [
+      "Izomerii de catenă (butan vs izobutan) au aceeași formulă moleculară dar puncte de fierbere diferite — recunoaște-i după structură.",
+      "Alchenele dau adiție (H₂, halogeni, H₂O), alchinele adiție în doi pași; alcanii dau substituție cu halogeni în lumină.",
+      "Benzenul dă substituție electrofilă (nitrare, halogenare), nu adiție — stabilitatea nucleului aromatic."
+     ],
+     "example": "Exemplu avansat: C₃H₆ + Br₂ → C₃H₆Br₂ (decolorarea apei de brom = testul de nesaturare pentru alchene)."
+    }
    }
   },
   {
@@ -304,7 +312,15 @@
      "Eterii au puntea -O- între două catene."
     ],
     "formulas": [],
-    "example": "Exemplu: CH3COOH + C2H5OH → CH3COOC2H5 + H2O."
+    "example": "Exemplu: CH3COOH + C2H5OH → CH3COOC2H5 + H2O.",
+    "advanced": {
+     "points": [
+      "Oxidarea alcoolilor: primar → aldehidă → acid; secundar → cetonă; terțiar nu se oxidează ușor.",
+      "Esterificarea este reversibilă (acid + alcool ⇌ ester + apă) și se catalizează cu H₂SO₄ concentrat.",
+      "Aldehidele se identifică prin Tollens (oglindă de argint) sau Fehling (precipitat roșu de Cu₂O)."
+     ],
+     "example": "Exemplu avansat: CH₃CH₂OH --[O]--> CH₃CHO --[O]--> CH₃COOH — lanțul de oxidare a etanolului, fiecare pas cu reactivul propriu."
+    }
    }
   },
   {
@@ -319,7 +335,15 @@
      "Timina apare în ADN; uracilul — în ARN."
     ],
     "formulas": [],
-    "example": "Exemplu: glicină + alanină → dipeptidă + apă."
+    "example": "Exemplu: glicină + alanină → dipeptidă + apă.",
+    "advanced": {
+     "points": [
+      "Aminele sunt bazice (perechea liberă de electroni a azotului); aromaticitatea scade basicitatea la aniline.",
+      "n aminoacizi într-o polipeptidă formează n − 1 legături peptide și elimină n − 1 molecule de apă.",
+      "Aminoacizii esențiali nu se sintetizează în organism — se obțin din alimentație."
+     ],
+     "example": "Exemplu avansat: glicină + alanină → glicil-alanină + H₂O (o legătură peptidică, două aminoacizi); un tripeptid are 2 legături și 2 molecule de apă eliminate."
+    }
    }
   },
   {
@@ -334,7 +358,15 @@
      "Fermentația alcoolică: glucoză → etanol + CO2."
     ],
     "formulas": [],
-    "example": "Exemplu: n CH2=CH2 → [-CH2-CH2-]n (polietilenă)."
+    "example": "Exemplu: n CH2=CH2 → [-CH2-CH2-]n (polietilenă).",
+    "advanced": {
+     "points": [
+      "Hidroliza polimerilor (poliamide, poliesteri) întoarce monomerii — util la identificarea produsilor.",
+      "Teste de recunoaștere: iodul colorează amidonul albastru-închis; Benedict/Fehling zaharurile reducătoare; biuretul proteinele.",
+      "Polimerizarea prin adiție (etilenă → polietilenă) nu elimină molecule mici; polimerizarea prin condensare da."
+     ],
+     "example": "Exemplu avansat: n CH₂=CH₂ → [−CH₂−CH₂−]ₙ (polietilenă, adiție); n aminoacizi → polipeptidă + (n−1) H₂O (condensare)."
+    }
    }
   },
   {
@@ -349,7 +381,15 @@
      "Testele rapide: Br₂ (legături duble), I₂ (amidon)."
     ],
     "formulas": [],
-    "example": "Modelul de lucru din această bancă: 24 de itemi în 40 de minute."
+    "example": "Modelul de lucru din această bancă: 24 de itemi în 40 de minute.",
+    "advanced": {
+     "points": [
+      "Harta reacțiilor: funcția → reactiv → produs → test de identificare — patru coloane pe hârtie acoperă toate grilele de sinteză.",
+      "Verifică bilanțul de atomi la fiecare ecuație: niciun atom nu se pierde.",
+      "Distinge condițiile (temperatură, catalizator) de reactivi — grilele le schimbă adesea."
+     ],
+     "example": "Exemplu avansat: pentru CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O: acid + alcool → ester + apă; catalizator H₂SO₄; testul esterului = mirosul caracteristic."
+    }
    }
   }
  ],
@@ -1219,5 +1259,5 @@
    "explanation": "Stirenul (vinilbenzenul) polimerizează în polistiren."
   }
  ],
- "version": "37300230144a22c6db7ba9958e297546917a40abba2464cac0923fbdaa837701"
+ "version": "155398fee0dca4c30e124292e754f4ea63dab38ff342a2556e88ab6a5a82f600"
 }

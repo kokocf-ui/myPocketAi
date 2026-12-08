@@ -297,7 +297,15 @@
      "Verifică fiecare condiție în varianta aleasă înainte de a bifa."
     ],
     "formulas": [],
-    "example": "Exemplu: „Ana imediat la stânga lui Bogdan” → perechea (Ana, Bogdan) se mișcă împreună."
+    "example": "Exemplu: „Ana imediat la stânga lui Bogdan” → perechea (Ana, Bogdan) se mișcă împreună.",
+    "advanced": {
+     "points": [
+      "În loc de încercări, ordonează constrângerile după putere: vecinătatea fixează perechi, capetele fixează extremitățile, iar interdicțiile completează ce rămâne.",
+      "Pentru programe cu „înainte/după”, transformă fiecare condiție în săgeată și caută lanțul complet (A → B → C) — lanțul dă ordinea fără cazuri.",
+      "Când două condiții se contrazic într-o variantă, elimină varianta imediat; nu încerca să „repari” schema."
+     ],
+     "example": "Exemplu avansat: patru probe P, Q, R, S în ordine; Q imediat după P; R înaintea lui S; S nu e ultimul → lanțul P → Q, R → S plasat înaintea lui P sau între Q și R; S nu ultim înseamnă R, S în 2–3 sau 3–4… verifică fiecare dispunere rămasă contra tuturor condițiilor simultan."
+    }
    }
   },
   {
@@ -312,7 +320,15 @@
      "Complementul unei selecții se deduce din totalul posibilităților."
     ],
     "formulas": [],
-    "example": "Exemplu: Sorin ia înghețata, iar Raluca nu ia tort sau clătite → Raluca ia plăcinta."
+    "example": "Exemplu: Sorin ia înghețata, iar Raluca nu ia tort sau clătite → Raluca ia plăcinta.",
+    "advanced": {
+     "points": [
+      "Când apare „exact doi din trei”, numără complementul: totalul minus cei care NU îndeplinesc condiția.",
+      "Grupările cu interdicții multiple se rezolvă cel mai repede prin matrice de posibilități (rânduri = elemente, coloane = grupuri), bifând interzis/obligatoriu.",
+      "Dacă o condiție de tipul „sau X sau Y, dar nu ambele” apare, cele două cazuri se analizează separat și se reunesc răspunsurile."
+     ],
+     "example": "Exemplu avansat: din 5 candidați, exact 2 în echipa A; M și N nu împreună; P în A sau B; dacă M în A, atunci P în B — cazul M în A dă A = {M, …} fără N și P în B; cazul M ∉ A lasă A din {L, O, P} cu exact 2 — enumeră cazurile și verifică fiecare set."
+    }
    }
   },
   {
@@ -327,7 +343,15 @@
      "Dacă poți desena un contraexemplu, concluzia nu este sigură."
     ],
     "formulas": [],
-    "example": "Exemplu: toți artiștii sunt creativi, toți creativii sunt visători → toți artiștii sunt visători."
+    "example": "Exemplu: toți artiștii sunt creativi, toți creativii sunt visători → toți artiștii sunt visători.",
+    "advanced": {
+     "points": [
+      "„Unii A sunt B” și „unii B sunt C” nu permit NICIO concluzie despre A și C — lanțul de existențiale nu se compune.",
+      "„Nu toți A sunt B” echivalează cu „există A care nu sunt B”, nu cu „niciun A nu este B”.",
+      "Pentru concluzii „de tipul invers” (A sunt B), caută contraexemplul: un singur element din B în afara lui A strică concluzia."
+     ],
+     "example": "Exemplu avansat: „Toți studenții citesc” și „Unii cititori sunt angajați” — concluzia „Unii studenții sunt angajați” este INVALIDĂ: angajații-cititori pot fi din afara studenților; singura concluzie sigură este „Unii angajați citesc”."
+    }
    }
   },
   {
@@ -342,7 +366,15 @@
      "Negația lui „toți” este „cel puțin unul nu”, nu „niciunul”."
     ],
     "formulas": [],
-    "example": "Exemplu: negația „plouă și ninge” este „nu plouă sau nu ninge”."
+    "example": "Exemplu: negația „plouă și ninge” este „nu plouă sau nu ninge”.",
+    "advanced": {
+     "points": [
+      "Bicondiționalul „p dacă și numai dacă q” este fals când valorile diferă; nu îl confunda cu implicația într-un singur sens.",
+      "Negația lui „p → q” este „p și nu q” (nu „p → nu q”).",
+      "„Cel puțin unul” negat devine „niciunul”; „cel mult unul” negat devine „cel puțin două”."
+     ],
+     "example": "Exemplu avansat: negația lui „Dacă învață, atunci trece” este „A învățat și NU a trecut” — o singură situație falsifică condiționalul, iar restul combinațiilor rămân valide."
+    }
    }
   },
   {
@@ -357,7 +389,15 @@
      "Nu te baza pe ultima valoare: regula trebuie să se potrivească pe TOATE pozițiile."
     ],
     "formulas": [],
-    "example": "Exemplu: „●▲●▲●▲…” repetă unitatea „●▲”; „3, 7, 11, 22, 19…” are pas de 4, deci 22 este elementul străin."
+    "example": "Exemplu: „●▲●▲●▲…” repetă unitatea „●▲”; „3, 7, 11, 22, 19…” are pas de 4, deci 22 este elementul străin.",
+    "advanced": {
+     "points": [
+      "Pentru șiruri cu progresie pe diferențe (diferența crește constant), scrie și al doilea șir de diferențe — regula apare acolo.",
+      "Când ambele șiruri au elemente schimbate, verifică simultan ambele: corecția din I trebuie să „repare” I fără a strica II.",
+      "Șirurile geometrice cu un termen străin se depistează prin raport, nu prin diferență."
+     ],
+     "example": "Exemplu avansat: 2, 3, 5, 8, 12, 17… are diferențe 1, 2, 3, 4, 5 — deci următorul termen este 17 + 6 = 23; dacă la poziția 8 apare 25 în loc de 23, verifică și seria de diferențe (25 − 17 = 8 sare peste 6)."
+    }
    }
   },
   {
@@ -372,7 +412,15 @@
      "Ferește-te de variantele care doar permută haotic cifrele țintei."
     ],
     "formulas": [],
-    "example": "Exemplu: „1234 este pentru 4321… ceea ce 2068 este pentru…” → inversarea ordinii cifrelor: 8602."
+    "example": "Exemplu: „1234 este pentru 4321… ceea ce 2068 este pentru…” → inversarea ordinii cifrelor: 8602.",
+    "advanced": {
+     "points": [
+      "Unele analogii aplică DOUĂ reguli în cascadă (mai întâi inversare, apoi rotație) — verifică regula compusă pe ambele perechi de antrenament.",
+      "Când perechile sunt de lungimi diferite, regula poate fi „repetă” sau „trunchiază” — observă ce se întâmplă cu cifrele în plus.",
+      "Analogiile pe cifre pot folosi o funcție (suma cifrelor, paritatea), nu doar permutări."
+     ],
+     "example": "Exemplu avansat: 12 este pentru 21 (inversare) ceea ce 345 este pentru… — dacă prima pereche e doar inversare, răspunsul e 543; dacă a doua pereche cere inversare + rotație, verifică pe exemplul dat înainte de a alege."
+    }
    }
   },
   {
@@ -387,7 +435,15 @@
      "Testează fiecare variantă rămasă pe TOATE încercările înainte de a răspunde."
     ],
     "formulas": [],
-    "example": "Exemplu: „268 → ●” înseamnă că exact o cifră din 268 este în cod pe poziția ei; restul se elimină pas cu pas."
+    "example": "Exemplu: „268 → ●” înseamnă că exact o cifră din 268 este în cod pe poziția ei; restul se elimină pas cu pas.",
+    "advanced": {
+     "points": [
+      "Codurile cu cifre repetate complică numărarea: fiecare poziție primește cel mult un cerc, iar cifrele duplicate se contorizează pe apariții.",
+      "Când un indiciu are 0 cercuri, elimină TOATE cifrele respective din cod — cel mai rapid pas din rezolvare.",
+      "Construiește un tabel cod × încercări și notează pentru fiecare poziție ce ai eliminat; ghicirea fără tabel produce erori de poziție."
+     ],
+     "example": "Exemplu avansat: dacă „552 → ●” și „265 → ○○”, atunci 5 este în cod pe o singură poziție (din prima încercare), iar 2 și 5 din a doua sunt prezente dar mutate — pozițiile exacte se deduc încrucișând cele două încercări."
+    }
    }
   },
   {
@@ -402,7 +458,15 @@
      "Lucrează tabular: stare inițială → fiecare pas → stare finală."
     ],
     "formulas": [],
-    "example": "Exemplu: dacă U comută becurile 1 și 2, din O X se obține X O; un U defect lasă starea neschimbată."
+    "example": "Exemplu: dacă U comută becurile 1 și 2, din O X se obține X O; un U defect lasă starea neschimbată.",
+    "advanced": {
+     "points": [
+      "Când ordinea conține repetiții (T, U, T), simularea defectului corect trebuie să reproducă exact starea finală — repetițiile pot anula efecte.",
+      "Folosește un tabel: rânduri = scenarii (fiecare comutator defect), coloane = stări intermediare; singurul rând care se potrivește cu finalul dat este răspunsul.",
+      "Dacă starea inițială și cea finală coincid, ori nicio comutare nu a rămas (perechi care se anulează), ori defectul a eliminat exact echilibrul — verifică ambele."
+     ],
+     "example": "Exemplu avansat: cu U = {1,2}, V = {2,4}, Z = {1,3}, T = {3,4} și ordinea U, V, U, T din starea OOOO: simularea completă dă XXXX; cu U defect se obține OXXO; compară fiecare scenariu cu finalul dat în enunț."
+    }
    }
   },
   {
@@ -417,7 +481,15 @@
      "Afirmațiile irelevante (despre alte obiecte sau proprietăți) nu intră în set."
     ],
     "formulas": [],
-    "example": "Exemplu: „24 de lăzi”, „o treime cu mere” → 8 lăzi cu mere; restul afirmațiilor nu sunt necesare."
+    "example": "Exemplu: „24 de lăzi”, „o treime cu mere” → 8 lăzi cu mere; restul afirmațiilor nu sunt necesare.",
+    "advanced": {
+     "points": [
+      "Când două seturi minime par ambele suficiente, verifică dacă unul dintre ele folosește o afirmație derivabilă din alta — setul real e cel cu afirmații independente.",
+      "„Necesar” se testează prin eliminare: scoate afirmația și construiește un contraexemplu în care concluzia cade.",
+      "Afirmațiile cu cifre pot fi necesare numai pentru valoarea exactă, nu pentru concluzia calitativă — citește concluzia cu atenție."
+     ],
+     "example": "Exemplu avansat: concluzia „exact 5” cere TOATE datele numerice; concluzia „cel puțin 5” poate rezulta dintr-un subset mai mic — același set de premise, răspuns diferit la concluzii diferite."
+    }
    }
   },
   {
@@ -432,7 +504,15 @@
      "Pentru condiționale, aplică modus ponens și modus tollens; nu confunda conversa cu implicația."
     ],
     "formulas": [],
-    "example": "Exemplu: etichete greșite pe „RR/AA/RA” — cutia „RA” este omogenă; o tragere îi dă conținutul, restul se deduce."
+    "example": "Exemplu: etichete greșite pe „RR/AA/RA” — cutia „RA” este omogenă; o tragere îi dă conținutul, restul se deduce.",
+    "advanced": {
+     "points": [
+      "Puzzle-urile cu „toate etichetele greșite” se rezolvă dintr-o singură mutare: cutia cu eticheta care ar fi „mixtă” este omogenă.",
+      "Când condițiile includ condiționale („dacă… atunci”), notează-le ca săgeți și contrapusele lor — ambele sunt utile.",
+      "Pentru alocări (cine cui dăruiește), unicitatea „fiecare primește exact unul” elimină jumătăți de soluție: verifică bijecția la final."
+     ],
+     "example": "Exemplu avansat: patru persoane, fiecare dăruiește un cadou altuia; „A nu lui B”, „B lui C” — C primește deja, deci ceilalți nu mai pot dărui lui C; continuă cu bijecția (fiecare primește exact o dată) până la o singură configurație."
+    }
    }
   },
   {
@@ -447,7 +527,15 @@
      "Antrenează-te pe un minut pe item pentru ritmul oficial."
     ],
     "formulas": [],
-    "example": "Modelele fixe din această bancă: câte 24 de itemi în 24 de minute — un minut pe item, ca în proba oficială (60 de itemi în 60 de minute)."
+    "example": "Modelele fixe din această bancă: câte 24 de itemi în 24 de minute — un minut pe item, ca în proba oficială (60 de itemi în 60 de minute).",
+    "advanced": {
+     "points": [
+      "Rezolvă întâi itemii cu o singură condiție fixă (poziție, valoare), apoi pe cei cu simulare — sunt cei mai rapizi.",
+      "Ține un jurnal de erori pe tipuri: citire greșită, regulă aplicată parțial, calcul; fiecare tip are un remediu specific.",
+      "La simulare, două treceri: prima rapidă (un minut pe item), a doua doar pe cele marcate."
+     ],
+     "example": "Exemplu avansat: la un model de 24 de itemi, alocă 12 minute primei treceri și 10 minute verificării celor marcate, cu 2 minute rezervă — același ritm se scalează la 60 de minute pentru 60 de itemi."
+    }
    }
   }
  ],
@@ -2181,5 +2269,5 @@
    "explanation": "K este pe locul 4. Perechea I, J imediat consecutivă nu poate ocupa 2–3 (altfel L ar fi primul) și nu poate fi 3–4 (4 este K). Rămâne I=1, J=2, L=3, K=4."
   }
  ],
- "version": "797a308c2d3d243cfb92df9d3c94127efa3561972a6547e030303734de302137"
+ "version": "ed9169f10fe9d94166201cb6b084327a671052487b324853504489b8b5efadaa"
 }

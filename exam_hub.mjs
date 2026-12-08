@@ -434,7 +434,29 @@ function examHubLesson(panel,ctx){
  const mathLike=['math','sciences','science','stem'].includes(ctx.subject.area)||/math|physics|chem/.test(ctx.subject.id);
  if(lesson.keyPoints?.length){const ul=examEl('ul');lesson.keyPoints.forEach(k=>ul.append(examEl('li',k)));box.append(ul)}
  if(lesson.formulas?.length){box.append(examEl('h5',mathLike?examLabel('Formular','Formula sheet'):examLabel('De reținut','Key rules')));const f=examEl('div','','exam-formula-list'+(mathLike?' exam-formula-math':''));lesson.formulas.forEach(x=>f.append(examEl('span',x)));box.append(f)}
- if(lesson.example){const ex=examEl('div','','exam-example');ex.append(examEl('h5',examLabel('Exemplu','Example')),examEl('p',lesson.example));box.append(ex)}panel.append(box);return true;
+ if(lesson.example){const ex=examEl('div','','exam-example');ex.append(examEl('h5',examLabel('Exemplu','Example')),examEl('p',lesson.example));box.append(ex)}
+ if(lesson.advanced){const ad=examEl('div','','exam-advanced');ad.append(examEl('h5',examLabel('Conținut avansat','Advanced content')));if(lesson.advanced.points&&lesson.advanced.points.length){const ul=examEl('ul');lesson.advanced.points.forEach(k=>ul.append(examEl('li',k)));ad.append(ul)}if(lesson.advanced.example)ad.append(examEl('p',lesson.advanced.example));box.append(ad)}
+ examHubLessonQuiz(box,ctx);panel.append(box);return true;
+}
+function examHubLessonQuiz(box,ctx){
+ const items=(ctx.bank&&ctx.bank.items||[]).filter(x=>x.chapter===examJourney.topic&&x.type==='single'&&Array.isArray(x.choices)&&x.choices.length===4&&Number.isInteger(x.correct));
+ if(items.length<2)return;
+ const wrap=examEl('div','','exam-lesson-quiz');
+ wrap.append(examEl('h5',examLabel('Test pe lecție','Lesson quiz')),examEl('p',examLabel('Alege varianta, apoi vezi corectul și explicația. Întrebările sunt din capitolul acestei lecții.','Choose an answer, then see the correct one and the explanation. Questions come from this lesson chapter.')));
+ items.slice(0,4).forEach((item,i)=>{
+  const q=examEl('div','','exam-lesson-quiz-item');
+  q.append(examEl('b',(i+1)+'. '+item.prompt));
+  const row=examEl('div','','exam-lesson-quiz-choices');row.style.cssText='display:flex;flex-direction:column;gap:6px;margin:6px 0;';
+  const feedback=examEl('p','','exam-lesson-quiz-feedback');feedback.setAttribute('role','status');feedback.style.cssText='margin:4px 0 10px;font-size:.92rem;line-height:1.5;';
+  const btns=[];
+  item.choices.forEach((choice,ci)=>{
+   const b=examBtn(choice,function(){btns.forEach(x=>{x.disabled=true});btns[item.correct].style.cssText='background:#123d22;border-color:#2fbb6f;color:#eaffea;';if(ci!==item.correct)b.style.cssText='background:#42121a;border-color:#d2556a;color:#ffe9ec;';feedback.textContent=(ci===item.correct?examLabel('Corect. ','Correct. '):examLabel('Greșit. Răspunsul corect: ','Wrong. Correct answer: ')+item.choices[item.correct]+'. ')+(item.explanation||'')},'exam-quiz-choice');
+   b.style.cssText='text-align:left;width:100%;min-height:44px;white-space:normal;';btns.push(b);row.append(b);
+  });
+  q.append(row,feedback);wrap.append(q);
+ });
+ const repeat=examBtn(examLabel('Reia testul','Retake quiz'),function(){wrap.remove();examHubLessonQuiz(box,ctx)},'exam-quiz-retake');
+ wrap.append(repeat);box.append(wrap);
 }
 function examHubAuthorGuides(host,ctx){
  if(examJourney.country!=='RO'||examJourney.exam!=='bac'||ctx.subject.id!=='romanian'||(examJourney.topic&&!['text','literary','revision'].includes(examJourney.topic)))return;

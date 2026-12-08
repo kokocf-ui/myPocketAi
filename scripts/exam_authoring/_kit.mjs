@@ -18,4 +18,4 @@ export function bankKit(prefix){
   OR:(id,chapter,prompt,sequence,explanation,o={})=>add({id,type:'order',chapter,prompt,sequence,explanation,time:180},o)};
 }
 // Adds the pathway chapters the hub needs: [id,title,description].
-export const lesson=(summary,keyPoints,formulas=[],example='')=>({summary,keyPoints,formulas,example});
+export const lesson=(summary,keyPoints,formulas=[],example='',advanced=null)=>advanced?{summary,keyPoints,formulas,example,advanced}:{summary,keyPoints,formulas,example};

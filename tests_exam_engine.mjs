@@ -3,6 +3,10 @@ import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import * as E from './exam_engine.mjs';
 import {EXAM_ORDERED_PATHWAYS} from './exam_ordered_pathways.mjs';
+import {EXAM_UI_SCRIPT} from './exam_ui.mjs';
+assert.match(EXAM_UI_SCRIPT,/function examHubLessonQuiz/,'lesson quiz is serialized for the WebView');
+assert.match(EXAM_UI_SCRIPT,/examHubLessonQuiz\(box,ctx\)/,'lesson panel wires the quiz');
+assert.match(EXAM_UI_SCRIPT,/Conținut avansat/,'advanced lesson content renders in the hub');
 
 // Grading for every item type.
 const single={id:'s',type:'single',chapter:'a',prompt:'p',choices:['x','y','z'],correct:1,points:5};
@@ -55,6 +59,7 @@ for(const entry of catalog.banks){
   if(item.type==='single'){assert.equal(item.choices.length,4,item.id);assert.equal(new Set(item.choices).size,4,item.id+' distinct choices')}
   if(item.passage||item.ref)assert.ok(bank.passages[item.passage||item.ref],item.id+' passage');}
  for(const c of bank.chapters)assert.ok(ids.has(c.id)&&c.lesson.summary.length>60&&c.lesson.keyPoints.length>=3,c.id+' micro-lesson');
+ for(const c of bank.chapters){const a=c.lesson.advanced;if(a)assert.ok(Array.isArray(a.points)&&a.points.length>=2&&a.points.every(x=>typeof x==='string'&&x.length>15)&&typeof a.example==='string'&&a.example.length>20,c.id+' advanced lesson block')}
  for(const id of ids)if(id!=='revision')assert.ok(bank.items.filter(x=>x.chapter===id).length>=8,'chapter depth '+id);
  if(bank.simulation.gradeScale){const sc=bank.simulation.gradeScale;assert.ok(bank.simulation.total>0&&sc[0][0]===0&&sc.at(-1)[1]===10&&sc.every((r,i)=>!i||(r[0]>sc[i-1][0]&&r[1]>sc[i-1][1]))&&sc.at(-1)[0]<=bank.simulation.total,entry.file+' conversion table')}
  // Five different mocks must all follow the official structure (exams sat as separate papers: every paper).

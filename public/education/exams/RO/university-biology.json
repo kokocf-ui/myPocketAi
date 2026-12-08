@@ -289,7 +289,15 @@
      "Lizozomul digera în interiorul celulei; ribozomul sintetizează proteine."
     ],
     "formulas": [],
-    "example": "Exemplu: o celulă cu 2n = 8 cromozomi → meioză → 4 celule cu n = 4."
+    "example": "Exemplu: o celulă cu 2n = 8 cromozomi → meioză → 4 celule cu n = 4.",
+    "advanced": {
+     "points": [
+      "Mitoză → 2 celule identice (2n); meioză → 4 celule diferite (n) — tabelul comparativ (număr de diviziuni, crossing-over) acoperă majoritatea itemilor.",
+      "Factorii enzimatici: temperatura optimă, pH-ul, concentrația substratului; peste temperatura optimă enzima se denaturează ireversibil.",
+      "Fazele mitozei se recunosc după cromozomi: condensare (profază), plan ecuatorial (metafază), separare (anafază), dezcondensare (telofază)."
+     ],
+     "example": "Exemplu avansat: o celulă cu 2n = 8 trece prin meioză: după diviziunea I → 2 celule cu n = 4 (cromozomi din câte 2 cromatide); după diviziunea II → 4 celule cu n = 4 cromozomi simpli."
+    }
    }
   },
   {
@@ -304,7 +312,15 @@
      "Trisomia 21 = trei copii ale cromozomului 21."
     ],
     "formulas": [],
-    "example": "Exemplu: Aa × Aa → 1 AA : 2 Aa : 1 aa → fenotipic 3 dominant : 1 recesiv."
+    "example": "Exemplu: Aa × Aa → 1 AA : 2 Aa : 1 aa → fenotipic 3 dominant : 1 recesiv.",
+    "advanced": {
+     "points": [
+      "Încrucișările dihibride (AaBb × AaBb) dau raportul fenotipic 9:3:3:1 — derivă-l din produsul a două monoibride 3:1.",
+      "Moștenirea legată de sex: genele pe cromozomul X afectează masculii (XY) mai des — verifică genotipurile pe sexe.",
+      "Codominanța (AB) și dominantă incompletă (A intermediar) modifică rapoartele clasice — citește enunțul pentru tipul de interacțiune."
+     ],
+     "example": "Exemplu avansat: Aa × Aa → 1 AA : 2 Aa : 1 aa; dacă A este dominant incomplet, fenotipurile devin 1 intens : 2 intermediar : 1 slab — raportul genotipic rămâne, cel fenotipic se schimbă."
+    }
    }
   },
   {
@@ -319,7 +335,15 @@
      "Hemoglobina din hematii transportă oxigenul."
     ],
     "formulas": [],
-    "example": "Exemplu: digestia amidonului începe în gură (amilaza salivară) și se termină în intestin."
+    "example": "Exemplu: digestia amidonului începe în gură (amilaza salivară) și se termină în intestin.",
+    "advanced": {
+     "points": [
+      "Axele hormonale (hipotalamus–hipofiză–țintă) funcționează prin feedback negativ — creșterea hormonului final oprește stimulul.",
+      "Nefronul: filtrare glomerulară → reabsorbție tubulară → secreție → urină; diureza depinde de reabsorbția apei.",
+      "Sistemul nervos: neuronul (dendrite, corp celular, axon) și sinapsa chimică (neurotransmițător) sunt punctele fixe ale grilelor."
+     ],
+     "example": "Exemplu avansat: în diabetul zaharat, lipsa insulinei → glucoza rămâne în sânge → hiperglicemie → glucozurie; mecanismul se descrie ca lanț cauzal, nu ca listă de simptome."
+    }
    }
   },
   {
@@ -334,7 +358,15 @@
      "Ovarul → fruct; ovulul → sămânță."
     ],
     "formulas": [],
-    "example": "Exemplu: lanțul iarbă → iepure → vulpe: 1 producător + 2 consumatori."
+    "example": "Exemplu: lanțul iarbă → iepure → vulpe: 1 producător + 2 consumatori.",
+    "advanced": {
+     "points": [
+      "Piramidele ecologice (biomasă, energie, număr) au sens unic de la bază la vârf; energia se pierde ≈ 90% la fiecare nivel.",
+      "Succesiunea ecologică: plante pioniere → tufișuri → pădure climax; dezvoltarea solului merge în paralel.",
+      "Plante: țesuturile de conducere (xilem, floem) și de susținere se disting după funcție și poziție."
+     ],
+     "example": "Exemplu avansat: lanțul iarbă → iepure → vulpe cu energie 10 000 J la producător: iepurele primește ≈ 1 000 J, vulpea ≈ 100 J — regula 10% explică piramidele de energie."
+    }
    }
   },
   {
@@ -349,7 +381,15 @@
      "Proba oficială UMF este adesea o teză comună biologie + chimie organică."
     ],
     "formulas": [],
-    "example": "Modelul de lucru din această bancă: 24 de itemi în 40 de minute."
+    "example": "Modelul de lucru din această bancă: 24 de itemi în 40 de minute.",
+    "advanced": {
+     "points": [
+      "Desenează schemele (celula, ciclul cardiac, lanțul trofic) — etichetarea activă fixează mai bine decât recitirea.",
+      "La grilele cu „toate cele de mai sus” verifică fiecare afirmație separat înainte de a alege.",
+      "Leagă fiecare proces de organul/structura unde se petrece: locația greșită este cel mai frecvent fals."
+     ],
+     "example": "Exemplu avansat: pentru o întrebare despre fotosinteză, notează: cloroplast (locul), 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ (ecuația), lumină + clorofilă (factorii) — cele trei răspund la orice variantă."
+    }
    }
   }
  ],
@@ -1219,5 +1259,5 @@
    "explanation": "Căpușa (parazitul) se hrănește în detrimentul gazdei."
   }
  ],
- "version": "757803fd82a21b37e9a6aeacd4144ad504761c0fee2547c908e7d828e7a186a2"
+ "version": "4c70f3012853e3cd3b32147ecb31ca8a568de7bf8aa1b14712dede4b8f7b05c6"
 }

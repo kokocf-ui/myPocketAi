@@ -281,7 +281,15 @@
      "E_c = m·v²/2; L = F·s pentru forță constantă."
     ],
     "formulas": [],
-    "example": "Exemplu: 100 m în 20 s → v = 5 m/s."
+    "example": "Exemplu: 100 m în 20 s → v = 5 m/s.",
+    "advanced": {
+     "points": [
+      "Pe plan înclinat, greutatea se împarte în G·sin α (paralel cu planul) și G·cos α (normal pe plan) — desenează mereu axele pe plan.",
+      "Conservarea energiei (E = Ecin + Ep) scutește timpul din ecuațiile de mișcare când viteza nu se cere explicit.",
+      "Impulsul F·Δt = m·Δv leagă forța de schimbarea de mișcare — util la ciocniri."
+     ],
+     "example": "Exemplu avansat: o bilă coboară pe plan înclinat fără frecare de la h = 0,45 m: v = √(2gh) = √(2·10·0,45) = 3 m/s, indiferent de unghiul planului."
+    }
    }
   },
   {
@@ -296,7 +304,15 @@
      "Izoterm: P·V = constant (legea Boyle–Mariotte)."
     ],
     "formulas": [],
-    "example": "Exemplu: 2 kg apă, ΔT = 10 K → Q = 2·4200·10 = 84 000 J."
+    "example": "Exemplu: 2 kg apă, ΔT = 10 K → Q = 2·4200·10 = 84 000 J.",
+    "advanced": {
+     "points": [
+      "La amestecuri termice, Qcedat = Qprimit; la substanțe diferite folosește c specific pentru fiecare (apă 4200, ulei ≈ 2000 J/kg·K).",
+      "Căldura latentă Q = m·L se aplică pe tranziția de fază, separat de Q = m·c·ΔT.",
+      "Temperatura de echilibru a amestecului stă între temperaturile inițiale — verificare rapidă a răspunsului."
+     ],
+     "example": "Exemplu avansat: 1 kg de apă la 80°C amestecată cu 1 kg apă la 20°C → t = (80 + 20)/2 = 50°C; cu 1 kg ulei la 20°C (c = 2000): t = (4200·80 + 2000·20)/(4200 + 2000) ≈ 60,6°C."
+    }
    }
   },
   {
@@ -311,7 +327,15 @@
      "Q = I·t (sarcina în coulombi)."
     ],
     "formulas": [],
-    "example": "Exemplu: 6 Ω și 3 Ω în paralel → R = 18/9 = 2 Ω."
+    "example": "Exemplu: 6 Ω și 3 Ω în paralel → R = 18/9 = 2 Ω.",
+    "advanced": {
+     "points": [
+      "Rezistențele în serie se adună; în paralel: 1/R = 1/R₁ + 1/R₂ (sau R = R₁R₂/(R₁ + R₂) pentru două).",
+      "Legea lui Ohm U = R·I se aplică pe orice porțiune; puterea P = U·I = R·I² = U²/R alege forma fără mărimea necunoscută.",
+      "La surse cu rezistență internă, Uextern = E − r·I — tensiunea scade odată cu curentul."
+     ],
+     "example": "Exemplu avansat: E = 12 V, r = 1 Ω, R = 5 Ω → I = E/(R + r) = 2 A, Uextern = 12 − 2 = 10 V, puterea pe R = 5·4 = 20 W."
+    }
    }
   },
   {
@@ -326,7 +350,15 @@
      "Oglinda plană: imagine virtuală, dreaptă, egală."
     ],
     "formulas": [],
-    "example": "Exemplu: f = 0,5 m → P = 1/0,5 = 2 dioptrii."
+    "example": "Exemplu: f = 0,5 m → P = 1/0,5 = 2 dioptrii.",
+    "advanced": {
+     "points": [
+      "Puterea unei lentile P = 1/f (f în metri); dioptriile se adună pentru lentile subțiri în contact.",
+      "Distanța imaginii: 1/f = 1/d + 1/i (convenția semnelor: lentile convergente f > 0); mărimea h′/h = i/d.",
+      "Oglinzile sferice folosesc aceeași ecuație cu semnul corespunzător — verifică tipul de imagine (reală/virtuală) prin semnul lui i."
+     ],
+     "example": "Exemplu avansat: obiect la 30 cm de o lentilă cu f = 10 cm → 1/i = 1/10 − 1/30 = 3/30 − 1/30 = 2/30 → i = 15 cm (imagine reală, mărită de 2 ori)."
+    }
    }
   },
   {
@@ -341,7 +373,15 @@
      "Ține cont de datele din enunț (g = 10 m/s² aici)."
     ],
     "formulas": [],
-    "example": "Modelul de lucru din această bancă: 24 de itemi în 40 de minute."
+    "example": "Modelul de lucru din această bancă: 24 de itemi în 40 de minute.",
+    "advanced": {
+     "points": [
+      "Verifică unitățile: orice calcul care nu se închide în SI produce răspunsuri suspecte.",
+      "La itemii cu grafice, citește panta ca mărime fizică (v = Δs/Δt, a = Δv/Δt).",
+      "Valorile de ordine de mărime (10³, 10⁻³) separă rapid variantele de răspuns."
+     ],
+     "example": "Exemplu avansat: 1 kWh = 3,6·10⁶ J — convertirea rapidă a unităților evită confuzia dintre putere (W) și energie (J)."
+    }
    }
   }
  ],
@@ -1211,5 +1251,5 @@
    "explanation": "Indicele de refracție al sticlei (n > 1) înseamnă v = c/n < c."
   }
  ],
- "version": "814111382419c5290029a4677c40d387b5c60b7352aef4b579403b32ef1991e5"
+ "version": "668b53ce0fc65b76b1cb81e61ebc244d470c36f2dda53b24c211d908c30a65c9"
 }

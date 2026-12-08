@@ -281,7 +281,15 @@
      "Suma și produsul rădăcinilor lui x² − px + q = 0 sunt p și q."
     ],
     "formulas": [],
-    "example": "Exemplu: (1+i)² = 2i, deci (1+i)⁴ = (2i)² = −4."
+    "example": "Exemplu: (1+i)² = 2i, deci (1+i)⁴ = (2i)² = −4.",
+    "advanced": {
+     "points": [
+      "Modulul unui număr complex |a + bi| = √(a² + b²), iar (a + bi)(a − bi) = a² + b² — conjugarea elimină imaginarul din numitor.",
+      "Logaritmii cer domeniu: log(x − 2) cere x > 2; logₐb = ln b / ln a pentru a, b > 0, a ≠ 1.",
+      "Puterile cu exponenți raționali: x^(1/2) = √x numai pentru x ≥ 0 în problemele cu numere reale."
+     ],
+     "example": "Exemplu avansat: (1 + i)³ = (1 + i)²(1 + i) = 2i(1 + i) = 2i + 2i² = −2 + 2i; verificarea prin modul: |1 + i|³ = (√2)³ = 2√2 = |−2 + 2i| ✓."
+    }
    }
   },
   {
@@ -296,7 +304,15 @@
      "Vârful parabolei y = ax² + bx + c este în x = −b/2a."
     ],
     "formulas": [],
-    "example": "Exemplu: f(x) = x² − 1 → f(3) − f(2) = 8 − 3 = 5."
+    "example": "Exemplu: f(x) = x² − 1 → f(3) − f(2) = 8 − 3 = 5.",
+    "advanced": {
+     "points": [
+      "Paritatea se verifică pe domeniu simetric: f(−x) = f(x) → pară; f(−x) = −f(x) → impară; orice altceva → niciuna.",
+      "Funcțiile compuse (f ∘ g)(x) = f(g(x)) au domeniul lui g restrâns la valorile pentru care g(x) cade în domeniul lui f.",
+      "Inversa unei funcții monotone se obține din y = f(x) → x = f⁻¹(y) și se verifică prin compunere."
+     ],
+     "example": "Exemplu avansat: f(x) = 2x + 3 → y = 2x + 3 → x = (y − 3)/2, deci f⁻¹(x) = (x − 3)/2; verificare: f(f⁻¹(5)) = f(1) = 5 ✓."
+    }
    }
   },
   {
@@ -311,7 +327,15 @@
      "Forme 0/0: factorizează diferențele de pătrați înainte de a înlocui."
     ],
     "formulas": [],
-    "example": "Exemplu: (x² − 1)/(x − 1) = x + 1 pentru x ≠ 1 → limita la 1 este 2."
+    "example": "Exemplu: (x² − 1)/(x − 1) = x + 1 pentru x ≠ 1 → limita la 1 este 2.",
+    "advanced": {
+     "points": [
+      "Limitele de tip 0/0 se rezolvă prin factorizare sau conjugare înainte de orice regulă: (x² − 1)/(x − 1) = x + 1 pentru x ≠ 1.",
+      "Derivata funcției compuse: (f(g(x)))′ = f′(g(x))·g′(x) — nu uita factorul g′.",
+      "Asimptotele orizontale se iau din limita la infinit; cele verticale din punctele în care funcția explodează."
+     ],
+     "example": "Exemplu avansat: d/dx [(3x² + 1)⁵] = 5(3x² + 1)⁴·6x = 30x(3x² + 1)⁴ — lanțul de derivare aplicat corect."
+    }
    }
   },
   {
@@ -326,7 +350,15 @@
      "Mijlocul lui AB: mediile coordonatelor."
     ],
     "formulas": [],
-    "example": "Exemplu: A(1, 2), B(4, 6) → AB = (3, 4), |AB| = 5."
+    "example": "Exemplu: A(1, 2), B(4, 6) → AB = (3, 4), |AB| = 5.",
+    "advanced": {
+     "points": [
+      "Determinantul 2×2: ad − bc; o linie proporțională cu alta dă determinant 0 (matrice singulară).",
+      "Doi vectori sunt colineari dacă unul este multiplu al celuilalt; produsul scalar (x₁x₂ + y₁y₂) măsoară proiecția.",
+      "Un sistem 2×2 are soluție unică exact când determinantul matricei coeficienților este nenul."
+     ],
+     "example": "Exemplu avansat: A = [[1, 2], [3, 4]] → det = 1·4 − 2·3 = −2 ≠ 0 → sistemul Ax = b are soluție unică pentru orice b."
+    }
    }
   },
   {
@@ -341,7 +373,15 @@
      "Rezolvă grilele directe (valori, derivate) întâi."
     ],
     "formulas": [],
-    "example": "Modelul de lucru din această bancă: 24 de itemi în 45 de minute."
+    "example": "Modelul de lucru din această bancă: 24 de itemi în 45 de minute.",
+    "advanced": {
+     "points": [
+      "Rezolvă prin substituție înapoi în enunț: orice răspuns care nu verifică enunțul este greșit.",
+      "Pentru funcții, schița grafică (2–3 puncte + asimptote) depistează imediat erorile de semn.",
+      "Ține minte valorile uzuale: i² = −1, ln e = 1, 0! = 1, √(a²) = |a|."
+     ],
+     "example": "Exemplu avansat: la ecuația 2ˣ = 16, scrie 16 = 2⁴ → x = 4; verificare: 2⁴ = 16 ✓ — transformarea pe aceeași bază evită logaritmii."
+    }
    }
   }
  ],
@@ -1211,5 +1251,5 @@
    "explanation": "Produsul scalar: 2 · 3 + 1 · 4 = 10."
   }
  ],
- "version": "af1106408d50fa2e7d200d9110d7aaa119cee0205535aa61fdb9f0c0dbdb0632"
+ "version": "be2ca2e035f73c85d8c9c1766fcf590fd9f7befb2e1e1d522881ce5b004178f4"
 }
