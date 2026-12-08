@@ -249,7 +249,15 @@
     "formulas": [
      "% uncertainty in xⁿ = n × % uncertainty in x"
     ],
-    "example": "Plan every practical with: variables, method, safety, analysis, improvements."
+    "example": "Plan every practical with: variables, method, safety, analysis, improvements.",
+    "advanced": {
+     "points": [
+      "Practical skills assessed throughout: planning (variables, risk), techniques (micrometer, vernier, oscilloscope), and analysis (uncertainties: absolute/percentage/fractional; error bars; lines of best fit).",
+      "Uncertainty propagation: addition/subtraction adds absolute uncertainties; multiplication/division adds percentage uncertainties; worst-case vs statistical (standard deviation) approaches.",
+      "Calibration graphs, zero errors, repeat readings for reliability vs validity — and evaluation with specific improvements (not „use better equipment\")."
+     ],
+     "example": "A simple pendulum g = 4π²L/T²: if T is measured ±0.02 s on 2.0 s (1%), and L ±0.5 mm on 1000 mm (0.05%), g’s uncertainty ≈ 2×T% + L% ≈ 2.05% — propagated, not guessed."
+    }
    }
   },
   {
@@ -268,7 +276,15 @@
      "hf = φ + Ek(max)",
      "λ = h/(mv)"
     ],
-    "example": "1 eV = 1.60 × 10^−19 J."
+    "example": "1 eV = 1.60 × 10^−19 J.",
+    "advanced": {
+     "points": [
+      "Standard Model: quarks (u, d, s, c, b, t), leptons (electron family), hadrons (baryons qqq, mesons q–q̄), antiparticles; conservation laws (charge, baryon number, lepton number).",
+      "Particle interactions: β⁻ (d → u + e⁻ + ν̄ₑ), β⁺, electron capture, strangeness in kaon interactions — W/Z bosons as mediators of weak force.",
+      "Feynman diagrams: time/charge axes, vertex rules, and exchange particles (photons EM, gluons strong, W/Z weak) — drawing conventions are marked."
+     ],
+     "example": "At a vertex, charge is conserved: W⁻ carries −1 from neutron to proton in β⁻ decay (d → u + W⁻, W⁻ → e⁻ + ν̄ₑ) — lepton numbers (+1 e, +1 ν̄) balance to zero overall."
+    }
    }
   },
   {
@@ -286,7 +302,15 @@
      "w = λD/s",
      "d sin θ = nλ"
     ],
-    "example": "Use coherent, monochromatic sources for interference."
+    "example": "Use coherent, monochromatic sources for interference.",
+    "advanced": {
+     "points": [
+      "Simple harmonic motion: conditions (a ∝ −x), solutions (x = A cos ωt), energy exchange (½kA² ↔ ½mv²), and period of pendulum/spring systems.",
+      "Wave superposition: path difference for interference (constructive at nλ), two-source fringes (Δx = λD/d), diffraction (grating d sin θ = nλ).",
+      "Standing waves: nodes/antinodes, harmonics on strings/pipes, and applications (microwave ovens, noise-cancelling, instruments)."
+     ],
+     "example": "A diffraction grating with 300 lines/mm (d = 3.33 µm) and 600 nm light: sin θ = 1λ/d = 0.18 → θ ≈ 10.4° first order; second order exists only if λ/d < 1 — the order limit check."
+    }
    }
   },
   {
@@ -305,7 +329,15 @@
      "E = (F/A) ÷ (ΔL/L)",
      "Elastic energy = ½FΔL"
     ],
-    "example": "Draw free-body diagrams."
+    "example": "Draw free-body diagrams.",
+    "advanced": {
+     "points": [
+      "Kinematics with calculus: v = dx/dt, a = dv/dt, variable acceleration integration; projectile motion resolved components.",
+      "Forces and moments: centre of mass (composite bodies), couples, equilibrium conditions (ΣF = 0, ΣM = 0), and toppling/sliding analysis.",
+      "Momentum: conservation in collisions, impulse = Ft = Δmv, elastic (KE conserved, e = 1) vs inelastic collisions; circular motion (F = mv²/r, ω = 2π/T)."
+     ],
+     "example": "Banked track at angle θ for speed v: tan θ = v²/(rg) — the normal force’s horizontal component supplies centripetal force; deriving this from a free-body sketch is the exam method."
+    }
    }
   },
   {
@@ -323,7 +355,15 @@
      "ρ = RA/L",
      "ε = V + Ir"
     ],
-    "example": "An ideal voltmeter has infinite resistance; an ideal ammeter has zero resistance."
+    "example": "An ideal voltmeter has infinite resistance; an ideal ammeter has zero resistance.",
+    "advanced": {
+     "points": [
+      "Circuit laws: Kirchhoff’s current/voltage laws, potential dividers (Vout = Vin R₂/(R₁+R₂)), internal resistance (ε = I(R + r)) and maximum power transfer.",
+      "Component characteristics: ohmic conductors, filament lamps (temperature dependence), diodes, thermistors, LDRs — interpreting I–V graphs.",
+      "Capacitance: C = Q/V, charging/discharging (Q = Q₀e^(−t/RC), τ = RC), energy stored ½CV², and sensor applications."
+     ],
+     "example": "A potential divider with a thermistor: cooling raises the thermistor’s resistance, raising Vout — the sensor circuit explanation chain (resistance → ratio → voltage) applied to temperature alarms."
+    }
    }
   },
   {
@@ -341,7 +381,15 @@
      "a = −ω²x",
      "v = ±ω√(A² − x²)"
     ],
-    "example": "In SHM, the period does not depend on the amplitude."
+    "example": "In SHM, the period does not depend on the amplitude.",
+    "advanced": {
+     "points": [
+      "Mechanical properties: stress (F/A), strain (ΔL/L), Young modulus (E = stress/strain), and deformation of materials (elastic, plastic, yield point, breaking stress).",
+      "Deformation and springs: Hooke’s law, elastic potential energy (½kx²), and loading/unloading curves with hysteresis (energy loss as heat).",
+      "Material selection: ductile vs brittle, polymers’ creep, composites, and the relationship between microscopic structure and macroscopic behaviour."
+     ],
+     "example": "A steel wire (E = 200 GPa) stressed to 1.0 × 10⁹ Pa strains 0.005 (0.5%); beyond yield, permanent extension — reading the stress–strain graph’s gradients and regions answers material questions."
+    }
    }
   },
   {
@@ -359,7 +407,15 @@
      "pV = nRT",
      "½m(c_rms)² = 3/2 kT"
     ],
-    "example": "Always convert temperatures to kelvin."
+    "example": "Always convert temperatures to kelvin.",
+    "advanced": {
+     "points": [
+      "Thermal physics: specific heat capacity (Q = mcΔT), specific latent heat (Q = mL), heating curves, and Boltzmann distributions explaining rate/temperature/catalyst effects.",
+      "Ideal gases: pV = nRT derived from kinetic theory (pV = ⅓Nm(c̄)²), internal energy = translational KE for ideal gas, absolute zero meaning.",
+      "Thermodynamics: first law (ΔU = Q + W with sign convention), isothermal (ΔU = 0), adiabatic (Q = 0), and efficiency of heat engines (Carnot limit)."
+     ],
+     "example": "For a monatomic ideal gas heated at constant volume: all Q goes to internal energy (ΔU = Q), while at constant pressure some Q becomes work pΔV — the first law applied to both paths."
+    }
    }
   },
   {
@@ -377,7 +433,15 @@
      "T² = (4π²/GM)r³",
      "Q = Q₀e^(−t/RC)"
     ],
-    "example": "Field lines cross equipotentials at right angles."
+    "example": "Field lines cross equipotentials at right angles.",
+    "advanced": {
+     "points": [
+      "Gravitational fields: g = GM/r², gravitational potential (V = −GM/r, energy wells), orbital motion (v = √(GM/r), geostationary orbits), escape velocity.",
+      "Electric fields: E = kQ/r², field lines, potential (V = kQ/r), uniform field E = V/d, motion of charged particles (acceleration, deflection plates).",
+      "Field comparison: inverse-square laws, potential vs field strength (V scalar, E vector), and energy changes moving charges/masses between potentials."
+     ],
+     "example": "An electron entering 500 V deflecting plates gains KE eV = 8.0 × 10⁻¹⁷ J — equating electric potential energy to kinetic energy resolves speed; the same algebra works for satellites with GMm/r."
+    }
    }
   },
   {
@@ -395,7 +459,15 @@
      "ε = N ΔΦ/Δt",
      "V(rms) = V₀/√2"
     ],
-    "example": "Use Fleming's left-hand rule for motors and the right-hand rule for generators."
+    "example": "Use Fleming's left-hand rule for motors and the right-hand rule for generators.",
+    "advanced": {
+     "points": [
+      "Magnetic fields: B = F/(IL sin θ), force on moving charge (F = BQv), circular motion in fields (r = mv/(BQ)), and the Hall effect for carrier density.",
+      "Electromagnetic induction: Faraday’s law (ε = −dΦ/dt), Lenz’s law (opposition), transformers (Vp/Vs = Np/Ns, efficiency, eddy currents).",
+      "Generators and motors: rotating coils, back EMF, power transmission (high V reduces I²R losses), and magnetic flux linkage calculations."
+     ],
+     "example": "A charged particle in a field: r = mv/(BQ); doubling B halves r — mass spectrometry and cyclotron questions all reduce to equating BQv to mv²/r."
+    }
    }
   },
   {
@@ -413,7 +485,15 @@
      "N = N₀e^(−λt)",
      "t½ = ln 2/λ"
     ],
-    "example": "1 u = 931.5 MeV."
+    "example": "1 u = 931.5 MeV.",
+    "advanced": {
+     "points": [
+      "Radioactivity: decay law (N = N₀e^(−λt), half-life t½ = ln2/λ), activity (A = λN, becquerels), and decay constant interpretation.",
+      "Nuclear physics: binding energy per nucleon curve (fusion light, fission heavy release energy), mass defect (E = mc²), and fission chain reactions (critical mass, moderation, control rods).",
+      "Radiation interaction: alpha/beta/gamma properties, shielding, dosimetry (gray/sievert), and medical/energy applications with risk framing."
+     ],
+     "example": "Binding energy per nucleon rises to iron-56: uranium fission splits into daughter nuclei higher on the curve, releasing ~200 MeV per fission — reading the curve predicts energy direction for both fusion and fission."
+    }
    }
   },
   {
@@ -431,7 +511,15 @@
      "m − M = 5 log(d/10)",
      "v = H₀d"
     ],
-    "example": "Astronomical distances: AU, light-year, parsec."
+    "example": "Astronomical distances: AU, light-year, parsec.",
+    "advanced": {
+     "points": [
+      "Stellar evolution: protostar → main sequence (hydrogen fusion, gravitational collapse vs radiation pressure) → red giant/supernova → white dwarf/neutron star/black hole by initial mass.",
+      "Stellar measurements: parallax (distance < ~100 pc), standard candles (Cepheids, Type Ia supernovae), luminosity/flux relation (F = L/(4πd²)), Wien’s law (λmax ∝ 1/T).",
+      "Cosmology: Hubble–Lemaître law (v = H₀d), redshift evidence for expansion, CMB, and open/flat/closed universe models (density parameter)."
+     ],
+     "example": "A Cepheid with period 30 days gives absolute magnitude from the period–luminosity relation; comparing with apparent magnitude yields distance — the ladder rung from parallax to supernovae."
+    }
    }
   },
   {
@@ -445,7 +533,15 @@
      "Extended answers are marked on the quality of the explanation."
     ],
     "formulas": [],
-    "example": "The grade shown is an orientative estimate — real boundaries change every year."
+    "example": "The grade shown is an orientative estimate — real boundaries change every year.",
+    "advanced": {
+     "points": [
+      "Maths of physics: rearranging formulae, logarithms (decay), radians (SHM), uncertainties in every practical, and graph gradients/areas with units.",
+      "Synoptic questions tie mechanics–materials–waves or fields–particles: revise as linked systems, and practise 25-mark extended writing (evidence chain + evaluation).",
+      "Errors to avoid: sign conventions in first law, degrees/radians mode, confusing weight with mass in fields, and forgetting +C or constants in integration of motion."
+     ],
+     "example": "Final-phase drill: one past paper weekly per paper type, plus a personal error log grouped by topic — pattern analysis (not volume) drives grade gains at A* level."
+    }
    }
   }
  ],
@@ -3363,5 +3459,5 @@
    "explanation": "The real age is about 13.8 billion years."
   }
  ],
- "version": "100d71551f16a8f7d7d9b41f43155b0b2bbafdb37e0fc74d6f2e9e3194ab44d6"
+ "version": "26dd73c49e10d23da890da571f1dc36edc792ced02a7aab293e1df81102153c0"
 }

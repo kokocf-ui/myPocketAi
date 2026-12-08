@@ -249,7 +249,15 @@
     "formulas": [
      "Rf = distance moved by spot ÷ distance moved by solvent"
     ],
-    "example": "Learn the food tests: Benedict's, iodine, biuret, emulsion."
+    "example": "Learn the food tests: Benedict's, iodine, biuret, emulsion.",
+    "advanced": {
+     "points": [
+      "Water’s properties (cohesion, high specific heat capacity, solvent for polar molecules) follow from hydrogen bonding — linking structure to function is the exam skill, not just stating properties.",
+      "Protein structure: primary (amino acid sequence), secondary (α-helix/β-pleated sheet via hydrogen bonds), tertiary (ionic, disulfide, hydrophobic interactions), quaternary (multiple subunits, e.g. haemoglobin).",
+      "Carbohydrate tests: Benedict’s for reducing sugars (brick-red with heat), iodine for starch (blue-black), Biuret for protein (purple) — stating reagent, condition AND colour earns full marks."
+     ],
+     "example": "Haemoglobin’s quaternary structure gives cooperative binding: the first O₂ binding changes the tertiary shape of other subunits, raising affinity — the Bohr effect (lower pH reduces affinity) is structure serving transport function."
+    }
    }
   },
   {
@@ -267,7 +275,15 @@
      "magnification = image ÷ actual",
      "mitotic index = cells in mitosis ÷ total cells"
     ],
-    "example": "Convert units carefully: 1 mm = 1000 µm."
+    "example": "Convert units carefully: 1 mm = 1000 µm.",
+    "advanced": {
+     "points": [
+      "Cell cycle control: checkpoints (G1/S, G2/M) regulated by cyclins and CDKs; uncontrolled division leads to tumours — linking molecular control to cancer treatment (taxol, kinase inhibitors).",
+      "Microscopy calculations: magnification = image ÷ actual; resolving power limits detail (electron microscopes ~0.1 nm vs light ~200 nm); drawing conventions (clear lines, labels with rulers).",
+      "Membrane transport: simple diffusion (non-polar), facilitated diffusion (channel/carrier proteins), active transport (ATP, pumps), osmosis (water potential Ψ; pure water = 0 kPa, solutions negative)."
+     ],
+     "example": "A red blood cell placed in −200 kPa solution gains water and haemolyses; in −800 kPa it shrivels — the water potential gradient (cytoplasm ≈ −300 kPa) predicts the direction every time."
+    }
    }
   },
   {
@@ -285,7 +301,15 @@
      "cardiac output = stroke volume × heart rate",
      "pulmonary ventilation = tidal volume × breathing rate"
     ],
-    "example": "Describe adaptations by linking them to function."
+    "example": "Describe adaptations by linking them to function.",
+    "advanced": {
+     "points": [
+      "Surface-area-to-volume ratio governs exchange: alveoli (thin walls, huge area, moist, blood-perfused), villi (microvilli, one-cell thick), root hairs — same four features across contexts.",
+      "Mass transport: circulatory systems overcome SA:V limits at size; single vs double circulation trade oxygenation against pressure (fish vs mammals).",
+      "Fick’s law principles: rate of diffusion ∝ surface area × concentration gradient ÷ membrane thickness — apply to emphysema (reduced area) or flattened fish gills."
+     ],
+     "example": "Emphysema destroys alveolar walls: reduced SA and thickness changes mean oxygen flux collapses despite normal ventilation — Fick’s law explains the clinical picture."
+    }
    }
   },
   {
@@ -302,7 +326,15 @@
     "formulas": [
      "d = 1 − Σn(n − 1) ÷ N(N − 1)"
     ],
-    "example": "Mutations: substitution, deletion and frame shift."
+    "example": "Mutations: substitution, deletion and frame shift.",
+    "advanced": {
+     "points": [
+      "DNA replication is semi-conservative (Meselson–Stahl: N¹⁵/N¹⁴ bands); enzymes: helicase unwinds, DNA polymerase extends 5′→3′, ligase joins Okazaki fragments on the lagging strand.",
+      "Gene expression: transcription (DNA → mRNA, RNA polymerase, introns spliced in eukaryotes), translation (ribosomes, tRNA anticodons, start AUG/stop codons).",
+      "Genetic crosses beyond monohybrid: codominance (AB blood groups), sex linkage (haemophilia), epistasis, chi-squared tests (df = n−1; compare χ² to critical value at p = 0.05)."
+     ],
+     "example": "A chi-squared on 9:3:3:1 F₂ data with χ² = 2.1, df = 3: critical value 7.82, so 2.1 < 7.82 — the hypothesis of independent assortment is accepted; always compare to the critical value in words."
+    }
    }
   },
   {
@@ -320,7 +352,15 @@
      "NPP = GPP − R",
      "efficiency = energy transferred ÷ energy available × 100"
     ],
-    "example": "Use the right location for each stage of photosynthesis and respiration."
+    "example": "Use the right location for each stage of photosynthesis and respiration.",
+    "advanced": {
+     "points": [
+      "Photosynthesis: light-dependent (photolysis of water, photophosphorylation via chemiosmosis, non-cyclic produces NADPH + ATP) and light-independent (Calvin cycle: RuBisCO fixes CO₂, reduced by NADPH).",
+      "Respiration: glycolysis (cytoplasm, net 2 ATP), link reaction, Krebs cycle (matrix), oxidative phosphorylation (inner membrane, chemiosmotic gradient, oxygen final acceptor).",
+      "Limiting factors at crop level: light intensity, CO₂, temperature — greenhouse management manipulates all three; photorespiration at high temperature explains yield drops."
+     ],
+     "example": "At high temperature, RuBisCO fixes O₂ instead of CO₂ (photorespiration): yields fall despite light and water being plentiful — temperature as a limiting factor through enzyme behaviour, not just kinetic energy."
+    }
    }
   },
   {
@@ -337,7 +377,15 @@
     "formulas": [
      "resting potential ≈ −70 mV"
     ],
-    "example": "Negative feedback returns conditions to normal."
+    "example": "Negative feedback returns conditions to normal.",
+    "advanced": {
+     "points": [
+      "Nervous transmission: resting potential (−70 mV, sodium-potassium pump), action potential (depolarisation to +40 mV, all-or-nothing, saltatory conduction in myelinated axons).",
+      "Synapses: acetylcholine release, diffusion, receptor binding, hydrolysis by acetylcholinesterase; summation (temporal/spatial) and inhibition explain decision-making in neural pathways.",
+      "Muscle contraction: sliding filaments — calcium troponin-tropomyosin control, ATP cross-bridge cycling; slow vs fast twitch fibres suit endurance vs sprint."
+     ],
+     "example": "A myelinated neuron conducts faster (saltatory: nodes of Ranvier) and a reflex arc with one synapse (withdrawal reflex) beats a multi-synapse pathway — both speed arguments, one structural, one wiring."
+    }
    }
   },
   {
@@ -356,7 +404,15 @@
      "p² + 2pq + q² = 1",
      "χ² = Σ(O − E)² ÷ E"
     ],
-    "example": "Compare χ² to the critical value at p = 0.05."
+    "example": "Compare χ² to the critical value at p = 0.05.",
+    "advanced": {
+     "points": [
+      "Population growth: exponential (J-curve, unlimited resources) vs logistic (S-curve, carrying capacity K); factors: density-dependent (competition, disease) and independent (weather, fire).",
+      "Succession: pioneer → intermediate → climax community; primary (bare rock) vs secondary (existing soil); conservation uses succession management (grazing to maintain grassland).",
+      "Sampling methods and statistics: random quadrats, transects along gradients, mark-release-recapture (Lincoln index N = n₁n₂/m₂), standard deviation for spread."
+     ],
+     "example": "Estimating a rabbit population: first catch 40 marked, second catch 50 with 20 marked → N = 40×50÷20 = 100 — assumptions (no births, deaths, migration, trap-shyness) are the evaluation marks."
+    }
    }
   },
   {
@@ -371,7 +427,15 @@
      "Recombinant DNA, PCR, DNA probes, genetic fingerprinting."
     ],
     "formulas": [],
-    "example": "PCR temperatures: 95, 55, 72 °C."
+    "example": "PCR temperatures: 95, 55, 72 °C.",
+    "advanced": {
+     "points": [
+      "Mutations: substitution (silent/missense/nonsense), insertion/deletion (frameshift), expansion repeats (Huntington’s); mutations in proto-oncogenes/tumour suppressors drive cancer.",
+      "Gene regulation in prokaryotes: operons (lac operon — lactose induces transcription by removing the repressor); eukaryotes: transcription factors, epigenetics (methylation silences).",
+      "Gene technologies: PCR (denaturation, annealing, extension cycles), gel electrophoresis, gene probes, cloning vectors, CRISPR-Cas9 for targeted editing — ethics marks appear with applications."
+     ],
+     "example": "The lac operon stays off without lactose (repressor bound); lactose binds the repressor, releasing it, so RNA polymerase transcribes the structural genes — induction explained at the molecular level."
+    }
    }
   },
   {
@@ -388,7 +452,15 @@
     "formulas": [
      "% change = (final − initial) ÷ initial × 100"
     ],
-    "example": "Paper 3 also includes a 25-mark essay."
+    "example": "Paper 3 also includes a 25-mark essay.",
+    "advanced": {
+     "points": [
+      "Required practicals (rate of enzyme reaction, membrane permeability, mitosis counts, dissection, ecology sampling) appear as methods, variables and evaluation questions.",
+      "Experimental design: independent/dependent/controlled variables, repeats for reliability, mean for accuracy, standard deviation for consistency — the terms are not interchangeable.",
+      "Uncertainty: apparatus error (e.g. ±0.1 cm³ burette) vs biological variation; percentage uncertainty adds through calculations; error bars and lines of best fit are marked."
+     ],
+     "example": "In the enzyme-rate practical, boiling the enzyme gives zero rate — denaturation of the active site is the application point, while keeping pH constant is the control variable: design AND theory together."
+    }
    }
   },
   {
@@ -402,7 +474,15 @@
      "Essays need breadth across several topics."
     ],
     "formulas": [],
-    "example": "The grade shown is an orientative estimate — real boundaries change every year."
+    "example": "The grade shown is an orientative estimate — real boundaries change every year.",
+    "advanced": {
+     "points": [
+      "A-level papers carry mathematical skills (20%+): index laws for dilution series, logarithms for pH, chi-squared, standard deviation — practise them inside biology contexts, not as abstract maths.",
+      "Essay synoptic questions (e.g. „the importance of ATP\") need breadth across topics with linked mechanisms — plan a mind map before writing.",
+      "Command words: describe (what), explain (mechanism, „because\"), suggest (apply to unfamiliar context), evaluate (strengths/limitations with judgement)."
+     ],
+     "example": "For an ATP essay: respiration, muscle contraction, active transport, nerve transmission and photosynthesis each get a paragraph with mechanism — breadth plus cross-links equals A* structure."
+    }
    }
   }
  ],
@@ -3503,5 +3583,5 @@
    "explanation": "Receptors are specific because of their complementary shapes."
   }
  ],
- "version": "6dcd48de37edb770e574889589881e976e00a3cb1d84a9de46478e9ab7f6a342"
+ "version": "eea2ea17c40e702d55e40203af634ae9e82e3ca6fa2bc97fbd01118dfbf834e8"
 }

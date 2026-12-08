@@ -170,7 +170,15 @@
      "OOP: classes, objects, encapsulation, inheritance, polymorphism, aggregation, composition."
     ],
     "formulas": [],
-    "example": "Trace code with a table of variable values."
+    "example": "Trace code with a table of variable values.",
+    "advanced": {
+     "points": [
+      "Imperative constructs mastered to A-level: nested selection/iteration, procedures/functions with parameters and returns, recursion (base case + general case), and exception handling.",
+      "Testing theory: white-box (statement/branch coverage), black-box (specification partitions), test data classes (normal, boundary, erroneous); debug with tracing and assertions.",
+      "Code quality: cohesion (single responsibility), coupling (minimal dependencies), meaningful naming, comments for why not what — assessed in exam code reviews."
+     ],
+     "example": "A recursive binary search needs its base case (lo > hi → not found) and halving interval; a trace table showing interval halving proves termination — the exam pattern for recursion questions."
+    }
    }
   },
   {
@@ -184,7 +192,15 @@
      "Hash tables: hashing, collisions and rehashing."
     ],
     "formulas": [],
-    "example": "Draw the structure after each operation."
+    "example": "Draw the structure after each operation.",
+    "advanced": {
+     "points": [
+      "Linear structures: arrays (O(1) index, fixed size), linked lists (O(n) access, O(1) insert at head), stacks (LIFO — call stacks, undo), queues (FIFO — scheduling, buffers).",
+      "Trees: binary search trees (ordered, O(log n) balanced search), binary trees for expression parsing; traversal orders (in-order, pre-order, post-order) and their uses.",
+      "Hash tables: key → hash function → bucket; collisions handled by chaining or open addressing; load factor trades memory against speed."
+     ],
+     "example": "Converting infix (A+B×C) to postfix (ABC×+) with a stack, then evaluating the postfix with an operand stack — one algorithm demonstrating why stacks exist."
+    }
    }
   },
   {
@@ -198,7 +214,15 @@
      "FSMs, regular languages, the halting problem, Turing machines."
     ],
     "formulas": [],
-    "example": "Learn the complexity of each standard algorithm."
+    "example": "Learn the complexity of each standard algorithm.",
+    "advanced": {
+     "points": [
+      "Complexity analysis: Big-O best/average/worst; common classes O(1), O(log n), O(n), O(n log n), O(n²); comparing algorithms by growth rate, not stopwatch times.",
+      "Sorting: bubble/insertion (O(n²), simple, adaptive), merge (O(n log n), stable, memory), quicksort (average O(n log n), worst O(n²)), binary search (sorted precondition).",
+      "Graph algorithms: Dijkstra (weighted shortest path), A* (heuristic), flood fill (regions), and Big-O justified by vertices V and edges E."
+     ],
+     "example": "Merge sort on 8 items does 3 merge levels (log₂8 = 3) with 8 comparisons per level ≈ 24 = n log n — versus bubble sort’s worst 28 comparisons (n(n−1)/2); the algebra, not the demo, earns the mark."
+    }
    }
   },
   {
@@ -215,7 +239,15 @@
      "bitmap size = width × height × colour depth",
      "sound size = rate × resolution × seconds × channels"
     ],
-    "example": "Check units: bits vs bytes."
+    "example": "Check units: bits vs bytes.",
+    "advanced": {
+     "points": [
+      "Binary arithmetic: two’s complement (range −2ⁿ⁻¹ to 2ⁿ⁻¹−1), overflow detection, fixed-point/floating-point (mantissa + exponent, rounding errors).",
+      "Data compression: lossless (Huffman, run-length — text, software) vs lossy (JPEG, MP3 — perceptual redundancy); file size calculations (images: w × h × bpp ÷ 8).",
+      "Sound and images: sampling rate, bit depth, resolution, colour depth; Nyquist (sample ≥ 2× highest frequency) links theory to quality."
+     ],
+     "example": "Recording 2 minutes of stereo CD audio: 44,100 Hz × 16 bits × 2 channels × 120 s = 169,344,000 bits ≈ 20.2 MB — one calculation testing every variable of the sampling model."
+    }
    }
   },
   {
@@ -229,7 +261,15 @@
      "Operating systems, translators, RISC vs CISC."
     ],
     "formulas": [],
-    "example": "Learn the register transfers for each stage."
+    "example": "Learn the register transfers for each stage.",
+    "advanced": {
+     "points": [
+      "Von Neumann: stored program, fetch–decode–execute cycle with program counter, MAR, MDR, ALU, registers; immediate access store (RAM) versus secondary storage.",
+      "Instruction sets: CISC (complex instructions) vs RISC (simple, pipelined); assembly programming with opcodes, operands, and addressing modes.",
+      "Performance: clock speed alone is misleading — word length, cores, cache, pipelining, bus width and the task’s parallelisability all matter."
+     ],
+     "example": "Explaining why a 3 GHz dual-core can beat a 4 GHz single-core: cache hit rate and parallel threads outweigh raw clock — naming each factor with its mechanism is the exam-ready answer."
+    }
    }
   },
   {
@@ -243,7 +283,15 @@
      "Firewalls, encryption, digital certificates and signatures."
     ],
     "formulas": [],
-    "example": "Know the four TCP/IP layers."
+    "example": "Know the four TCP/IP layers.",
+    "advanced": {
+     "points": [
+      "Layered models: TCP/IP (link, transport, internet, application) vs OSI; encapsulation — data gains headers at each layer; packet switching versus circuit switching.",
+      "Error control: checksums, parity, CRC, acknowledgements, timeouts, and retransmission; flow control prevents buffer overflow.",
+      "Protocols deep dive: TCP (reliable, connection-oriented), UDP (fast, no guarantee), DNS resolution, NAT, and routing (distance-vector vs link-state)."
+     ],
+     "example": "A video call uses UDP (latency-sensitive, tolerates loss) while a file transfer uses TCP (every bit must arrive) — the transport choice follows from the application’s error/latency tolerance."
+    }
    }
   },
   {
@@ -257,7 +305,15 @@
      "SELECT, FROM, WHERE, ORDER BY, JOIN, INSERT, UPDATE, DELETE."
     ],
     "formulas": [],
-    "example": "Resolve many-to-many relationships with a link table."
+    "example": "Resolve many-to-many relationships with a link table.",
+    "advanced": {
+     "points": [
+      "Normalisation to 3NF: 1NF (atomic), 2NF (no partial dependency on composite keys), 3NF (no transitive dependency); anomalies (insertion, update, deletion) motivate the process.",
+      "Relational algebra and SQL: SELECT … FROM … WHERE, JOIN types, GROUP BY with aggregates (COUNT, SUM, AVG), subqueries.",
+      "Transaction processing (ACID: atomicity, consistency, isolation, durability), concurrency control (locking, serialisable schedules) and recovery (logs, checkpoints)."
+     ],
+     "example": "Concurrent bank transfers need isolation: two simultaneous withdrawals from £100 must not both see £100 and produce £80+£80 = £160 total — dirty reads prevented by locking is the ACID answer."
+    }
    }
   },
   {
@@ -271,7 +327,15 @@
      "Legal and ethical issues: data protection, AI, surveillance."
     ],
     "formulas": [],
-    "example": "Use concrete examples in extended answers."
+    "example": "Use concrete examples in extended answers.",
+    "advanced": {
+     "points": [
+      "Functional concepts: pure functions (no side effects), immutability, higher-order functions (map, filter, reduce), recursion over iteration, pattern matching.",
+      "Lazy evaluation delays computation until needed (infinite streams); referential transparency lets you replace a call with its value — enabling memoisation.",
+      "Comparing paradigms: functional suits concurrency (no shared mutable state); imperative suits hardware-near tasks; exam questions ask for both sides."
+     ],
+     "example": "Computing factorial recursively with memoisation: f(n) = n × f(n−1), base f(0) = 1; storing computed values turns exponential recursion into linear time — purity enables the cache."
+    }
    }
   },
   {
@@ -285,7 +349,15 @@
      "Use technical vocabulary in extended answers."
     ],
     "formulas": [],
-    "example": "The grade shown is an orientative estimate — real boundaries change every year."
+    "example": "The grade shown is an orientative estimate — real boundaries change every year.",
+    "advanced": {
+     "points": [
+      "Paper split (typical OCR/AQA): Paper 1 programming/algorithms, Paper 2 components/data/communication — revision must cover theory AND code writing.",
+      "Pre-release/programming task skills: designing with decomposition, writing algorithms in pseudocode/flowcharts, testing with justification of test data.",
+      "Errors to avoid: confusing stack with queue in contexts, Big-O given without the variable defined (n = number of items), and SQL keywords in lowercase losing no marks but clarity matters."
+     ],
+     "example": "Practice: take one system (school database), produce ER design, normalise to 3NF, write five SQL queries of increasing complexity (select → join → aggregate → subquery → modification) — one artefact, many marks."
+    }
    }
   }
  ],
@@ -2073,5 +2145,5 @@
    "explanation": "Use specific examples and weigh benefits and risks."
   }
  ],
- "version": "ae83a87da51516330bd1401c60b53ee3d7f1f0fd3f8b0973833358ff3da75ae3"
+ "version": "7e7bc2e66104bdee2c4224778e2e9ac096964baebfe18666dfc641ad2814814c"
 }

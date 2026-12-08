@@ -164,7 +164,15 @@
      "The break with Rome, the dissolution and the Pilgrimage of Grace."
     ],
     "formulas": [],
-    "example": "Section A asks how convincing three interpretations are."
+    "example": "Section A asks how convincing three interpretations are.",
+    "advanced": {
+     "points": [
+      "Tudor England 1485–1547 (Henry VII consolidation, Henry VIII break with Rome): financial prudence, pretender threats (Simnel, Warbeck), and the King’s Great Matter driving the Reformation Parliament.",
+      "Henry VII’s methods: bonds and recognisances, chamber finance, court of Star Chamber — government by finance and fear, balanced against legitimate succession anxiety.",
+      "Historiography: revisionists (Skidmore, Bernard) vs traditionalists on Henry VIII’s „tyranny\" and the role of Cromwell — cite interpretations to elevate analysis."
+     ],
+     "example": "The 1534 Act of Supremacy was legal revolution through statute — Henry’s break with Rome used parliamentary sovereignty as instrument: a constitutional as well as religious turning point."
+    }
    }
   },
   {
@@ -178,7 +186,15 @@
      "Mary, Queen of Scots; the Armada; Essex; the Poor Laws."
     ],
     "formulas": [],
-    "example": "Section B: two essays from three."
+    "example": "Section B: two essays from three.",
+    "advanced": {
+     "points": [
+      "1547–1603: Edward’s radical Protestantism, Mary’s Catholic restoration (Marian burnings), Elizabeth’s Religious Settlement 1559 and the Elizabethan „golden age\" narrative.",
+      "Elizabethan monarchy: court factions (Burghley, Leicester, Essex), Parliament and prerogative, the succession question and marriage diplomacy.",
+      "The Armada 1588: causes (Dutch revolt, privateering, Catholic crusade), events, and consequences (Protestant survival myth, naval confidence)."
+     ],
+     "example": "Marian persecutions (300+ burnings, incl. Cranmer) made Protestant martyrology (Foxe’s Book of Martyrs) a propaganda asset Elizabeth inherited — persecution backfiring is a recurring Tudor theme."
+    }
    }
   },
   {
@@ -192,7 +208,15 @@
      "The Depression and the political intrigue that brought Hitler to power."
     ],
     "formulas": [],
-    "example": "Section A: assess the value of three primary sources."
+    "example": "Section A: assess the value of three primary sources.",
+    "advanced": {
+     "points": [
+      "Weimar 1918–33: birth under defeat (Article 48, proportional representation), crises (Kapp 1920, hyperinflation 1923, Ruhr occupation) and stabilisation (Stresemann, Dawes Plan, Locarno).",
+      "Culture and society: Bauhaus, Cabaret, New Woman, Bauhaus — modernism as contested terrain; economic dependence on US loans after 1924.",
+      "Collapse: 1929 Depression, unemployment ~6 million, political polarisation, backroom deals (Papen, Schleicher) delivering Hitler the chancellorship in January 1933."
+     ],
+     "example": "Hyperinflation 1923 (prices doubling every ~4 days) destroyed middle-class savings — the „stab-in-the-back\" psychology persisted into the Depression, making Weimar’s legitimacy fatally fragile: structural + contingent argument."
+    }
    }
   },
   {
@@ -206,7 +230,15 @@
      "Volksgemeinschaft, persecution, the “Final Solution”."
     ],
     "formulas": [],
-    "example": "Use precise dates and statistics."
+    "example": "Use precise dates and statistics.",
+    "advanced": {
+     "points": [
+      "Nazi consolidation: legal revolution (Enabling Act), Gleichschaltung of states and parties, night of the Long Knives 1934 (army secured), terror (Gestapo, SS, camps).",
+      "Nazi society: economic policy (autarky, Mefo bills, rearmament), women (Kinder, Küche, Kirche), youth (Hitlerjugend), propaganda (rallies, radio, film) — consent/coercion balance.",
+      "War and genocide: radicalisation to war (1939–41), Holocaust evolution (ghettos → Einsatzgruppen → Wannsee 1942 → extermination camps) and resistance (20 July plot)."
+     ],
+     "example": "From Wannsee (January 1942) to Auschwitz-Birkenau’s peak killing 1944: „Final Solution\" as bureaucratic, ideological and wartime process — answering „how\" questions with administrative detail (timetables, railways) elevates analysis."
+    }
    }
   },
   {
@@ -220,7 +252,15 @@
      "Essays: analysis, balance and a substantiated judgement."
     ],
     "formulas": [],
-    "example": "Plan for 5 minutes before each answer."
+    "example": "Plan for 5 minutes before each answer.",
+    "advanced": {
+     "points": [
+      "Source skills: provenance (author, purpose, audience, date), utility and reliability distinct (a biased source can be useful FOR bias), and interpretation sources (historiography extracts).",
+      "Essay architecture at A-level: substantiated judgement, conceptualisation (e.g. „revolution from above\"), and specific evidence integrated at sentence level.",
+      "Coursework/NEA: question framing (debatable, scoped), bibliography richness (primary sources, monographs, journal articles), and consistent Harvard referencing."
+     ],
+     "example": "Analysing Goebbels’ 1943 „Total War\" speech: useful for tone and intent (propaganda analysis), less for factual claims — the distinction between utility and reliability in one sentence."
+    }
    }
   },
   {
@@ -234,7 +274,15 @@
      "Self-assess with the level-based checklists."
     ],
     "formulas": [],
-    "example": "The grade shown is an orientative estimate — real boundaries change every year."
+    "example": "The grade shown is an orientative estimate — real boundaries change every year.",
+    "advanced": {
+     "points": [
+      "Exam structure: breadth (period overview) and depth (shorter period, sharper debates) — revision notes organised by theme (government, economy, society, foreign policy) enable synoptic links.",
+      "Timeline mastery: 10–15 anchor dates per paper, plus the ability to place arguments („long-term weakness vs short-term trigger\") in essays.",
+      "Common errors: narrative without argument, evidence without analysis („drop-quote\" then move on), and historiography named without use."
+     ],
+     "example": "Practice: two essay plans per question title in 10 minutes — one arguing structure, one contingency — then write the stronger; exam essays reward choosing the sharpest angle quickly."
+    }
    }
   }
  ],
@@ -1313,5 +1361,5 @@
    "passage": "peace"
   }
  ],
- "version": "110ae1fb319acd325f08f71f2b11ea025f2b93f88a77e6c67224a345e3db0956"
+ "version": "2d29d5bb23ff7ff96bff16ef45f6a13b6f7aad93af4d4df4dd75b63031ef9c59"
 }

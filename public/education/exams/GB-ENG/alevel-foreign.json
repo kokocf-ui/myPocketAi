@@ -210,7 +210,15 @@
      "Le bénévolat: valeur pour les bénévoles et la société."
     ],
     "formulas": [],
-    "example": "Learn topic vocabulary with examples from French-speaking countries."
+    "example": "Learn topic vocabulary with examples from French-speaking countries.",
+    "advanced": {
+     "points": [
+      "Themes: education, work, relationships, the Francophone world — essays need statistics and named policies (e.g. baccalauréat reform debates) plus language structures.",
+      "Essay technique in French: introduction with problématique, développement with connecteurs (d’une part, en revanche, par conséquent), conclusion that answers the question.",
+      "Subjunctive in argumentative clauses („il faut que…\", „bien que…\") lifts grammar marks; use with doubt, necessity, emotion triggers."
+     ],
+     "example": "On youth unemployment: „Bien que le chômage des jeunes diminue, il faut que le gouvernement soutienne l’apprentissage\" — subjunctive twice, counterpoint connective, concrete policy: the top-band sentence pattern."
+    }
    }
   },
   {
@@ -224,7 +232,15 @@
      "Cinéma: le septième art."
     ],
     "formulas": [],
-    "example": "Name real festivals, artists and films in your answers."
+    "example": "Name real festivals, artists and films in your answers.",
+    "advanced": {
+     "points": [
+      "Francophone culture topics: regional identities, immigration and multiculturalism, festivals (Fête de la Musique, Bastille Day), and the legacy of colonialism in Africa and the Caribbean.",
+      "Sources-based questions (film/„Les Misérables\", texts): reference the source precisely („dans l’extrait, le narrateur…\"), then develop independently.",
+      "Identity debates: laïcité, national identity vs regional languages (Breton, Occitan) — exam answers balance tradition and change."
+     ],
+     "example": "Analysing La Haine (Kassovitz): banlieue setting as visual metaphor (black-and-white), the „so far, so good\" refrain turning ironic — film technique linked to social commentary: the essay that scores."
+    }
    }
   },
   {
@@ -238,7 +254,15 @@
      "Manifestations, grèves; la politique et l'immigration."
     ],
     "formulas": [],
-    "example": "Use connectives to build an argument: d'une part… d'autre part."
+    "example": "Use connectives to build an argument: d'une part… d'autre part.",
+    "advanced": {
+     "points": [
+      "Political themes: the EU, voting and citizenship, strikes and social movements (mai 68), far-right politics — knowing key events and vocabulary of debate is compulsory.",
+      "Role-play and speaking: political topics demand register control („je soutiens…\", „à mon sens…\") and balanced argument even in speaking exams.",
+      "Historic milestones: the Fifth Republic (de Gaulle 1958), Maastricht (1992), 2005 referendum — use as evidence, not name-dropping."
+     ],
+     "example": "Explaining mai 68: student protests at Nanterre escalating into general strike; cultural change (sexual liberation, worker rights) outweighing the political outcome — the classic „event vs consequence\" essay."
+    }
    }
   },
   {
@@ -252,7 +276,15 @@
      "Agreement of the past participle with être and with a preceding direct object."
     ],
     "formulas": [],
-    "example": "Il faut que tu fasses tes devoirs."
+    "example": "Il faut que tu fasses tes devoirs.",
+    "advanced": {
+     "points": [
+      "Advanced structures: subjunctive (il faut que, bien que), conditionals (si + imparfait + conditionnel), passive with être, relative pronouns (qui, que, dont, lequel), gerunds.",
+      "Reported speech: tense backshift (présent → imparfait, passé composé → plus-que-parfait), time/place adverb shifts (aujourd’hui → ce jour-là).",
+      "Examiners reward range AND accuracy: one flawless complex sentence beats three error-strewn ones; error spotting (accord des participes) is a revision staple."
+     ],
+     "example": "„Elle a dit qu’elle viendrait si elle pouvait\" — reported speech, conditional, imperfect: one sentence carrying three tested structures, correctly tensed."
+    }
    }
   },
   {
@@ -266,7 +298,15 @@
      "Check tenses, agreements and articles in French."
     ],
     "formulas": [],
-    "example": "J'aide depuis deux ans = I have been helping for two years."
+    "example": "J'aide depuis deux ans = I have been helping for two years.",
+    "advanced": {
+     "points": [
+      "EN→FR translation: identify the structure first („it is essential that\" → il est essentiel que + subjunctive), then the lexis; idioms translate by equivalent („once in a blue moon\" → tous les trente-six du mois).",
+      "FR→EN translation: capture register and nuance („dépaysement\" has no single word — „sense of disorientation abroad\"), avoid literal calques.",
+      "Common traps: faux amis (actuellement ≠ actually, „currently\"), pronominal verbs (se rendre compte), partitive articles disappearing in English."
+     ],
+     "example": "„Il y a des chances que ça marche\" → „It’s likely to work\" (not „there are chances\"): idiomatic restructuring is the difference between grade B and A* translation."
+    }
    }
   },
   {
@@ -280,7 +320,15 @@
      "Answer the question set; use precise references."
     ],
     "formulas": [],
-    "example": "Plan: introduction, three arguments with examples, conclusion."
+    "example": "Plan: introduction, three arguments with examples, conclusion.",
+    "advanced": {
+     "points": [
+      "Set texts (e.g. Bonjour Tristesse, L’Étranger, La Haine): plot, characters, themes AND extract-based analysis — quote precisely (3–5 words embedded).",
+      "Context essays: existentialism (Camus: absurd, alienation), post-war France, colonial backdrop — link authorial context to a scene or motif.",
+      "Film study: cinematography vocabulary (plan large, contre-plongée, montage) applied to theme — directors’ choices carry meaning like literary devices."
+     ],
+     "example": "In L’Étranger, Meursault’s „Aujourd’hui, maman est morte\" opens with flat register and ambiguous time — narrative style enacting alienation: one sentence, an entire essay thesis."
+    }
    }
   },
   {
@@ -294,7 +342,15 @@
      "Speaking (Paper 3) is not simulated."
     ],
     "formulas": [],
-    "example": "The grade shown is an orientative estimate — real boundaries change every year."
+    "example": "The grade shown is an orientative estimate — real boundaries change every year.",
+    "advanced": {
+     "points": [
+      "Speaking exam prep: 15–20 thematic phrases per topic, photo card technique (describe → compare → opinion → develop), and spontaneous follow-up practice.",
+      "Listening: past papers at speed, then transcripts to harvest „chunks\" (fixed expressions) — chunks beat single words for fluency marks.",
+      "Writing: memorise flexible paragraph skeletons (opinion–reason–evidence–counterpoint) and 10–12 sophisticated connectors."
+     ],
+     "example": "Weekly rhythm: one essay, one translation, one photo card, one listening clip — rotating skills with feedback on errors prevents fossilised mistakes."
+    }
    }
   }
  ],
@@ -1832,5 +1888,5 @@
    "explanation": "Weigh her patriotism and generosity against the other characters' selfishness."
   }
  ],
- "version": "b808b6e82b8f23a17ca58ce1f4b8653ce5536fbc82ac9dccfa767c95adf0bfea"
+ "version": "08162cc515b366ec12228e3b9f6ab3a5724440f66fd2242501c8bcadc7c973ef"
 }
