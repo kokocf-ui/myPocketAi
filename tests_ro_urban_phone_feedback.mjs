@@ -7,7 +7,9 @@ import {selectRomanianUrbanAlternatives as choose} from './ro_urban_alternatives
 import {pocketRouteManeuver,pocketManeuverSymbol} from './route_navigation_ui.mjs';
 globalThis.crypto??=webcrypto;
 const origin={latitude:47.05,longitude:21.92,city:'Oradea',country_code:'RO'},target={latitude:47.054,longitude:21.925,city:'Oradea',country_code:'RO'};
-const start=Date.parse('2026-12-08T08:00:00Z');
+// Relative start (was a fixed date — a time bomb that expired once the clock
+// passed it: the worker correctly answered departure_time_out_of_range).
+const start=Math.ceil((Date.now()+3*3600000)/60000)*60000;
 const t=n=>new Date(start+n*60000).toISOString();
 const trip=(mode,n,line='1')=>({provider:'Romania GTFS static',scheduled:true,real_time:false,time_zone:'Europe/Bucharest',
  legs:[{mode,from:'Start',to:'Final',fromStopId:'A',toStopId:'B',departureTime:t(n),arrivalTime:t(n+15),lineNames:[line]}],
