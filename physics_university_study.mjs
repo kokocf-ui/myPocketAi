@@ -6,8 +6,11 @@ import {physicsUniversityRoute} from './physics_university_europe.mjs';
 export const PHYSICS_UNIVERSITY_ALL_COURSES=Object.freeze([...PHYSICS_UNIVERSITY_CORE,...PHYSICS_UNIVERSITY_SPECIALIST]);
 export function physicsUniversityCourseChoices({year,specialty}={}){
  const y=Number(year),spec=String(specialty||'');
- if(!Number.isInteger(y)||y<1||y>5||!spec)return [];
- return PHYSICS_UNIVERSITY_ALL_COURSES.filter(c=>c.year===y&&(!c.specialty||c.specialty===spec))
+ if(!Number.isInteger(y)||y<1||y>5)return [];
+ // An authored country Bachelor year opens its common core without forcing a
+ // generic track selector. Specialist courses appear only after a track is
+ // explicitly chosen in advisory (non-authored) routes.
+ return PHYSICS_UNIVERSITY_ALL_COURSES.filter(c=>c.year===y&&(!c.specialty||Boolean(spec&&c.specialty===spec)))
   .map(c=>({id:'university-'+c.id,courseId:c.id,topic:c.topic,ro:c.ro,en:c.en,
    minLevel:'advanced',year:c.year,specialty:c.specialty||null}));
 }

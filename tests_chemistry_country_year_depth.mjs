@@ -135,6 +135,13 @@ for(const country of EDUCATION_EUROPE_COUNTRIES){
  }
 }
 assert.equal(verified,14);
+const countryBachelorCore=chemistryUniversityCourseChoices({year:1});
+assert.equal(countryBachelorCore.length,8,
+ 'Authored country Bachelor years must expose common Chemistry core without requiring a generic track');
+assert.ok(countryBachelorCore.every(course=>course.courseType==='core'));
+assert.ok(chemistryUniversityStudyDocument({courseId:countryBachelorCore[0].courseId,country:'ES',year:1,
+ specialty:'',language:'ro',lessons:THEORY_ENTRIES})?.length>1400,
+ 'An authored Spanish Bachelor year must open a complete common-core lesson');
 for(const [code,years] of [['RO',3],['ES',4],['IT',3],['IE',4],['NL',3],['DE',3],['FR',3],['PL',3],['DK',3],['SE',3],['GR',4],['CY',4],['GB-ENG',3],['GB-SCT',4]]){
  assert.equal(chemistryUniversityRoute(code,null).years,years,code+' degree length');
 }

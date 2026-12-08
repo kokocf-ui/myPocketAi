@@ -263,6 +263,13 @@ const sandbox = {
   history: { replaceState() {}, pushState() {} },
   fetch: async url => {
     const u = new URL(String(url), 'https://ui-test.local');
+    if (u.pathname === '/education/science/physics-v1/physics-pack.json') {
+      return {
+        ok: true,
+        status: 200,
+        json: async () => JSON.parse(fs.readFileSync('./public/education/science/physics-v1/physics-pack.json', 'utf8'))
+      };
+    }
     if (u.pathname === '/api/curriculum-pack') {
       const s = u.searchParams.get('subject');
       const c = u.searchParams.get('country');

@@ -71,6 +71,11 @@ assert.ok(physicsUniversityRoutes('GB-ENG').some(r=>r.years===4&&r.verified),'MP
 assert.ok(physicsUniversityRoutes('GB-SCT').some(r=>r.years===5&&r.verified),'MPhys Scotland five-year option');
 assert.ok(physicsUniversityRoutes('HR').some(r=>r.years===5&&r.verified),'Croatia integrated teacher training distinct');
 assert.deepEqual([1,2,3].map(y=>physicsUniversityCourseChoices({year:y,specialty:'quantum'}).length),[10,10,9]);
+const countryBachelorCore=physicsUniversityCourseChoices({year:1});
+assert.equal(countryBachelorCore.length,10,'Authored country Bachelor years must expose common Physics core without requiring a generic track');
+assert.ok(countryBachelorCore.every(course=>!course.specialty),'No specialist-only course is shown before a track is selected');
+assert.ok(physicsUniversityStudyDocument({courseId:countryBachelorCore[0].courseId,country:'ES',year:1,language:'ro',lessons:THEORY_ENTRIES})?.length>1450,
+ 'An authored Spanish Bachelor year must open a complete common-core lesson');
 assert.equal(physicsUniversityCourseChoices({year:4,specialty:'quantum'}).length,7);
 assert.equal(physicsUniversityCourseChoices({year:5,specialty:'quantum'}).length,4);
 assert.equal(physicsUniversityStudyDocument({courseId:'does-not-exist',country:'RO',year:1}),null);
