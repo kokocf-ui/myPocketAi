@@ -1461,6 +1461,35 @@ export const EXAM_ORDERED_PATHWAYS={
       "Premise de tip toți/unii/niciunul și concluzii valabile obligatoriu."
     ],
     [
+      "series",
+      "Șiruri și tipare (simboluri, numere, litere)",
+      "Repetiții, progresii și perechi schimbate între două șiruri (tipuri din subiectele publicate 2022 și 2025)."
+    ],
+    [
+      "analogies",
+      "Analogii pe șiruri de cifre",
+      "X este pentru Y ceea ce Z este pentru… — reguli de transformare a șirurilor (tip din subiectele publicate 2022)."
+    ],
+    [
+      "codes",
+      "Coduri secrete",
+      "Coduri numerice cu indicii de tip Mastermind, ● poziție corectă / ○ poziție greșită (tip din subiectele publicate 2025)."
+    ],
+    [
+      "setups",
+      "Configurații: stări și comutatoare",
+      "Deducție din stări succesive cu un element defect — adaptare textuală (tip din subiectele publicate 2022)."
+    ],
+    [
+      "premises",
+      "De la premisă la concluzie",
+      "Seturi de afirmații (1)–(4): setul suficient și necesar pentru concluzie (tip din subiectele publicate 2022)."
+    ],
+    [
+      "text-logic",
+      "Logică din text",
+      "Cutii cu etichete greșite, ordonări și condiționale — puzzle-uri de deducție din text (tip din subiectele publicate 2025)."
+    ],    [
       "statements",
       "Propoziții, adevăr și condiționali",
       "De Morgan, contrapusa, condiții necesare și suficiente."

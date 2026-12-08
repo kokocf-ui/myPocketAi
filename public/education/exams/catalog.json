@@ -447,9 +447,9 @@
    "exam": "university",
    "subject": "philosophy",
    "file": "RO/university-philosophy.json",
-   "version": "4080d5acfcce5134be95b319efb8192c4ddd00392743f51bc8fe46c07a39f707",
-   "items": 48,
-   "title": "Raționament logic — Admitere Drept UBB (model de antrenament 2026)"
+   "version": "797a308c2d3d243cfb92df9d3c94127efa3561972a6547e030303734de302137",
+   "items": 96,
+   "title": "Raționament logic — admitere Drept UBB Cluj (după tipurile din subiectele publicate 2021–2025)"
   },
   {
    "country": "RO",
@@ -470,5 +470,5 @@
    "title": "Fizică — Admitere (proba P2 UPB, model Fizică F 2026)"
   }
  ],
- "version": "224742d1d3889326ad4a73b7dbd9be2a5af4441de0682085154d6cd055b0d2d3"
+ "version": "77107234404a3d9c10bd27ccf73006df5a468ce96761907b0c953a27a03cc2a7"
 }
