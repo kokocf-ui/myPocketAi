@@ -1,25 +1,29 @@
 // Public read-only PistonTraders Vehicles API. This is an independently
 // indexed dealer inventory, not a claim of live dealer-page verification.
-// Keep the first adapter deliberately narrow: unsupported constraints must not
-// be silently ignored. No postcode, radius or price is invented.
+// Keep the adapter deliberately narrow: unsupported constraints (city, fuel,
+// gearbox, mileage) must not be silently ignored. No postcode or price invented.
 import {listingPriceConstraint} from './listing_price_constraint.mjs';
 const fold=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 const clean=s=>typeof s==='string'?s.replace(/\s+/g,' ').trim().slice(0,200):'';
 export function pistonTradersQuery(request){
  const q=fold(request);
- if(!/\b(?:uk|gb|united kingdom|great britain|anglia|regatul unit)\b/.test(q)||! /\bbmw\b/.test(q))return null;
- const series=q.match(/\b(?:seria|serie|series)\s*[- ]?(\d)\b|\b(\d)\s*(?:seria|serie|series)\b/);
- if(!series)return null;
+ if(!/\b(?:uk|gb|united kingdom|great britain|anglia|regatul unit)\b/.test(q))return null;
+ const makes={bmw:'BMW',audi:'Audi',mercedes:'Mercedes-Benz',toyota:'Toyota',ford:'Ford',volkswagen:'Volkswagen',volvo:'Volvo',vauxhall:'Vauxhall',opel:'Opel',renault:'Renault',peugeot:'Peugeot',skoda:'Skoda',tesla:'Tesla',nissan:'Nissan',honda:'Honda',kia:'Kia',hyundai:'Hyundai'};
+ const makeKey=Object.keys(makes).find(b=>new RegExp('\\b'+b+'\\b').test(q));
+ if(!makeKey)return null;
+ const series=makeKey==='bmw'?q.match(/\b(?:seria|serie|series)\s*[- ]?(\d)\b|\b(\d)\s*(?:seria|series)\b/):null;
  const years=[...new Set([...q.matchAll(/\b(?:19|20)\d{2}\b/g)].map(x=>+x[0]))];
  if(years.length!==2||!(/\b(?:19|20)\d{2}\s*[-–—]\s*(?:19|20)\d{2}\b/.test(q)||/\b(?:intre|between|din|from)\b[^.?!]{0,60}\b(?:si|and|pana|to|through)\b/.test(q)))return null;
  if(listingPriceConstraint(request).kind!=='none')return null;
  // Unknown words/numbers can encode filters (city, budget, mileage, condition).
  // Fail closed for this source rather than presenting them as satisfied.
- const allowed=new Set('cauta caut gaseste arata afiseaza prezinta lista list listare livreaza fa un o mi le si in intr din pana la pe de vanzare vandute vandut vanduta vindute vindut vinduta for sale used cars car vehicles vehicle bmw seria serie series fabricatie anul an anii anunt anunturi intre between from to through uk gb united kingdom great britain anglia regatul unit tabel table pdf document documentul search find show me a the please create as ofera oferte pune give display'.split(' '));
+ const allowed=new Set('cauta caut gaseste arata afiseaza prezinta lista list listare livreaza fa un o mi le si in intr din pana la pe cu de vanzare vandute vandut vanduta vindute vindut vinduta for sale used cars car vehicles vehicle masina masini autoturism autoturisme auto seria serie series fabricatie fabricat fabricata fabricate manufactured manufacturing production anul an anii anunt anunturi intre between from to through uk gb united kingdom great britain anglia regatul unit tabel table pdf document documentul search find show me a the please create as ofera oferte pune give display'.split(' '));
  const words=q.replace(/\b(?:19|20)\d{2}\b/g,' ').split(/[^a-z0-9]+/).filter(Boolean);
- if(words.some(w=>w!==String(series[1]||series[2])&&!allowed.has(w)))return null;
+ if(words.some(w=>w!==makeKey&&(!series||w!==String(series[1]||series[2]))&&!allowed.has(w)))return null;
  const u=new URL('https://www.pistontraders.co.uk/api/v1/vehicles/');
- for(const [k,v] of Object.entries({make:'BMW',model:(series[1]||series[2])+'-Series',year_min:Math.min(...years),year_max:Math.max(...years),page:1}))u.searchParams.set(k,String(v));
+ const params={make:makes[makeKey],year_min:Math.min(...years),year_max:Math.max(...years),page:1};
+ if(series)params.model=(series[1]||series[2])+'-Series';
+ for(const [k,v] of Object.entries(params))u.searchParams.set(k,String(v));
  return u.toString();
 }
 function individualUrl(value){

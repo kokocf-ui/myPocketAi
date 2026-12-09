@@ -195,6 +195,7 @@ jobs:
           run_checked node tests_listing_price_constraint.mjs
           run_checked node tests_property_listing_evidence.mjs
           run_checked node tests_vehicle_crawl_policy.mjs
+          run_checked node tests_device_captures_20261208_evening.mjs
           run_checked node tests_assistant_file_export.mjs
           run_checked node tests_assistant_listing_cards.mjs
           run_checked node tests_journey_search_refinements.mjs

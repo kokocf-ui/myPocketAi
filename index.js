@@ -148,7 +148,7 @@ import {FOREIGN_TOPIC_EXAMPLES,FOREIGN_CLASSICAL_VARIANTS} from './foreign_langu
  */
 const APP = Object.freeze({
   name: "myPocket AI",
-    version: "1.0.194",
+    version: "1.0.195",
   apiUrl: "/api/chat",
   defaultLanguage: "ro",
   maxMessageLength: 4000,
@@ -24842,34 +24842,61 @@ function appendRecipeReaderText(host,rawText){
 
 // Convert source-backed Markdown tables to compact, independent result cards.
 // Only tables with a real source URL qualify; other answers retain their renderer.
+function resolveListingPortalSourceUrl(label,rowTokens){
+ const clean=String(label||'').replace(/\\*+/g,'').replace(/[\\[\\]()]/g,'').trim();
+ const key=clean.toLowerCase().replace(/[^a-z0-9]/g,'');
+ if(key.length<3||/^(?:na|none|necunoscut|neconfirmat|unknown|notconfirmed)$/.test(key))return '';
+ const list=typeof state==='object'&&Array.isArray(state?.lastResponseSources)?state.lastResponseSources:[];
+ if(!list.length)return '';
+ const candidates=[];
+ for(const item of list){
+  let u;try{u=new URL(String(item?.url||''));if(u.protocol!=='https:'||u.username||u.password)continue}catch{continue}
+  const host=u.hostname.toLowerCase().replace(/^www\\./,''),root=host.split('.')[0]||'';
+  const hostCompact=host.replace(/[^a-z0-9]/g,''),rootCompact=root.replace(/[^a-z0-9]/g,'');
+  if(hostCompact.includes(key)||(rootCompact.length>=4&&key.includes(rootCompact))){
+   const hay=(String(item?.title||'')+' '+u.pathname+' '+String(item?.evidence_excerpt||'')).toLowerCase();
+   let score=/\\d{4,}/.test(u.pathname)?4:0;
+   for(const tok of rowTokens||[])if(tok.length>=3&&hay.includes(tok))score+=3;
+   candidates.push({url:u.href,score});
+  }
+ }
+ candidates.sort((a,b)=>b.score-a.score);
+ return candidates[0]?.url||'';
+}
 function assistantListingData(raw){
  const lines=String(raw||'').split(/\\r?\\n/),cells=line=>line.trim().replace(/^\\|/,'').replace(/\\|$/,'').split('|').map(x=>x.trim());
- const safeUrl=value=>{const m=String(value).match(/^(?:\\[[^\\]]+\\]\\()?\\s*(https:\\/\\/[^\\s)]+)\\)?$/i);if(!m)return '';try{const u=new URL(m[1]);return u.protocol==='https:'&&!u.username&&!u.password?u.href:''}catch{return ''}};
+ const stripMd=value=>String(value||'').replace(/^\\*+|\\*+$/g,'').trim();
+ const safeUrl=value=>{const cleaned=stripMd(value);const m=cleaned.match(/^(?:\\[[^\\]]+\\]\\()?\\s*(https:\\/\\/[^\\s)]+)\\)?$/i)||cleaned.match(/\\[[^\\]]+\\]\\((https:\\/\\/[^\\s)]+)\\)/i);if(!m)return '';try{const u=new URL(m[1]);return u.protocol==='https:'&&!u.username&&!u.password?u.href:''}catch{return ''}};
  const segments=[],items=[];let prose=[],found=false;
  const flush=()=>{const value=prose.join('\\n').trim();if(value)segments.push({text:value});prose=[]};
  for(let i=0;i<lines.length;){
-  if(i+2>=lines.length||!/^\\s*\\|(?:\\s*:?-{3,}:?\\s*\\|)+\\s*$/.test(lines[i+1])){prose.push(lines[i++]);continue}
-  const headers=cells(lines[i]),rows=[];let j=i+2;
+  if(i+2>=lines.length||!/^\\s*\\|?(?:\\s*:?-{3,}:?\\s*\\|)+\\s*:?-{3,}:?\\s*\\|?\\s*$/.test(lines[i+1])){prose.push(lines[i++]);continue}
+  const rawHeaders=cells(lines[i]),headers=rawHeaders.map(stripMd),rows=[];let j=i+2;
   if(headers.length<2||headers.length>16){prose.push(lines[i++]);continue}
   while(j<lines.length&&/^\\s*\\|/.test(lines[j])){const values=cells(lines[j]);if(values.length!==headers.length)break;rows.push(values);j++}
   // Every row must have its own safe source. Otherwise keep the whole table intact.
   if(!rows.length){prose.push(lines[i++]);continue}
   let titleIndex=headers.findIndex(h=>/^(?:model|produs|product|service|serviciu|produs sau serviciu|product or service|producte o servei|name|nume|denumire|title|títol|item|articol|proprietate|property|propietat)$/i.test(h));
-  const sourceIndex=headers.findIndex(h=>/^(?:sursă|sursa|source|font|anunț|anunt|anunci|listing|link|url)$/i.test(h));
+  const sourceIndex=headers.findIndex(h=>/^(?:sursă|sursa|source|font|anunț|anunt|anunci|listing|link|url|portal)$/i.test(h));
   if(titleIndex<0&&sourceIndex>=0)titleIndex=headers.findIndex((h,n)=>n!==sourceIndex&&rows.every(row=>row[n]&&!safeUrl(row[n])&&!/^[\\d.,£€$% -]+$/.test(row[n])));
-  if(titleIndex<0||!rows.every(row=>row.some((value,n)=>n!==titleIndex&&safeUrl(value)))){prose.push(lines[i++]);continue}
+  const hasHttpLike=value=>/https?:\\/\\//i.test(String(value||''));
+  if(rows.some(row=>row.some((value,n)=>n!==titleIndex&&hasHttpLike(value)&&!safeUrl(value)))){prose.push(lines[i++]);continue}
+  const rowHasSource=row=>row.some((value,n)=>n!==titleIndex&&safeUrl(value))||(sourceIndex>=0&&Boolean(resolveListingPortalSourceUrl(row[sourceIndex],row.filter((_,idx)=>idx!==sourceIndex).join(' ').toLowerCase().split(/[^a-z0-9]+/))));
+  if(titleIndex<0||!rows.some(rowHasSource)){prose.push(lines[i++]);continue}
   flush();const group=rows.map((values,index)=>{
-   let title=values[titleIndex].replace(/^used\\s+/i,'').replace(/\\s+for sale$/i,'').trim();
+   let title=stripMd(values[titleIndex]).replace(/^used\\s+/i,'').replace(/\\s+for sale$/i,'').trim();
    const fields=[];let url='';
+   const rowTokens=values.filter((_,idx)=>idx!==sourceIndex).join(' ').toLowerCase().split(/[^a-z0-9]+/);
    values.forEach((value,n)=>{
     if(n===titleIndex||!value)return;
-    const link=safeUrl(value);if(link){if(!url)url=link;else fields.push({label:headers[n],value:link});return}
-    const y=value.match(/^(?:Nespecificat|Not stated|No indicat)\\s*\\((?:an în anunț, fabricație neconfirmată|advertised year, manufacture unconfirmed|any anunciat, fabricació no confirmada)\\s+(\\d{4})\\)$/i);
+    const link=safeUrl(value)||(n===sourceIndex?resolveListingPortalSourceUrl(value,rowTokens):'');if(link){if(!url)url=link;else fields.push({label:headers[n],value:link});return}
+    const cleanVal=stripMd(value);
+    const y=cleanVal.match(/^(?:Nespecificat|Not stated|No indicat)\\s*\\((?:an în anunț, fabricație neconfirmată|advertised year, manufacture unconfirmed|any anunciat, fabricació no confirmada)\\s+(\\d{4})\\)$/i);
     if(y){fields.push({label:dialogText('An în anunț','Advertised year'),value:y[1]});return}
-    const modelYear=value.match(/^(?:Nespecificat|Not stated|No indicat)\\s*\\((?:an model|model year|any model)\\s+(\\d{4})\\)$/i);
+    const modelYear=cleanVal.match(/^(?:Nespecificat|Not stated|No indicat)\\s*\\((?:an model|model year|any model)\\s+(\\d{4})\\)$/i);
     if(modelYear){fields.push({label:dialogText('An model','Model year'),value:modelYear[1]});return}
-    if(/^(?:nespecificat|not stated|no indicat|unknown|n\\/a|—|-)$/i.test(value))return;
-    fields.push({label:headers[n],value});
+    if(/^(?:nespecificat|not stated|no indicat|neconfirmat|not confirmed|unknown|n\\/a|—|-)$/i.test(cleanVal))return;
+    fields.push({label:headers[n],value:cleanVal});
    });
    return {title:title||dialogText('Articol','Item')+' '+(index+1),fields,url};
   });
@@ -25547,7 +25574,7 @@ function assistantFileExportRow(text,request){
  return row;
 }
 function addBubble(text,role='assistant',isError=false,options={}){const empty=messagesEl.querySelector('.empty-state');if(empty)empty.remove();const el=document.createElement('div');el.className='bubble '+role+(isError?' error':'');const content=document.createElement('span');content.className='bubble-text';appendAnswerText(content,String(text));el.append(content);const fileRequest=options.fileRequest??(Array.isArray(state.messages)?[...state.messages].reverse().find(m=>m?.role==='user')?.text:'');messagesEl.append(el);requestAnimationFrame(()=>{if(role==='assistant'&&!isError)prepareAnswerReader(content,el,text,options.autoOpen===true,fileRequest);messagesEl.scrollTop=messagesEl.scrollHeight;requestAnimationFrame(()=>{messagesEl.scrollTop=messagesEl.scrollHeight})});return el}
-function resetChat(){try{localStorage.removeItem('mypocketai.history.active.v1')}catch{};state.newsConversationContext=null;state.assistantStructuredDestination=false;cancelTransitAccess(true);state.transitRefreshGeneration=(state.transitRefreshGeneration||0)+1;state.transitRefreshAbort?.abort();state.transitRefreshAbort=null;state.transitRefreshBusy=false;state.lastTransitChoice=null;state.lastTransitResponse=null;state.lastTravelModeResponse=null;state.pendingTravelMode=null;closeRouteMap(false);closeAnswerReader(false);state.lastRoute=null;state.lastRouteOptions=[];state.routeSearchContext=null;state.weatherSearchContext=null;state.placeSearchContext=null;state.distanceSearchContext=null;state.lastPlaceResults=[];state.pendingRouteDestination=null;state.pendingTravelConfirmationData=null;state.travelConfirmationPanel=null;state.pendingRouteStart=false;state.pendingRouteViaQuery=null;state.pendingRouteCompare=false;state.conversationGeneration++;state.messages=[];state.requestedTransitCount=null;const ui=UI_TEXT[state.language]||UI_TEXT.en;messagesEl.innerHTML='<div class="empty-state"></div>';const empty=messagesEl.querySelector('.empty-state');empty.append(document.createTextNode(ui.empty));const hint=document.createElement('span');hint.className='small';hint.textContent=ui.emptyHint;empty.append(document.createElement('br'),hint);state.lastReply='';inputEl.value='';setStatus(ui.ready);stopSpeech();stopRecognition();state.voiceMode=false;state.dictationMode=false;setPressed($('voiceBtn'),false);setPressed($('dictationBtn'),false);hideAvatar();}
+function resetChat(){try{localStorage.removeItem('mypocketai.history.active.v1')}catch{};state.lastResponseSources=[];state.newsConversationContext=null;state.assistantStructuredDestination=false;cancelTransitAccess(true);state.transitRefreshGeneration=(state.transitRefreshGeneration||0)+1;state.transitRefreshAbort?.abort();state.transitRefreshAbort=null;state.transitRefreshBusy=false;state.lastTransitChoice=null;state.lastTransitResponse=null;state.lastTravelModeResponse=null;state.pendingTravelMode=null;closeRouteMap(false);closeAnswerReader(false);state.lastRoute=null;state.lastRouteOptions=[];state.routeSearchContext=null;state.weatherSearchContext=null;state.placeSearchContext=null;state.distanceSearchContext=null;state.lastPlaceResults=[];state.pendingRouteDestination=null;state.pendingTravelConfirmationData=null;state.travelConfirmationPanel=null;state.pendingRouteStart=false;state.pendingRouteViaQuery=null;state.pendingRouteCompare=false;state.conversationGeneration++;state.messages=[];state.requestedTransitCount=null;const ui=UI_TEXT[state.language]||UI_TEXT.en;messagesEl.innerHTML='<div class="empty-state"></div>';const empty=messagesEl.querySelector('.empty-state');empty.append(document.createTextNode(ui.empty));const hint=document.createElement('span');hint.className='small';hint.textContent=ui.emptyHint;empty.append(document.createElement('br'),hint);state.lastReply='';inputEl.value='';setStatus(ui.ready);stopSpeech();stopRecognition();state.voiceMode=false;state.dictationMode=false;setPressed($('voiceBtn'),false);setPressed($('dictationBtn'),false);hideAvatar();}
 function setPressed(button,value){button.setAttribute('aria-pressed',String(Boolean(value)))}
 // 03 — On-device history. Saved conversations are always searched locally.
 const HISTORY_KEY='mypocketai.history.v1';
@@ -26149,6 +26176,7 @@ const browserNow=new Date();
 const clientLocalDay=[browserNow.getFullYear(),String(browserNow.getMonth()+1).padStart(2,'0'),String(browserNow.getDate()).padStart(2,'0')].join('-');
 const backendRequestStartedAt=performance.now();let backendResponseHeadersAt=0;const response=await fetch(CLIENT_CONFIG.apiUrl,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message,language:state.language,user_profile:window.__pocketNativeProfile||undefined,selected_entity_kind:selectedEntityKind,selected_geographic_entity:selectedGeographicEntity,history,news_context:newsContextRequested?state.newsConversationContext:null,client_local_day:clientLocalDay,module:state.currentView==='module'?state.currentModule:'assistant',route_context:assistantGeoAllowed?(state.routeSearchContext||null):null,travel_mode:travelMode,corner_shop_walk:cornerShopWalk,transit_count:state.requestedTransitCount||undefined,route_destination:routeDestination,transit_destination:travelMode==='transit'?routeDestination:undefined,transit_query:travelMode==='transit'?(state.routeSearchContext?.destination?.label||state.routeSearchContext?.destination_query||undefined):undefined,route_profile:routeStart?'walk':travelMode==='transit'?undefined:travelMode|| (routeDestination?(/driving|rutier|masina/i.test(message)?'drive':'walk'):undefined),route_start:routeStart,route_via_query:assistantGeoAllowed?routeViaQuery:undefined,route_compare:assistantGeoAllowed&&routeCompare,weather_context:assistantGeoAllowed?(state.weatherSearchContext||null):null,place_context:assistantGeoAllowed?(state.placeSearchContext||null):null,distance_context:assistantGeoAllowed?(state.distanceSearchContext||null):null,location_requested:locationIntent,location:coordinates,coordinates,location_error:locationIntent&&!coordinates?(locationErrorText||'Nu s-au obținut coordonate GPS valide.'):undefined})});backendResponseHeadersAt=performance.now();let data;try{data=await response.json()}catch{throw new Error(dialogText('Serverul a trimis un răspuns care nu poate fi citit.','The server returned an unreadable response.'))}state.lastRequestTimings={total_ms:Math.round(performance.now()-clientRequestStartedAt),gps_ms:gpsElapsedMs,backend_round_trip_ms:Math.round(performance.now()-backendRequestStartedAt),time_to_headers_ms:Math.round(backendResponseHeadersAt-backendRequestStartedAt),response_read_ms:Math.round(performance.now()-backendResponseHeadersAt),server_total_ms:data.server_total_ms??null,backend_version:String(data.version||''),backend_latency:data.latency_breakdown||null};console.info('Pocket AI request timing',state.lastRequestTimings);if(data.error_code==='AI_QUOTA_EXCEEDED'){const quotaError=new Error(data.error||'Daily AI quota exceeded.');quotaError.code='AI_QUOTA_EXCEEDED';throw quotaError;}if(!response.ok||data.status!=='success'||typeof data.reply!=='string'||!data.reply.trim())throw new Error(data.error||data.message||('Serverul nu a returnat un răspuns utilizabil (HTTP '+response.status+').'));if(data.place_lookup)console.info('Pocket AI destination lookup',JSON.stringify(data.place_lookup));if(farewellTurn)data.reply=evaFarewellReply(data.reply,state.language);const reply=String(data.reply).trim();
  state.lastLocationAnswer=data.current_location===true&&data.location_received===true&&coordinates&&Number.isFinite(Number(coordinates.latitude))&&Number.isFinite(Number(coordinates.longitude))?{reply,coordinates:{latitude:Number(coordinates.latitude),longitude:Number(coordinates.longitude),accuracy:coordinates.accuracy,updatedAt:coordinates.updatedAt},postcode:data.postcode||null,street:data.street||null}:null;
+ state.lastResponseSources=Array.isArray(data.sources)?data.sources:[];
  state.lastStructuredResponse=data.structured_list?{reply,list:data.structured_list,sources:data.sources||[]}:null;
 if(data.structured_list?.type==='news'&&Array.isArray(data.structured_list.rows))
  state.newsConversationContext={type:'news',selected_index:null,rows:data.structured_list.rows.slice(0,12).map(row=>({

@@ -39,6 +39,25 @@ export function propertyDiscoveryQuery(message){
  const q=propertyRequest(message);if(!q)return clean(message);
  return [(q.kind==='flat'?'flats apartments':q.kind==='house'?'houses':'homes properties'),q.mode==='rent'?'to rent':'for sale',q.location].filter(Boolean).join(' ');
 }
+// Bounded supplementary discovery queries when no bedroom count is specified,
+// so search results cover studio, 1-bedroom, 2-bedroom and 3-bedroom listings
+// instead of collapsing to whichever single size ranks first on one portal page.
+export function propertyVarietyQueries(message){
+ const q=propertyRequest(message);
+ if(!q||q.bedrooms!==null||q.bedroomsMin!=null||q.bedroomsMax!=null)return [];
+ const place=q.location||clean(message);
+ const mode=q.mode==='rent'?'to rent':'for sale';
+ if(q.kind==='flat')return [
+  ['2 bedroom 3 bedroom flats apartments',mode,place,'listings prices'].filter(Boolean).join(' '),
+  ['studio 1 bedroom 2 bedroom apartments flats',mode,place,'individual property listings'].filter(Boolean).join(' ')
+ ];
+ if(q.kind==='house')return [
+  ['2 bedroom 3 bedroom 4 bedroom houses',mode,place,'listings prices'].filter(Boolean).join(' ')
+ ];
+ return [
+  ['studio 1 2 3 bedroom flats houses',mode,place,'listings prices'].filter(Boolean).join(' ')
+ ];
+}
 // Discovery leads are not offers. Recognize local-language property labels so
 // a relevant foreign-language page can be checked under the existing host and
 // robots policy; the structured offer and request filters still decide rows.
@@ -115,6 +134,86 @@ export function propertyReply(rows,lang,request=null){
  return [intro,'',line(headers),line(headers.map(()=> '---')),...rows.map(r=>line([r.title,r.address,r.bedrooms,r.bathrooms,r.currency+' '+r.price+(r.period?'/'+r.period:''),r.seller,r.phone,r.email,linkCell(r.url)]))].join('\n');
 }
 
+// Repair Markdown listing tables whose Source/Link column was written by the LLM
+// as a plain publisher/portal name (e.g. "Rightmove", "Renthom") without a URL,
+// by matching ONLY against real retrieved HTTPS URLs in `sources`. Never invents URLs.
+export function attachRetrievedTableSourceLinks(replyText,sources){
+ const raw=String(replyText||'');
+ if(!raw.includes('|')||!Array.isArray(sources)||!sources.length)return raw;
+ const validSources=[];
+ for(const s of sources){
+  let u;try{u=new URL(String(s?.url||''));if(u.protocol!=='https:'||u.username||u.password)continue}catch{continue}
+  const host=u.hostname.toLowerCase().replace(/^www\./,'');
+  const root=host.split('.')[0]||'';
+  const hay=fold([s?.title,u.pathname.replace(/[/._-]+/g,' '),...(Array.isArray(s?.snippets)?s.snippets:[]),s?.pageEvidence||''].filter(Boolean).join(' '));
+  const detail=/\b(?:properties|property-to-rent|to-rent\/details|for-sale\/details|details|listing|advert|ad|itm|apartment|flat|house|chirie|inchiriat|vanzare)\b/i.test(u.pathname)&&/\d{4,}/.test(u.pathname);
+  validSources.push({url:u.toString(),host,root,hay,detail});
+ }
+ if(!validSources.length)return raw;
+ const splitCells=line=>line.trim().replace(/^\|/,'').replace(/\|$/,'').split('|').map(x=>x.trim());
+ const hasUrl=cell=>/https?:\/\/[^\s)]+/i.test(String(cell||''));
+ const lines=raw.split(/\r?\n/);
+ const out=[];
+ for(let i=0;i<lines.length;){
+  if(i+2>=lines.length||!lines[i].includes('|')||!/^\s*\|?(?:\s*:?-{3,}:?\s*\|)+\s*:?-{3,}:?\s*\|?\s*$/.test(lines[i+1])){
+   out.push(lines[i++]);continue;
+  }
+  const headers=splitCells(lines[i]);
+  if(headers.length<2||headers.length>16){out.push(lines[i++]);continue;}
+  const sourceCol=headers.findIndex(h=>/^(?:\*\*)?(?:surs[aă]|source|font|anun[tț]|anunci|listing|link|url|portal|site)(?:\*\*)?$/i.test(h.trim()));
+  let j=i+2;const rowLines=[];
+  while(j<lines.length&&/^\s*\|/.test(lines[j])&&lines[j].includes('|')){
+   const vals=splitCells(lines[j]);
+   if(vals.length!==headers.length)break;
+   rowLines.push({raw:lines[j],vals});j++;
+  }
+  if(sourceCol<0||!rowLines.length){out.push(lines[i++]);continue;}
+  out.push(lines[i],lines[i+1]);
+  const usedUrls=new Set();
+  for(const row of rowLines){
+   const cell=row.vals[sourceCol];
+   const existing=cell.match(/https?:\/\/[^\s)]+/i);
+   if(existing)usedUrls.add(existing[0]);
+  }
+  for(const row of rowLines){
+   const cell=row.vals[sourceCol];
+   if(hasUrl(cell)){out.push(row.raw);continue;}
+   const cleanLabel=cell.replace(/\*+/g,'').replace(/[\[\]()]/g,'').trim();
+   const portalKey=fold(cleanLabel).replace(/[^a-z0-9]/g,'');
+   if(!cleanLabel||/^(?:—|-|n\/a|none|necunoscut|neconfirmat|unknown|not confirmed)$/i.test(cleanLabel)){out.push(row.raw);continue;}
+   const rowTokens=fold(row.vals.filter((_,idx)=>idx!==sourceCol).join(' '))
+    .replace(/[£€$]/g,' ')
+    .split(/[^a-z0-9]+/)
+    .filter(tok=>tok.length>=3&&!/^(?:pcm|month|luna|camere|camera|bedroom|bedrooms|bed|flat|apartment|apartament|apartamente|sq|ft|mp|ron|eur|gbp|neconfirmat|neverificat)$/.test(tok));
+   const priceNums=[...row.vals.join(' ').matchAll(/\b\d[\d,.]{2,}\b/g)].map(m=>m[0].replace(/[,.]/g,'')).filter(n=>n.length>=3);
+   const hostMatches=validSources.filter(s=>{
+    const hostCompact=s.host.replace(/[^a-z0-9]/g,''),rootCompact=s.root.replace(/[^a-z0-9]/g,'');
+    return portalKey.length>=3&&(hostCompact.includes(portalKey)||portalKey.includes(rootCompact)&&rootCompact.length>=4);
+   });
+   const pool=hostMatches.length?hostMatches:(validSources.length===1?validSources:[]);
+   if(!pool.length){out.push(row.raw);continue;}
+   let best=null,bestScore=-1;
+   for(const cand of pool){
+    let score=cand.detail?4:0;
+    if(!usedUrls.has(cand.url))score+=2;
+    for(const num of priceNums)if(cand.hay.replace(/[,.]/g,'').includes(num))score+=6;
+    for(const tok of rowTokens)if(cand.hay.includes(tok))score+=3;
+    if(score>bestScore){bestScore=score;best=cand;}
+   }
+   if(best){
+    usedUrls.add(best.url);
+    const label=cleanLabel.slice(0,60)||best.host;
+    const nextVals=[...row.vals];
+    nextVals[sourceCol]=`[${label}](${best.url})`;
+    out.push('| '+nextVals.join(' | ')+' |');
+   }else{
+    out.push(row.raw);
+   }
+  }
+  i=j;
+ }
+ return out.join('\n');
+}
 // A robots Allow is not a content licence. Only explicitly reviewed hostnames
 // configured by the operator may be read; known restricted hosts stay blocked.
 export function propertySourceAuthorized(url,configured){

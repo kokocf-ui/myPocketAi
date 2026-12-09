@@ -56,7 +56,7 @@ function pistonHeadsSpecs(html,url){
 // A detail page without JSON-LD is still an individual advert on its own URL:
 // extract the visible advert (title, main price, advertised year, specs) as one
 // row sourced to this exact page. Search-result/category URLs never enter here.
-function isVehicleAdvertUrl(u){try{const p=new URL(u).pathname;return /(?:^|[\\/])(?:listing|advert|ad|vehicle|car|cars|auto|classified|stock|deal|a|dp|itm|offers?|used-cars?)[\\/](?:[a-z0-9-]{0,40}[-_])?[0-9]{5,}[\\/]?$/i.test(p)||/[\\/][0-9]{5,}[\\/]?$/i.test(p)}catch{return false}}
+function isVehicleAdvertUrl(u){try{const p=new URL(u).pathname;return /(?:^|[\\/])(?:listing|advert|ad|vehicle|car|cars|auto|classified|stock|deal|a|dp|itm|offers?|used-cars?|car-details?|vehicle-details?|details?|view)[\\/](?:[a-z0-9-]{0,80}[-_])?[0-9]{5,}[\\/]?$/i.test(p)||/[\\/](?:[a-z0-9-]{3,80}[-_])?[0-9]{5,}[\\/]?$/i.test(p)}catch{return false}}
 const isCategoryTitle=value=>/for sale (?:under|over|from|between)|cars? (?:for sale|under|over|from|deals?)|search results|used cars? for sale|cheap cars|best cars|cars? to (?:buy|avoid)|deals? \u00a3?\d|offers? page/i.test(String(value||''));
 function extractVehicleAdvert(html,sourceUrl){
  const raw=String(html||'').slice(0,350000);
@@ -175,7 +175,9 @@ function extractVehicleCards(rawHtml,sourceUrl){
   if(title.length<6||cardJunk.test(title)||isCategoryTitle(title))continue;
   const priceCut=title.search(/[£€$]\s?[0-9]/);
   const clean=(priceCut>=6?title.slice(0,priceCut).replace(/\s+/g,' ').trim():title)||title;
-  const windowText=html.slice(m.index,m.index+1800).replace(/<[^>]+>/g,' ').replace(/&nbsp;|&#160;/gi,' ').replace(/&amp;/g,'&').replace(/\s+/g,' ');
+  const nextAnchor=html.slice(m.index+m[0].length,m.index+1800).search(/<a\b[^>]*\bhref\s*=\s*["'][^#][^"']*["']/i);
+  const windowEnd=nextAnchor>=0?Math.min(m.index+1800,m.index+m[0].length+nextAnchor):m.index+1800;
+  const windowText=html.slice(m.index,windowEnd).replace(/<[^>]+>/g,' ').replace(/&nbsp;|&#160;/gi,' ').replace(/&amp;/g,'&').replace(/\s+/g,' ');
   const cardText=windowText.slice(0,700);
   const priceMatch=[...windowText.matchAll(/(?:^|[^0-9])([\u00a3\u20ac$])\s?([0-9][0-9,.]{2,})(?:\.[0-9]{2})?(?![0-9])/g)]
    .map(p=>({currency:p[1]==='\u00a3'?'GBP':p[1]==='\u20ac'?'EUR':'USD',value:Number(p[2].replace(/[, ]/g,''))}))
@@ -209,18 +211,22 @@ export function vehicleDetailLinks(html,sourceUrl,request){
  const htmlPrefix=String(html||'').slice(0,350000);
  for(const m of htmlPrefix.matchAll(/<a\b[^>]*\bhref\s*=\s*["']([^"']+)["'][^>]*>/gi)){
   let u;try{u=new URL(m[1].replace(/&amp;/g,'&'),base)}catch{continue}
-  if(u.protocol!=='https:'||u.origin!==base.origin||u.username||u.password||u.hash||u.search)continue;
+  if(u.protocol!=='https:'||u.origin!==base.origin||u.username||u.password||u.hash)continue;
+  const numericListing=isVehicleAdvertUrl(u.origin+u.pathname);
+  if(u.search&&!numericListing)continue;
+  if(u.search)u.search='';
   const leaf=u.pathname.split('/').filter(Boolean).at(-1)||'';
   let context=leaf.replace(/[-_]/g,' ');
   let y=leaf.match(/(?:^|[-_])((?:19|20)\d{2})(?:[-_]|$)/);
-  const numericListing=/(?:^|\x2f)(?:listing|advert|ad|vehicle|car|cars|auto|classified|stock|deal|a|dp|itm|offers?|used-cars?)\x2f(?:[a-z0-9-]{0,40}[-_])?[0-9]{5,}\x2f?$/i.test(u.pathname)||/\x2f[0-9]{5,}\x2f?$/.test(u.pathname);
   if(numericListing){
    const start=m.index+m[0].length,end=htmlPrefix.indexOf('</a>',start);
    if(end<0||end-start>20000)continue;
-   context=htmlPrefix.slice(start,end).replace(/<[^>]+>/g,' ').replace(/&nbsp;|&#160;/gi,' ').replace(/\s+/g,' ').trim();
-   const match=context.match(/\b((?:19|20)\d{2})\b/);y=match;
+   const anchorText=htmlPrefix.slice(start,end).replace(/<[^>]+>/g,' ').replace(/&nbsp;|&#160;/gi,' ').replace(/\s+/g,' ').trim();
+   const aroundText=htmlPrefix.slice(Math.max(0,m.index-240),Math.min(htmlPrefix.length,end+560)).replace(/<[^>]+>/g,' ').replace(/&nbsp;|&#160;/gi,' ').replace(/\s+/g,' ').trim();
+   context=(anchorText.length>=8&&!cardJunk.test(anchorText)?anchorText:aroundText)||leaf.replace(/[-_]/g,' ');
+   const match=(anchorText+' '+aroundText).match(/\b((?:19|20)\d{2})\b/);y=match||y;
   }else if(leaf.length<12||!/[a-z]/i.test(leaf)||/(?:for-sale|search|under-|over-|used-cars|deals?|offers?|cheap|best-|reviews?|news)/i.test(leaf))continue;
-  if(!y&&years.length)continue;
+  if(!y&&years.length&&!numericListing)continue;
   const n=y?Number(y[1]):null,range=requestedYearRange(q);
   if(years.length>=2&&n!==null&&(range?(n<Math.min(...years)||n>Math.max(...years)):!years.includes(n)))continue;
   if(years.length===1&&n!==null&&n!==years[0])continue;
@@ -266,11 +272,16 @@ export function vehicleDiscoveryQueries(request,originalQuery){
  if(years.length===2)return years.map(year=>vehicleDiscoveryQuery(request,{yearOverride:year}));
  return [vehicleDiscoveryQuery(request),originalQuery];
 }
-// Explicit manufacture requests cannot be satisfied by model, registration or
-// advertised years. Other year requests retain the labelled, qualified fallback.
+// Explicit manufacture requests ("an de fabricație", "year of manufacture",
+// "Baujahr", or "fabricate în 2012") cannot be satisfied by model, registration
+// or advertised years. Casual Romanian range phrasing ("fabricate între anii
+// 2012-2015" / "fabricate din 2012 până în 2015") is an ordinary vehicle year-span
+// filter unless the user explicitly names "fabricație" / "an de fabricație".
 export function asksManufacturingYear(request){
  const q=normalize(request);
- return /\b(?:fabricatie|fabricacion|fabricat[aei]?|fabricat(?:ion)?|manufactur(?:e|ed|ing)|production|produ[cs][a-z]*|herstellungsjahr|baujahr|costruzione|construccion|construccio)\b/.test(q);
+ if(/\b(?:fabricatie|fabricacion|fabrication|manufactur(?:e|ing)|year\s+of\s+manufacture|production\s+(?:year|date)|herstellungsjahr|baujahr|anno\s+di\s+costruzione|ano\s+de\s+fabricacion)\b/.test(q))return true;
+ if(/\b(?:fabricat[aei]?|manufactured)\s+(?:intre|din|between|from)\b/.test(q)&&requestedYearRange(q))return false;
+ return /\b(?:fabricat[aei]?|manufactured|production|produ[cs][a-z]*|costruzione|construccion|construccio)\b/.test(q);
 }
 export function matchingVehicleListings(request,sources,{requestedCountry='',countryCodeForName=null}={}){
  const q=normalize(request),years=[...q.matchAll(/\b(?:19|20)\d{2}\b/g)].map(m=>Number(m[0])),manufactureRequired=asksManufacturingYear(q);
