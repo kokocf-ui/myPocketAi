@@ -148,7 +148,7 @@ import {FOREIGN_TOPIC_EXAMPLES,FOREIGN_CLASSICAL_VARIANTS} from './foreign_langu
  */
 const APP = Object.freeze({
   name: "myPocket AI",
-    version: "1.0.195",
+    version: "1.0.196",
   apiUrl: "/api/chat",
   defaultLanguage: "ro",
   maxMessageLength: 4000,
@@ -24842,28 +24842,71 @@ function appendRecipeReaderText(host,rawText){
 
 // Convert source-backed Markdown tables to compact, independent result cards.
 // Only tables with a real source URL qualify; other answers retain their renderer.
-function resolveListingPortalSourceUrl(label,rowTokens){
- const clean=String(label||'').replace(/\\*+/g,'').replace(/[\\[\\]()]/g,'').trim();
- const key=clean.toLowerCase().replace(/[^a-z0-9]/g,'');
+function resolveListingPortalSourceUrl(label,rowTokens,usedSet){
+ const isHub=rawUrl=>{
+  let u;try{u=new URL(String(rawUrl||''));if(u.protocol!=='https:'||u.username||u.password)return true}catch{return true}
+  const p=u.pathname.replace(/\\/+$/,'').toLowerCase();
+  if(!p)return true;
+  if(/(?:^|\\/|\\b)(?:find-agents?|estate-agents?|letting-agents?|agents?|branches?|branch|offices?|about(?:-us)?|contact(?:-us)?|valuation|landlords?|tenants?|blog|news|guides?|area-guide|house-prices|market-trends|search|results|saved|login|register)(?:\\/|$)/i.test(p))return true;
+  if(/^\\/(?:lettings?|sales|rentals?|to-let|for-sale|to-rent|properties|our-properties|available-properties)(?:\\/[a-z-]+)?$/i.test(p)&&!/\\d{4,}/.test(p)&&p.split('/').filter(Boolean).every(seg=>seg.length<22))return true;
+  if(/\\/property-(?:to-rent|for-sale)(?:\\/|$)/i.test(p)&&!/(?:\\/|property-)\\d{5,}(?:\\.html)?(?:\\/|$)/i.test(p))return true;
+  if(/\\/(?:to-rent|for-sale)\\/(?:property|flats|apartments|houses|bungalows|studios|rooms|commercial|branch|uk)(?:\\/|$)/i.test(p))return true;
+  if(/\\/(?:to-rent|for-sale)\\/(?!details\\/)/i.test(p)&&!/\\d{6,}/.test(p))return true;
+  if(/\\/properties-(?:to-rent|for-sale)(?:\\/|$)/i.test(p)&&!/\\/\\d{5,}(?:\\/|$)/.test(p))return true;
+  return false;
+ };
+ const isDetail=rawUrl=>{
+  if(isHub(rawUrl))return false;
+  let u;try{u=new URL(String(rawUrl||''))}catch{return false}
+  const p=u.pathname.replace(/\\/+$/,'').toLowerCase();
+  if(/\\d{5,}/.test(p.split('/').filter(Boolean).at(-1)||''))return true;
+  if(/\\/(?:properties|details|property|listing|listings|advert|ad|oferta|anunt|itm)\\/[a-z0-9/_-]*\\d{5,}/i.test(p))return true;
+  const segs=p.split('/').filter(Boolean),leaf=segs.at(-1)||'';
+  return segs.length>=2&&leaf.length>=22&&/\\b(?:\\d+-bed(?:room)?|studio|garsoniera|\\d+-camere|flat|apartment|apartament|house|casa|maisonette)\\b/.test(leaf.replace(/[-_]/g,' '));
+ };
+ const clean=String(label||'').replace(/\\*+/g,'').replace(/\\[([^\\]]+)\\]\\([^)]*\\)/g,'$1').replace(/[\\[\\]()]/g,'').trim();
+ let key=clean.toLowerCase().replace(/[^a-z0-9]/g,'');
+ if(/^https?:\\/\\//i.test(clean)){try{key=new URL(clean).hostname.replace(/^www\\./,'').split('.')[0].replace(/[^a-z0-9]/g,'')}catch{}}
  if(key.length<3||/^(?:na|none|necunoscut|neconfirmat|unknown|notconfirmed)$/.test(key))return '';
  const list=typeof state==='object'&&Array.isArray(state?.lastResponseSources)?state.lastResponseSources:[];
  if(!list.length)return '';
- const candidates=[];
+ const hostCandidates=[],allDetailCandidates=[];
  for(const item of list){
   let u;try{u=new URL(String(item?.url||''));if(u.protocol!=='https:'||u.username||u.password)continue}catch{continue}
   const host=u.hostname.toLowerCase().replace(/^www\\./,''),root=host.split('.')[0]||'';
   const hostCompact=host.replace(/[^a-z0-9]/g,''),rootCompact=root.replace(/[^a-z0-9]/g,'');
+  const hay=(String(item?.title||'')+' '+u.pathname.replace(/[/._-]+/g,' ')+' '+String(item?.evidence_excerpt||'')).toLowerCase().replace(/[,.]/g,'');
+  const detail=isDetail(u.href),hub=isHub(u.href);
+  let score=detail?30:(hub?-15:5);
+  if(usedSet&&!usedSet.has(u.href))score+=8;
+  let tokenHits=0;
+  for(const rawTok of rowTokens||[]){
+   const tok=String(rawTok||'').replace(/[,.]/g,'');
+   if(tok.length>=3&&hay.includes(tok)){score+=/^\\d{3,}$/.test(tok)?14:4;tokenHits++;}
+  }
+  if(detail&&tokenHits>=2)allDetailCandidates.push({url:u.href,score});
   if(hostCompact.includes(key)||(rootCompact.length>=4&&key.includes(rootCompact))){
-   const hay=(String(item?.title||'')+' '+u.pathname+' '+String(item?.evidence_excerpt||'')).toLowerCase();
-   let score=/\\d{4,}/.test(u.pathname)?4:0;
-   for(const tok of rowTokens||[])if(tok.length>=3&&hay.includes(tok))score+=3;
-   candidates.push({url:u.href,score});
+   hostCandidates.push({url:u.href,score,detail});
   }
  }
- candidates.sort((a,b)=>b.score-a.score);
- return candidates[0]?.url||'';
+ const detailHost=hostCandidates.filter(c=>c.detail);
+ const pool=detailHost.length?detailHost:(allDetailCandidates.length?allDetailCandidates:hostCandidates);
+ pool.sort((a,b)=>b.score-a.score);
+ return pool[0]?.url||'';
 }
 function assistantListingData(raw){
+ const isHubUrl=rawUrl=>{
+  let u;try{u=new URL(String(rawUrl||''));if(u.protocol!=='https:'||u.username||u.password)return true}catch{return true}
+  const p=u.pathname.replace(/\\/+$/,'').toLowerCase();
+  if(!p)return true;
+  if(/(?:^|\\/|\\b)(?:find-agents?|estate-agents?|letting-agents?|agents?|branches?|branch|offices?|about(?:-us)?|contact(?:-us)?|valuation|landlords?|tenants?|blog|news|guides?|area-guide|house-prices|market-trends|search|results|saved|login|register)(?:\\/|$)/i.test(p))return true;
+  if(/^\\/(?:lettings?|sales|rentals?|to-let|for-sale|to-rent|properties|our-properties|available-properties)(?:\\/[a-z-]+)?$/i.test(p)&&!/\\d{4,}/.test(p)&&p.split('/').filter(Boolean).every(seg=>seg.length<22))return true;
+  if(/\\/property-(?:to-rent|for-sale)(?:\\/|$)/i.test(p)&&!/(?:\\/|property-)\\d{5,}(?:\\.html)?(?:\\/|$)/i.test(p))return true;
+  if(/\\/(?:to-rent|for-sale)\\/(?:property|flats|apartments|houses|bungalows|studios|rooms|commercial|branch|uk)(?:\\/|$)/i.test(p))return true;
+  if(/\\/(?:to-rent|for-sale)\\/(?!details\\/)/i.test(p)&&!/\\d{6,}/.test(p))return true;
+  if(/\\/properties-(?:to-rent|for-sale)(?:\\/|$)/i.test(p)&&!/\\/\\d{5,}(?:\\/|$)/.test(p))return true;
+  return false;
+ };
  const lines=String(raw||'').split(/\\r?\\n/),cells=line=>line.trim().replace(/^\\|/,'').replace(/\\|$/,'').split('|').map(x=>x.trim());
  const stripMd=value=>String(value||'').replace(/^\\*+|\\*+$/g,'').trim();
  const safeUrl=value=>{const cleaned=stripMd(value);const m=cleaned.match(/^(?:\\[[^\\]]+\\]\\()?\\s*(https:\\/\\/[^\\s)]+)\\)?$/i)||cleaned.match(/\\[[^\\]]+\\]\\((https:\\/\\/[^\\s)]+)\\)/i);if(!m)return '';try{const u=new URL(m[1]);return u.protocol==='https:'&&!u.username&&!u.password?u.href:''}catch{return ''}};
@@ -24881,15 +24924,20 @@ function assistantListingData(raw){
   if(titleIndex<0&&sourceIndex>=0)titleIndex=headers.findIndex((h,n)=>n!==sourceIndex&&rows.every(row=>row[n]&&!safeUrl(row[n])&&!/^[\\d.,£€$% -]+$/.test(row[n])));
   const hasHttpLike=value=>/https?:\\/\\//i.test(String(value||''));
   if(rows.some(row=>row.some((value,n)=>n!==titleIndex&&hasHttpLike(value)&&!safeUrl(value)))){prose.push(lines[i++]);continue}
-  const rowHasSource=row=>row.some((value,n)=>n!==titleIndex&&safeUrl(value))||(sourceIndex>=0&&Boolean(resolveListingPortalSourceUrl(row[sourceIndex],row.filter((_,idx)=>idx!==sourceIndex).join(' ').toLowerCase().split(/[^a-z0-9]+/))));
+  const resolvePortal=typeof resolveListingPortalSourceUrl==='function'?resolveListingPortalSourceUrl:()=>'';
+  const rowHasSource=row=>row.some((value,n)=>n!==titleIndex&&safeUrl(value))||(sourceIndex>=0&&Boolean(resolvePortal(row[sourceIndex],row.filter((_,idx)=>idx!==sourceIndex).join(' ').toLowerCase().split(/[^a-z0-9]+/))));
   if(titleIndex<0||!rows.some(rowHasSource)){prose.push(lines[i++]);continue}
-  flush();const group=rows.map((values,index)=>{
+  flush();const usedGroupUrls=new Set();const group=rows.map((values,index)=>{
    let title=stripMd(values[titleIndex]).replace(/^used\\s+/i,'').replace(/\\s+for sale$/i,'').trim();
    const fields=[];let url='';
-   const rowTokens=values.filter((_,idx)=>idx!==sourceIndex).join(' ').toLowerCase().split(/[^a-z0-9]+/);
+   const rowTokens=values.filter((_,idx)=>idx!==sourceIndex).join(' ').replace(/[£€$,.]/g,m=>m==='£'||m==='€'||m==='$'?' ':'').toLowerCase().split(/[^a-z0-9]+/);
    values.forEach((value,n)=>{
     if(n===titleIndex||!value)return;
-    const link=safeUrl(value)||(n===sourceIndex?resolveListingPortalSourceUrl(value,rowTokens):'');if(link){if(!url)url=link;else fields.push({label:headers[n],value:link});return}
+    const rawLink=safeUrl(value);
+    const resolveFn=typeof resolveListingPortalSourceUrl==='function'?resolveListingPortalSourceUrl:()=>'';
+    const upgradedHub=n===sourceIndex&&rawLink&&isHubUrl(rawLink)?resolveFn(value,rowTokens,usedGroupUrls):'';
+    const link=(upgradedHub&&!isHubUrl(upgradedHub)?upgradedHub:rawLink)||(n===sourceIndex?resolveFn(value,rowTokens,usedGroupUrls):'');
+    if(link){usedGroupUrls.add(link);if(!url)url=link;else fields.push({label:headers[n],value:link});return}
     const cleanVal=stripMd(value);
     const y=cleanVal.match(/^(?:Nespecificat|Not stated|No indicat)\\s*\\((?:an în anunț, fabricație neconfirmată|advertised year, manufacture unconfirmed|any anunciat, fabricació no confirmada)\\s+(\\d{4})\\)$/i);
     if(y){fields.push({label:dialogText('An în anunț','Advertised year'),value:y[1]});return}

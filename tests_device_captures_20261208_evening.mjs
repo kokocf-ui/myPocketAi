@@ -23,7 +23,7 @@ import {webcrypto} from 'node:crypto';
 import {readFileSync} from 'node:fs';
 import {asksManufacturingYear,matchingVehicleListings,extractVehicleListings,vehicleDetailLinks} from './vehicle_listing_evidence.mjs';
 import {pistonTradersQuery} from './pistontraders_vehicle_source.mjs';
-import {propertyVarietyQueries,attachRetrievedTableSourceLinks} from './property_listing_evidence.mjs';
+import {propertyVarietyQueries,propertyDetailDiscoveryQuery,classifyPropertyUrl,extractPropertyDetailLinksFromHtml,extractPropertyDetailLinksFromSources,attachRetrievedTableSourceLinks} from './property_listing_evidence.mjs';
 import worker from './backend.js';
 
 globalThis.crypto??=webcrypto;
@@ -216,6 +216,84 @@ console.log('PASS vehicle screenshot fix: UK BMW 2012-2015 returns verified rows
     assert.ok(clientFallbackCards,'client fallback resolves plain portal names from state.lastResponseSources');
     assert.equal(clientFallbackCards.items.length,4);
     assert.ok(clientFallbackCards.items.every(item=>item.url.startsWith('https://')));
+
+    // ── 5. Follow-up device report (v222 / UI 1.0.196): replace agency/category hub URLs with individual advert URLs ──
+    assert.equal(classifyPropertyUrl('https://www.rightmove.co.uk/property-to-rent/Thurrock.html'),'hub');
+    assert.equal(classifyPropertyUrl('https://www.zoopla.co.uk/to-rent/property/thurrock/'),'hub');
+    assert.equal(classifyPropertyUrl('https://www.openrent.co.uk/properties-to-rent/thurrock'),'hub');
+    assert.equal(classifyPropertyUrl('https://www.localagency.co.uk/lettings/'),'hub');
+    assert.equal(classifyPropertyUrl('https://www.localagency.co.uk/'),'hub');
+    assert.equal(classifyPropertyUrl('https://www.rightmove.co.uk/properties/154000111'),'detail');
+    assert.equal(classifyPropertyUrl('https://www.zoopla.co.uk/to-rent/details/68000333/'),'detail');
+    assert.equal(classifyPropertyUrl('https://www.onthemarket.com/details/15234567/'),'detail');
+    assert.equal(classifyPropertyUrl('https://www.openrent.co.uk/property-to-rent/grays/2-bed-flat-high-street/2145678'),'detail');
+    assert.ok(/Floorplan/i.test(propertyDetailDiscoveryQuery(reportedPropertyQuery)),'detail discovery query targets individual property detail pages');
+
+    // When LLM wrote agency/category hub links in the table AND search results contain both hub + individual detail URLs,
+    // both backend attachRetrievedTableSourceLinks AND client assistantListingData upgrade every row to its individual advert URL:
+    const llmHubLinkedTable=[
+      'Apartamente de închiriat în zona Thurrock:',
+      '',
+      '| **Proprietate** | **Zonă** | **Suprafață** | **Camere** | **Preț** | **Sursă** |',
+      '| --- | --- | --- | --- | --- | --- |',
+      '| Studio flat | Chafford Hundred | 34 m² | Studio | £925 pcm | [Rightmove](https://www.rightmove.co.uk/property-to-rent/Thurrock.html) |',
+      '| 1 bedroom flat | Grays | 39 m² | 1 cameră | £1,100 pcm | [Rightmove](https://www.rightmove.co.uk/property-to-rent/Grays.html) |',
+      '| 2 bedroom flat | Grays | 64 m² | 2 camere | £1,395 pcm | [OpenRent](https://www.openrent.co.uk/properties-to-rent/thurrock) |',
+      '| 3 bedroom flat | Purfleet-on-Thames | 82 m² | 3 camere | £1,650 pcm | [Zoopla](https://www.zoopla.co.uk/to-rent/property/thurrock/) |'
+    ].join('\n');
+    const mixedHubAndDetailSources=[
+      {title:'Flats and apartments to rent in Thurrock',url:'https://www.rightmove.co.uk/property-to-rent/Thurrock.html',snippets:['Properties to rent in Thurrock from £925 pcm']},
+      {title:'Properties to rent in Thurrock | OpenRent',url:'https://www.openrent.co.uk/properties-to-rent/thurrock',snippets:['Flats to rent in Thurrock']},
+      {title:'Flats to rent in Thurrock - Zoopla',url:'https://www.zoopla.co.uk/to-rent/property/thurrock/',snippets:['3 bed flat Purfleet £1,650 pcm']},
+      {title:'Studio flat to rent in Chafford Hundred, Thurrock £925 pcm',url:'https://www.rightmove.co.uk/properties/154000111',snippets:['Studio flat Chafford Hundred £925 pcm']},
+      {title:'1 bedroom flat to rent in High Street, Grays £1,100 pcm',url:'https://www.rightmove.co.uk/properties/154000222',snippets:['1 bedroom flat Grays £1,100 pcm']},
+      {title:'2 Bed Flat, High Street, Grays RM17 - £1,395 pcm',url:'https://www.openrent.co.uk/property-to-rent/grays/2-bed-flat-high-street/2145678',snippets:['2 bedroom flat Grays £1,395 pcm']},
+      {title:'3 bed flat to rent in Purfleet-on-Thames, Thurrock £1,650 pcm',url:'https://www.zoopla.co.uk/to-rent/details/68000333/',snippets:['3 bed flat Purfleet-on-Thames £1,650 pcm']}
+    ];
+    const upgradedMarkdown=attachRetrievedTableSourceLinks(llmHubLinkedTable,mixedHubAndDetailSources);
+    assert.doesNotMatch(upgradedMarkdown,/Thurrock\.html|Grays\.html|\/properties-to-rent\/thurrock|\/to-rent\/property\/thurrock/,'all hub/category URLs replaced by individual property advert URLs');
+    assert.match(upgradedMarkdown,/https:\/\/www\.rightmove\.co\.uk\/properties\/154000111/);
+    assert.match(upgradedMarkdown,/https:\/\/www\.rightmove\.co\.uk\/properties\/154000222/);
+    assert.match(upgradedMarkdown,/https:\/\/www\.openrent\.co\.uk\/property-to-rent\/grays\/2-bed-flat-high-street\/2145678/);
+    assert.match(upgradedMarkdown,/https:\/\/www\.zoopla\.co\.uk\/to-rent\/details\/68000333\//);
+
+    // Client-side SPA upgrade even if an un-upgraded hub-linked table reaches assistantListingData:
+    const {parse:parseWithMixed}=new Function('dialogText','state',fnCode+'\nreturn {parse:assistantListingData};')((ro)=>ro,{lastResponseSources:mixedHubAndDetailSources.map(s=>({title:s.title,url:s.url,evidence_excerpt:s.snippets[0]}))});
+    const clientUpgradedCards=parseWithMixed(llmHubLinkedTable);
+    assert.deepEqual(clientUpgradedCards.items.map(i=>i.url),[
+      'https://www.rightmove.co.uk/properties/154000111',
+      'https://www.rightmove.co.uk/properties/154000222',
+      'https://www.openrent.co.uk/property-to-rent/grays/2-bed-flat-high-street/2145678',
+      'https://www.zoopla.co.uk/to-rent/details/68000333/'
+    ],'client card parser upgrades hub links to individual property detail URLs');
+
+    // Verify HTML category-to-detail extraction on an authorized agency category page:
+    const agencyHubHtml=`<html><body>
+      <nav><a href="/about-us">About</a><a href="/lettings">Lettings</a><a href="/valuation">Valuation</a></nav>
+      <div class="card"><a href="/property/1-bedroom-flat-high-street-grays-880011">1 Bedroom Flat, High Street, Grays</a><span>£1,125 pcm · 42 m²</span></div>
+      <div class="card"><a href="/property/2-bedroom-apartment-chafford-hundred-880022">2 Bedroom Apartment, Chafford Hundred</a><span>£1,450 pcm · 66 m²</span></div>
+      <div class="card"><a href="/property/let-agreed-flat-880033">1 Bed Flat</a><span>Let Agreed £995 pcm</span></div>
+    </body></html>`;
+    const extractedDetails=extractPropertyDetailLinksFromHtml(agencyHubHtml,'https://agency.example/lettings/thurrock');
+    assert.deepEqual(extractedDetails.map(d=>d.url),[
+      'https://agency.example/property/1-bedroom-flat-high-street-grays-880011',
+      'https://agency.example/property/2-bedroom-apartment-chafford-hundred-880022'
+    ],'extracts individual property links from agency HTML while skipping nav hubs and Let Agreed items');
+
+    // Verify snippet-embedded detail URL extraction when Tavily/Exa return markdown links inside a hub result's content:
+    const snippetSources=[{
+      url:'https://www.rightmove.co.uk/property-to-rent/Thurrock.html',
+      title:'Flats to rent in Thurrock',
+      providers:['Tavily'],
+      snippets:[
+        'Featured: [2 bedroom apartment, Grays £1,350 pcm](https://www.rightmove.co.uk/properties/154999111#/?channel=RES_LET) and /properties/154999222 1 bed flat Chafford Hundred £1,050 pcm'
+      ]
+    }];
+    const fromSnippets=extractPropertyDetailLinksFromSources(snippetSources);
+    assert.deepEqual(fromSnippets.map(d=>d.url),[
+      'https://www.rightmove.co.uk/properties/154999111',
+      'https://www.rightmove.co.uk/properties/154999222'
+    ],'extracts clean individual advert URLs directly from search provider markdown/relative snippets');
   }finally{
     globalThis.fetch=oldFetch;
   }
