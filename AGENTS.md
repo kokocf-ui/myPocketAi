@@ -1,6 +1,16 @@
 # AGENTS.md — Evidența Proiectului & Continuitate între Sesiuni (`kokocf-ui/myPocketAi`)
 
 
+
+## PRIORITATE ACTUALĂ — 10 decembrie, după testarea APK502015: Asistent imobiliar ÎNCĂ NEVALIDAT
+
+- Ultimul feedback al utilizatorului: toate căutările case/apartamente vânzare/închiriere au0rezultate; continuarea Asistentului autorizată. A reproșat explicit livrarea APK înaintea finalizării fizicii+astronomiei universitare. Nu repetați: metadatele de program nu sunt cursuri finalizate.
+- **Backend curent v228**, commit5809e82, deploy48627014395 **SUCCESS**. APK rămâne502015/UI1.0.198; nu e nevoie de reinstalare pentru aceste schimbări server. Niciun APKnou în această etapă.
+- **NU declarați remedierea încheiată.** Diagnoza live: v224 căuta54–70rezultate, citea0pagini. După configurare+adaptor PropertyHiveHTML, v227 citește11pagini, dar cererile exacte au tot0rânduri conforme. Cererile ulterioare auHTTP429. Extractorul public de control funcționează, dar nu există probă live pozitivă cap-coadă pentru cererile utilizatorului.
+- V228 limitează la3citiri/host/cerere și respectăRetry-After prin cooldownpartajat; nu ocoliți429 și nu repetați probe în buclă. Nu schimbați IP/proxy/UA. Nu transformați ofertele din alte zone/tipuri sau paginile vândute în rezultate potrivite.
+- Starea completă și pașii rămași: `docs/PROPERTY_INCIDENT_2026-12-10.md`, apoi prima intrare din `VERSION_JOB_AUDIT.md`. Urmează surse suficiente/utilizabile pentru ambele operațiuni, geografie verificabilă și validare live pozitivă după respectarea limitelor. Testele simulate sunt PASS, nu substituie această validare.
+
+
 ## Stare verificată — 10 decembrie 2026, livrare UI 1.0.198 / API v224 / APK 502015
 
 - Evidența completă a zilei, rezultatele și limitele sunt în prima intrare 2026-12-10 din `VERSION_JOB_AUDIT.md`; intrările de mai jos sunt istorice.

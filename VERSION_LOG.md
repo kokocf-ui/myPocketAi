@@ -427,3 +427,8 @@ v146 / frontend 1.0.109 — new museum/park/zoo quick searches, combined bars/ca
 - Evoluții ale zilei: geografie și informatică Austria; matematică15pachete/436lecții; fizică școlară7pachete/195lecții; astronomie numai universitate global; programele distincte Viena Astronomie2023/Fizică2026 documentate, fără a pretinde că lecțiile universitare sunt terminate. Meteo zilnic/carduri + orar separat și remedieri Asistent surse/etichete.
 - Corecție imobiliare vânzare/închiriere: interval2–3, case versus apartamente și zonă, URL individual legat de dovada rândului, stări retrase/expirate excluse; fără liste de linkuri neverificate. Tabele/carduri cu câmpuri etichetate. Teste simulate, verificarea pe telefon încă așteptată, disponibilitatea finală nu este garantată.
 - Jurnal detaliat: `VERSION_JOB_AUDIT.md`, intrarea2026-12-10. Restul Austriei mâine; eventualele regresii Asistent raportate după instalare se remediază astăzi.
+
+## 2026-12-10 — API v228, incident imobiliar după APK502015
+- Backend-only5809e82/run48627014395 SUCCESS. Adaptor PropertyHiveHTML, configurare și prioritizare surse citibile, diagnostic HTTP/localitate, plafon3citiri/host și cooldownRetry-After. FărăAPKnou.
+- **Nerezolvat integral:** probele live au trecut de la0 la11pagini citite, dar0rânduri conforme pentru cererile exacte; apoiHTTP429. Nu există validare live pozitivă cap-coadă. Detalii și continuare: `docs/PROPERTY_INCIDENT_2026-12-10.md`.
+- Corecție de statut: fizica+astronomia universitare Austria NU sunt finalizate. Utilizatorul a reproșat livrarea prematură; nu se raportează drept complete.

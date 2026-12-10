@@ -3,6 +3,19 @@
 Acest fișier se completează la fiecare lucrare finalizată. Intrările sunt istorice, nu înlocuiesc verificarea GitHub și a ramurii active la începutul lucrării. Procedura este în `AGENTS.md`. Un APK cu versionCode mai mare poate totuși conține surse mai vechi: comparați și commiturile, nu numai numărul versiunii.
 
 
+
+## 2026-12-10 — După testarea APK502015: incident imobiliar CONFIRMAT NEREZOLVAT integral
+
+- Capturile utilizatorului: case/apartamente, vânzare/închiriere →0 rezultate. Utilizatorul a cerut continuarea Asistentului și a reproșat, justificat, livrarea APK înaintea terminării fizicii+astronomiei universitare. Acestea rămân neterminate; nu redenumiți metadatele drept cursuri complete.
+- Diagnoza live48623695921/v224: căutările produc54–70rezultate brute, dar0pagini citite. Cauze: lipsa configurării surselor citibile + extractor exclusivJSON-LD, deși agenția verificată folosește PropertyHiveHTML.
+- Cod: adaptor HTML factual pe aceeași pagină canonică, sursă publică Colubrid configurată limitat, query și prioritizare pentru surse citibile/dormitoare/localitate, diagnostic HTTP și păstrarea localității publicate în document. Fără texte/fotografii copiate sau ocolirea site-urilor restricționate.
+- Probe live ulterioare: extractorul citește corect pagina de control Pinfolds/Aveley, exclude Dovestone/SoldSTC. Workerul v227 citește11pagini pentru cele două cereri de vânzare WestThurrock, dar **0rânduri conforme**. La următoarele cereri sursa răspundeHTTP429; controlul WorkerAveley nu este pozitiv. Nu s-a validat funcționalitatea cap-coadă pentru utilizator.
+- Corecție de siguranță v228: max3citiri directe/host/cerere, cooldown partajat respectândRetry-After, fără retry/bypass; limitarea de acces este comunicată distinct de absența proprietăților. Probe repetitive oprite după429.
+- **Backend v228 publicat:** commit5809e82, run48627014395 **SUCCESS**. Fără frontenddeploy/APKnou; APK502015 existent primește schimbările serverului. Nu prezentați această publicare drept rezolvare integrală.
+- Teste locale PASS: evidence/PropertyHiveHTML/WorkerHTML cu30portaluri înaintea sursei/cooldown/readbudget/aceeași adresă-canonică/localitate/cererile din capturi/randare/robots. Sunt regresii simulate, NU dovadă live pozitivă a ofertelor.
+- Istoric/probe/pași exacți în `docs/PROPERTY_INCIDENT_2026-12-10.md`. Rămân necesare surse de inventar suficiente și utilizabile pentru chirii+vânzări, tratarea verificabilă a ariilor geografice și validare live pozitivă după limitele publisherului. Nu restabiliți linkuri brute, nu inventați oferte și nu relaxați filtrele pentru a obține artificial rezultate.
+
+
 ## 2026-12-10 — Livrare comună Austria + Asistent, UI 1.0.198 / API v224 / APK 502015
 
 - **Cererea finală:** încheierea lucrării printr-un singur APK cu actualizările curente; jurnal după livrare; restul implementării Austria continuă mâine. Dacă testarea pe telefon evidențiază probleme în Asistent, remedierea continuă astăzi. Chimia nu a fost începută în acest lot.

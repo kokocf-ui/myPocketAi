@@ -41,7 +41,7 @@ assert.equal(propertySourceAuthorized('https://homes.example/listing/1','homes.e
 assert.equal(propertySourceAuthorized('https://sub.homes.example/listing/1','homes.example'),false);
 let count=0,ai=0;const previous=globalThis.fetch;
 globalThis.fetch=async(input,opts)=>{const u=typeof input==='string'?input:input.url;
- if(u==='https://api.exa.ai/search'){assert.equal(JSON.parse(opts.body).query,'flats apartments to rent grays');return Response.json({results:pages.slice(0,3).map((x,i)=>({url:url(i+1),title:`Grays ${x.name}`,highlights:['Grays rental property']}))})}
+ if(u==='https://api.exa.ai/search'){assert.match(JSON.parse(opts.body).query,/^flats apartments to rent grays(?:\s|$)/);return Response.json({results:pages.slice(0,3).map((x,i)=>({url:url(i+1),title:`Grays ${x.name}`,highlights:['Grays rental property']}))})}
  if(u==='https://homes.example/robots.txt')return new Response('User-agent: *\nAllow: /');
  const idx=pages.findIndex(x=>x.url===u);if(idx>=0){count++;return new Response(html(pages[idx]),{headers:{'content-type':'text/html'}})}
  throw Error('unexpected '+u);
