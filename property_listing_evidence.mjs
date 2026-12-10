@@ -1,3 +1,4 @@
+import {extractPropertyHiveOffer} from './property_html_offer.mjs';
 import {listingPriceConstraint} from './listing_price_constraint.mjs';
 // Individual property offers: structured facts on the same URL only. A search
 // result or category is a lead, never evidence that an offer exists.
@@ -99,6 +100,8 @@ export function classifyPropertyUrl(rawUrl){
  // Query-driven search pages (?locationIdentifier=..., ?search=..., ?q=..., ?page=...):
  if(/(?:^|[?&])(?:locationidentifier|search|search_id|q|sort|radius|minbedrooms|maxbedrooms|minprice|maxprice|page)=/i.test(u.search)&&!/\d{6,}/.test(lower))return 'hub';
 
+ // Agency PropertyHive permalinks carry a descriptive slug, not a numeric ID.
+ if(/^\/property\/[a-z0-9]+(?:-[a-z0-9]+){1,}\/?$/i.test(lower)&&!/(?:for-sale|to-rent|search|results)$/.test(lower))return 'detail';
  // Strong individual property detail patterns:
  // Rightmove /properties/154000111, OnTheMarket /details/15400011, Zoopla /to-rent/details/68000333,
  // OpenRent /.../2145678, Imobiliare /oferta/...-123456, Storia /ro/oferta/...-ID..., OLX /d/oferta/...-ID...
@@ -162,7 +165,7 @@ export function extractPropertyOffers(html,url){
    result.push({url,title,kind,mode,price:value,currency,period,address,country,locality:clean(addr?.addressLocality),bedrooms:Number.isInteger(beds)&&beds>=0&&beds<=30?beds:null,bathrooms:Number.isInteger(baths)&&baths>=0&&baths<=30?baths:null,seller:clean(seller?.name),phone:clean(seller?.telephone),email:clean(seller?.email)});
   }
  }
- return result;
+ return result.length?result:extractPropertyHiveOffer(html,url);
 }
 export function propertyRows(message,sources,{countryCodeForName=null,requestedCountry=''}={}){
  const q=propertyRequest(message);if(!q)return [];
