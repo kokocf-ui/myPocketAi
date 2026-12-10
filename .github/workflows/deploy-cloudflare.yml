@@ -187,6 +187,7 @@ jobs:
           node tests_sourced_commerce_listings.mjs
           node tests_listing_price_constraint.mjs
           node tests_property_listing_evidence.mjs
+          node tests_property_device_20261210.mjs
           node tests_vehicle_crawl_policy.mjs
           node tests_device_captures_20261208_evening.mjs
           node tests_assistant_intent_guards.mjs
@@ -300,6 +301,7 @@ jobs:
           node tests_sourced_commerce_listings.mjs
           node tests_listing_price_constraint.mjs
           node tests_property_listing_evidence.mjs
+          node tests_property_device_20261210.mjs
           node tests_vehicle_crawl_policy.mjs
           node tests_device_captures_20261208_evening.mjs
           node tests_assistant_understanding_backend.mjs

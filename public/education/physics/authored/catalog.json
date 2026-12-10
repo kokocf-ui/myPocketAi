@@ -1,7 +1,98 @@
 {
  "schema": "mypocket-literature-authored-catalog/v1",
- "version": "ae77ba8da0dc0d4b84c1a0bc216894cd3bd66c82a2bc98daff135e6cb2bb7ca6",
+ "version": "954bae6991f8a063989d2f24f53912afbc8ec977422080d2cfa1666bc77cd9c1",
  "years": [
+  {
+   "country": "AT",
+   "stage": "lower",
+   "grade": "6",
+   "languages": [
+    {
+     "lang": "de",
+     "name": "Deutsch",
+     "file": "de-6",
+     "version": "c328a0b9d2a9171358378bd5bc06ff86e729b018d03bc2e6997f01157690b551"
+    }
+   ]
+  },
+  {
+   "country": "AT",
+   "stage": "lower",
+   "grade": "7",
+   "languages": [
+    {
+     "lang": "de",
+     "name": "Deutsch",
+     "file": "de-7",
+     "version": "1e4926ce826f13ab71a8c5b101817d206fc80bc765d5cf799606e82661bdde99"
+    }
+   ]
+  },
+  {
+   "country": "AT",
+   "stage": "lower",
+   "grade": "8",
+   "languages": [
+    {
+     "lang": "de",
+     "name": "Deutsch",
+     "file": "de-8",
+     "version": "8c3bcb08c0a90b184d4b52b5e9a4dd909c7e87009ee9e4d80e9f84f90e9a7247"
+    }
+   ]
+  },
+  {
+   "country": "AT",
+   "stage": "medium",
+   "grade": "9",
+   "languages": [
+    {
+     "lang": "de",
+     "name": "Deutsch",
+     "file": "de-9",
+     "version": "72b9329ea941878bf829eb2040041d3b957cb62d2ca2c27298fdfc08a70c1d79"
+    }
+   ]
+  },
+  {
+   "country": "AT",
+   "stage": "medium",
+   "grade": "10",
+   "languages": [
+    {
+     "lang": "de",
+     "name": "Deutsch",
+     "file": "de-10",
+     "version": "637933e734d631c950b89a3f1ca1a3567ebbaabdeda0084ef59f95a0189544bf"
+    }
+   ]
+  },
+  {
+   "country": "AT",
+   "stage": "medium",
+   "grade": "11",
+   "languages": [
+    {
+     "lang": "de",
+     "name": "Deutsch",
+     "file": "de-11",
+     "version": "f6b96d527c630c7fa217d0ecbf529c508de2b5fac5455bfe673a70658faf5072"
+    }
+   ]
+  },
+  {
+   "country": "AT",
+   "stage": "medium",
+   "grade": "12",
+   "languages": [
+    {
+     "lang": "de",
+     "name": "Deutsch",
+     "file": "de-12",
+     "version": "47c31ebf93b1fe545cdcd71e3d0d87193cfc24ab80551815a676a5743193e449"
+    }
+   ]
+  },
   {
    "country": "DE",
    "stage": "advanced",

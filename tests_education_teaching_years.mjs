@@ -88,7 +88,7 @@ assert.deepEqual(ids('RO','lower','science'),['7','8']);
 assert.match(COMPUTING_UI_SCRIPT,/const taughtLevels=COMPUTING_LEVELS_DATA\.filter\(x=>x\.id==='advanced'\|\|/);
 assert.match(COMPUTING_UI_SCRIPT,/computingChoices\(panel,taughtLevels\.map\(/);
 const index=fs.readFileSync(new URL('./index.js',import.meta.url),'utf8');
-assert.match(index,/const scienceGroups=scienceYearGroups\(\);\n  if\(scienceGroups\.every\(g=>g\.schoolStage==='advanced'\)/);
+assert.match(index,/const scienceGroups=scienceYearGroups\(\);\n  if\(scienceJourney\.subject!=='astronomy'&&scienceGroups\.every\(g=>g\.schoolStage==='advanced'\)/);
 assert.match(index,/const hgGroups=hgYearGroups\(\);\n  if\(hgGroups\.every\(g=>g\.level==='advanced'\)/);
 assert.match(index,/\.filter\(c=>c\.id==='advanced'\|\|litGradeIdsFor\(litJourney\.country,c\.id\)\.length>0\)/);
 assert.match(index,/const grades=litGradeIdsFor\(litJourney\.country,litJourney\.level\);/);

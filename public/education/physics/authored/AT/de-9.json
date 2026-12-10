@@ -1,0 +1,1162 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "AT",
+ "stage": "medium",
+ "grade": "9",
+ "version": "72b9329ea941878bf829eb2040041d3b957cb62d2ca2c27298fdfc08a70c1d79",
+ "source": "https://www.oebv.at/flippingbook/9783209133137/",
+ "sourceTitle": "Sexl Physik 5 RG; Lehrplan 2018; nur Realgymnasium, ISBN 9783209133137, SBN 215580; 5. Klasse AHS-Oberstufe = 9. Schulstufe. Approbation: 18. September 2023, GZ 20220.744.183. Themenabgleich mit dem Verlagsinhaltsverzeichnis https://www.oebv.at/flippingbook/9783209133137/3/ . Eigene ergänzende Materialien aus dem eigenen DE-Bestand und neue Originallektionen, keine Buchtexte. Didaktische Themenauswahl, keine vollständige Buchabdeckung, keine unabhängige Fachbegutachtung. Andere Schulformen und neuere Ausgaben können abweichen.",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Österreich · Physik · 9. Schulstufe",
+  "Wir lernen",
+  "Eigenes Beispiel",
+  "Erklärung",
+  "Übungen",
+  "Teste dich",
+  "Originale ergänzende Übungen zu Lehrbuchthemen; keine offiziellen Prüfungsaufgaben und kein Ersatz für das Schulbuch.",
+  "Wenn Sie es nicht verstanden haben: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Bewegung und Kraft",
+   "keys": [
+    "eu-year-at-medium-9-l01",
+    "eu-year-at-medium-9-l02",
+    "eu-year-at-medium-9-l03",
+    "eu-year-at-medium-9-l04",
+    "eu-year-at-medium-9-l05",
+    "eu-year-at-medium-9-l06",
+    "eu-year-at-medium-9-l07",
+    "eu-year-at-medium-9-l08",
+    "eu-year-at-medium-9-l09",
+    "eu-year-at-medium-9-l10",
+    "eu-year-at-medium-9-l11",
+    "eu-year-at-medium-9-l12",
+    "eu-year-at-medium-9-l13",
+    "eu-year-at-medium-9-l14"
+   ]
+  },
+  {
+   "title": "Druck in Flüssigkeiten und Gasen",
+   "keys": [
+    "eu-year-at-medium-9-l15",
+    "eu-year-at-medium-9-l16",
+    "eu-year-at-medium-9-l17",
+    "eu-year-at-medium-9-l18"
+   ]
+  },
+  {
+   "title": "Energie",
+   "keys": [
+    "eu-year-at-medium-9-l19",
+    "eu-year-at-medium-9-l20",
+    "eu-year-at-medium-9-l21"
+   ]
+  },
+  {
+   "title": "Thermodynamik",
+   "keys": [
+    "eu-year-at-medium-9-l22",
+    "eu-year-at-medium-9-l23",
+    "eu-year-at-medium-9-l24",
+    "eu-year-at-medium-9-l25",
+    "eu-year-at-medium-9-l26",
+    "eu-year-at-medium-9-l27",
+    "eu-year-at-medium-9-l28",
+    "eu-year-at-medium-9-l29",
+    "eu-year-at-medium-9-l30",
+    "eu-year-at-medium-9-l31"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-at-medium-9-l01": {
+   "de": {
+    "title": "Messwert, Einheit und Ablesegenauigkeit",
+    "theory": "Ein Messwert ohne Einheit ist unvollständig. Beim Längenmessen werden Anfangspunkt, Skala und Blickrichtung geprüft. Zwischen zwei Millimeterstrichen kann man höchstens vorsichtig schätzen; weitere Dezimalstellen macht das Lineal nicht genauer. Einheiten werden vor einem Vergleich umgerechnet. Die Schreibweise 0,245 m und 24,5 cm beschreibt dieselbe Länge. Wiederholungen helfen bei zufälligen Abweichungen, beseitigen aber keinen verschobenen Nullpunkt des Messgeräts.",
+    "sample": "Ein Kartonstreifen reicht vom Strich 2,0 cm bis zum Strich 26,5 cm eines Lineals (eigenes Beispiel).",
+    "worked": "Die Länge ist die Differenz der Endablesungen: 26,5 cm − 2,0 cm = 24,5 cm = 0,245 m. Nicht die Endmarke allein als Länge verwenden. Die Ablesung rechtwinklig zur Skala vornehmen.",
+    "exercises": [
+     "Ein Stab reicht von 3,2 bis 18,7 cm: Berechne seine Länge.",
+     "Rechne 0,072 m in Millimeter um.",
+     "Skizziere einen Ablesefehler durch schrägen Blick.",
+     "Vergleiche zwei Lineale mit Zentimeter- und Millimeterteilung.",
+     "Begründe eine angemessene Stellenzahl bei einer Längenangabe."
+    ],
+    "test": [
+     "Wie lang ist der Streifen?",
+     "Wie viel sind 24,5 cm in Metern?",
+     "Warum beide Enden ablesen?",
+     "Was kann ein schräger Blick verursachen?",
+     "Beseitigt häufiges Messen eine verschobene Nullmarke?"
+    ],
+    "answers": [
+     "24,5 cm.",
+     "0,245 m.",
+     "Der Gegenstand beginnt nicht unbedingt am Nullpunkt.",
+     "Einen Ablesefehler durch Parallaxe.",
+     "Nein, das ist ein systematischer Fehler."
+    ],
+    "steps": [
+     "Prüfe die Einheit und den Abstand der Skalenstriche.",
+     "Lies Anfang und Ende senkrecht zur Skala ab.",
+     "Bilde die Differenz und schreibe die Einheit dazu.",
+     "Gib nicht mehr Stellen an, als das Gerät rechtfertigt."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l02": {
+   "de": {
+    "title": "Ort, Geschwindigkeit und Beschleunigung",
+    "theory": "Die Bewegung eines Körpers beschreibt man durch seinen Ort x(t) in einem Koordinatensystem. Die Geschwindigkeit ist die Änderungsrate des Ortes, v = Δx : Δt, die Beschleunigung die Änderungsrate der Geschwindigkeit, a = Δv : Δt mit der Einheit m/s². Momentane Größen erhält man als Grenzwert für sehr kleine Zeitintervalle, also als Ableitung.",
+    "sample": "Ein Auto steigert seine Geschwindigkeit in 5 s von 10 m/s auf 25 m/s (eigenes Beispiel).",
+    "worked": "Die mittlere Beschleunigung beträgt a = 15 m/s : 5 s = 3 m/s². In jeder Sekunde wird das Auto um 3 m/s schneller.",
+    "exercises": [
+     "Berechne die Beschleunigung eines Zuges, der in 40 s von 0 auf 20 m/s kommt.",
+     "Erkläre den Unterschied zwischen Durchschnitts- und Momentangeschwindigkeit.",
+     "Bestimme aus einem x-t-Diagramm die Momentangeschwindigkeit über eine Tangente.",
+     "Warum ist die Geschwindigkeit eine vektorielle Größe?",
+     "Wie hängen Ort, Geschwindigkeit und Beschleunigung mathematisch zusammen?"
+    ],
+    "test": [
+     "Wie ist die Beschleunigung definiert?",
+     "Welche Einheit hat die Beschleunigung?",
+     "Welche Beschleunigung hat das Auto im Beispiel?",
+     "Wie erhält man die Momentangeschwindigkeit?",
+     "Was ist die Geschwindigkeit mathematisch bezogen auf den Ort?"
+    ],
+    "steps": [
+     "Lege ein Koordinatensystem fest.",
+     "Bestimme die Änderungen von Ort oder Geschwindigkeit.",
+     "Teile durch das Zeitintervall.",
+     "Deute das Vorzeichen des Ergebnisses."
+    ],
+    "answers": [
+     "a = Δv : Δt",
+     "m/s²",
+     "3 m/s²",
+     "als Grenzwert für kleine Zeitintervalle",
+     "die Ableitung des Ortes nach der Zeit"
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l03": {
+   "de": {
+    "title": "Die gleichmäßig beschleunigte Bewegung",
+    "theory": "Bei konstanter Beschleunigung gelten die Bewegungsgesetze v(t) = a · t + v₀ und x(t) = ½ · a · t² + v₀ · t + x₀. Im v-t-Diagramm ergibt sich eine Gerade, deren Steigung die Beschleunigung ist; die Fläche unter dem Graphen ist der zurückgelegte Weg. Ohne Zeit gilt v² − v₀² = 2 · a · s.",
+    "sample": "Ein Motorrad beschleunigt aus dem Stand 4 s lang mit 5 m/s² (eigenes Beispiel).",
+    "worked": "Es erreicht v = 20 m/s und legt s = ½ · 5 · 16 m = 40 m zurück.",
+    "exercises": [
+     "Berechne Endgeschwindigkeit und Weg bei 2 m/s² über 10 s aus dem Stand.",
+     "Bestimme den Weg als Fläche unter einem v-t-Graphen.",
+     "Wie lang ist der Bremsweg bei 30 m/s und −6 m/s²?",
+     "Leite die Formel v² = 2as für v₀ = 0 her.",
+     "Werte eine Messreihe einer Fahrbahn mit Luftkissen aus."
+    ],
+    "test": [
+     "Wie lautet das Weg-Zeit-Gesetz aus dem Stand?",
+     "Was gibt die Steigung im v-t-Diagramm an?",
+     "Welche Geschwindigkeit erreicht das Motorrad?",
+     "Welchen Weg legt es im Beispiel zurück?",
+     "Was bedeutet die Fläche unter dem v-t-Graphen?"
+    ],
+    "steps": [
+     "Notiere die gegebenen Größen.",
+     "Wähle das passende Bewegungsgesetz.",
+     "Setze ein und rechne mit Einheiten.",
+     "Prüfe das Ergebnis auf Plausibilität."
+    ],
+    "answers": [
+     "x = ½ · a · t²",
+     "die Beschleunigung",
+     "20 m/s",
+     "40 m",
+     "den zurückgelegten Weg"
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l04": {
+   "de": {
+    "title": "Der freie Fall",
+    "theory": "Ohne Luftwiderstand fallen alle Körper gleich schnell, unabhängig von ihrer Masse. Der freie Fall ist eine gleichmäßig beschleunigte Bewegung mit der Fallbeschleunigung g ≈ 9,81 m/s². Galilei erkannte dies; im Vakuum fallen Feder und Kugel gleichzeitig. In der Luft bremst der Luftwiderstand leichte, großflächige Körper stark.",
+    "sample": "Ein Stein fällt von einer 45 m hohen Klippe (eigenes Beispiel).",
+    "worked": "Aus 45 = ½ · 9,81 · t² folgt t ≈ 3,0 s. Er trifft mit etwa 30 m/s auf.",
+    "exercises": [
+     "Berechne die Fallzeit aus 20 m Höhe.",
+     "Wie hoch ist ein Turm, wenn ein Stein 2,5 s fällt?",
+     "Erkläre das Fallröhrenexperiment mit Feder und Münze.",
+     "Bestimme g mit einem Fallversuch und Lichtschranken.",
+     "Warum fällt ein Fallschirmspringer mit konstanter Geschwindigkeit?"
+    ],
+    "test": [
+     "Fallen ohne Luftwiderstand schwere Körper schneller?",
+     "Wie groß ist die Fallbeschleunigung?",
+     "Wie lange fällt der Stein im Beispiel?",
+     "Mit welcher Geschwindigkeit trifft er auf?",
+     "Wer erkannte die Fallgesetze?"
+    ],
+    "steps": [
+     "Zuerst: Notiere Höhe und g.",
+     "Stelle das Weg-Zeit-Gesetz nach t um.",
+     "Danach: Berechne die Zeit.",
+     "Berechne die Aufprallgeschwindigkeit."
+    ],
+    "answers": [
+     "nein, alle fallen gleich schnell",
+     "etwa 9,81 m/s²",
+     "etwa 3 s",
+     "etwa 30 m/s",
+     "Galilei"
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l05": {
+   "de": {
+    "title": "Waagerechter und schräger Wurf",
+    "theory": "Beim waagerechten Wurf überlagern sich eine gleichförmige Bewegung in x-Richtung und ein freier Fall in y-Richtung; beide beeinflussen sich nicht (Unabhängigkeitsprinzip). Die Bahn ist eine Parabel. Beim schrägen Wurf zerlegt man die Anfangsgeschwindigkeit in Komponenten; ohne Luftwiderstand ist die Weite bei 45° maximal.",
+    "sample": "Ein Ball wird aus 1,25 m Höhe mit 8 m/s waagerecht geworfen (eigenes Beispiel).",
+    "worked": "Die Fallzeit beträgt etwa 0,5 s, in dieser Zeit fliegt er 4 m weit.",
+    "exercises": [
+     "Berechne die Wurfweite bei 5 m Höhe und 10 m/s.",
+     "Zeige, dass die Bahn des waagerechten Wurfs eine Parabel ist.",
+     "Zerlege 20 m/s unter 30° in Komponenten.",
+     "Warum ist die Weite bei 45° maximal?",
+     "Untersuche Würfe mit einer Videoanalyse."
+    ],
+    "test": [
+     "Was besagt das Unabhängigkeitsprinzip?",
+     "Welche Bahnform hat ein Wurf?",
+     "Wie weit fliegt der Ball im Beispiel?",
+     "Bei welchem Winkel ist die Weite maximal?",
+     "Welche Bewegung erfolgt in x-Richtung?"
+    ],
+    "steps": [
+     "Zerlege die Bewegung in x und y.",
+     "Berechne die Flugzeit aus der y-Bewegung.",
+     "Berechne die Weite aus der x-Bewegung.",
+     "Fasse zur Bahn zusammen."
+    ],
+    "answers": [
+     "Teilbewegungen überlagern sich ungestört",
+     "eine Parabel",
+     "4 m",
+     "bei 45°",
+     "eine gleichförmige Bewegung"
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l06": {
+   "de": {
+    "title": "Erstes Newtonsches Gesetz: Trägheitsprinzip",
+    "theory": "Ein Körper bleibt in Ruhe oder in gleichförmig geradliniger Bewegung, solange die Summe der auf ihn wirkenden Kräfte null ist. Bezugssysteme, in denen dieses Gesetz gilt, heißen Inertialsysteme. In einem beschleunigten Bezugssystem treten Scheinkräfte auf, etwa im bremsenden Bus.",
+    "sample": "Ein Eishockeypuck gleitet auf glattem Eis sehr weit (eigenes Beispiel).",
+    "worked": "Weil kaum Reibung wirkt, ist die Resultierende fast null. Der Puck behält seine Geschwindigkeit fast bei.",
+    "exercises": [
+     "Erkläre das Trägheitsprinzip am Puck.",
+     "Was ist ein Inertialsystem?",
+     "Woher kommt die Kraft, die man im bremsenden Bus spürt?",
+     "Warum hielt Aristoteles Bewegung ohne Kraft für unmöglich?",
+     "Nenne ein Beispiel für Kräftegleichgewicht bei Bewegung."
+    ],
+    "test": [
+     "Was besagt das erste Newtonsche Gesetz?",
+     "Wie nennt man Bezugssysteme, in denen das Trägheitsprinzip gilt?",
+     "Warum gleitet der Puck weit?",
+     "Was tritt in beschleunigten Bezugssystemen auf?",
+     "Was gilt für die Resultierende bei gleichförmiger Bewegung?"
+    ],
+    "steps": [
+     "Bestimme alle Kräfte.",
+     "Bilde die Resultierende.",
+     "Prüfe, ob sie null ist.",
+     "Folgere auf den Bewegungszustand."
+    ],
+    "answers": [
+     "ohne resultierende Kraft bleibt der Bewegungszustand",
+     "Inertialsysteme",
+     "fast keine Reibung wirkt",
+     "Scheinkräfte",
+     "sie ist null"
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l07": {
+   "de": {
+    "title": "Zweites Newtonsches Gesetz: Grundgleichung der Mechanik",
+    "theory": "Die resultierende Kraft auf einen Körper ist gleich dem Produkt aus Masse und Beschleunigung: F = m · a. Daraus folgt die Definition des Newton: 1 N = 1 kg · m/s². Die Beschleunigung hat stets die Richtung der resultierenden Kraft. Mit dem Gesetz lassen sich Bewegungen aus Kräften vorhersagen.",
+    "sample": "Auf einen Wagen von 2 kg wirkt eine resultierende Kraft von 6 N (eigenes Beispiel).",
+    "worked": "Er erfährt die Beschleunigung a = 6 N : 2 kg = 3 m/s². Ein doppelt so schwerer Wagen würde nur 1,5 m/s² erreichen.",
+    "exercises": [
+     "Berechne die Kraft, die einen 1200-kg-Wagen mit 2,5 m/s² beschleunigt.",
+     "Untersuche F = m · a mit einer Fahrbahn und Massestücken.",
+     "Ein Körper wird mit 4 N beschleunigt und erreicht 0,5 m/s²; wie groß ist seine Masse?",
+     "Wie hängt die Beschleunigung bei konstanter Kraft von der Masse ab?",
+     "Zeige, wie sich 1 N aus den Basiseinheiten ergibt."
+    ],
+    "test": [
+     "Wie lautet die Grundgleichung der Mechanik?",
+     "Wie ist 1 Newton definiert?",
+     "Welche Beschleunigung erfährt der Wagen im Beispiel?",
+     "In welche Richtung zeigt die Beschleunigung?",
+     "Was passiert bei doppelter Masse und gleicher Kraft?"
+    ],
+    "steps": [
+     "Zeichne ein Kräftediagramm.",
+     "Bestimme die resultierende Kraft.",
+     "Danach: Wende F = m · a an.",
+     "Berechne die gesuchte Größe."
+    ],
+    "answers": [
+     "F = m · a",
+     "1 kg · m/s²",
+     "3 m/s²",
+     "in Richtung der resultierenden Kraft",
+     "die Beschleunigung halbiert sich"
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l08": {
+   "de": {
+    "title": "Drittes Newtonsches Gesetz: Wechselwirkungsprinzip",
+    "theory": "Übt ein Körper A eine Kraft auf Körper B aus, so übt B eine gleich große, entgegengesetzt gerichtete Kraft auf A aus: actio = reactio. Die beiden Kräfte greifen an verschiedenen Körpern an und heben sich deshalb nicht auf. Rückstoßantriebe wie Raketen beruhen auf diesem Prinzip.",
+    "sample": "Ein Skateboarder stößt sich von einer Wand ab (eigenes Beispiel).",
+    "worked": "Er drückt gegen die Wand, die Wand drückt gleich stark zurück. Diese Gegenkraft beschleunigt ihn von der Wand weg.",
+    "exercises": [
+     "Erkläre den Antrieb einer Rakete im Weltraum.",
+     "Warum heben sich actio und reactio nicht auf?",
+     "Zeichne die Kräftepaare zwischen Erde und Apfel.",
+     "Wie kann ein Mensch im Boot ans Ufer springen?",
+     "Untersuche das Prinzip mit zwei Wagen und einer Feder."
+    ],
+    "test": [
+     "Was besagt das Wechselwirkungsprinzip?",
+     "Wo greifen actio und reactio an?",
+     "Was beschleunigt den Skateboarder?",
+     "Worauf beruhen Raketenantriebe?",
+     "Warum heben sich die beiden Kräfte nicht auf?"
+    ],
+    "steps": [
+     "Benenne die beiden Körper.",
+     "Zeichne die Kraft von A auf B.",
+     "Zeichne die Gegenkraft von B auf A.",
+     "Prüfe Betrag und Richtung."
+    ],
+    "answers": [
+     "zu jeder Kraft gibt es eine gleich große Gegenkraft",
+     "an verschiedenen Körpern",
+     "die Gegenkraft der Wand",
+     "auf dem Rückstoß",
+     "sie wirken auf verschiedene Körper"
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l09": {
+   "de": {
+    "title": "Reibung und Luftwiderstand",
+    "theory": "Die Gleitreibungskraft ist proportional zur Normalkraft: F_R = μ · F_N mit der Reibungszahl μ. Der Luftwiderstand wächst etwa mit dem Quadrat der Geschwindigkeit: F_L = ½ · c_w · A · ρ · v². Ist er so groß wie die Gewichtskraft, fällt ein Körper mit konstanter Endgeschwindigkeit.",
+    "sample": "Ein Holzklotz mit 20 N Gewichtskraft gleitet auf Holz mit μ = 0,3 (eigenes Beispiel).",
+    "worked": "Die Reibungskraft beträgt 6 N. Um ihn gleichförmig zu ziehen, braucht man 6 N.",
+    "exercises": [
+     "Bestimme μ aus einer Messung mit dem Kraftmesser.",
+     "Warum ist der Spritverbrauch bei 160 km/h viel höher als bei 100 km/h?",
+     "Berechne die Reibungskraft auf eine 50-kg-Kiste bei μ = 0,4.",
+     "Erkläre die Endgeschwindigkeit eines Fallschirmspringers.",
+     "Wie verringern Konstrukteure den c_w-Wert?"
+    ],
+    "test": [
+     "Wie berechnet man die Gleitreibungskraft?",
+     "Wie hängt der Luftwiderstand von v ab?",
+     "Wie groß ist die Reibungskraft im Beispiel?",
+     "Wann erreicht ein fallender Körper die Endgeschwindigkeit?",
+     "Was beschreibt der c_w-Wert?"
+    ],
+    "steps": [
+     "Bestimme die Normalkraft.",
+     "Wähle die Reibungszahl.",
+     "Berechne die Reibungskraft.",
+     "Bilde die Kräftebilanz."
+    ],
+    "answers": [
+     "F_R = μ · F_N",
+     "etwa quadratisch",
+     "6 N",
+     "wenn Luftwiderstand gleich Gewichtskraft ist",
+     "die Strömungsform des Körpers"
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l10": {
+   "de": {
+    "title": "Kräfte auf der schiefen Ebene",
+    "theory": "Auf der schiefen Ebene mit Neigungswinkel α zerlegt man die Gewichtskraft in die Hangabtriebskraft F_H = F_G · sin α parallel zur Ebene und die Normalkraft F_N = F_G · cos α senkrecht zur Ebene. Ohne Reibung beschleunigt ein Körper mit a = g · sin α. Mit Reibung gleitet er nur, wenn tan α größer als die Haftreibungszahl ist.",
+    "sample": "Ein Schlitten von 10 kg steht auf einem Hang mit 30° (eigenes Beispiel).",
+    "worked": "Die Hangabtriebskraft ist etwa 49 N. Ohne Reibung beschleunigt er mit 4,9 m/s².",
+    "exercises": [
+     "Berechne Hangabtriebs- und Normalkraft für 20 kg bei 15°.",
+     "Bei welchem Winkel beginnt ein Klotz mit μ_H = 0,5 zu rutschen?",
+     "Leite a = g · sin α her.",
+     "Untersuche die Beschleunigung auf einer geneigten Fahrbahn.",
+     "Warum haben steile Straßen besondere Warnschilder?"
+    ],
+    "test": [
+     "Wie berechnet man die Hangabtriebskraft?",
+     "Wie groß ist die Normalkraft auf der schiefen Ebene?",
+     "Welche Hangabtriebskraft wirkt im Beispiel?",
+     "Mit welcher Beschleunigung gleitet ein Körper ohne Reibung?",
+     "Wann beginnt ein Körper zu rutschen?"
+    ],
+    "steps": [
+     "Zeichne die Gewichtskraft.",
+     "Zerlege sie parallel und senkrecht zur Ebene.",
+     "Berechne beide Komponenten.",
+     "Berücksichtige die Reibung."
+    ],
+    "answers": [
+     "F_H = F_G · sin α",
+     "F_N = F_G · cos α",
+     "etwa 49 N",
+     "a = g · sin α",
+     "wenn tan α größer als μ_H ist"
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l11": {
+   "de": {
+    "title": "Die gleichförmige Kreisbewegung",
+    "theory": "Bei der gleichförmigen Kreisbewegung bleibt der Betrag der Geschwindigkeit konstant, ihre Richtung ändert sich ständig. Man beschreibt sie mit Umlaufdauer T, Frequenz f = 1 : T und Winkelgeschwindigkeit ω = 2π : T. Die Bahngeschwindigkeit ist v = ω · r. Weil sich die Richtung ändert, liegt eine Beschleunigung zum Mittelpunkt vor.",
+    "sample": "Ein Kinderkarussell dreht sich in 6 s einmal; ein Kind sitzt 3 m von der Achse (eigenes Beispiel).",
+    "worked": "ω = 2π : 6 s ≈ 1,05 1/s, die Bahngeschwindigkeit ist etwa 3,1 m/s.",
+    "exercises": [
+     "Berechne die Bahngeschwindigkeit eines Punktes am Äquator.",
+     "Bestimme ω einer CD mit 500 Umdrehungen pro Minute.",
+     "Warum ist eine Kreisbewegung mit konstantem Tempo beschleunigt?",
+     "Vergleiche die Bahngeschwindigkeiten innen und außen auf einem Karussell.",
+     "Wie hängen T, f und ω zusammen?"
+    ],
+    "test": [
+     "Was ändert sich bei der gleichförmigen Kreisbewegung ständig?",
+     "Wie ist die Winkelgeschwindigkeit definiert?",
+     "Welche Bahngeschwindigkeit hat das Kind im Beispiel?",
+     "Wie hängen v und ω zusammen?",
+     "Wohin zeigt die Beschleunigung?"
+    ],
+    "steps": [
+     "Bestimme die Umlaufdauer.",
+     "Berechne die Winkelgeschwindigkeit.",
+     "Multipliziere mit dem Radius.",
+     "Gib die Bahngeschwindigkeit an."
+    ],
+    "answers": [
+     "die Richtung der Geschwindigkeit",
+     "ω = 2π : T",
+     "etwa 3,1 m/s",
+     "v = ω · r",
+     "zum Mittelpunkt"
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l12": {
+   "de": {
+    "title": "Die Zentripetalkraft",
+    "theory": "Damit ein Körper auf einer Kreisbahn bleibt, muss eine resultierende Kraft zum Mittelpunkt wirken, die Zentripetalkraft F_Z = m · v² : r = m · ω² · r. Sie wird von einer realen Kraft geliefert, etwa der Seilkraft, der Reibung oder der Gravitation. Fällt sie weg, bewegt sich der Körper tangential weiter.",
+    "sample": "Ein Auto mit 1000 kg fährt mit 20 m/s durch eine Kurve mit 100 m Radius (eigenes Beispiel).",
+    "worked": "Die nötige Zentripetalkraft ist 1000 · 400 : 100 N = 4000 N. Sie muss von der Haftreibung der Reifen aufgebracht werden.",
+    "exercises": [
+     "Berechne die Zentripetalkraft auf einen 0,2-kg-Ball am 0,8-m-Seil bei 4 m/s.",
+     "Bis zu welcher Geschwindigkeit hält ein Auto in einer Kurve mit 50 m bei μ_H = 0,8?",
+     "Warum fliegen Wassertropfen in der Schleuder nach außen?",
+     "Was liefert die Zentripetalkraft beim Mond?",
+     "Untersuche F_Z mit einem Zentralkraftgerät."
+    ],
+    "test": [
+     "Wie berechnet man die Zentripetalkraft?",
+     "Wer liefert die Zentripetalkraft in der Autokurve?",
+     "Welche Zentripetalkraft braucht das Auto im Beispiel?",
+     "Wie bewegt sich ein Körper ohne Zentripetalkraft?",
+     "Wie ändert sich F_Z bei doppelter Geschwindigkeit?"
+    ],
+    "steps": [
+     "Bestimme Masse, Geschwindigkeit und Radius.",
+     "Berechne die nötige Zentripetalkraft.",
+     "Bestimme die reale Kraft, die sie liefert.",
+     "Vergleiche und bewerte."
+    ],
+    "answers": [
+     "F_Z = m · v² : r",
+     "die Haftreibung",
+     "4000 N",
+     "tangential geradeaus",
+     "sie vervierfacht sich"
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l13": {
+   "de": {
+    "title": "Das Gravitationsgesetz",
+    "theory": "Zwei Massen ziehen sich gegenseitig an. Newtons Gravitationsgesetz lautet F = G · m₁ · m₂ : r² mit der Gravitationskonstanten G ≈ 6,67 · 10⁻¹¹ N·m²/kg². Die Kraft nimmt mit dem Quadrat des Abstands ab. Cavendish bestimmte G 1798 mit einer Drehwaage. Die Fallbeschleunigung an der Erdoberfläche folgt aus g = G · M : R².",
+    "sample": "Aus G, dem Erdradius 6370 km und g = 9,81 m/s² lässt sich die Erdmasse berechnen (eigenes Beispiel).",
+    "worked": "Es ergibt sich M = g · R² : G ≈ 6,0 · 10²⁴ kg. So wurde die Erde mit einer Laborwaage gewogen.",
+    "exercises": [
+     "Berechne die Anziehungskraft zwischen zwei 70-kg-Menschen in 1 m Abstand.",
+     "Wie verändert sich die Gewichtskraft in doppeltem Erdradius?",
+     "Berechne g auf dem Mond aus Masse und Radius.",
+     "Beschreibe das Prinzip der Cavendish-Drehwaage.",
+     "Warum spüren wir die Anziehung zwischen Alltagsgegenständen nicht?"
+    ],
+    "test": [
+     "Wie lautet das Gravitationsgesetz?",
+     "Wie groß ist die Gravitationskonstante?",
+     "Welche Erdmasse ergibt sich im Beispiel?",
+     "Wie hängt die Kraft vom Abstand ab?",
+     "Wer bestimmte G erstmals?"
+    ],
+    "steps": [
+     "Notiere Massen und Abstand.",
+     "Setze in das Gravitationsgesetz ein.",
+     "Rechne mit Zehnerpotenzen.",
+     "Deute die Größenordnung."
+    ],
+    "answers": [
+     "F = G · m₁ · m₂ : r²",
+     "etwa 6,67 · 10⁻¹¹ N·m²/kg²",
+     "etwa 6 · 10²⁴ kg",
+     "sie nimmt mit dem Quadrat ab",
+     "Cavendish"
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l14": {
+   "de": {
+    "title": "Satelliten und Planetenbewegung",
+    "theory": "Bei einem Satelliten auf einer Kreisbahn liefert die Gravitation die Zentripetalkraft. Daraus folgt die Bahngeschwindigkeit v = √(G · M : r). Ein geostationärer Satellit umkreist die Erde in 24 h in etwa 36 000 km Höhe. Die Keplerschen Gesetze beschreiben die elliptischen Planetenbahnen; nach dem dritten Gesetz ist T² : a³ für alle Planeten gleich.",
+    "sample": "Die ISS kreist in etwa 400 km Höhe (eigenes Beispiel).",
+    "worked": "Ihre Bahngeschwindigkeit beträgt etwa 7,7 km/s, ein Umlauf dauert rund 92 Minuten.",
+    "exercises": [
+     "Leite die Bahngeschwindigkeit eines Satelliten her.",
+     "Berechne die Höhe einer geostationären Bahn.",
+     "Formuliere die drei Keplerschen Gesetze.",
+     "Bestimme mit dem dritten Keplerschen Gesetz die Umlaufzeit des Mars.",
+     "Warum sind Astronauten in der ISS schwerelos?"
+    ],
+    "test": [
+     "Welche Kraft hält einen Satelliten auf der Bahn?",
+     "Wie schnell ist die ISS?",
+     "In welcher Höhe kreisen geostationäre Satelliten?",
+     "Welche Form haben Planetenbahnen nach Kepler?",
+     "Was besagt das dritte Keplersche Gesetz?"
+    ],
+    "steps": [
+     "Setze Gravitationskraft und Zentripetalkraft gleich.",
+     "Löse nach v oder T auf.",
+     "Setze die Werte ein.",
+     "Prüfe mit bekannten Daten."
+    ],
+    "answers": [
+     "die Gravitation",
+     "etwa 7,7 km/s",
+     "in etwa 36 000 km Höhe",
+     "Ellipsen",
+     "T² : a³ ist für alle Planeten gleich"
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l15": {
+   "de": {
+    "title": "Druck bei festen Körpern",
+    "theory": "Druck gibt an, wie groß die Kraft pro Fläche ist: p = F : A. Die Einheit ist Pascal (1 Pa = 1 N/m²); oft nutzt man bar (1 bar = 100 000 Pa). Eine kleine Fläche erzeugt bei gleicher Kraft großen Druck, eine große Fläche kleinen Druck.",
+    "sample": "Mit Schneeschuhen sinkt man kaum in den Schnee ein, mit Stiefeln tief (eigenes Beispiel).",
+    "worked": "Die Schneeschuhe verteilen die Gewichtskraft auf eine große Fläche. Der Druck auf den Schnee ist kleiner.",
+    "exercises": [
+     "Berechne den Druck einer Kiste mit 600 N auf 0,2 m².",
+     "Warum sind Messer scharf geschliffen?",
+     "Wieso haben schwere Fahrzeuge breite Reifen oder Ketten?",
+     "Berechne deinen Druck auf den Boden im Stehen.",
+     "Warum tut eine Reißzwecke dem Daumen nicht weh?"
+    ],
+    "test": [
+     "Wie berechnet man Druck?",
+     "Was ist die Einheit des Drucks?",
+     "Warum sinkt man mit Schneeschuhen kaum ein?",
+     "Wie viel Pascal sind 1 bar?",
+     "Wie wirkt eine kleine Fläche auf den Druck?"
+    ],
+    "steps": [
+     "Zuerst: Bestimme die Kraft.",
+     "Bestimme die Fläche in m².",
+     "Teile Kraft durch Fläche.",
+     "Gib den Druck in Pa an."
+    ],
+    "answers": [
+     "p = F : A",
+     "das Pascal",
+     "die Kraft verteilt sich auf eine große Fläche",
+     "100 000 Pa",
+     "sie erhöht ihn"
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l16": {
+   "de": {
+    "title": "Druck in Flüssigkeiten",
+    "theory": "In Flüssigkeiten breitet sich Druck nach allen Seiten gleichmäßig aus. Der Schweredruck nimmt mit der Tiefe zu: p = ρ · g · h. In 10 m Wassertiefe beträgt er etwa 1 bar zusätzlich. Hydraulische Anlagen nutzen die gleichmäßige Druckausbreitung, um mit kleiner Kraft große Kräfte zu erzeugen.",
+    "sample": "Eine hydraulische Hebebühne hat einen kleinen Kolben mit 5 cm² und einen großen mit 500 cm² (eigenes Beispiel).",
+    "worked": "Mit 100 N am kleinen Kolben entstehen am großen 10 000 N. Dafür bewegt sich der kleine Kolben viel weiter.",
+    "exercises": [
+     "Berechne den Schweredruck in 5 m Wassertiefe.",
+     "Erkläre, warum Staumauern unten dicker sind.",
+     "Wie funktioniert eine hydraulische Bremse?",
+     "Warum tun beim Tauchen die Ohren weh?",
+     "Berechne die Kraft an einer Hebebühne."
+    ],
+    "test": [
+     "Wie breitet sich Druck in Flüssigkeiten aus?",
+     "Wovon hängt der Schweredruck ab?",
+     "Wie groß ist der zusätzliche Druck in 10 m Tiefe?",
+     "Welche Kraft entsteht am großen Kolben?",
+     "Warum sind Staumauern unten dicker?"
+    ],
+    "steps": [
+     "Zuerst: Bestimme die Tiefe.",
+     "Setze Dichte und g ein.",
+     "Berechne p = ρ · g · h.",
+     "Zum Schluss: Deute das Ergebnis."
+    ],
+    "answers": [
+     "nach allen Seiten gleichmäßig",
+     "von der Tiefe und der Dichte",
+     "etwa 1 bar",
+     "10 000 N",
+     "weil der Druck mit der Tiefe zunimmt"
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l17": {
+   "de": {
+    "title": "Auftrieb und Schwimmen",
+    "theory": "Ein Körper in einer Flüssigkeit erfährt eine Auftriebskraft. Nach dem Archimedischen Prinzip ist sie so groß wie die Gewichtskraft der verdrängten Flüssigkeit. Ist die Auftriebskraft größer als die Gewichtskraft, steigt der Körper; sind beide gleich, schwebt oder schwimmt er; ist sie kleiner, sinkt er.",
+    "sample": "Ein Schiff aus Stahl schwimmt, obwohl Stahl dichter als Wasser ist (eigenes Beispiel).",
+    "worked": "Durch seine Form verdrängt es sehr viel Wasser. Die Auftriebskraft ist so groß wie seine Gewichtskraft.",
+    "exercises": [
+     "Miss die Auftriebskraft eines Steins mit dem Kraftmesser.",
+     "Erkläre, warum ein Stahlschiff schwimmt.",
+     "Wie taucht ein U-Boot auf und ab?",
+     "Warum schwimmt man im Toten Meer leichter?",
+     "Baue ein Boot aus Knete, das möglichst viel trägt."
+    ],
+    "test": [
+     "Was besagt das Archimedische Prinzip?",
+     "Wann sinkt ein Körper?",
+     "Warum schwimmt das Stahlschiff?",
+     "Wann schwebt ein Körper?",
+     "Warum schwimmt man im Salzwasser leichter?"
+    ],
+    "steps": [
+     "Bestimme die Gewichtskraft des Körpers.",
+     "Bestimme die Auftriebskraft.",
+     "Vergleiche beide Kräfte.",
+     "Entscheide: sinken, schweben oder steigen."
+    ],
+    "answers": [
+     "Auftrieb gleich Gewichtskraft der verdrängten Flüssigkeit",
+     "wenn der Auftrieb kleiner als die Gewichtskraft ist",
+     "es verdrängt viel Wasser",
+     "wenn Auftrieb und Gewichtskraft gleich sind",
+     "wegen der größeren Dichte des Wassers"
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l18": {
+   "de": {
+    "title": "Luftdruck",
+    "theory": "Die Lufthülle der Erde übt durch ihr Gewicht einen Druck aus, den Luftdruck. Auf Meereshöhe beträgt er im Mittel etwa 1013 hPa, mit zunehmender Höhe nimmt er ab. Man misst ihn mit dem Barometer. Unterschiede im Luftdruck erzeugen Wind und prägen das Wetter.",
+    "sample": "Eine verschlossene Plastikflasche, die auf einem Berg geleert wurde, ist im Tal zusammengedrückt (eigenes Beispiel).",
+    "worked": "Im Tal ist der äußere Luftdruck größer als der Druck in der Flasche. Er drückt sie zusammen.",
+    "exercises": [
+     "Erkläre das Beispiel mit der Plastikflasche.",
+     "Warum knacken die Ohren beim Bergfahren?",
+     "Wie funktioniert ein Saugnapf?",
+     "Lies einen Barometerwert ab und deute ihn.",
+     "Warum kocht Wasser auf hohen Bergen unter 100 °C?"
+    ],
+    "test": [
+     "Wodurch entsteht der Luftdruck?",
+     "Wie groß ist der mittlere Luftdruck auf Meereshöhe?",
+     "Womit misst man den Luftdruck?",
+     "Wie verändert sich der Luftdruck mit der Höhe?",
+     "Was erzeugen Luftdruckunterschiede?"
+    ],
+    "steps": [
+     "Bestimme den Druck innen.",
+     "Bestimme den Druck außen.",
+     "Danach: Vergleiche beide.",
+     "Erkläre die Wirkung."
+    ],
+    "answers": [
+     "durch das Gewicht der Luft",
+     "etwa 1013 hPa",
+     "mit dem Barometer",
+     "er nimmt ab",
+     "Wind"
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l19": {
+   "de": {
+    "title": "Arbeit und Energieformen in der Mechanik",
+    "theory": "Arbeit ist das Produkt aus Kraft und Weg in Kraftrichtung, W = F · s · cos φ. Durch Arbeit wird Energie übertragen. Mechanische Energieformen sind die Höhenenergie E = m · g · h, die kinetische Energie E = ½ · m · v² und die Spannenergie E = ½ · D · s².",
+    "sample": "Eine Feder mit D = 200 N/m wird um 10 cm gespannt (eigenes Beispiel).",
+    "worked": "Sie speichert ½ · 200 N/m · (0,1 m)² = 1 J Spannenergie. Bei doppelter Dehnung wären es schon 4 J.",
+    "exercises": [
+     "Berechne die Arbeit beim Ziehen eines Schlittens mit 50 N unter 30° über 20 m.",
+     "Bestimme die kinetische Energie eines Fußballs von 0,45 kg bei 25 m/s.",
+     "Wie viel Spannenergie speichert eine Feder mit 500 N/m bei 4 cm?",
+     "Warum verrichtet man beim Tragen einer Tasche auf ebener Strecke keine Arbeit?",
+     "Leite die Formel für die Spannenergie aus dem F-s-Diagramm her."
+    ],
+    "test": [
+     "Wie ist die Arbeit definiert?",
+     "Wie berechnet man die kinetische Energie?",
+     "Wie viel Energie speichert die Feder im Beispiel?",
+     "Wie berechnet man die Höhenenergie?",
+     "Was wird durch Arbeit übertragen?"
+    ],
+    "steps": [
+     "Bestimme Kraft und Weg.",
+     "Berücksichtige den Winkel.",
+     "Wähle die passende Energieform.",
+     "Zum Schluss: Rechne in Joule."
+    ],
+    "answers": [
+     "W = F · s · cos φ",
+     "E = ½ · m · v²",
+     "1 J",
+     "E = m · g · h",
+     "Energie"
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l20": {
+   "de": {
+    "title": "Energieerhaltung",
+    "theory": "In einem abgeschlossenen System bleibt die Gesamtenergie erhalten. Ohne Reibung bleibt die Summe aus Höhen-, kinetischer und Spannenergie konstant. Mit Reibung wird ein Teil in innere Energie umgewandelt. Der Energieerhaltungssatz erlaubt Berechnungen, ohne den genauen Bewegungsverlauf zu kennen.",
+    "sample": "Ein Wagen einer Achterbahn startet aus 20 m Höhe aus der Ruhe (eigenes Beispiel).",
+    "worked": "Am tiefsten Punkt hat er ohne Reibung v = √(2 · 9,81 · 20) m/s ≈ 19,8 m/s, unabhängig von der Form der Bahn.",
+    "exercises": [
+     "Berechne die Geschwindigkeit eines Pendels am tiefsten Punkt bei 0,5 m Höhenunterschied.",
+     "Wie hoch steigt ein mit 15 m/s senkrecht geworfener Ball?",
+     "Erkläre, warum ein Trampolinspringer ohne Zusatzarbeit niedriger springt.",
+     "Bestimme mit dem Energiesatz die Kompression einer Feder durch einen fallenden Körper.",
+     "Berücksichtige Reibungsverluste in einer Energiebilanz."
+    ],
+    "test": [
+     "Was besagt der Energieerhaltungssatz?",
+     "Welche Geschwindigkeit hat der Wagen im Beispiel unten?",
+     "Was passiert mit Energie bei Reibung?",
+     "Hängt die Endgeschwindigkeit von der Bahnform ab?",
+     "Für welche Systeme gilt der Satz streng?"
+    ],
+    "steps": [
+     "Wähle Anfangs- und Endzustand.",
+     "Stelle die Energien in beiden Zuständen auf.",
+     "Danach: Setze sie gleich.",
+     "Löse nach der gesuchten Größe auf."
+    ],
+    "answers": [
+     "die Gesamtenergie bleibt erhalten",
+     "etwa 19,8 m/s",
+     "sie wird zu innerer Energie",
+     "nein",
+     "für abgeschlossene Systeme"
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l21": {
+   "de": {
+    "title": "Leistung und Wirkungsgrad in der Mechanik",
+    "theory": "Die Leistung ist die pro Zeit verrichtete Arbeit, P = W : t, bei konstanter Geschwindigkeit auch P = F · v. Der Wirkungsgrad η ist das Verhältnis von nutzbarer zu aufgewendeter Energie. Maschinen haben immer einen Wirkungsgrad kleiner als 1.",
+    "sample": "Ein Aufzug hebt 800 kg in 20 s um 15 m (eigenes Beispiel).",
+    "worked": "Die Hubarbeit ist etwa 117 700 J, die Leistung etwa 5,9 kW. Braucht der Motor 8 kW, ist η ≈ 0,74.",
+    "exercises": [
+     "Berechne die Leistung eines Radfahrers mit 25 N Widerstand bei 8 m/s.",
+     "Bestimme deine Leistung beim Treppenlauf.",
+     "Ein Kran hat 70 % Wirkungsgrad und 10 kW; wie schnell hebt er 1 t?",
+     "Leite P = F · v aus P = W : t her.",
+     "Vergleiche die Leistung von Mensch, Pferd und Auto."
+    ],
+    "test": [
+     "Wie ist die Leistung definiert?",
+     "Wie lautet die Leistung bei konstanter Geschwindigkeit?",
+     "Welche Leistung bringt der Aufzug?",
+     "Was ist der Wirkungsgrad?",
+     "Kann ein Wirkungsgrad größer als 1 sein?"
+    ],
+    "steps": [
+     "Berechne die verrichtete Arbeit.",
+     "Teile durch die Zeit.",
+     "Vergleiche mit der aufgenommenen Leistung.",
+     "Berechne den Wirkungsgrad."
+    ],
+    "answers": [
+     "P = W : t",
+     "P = F · v",
+     "etwa 5,9 kW",
+     "Nutzenergie durch aufgewendete Energie",
+     "nein"
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l22": {
+   "de": {
+    "title": "Temperatur messen",
+    "theory": "Die Temperatur gibt an, wie warm oder kalt ein Körper ist. Man misst sie mit einem Thermometer in Grad Celsius (°C). Die Celsius-Skala hat zwei Fixpunkte: 0 °C beim Gefrieren und 100 °C beim Sieden von Wasser unter Normaldruck. Unser Temperaturempfinden ist unzuverlässig.",
+    "sample": "Eine Hand aus warmem und eine aus kaltem Wasser werden in lauwarmes Wasser getaucht (eigenes Beispiel).",
+    "worked": "Die eine Hand empfindet es kalt, die andere warm. Deshalb braucht man ein Thermometer.",
+    "exercises": [
+     "Lies verschiedene Thermometer ab.",
+     "Führe den Drei-Schalen-Versuch durch.",
+     "Welche Fixpunkte hat die Celsius-Skala?",
+     "Miss eine Woche lang die Außentemperatur und zeichne ein Diagramm.",
+     "Warum ist das Temperaturempfinden unzuverlässig?"
+    ],
+    "test": [
+     "Was gibt die Temperatur an?",
+     "In welcher Einheit misst man sie bei uns?",
+     "Bei welcher Temperatur gefriert Wasser?",
+     "Bei welcher Temperatur siedet Wasser?",
+     "Was zeigt der Versuch mit den Händen?"
+    ],
+    "steps": [
+     "Halte das Thermometer in den Stoff.",
+     "Warte, bis die Anzeige ruht.",
+     "Lies auf Augenhöhe ab.",
+     "Notiere Wert und Einheit."
+    ],
+    "answers": [
+     "wie warm oder kalt ein Körper ist",
+     "in Grad Celsius",
+     "bei 0 °C",
+     "bei 100 °C",
+     "das Empfinden ist unzuverlässig"
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l23": {
+   "de": {
+    "title": "Ausdehnung bei Erwärmung",
+    "theory": "Feste Körper, Flüssigkeiten und Gase dehnen sich bei Erwärmung aus und ziehen sich bei Abkühlung zusammen. Gase dehnen sich am stärksten aus, feste Körper am wenigsten. Brücken haben deshalb Dehnungsfugen, und Thermometer nutzen die Ausdehnung einer Flüssigkeit. Wasser ist eine Ausnahme: Es hat bei 4 °C die größte Dichte.",
+    "sample": "Im Sommer hängen Stromleitungen tiefer durch als im Winter (eigenes Beispiel).",
+    "worked": "Die Drähte dehnen sich bei Wärme aus und werden länger. Deshalb werden sie nicht straff gespannt.",
+    "exercises": [
+     "Erkläre, warum Brücken Dehnungsfugen haben.",
+     "Warum hängt eine Stromleitung im Sommer tiefer durch?",
+     "Wie funktioniert ein Flüssigkeitsthermometer?",
+     "Ein Luftballon kommt in den Kühlschrank: Was passiert?",
+     "Warum friert ein See von oben zu?"
+    ],
+    "test": [
+     "Was passiert mit Körpern bei Erwärmung?",
+     "Welcher Aggregatzustand dehnt sich am stärksten aus?",
+     "Wozu haben Brücken Dehnungsfugen?",
+     "Warum hängen Stromleitungen im Sommer tiefer?",
+     "Bei welcher Temperatur hat Wasser die größte Dichte?"
+    ],
+    "steps": [
+     "Beschreibe die Temperaturänderung.",
+     "Danach: Bestimme den Stoff.",
+     "Sage Ausdehnung oder Zusammenziehen voraus.",
+     "Erkläre die technische Folge."
+    ],
+    "answers": [
+     "sie dehnen sich aus",
+     "Gase",
+     "damit sich die Brücke ausdehnen kann",
+     "weil sich die Drähte ausdehnen",
+     "bei 4 °C"
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l24": {
+   "de": {
+    "title": "Aggregatzustände und Übergänge",
+    "theory": "Stoffe kommen fest, flüssig oder gasförmig vor. Die Übergänge heißen Schmelzen, Erstarren, Verdampfen, Kondensieren, Sublimieren und Resublimieren. Im Teilchenmodell sind Teilchen im Feststoff fest angeordnet, in der Flüssigkeit beweglich und im Gas frei und weit voneinander entfernt.",
+    "sample": "An einer kalten Brille beschlägt im Winter das Glas, wenn man ins Warme kommt (eigenes Beispiel).",
+    "worked": "Wasserdampf aus der Luft kondensiert an der kalten Fläche zu kleinen Tröpfchen.",
+    "exercises": [
+     "Benenne alle Übergänge zwischen den Aggregatzuständen.",
+     "Erkläre das Beschlagen der Brille.",
+     "Zeichne die Teilchen in Eis, Wasser und Dampf.",
+     "Was passiert beim Trocknen von Wäsche?",
+     "Nenne ein Beispiel für Sublimieren."
+    ],
+    "test": [
+     "Welche drei Aggregatzustände gibt es?",
+     "Wie heißt der Übergang von flüssig zu gasförmig?",
+     "Was passiert an der kalten Brille?",
+     "Wie sind Teilchen im Gas angeordnet?",
+     "Wie heißt der Übergang von fest zu flüssig?"
+    ],
+    "steps": [
+     "Bestimme Anfangs- und Endzustand.",
+     "Benenne den Übergang.",
+     "Gib an, ob Wärme zugeführt oder abgegeben wird.",
+     "Erkläre mit dem Teilchenmodell."
+    ],
+    "answers": [
+     "fest, flüssig, gasförmig",
+     "Verdampfen",
+     "Wasserdampf kondensiert",
+     "frei und weit voneinander entfernt",
+     "Schmelzen"
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l25": {
+   "de": {
+    "title": "Wärmetransport",
+    "theory": "Wärme kann auf drei Arten übertragen werden. Bei der Wärmeleitung wird sie in einem Körper weitergegeben, Metalle leiten gut. Bei der Wärmeströmung wird sie mit strömendem Wasser oder Luft transportiert. Bei der Wärmestrahlung gelangt sie ohne Stoff, etwa von der Sonne zur Erde. Wärmedämmung verringert alle drei Arten.",
+    "sample": "Ein Metalllöffel in heißem Tee wird schnell am Griff warm, ein Holzlöffel nicht (eigenes Beispiel).",
+    "worked": "Metall ist ein guter Wärmeleiter, Holz ein schlechter. Deshalb haben Töpfe oft Griffe aus Kunststoff.",
+    "exercises": [
+     "Ordne Heizkörper, Sonne und Löffel den Arten des Wärmetransports zu.",
+     "Warum haben Topfgriffe Kunststoff?",
+     "Wie funktioniert eine Thermoskanne?",
+     "Warum dämmt man Häuser?",
+     "Erkläre, wie ein Heizkörper einen ganzen Raum erwärmt."
+    ],
+    "test": [
+     "Welche drei Arten des Wärmetransports gibt es?",
+     "Welche Stoffe leiten Wärme gut?",
+     "Wie gelangt Wärme von der Sonne zur Erde?",
+     "Warum wird der Metalllöffel warm?",
+     "Was verringert Wärmedämmung?"
+    ],
+    "steps": [
+     "Beschreibe die Situation.",
+     "Bestimme, ob ein Stoff beteiligt ist.",
+     "Unterscheide Leitung, Strömung und Strahlung.",
+     "Begründe deine Zuordnung."
+    ],
+    "answers": [
+     "Leitung, Strömung und Strahlung",
+     "Metalle",
+     "durch Wärmestrahlung",
+     "Metall leitet Wärme gut",
+     "alle drei Arten"
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l26": {
+   "de": {
+    "title": "Wärmedämmung und Energiesparen",
+    "theory": "Gut gedämmte Häuser verlieren weniger Wärme und brauchen weniger Heizenergie. Dämmstoffe wie Mineralwolle oder Styropor enthalten viel eingeschlossene Luft, die Wärme schlecht leitet. Doppelt verglaste Fenster und dichte Türen verringern Verluste. Richtiges Lüften (kurz und kräftig) spart ebenfalls Energie.",
+    "sample": "Eine Wärmebildkamera zeigt bei einem alten Haus rote Flächen an Fenstern und Dach (eigenes Beispiel).",
+    "worked": "Dort entweicht viel Wärme. Eine Dämmung dieser Stellen spart Heizkosten und schont das Klima.",
+    "exercises": [
+     "Untersuche, welches Material Wasser im Becher am besten warm hält.",
+     "Warum dämmt eingeschlossene Luft gut?",
+     "Wie lüftet man energiesparend?",
+     "Was zeigt eine Wärmebildkamera?",
+     "Nenne fünf Tipps zum Energiesparen in der Schule."
+    ],
+    "test": [
+     "Warum dämmen Dämmstoffe gut?",
+     "Was zeigt die Wärmebildkamera am alten Haus?",
+     "Wie sollte man lüften?",
+     "Was verringern doppelt verglaste Fenster?",
+     "Was spart eine gute Dämmung?"
+    ],
+    "steps": [
+     "Finde die Stellen mit Wärmeverlust.",
+     "Bestimme die Art des Wärmetransports.",
+     "Wähle passende Dämmung.",
+     "Schätze die Einsparung ab."
+    ],
+    "answers": [
+     "sie enthalten eingeschlossene Luft",
+     "Wärmeverluste an Fenstern und Dach",
+     "kurz und kräftig",
+     "Wärmeverluste",
+     "Heizenergie und Kosten"
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l27": {
+   "de": {
+    "title": "Temperatur und übertragene Wärme",
+    "theory": "Die Temperatur beschreibt den thermischen Zustand eines Körpers, nicht seine gesamte gespeicherte Energie. Wärme bezeichnet Energie, die wegen eines Temperaturunterschieds übertragen wird. Für eine Erwärmung ohne Phasenübergang kann Q = m c ΔT verwendet werden, wenn die spezifische Wärmekapazität c im betrachteten Bereich näherungsweise konstant ist. Eine große Wassermenge braucht bei gleicher Temperaturerhöhung mehr Energie als eine kleine. Wärme fließt von selbst vom wärmeren zum kälteren Körper, bis ein Gleichgewicht erreicht ist.",
+    "sample": "0,20 kg Wasser werden um 5 K erwärmt; c wird mit 4200 J/(kg·K) angesetzt (eigenes Beispiel).",
+    "worked": "Q = 0,20 · 4200 · 5 J = 4200 J. Das ist die vom Wasser aufgenommene Wärme, nicht automatisch der gesamte Energiebedarf des Heizgeräts. Gefäß und Wärmeabgabe an die Umgebung müssen in einer realen Bilanz zusätzlich berücksichtigt werden.",
+    "exercises": [
+     "Berechne Q für 0,50 kg Wasser und 4 K Erwärmung bei c = 4200 J/(kg·K).",
+     "Vergleiche die Wärme für 0,20 und 0,40 kg bei gleicher Temperaturänderung.",
+     "Erkläre den Unterschied zwischen ΔT und der Anfangstemperatur.",
+     "Zeichne eine Energiebilanz mit Wasser, Gefäß und Umgebung.",
+     "Begründe, warum Wasser beim Sieden Energie ohne weitere Temperaturerhöhung aufnehmen kann."
+    ],
+    "test": [
+     "Welche Wärme nimmt das Wasser auf?",
+     "Ist Temperatur dasselbe wie Energie?",
+     "In welcher Richtung fließt Wärme von selbst?",
+     "Gilt Q = m c ΔT unverändert beim Sieden mit Phasenübergang?",
+     "Warum kann der Strombedarf größer als 4200 J sein?"
+    ],
+    "answers": [
+     "4200 J.",
+     "Nein, Temperatur beschreibt einen Zustand; Energie hat eine andere Bedeutung und Einheit.",
+     "Vom wärmeren zum kälteren Körper.",
+     "Nein, dann muss zusätzlich die Phasenänderungsenergie berücksichtigt werden.",
+     "Weil auch Gefäß und Umgebung Energie aufnehmen."
+    ],
+    "steps": [
+     "Prüfe, ob eine reine Erwärmung ohne Phasenwechsel vorliegt.",
+     "Schreibe Masse, Wärmekapazität und Temperaturänderung auf.",
+     "Berechne die Wärme mit passenden Einheiten.",
+     "Unterscheide aufgenommene Wärme und gesamte zugeführte Energie."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l28": {
+   "de": {
+    "title": "Wärmeströmung in Flüssigkeiten und Gasen",
+    "theory": "Bei Wärmeströmung transportiert ein bewegter Stoff Energie mit sich. In einem Schwerefeld kann erwärmte Luft wegen ihrer meist kleineren Dichte aufsteigen, während kühlere Luft nachströmt. Nicht Wärme als eigener Stoff steigt nach oben, sondern Luft wird bewegt. Ein Ventilator kann Strömung auch erzwingen. Wärmeleitung benötigt dagegen keinen solchen makroskopischen Stoffstrom. In der Wirklichkeit treten Leitung, Strömung und Strahlung häufig gleichzeitig auf.",
+    "sample": "Über einem warmen Heizkörper bildet sich eine aufsteigende Luftströmung (eigenes Beispiel).",
+    "worked": "Die erwärmte Luft dehnt sich bei annähernd gleichem Druck aus, ihre Dichte sinkt und sie erfährt gegenüber der Umgebung Auftrieb. Nachströmende kühlere Luft schließt den Umlauf. Das Modell erklärt Luftbewegung, behauptet aber nicht, dass der ganze Raum sofort dieselbe Temperatur hat.",
+    "exercises": [
+     "Zeichne einen Luftumlauf am Heizkörper.",
+     "Vergleiche natürliche und erzwungene Konvektion.",
+     "Erkläre den Unterschied zwischen Wärmeströmung und Wärmeleitung.",
+     "Beschreibe einen sicheren Strömungsnachweis ohne offene Flamme.",
+     "Begründe, warum die Aussage Wärme steigt immer nach oben ungenau ist."
+    ],
+    "test": [
+     "Was transportiert bei Konvektion Energie?",
+     "Warum steigt warme Luft oft auf?",
+     "Steigt ein Stoff namens Wärme nach oben?",
+     "Kann Strömung erzwungen werden?",
+     "Wie unterscheidet sich Wärmeleitung?"
+    ],
+    "answers": [
+     "Ein strömender Stoff.",
+     "Bei gleichem Druck ist ihre Dichte meist geringer, sodass sie Auftrieb erfährt.",
+     "Nein, bewegte Luft transportiert Energie.",
+     "Ja, zum Beispiel mit einem Ventilator oder einer Pumpe.",
+     "Sie überträgt Energie ohne notwendigen makroskopischen Stofftransport."
+    ],
+    "steps": [
+     "Bestimme das strömungsfähige Medium.",
+     "Vergleiche die Dichten bei den passenden Bedingungen.",
+     "Zeichne den aufsteigenden und den nachströmenden Anteil.",
+     "Trenne Strömung, Leitung und Strahlung begrifflich."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l29": {
+   "de": {
+    "title": "Zustandsgleichung des idealen Gases",
+    "theory": "Das ideale Gas ist ein Modell für viele dünne Gase bei hinreichendem Abstand von einer Kondensation. Die Zustandsgleichung pV = nRT verbindet Druck, Volumen, Stoffmenge und absolute Temperatur. Temperaturwerte müssen in Kelvin eingesetzt werden. Die Gleichung beschreibt Gleichgewichtszustände; ein bestimmter Prozess benötigt weitere Angaben, etwa konstanten Druck oder konstante Temperatur. Reale Wechselwirkungen und das Eigenvolumen der Teilchen werden im Modell vernachlässigt. Bei hohen Dichten oder nahe dem Phasenübergang kann dies unzulässig sein.",
+    "sample": "Ein abgeschlossenes ideales Gas wird bei konstantem Volumen von 300 K auf 330 K erwärmt; anfangs herrschen 100 kPa (eigenes Beispiel).",
+    "worked": "Für konstantes n und V gilt p₂/p₁ = T₂/T₁. Daher p₂ = 100 kPa · 330/300 = 110 kPa. Eine Rechnung mit Temperaturen in Grad Celsius würde hier ein falsches Verhältnis liefern.",
+    "exercises": [
+     "Berechnen Sie den Druckfaktor beim Erwärmen von 280 auf 350 K bei konstantem Volumen.",
+     "Beschreiben Sie eine isotherme Volumenverdoppelung eines idealen Gases.",
+     "Rechnen Sie 27 °C in Kelvin um.",
+     "Nennen Sie Grenzen des Modells bei Kondensation.",
+     "Vergleichen Sie isochore und isobare Zustandsänderungen."
+    ],
+    "test": [
+     "Wie groß ist der Enddruck?",
+     "Welche Temperaturskala ist erforderlich?",
+     "Was muss für p proportional T konstant bleiben?",
+     "Sind Teilchen im Modell völlig unbeweglich?",
+     "Wann wird das Modell besonders fragwürdig?"
+    ],
+    "answers": [
+     "110 kPa.",
+     "Kelvin.",
+     "Volumen und Stoffmenge.",
+     "Nein, sie bewegen sich; ihre Bewegung ist für den Gasdruck wesentlich.",
+     "Bei hoher Dichte und nahe einer Kondensation."
+    ],
+    "steps": [
+     "Schreiben Sie die Bedingungen des Gasprozesses auf.",
+     "Rechnen Sie Temperaturen in Kelvin um.",
+     "Kürzen Sie nur tatsächlich konstante Größen.",
+     "Prüfen Sie, ob ein ideales Gas eine angemessene Näherung ist."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l30": {
+   "de": {
+    "title": "Erster Hauptsatz und innere Energie",
+    "theory": "Der erste Hauptsatz ist eine Energiebilanz für ein thermodynamisches System. Mit der Vorzeichenkonvention Arbeit am System positiv gilt ΔU = Q + W. Q ist Wärme zum System, W die am System verrichtete Arbeit. Eine andere Konvention für vom System verrichtete Arbeit ist ebenso möglich, muss aber ausdrücklich genannt und konsistent benutzt werden. Innere Energie ist eine Zustandsgröße; Wärme und Arbeit beschreiben Übertragungswege. Ohne Kenntnis des Systems folgt aus einer Energieänderung nicht unmittelbar eine bestimmte Temperaturänderung.",
+    "sample": "Ein Gas erhält 500 J Wärme und leistet dabei 180 J Arbeit an seiner Umgebung (eigenes Beispiel).",
+    "worked": "Bei Arbeit am System positiv ist W = −180 J. Somit ΔU = 500 J − 180 J = 320 J. Das Gas hat netto Energie aufgenommen. Für eine Temperaturänderung wären unter anderem Stoffmenge und Wärmekapazität nötig.",
+    "exercises": [
+     "Berechnen Sie ΔU bei 800 J zugeführter Wärme und 250 J Arbeit durch das System.",
+     "Beschreiben Sie adiabatische Kompression mit Ihrer Vorzeichenkonvention.",
+     "Zeichnen Sie Energieflüsse über eine Systemgrenze.",
+     "Vergleichen Sie zwei Prozesse mit derselben Änderung der inneren Energie.",
+     "Begründen Sie, warum Wärme keine gespeicherte Zustandsgröße ist."
+    ],
+    "test": [
+     "Wie groß ist ΔU im Beispiel?",
+     "Welches Vorzeichen hat Arbeit durch das Gas in der genannten Konvention?",
+     "Sind Wärme und Arbeit gespeicherte Zustandsgrößen?",
+     "Ist innere Energie eine Zustandsgröße?",
+     "Folgt aus 320 J allein eine Temperaturänderung in Kelvin?"
+    ],
+    "answers": [
+     "320 J.",
+     "Ein negatives.",
+     "Nein, sie bezeichnen Arten der Energieübertragung.",
+     "Ja.",
+     "Nein, dafür fehlen weitere Systemeigenschaften."
+    ],
+    "steps": [
+     "Legen Sie die Systemgrenze und Vorzeichenkonvention fest.",
+     "Ordnen Sie jedem Energietransfer das richtige Vorzeichen zu.",
+     "Addieren Sie Wärme und Arbeit am System.",
+     "Unterscheiden Sie Energieänderung und Temperaturänderung."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l31": {
+   "de": {
+    "title": "Wärmekraftmaschine und Wärmepumpe",
+    "theory": "Eine zyklische Wärmekraftmaschine nimmt Wärme von einem warmen Reservoir auf, gibt einen Teil an ein kälteres Reservoir ab und liefert netto Arbeit. Ihr Wirkungsgrad ist die abgegebene Nutzarbeit geteilt durch die aufgenommene Wärme. Der zweite Hauptsatz begrenzt die Umwandlung; eine Maschine mit nur einem Wärmebad kann im Kreisprozess nicht dessen gesamte Wärme in Arbeit verwandeln. Eine Wärmepumpe verwendet dagegen zugeführte Arbeit, um zusätzlich Wärme aus der Umgebung zu transportieren. Ihre Leistungszahl darf größer als eins sein, ohne Energie zu erzeugen.",
+    "sample": "Eine Maschine erhält pro Zyklus 1000 J Wärme und gibt 650 J an das kalte Reservoir ab (eigenes Beispiel).",
+    "worked": "Die Nutzarbeit ist 1000 J − 650 J = 350 J. Der Wirkungsgrad beträgt 350/1000 = 0,35 = 35 %. Eine Wärmepumpe mit 300 J Arbeit und 900 J aufgenommener Umweltwärme liefert dagegen 1200 J Heizwärme bei Leistungszahl 4.",
+    "exercises": [
+     "Bestimmen Sie den Wirkungsgrad bei 2000 J Aufnahme und 1200 J Abwärme.",
+     "Berechnen Sie die Heizwärme bei 400 J Arbeit und 1000 J Umweltwärme.",
+     "Vergleichen Sie Wirkungsgrad und Leistungszahl.",
+     "Zeichnen Sie die Energiebilanz einer Wärmekraftmaschine.",
+     "Erklären Sie, warum ein Perpetuum mobile aus einem einzigen Wärmebad nicht funktioniert."
+    ],
+    "test": [
+     "Wie viel Arbeit liefert die Maschine?",
+     "Wie groß ist ihr Wirkungsgrad?",
+     "Wie viel Heizwärme liefert die beschriebene Wärmepumpe?",
+     "Wie groß ist ihre Leistungszahl?",
+     "Verletzt eine Leistungszahl 4 die Energieerhaltung?"
+    ],
+    "answers": [
+     "350 J.",
+     "35 %.",
+     "1200 J.",
+     "4.",
+     "Nein, zusätzlich zur Arbeit wird Umweltwärme transportiert."
+    ],
+    "steps": [
+     "Unterscheiden Sie Maschine und Wärmepumpe.",
+     "Erstellen Sie die Energiebilanz eines vollständigen Zyklus.",
+     "Teilen Sie die gewünschte Nutzgröße durch die passende Eingangsgröße.",
+     "Verwechseln Sie Leistungszahl und thermischen Wirkungsgrad nicht."
+    ]
+   }
+  }
+ }
+}

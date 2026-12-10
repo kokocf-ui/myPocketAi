@@ -109,7 +109,7 @@ const SUBJECT_KNOWN={history:{'RO':{beginner:['4'],lower:['5','6','7','8'],mediu
   'IT':{beginner:['P1','P2','P3','P4','P5'],lower:['M1','M2','M3'],medium:['S1','S2','S3','S4','S5'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}},
  // Sciences (index.js scienceYearGroups): RO Biology primary = Științe ale
  // naturii III–IV, Biology from grade 5, Physics from 6, Chemistry from 7.
- physics:{'RO':{lower:['6','7','8'],medium:['9','10','11','12']},
+ physics:{'AT':{lower:['6','7','8'],medium:['9','10','11','12']},'RO':{lower:['6','7','8'],medium:['9','10','11','12']},
   // Germany (Hessen G9): Physik Sek I 7-10, Oberstufe E/Q1-Q4 = 11-13, Bachelor Physik years 1..3.
   'DE':{lower:['7','8','9','10'],medium:['11','12','13'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
   // France: physique-chimie cycle 4 5e-3e (BO 31/2020), 2nde, 1re spé, Terminale spé (physique part); Licence Physique L1-L3 (Sorbonne).

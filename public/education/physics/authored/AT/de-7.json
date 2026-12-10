@@ -1,0 +1,1121 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "AT",
+ "stage": "lower",
+ "grade": "7",
+ "version": "1e4926ce826f13ab71a8c5b101817d206fc80bc765d5cf799606e82661bdde99",
+ "source": "https://www.oebv.at/flippingbook/9783209123206/",
+ "sourceTitle": "Physik verstehen 3 (öbv), Schulbuch mit E-Book, ISBN 9783209123206, SBN 220382; MS/AHS-Unterstufe 3. Klasse = 7. Schulstufe, Lehrplan 2023. Approbation: 23. August 2024. Themenabgleich mit dem Inhaltsverzeichnis des zugehörigen Arbeitshefts ISBN 9783209123244: https://www.oebv.at/flippingbook/9783209123244/ . Originale ergänzende Lernmaterialien, keine Texte oder Aufgaben aus dem Schulbuch. Erklärungen aus dem eigenen DE-Bestand nach österreichischer Themenfolge ausgewählt und durch eigene neue Lektionen ergänzt. Keine vollständige Abdeckung jeder Buchseite, keine unabhängige Fachbegutachtung.",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Österreich · Physik · 7. Schulstufe",
+  "Wir lernen",
+  "Eigenes Beispiel",
+  "Erklärung",
+  "Übungen",
+  "Teste dich",
+  "Originale ergänzende Übungen zu Lehrbuchthemen; keine offiziellen Prüfungsaufgaben und kein Ersatz für das Schulbuch.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Bewegungen und Kräfte",
+   "keys": [
+    "eu-year-at-lower-7-l01",
+    "eu-year-at-lower-7-l02",
+    "eu-year-at-lower-7-l03",
+    "eu-year-at-lower-7-l04",
+    "eu-year-at-lower-7-l05",
+    "eu-year-at-lower-7-l06",
+    "eu-year-at-lower-7-l07",
+    "eu-year-at-lower-7-l08",
+    "eu-year-at-lower-7-l09"
+   ]
+  },
+  {
+   "title": "Elektrizität und Magnetismus",
+   "keys": [
+    "eu-year-at-lower-7-l10",
+    "eu-year-at-lower-7-l11",
+    "eu-year-at-lower-7-l12",
+    "eu-year-at-lower-7-l13",
+    "eu-year-at-lower-7-l14",
+    "eu-year-at-lower-7-l15",
+    "eu-year-at-lower-7-l16",
+    "eu-year-at-lower-7-l17",
+    "eu-year-at-lower-7-l18",
+    "eu-year-at-lower-7-l19",
+    "eu-year-at-lower-7-l20",
+    "eu-year-at-lower-7-l21",
+    "eu-year-at-lower-7-l22"
+   ]
+  },
+  {
+   "title": "Ohne Energie geht nichts",
+   "keys": [
+    "eu-year-at-lower-7-l23",
+    "eu-year-at-lower-7-l24",
+    "eu-year-at-lower-7-l25",
+    "eu-year-at-lower-7-l26",
+    "eu-year-at-lower-7-l27",
+    "eu-year-at-lower-7-l28",
+    "eu-year-at-lower-7-l29",
+    "eu-year-at-lower-7-l30"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-at-lower-7-l01": {
+   "de": {
+    "title": "Bewegung und Ruhe",
+    "theory": "Ob ein Körper ruht oder sich bewegt, hängt vom Bezugspunkt ab. Ein Fahrgast sitzt im Zug relativ zum Zug in Ruhe, bewegt sich aber relativ zum Bahnsteig. Bewegungen unterscheidet man nach ihrer Bahn (geradlinig, kreisförmig, beliebig) und danach, ob sie gleichförmig oder ungleichförmig sind.",
+    "sample": "Ein Kind im fahrenden Bus wirft einen Ball senkrecht nach oben und fängt ihn wieder (eigenes Beispiel).",
+    "worked": "Für das Kind fliegt der Ball gerade hoch. Für einen Beobachter an der Straße beschreibt er einen Bogen.",
+    "exercises": [
+     "Beschreibe die Bewegung eines Fahrgasts aus zwei Bezugssystemen.",
+     "Ordne Bewegungen nach ihrer Bahn.",
+     "Nenne eine gleichförmige und eine ungleichförmige Bewegung.",
+     "Warum scheint die Sonne sich zu bewegen?",
+     "Beschreibe die Bahn eines Kettenkarussells."
+    ],
+    "test": [
+     "Wovon hängt ab, ob ein Körper ruht?",
+     "Ruht der Fahrgast relativ zum Bahnsteig?",
+     "Welche Bahn sieht der Beobachter an der Straße?",
+     "Was ist eine gleichförmige Bewegung?",
+     "Nenne eine kreisförmige Bewegung."
+    ],
+    "steps": [
+     "Lege den Bezugspunkt fest.",
+     "Beschreibe die Lageänderung.",
+     "Bestimme die Bahnform.",
+     "Prüfe, ob die Geschwindigkeit gleich bleibt."
+    ],
+    "answers": [
+     "vom Bezugspunkt",
+     "nein, er bewegt sich",
+     "einen Bogen",
+     "eine Bewegung mit gleichbleibender Geschwindigkeit",
+     "das Riesenrad"
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l02": {
+   "de": {
+    "title": "Geschwindigkeit",
+    "theory": "Die Geschwindigkeit gibt an, welchen Weg ein Körper in einer bestimmten Zeit zurücklegt: v = s : t. Einheiten sind Meter pro Sekunde (m/s) und Kilometer pro Stunde (km/h); 1 m/s = 3,6 km/h. Die Durchschnittsgeschwindigkeit ist der Gesamtweg geteilt durch die Gesamtzeit.",
+    "sample": "Ein Radfahrer fährt 18 km in einer Stunde (eigenes Beispiel).",
+    "worked": "Seine Durchschnittsgeschwindigkeit beträgt 18 km/h, das sind 5 m/s. Unterwegs war er mal schneller, mal langsamer.",
+    "exercises": [
+     "Berechne die Geschwindigkeit eines Läufers, der 100 m in 12,5 s läuft.",
+     "Rechne 72 km/h in m/s um.",
+     "Wie lange braucht ein Zug mit 200 km/h für 500 km?",
+     "Miss deine Gehgeschwindigkeit auf dem Schulhof.",
+     "Warum ist die Durchschnittsgeschwindigkeit kleiner als die Höchstgeschwindigkeit?"
+    ],
+    "test": [
+     "Wie berechnet man die Geschwindigkeit?",
+     "Wie viele km/h sind 1 m/s?",
+     "Welche Geschwindigkeit hat der Radfahrer in m/s?",
+     "Was ist die Durchschnittsgeschwindigkeit?",
+     "In welcher Einheit misst man Geschwindigkeit physikalisch?"
+    ],
+    "steps": [
+     "Notiere Weg und Zeit.",
+     "Rechne in passende Einheiten um.",
+     "Teile den Weg durch die Zeit.",
+     "Gib das Ergebnis mit Einheit an."
+    ],
+    "answers": [
+     "v = s : t",
+     "3,6 km/h",
+     "5 m/s",
+     "Gesamtweg durch Gesamtzeit",
+     "m/s"
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l03": {
+   "de": {
+    "title": "Weg-Zeit-Diagramme",
+    "theory": "Im Weg-Zeit-Diagramm trägt man die Zeit nach rechts und den Weg nach oben ab. Eine gleichförmige Bewegung ergibt eine Gerade; je steiler sie ist, desto größer ist die Geschwindigkeit. Eine waagerechte Linie bedeutet Stillstand. Aus dem Diagramm liest man Weg, Zeit und Geschwindigkeit ab.",
+    "sample": "Zwei Schüler gehen zur Schule; die Gerade von Lena ist steiler als die von Tim (eigenes Beispiel).",
+    "worked": "Lena ist schneller, denn sie legt in gleicher Zeit mehr Weg zurück.",
+    "exercises": [
+     "Zeichne das Diagramm für 2 m/s über 10 s.",
+     "Lies aus einem Diagramm die Geschwindigkeit ab.",
+     "Was bedeutet eine waagerechte Linie?",
+     "Vergleiche zwei Bewegungen im selben Diagramm.",
+     "Erstelle ein Diagramm aus Messwerten einer Spielzeugauto-Fahrt."
+    ],
+    "test": [
+     "Was trägt man nach oben ab?",
+     "Welche Linie ergibt eine gleichförmige Bewegung?",
+     "Was bedeutet eine steilere Gerade?",
+     "Wer ist im Beispiel schneller?",
+     "Was bedeutet eine waagerechte Linie im Diagramm?"
+    ],
+    "steps": [
+     "Lege die Achsen mit Einheiten an.",
+     "Trage die Messpunkte ein.",
+     "Verbinde sie zu einer Linie.",
+     "Lies Geschwindigkeit aus der Steigung ab."
+    ],
+    "answers": [
+     "den Weg",
+     "eine Gerade",
+     "eine größere Geschwindigkeit",
+     "Lena",
+     "Stillstand"
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l04": {
+   "de": {
+    "title": "Beschleunigte Bewegungen im Alltag",
+    "theory": "Ändert sich die Geschwindigkeit, ist die Bewegung beschleunigt oder verzögert. Beim Anfahren wird ein Auto schneller, beim Bremsen langsamer. Auch eine Richtungsänderung bei gleicher Geschwindigkeit ist physikalisch eine Beschleunigung. Im Weg-Zeit-Diagramm ergibt eine beschleunigte Bewegung eine gekrümmte Kurve.",
+    "sample": "Ein Auto beschleunigt in 10 Sekunden von 0 auf 100 km/h (eigenes Beispiel).",
+    "worked": "Die Geschwindigkeit nimmt in jeder Sekunde um etwa 10 km/h zu. Im Diagramm wird die Kurve immer steiler.",
+    "exercises": [
+     "Nenne drei Beispiele für beschleunigte Bewegungen.",
+     "Warum ist eine Kurvenfahrt eine Beschleunigung?",
+     "Zeichne ein Weg-Zeit-Diagramm für ein anfahrendes Auto.",
+     "Wie sieht das Diagramm beim Bremsen aus?",
+     "Vergleiche Anhalteweg bei 30 und 50 km/h."
+    ],
+    "test": [
+     "Wann ist eine Bewegung beschleunigt?",
+     "Ist eine Kurvenfahrt mit gleichem Tempo beschleunigt?",
+     "Wie sieht eine beschleunigte Bewegung im Weg-Zeit-Diagramm aus?",
+     "Um wie viel nimmt die Geschwindigkeit im Beispiel pro Sekunde zu?",
+     "Wie nennt man das Langsamerwerden?"
+    ],
+    "steps": [
+     "Beobachte die Geschwindigkeit.",
+     "Prüfe Betrag und Richtung.",
+     "Entscheide: beschleunigt oder gleichförmig.",
+     "Zeichne das Diagramm."
+    ],
+    "answers": [
+     "wenn sich die Geschwindigkeit ändert",
+     "ja, weil sich die Richtung ändert",
+     "als gekrümmte Kurve",
+     "um etwa 10 km/h",
+     "Verzögerung"
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l05": {
+   "de": {
+    "title": "Kräfte und ihre Wirkungen",
+    "theory": "Kräfte erkennt man an ihren Wirkungen: Sie können einen Körper verformen oder seine Bewegung ändern, also schneller, langsamer machen oder die Richtung ändern. Eine Kraft hat einen Betrag, eine Richtung und einen Angriffspunkt; man zeichnet sie als Pfeil. Die Einheit der Kraft ist das Newton (N).",
+    "sample": "Ein Fußballspieler schießt den ruhenden Ball (eigenes Beispiel).",
+    "worked": "Die Kraft des Fußes setzt den Ball in Bewegung und verformt ihn kurz. Beide Wirkungen zeigen, dass eine Kraft wirkt.",
+    "exercises": [
+     "Nenne zu jeder Kraftwirkung ein Beispiel.",
+     "Zeichne einen Kraftpfeil von 20 N nach rechts (1 cm = 10 N).",
+     "Woran erkennt man, dass auf einen Ball eine Kraft wirkt?",
+     "Was gehört zur vollständigen Angabe einer Kraft?",
+     "Welche Kraft wirkt beim Bremsen eines Fahrrads?"
+    ],
+    "test": [
+     "Welche Wirkungen haben Kräfte?",
+     "Wie stellt man eine Kraft dar?",
+     "In welcher Einheit misst man Kraft?",
+     "Was bewirkt die Kraft des Fußes?",
+     "Was gehört zu einer Kraft außer dem Betrag?"
+    ],
+    "steps": [
+     "Beschreibe die beobachtete Wirkung.",
+     "Bestimme den Körper, der die Kraft ausübt.",
+     "Lege Richtung und Angriffspunkt fest.",
+     "Zeichne den Kraftpfeil maßstabsgerecht."
+    ],
+    "answers": [
+     "Verformung und Bewegungsänderung",
+     "als Pfeil",
+     "in Newton",
+     "sie setzt den Ball in Bewegung",
+     "Richtung und Angriffspunkt"
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l06": {
+   "de": {
+    "title": "Gewichtskraft und Masse",
+    "theory": "Die Masse gibt an, wie schwer und träge ein Körper ist; sie wird in Kilogramm gemessen und ist überall gleich. Die Gewichtskraft ist die Kraft, mit der ein Körper von der Erde angezogen wird. Auf der Erde gilt F = m · g mit g ≈ 9,81 N/kg. Auf dem Mond ist g nur etwa 1,6 N/kg.",
+    "sample": "Ein Astronaut hat eine Masse von 80 kg (eigenes Beispiel).",
+    "worked": "Auf der Erde ist seine Gewichtskraft etwa 785 N, auf dem Mond nur etwa 130 N. Seine Masse bleibt gleich.",
+    "exercises": [
+     "Berechne die Gewichtskraft eines 5-kg-Sacks auf der Erde.",
+     "Unterscheide Masse und Gewichtskraft.",
+     "Wie groß ist deine Gewichtskraft auf dem Mond?",
+     "Warum zeigt eine Personenwaage eigentlich eine Kraft an?",
+     "Bestimme die Gewichtskraft verschiedener Gegenstände."
+    ],
+    "test": [
+     "In welcher Einheit misst man die Masse?",
+     "Wie berechnet man die Gewichtskraft?",
+     "Wie groß ist g auf der Erde?",
+     "Ändert sich die Masse des Astronauten auf dem Mond?",
+     "Wie groß ist seine Gewichtskraft auf dem Mond ungefähr?"
+    ],
+    "steps": [
+     "Notiere die Masse in kg.",
+     "Wähle den Ortsfaktor g.",
+     "Multipliziere m mit g.",
+     "Gib die Kraft in Newton an."
+    ],
+    "answers": [
+     "in Kilogramm",
+     "F = m · g",
+     "etwa 9,81 N/kg",
+     "nein",
+     "etwa 130 N"
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l07": {
+   "de": {
+    "title": "Trägheit",
+    "theory": "Jeder Körper behält seinen Bewegungszustand bei, solange keine Kraft auf ihn wirkt: Er bleibt in Ruhe oder bewegt sich gleichförmig geradlinig weiter. Diese Eigenschaft heißt Trägheit; sie ist umso größer, je größer die Masse ist. Gurte und Kopfstützen im Auto schützen vor den Folgen der Trägheit.",
+    "sample": "Bei einer Vollbremsung werden die Fahrgäste nach vorn gedrückt (eigenes Beispiel).",
+    "worked": "Ihr Körper will sich mit der alten Geschwindigkeit weiterbewegen. Der Gurt bremst sie mit dem Auto ab.",
+    "exercises": [
+     "Erkläre, warum man sich im Auto anschnallen muss.",
+     "Ziehe ein Blatt schnell unter einem Glas weg und erkläre.",
+     "Warum fällt man im anfahrenden Bus nach hinten?",
+     "Wozu dienen Kopfstützen?",
+     "Warum ist ein voll beladener Lkw schwerer zu bremsen?"
+    ],
+    "test": [
+     "Was ist Trägheit?",
+     "Wovon hängt die Trägheit ab?",
+     "Was passiert mit Fahrgästen bei einer Vollbremsung?",
+     "Wovor schützt der Gurt?",
+     "Was macht ein Körper ohne Krafteinwirkung?"
+    ],
+    "steps": [
+     "Beschreibe den Bewegungszustand vorher.",
+     "Beschreibe die Änderung des Fahrzeugs.",
+     "Erkläre, was der träge Körper tut.",
+     "Nenne eine Schutzmaßnahme."
+    ],
+    "answers": [
+     "das Beibehalten des Bewegungszustands",
+     "von der Masse",
+     "sie werden nach vorn gedrückt",
+     "vor den Folgen der Trägheit",
+     "er bleibt in Ruhe oder bewegt sich gleichförmig weiter"
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l08": {
+   "de": {
+    "title": "Kräfte addieren und zerlegen",
+    "theory": "Wirken mehrere Kräfte auf einen Körper, ergibt sich eine resultierende Kraft. Gleich gerichtete Kräfte werden addiert, entgegengesetzte subtrahiert. Wirken Kräfte in verschiedene Richtungen, bestimmt man die Resultierende zeichnerisch mit dem Kräfteparallelogramm. Sind alle Kräfte im Gleichgewicht, ist die Resultierende null.",
+    "sample": "Beim Tauziehen ziehen links 600 N und rechts 650 N (eigenes Beispiel).",
+    "worked": "Die Resultierende beträgt 50 N nach rechts. Die rechte Mannschaft gewinnt.",
+    "exercises": [
+     "Bestimme die Resultierende zweier gleich gerichteter Kräfte von 30 N und 20 N.",
+     "Zeichne ein Kräfteparallelogramm für 40 N und 30 N im rechten Winkel.",
+     "Wann herrscht Kräftegleichgewicht?",
+     "Erkläre, warum eine Lampe an der Decke ruht.",
+     "Zerlege die Gewichtskraft auf einer schiefen Ebene zeichnerisch."
+    ],
+    "test": [
+     "Was ist die resultierende Kraft?",
+     "Wie verrechnet man entgegengesetzte Kräfte?",
+     "Welche Resultierende ergibt sich beim Tauziehen?",
+     "Womit bestimmt man die Resultierende bei verschiedenen Richtungen?",
+     "Wie groß ist die Resultierende im Gleichgewicht?"
+    ],
+    "steps": [
+     "Zeichne alle Kräfte als Pfeile.",
+     "Prüfe die Richtungen.",
+     "Addiere oder konstruiere das Parallelogramm.",
+     "Lies die Resultierende ab."
+    ],
+    "answers": [
+     "die Gesamtwirkung aller Kräfte",
+     "man subtrahiert sie",
+     "50 N nach rechts",
+     "mit dem Kräfteparallelogramm",
+     "null"
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l09": {
+   "de": {
+    "title": "Reibung",
+    "theory": "Reibung tritt auf, wenn Körper aufeinander gleiten, rollen oder haften. Haftreibung ist größer als Gleitreibung, Rollreibung ist am kleinsten. Reibung kann nützlich sein, etwa beim Gehen und Bremsen, oder störend, etwa als Verschleiß in Maschinen. Schmiermittel verringern, Profile erhöhen die Reibung.",
+    "sample": "Im Winter streut man Sand auf vereiste Gehwege (eigenes Beispiel).",
+    "worked": "Der Sand erhöht die Reibung zwischen Schuh und Boden. So rutscht man weniger.",
+    "exercises": [
+     "Miss Haft- und Gleitreibung eines Holzklotzes.",
+     "Nenne Beispiele für nützliche und störende Reibung.",
+     "Warum haben Autoreifen ein Profil?",
+     "Warum werden Fahrradketten geölt?",
+     "Vergleiche Reibung auf Holz, Teppich und Glas."
+    ],
+    "test": [
+     "Welche Arten der Reibung gibt es?",
+     "Welche Reibung ist am kleinsten?",
+     "Warum streut man Sand auf Eis?",
+     "Was verringert die Reibung?",
+     "Welche Reibung ist größer, Haft- oder Gleitreibung?"
+    ],
+    "steps": [
+     "Ziehe den Körper mit dem Kraftmesser.",
+     "Miss die Kraft beim Losreißen.",
+     "Miss die Kraft beim gleichmäßigen Ziehen.",
+     "Vergleiche die Werte."
+    ],
+    "answers": [
+     "Haft-, Gleit- und Rollreibung",
+     "die Rollreibung",
+     "um die Reibung zu erhöhen",
+     "Schmiermittel",
+     "die Haftreibung"
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l10": {
+   "de": {
+    "title": "Positive und negative Ladung",
+    "theory": "Es gibt zwei Arten elektrischer Ladung: positive und negative. Gleichnamige Ladungen stoßen sich ab, ungleichnamige ziehen sich an. Atome bestehen aus einem positiv geladenen Kern und negativ geladenen Elektronen. Reibt man zwei Stoffe aneinander, können Elektronen übergehen; ein Körper wird negativ, der andere positiv.",
+    "sample": "Ein an einem Pullover geriebener Luftballon bleibt an der Wand haften (eigenes Beispiel).",
+    "worked": "Elektronen sind vom Pullover auf den Ballon übergegangen. Der negativ geladene Ballon zieht Ladungen in der Wand an.",
+    "exercises": [
+     "Reibe einen Kunststoffstab und nähere ihn kleinen Papierschnipseln.",
+     "Erkläre, warum sich zwei geriebene Ballons abstoßen.",
+     "Warum bekommt man manchmal an einer Türklinke einen Schlag?",
+     "Zeichne ein Atom mit Kern und Elektronen.",
+     "Was passiert beim Reiben mit den Elektronen?"
+    ],
+    "test": [
+     "Welche zwei Ladungsarten gibt es?",
+     "Was machen ungleichnamige Ladungen?",
+     "Woraus besteht ein Atom?",
+     "Welche Ladung haben Elektronen?",
+     "Warum haftet der Ballon an der Wand?"
+    ],
+    "steps": [
+     "Reibe die beiden Stoffe aneinander.",
+     "Bestimme, wohin die Elektronen wandern.",
+     "Gib die Ladung beider Körper an.",
+     "Erkläre Anziehung oder Abstoßung."
+    ],
+    "answers": [
+     "positive und negative",
+     "sie ziehen sich an",
+     "aus Kern und Elektronen",
+     "negativ",
+     "er ist geladen und zieht Ladungen an"
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l11": {
+   "de": {
+    "title": "Strom als fließende Ladung",
+    "theory": "Elektrischer Strom ist die gerichtete Bewegung von Ladungsträgern. In Metallen bewegen sich freie Elektronen vom Minuspol zum Pluspol der Quelle. Die technische Stromrichtung wurde früher festgelegt und verläuft von Plus nach Minus. Eine Spannungsquelle hält die Ladungstrennung aufrecht und treibt den Strom an.",
+    "sample": "In einem Draht stoßen Elektronen ständig an Atomrümpfe, wandern aber insgesamt langsam vorwärts (eigenes Beispiel).",
+    "worked": "Trotzdem leuchtet die Lampe sofort, weil sich alle Elektronen im Draht gleichzeitig in Bewegung setzen.",
+    "exercises": [
+     "Erkläre den Strom mit dem Wassermodell.",
+     "Unterscheide Elektronenrichtung und technische Stromrichtung.",
+     "Warum leuchtet die Lampe sofort?",
+     "Welche Aufgabe hat die Batterie?",
+     "Zeichne die Elektronenbewegung in einem Stromkreis."
+    ],
+    "test": [
+     "Was ist elektrischer Strom?",
+     "Welche Ladungsträger bewegen sich in Metallen?",
+     "Wie verläuft die technische Stromrichtung?",
+     "Was macht eine Spannungsquelle?",
+     "Warum geht das Licht beim Einschalten ohne Verzögerung an?"
+    ],
+    "steps": [
+     "Zeichne Quelle mit Plus- und Minuspol.",
+     "Zeichne den geschlossenen Kreis.",
+     "Markiere die Elektronenrichtung.",
+     "Markiere die technische Stromrichtung."
+    ],
+    "answers": [
+     "gerichtete Bewegung von Ladungsträgern",
+     "freie Elektronen",
+     "von Plus nach Minus",
+     "sie treibt den Strom an",
+     "alle Elektronen bewegen sich gleichzeitig"
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l12": {
+   "de": {
+    "title": "Die elektrische Spannung",
+    "theory": "Die Spannung U ist der Antrieb des Stroms; sie gibt an, wie viel Energie die Ladung von der Quelle erhält. Ihre Einheit ist das Volt (V). Man misst sie mit einem Voltmeter, das parallel zum Bauteil geschaltet wird. Batterien haben 1,5 V oder 9 V, die Steckdose 230 V.",
+    "sample": "An einer Batterie misst man 1,5 V, an zwei hintereinander geschalteten 3 V (eigenes Beispiel).",
+    "worked": "In Reihe geschaltete Quellen addieren ihre Spannungen. So erreichen Geräte die nötige Spannung.",
+    "exercises": [
+     "Miss die Spannung verschiedener Batterien.",
+     "Wie schaltet man ein Voltmeter?",
+     "Welche Spannung haben drei in Reihe geschaltete 1,5-V-Batterien?",
+     "Warum ist die Steckdose gefährlich?",
+     "Vergleiche Spannung und Stromstärke mit dem Wassermodell."
+    ],
+    "test": [
+     "Was gibt die Spannung an?",
+     "Welche Einheit hat die Spannung?",
+     "Wie wird ein Voltmeter geschaltet?",
+     "Welche Spannung haben zwei Batterien in Reihe im Beispiel?",
+     "Welche Spannung hat die Steckdose?"
+    ],
+    "steps": [
+     "Lasse den Stromkreis geschlossen.",
+     "Schalte das Voltmeter parallel zum Bauteil.",
+     "Danach: Beachte die Polung.",
+     "Zum Schluss: Lies den Wert ab."
+    ],
+    "answers": [
+     "den Antrieb des Stroms",
+     "Volt",
+     "parallel",
+     "3 V",
+     "230 V"
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l13": {
+   "de": {
+    "title": "Der geschlossene Stromkreis",
+    "theory": "Eine Lampe leuchtet nur, wenn ein geschlossener Stromkreis vorliegt: Batterie, Leitungen und Lampe müssen lückenlos verbunden sein. Ein Schalter öffnet oder schließt den Kreis. Stromkreise zeichnet man mit Schaltzeichen, zum Beispiel für Batterie, Lampe, Schalter und Leitung.",
+    "sample": "Eine Taschenlampe leuchtet nicht, obwohl die Batterie neu ist (eigenes Beispiel).",
+    "worked": "Vielleicht ist der Kreis an einer Kontaktstelle unterbrochen. Erst wenn alles verbunden ist, fließt Strom.",
+    "exercises": [
+     "Baue einen Stromkreis mit Batterie, Lampe und Schalter.",
+     "Zeichne den Schaltplan einer Taschenlampe.",
+     "Finde den Fehler in einem gezeichneten Stromkreis.",
+     "Was passiert, wenn der Schalter geöffnet wird?",
+     "Zeichne die Schaltzeichen für Batterie, Lampe und Schalter."
+    ],
+    "test": [
+     "Wann leuchtet eine Lampe?",
+     "Was macht ein Schalter?",
+     "Warum leuchtet die Beispiel-Taschenlampe nicht?",
+     "Womit zeichnet man Stromkreise?",
+     "Was gehört zu einem einfachen Stromkreis?"
+    ],
+    "steps": [
+     "Verbinde einen Pol der Batterie mit der Lampe.",
+     "Verbinde die Lampe mit dem Schalter.",
+     "Führe eine Leitung zum anderen Pol zurück.",
+     "Schließe den Schalter und prüfe."
+    ],
+    "answers": [
+     "bei einem geschlossenen Stromkreis",
+     "er öffnet oder schließt den Kreis",
+     "der Kreis ist unterbrochen",
+     "mit Schaltzeichen",
+     "Batterie, Leitungen und Lampe"
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l14": {
+   "de": {
+    "title": "Die elektrische Stromstärke",
+    "theory": "Die Stromstärke I gibt an, wie viel Ladung pro Sekunde durch einen Leiterquerschnitt fließt. Ihre Einheit ist das Ampere (A). Man misst sie mit einem Amperemeter, das in Reihe in den Stromkreis geschaltet wird. In einem unverzweigten Stromkreis ist die Stromstärke überall gleich.",
+    "sample": "Vor und hinter einer Lampe wird jeweils 0,3 A gemessen (eigenes Beispiel).",
+    "worked": "Die Stromstärke ist überall gleich; in der Lampe wird kein Strom verbraucht, sondern Energie umgewandelt.",
+    "exercises": [
+     "Miss die Stromstärke an verschiedenen Stellen eines Stromkreises.",
+     "Wie schaltet man ein Amperemeter?",
+     "Rechne 250 mA in A um.",
+     "Warum wird Strom in der Lampe nicht verbraucht?",
+     "Wie groß ist die Stromstärke in einer Parallelschaltung im Hauptzweig?"
+    ],
+    "test": [
+     "Was gibt die Stromstärke an?",
+     "Welche Einheit hat die Stromstärke?",
+     "Wie wird ein Amperemeter geschaltet?",
+     "Wie groß ist die Stromstärke hinter der Lampe im Beispiel?",
+     "Wird Strom in einer Lampe verbraucht?"
+    ],
+    "steps": [
+     "Öffne den Stromkreis an der Messstelle.",
+     "Schalte das Amperemeter in Reihe.",
+     "Wähle den größten Messbereich zuerst.",
+     "Zum Schluss: Lies den Wert ab."
+    ],
+    "answers": [
+     "die Ladung pro Sekunde",
+     "Ampere",
+     "in Reihe",
+     "0,3 A",
+     "nein, Energie wird umgewandelt"
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l15": {
+   "de": {
+    "title": "Der elektrische Widerstand",
+    "theory": "Der elektrische Widerstand R gibt an, wie stark ein Bauteil den Strom hemmt: R = U : I. Die Einheit ist das Ohm (Ω). Der Widerstand eines Drahtes ist größer, je länger und dünner er ist, und hängt vom Material ab. Kupfer hat einen kleinen, Konstantan einen großen spezifischen Widerstand.",
+    "sample": "An einem Bauteil liegen 12 V, es fließen 0,5 A (eigenes Beispiel).",
+    "worked": "Sein Widerstand ist R = 12 V : 0,5 A = 24 Ω. Bei 6 V würden dann nur noch 0,25 A fließen.",
+    "exercises": [
+     "Berechne den Widerstand bei 6 V und 0,2 A.",
+     "Wie hängt der Widerstand von Länge und Querschnitt ab?",
+     "Warum bestehen Kabel aus Kupfer?",
+     "Wofür braucht man große Widerstände?",
+     "Untersuche den Widerstand verschieden langer Drähte."
+    ],
+    "test": [
+     "Wie berechnet man den Widerstand?",
+     "Welche Einheit hat der Widerstand?",
+     "Wie groß ist der Widerstand im Beispiel?",
+     "Wie verändert ein längerer Draht den Widerstand?",
+     "Warum nutzt man Kupfer für Kabel?"
+    ],
+    "steps": [
+     "Miss die Spannung am Bauteil.",
+     "Miss die Stromstärke.",
+     "Danach: Teile U durch I.",
+     "Zum Schluss: Gib R in Ohm an."
+    ],
+    "answers": [
+     "R = U : I",
+     "Ohm",
+     "24 Ω",
+     "er wird größer",
+     "weil es einen kleinen Widerstand hat"
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l16": {
+   "de": {
+    "title": "Wirkungen des elektrischen Stroms",
+    "theory": "Elektrischer Strom hat verschiedene Wirkungen: Wärmewirkung (Wasserkocher, Toaster), Lichtwirkung (Lampe, LED), magnetische Wirkung (Elektromagnet, Motor) und chemische Wirkung (Laden eines Akkus). Am Effekt erkennt man, dass Strom fließt, obwohl man ihn nicht sehen kann.",
+    "sample": "Ein Draht, durch den Strom fließt, lenkt eine Kompassnadel ab (eigenes Beispiel).",
+    "worked": "Der Strom erzeugt ein Magnetfeld. Das ist die magnetische Wirkung des Stroms.",
+    "exercises": [
+     "Ordne Geräte den Wirkungen des Stroms zu.",
+     "Baue einen Elektromagneten aus Nagel, Draht und Batterie.",
+     "Welche Wirkung nutzt ein Föhn?",
+     "Wie zeigt ein Kompass, dass Strom fließt?",
+     "Welche Wirkung tritt beim Laden eines Handys auf?"
+    ],
+    "test": [
+     "Welche Wirkung nutzt ein Toaster?",
+     "Welche Wirkung zeigt die abgelenkte Kompassnadel?",
+     "Welche Wirkung nutzt eine LED?",
+     "Welche Wirkung tritt beim Akkuladen auf?",
+     "Kann man Strom direkt sehen?"
+    ],
+    "steps": [
+     "Wähle ein Elektrogerät.",
+     "Beobachte, was es tut.",
+     "Ordne die Wirkung zu.",
+     "Begründe deine Zuordnung."
+    ],
+    "answers": [
+     "die Wärmewirkung",
+     "die magnetische Wirkung",
+     "die Lichtwirkung",
+     "die chemische Wirkung",
+     "nein, nur seine Wirkungen"
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l17": {
+   "de": {
+    "title": "Reihen- und Parallelschaltung",
+    "theory": "Bei der Reihenschaltung liegen Lampen hintereinander in einem einzigen Stromweg; fällt eine aus, gehen alle aus. Bei der Parallelschaltung hat jede Lampe einen eigenen Stromweg; fällt eine aus, leuchten die anderen weiter. In Wohnungen sind Geräte parallel geschaltet.",
+    "sample": "Bei einer alten Lichterkette gehen alle Lampen aus, wenn eine defekt ist (eigenes Beispiel).",
+    "worked": "Die Lampen sind in Reihe geschaltet. Der einzige Stromweg ist unterbrochen.",
+    "exercises": [
+     "Baue eine Reihenschaltung mit zwei Lampen.",
+     "Baue eine Parallelschaltung mit zwei Lampen.",
+     "Was passiert, wenn du in jeder Schaltung eine Lampe herausdrehst?",
+     "Warum sind Steckdosen parallel geschaltet?",
+     "Zeichne beide Schaltungen als Schaltplan."
+    ],
+    "test": [
+     "Wie liegen Lampen in einer Reihenschaltung?",
+     "Was passiert in der Reihenschaltung, wenn eine Lampe ausfällt?",
+     "Wie sind Geräte in Wohnungen geschaltet?",
+     "Warum gehen alle Lampen der alten Lichterkette aus?",
+     "Was hat jede Lampe in einer Parallelschaltung?"
+    ],
+    "steps": [
+     "Zeichne die Batterie.",
+     "Ordne die Lampen hintereinander oder nebeneinander an.",
+     "Verbinde die Leitungen.",
+     "Prüfe durch Herausdrehen einer Lampe."
+    ],
+    "answers": [
+     "hintereinander",
+     "alle gehen aus",
+     "parallel",
+     "weil sie in Reihe geschaltet sind",
+     "einen eigenen Stromweg"
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l18": {
+   "de": {
+    "title": "Gefahren des elektrischen Stroms",
+    "theory": "Strom aus der Steckdose (230 Volt) ist lebensgefährlich, weil er durch den Körper fließen und das Herz stören kann. Schutzmaßnahmen sind Isolierung, Schutzleiter, Sicherungen und der Fehlerstromschutzschalter. Experimente in der Schule werden nur mit Batterien oder Netzgeräten mit kleiner Spannung durchgeführt.",
+    "sample": "Ein Fehlerstromschutzschalter schaltet in Sekundenbruchteilen ab, wenn Strom über einen Menschen abfließt (eigenes Beispiel).",
+    "worked": "Er vergleicht hin- und zurückfließenden Strom. Fehlt etwas, ist irgendwo ein Fehler und er trennt den Kreis.",
+    "exercises": [
+     "Nenne fünf Regeln für den sicheren Umgang mit Strom.",
+     "Warum darf man nicht auf Strommasten klettern?",
+     "Was macht eine Sicherung?",
+     "Wie schützt ein Fehlerstromschutzschalter?",
+     "Warum experimentieren wir nur mit kleinen Spannungen?"
+    ],
+    "test": [
+     "Welche Spannung hat die Steckdose?",
+     "Warum ist Netzstrom gefährlich?",
+     "Was vergleicht ein Fehlerstromschutzschalter?",
+     "Womit experimentiert man in der Schule?",
+     "Nenne eine Schutzmaßnahme."
+    ],
+    "steps": [
+     "Erkenne die Gefahrenquelle.",
+     "Halte Abstand und berühre nichts.",
+     "Schalte den Strom ab.",
+     "Zum Schluss: Hole Hilfe."
+    ],
+    "answers": [
+     "230 Volt",
+     "er kann das Herz stören",
+     "hin- und zurückfließenden Strom",
+     "mit Batterien oder kleiner Spannung",
+     "die Sicherung"
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l19": {
+   "de": {
+    "title": "Magnete und ihre Pole",
+    "theory": "Magnete ziehen Eisen, Nickel und Kobalt an. Jeder Magnet hat einen Nord- und einen Südpol. Gleichnamige Pole stoßen sich ab, ungleichnamige ziehen sich an. Zerbricht man einen Magneten, entstehen zwei neue Magnete mit je zwei Polen.",
+    "sample": "Zwei Stabmagnete werden mit den Nordpolen zueinander gehalten (eigenes Beispiel).",
+    "worked": "Sie stoßen sich ab, weil gleichnamige Pole sich abstoßen. Dreht man einen Magneten um, ziehen sie sich an.",
+    "exercises": [
+     "Prüfe, welche Gegenstände ein Magnet anzieht.",
+     "Was passiert, wenn man Nord- und Südpol annähert?",
+     "Warum hat ein zerbrochener Magnet wieder zwei Pole?",
+     "Wird eine Münze aus Kupfer angezogen?",
+     "Finde mit einem Magneten den Nordpol eines unbekannten Magneten."
+    ],
+    "test": [
+     "Welche Metalle zieht ein Magnet an?",
+     "Wie viele Pole hat jeder Magnet?",
+     "Was machen gleichnamige Pole?",
+     "Was entsteht beim Zerbrechen eines Magneten?",
+     "Was machen ungleichnamige Pole?"
+    ],
+    "steps": [
+     "Halte die Pole nacheinander aneinander.",
+     "Beobachte Anziehung oder Abstoßung.",
+     "Danach: Notiere die Polart.",
+     "Formuliere die Regel."
+    ],
+    "answers": [
+     "Eisen, Nickel und Kobalt",
+     "zwei",
+     "sie stoßen sich ab",
+     "zwei neue Magnete",
+     "sie ziehen sich an"
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l20": {
+   "de": {
+    "title": "Magnetfelder sichtbar machen",
+    "theory": "Um einen Magneten herum wirkt ein Magnetfeld. Mit Eisenfeilspänen oder kleinen Kompassnadeln kann man Feldlinien sichtbar machen. Feldlinien verlaufen außerhalb des Magneten vom Nord- zum Südpol. Wo sie dicht liegen, ist das Feld stark.",
+    "sample": "Eisenfeilspäne auf einem Blatt über einem Stabmagneten ordnen sich in Bögen an (eigenes Beispiel).",
+    "worked": "Die Bögen zeigen die Feldlinien. An den Polen liegen sie am dichtesten, dort ist das Feld am stärksten.",
+    "exercises": [
+     "Zeichne das Feldlinienbild eines Stabmagneten.",
+     "Wie verläuft das Feld zwischen zwei Nordpolen?",
+     "Wo ist das Magnetfeld am stärksten?",
+     "Zeichne das Feld eines Hufeisenmagneten.",
+     "Mache das Feld mit Kompassnadeln sichtbar."
+    ],
+    "test": [
+     "Was zeigen Feldlinien?",
+     "In welche Richtung verlaufen sie außen?",
+     "Wo liegen die Feldlinien am dichtesten?",
+     "Womit kann man Feldlinien sichtbar machen?",
+     "Was bedeuten dicht liegende Feldlinien?"
+    ],
+    "steps": [
+     "Lege ein Blatt über den Magneten.",
+     "Streue Eisenfeilspäne darauf.",
+     "Klopfe leicht an das Blatt.",
+     "Zeichne das entstandene Muster."
+    ],
+    "answers": [
+     "das Magnetfeld",
+     "vom Nord- zum Südpol",
+     "an den Polen",
+     "mit Eisenfeilspänen",
+     "ein starkes Feld"
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l21": {
+   "de": {
+    "title": "Das Magnetfeld eines stromdurchflossenen Leiters",
+    "theory": "Fließt Strom durch einen Leiter, entsteht um ihn ein Magnetfeld (Oersted 1820). Die Feldlinien bilden konzentrische Kreise um den Draht. Ihre Richtung bestimmt man mit der Rechte-Faust-Regel: Zeigt der Daumen in technische Stromrichtung, zeigen die Finger die Feldrichtung.",
+    "sample": "Eine Kompassnadel unter einem Draht schlägt aus, sobald der Strom eingeschaltet wird (eigenes Beispiel).",
+    "worked": "Das Magnetfeld des Stroms überlagert das Erdmagnetfeld. Kehrt man die Stromrichtung um, schlägt die Nadel anders herum aus.",
+    "exercises": [
+     "Wiederhole den Oersted-Versuch.",
+     "Zeichne die Feldlinien um einen geraden Leiter.",
+     "Bestimme die Feldrichtung mit der Rechte-Faust-Regel.",
+     "Was ändert sich bei umgekehrter Stromrichtung?",
+     "Wie verändert eine größere Stromstärke das Feld?"
+    ],
+    "test": [
+     "Wer entdeckte das Magnetfeld des Stroms?",
+     "Welche Form haben die Feldlinien um einen Draht?",
+     "Womit bestimmt man die Feldrichtung?",
+     "Was passiert mit der Kompassnadel beim Einschalten?",
+     "Was bewirkt eine Umkehr der Stromrichtung?"
+    ],
+    "steps": [
+     "Lege die Stromrichtung fest.",
+     "Umfasse den Leiter gedanklich mit der rechten Hand.",
+     "Lies die Feldrichtung an den Fingern ab.",
+     "Zeichne die Feldlinien."
+    ],
+    "answers": [
+     "Oersted",
+     "konzentrische Kreise",
+     "mit der Rechte-Faust-Regel",
+     "sie schlägt aus",
+     "die Nadel schlägt anders herum aus"
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l22": {
+   "de": {
+    "title": "Spulen und Elektromagnete",
+    "theory": "Wickelt man einen Draht zu einer Spule, verstärkt sich das Magnetfeld; es ähnelt dem eines Stabmagneten. Ein Eisenkern verstärkt es noch einmal stark. Die Feldstärke wächst mit der Stromstärke und der Windungszahl. Elektromagnete lassen sich ein- und ausschalten und finden sich in Klingeln, Relais und Kränen auf Schrottplätzen.",
+    "sample": "Ein Kran auf dem Schrottplatz hebt ein Auto und lässt es an anderer Stelle fallen (eigenes Beispiel).",
+    "worked": "Sein Elektromagnet wird eingeschaltet, um das Eisen anzuziehen, und ausgeschaltet, um es loszulassen.",
+    "exercises": [
+     "Baue einen Elektromagneten und teste seine Stärke.",
+     "Wie kann man einen Elektromagneten stärker machen?",
+     "Wie funktioniert eine elektrische Klingel?",
+     "Wie stark ist dein Elektromagnet mit und ohne Eisenkern?",
+     "Vergleiche Dauermagnet und Elektromagnet."
+    ],
+    "test": [
+     "Was verstärkt das Magnetfeld einer Spule stark?",
+     "Wovon hängt die Feldstärke einer Spule ab?",
+     "Welchen Vorteil hat ein Elektromagnet?",
+     "Wem ähnelt das Feld einer Spule?",
+     "Wie lässt der Kran das Auto los?"
+    ],
+    "steps": [
+     "Wickle Draht um einen Eisennagel.",
+     "Schließe eine Batterie an.",
+     "Zähle die angehobenen Büroklammern.",
+     "Verändere Windungszahl oder Strom."
+    ],
+    "answers": [
+     "ein Eisenkern",
+     "von Stromstärke und Windungszahl",
+     "er ist schaltbar",
+     "dem eines Stabmagneten",
+     "er schaltet den Strom aus"
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l23": {
+   "de": {
+    "title": "Energie und Energieformen",
+    "theory": "Energie ist die Fähigkeit, Arbeit zu verrichten, Wärme abzugeben oder Licht auszusenden. Formen sind Lageenergie, Bewegungsenergie, Spannenergie, thermische, elektrische, chemische und Strahlungsenergie. Energie kann umgewandelt, aber nicht erzeugt oder vernichtet werden (Energieerhaltung).",
+    "sample": "Eine Achterbahn wird hochgezogen und rollt dann bergab (eigenes Beispiel).",
+    "worked": "Oben hat sie viel Lageenergie, unten viel Bewegungsenergie. Ein Teil wird durch Reibung zu Wärme.",
+    "exercises": [
+     "Beschreibe die Energieumwandlungen bei einer Achterbahn.",
+     "Nenne die Energieformen bei einem Fahrraddynamo.",
+     "Was bedeutet Energieerhaltung?",
+     "Zeichne ein Energieflussdiagramm für eine Glühlampe.",
+     "Warum kommt ein Pendel irgendwann zur Ruhe?"
+    ],
+    "test": [
+     "Was ist Energie?",
+     "Welche Energie hat die Achterbahn oben?",
+     "Kann Energie vernichtet werden?",
+     "Wohin geht ein Teil der Energie bei Reibung?",
+     "Nenne eine Energieform."
+    ],
+    "steps": [
+     "Bestimme die Energieform am Anfang.",
+     "Bestimme die Energieform am Ende.",
+     "Benenne die Umwandlungen.",
+     "Berücksichtige Wärmeverluste."
+    ],
+    "answers": [
+     "die Fähigkeit, Arbeit zu verrichten",
+     "Lageenergie",
+     "nein",
+     "in Wärme",
+     "die chemische Energie"
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l24": {
+   "de": {
+    "title": "Lageenergie und Bewegungsenergie berechnen",
+    "theory": "Die Lageenergie eines Körpers in der Höhe h ist E = m · g · h. Die Bewegungsenergie hängt von Masse und Geschwindigkeit ab: E = ½ · m · v². Verdoppelt man die Geschwindigkeit, vervierfacht sich die Bewegungsenergie. Deshalb sind Unfälle bei hoher Geschwindigkeit so gefährlich.",
+    "sample": "Ein Ball mit 0,5 kg fällt aus 5 m Höhe (eigenes Beispiel).",
+    "worked": "Oben hat er 0,5 · 9,81 · 5 ≈ 25 J Lageenergie. Kurz vor dem Boden ist sie fast vollständig Bewegungsenergie.",
+    "exercises": [
+     "Berechne die Lageenergie eines 2-kg-Steins in 10 m Höhe.",
+     "Berechne die Bewegungsenergie eines Autos mit 1000 kg bei 10 m/s.",
+     "Wie verändert sich die Bewegungsenergie bei doppelter Geschwindigkeit?",
+     "Warum ist Tempo 30 vor Schulen sinnvoll?",
+     "Bestimme die Aufprallgeschwindigkeit eines fallenden Balls."
+    ],
+    "test": [
+     "Wie berechnet man die Lageenergie?",
+     "Wie berechnet man die Bewegungsenergie?",
+     "Wie viel Lageenergie hat der Ball im Beispiel?",
+     "Was passiert mit der Bewegungsenergie bei doppelter Geschwindigkeit?",
+     "In welche Energie wird die Lageenergie beim Fallen umgewandelt?"
+    ],
+    "steps": [
+     "Notiere Masse, Höhe oder Geschwindigkeit.",
+     "Wähle die passende Formel.",
+     "Setze die Werte ein.",
+     "Gib die Energie in Joule an."
+    ],
+    "answers": [
+     "E = m · g · h",
+     "E = ½ · m · v²",
+     "etwa 25 J",
+     "sie vervierfacht sich",
+     "in Bewegungsenergie"
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l25": {
+   "de": {
+    "title": "Elektrische Energie und Stromkosten",
+    "theory": "Die umgewandelte elektrische Energie ist Leistung mal Zeit: E = P · t. Im Haushalt misst man sie in Kilowattstunden (kWh); 1 kWh ist die Energie, die ein 1000-W-Gerät in einer Stunde umwandelt. Der Stromzähler zählt die kWh, der Preis pro kWh bestimmt die Kosten.",
+    "sample": "Ein Fernseher mit 100 W läuft täglich 4 Stunden (eigenes Beispiel).",
+    "worked": "Pro Tag sind das 0,4 kWh, im Jahr 146 kWh. Bei 35 Cent pro kWh kostet das etwa 51 Euro.",
+    "exercises": [
+     "Berechne die Jahreskosten einer 10-W-Lampe, die täglich 5 h brennt.",
+     "Wie viel Energie wandelt ein 2-kW-Heizlüfter in 3 h um?",
+     "Lies einen Stromzähler ab.",
+     "Vergleiche Glühlampe und LED über ein Jahr.",
+     "Wie viel kostet der Standby-Betrieb eines Geräts mit 5 W pro Jahr?"
+    ],
+    "test": [
+     "Wie berechnet man elektrische Energie?",
+     "Was ist eine Kilowattstunde?",
+     "Wie viel Energie braucht der Fernseher pro Tag?",
+     "Was misst der Stromzähler?",
+     "Was kostet der Fernseher im Jahr ungefähr?"
+    ],
+    "steps": [
+     "Rechne die Leistung in kW um.",
+     "Bestimme die Betriebszeit in h.",
+     "Multipliziere zu kWh.",
+     "Multipliziere mit dem Preis."
+    ],
+    "answers": [
+     "E = P · t",
+     "die Energie eines 1000-W-Geräts in einer Stunde",
+     "0,4 kWh",
+     "die kWh",
+     "etwa 51 Euro"
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l26": {
+   "de": {
+    "title": "Der Elektromotor",
+    "theory": "Auf einen stromdurchflossenen Leiter im Magnetfeld wirkt eine Kraft, die Lorentzkraft. Im Elektromotor dreht sich deshalb eine Spule im Feld eines Magneten. Ein Kommutator polt die Stromrichtung nach jeder halben Drehung um, damit sich die Spule weiterdreht. Elektromotoren wandeln elektrische in mechanische Energie um.",
+    "sample": "Eine Leiterschaukel im Hufeisenmagneten bewegt sich beim Einschalten des Stroms (eigenes Beispiel).",
+    "worked": "Die Lorentzkraft wirkt auf den Leiter. Bei umgekehrter Stromrichtung schwingt sie in die andere Richtung.",
+    "exercises": [
+     "Untersuche die Bewegung einer Leiterschaukel.",
+     "Erkläre die Aufgabe des Kommutators.",
+     "Baue einen einfachen Elektromotor.",
+     "Nenne fünf Geräte mit Elektromotor.",
+     "Wie kann man die Drehrichtung umkehren?"
+    ],
+    "test": [
+     "Wie heißt die Kraft auf einen Leiter im Magnetfeld?",
+     "Was dreht sich im Elektromotor?",
+     "Welche Aufgabe hat der Kommutator?",
+     "Welche Energieumwandlung findet statt?",
+     "Was passiert bei umgekehrter Stromrichtung?"
+    ],
+    "steps": [
+     "Beschreibe Magnetfeld und Leiter.",
+     "Bestimme die Stromrichtung.",
+     "Bestimme die Kraftrichtung.",
+     "Erkläre die entstehende Bewegung."
+    ],
+    "answers": [
+     "die Lorentzkraft",
+     "eine Spule",
+     "er polt den Strom um",
+     "elektrische in mechanische Energie",
+     "die Bewegung kehrt sich um"
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l27": {
+   "de": {
+    "title": "Induktionsspannung",
+    "theory": "Bewegt man einen Magneten in einer Spule oder ändert sich das Magnetfeld in einer Spule, entsteht an ihren Enden eine Spannung. Diese Erscheinung heißt elektromagnetische Induktion (Faraday 1831). Die Induktionsspannung ist umso größer, je schneller sich das Magnetfeld ändert, je stärker der Magnet ist und je mehr Windungen die Spule hat.",
+    "sample": "Ein Stabmagnet wird schnell in eine Spule hineingestoßen und wieder herausgezogen (eigenes Beispiel).",
+    "worked": "Das Messgerät schlägt beim Hineinstoßen in die eine, beim Herausziehen in die andere Richtung aus. Ruht der Magnet, zeigt es null.",
+    "exercises": [
+     "Untersuche die Induktionsspannung bei verschiedenen Geschwindigkeiten.",
+     "Warum zeigt das Messgerät bei ruhendem Magnet null?",
+     "Wie hängt die Spannung von der Windungszahl ab?",
+     "Wie kann man die Polung der Induktionsspannung umkehren?",
+     "Plane einen Versuch mit zwei Spulen und einem Schalter."
+    ],
+    "test": [
+     "Wann entsteht eine Induktionsspannung?",
+     "Wer entdeckte die Induktion?",
+     "Was zeigt das Messgerät bei ruhendem Magnet?",
+     "Wovon hängt die Größe der Induktionsspannung ab?",
+     "Was ändert sich beim Herausziehen des Magneten?"
+    ],
+    "steps": [
+     "Schließe die Spule an ein Messgerät an.",
+     "Bewege den Magneten.",
+     "Beobachte Ausschlag und Richtung.",
+     "Verändere Geschwindigkeit oder Windungszahl."
+    ],
+    "answers": [
+     "wenn sich das Magnetfeld in einer Spule ändert",
+     "Michael Faraday",
+     "null",
+     "von Änderungsgeschwindigkeit, Magnetstärke und Windungszahl",
+     "die Richtung des Ausschlags"
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l28": {
+   "de": {
+    "title": "Der Transformator",
+    "theory": "Ein Transformator besteht aus zwei Spulen auf einem gemeinsamen Eisenkern. Wechselstrom in der Primärspule erzeugt ein wechselndes Magnetfeld, das in der Sekundärspule eine Spannung induziert. Für die Spannungen gilt näherungsweise U₂ : U₁ = N₂ : N₁. Ladegeräte setzen 230 V auf wenige Volt herunter.",
+    "sample": "Ein Trafo hat 1000 Windungen primär und 50 sekundär und liegt an 230 V (eigenes Beispiel).",
+    "worked": "Die Sekundärspannung beträgt 230 V · 50 : 1000 = 11,5 V. Der Trafo setzt die Spannung also auf ein Zwanzigstel herab.",
+    "exercises": [
+     "Berechne die Sekundärspannung bei 500 und 2000 Windungen an 230 V.",
+     "Warum funktioniert ein Transformator nur mit Wechselspannung?",
+     "Wozu braucht ein Handy-Ladegerät einen Transformator?",
+     "Welches Windungsverhältnis braucht man für 230 V auf 6 V?",
+     "Baue einen Modelltransformator und miss die Spannungen."
+    ],
+    "test": [
+     "Woraus besteht ein Transformator?",
+     "Wie lautet das Spannungsgesetz des Trafos?",
+     "Welche Sekundärspannung ergibt sich im Beispiel?",
+     "Warum braucht ein Trafo Wechselstrom?",
+     "Wofür nutzen Ladegeräte Trafos?"
+    ],
+    "steps": [
+     "Bestimme die Windungszahlen.",
+     "Bilde das Verhältnis N₂ : N₁.",
+     "Multipliziere mit U₁.",
+     "Prüfe, ob herauf- oder heruntertransformiert wird."
+    ],
+    "answers": [
+     "aus zwei Spulen auf einem Eisenkern",
+     "U₂ : U₁ = N₂ : N₁",
+     "11,5 V",
+     "nur ein wechselndes Feld induziert",
+     "um die Spannung herabzusetzen"
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l29": {
+   "de": {
+    "title": "Der Generator",
+    "theory": "Ein Generator wandelt Bewegungsenergie in elektrische Energie um. Eine Spule dreht sich in einem Magnetfeld oder ein Magnet dreht sich in Spulen. Dabei ändert sich das Magnetfeld ständig und es entsteht eine Wechselspannung. In Deutschland hat das Netz eine Frequenz von 50 Hz.",
+    "sample": "Ein Fahrraddynamo lässt die Lampe heller leuchten, je schneller man fährt (eigenes Beispiel).",
+    "worked": "Der Magnet im Dynamo dreht sich schneller, das Feld ändert sich schneller. Die Induktionsspannung wird größer.",
+    "exercises": [
+     "Beschreibe den Aufbau eines Fahrraddynamos.",
+     "Warum entsteht beim Generator Wechselspannung?",
+     "Was bedeutet eine Frequenz von 50 Hz?",
+     "Vergleiche Generator und Elektromotor.",
+     "Nenne Kraftwerke, in denen Generatoren arbeiten."
+    ],
+    "test": [
+     "Welche Energieumwandlung leistet ein Generator?",
+     "Welche Spannung entsteht im Generator?",
+     "Welche Frequenz hat das deutsche Netz?",
+     "Warum leuchtet die Fahrradlampe bei schneller Fahrt heller?",
+     "Was dreht sich im Generator?"
+    ],
+    "steps": [
+     "Beschreibe die Drehbewegung.",
+     "Erkläre die Änderung des Magnetfelds.",
+     "Leite die Induktionsspannung ab.",
+     "Gib die Energieumwandlung an."
+    ],
+    "answers": [
+     "Bewegungsenergie in elektrische Energie",
+     "Wechselspannung",
+     "50 Hz",
+     "die Induktionsspannung wird größer",
+     "eine Spule oder ein Magnet"
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l30": {
+   "de": {
+    "title": "Kraftwerke im Überblick",
+    "theory": "In Wärmekraftwerken wird Brennstoff verbrannt oder Kernenergie genutzt, um Wasser zu verdampfen; der Dampf treibt eine Turbine und einen Generator an. Wasser- und Windkraftwerke treiben den Generator direkt an, Photovoltaik wandelt Licht ohne Generator in elektrische Energie um. Wärmekraftwerke haben Wirkungsgrade von etwa 35 bis 60 Prozent.",
+    "sample": "Ein Kohlekraftwerk wandelt aus 100 Teilen chemischer Energie etwa 40 Teile elektrische Energie (eigenes Beispiel).",
+    "worked": "Die übrigen 60 Teile gehen als Abwärme an Kühlturm und Umgebung. Kraft-Wärme-Kopplung nutzt einen Teil davon zum Heizen.",
+    "exercises": [
+     "Zeichne ein Energieflussdiagramm eines Kohlekraftwerks.",
+     "Vergleiche Wärme-, Wasser- und Windkraftwerk.",
+     "Warum braucht ein Wärmekraftwerk einen Kühlturm?",
+     "Was ist Kraft-Wärme-Kopplung?",
+     "Wie funktioniert eine Solarzelle grundsätzlich?"
+    ],
+    "test": [
+     "Was treibt in Wärmekraftwerken die Turbine an?",
+     "Welcher Wirkungsgrad ist für Wärmekraftwerke typisch?",
+     "Wie viel Abwärme entsteht im Beispiel?",
+     "Welche Anlage braucht keinen Generator?",
+     "Was nutzt die Kraft-Wärme-Kopplung?"
+    ],
+    "steps": [
+     "Bestimme die Primärenergie.",
+     "Verfolge die Umwandlungskette.",
+     "Bestimme Nutzenergie und Verluste.",
+     "Berechne den Wirkungsgrad."
+    ],
+    "answers": [
+     "Wasserdampf",
+     "etwa 35 bis 60 Prozent",
+     "60 Teile",
+     "die Photovoltaikanlage",
+     "die Abwärme zum Heizen"
+    ]
+   }
+  }
+ }
+}

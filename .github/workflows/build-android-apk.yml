@@ -194,6 +194,7 @@ jobs:
           run_checked node tests_sourced_commerce_listings.mjs
           run_checked node tests_listing_price_constraint.mjs
           run_checked node tests_property_listing_evidence.mjs
+          run_checked node tests_property_device_20261210.mjs
           run_checked node tests_vehicle_crawl_policy.mjs
           run_checked node tests_device_captures_20261208_evening.mjs
           run_checked node tests_assistant_file_export.mjs
@@ -250,6 +251,11 @@ jobs:
           run_checked npm run test:education-hessen
           run_checked node tests_austria_education.mjs
           run_checked node tests_austria_math.mjs
+          run_checked node tests_austria_physics.mjs
+          run_checked node tests_astronomy_university_only.mjs
+          run_checked node tests_austria_university_routes.mjs
+          run_checked python3 scripts/national_pack_authoring/au/build_at_physics_sources.py --check
+          run_checked python3 -m unittest discover -s scripts/national_pack_authoring/tests -p 'test_at_physics*.py'
           run_checked python3 -m unittest discover -s scripts/national_pack_authoring/tests -p 'test_at_math*.py'
           run_checked node tests_assistant_preflight.mjs
           run_checked node tests_assistant_table_render.mjs

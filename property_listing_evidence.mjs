@@ -24,7 +24,7 @@ export function propertyRequest(message){
  const bedroom=q.match(/\b(\d{1,2})\s*(?:(?:sau|or)\s*(?:mai\s+multe|more)\s*)?(?:dormitoare?|bedrooms?|beds?|camere?|rooms?)\b/);
  const minimum=bedroom&&/\b(?:minimum|minim|cel putin|at least|mai multe|or more)\b/.test(q);
  const bedroomMax=q.match(/\b(?:maxim|maximum|cel mult|at most|up to|no more than)\s+(\d{1,2})\s*(?:dormitoare?|bedrooms?|beds?|camere?|rooms?)\b/);
- const bedroomRange=q.match(/\b(?:intre|between)\s+(\d{1,2})\s+(?:si|and)\s+(\d{1,2})\s*(?:dormitoare?|bedrooms?|beds?|camere?|rooms?)\b/);
+ const bedroomRange=q.match(/\b(?:(?:intre|between)\s+)?(\d{1,2})\s*(?:-|–|—|si|and|to)\s*(\d{1,2})\s*(?:dormitoare?|bedrooms?|beds?|camere?|rooms?)\b/);
  const location=(q.match(/\b(?:zona|localitatea|orasul|oras|near|around)\s+([\p{L}][\p{L}\d-]*(?:\s+[\p{L}][\p{L}\d-]*){0,3})/u)||q.match(/\bin\s+([\p{L}][\p{L}\d-]*(?:\s+[\p{L}][\p{L}\d-]*){0,3})/u))?.[1]?.split(/\s+(?:cu|si|spre|prezinta|afiseaza|arata|cauta|in|pentru|with|and|under|for|show|present|list)\b/)[0]?.trim()||'';
  const price=listingPriceConstraint(message);
  const period=/\b(?:saptaman|week|pw)\w*/.test(q)?'week':'month';
@@ -33,7 +33,7 @@ export function propertyRequest(message){
   :price.kind==='min'?{value:null,minValue:price.value,currency:price.currency,period,periodInferred:!(/\b(?:saptaman\w*|week\w*|pw|luna|lunar|month\w*|pcm)\b/.test(q))}
   :null;
 
- return {mode:rent?'rent':'sale',kind:homeType&&house?'':homeType|| (house?'house':''),bedrooms:bedroom?Number(bedroom[1]):null,minimum:Boolean(minimum),bedroomsMax:bedroomMax?Number(bedroomMax[1]):bedroomRange?Number(bedroomRange[2]):null,bedroomsMin:bedroomRange?Number(bedroomRange[1]):null,location,budget};
+ return {mode:rent?'rent':'sale',kind:homeType&&house?'':homeType|| (house?'house':''),bedrooms:bedroomRange||bedroomMax?null:bedroom?Number(bedroom[1]):null,minimum:Boolean(minimum),bedroomsMax:bedroomMax?Number(bedroomMax[1]):bedroomRange?Number(bedroomRange[2]):null,bedroomsMin:bedroomRange?Number(bedroomRange[1]):null,location,budget};
 }
 export function propertyDiscoveryQuery(message){
  const q=propertyRequest(message);if(!q)return clean(message);
@@ -127,6 +127,11 @@ export function propertyLeadRelevant(source){
 }
 export function extractPropertyOffers(html,url){
  const result=[];if(!key(url,url))return result;
+ // Listing state in visible page content overrides stale embedded JSON-LD.
+ // Ignore related-listing widgets: only an explicit page-level status banner
+ // or heading may veto this advert.
+ const visibleStatus=String(html||'').slice(0,350000).replace(/<script\b[\s\S]*?<\/script>/gi,'').match(/<(?:h[1-3]|[^>]+(?:class|id)=["'][^"']*(?:status|availability)[^"']*["'])[^>]*>([\s\S]*?)<\//gi)||[];
+ if(visibleStatus.some(x=>/\b(?:sold(?:\s+stc)?|let\s+agreed|under\s+offer|withdrawn|no\s+longer\s+available|property\s+(?:not\s+found|removed)|listing\s+(?:expired|removed|unavailable))\b/i.test(x.replace(/<[^>]+>/g,' '))))return result;
  for(const m of String(html||'').slice(0,350000).matchAll(/<script\b[^>]*\btype\s*=\s*["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script\s*>/gi)){
   let data;try{data=JSON.parse(m[1])}catch{continue}
   for(const item of nodes(data)){
@@ -134,7 +139,9 @@ export function extractPropertyOffers(html,url){
    if(!t.some(x=>['realestatelisting','apartment','house','singlefamilyresidence','residence','accommodation'].includes(x)))continue;
    const object=one(item.itemOffered)||one(item.about)||item; if(!object||typeof object!=='object')continue;
    const offer=one(item.offers)||one(object.offers);if(!offer||typeof offer!=='object'||/aggregateoffer/i.test(String(offer['@type']||'')))continue;
-   if(/outofstock|soldout|discontinued/i.test(String(offer.availability||'')))continue;
+   if(/outofstock|soldout|discontinued|reserved/i.test(String(offer.availability||'')))continue;
+   const validUntil=offer.validThrough||offer.availabilityEnds;
+   if(validUntil&&Number.isFinite(Date.parse(validUntil))&&Date.parse(validUntil)<Date.now())continue;
    const source=clean(item.url)||clean(offer.url)||clean(item.mainEntityOfPage?.['@id']);
    if(!source||key(source,url)!==key(url,url)||(offer.url&&key(offer.url,url)!==key(url,url)))continue;
    const title=clean(item.name)||clean(object.name);if(!title||/\b(?:sold|reserved|let agreed|no longer|withdrawn|previously listed)\b/i.test(title+' '+clean(item.description)))continue;
@@ -147,7 +154,7 @@ export function extractPropertyOffers(html,url){
    const forSale=/\b(?:sell|for sale|sale|kaufen|verkauf|vente|vendre|venta|vender|vendita|venda|koop|kopen)\b/.test(functionText);
    // Ambiguous pages mentioning both sale and rent do not establish the mode.
    const mode=forRent===forSale?'':forRent?'rent':'sale';
-   const objType=type(object['@type']).join(' ')+' '+fold(title),kind=/\b(?:apartment|flat|maisonette|studio|wohnung|appartement|piso|appartamento|apartamento)\b/.test(objType)?'flat':/\b(?:house|residence|terraced|detached|haus|maison|casa)\b/.test(objType)?'house':'';
+   const objType=type(object['@type']).join(' ')+' '+fold(title),kind=/\b(?:apartment|flat|maisonette|studio|wohnung|appartement|piso|appartamento|apartamento)\b/.test(objType)?'flat':/\b(?:house|singlefamilyresidence|terraced|detached|haus|maison|casa)\b/.test(objType)?'house':'';
    const addr=one(object.address)||one(item.address),address=typeof addr==='string'?clean(addr):addr&&typeof addr==='object'?[addr.streetAddress,addr.addressLocality,addr.addressRegion,addr.postalCode,typeof addr.addressCountry==='object'?addr.addressCountry.name:addr.addressCountry].map(clean).filter(Boolean).join(', '):'';
    const seller=one(offer.seller)||one(item.seller)||one(item.provider)||null;
    const beds=object.numberOfBedrooms==null?null:Number(object.numberOfBedrooms),baths=object.numberOfBathroomsTotal==null?null:Number(object.numberOfBathroomsTotal);
@@ -162,6 +169,8 @@ export function propertyRows(message,sources,{countryCodeForName=null,requestedC
  const locationCountry=countryCodeForName?.(q.location)||'';
  const seen=new Set(),rows=[];
  for(const source of sources||[])for(const r of source.propertyOffers||[]){
+  if(source.pageFetchStatus&&source.pageFetchStatus!=='fetched')continue;
+  if(source.url&&key(r.url,r.url)!==key(source.url,source.url))continue;
   if(q.mode!==r.mode||q.kind&&q.kind!==r.kind)continue;
   // An explicitly requested country is separate from a city constraint.
   // Missing structured country is not evidence of a matching country.
@@ -178,20 +187,37 @@ export function propertyRows(message,sources,{countryCodeForName=null,requestedC
   if(q.budget&&(!q.budget.currency||r.currency!==q.budget.currency||q.mode==='rent'&&(!r.period||r.period!==q.budget.period)||q.budget.value!=null&&r.price>q.budget.value||q.budget.minValue!=null&&r.price<q.budget.minValue))continue;
   const k=key(r.url,r.url);if(!k||seen.has(k))continue;seen.add(k);rows.push(r);
  }
- return rows.slice(0,30);
+ return rows.sort((a,b)=>a.currency.localeCompare(b.currency)||String(a.period||'').localeCompare(String(b.period||''))||a.price-b.price).slice(0,30);
 }
 export function propertyReply(rows,lang,request=null){
  const ro=lang==='ro',ca=lang==='ca';
  const q=request?propertyRequest(request):null;
  // USER RULE 2026-12-07: no mechanical clarification requests; filters are
  // understood from natural phrasing and applied honestly to the results.
- if(!rows.length)return ro?'Nu am putut verifica anunțuri individuale de locuințe care corespund criteriilor în paginile accesibile. Asta nu înseamnă că nu există oferte.':ca?'No he pogut verificar anuncis individuals que compleixin els criteris a les pàgines accessibles.':'I could not verify individual property listings matching the criteria on accessible pages. This does not mean there are no offers.';
- let intro=ro?'Detalii publicate în paginile individuale; verifică la sursă disponibilitatea și toate condițiile cerute. Lista nu acoperă întreaga piață; localitatea este potrivită după adresa publicată.':ca?'Dades dels anuncis individuals; comprova la disponibilitat i les condicions a la font.':'Details from individual listings; check availability and all terms at the source.';
- if(q?.mode==='rent'&&q.budget?.periodInferred)intro+=ro?' Bugetul fără perioadă a fost tratat ca lunar.':ca?' El pressupost sense període s’ha interpretat mensualment.':' A budget without a period was interpreted as monthly.';
- const headers=ro?['Proprietate','Adresă','Dormitoare','Băi','Preț','Agent / vânzător','Telefon','Email','Sursă']:ca?['Propietat','Adreça','Dormitoris','Banys','Preu','Agent','Telèfon','Correu','Font']:['Property','Address','Bedrooms','Bathrooms','Price','Agent / seller','Phone','Email','Source'];
- const linkCell=u=>{try{const h=new URL(String(u)).hostname.replace(/^www\./,'');return '['+h+']('+String(u)+')'}catch{return String(u||'')}};
- const line=a=>'| '+a.map(x=>clean(String(x??'')).replace(/[|\r\n]/g,' ')||'—').join(' | ')+' |';
- return [intro,'',line(headers),line(headers.map(()=> '---')),...rows.map(r=>line([r.title,r.address,r.bedrooms,r.bathrooms,r.currency+' '+r.price+(r.period?'/'+r.period:''),r.seller,r.phone,r.email,linkCell(r.url)]))].join('\n');
+ const line=a=>'| '+a.map(x=>String(x??'').replace(/[|\r\n]/g,' ').trim()||'—').join(' | ')+' |';
+ if(!rows.length){
+  const title=ro?'Nu am putut verifica anunțuri individuale care respectă toate criteriile. Nu afișez apartamente în locul caselor, alte zone sau anunțuri retrase/inaccesibile. Asta nu înseamnă că nu există oferte.':ca?'No he pogut verificar anuncis individuals que compleixin tots els criteris. No mostro anuncis inaccessibles o retirats.':'No individual listings matching all criteria could be verified. I have excluded wrong property types, other areas and withdrawn/inaccessible adverts. This does not mean no offers exist.';
+  if(!q)return title;
+  const rooms=q.bedroomsMin!=null?`${q.bedroomsMin}–${q.bedroomsMax}`:q.bedroomsMax!=null?'≤ '+q.bedroomsMax:q.bedrooms!=null?String(q.bedrooms)+(q.minimum?'+':''):'—';
+  return [title,'',line(ro?['Criteriu','Căutare aplicată']:['Filter','Applied search']),line(['---','---']),
+   line([ro?'Operațiune':'Transaction',q.mode==='rent'?(ro?'Închiriere':'Rent'):(ro?'Vânzare':'Sale')]),
+   line([ro?'Tip':'Type',q.kind==='house'?(ro?'Casă':'House'):q.kind==='flat'?(ro?'Apartament':'Flat'):'—']),
+   line([ro?'Zonă':'Area',q.location]),line([ro?'Camere / dormitoare':'Rooms / bedrooms',rooms]),
+   '',ro?'Disponibilitatea nu este confirmată fără verificarea paginii individuale și confirmarea agentului.':'Availability is not confirmed without checking the individual advert and confirmation from the agent.'].join('\n');
+ }
+ let intro=ro?'Anunțuri individuale verificate în paginile accesibile. Disponibilitatea finală se confirmă la agent; lista nu acoperă întreaga piață.':ca?'Anuncis individuals comprovats; confirma la disponibilitat amb l’agent.':'Individual adverts checked on accessible pages. Confirm current availability with the agent; this is not the entire market.';
+ if(q?.mode==='rent'&&q.budget?.periodInferred)intro+=ro?' Bugetul fără perioadă a fost tratat ca lunar.':' A budget without a period was interpreted as monthly.';
+ const headers=ro?['Proprietate','Detalii','Preț','Sursă']:ca?['Propietat','Detalls','Preu','Font']:['Property','Details','Price','Source'];
+ const linkCell=u=>{try{const parsed=new URL(String(u));if(parsed.protocol!=='https:')return '—';return '['+parsed.hostname.replace(/^www\./,'')+']('+String(u).replace(/\(/g,'%28').replace(/\)/g,'%29')+')'}catch{return '—'}};
+ const details=r=>[
+  (ro?'Tip: ':'Type: ')+(r.kind==='house'?(ro?'casă':'house'):r.kind==='flat'?(ro?'apartament':'flat'):'—'),
+  (ro?'Adresă: ':'Address: ')+clean(r.address),
+  (ro?'Dormitoare: ':'Bedrooms: ')+(r.bedrooms??'—')+' · '+(ro?'Băi: ':'Bathrooms: ')+(r.bathrooms??'—'),
+  (ro?'Agent: ':'Agent: ')+(clean(r.seller)||'—'),
+  ...(r.phone?[(ro?'Telefon: ':'Phone: ')+clean(r.phone)]:[]),
+  ...(r.email?['Email: '+clean(r.email)]:[])
+ ].join(' · ');
+ return [intro,'',line(headers),line(headers.map(()=> '---')),...rows.map(r=>line([clean(r.title),details(r),r.currency+' '+r.price+(r.period?'/'+(r.period==='month'?(ro?'lună':'month'):(ro?'săptămână':'week')):''),linkCell(r.url)]))].join('\n');
 }
 
 // Repair Markdown listing tables whose Source/Link column was written by the LLM

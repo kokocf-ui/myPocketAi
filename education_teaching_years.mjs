@@ -148,6 +148,8 @@ export function educationSubjectKey(moduleKey,subject=''){
 export function educationSubjectYearVisible(country,subject,grade){
  const c=String(country||'').toUpperCase(),s=String(subject||''),g=String(grade??'');
  if(!EDUCATION_TEACHING_SUBJECTS.includes(s))return true;
+ // User policy: Astronomy has a university route only, in every country.
+ if(s==='astronomy')return false;
  const verified=EDUCATION_TEACHING_YEARS[c]?.[s];
  if(verified)return verified.school.includes(g);
  if(c==='DE'){
@@ -183,6 +185,7 @@ export const EDUCATION_TEACHING_YEARS_SCRIPT=
  'var eduSubjectYearVisible='+String.raw`function eduSubjectYearVisible(country,subject,grade){
  const c=String(country||'').toUpperCase(),s=String(subject||''),g=String(grade??'');
  if(!EDU_TEACHING_SUBJECTS.includes(s))return true;
+ if(s==='astronomy')return false;
  const verified=EDU_TEACHING_YEARS[c]?.[s];
  if(verified)return verified.includes(g);
  if(c==='DE'){

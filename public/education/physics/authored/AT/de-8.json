@@ -1,0 +1,946 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "AT",
+ "stage": "lower",
+ "grade": "8",
+ "version": "8c3bcb08c0a90b184d4b52b5e9a4dd909c7e87009ee9e4d80e9f84f90e9a7247",
+ "source": "https://www.oebv.at/flippingbook/9783209123213/",
+ "sourceTitle": "Physik verstehen 4 (öbv), Schulbuch mit E-Book, ISBN 9783209123213, SBN 225329; MS/AHS-Unterstufe 4. Klasse = 8. Schulstufe, Lehrplan 2023. Approbation: 17. Februar 2026, GZ 2024-0.741.940. Themenabgleich mit dem Inhaltsverzeichnis des zugehörigen Arbeitshefts ISBN 9783209123251: https://www.oebv.at/flippingbook/9783209123251/ . Originale ergänzende Lernmaterialien, keine Texte oder Aufgaben aus dem Schulbuch. Erklärungen aus dem eigenen DE-Bestand nach österreichischer Themenfolge ausgewählt und durch eigene neue Lektionen ergänzt. Keine vollständige Abdeckung jeder Buchseite, keine unabhängige Fachbegutachtung.",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Österreich · Physik · 8. Schulstufe",
+  "Wir lernen",
+  "Eigenes Beispiel",
+  "Erklärung",
+  "Übungen",
+  "Teste dich",
+  "Originale ergänzende Übungen zu Lehrbuchthemen; keine offiziellen Prüfungsaufgaben und kein Ersatz für das Schulbuch.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Elektromagnetische Strahlung",
+   "keys": [
+    "eu-year-at-lower-8-l01",
+    "eu-year-at-lower-8-l02",
+    "eu-year-at-lower-8-l03"
+   ]
+  },
+  {
+   "title": "Wärme in unserer Welt",
+   "keys": [
+    "eu-year-at-lower-8-l04",
+    "eu-year-at-lower-8-l05",
+    "eu-year-at-lower-8-l06",
+    "eu-year-at-lower-8-l07",
+    "eu-year-at-lower-8-l08",
+    "eu-year-at-lower-8-l09",
+    "eu-year-at-lower-8-l10"
+   ]
+  },
+  {
+   "title": "Über Wetter und Klima",
+   "keys": [
+    "eu-year-at-lower-8-l11",
+    "eu-year-at-lower-8-l12",
+    "eu-year-at-lower-8-l13",
+    "eu-year-at-lower-8-l14",
+    "eu-year-at-lower-8-l15",
+    "eu-year-at-lower-8-l16"
+   ]
+  },
+  {
+   "title": "Radioaktivität",
+   "keys": [
+    "eu-year-at-lower-8-l17",
+    "eu-year-at-lower-8-l18",
+    "eu-year-at-lower-8-l19",
+    "eu-year-at-lower-8-l20",
+    "eu-year-at-lower-8-l21",
+    "eu-year-at-lower-8-l22",
+    "eu-year-at-lower-8-l23",
+    "eu-year-at-lower-8-l24",
+    "eu-year-at-lower-8-l25"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-at-lower-8-l01": {
+   "de": {
+    "title": "Infrarot, Ultraviolett und sichtbares Licht",
+    "theory": "Sichtbares Licht ist nur ein Teil des elektromagnetischen Spektrums. Infrarot liegt auf der Seite längerer, Ultraviolett auf der Seite kürzerer Wellenlängen. Elektromagnetische Strahlung benötigt kein Stoffmedium und kann Energie übertragen. Eine Wärmebildkamera erfasst vor allem thermische Infrarotstrahlung, sieht aber nicht pauschal durch jede Wand. UV kann Haut und Augen schädigen; ein warmer oder heller Eindruck ist kein zuverlässiges Maß für die Gefährdung. Keine Versuche mit UV-Lampen oder Blicken in die Sonne durchführen.",
+    "sample": "Ein warmer Becher ist im abgedunkelten Raum mit bloßem Auge nicht selbst leuchtend sichtbar, kann aber im Wärmebild auffallen (eigenes Beispiel).",
+    "worked": "Der Becher emittiert bei Alltagstemperatur überwiegend Infrarotstrahlung. Der Sensor setzt gemessene Strahlung in ein sichtbares Falschfarbenbild um. Die Farbe auf dem Display ist daher nicht die echte sichtbare Eigenfarbe des Bechers.",
+    "exercises": [
+     "Ordne Infrarot, sichtbares Licht und UV nach Wellenlänge.",
+     "Erkläre ein Falschfarbenbild einer Wärmebildkamera.",
+     "Nenne Grenzen einer Temperaturabschätzung an spiegelnden Oberflächen.",
+     "Vergleiche Lichtempfang des Auges und Infrarotmessung eines Sensors.",
+     "Erstelle eine Sicherheitsliste für Sonnen- und UV-Strahlung."
+    ],
+    "test": [
+     "Auf welcher Seite des sichtbaren Spektrums liegt Infrarot?",
+     "Wo liegt UV?",
+     "Braucht elektromagnetische Strahlung Luft?",
+     "Was bedeuten die Farben im Wärmebild?",
+     "Ist unsichtbare Strahlung deshalb ungefährlich?"
+    ],
+    "answers": [
+     "Bei längeren Wellenlängen.",
+     "Bei kürzeren Wellenlängen als sichtbares violettes Licht.",
+     "Nein.",
+     "Eine künstliche Darstellung der erfassten Infrarotstrahlung beziehungsweise daraus geschätzter Temperaturen.",
+     "Nein; besonders UV kann Augen und Haut schädigen."
+    ],
+    "steps": [
+     "Ordne die Strahlung im elektromagnetischen Spektrum ein.",
+     "Trenne die eigentliche Strahlung vom angezeigten Farbbild.",
+     "Berücksichtige Reflexion und Eigenschaften der Oberfläche.",
+     "Vermeide gefährliche UV- und Sonnenbeobachtungen."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l02": {
+   "de": {
+    "title": "Elektromagnetische Wellen im Alltag",
+    "theory": "Radiowellen, Mikrowellen, Infrarot, sichtbares Licht, Ultraviolett, Röntgen- und Gammastrahlung bilden das elektromagnetische Spektrum. Alle breiten sich mit Lichtgeschwindigkeit aus, etwa 300 000 km/s, und unterscheiden sich in Wellenlänge und Energie. Handy, WLAN, Mikrowellenherd und Fernbedienung nutzen verschiedene Bereiche.",
+    "sample": "Ein Mikrowellenherd arbeitet mit einer Frequenz von 2,45 GHz (eigenes Beispiel).",
+    "worked": "Die Mikrowellen regen Wassermoleküle im Essen zu Bewegungen an. So wird das Essen von innen heraus warm.",
+    "exercises": [
+     "Ordne Alltagsgeräte den Bereichen des Spektrums zu.",
+     "Wie erwärmt ein Mikrowellenherd Speisen?",
+     "Warum ist UV-Strahlung für die Haut gefährlich?",
+     "Wie schnell breiten sich elektromagnetische Wellen aus?",
+     "Wie nutzt eine Wärmebildkamera Infrarot?"
+    ],
+    "test": [
+     "Welche Bereiche umfasst das elektromagnetische Spektrum?",
+     "Wie schnell sind elektromagnetische Wellen?",
+     "Mit welcher Frequenz arbeitet der Mikrowellenherd?",
+     "Was regen Mikrowellen im Essen an?",
+     "Worin unterscheiden sich die Bereiche?"
+    ],
+    "steps": [
+     "Zuerst: Nenne das Gerät.",
+     "Bestimme den Spektralbereich.",
+     "Beschreibe die Wirkung.",
+     "Bewerte mögliche Risiken."
+    ],
+    "answers": [
+     "von Radiowellen bis Gammastrahlung",
+     "etwa 300 000 km/s",
+     "2,45 GHz",
+     "Wassermoleküle",
+     "in Wellenlänge und Energie"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l03": {
+   "de": {
+    "title": "Information mit elektromagnetischen Wellen übertragen",
+    "theory": "Elektromagnetische Wellen können zeitliche Änderungen eines Signals übertragen. Bei einer Funkverbindung verändert der Sender eine Eigenschaft einer Trägerwelle; ein Empfänger gewinnt daraus Information zurück. Mikrowellen werden unter anderem für Funkkommunikation genutzt, sind aber nicht dasselbe wie Schall. Strahlungsart, Leistung, Abstand und Einwirkdauer müssen für eine Risikobeurteilung getrennt betrachtet werden. Geräte werden nicht geöffnet oder verändert; besonders ein Mikrowellenherd darf niemals ohne intakte Abschirmung betrieben werden.",
+    "sample": "Eine Modellnachricht wird übertragen, indem ein Sender die Stärke einer Trägerwelle zwischen zwei vereinbarten Zuständen wechselt (eigenes Beispiel).",
+    "worked": "Die zwei Zustände können symbolisch 0 und 1 bedeuten. Der Empfänger braucht diese Zuordnung und eine zeitliche Abstimmung. Mehr Leistung allein garantiert keine fehlerfreie Information; auch Störungen, Entfernung und Codierung spielen eine Rolle.",
+    "exercises": [
+     "Entwirf ein einfaches zeitlich geordnetes binäres Modulationsschema.",
+     "Unterscheide Sender, Träger, Information und Empfänger.",
+     "Erkläre den Einfluss von Störungen auf eine Nachricht.",
+     "Vergleiche eine Funkverbindung mit einer Schallübertragung.",
+     "Begründe das Verbot, die Abschirmung eines Mikrowellenherds zu verändern."
+    ],
+    "test": [
+     "Welche Art von Welle nutzt Funk?",
+     "Was bedeutet Modulation allgemein?",
+     "Braucht Funk ein Luftmedium wie Schall?",
+     "Garantiert höhere Sendeleistung fehlerfreien Empfang?",
+     "Warum einen Mikrowellenherd nicht öffnen oder umbauen?"
+    ],
+    "answers": [
+     "Eine elektromagnetische Welle.",
+     "Eine Eigenschaft einer Trägerwelle wird entsprechend einem Signal verändert.",
+     "Nein.",
+     "Nein, auch Störungen, Entfernung und Codierung sind wichtig.",
+     "Abschirmung und weitere Schutzfunktionen könnten unwirksam werden; außerdem bestehen elektrische Gefahren."
+    ],
+    "steps": [
+     "Trenne die Information vom physikalischen Träger.",
+     "Lege fest, welche Eigenschaft des Trägers verändert wird.",
+     "Beschreibe die Auswertung am Empfänger.",
+     "Untersuche Geräte nur von außen und ohne Umbau."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l04": {
+   "de": {
+    "title": "Temperatur messen",
+    "theory": "Die Temperatur gibt an, wie warm oder kalt ein Körper ist. Man misst sie mit einem Thermometer in Grad Celsius (°C). Die Celsius-Skala hat zwei Fixpunkte: 0 °C beim Gefrieren und 100 °C beim Sieden von Wasser unter Normaldruck. Unser Temperaturempfinden ist unzuverlässig.",
+    "sample": "Eine Hand aus warmem und eine aus kaltem Wasser werden in lauwarmes Wasser getaucht (eigenes Beispiel).",
+    "worked": "Die eine Hand empfindet es kalt, die andere warm. Deshalb braucht man ein Thermometer.",
+    "exercises": [
+     "Lies verschiedene Thermometer ab.",
+     "Führe den Drei-Schalen-Versuch durch.",
+     "Welche Fixpunkte hat die Celsius-Skala?",
+     "Miss eine Woche lang die Außentemperatur und zeichne ein Diagramm.",
+     "Warum ist das Temperaturempfinden unzuverlässig?"
+    ],
+    "test": [
+     "Was gibt die Temperatur an?",
+     "In welcher Einheit misst man sie bei uns?",
+     "Bei welcher Temperatur gefriert Wasser?",
+     "Bei welcher Temperatur siedet Wasser?",
+     "Was zeigt der Versuch mit den Händen?"
+    ],
+    "steps": [
+     "Halte das Thermometer in den Stoff.",
+     "Warte, bis die Anzeige ruht.",
+     "Lies auf Augenhöhe ab.",
+     "Notiere Wert und Einheit."
+    ],
+    "answers": [
+     "wie warm oder kalt ein Körper ist",
+     "in Grad Celsius",
+     "bei 0 °C",
+     "bei 100 °C",
+     "das Empfinden ist unzuverlässig"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l05": {
+   "de": {
+    "title": "Temperatur und übertragene Wärme",
+    "theory": "Die Temperatur beschreibt den thermischen Zustand eines Körpers, nicht seine gesamte gespeicherte Energie. Wärme bezeichnet Energie, die wegen eines Temperaturunterschieds übertragen wird. Für eine Erwärmung ohne Phasenübergang kann Q = m c ΔT verwendet werden, wenn die spezifische Wärmekapazität c im betrachteten Bereich näherungsweise konstant ist. Eine große Wassermenge braucht bei gleicher Temperaturerhöhung mehr Energie als eine kleine. Wärme fließt von selbst vom wärmeren zum kälteren Körper, bis ein Gleichgewicht erreicht ist.",
+    "sample": "0,20 kg Wasser werden um 5 K erwärmt; c wird mit 4200 J/(kg·K) angesetzt (eigenes Beispiel).",
+    "worked": "Q = 0,20 · 4200 · 5 J = 4200 J. Das ist die vom Wasser aufgenommene Wärme, nicht automatisch der gesamte Energiebedarf des Heizgeräts. Gefäß und Wärmeabgabe an die Umgebung müssen in einer realen Bilanz zusätzlich berücksichtigt werden.",
+    "exercises": [
+     "Berechne Q für 0,50 kg Wasser und 4 K Erwärmung bei c = 4200 J/(kg·K).",
+     "Vergleiche die Wärme für 0,20 und 0,40 kg bei gleicher Temperaturänderung.",
+     "Erkläre den Unterschied zwischen ΔT und der Anfangstemperatur.",
+     "Zeichne eine Energiebilanz mit Wasser, Gefäß und Umgebung.",
+     "Begründe, warum Wasser beim Sieden Energie ohne weitere Temperaturerhöhung aufnehmen kann."
+    ],
+    "test": [
+     "Welche Wärme nimmt das Wasser auf?",
+     "Ist Temperatur dasselbe wie Energie?",
+     "In welcher Richtung fließt Wärme von selbst?",
+     "Gilt Q = m c ΔT unverändert beim Sieden mit Phasenübergang?",
+     "Warum kann der Strombedarf größer als 4200 J sein?"
+    ],
+    "answers": [
+     "4200 J.",
+     "Nein, Temperatur beschreibt einen Zustand; Energie hat eine andere Bedeutung und Einheit.",
+     "Vom wärmeren zum kälteren Körper.",
+     "Nein, dann muss zusätzlich die Phasenänderungsenergie berücksichtigt werden.",
+     "Weil auch Gefäß und Umgebung Energie aufnehmen."
+    ],
+    "steps": [
+     "Prüfe, ob eine reine Erwärmung ohne Phasenwechsel vorliegt.",
+     "Schreibe Masse, Wärmekapazität und Temperaturänderung auf.",
+     "Berechne die Wärme mit passenden Einheiten.",
+     "Unterscheide aufgenommene Wärme und gesamte zugeführte Energie."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l06": {
+   "de": {
+    "title": "Ausdehnung bei Erwärmung",
+    "theory": "Feste Körper, Flüssigkeiten und Gase dehnen sich bei Erwärmung aus und ziehen sich bei Abkühlung zusammen. Gase dehnen sich am stärksten aus, feste Körper am wenigsten. Brücken haben deshalb Dehnungsfugen, und Thermometer nutzen die Ausdehnung einer Flüssigkeit. Wasser ist eine Ausnahme: Es hat bei 4 °C die größte Dichte.",
+    "sample": "Im Sommer hängen Stromleitungen tiefer durch als im Winter (eigenes Beispiel).",
+    "worked": "Die Drähte dehnen sich bei Wärme aus und werden länger. Deshalb werden sie nicht straff gespannt.",
+    "exercises": [
+     "Erkläre, warum Brücken Dehnungsfugen haben.",
+     "Warum hängt eine Stromleitung im Sommer tiefer durch?",
+     "Wie funktioniert ein Flüssigkeitsthermometer?",
+     "Ein Luftballon kommt in den Kühlschrank: Was passiert?",
+     "Warum friert ein See von oben zu?"
+    ],
+    "test": [
+     "Was passiert mit Körpern bei Erwärmung?",
+     "Welcher Aggregatzustand dehnt sich am stärksten aus?",
+     "Wozu haben Brücken Dehnungsfugen?",
+     "Warum hängen Stromleitungen im Sommer tiefer?",
+     "Bei welcher Temperatur hat Wasser die größte Dichte?"
+    ],
+    "steps": [
+     "Beschreibe die Temperaturänderung.",
+     "Danach: Bestimme den Stoff.",
+     "Sage Ausdehnung oder Zusammenziehen voraus.",
+     "Erkläre die technische Folge."
+    ],
+    "answers": [
+     "sie dehnen sich aus",
+     "Gase",
+     "damit sich die Brücke ausdehnen kann",
+     "weil sich die Drähte ausdehnen",
+     "bei 4 °C"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l07": {
+   "de": {
+    "title": "Wärmetransport",
+    "theory": "Wärme kann auf drei Arten übertragen werden. Bei der Wärmeleitung wird sie in einem Körper weitergegeben, Metalle leiten gut. Bei der Wärmeströmung wird sie mit strömendem Wasser oder Luft transportiert. Bei der Wärmestrahlung gelangt sie ohne Stoff, etwa von der Sonne zur Erde. Wärmedämmung verringert alle drei Arten.",
+    "sample": "Ein Metalllöffel in heißem Tee wird schnell am Griff warm, ein Holzlöffel nicht (eigenes Beispiel).",
+    "worked": "Metall ist ein guter Wärmeleiter, Holz ein schlechter. Deshalb haben Töpfe oft Griffe aus Kunststoff.",
+    "exercises": [
+     "Ordne Heizkörper, Sonne und Löffel den Arten des Wärmetransports zu.",
+     "Warum haben Topfgriffe Kunststoff?",
+     "Wie funktioniert eine Thermoskanne?",
+     "Warum dämmt man Häuser?",
+     "Erkläre, wie ein Heizkörper einen ganzen Raum erwärmt."
+    ],
+    "test": [
+     "Welche drei Arten des Wärmetransports gibt es?",
+     "Welche Stoffe leiten Wärme gut?",
+     "Wie gelangt Wärme von der Sonne zur Erde?",
+     "Warum wird der Metalllöffel warm?",
+     "Was verringert Wärmedämmung?"
+    ],
+    "steps": [
+     "Beschreibe die Situation.",
+     "Bestimme, ob ein Stoff beteiligt ist.",
+     "Unterscheide Leitung, Strömung und Strahlung.",
+     "Begründe deine Zuordnung."
+    ],
+    "answers": [
+     "Leitung, Strömung und Strahlung",
+     "Metalle",
+     "durch Wärmestrahlung",
+     "Metall leitet Wärme gut",
+     "alle drei Arten"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l08": {
+   "de": {
+    "title": "Wärmedämmung und Energiesparen",
+    "theory": "Gut gedämmte Häuser verlieren weniger Wärme und brauchen weniger Heizenergie. Dämmstoffe wie Mineralwolle oder Styropor enthalten viel eingeschlossene Luft, die Wärme schlecht leitet. Doppelt verglaste Fenster und dichte Türen verringern Verluste. Richtiges Lüften (kurz und kräftig) spart ebenfalls Energie.",
+    "sample": "Eine Wärmebildkamera zeigt bei einem alten Haus rote Flächen an Fenstern und Dach (eigenes Beispiel).",
+    "worked": "Dort entweicht viel Wärme. Eine Dämmung dieser Stellen spart Heizkosten und schont das Klima.",
+    "exercises": [
+     "Untersuche, welches Material Wasser im Becher am besten warm hält.",
+     "Warum dämmt eingeschlossene Luft gut?",
+     "Wie lüftet man energiesparend?",
+     "Was zeigt eine Wärmebildkamera?",
+     "Nenne fünf Tipps zum Energiesparen in der Schule."
+    ],
+    "test": [
+     "Warum dämmen Dämmstoffe gut?",
+     "Was zeigt die Wärmebildkamera am alten Haus?",
+     "Wie sollte man lüften?",
+     "Was verringern doppelt verglaste Fenster?",
+     "Was spart eine gute Dämmung?"
+    ],
+    "steps": [
+     "Finde die Stellen mit Wärmeverlust.",
+     "Bestimme die Art des Wärmetransports.",
+     "Wähle passende Dämmung.",
+     "Schätze die Einsparung ab."
+    ],
+    "answers": [
+     "sie enthalten eingeschlossene Luft",
+     "Wärmeverluste an Fenstern und Dach",
+     "kurz und kräftig",
+     "Wärmeverluste",
+     "Heizenergie und Kosten"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l09": {
+   "de": {
+    "title": "Wärmeströmung in Flüssigkeiten und Gasen",
+    "theory": "Bei Wärmeströmung transportiert ein bewegter Stoff Energie mit sich. In einem Schwerefeld kann erwärmte Luft wegen ihrer meist kleineren Dichte aufsteigen, während kühlere Luft nachströmt. Nicht Wärme als eigener Stoff steigt nach oben, sondern Luft wird bewegt. Ein Ventilator kann Strömung auch erzwingen. Wärmeleitung benötigt dagegen keinen solchen makroskopischen Stoffstrom. In der Wirklichkeit treten Leitung, Strömung und Strahlung häufig gleichzeitig auf.",
+    "sample": "Über einem warmen Heizkörper bildet sich eine aufsteigende Luftströmung (eigenes Beispiel).",
+    "worked": "Die erwärmte Luft dehnt sich bei annähernd gleichem Druck aus, ihre Dichte sinkt und sie erfährt gegenüber der Umgebung Auftrieb. Nachströmende kühlere Luft schließt den Umlauf. Das Modell erklärt Luftbewegung, behauptet aber nicht, dass der ganze Raum sofort dieselbe Temperatur hat.",
+    "exercises": [
+     "Zeichne einen Luftumlauf am Heizkörper.",
+     "Vergleiche natürliche und erzwungene Konvektion.",
+     "Erkläre den Unterschied zwischen Wärmeströmung und Wärmeleitung.",
+     "Beschreibe einen sicheren Strömungsnachweis ohne offene Flamme.",
+     "Begründe, warum die Aussage Wärme steigt immer nach oben ungenau ist."
+    ],
+    "test": [
+     "Was transportiert bei Konvektion Energie?",
+     "Warum steigt warme Luft oft auf?",
+     "Steigt ein Stoff namens Wärme nach oben?",
+     "Kann Strömung erzwungen werden?",
+     "Wie unterscheidet sich Wärmeleitung?"
+    ],
+    "answers": [
+     "Ein strömender Stoff.",
+     "Bei gleichem Druck ist ihre Dichte meist geringer, sodass sie Auftrieb erfährt.",
+     "Nein, bewegte Luft transportiert Energie.",
+     "Ja, zum Beispiel mit einem Ventilator oder einer Pumpe.",
+     "Sie überträgt Energie ohne notwendigen makroskopischen Stofftransport."
+    ],
+    "steps": [
+     "Bestimme das strömungsfähige Medium.",
+     "Vergleiche die Dichten bei den passenden Bedingungen.",
+     "Zeichne den aufsteigenden und den nachströmenden Anteil.",
+     "Trenne Strömung, Leitung und Strahlung begrifflich."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l10": {
+   "de": {
+    "title": "Aggregatzustände und Übergänge",
+    "theory": "Stoffe kommen fest, flüssig oder gasförmig vor. Die Übergänge heißen Schmelzen, Erstarren, Verdampfen, Kondensieren, Sublimieren und Resublimieren. Im Teilchenmodell sind Teilchen im Feststoff fest angeordnet, in der Flüssigkeit beweglich und im Gas frei und weit voneinander entfernt.",
+    "sample": "An einer kalten Brille beschlägt im Winter das Glas, wenn man ins Warme kommt (eigenes Beispiel).",
+    "worked": "Wasserdampf aus der Luft kondensiert an der kalten Fläche zu kleinen Tröpfchen.",
+    "exercises": [
+     "Benenne alle Übergänge zwischen den Aggregatzuständen.",
+     "Erkläre das Beschlagen der Brille.",
+     "Zeichne die Teilchen in Eis, Wasser und Dampf.",
+     "Was passiert beim Trocknen von Wäsche?",
+     "Nenne ein Beispiel für Sublimieren."
+    ],
+    "test": [
+     "Welche drei Aggregatzustände gibt es?",
+     "Wie heißt der Übergang von flüssig zu gasförmig?",
+     "Was passiert an der kalten Brille?",
+     "Wie sind Teilchen im Gas angeordnet?",
+     "Wie heißt der Übergang von fest zu flüssig?"
+    ],
+    "steps": [
+     "Bestimme Anfangs- und Endzustand.",
+     "Benenne den Übergang.",
+     "Gib an, ob Wärme zugeführt oder abgegeben wird.",
+     "Erkläre mit dem Teilchenmodell."
+    ],
+    "answers": [
+     "fest, flüssig, gasförmig",
+     "Verdampfen",
+     "Wasserdampf kondensiert",
+     "frei und weit voneinander entfernt",
+     "Schmelzen"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l11": {
+   "de": {
+    "title": "Luftdruck",
+    "theory": "Die Lufthülle der Erde übt durch ihr Gewicht einen Druck aus, den Luftdruck. Auf Meereshöhe beträgt er im Mittel etwa 1013 hPa, mit zunehmender Höhe nimmt er ab. Man misst ihn mit dem Barometer. Unterschiede im Luftdruck erzeugen Wind und prägen das Wetter.",
+    "sample": "Eine verschlossene Plastikflasche, die auf einem Berg geleert wurde, ist im Tal zusammengedrückt (eigenes Beispiel).",
+    "worked": "Im Tal ist der äußere Luftdruck größer als der Druck in der Flasche. Er drückt sie zusammen.",
+    "exercises": [
+     "Erkläre das Beispiel mit der Plastikflasche.",
+     "Warum knacken die Ohren beim Bergfahren?",
+     "Wie funktioniert ein Saugnapf?",
+     "Lies einen Barometerwert ab und deute ihn.",
+     "Warum kocht Wasser auf hohen Bergen unter 100 °C?"
+    ],
+    "test": [
+     "Wodurch entsteht der Luftdruck?",
+     "Wie groß ist der mittlere Luftdruck auf Meereshöhe?",
+     "Womit misst man den Luftdruck?",
+     "Wie verändert sich der Luftdruck mit der Höhe?",
+     "Was erzeugen Luftdruckunterschiede?"
+    ],
+    "steps": [
+     "Bestimme den Druck innen.",
+     "Bestimme den Druck außen.",
+     "Danach: Vergleiche beide.",
+     "Erkläre die Wirkung."
+    ],
+    "answers": [
+     "durch das Gewicht der Luft",
+     "etwa 1013 hPa",
+     "mit dem Barometer",
+     "er nimmt ab",
+     "Wind"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l12": {
+   "de": {
+    "title": "Druckunterschiede und Wind",
+    "theory": "Luftdruck entsteht durch die mechanische Wirkung der Luftteilchen und das Gewicht der darüberliegenden Luft. Horizontale Druckunterschiede können Luftbewegung antreiben. Auf der rotierenden Erde verändern weitere Einflüsse, insbesondere Corioliseffekt und Reibung, die Windrichtung. Die Regel, dass Luft direkt vom Hoch zum Tief strömt, ist deshalb nur ein vereinfachter Anfang. Ein einzelner Druckwert reicht weder zur Windvorhersage noch zur sicheren Aussage über Regen. Wetter bezeichnet den aktuellen Zustand, Klima die längerfristige statistische Beschreibung.",
+    "sample": "Zwei Modellorte auf gleicher Höhe haben unterschiedlich hohen Luftdruck (eigenes Beispiel).",
+    "worked": "Der Druckunterschied kann eine horizontale Bewegung auslösen. Ohne Angaben zu Abstand, Erdrotation und Reibung lässt sich daraus keine genaue Windgeschwindigkeit berechnen. Unterschiedliche Messhöhen müssen vor einem Vergleich berücksichtigt werden.",
+    "exercises": [
+     "Skizziere Druckunterschiede auf gleicher Höhe.",
+     "Erkläre, warum zwei verschieden hoch liegende Stationen nicht direkt vergleichbar sind.",
+     "Nenne fehlende Angaben für eine genaue Windvorhersage.",
+     "Vergleiche eine lokale Wetterbeobachtung mit einer Klimaaussage.",
+     "Beschreibe, wie Reibung einen idealisierten Wind verändert."
+    ],
+    "test": [
+     "Was kann Wind antreiben?",
+     "Warum ist der Höhenvergleich wichtig?",
+     "Ist die reale Windrichtung immer direkt vom Hoch zum Tief?",
+     "Genügt ein Druckwert für eine genaue Regenvorhersage?",
+     "Was unterscheidet Wetter von Klima?"
+    ],
+    "answers": [
+     "Ein horizontaler Luftdruckunterschied.",
+     "Luftdruck ändert sich auch mit der Höhe.",
+     "Nein, Erdrotation und Reibung verändern sie.",
+     "Nein.",
+     "Wetter ist der aktuelle Zustand, Klima die längerfristige statistische Beschreibung."
+    ],
+    "steps": [
+     "Vergleiche Druckwerte auf derselben Bezugshöhe.",
+     "Untersuche Unterschiede zwischen Orten, nicht nur einen Einzelwert.",
+     "Beachte Erdrotation und Reibung als weitere Einflüsse.",
+     "Verwechsle eine Modellregel nicht mit einer Wettervorhersage."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l13": {
+   "de": {
+    "title": "Wolken, Taupunkt und Niederschlag",
+    "theory": "Luft kann Wasserdampf enthalten, der selbst unsichtbar ist. Beim Abkühlen steigt bei unverändertem Wasserdampfgehalt die relative Feuchte. Wird Sättigung erreicht, kann Wasser an geeigneten Keimen kondensieren; Wolken bestehen aus kleinen Tropfen oder Eiskristallen, nicht aus unsichtbarem Dampf allein. Eine Wolke führt nicht automatisch zu Regen am Boden. Dafür müssen Teilchen ausreichend wachsen und dürfen unterwegs nicht vollständig verdunsten. Wetterprozesse hängen von Temperatur, Feuchte und Bewegung gemeinsam ab.",
+    "sample": "Feuchte Luft steigt auf und kühlt sich ab, bis Wolkentröpfchen entstehen (eigenes Beispiel).",
+    "worked": "Der Aufstieg verändert die Bedingungen der Luft. Bei Erreichen der Sättigung kondensiert ein Teil des Wasserdampfs. Das ist nicht gleichbedeutend damit, dass sämtlicher Dampf sofort zu großen Regentropfen wird. Für Niederschlag ist zusätzliches Tropfen- oder Eiskristallwachstum nötig.",
+    "exercises": [
+     "Zeichne Abkühlung, Sättigung und Wolkenbildung als Ablauf.",
+     "Erkläre, warum eine sichtbare Wolke kein reiner Wasserdampf ist.",
+     "Beschreibe eine Situation mit Wolken ohne Regen am Boden.",
+     "Vergleiche Kondensation und Verdunstung.",
+     "Erkläre, welche zusätzliche Entwicklung aus Wolkentröpfchen Niederschlag machen kann."
+    ],
+    "test": [
+     "Ist Wasserdampf sichtbar?",
+     "Woraus besteht eine sichtbare Wolke?",
+     "Wie verändert Abkühlen bei gleichem Dampfgehalt die relative Feuchte?",
+     "Regnet jede Wolke bis zum Boden?",
+     "Was bezeichnet der Taupunkt?"
+    ],
+    "answers": [
+     "Nein, gasförmiger Wasserdampf ist unsichtbar.",
+     "Aus kleinen Wassertropfen und/oder Eiskristallen.",
+     "Sie steigt bis zur Sättigung.",
+     "Nein, Tropfen können zu klein bleiben oder unterwegs verdunsten.",
+     "Die Temperatur, bei der die Luft bei gegebenem Dampfgehalt Sättigung erreicht."
+    ],
+    "steps": [
+     "Unterscheide Wasserdampf, Tröpfchen und Eiskristalle.",
+     "Verfolge die Temperaturänderung einer Luftmenge.",
+     "Prüfe das Erreichen von Sättigung.",
+     "Unterscheide Wolkenbildung und Niederschlag am Boden."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l14": {
+   "de": {
+    "title": "Die Strahlungsbilanz der Erde",
+    "theory": "Die Erde nimmt Sonnenstrahlung auf und gibt Energie überwiegend als Infrarotstrahlung ab. Ein Teil des Sonnenlichts wird reflektiert. Treibhausgase absorbieren und emittieren bestimmte Bereiche der Infrarotstrahlung; dadurch verändert sich der Energietransport und die Temperatur der Oberfläche. Sie erzeugen keine Energie. Für ein langfristiges Gleichgewicht müssen aufgenommene und abgegebene Leistung zusammenpassen. Mehr Treibhausgase können zunächst ein Ungleichgewicht verursachen, auf das sich das Klimasystem mit Erwärmung und Rückkopplungen einstellt.",
+    "sample": "In einem vereinfachten globalen Modell nimmt die Erde im Mittel 240 W pro Quadratmeter auf (eigenes Beispiel).",
+    "worked": "Für ein stationäres Gleichgewicht muss die Abgabe an den Weltraum im selben Mittel ebenfalls 240 W/m² betragen. Bleiben zunächst nur 238 W/m² als Abgabe, werden netto 2 W/m² gespeichert. Daraus folgt ohne weitere Angaben keine sofortige Temperaturänderung in Grad.",
+    "exercises": [
+     "Berechne die Bilanz bei 242 W/m² Aufnahme und 239 W/m² Abgabe.",
+     "Skizziere reflektierte Sonnenstrahlung und thermische Abgabe.",
+     "Erkläre, warum Treibhausgase keine Energiequelle sind.",
+     "Nenne fehlende Angaben für eine Temperaturberechnung aus einer Strahlungsbilanz.",
+     "Vergleiche Gleichgewicht und vorübergehende Energiespeicherung."
+    ],
+    "test": [
+     "Welche Leistung muss im Gleichgewicht abgegeben werden?",
+     "Wie groß ist die Nettospeicherung bei 238 W/m² Abgabe?",
+     "Erzeugen Treibhausgase Energie?",
+     "Warum nicht direkt Watt pro Quadratmeter in Grad umrechnen?",
+     "Welcher Strahlungsbereich ist für die Abgabe der Erde wichtig?"
+    ],
+    "answers": [
+     "240 W/m² im selben räumlichen und zeitlichen Mittel.",
+     "2 W/m².",
+     "Nein, sie verändern Absorption, Emission und Energietransport.",
+     "Es fehlen Wärmekapazitäten, Zeit und Rückkopplungen.",
+     "Infrarotstrahlung."
+    ],
+    "steps": [
+     "Lege die Systemgrenze am gesamten Erdsystem fest.",
+     "Vergleiche aufgenommene und abgegebene Leistung im selben Mittel.",
+     "Bilde die Differenz als Änderung der gespeicherten Energie pro Zeit.",
+     "Unterscheide Energiebilanz und daraus folgende Temperaturentwicklung."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l15": {
+   "de": {
+    "title": "Klimawandel anhand von Daten beurteilen",
+    "theory": "Eine Klimaaussage benötigt lange, vergleichbare Datenreihen und eine klar definierte Größe. Ein kalter Tag widerlegt keinen langfristigen Erwärmungstrend. Messstationen, Messverfahren und räumliche Mittelung müssen beachtet werden. Temperaturabweichungen werden häufig relativ zu einer ausdrücklich genannten Referenzperiode dargestellt. Menschliche Treibhausgasemissionen verändern die Strahlungsbilanz; ihre Wirkung wird nicht aus einem einzigen Wetterereignis abgeleitet. Klimaschutzmaßnahmen werden nach vermiedenen Emissionen und ihren Randbedingungen bewertet, nicht nur nach Werbeaussagen.",
+    "sample": "Ein erfundener Trainingsdatensatz enthält Jahresabweichungen von 0,1 K, 0,2 K, 0,0 K, 0,3 K und 0,4 K (eigenes Beispiel).",
+    "worked": "Das arithmetische Mittel dieses Übungsdatensatzes ist 1,0 K : 5 = 0,2 K. Die dritte Zahl zeigt, dass einzelne Jahre vom Verlauf abweichen können. Fünf erfundene Werte ersetzen keine reale Klimareihe und dürfen nicht als beobachtete globale Temperaturen ausgegeben werden.",
+    "exercises": [
+     "Berechne das Mittel der Übungsabweichungen 0,2, 0,4 und 0,3 K.",
+     "Kennzeichne einen selbst erfundenen Datensatz ausdrücklich als Übung.",
+     "Erkläre den Einfluss einer veränderten Referenzperiode auf eine Anomalie.",
+     "Nenne Prüfungen zur Vergleichbarkeit zweier Temperaturreihen.",
+     "Vergleiche zwei Klimaschutzmaßnahmen mit denselben Systemgrenzen."
+    ],
+    "test": [
+     "Wie groß ist das Mittel der fünf Übungswerte?",
+     "Widerlegt ein einzelner kalter Tag einen Klimatrend?",
+     "Warum eine Referenzperiode nennen?",
+     "Sind die fünf Werte reale globale Messdaten?",
+     "Was ist bei Klimaschutzvergleichen wichtig?"
+    ],
+    "answers": [
+     "0,2 K.",
+     "Nein.",
+     "Weil eine Temperaturabweichung einen definierten Vergleichszeitraum braucht.",
+     "Nein, sie sind ausdrücklich erfundene Trainingsdaten.",
+     "Die vermiedenen Emissionen und klare Systemgrenzen beziehungsweise Randbedingungen."
+    ],
+    "steps": [
+     "Prüfe Herkunft, Zeitraum und Bedeutung der Daten.",
+     "Unterscheide absolute Temperatur und Abweichung.",
+     "Berechne Mittelwerte mit denselben Einheiten.",
+     "Trenne Übungszahlen strikt von realen Beobachtungen."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l16": {
+   "de": {
+    "title": "Energie und Klima",
+    "theory": "Beim Verbrennen von Kohle, Öl und Gas entsteht Kohlenstoffdioxid. Es verstärkt den natürlichen Treibhauseffekt: Die Erdoberfläche gibt Wärmestrahlung ab, die von Treibhausgasen teilweise zurückgehalten wird. Mehr CO₂ führt zu einer Erwärmung der Erde. Energiesparen und erneuerbare Energien verringern den Ausstoß.",
+    "sample": "Eine Kilowattstunde Kohlestrom verursacht etwa 1 kg CO₂, Windstrom nur etwa 10 g (eigenes Beispiel).",
+    "worked": "Der Umstieg auf Windstrom spart pro kWh rund 99 Prozent der Emissionen. Bei 3000 kWh im Jahr sind das fast 3 Tonnen CO₂.",
+    "exercises": [
+     "Erkläre den natürlichen Treibhauseffekt.",
+     "Warum verstärkt CO₂ den Treibhauseffekt?",
+     "Berechne die CO₂-Einsparung bei 3000 kWh Ökostrom pro Jahr.",
+     "Nenne Maßnahmen zum Klimaschutz in deiner Schule.",
+     "Was ist der Unterschied zwischen Wetter und Klima?"
+    ],
+    "test": [
+     "Welches Gas entsteht beim Verbrennen fossiler Stoffe?",
+     "Was halten Treibhausgase zurück?",
+     "Wie viel CO₂ verursacht 1 kWh Kohlestrom etwa?",
+     "Welche Folge hat mehr CO₂ in der Atmosphäre?",
+     "Was verringert den CO₂-Ausstoß?"
+    ],
+    "steps": [
+     "Bestimme den Energieverbrauch.",
+     "Wähle den passenden CO₂-Faktor.",
+     "Berechne die Emissionen.",
+     "Vergleiche Alternativen."
+    ],
+    "answers": [
+     "Kohlenstoffdioxid",
+     "Wärmestrahlung der Erde",
+     "etwa 1 kg",
+     "eine Erwärmung der Erde",
+     "Energiesparen und erneuerbare Energien"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l17": {
+   "de": {
+    "title": "Vom Atommodell zum Atomkern",
+    "theory": "Rutherford schoss 1911 Alphateilchen auf eine dünne Goldfolie. Fast alle flogen hindurch, wenige wurden stark abgelenkt. Daraus folgte: Das Atom besteht fast nur aus leerem Raum mit einem winzigen, positiv geladenen, sehr dichten Kern, um den Elektronen kreisen. Der Kern ist etwa 100 000-mal kleiner als das Atom.",
+    "sample": "Wäre ein Atomkern so groß wie ein Fußball im Stadionmittelpunkt, lägen die Elektronen etwa am Stadionrand (eigenes Beispiel).",
+    "worked": "Dazwischen ist leerer Raum. Trotzdem steckt fast die ganze Masse im Kern.",
+    "exercises": [
+     "Beschreibe den Rutherfordschen Streuversuch.",
+     "Welche Schlüsse zog Rutherford aus den Ergebnissen?",
+     "Vergleiche die Größe von Atom und Kern mit einem Modell.",
+     "Warum flogen die meisten Alphateilchen durch?",
+     "Zeichne das Kern-Hülle-Modell."
+    ],
+    "test": [
+     "Was beschoss Rutherford?",
+     "Was bewiesen die wenigen stark abgelenkten Teilchen?",
+     "Wie viel kleiner ist der Kern als das Atom?",
+     "Wo steckt fast die ganze Masse des Atoms?",
+     "Welche Ladung hat der Atomkern?"
+    ],
+    "steps": [
+     "Beschreibe den Versuchsaufbau.",
+     "Notiere die Beobachtungen.",
+     "Leite die Folgerungen ab.",
+     "Formuliere das Modell."
+    ],
+    "answers": [
+     "eine dünne Goldfolie mit Alphateilchen",
+     "einen kleinen dichten Kern",
+     "etwa 100 000-mal",
+     "im Kern",
+     "positiv"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l18": {
+   "de": {
+    "title": "Aufbau des Atomkerns und Isotope",
+    "theory": "Atomkerne bestehen aus Protonen und Neutronen, den Nukleonen. Die Protonenzahl (Ordnungszahl) bestimmt das Element, die Massenzahl ist die Summe aus Protonen und Neutronen. Atome eines Elements mit unterschiedlicher Neutronenzahl heißen Isotope, zum Beispiel Kohlenstoff-12 und Kohlenstoff-14.",
+    "sample": "Uran-235 hat 92 Protonen (eigenes Beispiel).",
+    "worked": "Seine Neutronenzahl beträgt 235 − 92 = 143. Uran-238 hat drei Neutronen mehr.",
+    "exercises": [
+     "Bestimme Protonen und Neutronen von Sauerstoff-16.",
+     "Erkläre den Begriff Isotop am Beispiel Wasserstoff.",
+     "Wie viele Neutronen hat Kohlenstoff-14?",
+     "Lies Kerndaten aus einer Nuklidkarte ab.",
+     "Warum haben Isotope gleiche chemische Eigenschaften?"
+    ],
+    "test": [
+     "Woraus bestehen Atomkerne?",
+     "Was bestimmt das Element?",
+     "Wie viele Neutronen hat Uran-235?",
+     "Was sind Isotope?",
+     "Was ist die Massenzahl?"
+    ],
+    "steps": [
+     "Lies die Ordnungszahl ab.",
+     "Lies die Massenzahl ab.",
+     "Berechne die Neutronenzahl.",
+     "Ordne das Isotop ein."
+    ],
+    "answers": [
+     "aus Protonen und Neutronen",
+     "die Protonenzahl",
+     "143",
+     "Atome mit unterschiedlicher Neutronenzahl",
+     "Summe aus Protonen und Neutronen"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l19": {
+   "de": {
+    "title": "Radioaktive Strahlung",
+    "theory": "Instabile Atomkerne zerfallen von selbst und senden dabei Strahlung aus. Alphastrahlung besteht aus Heliumkernen und wird schon von Papier abgeschirmt. Betastrahlung besteht aus Elektronen und wird von wenigen Millimetern Aluminium gestoppt. Gammastrahlung ist energiereiche elektromagnetische Strahlung und wird erst durch dicke Bleischichten stark geschwächt.",
+    "sample": "Ein Präparat wird mit einem Zählrohr untersucht; ein Blatt Papier verringert die Zählrate kaum, eine Bleiplatte stark (eigenes Beispiel).",
+    "worked": "Das Präparat sendet vor allem Gammastrahlung aus. Alphastrahlung wäre schon vom Papier gestoppt worden.",
+    "exercises": [
+     "Ordne Abschirmungen den drei Strahlungsarten zu.",
+     "Wie weist man radioaktive Strahlung nach?",
+     "Warum ist Alphastrahlung im Körper besonders gefährlich?",
+     "Was ist die natürliche Strahlenbelastung?",
+     "Bestimme die Strahlungsart aus Abschirmversuchen."
+    ],
+    "test": [
+     "Was sendet ein instabiler Kern aus?",
+     "Woraus besteht Alphastrahlung?",
+     "Was stoppt Betastrahlung?",
+     "Welche Strahlung sendet das Präparat im Beispiel aus?",
+     "Was schwächt Gammastrahlung stark?"
+    ],
+    "steps": [
+     "Zuerst: Miss die Nullrate.",
+     "Miss die Zählrate ohne Abschirmung.",
+     "Miss mit Papier, Aluminium und Blei.",
+     "Schließe auf die Strahlungsart."
+    ],
+    "answers": [
+     "radioaktive Strahlung",
+     "aus Heliumkernen",
+     "wenige Millimeter Aluminium",
+     "Gammastrahlung",
+     "dicke Bleischichten"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l20": {
+   "de": {
+    "title": "Halbwertszeit",
+    "theory": "Radioaktiver Zerfall ist zufällig: Man kann nicht sagen, wann ein einzelner Kern zerfällt. Für viele Kerne gilt aber: Nach der Halbwertszeit ist die Hälfte zerfallen. Sie beträgt bei Iod-131 etwa 8 Tage, bei Kohlenstoff-14 etwa 5730 Jahre, bei Uran-238 etwa 4,5 Milliarden Jahre.",
+    "sample": "Ein Präparat mit Iod-131 hat anfangs eine Aktivität von 800 Bq (eigenes Beispiel).",
+    "worked": "Nach 8 Tagen sind es 400 Bq, nach 16 Tagen 200 Bq, nach 24 Tagen 100 Bq.",
+    "exercises": [
+     "Berechne die verbleibende Menge nach vier Halbwertszeiten.",
+     "Wie funktioniert die Altersbestimmung mit C-14?",
+     "Warum ist Atommüll so lange gefährlich?",
+     "Simuliere den Zerfall mit Würfeln.",
+     "Zeichne eine Zerfallskurve."
+    ],
+    "test": [
+     "Was ist die Halbwertszeit?",
+     "Kann man den Zerfall eines einzelnen Kerns vorhersagen?",
+     "Welche Aktivität hat das Präparat nach 16 Tagen?",
+     "Wie lang ist die Halbwertszeit von C-14?",
+     "In welcher Einheit misst man die Aktivität?"
+    ],
+    "steps": [
+     "Notiere Anfangswert und Halbwertszeit.",
+     "Bestimme die Zahl der Halbwertszeiten.",
+     "Halbiere entsprechend oft.",
+     "Gib den Restwert an."
+    ],
+    "answers": [
+     "die Zeit, nach der die Hälfte zerfallen ist",
+     "nein",
+     "200 Bq",
+     "etwa 5730 Jahre",
+     "in Becquerel"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l21": {
+   "de": {
+    "title": "Kernspaltung",
+    "theory": "Trifft ein Neutron einen Uran-235-Kern, kann dieser in zwei mittelschwere Kerne zerfallen; dabei werden zwei bis drei Neutronen und viel Energie frei. Die freigesetzten Neutronen können weitere Kerne spalten: eine Kettenreaktion. Im Kernkraftwerk wird sie gesteuert, in einer Atombombe läuft sie unkontrolliert ab. Deutschland hat 2023 seine letzten Kernkraftwerke abgeschaltet.",
+    "sample": "Im Reaktor fangen Steuerstäbe aus Cadmium oder Bor überschüssige Neutronen ein (eigenes Beispiel).",
+    "worked": "Im Mittel löst jede Spaltung genau eine weitere aus. So bleibt die Leistung konstant.",
+    "exercises": [
+     "Beschreibe die Kettenreaktion mit einer Skizze.",
+     "Welche Aufgabe haben Steuerstäbe?",
+     "Warum entsteht bei der Spaltung radioaktiver Abfall?",
+     "Diskutiere Vor- und Nachteile der Kernenergie.",
+     "Wann wurden in Deutschland die letzten Kernkraftwerke abgeschaltet?"
+    ],
+    "test": [
+     "Was löst die Spaltung von Uran-235 aus?",
+     "Was wird bei der Spaltung frei?",
+     "Was ist eine Kettenreaktion?",
+     "Was machen die Steuerstäbe im Beispiel?",
+     "Wann schaltete Deutschland seine letzten Kernkraftwerke ab?"
+    ],
+    "steps": [
+     "Beschreibe das auslösende Neutron.",
+     "Nenne die Spaltprodukte.",
+     "Zähle die freigesetzten Neutronen.",
+     "Erkläre die Steuerung."
+    ],
+    "answers": [
+     "ein Neutron",
+     "Energie und Neutronen",
+     "fortgesetzte Spaltungen durch freie Neutronen",
+     "sie fangen Neutronen ein",
+     "2023"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l22": {
+   "de": {
+    "title": "Wirkung von Strahlung und Strahlenschutz",
+    "theory": "Radioaktive Strahlung ionisiert Atome und kann Zellen und Erbgut schädigen. Die Wirkung auf den Menschen beschreibt die effektive Dosis in Sievert (Sv). In Deutschland beträgt die natürliche Belastung etwa 2 mSv pro Jahr. Die Grundregeln des Strahlenschutzes sind Abstand, Abschirmung, kurze Aufenthaltsdauer und keine Aufnahme in den Körper.",
+    "sample": "Eine Röntgenaufnahme der Lunge bringt etwa 0,02 mSv (eigenes Beispiel).",
+    "worked": "Das entspricht etwa dreieinhalb Tagen natürlicher Belastung. Unnötige Aufnahmen vermeidet man trotzdem.",
+    "exercises": [
+     "Nenne die vier Regeln des Strahlenschutzes.",
+     "Vergleiche medizinische und natürliche Strahlenbelastung.",
+     "Warum ist ionisierende Strahlung gefährlich?",
+     "Wie schützen sich Beschäftigte in der Radiologie?",
+     "Was bedeutet das Strahlenwarnzeichen?"
+    ],
+    "test": [
+     "Was bewirkt ionisierende Strahlung in Zellen?",
+     "In welcher Einheit gibt man die Dosis an?",
+     "Wie hoch ist die natürliche Jahresbelastung in Deutschland?",
+     "Welche Dosis bringt eine Lungenaufnahme etwa?",
+     "Welche Regeln gelten im Strahlenschutz?"
+    ],
+    "steps": [
+     "Bestimme die Strahlungsquelle.",
+     "Schätze die Dosis ab.",
+     "Vergleiche mit der natürlichen Belastung.",
+     "Wähle Schutzmaßnahmen."
+    ],
+    "answers": [
+     "sie kann Zellen und Erbgut schädigen",
+     "in Sievert",
+     "etwa 2 mSv",
+     "etwa 0,02 mSv",
+     "Abstand, Abschirmung, kurze Dauer, keine Aufnahme"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l23": {
+   "de": {
+    "title": "Radioaktive Abfälle und Endlagerung",
+    "theory": "Abgebrannte Brennelemente enthalten Spaltprodukte, die über sehr lange Zeiträume stark strahlen. Sie müssen sicher von der Umwelt abgeschirmt werden. In Deutschland sucht die Bundesgesellschaft für Endlagerung einen Standort in tiefen geologischen Schichten aus Salz, Ton oder Kristallin, der für eine Million Jahre sicher sein soll.",
+    "sample": "Plutonium-239 hat eine Halbwertszeit von etwa 24 000 Jahren (eigenes Beispiel).",
+    "worked": "Nach 240 000 Jahren, also zehn Halbwertszeiten, ist noch etwa ein Tausendstel übrig. Deshalb braucht man sehr langfristige Lösungen.",
+    "exercises": [
+     "Berechne den Rest von Pu-239 nach fünf Halbwertszeiten.",
+     "Welche Gesteine kommen für ein Endlager infrage?",
+     "Warum ist die Endlagersuche politisch schwierig?",
+     "Was ist ein Zwischenlager?",
+     "Diskutiere, wie man künftige Generationen warnen kann."
+    ],
+    "test": [
+     "Warum sind abgebrannte Brennelemente gefährlich?",
+     "Wer sucht in Deutschland einen Endlagerstandort?",
+     "Für welchen Zeitraum soll das Endlager sicher sein?",
+     "Wie viel Pu-239 ist nach zehn Halbwertszeiten übrig?",
+     "Welche Gesteinsarten werden untersucht?"
+    ],
+    "steps": [
+     "Bestimme die Halbwertszeit.",
+     "Bestimme den Zeitraum.",
+     "Berechne den Restanteil.",
+     "Bewerte die Anforderungen an das Lager."
+    ],
+    "answers": [
+     "sie strahlen sehr lange stark",
+     "die Bundesgesellschaft für Endlagerung",
+     "eine Million Jahre",
+     "etwa ein Tausendstel",
+     "Salz, Ton und Kristallin"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l24": {
+   "de": {
+    "title": "Röntgenstrahlung und bildgebende Verfahren",
+    "theory": "Röntgenstrahlung ist energiereiche elektromagnetische Strahlung. Sie durchdringt Weichteile leichter als Knochen, deshalb erscheinen Knochen auf dem Röntgenbild hell. Die Computertomografie setzt viele Aufnahmen zu Schnittbildern zusammen. Magnetresonanztomografie und Ultraschall kommen ganz ohne ionisierende Strahlung aus.",
+    "sample": "Auf einem Röntgenbild der Hand erkennt man einen Knochenbruch als dunkle Linie im hellen Knochen (eigenes Beispiel).",
+    "worked": "An der Bruchstelle ist kein Knochen, die Strahlung geht durch. Der Film wird dort stärker geschwärzt.",
+    "exercises": [
+     "Erkläre, warum Knochen auf Röntgenbildern hell erscheinen.",
+     "Vergleiche Röntgen, CT, MRT und Ultraschall.",
+     "Welche Verfahren nutzen keine ionisierende Strahlung?",
+     "Warum trägt man beim Röntgen eine Bleischürze?",
+     "Wer entdeckte die Röntgenstrahlung und wann?"
+    ],
+    "test": [
+     "Was ist Röntgenstrahlung?",
+     "Warum erscheinen Knochen hell?",
+     "Wie zeigt sich ein Bruch im Beispiel?",
+     "Was macht die Computertomografie?",
+     "Welches Verfahren nutzt Magnetfelder statt Strahlung?"
+    ],
+    "steps": [
+     "Bestimme das Gewebe.",
+     "Schätze die Durchlässigkeit ab.",
+     "Leite die Helligkeit im Bild ab.",
+     "Zum Schluss: Deute das Bild."
+    ],
+    "answers": [
+     "energiereiche elektromagnetische Strahlung",
+     "sie lassen weniger Strahlung durch",
+     "als dunkle Linie",
+     "sie erzeugt Schnittbilder",
+     "die Magnetresonanztomografie"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l25": {
+   "de": {
+    "title": "Physikalische Erkenntnis und Verantwortung",
+    "theory": "Physikalische Entdeckungen haben die Welt verändert: Elektrizität, Funk, Kernenergie, Laser und Halbleiter. Viele Erkenntnisse können zum Nutzen und zum Schaden eingesetzt werden. Physikerinnen und Physiker tragen Verantwortung, und Bürger brauchen physikalisches Wissen, um bei Fragen wie Energieversorgung oder Strahlenschutz mitzuentscheiden.",
+    "sample": "Lise Meitner erklärte 1938/39 gemeinsam mit Otto Frisch die Kernspaltung physikalisch (eigenes Beispiel).",
+    "worked": "Die Entdeckung ermöglichte Kernkraftwerke, aber auch Atombomben. Meitner lehnte jede Mitarbeit an Waffen ab.",
+    "exercises": [
+     "Recherchiere das Leben von Lise Meitner.",
+     "Nenne eine Entdeckung mit nützlichen und schädlichen Anwendungen.",
+     "Diskutiere: Soll Forschung Grenzen haben?",
+     "Warum brauchen Bürger physikalisches Wissen?",
+     "Bereite eine Pro-und-Contra-Debatte zur Energiewende vor."
+    ],
+    "test": [
+     "Welche Entdeckungen haben die Welt verändert?",
+     "Wer erklärte mit Otto Frisch die Kernspaltung?",
+     "Wie stand Meitner zur Waffenforschung?",
+     "Warum brauchen Bürger Physikwissen?",
+     "Können Erkenntnisse zum Schaden genutzt werden?"
+    ],
+    "steps": [
+     "Beschreibe die Entdeckung.",
+     "Nenne nützliche Anwendungen.",
+     "Danach: Nenne Risiken.",
+     "Bilde ein begründetes Urteil."
+    ],
+    "answers": [
+     "Elektrizität, Funk, Kernenergie, Laser, Halbleiter",
+     "Lise Meitner",
+     "sie lehnte sie ab",
+     "um mitentscheiden zu können",
+     "ja"
+    ]
+   }
+  }
+ }
+}

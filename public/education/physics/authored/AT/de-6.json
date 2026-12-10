@@ -1,0 +1,915 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "AT",
+ "stage": "lower",
+ "grade": "6",
+ "version": "c328a0b9d2a9171358378bd5bc06ff86e729b018d03bc2e6997f01157690b551",
+ "source": "https://www.oebv.at/flippingbook/9783209123190/",
+ "sourceTitle": "Physik verstehen 2 (öbv), Schulbuch mit E-Book, ISBN 9783209123190, SBN 215261; MS/AHS-Unterstufe 2. Klasse = 6. Schulstufe, Lehrplan 2023. Approbation: 10. Oktober 2023 (Begleitarbeitsheft, SBN 215262). Themenabgleich mit dem Inhaltsverzeichnis des zugehörigen Arbeitshefts ISBN 9783209123237: https://www.oebv.at/flippingbook/9783209123237/ . Originale ergänzende Lernmaterialien, keine Texte oder Aufgaben aus dem Schulbuch. Erklärungen aus dem eigenen DE-Bestand nach österreichischer Themenfolge ausgewählt und durch eigene neue Lektionen ergänzt. Keine vollständige Abdeckung jeder Buchseite, keine unabhängige Fachbegutachtung.",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Österreich · Physik · 6. Schulstufe",
+  "Wir lernen",
+  "Eigenes Beispiel",
+  "Erklärung",
+  "Übungen",
+  "Teste dich",
+  "Originale ergänzende Übungen zu Lehrbuchthemen; keine offiziellen Prüfungsaufgaben und kein Ersatz für das Schulbuch.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Physik in unserem Leben",
+   "keys": [
+    "eu-year-at-lower-6-l01",
+    "eu-year-at-lower-6-l02",
+    "eu-year-at-lower-6-l03",
+    "eu-year-at-lower-6-l04"
+   ]
+  },
+  {
+   "title": "Vom Schall und vom Hören",
+   "keys": [
+    "eu-year-at-lower-6-l05",
+    "eu-year-at-lower-6-l06",
+    "eu-year-at-lower-6-l07",
+    "eu-year-at-lower-6-l08",
+    "eu-year-at-lower-6-l09",
+    "eu-year-at-lower-6-l10",
+    "eu-year-at-lower-6-l11",
+    "eu-year-at-lower-6-l12"
+   ]
+  },
+  {
+   "title": "Vom Licht und vom Sehen",
+   "keys": [
+    "eu-year-at-lower-6-l13",
+    "eu-year-at-lower-6-l14",
+    "eu-year-at-lower-6-l15",
+    "eu-year-at-lower-6-l16"
+   ]
+  },
+  {
+   "title": "Der Lichtweg wird verändert",
+   "keys": [
+    "eu-year-at-lower-6-l17",
+    "eu-year-at-lower-6-l18",
+    "eu-year-at-lower-6-l19",
+    "eu-year-at-lower-6-l20",
+    "eu-year-at-lower-6-l21"
+   ]
+  },
+  {
+   "title": "Die Farben und das Licht",
+   "keys": [
+    "eu-year-at-lower-6-l22",
+    "eu-year-at-lower-6-l23",
+    "eu-year-at-lower-6-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-at-lower-6-l01": {
+   "de": {
+    "title": "Eine physikalische Frage untersuchen",
+    "theory": "Physik untersucht messbare Vorgänge. Eine Vermutung wird erst prüfbar, wenn klar ist, welche Größe verändert und welche beobachtet wird. Im fairen Vergleich bleibt alles andere möglichst gleich. Beobachtung und Deutung werden getrennt notiert: Eine gemessene längere Schwingungsdauer ist eine Beobachtung; eine Erklärung durch die größere Pendellänge ist bereits eine Deutung. Ein einzelner Versuch beweist kein allgemeines Gesetz. Wiederholungen und Gegenbeispiele helfen, die Grenzen einer Erklärung zu finden.",
+    "sample": "Zwei gleich schwere Pendelkörper hängen an verschieden langen Fäden. Du untersuchst die Zeit für zehn Schwingungen (eigenes Beispiel).",
+    "worked": "Verändere nur die Fadenlänge. Verwende denselben kleinen Auslenkwinkel, messe jeweils zehn Perioden mehrmals und teile die Zeit durch zehn. Erst dann vergleichst du die mittleren Periodendauern. Nicht gleichzeitig die Masse und die Länge wechseln.",
+    "exercises": [
+     "Plane einen Vergleich zweier Pendellängen mit drei Wiederholungen.",
+     "Entwirf eine Messtabelle für zehn Schwingungen.",
+     "Formuliere eine prüfbare Vermutung über die Länge.",
+     "Kennzeichne in einem Protokoll Beobachtung und Deutung.",
+     "Erkläre, warum unterschiedliche Startwinkel den Vergleich erschweren."
+    ],
+    "test": [
+     "Was ist hier die veränderte Größe?",
+     "Welche Größe wird gemessen?",
+     "Warum nicht auch die Masse ändern?",
+     "Ist eine Vermutung schon eine Messung?",
+     "Was leisten Wiederholungen?"
+    ],
+    "answers": [
+     "Die Fadenlänge.",
+     "Die Zeit für zehn Schwingungen; daraus die Periodendauer.",
+     "Dann wäre die Ursache eines Unterschieds nicht eindeutig zuzuordnen.",
+     "Nein, sie ist eine zu prüfende Erklärung oder Erwartung.",
+     "Sie zeigen die Streuung und verringern den Einfluss zufälliger Zeitfehler."
+    ],
+    "steps": [
+     "Formuliere die Frage mit messbaren Größen.",
+     "Verändere nur eine Bedingung und halte die anderen konstant.",
+     "Wiederhole die Messung und notiere auch Abweichungen.",
+     "Trenne das Messergebnis von deiner Erklärung."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l02": {
+   "de": {
+    "title": "Messwert, Einheit und Ablesegenauigkeit",
+    "theory": "Ein Messwert ohne Einheit ist unvollständig. Beim Längenmessen werden Anfangspunkt, Skala und Blickrichtung geprüft. Zwischen zwei Millimeterstrichen kann man höchstens vorsichtig schätzen; weitere Dezimalstellen macht das Lineal nicht genauer. Einheiten werden vor einem Vergleich umgerechnet. Die Schreibweise 0,245 m und 24,5 cm beschreibt dieselbe Länge. Wiederholungen helfen bei zufälligen Abweichungen, beseitigen aber keinen verschobenen Nullpunkt des Messgeräts.",
+    "sample": "Ein Kartonstreifen reicht vom Strich 2,0 cm bis zum Strich 26,5 cm eines Lineals (eigenes Beispiel).",
+    "worked": "Die Länge ist die Differenz der Endablesungen: 26,5 cm − 2,0 cm = 24,5 cm = 0,245 m. Nicht die Endmarke allein als Länge verwenden. Die Ablesung rechtwinklig zur Skala vornehmen.",
+    "exercises": [
+     "Ein Stab reicht von 3,2 bis 18,7 cm: Berechne seine Länge.",
+     "Rechne 0,072 m in Millimeter um.",
+     "Skizziere einen Ablesefehler durch schrägen Blick.",
+     "Vergleiche zwei Lineale mit Zentimeter- und Millimeterteilung.",
+     "Begründe eine angemessene Stellenzahl bei einer Längenangabe."
+    ],
+    "test": [
+     "Wie lang ist der Streifen?",
+     "Wie viel sind 24,5 cm in Metern?",
+     "Warum beide Enden ablesen?",
+     "Was kann ein schräger Blick verursachen?",
+     "Beseitigt häufiges Messen eine verschobene Nullmarke?"
+    ],
+    "answers": [
+     "24,5 cm.",
+     "0,245 m.",
+     "Der Gegenstand beginnt nicht unbedingt am Nullpunkt.",
+     "Einen Ablesefehler durch Parallaxe.",
+     "Nein, das ist ein systematischer Fehler."
+    ],
+    "steps": [
+     "Prüfe die Einheit und den Abstand der Skalenstriche.",
+     "Lies Anfang und Ende senkrecht zur Skala ab.",
+     "Bilde die Differenz und schreibe die Einheit dazu.",
+     "Gib nicht mehr Stellen an, als das Gerät rechtfertigt."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l03": {
+   "de": {
+    "title": "Masse mit der Waage bestimmen",
+    "theory": "Die Masse beschreibt eine Eigenschaft eines Körpers und wird in Kilogramm oder Gramm gemessen. Beim Wiegen in einem Gefäß wird zunächst dessen Masse bestimmt oder die Tara-Funktion verwendet. Masse und Gewichtskraft sind nicht dasselbe: Eine Waage kann durch die Gewichtskraft belastet werden und zeigt nach ihrer Kalibrierung eine Masse an. Flüssigkeit und Gefäß dürfen deshalb nicht ohne Abzug gemeinsam als Flüssigkeitsmasse angegeben werden. Einheiten und der Messbereich der Waage müssen passen.",
+    "sample": "Ein leerer Becher hat 82 g Masse. Mit Wasser zeigt die Waage 237 g (eigenes Beispiel).",
+    "worked": "Für das Wasser werden 237 g − 82 g = 155 g bestimmt. Das sind 0,155 kg. Mit korrekt gesetzter Tara würde die Waage unmittelbar 155 g anzeigen. Die Zahl 237 g gehört dagegen zum gesamten gefüllten Becher.",
+    "exercises": [
+     "Ein Gefäß wiegt leer 95 g und gefüllt 410 g: Bestimme die Inhaltsmasse.",
+     "Wandle 325 g in Kilogramm um.",
+     "Beschreibe eine Kontrolle der Tara-Funktion.",
+     "Erkläre den Unterschied zwischen 2 kg und 2 N.",
+     "Plane das Wiegen von zehn gleichen kleinen Gegenständen."
+    ],
+    "test": [
+     "Welche Masse hat das Wasser?",
+     "Wie viel sind 155 g in Kilogramm?",
+     "Wozu dient Tara?",
+     "Ist Kilogramm eine Einheit der Gewichtskraft?",
+     "Was bedeutet die Anzeige ohne Tara?"
+    ],
+    "answers": [
+     "155 g.",
+     "0,155 kg.",
+     "Zum Abziehen der Gefäßmasse von der Anzeige.",
+     "Nein. Kilogramm ist Masse; Newton ist Kraft.",
+     "Die Gesamtmasse von Gefäß und Inhalt."
+    ],
+    "steps": [
+     "Prüfe Messbereich und Nullanzeige der Waage.",
+     "Wiege das Gefäß oder tariere es korrekt.",
+     "Bestimme die Differenz mit derselben Masseneinheit.",
+     "Unterscheide Masse und Gewichtskraft sprachlich."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l04": {
+   "de": {
+    "title": "Modelle zeigen etwas und lassen etwas weg",
+    "theory": "Ein Modell stellt ausgewählte Eigenschaften eines wirklichen Vorgangs dar. Lichtstrahlen zeigen zum Beispiel Ausbreitungsrichtungen; sie sind keine leuchtenden Drähte im Raum. Das Teilchenmodell erklärt viele Vorgänge, zeigt aber nicht maßstäblich die Form einzelner Atome. Ein gutes Modell muss zur Frage passen und überprüfbare Erwartungen liefern. Wenn ein Modell etwas nicht erklärt, ist damit nicht jede seiner bisherigen Anwendungen falsch. Stattdessen wird sein Gültigkeitsbereich genauer bestimmt.",
+    "sample": "Mit einem geraden Pfeil wird der Lichtweg zwischen einer Lampe und einer Wand beschrieben (eigenes Beispiel).",
+    "worked": "Der Pfeil beschreibt die Richtung der Ausbreitung in gleichförmigem Material. Er behauptet weder eine Dicke des Lichtstrahls noch, dass Licht nur auf dieser einen Linie existiert. Für Schatten genügt das Strahlenmodell häufig; Farben und Wellenerscheinungen erfordern weitere Vorstellungen.",
+    "exercises": [
+     "Zeichne einen Lichtweg und erkläre jedes Symbol.",
+     "Nenne eine Grenze eines Teilchenmodells für feste Stoffe.",
+     "Vergleiche eine maßstäbliche und eine schematische Skizze.",
+     "Beschreibe eine überprüfbare Erwartung aus dem Strahlenmodell.",
+     "Erkläre, warum ein Modell nicht einfach eine Fotografie ist."
+    ],
+    "test": [
+     "Was zeigt der Lichtpfeil?",
+     "Ist die gezeichnete Strichdicke die Breite eines Lichtteilchens?",
+     "Muss ein Modell jedes Detail enthalten?",
+     "Wann muss man ein Modell ergänzen?",
+     "Warum den Gültigkeitsbereich nennen?"
+    ],
+    "answers": [
+     "Eine Ausbreitungsrichtung.",
+     "Nein, sie gehört nur zur Zeichnung.",
+     "Nein, nur die für die Frage wichtigen Eigenschaften.",
+     "Wenn es eine relevante Beobachtung nicht angemessen erklärt.",
+     "Damit die Beschreibung nicht auf ungeeignete Fälle übertragen wird."
+    ],
+    "steps": [
+     "Nenne die konkrete Frage an das Modell.",
+     "Ordne jedem Zeichen eine Bedeutung zu.",
+     "Notiere bewusst weggelassene Eigenschaften.",
+     "Prüfe, ob die Vorhersage zur Beobachtung passt."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l05": {
+   "de": {
+    "title": "Schall: Entstehung und Ausbreitung",
+    "theory": "Schall entsteht durch schwingende Körper und breitet sich als Druckschwankung in Luft, Wasser oder festen Stoffen aus. Im Vakuum gibt es keinen Schall. In Luft beträgt die Schallgeschwindigkeit etwa 340 m/s, in Wasser etwa 1500 m/s. Die Frequenz bestimmt die Tonhöhe, die Amplitude die Lautstärke.",
+    "sample": "Nach einem Blitz hört man den Donner 6 Sekunden später (eigenes Beispiel).",
+    "worked": "Der Schall legt in 6 s etwa 2 km zurück. Das Gewitter ist also rund 2 km entfernt.",
+    "exercises": [
+     "Bestimme die Entfernung eines Gewitters bei 9 s Verzögerung.",
+     "Warum gibt es im Weltraum keinen Schall?",
+     "Wie verändert sich der Ton einer Gitarrensaite, wenn man sie kürzer macht?",
+     "Untersuche Schall mit einem Oszilloskop oder einer App.",
+     "Warum hört man einen Zug früher über die Schienen?"
+    ],
+    "test": [
+     "Wodurch entsteht Schall?",
+     "Wie schnell ist Schall in Luft?",
+     "Wie weit ist das Gewitter im Beispiel entfernt?",
+     "Was bestimmt die Tonhöhe?",
+     "Breitet sich Schall im Vakuum aus?"
+    ],
+    "steps": [
+     "Miss die Zeit zwischen Blitz und Donner.",
+     "Multipliziere mit 340 m/s.",
+     "Danach: Rechne in km um.",
+     "Gib die Entfernung an."
+    ],
+    "answers": [
+     "durch schwingende Körper",
+     "etwa 340 m/s",
+     "etwa 2 km",
+     "die Frequenz",
+     "nein"
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l06": {
+   "de": {
+    "title": "Hörbereich, Lärm und Ultraschall",
+    "theory": "Menschen hören Frequenzen von etwa 16 Hz bis 20 000 Hz; mit dem Alter sinkt die obere Grenze. Darunter liegt Infraschall, darüber Ultraschall. Der Schallpegel wird in Dezibel (dB) angegeben; ab etwa 85 dB drohen bei längerer Einwirkung Hörschäden. Ultraschall nutzt man in der Medizin und beim Echolot.",
+    "sample": "Ein Echolot sendet Ultraschall und empfängt das Echo vom Meeresboden nach 0,4 s (eigenes Beispiel).",
+    "worked": "Der Schall braucht für den einfachen Weg 0,2 s. Bei 1500 m/s ist das Wasser 300 m tief.",
+    "exercises": [
+     "Berechne die Meerestiefe bei 1,2 s Echolaufzeit.",
+     "Miss mit einer App Schallpegel in der Schule.",
+     "Warum sind laute Kopfhörer gefährlich?",
+     "Wie nutzen Fledermäuse Ultraschall?",
+     "Wie entsteht ein Ultraschallbild in der Medizin?"
+    ],
+    "test": [
+     "Welche Frequenzen hört der Mensch?",
+     "Wie heißt Schall oberhalb des Hörbereichs?",
+     "Wie tief ist das Wasser im Beispiel?",
+     "Ab welchem Pegel drohen Hörschäden?",
+     "In welcher Einheit gibt man den Schallpegel an?"
+    ],
+    "steps": [
+     "Miss die Laufzeit des Echos.",
+     "Danach: Halbiere die Zeit.",
+     "Multipliziere mit der Schallgeschwindigkeit.",
+     "Gib die Entfernung an."
+    ],
+    "answers": [
+     "etwa 16 Hz bis 20 000 Hz",
+     "Ultraschall",
+     "300 m",
+     "ab etwa 85 dB",
+     "in Dezibel"
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l07": {
+   "de": {
+    "title": "Schall braucht ein Medium",
+    "theory": "Bei Schall schwingen Teile eines Stoffes um ihre Ruhelage und übertragen eine Störung weiter. In Luft wechseln Verdichtung und Verdünnung; die Luft strömt dabei nicht vom Lautsprecher bis zum Ohr. Auch Flüssigkeiten und feste Körper können Schall übertragen. Im Vakuum fehlt ein solches Medium. Licht kann sich dagegen auch im Vakuum ausbreiten. Die Ausbreitungsgeschwindigkeit hängt vom Medium und von seinen Bedingungen ab, in Luft insbesondere von der Temperatur.",
+    "sample": "Ein Lineal berührt eine Tischplatte. Ein leises Klopfen ist mit dem Ohr auf dem Tisch anders hörbar als durch die Luft (eigenes Beispiel).",
+    "worked": "Die Schwingung erreicht das Ohr über zwei mögliche Wege: durch den festen Tisch und durch Luft. Daraus folgt nicht, dass Luft unnötig für Luftschall wäre. Der Versuch wird leise und ohne schädigende Schläge durchgeführt; er liefert keinen präzisen Geschwindigkeitswert.",
+    "exercises": [
+     "Zeichne die Kette einer Unterwasser-Schallübertragung.",
+     "Vergleiche Luftschall und Körperschall an einem Tisch.",
+     "Beschreibe, was in einem Vakuumversuch mit einem Lautsprecher fehlen würde.",
+     "Erkläre Schallübertragung, ohne wandernde Luft vom Sender zum Ohr anzunehmen.",
+     "Plane einen sicheren leisen Vergleich zweier Übertragungswege."
+    ],
+    "test": [
+     "Was wird bei Schall übertragen?",
+     "Wandert dieselbe Luftportion vom Sender zum Ohr?",
+     "Kann Schall durch Wasser laufen?",
+     "Warum hört man im Vakuum keinen direkten Schall?",
+     "Braucht Licht ebenfalls Luft?"
+    ],
+    "answers": [
+     "Eine mechanische Schwingung beziehungsweise Störung mit Energie.",
+     "Nein, sie schwingt überwiegend um ihre Ruhelage.",
+     "Ja, Wasser ist ein schallleitendes Medium.",
+     "Es fehlen Stoffteilchen für die mechanische Übertragung.",
+     "Nein, Licht breitet sich auch im Vakuum aus."
+    ],
+    "steps": [
+     "Bestimme Sender, Übertragungsmedium und Empfänger.",
+     "Unterscheide Teilchenbewegung von der Ausbreitung der Störung.",
+     "Vergleiche nur sichere, leise Schallquellen.",
+     "Leite aus einem qualitativen Versuch keine ungemessenen Zahlen ab."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l08": {
+   "de": {
+    "title": "Tonhöhe und Frequenz",
+    "theory": "Bei einem periodischen Ton gibt die Frequenz die Anzahl vollständiger Schwingungen pro Sekunde an. Ihre Einheit ist Hertz. Je größer die Frequenz, desto höher wird ein reiner Ton wahrgenommen. Die Frequenz ist nicht die Lautstärke; dafür ist bei gleicher Frequenz unter anderem die Schwingungsamplitude wichtig. Ein echter Instrumentenklang enthält meist mehrere Frequenzen. Die Tonhöhenregel wird deshalb zuerst an einfachen periodischen Signalen untersucht, ohne das Gehör mit hohen Pegeln zu belasten.",
+    "sample": "Eine Stimmgabel führt in zwei Sekunden 880 Schwingungen aus (eigenes Beispiel).",
+    "worked": "f = 880 : 2 s = 440 Hz. Eine zweite Stimmgabel mit 220 Hz schwingt halb so oft pro Sekunde und klingt tiefer. Aus der Frequenz allein folgt nicht, welche der beiden Schallquellen lauter ist.",
+    "exercises": [
+     "Eine Quelle schwingt 900-mal in 3 s: Bestimme die Frequenz.",
+     "Berechne die Schwingungszahl in 4 s bei 125 Hz.",
+     "Ordne 100, 250 und 500 Hz nach Tonhöhe.",
+     "Zeichne zwei gleich lange Zeitfenster mit unterschiedlichen Frequenzen.",
+     "Erkläre, warum eine Frequenzangabe allein keine Lautstärke festlegt."
+    ],
+    "test": [
+     "Welche Frequenz hat die erste Stimmgabel?",
+     "Was bedeutet 1 Hz?",
+     "Welcher reine Ton ist höher: 220 oder 440 Hz?",
+     "Ist höhere Frequenz gleich größere Lautstärke?",
+     "Wie viele Schwingungen bei 220 Hz in 3 s?"
+    ],
+    "answers": [
+     "440 Hz.",
+     "Eine vollständige Schwingung pro Sekunde.",
+     "440 Hz.",
+     "Nein, das sind verschiedene Eigenschaften.",
+     "660 Schwingungen."
+    ],
+    "steps": [
+     "Zähle vollständige Schwingungen in einer bekannten Zeit.",
+     "Teile ihre Anzahl durch die Zeit in Sekunden.",
+     "Vergleiche Frequenzen für die Tonhöhe.",
+     "Verwechsle Frequenz und Amplitude nicht."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l09": {
+   "de": {
+    "title": "Lautstärke, Amplitude und Gehörschutz",
+    "theory": "Die Amplitude beschreibt die Stärke einer Schwingung. Bei sonst gleichen Bedingungen führt eine größere Schallamplitude meist zu einem lauteren Höreindruck. Der Schalldruckpegel in Dezibel ist aber keine gewöhnliche lineare Lautstärkeskala. Eine Verdoppelung einer Dezibelzahl bedeutet nicht doppelte Lautstärke. Auch Dauer, Abstand und Frequenz beeinflussen Belastung und Wahrnehmung. Bei Hörversuchen werden nur leise Quellen verwendet. Klingeln im Ohr oder Unbehagen sind Warnzeichen, kein erwünschtes Versuchsergebnis.",
+    "sample": "Eine Saite wird erst schwach und dann etwas stärker gezupft, ohne ihre Länge oder Spannung zu verändern (eigenes Beispiel).",
+    "worked": "Die stärkere Auslenkung erhöht vor allem die Amplitude. Die Grundfrequenz bleibt näherungsweise gleich; der Ton wird nicht allein deshalb höher. Für den Vergleich dieselbe Saite, denselben Hörabstand und sehr geringe Lautstärken verwenden.",
+    "exercises": [
+     "Skizziere zwei Schwingungen mit gleicher Frequenz und verschiedener Amplitude.",
+     "Plane einen leisen Vergleich schwach gezupfter Saiten.",
+     "Begründe drei Regeln zum Schutz des Gehörs.",
+     "Unterscheide lauter und höher an einem Instrumentenbeispiel.",
+     "Erkläre, weshalb ein Dezibelwert ohne Einwirkdauer kein vollständiges Risikobild gibt."
+    ],
+    "test": [
+     "Welche Größe wächst beim stärkeren Zupfen vor allem?",
+     "Wird der Grundton allein dadurch höher?",
+     "Ist eine Dezibelzahl eine lineare Lautstärkeangabe?",
+     "Welche Rolle spielt die Einwirkdauer?",
+     "Wie wird ein Hörversuch sicher durchgeführt?"
+    ],
+    "answers": [
+     "Die Amplitude.",
+     "Näherungsweise nein, solange Länge und Spannung gleich bleiben.",
+     "Nein.",
+     "Auch lang andauernder Schall kann das Gehör belasten.",
+     "Leise, kurz, mit Abstand und ohne unangenehme Pegel."
+    ],
+    "steps": [
+     "Halte Saite, Spannung und Länge gleich.",
+     "Ändere die Auslenkung nur gering und sicher.",
+     "Vergleiche Lautstärke und Tonhöhe getrennt.",
+     "Beende den Versuch sofort bei Unbehagen."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l10": {
+   "de": {
+    "title": "Vom Schallsender zum Höreindruck",
+    "theory": "Eine Schallquelle bringt ein Medium zum Schwingen. Am Ohr werden die Schwingungen auf das Trommelfell und über das Mittelohr auf das Innenohr übertragen. Dort wandeln Sinneszellen mechanische Reize in Signale für das Nervensystem um. Der Höreindruck entsteht nicht im Trommelfell allein. Zwei Ohren helfen, Schallrichtungen unter anderem durch kleine Zeit- und Pegelunterschiede abzuschätzen. Diese Richtungswahrnehmung ist nicht fehlerfrei und ersetzt im Straßenverkehr nicht den Blick.",
+    "sample": "Eine Person spricht leise links neben dir; beide Ohren erhalten nicht genau dasselbe Signal (eigenes Beispiel).",
+    "worked": "Schall erreicht das nähere Ohr etwas früher und unter Umständen stärker. Das Nervensystem nutzt diese Unterschiede als Richtungshinweise. Nicht ein einzelnes Ohr allein berechnet daraus eine sichere Entfernung.",
+    "exercises": [
+     "Zeichne den Weg einer Schwingung bis zur Signalumwandlung im Ohr.",
+     "Erkläre eine mögliche Täuschung durch reflektierten Schall.",
+     "Beschreibe die Aufgaben von Trommelfell und Innenohr getrennt.",
+     "Formuliere eine sichere Aktivität zur Richtungswahrnehmung mit leiser Stimme.",
+     "Begründe, warum du im Verkehr trotz Gehör auch schauen musst."
+    ],
+    "test": [
+     "Welche Struktur wird von Luftschall zunächst zum Schwingen gebracht?",
+     "Wo werden mechanische Reize in Nervensignale umgesetzt?",
+     "Wozu helfen zwei Ohren?",
+     "Entsteht der Höreindruck im Trommelfell allein?",
+     "Ist die Schallrichtung immer eindeutig?"
+    ],
+    "answers": [
+     "Das Trommelfell.",
+     "Durch Sinneszellen im Innenohr.",
+     "Zur Richtungsabschätzung durch Zeit- und Pegelunterschiede.",
+     "Nein, die Verarbeitung im Nervensystem ist entscheidend.",
+     "Nein, Reflexionen und andere Bedingungen können täuschen."
+    ],
+    "steps": [
+     "Verfolge die Kette Sender, Medium und Ohr.",
+     "Ordne Schwingungsübertragung und Signalumwandlung zu.",
+     "Vergleiche die Signale beider Ohren.",
+     "Beachte die Grenzen der Richtungswahrnehmung."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l11": {
+   "de": {
+    "title": "Ein Echo entsteht durch Reflexion",
+    "theory": "Schall kann an einer großen Fläche zurückgeworfen werden. Wird die Verzögerung groß genug, ist der zurückkehrende Schall als Echo getrennt hörbar. Die gemessene Zeit umfasst Hin- und Rückweg. Für eine Entfernungsmessung muss deshalb die gesamte Schallstrecke durch zwei geteilt werden. Mehrere Reflexionen in einem Raum führen oft zu Nachhall statt einem einzelnen klaren Echo. Die angenommene Schallgeschwindigkeit muss zu Temperatur und Medium passen.",
+    "sample": "Ein vereinfachtes Echo-Modell verwendet 340 m/s und eine Laufzeit von 0,40 s (eigenes Beispiel).",
+    "worked": "Der Schall legt insgesamt 340 m/s · 0,40 s = 136 m zurück. Der Abstand zur reflektierenden Wand ist 136 m : 2 = 68 m. Die Zahl 136 m wäre die Hin-und-zurück-Strecke, nicht der Wandabstand.",
+    "exercises": [
+     "Berechne den Wandabstand für 0,60 s Echozeit bei 340 m/s.",
+     "Welche Laufzeit erwartest du bei einer 51 m entfernten Wand im gleichen Modell?",
+     "Zeichne Hin- und Rückweg einer Echoortung.",
+     "Vergleiche ein einzelnes Echo mit dem Nachhall einer Halle.",
+     "Erkläre, warum eine andere Temperatur das Entfernungsergebnis verändern kann."
+    ],
+    "test": [
+     "Welchen Weg enthält die Echozeit?",
+     "Wie groß ist die Gesamtstrecke im Beispiel?",
+     "Wie weit ist die Wand entfernt?",
+     "Warum durch zwei teilen?",
+     "Was ist Nachhall?"
+    ],
+    "answers": [
+     "Hinweg zur Wand und Rückweg zum Empfänger.",
+     "136 m.",
+     "68 m.",
+     "Weil die Entfernung nur eine der beiden Wegstrecken ist.",
+     "Die Überlagerung vieler verzögerter Reflexionen im Raum."
+    ],
+    "steps": [
+     "Notiere Laufzeit und angenommene Schallgeschwindigkeit.",
+     "Berechne zuerst die gesamte zurückgelegte Strecke.",
+     "Halbiere sie für den Abstand zur reflektierenden Fläche.",
+     "Prüfe, ob ein einzelnes Echo oder Nachhall vorliegt."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l12": {
+   "de": {
+    "title": "Musikinstrumente als Schallsender",
+    "theory": "Bei einer Gitarre schwingt eine Saite, bei einer Flöte eine Luftsäule. Ein Resonanzkörper verbessert die Übertragung der Schwingung an die Luft. Er erzeugt dabei keine Energie aus dem Nichts; die Energie stammt etwa vom Zupfen oder Blasen. Bei gleicher Saite und gleicher Spannung führt eine kürzere schwingende Länge zu einer höheren Grundfrequenz. Klangfarbe hängt außerdem von Obertönen und dem zeitlichen Verlauf des Klangs ab. Gleiche Tonhöhe bedeutet daher nicht gleicher Klang.",
+    "sample": "Bei einem einfachen Saitenmodell wird die schwingende Länge von 60 cm auf 30 cm verkürzt (eigenes Beispiel).",
+    "worked": "Bei gleicher Spannung und gleicher Masse pro Länge verdoppelt sich die Grundfrequenz näherungsweise. Ein Ton mit 200 Hz wird so zu etwa 400 Hz. Diese Aussage darf nicht auf eine gleichzeitig lockerer gespannte andere Saite übertragen werden.",
+    "exercises": [
+     "Vergleiche die Grundfrequenzen gleicher Saiten mit 80 und 40 cm Länge.",
+     "Skizziere die Rolle eines Resonanzkastens.",
+     "Erkläre den Unterschied zwischen Klangfarbe und Grundton.",
+     "Beschreibe eine Kontrolle gleicher Saitenspannung beim Versuch.",
+     "Ordne Saite, Luftsäule und Fell je einem Instrument zu."
+    ],
+    "test": [
+     "Was schwingt bei einer Flöte wesentlich?",
+     "Was bewirkt ein Resonanzkörper?",
+     "Woher stammt die Schallenergie beim Zupfen?",
+     "Wie verändert Halbieren der Saitenlänge die Frequenz bei sonst gleichen Bedingungen?",
+     "Warum klingen zwei Instrumente bei gleicher Tonhöhe verschieden?"
+    ],
+    "answers": [
+     "Eine Luftsäule.",
+     "Er verbessert die Kopplung der Schwingung an die Luft.",
+     "Aus der zugeführten mechanischen Energie.",
+     "Sie verdoppelt sich näherungsweise.",
+     "Unter anderem wegen unterschiedlicher Obertöne und zeitlicher Klangverläufe."
+    ],
+    "steps": [
+     "Bestimme das schwingende System des Instruments.",
+     "Halte beim Vergleich Spannung und Material gleich.",
+     "Vergleiche die schwingende Länge und die Tonhöhe.",
+     "Trenne Tonhöhe, Lautstärke und Klangfarbe."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l13": {
+   "de": {
+    "title": "Lichtquellen und Lichtausbreitung",
+    "theory": "Selbstleuchtende Körper wie Sonne, Kerze oder Lampe erzeugen Licht. Beleuchtete Körper wie Mond oder Buch werfen nur Licht zurück. Licht breitet sich geradlinig nach allen Seiten aus; man stellt es mit Lichtstrahlen dar. Wir sehen einen Gegenstand, wenn Licht von ihm in unser Auge fällt.",
+    "sample": "Der Mond leuchtet nachts hell, obwohl er selbst kein Licht erzeugt (eigenes Beispiel).",
+    "worked": "Er wird von der Sonne beleuchtet und wirft dieses Licht zur Erde zurück. Deshalb ist er ein beleuchteter Körper.",
+    "exercises": [
+     "Ordne Sonne, Mond, Spiegel und Glühlampe in selbstleuchtend und beleuchtet ein.",
+     "Zeichne den Weg des Lichts von einer Lampe über ein Buch ins Auge.",
+     "Wie kannst du zeigen, dass Licht sich geradlinig ausbreitet?",
+     "Warum siehst du in einem völlig dunklen Raum nichts?",
+     "Nenne drei selbstleuchtende Körper aus deinem Alltag."
+    ],
+    "test": [
+     "Was ist ein selbstleuchtender Körper?",
+     "Wie breitet sich Licht aus?",
+     "Ist der Mond selbstleuchtend?",
+     "Wann sehen wir einen Gegenstand?",
+     "Wie stellt man Licht in Zeichnungen dar?"
+    ],
+    "steps": [
+     "Bestimme, ob der Körper selbst Licht erzeugt.",
+     "Zeichne die Lichtquelle.",
+     "Zeichne geradlinige Lichtstrahlen mit Pfeilen.",
+     "Verfolge das Licht bis ins Auge."
+    ],
+    "answers": [
+     "ein Körper, der selbst Licht erzeugt",
+     "geradlinig nach allen Seiten",
+     "nein, er wird beleuchtet",
+     "wenn Licht von ihm ins Auge fällt",
+     "mit Lichtstrahlen"
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l14": {
+   "de": {
+    "title": "Licht und Schatten",
+    "theory": "Fällt Licht auf einen undurchsichtigen Körper, entsteht dahinter ein Schatten. Bei einer punktförmigen Lichtquelle ist der Schatten scharf begrenzt. Bei zwei Lichtquellen entstehen Kernschatten, in den kein Licht fällt, und Halbschatten, in den Licht nur einer Quelle fällt. Je näher der Körper an der Lampe ist, desto größer ist der Schatten.",
+    "sample": "Beim Fußballspiel unter Flutlicht hat jeder Spieler vier Schatten (eigenes Beispiel).",
+    "worked": "Vier Scheinwerfer werfen je einen Schatten. Wo sich Schatten überlappen, ist es dunkler.",
+    "exercises": [
+     "Zeichne den Schatten eines Balls bei einer Lampe.",
+     "Erkläre, warum Spieler unter Flutlicht mehrere Schatten haben.",
+     "Wie verändert sich die Schattengröße, wenn du die Hand zur Lampe bewegst?",
+     "Unterscheide Kernschatten und Halbschatten.",
+     "Plane ein Schattentheater."
+    ],
+    "test": [
+     "Wo entsteht ein Schatten?",
+     "Was ist ein Kernschatten?",
+     "Wie viele Schatten erzeugen vier Scheinwerfer?",
+     "Wann wird ein Schatten größer?",
+     "Wann ist ein Schatten scharf begrenzt?"
+    ],
+    "steps": [
+     "Zeichne Lichtquelle und Körper.",
+     "Zeichne Randstrahlen an den Körper.",
+     "Markiere den Bereich ohne Licht.",
+     "Prüfe mit dem Experiment."
+    ],
+    "answers": [
+     "hinter einem undurchsichtigen Körper",
+     "der Bereich ohne Licht",
+     "vier",
+     "wenn der Körper näher an der Lampe ist",
+     "bei punktförmiger Lichtquelle"
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l15": {
+   "de": {
+    "title": "Die Lochkamera",
+    "theory": "Eine Lochkamera ist ein Kasten mit einem kleinen Loch auf der einen und einem durchscheinenden Schirm auf der anderen Seite. Von jedem Punkt eines Gegenstands gelangt ein schmales Lichtbündel durch das Loch auf den Schirm. So entsteht ein Bild, das auf dem Kopf steht und seitenverkehrt ist.",
+    "sample": "Eine Kerze vor der Lochkamera erscheint auf dem Schirm mit der Flamme nach unten (eigenes Beispiel).",
+    "worked": "Licht von der Flammenspitze geht geradlinig durch das Loch und trifft unten auf den Schirm. Das zeigt die geradlinige Ausbreitung.",
+    "exercises": [
+     "Baue eine Lochkamera aus einem Schuhkarton.",
+     "Zeichne den Strahlengang für die Spitze und den Fuß einer Kerze.",
+     "Was passiert mit dem Bild, wenn das Loch größer wird?",
+     "Wie ändert sich die Bildgröße, wenn der Schirm weiter vom Loch entfernt ist?",
+     "Warum steht das Bild auf dem Kopf?"
+    ],
+    "test": [
+     "Woraus besteht eine Lochkamera?",
+     "Wie steht das Bild auf dem Schirm?",
+     "Wo erscheint die Kerzenflamme im Beispiel?",
+     "Was zeigt die Lochkamera über das Licht?",
+     "Was passiert bei einem größeren Loch?"
+    ],
+    "steps": [
+     "Zeichne Gegenstand, Loch und Schirm.",
+     "Zeichne einen Strahl von der Spitze durch das Loch.",
+     "Zeichne einen Strahl vom Fuß durch das Loch.",
+     "Verbinde die Bildpunkte."
+    ],
+    "answers": [
+     "aus einem Kasten mit Loch und Schirm",
+     "auf dem Kopf und seitenverkehrt",
+     "unten",
+     "dass es sich geradlinig ausbreitet",
+     "das Bild wird heller, aber unschärfer"
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l16": {
+   "de": {
+    "title": "Mondphasen und Finsternisse",
+    "theory": "Der Mond umkreist die Erde in etwa einem Monat. Je nach Stellung sehen wir einen unterschiedlich großen Teil seiner beleuchteten Hälfte: Neumond, zunehmender Mond, Vollmond, abnehmender Mond. Bei einer Mondfinsternis liegt der Mond im Erdschatten, bei einer Sonnenfinsternis fällt der Mondschatten auf die Erde.",
+    "sample": "Bei Vollmond steht die Erde zwischen Sonne und Mond (eigenes Beispiel).",
+    "worked": "Wir sehen dann die ganze beleuchtete Mondhälfte. Liegen alle drei genau in einer Linie, gibt es eine Mondfinsternis.",
+    "exercises": [
+     "Zeichne Sonne, Erde und Mond bei Neumond.",
+     "Erkläre die Mondphasen mit einer Lampe und einem Ball.",
+     "Warum gibt es nicht jeden Monat eine Finsternis?",
+     "Unterscheide Sonnen- und Mondfinsternis.",
+     "Beobachte den Mond eine Woche lang und zeichne ihn."
+    ],
+    "test": [
+     "Wie lange braucht der Mond für einen Umlauf?",
+     "Was steht bei Vollmond zwischen Sonne und Mond?",
+     "Wo liegt der Mond bei einer Mondfinsternis?",
+     "Was fällt bei einer Sonnenfinsternis auf die Erde?",
+     "Wie heißt die Phase, in der wir den Mond nicht sehen?"
+    ],
+    "steps": [
+     "Zeichne die Sonne als Lichtquelle.",
+     "Zeichne Erde und Mondposition.",
+     "Markiere die beleuchtete Mondhälfte.",
+     "Bestimme, was man von der Erde sieht."
+    ],
+    "answers": [
+     "etwa einen Monat",
+     "die Erde",
+     "im Erdschatten",
+     "der Mondschatten",
+     "Neumond"
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l17": {
+   "de": {
+    "title": "Reflexion am Spiegel",
+    "theory": "Trifft Licht auf eine glatte Fläche, wird es reflektiert. Es gilt das Reflexionsgesetz: Einfallswinkel und Reflexionswinkel sind gleich groß, beide werden zum Lot gemessen. An rauen Flächen wird Licht in alle Richtungen gestreut. Im ebenen Spiegel erscheint das Bild gleich groß und genauso weit hinter dem Spiegel wie der Gegenstand davor.",
+    "sample": "Ein Lichtstrahl trifft unter 30° zum Lot auf einen Spiegel (eigenes Beispiel).",
+    "worked": "Er wird ebenfalls unter 30° zum Lot reflektiert. So kann man mit Spiegeln Licht gezielt umlenken.",
+    "exercises": [
+     "Zeichne die Reflexion eines Strahls mit 40° Einfallswinkel.",
+     "Erkläre, warum ein Blatt Papier Licht streut.",
+     "Wie funktioniert ein Periskop?",
+     "Wo erscheint dein Spiegelbild?",
+     "Lenke mit zwei Spiegeln einen Lichtstrahl um eine Ecke."
+    ],
+    "test": [
+     "Was besagt das Reflexionsgesetz?",
+     "Wozu misst man die Winkel?",
+     "Unter welchem Winkel wird der Beispielstrahl reflektiert?",
+     "Was passiert an rauen Flächen?",
+     "Wie groß ist das Bild im ebenen Spiegel?"
+    ],
+    "steps": [
+     "Zeichne den Spiegel und das Lot.",
+     "Miss den Einfallswinkel.",
+     "Trage den gleichen Winkel auf der anderen Seite ab.",
+     "Zeichne den reflektierten Strahl."
+    ],
+    "answers": [
+     "Einfallswinkel gleich Reflexionswinkel",
+     "zum Lot",
+     "30°",
+     "das Licht wird gestreut",
+     "gleich groß"
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l18": {
+   "de": {
+    "title": "Brechung des Lichts",
+    "theory": "Geht Licht schräg von einem Stoff in einen anderen über, etwa von Luft in Wasser, ändert es seine Richtung. Das nennt man Brechung. Beim Übergang in das optisch dichtere Medium wird es zum Lot hin gebrochen, beim Übergang ins dünnere vom Lot weg. Ein Strohhalm im Glas sieht deshalb geknickt aus.",
+    "sample": "Ein Fisch im Teich erscheint höher, als er wirklich ist (eigenes Beispiel).",
+    "worked": "Das Licht vom Fisch wird an der Wasseroberfläche gebrochen. Unser Gehirn verlängert die Strahlen geradlinig zurück.",
+    "exercises": [
+     "Zeichne den Strahlengang von Luft in Glas.",
+     "Erkläre den geknickten Strohhalm.",
+     "Warum muss man beim Speerfischen tiefer zielen?",
+     "Was passiert bei senkrechtem Lichteinfall?",
+     "Untersuche die Brechung mit einem Glasquader."
+    ],
+    "test": [
+     "Was ist Brechung?",
+     "Wohin wird Licht beim Übergang ins dichtere Medium gebrochen?",
+     "Warum erscheint der Fisch höher?",
+     "Was sieht man bei einem Strohhalm im Glas?",
+     "Welches Medium ist optisch dichter, Luft oder Wasser?"
+    ],
+    "steps": [
+     "Zeichne die Grenzfläche und das Lot.",
+     "Zeichne den einfallenden Strahl.",
+     "Entscheide: zum Lot hin oder weg.",
+     "Zeichne den gebrochenen Strahl."
+    ],
+    "answers": [
+     "Richtungsänderung beim Übergang zwischen Stoffen",
+     "zum Lot hin",
+     "wegen der Brechung an der Oberfläche",
+     "er sieht geknickt aus",
+     "Wasser"
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l19": {
+   "de": {
+    "title": "Linsen und Bilder",
+    "theory": "Sammellinsen sind in der Mitte dicker als am Rand und bündeln parallele Strahlen im Brennpunkt. Mit ihnen entstehen Bilder auf einem Schirm, etwa in Kamera, Projektor und Auge. Zerstreuungslinsen sind in der Mitte dünner und lassen Licht auseinanderlaufen. Brillen gleichen Kurz- und Weitsichtigkeit aus.",
+    "sample": "Mit einer Lupe kann man Sonnenlicht in einem Punkt bündeln (eigenes Beispiel).",
+    "worked": "Dieser Punkt ist der Brennpunkt. Dort wird es so heiß, dass Papier anbrennen kann; deshalb nur unter Aufsicht testen.",
+    "exercises": [
+     "Zeichne den Strahlengang paralleler Strahlen durch eine Sammellinse.",
+     "Erzeuge mit einer Lupe ein Bild einer Kerze auf einem Schirm.",
+     "Unterscheide Sammel- und Zerstreuungslinse.",
+     "Wie funktioniert das Auge als optisches System?",
+     "Welche Linse braucht ein Kurzsichtiger?"
+    ],
+    "test": [
+     "Wo werden parallele Strahlen gebündelt?",
+     "Woran erkennt man eine Sammellinse?",
+     "Was macht eine Zerstreuungslinse mit Licht?",
+     "Wo entstehen im Auge die Bilder?",
+     "Wofür braucht man Brillen?"
+    ],
+    "steps": [
+     "Zeichne Linse und optische Achse.",
+     "Markiere den Brennpunkt.",
+     "Zeichne parallele Strahlen.",
+     "Führe sie durch den Brennpunkt."
+    ],
+    "answers": [
+     "im Brennpunkt",
+     "sie ist in der Mitte dicker",
+     "sie lässt es auseinanderlaufen",
+     "auf der Netzhaut",
+     "um Kurz- oder Weitsichtigkeit auszugleichen"
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l20": {
+   "de": {
+    "title": "Totalreflexion und Lichtleiter",
+    "theory": "An einer Grenzfläche wird Licht meist teilweise gebrochen und teilweise reflektiert. Beim Übergang vom optisch dichteren in das optisch dünnere Material ist oberhalb eines Grenzwinkels Totalreflexion möglich. Unterhalb dieses Winkels tritt noch ein gebrochener Strahl aus. Der Winkel wird zum Lot gemessen, nicht zur Grenzfläche. Lichtleiter können Strahlung durch wiederholte Totalreflexion führen, wenn ihre Materialien und die Einfallsrichtung geeignet sind.",
+    "sample": "Ein Strahl trifft aus Glas auf Luft; im Modell ist sein Einfallswinkel größer als der Grenzwinkel (eigenes Beispiel).",
+    "worked": "Der Strahl bleibt durch Totalreflexion im Glas. Beim umgekehrten Übergang aus Luft in Glas kann dieselbe Bedingung für Totalreflexion nicht erfüllt werden. Die Aussage gilt nicht automatisch für jeden Strahl, der irgendwo in einen Glasstab eintritt.",
+    "exercises": [
+     "Zeichne einen Strahl oberhalb des Grenzwinkels von Glas nach Luft.",
+     "Vergleiche diesen Fall mit demselben Winkel von Luft nach Glas.",
+     "Erkläre das Lot in einer selbst gezeichneten Grenzfläche.",
+     "Beschreibe den Lichtweg in einem geeigneten gekrümmten Lichtleiter.",
+     "Begründe, warum nicht jede beliebige Eintrittsrichtung im Lichtleiter geführt wird."
+    ],
+    "test": [
+     "Von welcher Seite muss Licht für Totalreflexion kommen?",
+     "Wozu wird der Einfallswinkel gemessen?",
+     "Was gilt unterhalb des Grenzwinkels?",
+     "Kann der Übergang Luft nach Glas diese Totalreflexion verursachen?",
+     "Wie können Lichtleiter Licht führen?"
+    ],
+    "answers": [
+     "Vom optisch dichteren zum optisch dünneren Material.",
+     "Zum Lot auf die Grenzfläche.",
+     "Ein Teil des Lichts kann als gebrochener Strahl austreten.",
+     "Nein.",
+     "Durch wiederholte Totalreflexion bei passender Materialwahl und Einfallsrichtung."
+    ],
+    "steps": [
+     "Bestimme die beiden Materialien und die Ausbreitungsrichtung.",
+     "Zeichne das Lot an der Grenzfläche.",
+     "Vergleiche den Einfallswinkel mit dem Grenzwinkel.",
+     "Zeichne nur die physikalisch möglichen Strahlenwege."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l21": {
+   "de": {
+    "title": "Auge und Kamera vergleichen",
+    "theory": "Auge und Kamera bilden Gegenstände mit optischen Systemen ab. Im Auge entsteht auf der Netzhaut ein verkleinertes umgekehrtes Bild; die Wahrnehmung wird im Gehirn verarbeitet. Die Pupille regelt mit ihrer Öffnung den Lichteinfall, während die Anpassung der Linsenform die Scharfstellung unterstützt. Bei einer Kamera übernehmen Blende, Linsensystem und Sensor verwandte, aber nicht identische Aufgaben. Nie mit Augen oder optischen Geräten in die Sonne oder in Laserquellen blicken.",
+    "sample": "Ein Gegenstand wird vom fernen Fenster auf einen nahen Buchstaben gewechselt (eigenes Beispiel).",
+    "worked": "Das Auge muss seine Brechkraft an die neue Gegenstandsweite anpassen, damit das Bild wieder auf der Netzhaut scharf wird. Nur die Pupille enger zu machen ersetzt diese Anpassung nicht vollständig. Bei einer einfachen Kamera wird zum Fokussieren häufig der Abstand im Linsensystem geändert.",
+    "exercises": [
+     "Ordne Kamera-Blende, Linsensystem und Sensor passenden Augenfunktionen zu.",
+     "Skizziere ein umgekehrtes Bild auf einer Netzhaut.",
+     "Beschreibe das Scharfstellen beim Blick vom Buch zum Fenster.",
+     "Erkläre, warum eine enge Pupille nicht dieselbe Aufgabe wie Akkommodation hat.",
+     "Formuliere drei Schutzregeln für Versuche mit Licht und Linsen."
+    ],
+    "test": [
+     "Wo entsteht das optische Bild im Auge?",
+     "Welche Aufgabe hat die Pupillenöffnung?",
+     "Was verändert sich bei der Akkommodation?",
+     "Ist der Sensor einer Kamera das Gegenstück zur Pupille?",
+     "Welche Lichtquellen sind für solche Beobachtungen verboten?"
+    ],
+    "answers": [
+     "Auf der Netzhaut.",
+     "Sie beeinflusst den Lichteinfall.",
+     "Die Linsenform und damit die Brechkraft.",
+     "Nein, als Bildempfänger entspricht er eher der Netzhaut.",
+     "Direktes Sonnenlicht und Laserquellen im Blickweg."
+    ],
+    "steps": [
+     "Ordne Lichtöffnung, Abbildungssystem und Bildempfänger zu.",
+     "Verfolge den Lichtweg bis zur Bildebene.",
+     "Unterscheide Scharfstellung von Helligkeitsregelung.",
+     "Beachte konsequent den Schutz der Augen."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l22": {
+   "de": {
+    "title": "Farben und weißes Licht",
+    "theory": "Weißes Licht besteht aus vielen Farben. Ein Prisma zerlegt es in ein Spektrum von Rot über Orange, Gelb, Grün und Blau bis Violett; ein Regenbogen entsteht ebenso in Wassertropfen. Gegenstände erscheinen farbig, weil sie bestimmte Farben zurückwerfen und andere verschlucken.",
+    "sample": "Eine rote Tomate wirft vom weißen Licht vor allem den roten Anteil zurück (eigenes Beispiel).",
+    "worked": "Die anderen Farben werden verschluckt. In blauem Licht erscheint die Tomate deshalb fast schwarz.",
+    "exercises": [
+     "Zerlege Licht mit einem Prisma.",
+     "Nenne die Farben des Spektrums in richtiger Reihenfolge.",
+     "Wie entsteht ein Regenbogen?",
+     "Warum sieht ein grünes Blatt grün aus?",
+     "Welche Farbe hat ein weißes Blatt in rotem Licht?"
+    ],
+    "test": [
+     "Woraus besteht weißes Licht?",
+     "Womit kann man Licht zerlegen?",
+     "Welche Farbe wirft eine Tomate zurück?",
+     "Wie erscheint die Tomate in blauem Licht?",
+     "Wo entsteht ein Regenbogen?"
+    ],
+    "steps": [
+     "Lass weißes Licht auf ein Prisma fallen.",
+     "Fange das Licht auf einem Schirm auf.",
+     "Danach: Benenne die Farben.",
+     "Erkläre, welche Farben ein Gegenstand zurückwirft."
+    ],
+    "answers": [
+     "aus vielen Farben",
+     "mit einem Prisma",
+     "Rot",
+     "fast schwarz",
+     "in Wassertropfen"
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l23": {
+   "de": {
+    "title": "Lichtfarben addieren",
+    "theory": "Bei der additiven Farbmischung gelangen verschiedene Lichtanteile gemeinsam ins Auge. In einem geeigneten Modell werden Rot, Grün und Blau als Grundfarben benutzt. Rot und Grün ergeben einen gelben Farbeindruck, alle drei bei passenden Intensitäten einen weißen. Dabei werden keine Farbstoffe gemischt. Ein Bildschirm nutzt kleine Lichtquellen, deren Licht das Auge gemeinsam verarbeitet. Der Farbeindruck hängt auch von Intensität und Umgebung ab; die Farbregel ist kein Beweis, dass Gelb stets nur aus Rot und Grün bestehen müsse.",
+    "sample": "Ein dunkler Schirm wird an derselben Stelle mit rotem und grünem Licht beleuchtet (eigenes Beispiel).",
+    "worked": "Das zurückgeworfene Licht enthält dort beide Anteile und kann gelb erscheinen. Eine gelbe Spektralfarbe ist physikalisch nicht dasselbe wie dieses Gemisch, obwohl der Farbeindruck ähnlich sein kann. Das Experiment nur mit ungefährlichen Lichtquellen durchführen.",
+    "exercises": [
+     "Zeichne überlappende rote, grüne und blaue Lichtflecken.",
+     "Erkläre die Wirkung eines Bildschirmpixels.",
+     "Vergleiche gelbes Spektrallicht mit rot-grünem Mischlicht.",
+     "Plane eine sichere Farbmischung mit schwachen LED-Lampen.",
+     "Beschreibe, wie veränderte Intensitäten den Farbeindruck beeinflussen."
+    ],
+    "test": [
+     "Welche Grundfarben verwendet das additive RGB-Modell?",
+     "Welchen Eindruck kann Rot plus Grün erzeugen?",
+     "Was entsteht aus passenden Anteilen aller drei RGB-Farben?",
+     "Werden dabei Pigmente zusammengeschüttet?",
+     "Ist ein rotes-grünes Gemisch dasselbe Spektrum wie gelbes monochromatisches Licht?"
+    ],
+    "answers": [
+     "Rot, Grün und Blau.",
+     "Gelb.",
+     "Ein weißer Farbeindruck.",
+     "Nein, Lichtanteile werden überlagert.",
+     "Nein, trotz ähnlichem Farbeindruck sind die Spektren verschieden."
+    ],
+    "steps": [
+     "Prüfe, ob Licht oder Farbstoff gemischt wird.",
+     "Betrachte nur die gemeinsame beleuchtete Fläche.",
+     "Unterscheide Farbeindruck und spektrale Zusammensetzung.",
+     "Verwende keine Laser für die Farbüberlagerung."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l24": {
+   "de": {
+    "title": "Körperfarben und Filter",
+    "theory": "Ein farbiger Körper reflektiert oder überträgt bestimmte Anteile des einfallenden Lichts stärker als andere. Andere Anteile werden absorbiert. Ein roter Gegenstand kann in rein blauem Licht dunkel erscheinen, weil kaum passendes rotes Licht vorhanden ist. Beim Mischen von Farbstoffen oder Hintereinandersetzen von Filtern werden Lichtanteile entzogen: Das ist ein subtraktiver Vorgang. Reale Materialien sind nicht ideal und lassen häufig auch unerwartete Anteile durch.",
+    "sample": "Weißes Licht fällt zunächst durch einen ideal roten und dann durch einen ideal blauen Filter (eigenes Beispiel).",
+    "worked": "Der erste Filter lässt im Modell nur Rot passieren. Der zweite lässt nur Blau durch und absorbiert den roten Anteil. Hinter beiden bleibt daher im idealisierten Modell kein Licht. Bei realen Filtern kann ein schwacher Rest bleiben; das widerlegt nicht die Modellannahme, sondern zeigt ihre Grenze.",
+    "exercises": [
+     "Sage die Wirkung eines ideal grünen Filters auf rotes Licht voraus.",
+     "Erkläre einen blauen Körper unter rein roter Beleuchtung.",
+     "Zeichne die Lichtauswahl zweier Filter hintereinander.",
+     "Vergleiche das Mischen von Licht und Farbstoffen.",
+     "Beschreibe, warum reale Filterketten manchmal Restlicht durchlassen."
+    ],
+    "test": [
+     "Woher stammt die Farbe eines nicht selbst leuchtenden Körpers?",
+     "Was geschieht bei Absorption?",
+     "Warum wirkt ein roter Körper unter rein blauem Licht oft dunkel?",
+     "Ist die Filterkette additiv?",
+     "Was passiert bei ideal rotem und blauem Filter hintereinander?"
+    ],
+    "answers": [
+     "Aus der Auswahl des reflektierten oder durchgelassenen einfallenden Lichts.",
+     "Strahlungsenergie wird vom Material aufgenommen.",
+     "Es ist kaum rotes Licht zum Reflektieren vorhanden.",
+     "Nein, sie entzieht Lichtanteile und ist subtraktiv.",
+     "Es bleibt im Modell kein durchgelassenes Licht."
+    ],
+    "steps": [
+     "Bestimme zuerst das Spektrum der Lichtquelle.",
+     "Überlege bei jedem Material, welche Anteile passieren.",
+     "Verfolge die übrig gebliebenen Anteile in richtiger Reihenfolge.",
+     "Unterscheide ideale Filter und reale Materialien."
+    ]
+   }
+  }
+ }
+}

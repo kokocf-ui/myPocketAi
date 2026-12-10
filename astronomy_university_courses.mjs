@@ -9,6 +9,23 @@ export const ASTRONOMY_UNIVERSITY_ELECTIVES=Object.freeze({
  highenergy:['distances','cosmology']
 });
 export function astronomyUniversityRoutes(country=''){
+ if(String(country).toUpperCase()==='AT')return [{
+  id:'at-wien-astronomie-2023',years:3,ects:180,
+  ro:'Universitatea din Viena · Astronomie · 3 ani',
+  en:'University of Vienna · Astronomy · 3 years',
+  source:'https://senat.univie.ac.at/fileadmin/user_upload/senat/Curricularkommission/Bachelorstudien/BA_Astronomie_Version2023.pdf',
+  curriculumVersion:'2023',verifiedProgramme:true,completeCourse:false,
+  noticeRo:'Astronomie, nu Fizică: program distinct al Universității din Viena, 6 semestre / 180 ECTS (2023). Anul 1: fundamente astronomice, mecanică, termodinamică, optică, electromagnetism, relativitate, matematică și programare. Anul 2: stele și planete, mediu interstelar, instrumente, date, galaxii, dinamică și laborator. Anul 3: cosmologie, hidrodinamică și plasmă, metode numerice, radiație și cuante, observator și seminar de licență. Materialele aplicației sunt suplimente parțiale, nu cursurile oficiale sau credite academice.',
+  noticeEn:'Astronomy, not Physics: a distinct University of Vienna programme, 6 semesters / 180 ECTS (2023). Year 1: astronomy foundations, mechanics, thermodynamics, optics, electromagnetism, relativity, mathematics and programming. Year 2: stars and planets, interstellar medium, instruments, data, galaxies, dynamics and laboratory. Year 3: cosmology, hydrodynamics and plasma, numerics, radiation and quantum physics, observatory and bachelor seminar. App materials are partial supplements, not official courses or academic credits.',
+  semesters:[
+   {semester:1,ects:32,modules:['Grundlagen der Astronomie','Rechenmethoden','Mechanik und Thermodynamik','Lineare Algebra','Analysis I']},
+   {semester:2,ects:31,modules:['Programmierung','Klassische theoretische Physik','Optik, Elektromagnetismus und Relativität','Analysis II']},
+   {semester:3,ects:32,modules:['Interstellares Medium und Sternentstehung','Sterne und Planeten','Statistik und Datenanalyse','Instrumente','Analysis III','Schreiben und Präsentieren']},
+   {semester:4,ects:29,modules:['Astronomisches Praktikum','Galaktische Astronomie','Extragalaktische Astronomie','Gravitierende Dynamik und Thermodynamik','Quanten-, Atom- und Kernphysik','Wissenschaft und Ungleichheit']},
+   {semester:5,ects:29,modules:['Observatoriumspraktikum','Kosmologie','Hydrodynamik und Plasmaphysik','Numerische Methoden','Wissenschaft und Gesellschaft','Vertiefung/Erweiterung']},
+   {semester:6,ects:27,modules:['Observatoriumspraktikum','Strahlung und Quantenphysik','Bachelorseminar','Vertiefung/Erweiterung']}
+  ]
+ }];
  const pref=ASTRONOMY_UNIVERSITY_DEFAULT_FOUR.includes(String(country).toUpperCase())?4:3;
  return [pref,pref===3?4:3].map(years=>({
   id:'astronomy-bsc-'+years,years,

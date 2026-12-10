@@ -149,7 +149,7 @@ import {FOREIGN_TOPIC_EXAMPLES,FOREIGN_CLASSICAL_VARIANTS} from './foreign_langu
  */
 const APP = Object.freeze({
   name: "myPocket AI",
-    version: "1.0.197",
+    version: "1.0.198",
   apiUrl: "/api/chat",
   defaultLanguage: "ro",
   maxMessageLength: 4000,
@@ -8496,7 +8496,7 @@ function scienceYearGroups(){
   {level:'advanced',schoolStage:'advanced',ro:'Universitate și specializări',en:'University and specialisations'}
  ];
  // Primary integrated science must not appear as standalone Physics/Chemistry.
- return bands.filter(band=>!(band.schoolStage==='primary'&&['physics','chemistry'].includes(scienceJourney.subject))).map(band=>{
+ return bands.filter(band=>scienceJourney.subject==='astronomy'?band.schoolStage==='advanced':!(band.schoolStage==='primary'&&['physics','chemistry'].includes(scienceJourney.subject))).map(band=>{
   let years=eduYearOptions(country,band.schoolStage==='upper'?'intermediate':band.schoolStage,'science').filter(entry=>entry&&entry.id);
   if(country==='RO'&&band.schoolStage==='lower')
    years=years.filter(entry=>Number.isInteger(Number(entry.id))&&Number(entry.id)>=minRo&&Number(entry.id)<=8);
@@ -8881,7 +8881,7 @@ function scienceJourneyShowChoices(stage){
  if(stage==='years'){
   list.className+=' science-year-list';
   const scienceGroups=scienceYearGroups();
-  if(scienceGroups.every(g=>g.schoolStage==='advanced')&&typeof eduSchoolYearsPendingNote==='function')list.append(eduSchoolYearsPendingNote());
+  if(scienceJourney.subject!=='astronomy'&&scienceGroups.every(g=>g.schoolStage==='advanced')&&typeof eduSchoolYearsPendingNote==='function')list.append(eduSchoolYearsPendingNote());
   for(const group of scienceGroups){
    const section=document.createElement('section');section.className='science-year-band';
    const heading=document.createElement('h3');heading.textContent=learningLabel(group.ro,group.en);
@@ -8902,6 +8902,7 @@ function scienceJourneyShowChoices(stage){
      else if(countryPlan.physicsTeachingKind==='mixed')tile.textContent+=' · '+
       learningLabel('Fizică–Chimie','Physics–Chemistry');
     }
+    if(educationCountrySelection.code==='AT'&&scienceJourney.subject==='physics'&&['9','10'].includes(String(year.id)))tile.textContent+=' · Realgymnasium (RG)';
     if(educationCountrySelection.code==='RO'&&group.schoolStage==='primary'&&scienceJourney.subject==='biology')
      tile.textContent=learningLabel('Clasa a '+year.id+'-a · Științe ale naturii','Grade '+year.id+' · Natural sciences');
     if(educationCountrySelection.code==='RO'&&group.schoolStage==='lower'&&
@@ -8950,6 +8951,21 @@ function scienceJourneyShowChoices(stage){
     const describe=()=>{
      const info=getRoute(educationCountrySelection.code,picker.value);
      description.textContent=learningLabel((chem||bio||astro?info?.noticeRo:info?.provenanceRo)||'',(chem||bio||astro?info?.noticeEn:info?.provenanceEn)||'');
+     if(educationCountrySelection.code==='AT'&&info?.source){
+      const source=document.createElement('a');source.href=info.source;
+      source.target='_blank';source.rel='noopener noreferrer';
+      source.textContent=learningLabel('Programa oficială · Universitatea din Viena','Official curriculum · University of Vienna');
+      description.append(document.createElement('br'),source);
+      if(Array.isArray(info.semesters)){
+       const plan=document.createElement('span');plan.className='science-university-semester-plan';
+       for(const semester of info.semesters){
+        const line=document.createElement('span');line.style.display='block';
+        line.textContent=learningLabel('Semestrul ','Semester ')+semester.semester+' · '+semester.ects+' ECTS: '+semester.modules.join('; ');
+        plan.append(line);
+       }
+       description.append(plan);
+      }
+     }
     };
     picker.onchange=()=>{
      scienceJourney.universityRoute=picker.value;

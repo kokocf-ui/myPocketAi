@@ -14,6 +14,7 @@ const exists=p=>access(new URL(p,import.meta.url)).then(()=>true,()=>false);
 // Germany (Hessen G9 Stundentafel + KCGO; Bachelor years from Goethe-Universität
 // Frankfurt) — only the years in which the subject is taught.
 const allowedByCountry={
+ AT:{physics:{lower:['6','7','8'],medium:['9','10','11','12']}},
  RO:{
   physics:{lower:['6','7','8'],medium:['9','10','11','12']},
   chemistry:{lower:['7','8'],medium:['9','10','11','12']},
@@ -60,7 +61,7 @@ const allowedByCountry={
   biology:{lower:['Y7','Y8','Y9'],medium:['Y10','Y11','Y12','Y13']}
  },
 };
-const LANG={RO:'ro',MD:'ro','GB-ENG':'en',DE:'de',FR:'fr',IT:'it',ES:'es',PL:'pl'};
+const LANG={AT:'de',RO:'ro',MD:'ro','GB-ENG':'en',DE:'de',FR:'fr',IT:'it',ES:'es',PL:'pl'};
 const allowed=allowedByCountry.RO;
 const summary=[];let lessons=0;
 for(const subject of Object.keys(allowed)){

@@ -1391,7 +1391,7 @@ const ROUTE_REPLY_TEXT={
 
 async function handleBackendRequest(request, env, runtime={}) {
     if(request.signal?.aborted)return Response.json({status:"error",reason:"search_timeout",transit:[]},{status:408});
-    const API_VERSION = "v223";
+    const API_VERSION = "v224";
     // The previous FP8 model took 32–55 seconds on live mobile requests.
     // Keep the supported fast 8B default; allow only a deployed, active fast model as an override.
     const allowedTextModels=["@cf/meta/llama-3.1-8b-instruct-fast","@cf/meta/llama-3.3-70b-instruct-fp8-fast"];
@@ -9542,11 +9542,11 @@ async function handleBackendRequest(request, env, runtime={}) {
       // has verified rows. Otherwise return clearly separated discovery links,
       // never a generated table with guessed prices or guessed per-row sources.
       {
-      const propertyLeads=propertySearch&&!rows.length?webSources.filter(s=>/^https:\/\//.test(s.url||'')).slice(0,8):[];
-      const leadsNote=propertyLeads.length?'\n\n'+(lang==='ro'?'Pagini găsite pentru verificare (nu oferte confirmate):':lang==='ca'?'Pàgines per comprovar (no són ofertes confirmades):':'Pages to check (not confirmed offers):')+'\n'+propertyLeads.map(s=>'- ['+String(s.title||new URL(s.url).hostname).replace(/[\[\]]/g,'')+']('+s.url+')').join('\n'):'';
+      // Never turn unverified search hits into a replacement offer list. The
+      // deterministic no-match view shows applied criteria, not mixed raw URLs.
       return json({app:'Pocket AI',version:API_VERSION,status:'success',language:lang,message_received:originalMessage,
-        reply:propertySearch?propertyReply(rows,lang,originalMessage)+leadsNote:sourcedCommerceReply(rows,lang),commerce_listing_count:rows.length,commerce_listing_evidence:rows.length?'individual_page_schema':'search_leads_only',
-        sources:propertyLeads.length?propertyLeads.map(s=>({title:s.title,url:s.url})):rows.map(r=>({title:r.title,url:r.url})),web_search_status:webSearchStatus,
+        reply:propertySearch?propertyReply(rows,lang,originalMessage):sourcedCommerceReply(rows,lang),commerce_listing_count:rows.length,commerce_listing_evidence:rows.length?'individual_page_schema':'no_verified_matches',
+        sources:rows.map(r=>({title:r.title,url:r.url})),web_search_status:webSearchStatus,
         web_search_diagnostics:webSearchDiagnostics,ai_generated:false,ai_connected:Boolean(env.AI)});
       }
     }

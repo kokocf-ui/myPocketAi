@@ -74,7 +74,7 @@ console.log('4. backend wiring');
   assert.ok(!backend.includes('Nu pot interpreta sigur bugetul'),'mechanical budget refusal removed');
   assert.ok(!backend.includes('Nu am momentan o sursă imobiliară autorizată'),'property refusal removed');
   assert.ok(backend.includes('propertyListingSourcesConfigured'),'property fallback flag present');
-  assert.ok(backend.includes('propertyLeads'),'unverified discovery links remain separate from verified rows');
+  assert.ok(backend.includes("'no_verified_matches'"),'unverified discovery links cannot become offer lists');
   assert.ok(backend.includes('answerFocus.mode!==\'research_report\''),'compactDeep no longer truncates research answers');
   assert.ok(backend.includes('ORDERING: every multi-item list is deliberately ordered'),'ordering rule in prompt');
   assert.ok(backend.includes('by price ascending'),'price-ascending ordering');
@@ -83,7 +83,7 @@ console.log('4. backend wiring');
   assert.ok(backend.includes('Source cell MUST be a markdown link'),'listing source cell is a link');
   assert.ok(backend.includes('never answer with an empty refusal'),'no empty refusal rule');
   assert.ok(backend.includes('PROPRIETATE | Zonă')||backend.includes('Proprietate | Zonă | Suprafață | Camere | Preț | Sursă'),'RO property columns');
-  assert.match(backend,/const API_VERSION = "v222"/,'API version bumped');
+  assert.match(backend,/const API_VERSION = "v224"/,'API version bumped');
   const vehicles=readFileSync(new URL('./vehicle_listing_evidence.mjs',import.meta.url),'utf8');
   assert.ok(vehicles.includes("cap.kind==='range'")&&vehicles.includes("cap.kind==='min'")&&vehicles.includes("row.price<cap.min"),'vehicle filter understands min/range');
   assert.ok(vehicles.includes("(a.price??Infinity)-(b.price??Infinity)"),'vehicle rows ordered by price ascending');
@@ -98,7 +98,7 @@ console.log('5. answer reader save icon');
   assert.ok(frontend.includes("Salvează în Documentele mele"),'RO save label');
   assert.ok(frontend.includes("header.append(title,saveBtn,close)"),'save icon sits in the window header');
   assert.ok(frontend.includes("[saveBtn,close,"),'save icon keyboard reachable');
-  assert.match(frontend,/version: "1\.0\.196"/,'UI version bumped');
+  assert.match(frontend,/version: "1\.0\.198"/,'UI version bumped');
 }
 
 console.log('PASS: property repaired, lists indexed, save icon, no mechanical refusals');

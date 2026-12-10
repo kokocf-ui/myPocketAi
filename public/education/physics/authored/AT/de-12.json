@@ -1,0 +1,915 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "AT",
+ "stage": "medium",
+ "grade": "12",
+ "version": "47c31ebf93b1fe545cdcd71e3d0d87193cfc24ab80551815a676a5743193e449",
+ "source": "https://www.oebv.at/flippingbook/9783209086440/",
+ "sourceTitle": "Sexl Physik 8; approbierte Ausgabe Lehrplan 2018, ISBN 9783209086440, SBN 190807; 8. Klasse AHS-Oberstufe = 12. Schulstufe. Approbation: 7. Juni 2019, BMBWF-5.018/0030-IT/3/2018. Themenabgleich mit dem Verlagsinhaltsverzeichnis https://www.oebv.at/flippingbook/9783209086440/3/ . Eigene ergänzende Materialien aus dem eigenen DE-Bestand und neue Originallektionen, keine Buchtexte. Didaktische Themenauswahl, keine vollständige Buchabdeckung, keine unabhängige Fachbegutachtung. Andere Schulformen und neuere Ausgaben können abweichen.",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Österreich · Physik · 12. Schulstufe",
+  "Wir lernen",
+  "Eigenes Beispiel",
+  "Erklärung",
+  "Übungen",
+  "Teste dich",
+  "Originale ergänzende Übungen zu Lehrbuchthemen; keine offiziellen Prüfungsaufgaben und kein Ersatz für das Schulbuch.",
+  "Wenn Sie es nicht verstanden haben: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Relativitätstheorie",
+   "keys": [
+    "eu-year-at-medium-12-l01",
+    "eu-year-at-medium-12-l02",
+    "eu-year-at-medium-12-l03"
+   ]
+  },
+  {
+   "title": "Kernphysik und Strahlenschutz",
+   "keys": [
+    "eu-year-at-medium-12-l04",
+    "eu-year-at-medium-12-l05",
+    "eu-year-at-medium-12-l06",
+    "eu-year-at-medium-12-l07",
+    "eu-year-at-medium-12-l08",
+    "eu-year-at-medium-12-l09",
+    "eu-year-at-medium-12-l10",
+    "eu-year-at-medium-12-l11",
+    "eu-year-at-medium-12-l12"
+   ]
+  },
+  {
+   "title": "Teilchenphysik",
+   "keys": [
+    "eu-year-at-medium-12-l13",
+    "eu-year-at-medium-12-l14",
+    "eu-year-at-medium-12-l15",
+    "eu-year-at-medium-12-l16",
+    "eu-year-at-medium-12-l17"
+   ]
+  },
+  {
+   "title": "Astrophysik und Kosmologie",
+   "keys": [
+    "eu-year-at-medium-12-l18",
+    "eu-year-at-medium-12-l19",
+    "eu-year-at-medium-12-l20",
+    "eu-year-at-medium-12-l21"
+   ]
+  },
+  {
+   "title": "Wissenschaft, Daten und Verantwortung",
+   "keys": [
+    "eu-year-at-medium-12-l22",
+    "eu-year-at-medium-12-l23",
+    "eu-year-at-medium-12-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-at-medium-12-l01": {
+   "de": {
+    "title": "Die Postulate Einsteins",
+    "theory": "Einstein formulierte 1905 zwei Postulate: Die physikalischen Gesetze gelten in allen Inertialsystemen gleich, und die Lichtgeschwindigkeit im Vakuum ist in allen Inertialsystemen gleich groß. Das Michelson-Morley-Experiment hatte keinen Äther gefunden. Aus den Postulaten folgt, dass Zeit und Raum relativ sind.",
+    "sample": "Ein Raumschiff fliegt mit halber Lichtgeschwindigkeit und sendet einen Lichtblitz nach vorn (eigenes Beispiel).",
+    "worked": "Die Besatzung misst c, ein Beobachter auf der Erde ebenfalls c, nicht 1,5 c. Geschwindigkeiten addieren sich nicht einfach.",
+    "exercises": [
+     "Formuliere die beiden Postulate Einsteins.",
+     "Beschreibe das Michelson-Morley-Experiment.",
+     "Warum widersprechen die Postulate der klassischen Geschwindigkeitsaddition?",
+     "Was bedeutet Relativität der Gleichzeitigkeit?",
+     "Nenne Belege für die Konstanz der Lichtgeschwindigkeit."
+    ],
+    "test": [
+     "Wie lautet das erste Postulat?",
+     "Wie lautet das zweite Postulat?",
+     "Welche Lichtgeschwindigkeit misst der Erdbeobachter im Beispiel?",
+     "Was fand das Michelson-Morley-Experiment nicht?",
+     "Was folgt aus den Postulaten für Raum und Zeit?"
+    ],
+    "steps": [
+     "Lege die Bezugssysteme fest.",
+     "Wende die Postulate an.",
+     "Vergleiche mit der klassischen Erwartung.",
+     "Zum Schluss: Ziehe Folgerungen."
+    ],
+    "answers": [
+     "Physikgesetze gelten in allen Inertialsystemen gleich",
+     "c ist in allen Inertialsystemen gleich",
+     "c",
+     "einen Äther",
+     "sie sind relativ"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l02": {
+   "de": {
+    "title": "Zeitdilatation und Längenkontraktion",
+    "theory": "Bewegte Uhren gehen langsamer: Δt = γ · Δt₀ mit γ = 1 : √(1 − v²/c²). Bewegte Maßstäbe sind in Bewegungsrichtung verkürzt: l = l₀ : γ. Myonen aus der oberen Atmosphäre erreichen den Erdboden nur, weil ihre Lebensdauer im Erdsystem gedehnt ist. GPS-Satelliten müssen relativistische Effekte korrigieren.",
+    "sample": "Myonen entstehen in 10 km Höhe und fliegen mit 0,998 c; ihre Eigenlebensdauer beträgt 2,2 µs (eigenes Beispiel).",
+    "worked": "Mit γ ≈ 15,8 leben sie im Erdsystem etwa 35 µs und kommen über 10 km weit. Klassisch wären es nur etwa 660 m.",
+    "exercises": [
+     "Berechne γ für v = 0,8 c.",
+     "Wie lang erscheint ein 100-m-Raumschiff bei 0,6 c?",
+     "Erkläre den Myonenzerfall aus Sicht des Myons.",
+     "Warum muss GPS relativistisch korrigiert werden?",
+     "Diskutiere das Zwillingsparadoxon."
+    ],
+    "test": [
+     "Wie lautet die Formel der Zeitdilatation?",
+     "Wie berechnet man den Lorentzfaktor?",
+     "Wie lange leben die Myonen im Erdsystem im Beispiel?",
+     "Was passiert mit bewegten Maßstäben?",
+     "Welches technische System muss Relativität berücksichtigen?"
+    ],
+    "steps": [
+     "Bestimme die Geschwindigkeit.",
+     "Danach: Berechne den Lorentzfaktor γ.",
+     "Wende Zeitdilatation oder Längenkontraktion an.",
+     "Zum Schluss: Deute das Ergebnis."
+    ],
+    "answers": [
+     "Δt = γ · Δt₀",
+     "γ = 1 : √(1 − v²/c²)",
+     "etwa 35 µs",
+     "sie sind in Bewegungsrichtung verkürzt",
+     "GPS"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l03": {
+   "de": {
+    "title": "Masse und Energie",
+    "theory": "Aus der Relativitätstheorie folgt die Äquivalenz von Masse und Energie: E = m · c². Ein ruhender Körper hat die Ruheenergie m₀ · c². Seine Gesamtenergie bei Bewegung ist γ · m₀ · c². Kein massebehafteter Körper kann die Lichtgeschwindigkeit erreichen, weil seine Energie dabei über alle Grenzen wachsen müsste.",
+    "sample": "Die Sonne strahlt pro Sekunde etwa 3,8 · 10²⁶ J ab (eigenes Beispiel).",
+    "worked": "Das entspricht einem Massenverlust von 3,8 · 10²⁶ : (9 · 10¹⁶) kg ≈ 4,2 Millionen Tonnen pro Sekunde.",
+    "exercises": [
+     "Berechne die Ruheenergie eines Elektrons in MeV.",
+     "Wie viel Energie steckt in 1 g Masse?",
+     "Warum kann ein Teilchen nicht auf Lichtgeschwindigkeit beschleunigt werden?",
+     "Berechne die Gesamtenergie eines Protons bei 0,9 c.",
+     "Erkläre den Massendefekt mit E = m · c²."
+    ],
+    "test": [
+     "Wie lautet Einsteins Masse-Energie-Beziehung?",
+     "Was ist die Ruheenergie?",
+     "Wie viel Masse verliert die Sonne pro Sekunde?",
+     "Kann ein massebehafteter Körper c erreichen?",
+     "Wie groß ist die Gesamtenergie eines bewegten Körpers?"
+    ],
+    "steps": [
+     "Bestimme Masse oder Energie.",
+     "Wende E = m · c² an.",
+     "Rechne die Einheiten um.",
+     "Deute die Größenordnung."
+    ],
+    "answers": [
+     "E = m · c²",
+     "m₀ · c²",
+     "etwa 4,2 Millionen Tonnen",
+     "nein",
+     "γ · m₀ · c²"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l04": {
+   "de": {
+    "title": "Aufbau des Atomkerns und Isotope",
+    "theory": "Atomkerne bestehen aus Protonen und Neutronen, den Nukleonen. Die Protonenzahl (Ordnungszahl) bestimmt das Element, die Massenzahl ist die Summe aus Protonen und Neutronen. Atome eines Elements mit unterschiedlicher Neutronenzahl heißen Isotope, zum Beispiel Kohlenstoff-12 und Kohlenstoff-14.",
+    "sample": "Uran-235 hat 92 Protonen (eigenes Beispiel).",
+    "worked": "Seine Neutronenzahl beträgt 235 − 92 = 143. Uran-238 hat drei Neutronen mehr.",
+    "exercises": [
+     "Bestimme Protonen und Neutronen von Sauerstoff-16.",
+     "Erkläre den Begriff Isotop am Beispiel Wasserstoff.",
+     "Wie viele Neutronen hat Kohlenstoff-14?",
+     "Lies Kerndaten aus einer Nuklidkarte ab.",
+     "Warum haben Isotope gleiche chemische Eigenschaften?"
+    ],
+    "test": [
+     "Woraus bestehen Atomkerne?",
+     "Was bestimmt das Element?",
+     "Wie viele Neutronen hat Uran-235?",
+     "Was sind Isotope?",
+     "Was ist die Massenzahl?"
+    ],
+    "steps": [
+     "Lies die Ordnungszahl ab.",
+     "Lies die Massenzahl ab.",
+     "Berechne die Neutronenzahl.",
+     "Ordne das Isotop ein."
+    ],
+    "answers": [
+     "aus Protonen und Neutronen",
+     "die Protonenzahl",
+     "143",
+     "Atome mit unterschiedlicher Neutronenzahl",
+     "Summe aus Protonen und Neutronen"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l05": {
+   "de": {
+    "title": "Kernkräfte, Massendefekt und Bindungsenergie",
+    "theory": "Im Kern halten starke Kernkräfte die Nukleonen trotz der elektrischen Abstoßung der Protonen zusammen; sie wirken nur auf kurze Distanz. Die Masse eines Kerns ist kleiner als die Summe der Massen seiner Nukleonen. Dieser Massendefekt Δm entspricht nach E = Δm · c² der Bindungsenergie. Eisen-56 hat die größte Bindungsenergie pro Nukleon, etwa 8,8 MeV.",
+    "sample": "Ein Heliumkern ist um etwa 0,0304 u leichter als zwei Protonen und zwei Neutronen (eigenes Beispiel).",
+    "worked": "Das entspricht 0,0304 · 931,5 MeV ≈ 28,3 MeV Bindungsenergie, also etwa 7,1 MeV pro Nukleon.",
+    "exercises": [
+     "Berechne die Bindungsenergie von Lithium-7 aus Massentabellen.",
+     "Warum setzen Spaltung schwerer und Fusion leichter Kerne Energie frei?",
+     "Erkläre die Kurve der Bindungsenergie pro Nukleon.",
+     "Wie groß ist die Reichweite der Kernkraft?",
+     "Rechne 1 u in MeV um."
+    ],
+    "test": [
+     "Was hält den Kern zusammen?",
+     "Was ist der Massendefekt?",
+     "Wie groß ist die Bindungsenergie des Heliumkerns?",
+     "Welcher Kern hat die größte Bindungsenergie pro Nukleon?",
+     "Wie hängen Massendefekt und Bindungsenergie zusammen?"
+    ],
+    "steps": [
+     "Addiere die Nukleonenmassen.",
+     "Subtrahiere die Kernmasse.",
+     "Rechne den Massendefekt in MeV um.",
+     "Teile durch die Nukleonenzahl."
+    ],
+    "answers": [
+     "die starke Kernkraft",
+     "die fehlende Masse gegenüber den Einzelnukleonen",
+     "etwa 28,3 MeV",
+     "Eisen-56",
+     "E = Δm · c²"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l06": {
+   "de": {
+    "title": "Zerfallsarten und Zerfallsreihen",
+    "theory": "Beim Alphazerfall sendet ein Kern einen Heliumkern aus; Massenzahl −4, Ordnungszahl −2. Beim Beta-minus-Zerfall wandelt sich ein Neutron in ein Proton, ein Elektron und ein Antineutrino um; die Ordnungszahl steigt um 1. Beim Beta-plus-Zerfall entsteht ein Positron. Gammastrahlung begleitet oft die Zerfälle, wenn der Tochterkern angeregt ist. Schwere Kerne zerfallen über Zerfallsreihen zu stabilen Bleiisotopen.",
+    "sample": "Radium-226 zerfällt durch Alphazerfall (eigenes Beispiel).",
+    "worked": "Es entsteht Radon-222: Die Massenzahl sinkt um 4, die Ordnungszahl von 88 auf 86.",
+    "exercises": [
+     "Stelle die Zerfallsgleichung für den Beta-minus-Zerfall von Kohlenstoff-14 auf.",
+     "Wie entsteht beim Betazerfall ein Elektron aus dem Kern?",
+     "Lies einen Zerfallsweg in der Nuklidkarte ab.",
+     "Warum ist Radon in Kellern ein Gesundheitsrisiko?",
+     "Was ist ein Positron?"
+    ],
+    "test": [
+     "Was sendet ein Kern beim Alphazerfall aus?",
+     "Wie ändert sich die Ordnungszahl beim Beta-minus-Zerfall?",
+     "Welcher Kern entsteht aus Radium-226?",
+     "Wann tritt Gammastrahlung auf?",
+     "Wo enden schwere Zerfallsreihen?"
+    ],
+    "steps": [
+     "Notiere den Mutterkern mit A und Z.",
+     "Wähle die Zerfallsart.",
+     "Berechne A und Z des Tochterkerns.",
+     "Bestimme das Element."
+    ],
+    "answers": [
+     "einen Heliumkern",
+     "sie steigt um 1",
+     "Radon-222",
+     "wenn der Tochterkern angeregt ist",
+     "bei stabilen Bleiisotopen"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l07": {
+   "de": {
+    "title": "Das Zerfallsgesetz und die Aktivität",
+    "theory": "Die Anzahl der noch nicht zerfallenen Kerne nimmt exponentiell ab: N(t) = N₀ · e^(−λ · t) mit der Zerfallskonstanten λ. Die Halbwertszeit ist T½ = ln 2 : λ. Die Aktivität A = λ · N gibt die Zerfälle pro Sekunde an, Einheit Becquerel. Mit der C-14-Methode bestimmt man das Alter organischer Funde bis etwa 50 000 Jahre.",
+    "sample": "In einem Holzfund ist nur noch ein Viertel des ursprünglichen C-14 enthalten (eigenes Beispiel).",
+    "worked": "Es sind zwei Halbwertszeiten vergangen, also etwa 2 · 5730 = 11 460 Jahre.",
+    "exercises": [
+     "Berechne λ für Iod-131 mit T½ = 8 d.",
+     "Wie alt ist ein Fund mit 10 % des ursprünglichen C-14?",
+     "Bestimme die Halbwertszeit aus einer Messreihe mit logarithmischer Darstellung.",
+     "Berechne die Aktivität von 1 g Radium-226.",
+     "Warum funktioniert die C-14-Methode nur bis etwa 50 000 Jahre?"
+    ],
+    "test": [
+     "Wie lautet das Zerfallsgesetz?",
+     "Wie hängen λ und T½ zusammen?",
+     "Wie alt ist der Holzfund im Beispiel?",
+     "Was gibt die Aktivität an?",
+     "Wie weit reicht die C-14-Methode zurück?"
+    ],
+    "steps": [
+     "Bestimme den Restanteil N : N₀.",
+     "Logarithmiere die Gleichung.",
+     "Danach: Löse nach t auf.",
+     "Prüfe mit der Halbwertszeit."
+    ],
+    "answers": [
+     "N(t) = N₀ · e^(−λ · t)",
+     "T½ = ln 2 : λ",
+     "etwa 11 460 Jahre",
+     "die Zerfälle pro Sekunde",
+     "bis etwa 50 000 Jahre"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l08": {
+   "de": {
+    "title": "Kernreaktionen und Kernenergie",
+    "theory": "Bei der Spaltung eines Uran-235-Kerns durch ein langsames Neutron werden etwa 200 MeV frei, überwiegend als Bewegungsenergie der Spaltprodukte. Moderatoren bremsen schnelle Neutronen ab, damit sie weitere Spaltungen auslösen. Bei der Fusion von Deuterium und Tritium zu Helium werden 17,6 MeV frei. Energiebilanzen berechnet man über den Massendefekt der Reaktion.",
+    "sample": "1 kg Uran-235 enthält etwa 2,56 · 10²⁴ Kerne (eigenes Beispiel).",
+    "worked": "Bei vollständiger Spaltung werden rund 8 · 10¹³ J frei, so viel wie bei der Verbrennung von etwa 2700 t Steinkohle.",
+    "exercises": [
+     "Berechne die Energie einer D-T-Fusion aus den Kernmassen.",
+     "Welche Aufgabe hat der Moderator?",
+     "Vergleiche die Energiedichte von Uran und Kohle.",
+     "Stelle eine mögliche Spaltgleichung von Uran-235 auf.",
+     "Warum ist Fusion technisch so schwierig?"
+    ],
+    "test": [
+     "Wie viel Energie setzt eine U-235-Spaltung frei?",
+     "Was bewirkt ein Moderator?",
+     "Wie viel Energie liefert die D-T-Fusion?",
+     "Wie viel Steinkohle entspricht 1 kg Uran-235 im Beispiel?",
+     "Wie berechnet man Energiebilanzen von Kernreaktionen?"
+    ],
+    "steps": [
+     "Stelle die Reaktionsgleichung auf.",
+     "Bilde die Massenbilanz.",
+     "Berechne den Massendefekt.",
+     "Rechne in Energie um."
+    ],
+    "answers": [
+     "etwa 200 MeV",
+     "er bremst Neutronen ab",
+     "17,6 MeV",
+     "etwa 2700 t",
+     "über den Massendefekt"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l09": {
+   "de": {
+    "title": "Dosimetrie und biologische Strahlenwirkung",
+    "theory": "Die Energiedosis D ist die absorbierte Strahlungsenergie pro Masse, Einheit Gray (Gy). Die Äquivalentdosis berücksichtigt die biologische Wirksamkeit der Strahlungsart: Alphastrahlung wirkt etwa 20-mal stärker als Gamma. Die Einheit ist Sievert. Hohe Dosen führen zu akuten Schäden, kleine Dosen erhöhen das Krebsrisiko statistisch.",
+    "sample": "Eine Person mit 70 kg absorbiert 0,7 J Gammastrahlung (eigenes Beispiel).",
+    "worked": "Die Energiedosis ist 0,01 Gy, die Äquivalentdosis 10 mSv. Das ist etwa das Fünffache der natürlichen Jahresdosis.",
+    "exercises": [
+     "Berechne die Äquivalentdosis bei 1 mGy Alphastrahlung.",
+     "Unterscheide deterministische und stochastische Strahlenschäden.",
+     "Wie hoch ist die natürliche Jahresdosis in Deutschland?",
+     "Welche Dosis erhält man bei einem Transatlantikflug?",
+     "Warum ist inkorporierte Alphastrahlung besonders gefährlich?"
+    ],
+    "test": [
+     "Wie ist die Energiedosis definiert?",
+     "Was berücksichtigt die Äquivalentdosis?",
+     "Welche Äquivalentdosis erhält die Person im Beispiel?",
+     "Um welchen Faktor wirkt Alphastrahlung stärker?",
+     "Was bewirken kleine Dosen?"
+    ],
+    "steps": [
+     "Bestimme die absorbierte Energie.",
+     "Teile durch die Masse.",
+     "Multipliziere mit dem Wichtungsfaktor.",
+     "Vergleiche mit Referenzwerten."
+    ],
+    "answers": [
+     "absorbierte Energie pro Masse",
+     "die biologische Wirksamkeit",
+     "10 mSv",
+     "etwa 20",
+     "sie erhöhen das Krebsrisiko statistisch"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l10": {
+   "de": {
+    "title": "Nachweisgeräte für ionisierende Strahlung",
+    "theory": "Im Geiger-Müller-Zählrohr ionisiert ein eintretendes Teilchen das Füllgas; durch die hohe Spannung entsteht eine Elektronenlawine und ein messbarer Impuls. In der Nebelkammer kondensiert übersättigter Alkoholdampf an Ionen und macht Teilchenspuren sichtbar. Halbleiterdetektoren und Szintillationszähler messen zusätzlich die Energie der Strahlung.",
+    "sample": "In einer Nebelkammer erscheinen kurze dicke und lange dünne Spuren (eigenes Beispiel).",
+    "worked": "Kurze dicke Spuren stammen von Alphateilchen, die stark ionisieren. Lange dünne Spuren stammen von Elektronen oder Myonen.",
+    "exercises": [
+     "Beschreibe den Aufbau eines Geiger-Müller-Zählrohrs.",
+     "Baue eine einfache Nebelkammer mit Trockeneis.",
+     "Wie unterscheidet man Strahlungsarten in der Nebelkammer?",
+     "Warum misst man vor jedem Versuch die Nullrate?",
+     "Was ist der Vorteil eines Szintillationszählers?"
+    ],
+    "test": [
+     "Was passiert im Zählrohr beim Eintritt eines Teilchens?",
+     "Wodurch werden Spuren in der Nebelkammer sichtbar?",
+     "Welche Spuren stammen von Alphateilchen?",
+     "Welche Detektoren messen die Energie der Strahlung?",
+     "Was ist die Nullrate?"
+    ],
+    "steps": [
+     "Wähle das passende Nachweisgerät.",
+     "Danach: Miss die Nullrate.",
+     "Miss mit dem Präparat.",
+     "Ziehe die Nullrate ab und deute."
+    ],
+    "answers": [
+     "das Gas wird ionisiert und eine Lawine entsteht",
+     "durch Kondensation an Ionen",
+     "die kurzen dicken",
+     "Halbleiter- und Szintillationsdetektoren",
+     "die Zählrate ohne Präparat"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l11": {
+   "de": {
+    "title": "Radioaktive Abfälle und Endlagerung",
+    "theory": "Abgebrannte Brennelemente enthalten Spaltprodukte, die über sehr lange Zeiträume stark strahlen. Sie müssen sicher von der Umwelt abgeschirmt werden. In Deutschland sucht die Bundesgesellschaft für Endlagerung einen Standort in tiefen geologischen Schichten aus Salz, Ton oder Kristallin, der für eine Million Jahre sicher sein soll.",
+    "sample": "Plutonium-239 hat eine Halbwertszeit von etwa 24 000 Jahren (eigenes Beispiel).",
+    "worked": "Nach 240 000 Jahren, also zehn Halbwertszeiten, ist noch etwa ein Tausendstel übrig. Deshalb braucht man sehr langfristige Lösungen.",
+    "exercises": [
+     "Berechne den Rest von Pu-239 nach fünf Halbwertszeiten.",
+     "Welche Gesteine kommen für ein Endlager infrage?",
+     "Warum ist die Endlagersuche politisch schwierig?",
+     "Was ist ein Zwischenlager?",
+     "Diskutiere, wie man künftige Generationen warnen kann."
+    ],
+    "test": [
+     "Warum sind abgebrannte Brennelemente gefährlich?",
+     "Wer sucht in Deutschland einen Endlagerstandort?",
+     "Für welchen Zeitraum soll das Endlager sicher sein?",
+     "Wie viel Pu-239 ist nach zehn Halbwertszeiten übrig?",
+     "Welche Gesteinsarten werden untersucht?"
+    ],
+    "steps": [
+     "Bestimme die Halbwertszeit.",
+     "Bestimme den Zeitraum.",
+     "Berechne den Restanteil.",
+     "Bewerte die Anforderungen an das Lager."
+    ],
+    "answers": [
+     "sie strahlen sehr lange stark",
+     "die Bundesgesellschaft für Endlagerung",
+     "eine Million Jahre",
+     "etwa ein Tausendstel",
+     "Salz, Ton und Kristallin"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l12": {
+   "de": {
+    "title": "Röntgenstrahlung und bildgebende Verfahren",
+    "theory": "Röntgenstrahlung ist energiereiche elektromagnetische Strahlung. Sie durchdringt Weichteile leichter als Knochen, deshalb erscheinen Knochen auf dem Röntgenbild hell. Die Computertomografie setzt viele Aufnahmen zu Schnittbildern zusammen. Magnetresonanztomografie und Ultraschall kommen ganz ohne ionisierende Strahlung aus.",
+    "sample": "Auf einem Röntgenbild der Hand erkennt man einen Knochenbruch als dunkle Linie im hellen Knochen (eigenes Beispiel).",
+    "worked": "An der Bruchstelle ist kein Knochen, die Strahlung geht durch. Der Film wird dort stärker geschwärzt.",
+    "exercises": [
+     "Erkläre, warum Knochen auf Röntgenbildern hell erscheinen.",
+     "Vergleiche Röntgen, CT, MRT und Ultraschall.",
+     "Welche Verfahren nutzen keine ionisierende Strahlung?",
+     "Warum trägt man beim Röntgen eine Bleischürze?",
+     "Wer entdeckte die Röntgenstrahlung und wann?"
+    ],
+    "test": [
+     "Was ist Röntgenstrahlung?",
+     "Warum erscheinen Knochen hell?",
+     "Wie zeigt sich ein Bruch im Beispiel?",
+     "Was macht die Computertomografie?",
+     "Welches Verfahren nutzt Magnetfelder statt Strahlung?"
+    ],
+    "steps": [
+     "Bestimme das Gewebe.",
+     "Schätze die Durchlässigkeit ab.",
+     "Leite die Helligkeit im Bild ab.",
+     "Zum Schluss: Deute das Bild."
+    ],
+    "answers": [
+     "energiereiche elektromagnetische Strahlung",
+     "sie lassen weniger Strahlung durch",
+     "als dunkle Linie",
+     "sie erzeugt Schnittbilder",
+     "die Magnetresonanztomografie"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l13": {
+   "de": {
+    "title": "Das Standardmodell der Teilchenphysik",
+    "theory": "Das Standardmodell beschreibt die Materie durch sechs Quarks und sechs Leptonen in drei Generationen sowie drei Wechselwirkungen, die durch Austauschteilchen vermittelt werden: Photon (elektromagnetisch), W- und Z-Bosonen (schwach) und Gluonen (stark). Das Higgs-Boson, 2012 am CERN entdeckt, erklärt die Massen der Elementarteilchen. Die Gravitation ist nicht enthalten.",
+    "sample": "Ein Proton besteht aus zwei Up-Quarks und einem Down-Quark (eigenes Beispiel).",
+    "worked": "Die Ladungen addieren sich zu 2/3 + 2/3 − 1/3 = +1. Der Großteil der Protonmasse stammt aus der Bindungsenergie der Gluonen.",
+    "exercises": [
+     "Bestimme die Quarkzusammensetzung und Ladung des Neutrons.",
+     "Ordne die Leptonen den drei Generationen zu.",
+     "Welche Wechselwirkung vermittelt den Betazerfall?",
+     "Was bewies die Entdeckung des Higgs-Bosons?",
+     "Welche offenen Fragen beantwortet das Standardmodell nicht?"
+    ],
+    "test": [
+     "Woraus besteht die Materie im Standardmodell?",
+     "Welches Teilchen vermittelt die starke Wechselwirkung?",
+     "Woraus besteht ein Proton?",
+     "Wann wurde das Higgs-Boson entdeckt?",
+     "Welche Kraft fehlt im Standardmodell?"
+    ],
+    "steps": [
+     "Bestimme die Quarks des Hadrons.",
+     "Addiere die Ladungen.",
+     "Prüfe Baryonen- und Leptonenzahl.",
+     "Bestimme die beteiligte Wechselwirkung."
+    ],
+    "answers": [
+     "aus Quarks und Leptonen",
+     "das Gluon",
+     "aus zwei Up- und einem Down-Quark",
+     "2012",
+     "die Gravitation"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l14": {
+   "de": {
+    "title": "Erhaltungssätze und Symmetrien",
+    "theory": "Nach dem Noether-Theorem gehört zu jeder kontinuierlichen Symmetrie eine Erhaltungsgröße: Zeittranslation zur Energie, Raumtranslation zum Impuls, Drehung zum Drehimpuls. In der Teilchenphysik gelten zusätzlich Erhaltung von Ladung, Baryonenzahl und Leptonenzahlen. Die schwache Wechselwirkung verletzt die Paritätssymmetrie, wie Wu 1957 am Betazerfall von Kobalt-60 zeigte.",
+    "sample": "Ist der Zerfall p → e⁺ + γ möglich? (eigenes Beispiel).",
+    "worked": "Er erhält Ladung und Energie, verletzt aber Baryonenzahl und Leptonenzahl. Er wurde nie beobachtet; die Lebensdauer des Protons liegt über 10³⁴ Jahren.",
+    "exercises": [
+     "Formuliere das Noether-Theorem.",
+     "Prüfe die Reaktion n → p + e⁻ + ν̄_e auf alle Erhaltungssätze.",
+     "Beschreibe das Experiment von Wu.",
+     "Welche Größe ist mit der Drehsymmetrie verknüpft?",
+     "Was ist CP-Verletzung?"
+    ],
+    "test": [
+     "Was besagt das Noether-Theorem?",
+     "Welche Erhaltungsgröße gehört zur Zeittranslation?",
+     "Warum ist der Beispielzerfall verboten?",
+     "Welche Symmetrie verletzt die schwache Wechselwirkung?",
+     "Wer wies die Paritätsverletzung nach?"
+    ],
+    "steps": [
+     "Liste die Quantenzahlen vor der Reaktion.",
+     "Liste sie nach der Reaktion.",
+     "Vergleiche jede Erhaltungsgröße.",
+     "Entscheide über Erlaubtheit."
+    ],
+    "answers": [
+     "zu jeder kontinuierlichen Symmetrie gehört eine Erhaltungsgröße",
+     "die Energie",
+     "er verletzt Baryonen- und Leptonenzahl",
+     "die Parität",
+     "Chien-Shiung Wu"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l15": {
+   "de": {
+    "title": "Teilchenbeschleuniger und Detektoren",
+    "theory": "Um kleine Strukturen aufzulösen und schwere Teilchen zu erzeugen, braucht man hohe Energien. Linearbeschleuniger und Synchrotrone beschleunigen Teilchen mit elektrischen Hochfrequenzfeldern und führen sie mit Magneten auf Bahnen. Detektoren bestehen aus Schichten: Spurdetektoren messen Impulse im Magnetfeld, Kalorimeter Energien, Myonkammern außen die durchdringenden Myonen. Am FAIR-Beschleunigerzentrum in Darmstadt werden Ionen und Antiprotonen erforscht.",
+    "sample": "Am LHC kollidieren Protonen mit je 6,8 TeV (eigenes Beispiel).",
+    "worked": "Die Schwerpunktsenergie beträgt 13,6 TeV. Ihre De-Broglie-Wellenlänge ist so klein, dass Strukturen weit unter der Protongröße aufgelöst werden.",
+    "exercises": [
+     "Erkläre den Aufbau eines Synchrotrons.",
+     "Warum sind Collider-Experimente energetisch günstiger als Fixed-Target-Experimente?",
+     "Beschreibe die Schichten eines Teilchendetektors.",
+     "Wie bestimmt man den Impuls einer Teilchenspur?",
+     "Welche Forschung wird bei FAIR in Darmstadt betrieben?"
+    ],
+    "test": [
+     "Warum braucht man hohe Energien?",
+     "Womit führt man Teilchen im Synchrotron auf Bahnen?",
+     "Wie groß ist die Schwerpunktsenergie im Beispiel?",
+     "Was messen Kalorimeter?",
+     "Wo liegt das FAIR-Zentrum?"
+    ],
+    "steps": [
+     "Bestimme die Strahlenergie.",
+     "Berechne die Schwerpunktsenergie.",
+     "Schätze die Auflösung über die Wellenlänge ab.",
+     "Ordne die Detektorkomponenten zu."
+    ],
+    "answers": [
+     "um kleine Strukturen aufzulösen und schwere Teilchen zu erzeugen",
+     "mit Magneten",
+     "13,6 TeV",
+     "Energien",
+     "in Darmstadt"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l16": {
+   "de": {
+    "title": "Neutrinos und offene Fragen",
+    "theory": "Neutrinos wechselwirken nur schwach und durchdringen die Erde fast ungehindert. Neutrino-Oszillationen zeigen, dass sie eine kleine Masse haben, was über das ursprüngliche Standardmodell hinausgeht. Weitere offene Fragen sind die Natur der Dunklen Materie und Dunklen Energie, die Asymmetrie von Materie und Antimaterie und die Vereinigung von Quantentheorie und Gravitation.",
+    "sample": "Von der Sonne kommen pro Sekunde etwa 6 · 10¹⁰ Neutrinos durch jeden Quadratzentimeter der Erde (eigenes Beispiel).",
+    "worked": "Fast alle fliegen ungestört hindurch. Nur riesige Detektoren registrieren wenige Ereignisse pro Tag; so wurde das Sonnenneutrinoproblem durch Oszillationen gelöst.",
+    "exercises": [
+     "Erkläre Neutrino-Oszillationen qualitativ.",
+     "Warum sind Neutrinodetektoren so groß?",
+     "Was war das Sonnenneutrinoproblem?",
+     "Welche Belege gibt es für Dunkle Materie?",
+     "Warum gibt es im Universum mehr Materie als Antimaterie?"
+    ],
+    "test": [
+     "Wie wechselwirken Neutrinos?",
+     "Was zeigen Neutrino-Oszillationen?",
+     "Wie viele Sonnenneutrinos treffen pro Sekunde einen Quadratzentimeter?",
+     "Wie wurde das Sonnenneutrinoproblem gelöst?",
+     "Nenne eine offene Frage der Physik."
+    ],
+    "steps": [
+     "Beschreibe die Beobachtung.",
+     "Vergleiche mit der Vorhersage.",
+     "Formuliere die Erklärung.",
+     "Nenne Konsequenzen für das Standardmodell."
+    ],
+    "answers": [
+     "nur schwach",
+     "dass Neutrinos Masse haben",
+     "etwa 6 · 10¹⁰",
+     "durch Neutrino-Oszillationen",
+     "die Natur der Dunklen Materie"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l17": {
+   "de": {
+    "title": "Wechselwirkung von Strahlung mit Materie",
+    "theory": "Geladene Teilchen verlieren beim Durchgang durch Materie Energie vor allem durch Ionisation; die Bethe-Formel beschreibt den Energieverlust pro Weg, der kurz vor dem Stillstand stark ansteigt (Bragg-Peak). Photonen wechselwirken über Photoeffekt, Comptonstreuung und Paarbildung; ihre Intensität nimmt exponentiell ab, I = I₀ e^(−µx). Diese Prozesse bestimmen Detektordesign, Abschirmung und Strahlentherapie.",
+    "sample": "In der Protonentherapie wird die Energie so gewählt, dass der Bragg-Peak genau im Tumor liegt (eigenes Beispiel).",
+    "worked": "Davor wird wenig Energie abgegeben, dahinter fast keine. So schont man das umliegende Gewebe besser als mit Röntgenstrahlung.",
+    "exercises": [
+     "Erkläre den Bragg-Peak.",
+     "Welche Photonenwechselwirkung dominiert bei 1 MeV in Blei?",
+     "Berechne die Halbwertsdicke aus µ.",
+     "Ab welcher Energie ist Paarbildung möglich?",
+     "Warum eignen sich Protonen für die Tumortherapie?"
+    ],
+    "test": [
+     "Wie verlieren geladene Teilchen Energie in Materie?",
+     "Was ist der Bragg-Peak?",
+     "Wie wechselwirken Photonen mit Materie?",
+     "Wie nimmt die Photonenintensität ab?",
+     "Warum nutzt man in der Therapie den Bragg-Peak?"
+    ],
+    "steps": [
+     "Bestimme Teilchenart und Energie.",
+     "Wähle den dominierenden Prozess.",
+     "Berechne Reichweite oder Abschwächung.",
+     "Bewerte die Anwendung."
+    ],
+    "answers": [
+     "vor allem durch Ionisation",
+     "das Maximum des Energieverlusts kurz vor dem Stillstand",
+     "über Photoeffekt, Comptonstreuung und Paarbildung",
+     "exponentiell",
+     "um gesundes Gewebe zu schonen"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l18": {
+   "de": {
+    "title": "Sterne: Helligkeit, Temperatur und Spektralklassen",
+    "theory": "Die Oberflächentemperatur eines Sterns bestimmt seine Farbe: Nach dem Wienschen Verschiebungsgesetz ist λ_max · T ≈ 2,9 · 10⁻³ m·K. Die Leuchtkraft L = 4π · R² · σ · T⁴ hängt von Radius und Temperatur ab. Im Hertzsprung-Russell-Diagramm trägt man Leuchtkraft gegen Temperatur auf; die meisten Sterne liegen auf der Hauptreihe.",
+    "sample": "Die Sonne hat ihr Strahlungsmaximum bei etwa 500 nm (eigenes Beispiel).",
+    "worked": "Daraus folgt T ≈ 2,9 · 10⁻³ : 5 · 10⁻⁷ K ≈ 5800 K. Rote Sterne sind kühler, blaue heißer.",
+    "exercises": [
+     "Bestimme die Temperatur eines Sterns mit λ_max = 300 nm.",
+     "Erkläre den Aufbau des Hertzsprung-Russell-Diagramms.",
+     "Warum leuchten Riesensterne trotz geringer Temperatur hell?",
+     "Was sind Spektralklassen?",
+     "Wo liegt die Sonne im HRD?"
+    ],
+    "test": [
+     "Was bestimmt die Farbe eines Sterns?",
+     "Wie lautet das Wiensche Verschiebungsgesetz?",
+     "Welche Temperatur hat die Sonnenoberfläche im Beispiel?",
+     "Wovon hängt die Leuchtkraft ab?",
+     "Wo liegen die meisten Sterne im HRD?"
+    ],
+    "steps": [
+     "Bestimme λ_max aus dem Spektrum.",
+     "Berechne T mit dem Wienschen Gesetz.",
+     "Danach: Ordne die Farbe zu.",
+     "Verorte den Stern im HRD."
+    ],
+    "answers": [
+     "seine Oberflächentemperatur",
+     "λ_max · T ≈ 2,9 · 10⁻³ m·K",
+     "etwa 5800 K",
+     "von Radius und Temperatur",
+     "auf der Hauptreihe"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l19": {
+   "de": {
+    "title": "Sternentwicklung",
+    "theory": "Sterne entstehen aus kollabierenden Gas- und Staubwolken. Auf der Hauptreihe fusionieren sie Wasserstoff zu Helium. Ist der Wasserstoff im Kern verbraucht, blähen sie sich zu Roten Riesen auf. Sonnenähnliche Sterne enden als Weiße Zwerge, massereiche Sterne explodieren als Supernova und hinterlassen Neutronensterne oder Schwarze Löcher. Elemente schwerer als Eisen entstehen in Supernovae und Neutronensternverschmelzungen.",
+    "sample": "Die Sonne ist etwa 4,6 Milliarden Jahre alt und wird noch etwa 5 Milliarden Jahre auf der Hauptreihe bleiben (eigenes Beispiel).",
+    "worked": "Danach wird sie zum Roten Riesen und endet als Weißer Zwerg. Für eine Supernova ist sie zu massearm.",
+    "exercises": [
+     "Beschreibe die Entwicklung eines sonnenähnlichen Sterns.",
+     "Was passiert bei einer Supernova?",
+     "Woher stammen die Elemente in unserem Körper?",
+     "Was ist ein Neutronenstern?",
+     "Zeichne den Entwicklungsweg der Sonne im HRD."
+    ],
+    "test": [
+     "Woraus entstehen Sterne?",
+     "Was fusionieren Hauptreihensterne?",
+     "Wie wird die Sonne enden?",
+     "Was hinterlassen massereiche Sterne?",
+     "Wo entstehen Elemente schwerer als Eisen?"
+    ],
+    "steps": [
+     "Bestimme die Sternmasse.",
+     "Beschreibe die Hauptreihenphase.",
+     "Beschreibe die Spätphase.",
+     "Nenne das Endstadium."
+    ],
+    "answers": [
+     "aus kollabierenden Gas- und Staubwolken",
+     "Wasserstoff zu Helium",
+     "als Weißer Zwerg",
+     "Neutronensterne oder Schwarze Löcher",
+     "in Supernovae und Neutronensternverschmelzungen"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l20": {
+   "de": {
+    "title": "Das expandierende Universum",
+    "theory": "Hubble stellte 1929 fest, dass sich ferne Galaxien von uns entfernen, und zwar umso schneller, je weiter sie entfernt sind: v = H₀ · d mit H₀ ≈ 70 km/s pro Megaparsec. Die Rotverschiebung ihrer Spektrallinien zeigt die Expansion des Raums. Rechnet man zurück, ergibt sich ein Alter des Universums von etwa 13,8 Milliarden Jahren. Die kosmische Hintergrundstrahlung ist ein Nachhall des heißen Urknalls.",
+    "sample": "Eine Galaxie entfernt sich mit 7000 km/s von uns (eigenes Beispiel).",
+    "worked": "Nach dem Hubble-Gesetz ist sie etwa 100 Megaparsec, also rund 326 Millionen Lichtjahre entfernt.",
+    "exercises": [
+     "Berechne die Entfernung einer Galaxie mit 21 000 km/s.",
+     "Erkläre die kosmologische Rotverschiebung.",
+     "Schätze das Weltalter aus 1 : H₀ ab.",
+     "Was ist die kosmische Hintergrundstrahlung?",
+     "Welche Belege gibt es für den Urknall?"
+    ],
+    "test": [
+     "Was entdeckte Hubble 1929?",
+     "Wie lautet das Hubble-Gesetz?",
+     "Wie weit ist die Galaxie im Beispiel entfernt?",
+     "Wie alt ist das Universum etwa?",
+     "Was ist die Hintergrundstrahlung?"
+    ],
+    "steps": [
+     "Bestimme die Fluchtgeschwindigkeit aus der Rotverschiebung.",
+     "Setze in v = H₀ · d ein.",
+     "Danach: Löse nach d auf.",
+     "Rechne in Lichtjahre um."
+    ],
+    "answers": [
+     "ferne Galaxien entfernen sich von uns",
+     "v = H₀ · d",
+     "etwa 100 Megaparsec",
+     "etwa 13,8 Milliarden Jahre",
+     "ein Nachhall des heißen Urknalls"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l21": {
+   "de": {
+    "title": "Schwarze Löcher und Gravitationswellen",
+    "theory": "Ein Schwarzes Loch ist ein Gebiet, aus dem wegen der extrem starken Gravitation nicht einmal Licht entkommen kann. Seine Grenze ist der Ereignishorizont mit dem Schwarzschildradius r_S = 2 · G · M : c². Verschmelzen zwei Schwarze Löcher, entstehen Gravitationswellen, Schwingungen der Raumzeit, die Einstein vorhergesagt hatte. Sie wurden 2015 erstmals mit den LIGO-Detektoren nachgewiesen.",
+    "sample": "Für die Sonne ergäbe sich ein Schwarzschildradius von etwa 3 km (eigenes Beispiel).",
+    "worked": "Man müsste die ganze Sonnenmasse auf eine Kugel mit 3 km Radius zusammendrücken. Die Sonne wird aber kein Schwarzes Loch, sie ist zu massearm.",
+    "exercises": [
+     "Berechne den Schwarzschildradius der Erde.",
+     "Wie wurden Gravitationswellen nachgewiesen?",
+     "Was zeigt das erste Bild eines Schwarzen Lochs von 2019?",
+     "Warum kann Licht einem Schwarzen Loch nicht entkommen?",
+     "Was befindet sich im Zentrum der Milchstraße?"
+    ],
+    "test": [
+     "Was ist ein Schwarzes Loch?",
+     "Wie berechnet man den Schwarzschildradius?",
+     "Wie groß wäre der Schwarzschildradius der Sonne?",
+     "Wann wurden Gravitationswellen erstmals gemessen?",
+     "Was sind Gravitationswellen?"
+    ],
+    "steps": [
+     "Zuerst: Bestimme die Masse.",
+     "Setze in r_S = 2 · G · M : c² ein.",
+     "Berechne den Radius.",
+     "Vergleiche mit dem wirklichen Radius."
+    ],
+    "answers": [
+     "ein Gebiet, aus dem kein Licht entkommt",
+     "r_S = 2 · G · M : c²",
+     "etwa 3 km",
+     "2015",
+     "Schwingungen der Raumzeit"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l22": {
+   "de": {
+    "title": "Physikalische Erkenntnis und Verantwortung",
+    "theory": "Physikalische Entdeckungen haben die Welt verändert: Elektrizität, Funk, Kernenergie, Laser und Halbleiter. Viele Erkenntnisse können zum Nutzen und zum Schaden eingesetzt werden. Physikerinnen und Physiker tragen Verantwortung, und Bürger brauchen physikalisches Wissen, um bei Fragen wie Energieversorgung oder Strahlenschutz mitzuentscheiden.",
+    "sample": "Lise Meitner erklärte 1938/39 gemeinsam mit Otto Frisch die Kernspaltung physikalisch (eigenes Beispiel).",
+    "worked": "Die Entdeckung ermöglichte Kernkraftwerke, aber auch Atombomben. Meitner lehnte jede Mitarbeit an Waffen ab.",
+    "exercises": [
+     "Recherchiere das Leben von Lise Meitner.",
+     "Nenne eine Entdeckung mit nützlichen und schädlichen Anwendungen.",
+     "Diskutiere: Soll Forschung Grenzen haben?",
+     "Warum brauchen Bürger physikalisches Wissen?",
+     "Bereite eine Pro-und-Contra-Debatte zur Energiewende vor."
+    ],
+    "test": [
+     "Welche Entdeckungen haben die Welt verändert?",
+     "Wer erklärte mit Otto Frisch die Kernspaltung?",
+     "Wie stand Meitner zur Waffenforschung?",
+     "Warum brauchen Bürger Physikwissen?",
+     "Können Erkenntnisse zum Schaden genutzt werden?"
+    ],
+    "steps": [
+     "Beschreibe die Entdeckung.",
+     "Nenne nützliche Anwendungen.",
+     "Danach: Nenne Risiken.",
+     "Bilde ein begründetes Urteil."
+    ],
+    "answers": [
+     "Elektrizität, Funk, Kernenergie, Laser, Halbleiter",
+     "Lise Meitner",
+     "sie lehnte sie ab",
+     "um mitentscheiden zu können",
+     "ja"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l23": {
+   "de": {
+    "title": "Astrophysik: Sternaufbau und kompakte Objekte",
+    "theory": "Sterne sind Gaskugeln im hydrostatischen Gleichgewicht: Der Gasdruck hält der Gravitation stand. Die Energie entsteht durch Kernfusion im Zentrum und wird durch Strahlung und Konvektion nach außen transportiert. Am Ende ihrer Entwicklung werden Sterne zu Weißen Zwergen, Neutronensternen oder Schwarzen Löchern; Weiße Zwerge und Neutronensterne werden durch den Entartungsdruck von Elektronen bzw. Neutronen stabilisiert.",
+    "sample": "Ein Weißer Zwerg kann höchstens etwa 1,4 Sonnenmassen haben (Chandrasekhar-Grenze) (eigenes Beispiel).",
+    "worked": "Darüber kann der Entartungsdruck der Elektronen die Gravitation nicht mehr aufhalten. Der Stern kollabiert weiter, etwa zu einem Neutronenstern.",
+    "exercises": [
+     "Stelle die Gleichung des hydrostatischen Gleichgewichts auf.",
+     "Schätze die Zentraltemperatur der Sonne ab.",
+     "Was ist Entartungsdruck?",
+     "Erkläre die Chandrasekhar-Grenze qualitativ.",
+     "Wie entdeckt man Neutronensterne als Pulsare?"
+    ],
+    "test": [
+     "Was hält einen Stern im Gleichgewicht?",
+     "Wie wird Energie im Stern transportiert?",
+     "Wie groß ist die Chandrasekhar-Grenze?",
+     "Was stabilisiert Weiße Zwerge?",
+     "In welche Objekte enden Sterne?"
+    ],
+    "steps": [
+     "Formuliere die Gleichgewichtsbedingung.",
+     "Schätze Druck und Temperatur ab.",
+     "Bestimme den Energietransport.",
+     "Leite das Endstadium ab."
+    ],
+    "answers": [
+     "Gasdruck gegen Gravitation",
+     "durch Strahlung und Konvektion",
+     "etwa 1,4 Sonnenmassen",
+     "der Entartungsdruck der Elektronen",
+     "Weiße Zwerge, Neutronensterne, Schwarze Löcher"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l24": {
+   "de": {
+    "title": "Kosmologie",
+    "theory": "Die moderne Kosmologie beschreibt das Universum mit der Allgemeinen Relativitätstheorie und den Friedmann-Gleichungen. Beobachtungen der Hintergrundstrahlung, der Galaxienverteilung und entfernter Supernovae ergeben ein Universum aus etwa 5 % normaler Materie, 27 % Dunkler Materie und 68 % Dunkler Energie. Die Expansion beschleunigt sich. Die Häufigkeit leichter Elemente bestätigt die primordiale Nukleosynthese in den ersten Minuten.",
+    "sample": "Weit entfernte Supernovae vom Typ Ia erscheinen schwächer als in einem Universum mit gebremster Expansion erwartet (eigenes Beispiel).",
+    "worked": "Sie sind weiter entfernt, also hat sich die Expansion beschleunigt. Für diese Entdeckung gab es 2011 den Nobelpreis.",
+    "exercises": [
+     "Erkläre die Rolle von Supernovae Ia als Standardkerzen.",
+     "Welche Informationen liefert die Hintergrundstrahlung?",
+     "Was ist primordiale Nukleosynthese?",
+     "Welche Belege gibt es für Dunkle Materie in Galaxien?",
+     "Was beschreiben die Friedmann-Gleichungen?"
+    ],
+    "test": [
+     "Womit beschreibt man das Universum?",
+     "Wie setzt sich das Universum zusammen?",
+     "Was zeigten entfernte Supernovae Ia?",
+     "Was bestätigt die Häufigkeit leichter Elemente?",
+     "Wie verhält sich die Expansion heute?"
+    ],
+    "steps": [
+     "Nenne die Beobachtung.",
+     "Vergleiche mit Modellvorhersagen.",
+     "Bestimme die Modellparameter.",
+     "Deute das Ergebnis kosmologisch."
+    ],
+    "answers": [
+     "mit der Allgemeinen Relativitätstheorie und den Friedmann-Gleichungen",
+     "5 % Materie, 27 % Dunkle Materie, 68 % Dunkle Energie",
+     "eine beschleunigte Expansion",
+     "die primordiale Nukleosynthese",
+     "sie beschleunigt sich"
+    ]
+   }
+  }
+ }
+}
