@@ -1,5 +1,17 @@
 # AGENTS.md — Evidența Proiectului & Continuitate între Sesiuni (`kokocf-ui/myPocketAi`)
 
+
+## Stare verificată — 10 decembrie 2026, livrare UI 1.0.198 / API v224 / APK 502015
+
+- Evidența completă a zilei, rezultatele și limitele sunt în prima intrare 2026-12-10 din `VERSION_JOB_AUDIT.md`; intrările de mai jos sunt istorice.
+- Ramură activă a sesiunii: `arena/f0ffc251-mypocketai`, bază `a365e9443fe7d073b26ad7ef17eb8ae19c800aa6`. Respectați însă întotdeauna nota de ramură din sesiunea activă.
+- APK comun **502015 / UI1.0.198**, sursă `db0cfa5d13decaf06ea404dc01a659cedc1acdf4`, build **48620026871 SUCCESS**: https://github.com/kokocf-ui/myPocketAi/releases/download/education-test-48620026871/myPocketAI-signed-education-test.apk . Backend **v224**, sursă `2b6ebc4`, deploy **48619446125 SUCCESS**. Fără merge în main; fără probe AI live.
+- Austria: **66 pachete / 1.958 lecții** disponibile în total; noul lot fizică școlară6–12 = **7pachete/195lecții**, manuale identificate, RG la9/10. Materiale originale parțiale, evaluare independentă neîncheiată. Astronomie fără ani școlari global; Viena Astronomie2023 și Fizică2026 sunt programe distincte, cu surse oficiale. **Lecțiile universitare AT încă nefinalizate**, nu raportați doar metadatele drept cursuri complete.
+- Imobiliare: intervalul2–3 reparat pentru vânzare/închiriere, tabel/carduri etichetate și link individual asociat aceleiași dovezi; excludere stări retrase/expirate/pagini necitite. Fără dump de linkuri neverificate; în lipsa rândurilor se arată criteriile aplicate. Păstrate politica surselor aprobate și robots; nu promiteți disponibilitatea. Testele sunt simulate, nu dovadă live a pieței.
+- Utilizatorul a cerut APK acum + jurnal după livrare, iar restul Austriei mâine. Dacă Asistentul nu funcționează corect la testarea pe telefon, remedierea continuă astăzi. Instalarea și confirmarea pe telefon sunt încă așteptate. Chimia rămâne în așteptare.
+- Prima încercare APK48619451561 a eșuat pe assetul lazy physics; regenerat în db0cfa5, buildul reușit de mai sus îl înlocuiește. Artefactele locale `image-search/`, `package-lock.json` nu au fost incluse.
+
+
 ## Stare curentă — 7 decembrie 2026, opt loturi sursă (UI 1.0.190 / API v216) + APK de test lansat
 
 - Sincronizat cu ultimele implementări (fast-forward până la 5ac56f1, inclusiv livrarea APK 502003/UI 1.0.182 de mai jos). Lucrat pe versiunile corecte: **backend v212** (`backend.js` API_VERSION) și frontend din sursa curentă; pachetele de conținut rămân în JSON-urile lazy (Faza 2b), fără dependențe noi și fără conținut reîncărcat în bundle.

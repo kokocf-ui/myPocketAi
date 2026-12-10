@@ -2,6 +2,38 @@
 
 Acest fișier se completează la fiecare lucrare finalizată. Intrările sunt istorice, nu înlocuiesc verificarea GitHub și a ramurii active la începutul lucrării. Procedura este în `AGENTS.md`. Un APK cu versionCode mai mare poate totuși conține surse mai vechi: comparați și commiturile, nu numai numărul versiunii.
 
+
+## 2026-12-10 — Livrare comună Austria + Asistent, UI 1.0.198 / API v224 / APK 502015
+
+- **Cererea finală:** încheierea lucrării printr-un singur APK cu actualizările curente; jurnal după livrare; restul implementării Austria continuă mâine. Dacă testarea pe telefon evidențiază probleme în Asistent, remedierea continuă astăzi. Chimia nu a fost începută în acest lot.
+- **Ramură activă:** `arena/f0ffc251-mypocketai`, baza sesiunii `a365e9443fe7d073b26ad7ef17eb8ae19c800aa6`. Fără schimbare de ramură, merge în main sau force-push.
+
+### Evoluțiile zilei, inclusiv cele livrate anterior în cursul zilei
+
+- **Geografie Austria:** completarea/wiring-ul universitar BA Geographie, Universität Wien, anii 1–3 (`224c78d`, `da95f1b`); stocul curent geografie AT: **11 pachete / 264 lecții** (școală 5–12 + universitate 1–3).
+- **Informatică Austria:** Digitale Grundbildung 5–8, Informatik 9, Bachelor 1–3 (`06866a9`); stoc curent **8 pachete / 205 lecții**. Nu se inventează ani școlari fără manual identificat.
+- **Matematică Austria:** clasele 1–12 și Universität Wien Bachelor 1–3, **15 pachete / 436 lecții**, surse după manuale și programul universitar; testarea autorului include verificări aritmetice independente (`2ca3a7f`).
+- **Asistent / meteo, prima parte a zilei:** carduri zilnice pentru prognoză, ecran orar separat cu navigare pe zile; corectarea identității surselor în tabele și etichete explicite ale câmpurilor (`55ff336`, `51f7c98`, `618b89c`, `1a0d509`). Backend v223 publicat prin run `48606656123`; APK intermediar UI 1.0.197 / 502014 din `1a0d509`, run `48607354255`. Acest APK este înlocuit de livrarea comună de mai jos, nu recomandat ca versiune finală a zilei.
+- **Fizică școlară Austria:** **7 pachete / 195 lecții**, Schulstufen 6–12: 24, 30, 25, 31, 31, 30, 24. Surse identificate: Physik verstehen 2–4 (LP2023) și edițiile identificate Sexl 5 RG, 6 RG, 7, 8; clasele 9–10 marcate RG. ISBN/SBN/aprobări și limite în `docs/AT_PHYSICS_ASTRONOMY_AUTHORING.md`. 975 aplicații și 975 întrebări/răspunsuri de recapitulare; aplicațiile noi nu dublează întrebările. Conținut original suplimentar, selecție parțială, NU reproducere integrală de manual și NU evaluare științifică independentă încheiată.
+- **Astronomie:** clasele școlare ascunse global; numai Universitate. Austria are traseul distinct Universität Wien Astronomie 2023, 6 semestre / 180 ECTS, cu planul recomandat afișat și link oficial. Fizica universitară are exemplul distinct Universität Wien Physik 2026. Nu se oferă o versiune austriacă fictivă de patru ani pentru aceste programe. **Acestea sunt metadate de program; pachetele de lecții universitare specifice Austriei nu sunt finalizate.** Nu se confundă cele șapte specializări generice existente cu acoperirea programei vieneze.
+- **Regresie imobiliară raportată astăzi:** capturile utilizatorului arătau un amestec de apartamente/case/alte zone și linkuri brute după solicitarea de case cu 2–3 camere în West Thurrock. Ruta de fallback publica orice surse găsite când nu avea rânduri verificate.
+- **Remedieri imobiliare curente, vânzare ȘI închiriere:** intervalele `2-3` / `2–3` / `între 2 și 3` nu mai devin accidental egalitate cu ultimul număr; maximul de camere nu mai devine egalitate. Filtrarea păstrează tipul, zona, operațiunea și bugetul. Rânduri ordonate după preț în cadrul aceleiași monede/perioade. Tabel compact Proprietate / Detalii / Preț / Sursă; detaliile conțin etichete pentru tip, adresă, dormitoare, băi, agent și contact când sunt publicate. Parserul real al interfeței transformă tabelul în carduri cu linkul exact al anunțului.
+- **Dovezi imobiliare:** paginile marcate sold/let agreed/withdrawn/removed și ofertele expirate sunt excluse; o stare vizibilă de anunț retras prevalează asupra JSON-LD vechi. URL-ul rândului trebuie să fie URL-ul paginii din care provin datele. Sursele explicit necitite/eșuate sunt excluse. În lipsa ofertelor verificate se afișează criteriile aplicate, **nu un dump de rezultate de căutare neverificate**. Nu se inventează disponibilitatea și nu se ocolesc robots, politica surselor aprobate sau site-urile blocate. Existența paginii nu garantează disponibilitatea finală; confirmarea agentului rămâne necesară.
+
+### Verificare și livrare
+
+- **Conținut total AT disponibil acum:** 66 pachete / 1.958 lecții: Deutsch 15/518, istorie 10/340, geografie 11/264, informatică 8/205, matematică 15/436, fizică școlară 7/195. Totalul este inventar tehnic, NU afirmație de acoperire integrală a fiecărei programe.
+- Teste locale PASS: AT fizică/source `--check`/3 teste Python cu verificări numerice independente; AT matematică; AT educație; ani de predare; astronomie numai universitate; trasee universitare distincte; science national **6.735 lecții**; builder fizică **93 pachete / 2.300 lecții**; geografie/informatică naționale; fizică/astronomie complete (regresii ale funcțiilor existente); cititor național; traducerea sursei; boot generat și preview Android; catalog UI; property evidence și Worker cu surse simulate; noul test device 2026-12-10 pentru vânzare + închiriere / West Thurrock / case 2–3 / excluderi; parser real de carduri; capturile 2026-12-08, vehicule, comerț, preflight și randarea tabelelor. Testele cu surse simulate NU sunt verificări live ale pieței.
+- **Cod funcțional:** `2b6ebc47f90657ba328bede3b88caf3d174c0100`. **Snapshot APK:** `db0cfa5d13decaf06ea404dc01a659cedc1acdf4`, care adaugă regenerarea metadatelor lazy pentru fizică (fără altă schimbare backend).
+- Prima încercare APK `48619451561` s-a oprit înainte de semnare: assetul lazy physics-pack nu fusese regenerat după schimbarea metadatelor programului. Regenerat și verificat; nu există APK livrat din această încercare.
+- **Backend v224:** run `48619446125` **SUCCESS**, sursă `2b6ebc4`, deploy backend-only, fără deploy frontend de producție. Probe AI live/quota dezactivate.
+- **APK semnat:** run `48620026871` **SUCCESS**; **UI 1.0.198 / versionCode 502015**, 86.392.765 bytes, certificat permanent/identitate/versiune/snapshot/bundle/mobile validate în CI.
+- **Livrat în conversație înaintea acestei înregistrări:** https://github.com/kokocf-ui/myPocketAi/releases/download/education-test-48620026871/myPocketAI-signed-education-test.apk
+- Release/proveniență: https://github.com/kokocf-ui/myPocketAi/releases/tag/education-test-48620026871 ; fișa `myPocketAI-build-info.txt` în același release. APK-ul nu a fost instalat fizic de agent; testarea utilizatorului este încă așteptată. Nu se pretinde verificarea live a disponibilității imobilelor sau succesul pe telefon.
+- **Pentru mâine:** lecții universitare Austria fizică și astronomie, distincte și mapate transparent, apoi restul materiilor austriece (chimia rămâne în așteptare până la reluare). **Pentru astăzi:** eventualele probleme ale Asistentului constatate de utilizator după instalare se repară în continuare.
+- `image-search/` și `package-lock.json` sunt artefacte locale neincluse în commituri.
+
+
 ## 2026-12-03 — Educație „7 țări”: ES, PL, MD, GB-ENG complet (pachete naționale non-literatură, fără APK)
 
 - **Cerere:** continuarea fazei „7 țări” („Ok, continuăm”): pachete naționale scrise după programele oficiale, în limba națională de școlarizare, pentru fiecare materie non-literatură (Matematică, Istorie, Geografie, Informatică, Fizică, Chimie, Biologie) și an; un singur APK la final.

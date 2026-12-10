@@ -421,3 +421,9 @@ v146 / frontend 1.0.109 — new museum/park/zoo quick searches, combined bars/ca
 - **Icoana de salvare 💾** în dreapta antetului ferestrei „Răspuns complet” (mereu vizibilă, inclusiv paginată) → salvează în **„Documentele mele”** (biblioteca PDF din aplicație) prin `eduOpenPrint('save')`.
 - **Fără dialog mecanic:** refuzurile „Nu pot interpreta sigur bugetul” / „precizează limita maximă” eliminate de pretutindeni (vehicule + comerț + property).
 - Teste: `tests_assistant_property_repair.mjs` (nou, 5 grupuri) + `tests_assistant_language_gate` actualizat la contractul nou + regresie completă 26 de teste + catalog + Android (UI 1.0.190) — PASS.
+
+## 2026-12-10 — UI 1.0.198 / API v224 / APK 502015
+- Livrare comună semnată: https://github.com/kokocf-ui/myPocketAi/releases/download/education-test-48620026871/myPocketAI-signed-education-test.apk (run48620026871 SUCCESS, db0cfa5; backend48619446125 SUCCESS, 2b6ebc4).
+- Evoluții ale zilei: geografie și informatică Austria; matematică15pachete/436lecții; fizică școlară7pachete/195lecții; astronomie numai universitate global; programele distincte Viena Astronomie2023/Fizică2026 documentate, fără a pretinde că lecțiile universitare sunt terminate. Meteo zilnic/carduri + orar separat și remedieri Asistent surse/etichete.
+- Corecție imobiliare vânzare/închiriere: interval2–3, case versus apartamente și zonă, URL individual legat de dovada rândului, stări retrase/expirate excluse; fără liste de linkuri neverificate. Tabele/carduri cu câmpuri etichetate. Teste simulate, verificarea pe telefon încă așteptată, disponibilitatea finală nu este garantată.
+- Jurnal detaliat: `VERSION_JOB_AUDIT.md`, intrarea2026-12-10. Restul Austriei mâine; eventualele regresii Asistent raportate după instalare se remediază astăzi.
