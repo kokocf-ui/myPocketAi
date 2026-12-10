@@ -82,8 +82,11 @@ assert.match(g12.sourceTitle,/BGBl\. II Nr\. 219\/2016.*Zeitbilder 8.*195149/);a
 assert.deepEqual(g12.units.map(u=>u.title),['Österreich II – die Zweite Republik','Politische und rechtliche Systeme','Medien und Mediendemokratie','Internationale Politik der Gegenwart','Emanzipatorische Bewegungen und Gegenströmungen nach 1945']);
 for(const t of ['Belvedere','Kreisky','Bierlein','Baugesetze','Sozialpartnerschaft','Rundfunkvolksbegehren','Schwankungsbreite','Römische Statut','Tian’anmen','Nakba','Istanbul-Konvention','Heldenplatz'])assert.match(JSON.stringify(g12.chapters),new RegExp(t),'GSPB 8. Klasse '+t);
 for(const r of Object.values(g12.chapters)){assert.match(r.de.steps.at(-1),/^Achtung:/);assert.doesNotMatch(r.de.exercises.join(' '),/\b(Nenne|Erkläre|Beschreibe) /);}
-// Mathematics keeps its per-country packs until a national AT math year is authored.
-if(!EDUCATION_TEACHING_YEARS.AT.math)assert.equal(educationSubjectYearVisible('AT','math','7'),true);
+// Austrian national mathematics now covers VS, MS/AHS and the three bachelor study years.
+assert.deepEqual([...EDUCATION_TEACHING_YEARS.AT.math.school],Array.from({length:12},(_,i)=>String(i+1)));
+for(const g of EDUCATION_TEACHING_YEARS.AT.math.school)assert.equal(educationSubjectYearVisible('AT','math',g),true);
+assert.equal(educationSubjectYearVisible('AT','math','13'),false,'BHS 13 has a different curriculum');
+assert.deepEqual(EDUCATION_AUTHORED_UNI_YEARS.math.AT,['uni-ba-1','uni-ba-2','uni-ba-3']);
 // Browser registry carries AT too.
 // Robust to key order (math may be authored later): the AT literature entry lists the authored years.
 const scriptAt=EDUCATION_TEACHING_YEARS_SCRIPT.match(/"AT":\{[^}]*?"literature":(\[[^\]]*\])/);

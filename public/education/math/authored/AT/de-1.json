@@ -1,0 +1,910 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "AT",
+ "stage": "beginner",
+ "grade": "1",
+ "version": "aec6e62fdac38619f380bc84086f41d6492e047595333e5ee1ac6bfa71bdba1c",
+ "source": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009275",
+ "sourceTitle": "Lehrplan der Volksschule, Mathematik (BGBl. II Nr. 1/2023), 1. Schulstufe: Mengen, Zahlen bis 20, additive Operationen, Raum und Form, Größen und Daten. Curriculare Reihenfolge; Orientierung an der Teil-A/Teil-B-Struktur der Reihe Alles klar! 1, Lehrplan 2023 (VERITAS), ISBN 978-3-7101-5260-3, Schulbuchnummer 210769; vollständiges Inhaltsverzeichnis nicht verifiziert, keine behauptete Kapitelentsprechung; eigene ergänzende Materialien, kein Schulbuchtext; unabhängige fachliche Prüfung ausständig",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Österreich · Mathematik · 1. Schulstufe",
+  "Wir lernen",
+  "Eigenes Beispiel",
+  "Erklärung",
+  "Übungen",
+  "Teste dich",
+  "Eigene ergänzende Übungen, kein offizieller Test und kein Text aus dem Schulbuch.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Mengen und Zahlen bis 10",
+   "keys": [
+    "eu-year-at-beginner-1-l01",
+    "eu-year-at-beginner-1-l02",
+    "eu-year-at-beginner-1-l03",
+    "eu-year-at-beginner-1-l04",
+    "eu-year-at-beginner-1-l05",
+    "eu-year-at-beginner-1-l06"
+   ]
+  },
+  {
+   "title": "Rechnen bis 10",
+   "keys": [
+    "eu-year-at-beginner-1-l07",
+    "eu-year-at-beginner-1-l08",
+    "eu-year-at-beginner-1-l09",
+    "eu-year-at-beginner-1-l10",
+    "eu-year-at-beginner-1-l11",
+    "eu-year-at-beginner-1-l12"
+   ]
+  },
+  {
+   "title": "Zahlen und Rechnen bis 20",
+   "keys": [
+    "eu-year-at-beginner-1-l13",
+    "eu-year-at-beginner-1-l14",
+    "eu-year-at-beginner-1-l15",
+    "eu-year-at-beginner-1-l16",
+    "eu-year-at-beginner-1-l17",
+    "eu-year-at-beginner-1-l18"
+   ]
+  },
+  {
+   "title": "Formen, Größen und Daten",
+   "keys": [
+    "eu-year-at-beginner-1-l19",
+    "eu-year-at-beginner-1-l20",
+    "eu-year-at-beginner-1-l21",
+    "eu-year-at-beginner-1-l22",
+    "eu-year-at-beginner-1-l23",
+    "eu-year-at-beginner-1-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-at-beginner-1-l01": {
+   "de": {
+    "title": "Mengen vergleichen",
+    "theory": "Mehr bedeutet eine größere Anzahl. Gleich viele Dinge lassen sich paarweise zuordnen. Die Größe eines einzelnen Gegenstands sagt nichts über die Anzahl aus.",
+    "sample": "Drei große Steine und fünf kleine Steine: Die kleinen Steine sind mehr. (eigenes Beispiel).",
+    "worked": "Jedem großen Stein wird ein kleiner zugeordnet. Zwei kleine bleiben übrig. Deshalb sind fünf Steine mehr als drei, obwohl sie kleiner sind.",
+    "exercises": [
+     "Zeige oder zeichne einen Lösungsweg: Welche Menge hat mehr: 3 Knöpfe oder 5 Knöpfe?",
+     "Zeige oder zeichne einen Lösungsweg: Sind 4 Äpfel und 4 Birnen gleich viele Früchte?",
+     "Zeige oder zeichne einen Lösungsweg: Wie viele bleiben bei 6 Plättchen ohne Partner, wenn 4 zugeordnet werden?",
+     "Zeige oder zeichne einen Lösungsweg: Hat ein großer Ball mehr Stück als zwei kleine Bälle?",
+     "Zeige oder zeichne einen Lösungsweg: Welche Menge ist kleiner: 2 Würfel oder 7 Würfel?"
+    ],
+    "test": [
+     "Welche Menge hat mehr: 3 Knöpfe oder 5 Knöpfe?",
+     "Sind 4 Äpfel und 4 Birnen gleich viele Früchte?",
+     "Wie viele bleiben bei 6 Plättchen ohne Partner, wenn 4 zugeordnet werden?",
+     "Hat ein großer Ball mehr Stück als zwei kleine Bälle?",
+     "Welche Menge ist kleiner: 2 Würfel oder 7 Würfel?"
+    ],
+    "steps": [
+     "Lies die Angaben zu „Mengen vergleichen“ langsam durch.",
+     "Lege oder zeichne die beschriebenen Dinge und vergleiche mit der Frage.",
+     "Prüfe das Ergebnis am Bild und formuliere eine passende Antwort.",
+     "Achtung: Jedes Ding zählt genau einmal, unabhängig von seiner Größe."
+    ],
+    "answers": [
+     "Die Menge mit 5 Knöpfen.",
+     "Ja, beide Mengen haben 4 Früchte.",
+     "Es bleiben 2 Plättchen.",
+     "Nein, ein Ball ist weniger als zwei.",
+     "Die Menge mit 2 Würfeln."
+    ]
+   }
+  },
+  "eu-year-at-beginner-1-l02": {
+   "de": {
+    "title": "Sicher abzählen",
+    "theory": "Beim Abzählen bekommt jedes Ding genau ein Zahlwort. Das letzte Zahlwort nennt die Anzahl. Die Reihenfolge beim Zählen der Dinge ändert die Anzahl nicht.",
+    "sample": "Fünf Bauklötze liegen im Kreis. Von links oder rechts gezählt sind es fünf. (eigenes Beispiel).",
+    "worked": "Ein Klotz wird nach dem anderen berührt: eins, zwei, drei, vier, fünf. Kein Klotz wird ausgelassen oder doppelt gezählt. Die Anzahl ist fünf.",
+    "exercises": [
+     "Zeige oder zeichne einen Lösungsweg: Wie viele Punkte sind ● ● ●?",
+     "Zeige oder zeichne einen Lösungsweg: Welche Zahl kommt beim Zählen nach 4?",
+     "Zeige oder zeichne einen Lösungsweg: Wie viele Finger sind an einer Hand ohne Daumen ausgestreckt?",
+     "Zeige oder zeichne einen Lösungsweg: Ändert sich die Anzahl von 5 Knöpfen beim Verschieben?",
+     "Zeige oder zeichne einen Lösungsweg: Was passiert beim doppelten Zählen eines Steins?"
+    ],
+    "test": [
+     "Wie viele Punkte sind ● ● ●?",
+     "Welche Zahl kommt beim Zählen nach 4?",
+     "Wie viele Finger sind an einer Hand ohne Daumen ausgestreckt?",
+     "Ändert sich die Anzahl von 5 Knöpfen beim Verschieben?",
+     "Was passiert beim doppelten Zählen eines Steins?"
+    ],
+    "steps": [
+     "Lies die Angaben zu „Sicher abzählen“ langsam durch.",
+     "Lege oder zeichne die beschriebenen Dinge und vergleiche mit der Frage.",
+     "Prüfe das Ergebnis am Bild und formuliere eine passende Antwort.",
+     "Achtung: Jedes Ding zählt genau einmal, unabhängig von seiner Größe."
+    ],
+    "answers": [
+     "Es sind 3 Punkte.",
+     "Danach kommt die 5.",
+     "Es sind 4 Finger.",
+     "Nein, es bleiben 5 Knöpfe.",
+     "Die gezählte Anzahl wird um 1 zu groß."
+    ]
+   }
+  },
+  "eu-year-at-beginner-1-l03": {
+   "de": {
+    "title": "Zahlen bis fünf darstellen",
+    "theory": "Eine Zahl kann als Ziffer, Fingerbild oder Punktbild dargestellt werden. Alle Darstellungen einer Zahl stehen für dieselbe Anzahl. Die Ziffer 0 steht für kein einziges Ding.",
+    "sample": "Die Ziffer 4 passt zu vier ausgestreckten Fingern und vier Punkten. (eigenes Beispiel).",
+    "worked": "Vier Plättchen werden neben die Ziffer 4 gelegt. Ein Plättchen zu viel würde die Menge auf fünf erhöhen. Das passende Bild zeigt daher genau vier Plättchen.",
+    "exercises": [
+     "Zeige oder zeichne einen Lösungsweg: Welche Ziffer passt zu ● ●?",
+     "Zeige oder zeichne einen Lösungsweg: Wie viele Plättchen gehören zur Ziffer 5?",
+     "Zeige oder zeichne einen Lösungsweg: Welche Zahl zeigt eine leere Schachtel?",
+     "Zeige oder zeichne einen Lösungsweg: Sind fünf Finger und die Ziffer 5 dieselbe Anzahl?",
+     "Zeige oder zeichne einen Lösungsweg: Welche Ziffer passt zu einem einzigen Würfel?"
+    ],
+    "test": [
+     "Welche Ziffer passt zu ● ●?",
+     "Wie viele Plättchen gehören zur Ziffer 5?",
+     "Welche Zahl zeigt eine leere Schachtel?",
+     "Sind fünf Finger und die Ziffer 5 dieselbe Anzahl?",
+     "Welche Ziffer passt zu einem einzigen Würfel?"
+    ],
+    "steps": [
+     "Lies die Angaben zu „Zahlen bis fünf darstellen“ langsam durch.",
+     "Lege oder zeichne die beschriebenen Dinge und vergleiche mit der Frage.",
+     "Prüfe das Ergebnis am Bild und formuliere eine passende Antwort.",
+     "Achtung: Jedes Ding zählt genau einmal, unabhängig von seiner Größe."
+    ],
+    "answers": [
+     "Die passende Ziffer ist 2.",
+     "Dazu gehören 5 Plättchen.",
+     "Die Anzahl ist 0.",
+     "Ja, beide stellen fünf dar.",
+     "Die passende Ziffer ist 1."
+    ]
+   }
+  },
+  "eu-year-at-beginner-1-l04": {
+   "de": {
+    "title": "Zahlen sechs bis zehn",
+    "theory": "Die Zahlen 6 bis 10 lassen sich mit einer vollen Fünfergruppe und weiteren Dingen darstellen. Die Fünferstruktur hilft, eine Anzahl ohne einzelnes Abzählen zu erkennen.",
+    "sample": "Sieben Plättchen liegen als fünf rote und zwei blaue Plättchen. (eigenes Beispiel).",
+    "worked": "Die rote Reihe ist vollständig und enthält fünf. Zwei blaue kommen hinzu. Fünf und zwei sind sieben; deshalb passt die Ziffer 7 zum Bild.",
+    "exercises": [
+     "Zeige oder zeichne einen Lösungsweg: Welche Zahl besteht aus fünf und einem weiteren Punkt?",
+     "Zeige oder zeichne einen Lösungsweg: Wie viele fehlen von 8 bis 10?",
+     "Zeige oder zeichne einen Lösungsweg: Welche Zahl besteht aus zwei vollen Fünfergruppen?",
+     "Zeige oder zeichne einen Lösungsweg: Wie viele kommen bei 9 zu einer Fünfergruppe dazu?",
+     "Zeige oder zeichne einen Lösungsweg: Welche Zahl liegt zwischen 6 und 8?"
+    ],
+    "test": [
+     "Welche Zahl besteht aus fünf und einem weiteren Punkt?",
+     "Wie viele fehlen von 8 bis 10?",
+     "Welche Zahl besteht aus zwei vollen Fünfergruppen?",
+     "Wie viele kommen bei 9 zu einer Fünfergruppe dazu?",
+     "Welche Zahl liegt zwischen 6 und 8?"
+    ],
+    "steps": [
+     "Lies die Angaben zu „Zahlen sechs bis zehn“ langsam durch.",
+     "Lege oder zeichne die beschriebenen Dinge und vergleiche mit der Frage.",
+     "Prüfe das Ergebnis am Bild und formuliere eine passende Antwort.",
+     "Achtung: Jedes Ding zählt genau einmal, unabhängig von seiner Größe."
+    ],
+    "answers": [
+     "Das ist die Zahl 6.",
+     "Es fehlen 2 Punkte.",
+     "Das ist die Zahl 10.",
+     "Es kommen 4 dazu.",
+     "Dazwischen liegt die 7."
+    ]
+   }
+  },
+  "eu-year-at-beginner-1-l05": {
+   "de": {
+    "title": "Zahlen ordnen",
+    "theory": "Auf dem Zahlenweg stehen kleinere Zahlen vor größeren Zahlen. Der Vorgänger ist um eins kleiner, der Nachfolger um eins größer. Beim Vergleichen hilft die feste Zählfolge.",
+    "sample": "Auf dem Zahlenweg steht 6 nach 5 und vor 7. (eigenes Beispiel).",
+    "worked": "Von 6 führt ein Schritt zurück zur 5, ein Schritt weiter zur 7. Die 5 ist der Vorgänger und die 7 der Nachfolger. Die 6 ist kleiner als 7.",
+    "exercises": [
+     "Zeige oder zeichne einen Lösungsweg: Was ist der Vorgänger von 8?",
+     "Zeige oder zeichne einen Lösungsweg: Was ist der Nachfolger von 9?",
+     "Zeige oder zeichne einen Lösungsweg: Welche Zahl ist größer: 4 oder 7?",
+     "Zeige oder zeichne einen Lösungsweg: Wie lautet 3, 4, __, 6 vollständig?",
+     "Zeige oder zeichne einen Lösungsweg: Welche Zahl steht zuerst: 2 oder 8?"
+    ],
+    "test": [
+     "Was ist der Vorgänger von 8?",
+     "Was ist der Nachfolger von 9?",
+     "Welche Zahl ist größer: 4 oder 7?",
+     "Wie lautet 3, 4, __, 6 vollständig?",
+     "Welche Zahl steht zuerst: 2 oder 8?"
+    ],
+    "steps": [
+     "Lies die Angaben zu „Zahlen ordnen“ langsam durch.",
+     "Lege oder zeichne die beschriebenen Dinge und vergleiche mit der Frage.",
+     "Prüfe das Ergebnis am Bild und formuliere eine passende Antwort.",
+     "Achtung: Jedes Ding zählt genau einmal, unabhängig von seiner Größe."
+    ],
+    "answers": [
+     "Der Vorgänger ist 7.",
+     "Der Nachfolger ist 10.",
+     "Die Zahl 7 ist größer.",
+     "Die fehlende Zahl ist 5.",
+     "Die Zahl 2 steht zuerst."
+    ]
+   }
+  },
+  "eu-year-at-beginner-1-l06": {
+   "de": {
+    "title": "Zahlen zerlegen",
+    "theory": "Eine Menge lässt sich in zwei Teile zerlegen. Die beiden Teile ergeben zusammen wieder dieselbe Gesamtmenge. Durch Verschieben eines Plättchens ändern sich die Teile, nicht aber die Gesamtzahl.",
+    "sample": "Sechs Plättchen liegen als vier und zwei auf zwei Tellern. (eigenes Beispiel).",
+    "worked": "Vier auf dem linken und zwei auf dem rechten Teller ergeben sechs. Ein Plättchen wandert nach rechts: Nun liegen drei und drei. Zusammen sind es weiter sechs.",
+    "exercises": [
+     "Zeige oder zeichne einen Lösungsweg: Welcher Teil fehlt bei 5 als 2 und __?",
+     "Zeige oder zeichne einen Lösungsweg: Welcher Teil ergänzt 4 auf 6?",
+     "Zeige oder zeichne einen Lösungsweg: Wie viele sind 3 und 4 zusammen?",
+     "Zeige oder zeichne einen Lösungsweg: Wie lässt sich 8 in zwei gleiche Teile zerlegen?",
+     "Zeige oder zeichne einen Lösungsweg: Bleibt 7 bei der Zerlegung 5 und 2 insgesamt gleich?"
+    ],
+    "test": [
+     "Welcher Teil fehlt bei 5 als 2 und __?",
+     "Welcher Teil ergänzt 4 auf 6?",
+     "Wie viele sind 3 und 4 zusammen?",
+     "Wie lässt sich 8 in zwei gleiche Teile zerlegen?",
+     "Bleibt 7 bei der Zerlegung 5 und 2 insgesamt gleich?"
+    ],
+    "steps": [
+     "Lies die Angaben zu „Zahlen zerlegen“ langsam durch.",
+     "Lege oder zeichne die beschriebenen Dinge und vergleiche mit der Frage.",
+     "Prüfe das Ergebnis am Bild und formuliere eine passende Antwort.",
+     "Achtung: Jedes Ding zählt genau einmal, unabhängig von seiner Größe."
+    ],
+    "answers": [
+     "Der fehlende Teil ist 3.",
+     "Der ergänzende Teil ist 2.",
+     "Zusammen sind es 7.",
+     "In 4 und 4 Plättchen.",
+     "Ja, insgesamt bleiben es 7."
+    ]
+   }
+  },
+  "eu-year-at-beginner-1-l07": {
+   "de": {
+    "title": "Dazugeben und plus",
+    "theory": "Beim Dazugeben wird eine Menge größer. Das Pluszeichen verbindet die beiden Anzahlen. Das Gleichheitszeichen bedeutet, dass links und rechts derselbe Wert steht.",
+    "sample": "Drei Kinder spielen. Zwei kommen dazu: 3 + 2 = 5. (eigenes Beispiel).",
+    "worked": "Zuerst sind es drei Kinder. Für die zwei neuen Kinder werden zwei weitere Plättchen gelegt. Das gemeinsame Bild enthält fünf Plättchen. Deshalb ist 3 + 2 = 5.",
+    "exercises": [
+     "Zeige oder zeichne einen Lösungsweg: Wie viel ist 2 + 3?",
+     "Zeige oder zeichne einen Lösungsweg: Wie viel ist 4 + 1?",
+     "Zeige oder zeichne einen Lösungsweg: Wie viele sind 5 Kinder und 2 weitere Kinder?",
+     "Zeige oder zeichne einen Lösungsweg: Welches Zeichen steht für Dazugeben?",
+     "Zeige oder zeichne einen Lösungsweg: Wie viel ist 6 + 0?"
+    ],
+    "test": [
+     "Wie viel ist 2 + 3?",
+     "Wie viel ist 4 + 1?",
+     "Wie viele sind 5 Kinder und 2 weitere Kinder?",
+     "Welches Zeichen steht für Dazugeben?",
+     "Wie viel ist 6 + 0?"
+    ],
+    "steps": [
+     "Lies die Angaben zu „Dazugeben und plus“ langsam durch.",
+     "Lege oder zeichne die beschriebenen Dinge und vergleiche mit der Frage.",
+     "Prüfe das Ergebnis am Bild und formuliere eine passende Antwort.",
+     "Achtung: Die Rechenzeichen und die Bedeutung der Geschichte müssen zusammenpassen."
+    ],
+    "answers": [
+     "Das Ergebnis ist 5.",
+     "Das Ergebnis ist 5.",
+     "Es sind dann 7 Kinder.",
+     "Dafür steht das Pluszeichen +.",
+     "Das Ergebnis bleibt 6."
+    ]
+   }
+  },
+  "eu-year-at-beginner-1-l08": {
+   "de": {
+    "title": "Wegnehmen und minus",
+    "theory": "Beim Wegnehmen wird eine Menge kleiner. Das Minuszeichen zeigt, wie viele Dinge entfernt werden. Die verbleibenden Dinge bilden das Ergebnis der Subtraktion.",
+    "sample": "Acht Kekse liegen auf dem Teller. Drei werden gegessen: 8 − 3 = 5. (eigenes Beispiel).",
+    "worked": "Acht Plättchen stehen für die Kekse. Drei werden zur Seite geschoben. Fünf bleiben liegen. Das Ergebnis beschreibt den Rest, nicht die weggenommenen Kekse.",
+    "exercises": [
+     "Zeige oder zeichne einen Lösungsweg: Wie viel ist 7 − 2?",
+     "Zeige oder zeichne einen Lösungsweg: Wie viele bleiben von 6 Bällen nach Wegnehmen von 1?",
+     "Zeige oder zeichne einen Lösungsweg: Wie viel ist 4 − 4?",
+     "Zeige oder zeichne einen Lösungsweg: Was bedeutet das Minuszeichen bei 9 − 3?",
+     "Zeige oder zeichne einen Lösungsweg: Wie viel ist 8 − 0?"
+    ],
+    "test": [
+     "Wie viel ist 7 − 2?",
+     "Wie viele bleiben von 6 Bällen nach Wegnehmen von 1?",
+     "Wie viel ist 4 − 4?",
+     "Was bedeutet das Minuszeichen bei 9 − 3?",
+     "Wie viel ist 8 − 0?"
+    ],
+    "steps": [
+     "Lies die Angaben zu „Wegnehmen und minus“ langsam durch.",
+     "Lege oder zeichne die beschriebenen Dinge und vergleiche mit der Frage.",
+     "Prüfe das Ergebnis am Bild und formuliere eine passende Antwort.",
+     "Achtung: Die Rechenzeichen und die Bedeutung der Geschichte müssen zusammenpassen."
+    ],
+    "answers": [
+     "Das Ergebnis ist 5.",
+     "Es bleiben 5 Bälle.",
+     "Das Ergebnis ist 0.",
+     "Von 9 werden 3 weggenommen.",
+     "Das Ergebnis bleibt 8."
+    ]
+   }
+  },
+  "eu-year-at-beginner-1-l09": {
+   "de": {
+    "title": "Tauschaufgaben",
+    "theory": "Bei einer Plusaufgabe können die beiden Anzahlen vertauscht werden. Das Ergebnis bleibt gleich. Beim Wegnehmen gilt diese Tauschregel nicht.",
+    "sample": "2 + 5 und 5 + 2 ergeben beide 7. (eigenes Beispiel).",
+    "worked": "Zwei rote und fünf blaue Plättchen ergeben sieben. Wird die Reihenfolge der Farbgruppen vertauscht, geht kein Plättchen verloren. Die Gesamtanzahl bleibt sieben.",
+    "exercises": [
+     "Zeige oder zeichne einen Lösungsweg: Welche Tauschaufgabe gehört zu 3 + 6?",
+     "Zeige oder zeichne einen Lösungsweg: Wie viel ist 1 + 8?",
+     "Zeige oder zeichne einen Lösungsweg: Haben 4 + 2 und 2 + 4 dasselbe Ergebnis?",
+     "Zeige oder zeichne einen Lösungsweg: Wie viel ist 7 + 2?",
+     "Zeige oder zeichne einen Lösungsweg: Darf bei 8 − 3 wie bei plus getauscht werden?"
+    ],
+    "test": [
+     "Welche Tauschaufgabe gehört zu 3 + 6?",
+     "Wie viel ist 1 + 8?",
+     "Haben 4 + 2 und 2 + 4 dasselbe Ergebnis?",
+     "Wie viel ist 7 + 2?",
+     "Darf bei 8 − 3 wie bei plus getauscht werden?"
+    ],
+    "steps": [
+     "Lies die Angaben zu „Tauschaufgaben“ langsam durch.",
+     "Lege oder zeichne die beschriebenen Dinge und vergleiche mit der Frage.",
+     "Prüfe das Ergebnis am Bild und formuliere eine passende Antwort.",
+     "Achtung: Die Rechenzeichen und die Bedeutung der Geschichte müssen zusammenpassen."
+    ],
+    "answers": [
+     "Die Tauschaufgabe lautet 6 + 3.",
+     "Das Ergebnis ist 9.",
+     "Ja, beide ergeben 6.",
+     "Das Ergebnis ist 9.",
+     "Nein, beim Minus gilt die Tauschregel nicht."
+    ]
+   }
+  },
+  "eu-year-at-beginner-1-l10": {
+   "de": {
+    "title": "Ergänzen und Umkehren",
+    "theory": "Eine fehlende Anzahl lässt sich durch Ergänzen finden. Addition und Subtraktion hängen zusammen: Von der Gesamtmenge einen Teil wegzunehmen ergibt den anderen Teil.",
+    "sample": "4 + __ = 9 passt zu 9 − 4 = 5. (eigenes Beispiel).",
+    "worked": "Vier Plättchen liegen schon da. Bis neun werden noch fünf gelegt. Die fehlende Zahl ist fünf. Als Probe bleiben nach dem Wegnehmen von vier aus neun genau fünf übrig.",
+    "exercises": [
+     "Zeige oder zeichne einen Lösungsweg: Welche Zahl fehlt bei 3 + __ = 8?",
+     "Zeige oder zeichne einen Lösungsweg: Welche Zahl fehlt bei 6 + __ = 10?",
+     "Zeige oder zeichne einen Lösungsweg: Welche Minusaufgabe prüft 2 + 7 = 9 durch Wegnehmen von 2?",
+     "Zeige oder zeichne einen Lösungsweg: Welche Zahl fehlt bei __ + 1 = 6?",
+     "Zeige oder zeichne einen Lösungsweg: Wie viel fehlt von 7 auf 9?"
+    ],
+    "test": [
+     "Welche Zahl fehlt bei 3 + __ = 8?",
+     "Welche Zahl fehlt bei 6 + __ = 10?",
+     "Welche Minusaufgabe prüft 2 + 7 = 9 durch Wegnehmen von 2?",
+     "Welche Zahl fehlt bei __ + 1 = 6?",
+     "Wie viel fehlt von 7 auf 9?"
+    ],
+    "steps": [
+     "Lies die Angaben zu „Ergänzen und Umkehren“ langsam durch.",
+     "Lege oder zeichne die beschriebenen Dinge und vergleiche mit der Frage.",
+     "Prüfe das Ergebnis am Bild und formuliere eine passende Antwort.",
+     "Achtung: Die Rechenzeichen und die Bedeutung der Geschichte müssen zusammenpassen."
+    ],
+    "answers": [
+     "Die fehlende Zahl ist 5.",
+     "Die fehlende Zahl ist 4.",
+     "Die Probe lautet 9 − 2 = 7.",
+     "Die fehlende Zahl ist 5.",
+     "Es fehlen noch 2."
+    ]
+   }
+  },
+  "eu-year-at-beginner-1-l11": {
+   "de": {
+    "title": "Verdoppeln und Halbieren",
+    "theory": "Beim Verdoppeln wird dieselbe Anzahl noch einmal dazugegeben. Beim Halbieren entstehen zwei gleich große Teile. Nur gleich große Teile sind Hälften.",
+    "sample": "Drei rote und drei blaue Würfel ergeben das Doppelte von drei: sechs. (eigenes Beispiel).",
+    "worked": "Die erste Reihe enthält drei Würfel, die zweite ebenfalls drei. Zusammen sind es sechs. Umgekehrt lässt sich die Sechsermenge auf zwei Reihen mit je drei verteilen.",
+    "exercises": [
+     "Zeige oder zeichne einen Lösungsweg: Was ist das Doppelte von 2?",
+     "Zeige oder zeichne einen Lösungsweg: Was ist die Hälfte von 8?",
+     "Zeige oder zeichne einen Lösungsweg: Was ist das Doppelte von 5?",
+     "Zeige oder zeichne einen Lösungsweg: Sind 2 und 4 gleich große Hälften von 6?",
+     "Zeige oder zeichne einen Lösungsweg: Was ist die Hälfte von 10?"
+    ],
+    "test": [
+     "Was ist das Doppelte von 2?",
+     "Was ist die Hälfte von 8?",
+     "Was ist das Doppelte von 5?",
+     "Sind 2 und 4 gleich große Hälften von 6?",
+     "Was ist die Hälfte von 10?"
+    ],
+    "steps": [
+     "Lies die Angaben zu „Verdoppeln und Halbieren“ langsam durch.",
+     "Lege oder zeichne die beschriebenen Dinge und vergleiche mit der Frage.",
+     "Prüfe das Ergebnis am Bild und formuliere eine passende Antwort.",
+     "Achtung: Die Rechenzeichen und die Bedeutung der Geschichte müssen zusammenpassen."
+    ],
+    "answers": [
+     "Das Doppelte ist 4.",
+     "Die Hälfte ist 4.",
+     "Das Doppelte ist 10.",
+     "Nein, die Hälften wären 3 und 3.",
+     "Die Hälfte ist 5."
+    ]
+   }
+  },
+  "eu-year-at-beginner-1-l12": {
+   "de": {
+    "title": "Sachgeschichten bis zehn",
+    "theory": "In einer Rechengeschichte steht eine Zahl für eine Menge. Entscheidend ist, ob etwas dazukommt, weggeht oder fehlt. Eine Antwort enthält die Zahl und das passende Wort zur Sache.",
+    "sample": "Mia hat vier Murmeln und bekommt drei: Nun hat sie sieben Murmeln. (eigenes Beispiel).",
+    "worked": "Die vier vorhandenen Murmeln bilden den Anfang. Drei neue kommen hinzu, also passt plus: 4 + 3 = 7. Der Antwortsatz lautet: Mia hat nun sieben Murmeln.",
+    "exercises": [
+     "Zeige oder zeichne einen Lösungsweg: Auf einem Ast sitzen 6 Vögel, 2 fliegen weg. Wie viele bleiben?",
+     "Zeige oder zeichne einen Lösungsweg: Leo hat 3 Karten und bekommt 5. Wie viele hat er nun?",
+     "Zeige oder zeichne einen Lösungsweg: In eine Schachtel passen 10 Stifte, 7 liegen darin. Wie viele fehlen?",
+     "Zeige oder zeichne einen Lösungsweg: Vier Kinder und vier Kinder treffen sich. Wie viele sind es?",
+     "Zeige oder zeichne einen Lösungsweg: Neun Birnen werden um eine Birne weniger. Wie viele bleiben?"
+    ],
+    "test": [
+     "Auf einem Ast sitzen 6 Vögel, 2 fliegen weg. Wie viele bleiben?",
+     "Leo hat 3 Karten und bekommt 5. Wie viele hat er nun?",
+     "In eine Schachtel passen 10 Stifte, 7 liegen darin. Wie viele fehlen?",
+     "Vier Kinder und vier Kinder treffen sich. Wie viele sind es?",
+     "Neun Birnen werden um eine Birne weniger. Wie viele bleiben?"
+    ],
+    "steps": [
+     "Lies die Angaben zu „Sachgeschichten bis zehn“ langsam durch.",
+     "Lege oder zeichne die beschriebenen Dinge und vergleiche mit der Frage.",
+     "Prüfe das Ergebnis am Bild und formuliere eine passende Antwort.",
+     "Achtung: Die Rechenzeichen und die Bedeutung der Geschichte müssen zusammenpassen."
+    ],
+    "answers": [
+     "Es bleiben 4 Vögel.",
+     "Er hat nun 8 Karten.",
+     "Es fehlen noch 3 Stifte.",
+     "Es sind zusammen 8 Kinder.",
+     "Es bleiben 8 Birnen."
+    ]
+   }
+  },
+  "eu-year-at-beginner-1-l13": {
+   "de": {
+    "title": "Ein Zehner und Einer",
+    "theory": "Zehn einzelne Dinge können zu einem Zehner gebündelt werden. Die Zahlen 11 bis 19 bestehen aus einem Zehner und zusätzlichen Einern. Die Zahl 20 besteht aus zwei Zehnern.",
+    "sample": "Vierzehn Stäbchen sind ein Bündel aus zehn und vier einzelne Stäbchen. (eigenes Beispiel).",
+    "worked": "Zehn der vierzehn Stäbchen werden zusammengebunden. Vier bleiben einzeln liegen. Die Gesamtzahl ist weiter vierzehn: ein Zehner und vier Einer.",
+    "exercises": [
+     "Zeige oder zeichne einen Lösungsweg: Welche Zahl besteht aus einem Zehner und 3 Einern?",
+     "Zeige oder zeichne einen Lösungsweg: Wie viele Einer hat 17 neben dem Zehner?",
+     "Zeige oder zeichne einen Lösungsweg: Welche Zahl besteht aus zwei Zehnern?",
+     "Zeige oder zeichne einen Lösungsweg: Wie viele Einer werden zu einem Zehner gebündelt?",
+     "Zeige oder zeichne einen Lösungsweg: Welche Zahl besteht aus einem Zehner und 9 Einern?"
+    ],
+    "test": [
+     "Welche Zahl besteht aus einem Zehner und 3 Einern?",
+     "Wie viele Einer hat 17 neben dem Zehner?",
+     "Welche Zahl besteht aus zwei Zehnern?",
+     "Wie viele Einer werden zu einem Zehner gebündelt?",
+     "Welche Zahl besteht aus einem Zehner und 9 Einern?"
+    ],
+    "steps": [
+     "Lies die Angaben zu „Ein Zehner und Einer“ langsam durch.",
+     "Lege oder zeichne die beschriebenen Dinge und vergleiche mit der Frage.",
+     "Prüfe das Ergebnis am Bild und formuliere eine passende Antwort.",
+     "Achtung: Beim Zehnerstopp darf kein Teil der zerlegten Zahl verloren gehen."
+    ],
+    "answers": [
+     "Das ist die Zahl 13.",
+     "Es sind noch 7 Einer.",
+     "Das ist die Zahl 20.",
+     "Es werden 10 Einer gebündelt.",
+     "Das ist die Zahl 19."
+    ]
+   }
+  },
+  "eu-year-at-beginner-1-l14": {
+   "de": {
+    "title": "Zahlenweg bis zwanzig",
+    "theory": "Die Zählfolge setzt sich nach zehn mit elf, zwölf und den weiteren Zahlen bis zwanzig fort. Ein Schritt vorwärts erhöht die Zahl um eins, ein Schritt zurück verringert sie um eins.",
+    "sample": "Auf 16 folgt 17; direkt vor 16 steht 15. (eigenes Beispiel).",
+    "worked": "Der Weg beginnt bei sechzehn. Ein Schritt nach rechts führt zu siebzehn, ein Schritt nach links zu fünfzehn. Die Zahlen behalten ihre feste Reihenfolge.",
+    "exercises": [
+     "Zeige oder zeichne einen Lösungsweg: Welche Zahl folgt auf 18?",
+     "Zeige oder zeichne einen Lösungsweg: Welche Zahl steht vor 12?",
+     "Zeige oder zeichne einen Lösungsweg: Welche Zahl fehlt bei 14, 15, __, 17?",
+     "Zeige oder zeichne einen Lösungsweg: Welche Zahl ist kleiner: 13 oder 18?",
+     "Zeige oder zeichne einen Lösungsweg: Wie viele Schritte sind es von 17 bis 20?"
+    ],
+    "test": [
+     "Welche Zahl folgt auf 18?",
+     "Welche Zahl steht vor 12?",
+     "Welche Zahl fehlt bei 14, 15, __, 17?",
+     "Welche Zahl ist kleiner: 13 oder 18?",
+     "Wie viele Schritte sind es von 17 bis 20?"
+    ],
+    "steps": [
+     "Lies die Angaben zu „Zahlenweg bis zwanzig“ langsam durch.",
+     "Lege oder zeichne die beschriebenen Dinge und vergleiche mit der Frage.",
+     "Prüfe das Ergebnis am Bild und formuliere eine passende Antwort.",
+     "Achtung: Beim Zehnerstopp darf kein Teil der zerlegten Zahl verloren gehen."
+    ],
+    "answers": [
+     "Es folgt die Zahl 19.",
+     "Davor steht die Zahl 11.",
+     "Es fehlt die Zahl 16.",
+     "Die Zahl 13 ist kleiner.",
+     "Es sind 3 Schritte."
+    ]
+   }
+  },
+  "eu-year-at-beginner-1-l15": {
+   "de": {
+    "title": "Plus ohne Zehnerübergang",
+    "theory": "Bei Aufgaben wie 12 + 3 bleibt der Zehner erhalten. Nur die Einer werden zusammengezählt. Das Ergebnis kann am Zwanzigerfeld als voller Zehner und restliche Einer erkannt werden.",
+    "sample": "Zwölf Plättchen und drei weitere ergeben fünfzehn. (eigenes Beispiel).",
+    "worked": "Zwölf sind zehn und zwei. Zu den zwei Einern kommen drei Einer hinzu, das sind fünf Einer. Zusammen mit dem unveränderten Zehner entsteht fünfzehn.",
+    "exercises": [
+     "Zeige oder zeichne einen Lösungsweg: Wie viel ist 11 + 4?",
+     "Zeige oder zeichne einen Lösungsweg: Wie viel ist 13 + 2?",
+     "Zeige oder zeichne einen Lösungsweg: Wie viel ist 16 + 3?",
+     "Zeige oder zeichne einen Lösungsweg: Wie viel ist 10 + 8?",
+     "Zeige oder zeichne einen Lösungsweg: Welche Zahl fehlt bei 14 + __ = 17?"
+    ],
+    "test": [
+     "Wie viel ist 11 + 4?",
+     "Wie viel ist 13 + 2?",
+     "Wie viel ist 16 + 3?",
+     "Wie viel ist 10 + 8?",
+     "Welche Zahl fehlt bei 14 + __ = 17?"
+    ],
+    "steps": [
+     "Lies die Angaben zu „Plus ohne Zehnerübergang“ langsam durch.",
+     "Lege oder zeichne die beschriebenen Dinge und vergleiche mit der Frage.",
+     "Prüfe das Ergebnis am Bild und formuliere eine passende Antwort.",
+     "Achtung: Beim Zehnerstopp darf kein Teil der zerlegten Zahl verloren gehen."
+    ],
+    "answers": [
+     "Das Ergebnis ist 15.",
+     "Das Ergebnis ist 15.",
+     "Das Ergebnis ist 19.",
+     "Das Ergebnis ist 18.",
+     "Die fehlende Zahl ist 3."
+    ]
+   }
+  },
+  "eu-year-at-beginner-1-l16": {
+   "de": {
+    "title": "Minus ohne Zehnerübergang",
+    "theory": "Wenn von den Einern genug vorhanden sind, bleiben beim Wegnehmen die zehn gebündelten Dinge unverändert. Die Rechnung mit den Einern hilft bei der Rechnung mit der ganzen Zahl.",
+    "sample": "Von siebzehn Plättchen werden vier einzelne weggenommen: dreizehn bleiben. (eigenes Beispiel).",
+    "worked": "Siebzehn besteht aus einem Zehner und sieben Einern. Nach dem Wegnehmen von vier Einern bleiben drei Einer. Mit dem Zehner zusammen sind es dreizehn.",
+    "exercises": [
+     "Zeige oder zeichne einen Lösungsweg: Wie viel ist 18 − 5?",
+     "Zeige oder zeichne einen Lösungsweg: Wie viel ist 16 − 2?",
+     "Zeige oder zeichne einen Lösungsweg: Wie viel ist 19 − 9?",
+     "Zeige oder zeichne einen Lösungsweg: Wie viel ist 15 − 3?",
+     "Zeige oder zeichne einen Lösungsweg: Welche Zahl fehlt bei 17 − __ = 11?"
+    ],
+    "test": [
+     "Wie viel ist 18 − 5?",
+     "Wie viel ist 16 − 2?",
+     "Wie viel ist 19 − 9?",
+     "Wie viel ist 15 − 3?",
+     "Welche Zahl fehlt bei 17 − __ = 11?"
+    ],
+    "steps": [
+     "Lies die Angaben zu „Minus ohne Zehnerübergang“ langsam durch.",
+     "Lege oder zeichne die beschriebenen Dinge und vergleiche mit der Frage.",
+     "Prüfe das Ergebnis am Bild und formuliere eine passende Antwort.",
+     "Achtung: Beim Zehnerstopp darf kein Teil der zerlegten Zahl verloren gehen."
+    ],
+    "answers": [
+     "Das Ergebnis ist 13.",
+     "Das Ergebnis ist 14.",
+     "Das Ergebnis ist 10.",
+     "Das Ergebnis ist 12.",
+     "Die fehlende Zahl ist 6."
+    ]
+   }
+  },
+  "eu-year-at-beginner-1-l17": {
+   "de": {
+    "title": "Über zehn dazurechnen",
+    "theory": "Beim Rechnen über zehn hilft ein Zwischenstopp bei zehn. Die zweite Zahl wird so zerlegt, dass zuerst der Zehner voll wird. Der Rest wird danach dazugezählt.",
+    "sample": "8 + 5 wird zu 8 + 2 + 3 und ergibt 13. (eigenes Beispiel).",
+    "worked": "Von acht fehlen zwei bis zehn. Die fünf wird daher in zwei und drei zerlegt. Zuerst entstehen zehn, danach mit den restlichen drei insgesamt dreizehn.",
+    "exercises": [
+     "Zeige oder zeichne einen Lösungsweg: Wie viel ist 9 + 4?",
+     "Zeige oder zeichne einen Lösungsweg: In welche Teile wird 6 bei 8 + 6 für den Zehnerstopp zerlegt?",
+     "Zeige oder zeichne einen Lösungsweg: Wie viel ist 7 + 5?",
+     "Zeige oder zeichne einen Lösungsweg: Wie viel ist 6 + 6?",
+     "Zeige oder zeichne einen Lösungsweg: Wie viel ist 8 + 7?"
+    ],
+    "test": [
+     "Wie viel ist 9 + 4?",
+     "In welche Teile wird 6 bei 8 + 6 für den Zehnerstopp zerlegt?",
+     "Wie viel ist 7 + 5?",
+     "Wie viel ist 6 + 6?",
+     "Wie viel ist 8 + 7?"
+    ],
+    "steps": [
+     "Lies die Angaben zu „Über zehn dazurechnen“ langsam durch.",
+     "Lege oder zeichne die beschriebenen Dinge und vergleiche mit der Frage.",
+     "Prüfe das Ergebnis am Bild und formuliere eine passende Antwort.",
+     "Achtung: Beim Zehnerstopp darf kein Teil der zerlegten Zahl verloren gehen."
+    ],
+    "answers": [
+     "Das Ergebnis ist 13.",
+     "In 2 und 4.",
+     "Das Ergebnis ist 12.",
+     "Das Ergebnis ist 12.",
+     "Das Ergebnis ist 15."
+    ]
+   }
+  },
+  "eu-year-at-beginner-1-l18": {
+   "de": {
+    "title": "Unter zehn zurückrechnen",
+    "theory": "Auch beim Wegnehmen über den Zehner kann zehn als Zwischenstopp dienen. Zuerst werden die Einer bis zehn weggenommen, dann der noch fehlende Teil der abzuziehenden Zahl.",
+    "sample": "13 − 5 wird zu 13 − 3 − 2 und ergibt 8. (eigenes Beispiel).",
+    "worked": "Dreizehn minus drei ergibt zehn. Von den insgesamt fünf wegzunehmenden Plättchen fehlen dann noch zwei. Zehn minus zwei ergibt acht; damit sind alle fünf entfernt.",
+    "exercises": [
+     "Zeige oder zeichne einen Lösungsweg: Wie viel ist 12 − 5?",
+     "Zeige oder zeichne einen Lösungsweg: Wie wird 6 bei 14 − 6 für den Zehnerstopp zerlegt?",
+     "Zeige oder zeichne einen Lösungsweg: Wie viel ist 11 − 3?",
+     "Zeige oder zeichne einen Lösungsweg: Wie viel ist 15 − 7?",
+     "Zeige oder zeichne einen Lösungsweg: Welche Plusaufgabe prüft 13 − 6 = 7?"
+    ],
+    "test": [
+     "Wie viel ist 12 − 5?",
+     "Wie wird 6 bei 14 − 6 für den Zehnerstopp zerlegt?",
+     "Wie viel ist 11 − 3?",
+     "Wie viel ist 15 − 7?",
+     "Welche Plusaufgabe prüft 13 − 6 = 7?"
+    ],
+    "steps": [
+     "Lies die Angaben zu „Unter zehn zurückrechnen“ langsam durch.",
+     "Lege oder zeichne die beschriebenen Dinge und vergleiche mit der Frage.",
+     "Prüfe das Ergebnis am Bild und formuliere eine passende Antwort.",
+     "Achtung: Beim Zehnerstopp darf kein Teil der zerlegten Zahl verloren gehen."
+    ],
+    "answers": [
+     "Das Ergebnis ist 7.",
+     "In 4 und 2.",
+     "Das Ergebnis ist 8.",
+     "Das Ergebnis ist 8.",
+     "Die Probe lautet 7 + 6 = 13."
+    ]
+   }
+  },
+  "eu-year-at-beginner-1-l19": {
+   "de": {
+    "title": "Lage im Raum",
+    "theory": "Wörter wie über, unter, neben und zwischen beschreiben die Lage von Dingen. Links und rechts hängen davon ab, aus welcher Richtung jemand schaut. Eine klare Blickrichtung verhindert Missverständnisse.",
+    "sample": "Ein Buch liegt auf dem Tisch, eine Tasche unter dem Tisch. (eigenes Beispiel).",
+    "worked": "Die Tischplatte ist die gemeinsame Bezugsebene. Das Buch liegt darüber, die Tasche darunter. Ein Wechsel des Standorts vertauscht diese beiden Lagebeziehungen nicht.",
+    "exercises": [
+     "Zeige oder zeichne einen Lösungsweg: Eine Lampe hängt höher als der Tisch. Ist sie über oder unter ihm?",
+     "Zeige oder zeichne einen Lösungsweg: Ein Ball liegt zwischen zwei Stühlen. Wie viele Stühle begrenzen die Lage?",
+     "Zeige oder zeichne einen Lösungsweg: Welche Lage ist das Gegenteil von vor?",
+     "Zeige oder zeichne einen Lösungsweg: Welche Lage ist das Gegenteil von oben?",
+     "Zeige oder zeichne einen Lösungsweg: Kann die eigene rechte Seite beim Gegenüber dessen linke Seite sein?"
+    ],
+    "test": [
+     "Eine Lampe hängt höher als der Tisch. Ist sie über oder unter ihm?",
+     "Ein Ball liegt zwischen zwei Stühlen. Wie viele Stühle begrenzen die Lage?",
+     "Welche Lage ist das Gegenteil von vor?",
+     "Welche Lage ist das Gegenteil von oben?",
+     "Kann die eigene rechte Seite beim Gegenüber dessen linke Seite sein?"
+    ],
+    "steps": [
+     "Lies die Angaben zu „Lage im Raum“ langsam durch.",
+     "Lege oder zeichne die beschriebenen Dinge und vergleiche mit der Frage.",
+     "Prüfe das Ergebnis am Bild und formuliere eine passende Antwort.",
+     "Achtung: Zahl, Form, Lage und Maßeinheit bezeichnen unterschiedliche Eigenschaften."
+    ],
+    "answers": [
+     "Sie ist über dem Tisch.",
+     "Es sind zwei Stühle.",
+     "Das Gegenteil ist hinter.",
+     "Das Gegenteil ist unten.",
+     "Ja, beim Gegenüberstehen ist das möglich."
+    ]
+   }
+  },
+  "eu-year-at-beginner-1-l20": {
+   "de": {
+    "title": "Ebene Formen erkennen",
+    "theory": "Dreieck, Quadrat, Rechteck und Kreis sind ebene Formen. Ein Dreieck hat drei gerade Seiten, ein Rechteck vier rechte Ecken. Beim Quadrat sind zusätzlich alle vier Seiten gleich lang.",
+    "sample": "Ein quadratisches Papier hat vier gleich lange Seiten und vier rechte Ecken. (eigenes Beispiel).",
+    "worked": "Vier Seiten allein reichen nicht, um ein Quadrat zu erkennen. Beim Papier sind alle vier Seiten gleich lang, und jede Ecke ist recht. Beide Eigenschaften passen zum Quadrat.",
+    "exercises": [
+     "Zeige oder zeichne einen Lösungsweg: Wie viele Seiten hat ein Dreieck?",
+     "Zeige oder zeichne einen Lösungsweg: Welche Form hat keine Ecken: Kreis oder Quadrat?",
+     "Zeige oder zeichne einen Lösungsweg: Wie viele Ecken hat ein Rechteck?",
+     "Zeige oder zeichne einen Lösungsweg: Sind beim Quadrat alle Seiten gleich lang?",
+     "Zeige oder zeichne einen Lösungsweg: Ist jedes Rechteck auch ein Quadrat?"
+    ],
+    "test": [
+     "Wie viele Seiten hat ein Dreieck?",
+     "Welche Form hat keine Ecken: Kreis oder Quadrat?",
+     "Wie viele Ecken hat ein Rechteck?",
+     "Sind beim Quadrat alle Seiten gleich lang?",
+     "Ist jedes Rechteck auch ein Quadrat?"
+    ],
+    "steps": [
+     "Lies die Angaben zu „Ebene Formen erkennen“ langsam durch.",
+     "Lege oder zeichne die beschriebenen Dinge und vergleiche mit der Frage.",
+     "Prüfe das Ergebnis am Bild und formuliere eine passende Antwort.",
+     "Achtung: Zahl, Form, Lage und Maßeinheit bezeichnen unterschiedliche Eigenschaften."
+    ],
+    "answers": [
+     "Es hat drei Seiten.",
+     "Der Kreis hat keine Ecken.",
+     "Es hat vier Ecken.",
+     "Ja, alle vier Seiten sind gleich lang.",
+     "Nein, nicht jedes Rechteck hat vier gleich lange Seiten."
+    ]
+   }
+  },
+  "eu-year-at-beginner-1-l21": {
+   "de": {
+    "title": "Körper und Bauen",
+    "theory": "Würfel, Quader und Kugel sind räumliche Körper. Ein Würfel hat sechs quadratische Flächen. Eine Kugel hat keine Ecken und lässt sich in jede Richtung rollen.",
+    "sample": "Ein Spielwürfel passt zum Körper Würfel, ein Ball näherungsweise zur Kugel. (eigenes Beispiel).",
+    "worked": "Der Spielwürfel liegt auf einer ebenen Fläche und hat Ecken. Der Ball hat eine gekrümmte Oberfläche und rollt. So lassen sich beide Körper auch ohne Farbe unterscheiden.",
+    "exercises": [
+     "Zeige oder zeichne einen Lösungsweg: Welcher Körper passt am besten zu einem Ball?",
+     "Zeige oder zeichne einen Lösungsweg: Wie viele Flächen hat ein Würfel?",
+     "Zeige oder zeichne einen Lösungsweg: Welcher Körper passt zu einer üblichen Schuhschachtel?",
+     "Zeige oder zeichne einen Lösungsweg: Hat eine Kugel Ecken?",
+     "Zeige oder zeichne einen Lösungsweg: Wie viele kleine Würfel enthält ein Turm aus 3 und 2 weiteren Würfeln?"
+    ],
+    "test": [
+     "Welcher Körper passt am besten zu einem Ball?",
+     "Wie viele Flächen hat ein Würfel?",
+     "Welcher Körper passt zu einer üblichen Schuhschachtel?",
+     "Hat eine Kugel Ecken?",
+     "Wie viele kleine Würfel enthält ein Turm aus 3 und 2 weiteren Würfeln?"
+    ],
+    "steps": [
+     "Lies die Angaben zu „Körper und Bauen“ langsam durch.",
+     "Lege oder zeichne die beschriebenen Dinge und vergleiche mit der Frage.",
+     "Prüfe das Ergebnis am Bild und formuliere eine passende Antwort.",
+     "Achtung: Zahl, Form, Lage und Maßeinheit bezeichnen unterschiedliche Eigenschaften."
+    ],
+    "answers": [
+     "Dazu passt die Kugel.",
+     "Er hat sechs Flächen.",
+     "Dazu passt ein Quader.",
+     "Nein, sie hat keine Ecken.",
+     "Der Turm enthält 5 Würfel."
+    ]
+   }
+  },
+  "eu-year-at-beginner-1-l22": {
+   "de": {
+    "title": "Längen vergleichen und messen",
+    "theory": "Längen lassen sich direkt durch Anlegen vergleichen. Beide Dinge müssen am selben Anfangspunkt liegen. Beim Messen mit gleich langen Einheiten dürfen weder Lücken noch Überlappungen entstehen.",
+    "sample": "Ein Band ist fünf gleiche Bauklötze lang, ein anderes drei. Das erste ist länger. (eigenes Beispiel).",
+    "worked": "Die Klötze liegen lückenlos aneinander. Weil die Einheiten gleich lang sind, können ihre Anzahlen verglichen werden. Fünf Einheiten sind länger als drei Einheiten.",
+    "exercises": [
+     "Zeige oder zeichne einen Lösungsweg: Welches Band ist länger: 4 oder 7 gleiche Einheiten?",
+     "Zeige oder zeichne einen Lösungsweg: Wo müssen zwei Stifte beim direkten Vergleich beginnen?",
+     "Zeige oder zeichne einen Lösungsweg: Sind verschieden lange Schritte eine verlässliche gemeinsame Maßeinheit?",
+     "Zeige oder zeichne einen Lösungsweg: Wie viele Einheiten länger ist ein Band mit 8 statt 5 gleichen Einheiten?",
+     "Zeige oder zeichne einen Lösungsweg: Dürfen beim Auslegen mit Messklötzen Lücken bleiben?"
+    ],
+    "test": [
+     "Welches Band ist länger: 4 oder 7 gleiche Einheiten?",
+     "Wo müssen zwei Stifte beim direkten Vergleich beginnen?",
+     "Sind verschieden lange Schritte eine verlässliche gemeinsame Maßeinheit?",
+     "Wie viele Einheiten länger ist ein Band mit 8 statt 5 gleichen Einheiten?",
+     "Dürfen beim Auslegen mit Messklötzen Lücken bleiben?"
+    ],
+    "steps": [
+     "Lies die Angaben zu „Längen vergleichen und messen“ langsam durch.",
+     "Lege oder zeichne die beschriebenen Dinge und vergleiche mit der Frage.",
+     "Prüfe das Ergebnis am Bild und formuliere eine passende Antwort.",
+     "Achtung: Zahl, Form, Lage und Maßeinheit bezeichnen unterschiedliche Eigenschaften."
+    ],
+    "answers": [
+     "Das Band mit 7 Einheiten.",
+     "Am selben Anfangspunkt.",
+     "Nein, die Einheit muss gleich lang sein.",
+     "Es ist 3 Einheiten länger.",
+     "Nein, sie müssen lückenlos liegen."
+    ]
+   }
+  },
+  "eu-year-at-beginner-1-l23": {
+   "de": {
+    "title": "Euro und Tageszeiten",
+    "theory": "In Österreich wird mit Euro und Cent bezahlt. Eine Ein-Euro-Münze und eine Zwei-Euro-Münze haben verschiedene Werte. Bei der vollen Stunde zeigt der lange Uhrzeiger auf zwölf und der kurze auf die Stunde.",
+    "sample": "Ein Heft kostet 3 Euro. Eine Zwei-Euro-Münze und eine Ein-Euro-Münze bezahlen es genau. (eigenes Beispiel).",
+    "worked": "Die Münzwerte werden addiert: zwei Euro und ein Euro sind drei Euro. Die Anzahl der Münzen ist zwei, ihr Gesamtwert aber drei Euro. Stückzahl und Geldwert sind verschieden.",
+    "exercises": [
+     "Zeige oder zeichne einen Lösungsweg: Wie viel sind zwei Münzen zu je 2 Euro wert?",
+     "Zeige oder zeichne einen Lösungsweg: Wie viel Rückgeld gibt es bei 5 Euro für ein Heft um 3 Euro?",
+     "Zeige oder zeichne einen Lösungsweg: Wo steht der lange Uhrzeiger um 7 Uhr?",
+     "Zeige oder zeichne einen Lösungsweg: Wo steht der kurze Uhrzeiger genau um 4 Uhr?",
+     "Zeige oder zeichne einen Lösungsweg: Was kommt im Tagesablauf früher: Morgen oder Abend?"
+    ],
+    "test": [
+     "Wie viel sind zwei Münzen zu je 2 Euro wert?",
+     "Wie viel Rückgeld gibt es bei 5 Euro für ein Heft um 3 Euro?",
+     "Wo steht der lange Uhrzeiger um 7 Uhr?",
+     "Wo steht der kurze Uhrzeiger genau um 4 Uhr?",
+     "Was kommt im Tagesablauf früher: Morgen oder Abend?"
+    ],
+    "steps": [
+     "Lies die Angaben zu „Euro und Tageszeiten“ langsam durch.",
+     "Lege oder zeichne die beschriebenen Dinge und vergleiche mit der Frage.",
+     "Prüfe das Ergebnis am Bild und formuliere eine passende Antwort.",
+     "Achtung: Zahl, Form, Lage und Maßeinheit bezeichnen unterschiedliche Eigenschaften."
+    ],
+    "answers": [
+     "Sie sind zusammen 4 Euro wert.",
+     "Das Rückgeld beträgt 2 Euro.",
+     "Er steht auf der 12.",
+     "Er steht auf der 4.",
+     "Der Morgen kommt früher."
+    ]
+   }
+  },
+  "eu-year-at-beginner-1-l24": {
+   "de": {
+    "title": "Daten sammeln und Muster fortsetzen",
+    "theory": "Eine Strichliste hält für jede Beobachtung einen Strich fest. So werden Anzahlen vergleichbar. Bei einem wiederholten Muster folgt immer derselbe Baustein erneut.",
+    "sample": "Drei Kinder wählen Apfel, zwei Birne. Die Strichliste hat drei und zwei Striche. (eigenes Beispiel).",
+    "worked": "Jedes Kind erhält genau einen Strich bei seiner Wahl. Drei Striche gehören zum Apfel und zwei zur Birne. Apfel wurde einmal häufiger gewählt; insgesamt stimmten fünf Kinder ab.",
+    "exercises": [
+     "Zeige oder zeichne einen Lösungsweg: Wie viele Kinder sind es bei 4 Stimmen für Rot und 3 für Blau?",
+     "Zeige oder zeichne einen Lösungsweg: Welche Farbe hat mehr Stimmen: Rot 6 oder Blau 2?",
+     "Zeige oder zeichne einen Lösungsweg: Wie viele Striche stehen für fünf Beobachtungen?",
+     "Zeige oder zeichne einen Lösungsweg: Was folgt bei Kreis, Stern, Kreis, Stern als Nächstes?",
+     "Zeige oder zeichne einen Lösungsweg: Welche Zahl folgt in 2, 4, 6, 8 bei gleichen Zweierschritten?"
+    ],
+    "test": [
+     "Wie viele Kinder sind es bei 4 Stimmen für Rot und 3 für Blau?",
+     "Welche Farbe hat mehr Stimmen: Rot 6 oder Blau 2?",
+     "Wie viele Striche stehen für fünf Beobachtungen?",
+     "Was folgt bei Kreis, Stern, Kreis, Stern als Nächstes?",
+     "Welche Zahl folgt in 2, 4, 6, 8 bei gleichen Zweierschritten?"
+    ],
+    "steps": [
+     "Lies die Angaben zu „Daten sammeln und Muster fortsetzen“ langsam durch.",
+     "Lege oder zeichne die beschriebenen Dinge und vergleiche mit der Frage.",
+     "Prüfe das Ergebnis am Bild und formuliere eine passende Antwort.",
+     "Achtung: Zahl, Form, Lage und Maßeinheit bezeichnen unterschiedliche Eigenschaften."
+    ],
+    "answers": [
+     "Es sind insgesamt 7 Kinder.",
+     "Rot hat mehr Stimmen.",
+     "Es stehen dafür 5 Striche.",
+     "Als Nächstes folgt ein Kreis.",
+     "Als Nächstes folgt die 10."
+    ]
+   }
+  }
+ }
+}

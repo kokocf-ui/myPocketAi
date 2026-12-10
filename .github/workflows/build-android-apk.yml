@@ -249,6 +249,8 @@ jobs:
           run_checked node tests_card_group_fill_20261202.mjs
           run_checked npm run test:education-hessen
           run_checked node tests_austria_education.mjs
+          run_checked node tests_austria_math.mjs
+          run_checked python3 -m unittest discover -s scripts/national_pack_authoring/tests -p 'test_at_math*.py'
           run_checked node tests_assistant_preflight.mjs
           run_checked node tests_assistant_table_render.mjs
           run_checked node tests_assistant_vehicle_export_browser.mjs

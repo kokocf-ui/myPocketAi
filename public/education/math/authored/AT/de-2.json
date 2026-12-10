@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "AT",
+ "stage": "beginner",
+ "grade": "2",
+ "version": "e44a394d6e39c05a4a3129cd867b8b35ad1c5a2e1919c688fd2fd5c1ea2ea78e",
+ "source": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009275",
+ "sourceTitle": "Lehrplan der Volksschule, Mathematik (BGBl. II Nr. 1/2023), 2. Schulstufe: Zahlen bis 100, additive Operationen, Einmaleins und Teilen, Raum und Form, Größen und Daten. Curriculare Reihenfolge; Orientierung an der Teil-A/Teil-B-Struktur der Reihe Alles klar! 2, Lehrplan 2023 (VERITAS), ISBN 978-3-7101-6073-8, Schulbuchnummer 215400; vollständiges Inhaltsverzeichnis nicht verifiziert, keine behauptete Kapitelentsprechung; eigene ergänzende Materialien, kein Schulbuchtext; unabhängige fachliche Prüfung ausständig",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Österreich · Mathematik · 2. Schulstufe",
+  "Wir lernen",
+  "Eigenes Beispiel",
+  "Erklärung",
+  "Übungen",
+  "Teste dich",
+  "Eigene ergänzende Übungen, kein offizieller Test und kein Text aus dem Schulbuch.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Zahlen bis 100",
+   "keys": [
+    "eu-year-at-beginner-2-l01",
+    "eu-year-at-beginner-2-l02",
+    "eu-year-at-beginner-2-l03",
+    "eu-year-at-beginner-2-l04"
+   ]
+  },
+  {
+   "title": "Addieren und Subtrahieren",
+   "keys": [
+    "eu-year-at-beginner-2-l05",
+    "eu-year-at-beginner-2-l06",
+    "eu-year-at-beginner-2-l07",
+    "eu-year-at-beginner-2-l08",
+    "eu-year-at-beginner-2-l09",
+    "eu-year-at-beginner-2-l10",
+    "eu-year-at-beginner-2-l11",
+    "eu-year-at-beginner-2-l12"
+   ]
+  },
+  {
+   "title": "Malnehmen und Teilen",
+   "keys": [
+    "eu-year-at-beginner-2-l13",
+    "eu-year-at-beginner-2-l14",
+    "eu-year-at-beginner-2-l15",
+    "eu-year-at-beginner-2-l16",
+    "eu-year-at-beginner-2-l17",
+    "eu-year-at-beginner-2-l18",
+    "eu-year-at-beginner-2-l19"
+   ]
+  },
+  {
+   "title": "Raum, Größen und Daten",
+   "keys": [
+    "eu-year-at-beginner-2-l20",
+    "eu-year-at-beginner-2-l21",
+    "eu-year-at-beginner-2-l22",
+    "eu-year-at-beginner-2-l23",
+    "eu-year-at-beginner-2-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-at-beginner-2-l01": {
+   "de": {
+    "title": "Zehner und Einer",
+    "theory": "Zehn Einer bilden einen Zehner. Bei einer zweistelligen Zahl zeigt die linke Ziffer die Zehner und die rechte die Einer. Eine Null an der Einerstelle bedeutet, dass keine einzelnen Einer übrig bleiben.",
+    "sample": "Bei 43 Stäbchen entstehen vier Zehnerbündel und drei einzelne Stäbchen. (eigenes Beispiel).",
+    "worked": "Vier Bündel enthalten zusammen 40 Stäbchen. Mit den drei einzelnen Stäbchen sind es 43. Bei 34 wären es drei Bündel und vier einzelne; die Reihenfolge der Ziffern verändert den Wert.",
+    "exercises": [
+     "Lege 36 mit Zehnerstreifen und einzelnen Punkten.",
+     "Zeichne ein Bild zu 80.",
+     "Vergleiche die Stellenwerte von 27 und 72.",
+     "Bündle 56 einzelne Stäbchen gedanklich zu Zehnern.",
+     "Schreibe drei Zahlen mit vier Zehnern."
+    ],
+    "test": [
+     "Welche Zahl hat 5 Zehner und 2 Einer?",
+     "Wie viele Zehner hat 70?",
+     "Welchen Wert hat die 6 in 64?",
+     "Wie viele einzelne Einer bleiben bei 38 neben den Bündeln?",
+     "Sind 24 und 42 gleich groß?"
+    ],
+    "steps": [
+     "Bündle jeweils zehn Einer zu einem Zehner.",
+     "Lies zuerst die Zehnerstelle und dann die Einerstelle.",
+     "Achtung: Dieselbe Ziffer hat an verschiedenen Stellen verschiedene Werte."
+    ],
+    "answers": [
+     "Das ist die Zahl 52.",
+     "Die Zahl hat 7 Zehner.",
+     "Sie steht für 60.",
+     "Es bleiben 8 Einer.",
+     "Nein, 24 ist kleiner als 42."
+    ]
+   }
+  },
+  "eu-year-at-beginner-2-l02": {
+   "de": {
+    "title": "Zahlen lesen und schreiben",
+    "theory": "Bei vielen deutschen Zahlwörtern wird der Einer vor dem Zehner gesprochen: siebenundvierzig wird 47 geschrieben. In der Ziffernschreibweise stehen trotzdem die Zehner links und die Einer rechts.",
+    "sample": "Das Zahlwort dreiundsechzig gehört zur Zahl 63. (eigenes Beispiel).",
+    "worked": "Dreiundsechzig enthält sechs Zehner und drei Einer. Daher steht links die 6 und rechts die 3. Die gesprochene Reihenfolge wird nicht einfach von links nach rechts abgeschrieben.",
+    "exercises": [
+     "Schreibe sechsundvierzig mit Ziffern.",
+     "Lies die Zahlen 32 und 23 laut.",
+     "Stelle fünfundachtzig in einer Stellenwerttafel dar.",
+     "Schreibe das Zahlwort zu 67.",
+     "Erfinde eine Zahl und lass ein anderes Kind ihre Zehner nennen."
+    ],
+    "test": [
+     "Welche Ziffernschreibweise gehört zu achtundzwanzig?",
+     "Wie heißt 54 als Zahlwort?",
+     "Welche Zahl ist neunzig?",
+     "Welche Zahl meint einundsiebzig?",
+     "Wie heißt 100 als Zahlwort?"
+    ],
+    "steps": [
+     "Höre auf die Zehner und auf die Einer im Zahlwort.",
+     "Trage die Zehner links und die Einer rechts ein.",
+     "Achtung: Beim Sprechen kommen die Einer oft zuerst, beim Schreiben nicht."
+    ],
+    "answers": [
+     "Die Schreibweise ist 28.",
+     "Die Zahl heißt vierundfünfzig.",
+     "Das ist die Zahl 90.",
+     "Gemeint ist die Zahl 71.",
+     "Die Zahl heißt hundert."
+    ]
+   }
+  },
+  "eu-year-at-beginner-2-l03": {
+   "de": {
+    "title": "Ordnen am Zahlenstrahl",
+    "theory": "Am Zahlenstrahl liegen größere Zahlen weiter rechts. Beim Vergleichen zweistelliger Zahlen werden zuerst die Zehner verglichen. Nur wenn diese gleich sind, entscheiden die Einer.",
+    "sample": "58 liegt zwischen 50 und 60 und ist größer als 53. (eigenes Beispiel).",
+    "worked": "Beide Zahlen besitzen fünf Zehner. Acht Einer sind mehr als drei Einer, daher ist 58 größer. Die Entfernung von 58 bis 60 beträgt zwei Einerschritte.",
+    "exercises": [
+     "Ordne 42, 24 und 64 der Größe nach.",
+     "Markiere 35 auf einem selbst gezeichneten Zahlenstrahl.",
+     "Finde zwei Zahlen zwischen 70 und 80.",
+     "Vergleiche 57 und 59 mit einer Zeichnung.",
+     "Gehe von 46 fünf Einerschritte weiter."
+    ],
+    "test": [
+     "Welche Zahl ist größer: 68 oder 74?",
+     "Welche Zahl liegt direkt vor 60?",
+     "Welche Zahl folgt direkt auf 89?",
+     "Welche Zahl liegt in der Mitte zwischen 40 und 50?",
+     "Wie viele Einerschritte sind es von 76 bis 80?"
+    ],
+    "steps": [
+     "Vergleiche zuerst die Anzahl der Zehner.",
+     "Vergleiche bei gleichen Zehnern die Einer.",
+     "Achtung: Weiter rechts bedeutet größer, nicht eine längere Ziffernschreibweise."
+    ],
+    "answers": [
+     "Die Zahl 74 ist größer.",
+     "Davor liegt die Zahl 59.",
+     "Es folgt die Zahl 90.",
+     "In der Mitte liegt 45.",
+     "Es sind 4 Einerschritte."
+    ]
+   }
+  },
+  "eu-year-at-beginner-2-l04": {
+   "de": {
+    "title": "Hundertertafel und Zahlenfolgen",
+    "theory": "In einer üblichen Hundertertafel stehen die Zahlen 1 bis 10 in der ersten Zeile. Ein Feld nach rechts bedeutet plus eins, ein Feld nach unten plus zehn. Am Zeilenende beginnt eine neue Zeile.",
+    "sample": "Unter 26 steht 36, rechts daneben steht 27. (eigenes Beispiel).",
+    "worked": "Von 26 nach 36 wächst nur die Zehnerzahl um eins. Von 26 nach 27 wächst die Einerzahl um eins. Die Richtung auf der Tafel bestimmt also die Veränderung.",
+    "exercises": [
+     "Zeichne den Tafelausschnitt um 54.",
+     "Setze 12, 22, 32 drei Schritte fort.",
+     "Beschreibe den Weg von 34 nach 56 auf der Tafel.",
+     "Erfinde eine Folge mit Zehnerschritten.",
+     "Suche die Zahlen über und unter 65."
+    ],
+    "test": [
+     "Welche Zahl steht in der üblichen Hundertertafel unter 47?",
+     "Welche Zahl steht über 83?",
+     "Wie geht 15, 25, 35 bei gleicher Regel weiter?",
+     "Welche Zahl folgt in 60, 55, 50 bei gleicher Regel?",
+     "Welche Zahl steht links neben 39?"
+    ],
+    "steps": [
+     "Prüfe, wie stark sich die Zahl von Feld zu Feld verändert.",
+     "Nutze bei senkrechten Wegen die Zehnerschritte.",
+     "Achtung: Rechts neben dem Zeilenende liegt kein weiteres Feld derselben Zeile."
+    ],
+    "answers": [
+     "Darunter steht die 57.",
+     "Darüber steht die 73.",
+     "Es geht mit 45 weiter.",
+     "Es folgt die Zahl 45.",
+     "Links daneben steht 38."
+    ]
+   }
+  },
+  "eu-year-at-beginner-2-l05": {
+   "de": {
+    "title": "Zehner addieren und subtrahieren",
+    "theory": "Beim Addieren oder Subtrahieren voller Zehner bleibt die Einerzahl unverändert. Die Zehner können wie Bündel gezählt werden. Das gilt, solange die Rechnung im betrachteten Zahlenraum bleibt.",
+    "sample": "34 + 20 = 54, weil zu drei Zehnern zwei Zehner hinzukommen. (eigenes Beispiel).",
+    "worked": "Die 34 wird als drei Zehner und vier Einer dargestellt. Zwei Zehner kommen dazu. Fünf Zehner und vier Einer ergeben 54; die vier Einer werden nicht verändert.",
+    "exercises": [
+     "Rechne 42 + 30 mit Zehnerstreifen.",
+     "Zeichne 78 − 20.",
+     "Finde drei Aufgaben mit dem Ergebnis 60 und nur vollen Zehnern.",
+     "Vergleiche 25 + 10 und 25 + 20.",
+     "Erfinde eine Geschichte zu 63 − 30."
+    ],
+    "test": [
+     "Wie viel ist 27 + 30?",
+     "Wie viel ist 86 − 40?",
+     "Wie viel ist 50 + 30?",
+     "Welche Zahl fehlt bei 45 + __ = 75?",
+     "Wie viel ist 91 − 20?"
+    ],
+    "steps": [
+     "Zerlege die Ausgangszahl in Zehner und Einer.",
+     "Verändere nur die Anzahl der Zehnerbündel.",
+     "Achtung: Plus 30 bedeutet drei Zehner mehr, nicht drei Einer mehr."
+    ],
+    "answers": [
+     "Das Ergebnis ist 57.",
+     "Das Ergebnis ist 46.",
+     "Das Ergebnis ist 80.",
+     "Die fehlende Zahl ist 30.",
+     "Das Ergebnis ist 71."
+    ]
+   }
+  },
+  "eu-year-at-beginner-2-l06": {
+   "de": {
+    "title": "Einer ohne Zehnerübergang",
+    "theory": "Wenn beim Addieren die Einer zusammen weniger als zehn ergeben, bleibt die Zehnerzahl gleich. Beim Subtrahieren ohne Übergang reichen die vorhandenen Einer zum Wegnehmen aus.",
+    "sample": "43 + 5 = 48 und 48 − 5 = 43 bilden zusammen eine Umkehrung. (eigenes Beispiel).",
+    "worked": "Drei Einer und fünf Einer ergeben acht Einer. Die vier Zehner bleiben erhalten. Beim Rückweg werden fünf der acht Einer entfernt; wieder bleiben vier Zehner und drei Einer.",
+    "exercises": [
+     "Lege 51 + 8 mit Material.",
+     "Zeichne das Wegnehmen bei 67 − 5.",
+     "Finde eine passende Umkehraufgabe zu 72 + 4.",
+     "Erkläre deinem Lernpartner den Unterschied zwischen 45 + 3 und 45 + 30.",
+     "Erfinde eine Minusaufgabe ohne Zehnerübergang."
+    ],
+    "test": [
+     "Wie viel ist 62 + 6?",
+     "Wie viel ist 79 − 4?",
+     "Wie viel ist 31 + 7?",
+     "Welche Zahl fehlt bei 56 − __ = 52?",
+     "Wie viel ist 94 + 3?"
+    ],
+    "steps": [
+     "Rechne zunächst nur mit den Einern.",
+     "Verbinde das Einerergebnis mit den unveränderten Zehnern.",
+     "Achtung: Die Einer dürfen bei dieser Strategie keinen Zehner überschreiten."
+    ],
+    "answers": [
+     "Das Ergebnis ist 68.",
+     "Das Ergebnis ist 75.",
+     "Das Ergebnis ist 38.",
+     "Die fehlende Zahl ist 4.",
+     "Das Ergebnis ist 97."
+    ]
+   }
+  },
+  "eu-year-at-beginner-2-l07": {
+   "de": {
+    "title": "Plus mit Zehnerübergang",
+    "theory": "Beim Zehnerübergang wird zunächst bis zum nächsten vollen Zehner ergänzt. Dafür wird die zweite Zahl in zwei Teile zerlegt. Danach wird der verbleibende Teil addiert.",
+    "sample": "38 + 7 = 38 + 2 + 5 = 45. (eigenes Beispiel).",
+    "worked": "Von 38 bis 40 fehlen zwei. Sieben wird deshalb in zwei und fünf zerlegt. Nach den ersten zwei sind 40 erreicht; die restlichen fünf führen zu 45. Insgesamt wurden sieben ergänzt.",
+    "exercises": [
+     "Zeichne den Zehnerstopp bei 27 + 8.",
+     "Rechne 56 + 7 mit zwei Sprüngen.",
+     "Vergleiche die Wege für 48 + 6 und 48 + 8.",
+     "Finde eine Plusaufgabe mit Zehnerübergang und Ergebnis 72.",
+     "Prüfe 69 + 4 mit Plättchen."
+    ],
+    "test": [
+     "Wie viel ist 46 + 8?",
+     "Wie viel fehlt von 57 bis zum nächsten Zehner?",
+     "Wie wird 9 bei 64 + 9 für den Zehnerstopp zerlegt?",
+     "Wie viel ist 78 + 5?",
+     "Wie viel ist 29 + 6?"
+    ],
+    "steps": [
+     "Ergänze zuerst bis zum nächsten vollen Zehner.",
+     "Addiere danach nur den noch übrigen Teil.",
+     "Achtung: Beide Teile müssen zusammen wieder die zweite Zahl ergeben."
+    ],
+    "answers": [
+     "Das Ergebnis ist 54.",
+     "Es fehlen 3 Einer.",
+     "In 6 und 3.",
+     "Das Ergebnis ist 83.",
+     "Das Ergebnis ist 35."
+    ]
+   }
+  },
+  "eu-year-at-beginner-2-l08": {
+   "de": {
+    "title": "Minus mit Zehnerübergang",
+    "theory": "Beim Subtrahieren über den Zehner hilft ein Zwischenstopp am vollen Zehner. Zuerst werden die Einer der Ausgangszahl weggenommen. Danach wird der restliche Teil subtrahiert.",
+    "sample": "52 − 7 = 52 − 2 − 5 = 45. (eigenes Beispiel).",
+    "worked": "Zwei weniger als 52 sind 50. Von den insgesamt sieben abzuziehenden Einern sind jetzt noch fünf übrig. 50 minus fünf ergibt 45. Die Teilbeträge zwei und fünf ergeben zusammen sieben.",
+    "exercises": [
+     "Zeichne 32 − 7 am Zahlenstrahl.",
+     "Rechne 65 − 8 mit Zwischenstopp.",
+     "Vergleiche 51 − 4 und 51 − 7.",
+     "Finde eine Minusaufgabe mit Übergang und Ergebnis 48.",
+     "Prüfe 73 − 6 durch Addition."
+    ],
+    "test": [
+     "Wie viel ist 63 − 8?",
+     "Wie wird 9 bei 74 − 9 für den Zehnerstopp zerlegt?",
+     "Wie viel ist 41 − 6?",
+     "Wie viel ist 90 − 3?",
+     "Welche Plusaufgabe prüft 82 − 5 = 77?"
+    ],
+    "steps": [
+     "Gehe zuerst zum nächstkleineren vollen Zehner.",
+     "Ziehe danach den verbliebenen Teil ab.",
+     "Achtung: Nach dem Zwischenstopp wird nicht noch einmal die ganze Zahl abgezogen."
+    ],
+    "answers": [
+     "Das Ergebnis ist 55.",
+     "In 4 und 5.",
+     "Das Ergebnis ist 35.",
+     "Das Ergebnis ist 87.",
+     "Die Probe lautet 77 + 5 = 82."
+    ]
+   }
+  },
+  "eu-year-at-beginner-2-l09": {
+   "de": {
+    "title": "Zweistellige Zahlen addieren",
+    "theory": "Eine zweistellige Zahl kann beim Addieren in Zehner und Einer zerlegt werden. Erst werden die Zehner, dann die Einer addiert. Ein Zehnerübergang bei den Einern wird gesondert berücksichtigt.",
+    "sample": "36 + 27 = 36 + 20 + 7 = 56 + 7 = 63. (eigenes Beispiel).",
+    "worked": "Die 27 besteht aus 20 und 7. Nach dem Addieren von 20 ist 56 erreicht. Sieben mehr ergibt 63. Eine Überschlagskontrolle mit 40 + 30 zeigt, dass 63 in der passenden Größenordnung liegt.",
+    "exercises": [
+     "Rechne 45 + 28 in Teilschritten.",
+     "Zeichne einen Rechenstrich zu 26 + 37.",
+     "Vergleiche zwei Wege für 39 + 21.",
+     "Schätze das Ergebnis von 48 + 32 vor dem genauen Rechnen.",
+     "Erfinde zwei zweistellige Zahlen mit Summe 90."
+    ],
+    "test": [
+     "Wie viel ist 24 + 35?",
+     "Wie viel ist 47 + 26?",
+     "Wie viel ist 58 + 14?",
+     "Wie viel ist 32 + 49?",
+     "Welche Zerlegung passt zu 38 als zweiter Zahl?"
+    ],
+    "steps": [
+     "Zerlege die zweite Zahl in Zehner und Einer.",
+     "Notiere nach jedem Teilschritt den neuen Zwischenstand.",
+     "Achtung: Der zweite Schritt beginnt beim Zwischenstand, nicht bei der Ausgangszahl."
+    ],
+    "answers": [
+     "Das Ergebnis ist 59.",
+     "Das Ergebnis ist 73.",
+     "Das Ergebnis ist 72.",
+     "Das Ergebnis ist 81.",
+     "Die Zerlegung ist 30 + 8."
+    ]
+   }
+  },
+  "eu-year-at-beginner-2-l10": {
+   "de": {
+    "title": "Zweistellige Zahlen subtrahieren",
+    "theory": "Beim schrittweisen Subtrahieren werden zuerst die Zehner und danach die Einer der zweiten Zahl weggenommen. Die Probe durch Addition zeigt, ob die Differenz zur Ausgangszahl zurückführt.",
+    "sample": "73 − 28 = 73 − 20 − 8 = 53 − 8 = 45. (eigenes Beispiel).",
+    "worked": "Nach dem Wegnehmen von zwei Zehnern bleiben 53. Acht weitere werden in drei und fünf zerlegt: 53 − 3 − 5 = 45. Die Probe 45 + 28 = 73 bestätigt das Ergebnis.",
+    "exercises": [
+     "Rechne 64 − 29 in Teilschritten.",
+     "Zeichne den Rechenweg für 83 − 47.",
+     "Prüfe 91 − 56 durch die Umkehraufgabe.",
+     "Vergleiche 75 − 20 und 75 − 24.",
+     "Erfinde eine passende Rechnung zu einem Rückgeld von 32 Euro."
+    ],
+    "test": [
+     "Wie viel ist 86 − 34?",
+     "Wie viel ist 72 − 46?",
+     "Wie viel ist 95 − 27?",
+     "Wie viel ist 60 − 23?",
+     "Welche Probe passt zu 81 − 35 = 46?"
+    ],
+    "steps": [
+     "Ziehe die Zehner der zweiten Zahl zuerst ab.",
+     "Ziehe die Einer ab und prüfe danach durch Addition.",
+     "Achtung: Ein einzelner Einer darf nicht wie ein ganzer Zehner abgezogen werden."
+    ],
+    "answers": [
+     "Das Ergebnis ist 52.",
+     "Das Ergebnis ist 26.",
+     "Das Ergebnis ist 68.",
+     "Das Ergebnis ist 37.",
+     "Die Probe lautet 46 + 35 = 81."
+    ]
+   }
+  },
+  "eu-year-at-beginner-2-l11": {
+   "de": {
+    "title": "Ergänzen und Unterschied",
+    "theory": "Der Unterschied zweier Zahlen kann durch Ergänzen von der kleineren zur größeren Zahl gefunden werden. Die einzelnen Ergänzungsschritte werden addiert. Das ist besonders beim Vergleichen und Rückgeld hilfreich.",
+    "sample": "Von 48 bis 73 geht es mit 2 bis 50, dann 20 bis 70 und 3 bis 73: Unterschied 25. (eigenes Beispiel).",
+    "worked": "Die drei Strecken schließen lückenlos aneinander an. Ihre Längen sind 2, 20 und 3. Zusammen ergeben sie 25. Daher ist 73 − 48 = 25, obwohl der Rechenweg vorwärts verläuft.",
+    "exercises": [
+     "Ergänze von 56 bis 84 mit Zwischenstopps.",
+     "Vergleiche Ergänzen und Wegnehmen für 90 − 67.",
+     "Zeichne den Unterschied zwischen 43 und 71.",
+     "Erfinde eine Rückgeldfrage zu 100 Euro.",
+     "Finde zwei Zahlen mit Unterschied 28."
+    ],
+    "test": [
+     "Wie groß ist der Unterschied zwischen 39 und 52?",
+     "Wie viel fehlt von 68 auf 100?",
+     "Welche Zahl fehlt bei 47 + __ = 80?",
+     "Ein Band ist 72 cm, das andere 58 cm lang. Wie viel länger ist das erste?",
+     "Wie viel Rückgeld gibt es bei 50 Euro für einen Preis von 36 Euro?"
+    ],
+    "steps": [
+     "Beginne bei der kleineren der beiden Zahlen.",
+     "Addiere die Längen aller Ergänzungsschritte.",
+     "Achtung: Die erreichte Zielzahl ist nicht der gesuchte Unterschied."
+    ],
+    "answers": [
+     "Der Unterschied ist 13.",
+     "Es fehlen noch 32.",
+     "Die fehlende Zahl ist 33.",
+     "Es ist 14 cm länger.",
+     "Es gibt 14 Euro zurück."
+    ]
+   }
+  },
+  "eu-year-at-beginner-2-l12": {
+   "de": {
+    "title": "Sachaufgaben und Rechenplan",
+    "theory": "Eine Sachaufgabe verbindet Angaben mit einer Frage. Nicht jede angegebene Zahl muss gebraucht werden. Ein Rechenplan beschreibt, welche Größe zuerst gesucht wird und wie das Ergebnis zur Frage passt.",
+    "sample": "Im Bus sitzen 28 Menschen. 7 steigen aus, danach 12 ein. Nun sitzen 33 Menschen im Bus. (eigenes Beispiel).",
+    "worked": "Zuerst wird die Zahl nach dem Aussteigen berechnet: 28 − 7 = 21. Anschließend kommen zwölf hinzu: 21 + 12 = 33. Der Antwortsatz nennt Menschen und nicht nur eine nackte Zahl.",
+    "exercises": [
+     "Zeichne einen Rechenplan zu einer Busgeschichte.",
+     "Erfinde eine Aufgabe mit zwei Rechenschritten.",
+     "Markiere in einer eigenen Geschichte die Frage.",
+     "Erkläre, weshalb das Gewicht einer Schachtel nicht ihre Perlenanzahl bestimmt.",
+     "Prüfe eine erfundene Einkaufsgeschichte auf passende Einheiten."
+    ],
+    "test": [
+     "In einer Kiste sind 35 Äpfel, 18 kommen hinzu. Wie viele sind es?",
+     "Von 62 Karten werden 27 verschenkt. Wie viele bleiben?",
+     "Ein Kind spart 24 Euro und dann 16 Euro. Wie viel fehlt bis 50 Euro?",
+     "Ein Zug hat 40 Fahrgäste, 8 steigen aus und 6 ein. Wie viele sind es danach?",
+     "Eine Schachtel wiegt 12 g und enthält 20 rote sowie 15 blaue Perlen. Wie viele Perlen sind darin?"
+    ],
+    "steps": [
+     "Markiere die Frage und die dazu benötigten Angaben.",
+     "Rechne in der Reihenfolge der beschriebenen Veränderungen.",
+     "Achtung: Eine zusätzliche Zahl muss nicht automatisch in der Rechnung vorkommen."
+    ],
+    "answers": [
+     "Es sind dann 53 Äpfel.",
+     "Es bleiben 35 Karten.",
+     "Es fehlen noch 10 Euro.",
+     "Danach sind es 38 Fahrgäste.",
+     "Es sind 35 Perlen darin."
+    ]
+   }
+  },
+  "eu-year-at-beginner-2-l13": {
+   "de": {
+    "title": "Gleiche Gruppen und Malzeichen",
+    "theory": "Eine Multiplikation beschreibt gleich große Gruppen. Drei Gruppen mit je vier Dingen enthalten zusammen zwölf Dinge. In diesem Heft bedeutet 3 · 4 daher drei Gruppen mit jeweils vier Dingen.",
+    "sample": "Drei Teller mit je vier Keksen enthalten 3 · 4 = 12 Kekse. (eigenes Beispiel).",
+    "worked": "Die wiederholte Addition lautet 4 + 4 + 4 = 12. Das Malzeichen fasst die drei gleich großen Summanden zusammen. Drei Teller mit verschieden vielen Keksen passen nicht zu derselben Darstellung.",
+    "exercises": [
+     "Zeichne vier Teller mit je drei Keksen.",
+     "Lege 2 · 6 mit Plättchen.",
+     "Erfinde eine Geschichte zu 5 · 2.",
+     "Vergleiche drei gleich große und drei verschieden große Gruppen.",
+     "Schreibe eine wiederholte Addition als Malaufgabe."
+    ],
+    "test": [
+     "Wie viele Räder haben 4 Fahrräder mit je 2 Rädern?",
+     "Welche Malaufgabe beschreibt fünf Gruppen zu je drei Dingen?",
+     "Wie viel ist 3 · 5?",
+     "Wie lautet 2 · 4 als wiederholte Addition?",
+     "Wie viele Dinge enthalten 6 Gruppen mit je einem Ding?"
+    ],
+    "steps": [
+     "Prüfe, ob alle Gruppen gleich groß sind.",
+     "Multipliziere die Gruppenzahl mit der Anzahl je Gruppe.",
+     "Achtung: Drei Gruppen mit vier Dingen sind nicht nur drei plus vier Dinge."
+    ],
+    "answers": [
+     "Sie haben zusammen 8 Räder.",
+     "Die Aufgabe lautet 5 · 3.",
+     "Das Ergebnis ist 15.",
+     "Die Addition lautet 4 + 4.",
+     "Sie enthalten 6 Dinge."
+    ]
+   }
+  },
+  "eu-year-at-beginner-2-l14": {
+   "de": {
+    "title": "Zweierreihe und Verdoppeln",
+    "theory": "Die Zweierreihe enthält Vielfache von zwei. Jede neue Gruppe fügt zwei Dinge hinzu. Beim Verdoppeln einer Anzahl entsteht dasselbe Ergebnis wie beim Multiplizieren dieser Anzahl mit zwei.",
+    "sample": "Sieben Schuhpaare enthalten 7 · 2 = 14 Schuhe. (eigenes Beispiel).",
+    "worked": "Jedes Paar besteht aus zwei Schuhen. Beim Zählen der Paare entstehen 2, 4, 6, 8, 10, 12, 14 Schuhe. Nach sieben Paaren sind vierzehn Schuhe gezählt.",
+    "exercises": [
+     "Zeichne fünf Schuhpaare.",
+     "Baue die Zweierreihe bis zwanzig auf.",
+     "Vergleiche 4 · 2 und 2 · 4 mit Punktbildern.",
+     "Finde die doppelte Anzahl von sieben Plättchen.",
+     "Erfinde eine Paar-Geschichte zu 18 Dingen."
+    ],
+    "test": [
+     "Wie viel ist 8 · 2?",
+     "Was ist das Doppelte von 9?",
+     "Wie viele Socken gehören zu 6 vollständigen Paaren?",
+     "Welche Zahl folgt in 10, 12, 14 bei Zweierschritten?",
+     "Wie viel ist 10 · 2?"
+    ],
+    "steps": [
+     "Ordne die Dinge zu vollständigen Paaren.",
+     "Zähle in Zweierschritten oder verdopple die Gruppenzahl.",
+     "Achtung: Die Zahl der Paare ist nur halb so groß wie die Zahl ihrer einzelnen Dinge."
+    ],
+    "answers": [
+     "Das Ergebnis ist 16.",
+     "Das Doppelte ist 18.",
+     "Dazu gehören 12 Socken.",
+     "Es folgt die Zahl 16.",
+     "Das Ergebnis ist 20."
+    ]
+   }
+  },
+  "eu-year-at-beginner-2-l15": {
+   "de": {
+    "title": "Fünfer- und Zehnerreihe",
+    "theory": "Bei der Fünferreihe kommen jeweils fünf dazu, bei der Zehnerreihe zehn. Zehn gleich große Gruppen enthalten doppelt so viel wie fünf solche Gruppen. Zahlbilder mit Händen helfen beim Merken.",
+    "sample": "Sechs Hände mit je fünf Fingern zeigen 6 · 5 = 30 Finger. (eigenes Beispiel).",
+    "worked": "Drei Zehnergruppen enthalten ebenfalls dreißig. Je zwei Fünfergruppen können zu einer Zehnergruppe verbunden werden. Deshalb ist das Ergebnis der Fünferreihe bei gleicher Gruppenzahl halb so groß wie das der Zehnerreihe.",
+    "exercises": [
+     "Zeichne fünf Zehnerstreifen.",
+     "Rechne 6 · 10 und leite daraus 6 · 5 ab.",
+     "Finde alle Ergebnisse der Fünferreihe bis fünfzig.",
+     "Erfinde eine Geldgeschichte mit fünf Euro je Stück.",
+     "Vergleiche 3 · 5 und 3 · 10."
+    ],
+    "test": [
+     "Wie viel ist 7 · 5?",
+     "Wie viel ist 8 · 10?",
+     "Wie viele Finger zeigen vier vollständig geöffnete Hände?",
+     "Welche Zahl folgt in 30, 35, 40 bei Fünferschritten?",
+     "Wie viel ist 9 · 5?"
+    ],
+    "steps": [
+     "Nutze bekannte Fünfer- oder Zehnergruppen als Stütze.",
+     "Prüfe die Folge durch gleich große Schritte.",
+     "Achtung: Bei gleicher Gruppenzahl ist die Fünferreihe nicht gleich der Zehnerreihe."
+    ],
+    "answers": [
+     "Das Ergebnis ist 35.",
+     "Das Ergebnis ist 80.",
+     "Sie zeigen 20 Finger.",
+     "Es folgt die Zahl 45.",
+     "Das Ergebnis ist 45."
+    ]
+   }
+  },
+  "eu-year-at-beginner-2-l16": {
+   "de": {
+    "title": "Tausch- und Nachbaraufgaben",
+    "theory": "Ein rechteckiges Punktfeld lässt sich nach Reihen oder Spalten zählen. Daher haben vertauschte Faktoren dasselbe Produkt. Eine Nachbaraufgabe unterscheidet sich um genau eine gleich große Gruppe.",
+    "sample": "4 · 6 = 24; daraus folgt 5 · 6 = 24 + 6 = 30. (eigenes Beispiel).",
+    "worked": "Vier Sechsergruppen enthalten vierundzwanzig Punkte. Eine weitere Sechsergruppe macht fünf Gruppen und erhöht die Punktzahl um sechs. Beim Drehen des Feldes bleibt die Gesamtzahl gleich.",
+    "exercises": [
+     "Zeichne ein Feld zu 4 · 5 und drehe es.",
+     "Leite 9 · 2 aus 10 · 2 ab.",
+     "Erkläre mit Punkten den Weg von 5 · 3 zu 6 · 3.",
+     "Finde zwei Nachbaraufgaben zu 4 · 4.",
+     "Prüfe 3 · 7 mithilfe der Tauschaufgabe."
+    ],
+    "test": [
+     "Welche Tauschaufgabe gehört zu 3 · 8?",
+     "Wie viel ist 4 · 7, wenn 5 · 7 = 35 bekannt ist?",
+     "Wie viel ist 6 · 4, wenn 5 · 4 = 20 bekannt ist?",
+     "Um wie viel unterscheiden sich 7 · 3 und 8 · 3?",
+     "Wie viel ist 3 · 6?"
+    ],
+    "steps": [
+     "Suche eine bereits bekannte Malaufgabe.",
+     "Füge eine ganze Gruppe hinzu oder nimm eine weg.",
+     "Achtung: Eine zusätzliche Gruppe verändert das Ergebnis um die Gruppengröße, nicht immer um eins."
+    ],
+    "answers": [
+     "Die Tauschaufgabe lautet 8 · 3.",
+     "Das Ergebnis ist 28.",
+     "Das Ergebnis ist 24.",
+     "Sie unterscheiden sich um 3.",
+     "Das Ergebnis ist 18."
+    ]
+   }
+  },
+  "eu-year-at-beginner-2-l17": {
+   "de": {
+    "title": "Weitere Einmaleinsreihen",
+    "theory": "Auch die Reihen mit drei, vier, sechs, sieben, acht und neun bestehen aus gleich großen Schritten. Schwierige Aufgaben lassen sich aus bekannten Aufgaben ableiten, etwa durch Verdoppeln oder Zerlegen.",
+    "sample": "8 · 4 = 32 lässt sich als 4 · 4 + 4 · 4 = 16 + 16 berechnen. (eigenes Beispiel).",
+    "worked": "Acht Vierergruppen werden in zwei Hälften mit je vier Vierergruppen zerlegt. Jede Hälfte enthält sechzehn. Beide Hälften zusammen enthalten zweiunddreißig; keine Gruppe fehlt oder wird doppelt gezählt.",
+    "exercises": [
+     "Leite 6 · 7 aus 5 · 7 ab.",
+     "Zeichne 4 · 8 als zwei Felder mit je zwei Reihen.",
+     "Berechne 9 · 6 mithilfe von 10 · 6.",
+     "Vergleiche 7 · 7 und 7 · 8.",
+     "Finde einen eigenen Rechenweg zu 6 · 8."
+    ],
+    "test": [
+     "Wie viel ist 6 · 6?",
+     "Wie viel ist 7 · 8?",
+     "Wie viel ist 9 · 4?",
+     "Wie viel ist 3 · 9?",
+     "Wie viel ist 8 · 8?"
+    ],
+    "steps": [
+     "Zerlege die Gruppenzahl in bekannte Teile.",
+     "Addiere die passenden Teilprodukte.",
+     "Achtung: Jede ursprüngliche Gruppe muss genau einmal in einem Teilprodukt enthalten sein."
+    ],
+    "answers": [
+     "Das Ergebnis ist 36.",
+     "Das Ergebnis ist 56.",
+     "Das Ergebnis ist 36.",
+     "Das Ergebnis ist 27.",
+     "Das Ergebnis ist 64."
+    ]
+   }
+  },
+  "eu-year-at-beginner-2-l18": {
+   "de": {
+    "title": "Gleichmäßig verteilen",
+    "theory": "Beim Verteilen sind die Gesamtanzahl und die Anzahl der gleich großen Gruppen bekannt. Gesucht wird die Anzahl je Gruppe. Eine Division ohne Rest kann durch Multiplikation geprüft werden.",
+    "sample": "Zwölf Kekse werden gleichmäßig auf drei Kinder verteilt: Jedes bekommt vier. (eigenes Beispiel).",
+    "worked": "Die Kekse werden reihum an die drei Kinder gegeben. Nach vier Runden sind alle zwölf verteilt. Die Probe lautet 3 · 4 = 12. Daher ist 12 : 3 = 4.",
+    "exercises": [
+     "Verteile 16 Plättchen gleichmäßig auf vier Teller.",
+     "Zeichne eine Verteilung zu 21 : 3.",
+     "Erfinde eine Geschichte zu 30 : 5.",
+     "Prüfe 36 : 6 mit einer Malaufgabe.",
+     "Vergleiche die Verteilung von 24 Dingen auf drei und auf sechs Kinder."
+    ],
+    "test": [
+     "20 Murmeln werden auf 5 Kinder verteilt. Wie viele bekommt jedes?",
+     "Wie viel ist 18 : 3?",
+     "32 Karten werden auf 4 Kinder verteilt. Wie viele erhält jedes?",
+     "Welche Malprobe passt zu 24 : 6 = 4?",
+     "Wie viel ist 45 : 5?"
+    ],
+    "steps": [
+     "Lege für jede Empfängergruppe einen Platz an.",
+     "Verteile gleichmäßig und zähle die Dinge je Platz.",
+     "Achtung: Gleichmäßig bedeutet gleich viele Dinge in jeder Gruppe."
+    ],
+    "answers": [
+     "Jedes Kind bekommt 4 Murmeln.",
+     "Das Ergebnis ist 6.",
+     "Jedes erhält 8 Karten.",
+     "Die Probe lautet 6 · 4 = 24.",
+     "Das Ergebnis ist 9."
+    ]
+   }
+  },
+  "eu-year-at-beginner-2-l19": {
+   "de": {
+    "title": "Gruppen bilden und Rest erkennen",
+    "theory": "Beim Aufteilen sind die Gesamtanzahl und die Größe jeder Gruppe bekannt. Gesucht wird die Anzahl vollständiger Gruppen. Bleiben Dinge übrig, ist der Rest kleiner als eine weitere ganze Gruppe.",
+    "sample": "14 Kinder bilden Dreiergruppen. Es entstehen vier Gruppen, zwei Kinder bleiben übrig. (eigenes Beispiel).",
+    "worked": "Vier Gruppen mit je drei Kindern enthalten zwölf Kinder. Von vierzehn bleiben zwei übrig. Eine fünfte Dreiergruppe ist nicht vollständig möglich, weil dafür noch ein Kind fehlen würde.",
+    "exercises": [
+     "Bilde Dreiergruppen aus 13 Plättchen.",
+     "Zeichne 22 Dinge in Fünfergruppen.",
+     "Vergleiche Aufteilen und Verteilen bei 12 : 4.",
+     "Erfinde eine Gruppenaufgabe mit Rest eins.",
+     "Prüfe eine Aufteilung durch Gruppenanzahl mal Gruppengröße plus Rest."
+    ],
+    "test": [
+     "Wie viele vollständige Vierergruppen entstehen aus 20 Dingen?",
+     "Wie viele Dreiergruppen und welcher Rest entstehen aus 17 Dingen?",
+     "Wie viele Fünfergruppen entstehen aus 35 Dingen?",
+     "Kann beim Teilen in Vierergruppen der Rest 4 sein?",
+     "Wie viele Zweiergruppen und welcher Rest entstehen aus 9 Dingen?"
+    ],
+    "steps": [
+     "Bilde möglichst viele vollständige Gruppen der geforderten Größe.",
+     "Zähle die Gruppen und danach die übrig gebliebenen Dinge.",
+     "Achtung: Der Rest muss kleiner sein als die Größe einer ganzen Gruppe."
+    ],
+    "answers": [
+     "Es entstehen 5 Gruppen.",
+     "Es entstehen 5 Gruppen, Rest 2.",
+     "Es entstehen 7 Gruppen.",
+     "Nein, daraus entstünde noch eine ganze Gruppe.",
+     "Es entstehen 4 Gruppen, Rest 1."
+    ]
+   }
+  },
+  "eu-year-at-beginner-2-l20": {
+   "de": {
+    "title": "Formen und Symmetrie",
+    "theory": "Eine Spiegelachse teilt eine Figur so, dass beide Teile beim Falten genau aufeinanderliegen. Ein Quadrat hat vier Spiegelachsen. Nicht jede Linie durch die Mitte ist bei jeder Figur eine Spiegelachse.",
+    "sample": "Ein nichtquadratisches Rechteck lässt sich entlang seiner waagrechten und senkrechten Mittellinie spiegeln. (eigenes Beispiel).",
+    "worked": "Beim Falten entlang der senkrechten Mittellinie trifft die linke Hälfte genau auf die rechte. Eine Diagonale eines nichtquadratischen Rechtecks leistet das nicht. Entscheidend ist das vollständige Decken beider Teile.",
+    "exercises": [
+     "Falte ein quadratisches Blatt entlang einer Spiegelachse.",
+     "Zeichne ein Muster und ergänze sein Spiegelbild auf Karopapier.",
+     "Vergleiche Quadrat und nichtquadratisches Rechteck.",
+     "Suche symmetrische Gegenstände im Klassenraum.",
+     "Zeichne ein Dreieck und untersuche es durch Falten."
+    ],
+    "test": [
+     "Wie viele Spiegelachsen hat ein Quadrat?",
+     "Wie viele Ecken hat ein Dreieck?",
+     "Ist jede Diagonale eines nichtquadratischen Rechtecks eine Spiegelachse?",
+     "Wie viele Spiegelachsen hat ein nichtquadratisches Rechteck?",
+     "Müssen Spiegelhälften beim Falten genau aufeinanderpassen?"
+    ],
+    "steps": [
+     "Wähle eine mögliche Faltlinie in der Figur.",
+     "Prüfe, ob beide Hälften beim Falten vollständig aufeinanderliegen.",
+     "Achtung: Eine Linie durch die Mitte allein ist noch kein Beweis für Symmetrie."
+    ],
+    "answers": [
+     "Es hat 4 Spiegelachsen.",
+     "Es hat 3 Ecken.",
+     "Nein, keine seiner Diagonalen ist eine Spiegelachse.",
+     "Es hat 2 Spiegelachsen.",
+     "Ja, sie müssen sich genau decken."
+    ]
+   }
+  },
+  "eu-year-at-beginner-2-l21": {
+   "de": {
+    "title": "Körper und Baupläne",
+    "theory": "Ein Bauplan kann für jedes Feld angeben, wie viele Würfel übereinanderstehen. Die Summe dieser Zahlen ist die Gesamtzahl der Würfel. Ein Blick von vorne zeigt nicht immer alle Würfel, weil manche dahinter verdeckt sind.",
+    "sample": "Ein Bauwerk hat auf drei Feldern Türme mit 2, 1 und 3 Würfeln. Insgesamt sind es sechs Würfel (eigenes Beispiel).",
+    "worked": "Der erste Turm trägt zwei, der zweite einen und der dritte drei Würfel bei. Die Summe 2 + 1 + 3 = 6 zählt jeden Würfel genau einmal. Die größte Turmhöhe ist drei; sie ist nicht die Gesamtanzahl.",
+    "exercises": [
+     "Baue zwei Türme mit drei und vier Würfeln.",
+     "Zeichne einen Bauplan zu einem Bauwerk aus acht Würfeln.",
+     "Vergleiche zwei Bauwerke mit gleicher Gesamtzahl, aber anderer Höhe.",
+     "Suche einen verdeckten Würfel in einem selbst gebauten Modell.",
+     "Erfinde einen Bauplan mit vier besetzten Feldern."
+    ],
+    "test": [
+     "Wie viele Würfel haben Türme der Höhen 4, 2 und 1 zusammen?",
+     "Welche Turmhöhe ist bei den Planangaben 2, 5 und 3 die größte?",
+     "Wie viele Würfel müssen zu einem Turm aus 3 Würfeln bis zur Höhe 7 dazu?",
+     "Wie viele Würfel stehen auf einem Feld mit Planangabe 0?",
+     "Zeigt ein Blick von vorne immer alle Würfel eines Bauwerks?"
+    ],
+    "steps": [
+     "Ordne jeder Zahl im Plan genau das passende Feld zu.",
+     "Addiere die Turmhöhen für die gesamte Würfelanzahl.",
+     "Achtung: Verdeckte Würfel gehören zur Gesamtzahl, auch wenn sie von vorne nicht sichtbar sind."
+    ],
+    "answers": [
+     "Zusammen sind es 7 Würfel.",
+     "Die größte Höhe ist 5 Würfel.",
+     "Es müssen 4 Würfel dazu.",
+     "Dort steht kein Würfel.",
+     "Nein, dahinter können Würfel verdeckt sein."
+    ]
+   }
+  },
+  "eu-year-at-beginner-2-l22": {
+   "de": {
+    "title": "Längen messen und Strecken",
+    "theory": "Eine Strecke verbindet zwei Endpunkte auf geradem Weg. Ihre Länge wird mit einer passenden Einheit gemessen. Ein Meter besteht aus hundert Zentimetern; beim Lineal beginnt die Messung an der Nullmarke.",
+    "sample": "Ein Band von 1 m wird in 65 cm und 35 cm geteilt. (eigenes Beispiel).",
+    "worked": "Ein Meter entspricht 100 cm. Nach dem Abschneiden von 65 cm bleiben 100 − 65 = 35 cm. Die Addition 65 cm + 35 cm = 100 cm prüft die Teilung.",
+    "exercises": [
+     "Miss eine Bleistiftlänge ab der Nullmarke.",
+     "Zeichne eine Strecke von 7 cm.",
+     "Schätze zuerst eine Tischbreite und miss dann nach.",
+     "Vergleiche 1 m mit 90 cm.",
+     "Erfinde eine Bandaufgabe mit Gesamtlänge 100 cm."
+    ],
+    "test": [
+     "Wie viele Zentimeter hat ein Meter?",
+     "Ein Stift beginnt bei 0 cm und endet bei 9 cm. Wie lang ist er?",
+     "Ein Band misst von der 2-cm-Marke bis zur 8-cm-Marke. Wie lang ist es?",
+     "Wie viel fehlt 74 cm bis 1 m?",
+     "Wie lang sind Strecken von 28 cm und 17 cm zusammen?"
+    ],
+    "steps": [
+     "Lege die Nullmarke genau an den Anfang der Strecke.",
+     "Lies am Endpunkt die Länge mit Einheit ab.",
+     "Achtung: Beginnt die Messung nicht bei null, ist die Differenz der Markierungen nötig."
+    ],
+    "answers": [
+     "Ein Meter hat 100 cm.",
+     "Er ist 9 cm lang.",
+     "Es ist 6 cm lang.",
+     "Es fehlen noch 26 cm.",
+     "Zusammen sind sie 45 cm lang."
+    ]
+   }
+  },
+  "eu-year-at-beginner-2-l23": {
+   "de": {
+    "title": "Geld, Masse und Fassungsvermögen",
+    "theory": "Geldwerte werden in Euro und Cent angegeben: Ein Euro sind hundert Cent. Masse und Fassungsvermögen sind andere Größen; für sie werden zum Beispiel Kilogramm und Liter verwendet. Nur gleichartige Größen werden zusammengezählt.",
+    "sample": "Ein Saft kostet 65 Cent. Bei Zahlung mit einem Euro gibt es 35 Cent zurück. (eigenes Beispiel).",
+    "worked": "Der Euro wird zuerst in hundert Cent umgewandelt. Die Differenz 100 − 65 = 35 beschreibt das Rückgeld in Cent. Ein Liter auf der Saftpackung wäre dagegen eine Angabe zum Inhalt, nicht zum Preis.",
+    "exercises": [
+     "Lege 85 Cent mit Münzen.",
+     "Vergleiche einen Preis von 1 Euro mit 95 Cent.",
+     "Suche Verpackungen mit einer Kilogrammangabe.",
+     "Finde zwei Gefäße mit Literangaben.",
+     "Erfinde eine Einkaufsgeschichte und nenne die benötigte Einheit."
+    ],
+    "test": [
+     "Wie viele Cent sind ein Euro?",
+     "Wie viel Rückgeld gibt es auf 1 Euro bei 78 Cent Preis?",
+     "Welche Einheit passt zur Masse eines Mehlsacks: kg oder l?",
+     "Welche Einheit passt zum Fassungsvermögen einer Flasche: l oder cm?",
+     "Wie viel Wasser sind 3 l und 5 l zusammen?"
+    ],
+    "steps": [
+     "Bestimme zuerst, welche Größe in der Frage gesucht wird.",
+     "Rechne Geldwerte bei Bedarf in dieselbe Einheit um.",
+     "Achtung: Liter, Kilogramm und Euro dürfen nicht als gleichartige Zahlen addiert werden."
+    ],
+    "answers": [
+     "Ein Euro sind 100 Cent.",
+     "Es gibt 22 Cent zurück.",
+     "Zur Masse passt kg.",
+     "Dazu passt die Einheit l.",
+     "Zusammen sind es 8 l."
+    ]
+   }
+  },
+  "eu-year-at-beginner-2-l24": {
+   "de": {
+    "title": "Zeit, Tabellen und Diagramme",
+    "theory": "Eine Stunde besteht aus sechzig Minuten. Bei halb drei ist seit zwei eine halbe Stunde vergangen, also 2:30 Uhr. Tabellen und Säulendiagramme ordnen Beobachtungen, sodass Anzahlen verglichen werden können.",
+    "sample": "Eine Lesestunde beginnt um 9 Uhr und dauert 30 Minuten: Ende um 9:30 Uhr. (eigenes Beispiel).",
+    "worked": "Der Minutenzeiger legt in dreißig Minuten eine halbe Runde zurück und steht danach auf sechs. Für eine Leseliste mit 8, 6 und 4 gelesenen Büchern ergibt die Summe achtzehn Bücher.",
+    "exercises": [
+     "Stelle halb acht auf einer Lernuhr ein.",
+     "Zeichne den Minutenzeiger eine halbe Stunde nach 6 Uhr.",
+     "Sammle Lieblingsobst-Stimmen und lege eine Tabelle an.",
+     "Zeichne Säulen zu 4, 7 und 5 Beobachtungen.",
+     "Vergleiche die größte und kleinste Anzahl deiner Tabelle."
+    ],
+    "test": [
+     "Wie viele Minuten hat eine Stunde?",
+     "Welche digitale Uhrzeit bedeutet halb fünf am Nachmittag?",
+     "Ein Spiel beginnt um 10:15 Uhr und dauert 30 Minuten. Wann endet es?",
+     "Eine Tabelle nennt 12 rote und 9 blaue Stimmen. Wie viele Stimmen sind es?",
+     "Um wie viel ist eine Säule mit 18 Stimmen höher als eine mit 11 Stimmen bei gleicher Skala?"
+    ],
+    "steps": [
+     "Unterscheide bei der Uhr Stundenzeiger und Minutenzeiger.",
+     "Lies bei Diagrammen die Skala und die zugehörigen Kategorien.",
+     "Achtung: Halb fünf bedeutet eine halbe Stunde vor fünf, nicht nach fünf."
+    ],
+    "answers": [
+     "Eine Stunde hat 60 Minuten.",
+     "Das bedeutet 16:30 Uhr.",
+     "Es endet um 10:45 Uhr.",
+     "Es sind insgesamt 21 Stimmen.",
+     "Der Unterschied beträgt 7 Stimmen."
+    ]
+   }
+  }
+ }
+}

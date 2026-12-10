@@ -302,3 +302,55 @@ def uni_inf_meta(n,semesters,modules):
      sourceTitle=UNI_INF_SRC_TITLE+str(n)+'. Studienjahr ('+semesters+'): '+modules+
       '; andere österreichische Hochschulen (TU Wien, Graz, Innsbruck, Salzburg) haben eigene Curricula; eigene Materialien, kein Text aus einer Lehrveranstaltung',
      labels=uni_inf_labels(n))
+
+# Mathematics: Schulstufen, not the volume number printed on secondary books.
+VS_MATH_BOOKS={
+ '1':'Alles klar! 1, Lehrplan 2023 (VERITAS), ISBN 978-3-7101-5260-3, Schulbuchnummer 210769',
+ '2':'Alles klar! 2, Lehrplan 2023 (VERITAS), ISBN 978-3-7101-6073-8, Schulbuchnummer 215400',
+ '3':'Alles klar! 3, Lehrplan 2023 (VERITAS), ISBN 978-3-7101-6803-1, Schulbuchnummer 220210',
+ '4':'Alles klar! 4, Lehrplan 2023 (VERITAS), ISBN 978-3-7101-6816-1'}
+SEK_MATH_BOOKS={
+ '5':'Mathe 1 (hpt), ISBN 978-3-230-05474-6, Schulbuchnummer 210823',
+ '6':'Mathe 2 (hpt), ISBN 978-3-230-05479-1, Schulbuchnummer 215987',
+ '7':'Mathe 3 (hpt), ISBN 978-3-230-05536-1, Schulbuchnummer 220940',
+ '8':'Mathe 4 (hpt), ISBN 978-3-230-05541-5, Schulbuchnummer 226024'}
+OS_MATH_BOOKS={
+ '9':'Mathematik verstehen 5 (öbv), ISBN 978-3-209-12361-9',
+ '10':'Mathematik verstehen 6 (öbv), ISBN 978-3-209-12362-6',
+ '11':'Mathematik verstehen 7 (öbv), ISBN 978-3-209-12363-3',
+ '12':'Mathematik verstehen 8 (öbv), ISBN 978-3-209-09572-5'}
+
+def math_meta(grade,focus):
+    n=int(grade)
+    stage='beginner' if n<=4 else 'lower' if n<=8 else 'medium'
+    source=VS_LP if n<=4 else SEK_LP if n<=8 else OS_LP
+    book=(VS_MATH_BOOKS if n<=4 else SEK_MATH_BOOKS if n<=8 else OS_MATH_BOOKS)[grade]
+    basis=('Lehrplan der Volksschule, Mathematik (BGBl. II Nr. 1/2023)' if n<=4 else
+           'Lehrplan der Mittelschule, Mathematik (BGBl. II Nr. 1/2023)' if n<=8 else
+           'Lehrplan der AHS-Oberstufe, Mathematik (BGBl. II Nr. 219/2016, Lehrplan 2018)')
+    sequence=('Curriculare Reihenfolge; Orientierung an der Teil-A/Teil-B-Struktur der Reihe '+book+
+              '; vollständiges Inhaltsverzeichnis nicht verifiziert, keine behauptete Kapitelentsprechung' if n<=4 else
+              'Thematische Auswahl in der Kapitelreihenfolge nach '+book)
+    register='du' if n<=8 else 'Sie'
+    return dict(subject='math',country='AT',lang='de',stage=stage,grade=grade,source=source,
+      sourceTitle=basis+', '+grade+'. Schulstufe: '+focus+'. '+sequence+
+       '; eigene ergänzende Materialien, kein Schulbuchtext; unabhängige fachliche Prüfung ausständig',
+      labels=['Eigene Übungsaktivität · Österreich · Mathematik · '+grade+'. Schulstufe',
+       'Wir lernen','Eigenes Beispiel','Erklärung','Übungen','Teste dich',
+       'Eigene ergänzende Übungen, kein offizieller Test und kein Text aus dem Schulbuch.',
+       'Wenn '+register+' es nicht verstanden haben: Schritt für Schritt' if n>=9 else 'Wenn du es nicht verstanden hast: Schritt für Schritt',
+       'Lösungen (erst nachschauen, wenn Sie fertig sind)' if n>=9 else 'Lösungen (erst nachschauen, wenn du fertig bist)'])
+
+UNI_MATH_SRC='https://senat.univie.ac.at/fileadmin/user_upload/senat/Curricularkommission/Bachelorstudien/BA_Mathematik_Vers2021.pdf'
+
+def uni_math_meta(n,focus):
+    return dict(subject='math',country='AT',lang='de',stage='advanced',grade='uni-ba-'+str(n),source=UNI_MATH_SRC,
+      sourceTitle='Universität Wien, Bachelorstudium Mathematik (033 621), Curriculum Version 2021, Stand August 2022, '
+       'Mitteilungsblatt 10.05.2021 Nr. 123, Änderung 24.06.2022 Nr. 238; 180 ECTS, sechs Semester. '+
+       str(n)+'. Studienjahr: '+focus+'. Didaktische Auswahl nach dem empfohlenen Studienverlauf, '
+       'keine vollständige Lehrveranstaltung und keine amtliche Jahresprüfung; Wahlmodule sind als Auswahl zu verstehen, '
+       'andere Hochschulen haben eigene Curricula; eigene ergänzende Materialien, unabhängige fachliche Prüfung ausständig',
+      labels=['Eigene Übungsaktivität · Österreich · Mathematik · Universität Wien · Bachelor, '+str(n)+'. Studienjahr',
+       'Wir lernen','Eigenes Beispiel','Erklärung','Übungen','Teste dich',
+       'Eigene ergänzende Übungen nach dem Curriculum, keine offizielle Universitätsprüfung.',
+       'Wenn Sie es nicht verstanden haben: Schritt für Schritt','Lösungen (erst nachschauen, wenn Sie fertig sind)'])
