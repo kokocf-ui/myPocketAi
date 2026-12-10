@@ -187,6 +187,7 @@ jobs:
           node tests_sourced_commerce_listings.mjs
           node tests_listing_price_constraint.mjs
           node tests_structured_offer_formats.mjs
+          node tests_property_discovery_ranking.mjs
           node tests_property_page_reader.mjs
           node tests_property_html_offer.mjs
           node tests_property_listing_evidence.mjs
@@ -304,6 +305,7 @@ jobs:
           node tests_sourced_commerce_listings.mjs
           node tests_listing_price_constraint.mjs
           node tests_structured_offer_formats.mjs
+          node tests_property_discovery_ranking.mjs
           node tests_property_page_reader.mjs
           node tests_property_html_offer.mjs
           node tests_property_listing_evidence.mjs

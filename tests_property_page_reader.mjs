@@ -10,3 +10,8 @@ assert.equal((await limited()('https://agency.example/1')).status,429);
 assert.equal((await limited()('https://agency.example/2')).status,429);assert.equal(limitedCalls,1,'cross-request publisher cooldown; no retry');
 assert.equal([...entries.values()][0].headers.get('cache-control'),'public, max-age=600');
 console.log('PASS property publisher limit: max2 direct reads per host/request, 429 stops reads and shares Retry-After cooldown; no bypass');
+let concurrent=0,peak=0,reads=0;
+const queued=createPropertyPageReader({fetcher:async()=>{concurrent++;peak=Math.max(peak,concurrent);reads++;await Promise.resolve();concurrent--;return new Response('',{status:429,headers:{'Retry-After':'60'}})}});
+await Promise.all([queued('https://queue.example/1'),queued('https://queue.example/2'),queued('https://queue.example/3')]);
+assert.equal(peak,1);assert.equal(reads,1,'queued reads stop after the first publisher 429');
+console.log('PASS per-host queue: serial reads and no already-queued request escapes publisher cooldown');

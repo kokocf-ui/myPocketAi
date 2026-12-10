@@ -1,8 +1,8 @@
 // Bounded direct agency reads; never retry or work around a publisher limit.
 // Cooldowns contain no user/search data and can be shared by Worker requests.
 export function createPropertyPageReader({fetcher=fetch,cache=null,now=Date.now,maxPerHost=3}={}){
- const counts=new Map(),blocked=new Set();
- return async (url,options={})=>{
+ const counts=new Map(),blocked=new Set(),queues=new Map();
+ const read=async (url,options={})=>{
   const u=new URL(url),host=u.hostname.toLowerCase();
   const cooldownKey=new Request('https://property-cooldown.invalid/'+host);
   if(blocked.has(host)||await cache?.match(cooldownKey))return new Response('',{status:429,headers:{'Retry-After':'60','X-Pocket-Property-Read':'publisher-cooldown'}});
@@ -19,5 +19,11 @@ export function createPropertyPageReader({fetcher=fetch,cache=null,now=Date.now,
    if(cache)try{await cache.put(cooldownKey,new Response('publisher-rate-limited',{headers:{'Cache-Control':'public, max-age='+ttl}}))}catch{}
   }
   return response;
+ };
+ return (url,options={})=>{
+  const host=new URL(url).hostname.toLowerCase();
+  const previous=queues.get(host)||Promise.resolve();
+  const next=previous.catch(()=>{}).then(()=>read(url,options));
+  queues.set(host,next.then(()=>{},()=>{}));return next;
  };
 }

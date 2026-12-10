@@ -400,3 +400,15 @@ export function propertyCandidateReply(candidates,lang='ro'){
  return '\n\n'+(ro?'Anunțuri citite — criterii de confirmat, NU potriviri confirmate:':'Read adverts — criteria still to confirm, NOT confirmed matches:')+'\n\n'+
   (ro?'| Proprietate | Adresă | De confirmat | Sursă |':'| Property | Address | To confirm | Source |')+'\n| --- | --- | --- | --- |\n'+rows.map(({row:r,reasons})=>'| '+[cell(r.title),cell(r.address),reasons.map(k=>labels[k]).join(', '),'['+new URL(r.url).hostname+']('+r.url.replace(/\(/g,'%28').replace(/\)/g,'%29')+')'].join(' | ')+' |').join('\n');
 }
+
+// Discovery ranking only: no hit is admitted as an offer on these hints.
+export function propertyDiscoveryScore(message,source){
+ const q=propertyRequest(message);if(!q)return 0;
+ const value=fold([source.title,source.url,...(source.snippets||[])].filter(Boolean).join(' ')).replace(/[-_/]/g,' ');
+ let score=q.location&&value.includes(q.location)?50:0;
+ const flat=/\b(?:flat|apartment|maisonette)\b/.test(value),house=/\b(?:house|terraced|detached)\b/.test(value);
+ if(q.kind&&flat!==house)score+=(q.kind==='flat'?flat:house)?20:-40;
+ const bed=value.match(/\b(\d{1,2})\s*(?:bed(?:room)?s?)\b/);
+ if(bed){const n=Number(bed[1]);if(q.bedrooms!=null)score+=(q.minimum?n>=q.bedrooms:n===q.bedrooms)?15:-30;else if(q.bedroomsMin!=null||q.bedroomsMax!=null)score+=((q.bedroomsMin==null||n>=q.bedroomsMin)&&(q.bedroomsMax==null||n<=q.bedroomsMax))?15:-30;}
+ return score;
+}

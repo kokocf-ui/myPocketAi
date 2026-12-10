@@ -1,7 +1,7 @@
 import {createPropertyPageReader} from './property_page_reader.mjs';
 import {selectRomanianUrbanAlternatives} from './ro_urban_alternatives.mjs';
 import {pistonTradersQuery,searchPistonTraders} from './pistontraders_vehicle_source.mjs';
-import {propertyAssessment,propertyCandidateReply,propertyRequest,propertyDiscoveryQuery,propertyVarietyQueries,propertyDetailDiscoveryQuery,propertyLeadRelevant,extractPropertyOffers,extractPropertyDetailLinksFromHtml,extractPropertyDetailLinksFromSources,classifyPropertyUrl,isPropertyDetailUrl,propertyRows,propertyReply,propertySourceAuthorized,attachRetrievedTableSourceLinks} from './property_listing_evidence.mjs';
+import {propertyDiscoveryScore,propertyAssessment,propertyCandidateReply,propertyRequest,propertyDiscoveryQuery,propertyVarietyQueries,propertyDetailDiscoveryQuery,propertyLeadRelevant,extractPropertyOffers,extractPropertyDetailLinksFromHtml,extractPropertyDetailLinksFromSources,classifyPropertyUrl,isPropertyDetailUrl,propertyRows,propertyReply,propertySourceAuthorized,attachRetrievedTableSourceLinks} from './property_listing_evidence.mjs';
 import {europeanListingDiscovery} from './european_listing_discovery.mjs';
 import {listingPriceConstraint} from './listing_price_constraint.mjs';
 import {isSourcedCommerceRequest,extractSourcedCommerceOffers,sourcedCommerceRelevant,sourcedCommerceRows,sourcedCommerceReply} from './sourced_commerce_listings.mjs';
@@ -1392,7 +1392,7 @@ const ROUTE_REPLY_TEXT={
 
 async function handleBackendRequest(request, env, runtime={}) {
     if(request.signal?.aborted)return Response.json({status:"error",reason:"search_timeout",transit:[]},{status:408});
-    const API_VERSION = "v229";
+    const API_VERSION = "v230";
     // The previous FP8 model took 32–55 seconds on live mobile requests.
     // Keep the supported fast 8B default; allow only a deployed, active fast model as an override.
     const allowedTextModels=["@cf/meta/llama-3.1-8b-instruct-fast","@cf/meta/llama-3.3-70b-instruct-fp8-fast"];
@@ -9315,7 +9315,7 @@ async function handleBackendRequest(request, env, runtime={}) {
         if(individualVehicleSearch)remainingRanked.sort((a,b)=>Number(Boolean(b.vehicleListings?.length))-Number(Boolean(a.vehicleListings?.length))||vehicleLeadScore(originalMessage,b)-vehicleLeadScore(originalMessage,a));
         else if(individualCommerceSearch){
           const relevant=source=>sourcedCommerceRelevant(originalMessage,source)||(propertySearch&&propertyLeadRelevant(source));
-          const propRank=source=>propertySearch?((propertySourceAuthorized(source.url,env.PROPERTY_APPROVED_HOSTS)?1000:0)+(propertyConstraints?.location&&normalizeGeoName([source.title,source.url].join(' ')).includes(normalizeGeoName(propertyConstraints.location))?100:0)+(classifyPropertyUrl(source.url)==='detail'?2:classifyPropertyUrl(source.url)==='unknown'?1:0)):0;
+          const propRank=source=>propertySearch?((propertySourceAuthorized(source.url,env.PROPERTY_APPROVED_HOSTS)?1000:0)+propertyDiscoveryScore(originalMessage,source)+(classifyPropertyUrl(source.url)==='detail'?2:classifyPropertyUrl(source.url)==='unknown'?1:0)):0;
           remainingRanked.sort((a,b)=>Number(relevant(b))-Number(relevant(a))||propRank(b)-propRank(a));
         }
         const recipeRanked=recipeInstruction
@@ -9385,6 +9385,7 @@ async function handleBackendRequest(request, env, runtime={}) {
               }
             }
             source.pageHttpStatus=response.status;
+            source.pageReadReason=response.headers.get('x-pocket-property-read')||'';
             const type=response.headers.get("content-type")||"";
             if(!response.ok||response.status>=300||!/(?:text\/html|application\/xhtml\+xml|text\/plain)/i.test(type)){source.pageFetchStatus="not_fetched";return;}
             let body=(await response.text()).slice(0,350000);
@@ -9470,7 +9471,7 @@ async function handleBackendRequest(request, env, runtime={}) {
               try{
                 const response=await propertyPageRead(lead.url,{headers:{'Accept':'text/html,application/xhtml+xml','User-Agent':'PocketAIBot'},redirect:'manual',signal:AbortSignal.timeout(3000)});
                 if(!response.ok||response.status>=300||!/text\/html|xhtml/i.test(response.headers.get('content-type')||'')){
-                  return {...lead,pageFetchStatus:'parent_anchor_lead',pageHttpStatus:response.status};
+                  return {...lead,pageFetchStatus:'parent_anchor_lead',pageHttpStatus:response.status,pageReadReason:response.headers.get('x-pocket-property-read')||''};
                 }
                 let body=(await response.text()).slice(0,350000);
                 const propertyOffers=extractPropertyOffers(body,lead.url);
@@ -9554,10 +9555,10 @@ async function handleBackendRequest(request, env, runtime={}) {
       // Never turn unverified search hits into a replacement offer list. The
       // deterministic no-match view shows applied criteria, not mixed raw URLs.
       return json({app:'Pocket AI',version:API_VERSION,status:'success',language:lang,message_received:originalMessage,
-        reply:propertySearch?propertyReply(rows,lang,originalMessage)+candidateReply+(!rows.length&&webSources.some(s=>s.pageHttpStatus===429)?'\n\n'+(lang==='ro'?'Verificarea sursei este limitată temporar (HTTP 429 / limită de citire). Acesta este un blocaj de acces, nu dovada că lipsesc proprietăți potrivite.':'Source verification is temporarily rate-limited (HTTP 429 / read limit). This is an access limitation, not evidence that matching properties do not exist.'):''):sourcedCommerceReply(rows,lang),commerce_listing_count:rows.length,commerce_listing_evidence:rows.length?'individual_page_schema':'no_verified_matches',
+        reply:propertySearch?propertyReply(rows,lang,originalMessage)+candidateReply+(!rows.length&&webSources.some(s=>s.pageHttpStatus===429&&s.pageReadReason!=='request-read-budget')?'\n\n'+(lang==='ro'?'Verificarea sursei este limitată temporar (HTTP 429). Acesta este un blocaj de acces, nu dovada că lipsesc proprietăți potrivite.':'Source verification is temporarily rate-limited (HTTP 429). This is an access limitation, not evidence that matching properties do not exist.'):''):sourcedCommerceReply(rows,lang),commerce_listing_count:rows.length,commerce_listing_evidence:rows.length?'individual_page_schema':'no_verified_matches',
         sources:[...rows,...candidateRows].map(r=>({title:r.title,url:r.url})),web_search_status:webSearchStatus,
         ...(propertySearch?{commerce_listing_candidate_count:candidateRows.length,commerce_filter_summary:{matched:assessedProperties.matched.length,needs_verification:assessedProperties.uncertain.length,rejected:assessedProperties.rejected.length,reasons:[...assessedProperties.uncertain,...assessedProperties.rejected].reduce((out,r)=>{for(const reason of r.reasons)out[reason]=(out[reason]||0)+1;return out},{})}}:{}),
-        ...(propertySearch&&data.property_diagnostic===true?{property_diagnostic:{configured:propertyListingSourcesConfigured,stages:webSources.map(s=>({url:s.url,status:s.pageFetchStatus||'not_attempted',http:s.pageHttpStatus||null,offers:s.propertyOffers?.length||0,facts:(s.propertyOffers||[]).slice(0,1).map(r=>({mode:r.mode,kind:r.kind,bedrooms:r.bedrooms,address:r.address,locality:r.locality})),formats:[...new Set((s.propertyOffers||[]).map(r=>r.evidenceFormat||'jsonld'))]}))}}:{}),
+        ...(propertySearch&&data.property_diagnostic===true?{property_diagnostic:{configured:propertyListingSourcesConfigured,stages:webSources.map(s=>({url:s.url,status:s.pageFetchStatus||'not_attempted',http:s.pageHttpStatus||null,read_reason:s.pageReadReason||null,offers:s.propertyOffers?.length||0,facts:(s.propertyOffers||[]).slice(0,1).map(r=>({mode:r.mode,kind:r.kind,bedrooms:r.bedrooms,address:r.address,locality:r.locality})),formats:[...new Set((s.propertyOffers||[]).map(r=>r.evidenceFormat||'jsonld'))]}))}}:{}),
         web_search_diagnostics:webSearchDiagnostics,ai_generated:false,ai_connected:Boolean(env.AI)});
       }
     }

@@ -28,6 +28,11 @@ on:
         required: false
         default: false
         type: boolean
+      property_smoke_only:
+        description: 'With property flow: one bounded control search only, no public page inspections'
+        required: false
+        default: false
+        type: boolean
       inspect_property_flow:
         description: 'Bounded public agency inspection plus four property searches; no AI generation or transport'
         required: false
@@ -475,4 +480,4 @@ jobs:
         with:
           node-version: '22'
       - name: Bounded public agency inspection and four property searches
-        run: node scripts/diagnose_property_flow.mjs --allow-network --backend
+        run: node scripts/diagnose_property_flow.mjs --allow-network --backend ${{ inputs.property_smoke_only && '--smoke' || '' }}
