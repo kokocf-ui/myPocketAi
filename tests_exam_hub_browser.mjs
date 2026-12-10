@@ -98,7 +98,7 @@ try{
  // 4. Mock exam: official structure 6 + 6 + 6, 120-minute timer, estimated grade, barem self-assessment.
  await page.locator('.exam-hub-back').click();await page.locator('.exam-hub-card[data-view="simulation"]').click();
  await page.getByText('Subiectul al III-lea · 30 de puncte (rezolvări complete)').waitFor();
- await page.getByRole('button',{name:'▶ Începe simularea'}).click();await session.locator('.exam-question').waitFor();
+ await page.locator('.exam-hub-start').first().click();await session.locator('.exam-question').waitFor();
  assert.equal(await session.locator('.exam-chip').count(),18);
  assert.match(await session.locator('.exam-timer').textContent(),/⏱ 1(20:00|19:5\d)/);
  assert.equal(await session.getByRole('button',{name:'Verifică',exact:true}).count(),0,'No answers during the mock exam');
@@ -125,16 +125,40 @@ try{
  // 6. Romanian: long passages open in a bottom sheet; tap-to-match grading.
  await page.evaluate(()=>window.__examTest.open('en8','romanian','8'));
  await page.locator('.exam-hub-card[data-view="simulation"]').click();
- await page.getByRole('button',{name:'▶ Începe simularea'}).click();await session.locator('.exam-question').waitFor();
- assert.equal(await session.locator('.exam-chip').count(),13);
+ await page.locator('.exam-hub-start').first().click();await session.locator('.exam-question').waitFor();
+ assert.equal(await session.locator('.exam-chip').count(),18);
  await session.locator('.exam-passage-open').click();const sheet=page.locator('dialog.exam-sheet[open]');await sheet.waitFor();
  assert.ok((await sheet.textContent()).length>300);await shot('08-text-suport');
  {const tag=await session.locator('.exam-passage-kind').first().textContent();
-  assert.ok(['Text de antrenament','Fragment din operă'].includes(tag),'Every passage carries a visible provenance tag: '+tag);
-  await sheet.locator('.exam-passage-note').getByText(tag==='Text de antrenament'?/^Text de antrenament \(original\)/:/^Fragment literar autentic/).waitFor();}
- assert.equal(await sheet.locator('.exam-official-links a').first().getAttribute('href'),'https://subiecte.edu.ro/','Practice texts link to the official tests');
+  assert.ok(['Text de antrenament','Fragment din operă','Izvoare autentice + note de antrenament'].includes(tag),'Every passage carries a visible provenance tag: '+tag);
+  await sheet.locator('.exam-passage-note').getByText(tag==='Text de antrenament'?/^Text de antrenament \(original\)/:tag==='Fragment din operă'?/^Fragment literar autentic/:/^Fragmente autentice citate textual/).waitFor();}
+ assert.equal(await sheet.locator('.exam-official-links a').first().getAttribute('href'),'https://isj.vs.edu.ro/download/OMEC-5757_aprobarea-programelor_EN_VIII_2026-2027.pdf','Practice texts link to the reviewed official programme');
  await sheet.getByRole('button',{name:'Închide'}).click();
  await page.locator('dialog.exam-session-dialog[open] .education-theory-head button').click();
+ // The complete EN 2027 training paper stays coherent/readable on narrow phones.
+ for(const width of [360,390,430]){
+  await page.setViewportSize({width,height:844});
+  await page.evaluate(()=>window.__examTest.open('en8','romanian','8'));
+  await page.locator('.exam-hub-card[data-view="simulation"]').click();
+  await page.locator('.exam-hub-start').first().click();
+  await session.locator('.exam-question').waitFor();
+  assert.equal(await session.locator('.exam-chip').count(),18);
+  assert.match(await session.locator('.exam-timer').innerText(),/(120:00|119:5\d)/);
+  for(let i=0;i<18;i++){
+   await session.locator('.exam-chip').nth(i).click();
+   assert.equal(await session.locator('.exam-question').count(),1);
+   assert.equal(await session.locator('.exam-barem').count(),0,'No solutions during the mock');
+   assert.ok(await session.evaluate(n=>n.scrollWidth<=n.clientWidth+1),'EN item '+(i+1)+' fits '+width);
+  }
+  assert.match(await session.locator('.exam-question legend').innerText(),/minimum 150/);
+  assert.match(await session.locator('.exam-session-progress').innerText(),/20 p/);
+  await session.locator('.exam-passage-open').click();await sheet.waitFor();
+  assert.match(await sheet.innerText(),/TEXTUL 1.*fragment autentic/s);
+  assert.match(await sheet.innerText(),/TEXTUL 2.*original/s);
+  await sheet.getByRole('button',{name:'Închide'}).click();
+  await session.locator('.education-theory-head button').click();
+ }
+ await page.setViewportSize({width:390,height:844});
  await page.evaluate(()=>window.__examTest.session('RO/en8-romanian.json','ro-en8-r-m02'));
  await session.locator('.exam-match').waitFor();
  const pairs=await session.locator('.exam-match button[data-right]').count();
@@ -147,7 +171,7 @@ try{
  await page.evaluate(()=>window.__examTest.open('bac','computing','12'));
  await page.locator('.exam-hub-card[data-view="simulation"]').click();
  await page.getByText('Subiectul al II-lea · 1 · 28 de puncte (algoritm în pseudocod)').waitFor();
- await page.getByRole('button',{name:'▶ Începe simularea'}).click();
+ await page.locator('.exam-hub-start').first().click();
  {const sim=page.locator('dialog.exam-session-dialog[open]');await sim.locator('.exam-question').waitFor();
   assert.equal(await sim.locator('.exam-chip').count(),14,'5 + 4 + 1 + 1 + 3 items');
   assert.match(await sim.locator('.exam-timer').textContent(),/⏱ 1(80:00|79:5\d)/);
@@ -157,11 +181,48 @@ try{
   assert.equal(await code.evaluate(n=>getComputedStyle(n).whiteSpace),'pre-wrap');await shot('10-pseudocod');
   await page.locator('dialog.exam-sheet[open]').getByRole('button',{name:'Închide'}).click();
   await page.locator('dialog.exam-session-dialog[open] .education-theory-head button').click();}
+ // 6b.1 RO computing: code is revealed only on checking, inert and readable on mobile.
+ for(const width of [360,390,430]){
+  await page.setViewportSize({width,height:844});
+  await page.evaluate(()=>window.__examTest.session('RO/bac-computing.json','ro-bac-i-ii-matrix'));
+  const sim=page.locator('dialog.exam-session-dialog[open]');
+  assert.equal(await sim.locator('.exam-reference-code').count(),0,'No reference before checking');
+  await sim.getByRole('button',{name:'Verifică',exact:true}).click();
+  const reference=sim.locator('pre.exam-reference-code');await reference.waitFor();
+  assert.equal(await reference.textContent(),JSON.parse(await readFile('public/education/exams/RO/bac-computing.json','utf8')).items.find(q=>q.id==='ro-bac-i-ii-matrix').referenceCode);
+  assert.equal(await reference.locator('iostream').count(),0,'C++ includes rendered as text, not HTML');
+  assert.equal(await reference.evaluate(n=>getComputedStyle(n).whiteSpace),'pre-wrap');
+  assert.ok(await sim.evaluate(n=>n.scrollWidth<=n.clientWidth+1),'No horizontal overflow at '+width);
+  await sim.locator('.exam-barem input[type=checkbox]').first().check();
+  await sim.getByText('Punctaj: 1 / 6 puncte',{exact:true}).waitFor();
+  await shot('10b-ro-computing-reference-'+width);
+  await sim.locator('.education-theory-head button').click();
+ }
+ await page.setViewportSize({width:390,height:844});
+ // Mock code is available after submission, never alongside a live question.
+ await page.evaluate(()=>window.__examTest.open('bac','computing','12'));
+ await page.locator('.exam-hub-card[data-view="simulation"]').click();
+ await page.locator('.exam-hub-start').first().click();
+ {const sim=page.locator('dialog.exam-session-dialog[open]');
+  await sim.locator('.exam-chip').nth(7).click();
+  assert.equal(await sim.locator('.exam-reference-code').count(),0);
+  assert.equal(await sim.locator('.exam-barem').count(),0);
+  await sim.locator('.exam-chip').nth(5).click();
+  await sim.locator('.exam-numeric').fill('999999'); // deliberate wrong answer for the review transition
+  await sim.locator('.exam-chip').last().click();
+  await sim.getByRole('button',{name:'✓ Predă lucrarea'}).click();
+  await sim.locator('.exam-reference-code').first().waitFor();
+  await sim.getByRole('button',{name:/🔁 Repetă greșelile/}).click();
+  const review=page.locator('dialog.exam-session-dialog[open][data-mode="review"]');
+  await review.locator('.exam-question').waitFor();
+  // The previous dialog's queued close/refresh must not erase the new review.
+  await review.getByRole('button',{name:'Verifică',exact:true}).waitFor();
+  await review.locator('.education-theory-head button').click();}
  // 6c. Moldova EN9 Matematică: 12 items, 120 minutes, grade from the ANCE points→grade conversion table.
  await page.evaluate(()=>window.__examTest.open('en9','math','9','MD','Republica Moldova'));
  await page.locator('.exam-hub-card[data-view="simulation"]').click();
  await page.getByText('Itemul 11 · 6 puncte (expresii raționale)').waitFor();
- await page.getByRole('button',{name:'▶ Începe simularea'}).click();
+ await page.locator('.exam-hub-start').first().click();
  {const sim=page.locator('dialog.exam-session-dialog[open]');await sim.locator('.exam-question').waitFor();
   assert.equal(await sim.locator('.exam-chip').count(),12,'EN9: 12 items');
   assert.match(await sim.locator('.exam-timer').textContent(),/⏱ 1(20:00|19:5\d)/);
@@ -175,7 +236,7 @@ try{
  await page.evaluate(()=>window.__examTest.open('bac12','foreign','12','MD','Republica Moldova'));
  await page.locator('.exam-hub-card[data-view="simulation"]').click();
  await page.getByText('Reading VI · 8 puncte (ordinea ideilor)').waitFor();
- await page.getByRole('button',{name:'▶ Începe simularea'}).click();
+ await page.locator('.exam-hub-start').first().click();
  {const sim=page.locator('dialog.exam-session-dialog[open]');await sim.locator('.exam-question').waitFor();
   assert.equal(await sim.locator('.exam-chip').count(),13,'MD BAC English: 13 items');
   assert.match(await sim.locator('.exam-timer').textContent(),/⏱ 1(80:00|79:5\d)/);
@@ -190,7 +251,7 @@ try{
  await page.locator('.exam-hub-card[data-view="simulation"]').click();
  await page.locator('.exam-official-links a',{hasText:'Test oficial (PDF)'}).waitFor();
  assert.equal(await page.locator('.exam-official-links a',{hasText:'Barem oficial (PDF)'}).getAttribute('href'),'https://ance.gov.md/sites/default/files/12_ist_barem_u_ro_sb25.pdf');
- await page.getByRole('button',{name:'▶ Începe simularea'}).click();
+ await page.locator('.exam-hub-start').first().click();
  {const sim=page.locator('dialog.exam-session-dialog[open]');await sim.locator('.exam-question').waitFor();
   assert.equal(await sim.locator('.exam-chip').count(),14,'MD BAC history: 14 items');
   assert.equal(await sim.locator('.exam-passage-kind').first().textContent(),'Izvoare autentice + note de antrenament');

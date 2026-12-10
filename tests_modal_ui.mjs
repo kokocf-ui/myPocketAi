@@ -29,7 +29,8 @@ const dialog=new FakeNode('dialog',document);dialog.open=false;dialog.shows=0;
 dialog.showModal=()=>{dialog.open=true;dialog.shows++};
 dialog.close=()=>{dialog.open=false;dialog.dispatch('close')};
 const content=new FakeNode('div',document),title=new FakeNode('strong',document),close=new FakeNode('button',document);
-const elements={longChoiceDialog:dialog,longChoiceContent:content,longChoiceTitle:title,longChoiceClose:close};
+const elements={longChoiceDialog:dialog,longChoiceContent:content,longChoiceTitle:title,longChoiceClose:close,
+ pocketSelectDialog:new FakeNode('dialog',document),pocketSelectClose:new FakeNode('button',document)};
 const state={language:'ro',conversationGeneration:0,routeSearchContext:{pending:'profile',destination_query:'Victoria station'},busy:false};
 const ctx={document,state,dialogText:(ro,en)=>ro,messagesEl:{isConnected:true,querySelectorAll(){return []}},$:id=>elements[id],console,MutationObserver:class{observe(){}}};
 vm.createContext(ctx);

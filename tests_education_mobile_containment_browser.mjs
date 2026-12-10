@@ -64,7 +64,14 @@ try{
   assert.ok(await content.getByRole('searchbox').isVisible());assert.equal(await content.locator('.foreign-resource-info').getAttribute('open'),null);
   for(const [name,title,selector] of [[/Teme/,'Teme și conjugări','table'],[/Ghid/,'Ghid de conversație','section'],[/Laborator/,'Laborator audio','select'],[/Dicționar/,'Dicționar','input[type=search]']]){
    await tap(tabs.getByRole('button',{name}));assert.equal(await content.locator(':scope>h3').innerText(),title);assert.equal(await content.evaluate(el=>el.scrollTop),0);
-   const target=content.locator(selector).first();await target.waitFor();const r=await target.boundingBox(),cr=await content.boundingBox();assert.ok(r.y<cr.y+cr.height,'Tab content appears inside current viewport '+JSON.stringify({title,viewport,r,cr}));
+   const target=content.locator(selector).first();await target.waitFor();
+   // The tab body is an independently scrollable region; longer grammar tables
+   // may start below its initial viewport on a short phone. Scroll the body, not
+   // the whole page, before asserting that the target is actually reachable.
+   await target.scrollIntoViewIfNeeded();
+   const r=await target.boundingBox(),cr=await content.boundingBox();
+   assert.ok(r&&r.y<cr.y+cr.height&&r.y+r.height>cr.y,
+    'Tab content is reachable inside its scroll viewport '+JSON.stringify({title,viewport,r,cr}));
   }
   await content.getByRole('searchbox').fill('book');await tap(content.getByRole('button',{name:'🔊 Ascultă',exact:true}));assert.equal((await page.evaluate(()=>window.__spoken)).at(-1),'book');
   await page.screenshot({path:'.bundle-check/mobile-containment/resources-'+viewport.width+'.png'});

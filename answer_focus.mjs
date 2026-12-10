@@ -6,6 +6,19 @@ export function planAnswerFocus(message,options={}){
  const text=normalized(message);
  const standard={mode:"standard",max_tokens:768};
  if(!text||options.recipeInstruction||options.eventResearchIntent)return standard;
+ // USER RULE 2026-12-07: intent triggers (table, "toate...", price/criteria filters,
+ // comparison) detected from NATURAL phrasing force a full research-report answer.
+ // The user never has to phrase things a special way — see assistant_intent_triggers.mjs.
+ const directives=options.directives;
+ if(directives&&(directives.forceTable||directives.exhaustive||directives.hasCriteria||directives.compare))
+  return {mode:"research_report",max_tokens:directives.exhaustive?2600:2300};
+ // Product/comparison/research-report questions need room for a complete,
+ // structured, evidence-backed answer (tables, sections), not a teaser.
+ const productResearch=/\b(?:ma[sș]in\w*|autoturism\w*|car\b|cars\b|vehicle|vehicul\w*|telefon\w*|smartphone|laptop\w*|tablet\w*|electroni\w*|electrocasnic\w*|aparat\w*|biciclet\w*|produs\w*|product\w*|model\b)\b/.test(text);
+ const comparisonIntent=/\b(?:compar\w*|compar[ăa]\w*|vs\.?\b|versus|cel mai bun\w*|cea mai bun\w*|best\b|top\s*\d|diferen[tț]\w*|merit[ăa]\s+s[ăa]|should i (?:buy|choose)|s[ăa] (?:aleg|cump[ăa]r)|recomand\w*|recommend)\b/.test(text);
+ if(options.priceResearch||options.individualCommerceSearch||options.individualVehicleSearch||options.propertySearch||
+    (productResearch&&(comparisonIntent||options.contextApplied===false&&text.length>60))||
+    (comparisonIntent&&text.length>80))return {mode:"research_report",max_tokens:2300};
  const detailed=/\b(?:detaliaz\w*|detaliat\w*|pe larg|pas cu pas|in profunzime|explic\w*|analiz\w*|exhaustiv\w*|elaboreaz\w*|write (?:a |an )?(?:detailed|long)|in depth|step by step|comprehensive|compare\w*|compar\w*|argumenteaza|argument\w*|fa (?:o |un )?(?:lista|tabel)|list\w*|enumera\w*|intreg\w*|complet\w*|multiple examples)\b/.test(text);
  const complex=/\b(?:medical|medic\w*|simptom\w*|tratament\w*|health|medication|diagnos\w*|surgery|juridic\w*|legal|drept\w*|statut\w*|reglement\w*|lege\w*|law|conflict\w*|razboi|war|politic\w*|geopolitic\w*|international\w*|eveniment\w*|stiri\w*|news|calculeaza\w*|calcule\w*|calcul\w*|program\w*|cod\b|code\b|retet\w*|recipe\w*)\b/.test(text);
  // An explicit request for details/more information deserves a full, structured answer,

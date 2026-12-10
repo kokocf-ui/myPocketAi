@@ -1,3 +1,4 @@
+import {mockOfflineUiTranslation} from './tests_browser_fixture_network.mjs';
 import assert from 'node:assert/strict';
 import {createServer} from 'node:http';
 import {pathToFileURL} from 'node:url';
@@ -33,7 +34,8 @@ try{
   }
   return route.request().url().startsWith('http://127.0.0.1:')?route.continue():route.abort();
  });
- await page.goto('http://127.0.0.1:'+server.address().port+'/?nativeLaunch=1');
+ await mockOfflineUiTranslation(page);
+  await page.goto('http://127.0.0.1:'+server.address().port+'/?nativeLaunch=1');
  await page.evaluate(()=>window.__nationalBack.init());
  const field=page.locator('.journey-one-field-input');
  await page.waitForFunction(()=>document.querySelector('.journey-one-field-input')?.value==='Mill Lane, Test town');

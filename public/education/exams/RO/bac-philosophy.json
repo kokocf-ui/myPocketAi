@@ -79,7 +79,15 @@
      "Determinismul contestă libertatea voinței."
     ],
     "formulas": [],
-    "example": "Sartre: lașul nu se naște laș, ci devine laș prin faptele sale."
+    "example": "Sartre: lașul nu se naște laș, ci devine laș prin faptele sale.",
+    "advanced": {
+     "points": [
+      "Condiția umană: libertate și determinism (existențialiștii — Sartre: „condamnat să fie liber”); sensul vieții prin proiecte și valori.",
+      "Persoana: conștiință de sine, alteritate (ceilalți definesc eul), corp vs minte (dualismul lui Descartes).",
+      "Nevoile: materiale, spirituale (Maslow: piramida de la fiziologic la autoactualizare)."
+     ],
+     "example": "Exemplu avansat: Sartre: chiar și refuzul de a alege este o alegere — libertatea este totală, dar răspunderea aparține individului; exemplul: un tânăr care amână alegerea carierei alege amânarea."
+    }
    }
   },
   {
@@ -94,7 +102,15 @@
      "Relativismul moral neagă criteriile universale."
     ],
     "formulas": [],
-    "example": "Negustorul onest din interes acționează conform datoriei, nu din datorie."
+    "example": "Negustorul onest din interes acționează conform datoriei, nu din datorie.",
+    "advanced": {
+     "points": [
+      "Etica: deontologică (Kant — datoria, imperativul categoric), teleologică (consecințele — utilitarismul), virtuții (Aristotel — justa măsură).",
+      "Valorile: adevăr, bine, frumos; normele morale vs legi; conștiința morală; responsabilitatea.",
+      "Probleme: liberul arbitru, fericirea (Epicur plăcerile moderate), sacrificiul, dreptatea (Rawls — vălul ignoranței)."
+     ],
+     "example": "Exemplu avansat: Kant: „acționează astfel încât maxima voinței tale să poată deveni lege universală” — minciuna este imorală chiar dacă aduce beneficii, pentru că universalizarea ei ar distruge încrederea."
+    }
    }
   },
   {
@@ -109,7 +125,15 @@
      "Rawls: vălul ignoranței; Nozick: statul minimal; Berlin: libertate negativă/pozitivă."
     ],
     "formulas": [],
-    "example": "Montesquieu: separarea puterilor în stat."
+    "example": "Montesquieu: separarea puterilor în stat.",
+    "advanced": {
+     "points": [
+      "Statul: elemente (popor, teritoriu, suveranitate); forme: monarhie, republică, democrație, autoritarism; separația puterilor (Montesquieu: legislativ, executiv, judecătoresc).",
+      "Legitimarea: consimțământul (Rousseau — contractul social), tradiția, forța; drepturile omului (1789, Declarația).",
+      "Puterea: autoritate vs coerciție; cetățeanul: drepturi și obligații; statul de drept."
+     ],
+     "example": "Exemplu avansat: Montesquieu: puterea corupe absolut — separația puterilor (judecătorii independenți, parlamentul legiferează, guvernul execută) este frâna instituțională; exemplul: controlul de constituționalitate."
+    }
    }
   },
   {
@@ -124,7 +148,15 @@
      "Popper: falsificabilitatea ca criteriu al științei."
     ],
     "formulas": [],
-    "example": "Platon: mitul peșterii — de la umbre la Idei."
+    "example": "Platon: mitul peșterii — de la umbre la Idei.",
+    "advanced": {
+     "points": [
+      "Cunoașterea: raționalism (Descartes — idei înnăscute, deducție) vs empirism (Locke — tabula rasa, experiența); Kant — sinteza: experiența + formele a priori.",
+      "Adevărul: corespondență (cu realitatea), coerență (cu sistemul), pragmatic (utilitatea); știința: ipoteză, experiment, teorie.",
+      "Limitele cunoașterii: scepticismul, relativismul, condițiile subiective (percepție, limbaj)."
+     ],
+     "example": "Exemplu avansat: Descartes: „cogito ergo sum” — certitudinea gândirii ca punct de plecare; dar empiristul replică: fără experiență nu există conținut al ideilor; Kant le împacă: gândirea fără intuiție este goală."
+    }
    }
   },
   {
@@ -139,7 +171,15 @@
      "Eseul cere teză, concepte, argument, contraargument și concluzie."
     ],
     "formulas": [],
-    "example": "Nota estimată = (punctaj + 10) / 10."
+    "example": "Nota estimată = (punctaj + 10) / 10.",
+    "advanced": {
+     "points": [
+      "Cei patru piloni: omul, morala, politica, cunoașterea — fiecare cu 2–3 autori-reper (Sartre, Kant, Montesquieu, Descartes).",
+      "La grile, diferențiază școlile: deontologic vs teleologic, raționalist vs empirist.",
+      "Construiește exemple scurte pentru fiecare concept — grilele cer aplicare."
+     ],
+     "example": "Exemplu avansat: pentru o grilă despre „imperativul categoric”, identifică autorul (Kant), tipul (datorie, nu consecință) și formula (legea universală) — trei filtre care elimină variantele."
+    }
    }
   }
  ],
@@ -1429,5 +1469,5 @@
    "explanation": "Concepte: văl al ignoranței, poziție originară (Rawls), stat minimal, drepturi (Nozick). Contraargument: redistribuirea poate încălca drepturile individuale."
   }
  ],
- "version": "db4924e6ef14a37fc5b1a11838c0ae56a49cea9eb50b4e08a6cd4b4ed735cf34"
+ "version": "3947d5db80e3f4cda0b881dfdede69b7bd0d4088d710b434dfc589b428fdc2e2"
 }

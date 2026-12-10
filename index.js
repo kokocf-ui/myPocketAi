@@ -1,3 +1,5 @@
+import {DRIVING_TRACKING_SCRIPT} from './driving_tracking.mjs';
+import {completeRomanianUrbanAccessLeg} from './ro_urban_walking.mjs';
 import {mixedCompleteGroundJourney} from './mixed_complete_journey.mjs';
 import {ROUTE_NAVIGATION_SCRIPT,ROUTE_NAVIGATION_STYLE} from './route_navigation_ui.mjs';
 import {TRANSIT_VIEWPORT_SCRIPT,TRANSIT_VIEWPORT_STYLE} from './transit_viewport_ui.mjs';
@@ -35,10 +37,10 @@ import {ACCOUNT_STYLE,ACCOUNT_HTML,ACCOUNT_SCRIPT} from './account_settings_ui.m
 import {COMMUNICATION_HTML,COMMUNICATION_STYLE,COMMUNICATION_SCRIPT} from './communication_ui.mjs';
 import {ORACLE_COMMUNICATION_SCRIPT,ORACLE_COMMUNICATION_STYLE} from './oracle_communication_ui.mjs';
 import {EXAM_SPECS,EXAM_SUBJECTS,EXAM_SESSION_YEARS} from './exam_curriculum_europe.mjs';
-import {EXAM_LOCAL_BANK} from './exam_practice_bank.mjs';
 import {EXTRA_TOOLS_WORKSPACE_SCRIPT,EXTRA_TOOLS_WORKSPACE_STYLE} from './extra_tools_workspace.mjs';
 import {EXAM_UI_SCRIPT} from './exam_ui.mjs';
 import {RECIPE_READER_PAGES_UI_SCRIPT} from './recipe_reader_pages_ui.mjs';
+import {ANSWER_PAGES_UI_SCRIPT} from './assistant_answer_pages_ui.mjs';
 import {LITERATURE_TASK_UI_SCRIPT} from './literature_task_ui.mjs';
 import {EDUCATION_NATIONAL_SUBJECT_PACKS_SCRIPT} from './education_national_subject_packs.mjs';
 import {literatureLoadCountryProfile} from './literature_profile_loader.mjs';
@@ -56,13 +58,12 @@ import {EDUCATION_COUNTRY_UI_SCRIPT} from './education_country_ui.mjs';
 import {TRANSLATION_ENGINE_SCRIPT} from './translation_engine_ui.mjs';
 import {curriculumPackAssetPath,normalizeCurriculumPackTuple} from './curriculum_pack_protocol.mjs';
 import {MATH_GCSE_HIGHER_ONLY,mathGcseSelectTier,mathGcseLessonTier} from './math_gcse_tier_policy.mjs';
-import {MATH_DEPTH_STAGES, MATH_DEPTH_EN_LOWER, MATH_DEPTH_EN_UNIVERSITY, RO5_MATH_LESSONS, RO678_MATH_LESSONS, ENGLAND_Y6_MATH_LESSONS, MATH_EARLY_YEAR_BANK, mathEarlyYearEntries, FRANCE_5E_MATH_UNITS, franceGrade5eLessons, mathInDepthEntries, mathInDepthMaterial,mathCountryCourseEntries} from './math_depth_courses.mjs';
+import {RO5_MATH_LESSONS, RO678_MATH_LESSONS, mathEarlyYearEntries, franceGrade5eLessons, mathInDepthEntries, mathInDepthMaterial,mathCountryCourseEntries} from './math_depth_courses.mjs';
 import {EDUCATION_FIRST_USE_NOTICE_SCRIPT} from './education_first_use_notice.mjs';
 import {POCKET_LANGUAGES,POCKET_COUNTRY_LANGUAGES,pocketLanguageFromLocale,pocketLanguageFromCountry,pocketPreferredLanguage} from './language_first_install.mjs';
 import {EUROPEAN_UI_LOCALES,EUROPEAN_UI_TEXT_EXPRESSION} from './european_app_locales.mjs';
-import {EDUCATION_SCHOOL_YEARS,HG_SCHOOL_PLANS,HG_SCHOOL_GENERAL,HG_SCHOOL_SOURCES} from './education_school_paths.mjs';
-import {EDUCATION_WORLDWIDE_SCHEMES,EDUCATION_WORLDWIDE_FALLBACK,worldwideSchoolYears,worldwideSchoolNotice,worldwideStudyChapters} from './education_worldwide_paths.mjs';
-import {COMPUTING_LEVELS,COMPUTING_PATHS,COMPUTING_TOPICS} from './computing_curriculum.mjs';
+import {EDUCATION_SCHOOL_YEARS} from './education_school_paths.mjs';
+import {EDUCATION_WORLDWIDE_FALLBACK,worldwideSchoolYears,worldwideSchoolNotice,worldwideStudyChapters} from './education_worldwide_paths.mjs';
 import {COMPUTING_UI_SCRIPT} from './computing_ui.mjs';
 import {COMPUTING_NATIONAL_PACKS_SCRIPT} from './computing_national_packs.mjs';
 import {MATH_NATIONAL_PACKS_SCRIPT} from './math_national_packs.mjs';
@@ -72,9 +73,7 @@ import {literatureTracksForGrade,hungaryAdmissionTopicsForGrade,HUNGARY_ADMISSIO
 import {LIT_OFFLINE_THEORY} from './literature_offline_theory.mjs';
 import {VERIFIED_LITERARY_AUTHORS} from './literature_verified_authors.mjs';
 import {HG_SUBJECTS,HG_LEVELS,HG_SCOPES,HG_COUNTRIES,HG_HISTORY_TOPICS,HG_GEOGRAPHY_TOPICS,HG_SPECIALISATIONS,HG_VERIFIED_MAPS} from './history_geography_curriculum.mjs';
-import {HG_LOCAL_GUIDES} from './education_hg_lessons.mjs';
-import {HG_THEME_DATA,hgThemeFold,buildHgThemeGuide} from './education_hg_theme_guides.mjs';
-import {THEORY_ENTRIES} from './education_theory.mjs';
+import {hgThemeFold,buildHgThemeGuide} from './education_hg_theme_guides.mjs';
 import {CHEMISTRY_LEVELS, CHEMISTRY_TOPICS} from './chemistry_curriculum.mjs';
 import {CHEMISTRY_DETAILED_LESSONS} from './chemistry_detailed_lessons.mjs';
 import {CHEMISTRY_STUDY_CONCEPTS,chemistrySchoolCourseDocuments} from './chemistry_school_depth.mjs';
@@ -88,28 +87,24 @@ import {scienceExtendedTheory,SCIENCE_GUIDES,SCIENCE_FEATURED,SCIENCE_METHOD} fr
 import {SCIENCE_GUIDES_EN} from './science_english_reference_guides.mjs';
 import {SCIENCE_UNIVERSITY_TRACK_GUIDES} from './science_university_track_guides.mjs';
 import {scienceUniversityChapter} from './science_university_chapters.mjs';
-import {PHYSICS_UNIVERSITY_STUDIES} from './physics_university_studies.mjs';
-import {PHYSICS_UNIVERSITY_CORE_UNITS,physicsUniversityTopicUnits,physicsUniversityUnitMaterial} from './physics_university_learning_units.mjs';
-import {PHYSICS_UNIVERSITY_GRAPH_SPECS,physicsUniversityDiagramSpec,physicsUniversityVisualBuild} from './physics_university_visuals.mjs';
+import {physicsUniversityTopicUnits,physicsUniversityUnitMaterial} from './physics_university_learning_units.mjs';
+import {physicsUniversityDiagramSpec,physicsUniversityVisualBuild} from './physics_university_visuals.mjs';
 import {SCIENCE_EXACT_REFERENCE,scienceCheckExactExercise} from './science_exercise_verification.mjs';
 import {SCIENCE_RO_LOWER_TOPICS,SCIENCE_RO_PHYSICS_LABELS,SCIENCE_RO_BIOLOGY_LABELS,SCIENCE_RO_LESSON_EXTRAS,SCIENCE_RO_2017_SOURCE,
  scienceRoGradeTopics,scienceSchoolTopicLessons,scienceRoAnnualCoverage} from './science_ro_course_plan.mjs';
 import {scienceSchoolLessonMaterial,scienceSchoolLessonAssessment} from './science_school_lesson_material.mjs';
 import {physicsGrade6TeacherNotes} from './physics_grade6_pedagogy.mjs';
-import {PHYSICS_GRADE6_FORMULAS,physicsGrade6Formula} from './physics_grade6_formula_notes.mjs';
-import {PHYSICS_GRADE7_GUIDES,physicsGrade7TeacherGuide} from './physics_grade7_teacher_guides.mjs';
-import {PHYSICS_GRADE8_GUIDES,physicsGrade8TeacherGuide} from './physics_grade8_teacher_guides.mjs';
+import {physicsGrade6Formula} from './physics_grade6_formula_notes.mjs';
+import {physicsGrade7TeacherGuide} from './physics_grade7_teacher_guides.mjs';
+import {physicsGrade8TeacherGuide} from './physics_grade8_teacher_guides.mjs';
 import {physicsGrade6Laboratories} from './physics_grade6_labs.mjs';
-import {PHYSICS_PRACTICAL_PROTOCOLS,physicsLaboratoryYearInvestigations} from './physics_europe_practicals.mjs';
-import {UNIVERSITY_PHYSICS_INQUIRY_BANK,physicsUniversityIndependentInvestigation} from './physics_university_independent_investigations.mjs';
-import {PHYSICS_EUROPE_REFERENCE,PHYSICS_EUROPE_REFERENCES,PHYSICS_ADVISORY_TOPIC_SEQUENCES,PHYSICS_COUNTRY_YEAR_SEQUENCES,physicsCountryGradePlan} from './physics_europe_frameworks.mjs';
-import {PHYSICS_ADVISORY_OER_SOURCES,physicsAdvisoryTopicLessons} from './physics_europe_lesson_bank.mjs';
-import {PHYSICS_EUROPE_EXTRA_LESSONS} from './physics_europe_wave_measurement.mjs';
+import {physicsLaboratoryYearInvestigations} from './physics_europe_practicals.mjs';
+import {physicsUniversityIndependentInvestigation} from './physics_university_independent_investigations.mjs';
+import {physicsCountryGradePlan} from './physics_europe_frameworks.mjs';
+import {physicsAdvisoryTopicLessons} from './physics_europe_lesson_bank.mjs';
 import {PHYSICS_LOWER_ENGLISH_LESSONS} from './physics_lower_english_lessons.mjs';
-import {PHYSICS_PRIMARY_STRANDS,PHYSICS_PRIMARY_SCAFFOLDS,physicsPrimaryYearLessons} from './physics_primary_lessons.mjs';
+import {physicsPrimaryYearLessons} from './physics_primary_lessons.mjs';
 import {physicsUpperYearLessons} from './physics_upper_course.mjs';
-import {PHYSICS_UPPER_CASES} from './physics_upper_cases.mjs';
-import {PHYSICS_UPPER_CASES_EN} from './physics_upper_cases_en.mjs';
 import {SCIENCE_ADVISORY_PROGRESSION,SCIENCE_PROGRESSION_SOURCES,SCIENCE_PRIMARY_LESSON_BANK,SCIENCE_PRIMARY_ENGLISH,SCIENCE_PRIMARY_DEPTH,scienceGradeTopicPlan,scienceGradeLessonFrame} from './science_grade_progression.mjs';
 import {scienceLowerTopicContent} from './science_lower_secondary_lessons.mjs';
 import {scienceValidateSharedPack,scienceLoadSharedPack} from './science_shared_pack_loader.mjs';
@@ -126,8 +121,7 @@ import {BIOLOGY_LAB_GUIDES,BIOLOGY_UNIVERSITY_PRACTICALS,biologySchoolLabSheet,b
 import {BIOLOGY_UNIVERSITY_DEFAULT_YEARS,BIOLOGY_UNIVERSITY_CYCLE_REFERENCE,BIOLOGY_UNIVERSITY_ADVISORY_ELECTIVES,
  biologyUniversityRoutes,biologyUniversityRoute,biologyUniversityYears,biologyUniversityCourseChoices,biologyUniversityCapstoneText} from './biology_university_years.mjs';
 import {mathAdvancedVerifiedModel} from './math_advanced_verified.mjs';
-import {PHYSICS_TOPICS,PHYSICS_SPECIALIZATIONS} from './physics_curriculum.mjs';
-import {PHYSICS_LAWS,PHYSICS_LAWS_GROUPS} from './physics_laws_reference.mjs';
+import {PHYSICS_LAWS} from './physics_laws_reference.mjs';
 import {CHEMISTRY_LAWS,CHEMISTRY_LAWS_GROUPS} from './chemistry_laws_reference.mjs';
 import {PHYSICS_UNIVERSITY_PROFILES,PHYSICS_UNIVERSITY_EHEA_SOURCE,physicsUniversityRoutes,physicsUniversityYears,physicsUniversityRoute} from './physics_university_europe.mjs';
 import {PHYSICS_UNIVERSITY_ALL_COURSES,physicsUniversityCourseChoices,physicsUniversityStudyDocument} from './physics_university_study.mjs';
@@ -145,7 +139,7 @@ import {FOREIGN_LANGUAGES,FOREIGN_LEVELS,FOREIGN_TOPICS,FOREIGN_PHRASES,ANCIENT_
 import {MODERN_OUTCOMES,CLASSICAL_OUTCOMES,TOPIC_GOALS,foreignStudyPlan,foreignStudyRubric,foreignStudyReview,foreignStudyDue,foreignStudyPlacementQuestions,foreignStudyPlacementResult} from './foreign_languages_learning.mjs';
 import {FOREIGN_TOPIC_EXAMPLES,FOREIGN_CLASSICAL_VARIANTS} from './foreign_languages_examples.mjs';
 /**
- * myPocket AI — Frontend v1.0.173 — readable country profiles, major cities and verified tourist sights; chronological transit choices; individual event source links and dated evidence tables; identify Workers AI model in expandable latency breakdown; visible response duration and city sights; end-to-end request timing including failures; recipe intent skips GPS, frontend latency diagnostics; route count preserved, network retry, corrected inline regex; reliable GPS requests, route context and map display
+ * myPocket AI — Frontend v1.0.185 — RO university admission preparation: six original training banks (UBB Drept logical reasoning, UAIC/UVT computing C/C++, UAIC/UPB mathematics, UPB P2 physics, UMF biology and organic chemistry) with verified 2026 structures and official past-paper links, UMF Cluj and Carol Davila admission entries with explicit review statuses; RO EN/BAC 2027 second fixed training papers per profile and expanded admission inventory with explicit review statuses; 17 canonical-author study guides and contextual admission bibliographies; readable country profiles, major cities and verified tourist sights; chronological transit choices; individual event source links and dated evidence tables; identify Workers AI model in expandable latency breakdown; visible response duration and city sights; end-to-end request timing including failures; recipe intent skips GPS, frontend latency diagnostics; route count preserved, network retry, corrected inline regex; reliable GPS requests, route context and map display
  * v1.0.54: language menu adds Russian and Polish; add localized UI labels. Previously: thicker raised 3D card surfaces, beveled edges, layered shadows and dimensional illustrative icon treatment; preserve existing avatar asset and behavior, navigation, localization, GPS, routing and speech capture.
  * Clean-room implementation: single Cloudflare Worker serving a self-contained mobile UI.
  * Sections: configuration, markup, styles, state, navigation, chat, speech, avatar, modules, startup.
@@ -154,7 +148,7 @@ import {FOREIGN_TOPIC_EXAMPLES,FOREIGN_CLASSICAL_VARIANTS} from './foreign_langu
  */
 const APP = Object.freeze({
   name: "myPocket AI",
-  version: "1.0.173",
+    version: "1.0.196",
   apiUrl: "/api/chat",
   defaultLanguage: "ro",
   maxMessageLength: 4000,
@@ -840,8 +834,21 @@ const AVATAR_DATA = "data:image/webp;base64," +
     "tiq5p+3s/MpwfFCUOCyZ0CRMC63RepABvI6IcITbXIgzZ6vkAAAA",
   ].join("");
 
+/* The wire document serves CSS minified: comments and readability whitespace
+   are stripped from real <style> blocks only. Script bodies are skipped so
+   runtime-injected <style> strings inside JS stay byte-identical. */
+function pocketMinifyCss(doc){
+ return doc.split(/(<script\b[^>]*>[\s\S]*?<\/script>)/g).map(part=>
+  part.startsWith('<script')?part:part.replace(/<style\b[^>]*>([\s\S]*?)<\/style>/g,(tag,css)=>
+   tag.slice(0,tag.indexOf('>')+1)+css
+    .replace(/\/\*[\s\S]*?\*\//g,'')
+    .replace(/\s*\n\s*/g,' ')
+    .replace(/\s*\{\s*/g,'{')
+    .replace(/\s*\}\s*/g,'}')
+    .replace(/\s*;\s*/g,';')+'</style>')).join('');
+}
 function htmlDocument() {
-return `<!doctype html>
+return pocketMinifyCss(`<!doctype html>
 <html lang="ro" class="pocket-boot">
 <head>
 <meta charset="utf-8">
@@ -8750,6 +8757,7 @@ function scienceJourneyShowChoices(stage){
   stage==='years'?
   educationCountrySelection.label+' · '+
    learningLabel('Selectează clasa sau anul pentru materia aleasă.','Choose the grade or school year for the selected subject.')+
+   (typeof eduCountryCurriculumNote==='function'?' '+eduCountryCurriculumNote(educationCountrySelection.code):'')+
    (scienceJourney.subject==='astronomy'?
     ' '+learningLabel('Astronomia poate fi integrată în alte discipline; o programă mai veche nu încetează automat să fie valabilă.','Astronomy can be taught within other subjects; older programmes do not automatically expire.'):'')+
    (educationCountrySelection.code!=='RO'?
@@ -8882,7 +8890,7 @@ function scienceJourneyShowChoices(stage){
     for(const [position,year] of years.entries()){
      const tile=document.createElement('button');tile.type='button';
      tile.className='secondary-btn science-year-tile';
-     tile.textContent=learningLabel(year.ro,year.en);
+     tile.textContent=typeof learningLabelNative==='function'?learningLabelNative(year.ro,year.en,year.native,year.nativeLang):learningLabel(year.ro,year.en);
     if(scienceJourney.subject==='physics'&&group.schoolStage==='lower'){
      const countryPlan=SCIENCE_GRADE_TOPIC_PLAN({
       country:educationCountrySelection.code,subject:'physics',stage:'lower',
@@ -9030,6 +9038,36 @@ function scienceJourneyShowChoices(stage){
  requestAnimationFrame(()=>{document.querySelector('main.page')?.scrollTo(0,0);scienceFitViewport()});
 }
 
+// Math depth curriculum (303 KB) is fetched on demand instead of shipping in the HTML.
+// Declared before the MATH_LEVELS slice so region-isolated tests can inject the data.
+let MATH_DEPTH_STAGES={},MATH_DEPTH_EN_LOWER=[],MATH_DEPTH_EN_UNIVERSITY=[],ENGLAND_Y6_MATH_LESSONS=[],MATH_EARLY_YEAR_BANK={},FRANCE_5E_MATH_UNITS={};
+let mathDepthPromise=null;
+function mathDepthLoad(){
+ if(mathDepthPromise)return mathDepthPromise;
+ mathDepthPromise=fetch('/education/math/depth-v1/math-depth.json',{cache:'no-store'})
+  .then(response=>{if(!response.ok)throw Error('math_depth_unavailable');return response.json()})
+  .then(pack=>{if(!pack||typeof pack.stages!=='object'||!Array.isArray(pack.enLower)||!Array.isArray(pack.enUniversity)||!Array.isArray(pack.englandY6)||typeof pack.earlyYearBank!=='object'||typeof pack.france5e!=='object')throw Error('math_depth_invalid');
+   MATH_DEPTH_STAGES=pack.stages;MATH_DEPTH_EN_LOWER=pack.enLower;MATH_DEPTH_EN_UNIVERSITY=pack.enUniversity;
+   ENGLAND_Y6_MATH_LESSONS=pack.englandY6;MATH_EARLY_YEAR_BANK=pack.earlyYearBank;FRANCE_5E_MATH_UNITS=pack.france5e;return pack})
+  .catch(error=>{mathDepthPromise=null;throw error});
+ return mathDepthPromise;
+}
+try{mathDepthLoad().catch(()=>{})}catch{}
+// Education theory catalog (239 KB) is fetched on demand instead of shipping in the HTML.
+let EDUCATION_THEORY_DATA=[];
+let theoryEntriesPromise=null;
+function theoryLoad(){
+ if(theoryEntriesPromise)return theoryEntriesPromise;
+ theoryEntriesPromise=fetch('/education/theory/entries-v1/theory-entries.json',{cache:'no-store'})
+  .then(response=>{if(!response.ok)throw Error('theory_entries_unavailable');return response.json()})
+  .then(pack=>{if(!pack||!Array.isArray(pack.entries))throw Error('theory_entries_invalid');
+   EDUCATION_THEORY_DATA=pack.entries;
+   EXAM_THEORY_DATA=Object.fromEntries(['math','physics','chemistry','biology','astronomy'].map(id=>[id,EDUCATION_THEORY_DATA.filter(e=>e.subject===id).slice(0,40)]));
+   return pack})
+  .catch(error=>{theoryEntriesPromise=null;throw error});
+ return theoryEntriesPromise;
+}
+try{theoryLoad().catch(()=>{})}catch{}
 const MATH_LEVELS=[
  {id:'beginner',ro:'Începător',en:'Beginner',scopeRo:'Primar și gimnaziu · clasele I–VIII',scopeEn:'Primary & lower secondary · grades 1–8'},
  {id:'intermediate',ro:'Mediu',en:'Intermediate',scopeRo:'Liceu · clasele IX–XII',scopeEn:'Upper secondary · grades 9–12'},
@@ -9068,19 +9106,13 @@ const educationLoadStudyPack=${educationLoadStudyPack.toString()};
 const foreignResourceKey=${foreignResourceKey.toString()};
 const foreignValidateResource=${foreignValidateResource.toString()};
 const foreignLoadResource=${foreignLoadResource.toString()};
-const MATH_DEPTH_STAGES=${JSON.stringify(MATH_DEPTH_STAGES)};
-const MATH_DEPTH_EN_LOWER=${JSON.stringify(MATH_DEPTH_EN_LOWER)};
-const MATH_DEPTH_EN_UNIVERSITY=${JSON.stringify(MATH_DEPTH_EN_UNIVERSITY)};
 const RO5_MATH_LESSONS=[];
 const RO678_MATH_LESSONS=Object.create(null);
-const ENGLAND_Y6_MATH_LESSONS=${JSON.stringify(ENGLAND_Y6_MATH_LESSONS)};
 const MATH_GCSE_HIGHER_ONLY=${JSON.stringify(MATH_GCSE_HIGHER_ONLY)};
 ${mathGcseSelectTier.toString()}
 ${mathGcseLessonTier.toString()}
 let mathGcseTier='foundation';
-const MATH_EARLY_YEAR_BANK=${JSON.stringify(MATH_EARLY_YEAR_BANK)};
 ${mathEarlyYearEntries.toString()}
-const FRANCE_5E_MATH_UNITS=${JSON.stringify(FRANCE_5E_MATH_UNITS)};
 ${franceGrade5eLessons.toString()}
 ${mathInDepthEntries.toString()}
 ${mathCountryCourseEntries.toString()}
@@ -9745,7 +9777,6 @@ function mathSubjectsForLevel(level){
  return MATH_TOPICS.filter(topic=>topic.levels.includes(level)&&educationMathAllowed(topic));
 }
 
-const EDUCATION_THEORY_DATA=${JSON.stringify(THEORY_ENTRIES)};
 const SCIENCE_ADVISORY_PROGRESSION=${JSON.stringify(SCIENCE_ADVISORY_PROGRESSION)};
 const SCIENCE_PROGRESSION_SOURCES=${JSON.stringify(SCIENCE_PROGRESSION_SOURCES)};
 const SCIENCE_PRIMARY_LESSON_BANK=${JSON.stringify(SCIENCE_PRIMARY_LESSON_BANK)};
@@ -9763,37 +9794,37 @@ const SCIENCE_RO_BIOLOGY_LABELS=${JSON.stringify(SCIENCE_RO_BIOLOGY_LABELS)};
 const SCIENCE_RO_LESSON_EXTRAS=Object.create(null);
 const SCIENCE_RO_2017_SOURCE=${JSON.stringify(SCIENCE_RO_2017_SOURCE)};
 const scienceRoGradeTopics=${scienceRoGradeTopics.toString()};
-const PHYSICS_ADVISORY_OER_SOURCES=${JSON.stringify(PHYSICS_ADVISORY_OER_SOURCES)};
-const PHYSICS_EUROPE_EXTRA_LESSONS=${JSON.stringify(PHYSICS_EUROPE_EXTRA_LESSONS)};
+let PHYSICS_ADVISORY_OER_SOURCES;
+let PHYSICS_EUROPE_EXTRA_LESSONS;
 const PHYSICS_LOWER_ENGLISH_LESSONS=Object.create(null);
 const physicsAdvisoryTopicLessons=${physicsAdvisoryTopicLessons.toString()};
-const PHYSICS_PRIMARY_STRANDS=${JSON.stringify(PHYSICS_PRIMARY_STRANDS)};
-const PHYSICS_PRIMARY_SCAFFOLDS=${JSON.stringify(PHYSICS_PRIMARY_SCAFFOLDS)};
+let PHYSICS_PRIMARY_STRANDS;
+let PHYSICS_PRIMARY_SCAFFOLDS;
 const physicsPrimaryYearLessons=${physicsPrimaryYearLessons.toString()};
-const PHYSICS_UPPER_CASES=${JSON.stringify(PHYSICS_UPPER_CASES)};
-const PHYSICS_UPPER_CASES_EN=${JSON.stringify(PHYSICS_UPPER_CASES_EN)};
+let PHYSICS_UPPER_CASES;
+let PHYSICS_UPPER_CASES_EN;
 const physicsUpperYearLessons=${physicsUpperYearLessons.toString()};
 const scienceSchoolTopicLessons=${scienceSchoolTopicLessons.toString()};
 const scienceRoAnnualCoverage=${scienceRoAnnualCoverage.toString()};
 const physicsGrade6TeacherNotes=${physicsGrade6TeacherNotes.toString()};
-const PHYSICS_GRADE6_FORMULAS=${JSON.stringify(PHYSICS_GRADE6_FORMULAS)};
+let PHYSICS_GRADE6_FORMULAS;
 const physicsGrade6Formula=${physicsGrade6Formula.toString()};
-const PHYSICS_GRADE7_GUIDES=${JSON.stringify(PHYSICS_GRADE7_GUIDES)};
+let PHYSICS_GRADE7_GUIDES;
 const physicsGrade7TeacherGuide=${physicsGrade7TeacherGuide.toString()};
-const PHYSICS_GRADE8_GUIDES=${JSON.stringify(PHYSICS_GRADE8_GUIDES)};
+let PHYSICS_GRADE8_GUIDES;
 const physicsGrade8TeacherGuide=${physicsGrade8TeacherGuide.toString()};
 const physicsGrade6Laboratories=${physicsGrade6Laboratories.toString()};
-const PHYSICS_PRACTICAL_PROTOCOLS=${JSON.stringify(PHYSICS_PRACTICAL_PROTOCOLS)};
+let PHYSICS_PRACTICAL_PROTOCOLS;
 const physicsLaboratoryYearInvestigations=${physicsLaboratoryYearInvestigations.toString()};
-const UNIVERSITY_PHYSICS_INQUIRY_BANK=${JSON.stringify(UNIVERSITY_PHYSICS_INQUIRY_BANK)};
+let UNIVERSITY_PHYSICS_INQUIRY_BANK;
 const physicsUniversityIndependentInvestigation=${physicsUniversityIndependentInvestigation.toString()};
 const scienceSchoolLessonMaterial=${scienceSchoolLessonMaterial.toString()};
 const scienceSchoolLessonAssessment=${scienceSchoolLessonAssessment.toString()};
 const scienceCheckExactExercise=${scienceCheckExactExercise.toString()};
-const PHYSICS_EUROPE_REFERENCE=${JSON.stringify(PHYSICS_EUROPE_REFERENCE)};
-const PHYSICS_EUROPE_REFERENCES=${JSON.stringify(PHYSICS_EUROPE_REFERENCES)};
-const PHYSICS_ADVISORY_TOPIC_SEQUENCES=${JSON.stringify(PHYSICS_ADVISORY_TOPIC_SEQUENCES)};
-const PHYSICS_COUNTRY_YEAR_SEQUENCES=${JSON.stringify(PHYSICS_COUNTRY_YEAR_SEQUENCES)};
+let PHYSICS_EUROPE_REFERENCE;
+let PHYSICS_EUROPE_REFERENCES;
+let PHYSICS_ADVISORY_TOPIC_SEQUENCES;
+let PHYSICS_COUNTRY_YEAR_SEQUENCES;
 const physicsCountryGradePlan=${physicsCountryGradePlan.toString()};
 const CHEMISTRY_EUROPE_REFERENCES=${JSON.stringify(CHEMISTRY_EUROPE_REFERENCES)};
 const CHEMISTRY_NOT_OFFERED_LOWER_YEARS=${JSON.stringify(CHEMISTRY_NOT_OFFERED_LOWER_YEARS)};
@@ -9812,19 +9843,19 @@ const biologyYearUnits=${biologyYearUnits.toString()};
 const biologyYearTopicIds=${biologyYearTopicIds.toString()};
 const SCIENCE_GRADE_TOPIC_PLAN=${scienceGradeTopicPlan.toString()};
 const SCIENCE_GRADE_LESSON_FRAME=${scienceGradeLessonFrame.toString()};
-const PHYSICS_TOPIC_DATA=${JSON.stringify(PHYSICS_TOPICS)};
+let PHYSICS_TOPIC_DATA;
 const PHYSICS_LAWS_DATA=[];
-const PHYSICS_LAW_GROUPS=${JSON.stringify(PHYSICS_LAWS_GROUPS)};
+let PHYSICS_LAW_GROUPS;
 const CHEMISTRY_LAWS_DATA=[];
 const CHEMISTRY_LAW_GROUPS=${JSON.stringify(CHEMISTRY_LAWS_GROUPS)};
 const ASTRONOMY_LAWS_DATA=[];
 const ASTRONOMY_LAW_GROUPS=${JSON.stringify(ASTRONOMY_LAWS_GROUPS)};
-const PHYSICS_UNIVERSITY_PROFILES=${JSON.stringify(PHYSICS_UNIVERSITY_PROFILES)};
-const PHYSICS_UNIVERSITY_EHEA_SOURCE=${JSON.stringify(PHYSICS_UNIVERSITY_EHEA_SOURCE)};
+let PHYSICS_UNIVERSITY_PROFILES;
+let PHYSICS_UNIVERSITY_EHEA_SOURCE;
 const physicsUniversityRoutes=${physicsUniversityRoutes.toString()};
 const physicsUniversityRoute=${physicsUniversityRoute.toString()};
 const physicsUniversityYears=${physicsUniversityYears.toString()};
-const PHYSICS_UNIVERSITY_ALL_COURSES=${JSON.stringify(PHYSICS_UNIVERSITY_ALL_COURSES)};
+let PHYSICS_UNIVERSITY_ALL_COURSES;
 const physicsUniversityCourseChoices=${physicsUniversityCourseChoices.toString()};
 const physicsUniversityStudyDocument=${physicsUniversityStudyDocument.toString()};
 const ASTRONOMY_TOPIC_DATA=${JSON.stringify(ASTRONOMY_TOPICS)};
@@ -9857,16 +9888,49 @@ const astronomyUniversityYears=${astronomyUniversityYears.toString()};
 const astronomyUniversityCourseChoices=${astronomyUniversityCourseChoices.toString()};
 const astronomyUniversityStudyText=${astronomyUniversityStudyText.toString()};
 const astronomyUniversityProjectText=${astronomyUniversityProjectText.toString()};
-const PHYSICS_SPECIALTY_DATA=${JSON.stringify(PHYSICS_SPECIALIZATIONS)};
+let PHYSICS_SPECIALTY_DATA;
 const PHYSICS_SOLVE_VERIFIED=${physicsVerifiedExercise.toString()};
 const SCIENCE_GUIDES=${JSON.stringify(SCIENCE_GUIDES)};
 const SCIENCE_GUIDES_EN=${JSON.stringify(SCIENCE_GUIDES_EN)};
 const SCIENCE_UNIVERSITY_TRACK_GUIDES=${JSON.stringify(SCIENCE_UNIVERSITY_TRACK_GUIDES)};
-const PHYSICS_UNIVERSITY_STUDIES=${JSON.stringify(PHYSICS_UNIVERSITY_STUDIES)};
-const PHYSICS_UNIVERSITY_CORE_UNITS=${JSON.stringify(PHYSICS_UNIVERSITY_CORE_UNITS)};
+let PHYSICS_UNIVERSITY_STUDIES;
+let PHYSICS_UNIVERSITY_CORE_UNITS;
 const physicsUniversityTopicUnits=${physicsUniversityTopicUnits.toString()};
 const physicsUniversityUnitMaterial=${physicsUniversityUnitMaterial.toString()};
-const PHYSICS_UNIVERSITY_GRAPH_SPECS=${JSON.stringify(PHYSICS_UNIVERSITY_GRAPH_SPECS)};
+let PHYSICS_UNIVERSITY_GRAPH_SPECS;
+function physicsPackLoad(){
+ try{
+  return fetch('/education/science/physics-v1/physics-pack.json').then(function(r){return r.json()}).then(function(pack){
+   if(pack&&typeof pack==='object'){
+   PHYSICS_ADVISORY_OER_SOURCES=pack.PHYSICS_ADVISORY_OER_SOURCES;
+   PHYSICS_EUROPE_EXTRA_LESSONS=pack.PHYSICS_EUROPE_EXTRA_LESSONS;
+   PHYSICS_PRIMARY_STRANDS=pack.PHYSICS_PRIMARY_STRANDS;
+   PHYSICS_PRIMARY_SCAFFOLDS=pack.PHYSICS_PRIMARY_SCAFFOLDS;
+   PHYSICS_UPPER_CASES=pack.PHYSICS_UPPER_CASES;
+   PHYSICS_UPPER_CASES_EN=pack.PHYSICS_UPPER_CASES_EN;
+   PHYSICS_GRADE6_FORMULAS=pack.PHYSICS_GRADE6_FORMULAS;
+   PHYSICS_GRADE7_GUIDES=pack.PHYSICS_GRADE7_GUIDES;
+   PHYSICS_GRADE8_GUIDES=pack.PHYSICS_GRADE8_GUIDES;
+   PHYSICS_PRACTICAL_PROTOCOLS=pack.PHYSICS_PRACTICAL_PROTOCOLS;
+   UNIVERSITY_PHYSICS_INQUIRY_BANK=pack.UNIVERSITY_PHYSICS_INQUIRY_BANK;
+   PHYSICS_EUROPE_REFERENCE=pack.PHYSICS_EUROPE_REFERENCE;
+   PHYSICS_EUROPE_REFERENCES=pack.PHYSICS_EUROPE_REFERENCES;
+   PHYSICS_ADVISORY_TOPIC_SEQUENCES=pack.PHYSICS_ADVISORY_TOPIC_SEQUENCES;
+   PHYSICS_COUNTRY_YEAR_SEQUENCES=pack.PHYSICS_COUNTRY_YEAR_SEQUENCES;
+   PHYSICS_TOPIC_DATA=pack.PHYSICS_TOPIC_DATA;
+   PHYSICS_LAW_GROUPS=pack.PHYSICS_LAW_GROUPS;
+   PHYSICS_SPECIALTY_DATA=pack.PHYSICS_SPECIALTY_DATA;
+   PHYSICS_UNIVERSITY_PROFILES=pack.PHYSICS_UNIVERSITY_PROFILES;
+   PHYSICS_UNIVERSITY_EHEA_SOURCE=pack.PHYSICS_UNIVERSITY_EHEA_SOURCE;
+   PHYSICS_UNIVERSITY_ALL_COURSES=pack.PHYSICS_UNIVERSITY_ALL_COURSES;
+   PHYSICS_UNIVERSITY_STUDIES=pack.PHYSICS_UNIVERSITY_STUDIES;
+   PHYSICS_UNIVERSITY_CORE_UNITS=pack.PHYSICS_UNIVERSITY_CORE_UNITS;
+   PHYSICS_UNIVERSITY_GRAPH_SPECS=pack.PHYSICS_UNIVERSITY_GRAPH_SPECS;
+   }
+  }).catch(function(){});
+ }catch(e){return Promise.resolve()}
+}
+try{physicsPackLoad().catch(()=>{})}catch(e){}
 const physicsUniversityDiagramSpec=${physicsUniversityDiagramSpec.toString()};
 const physicsUniversityVisualBuild=${physicsUniversityVisualBuild.toString()};
 let physicsUniversitySelectedLessonIndex=0;
@@ -13566,6 +13630,10 @@ function learningLabel(ro,en){
  }
  return en||ro;
 }
+function learningLabelNative(ro,en,native='',nativeLang=''){
+ if(native&&nativeLang===(state.language||'ro'))return native;
+ return learningLabel(ro,en);
+}
 function renderLearningSubjects(){
  // Discard the old page scroll inherited from the previous subject screen.
  const educationPage=document.querySelector('main.page');
@@ -14150,8 +14218,17 @@ const UNIVERSITY_PROGRAM_OPTIONS_DATA=${JSON.stringify(UNIVERSITY_PROGRAM_OPTION
 const UNIVERSITY_ADMISSION_ENTRIES_DATA=${JSON.stringify(UNIVERSITY_ADMISSION_ENTRIES)};
 const EXAM_SUBJECTS_DATA=${JSON.stringify(EXAM_SUBJECTS)};
 const EXAM_SESSION_YEARS_DATA=${JSON.stringify(EXAM_SESSION_YEARS)};
-const EXAM_PRACTICE_DATA=${JSON.stringify(EXAM_LOCAL_BANK)};
-const EXAM_THEORY_DATA=Object.fromEntries(['math','physics','chemistry','biology','astronomy'].map(id=>[id,(typeof EDUCATION_THEORY_DATA!=='undefined'?EDUCATION_THEORY_DATA:[]).filter(e=>e.subject===id).slice(0,40)]));
+let EXAM_PRACTICE_DATA={};
+function examBankLoad(){
+ try{
+  return fetch('/education/exam/bank-v1/exam-bank.json').then(function(r){return r.json()}).then(function(pack){
+   if(pack&&typeof pack.bank==='object'&&pack.bank){EXAM_PRACTICE_DATA=pack.bank}
+   return EXAM_PRACTICE_DATA;
+  }).catch(function(){return EXAM_PRACTICE_DATA});
+ }catch(e){return Promise.resolve(EXAM_PRACTICE_DATA)}
+}
+try{examBankLoad().catch(()=>{})}catch(e){}
+let EXAM_THEORY_DATA=Object.fromEntries(['math','physics','chemistry','biology','astronomy'].map(id=>[id,(typeof EDUCATION_THEORY_DATA!=='undefined'?EDUCATION_THEORY_DATA:[]).filter(e=>e.subject===id).slice(0,40)]));
 const practicalValidatePack=${practicalValidatePack.toString()};
 const practicalLoadPack=${practicalLoadPack.toString()};
 const practicalCheckpointCorrect=${practicalCheckpointCorrect.toString()};
@@ -14163,21 +14240,65 @@ const PRACTICAL_GUIDES_DATA={};
 const PRACTICAL_SYLLABI_DATA=[];
 const PRACTICAL_DEPTH_DATA={};
 const PRACTICAL_LEVELS_DATA=${JSON.stringify(PRACTICAL_LEVELS)};
-const COMPUTING_LEVELS_DATA=${JSON.stringify(COMPUTING_LEVELS)};
-const COMPUTING_PATHS_DATA=${JSON.stringify(COMPUTING_PATHS)};
-const COMPUTING_TOPICS_DATA=${JSON.stringify(COMPUTING_TOPICS)};
+// Computing curriculum (94 KB) is fetched on demand instead of shipping in the HTML.
+let COMPUTING_LEVELS_DATA=[],COMPUTING_PATHS_DATA=[],COMPUTING_TOPICS_DATA=[];
+let computingCurriculumPromise=null;
+function computingLoadCurriculum(){
+ if(computingCurriculumPromise)return computingCurriculumPromise;
+ computingCurriculumPromise=fetch('/education/computing/curriculum-v1/computing.json',{cache:'no-store'})
+  .then(response=>{if(!response.ok)throw Error('computing_curriculum_unavailable');return response.json()})
+  .then(pack=>{if(!pack||!Array.isArray(pack.levels)||!Array.isArray(pack.paths)||!Array.isArray(pack.topics))throw Error('computing_curriculum_invalid');
+   COMPUTING_LEVELS_DATA=pack.levels;COMPUTING_PATHS_DATA=pack.paths;COMPUTING_TOPICS_DATA=pack.topics;return pack})
+  .catch(error=>{computingCurriculumPromise=null;throw error});
+ return computingCurriculumPromise;
+}
+try{computingLoadCurriculum().catch(()=>{})}catch{}
+function pocketLazyData(url,apply){
+ let promise=null;
+ const load=()=>promise||(promise=fetch(url,{cache:'no-store'})
+  .then(response=>{if(!response.ok)throw Error('lazy_data_unavailable');return response.json()})
+  .then(pack=>{apply(pack);return pack})
+  .catch(error=>{promise=null;throw error}));
+ return load;
+}
 const HG_SUBJECT_DATA=${JSON.stringify(HG_SUBJECTS)};
 const EDUCATION_SCHOOL_YEARS_DATA=${JSON.stringify(EDUCATION_SCHOOL_YEARS)};
-const EDUCATION_WORLDWIDE_SCHEMES=${JSON.stringify(EDUCATION_WORLDWIDE_SCHEMES)};
+// Worldwide school schemes (78 KB) are fetched on demand; the small ISCED
+// fallback stays inline so grade lists keep a graceful degraded path.
+let EDUCATION_WORLDWIDE_SCHEMES={};
+let worldwideSchemesPromise=null;
+function worldwideLoad(){
+ if(worldwideSchemesPromise)return worldwideSchemesPromise;
+ worldwideSchemesPromise=fetch('/education/worldwide/schemes-v1/worldwide-schemes.json',{cache:'no-store'})
+  .then(response=>{if(!response.ok)throw Error('worldwide_schemes_unavailable');return response.json()})
+  .then(pack=>{if(!pack||typeof pack.schemes!=='object')throw Error('worldwide_schemes_invalid');
+   EDUCATION_WORLDWIDE_SCHEMES=pack.schemes;return pack})
+  .catch(error=>{worldwideSchemesPromise=null;throw error});
+ return worldwideSchemesPromise;
+}
+try{worldwideLoad().catch(()=>{})}catch{}
 const fallback=${JSON.stringify(EDUCATION_WORLDWIDE_FALLBACK)};
 const worldwideSchoolYears=${worldwideSchoolYears.toString()};
 const worldwideSchoolNotice=${worldwideSchoolNotice.toString()};
 const worldwideStudyChapters=${worldwideStudyChapters.toString()};
-const HG_SCHOOL_PLANS_DATA=${JSON.stringify(HG_SCHOOL_PLANS)};
-const HG_SCHOOL_GENERAL_DATA=${JSON.stringify(HG_SCHOOL_GENERAL)};
-const HG_SCHOOL_SOURCES_DATA=${JSON.stringify(HG_SCHOOL_SOURCES)};
-const HG_LOCAL_GUIDES_DATA=${JSON.stringify(HG_LOCAL_GUIDES)};
-const HG_THEME_DATA=${JSON.stringify(HG_THEME_DATA)};
+// HG school paths (510 KB) are fetched on demand instead of shipping in the HTML.
+let HG_SCHOOL_PLANS_DATA={},HG_SCHOOL_GENERAL_DATA={},HG_SCHOOL_SOURCES_DATA={};
+const hgSchoolPathsLoad=pocketLazyData('/education/hg/school-plans-v1/hg-school-plans.json',pack=>{
+ if(!pack||!pack.plans||!pack.general||!pack.sources)throw Error('hg_school_paths_invalid');
+ HG_SCHOOL_PLANS_DATA=pack.plans;HG_SCHOOL_GENERAL_DATA=pack.general;HG_SCHOOL_SOURCES_DATA=pack.sources;
+});
+hgSchoolPathsLoad().catch(()=>{});
+let HG_LOCAL_GUIDES_DATA={};
+let HG_THEME_DATA=[];
+function hgGuidesLoad(){
+ try{
+  return Promise.all([
+   fetch('/education/hg/local-guides-v1/hg-local-guides.json').then(function(r){return r.json()}).then(function(pack){if(pack&&pack.guides&&typeof pack.guides==='object'){HG_LOCAL_GUIDES_DATA=pack.guides}}),
+   fetch('/education/hg/theme-v1/hg-theme.json').then(function(r){return r.json()}).then(function(pack){if(pack&&Array.isArray(pack.theme)){HG_THEME_DATA=pack.theme}})
+  ]).catch(function(){});
+ }catch(e){return Promise.resolve()}
+}
+try{hgGuidesLoad().catch(()=>{})}catch(e){}
 const hgThemeFold=${hgThemeFold.toString()};
 const buildHgThemeGuide=${buildHgThemeGuide.toString()};
 const HG_LEVEL_DATA=${JSON.stringify(HG_LEVELS)};
@@ -14761,7 +14882,7 @@ function languageOpen(stage){
 
 // History & Geography: independent curriculum pathway, country and region.
 let hgJourney={stage:'subjects',subject:null,scope:'world',country:null,region:'',level:null,grade:null,speciality:null,topic:null,year:null,mapType:'political',busy:false,showSolutions:false};
-const hgL=(ro,en)=>learningLabel(ro,en);
+const hgL=(ro,en,native,nativeLang)=>learningLabelNative(ro,en,native,nativeLang);
 function hgBtn(label,fn,cls='secondary-btn'){const b=document.createElement('button');b.type='button';b.className=cls;b.textContent=label;b.onclick=fn;return b}
 function hgCountry(){return hgCountryOptions().find(x=>x.id===hgJourney.country)}
 function hgSubject(){return HG_SUBJECT_DATA.find(x=>x.id===hgJourney.subject)}
@@ -14881,7 +15002,7 @@ function hgOpen(stage){
  }[stage]||''));
  host.append(panel);
  const list=(items,callback)=>{const holder=document.createElement('div');holder.className='hg-choice-list';
-  for(const opt of items){const btn=hgBtn((opt.icon||'')+' '+hgL(opt.ro,opt.en),()=>callback(opt),'secondary-btn hg-choice');if(stage==='chapters'&&hgJourney.subject==='history')btn.style.whiteSpace='pre-line';holder.append(btn)}
+  for(const opt of items){const btn=hgBtn((opt.icon||'')+' '+hgL(opt.ro,opt.en,opt.native,opt.nativeLang),()=>callback(opt),'secondary-btn hg-choice');if(stage==='chapters'&&hgJourney.subject==='history')btn.style.whiteSpace='pre-line';holder.append(btn)}
   panel.append(holder);
  };
  if(stage==='subjects'){
@@ -14949,9 +15070,11 @@ function hgOpen(stage){
  if(stage==='years'){
   const country=educationCountrySelection.code;
   const intro=document.createElement('p');
+  const hessenNote=country==='DE'&&typeof EDU_DE_HESSEN_PROFILE_NOTE!=='undefined'?EDU_DE_HESSEN_PROFILE_NOTE:null;
   intro.textContent=educationCountrySelection.label+' · '+
    hgL('Selectează clasa sau anul de studiu pentru materia aleasă.',
        'Choose the grade or school year for the selected subject.')+
+   (hessenNote?' '+hgL(hessenNote.ro,hessenNote.en,hessenNote.de,'de'):'')+
    (!['RO','GB-ENG'].includes(country)?' '+hgL(
     'Unde programa locală nu este verificată, conținutul este orientativ.',
     'Where the local curriculum is unverified, content is advisory.'):'');
@@ -14964,7 +15087,7 @@ function hgOpen(stage){
    const heading=hgText('h3',hgL(group.ro,group.en));
    const tiles=document.createElement('div');tiles.className='hg-year-tiles';
    for(const year of group.years){
-    const btn=hgBtn(hgL(year.ro,year.en),()=>{
+    const btn=hgBtn(hgL(year.ro,year.en,year.native,year.nativeLang),()=>{
      hgJourney.country=country;hgJourney.level=group.level;hgJourney.grade=year.id;
      hgJourney.topic=null;hgJourney.speciality=null;
      const nextStage=group.level==='advanced'?'specialties':'chapters';
@@ -15681,8 +15804,13 @@ function litBack(){
 // Romanian years read as at school: "Clasa a IX-a", "Universitate · anul I".
 function litGradeChoiceLabel(country,id){
  const roman=['','I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII'];
- const v=String(id);
- if(String(country||'').toUpperCase()==='RO'){
+ const v=String(id),code=String(country||'').toUpperCase();
+ if(code==='DE'&&typeof EDUCATION_SCHOOL_YEARS_DATA!=='undefined'){
+  const rows=Object.values(EDUCATION_SCHOOL_YEARS_DATA.DE||{}).flat();
+  const local=rows.find(row=>String(row.id)===v);
+  if(local)return {...local};
+ }
+ if(code==='RO'){
   if(/^(?:[1-9]|1[0-2])$/.test(v))return {id:v,ro:(v==='1'?'Clasa I':'Clasa a '+roman[+v]+'-a'),en:'Grade '+v};
   const u=v.match(/^universitate-anul-([1-3])$/);
   if(u)return {id:v,ro:'Universitate · anul '+roman[+u[1]],en:'University · year '+u[1]};
@@ -15697,9 +15825,20 @@ function litGradeIdsFor(country,stage){
   'FR':{beginner:['CP','CE1','CE2','CM1','CM2'],lower:['6e','5e','4e','3e'],medium:['2nde','1re']}
  };
  if(stage==='advanced')return ['Universitate / cercetare'];
- const globalGrades=worldwideSchoolYears(country,stage,'literature');
- const grades=known[country]?.[stage]||globalGrades.map(x=>x.id)||profile?.grades?.[stage]||
-  (stage==='lower'?['Secundar inferior — studiu general']:stage==='medium'?['Secundar superior — studiu general']:['Primar — studiu general']);
+ const localYears=country==='DE'&&typeof EDUCATION_SCHOOL_YEARS_DATA!=='undefined'?
+  EDUCATION_SCHOOL_YEARS_DATA.DE?.[stage]:null;
+ const globalGrades=localYears?.length?localYears.map(x=>String(x.id)):
+  worldwideSchoolYears(country,stage,'literature').map(x=>String(x.id));
+ const profileGrades=Array.isArray(profile?.grades?.[stage])?
+  profile.grades[stage].map(x=>String(x)):[];
+ const knownGrades=known[country]?.[stage]||[];
+ // Country literature profiles are loaded before this picker and often carry
+ // a more precise year sequence than the generic worldwide fallback. Prefer
+ // them, then let the authored-year gate below hide years without real packs.
+ // Do not let an empty fallback array suppress those country-specific grades.
+ const grades=knownGrades.length?knownGrades:profileGrades.length?profileGrades:
+  globalGrades.length?globalGrades:
+   (stage==='lower'?['Secundar inferior — studiu general']:stage==='medium'?['Secundar superior — studiu general']:['Primar — studiu general']);
  if(typeof eduSubjectYearVisible!=='function')return grades;
  return grades.filter(g=>eduSubjectYearVisible(country,'literature',g));
 }
@@ -15721,9 +15860,9 @@ function litOpen(stage){
    box.replaceChildren();
    const fold=value=>String(value||'').normalize('NFD').split('').filter(c=>{const n=c.charCodeAt(0);return n<768||n>879}).join('').toLowerCase();
    const q=fold(query).trim();
-   const shown=(searchable?choices.filter(c=>fold(c.ro).includes(q)||fold(c.en).includes(q)).slice(0,4):choices);
+   const shown=(searchable?choices.filter(c=>fold(c.ro).includes(q)||fold(c.en).includes(q)||fold(c.native).includes(q)).slice(0,4):choices);
    for(const choice of shown){
-    const card=litBtn(learningLabel(choice.ro,choice.en),()=>cb(choice),'secondary-btn lit-option lit-choice-card');
+    const card=litBtn(learningLabelNative(choice.ro,choice.en,choice.native,choice.nativeLang),()=>cb(choice),'secondary-btn lit-option lit-choice-card');
     if(choice.noteRo){const subtitle=litText('small',learningLabel(choice.noteRo,choice.noteEn));subtitle.className='lit-choice-description';card.append(subtitle)}
     box.append(card);
    }
@@ -15780,6 +15919,10 @@ function litOpen(stage){
  if(stage==='grades'){
   const grades=litGradeIdsFor(litJourney.country,litJourney.level);
   panel.append(litText('p',learningLabel('Clasele disponibile sunt organizate după sistemul selectat. Lipsa unei verificări pentru o clasă va fi semnalată explicit.','Grades follow the selected system. Unverified classes are explicitly marked.')));
+  if(litJourney.country==='DE'&&typeof EDU_DE_HESSEN_PROFILE_NOTE!=='undefined'){
+   const note=EDU_DE_HESSEN_PROFILE_NOTE;
+   panel.append(litText('p',learningLabelNative(note.ro,note.en,note.de,'de')));
+  }
   list(grades.map(v=>litGradeChoiceLabel(litJourney.country,v)),c=>{
     litJourney.grade=c.id;litJourney.region='';
     // A school-profile lookup must never prevent selection of a class,
@@ -16398,7 +16541,7 @@ function openLearningSubject(key){
  // entering any curriculum; otherwise the height can trap lesson navigation.
  const root=$('view-module');root?.style.removeProperty('height');root?.style.removeProperty('max-height');
  if(key==='languages')return openLearningSubjectAfterCountry(key);
- return educationCountryGate(key,()=>openLearningSubjectAfterCountry(key));
+ return worldwideLoad().catch(()=>{}).then(()=>educationCountryGate(key,()=>openLearningSubjectAfterCountry(key)));
 }
 const mathLoadCountrySupplement=${mathLoadCountrySupplement.toString()};
 function mathStartCountrySupplement(country){
@@ -16439,11 +16582,11 @@ function mathStartCountrySupplement(country){
 }
 function openLearningSubjectAfterCountry(key,mathSupplementReady=false){
  mathClearWorkspaceHeader();
- if(key==='math'&&!mathSupplementReady)return mathStartCountrySupplement(educationCountrySelection.code);
+ if(key==='math'&&!mathSupplementReady)return Promise.all([mathDepthLoad(),theoryLoad()]).then(()=>mathStartCountrySupplement(educationCountrySelection.code),()=>notify(learningLabel('Conținutul matematic nu a putut fi încărcat.','Mathematics content failed to load.')));
  if(key==='history'){
   hgJourney.country=educationCountrySelection.code;
   hgJourney.grade=null;hgJourney.level=null;hgJourney.topic=null;hgJourney.speciality=null;
-  hgOpen('subjects');return;
+  Promise.all([hgSchoolPathsLoad(),hgGuidesLoad()]).then(()=>hgOpen('subjects'),()=>notify(hgL('Conținutul de Istorie-Geografie nu a putut fi încărcat.','History-geography content failed to load.')));return;
  }
  if(key==='literature'){
   const selected=LIT_COUNTRIES.find(x=>x[0]===educationCountrySelection.code);
@@ -16453,11 +16596,11 @@ function openLearningSubjectAfterCountry(key,mathSupplementReady=false){
   if(selected?.[3]&&LIT_LANGUAGES.some(x=>x[0]===selected[3]))litJourney.language=selected[3];
   litStartCountryProfile();return
  }
- if(key==='computing'){computingOpen('levels');return}
- if(key==='exams'){examOpen('grades');return}
+ if(key==='computing'){computingLoadCurriculum().then(()=>computingOpen('levels'),()=>notify(computingLabel('Conținutul de Informatică nu a putut fi încărcat.','Computing content failed to load.')));return}
+ if(key==='exams'){Promise.all([theoryLoad(),examBankLoad()]).then(()=>examOpen('grades'),()=>notify(learningLabel('Conținutul de examene nu a putut fi încărcat.','Exam content failed to load.')));return}
  if(key==='practical'){practicalOpen('courses');return}
  if(key==='languages'){languageOpen('languages');return}
- if(key==='science'){scienceJourneyShowChoices('subjects');return}
+ if(key==='science'){Promise.all([theoryLoad(),physicsPackLoad()]).then(()=>scienceJourneyShowChoices('subjects'),()=>notify(learningLabel('Conținutul de Științe nu a putut fi încărcat.','Science content failed to load.')));return}
  const subject=LEARNING_SUBJECTS.find(x=>x[0]===key);if(!subject)return;
  if(key==='math'&&mathJourney.stage!=='workspace'){
   // The national school year precedes the available branches; never show an
@@ -19971,7 +20114,7 @@ async function handleLearningPhoto(file){
  } catch {status.textContent=learningLabel('Recunoașterea automată nu este disponibilă aici. Introdu textul manual.','Automatic text recognition is not available here. Enter the text manually.')}
 }
 function openModule(key){document.querySelectorAll('#view-module .module-heading-row>.pocket-voice-info').forEach(node=>node.remove());state.mixedSearchAbort?.abort();state.mixedSearchAbort=null;state.moduleSearchGeneration++;extraToolsStop();mathVoiceStop();mathCloseResults();document.querySelector('main.page')?.classList.remove('math-keyboard-visible','science-keyboard-visible');document.querySelector('main.page')?.style.removeProperty('--math-content-height');document.querySelector('main.page')?.style.removeProperty('--science-content-height');$('view-module').classList.remove('learning-math','learning-science','science-choice-stage');document.getElementById('mathEducationReturn')?.remove();if(state.busy){notify('Așteaptă să se termine răspunsul curent.');return}mathClearWorkspaceHeader();if((state.currentView==='module'||state.currentView==='assistant')&&state.messages.length)archiveCurrentConversation();if(state.currentView==='module'||state.currentView==='assistant')resetChat();state.currentModule=key;$('view-module').classList.remove('module-landing','learning-choose','learning-active','learning-languages','learning-hg','learning-literature','learning-computing','learning-exams','learning-practical','learning-country-gate','math-choice-stage','organize-choose','organize-active','organize-chat','extra-tools-choose','extra-tools-active','extra-tools-chat','extra-tools-workspace','tasks-workspace','adaptive-workspace-view','my-documents-active');for(const p of ['height','min-height','max-height'])$('view-module').style.removeProperty(p);activeLearningSubject=null;inputEl.placeholder='';if(key==='assistant'){showView('assistant');return}const m=MODULES[key];if(!m){notify('Acest modul nu este disponibil.');return}$('moduleTitle').textContent=(UI_TEXT[state.language]?.moduleTitle?.[key]||m.title);$('moduleLead').textContent=localizedModuleLead(key);$('moduleContent').innerHTML='';$('moduleQuickLayer').classList.remove('open');$('moduleQuickLayer').setAttribute('aria-hidden','true');state.moduleSearchBusy=false;state.moduleSearchResults=[];state.moduleSearchCategory=null;state.moduleSearchReply='';showView('module');if(key==='maps'||key==='travel')renderModuleLandingChoices();if(key==='learning'){renderLearningSubjects();educationShowFirstUseNotice();}if(key==='organize')renderOrganizeChoices();if(key==='tools')renderExtraToolsChoices();}
-const MODULE_QUICK_CHOICES={maps:[{icon:'🚌',title:'Transport public național',prompt:'Transport public numai în țara verificată din GPS.',kind:'transit',nationalPublicTransport:true},{icon:'🧭',title:'Deplasare spre…',description:'Caută o călătorie cu transport mixt sau cu mașina',prompt:'',kind:'transit',mixedJourney:true},{icon:'🚶',title:'Traseu pietonal',prompt:'Vreau un traseu pietonal.',kind:'walking'},{icon:'⛽',title:'Benzinării',prompt:'Găsește benzinării în apropierea mea.',kind:'places'},{icon:'🚿',title:'Spălătorii auto',prompt:'Găsește spălătorii auto în apropierea mea.',kind:'places'},{icon:'🅿️',title:'Parcări',prompt:'Găsește parcări în apropierea mea.',kind:'places'},{icon:'🏛️',title:'Muzee',prompt:'Găsește muzee în apropierea mea.',kind:'places'},{icon:'🌳',title:'Parcuri',prompt:'Găsește parcuri în apropierea mea.',kind:'places'},{icon:'🦁',title:'Grădini zoologice',prompt:'Găsește grădini zoologice sau zoo în apropierea mea.',kind:'places'},{icon:'🚘',title:'Parcuri auto și dealeri',prompt:'Găsește parcuri auto și dealeri auto în apropierea mea.',placeCategory:'car_dealers',kind:'places',description:'Parcuri auto, reprezentanțe și vânzări de autoturisme'},{icon:'🏥',title:'Spitale',prompt:'Găsește spitale în apropierea mea.',placeCategory:'hospital_only',kind:'places',description:'Spitale și unități spitalicești'},{icon:'🏧',title:'ATM-uri',prompt:'Găsește bancomate ATM în apropierea mea.',placeCategory:'atm',kind:'places',description:'Bancomate pentru retrageri de numerar'},{icon:'🏦',title:'Bănci',prompt:'Găsește bănci în apropierea mea.',placeCategory:'bank',kind:'places',description:'Sucursale bancare'},{icon:'💱',title:'Case de schimb valutar',prompt:'Găsește case de schimb valutar în apropierea mea.',placeCategory:'currency_exchange',kind:'places',description:'Birouri de schimb valutar'},{icon:'🩺',title:'Cabinete medicale și stomatologice',prompt:'Găsește cabinete medicale și stomatologice în apropierea mea.',placeCategory:'medical_dental',kind:'places',description:'Cabinete de medicină generală și stomatologie'}],travel:[{icon:'🏨',title:'Hoteluri',prompt:'Găsește hoteluri și hosteluri în apropierea mea.',placeCategory:'hotel',kind:'places',description:'Caută hoteluri și hosteluri'},{icon:'💊',title:'Farmacii',prompt:'Caută farmacii, drogherii și magazine naturiste în apropierea mea.',placeCategory:'pharmacy',kind:'places',description:'Caută farmacii, drogherii și magazine naturiste'},{icon:'🏪',title:'Băcănii și magazine mici',prompt:'Găsește băcănii și magazine mici de proximitate în apropierea mea.',placeCategory:'corner_shop',kind:'places',description:'Magazine alimentare mici și de cartier'},{icon:'🛒',title:'Marketuri și brutării',prompt:'Caută supermarketuri, marketuri, magazine alimentare și brutării în apropierea mea.',placeCategory:'supermarket',kind:'places',description:'Caută supermarketuri, magazine alimentare și brutării'},{icon:'☕',title:'Cofetării',prompt:'Caută cofetării, patiserii, gelaterii și magazine de prăjituri în apropierea mea.',placeCategory:'confectionery',kind:'places',description:'Caută cofetării, patiserii, gelaterii și magazine de prăjituri'},{icon:'🍔',title:'Fast-food și mâncare la pachet',prompt:'Caută fast-food-uri, kebab și takeaway în apropierea mea.',placeCategory:'fast_food',kind:'places',description:'Fast-food, burger, kebab și takeaway'},{icon:'🍽️',title:'Restaurante și localuri cu mâncare',prompt:'Caută restaurante în apropierea mea.',placeCategory:'restaurant',kind:'places',description:'Caută restaurante și localuri cu servire la masă'},{icon:'🍵',title:'Baruri, ceainării și cafenele',prompt:'Caută baruri, puburi, ceainării și cafenele în apropierea mea.',placeCategory:'lounge',kind:'places',description:'Caută baruri, puburi, ceainării și cafenele'},{icon:'📍',title:'Alte puncte de interes',prompt:'Găsește alte puncte de interes în apropierea mea.',placeCategory:'poi',kind:'places',description:'Caută alte puncte de interes din apropiere'},{icon:'🛍️',title:'Shopping și modă',prompt:'Găsește centre comerciale și magazine de îmbrăcăminte, încălțăminte și accesorii în apropierea mea.',placeCategory:'shopping_fashion',kind:'places',description:'Centre comerciale, haine, încălțăminte și accesorii'},{icon:'💇',title:'Saloane de înfrumusețare',prompt:'Găsește frizerii, saloane de coafură, cosmetică, manichiură și spa în apropierea mea.',placeCategory:'beauty_services',kind:'places',description:'Frizerii, coafură, cosmetică, manichiură și spa'},{icon:'🏡',title:'Articole pentru casă',prompt:'Găsește magazine cu articole și decorațiuni pentru casă în apropierea mea.',placeCategory:'home_goods',kind:'places',description:'Menaj, decorațiuni, textile și articole pentru bucătărie'},{icon:'🔌',title:'Electrocasnice',prompt:'Găsește magazine de electrocasnice în apropierea mea.',placeCategory:'appliances',kind:'places',description:'Electrocasnice și aparatură pentru locuință'},{icon:'🛋️',title:'Mobilier',prompt:'Găsește magazine de mobilă și saltele în apropierea mea.',placeCategory:'furniture',kind:'places',description:'Mobilă, saltele și amenajări interioare'},{icon:'🛠️',title:'Bricolaj și grădinărit',prompt:'Găsește magazine de bricolaj, materiale și grădinărit în apropierea mea.',placeCategory:'diy_garden',kind:'places',description:'Unelte, bricolaj, materiale și grădinărit'}]};
+const MODULE_QUICK_CHOICES={maps:[{icon:'🚌',title:'Transport public național',prompt:'Transport public numai în țara verificată din GPS.',kind:'transit',nationalPublicTransport:true},{icon:'🧭',title:'Deplasare spre…',description:'Calculează un traseu cu transport mixt sau cu mașina',prompt:'',kind:'transit',mixedJourney:true},{icon:'🚶',title:'Traseu pietonal',prompt:'Vreau un traseu pietonal.',kind:'walking'},{icon:'⛽',title:'Benzinării',prompt:'Găsește benzinării în apropierea mea.',kind:'places'},{icon:'🚿',title:'Spălătorii auto',prompt:'Găsește spălătorii auto în apropierea mea.',kind:'places'},{icon:'🅿️',title:'Parcări',prompt:'Găsește parcări în apropierea mea.',kind:'places'},{icon:'🏛️',title:'Muzee',prompt:'Găsește muzee în apropierea mea.',kind:'places'},{icon:'🌳',title:'Parcuri',prompt:'Găsește parcuri în apropierea mea.',kind:'places'},{icon:'🦁',title:'Grădini zoologice',prompt:'Găsește grădini zoologice sau zoo în apropierea mea.',kind:'places'},{icon:'🚘',title:'Parcuri auto și dealeri',prompt:'Găsește parcuri auto și dealeri auto în apropierea mea.',placeCategory:'car_dealers',kind:'places',description:'Parcuri auto, reprezentanțe și vânzări de autoturisme'},{icon:'🏥',title:'Spitale',prompt:'Găsește spitale în apropierea mea.',placeCategory:'hospital_only',kind:'places',description:'Spitale și unități spitalicești'},{icon:'🏧',title:'ATM-uri',prompt:'Găsește bancomate ATM în apropierea mea.',placeCategory:'atm',kind:'places',description:'Bancomate pentru retrageri de numerar'},{icon:'🏦',title:'Bănci',prompt:'Găsește bănci în apropierea mea.',placeCategory:'bank',kind:'places',description:'Sucursale bancare'},{icon:'💱',title:'Case de schimb valutar',prompt:'Găsește case de schimb valutar în apropierea mea.',placeCategory:'currency_exchange',kind:'places',description:'Birouri de schimb valutar'},{icon:'🩺',title:'Cabinete medicale și stomatologice',prompt:'Găsește cabinete medicale și stomatologice în apropierea mea.',placeCategory:'medical_dental',kind:'places',description:'Cabinete de medicină generală și stomatologie'}],travel:[{icon:'🏨',title:'Hoteluri',prompt:'Găsește hoteluri și hosteluri în apropierea mea.',placeCategory:'hotel',kind:'places',description:'Caută hoteluri și hosteluri'},{icon:'💊',title:'Farmacii',prompt:'Caută farmacii, drogherii și magazine naturiste în apropierea mea.',placeCategory:'pharmacy',kind:'places',description:'Caută farmacii, drogherii și magazine naturiste'},{icon:'🏪',title:'Băcănii și magazine mici',prompt:'Găsește băcănii și magazine mici de proximitate în apropierea mea.',placeCategory:'corner_shop',kind:'places',description:'Magazine alimentare mici și de cartier'},{icon:'🛒',title:'Marketuri și brutării',prompt:'Caută supermarketuri, marketuri, magazine alimentare și brutării în apropierea mea.',placeCategory:'supermarket',kind:'places',description:'Caută supermarketuri, magazine alimentare și brutării'},{icon:'☕',title:'Cofetării',prompt:'Caută cofetării, patiserii, gelaterii și magazine de prăjituri în apropierea mea.',placeCategory:'confectionery',kind:'places',description:'Caută cofetării, patiserii, gelaterii și magazine de prăjituri'},{icon:'🍔',title:'Fast-food și mâncare la pachet',prompt:'Caută fast-food-uri, kebab și takeaway în apropierea mea.',placeCategory:'fast_food',kind:'places',description:'Fast-food, burger, kebab și takeaway'},{icon:'🍽️',title:'Restaurante și localuri cu mâncare',prompt:'Caută restaurante în apropierea mea.',placeCategory:'restaurant',kind:'places',description:'Caută restaurante și localuri cu servire la masă'},{icon:'🍵',title:'Baruri, ceainării și cafenele',prompt:'Caută baruri, puburi, ceainării și cafenele în apropierea mea.',placeCategory:'lounge',kind:'places',description:'Caută baruri, puburi, ceainării și cafenele'},{icon:'📍',title:'Alte puncte de interes',prompt:'Găsește alte puncte de interes în apropierea mea.',placeCategory:'poi',kind:'places',description:'Caută alte puncte de interes din apropiere'},{icon:'🛍️',title:'Shopping și modă',prompt:'Găsește centre comerciale și magazine de îmbrăcăminte, încălțăminte și accesorii în apropierea mea.',placeCategory:'shopping_fashion',kind:'places',description:'Centre comerciale, haine, încălțăminte și accesorii'},{icon:'💇',title:'Saloane de înfrumusețare',prompt:'Găsește frizerii, saloane de coafură, cosmetică, manichiură și spa în apropierea mea.',placeCategory:'beauty_services',kind:'places',description:'Frizerii, coafură, cosmetică, manichiură și spa'},{icon:'🏡',title:'Articole pentru casă',prompt:'Găsește magazine cu articole și decorațiuni pentru casă în apropierea mea.',placeCategory:'home_goods',kind:'places',description:'Menaj, decorațiuni, textile și articole pentru bucătărie'},{icon:'🔌',title:'Electrocasnice',prompt:'Găsește magazine de electrocasnice în apropierea mea.',placeCategory:'appliances',kind:'places',description:'Electrocasnice și aparatură pentru locuință'},{icon:'🛋️',title:'Mobilier',prompt:'Găsește magazine de mobilă și saltele în apropierea mea.',placeCategory:'furniture',kind:'places',description:'Mobilă, saltele și amenajări interioare'},{icon:'🛠️',title:'Bricolaj și grădinărit',prompt:'Găsește magazine de bricolaj, materiale și grădinărit în apropierea mea.',placeCategory:'diy_garden',kind:'places',description:'Unelte, bricolaj, materiale și grădinărit'}]};
 /* Maps and hotels regain their own landing options. Keep existing search logic. */
 function renderModuleLandingChoices(){
  finishRouteSearchLoading();clearDedicatedRouteResults();
@@ -19987,7 +20130,7 @@ function renderModuleLandingChoices(){
   const emoji=document.createElement('span');emoji.className='module-landing-icon';emoji.textContent=choice.icon;
   const title=document.createElement('strong');title.textContent=localizedQuickChoiceTitle(choice);
   const note=document.createElement('small');
-  note.textContent=choice.mixedJourney?((ONE_FIELD_JOURNEY_TEXT[state.language]||ONE_FIELD_JOURNEY_TEXT.en).transit+' · '+(ONE_FIELD_JOURNEY_TEXT[state.language]||ONE_FIELD_JOURNEY_TEXT.en).drive):locale?.quickChoiceDetails?.[choice.title]||
+  note.textContent=choice.mixedJourney?(ONE_FIELD_JOURNEY_TEXT[state.language]||ONE_FIELD_JOURNEY_TEXT.en).drive:locale?.quickChoiceDetails?.[choice.title]||
    (state.language==='ro'?choice.description||'':state.language==='en'?(choice.kind==='transit'?quickUiText().descTransit:choice.kind==='walking'?quickUiText().descWalking:quickUiText().descPlaces):'');
   card.append(emoji,title);if(note.textContent)card.append(note);
   card.addEventListener('click',()=>{
@@ -20236,6 +20379,7 @@ ${MIXED_TRANSPORT_COMPARISON_SCRIPT}
 ${MIXED_PROGRESS_CLIENT_SCRIPT}
 ${TRANSIT_VIEWPORT_SCRIPT}
 ${ROUTE_NAVIGATION_SCRIPT}
+${DRIVING_TRACKING_SCRIPT}
 function showJourneyMode(choice){
  if(choice?.mixedJourney){showTwoFieldJourney(choice);return;}
  state.moduleSearchCategory=choice;
@@ -22384,6 +22528,7 @@ function appendMixedTransitComparison(host,options){
 // One consistent Results screen for all Mixed Transport outcomes. Incomplete
 // flight/coach evidence is shown as a compact operator segment, NEVER as a
 // complete door-to-door itinerary or as the old separate flight screen.
+${completeRomanianUrbanAccessLeg.toString()}
 ${mixedCompleteGroundJourney.toString()}
 function renderMixedUnifiedResults(data,choice){
  document.querySelector('.module-quick-sheet')?.classList.remove('mixed-search-waiting');
@@ -22394,7 +22539,9 @@ function renderMixedUnifiedResults(data,choice){
  const eligible=j=>mixedCompleteGroundJourney(j,origin,destination);
  const surfaceOptions=(Array.isArray(data?.scheduled_surface_options)?data.scheduled_surface_options:[])
   .filter(o=>o.completeDoorToDoor===true&&o.journey&&eligible(o.journey));
- const supplied=(Array.isArray(data?.transit)?data.transit:[]).filter(eligible);
+ const supplied=(Array.isArray(data?.transit)?data.transit:[])
+  .map(j=>j?.provider==='Romania GTFS static'&&j.scheduled===true?completeRomanianUrbanAccessLeg(j,origin):j)
+  .filter(eligible);
  const seenSurface=new Set(supplied.map(j=>j.openSurfaceCandidateId).filter(Boolean));
  // The backend verifies both airport connections and timing. An airport POI
  // still does not prove a particular terminal or an actual reservation.
@@ -22454,12 +22601,15 @@ function renderMixedUnifiedResults(data,choice){
  // word; from here on at least one variant, operator or connection exists.
  // An operator-page result must not hide a failed/empty flight search.
  // Never translate source failure into the assertion that flights do not exist.
- if(data?.flight_search_status&&(!flights.length||data.flight_search_incomplete===true)){
+ if(data?.flight_search_status&&data.flight_search_status!=='not_applicable_local'&&(!flights.length||data.flight_search_incomplete===true)){
   const status=String(data?.flight_search_status||'not_reported');
   const airNote=document.createElement('p');
   airNote.className='mixed-flight-search-disclosure';
   airNote.style.cssText='padding:9px 11px;border:1px solid #996273;border-radius:9px;font-size:12px;line-height:1.4;color:#e4d7dc;margin:8px 0';
   airNote.textContent=
+   ((Array.isArray(data.flight_candidates)&&data.flight_candidates.length>flights.length)||data.flights_without_door_connection>0)?
+    dialogText('✈️ Sursa a returnat zboruri, dar conexiunile până la aeroport sau de la aeroport la destinație nu sunt încă verificate. Nu le afișăm ca trasee complete.',
+     '✈️ The supplier returned flights, but connections to or from the airport are not yet verified. They are not shown as complete journeys.'):
    data.flight_search_termination==='query_budget_exhausted'?
     dialogText('✈️ Am atins limita de interogări pentru această căutare. Variantele primite sunt păstrate, dar nu toate aeroporturile/datele au fost verificate.',
      '✈️ The query limit for this search was reached. Returned options are kept, but not all airports/dates were checked.'):
@@ -23462,9 +23612,16 @@ async function openTransitJourneyMap(selected,resume=null){
     // than issuing the same provider lookup twice as the map opens.
     const initialAccess=job.i===0&&selected.accessCheck&&validTransitBoardingStop(journey.boarding_stop)&&
      transitDistance({latitude:job.to[0],longitude:job.to[1]},journey.boarding_stop)<120;
-    if(!verified&&initialAccess){await selected.accessCheck;
+    if(initialAccess&&(!verified||!(verified.steps||[]).some(s=>typeof s.text==='string'&&s.text.trim()))){await selected.accessCheck;
      verified=selected.accessRoute&&transitVerifiedPath(selected.accessRoute,job.from,job.to)?selected.accessRoute:null;
     }else if(!verified)verified=await transitStreetPath(job.from,job.to,job.leg.to||'',controller.signal);
+    // Old API paths may have coordinates but no maneuvers. Keep that map
+    // geometry on provider failure, but try to restore real spoken guidance.
+    if(verified&&!(verified.steps||[]).some(s=>typeof s.text==='string'&&s.text.trim())){
+     try{const guided=await transitStreetPath(job.from,job.to,job.leg.to||'',controller.signal);
+      if(guided)verified=guided;
+     }catch{}
+    }
     if(activeRouteMap!==current||controller.signal.aborted)break;
     if(!verified){unverified.push(job.i+1);continue}
     const p=verified.coordinates.map(c=>[c[1],c[0]]);
@@ -23539,7 +23696,7 @@ async function selectTransitJourneyWithNavigation(options,index,navigate=false){
   const coordinates=state.lastTransitChoice?.journeyOrigin||await Promise.race([getCurrentCoordinates(false),new Promise((_,reject)=>{timer=setTimeout(()=>reject(Error('GPS timeout')),8000)})]);clearTimeout(timer);if(!valid())return;if(!coordinates||!Number.isFinite(coordinates.latitude)||!Number.isFinite(coordinates.longitude)){fail(t[12]);return}
   locationReady=true;
   const leg0=journey.legs?.[0];
-  const preRoute=transitWalkLeg(leg0?.mode)&&Array.isArray(leg0?.coordinates)&&leg0.coordinates.length>=2&&Number.isFinite(Number(leg0.durationMinutes))
+  const preRoute=transitWalkLeg(leg0?.mode)&&Array.isArray(leg0?.steps)&&leg0.steps.some(s=>typeof s.text==='string'&&s.text.trim())&&Array.isArray(leg0?.coordinates)&&leg0.coordinates.length>=2&&Number.isFinite(Number(leg0.durationMinutes))
    ?{profile:'walk',coordinates:leg0.coordinates,distanceMeters:leg0.distanceMeters,
      durationSeconds:Number(leg0.durationMinutes)*60,steps:Array.isArray(leg0.steps)?leg0.steps:[],
      origin:{latitude:coordinates.latitude,longitude:coordinates.longitude,label:coordinates.label||dialogText('Poziția mea','My location')},
@@ -23823,7 +23980,7 @@ function pocketNativeRouteCommand(action,route=null,setting=null){
   const points=original.filter((p,i)=>i===0||i===original.length-1||i%stride===0);
   const destination=String(route.destination?.name||route.destination?.label||route.label||'Destinație').slice(0,160);
   const safeSteps=(route.steps||[]).slice(0,80).map(step=>({
-   text:String(step.text||'').slice(0,180),
+   text:String(step.text||'').slice(0,route.profile==='drive'?1200:180),
    distanceMeters:Math.max(0,Number(step.distanceMeters)||0),
    maneuverType:/^(?:ExitLeft|ExitRight|StayLeft|StayRight|MergeLeft|MergeRight)$/.test(String(step.maneuverType||''))?String(step.maneuverType):''
   }));
@@ -23907,6 +24064,9 @@ function stopRouteTracking(current,message,stopNative=true){
  }
  document.body.classList?.remove('pocket-navigation-fullscreen');
  current.map?.stopHeadingUp?.();
+ current.map?.setBearing?.(0);current.northUp=true;
+ current.rerouteController?.abort();current.rerouteController=null;
+ current.lastDrivingFix=null;current.offRouteCount=0;current.offRouteSince=null;
  current.resize?.();
  if(current.watchId!==null&&current.watchId!==undefined){
   navigator.geolocation?.clearWatch(current.watchId);current.watchId=null
@@ -23924,10 +24084,41 @@ function stopRouteTracking(current,message,stopNative=true){
   current.map.fitBounds?.(current.overviewBounds,{padding:[22,22],animate:false});
  }
 }
+async function requestDrivingReroute(current,fix){
+ if(activeRouteMap!==current||!current.navigating||current.route?.profile!=='drive'||!fix?.accepted||fix.accuracy>25||current.rerouteController||Date.now()<(current.rerouteNotBefore||0))return;
+ // Keep explicit via points: do not silently discard a requested waypoint.
+ const route=current.route,end=route.coordinates.at(-1),target=route.destination;
+ const destination={latitude:Number.isFinite(target?.latitude)?target.latitude:end[1],longitude:Number.isFinite(target?.longitude)?target.longitude:end[0],label:String(target?.label||target?.name||'Destination')};
+ const via=(route.via||[]).filter(p=>Number.isFinite(p.latitude)&&Number.isFinite(p.longitude));
+ if(via.length){current.maneuverText.textContent=dialogText('Traseu cu opriri: oprește în siguranță și recalculează din planificator.','Route with waypoints: stop safely and recalculate in the planner.');current.rerouteFailureMessage=current.maneuverText.textContent;current.rerouteNotBefore=Date.now()+60000;return;}
+ const controller=new AbortController();current.rerouteController=controller;current.rerouteNotBefore=Date.now()+30000;
+ const timer=setTimeout(()=>controller.abort(),18000);
+ const origin={latitude:fix.latitude,longitude:fix.longitude,label:dialogText('Poziția mea','My location')};
+ current.maneuverText.textContent=dialogText('Recalculez traseul auto…','Recalculating driving route…');
+ try{
+  const response=await fetch(CLIENT_CONFIG.apiUrl,{method:'POST',headers:{'Content-Type':'application/json'},signal:controller.signal,
+   body:JSON.stringify({message:'Driving route',language:state.language,module:'maps',route_start:true,route_profile:'drive',travel_mode:'drive',
+    route_origin:origin,route_destination:destination,location:{...origin,accuracy:fix.accuracy},coordinates:{...origin,accuracy:fix.accuracy},
+    route_context:{profile:'drive',origin,destination,destination_query:destination.label,pending:null},history:[]})});
+  if(!response.ok)throw Error('routing_unavailable');const data=await response.json(),next=data.route;
+  if(controller.signal.aborted||activeRouteMap!==current||!current.navigating)return;
+  if(data.status!=='success'||!validMapRoute(next)||next.profile!=='drive'||!next.steps?.length||!(next.distanceMeters>0)||!(drivingProjection(next,origin)?.totalMeters>5)||
+     drivingDistance({latitude:next.coordinates.at(-1)[1],longitude:next.coordinates.at(-1)[0]},destination)>100||
+     drivingProjection(next,origin)?.away>100)throw Error('invalid_reroute');
+  state.lastRoute=next;state.lastRouteOptions=[next];if(data.route_context)state.routeSearchContext=data.route_context;
+  await openRouteMap(next,current.origin,[next],true);
+  if(activeRouteMap?.route===next)activeRouteMap.rerouteNotBefore=Date.now()+30000;
+ }catch(error){
+  if(activeRouteMap===current&&current.navigating&&!controller.signal.aborted){
+   current.maneuverText.textContent=dialogText('Recalculare indisponibilă. Oprește în siguranță și reîncearcă.','Rerouting unavailable. Stop safely and try again.');
+   current.rerouteFailureMessage=current.maneuverText.textContent;current.rerouteNotBefore=Date.now()+60000;
+  }else if(activeRouteMap===current&&current.navigating){current.maneuverText.textContent=dialogText('Recalcularea a expirat. Reîncerc după confirmarea GPS.','Rerouting timed out. Will retry after GPS confirmation.');current.rerouteFailureMessage=current.maneuverText.textContent;current.rerouteNotBefore=Date.now()+60000;}
+ }finally{clearTimeout(timer);if(current.rerouteController===controller)current.rerouteController=null;}
+}
 function startRouteTracking(current,resumeNative=false){
  if(activeRouteMap!==current||!current.map||current.navigating)return;const t=routeLiveText();
  if(typeof navigator==='undefined'||!navigator.geolocation?.watchPosition){current.liveStatus.hidden=false;current.liveStatus.textContent=t[4];return}
- current.navigating=true;current.watchId=null;current.follow=true;current.firstFix=true;current.layer.classList?.add('navigating');
+ current.navigating=true;current.watchId=null;current.follow=true;current.firstFix=true;current.lastFix=null;current.lastDrivingFix=null;current.offRouteCount=0;current.offRouteSince=null;current.northUp=current.route.profile==='drive';current.layer.classList?.add('navigating');
  if(current.maneuverText)current.maneuverText.textContent=dialogText('Aștept poziția GPS…','Waiting for GPS…');if(current.directionBadge)current.directionBadge.hidden=true;if(current.followingManeuverText)current.followingManeuverText.textContent=dialogText('Confirm poziția înaintea următoarei manevre.','Confirming position before the next maneuver.');
  current.voiceMuted=window.__pocketNavigationMuted===true;
  syncDrivingVoiceControl(current);
@@ -23941,13 +24132,21 @@ function startRouteTracking(current,resumeNative=false){
  }document.body.classList?.add('pocket-navigation-fullscreen');current.resize?.();current.navigation.textContent=t[1];current.recenter.hidden=false;current.liveStatus.hidden=false;current.liveStatus.textContent=t[3];pocketSyncNavigationMap(current);
  const firstRoutePt=current.route?.coordinates?.[0];
  const routeStart=Array.isArray(firstRoutePt)&&Number.isFinite(firstRoutePt[0])&&Number.isFinite(firstRoutePt[1])?[firstRoutePt[1],firstRoutePt[0]]:null;
- const stale=()=>{clearTimeout(current.gpsTimer);current.gpsTimer=setTimeout(()=>{if(current.navigating&&activeRouteMap===current){current.liveStatus.textContent=t[8];pocketUpdateManeuver(current,null,null,Infinity,current.stepRows);if(current.turnCue){current.turnCue.hidden=true;current.turnCue.style.display='none'}current.liveMarker?.setStyle?.({opacity:.35,fillOpacity:.25})}},20000)};stale();
+ const stale=()=>{clearTimeout(current.gpsTimer);current.gpsTimer=setTimeout(()=>{if(current.navigating&&activeRouteMap===current){drivingOffRoute(current,{accepted:false});current.liveStatus.textContent=t[8];pocketUpdateManeuver(current,null,null,Infinity,current.stepRows);if(current.turnCue){current.turnCue.hidden=true;current.turnCue.style.display='none'}current.liveMarker?.setStyle?.({opacity:.35,fillOpacity:.25})}},20000)};stale();
  const success=position=>{
   if(!current.navigating||activeRouteMap!==current)return;const c=position?.coords,age=Date.now()-position?.timestamp;
-  if(!c||!Number.isFinite(c.latitude)||!Number.isFinite(c.longitude)||Math.abs(c.latitude)>90||Math.abs(c.longitude)>180||!Number.isFinite(c.accuracy)||c.accuracy<0||!Number.isFinite(age)||age>30000||age< -5000){current.liveStatus.textContent=t[8];pocketUpdateManeuver(current,null,null,Infinity,current.stepRows);return}
+  if(!c||!Number.isFinite(c.latitude)||!Number.isFinite(c.longitude)||Math.abs(c.latitude)>90||Math.abs(c.longitude)>180||!Number.isFinite(c.accuracy)||c.accuracy<0||!Number.isFinite(age)||age>30000||age< -5000){drivingOffRoute(current,{accepted:false});current.liveStatus.textContent=t[8];pocketUpdateManeuver(current,null,null,Infinity,current.stepRows);return}
   stale();
-  const projected=projectWalkingPosition(current.route,c.latitude,c.longitude);
-  if(projected.away>5000&&routeStart){
+  const driving=current.route.profile==='drive';
+  const checked=driving?drivingFix(current.route,position,current.lastDrivingFix):null;
+  if(driving&&!checked.accepted){
+   drivingOffRoute(current,{accepted:false});
+   current.liveStatus.textContent=t[7];pocketUpdateManeuver(current,null,null,Infinity,current.stepRows);
+   current.liveMarker?.setStyle?.({opacity:.35,fillOpacity:.25});return;
+  }
+  if(driving)current.lastDrivingFix=checked;
+  const projected=driving?checked.projection:projectWalkingPosition(current.route,c.latitude,c.longitude);
+  if(!driving&&projected.away>5000&&routeStart){
    current.remoteOriginPreview=true;current.lastFix=routeStart;
    if(current.liveMarker)current.liveMarker.setLatLng(routeStart);else current.liveMarker=current.leaflet.circleMarker(routeStart,{radius:8,color:'#ffffff',fillColor:'#05d6dc',fillOpacity:1,weight:3}).addTo(current.map);
    current.liveMarker?.setStyle?.({opacity:1,fillOpacity:1});
@@ -23962,28 +24161,35 @@ function startRouteTracking(current,resumeNative=false){
    return;
   }
   current.remoteOriginPreview=false;
-  const previousFix=current.lastFix;current.lastFix=[c.latitude,c.longitude];
+  const previousFix=current.lastFix;current.lastFix=driving?checked.display:[c.latitude,c.longitude];
   if(current.liveMarker)current.liveMarker.setLatLng(current.lastFix);else current.liveMarker=current.leaflet.circleMarker(current.lastFix,{radius:8,color:'#ffffff',fillColor:'#05d6dc',fillOpacity:1,weight:3}).addTo(current.map);
   current.liveMarker?.setStyle?.({opacity:1,fillOpacity:1});
   if(current.follow){if(current.firstFix){current.map.setView(current.lastFix,16,{animate:false});current.firstFix=false}else current.map.panTo(current.lastFix,{animate:false})}
   const accuracy=' ±'+Math.round(c.accuracy)+' m';
   if(c.accuracy>60){pocketUpdateManeuver(current,null,null,c.accuracy,current.stepRows);current.liveStatus.textContent=t[7]+accuracy;if(current.turnCue){current.turnCue.hidden=true;current.turnCue.style.display='none'}return}
-  let heading=Number.isFinite(c.heading)&&c.heading>=0&&c.speed>=0.5?c.heading:null;
+  let heading=driving?checked.heading:(Number.isFinite(c.heading)&&c.heading>=0&&c.speed>=0.5?c.heading:null);
   if(heading===null&&previousFix){
    const delta=Math.hypot((c.latitude-previousFix[0])*111320,(c.longitude-previousFix[1])*111320*Math.cos(c.latitude*Math.PI/180));
    if(delta>=8)heading=routeBearing(previousFix[0],previousFix[1],c.latitude,c.longitude);
   }
   if(heading===null)heading=nearestRouteBearing(current.route,c.latitude,c.longitude);
-  if(Number.isFinite(heading)){current.lastHeading=heading;current.map?.setHeading?.(heading)}
+  if(Number.isFinite(heading)){current.lastHeading=heading;if(!current.northUp)current.map?.setHeading?.(heading)}
   if(typeof saveLocation==='function')saveLocation(c);
   updateDrivingNextTurn(current,projected,c.accuracy);
   pocketUpdateManeuver(current,current.route,projected,c.accuracy,current.stepRows);
-  current.liveStatus.textContent=projected.away>Math.max(60,c.accuracy*2)?t[9]+accuracy:t[6]+': '+formatNavigationKilometers(projected.remaining,state.language)+accuracy;
+  current.liveStatus.textContent=projected.away>Math.max(45,c.accuracy*2)?dialogText('Abatere de la traseu; confirm poziția GPS…','Off route; confirming GPS position…')+accuracy:t[6]+': '+formatNavigationKilometers(projected.remaining,state.language)+accuracy;
+  if(driving){
+   if(projected.away<=Math.max(45,c.accuracy*2))current.rerouteFailureMessage='';
+   if(current.rerouteController)current.maneuverText.textContent=dialogText('Recalculez traseul auto…','Recalculating driving route…');
+   else if(current.rerouteFailureMessage&&Date.now()<current.rerouteNotBefore)current.maneuverText.textContent=current.rerouteFailureMessage;
+   if(drivingOffRoute(current,checked))void requestDrivingReroute(current,checked);
+  }
+
  };
- const failure=error=>{if(!current.navigating||activeRouteMap!==current)return;if(error?.code===1){stopRouteTracking(current,t[5]);if(typeof forgetSharedLocation==='function')forgetSharedLocation()}else{current.liveStatus.textContent=t[8];pocketUpdateManeuver(current,null,null,Infinity,current.stepRows);if(current.turnCue){current.turnCue.hidden=true;current.turnCue.style.display='none'}current.liveMarker?.setStyle?.({opacity:.35,fillOpacity:.25})}};
+ const failure=error=>{if(!current.navigating||activeRouteMap!==current)return;drivingOffRoute(current,{accepted:false});if(error?.code===1){stopRouteTracking(current,t[5]);if(typeof forgetSharedLocation==='function')forgetSharedLocation()}else{current.liveStatus.textContent=t[8];pocketUpdateManeuver(current,null,null,Infinity,current.stepRows);if(current.turnCue){current.turnCue.hidden=true;current.turnCue.style.display='none'}current.liveMarker?.setStyle?.({opacity:.35,fillOpacity:.25})}};
  try{const id=navigator.geolocation.watchPosition(success,failure,{enableHighAccuracy:true,maximumAge:0,timeout:12000});if(current.navigating)current.watchId=id;else navigator.geolocation.clearWatch(id)}catch{stopRouteTracking(current,t[4])}
 }
-function routeNavigationLink(route){const button=document.createElement('button');button.type='button';button.className='route-map-open route-eva-tracking';button.textContent=routeLiveText()[0];button.onclick=async()=>{const chosen=state.lastRouteOptions?.includes(route)&&state.lastRouteOptions.includes(state.lastRoute)?state.lastRoute:route;if(activeRouteMap?.route===chosen){activeRouteMap.navigating?stopRouteTracking(activeRouteMap):startRouteTracking(activeRouteMap)}else await openRouteMap(chosen,button,state.lastRouteOptions,true)};return button}
+function routeNavigationLink(route){const button=document.createElement('button');button.type='button';button.className='route-map-open route-eva-tracking';button.textContent=routeLiveText()[0];button.onclick=async()=>{const chosen=activeRouteMap?.navigation===button?activeRouteMap.route:(state.lastRouteOptions?.includes(route)&&state.lastRouteOptions.includes(state.lastRoute)?state.lastRoute:route);if(activeRouteMap?.route===chosen){activeRouteMap.navigating?stopRouteTracking(activeRouteMap):startRouteTracking(activeRouteMap)}else await openRouteMap(chosen,button,state.lastRouteOptions,true)};return button}
 
 function appendRouteReaderActions(host,text){
  if(state.lastTransitResponse?.reply===text)appendTransitChoiceAction(state.lastTransitResponse,host);
@@ -24050,7 +24256,7 @@ async function openRouteMap(route,origin,options=state.lastRouteOptions,startNav
  resize();previous.focus({preventScroll:true});
  try{const L=await loadRouteMapLibrary();if(activeRouteMap!==current||!layer.isConnected)return;
   const rotateReady=await loadRouteRotationLibrary();if(activeRouteMap!==current||!layer.isConnected)return;
-  const map=L.map(host,{rotate:rotateReady});current.map=map;current.leaflet=L;requestAnimationFrame(()=>{if(activeRouteMap===current)map.invalidateSize()});map.on?.('dragstart',()=>{current.follow=false});L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(map);
+  const map=L.map(host,{rotate:rotateReady&&route.profile!=='drive',dragRotate:false,touchRotate:false});current.map=map;current.leaflet=L;requestAnimationFrame(()=>{if(activeRouteMap===current)map.invalidateSize()});map.on?.('dragstart',()=>{current.follow=false});L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(map);
   const points=route.coordinates.map(p=>[p[1],p[0]]),allPoints=[...points];
   for(const alternative of (options||[]).filter(validMapRoute)){if(alternative===route||(alternative.id&&alternative.id===route.id))continue;const grey=alternative.coordinates.map(p=>[p[1],p[0]]);allPoints.push(...grey);const other=L.polyline(grey,{color:'#647f91',weight:6,opacity:.65}).addTo(map);other.on?.('click',()=>{state.lastRoute=alternative;openRouteMap(alternative,null,options)})}
   current.overviewBounds=allPoints;
@@ -24410,6 +24616,45 @@ async function loadSourceBasedNewsDetail(target,url,language,indexExcerpt=''){
   }else target.textContent=messages.unavailable;
  }catch{target.textContent=messages.unavailable;}
 }
+function compactTablesForNarrowScreens(host){
+ // Phone-first listing rows: every table row becomes one compact line
+ // "value · value · value" with the source as a link — no repeated labels,
+ // no horizontal scrolling (device captures 2026-12-08). Inline styles so the
+ // layout cannot be defeated by later CSS.
+ for(const table of [...host.querySelectorAll('table')]){
+  const headerRow=table.querySelector('thead tr')||table.querySelector('tr');
+  if(!headerRow)continue;
+  const header=[...headerRow.children].map(th=>String(th.textContent||'').trim());
+  if(header.length<2)continue;
+  const wrap=table.closest('div')||table;
+  const list=document.createElement('div');
+  list.className='answer-list-compact';
+  list.style.cssText='display:block;width:100%;margin:10px 0';
+  let rows=0;
+  for(const tr of table.querySelectorAll('tr')){
+   const cells=[...tr.children].filter(c=>c.tagName==='TD');
+   if(!cells.length)continue;
+   const line=document.createElement('div');
+   line.style.cssText='display:block;margin:8px 0;padding:11px 13px;border:1px solid #38788c;border-radius:12px;background:#0e2c3e;box-sizing:border-box;font-size:15px;line-height:1.5;word-break:break-word';
+   let used=0;
+   cells.forEach((td,i)=>{
+    const text=String(td.textContent||'').trim();
+    if(!text)return;
+    if(used){const sep=document.createElement('span');sep.textContent=' · ';sep.style.opacity='.55';line.append(sep);}
+    const seg=document.createElement('span');
+    if(i===0)seg.style.fontWeight='700';
+    while(td.firstChild)seg.append(td.firstChild);
+    if(!seg.textContent.trim()&&!seg.querySelector('a')){while(seg.firstChild)seg.removeChild(seg.firstChild);return;}
+    line.append(seg);used++;
+   });
+   if(!used)continue;
+   list.append(line);rows++;
+  }
+  if(!rows)continue;
+  wrap.replaceWith?wrap.replaceWith(list):wrap.parentElement&&wrap.parentElement.replaceChild(list,wrap);
+ }
+}
+
 function appendStructuredCollectionTable(host,record){
  if(appendNewsCollectionTable(host,record))return true;
  if(!record||record.list?.type!=='events'||!Array.isArray(record.list.rows))return false;
@@ -24481,18 +24726,23 @@ function appendAnswerInline(host,text){
    host.append(strong);
    continue;
   }
-  const pattern=/https?:\\/\\/[^\\s<>"']+/g;let offset=0;
+  // Markdown links [label](https://url) render as real anchors; bare URLs
+  // are auto-linked. Device capture 2026-12-08: the listing Source cell must
+  // be a tappable link, not plain text.
+  const pattern=/\\\[([^\\\]\\n]+)\\\]\\\((https?:\\/\\/[^)\\s]+)\\\)|(https?:\\/\\/[^\\s<>"']+)/g;let offset=0;
   for(const match of piece.matchAll(pattern)){
-   const url=match[0].replace(/[.,;!?)]+$/,'');
+   const url=(match[2]||match[3]||'').replace(/[.,;!?)]+$/,'');
+   if(!url)continue;
    host.append(document.createTextNode(piece.slice(offset,match.index)));
    const link=document.createElement('a');
    link.href=url;link.target='_blank';link.rel='noopener noreferrer';
-   link.textContent=url;host.append(link);
-   offset=match.index+url.length;
+   link.textContent=match[1]||url;host.append(link);
+   offset=match.index+match[0].length;
   }
   host.append(document.createTextNode(piece.slice(offset)));
  }
 }
+
 // Fenced source code stays selectable and copyable in the full-answer reader.
 function appendAnswerCodeBlocks(host,raw){
  const original=String(raw||''),fence=String.fromCharCode(96).repeat(3);
@@ -24592,34 +24842,109 @@ function appendRecipeReaderText(host,rawText){
 
 // Convert source-backed Markdown tables to compact, independent result cards.
 // Only tables with a real source URL qualify; other answers retain their renderer.
+function resolveListingPortalSourceUrl(label,rowTokens,usedSet){
+ const isHub=rawUrl=>{
+  let u;try{u=new URL(String(rawUrl||''));if(u.protocol!=='https:'||u.username||u.password)return true}catch{return true}
+  const p=u.pathname.replace(/\\/+$/,'').toLowerCase();
+  if(!p)return true;
+  if(/(?:^|\\/|\\b)(?:find-agents?|estate-agents?|letting-agents?|agents?|branches?|branch|offices?|about(?:-us)?|contact(?:-us)?|valuation|landlords?|tenants?|blog|news|guides?|area-guide|house-prices|market-trends|search|results|saved|login|register)(?:\\/|$)/i.test(p))return true;
+  if(/^\\/(?:lettings?|sales|rentals?|to-let|for-sale|to-rent|properties|our-properties|available-properties)(?:\\/[a-z-]+)?$/i.test(p)&&!/\\d{4,}/.test(p)&&p.split('/').filter(Boolean).every(seg=>seg.length<22))return true;
+  if(/\\/property-(?:to-rent|for-sale)(?:\\/|$)/i.test(p)&&!/(?:\\/|property-)\\d{5,}(?:\\.html)?(?:\\/|$)/i.test(p))return true;
+  if(/\\/(?:to-rent|for-sale)\\/(?:property|flats|apartments|houses|bungalows|studios|rooms|commercial|branch|uk)(?:\\/|$)/i.test(p))return true;
+  if(/\\/(?:to-rent|for-sale)\\/(?!details\\/)/i.test(p)&&!/\\d{6,}/.test(p))return true;
+  if(/\\/properties-(?:to-rent|for-sale)(?:\\/|$)/i.test(p)&&!/\\/\\d{5,}(?:\\/|$)/.test(p))return true;
+  return false;
+ };
+ const isDetail=rawUrl=>{
+  if(isHub(rawUrl))return false;
+  let u;try{u=new URL(String(rawUrl||''))}catch{return false}
+  const p=u.pathname.replace(/\\/+$/,'').toLowerCase();
+  if(/\\d{5,}/.test(p.split('/').filter(Boolean).at(-1)||''))return true;
+  if(/\\/(?:properties|details|property|listing|listings|advert|ad|oferta|anunt|itm)\\/[a-z0-9/_-]*\\d{5,}/i.test(p))return true;
+  const segs=p.split('/').filter(Boolean),leaf=segs.at(-1)||'';
+  return segs.length>=2&&leaf.length>=22&&/\\b(?:\\d+-bed(?:room)?|studio|garsoniera|\\d+-camere|flat|apartment|apartament|house|casa|maisonette)\\b/.test(leaf.replace(/[-_]/g,' '));
+ };
+ const clean=String(label||'').replace(/\\*+/g,'').replace(/\\[([^\\]]+)\\]\\([^)]*\\)/g,'$1').replace(/[\\[\\]()]/g,'').trim();
+ let key=clean.toLowerCase().replace(/[^a-z0-9]/g,'');
+ if(/^https?:\\/\\//i.test(clean)){try{key=new URL(clean).hostname.replace(/^www\\./,'').split('.')[0].replace(/[^a-z0-9]/g,'')}catch{}}
+ if(key.length<3||/^(?:na|none|necunoscut|neconfirmat|unknown|notconfirmed)$/.test(key))return '';
+ const list=typeof state==='object'&&Array.isArray(state?.lastResponseSources)?state.lastResponseSources:[];
+ if(!list.length)return '';
+ const hostCandidates=[],allDetailCandidates=[];
+ for(const item of list){
+  let u;try{u=new URL(String(item?.url||''));if(u.protocol!=='https:'||u.username||u.password)continue}catch{continue}
+  const host=u.hostname.toLowerCase().replace(/^www\\./,''),root=host.split('.')[0]||'';
+  const hostCompact=host.replace(/[^a-z0-9]/g,''),rootCompact=root.replace(/[^a-z0-9]/g,'');
+  const hay=(String(item?.title||'')+' '+u.pathname.replace(/[/._-]+/g,' ')+' '+String(item?.evidence_excerpt||'')).toLowerCase().replace(/[,.]/g,'');
+  const detail=isDetail(u.href),hub=isHub(u.href);
+  let score=detail?30:(hub?-15:5);
+  if(usedSet&&!usedSet.has(u.href))score+=8;
+  let tokenHits=0;
+  for(const rawTok of rowTokens||[]){
+   const tok=String(rawTok||'').replace(/[,.]/g,'');
+   if(tok.length>=3&&hay.includes(tok)){score+=/^\\d{3,}$/.test(tok)?14:4;tokenHits++;}
+  }
+  if(detail&&tokenHits>=2)allDetailCandidates.push({url:u.href,score});
+  if(hostCompact.includes(key)||(rootCompact.length>=4&&key.includes(rootCompact))){
+   hostCandidates.push({url:u.href,score,detail});
+  }
+ }
+ const detailHost=hostCandidates.filter(c=>c.detail);
+ const pool=detailHost.length?detailHost:(allDetailCandidates.length?allDetailCandidates:hostCandidates);
+ pool.sort((a,b)=>b.score-a.score);
+ return pool[0]?.url||'';
+}
 function assistantListingData(raw){
+ const isHubUrl=rawUrl=>{
+  let u;try{u=new URL(String(rawUrl||''));if(u.protocol!=='https:'||u.username||u.password)return true}catch{return true}
+  const p=u.pathname.replace(/\\/+$/,'').toLowerCase();
+  if(!p)return true;
+  if(/(?:^|\\/|\\b)(?:find-agents?|estate-agents?|letting-agents?|agents?|branches?|branch|offices?|about(?:-us)?|contact(?:-us)?|valuation|landlords?|tenants?|blog|news|guides?|area-guide|house-prices|market-trends|search|results|saved|login|register)(?:\\/|$)/i.test(p))return true;
+  if(/^\\/(?:lettings?|sales|rentals?|to-let|for-sale|to-rent|properties|our-properties|available-properties)(?:\\/[a-z-]+)?$/i.test(p)&&!/\\d{4,}/.test(p)&&p.split('/').filter(Boolean).every(seg=>seg.length<22))return true;
+  if(/\\/property-(?:to-rent|for-sale)(?:\\/|$)/i.test(p)&&!/(?:\\/|property-)\\d{5,}(?:\\.html)?(?:\\/|$)/i.test(p))return true;
+  if(/\\/(?:to-rent|for-sale)\\/(?:property|flats|apartments|houses|bungalows|studios|rooms|commercial|branch|uk)(?:\\/|$)/i.test(p))return true;
+  if(/\\/(?:to-rent|for-sale)\\/(?!details\\/)/i.test(p)&&!/\\d{6,}/.test(p))return true;
+  if(/\\/properties-(?:to-rent|for-sale)(?:\\/|$)/i.test(p)&&!/\\/\\d{5,}(?:\\/|$)/.test(p))return true;
+  return false;
+ };
  const lines=String(raw||'').split(/\\r?\\n/),cells=line=>line.trim().replace(/^\\|/,'').replace(/\\|$/,'').split('|').map(x=>x.trim());
- const safeUrl=value=>{const m=String(value).match(/^(?:\\[[^\\]]+\\]\\()?\\s*(https:\\/\\/[^\\s)]+)\\)?$/i);if(!m)return '';try{const u=new URL(m[1]);return u.protocol==='https:'&&!u.username&&!u.password?u.href:''}catch{return ''}};
+ const stripMd=value=>String(value||'').replace(/^\\*+|\\*+$/g,'').trim();
+ const safeUrl=value=>{const cleaned=stripMd(value);const m=cleaned.match(/^(?:\\[[^\\]]+\\]\\()?\\s*(https:\\/\\/[^\\s)]+)\\)?$/i)||cleaned.match(/\\[[^\\]]+\\]\\((https:\\/\\/[^\\s)]+)\\)/i);if(!m)return '';try{const u=new URL(m[1]);return u.protocol==='https:'&&!u.username&&!u.password?u.href:''}catch{return ''}};
  const segments=[],items=[];let prose=[],found=false;
  const flush=()=>{const value=prose.join('\\n').trim();if(value)segments.push({text:value});prose=[]};
  for(let i=0;i<lines.length;){
-  if(i+2>=lines.length||!/^\\s*\\|(?:\\s*:?-{3,}:?\\s*\\|)+\\s*$/.test(lines[i+1])){prose.push(lines[i++]);continue}
-  const headers=cells(lines[i]),rows=[];let j=i+2;
+  if(i+2>=lines.length||!/^\\s*\\|?(?:\\s*:?-{3,}:?\\s*\\|)+\\s*:?-{3,}:?\\s*\\|?\\s*$/.test(lines[i+1])){prose.push(lines[i++]);continue}
+  const rawHeaders=cells(lines[i]),headers=rawHeaders.map(stripMd),rows=[];let j=i+2;
   if(headers.length<2||headers.length>16){prose.push(lines[i++]);continue}
   while(j<lines.length&&/^\\s*\\|/.test(lines[j])){const values=cells(lines[j]);if(values.length!==headers.length)break;rows.push(values);j++}
   // Every row must have its own safe source. Otherwise keep the whole table intact.
   if(!rows.length){prose.push(lines[i++]);continue}
   let titleIndex=headers.findIndex(h=>/^(?:model|produs|product|service|serviciu|produs sau serviciu|product or service|producte o servei|name|nume|denumire|title|títol|item|articol|proprietate|property|propietat)$/i.test(h));
-  const sourceIndex=headers.findIndex(h=>/^(?:sursă|sursa|source|font|anunț|anunt|anunci|listing|link|url)$/i.test(h));
+  const sourceIndex=headers.findIndex(h=>/^(?:sursă|sursa|source|font|anunț|anunt|anunci|listing|link|url|portal)$/i.test(h));
   if(titleIndex<0&&sourceIndex>=0)titleIndex=headers.findIndex((h,n)=>n!==sourceIndex&&rows.every(row=>row[n]&&!safeUrl(row[n])&&!/^[\\d.,£€$% -]+$/.test(row[n])));
-  if(titleIndex<0||!rows.every(row=>row.some((value,n)=>n!==titleIndex&&safeUrl(value)))){prose.push(lines[i++]);continue}
-  flush();const group=rows.map((values,index)=>{
-   let title=values[titleIndex].replace(/^used\\s+/i,'').replace(/\\s+for sale$/i,'').trim();
+  const hasHttpLike=value=>/https?:\\/\\//i.test(String(value||''));
+  if(rows.some(row=>row.some((value,n)=>n!==titleIndex&&hasHttpLike(value)&&!safeUrl(value)))){prose.push(lines[i++]);continue}
+  const resolvePortal=typeof resolveListingPortalSourceUrl==='function'?resolveListingPortalSourceUrl:()=>'';
+  const rowHasSource=row=>row.some((value,n)=>n!==titleIndex&&safeUrl(value))||(sourceIndex>=0&&Boolean(resolvePortal(row[sourceIndex],row.filter((_,idx)=>idx!==sourceIndex).join(' ').toLowerCase().split(/[^a-z0-9]+/))));
+  if(titleIndex<0||!rows.some(rowHasSource)){prose.push(lines[i++]);continue}
+  flush();const usedGroupUrls=new Set();const group=rows.map((values,index)=>{
+   let title=stripMd(values[titleIndex]).replace(/^used\\s+/i,'').replace(/\\s+for sale$/i,'').trim();
    const fields=[];let url='';
+   const rowTokens=values.filter((_,idx)=>idx!==sourceIndex).join(' ').replace(/[£€$,.]/g,m=>m==='£'||m==='€'||m==='$'?' ':'').toLowerCase().split(/[^a-z0-9]+/);
    values.forEach((value,n)=>{
     if(n===titleIndex||!value)return;
-    const link=safeUrl(value);if(link){if(!url)url=link;else fields.push({label:headers[n],value:link});return}
-    const y=value.match(/^(?:Nespecificat|Not stated|No indicat)\\s*\\((?:an în anunț, fabricație neconfirmată|advertised year, manufacture unconfirmed|any anunciat, fabricació no confirmada)\\s+(\\d{4})\\)$/i);
+    const rawLink=safeUrl(value);
+    const resolveFn=typeof resolveListingPortalSourceUrl==='function'?resolveListingPortalSourceUrl:()=>'';
+    const upgradedHub=n===sourceIndex&&rawLink&&isHubUrl(rawLink)?resolveFn(value,rowTokens,usedGroupUrls):'';
+    const link=(upgradedHub&&!isHubUrl(upgradedHub)?upgradedHub:rawLink)||(n===sourceIndex?resolveFn(value,rowTokens,usedGroupUrls):'');
+    if(link){usedGroupUrls.add(link);if(!url)url=link;else fields.push({label:headers[n],value:link});return}
+    const cleanVal=stripMd(value);
+    const y=cleanVal.match(/^(?:Nespecificat|Not stated|No indicat)\\s*\\((?:an în anunț, fabricație neconfirmată|advertised year, manufacture unconfirmed|any anunciat, fabricació no confirmada)\\s+(\\d{4})\\)$/i);
     if(y){fields.push({label:dialogText('An în anunț','Advertised year'),value:y[1]});return}
-    const modelYear=value.match(/^(?:Nespecificat|Not stated|No indicat)\\s*\\((?:an model|model year|any model)\\s+(\\d{4})\\)$/i);
+    const modelYear=cleanVal.match(/^(?:Nespecificat|Not stated|No indicat)\\s*\\((?:an model|model year|any model)\\s+(\\d{4})\\)$/i);
     if(modelYear){fields.push({label:dialogText('An model','Model year'),value:modelYear[1]});return}
-    if(/^(?:nespecificat|not stated|no indicat|unknown|n\\/a|—|-)$/i.test(value))return;
-    fields.push({label:headers[n],value});
+    if(/^(?:nespecificat|not stated|no indicat|neconfirmat|not confirmed|unknown|n\\/a|—|-)$/i.test(cleanVal))return;
+    fields.push({label:headers[n],value:cleanVal});
    });
    return {title:title||dialogText('Articol','Item')+' '+(index+1),fields,url};
   });
@@ -24639,10 +24964,18 @@ function appendAssistantListingCards(host,list){
   for(const item of segment.items){
    const card=document.createElement('article');card.className='assistant-listing-card';
    const title=document.createElement('h3');title.textContent=item.title;card.append(title);
-   for(const field of item.fields){
-    const line=document.createElement('div');line.className='assistant-listing-field';
-    const label=document.createElement('strong');label.textContent=field.label+': ';
-    const value=document.createElement('span');value.textContent=field.value;line.append(label,value);card.append(line);
+   // Compact single line: price first (bold), then the rest as ' · ' separated values.
+   // No repeated 'Label:' prefixes — the values speak for themselves (device capture 2026-12-08).
+   const pairs=item.fields.map(f=>({text:String(f.value||'').trim(),isPrice:/[£€$]|\b(?:GBP|EUR|USD|RON)\b/.test(String(f.value||''))})).filter(p=>p.text);
+   const price=pairs.find(p=>p.isPrice)||null;
+   const ordered=price?[price,...pairs.filter(p=>p!==price)]:pairs;
+   if(ordered.length){
+    const line=document.createElement('div');line.className='assistant-listing-field';line.style.cssText='line-height:1.65';
+    ordered.forEach((p,i)=>{
+     if(i){const sep=document.createElement('span');sep.textContent=' · ';sep.style.opacity='.55';line.append(sep)}
+     const span=document.createElement('span');span.textContent=p.text;if(!i)span.style.fontWeight='700';line.append(span);
+    });
+    card.append(line);
    }
    if(item.url){const link=document.createElement('a');link.className='assistant-listing-link';link.href=item.url;link.target='_blank';link.rel='noopener noreferrer';link.textContent=dialogText('Vezi sursa ↗','View source ↗');card.append(link)}
    host.append(card);
@@ -24661,6 +24994,7 @@ function closeAnswerReader(restoreFocus=true){
  if(restoreFocus&&reader.origin?.isConnected)reader.origin.focus({preventScroll:true});
 }
 ${RECIPE_READER_PAGES_UI_SCRIPT}
+${ANSWER_PAGES_UI_SCRIPT}
 ${ASSISTANT_CURRENT_LOCATION_UI_SCRIPT}
 function openAnswerReader(text,origin,fileRequest){
  dismissSelectionKeyboard();
@@ -24675,14 +25009,15 @@ function openAnswerReader(text,origin,fileRequest){
  const listingData=assistantListingData(text);
  const readerTitle=listingData?dialogText('Lista de rezultate','Results list'):displayingNews?({ro:"Știri și detalii",en:"News and details",fr:"Actualités et détails",de:"Nachrichten und Details",it:"Notizie e dettagli",es:"Noticias y detalles",pt:"Notícias e detalhes",nl:"Nieuws en details",ru:"Новости и подробности",pl:"Wiadomości i szczegóły"}[state.language]||"News and details"):t.title;
  title.textContent=readerTitle;
- const close=document.createElement('button');close.type='button';close.className='answer-reader-close';close.textContent=dialogText("Revenire","Return");close.setAttribute('aria-label',close.textContent);close.onclick=()=>closeAnswerReader();header.append(title,close);
+ const saveBtn=document.createElement('button');saveBtn.type='button';saveBtn.className='answer-reader-save-btn';saveBtn.textContent='💾';const saveLabel=dialogText('Salvează în Documentele mele','Save to My documents');saveBtn.setAttribute('aria-label',saveLabel);saveBtn.title=saveLabel;saveBtn.onclick=()=>eduOpenPrint('save',{title:readerTitle,text:String(text)});
+ const close=document.createElement('button');close.type='button';close.className='answer-reader-close';close.textContent=dialogText("Revenire","Return");close.setAttribute('aria-label',close.textContent);close.onclick=()=>closeAnswerReader();header.append(title,saveBtn,close);
  const controls=document.createElement('div');controls.className='answer-reader-controls';
  const pause=document.createElement('button');pause.type='button';
  const restart=document.createElement('button');restart.type='button';restart.textContent=t.restart;
  const speedLabel=document.createElement('label');speedLabel.textContent=t.speed+' ';
  const speed=document.createElement('select');speed.setAttribute('aria-label',t.speed);
  for(const value of [.5,1,1.5]){const option=document.createElement('option');option.value=String(value);option.textContent=String(value)+'×';speed.append(option)}speed.value='1';speedLabel.append(speed);controls.append(pause,restart,speedLabel);
- const body=document.createElement('div');body.className='answer-reader-body';body.tabIndex=0;body.setAttribute('aria-label',readerTitle);layer.append(header,controls);const fileActions=assistantFileExportRow(String(text),fileRequest);if(fileActions){fileActions.style.padding='0 14px 10px';layer.append(fileActions)}layer.append(body);if(listingData)controls.style.display='none';let recipePaged=false;if(!appendAssistantListingCards(body,listingData)&&!(state.lastPresentationResponse?.reply===String(text).trim()&&appendAdaptivePresentation(body,state.lastPresentationResponse))&&!(state.lastStructuredResponse?.reply===String(text).trim()&&appendStructuredCollectionTable(body,state.lastStructuredResponse))&&!(typeof appendTravelModeOverview==='function'&&appendTravelModeOverview(body,String(text)))&&!(typeof appendTransitOverview==='function'&&appendTransitOverview(body,String(text)))){if(typeof appendRouteReaderActions==='function')appendRouteReaderActions(body,String(text));recipePaged=renderRecipePages(layer,body,String(text),appendRecipeReaderText,appendAnswerText);if(!recipePaged&&!appendRecipeReaderText(body,String(text))&&!appendAnswerCodeBlocks(body,String(text)))appendAnswerText(body,String(text));}
+ const body=document.createElement('div');body.className='answer-reader-body';body.tabIndex=0;body.setAttribute('aria-label',readerTitle);layer.append(header,controls);const fileActions=assistantFileExportRow(String(text),fileRequest);if(fileActions){fileActions.style.padding='0 14px 10px';layer.append(fileActions)}layer.append(body);if(listingData)controls.style.display='none';let recipePaged=false,answerPaged=false;if(!appendAssistantListingCards(body,listingData)&&!(state.lastPresentationResponse?.reply===String(text).trim()&&appendAdaptivePresentation(body,state.lastPresentationResponse))&&!(state.lastStructuredResponse?.reply===String(text).trim()&&appendStructuredCollectionTable(body,state.lastStructuredResponse))&&!(typeof appendTravelModeOverview==='function'&&appendTravelModeOverview(body,String(text)))&&!(typeof appendTransitOverview==='function'&&appendTransitOverview(body,String(text)))){if(typeof appendRouteReaderActions==='function')appendRouteReaderActions(body,String(text));recipePaged=renderRecipePages(layer,body,String(text),appendRecipeReaderText,appendAnswerText);if(!recipePaged){const renderPagedBlock=(host,pageText)=>{if(!appendRecipeReaderText(host,pageText)&&!appendAnswerCodeBlocks(host,pageText))appendAnswerText(host,pageText);compactTablesForNarrowScreens(host);};answerPaged=renderAnswerPages(layer,body,String(text),renderPagedBlock);}if(!recipePaged&&!answerPaged&&!appendRecipeReaderText(body,String(text))&&!appendAnswerCodeBlocks(body,String(text)))appendAnswerText(body,String(text));compactTablesForNarrowScreens(body);}
  const geoRecord=state.lastLocationAnswer?.reply===String(text).trim()?state.lastLocationAnswer:null;
  if(geoRecord){
   // A location result is an address and a map, not a scrolling article.
@@ -24700,7 +25035,7 @@ function openAnswerReader(text,origin,fileRequest){
  const geoCleanup=geoRecord?appendCurrentLocationMap(body,geoRecord):null;
  document.body.append(layer);
  const reader={layer,origin,frame:0,cleanup:()=>{geoCleanup?.()}};activeAnswerReader=reader;
- let running=!listingData&&!geoRecord&&!recipePaged&&!(state.lastPresentationResponse?.reply===String(text).trim()&&state.lastPresentationResponse.plan?.blocks?.[0]?.kind==='interactive_article_table')&&!(state.lastStructuredResponse?.reply===String(text).trim()&&state.lastStructuredResponse.list?.type==='news'),lastTime=null,startAt=performance.now()+800,position=0;
+ let running=!listingData&&!geoRecord&&!recipePaged&&!answerPaged&&!(state.lastPresentationResponse?.reply===String(text).trim()&&state.lastPresentationResponse.plan?.blocks?.[0]?.kind==='interactive_article_table')&&!(state.lastStructuredResponse?.reply===String(text).trim()&&state.lastStructuredResponse.list?.type==='news'),lastTime=null,startAt=performance.now()+800,position=0;
  const update=()=>{pause.textContent=running?t.pause:t.play;pause.setAttribute('aria-pressed',String(running))};
  const stop=()=>{running=false;update()};
  const play=()=>{if(body.scrollTop>=body.scrollHeight-body.clientHeight-1)body.scrollTop=0;position=body.scrollTop;running=true;lastTime=null;startAt=performance.now()+900;update()};
@@ -24710,7 +25045,7 @@ function openAnswerReader(text,origin,fileRequest){
  const keydown=e=>{
   if(e.key==='Escape'){e.preventDefault();closeAnswerReader();return}
   if(e.key==='Tab'){
-   const focusable=[close,...(controls.style.display==='none'?[]:[pause,restart,speed]),...(fileActions?[...fileActions.querySelectorAll('button')]:[]),body,...body.querySelectorAll('a')];const i=focusable.indexOf(document.activeElement);
+   const focusable=[saveBtn,close,...(controls.style.display==='none'?[]:[pause,restart,speed]),...(fileActions?[...fileActions.querySelectorAll('button')]:[]),body,...body.querySelectorAll('a')];const i=focusable.indexOf(document.activeElement);
    if(e.shiftKey&&(i<=0)){e.preventDefault();focusable.at(-1).focus()}else if(!e.shiftKey&&(i===focusable.length-1||i<0)){e.preventDefault();close.focus()}
   }
  };
@@ -25287,7 +25622,7 @@ function assistantFileExportRow(text,request){
  return row;
 }
 function addBubble(text,role='assistant',isError=false,options={}){const empty=messagesEl.querySelector('.empty-state');if(empty)empty.remove();const el=document.createElement('div');el.className='bubble '+role+(isError?' error':'');const content=document.createElement('span');content.className='bubble-text';appendAnswerText(content,String(text));el.append(content);const fileRequest=options.fileRequest??(Array.isArray(state.messages)?[...state.messages].reverse().find(m=>m?.role==='user')?.text:'');messagesEl.append(el);requestAnimationFrame(()=>{if(role==='assistant'&&!isError)prepareAnswerReader(content,el,text,options.autoOpen===true,fileRequest);messagesEl.scrollTop=messagesEl.scrollHeight;requestAnimationFrame(()=>{messagesEl.scrollTop=messagesEl.scrollHeight})});return el}
-function resetChat(){try{localStorage.removeItem('mypocketai.history.active.v1')}catch{};state.newsConversationContext=null;state.assistantStructuredDestination=false;cancelTransitAccess(true);state.transitRefreshGeneration=(state.transitRefreshGeneration||0)+1;state.transitRefreshAbort?.abort();state.transitRefreshAbort=null;state.transitRefreshBusy=false;state.lastTransitChoice=null;state.lastTransitResponse=null;state.lastTravelModeResponse=null;state.pendingTravelMode=null;closeRouteMap(false);closeAnswerReader(false);state.lastRoute=null;state.lastRouteOptions=[];state.routeSearchContext=null;state.weatherSearchContext=null;state.placeSearchContext=null;state.distanceSearchContext=null;state.lastPlaceResults=[];state.pendingRouteDestination=null;state.pendingTravelConfirmationData=null;state.travelConfirmationPanel=null;state.pendingRouteStart=false;state.pendingRouteViaQuery=null;state.pendingRouteCompare=false;state.conversationGeneration++;state.messages=[];state.requestedTransitCount=null;const ui=UI_TEXT[state.language]||UI_TEXT.en;messagesEl.innerHTML='<div class="empty-state"></div>';const empty=messagesEl.querySelector('.empty-state');empty.append(document.createTextNode(ui.empty));const hint=document.createElement('span');hint.className='small';hint.textContent=ui.emptyHint;empty.append(document.createElement('br'),hint);state.lastReply='';inputEl.value='';setStatus(ui.ready);stopSpeech();stopRecognition();state.voiceMode=false;state.dictationMode=false;setPressed($('voiceBtn'),false);setPressed($('dictationBtn'),false);hideAvatar();}
+function resetChat(){try{localStorage.removeItem('mypocketai.history.active.v1')}catch{};state.lastResponseSources=[];state.newsConversationContext=null;state.assistantStructuredDestination=false;cancelTransitAccess(true);state.transitRefreshGeneration=(state.transitRefreshGeneration||0)+1;state.transitRefreshAbort?.abort();state.transitRefreshAbort=null;state.transitRefreshBusy=false;state.lastTransitChoice=null;state.lastTransitResponse=null;state.lastTravelModeResponse=null;state.pendingTravelMode=null;closeRouteMap(false);closeAnswerReader(false);state.lastRoute=null;state.lastRouteOptions=[];state.routeSearchContext=null;state.weatherSearchContext=null;state.placeSearchContext=null;state.distanceSearchContext=null;state.lastPlaceResults=[];state.pendingRouteDestination=null;state.pendingTravelConfirmationData=null;state.travelConfirmationPanel=null;state.pendingRouteStart=false;state.pendingRouteViaQuery=null;state.pendingRouteCompare=false;state.conversationGeneration++;state.messages=[];state.requestedTransitCount=null;const ui=UI_TEXT[state.language]||UI_TEXT.en;messagesEl.innerHTML='<div class="empty-state"></div>';const empty=messagesEl.querySelector('.empty-state');empty.append(document.createTextNode(ui.empty));const hint=document.createElement('span');hint.className='small';hint.textContent=ui.emptyHint;empty.append(document.createElement('br'),hint);state.lastReply='';inputEl.value='';setStatus(ui.ready);stopSpeech();stopRecognition();state.voiceMode=false;state.dictationMode=false;setPressed($('voiceBtn'),false);setPressed($('dictationBtn'),false);hideAvatar();}
 function setPressed(button,value){button.setAttribute('aria-pressed',String(Boolean(value)))}
 // 03 — On-device history. Saved conversations are always searched locally.
 const HISTORY_KEY='mypocketai.history.v1';
@@ -25889,6 +26224,7 @@ const browserNow=new Date();
 const clientLocalDay=[browserNow.getFullYear(),String(browserNow.getMonth()+1).padStart(2,'0'),String(browserNow.getDate()).padStart(2,'0')].join('-');
 const backendRequestStartedAt=performance.now();let backendResponseHeadersAt=0;const response=await fetch(CLIENT_CONFIG.apiUrl,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message,language:state.language,user_profile:window.__pocketNativeProfile||undefined,selected_entity_kind:selectedEntityKind,selected_geographic_entity:selectedGeographicEntity,history,news_context:newsContextRequested?state.newsConversationContext:null,client_local_day:clientLocalDay,module:state.currentView==='module'?state.currentModule:'assistant',route_context:assistantGeoAllowed?(state.routeSearchContext||null):null,travel_mode:travelMode,corner_shop_walk:cornerShopWalk,transit_count:state.requestedTransitCount||undefined,route_destination:routeDestination,transit_destination:travelMode==='transit'?routeDestination:undefined,transit_query:travelMode==='transit'?(state.routeSearchContext?.destination?.label||state.routeSearchContext?.destination_query||undefined):undefined,route_profile:routeStart?'walk':travelMode==='transit'?undefined:travelMode|| (routeDestination?(/driving|rutier|masina/i.test(message)?'drive':'walk'):undefined),route_start:routeStart,route_via_query:assistantGeoAllowed?routeViaQuery:undefined,route_compare:assistantGeoAllowed&&routeCompare,weather_context:assistantGeoAllowed?(state.weatherSearchContext||null):null,place_context:assistantGeoAllowed?(state.placeSearchContext||null):null,distance_context:assistantGeoAllowed?(state.distanceSearchContext||null):null,location_requested:locationIntent,location:coordinates,coordinates,location_error:locationIntent&&!coordinates?(locationErrorText||'Nu s-au obținut coordonate GPS valide.'):undefined})});backendResponseHeadersAt=performance.now();let data;try{data=await response.json()}catch{throw new Error(dialogText('Serverul a trimis un răspuns care nu poate fi citit.','The server returned an unreadable response.'))}state.lastRequestTimings={total_ms:Math.round(performance.now()-clientRequestStartedAt),gps_ms:gpsElapsedMs,backend_round_trip_ms:Math.round(performance.now()-backendRequestStartedAt),time_to_headers_ms:Math.round(backendResponseHeadersAt-backendRequestStartedAt),response_read_ms:Math.round(performance.now()-backendResponseHeadersAt),server_total_ms:data.server_total_ms??null,backend_version:String(data.version||''),backend_latency:data.latency_breakdown||null};console.info('Pocket AI request timing',state.lastRequestTimings);if(data.error_code==='AI_QUOTA_EXCEEDED'){const quotaError=new Error(data.error||'Daily AI quota exceeded.');quotaError.code='AI_QUOTA_EXCEEDED';throw quotaError;}if(!response.ok||data.status!=='success'||typeof data.reply!=='string'||!data.reply.trim())throw new Error(data.error||data.message||('Serverul nu a returnat un răspuns utilizabil (HTTP '+response.status+').'));if(data.place_lookup)console.info('Pocket AI destination lookup',JSON.stringify(data.place_lookup));if(farewellTurn)data.reply=evaFarewellReply(data.reply,state.language);const reply=String(data.reply).trim();
  state.lastLocationAnswer=data.current_location===true&&data.location_received===true&&coordinates&&Number.isFinite(Number(coordinates.latitude))&&Number.isFinite(Number(coordinates.longitude))?{reply,coordinates:{latitude:Number(coordinates.latitude),longitude:Number(coordinates.longitude),accuracy:coordinates.accuracy,updatedAt:coordinates.updatedAt},postcode:data.postcode||null,street:data.street||null}:null;
+ state.lastResponseSources=Array.isArray(data.sources)?data.sources:[];
  state.lastStructuredResponse=data.structured_list?{reply,list:data.structured_list,sources:data.sources||[]}:null;
 if(data.structured_list?.type==='news'&&Array.isArray(data.structured_list.rows))
  state.newsConversationContext={type:'news',selected_index:null,rows:data.structured_list.rows.slice(0,12).map(row=>({
@@ -26007,7 +26343,7 @@ pt:{travel:'Encontra hotéis, restaurantes e outros locais nas proximidades.',ma
 ru:{travel:'Найдите отели, рестораны и другие места поблизости.',maps:'Планируйте маршруты и проверяйте общественный транспорт.',learning:'Учитесь шаг за шагом и получайте понятные объяснения.',organize:'Ведите списки, бюджеты, проекты и цели.',tools:'Изучайте анализ, идеи, документы и другие инструменты.'},
 pl:{travel:'Znajdź hotele, restauracje i inne miejsca w pobliżu.',maps:'Planuj trasy i sprawdzaj transport publiczny.',learning:'Ucz się krok po kroku i otrzymuj jasne wyjaśnienia.',organize:'Organizuj listy, budżety, projekty i cele.',tools:'Odkrywaj analizy, pomysły, dokumenty i dodatkowe narzędzia.'},
 nl:{travel:'Vind hotels, restaurants en andere plaatsen in de buurt.',maps:'Plan routes en bekijk informatie over het openbaar vervoer.',learning:'Leer stap voor stap en krijg duidelijke uitleg.',organize:'Organiseer lijsten, budgetten, projecten en doelen.',tools:'Ontdek analyses, ideeën, documenten en extra hulpmiddelen.'}};return (leads[lang]||leads.en)[key]||MODULES[key]?.lead||''}
-function applyUiLanguage(){closeAnswerReader(false);document.querySelectorAll('.answer-reader-open').forEach(b=>b.textContent=readerLabels().open);const d=UI_TEXT[state.language]||UI_TEXT.en;window.pocketCommunicationSetLanguage?.(state.language);window.pocketAccountApplyLanguage?.(state.language);document.documentElement.lang=state.language;$('home-title').textContent=d.homeTitle;document.querySelector('#view-home>.lead').textContent=d.homeLead;document.querySelector('.brand-sub').textContent=d.subtitle;const plan=document.querySelector('.plan-pill');if(plan)plan.textContent=state.language==='ro'?'GRATUIT ♛':state.language==='fr'?'GRATUIT ♛':state.language==='de'?'KOSTENLOS ♛':state.language==='it'?'GRATUITO ♛':state.language==='es'?'GRATIS ♛':state.language==='pt'?'GRÁTIS ♛':state.language==='nl'?'GRATIS ♛':state.language==='ru'?'БЕСПЛАТНО ♛':state.language==='pl'?'BEZPŁATNIE ♛':'FREE ♛';if(d.freeLabel&&plan)plan.textContent=d.freeLabel;document.querySelectorAll('#view-home .feature-card').forEach((card,i)=>{if(d.cards[i]){card.querySelector('.card-title').textContent=d.cards[i][0];card.querySelector('.card-description').textContent=d.cards[i][1]}});document.querySelectorAll('.bottom-nav [data-nav]').forEach(b=>{const label=b.dataset.nav==='home'?d.home:b.dataset.nav==='conversations'?d.conversations:b.dataset.nav==='communication'?window.pocketCommunicationLabel(state.language):d.settings;const icon=b.querySelector('.nav-icon');b.replaceChildren(icon,document.createTextNode(label))});document.querySelectorAll('[data-back]').forEach(b=>b.textContent=d.back);$('newChatBtn').textContent=d.newChat;$('moduleLayerTitle').textContent=d.quickTitle;$('moduleLayerBack').textContent=state.language==='en'?'← Back':state.language==='fr'?'← Retour':state.language==='de'?'← Zurück':state.language==='it'?'← Indietro':state.language==='es'?'← Volver':state.language==='pt'?'← Voltar':state.language==='nl'?'← Terug':state.language==='ru'?'← Назад':state.language==='pl'?'← Wstecz':(d.backShort||'← Înapoi');document.querySelector('#sharedChatShell .chat-top strong').textContent=d.conversation;const empty=messagesEl.querySelector('.empty-state');if(empty){empty.replaceChildren(document.createTextNode(d.empty));const hint=document.createElement('span');hint.className='small';hint.textContent=d.emptyHint;empty.append(document.createElement('br'),hint)}if(!state.messages.length)setStatus(d.ready);$('languageSelect').setAttribute('aria-label',d.settingsLanguage);const settings=$('view-settings');settings.querySelector('h2').textContent=d.settings;settings.querySelector('.module-panel h3').textContent=d.settingsLanguage;settings.querySelector('.module-panel p').textContent=d.settingsLanguageHint;settings.querySelector('.module-panel .small').textContent=d.speechHint;settings.querySelectorAll('.module-panel')[1].querySelector('h3').textContent=d.about;const verEl=$('pocketInterfaceVersion');if(verEl){const vPref=state.language==='ro'?'Versiunea interfeței':state.language==='fr'?'Version de l’interface':state.language==='de'?'Oberflächenversion':state.language==='it'?'Versione interfaccia':state.language==='es'?'Versión de la interfaz':state.language==='pt'?'Versão da interface':state.language==='nl'?'Interfaceversie':(d.versionPrefix||'Interface version');verEl.textContent='myPocket AI · '+vPref+' '+'${APP.version}';}if(typeof pocketEngineStatus==='function')pocketEngineStatus();
+function applyUiLanguage(){window.pocketFunApplyLanguage?.();closeAnswerReader(false);document.querySelectorAll('.answer-reader-open').forEach(b=>b.textContent=readerLabels().open);const d=UI_TEXT[state.language]||UI_TEXT.en;window.pocketCommunicationSetLanguage?.(state.language);window.pocketAccountApplyLanguage?.(state.language);document.documentElement.lang=state.language;$('home-title').textContent=d.homeTitle;document.querySelector('#view-home>.lead').textContent=d.homeLead;document.querySelector('.brand-sub').textContent=d.subtitle;const plan=document.querySelector('.plan-pill');if(plan)plan.textContent=state.language==='ro'?'GRATUIT ♛':state.language==='fr'?'GRATUIT ♛':state.language==='de'?'KOSTENLOS ♛':state.language==='it'?'GRATUITO ♛':state.language==='es'?'GRATIS ♛':state.language==='pt'?'GRÁTIS ♛':state.language==='nl'?'GRATIS ♛':state.language==='ru'?'БЕСПЛАТНО ♛':state.language==='pl'?'BEZPŁATNIE ♛':'FREE ♛';if(d.freeLabel&&plan)plan.textContent=d.freeLabel;document.querySelectorAll('#view-home .feature-card').forEach((card,i)=>{if(d.cards[i]){card.querySelector('.card-title').textContent=d.cards[i][0];card.querySelector('.card-description').textContent=d.cards[i][1]}});document.querySelectorAll('.bottom-nav [data-nav]').forEach(b=>{const label=b.dataset.nav==='home'?d.home:b.dataset.nav==='conversations'?d.conversations:b.dataset.nav==='communication'?window.pocketCommunicationLabel(state.language):d.settings;const icon=b.querySelector('.nav-icon');b.replaceChildren(icon,document.createTextNode(label))});document.querySelectorAll('[data-back]').forEach(b=>b.textContent=d.back);$('newChatBtn').textContent=d.newChat;$('moduleLayerTitle').textContent=d.quickTitle;$('moduleLayerBack').textContent=state.language==='en'?'← Back':state.language==='fr'?'← Retour':state.language==='de'?'← Zurück':state.language==='it'?'← Indietro':state.language==='es'?'← Volver':state.language==='pt'?'← Voltar':state.language==='nl'?'← Terug':state.language==='ru'?'← Назад':state.language==='pl'?'← Wstecz':(d.backShort||'← Înapoi');document.querySelector('#sharedChatShell .chat-top strong').textContent=d.conversation;const empty=messagesEl.querySelector('.empty-state');if(empty){empty.replaceChildren(document.createTextNode(d.empty));const hint=document.createElement('span');hint.className='small';hint.textContent=d.emptyHint;empty.append(document.createElement('br'),hint)}if(!state.messages.length)setStatus(d.ready);$('languageSelect').setAttribute('aria-label',d.settingsLanguage);const settings=$('view-settings');settings.querySelector('h2').textContent=d.settings;settings.querySelector('.module-panel h3').textContent=d.settingsLanguage;settings.querySelector('.module-panel p').textContent=d.settingsLanguageHint;settings.querySelector('.module-panel .small').textContent=d.speechHint;settings.querySelectorAll('.module-panel')[1].querySelector('h3').textContent=d.about;const verEl=$('pocketInterfaceVersion');if(verEl){const vPref=state.language==='ro'?'Versiunea interfeței':state.language==='fr'?'Version de l’interface':state.language==='de'?'Oberflächenversion':state.language==='it'?'Versione interfaccia':state.language==='es'?'Versión de la interfaz':state.language==='pt'?'Versão da interface':state.language==='nl'?'Interfaceversie':(d.versionPrefix||'Interface version');verEl.textContent='myPocket AI · '+vPref+' '+'${APP.version}';}if(typeof pocketEngineStatus==='function')pocketEngineStatus();
 const privEl=$('pocketLocalPrivacyNote');if(privEl)privEl.textContent=d.localPrivacy||(state.language==='en'?'Local conversations can be deleted in the Conversations section.':state.language==='fr'?'Les conversations locales peuvent être supprimées dans la section Conversations.':state.language==='de'?'Lokale Gespräche können im Bereich Gespräche gelöscht werden.':state.language==='it'?'Le conversazioni locali possono essere eliminate nella sezione Conversazioni.':state.language==='es'?'Las conversaciones locales se pueden borrar en la sección Conversaciones.':state.language==='pt'?'As conversas locais podem ser apagadas na secção Conversas.':state.language==='nl'?'Lokale gesprekken kunnen worden verwijderd in het onderdeel Gesprekken.':'Conversațiile locale pot fi șterse din secțiunea Istoric conversații.');const conversations=$('view-conversations');conversations.querySelector('h2').textContent=d.historyTitle||d.conversations;conversations.querySelector('.section-lead').textContent=d.localHistory;$('clearHistoryBtn').textContent=d.clearHistory;const toolsView=$('view-tools');toolsView.querySelector('h2').textContent=d.tools;toolsView.querySelector('.section-lead').textContent=d.chooseDomain;if(window.__pocketToolsReady===true)refreshToolTranslations();if((state.currentModule==='maps'||state.currentModule==='travel')&&$('view-module').classList.contains('module-landing'))renderModuleLandingChoices();document.querySelector('#view-assistant>.section-title').textContent=d.cards[0][0];document.querySelector('#view-assistant .section-lead').textContent=state.language==='en'?'Type or speak with myPocket AI.':state.language==='fr'?'Écrivez ou parlez avec myPocket AI.':state.language==='de'?'Schreibe oder sprich mit myPocket AI.':state.language==='it'?'Scrivi o parla con myPocket AI.':state.language==='es'?'Escribe o habla con myPocket AI.':state.language==='pt'?'Escreve ou fala com myPocket AI.':state.language==='nl'?'Typ of praat com myPocket AI.'.replace(' com ',' met '):'Scrie sau vorbește cu myPocket AI.';if(d.assistantLead)document.querySelector('#view-assistant .section-lead').textContent=d.assistantLead;inputEl.setAttribute('aria-label',d.send);$('sendBtn').setAttribute('aria-label',d.send);$('dictationBtn').setAttribute('aria-label',d.dictation);$('dictationBtn').title=d.dictation;$('voiceBtn').setAttribute('aria-label',d.voice);$('voiceBtn').title=d.voice;$('listenBtn').setAttribute('aria-label',d.listen);$('listenBtn').title=d.listen;if(state.currentModule==='learning'&&$('view-module')?.classList.contains('learning-choose')&&typeof renderLearningSubjects==='function')renderLearningSubjects();else if(state.currentModule==='learning'&&typeof mathTheoryQuickReferenceOpen!=='undefined'&&mathTheoryQuickReferenceOpen&&typeof mathTheoryQuickReference==='function')mathTheoryQuickReference();else if(state.currentModule==='learning'&&$('view-module')?.classList.contains('math-choice-stage')&&typeof mathJourneyShowChoices==='function'&&mathJourney?.stage&&mathJourney.stage!=='reference')mathJourneyShowChoices(mathJourney.stage);if(typeof window.pocketScheduleEducationLocaleScan==='function')window.pocketScheduleEducationLocaleScan();if(typeof window.pocketEngineAfterLanguageChange==='function')window.pocketEngineAfterLanguageChange();if(state.currentView==='module'){const m=MODULES[state.currentModule];if(m){$('moduleTitle').textContent=(state.currentModule==='learning'&&activeLearningSubject)?learningLabel(activeLearningSubject[2],activeLearningSubject[3]):(d.moduleTitle[state.currentModule]||m.title);$('moduleLead').textContent=(state.currentModule==='learning'&&activeLearningSubject)?'':localizedModuleLead(state.currentModule)}}const quickLayer=$('moduleQuickLayer');if(quickLayer?.classList.contains('open')){if(state.moduleSearchResults?.length&&state.moduleSearchCategory?.kind==='places'){renderModulePlaces(state.moduleSearchResults)}else if(state.moduleSearchCategory){$('moduleLayerTitle').textContent=localizedQuickChoiceTitle(state.moduleSearchCategory);if(state.moduleSearchBusy)moduleSearching(state.moduleSearchCategory)}else{ $('moduleLayerTitle').textContent=d.quickTitle;}}try{localStorage.setItem('mypocketai.language',state.language)}catch{}}
 // A saved value from any earlier installation always has priority, including
 // the language previously chosen explicitly in Settings. Only an actual new
@@ -26209,6 +26545,7 @@ setTimeout(()=>{if(pocketFirstEntrance&&!pocketGreetingActive){pocketRevealMainA
 }
 /* Answer reader return matches the Acasă red and fits localized text. */
 .answer-reader-header .answer-reader-close{width:auto!important;min-width:108px!important;padding:7px 12px!important;font-size:14px!important;line-height:1.2!important;background:linear-gradient(155deg,#ef5a47,#b82735 58%,#841d34)!important;color:#fff!important;border:2px solid #ffc1a9!important;border-radius:18px!important;box-shadow:0 4px 0 #38101b,0 0 16px #ff665c55!important;font-weight:800!important}
+.answer-reader-header .answer-reader-save-btn{flex:0 0 44px;width:44px!important;min-width:44px!important;min-height:42px;padding:0!important;font-size:20px!important;line-height:1!important;background:linear-gradient(155deg,#2b8a6e,#145744 58%,#0c3a2d)!important;color:#fff!important;border:2px solid #9fe8d2!important;border-radius:14px!important;box-shadow:0 3px 0 #072b22,0 0 14px #59d9b044!important;cursor:pointer}
 /* v1.0.111: match the existing red Quick selections button exactly. */
 #view-assistant .assistant-actions > .back-btn,
 #view-module .module-actions-row > .module-home-btn,
@@ -28029,7 +28366,7 @@ ${CARD_GROUP_FILL_STYLE}
 <script>${BOTTOM_NAV_STEP_SCRIPT}</script>
 <script>${WINDOW_NAV_SCRIPT}</script>
 </body>
-</html>`;
+</html>`);
 }
 /* Version changes whenever the actual frontend document changes, without
    requiring manual version bumps or APK rebuilds. */

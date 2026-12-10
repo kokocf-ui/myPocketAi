@@ -1282,6 +1282,24 @@ export async function planRomanianAirportOrUrbanConnection(env,fromPoint,toPoint
   };
 }
 
+// Give each returned vehicle class a chance at verified door connections
+// before spending the shared enrichment budget on more of the fastest class.
+// Output order is preserved by the caller through origIdx.
+export function prioritizeRomanianEnrichment(journeys,maxEnrich=8){
+ const category=j=>{
+  const modes=new Set((j?.legs||[]).map(l=>String(l?.mode||'').toLowerCase()));
+  const rail=[...modes].some(m=>/^(?:train|rail)$/.test(m));
+  const road=[...modes].some(m=>/^(?:bus|coach|minibus)$/.test(m));
+  return rail&&road?'mixed':rail?'rail':road?'road':'other';
+ };
+ const sorted=journeys.map((journey,origIdx)=>({journey,origIdx,
+  dur:Number.isFinite(Number(journey?.durationMinutes))?Number(journey.durationMinutes):99999
+ })).sort((a,b)=>a.dur-b.dur||a.origIdx-b.origIdx);
+ const seen=new Set(),first=[],rest=[];
+ for(const item of sorted){const key=category(item.journey);if(seen.has(key))rest.push(item);else{seen.add(key);first.push(item);}}
+ return [...first,...rest].slice(0,Math.max(1,Math.min(10,maxEnrich)));
+}
+
 export async function enrichRomanianDoorToDoorJourneys(env,journeys,{
   originPoint=null,destinationPoint=null,originCity='',destinationCity='',
   localPlanner=null,lang='ro',maxEnrich=8,maxSubrequests=36,fetchImpl=defaultFetch
@@ -1305,11 +1323,7 @@ export async function enrichRomanianDoorToDoorJourneys(env,journeys,{
   const dest=destRaw?snapRomanianAirportTerminal(destRaw):null;
   if(!orig&&!dest)return journeys;
 
-  const limitCount=Math.max(1,Math.min(10,maxEnrich));
-  const prioritized=journeys.map((journey,origIdx)=>({
-    journey,origIdx,
-    dur:Number.isFinite(Number(journey?.durationMinutes))?Number(journey.durationMinutes):99999
-  })).sort((a,b)=>a.dur-b.dur||a.origIdx-b.origIdx).slice(0,limitCount);
+  const prioritized=prioritizeRomanianEnrichment(journeys,maxEnrich);
 
   const enrichOne=async(journey,priorityRank)=>{
     const rawLegs=Array.isArray(journey?.legs)?journey.legs:[];

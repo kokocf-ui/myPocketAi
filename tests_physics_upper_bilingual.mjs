@@ -58,7 +58,7 @@ for(const country of EDUCATION_EUROPE_COUNTRIES){
  }
 }
 const html=await(await frontend.fetch(new Request('https://physics-upper-bilingual.test/'))).text();
-assert.ok(html.includes('const PHYSICS_UPPER_CASES=')&&html.includes('const PHYSICS_UPPER_CASES_EN='),
+assert.ok(html.includes('let PHYSICS_UPPER_CASES;')&&html.includes('let PHYSICS_UPPER_CASES_EN;'),
  'Embed original detailed upper-grade reference cases in the Android WebView');
 assert.ok(html.includes('const physicsUpperYearLessons='),
  'Keep original per-grade course selection in the WebView');

@@ -6,7 +6,7 @@ import app from './index.js';
 // screen "New conversation" is on the left and Home is a compact ✕ on the right.
 const response=await app.fetch(new Request('https://example.test/'),{});
 const html=await response.text();
-const frame=html.lastIndexOf('/* Fixed app frame (2026-12-01)');
+const frame=html.lastIndexOf('html body>main.page{flex:1 1 0%!important');
 assert.ok(frame>0,'fixed app frame block present');
 const tail=html.slice(frame);
 assert.ok(tail.indexOf('</style>')>0&&html.indexOf('</body>',frame)>frame,'frame block is the last stylesheet before </body>');

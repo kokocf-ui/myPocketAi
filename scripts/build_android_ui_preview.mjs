@@ -10,7 +10,7 @@ import {createHash} from 'node:crypto';
 const response=await app.fetch(new Request('https://lifewise-ai-v2.kokocf.workers.dev/'));
 assert.equal(response.status,200,'Frontend generator did not return HTTP 200');
 const html=await response.text();
-assert.ok(Buffer.byteLength(html)<8000000,'Offline preview HTML exceeds the 8MB budget');
+assert.ok(Buffer.byteLength(html)<7500000,'Offline preview HTML exceeds the 7.5MB budget');
 assert.ok(html.includes('PocketAndroidAttachmentExport')&&html.includes('function funBirthReading(')&&html.includes('extra-fun-word-answer')&&html.includes('extra-fun-joke-reader')&&html.includes('comm-inline-image'),'Chat media / entertainment physical-feedback correction missing');
 assert.ok(html.includes('function foreignPracticeOpen(')&&html.includes('comm-voice-receipt-footer')&&html.includes('commChatSyncStatus'),'Adaptive languages / chat receipt correction missing');
 assert.ok(html.includes('edu-workspace-dialog')&&html.includes('foreign-resource-progression'),'Separate work area and language progression missing');
@@ -35,6 +35,25 @@ for(const file of ['FR/CP','HU/1','HU/2','HU/3','HU/4']){
  const data=JSON.parse(readFileSync(join(root,'preview/education/literature/authored',file+'.json'),'utf8'));
  assert.equal(data.schema,'mypocket-literature-authored/v2','Unexpected authored pack schema '+file);
 }
+const computingCurriculum=JSON.parse(readFileSync(join(root,'preview/education/computing/curriculum-v1/computing.json'),'utf8'));
+assert.equal(computingCurriculum.schema,'mypocket-computing-curriculum/v1','Missing lazy Computing curriculum asset in preview');
+const hgSchoolPaths=JSON.parse(readFileSync(join(root,'preview/education/hg/school-plans-v1/hg-school-plans.json'),'utf8'));
+assert.equal(hgSchoolPaths.schema,'mypocket-education-hg-school-paths/v1','Missing lazy HG school paths asset in preview');
+const theoryEntries=JSON.parse(readFileSync(join(root,'preview/education/theory/entries-v1/theory-entries.json'),'utf8'));
+assert.equal(theoryEntries.schema,'mypocket-education-theory/v1','Missing lazy theory catalog asset in preview');
+const worldwideSchemes=JSON.parse(readFileSync(join(root,'preview/education/worldwide/schemes-v1/worldwide-schemes.json'),'utf8'));
+assert.equal(worldwideSchemes.schema,'mypocket-education-worldwide/v1','Missing lazy worldwide schemes asset in preview');
+const examBankAsset=JSON.parse(readFileSync(join(root,'preview/education/exam/bank-v1/exam-bank.json'),'utf8'));
+assert.equal(examBankAsset.schema,'mypocket-education-exam-bank/v1','Missing lazy exam bank asset in preview');
+assert.ok(examBankAsset.bank&&Object.keys(examBankAsset.bank).length>10,'Exam bank asset lost its subjects');
+const hgGuidesAsset=JSON.parse(readFileSync(join(root,'preview/education/hg/local-guides-v1/hg-local-guides.json'),'utf8'));
+assert.equal(hgGuidesAsset.schema,'mypocket-education-hg-local-guides/v1','Missing lazy HG local guides asset in preview');
+const hgThemeAsset=JSON.parse(readFileSync(join(root,'preview/education/hg/theme-v1/hg-theme.json'),'utf8'));
+assert.equal(hgThemeAsset.schema,'mypocket-education-hg-theme/v1','Missing lazy HG theme asset in preview');
+assert.ok(Array.isArray(hgThemeAsset.theme)&&hgThemeAsset.theme.length>=30,'HG theme anchors lost');
+const physicsAsset=JSON.parse(readFileSync(join(root,'preview/education/science/physics-v1/physics-pack.json'),'utf8'));
+assert.equal(physicsAsset.schema,'mypocket-education-physics/v1','Missing lazy physics pack asset in preview');
+assert.ok(Buffer.byteLength(JSON.stringify(physicsAsset))>350000,'Physics pack lost its data');
 console.log('DEBUG PREVIEW: branch HTML and '+packs.length+' annual Education packs bundled; online API remains remote.');
 
 for(const id of ['finance','trades','business','digital','career','daily']){

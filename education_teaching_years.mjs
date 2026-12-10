@@ -23,6 +23,7 @@ import physicsCatalog from './public/education/physics/authored/catalog.json' wi
 import chemistryCatalog from './public/education/chemistry/authored/catalog.json' with {type:'json'};
 import biologyCatalog from './public/education/biology/authored/catalog.json' with {type:'json'};
 import {DE_GRADE_LESSONS} from './education_grade_lessons_de.mjs';
+import {DE_HESSEN_G9_CURRICULUM_FRAMEWORKS,DE_HESSEN_G9_FRAMEWORK_GRADE_IDS} from './education_germany_hessen.mjs';
 import {ENGLAND_GRADE_LESSONS} from './education_grade_lessons_eng.mjs';
 import {FR_GRADE_LESSONS} from './education_grade_lessons_fr.mjs';
 import {IT_GRADE_LESSONS} from './education_grade_lessons_it.mjs';
@@ -95,6 +96,28 @@ export const EDUCATION_AUTHORED_YEARS=Object.freeze((()=>{
  return out;
 })());
 
+// Hessen uses a regional framework map and a distinct authored-lesson map.
+// Framework bands describe cited document scope; selectors expose only authored
+// grades within those bands. A missing authored grade is not a claim that a
+// subject is absent from the school's timetable.
+const DE_HESSEN_SCHOOL_GRADE_IDS=new Set(
+ Object.values(DE_HESSEN_G9_FRAMEWORK_GRADE_IDS).flat()
+);
+export const DE_HESSEN_AUTHORED_SUBJECT_YEARS=Object.freeze(Object.fromEntries(
+ Object.entries(DE_HESSEN_G9_CURRICULUM_FRAMEWORKS).map(([subject])=>[
+  subject,Object.freeze((EDUCATION_AUTHORED_YEARS[subject]?.DE||[])
+   .filter(grade=>DE_HESSEN_SCHOOL_GRADE_IDS.has(grade)&&
+    DE_HESSEN_G9_FRAMEWORK_GRADE_IDS[subject]?.includes(grade))
+   .sort((a,b)=>Number(a)-Number(b)))
+ ])
+));
+export const DE_HESSEN_AUTHORED_SUBJECTS_BY_GRADE=Object.freeze(Object.fromEntries(
+ Array.from({length:13},(_,i)=>String(i+1)).map(grade=>[
+  grade,Object.freeze(Object.entries(DE_HESSEN_AUTHORED_SUBJECT_YEARS)
+   .filter(([,years])=>years.includes(grade)).map(([subject])=>subject))
+ ])
+));
+
 // Verified countries. RO: every official year is authored. Other verified countries:
 // official years ∩ authored years, so a year appears as soon as its lessons exist.
 // Mathematics stays on its per-country packs until the first national math year is authored.
@@ -127,6 +150,10 @@ export function educationSubjectYearVisible(country,subject,grade){
  if(!EDUCATION_TEACHING_SUBJECTS.includes(s))return true;
  const verified=EDUCATION_TEACHING_YEARS[c]?.[s];
  if(verified)return verified.school.includes(g);
+ if(c==='DE'){
+  if(s==='math'&&/^uni-ba-\d$/.test(g))return true;
+  return (DE_HESSEN_AUTHORED_SUBJECT_YEARS[s]||[]).includes(g);
+ }
  if(s==='math')return true;
  return (EDUCATION_AUTHORED_YEARS[s]?.[c]||[]).includes(g);
 }
@@ -149,6 +176,7 @@ const browserTeaching=Object.fromEntries(Object.entries(EDUCATION_TEACHING_YEARS
 export const EDUCATION_TEACHING_YEARS_SCRIPT=
  'const EDU_TEACHING_YEARS='+JSON.stringify(browserTeaching)+';\n'+
  'const EDU_AUTHORED_SCHOOL_YEARS='+JSON.stringify(EDUCATION_AUTHORED_YEARS)+';\n'+
+ 'const EDU_DE_HESSEN_AUTHORED_SUBJECT_YEARS='+JSON.stringify(DE_HESSEN_AUTHORED_SUBJECT_YEARS)+';\n'+
  'const EDU_AUTHORED_UNI_YEARS='+JSON.stringify(EDUCATION_AUTHORED_UNI_YEARS)+';\n'+
  'const EDU_TEACHING_SUBJECTS='+JSON.stringify(EDUCATION_TEACHING_SUBJECTS)+';\n'+
  'var eduSubjectKey='+educationSubjectKey.toString()+';\n'+
@@ -157,6 +185,10 @@ export const EDUCATION_TEACHING_YEARS_SCRIPT=
  if(!EDU_TEACHING_SUBJECTS.includes(s))return true;
  const verified=EDU_TEACHING_YEARS[c]?.[s];
  if(verified)return verified.includes(g);
+ if(c==='DE'){
+  if(s==='math'&&g.startsWith('uni-ba-'))return true;
+  return (EDU_DE_HESSEN_AUTHORED_SUBJECT_YEARS[s]||[]).includes(g);
+ }
  if(s==='math')return true;
  return (EDU_AUTHORED_SCHOOL_YEARS[s]?.[c]||[]).includes(g);
 }`+';\n'+

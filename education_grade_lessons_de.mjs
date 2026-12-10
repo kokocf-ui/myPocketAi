@@ -171,37 +171,37 @@ export const DE_GRADE_LESSONS={
    ['Transition to the Oberstufe: geographic questions','Übergang zur Oberstufe: geographische Fragen','Methode: Forschungsfrage entwickeln — Vorbereitung auf KCGO Erdkunde.']
   ],
   '11':[
-   ['E-phase: geography as spatial science','E-Phase: Erdkunde als Raumwissenschaft','KCGO Erdkunde (2024/25): Basiskonzepte Raum, Maßstab, Vernetzung.'],
-   ['Physical geography: systems and processes','Physische Geographie: Systeme und Prozesse','Relief, Klima, Hydrologie als Systeme — Wechselwirkungen modellieren.'],
-   ['Human geography: society and space','Anthropogeographie: Gesellschaft und Raum','Siedlung, Wirtschaft, Politik — raumbezogene Entscheidungen.'],
-   ['Climate change as system question','Klimawandel als Systemfrage','Treibhausdynamik, Beobachtungsdaten, Szenarien — Quellenbewertung.'],
-   ['Globalization and value chains','Globalisierung und Wertschöpfungsketten','Produktionsnetzwerke, Logistikräume, Standortwettbewerb.'],
-   ['Urban spaces: growth and shrinkage','Städtische Räume: Wachstum und Schrumpfung','Metropolregionen, Periurbanisierung, Revitalisierung.'],
-   ['Fieldwork: Frankfurt as study area','Geländearbeit: Frankfurt als Studienraum','Methode: Exkursion, Kartenvergleich, Erhebungsinstrumente.'],
-   ['Risk spaces: hazards and vulnerability','Risikorräume: Gefahren und Verwundbarkeit','Naturgefahren, Exposition, Resilienz — Fälle aus drei Kontinenten.'],
-   ['Semester review: working with geodata','Semesterbilanz: Arbeiten mit Geodaten','Methode: GIS-Einstieg, Datenquellen, Kartenkritik.']
+   ['E-phase: human–environment system Earth','Einführungsphase: Mensch-Umwelt-System Erde','KCGO E1/E2: Brücke in die Qualifikationsphase; verbindlich sind die Themenfelder E.1, E.2, E.4 und E.5.'],
+   ['E.1 Tourism in Europe','E.1 Tourismus in Europa','Verbindliches Themenfeld: Tourismus zwischen Massentourismus, räumlichen Wirkungen und Nachhaltigkeitsdiskussion.'],
+   ['E.2 Human–environment systems in the tropics','E.2 Mensch-Umwelt-Systeme in den Tropen','Verbindliches Themenfeld: tropische Mensch-Umwelt-Beziehungen mit Nutzung, ökologischen Prozessen und Zielkonflikten.'],
+   ['E.4 Climate change and glocal challenges','E.4 Klimawandel – glokale Herausforderungen','Verbindliches Themenfeld: globale Klimadynamik mit räumlich unterschiedlichen lokalen Folgen.'],
+   ['E.5 Living with volcanic and earthquake risks','E.5 Leben mit Vulkanismus und Erdbeben','Verbindliches Themenfeld: endogene Naturgefahren, Vulnerabilität, Vorsorge und konkrete Raumbeispiele.'],
+   ['E.3 Global systems and the syndrome concept','E.3 Globale Systeme und das Syndromkonzept','Ergänzendes KCGO-Themenfeld; nicht eines der vier für die Einführungsphase verbindlichen Felder.'],
+   ['E.6 Monsoon change','E.6 Herausforderungen durch die Veränderung des Monsuns','Ergänzendes KCGO-Themenfeld; regionale Folgen des Klimawandels am Beispiel des Monsuns.'],
+   ['Methods: spatial analysis and source evaluation','Methoden: Raumanalyse und Quellenbewertung','Karten, Maßstabsebenen, geographische Fragestellungen und materialgestützte Raumanalyse.'],
+   ['E-phase portfolio and transition to Q1','E-Phase: Portfolio und Übergang zu Q1','Sicherung der Basiskonzepte und Methoden; keine Behauptung einer landesweit einheitlichen Reihenfolge.']
   ],
   '12':[
-   ['Q1: spatial orders in transition','Q1: Raumordnungen im Wandel','KCGO Q1: Grenzen, Migration, Integration — Raumreorganisationen.'],
-   ['Q1: economic restructuring','Q1: wirtschaftlicher Strukturwandel','Deindustrialisierung, Dienstleistungen, Silicon-Valley-Fälle.'],
-   ['Q2: resources and geopolitics','Q2: Ressourcen und Geopolitik','Energie, Wasser, Metalle — Konflikte und Machtverschiebungen.'],
-   ['Q2: urbanization as world process','Q2: Urbanisierung als Weltprozess','Megacity-Entwicklung, informelle Siedlungen, Governance.'],
-   ['Q2: food security and land use','Q2: Ernährungssicherheit und Landnutzung','Agrarsysteme, Land Grabbing, Ernährungsweisen im Vergleich.'],
-   ['Methods: statistics and models','Methoden: Statistik und Modelle','Demografisches Modell, Standorttheorien — Grenzen von Modellen.'],
-   ['Case work: two continents compared','Fallarbeit: zwei Kontinente im Vergleich','Methode: kriteriengeleitet Regionen kontrastieren.'],
-   ['Climate policy between states','Klimapolitik zwischen Staaten','Klimarahmenkonvention, Pariser Abkommen — Umsetzungsstände.'],
-   ['Year review: argumentative geography','Jahresbilanz: argumentative Erdkunde','Methode: Erörterung mit Karten und Daten.']
+   ['Q1: extracting and processing raw materials','Q1: Erschließung und Abbau von Rohstoffen','KCGO Q1.1: Rohstofflagerstätten, Abbau, Aufbereitung, räumliche Folgen und Nutzungskonflikte.'],
+   ['Q1: scarce raw materials and supply risks','Q1: Globale Herausforderung knapper Rohstoffe','KCGO Q1.2: Knappheit, Verteilung, globale Abhängigkeiten und mögliche Strategien.'],
+   ['Q1: raw materials and development','Q1: Rohstoffe – Voraussetzung für Entwicklung?','KCGO Q1.3: Chancen und Zielkonflikte zwischen Rohstoffnutzung, Wertschöpfung und Entwicklung.'],
+   ['Q1: sustainable energy supply','Q1: Zukunftsfähige, nachhaltige Energieversorgung','KCGO Q1.4: Versorgungssicherheit, Energiewende, räumliche Voraussetzungen und Nachhaltigkeit.'],
+   ['Q1: water as a contested resource','Q1: Wasser im 21. Jahrhundert – ein umkämpfter Rohstoff?','KCGO Q1.5: Wasserverfügbarkeit, Nutzungskonkurrenz, grenzüberschreitende Einzugsgebiete und Kooperation.'],
+   ['Q2: sustainable spatial development in Germany and Europe','Q2: Nachhaltige Siedlungsentwicklung und Raumordnung in Deutschland und Europa','KCGO Q2.1: Leitbild Nachhaltigkeit, Raumordnung und politische Umsetzung auf mehreren Maßstabsebenen.'],
+   ['Q2: cities and structural change','Q2: Städte im Strukturwandel','KCGO Q2.2: nachhaltige Stadtentwicklung im Kontext marktwirtschaftlicher Strukturwandelprozesse.'],
+   ['Q2: rural spaces and regional prospects','Q2: Ländliche Räume und ihre Perspektiven','KCGO Q2.3: Herausforderungen, Potenziale und nachhaltige Entwicklung ländlicher Räume.'],
+   ['Q2: growing and shrinking cities','Q2: Wachsen oder schrumpfen – Städte steuern','KCGO Q2.4/Q2.5: Stadtentwicklung, Wachstums- und Schrumpfungsprozesse sowie Möglichkeiten der Steuerung.']
   ],
   '13':[
-   ['Q3: sustainability in spatial conflicts','Q3: Nachhaltigkeit in Raumkonflikten','KCGO Q3: Nutzungskonkurrenzen, SDGs, lokale und globale Fälle.'],
-   ['Q3: tourism and regional development','Q3: Tourismus und Regionalentwicklung','Wachstum, Abhängigkeit, Overtourism — Steuerungsinstrumente.'],
-   ['Q3: Europe\u2019s regions in transformation','Q3: Europas Regionen im Umbruch','Kohleausstieg, Peripherisierung, Fonds — Fallstudien.'],
-   ['Q4: geographic risks and resilience','Q4: geographische Risiken und Resilienz','Katastrophenmanagement, Anpassung, Versicherung — Falllogik.'],
-   ['Q4: future questions of the Anthropocene','Q4: Zukunftsfragen des Anthropozäns','Planetare Grenzen, Transformationspfade — ethische Dimensionen.'],
-   ['Q4: geography of a chosen region','Q4: Geographie einer gewählten Region','Vertiefung: Region als System — Schülerporträt mit Quellen.'],
-   ['Exam craft: Abitur material-based tasks','Prüfungswerkstatt: materialgestützte Abituraufgaben','Methode: Material, Operatoren, Erörterung — schriftliche Abiturlogik.'],
-   ['GIS project: spatial analysis','GIS-Projekt: räumliche Analyse','Methode: Daten beschaffen, auswerten, darstellen — Abschlussprojekt.'],
-   ['Cycle review: geography for life and study','Bilanz des Zyklus: Erdkunde für Leben und Studium','Bologna-Ausblick: Geographie im Studium — Kompetenzbilanz.']
+   ['Q3.1: development cooperation and the 2030 Agenda','Q3.1: Entwicklungszusammenarbeit und Agenda 2030','Verbindlicher Themenbereich: Entwicklungszusammenarbeit und internationale Konflikte in einer globalisierten Staatenwelt.'],
+   ['Q3.2: globalized economy and sustainable development','Q3.2: Globalisierte Wirtschaft und nachhaltige Entwicklung','Verbindlicher Themenbereich: Strukturwandel der Weltwirtschaft und Möglichkeiten nachhaltiger Entwicklung.'],
+   ['Q3.3: agriculture in industrialized countries','Q3.3: Landwirtschaft in Industrieländern','Verbindlicher Themenbereich: unterschiedliche Möglichkeiten einer nachhaltigen Bewirtschaftung.'],
+   ['Q3.4: industrial heritage and Industry 4.0','Q3.4: Altindustrielles Erbe und Industrie 4.0','Verbindlicher Themenbereich: Strukturwandel zwischen altindustrialisierten Räumen und neuer Industrie.'],
+   ['Q3.5: firms, global competition and employment','Q3.5: Unternehmen, Globalisierung und Arbeitsplätze','Verbindlicher Themenbereich: globaler raum- und nachhaltigkeitsrelevanter Wettbewerb und seine Folgen.'],
+   ['Q4.1: sustainable futures in the European Union','Q4.1: Nachhaltige Zukunftsgestaltung in der Europäischen Union','KCGO Q4: Voraussetzungen nachhaltiger Entwicklungen in der Europäischen Union.'],
+   ['Q4.2: population and migration','Q4.2: Bevölkerung und Migration','KCGO Q4: demographische Entwicklungen, Wanderungsbewegungen und ihre räumlichen Wechselwirkungen.'],
+   ['Q4.3: sustainable food production','Q4.3: Nachhaltige Nahrungsmittelproduktion','KCGO Q4: Produktionsweisen, Ressourcennutzung, Ernährungssicherheit und Nachhaltigkeit.'],
+   ['Methods: regional synthesis and Abitur preparation','Methoden: Regionalanalyse und Abiturvorbereitung','Materialgestützte Raumanalyse und Synthese über Q3/Q4; die konkrete Schwerpunktsetzung folgt dem Erlass und der Schule.']
   ]
  }
 };

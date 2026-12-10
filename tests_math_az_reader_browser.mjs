@@ -8,8 +8,12 @@ import os from 'node:os';
 import path from 'node:path';
 
 const paths=['google-chrome','google-chrome-stable','chromium','chromium-browser'];
-let executable='';
-for(const candidate of paths){const p=spawnSync('which',[candidate],{encoding:'utf8'});if(p.status===0){executable=p.stdout.trim();break}}
+let executable=process.env.CHROMIUM_EXECUTABLE_PATH||'';
+for(const candidate of paths){
+ if(executable)break;
+ const p=spawnSync('which',[candidate],{encoding:'utf8'});
+ if(p.status===0){executable=p.stdout.trim();break}
+}
 assert.ok(executable,'Chromium/Chrome is required: cannot replace an actual browser test with mocks');
 const response=await frontend.fetch(new Request('https://pocket.example/'));
 assert.equal(response.status,200);

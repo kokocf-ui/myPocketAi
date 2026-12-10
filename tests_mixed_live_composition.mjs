@@ -20,7 +20,7 @@ assert.ok(backend.includes('originGround.candidates||[]'));
 assert.ok(backend.includes('destinationGround.candidates||[]'));
 assert.ok(backend.includes("mixedHubRole:'origin_access'"));
 assert.ok(backend.includes("mixedHubRole:'destination_egress'"));
-assert.ok(backend.includes('maxProviderCalls:hubCandidates.length?18:2'));
+assert.ok(backend.includes('maxProviderCalls:hubCandidates.length?6:2'));
 assert.ok(backend.includes('maxHubs:hubCandidates.length?6:0'));
 assert.ok(!backend.includes("if(combined.status!=='verified'&&internationalTarget&&env.GEOAPIFY_API_KEY)"),
  'No air-only fallback: always search land and ferry candidates independently');

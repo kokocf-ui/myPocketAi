@@ -93,7 +93,15 @@
      "Composition, perspective and negative space."
     ],
     "formulas": [],
-    "example": "Use these words in annotation to analyse artworks."
+    "example": "Use these words in annotation to analyse artworks.",
+    "advanced": {
+     "points": [
+      "Formal elements (line, shape, tone, colour, texture, form, space) are the vocabulary of analysis: name the element, then say what it does in the work (e.g. tone creates depth).",
+      "Compositional devices — rule of thirds, leading lines, symmetry, focal point — control where the eye goes; in portraiture the eyes usually form the primary focal point.",
+      "Colour theory: complementary colours (opposite on the wheel, e.g. blue/orange) intensify each other side by side; warm colours advance, cool colours recede."
+     ],
+     "example": "In Hokusai’s Great Wave, the curve of the wave acts as a leading line to Mount Fuji — a small, still focal point contrasted with dynamic foreground movement: analysis that names device AND effect."
+    }
    }
   },
   {
@@ -107,7 +115,15 @@
      "Clay: slip, score, coil, slab; maquettes."
     ],
     "formulas": [],
-    "example": "Experiment and record what each technique does."
+    "example": "Experiment and record what each technique does.",
+    "advanced": {
+     "points": [
+      "Media choice controls effect: watercolour is transparent and layered; acrylic is opaque and fast-drying; mixed media combines drawn and painted surfaces for texture contrast.",
+      "Recording media (pencil, charcoal, ink, digital) suit different purposes: charcoal for tonal studies, fine liner for detail, digital for iteration without material cost.",
+      "Material exploration is assessed: annotate what you tried, what worked, and what you would change — process evidence matters as much as finished pieces."
+     ],
+     "example": "A tonal study in charcoal can be transferred to acrylic by mapping five tone zones first; the tonal map keeps the painted version consistent with the drawn one."
+    }
    }
   },
   {
@@ -121,7 +137,15 @@
      "Japanese ukiyo-e (Hokusai), Frida Kahlo, Matisse, Henry Moore."
     ],
     "formulas": [],
-    "example": "Analyse: content, form, process, mood."
+    "example": "Analyse: content, form, process, mood.",
+    "advanced": {
+     "points": [
+      "Contextual sources must be analysed, not just named: link an artist’s subject and methods to their period (e.g. Impressionism and portable paint tubes enabling plein-air work).",
+      "Comparing artists: use a structure — subject, media, composition, mood, context — and always say which approach YOU would borrow and why.",
+      "Art movements (Renaissance, Romanticism, Realism, Surrealism, Pop Art) each have recurring traits: identify at least two traits per movement, with examples."
+     ],
+     "example": "Comparing Lowry’s industrial scenes with Monet’s harbour views: both show working environments, but Lowry uses stylised figures for social commentary while Monet tracks light — two different purposes for similar subject matter."
+    }
    }
   },
   {
@@ -135,7 +159,15 @@
      "Portfolio 60%; Externally set assignment 40% (10 hours supervised)."
     ],
     "formulas": [],
-    "example": "Plan your preparatory period around all four AOs."
+    "example": "Plan your preparatory period around all four AOs.",
+    "advanced": {
+     "points": [
+      "The creative cycle: gather sources → experiment with media → develop ideas (annotation!) → refine → final piece → evaluate. Coursework marks the whole cycle.",
+      "Annotation quality: comment on decisions (why this crop, why this palette), not just description (this is blue); evaluative annotation drives higher bands.",
+      "Refinement means selective change: keep what works, alter one variable at a time (composition OR palette OR scale) so development is traceable."
+     ],
+     "example": "When developing a natural-form project, testing the same shell in pencil, ink and lino-print shows which media captures its texture best — the written comparison justifies the final choice."
+    }
    }
   },
   {
@@ -149,7 +181,15 @@
      "The grade shown is only an indication of knowledge, not of your practical work."
     ],
     "formulas": [],
-    "example": "Your real grade depends on your portfolio and the Externally set assignment."
+    "example": "Your real grade depends on your portfolio and the Externally set assignment.",
+    "advanced": {
+     "points": [
+      "Exam prep: prepare adaptable starting points (portrait, natural form, landscape, object) and practise expanding one into three distinct directions in timed conditions.",
+      "Timing: the timed test includes planning — spend the first minutes on thumbnails and a quick media test, not on the first full-size attempt.",
+      "Common drops in marks: copied photographs without adaptation, missing annotation, and final pieces that ignore the candidate’s own development work."
+     ],
+     "example": "Practise: pick one object, make three 10-minute studies (pencil tone, ink line, colour wash), annotate which study suggests the strongest final direction and why."
+    }
    }
   }
  ],
@@ -1070,5 +1110,5 @@
    "explanation": "Reflection shows critical understanding."
   }
  ],
- "version": "20d22dc4246083a49008bd045882fa6d864eec07a317c5f74b4201fccd582b61"
+ "version": "b0f0a41228ee1460182e12431fa0a0d4ef41a2c6d1312fec37b72e494cdb5d32"
 }

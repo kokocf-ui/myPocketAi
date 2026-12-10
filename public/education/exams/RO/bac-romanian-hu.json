@@ -1,0 +1,1247 @@
+{
+ "schema": "mypocket-exam-bank/v1",
+ "country": "RO",
+ "exam": "bac",
+ "subject": "romanian-hu",
+ "language": "ro",
+ "title": "Limba și literatura română pentru secțiile cu predare în limba maghiară — BAC 2027 (două lucrări fixe)",
+ "status": "review-pending",
+ "source": "https://cdn.edupedu.ro/wp-content/uploads/2026/11/E_a_romana_pentru_minoritatea_maghiara_var_model_teoretic_real_2027.pdf",
+ "official": [
+  {
+   "type": "model",
+   "url": "https://cdn.edupedu.ro/wp-content/uploads/2026/11/E_a_romana_pentru_minoritatea_maghiara_var_model_teoretic_real_2027.pdf"
+  },
+  {
+   "type": "programme",
+   "url": "https://isjmm.ro/download/bacalaureat/2026-bacalaureat/legislatie/2024-08-22-6177-ome-aprobare-programe-bac-romana-sectia-maghiara.pdf"
+  },
+  {
+   "type": "methodology",
+   "url": "https://www.cnhurmuzachi.ro/wp-content/uploads/2026/09/ORDIN-Nr.-5.211-2026-Calendar-Bacalaureat-2027-organizarea-si-sefasurarea-examnului-de-bacalaureat-2027-Monitorul-Oficial-Partea-I-nr.-758.pdf"
+  }
+ ],
+ "notice": "Două lucrări fixe de antrenament după modelul oficial CNCE 2027 pentru proba E. a) a secțiilor cu predare în limba maghiară: I (30 p) grilă + A/F + reconstrucția textului + completare; II (30 p) temă + perspectivă narativă + argumentare de minimum 100 de cuvinte; III (30 p) eseu structurat de minimum 300 de cuvinte; 180 de minute, 10 puncte din oficiu. Temele eseelor sunt din programa oficială (OM 6.177/2024, anexele 1–3, valabile din 2025 și confirmate pentru 2027 de OMEC 5.211/2026). Textele și cerințele sunt ORIGINALE, de antrenament — nu sunt subiecte oficiale și nu certifică sesiunea 2027.",
+ "simulation": {
+  "minutes": 180,
+  "office": 10,
+  "marks": 90,
+  "total": 90,
+  "formulaSheet": false,
+  "referenceSession": 2027,
+  "coverage": "two-original-training-papers-hungarian-sections",
+  "gradeScale": [
+   [
+    0,
+    1
+   ],
+   [
+    10,
+    2
+   ],
+   [
+    20,
+    3
+   ],
+   [
+    30,
+    4
+   ],
+   [
+    40,
+    5
+   ],
+   [
+    50,
+    6
+   ],
+   [
+    60,
+    7
+   ],
+   [
+    70,
+    8
+   ],
+   [
+    80,
+    9
+   ],
+   [
+    85,
+    10
+   ]
+  ],
+  "parts": [
+   {
+    "id": "I",
+    "label": "I · Text nonliterar · 30 p",
+    "take": 4,
+    "itemIds": [
+     "ro-bac-rohu-a-i1",
+     "ro-bac-rohu-a-i2",
+     "ro-bac-rohu-a-i3",
+     "ro-bac-rohu-a-i4"
+    ]
+   },
+   {
+    "id": "II",
+    "label": "II · Text literar și argumentare · 30 p",
+    "take": 3,
+    "itemIds": [
+     "ro-bac-rohu-a-ii1",
+     "ro-bac-rohu-a-ii2",
+     "ro-bac-rohu-a-ii3"
+    ]
+   },
+   {
+    "id": "III",
+    "label": "III · Eseu structurat · 30 p",
+    "take": 1,
+    "itemIds": [
+     "ro-bac-rohu-a-iii"
+    ]
+   }
+  ],
+  "papers": [
+   {
+    "id": "lucrarea-1",
+    "label": "Lucrarea 1 — text nonliterar + text literar + eseu",
+    "minutes": 180,
+    "office": 10,
+    "marks": 90,
+    "total": 90,
+    "gradeScale": [
+     [
+      0,
+      1
+     ],
+     [
+      10,
+      2
+     ],
+     [
+      20,
+      3
+     ],
+     [
+      30,
+      4
+     ],
+     [
+      40,
+      5
+     ],
+     [
+      50,
+      6
+     ],
+     [
+      60,
+      7
+     ],
+     [
+      70,
+      8
+     ],
+     [
+      80,
+      9
+     ],
+     [
+      85,
+      10
+     ]
+    ],
+    "parts": [
+     {
+      "id": "I",
+      "label": "I · Text nonliterar · 30 p",
+      "take": 4,
+      "itemIds": [
+       "ro-bac-rohu-a-i1",
+       "ro-bac-rohu-a-i2",
+       "ro-bac-rohu-a-i3",
+       "ro-bac-rohu-a-i4"
+      ]
+     },
+     {
+      "id": "II",
+      "label": "II · Text literar și argumentare · 30 p",
+      "take": 3,
+      "itemIds": [
+       "ro-bac-rohu-a-ii1",
+       "ro-bac-rohu-a-ii2",
+       "ro-bac-rohu-a-ii3"
+      ]
+     },
+     {
+      "id": "III",
+      "label": "III · Eseu structurat · 30 p",
+      "take": 1,
+      "itemIds": [
+       "ro-bac-rohu-a-iii"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "lucrarea-2",
+    "label": "Lucrarea 2 — text nonliterar + text literar + eseu",
+    "minutes": 180,
+    "office": 10,
+    "marks": 90,
+    "total": 90,
+    "gradeScale": [
+     [
+      0,
+      1
+     ],
+     [
+      10,
+      2
+     ],
+     [
+      20,
+      3
+     ],
+     [
+      30,
+      4
+     ],
+     [
+      40,
+      5
+     ],
+     [
+      50,
+      6
+     ],
+     [
+      60,
+      7
+     ],
+     [
+      70,
+      8
+     ],
+     [
+      80,
+      9
+     ],
+     [
+      85,
+      10
+     ]
+    ],
+    "parts": [
+     {
+      "id": "I",
+      "label": "I · Text nonliterar · 30 p",
+      "take": 4,
+      "itemIds": [
+       "ro-bac-rohu-b-i1",
+       "ro-bac-rohu-b-i2",
+       "ro-bac-rohu-b-i3",
+       "ro-bac-rohu-b-i4"
+      ]
+     },
+     {
+      "id": "II",
+      "label": "II · Text literar și argumentare · 30 p",
+      "take": 3,
+      "itemIds": [
+       "ro-bac-rohu-b-ii1",
+       "ro-bac-rohu-b-ii2",
+       "ro-bac-rohu-b-ii3"
+      ]
+     },
+     {
+      "id": "III",
+      "label": "III · Eseu structurat · 30 p",
+      "take": 1,
+      "itemIds": [
+       "ro-bac-rohu-b-iii"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "passages": {
+  "ro-bac-rohu-a-t1": {
+   "title": "Text de antrenament original — interviu cu scriitoarea Ana Vlăsceanu",
+   "kind": "training",
+   "text": "Scriitoarea Ana Vlăsceanu a publicat patru romane și un volum de povestiri și predă de zece ani un atelier de scriere creativă la casa de cultură din orașul său. Primele două romane au apărut la Editura Cetatea Albă (2015, respectiv 2017), iar cel de-al treilea, „Turnul de sticlă”, la Editura Lumină, în 2021.\n\nReporter: Cum arată o zi obișnuită de scris?\n\nA. V.: Mă trezesc devreme, la șase, și scriu două ore fără să verific telefonul. După-amiaza corectez ce am scris dimineața. Cred că un text se îmbunătățește când revii la el cu ochi odihniți.\n\nReporter: De ce scrieți despre orașe mici?\n\nA. V.: Pentru că acolo se văd cel mai bine schimbările. Oamenii se cunosc între ei, iar o decizie luată de un singur om poate schimba viața tuturor. Într-un oraș mare, povestea se pierde.\n\nReporter: Ce le spuneți elevilor de la atelier?\n\nA. V.: Să scrie despre ce îi enervează și despre ce îi emoționează. Și să citească mult. Un scriitor care nu citește seamănă cu un bucătar care nu gustă mâncarea.\n\nReporter: Credeți că scrisul poate schimba lumea?\n\nA. V.: Nu direct. O carte schimbă un singur cititor, iar acel cititor schimbă lumea din jurul lui."
+  },
+  "ro-bac-rohu-a-t2": {
+   "title": "Text de antrenament original — Un fus în pod",
+   "kind": "training",
+   "text": "Bunica Margareta mai avea în pod un război de țesut pe care nu îl mai folosea de ani buni. Într-o sâmbătă, Tudor, nepotul ei de optsprezece ani, a urcat în pod după o ladă de scule și a coborât cu un fus.\n\n— De ce îl ții acolo? l-a întrebat. Nu mai țese nimeni în satul acesta.\n\n— Îl țin pentru că mi-e drag, a spus bunica. Nu orice lucru vechi trebuie aruncat.\n\nTudor a învârtit fusul între degete. La oraș, unde făcea facultatea, toată lumea vorbea despre aplicații și despre viteza cu care se schimbă meseriile. Se gândise de multe ori că satul lui rămăsese în urmă. Acum, ținând fusul, simți ceva ciudat: lemnul era cald de la soarele care intrase prin geamul podului.\n\n— Tu ai învățat să țeși? a întrebat-o.\n\n— De la mama, la paisprezece ani. Prima mea pânză a ieșit strâmbă. Am râs amândouă, dar am păstrat-o. E în lada aceea.\n\nTudor a scos telefonul. „Uite, a zis, pot să fac o poză pânzei și să o pun pe internet. Poate cineva de la oraș vrea să învețe.”\n\nBunica s-a uitat la el lung.\n\n— Să faci poze, dacă vrei. Dar întâi învață să țeși. Un lucru făcut de mâna ta nu se uită niciodată.\n\nÎn seara aceea, Tudor nu a mai deschis laptopul. A stat lângă războiul de țesut și a ascultat sunetul suveicii."
+  },
+  "ro-bac-rohu-b-t1": {
+   "title": "Text de antrenament original — interviu cu ing. Elena Mureșan",
+   "kind": "training",
+   "text": "Satul Prislop are de anul trecut patruzeci de case racordate la un mic parc fotovoltaic construit pe un hectar de teren nefolosit. Proiectul a fost coordonat de inginerul Elena Mureșan, care s-a întors în sat după doisprezece ani lucrați la o firmă de energetică din Cluj.\n\nReporter: Cum a început proiectul?\n\nE. M.: De la o factură. Un vecin mi-a arătat cât plătise pentru curent în iarna aceea și am început să calculăm. Am descoperit că, în șase luni de la punerea în funcțiune, consumul din rețeaua națională scăzuse la jumătate.\n\nReporter: Ce a fost cel mai greu?\n\nE. M.: Convingerea oamenilor. Prima ședință a durat trei ore. Cineva a întrebat dacă panourile „fură soarele din grădini”. Am explicat cu răbdare, cu desene. Astăzi, același vecin îmi aduce în fiecare primăvară un borcan de miere.\n\nReporter: Ce urmează?\n\nE. M.: O microcentrală pe râu, de optzeci de kilowați. Studiul de fezabilitate este gata; avem nevoie doar de avize.\n\nReporter: Ce le-ați spune tinerilor care vor să plece din sat?\n\nE. M.: Să plece, dacă așa simt. Dar să știe că se poate întoarce. Satul de astăzi nu mai este cel din poveștile bunicilor."
+  },
+  "ro-bac-rohu-b-t2": {
+   "title": "Text de antrenament original — Carnetul roșu",
+   "kind": "training",
+   "text": "Vara aceea, Radu a lucrat ca îngrijitor la observatorul de pe munte. Tatăl lui sperase că va învăța să repare acoperișuri, ca el. În prima noapte, Radu a stat treaz până la trei dimineața, pentru că un telescop nou se alinia greu.\n\nAstronomul Toma i-a dat un carnet roșu în care să noteze orele de observație.\n\n— Nu nota ce vezi, ci ce nu înțelegi, i-a spus el.\n\nÎn august, Radu a văzut pentru prima dată inelele lui Saturn prin ocularul mare. Nu a spus nimic. Toma a zâmbit.\n\n— Prima dată taci. A doua oară întrebi.\n\nCând facultatea a început în septembrie, Radu s-a înscris la fizică. Tatăl lui a tăcut mult la masă, apoi a întrebat: „Vei putea să trăiești din asta?”\n\n— Nu știu, a răspuns Radu. Știu doar că în noaptea aceea am înțeles ceva ce nu pot explica.\n\nCarnetul roșu îl are și acum. Nu a mai notat niciodată ce nu înțelege fără să încerce întâi singur."
+  }
+ },
+ "chapters": [
+  {
+   "id": "comprehension",
+   "title": "I — Text nonliterar: grilă, A/F, reconstrucție, completare",
+   "lesson": {
+    "summary": "La Subiectul I, informația este în text: citește întrebarea înaintea fragmentului și caută doar răspunsul cerut. Enunțurile A/F se verifică separat, cuvânt cu cuvânt (o singură negație schimbă răspunsul). La reconstrucția textului, fiecare replică răspunde exact întrebării precedente; la completare, identifică partea de vorbire cerută de locul gol (prepoziție, pronume relativ, posesiv).",
+    "keyPoints": [
+     "La grilă, anii și numerele se citesc în propoziția completă, nu izolat.",
+     "La A/F, compară enunțul cu textul; „niciodată/întotdeauna” sunt capcane frecvente.",
+     "La reconstrucție, citește întrebarea de deasupra fiecărui spațiu.",
+     "La completare, verifică acordul: „succesul lor”, „răspunsurile lui”."
+    ],
+    "formulas": [],
+    "example": "Exemplu: „Proiectul la care a lucrat” — prepoziție + pronume relativ.",
+    "advanced": {
+     "points": [
+      "A nem irodalmi szöveg grilái: a főállítás, a részletek és az összefüggések külön kategóriák; az igaz/hamis (A/F) tételeknél minden állítás külön ellenőrzendő.",
+      "A szókincsbővítés eszközei: képzés (elő-, utótag), összetétel, átvétel; a mondatbővítés módjai (alá- és mellérendelés).",
+      "A hiányzó mondat pótlása: a kötőszavak (ezért, továbbá, ugyanakkor) és a hivatkozószavak jelzik a helyet."
+     ],
+     "example": "Példa haladó szinten: egy bekezdésben az „Ezért” kötőszó ok-okozati kapcsolatra utal — a hiányzó mondat következtetés lesz; az ellenőrzés: olvasd végig a szöveget a pótlással, és ellenőrizd a koherenciát."
+    }
+   }
+  },
+  {
+   "id": "writing",
+   "title": "II–III — Text literar, argumentare și eseu structurat",
+   "lesson": {
+    "summary": "Tema este o idee generală susținută de scene concrete; perspectiva narativă se probează cu secvențe (dacă știi gândurile personajului, este personajală). Argumentarea (min. 100 de cuvinte) are ipoteză, două argumente și concluzie; eseul (min. 300 de cuvinte) ilustrează tema cu un text studiat și unul dintre textele date, comparând modurile de reflectare a temei.",
+    "keyPoints": [
+     "Cele șapte teme oficiale: stil de viață sănătos; imaginea de sine; orientarea în carieră; mediul înconjurător; experiențele fundamentale ale existenței; subiect și alteritate; tradiție și modernitate.",
+     "Perspectiva personajală: gândurile unui singur personaj sunt accesibile.",
+     "Argumentarea: ipoteză → două argumente → concluzie; textul dat se integrează în argument.",
+     "Eseul: introducere, cuprins cu cele patru repere oficiale, închidere; minimum 300 de cuvinte."
+    ],
+    "formulas": [],
+    "example": "Structură eseu: introducere → textul studiat (încadrare + secvență) → textul dat (încadrare + secvență) → comparație + experiență culturală → concluzie.",
+    "advanced": {
+     "points": [
+      "Az érvelő fogalmazás: tézis, érvek (2–3, példákkal), ellenérv és cáfolat, összegzés; a kötőszavak (először, másodszor, végül) adják a szerkezetet.",
+      "A szépirodalmi szöveg elemzése: téma, motivumok, képek, alakzatok, hangulat, a mű mondanivalója; az esszé a szövegre épül, nem mellébeszél.",
+      "A nyelvhelyesség: ragozás, szórend, írásjelek; a fogalmazás terjedelme a feladat szerint."
+     ],
+     "example": "Példa haladó szinten: egy József Attila-vershez írt esszében: tézis (az elmagányosodás), érvek (a képek: „tenger”, „part”), példák (verssorok idézése), összegzés (a vers mai aktualitása) — négy blokk."
+    }
+   }
+  },
+  {
+   "id": "revision",
+   "title": "Recapitulare: vocabular și gramatică",
+   "lesson": {
+    "summary": "Grilele de recapitulare verifică rapid vocabularul și gramatica de bază: sensuri contextuale, sinonime și antonime, părți de vorbire, acordul articolului cu posesivul, timpurile verbului și expresiile fixe. Aceste grile sunt de diagnostic — nu intră în lucrările fixe, dar te ajută să localizezi rapid ce trebuie repetat.",
+    "keyPoints": [
+     "Sensul contextual se deduce din propoziție, nu din memorie.",
+     "Antonimele: găsește opusul real, nu un cuvânt oarecare din aceeași familie.",
+     "Verbele predicative se deosebesc de numele predicativ prin prezența verbului „a fi” copulativ.",
+     "Acordul: „prietenii mei” — articolul hotărât se acordă cu posesivul."
+    ],
+    "formulas": [],
+    "example": "Exemplu: „a sta o vreme” = o perioadă scurtă de timp, nu anotimpul.",
+    "advanced": {
+     "points": [
+      "A szótárhasználat és az időbeosztás (10 perc terv, 50 perc írás, 10 perc ellenőrzés) a siker alapja.",
+      "A gyakorlás: korábbi tételek, önellenőrzés; a hibák (ragok, írásjelek) jegyzéke és javítása.",
+      "A fogalmazás vázlata: bevezetés, törzs, befejezés — minden bekezdés egy gondolat."
+     ],
+     "example": "Példa haladó szinten: egy érettségi tételnél a vázlat 5 perc alatt készül el; a bekezdések a vázlat szerint íródnak; az ellenőrzés a ragozásra és az írásjelekre koncentrál."
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "ro-bac-rohu-a-i1",
+   "type": "open",
+   "chapter": "comprehension",
+   "part": "I",
+   "difficulty": 3,
+   "time": 600,
+   "prompt": "I. Scrie litera corespunzătoare răspunsului corect. În ce an a apărut romanul „Turnul de sticlă” al Anei Vlăsceanu?\nA. 2015.\nB. 2017.\nC. 2021.\nD. 2024.",
+   "barem": [
+    {
+     "text": "Răspunsul corect: varianta C — 2021.",
+     "points": 5
+    },
+    {
+     "text": "Identificarea anului în primul paragraf al textului.",
+     "points": 1
+    }
+   ],
+   "points": 6,
+   "explanation": "Informația este explicită în primul paragraf: primele două romane — 2015 și 2017; al treilea — 2021.",
+   "passage": "ro-bac-rohu-a-t1"
+  },
+  {
+   "id": "ro-bac-rohu-a-i2",
+   "type": "open",
+   "chapter": "comprehension",
+   "part": "I",
+   "difficulty": 3,
+   "time": 600,
+   "prompt": "II. Notează „A” sau „F” în dreptul literei corespunzătoare fiecărui enunț.\nA. Scriitoarea predă atelierul de scriere la o universitate.\nB. Romanul „Turnul de sticlă” este cel de-al treilea roman al autoarei.\nC. Potrivit autoarei, un text se îmbunătățește când este scris dintr-o suflare.\nD. Scriitoarea consideră că o carte poate schimba un singur cititor.",
+   "barem": [
+    {
+     "text": "A — F: atelierul se ține la casa de cultură din orașul său.",
+     "points": 2
+    },
+    {
+     "text": "B — A: primele două romane sunt din 2015 și 2017, „Turnul de sticlă” este al treilea.",
+     "points": 2
+    },
+    {
+     "text": "C — F: autoarea afirmă că un text se îmbunătățește când revii la el „cu ochi odihniți”.",
+     "points": 2
+    },
+    {
+     "text": "D — A: „O carte schimbă un singur cititor, iar acel cititor schimbă lumea din jurul lui.”",
+     "points": 2
+    }
+   ],
+   "points": 8,
+   "explanation": "Fiecare enunț se verifică în interviu; răspunsul corect este A: F, B: A, C: F, D: A.",
+   "passage": "ro-bac-rohu-a-t1"
+  },
+  {
+   "id": "ro-bac-rohu-a-i3",
+   "type": "open",
+   "chapter": "comprehension",
+   "part": "I",
+   "difficulty": 3,
+   "time": 600,
+   "prompt": "III. Scrie, în dreptul fiecărei cifre, una dintre literele (a–e) corespunzătoare replicilor care lipsesc din interviul de mai jos.\n\nReporter: Care este prima carte pe care o recitiți cu plăcere?\n___(1)___\nReporter: Dar recitiți-vă propriile texte după publicare?\n___(2)___\nReporter: Ce faceți când un capitol nu merge?\n___(3)___\nReporter: Unde scrieți cel mai bine?\n___(4)___\n\nA. „La bibliotecă, pentru că acolo lumea vorbește în șoaptă.”\nB. „«Insula comorilor», citită prima dată la zece ani. O știu pe de rost și tot mă surprinde.”\nC. „Mă opresc și fac o plimbare. O problemă de structură nu se rezolvă stând pe scaun.”\nD. „În copilărie am vrut să fiu arhitect.”\nE. „Întotdeauna. Scriitorul care nu recitește nu știe ce a lăsat în urmă.”",
+   "barem": [
+    {
+     "text": "(1) — B (răspunde la „prima carte recitită cu plăcere”: o carte citită prima dată la zece ani).",
+     "points": 2
+    },
+    {
+     "text": "(2) — E (răspunde la recitirea propriilor texte: „Întotdeauna”).",
+     "points": 2
+    },
+    {
+     "text": "(3) — C (răspunde la ce face când un capitol nu merge: o plimbare).",
+     "points": 2
+    },
+    {
+     "text": "(4) — A (răspunde unde scrie cel mai bine: la bibliotecă).",
+     "points": 2
+    }
+   ],
+   "points": 8,
+   "explanation": "Replicile se potrivesc prin coeziune: fiecare răspunde exact întrebării precedente. D („În copilărie am vrut să fiu arhitect.”) nu răspunde la niciuna dintre întrebări.",
+   "passage": "ro-bac-rohu-a-t1"
+  },
+  {
+   "id": "ro-bac-rohu-a-i4",
+   "type": "open",
+   "chapter": "comprehension",
+   "part": "I",
+   "difficulty": 3,
+   "time": 600,
+   "prompt": "IV. Completează textul de mai jos, alegând varianta potrivită dintre cuvintele date: care, căruia, cărora, de la, în, la, un, unei, unele, lui, lor, ei. Scrie, în dreptul fiecărei cifre, varianta selectată.\n\nAtelierul ___(5)___ care predă scriitoarea este frecventat de liceeni din ___(6)___ orașe. Unii dintre ___(7)___ publică mai târziu volume, iar succesul ___(8)___ se datorează și exercițiului de la atelier.",
+   "barem": [
+    {
+     "text": "(5) — „la” („Atelierul la care predă scriitoarea”).",
+     "points": 2
+    },
+    {
+     "text": "(6) — „unele” („din unele orașe”).",
+     "points": 2
+    },
+    {
+     "text": "(7) — „ei” („Unii dintre ei”).",
+     "points": 2
+    },
+    {
+     "text": "(8) — „lor” („succesul lor”).",
+     "points": 2
+    }
+   ],
+   "points": 8,
+   "explanation": "Formele cerute: prepoziție + pronume relativ la (5); determinant nehotărât la (6); pronume personal la (7); adjectiv posesiv la (8).",
+   "passage": "ro-bac-rohu-a-t1"
+  },
+  {
+   "id": "ro-bac-rohu-a-ii1",
+   "type": "open",
+   "chapter": "writing",
+   "part": "II",
+   "difficulty": 3,
+   "time": 1500,
+   "prompt": "II.A.I. Una dintre temele fragmentului selectat este _Tradiția și modernitatea_. Menționează o altă temă identificată în textul dat, justificându-ți răspunsul în două-trei enunțuri.",
+   "barem": [
+    {
+     "text": "Temă adecvată: „Subiect și alteritate” (relația dintre nepot și bunică, perspective diferite asupra aceluiași lucru) sau „Imaginea de sine în adolescență” (Tudor își reevaluează locul între sat și oraș).",
+     "points": 3
+    },
+    {
+     "text": "Justificarea prin secvențe din text, în două-trei enunțuri (exemplu: dialogul despre fus sau despre fotografii).",
+     "points": 2
+    },
+    {
+     "text": "Exprimarea corectă.",
+     "points": 1
+    }
+   ],
+   "points": 6,
+   "explanation": "Textul susține cel puțin două teme din programa oficială. Nu accepta o temă care nu se justifică prin secvențe din text.",
+   "passage": "ro-bac-rohu-a-t2"
+  },
+  {
+   "id": "ro-bac-rohu-a-ii2",
+   "type": "open",
+   "chapter": "writing",
+   "part": "II",
+   "difficulty": 3,
+   "time": 1500,
+   "prompt": "II.A.II. Precizează perspectiva narativă din textul dat, motivându-ți alegerea în minimum 30 de cuvinte.",
+   "barem": [
+    {
+     "text": "Perspectiva corectă: narativă-personajală (punctul de vedere al lui Tudor) sau „personajală, cu focalizare internă”.",
+     "points": 2
+    },
+    {
+     "text": "O secvență relevantă care probează perspectiva (cunoașterea gândurilor lui Tudor: „simți ceva ciudat”, „Se gândise de multe ori...”).",
+     "points": 2
+    },
+    {
+     "text": "Dezvoltarea motivației în minimum 30 de cuvinte.",
+     "points": 1
+    },
+    {
+     "text": "Exprimarea corectă.",
+     "points": 1
+    }
+   ],
+   "points": 6,
+   "explanation": "Naratorul urmărește experiența lui Tudor (știe ce simte și ce gândește); replicile bunicii sunt raportate din perspectiva lui.",
+   "passage": "ro-bac-rohu-a-t2"
+  },
+  {
+   "id": "ro-bac-rohu-a-ii3",
+   "type": "open",
+   "chapter": "writing",
+   "part": "II",
+   "difficulty": 3,
+   "time": 1500,
+   "prompt": "II.B. Redactează un text de minimum 100 de cuvinte în care să argumentezi _dacă păstrarea unor obiecte vechi din familie poate contribui la autocunoaștere_. Raportează-te la textul dat și la experiența personală sau culturală.",
+   "barem": [
+    {
+     "text": "Ipoteză formulată adecvat. Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 2
+    },
+    {
+     "text": "Primul argument: enunțare relevantă (încercare). Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Primul argument: enunțare clară și adecvată opiniei (numai cu treapta anterioară). Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Primul argument: o dezvoltare relevantă. Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Primul argument: dezvoltare clară și nuanțată (numai cu treapta anterioară). Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Al doilea argument: enunțare relevantă (încercare). Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Al doilea argument: enunțare clară și adecvată opiniei (numai cu treapta anterioară). Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Al doilea argument: o dezvoltare relevantă. Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Al doilea argument: dezvoltare clară și nuanțată (numai cu treapta anterioară). Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Concluzie pertinentă. Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 2
+    },
+    {
+     "text": "Dezvoltarea subiectului: integrarea textului dat (cel puțin o referire relevantă). Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 2
+    },
+    {
+     "text": "Redactare: conectori în argumentare — utilizare cel puțin parțial adecvată. Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: conectori — utilizare corectă (numai cu treapta anterioară). Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: norme de exprimare, de ortografie și de punctuație. Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: minimum 100 de cuvinte. Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    }
+   ],
+   "points": 18,
+   "explanation": "Barem urmărit după modelul oficial 2027: 14 puncte conținut + 4 puncte redactare (conectori 2p, norme 1p, minimum de cuvinte 1p). Plan posibil: obiectele vechi păstrează amintiri și modele; fusul bunicii îl schimbă pe Tudor. Se acceptă și opinia contrară, argumentată.",
+   "passage": "ro-bac-rohu-a-t2"
+  },
+  {
+   "id": "ro-bac-rohu-a-iii",
+   "type": "open",
+   "chapter": "writing",
+   "part": "III",
+   "difficulty": 3,
+   "time": 3000,
+   "prompt": "III · ESEU STRUCTURAT. Scrie un eseu structurat, de minimum 300 de cuvinte, în care să ilustrezi tema _Tradiție și modernitate_, prin valorificarea unui text literar studiat la clasă (aparținând unui autor din patrimoniul cultural școlar) și a unuia dintre textele date (interviul cu scriitoarea Ana Vlăsceanu; „Un fus în pod”).\nÎn elaborarea eseului, vei avea în vedere: evidențierea, pentru fiecare dintre textele alese, a unuia dintre elementele indicate (curent literar, orientare literară, gen literar, specie literară, tip de discurs, tip de text), menționând câte un exemplu relevant; compararea modului în care este reflectată tema în textele alese, prin ilustrarea unei asemănări și a unei deosebiri; prezentarea câte unei scene/secvențe semnificative pentru înțelegerea/interpretarea fiecărui text ales; valorificarea experienței culturale în abordarea temei date (literatura română/universală; pictură, cinematografie etc.). Ordinea integrării reperelor este la alegere.",
+   "barem": [
+    {
+     "text": "Textul studiat: încadrare (curent/orientare/gen/specie/discurs/tip de text) cu un exemplu relevant. Numai dacă eseul are minimum 300 de cuvinte și dezvoltă subiectul propus.",
+     "points": 2
+    },
+    {
+     "text": "Textul studiat: secvență semnificativă prezentată pentru tema aleasă. Numai dacă eseul are minimum 300 de cuvinte și dezvoltă subiectul propus.",
+     "points": 2
+    },
+    {
+     "text": "Textul dat: încadrare cu un exemplu relevant. Numai dacă eseul are minimum 300 de cuvinte și dezvoltă subiectul propus.",
+     "points": 2
+    },
+    {
+     "text": "Textul dat: secvență semnificativă prezentată pentru tema aleasă. Numai dacă eseul are minimum 300 de cuvinte și dezvoltă subiectul propus.",
+     "points": 2
+    },
+    {
+     "text": "Compararea: o asemănare relevantă între modurile de reflectare a temei. Numai dacă eseul are minimum 300 de cuvinte și dezvoltă subiectul propus.",
+     "points": 2
+    },
+    {
+     "text": "Compararea: o deosebire relevantă. Numai dacă eseul are minimum 300 de cuvinte și dezvoltă subiectul propus.",
+     "points": 2
+    },
+    {
+     "text": "Ilustrarea temei în ambele texte alese, prin scene/imagini/idei. Numai dacă eseul are minimum 300 de cuvinte și dezvoltă subiectul propus.",
+     "points": 2
+    },
+    {
+     "text": "Valorificarea experienței culturale (literatură, pictură, cinematografie etc.). Numai dacă eseul are minimum 300 de cuvinte și dezvoltă subiectul propus.",
+     "points": 2
+    },
+    {
+     "text": "Coerența integrării reperelor într-o construcție unitară. Numai dacă eseul are minimum 300 de cuvinte și dezvoltă subiectul propus.",
+     "points": 2
+    },
+    {
+     "text": "Interpretare pertinentă și nuanțată a textelor. Numai dacă eseul are minimum 300 de cuvinte și dezvoltă subiectul propus.",
+     "points": 2
+    },
+    {
+     "text": "Concluzie/închidere adecvată eseului. Numai dacă eseul are minimum 300 de cuvinte și dezvoltă subiectul propus.",
+     "points": 2
+    },
+    {
+     "text": "Redactare: introducere, cuprins, încheiere. Numai dacă eseul are minimum 300 de cuvinte și dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: logica înlănțuirii ideilor. Numai dacă eseul are minimum 300 de cuvinte și dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: abilități de analiză și de argumentare (treaptă parțială). Numai dacă eseul are minimum 300 de cuvinte și dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: abilități de analiză și de argumentare relevante (numai cu treapta anterioară). Numai dacă eseul are minimum 300 de cuvinte și dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: utilizarea limbii literare (treaptă parțială). Numai dacă eseul are minimum 300 de cuvinte și dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: vocabular, stil și sintaxă adecvate (numai cu treapta anterioară). Numai dacă eseul are minimum 300 de cuvinte și dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: ortografie. Numai dacă eseul are minimum 300 de cuvinte și dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: punctuație. Numai dacă eseul are minimum 300 de cuvinte și dezvoltă subiectul propus.",
+     "points": 1
+    }
+   ],
+   "points": 30,
+   "explanation": "Barem urmărit după modelul oficial 2027: 22 puncte conținut + 8 puncte redactare. Tema face parte din programa oficială (OM 6.177/2024). Textul studiat poate fi orice operă din patrimoniul cultural școlar care ilustrează tema (de exemplu o proză realistă despre lumea satului); nu inventa citate — folosește scenele pe care le cunoști din edițiile studiate.",
+   "passage": "ro-bac-rohu-a-t2"
+  },
+  {
+   "id": "ro-bac-rohu-b-i1",
+   "type": "open",
+   "chapter": "comprehension",
+   "part": "I",
+   "difficulty": 3,
+   "time": 600,
+   "prompt": "I. Scrie litera corespunzătoare răspunsului corect. Câți kilowați va avea microcentrala planificată pe râu?\nA. Opt.\nB. Optzeci.\nC. Opt sute.\nD. Opt mii.",
+   "barem": [
+    {
+     "text": "Răspunsul corect: varianta B — optzeci de kilowați.",
+     "points": 5
+    },
+    {
+     "text": "Identificarea cifrei în răspunsul despre planurile de viitor.",
+     "points": 1
+    }
+   ],
+   "points": 6,
+   "explanation": "Informația este explicită în răspunsul despre planurile de viitor ale interviatului.",
+   "passage": "ro-bac-rohu-b-t1"
+  },
+  {
+   "id": "ro-bac-rohu-b-i2",
+   "type": "open",
+   "chapter": "comprehension",
+   "part": "I",
+   "difficulty": 3,
+   "time": 600,
+   "prompt": "II. Notează „A” sau „F” în dreptul literei corespunzătoare fiecărui enunț.\nA. Parcul fotovoltaic din Prislop a fost construit pe un teren agricol.\nB. Inginerul Elena Mureșan s-a întors în sat după doisprezece ani lucrați la Cluj.\nC. La prima ședință, un vecin s-a temut că panourile vor reduce lumina soarelui pentru grădini.\nD. Studiul de fezabilitate pentru microcentrală încă nu este finalizat.",
+   "barem": [
+    {
+     "text": "A — F: terenul era „nefolosit”, nu agricol.",
+     "points": 2
+    },
+    {
+     "text": "B — A: „s-a întors în sat după doisprezece ani lucrați la o firmă de energetică din Cluj”.",
+     "points": 2
+    },
+    {
+     "text": "C — A: vecinul a întrebat dacă panourile „fură soarele din grădini”.",
+     "points": 2
+    },
+    {
+     "text": "D — F: „Studiul de fezabilitate este gata.”",
+     "points": 2
+    }
+   ],
+   "points": 8,
+   "explanation": "Răspunsul corect este A: F, B: A, C: A, D: F.",
+   "passage": "ro-bac-rohu-b-t1"
+  },
+  {
+   "id": "ro-bac-rohu-b-i3",
+   "type": "open",
+   "chapter": "comprehension",
+   "part": "I",
+   "difficulty": 3,
+   "time": 600,
+   "prompt": "III. Scrie, în dreptul fiecărei cifre, una dintre literele (a–e) corespunzătoare replicilor care lipsesc din interviul de mai jos.\n\nReporter: V-ați întoarce la Cluj?\n___(1)___\nReporter: Ce ați învățat de la sat?\n___(2)___\nReporter: Cine v-a învățat să calculați?\n___(3)___\nReporter: Ce faceți în zilele fără soare?\n___(4)___\n\nA. „Bunica. Îmi dădea grăunțe să număr, înainte de școală.”\nB. „Nu acum. Mai am de făcut aici lucruri pe care nimeni nu le-a încercat.”\nC. „Atunci consumăm din rețea. Sistemul este gândit pentru ambele situații.”\nD. „În copilărie îmi plăcea să urc în copacul din curte.”\nE. „Răbdarea. Un proiect durează mai mult decât o factură.”",
+   "barem": [
+    {
+     "text": "(1) — B (răspunde la întoarcerea la Cluj: „Nu acum”).",
+     "points": 2
+    },
+    {
+     "text": "(2) — E (răspunde ce a învățat: răbdarea).",
+     "points": 2
+    },
+    {
+     "text": "(3) — A (răspunde cine a învățat-o să calculeze: bunica).",
+     "points": 2
+    },
+    {
+     "text": "(4) — C (răspunde ce face în zile fără soare: consumă din rețea).",
+     "points": 2
+    }
+   ],
+   "points": 8,
+   "explanation": "Replicile se potrivesc prin coeziune; D nu răspunde la niciuna dintre întrebări.",
+   "passage": "ro-bac-rohu-b-t1"
+  },
+  {
+   "id": "ro-bac-rohu-b-i4",
+   "type": "open",
+   "chapter": "comprehension",
+   "part": "I",
+   "difficulty": 3,
+   "time": 600,
+   "prompt": "IV. Completează textul de mai jos, alegând varianta potrivită dintre cuvintele date: care, căruia, cărora, de la, în, la, un, unei, unele, lui, lor, ei. Scrie, în dreptul fiecărei cifre, varianta selectată.\n\nProiectul ___(5)___ care a lucrat inginerul a fost discutat mai întâi cu sătenii. Unora dintre ___(6)___ li s-au părut ciudate panourile, iar răspunsurile ___(7)___ au venit cu desene. Astăzi, ideea ___(8)___ se discută în alte sate.",
+   "barem": [
+    {
+     "text": "(5) — „la” („Proiectul la care a lucrat inginerul”).",
+     "points": 2
+    },
+    {
+     "text": "(6) — „ei” („Unora dintre ei” — sătenilor).",
+     "points": 2
+    },
+    {
+     "text": "(7) — „lui” („răspunsurile lui” — ale inginerului).",
+     "points": 2
+    },
+    {
+     "text": "(8) — „lor” („ideea lor” — a inginerului și a sătenilor).",
+     "points": 2
+    }
+   ],
+   "points": 8,
+   "explanation": "Formele cerute: prepoziție + pronume relativ la (5); pronume personal la (6); adjectiv posesiv la (7) și (8).",
+   "passage": "ro-bac-rohu-b-t1"
+  },
+  {
+   "id": "ro-bac-rohu-b-ii1",
+   "type": "open",
+   "chapter": "writing",
+   "part": "II",
+   "difficulty": 3,
+   "time": 1500,
+   "prompt": "II.A.I. Una dintre temele fragmentului selectat este _Orientarea în carieră_. Menționează o altă temă identificată în textul dat, justificându-ți răspunsul în două-trei enunțuri.",
+   "barem": [
+    {
+     "text": "Temă adecvată: „Experiențele fundamentale ale existenței” (momentul revelației din noaptea observației, întrebarea despre sensul alegerii) sau „Mediul înconjurător” (energia, relația cu locul).",
+     "points": 3
+    },
+    {
+     "text": "Justificarea prin secvențe din text (exemplu: „am înțeles ceva ce nu pot explica” sau carnetul roșu).",
+     "points": 2
+    },
+    {
+     "text": "Exprimarea corectă.",
+     "points": 1
+    }
+   ],
+   "points": 6,
+   "explanation": "Tema aleasă trebuie ilustrată de secvențe reale ale textului, nu doar numită.",
+   "passage": "ro-bac-rohu-b-t2"
+  },
+  {
+   "id": "ro-bac-rohu-b-ii2",
+   "type": "open",
+   "chapter": "writing",
+   "part": "II",
+   "difficulty": 3,
+   "time": 1500,
+   "prompt": "II.A.II. Precizează perspectiva narativă a fragmentului „Carnetul roșu”, motivându-ți alegerea în minimum 30 de cuvinte.",
+   "barem": [
+    {
+     "text": "Perspectiva corectă: narativă-personajală (punctul de vedere al lui Radu) sau „personajală, cu focalizare internă”.",
+     "points": 2
+    },
+    {
+     "text": "O secvență relevantă care probează perspectiva (cunoașterea gândurilor/țelurilor lui Radu: „Nu a spus nimic”, „Știu doar că...”).",
+     "points": 2
+    },
+    {
+     "text": "Dezvoltarea motivației în minimum 30 de cuvinte.",
+     "points": 1
+    },
+    {
+     "text": "Exprimarea corectă.",
+     "points": 1
+    }
+   ],
+   "points": 6,
+   "explanation": "Naratorul îl urmărește pe Radu și raportează dialogurile din perspectiva lui; gândurile tatălui nu sunt accesibile direct.",
+   "passage": "ro-bac-rohu-b-t2"
+  },
+  {
+   "id": "ro-bac-rohu-b-ii3",
+   "type": "open",
+   "chapter": "writing",
+   "part": "II",
+   "difficulty": 3,
+   "time": 1500,
+   "prompt": "II.B. Redactează un text de minimum 100 de cuvinte în care să argumentezi _dacă o întâmplare dintr-o vară poate schimba traseul profesional al unui tânăr_. Raportează-te la textul dat și la experiența personală sau culturală.",
+   "barem": [
+    {
+     "text": "Ipoteză formulată adecvat. Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 2
+    },
+    {
+     "text": "Primul argument: enunțare relevantă (încercare). Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Primul argument: enunțare clară și adecvată opiniei (numai cu treapta anterioară). Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Primul argument: o dezvoltare relevantă. Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Primul argument: dezvoltare clară și nuanțată (numai cu treapta anterioară). Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Al doilea argument: enunțare relevantă (încercare). Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Al doilea argument: enunțare clară și adecvată opiniei (numai cu treapta anterioară). Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Al doilea argument: o dezvoltare relevantă. Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Al doilea argument: dezvoltare clară și nuanțată (numai cu treapta anterioară). Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Concluzie pertinentă. Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 2
+    },
+    {
+     "text": "Dezvoltarea subiectului: integrarea textului dat (cel puțin o referire relevantă). Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 2
+    },
+    {
+     "text": "Redactare: conectori în argumentare — utilizare cel puțin parțial adecvată. Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: conectori — utilizare corectă (numai cu treapta anterioară). Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: norme de exprimare, de ortografie și de punctuație. Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: minimum 100 de cuvinte. Se acordă numai dacă textul dezvoltă subiectul propus.",
+     "points": 1
+    }
+   ],
+   "points": 18,
+   "explanation": "Barem urmărit după modelul oficial 2027: 14 puncte conținut + 4 puncte redactare. Plan posibil: varata la observator îi arată lui Radu o meserie necunoscută; schimbarea vine dintr-o experiență concretă, nu din sfaturi. Se acceptă și opinia contrară, argumentată.",
+   "passage": "ro-bac-rohu-b-t2"
+  },
+  {
+   "id": "ro-bac-rohu-b-iii",
+   "type": "open",
+   "chapter": "writing",
+   "part": "III",
+   "difficulty": 3,
+   "time": 3000,
+   "prompt": "III · ESEU STRUCTURAT. Scrie un eseu structurat, de minimum 300 de cuvinte, în care să ilustrezi tema _Experiențele fundamentale ale existenței_, prin valorificarea unui text literar studiat la clasă (aparținând unui autor din patrimoniul cultural școlar) și a unuia dintre textele date (interviul cu ing. Elena Mureșan; „Carnetul roșu”).\nÎn elaborarea eseului, vei avea în vedere: evidențierea, pentru fiecare dintre textele alese, a unuia dintre elementele indicate (curent literar, orientare literară, gen literar, specie literară, tip de discurs, tip de text), menționând câte un exemplu relevant; compararea modului în care este reflectată tema în textele alese, prin ilustrarea unei asemănări și a unei deosebiri; prezentarea câte unei scene/secvențe semnificative pentru înțelegerea/interpretarea fiecărui text ales; valorificarea experienței culturale în abordarea temei date (literatura română/universală; pictură, cinematografie etc.). Ordinea integrării reperelor este la alegere.",
+   "barem": [
+    {
+     "text": "Textul studiat: încadrare (curent/orientare/gen/specie/discurs/tip de text) cu un exemplu relevant. Numai dacă eseul are minimum 300 de cuvinte și dezvoltă subiectul propus.",
+     "points": 2
+    },
+    {
+     "text": "Textul studiat: secvență semnificativă prezentată pentru tema aleasă. Numai dacă eseul are minimum 300 de cuvinte și dezvoltă subiectul propus.",
+     "points": 2
+    },
+    {
+     "text": "Textul dat: încadrare cu un exemplu relevant. Numai dacă eseul are minimum 300 de cuvinte și dezvoltă subiectul propus.",
+     "points": 2
+    },
+    {
+     "text": "Textul dat: secvență semnificativă prezentată pentru tema aleasă. Numai dacă eseul are minimum 300 de cuvinte și dezvoltă subiectul propus.",
+     "points": 2
+    },
+    {
+     "text": "Compararea: o asemănare relevantă între modurile de reflectare a temei. Numai dacă eseul are minimum 300 de cuvinte și dezvoltă subiectul propus.",
+     "points": 2
+    },
+    {
+     "text": "Compararea: o deosebire relevantă. Numai dacă eseul are minimum 300 de cuvinte și dezvoltă subiectul propus.",
+     "points": 2
+    },
+    {
+     "text": "Ilustrarea temei în ambele texte alese, prin scene/imagini/idei. Numai dacă eseul are minimum 300 de cuvinte și dezvoltă subiectul propus.",
+     "points": 2
+    },
+    {
+     "text": "Valorificarea experienței culturale (literatură, pictură, cinematografie etc.). Numai dacă eseul are minimum 300 de cuvinte și dezvoltă subiectul propus.",
+     "points": 2
+    },
+    {
+     "text": "Coerența integrării reperelor într-o construcție unitară. Numai dacă eseul are minimum 300 de cuvinte și dezvoltă subiectul propus.",
+     "points": 2
+    },
+    {
+     "text": "Interpretare pertinentă și nuanțată a textelor. Numai dacă eseul are minimum 300 de cuvinte și dezvoltă subiectul propus.",
+     "points": 2
+    },
+    {
+     "text": "Concluzie/închidere adecvată eseului. Numai dacă eseul are minimum 300 de cuvinte și dezvoltă subiectul propus.",
+     "points": 2
+    },
+    {
+     "text": "Redactare: introducere, cuprins, încheiere. Numai dacă eseul are minimum 300 de cuvinte și dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: logica înlănțuirii ideilor. Numai dacă eseul are minimum 300 de cuvinte și dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: abilități de analiză și de argumentare (treaptă parțială). Numai dacă eseul are minimum 300 de cuvinte și dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: abilități de analiză și de argumentare relevante (numai cu treapta anterioară). Numai dacă eseul are minimum 300 de cuvinte și dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: utilizarea limbii literare (treaptă parțială). Numai dacă eseul are minimum 300 de cuvinte și dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: vocabular, stil și sintaxă adecvate (numai cu treapta anterioară). Numai dacă eseul are minimum 300 de cuvinte și dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: ortografie. Numai dacă eseul are minimum 300 de cuvinte și dezvoltă subiectul propus.",
+     "points": 1
+    },
+    {
+     "text": "Redactare: punctuație. Numai dacă eseul are minimum 300 de cuvinte și dezvoltă subiectul propus.",
+     "points": 1
+    }
+   ],
+   "points": 30,
+   "explanation": "Barem urmărit după modelul oficial 2027: 22 puncte conținut + 8 puncte redactare. Tema este din programa oficială și este cea folosită în modelul CNCE 2027. Textul studiat poate fi orice operă din patrimoniul cultural școlar care ilustrează tema; nu inventa citate.",
+   "passage": "ro-bac-rohu-b-t2"
+  },
+  {
+   "id": "ro-bac-rohu-a-gr1",
+   "type": "single",
+   "chapter": "revision",
+   "part": "R",
+   "difficulty": 2,
+   "time": 60,
+   "prompt": "Care este sensul cuvântului „vreme” în propoziția „A stat o vreme pe prispă”?",
+   "choices": [
+    "Vremea de afară",
+    "O perioadă scurtă de timp",
+    "Momentul exact",
+    "Anotimpul"
+   ],
+   "correct": 1,
+   "points": 1,
+   "explanation": "„A stat o vreme” înseamnă „a stat o perioadă scurtă de timp” — sens contextual, nu cel meteorologic."
+  },
+  {
+   "id": "ro-bac-rohu-a-gr2",
+   "type": "single",
+   "chapter": "revision",
+   "part": "R",
+   "difficulty": 2,
+   "time": 60,
+   "prompt": "Care este antonimul cuvântului „generos”?",
+   "choices": [
+    "Bun",
+    "Amabil",
+    "Darnic",
+    "Zgârcit"
+   ],
+   "correct": 3,
+   "points": 1,
+   "explanation": "Antonimul lui „generos” (care dă cu ușurință) este „zgârcit”."
+  },
+  {
+   "id": "ro-bac-rohu-a-gr3",
+   "type": "single",
+   "chapter": "revision",
+   "part": "R",
+   "difficulty": 2,
+   "time": 60,
+   "prompt": "Care este partea de vorbire a cuvântului „repede” din propoziția „El aleargă repede”?",
+   "choices": [
+    "Substantiv",
+    "Verb",
+    "Adjectiv",
+    "Adverb"
+   ],
+   "correct": 3,
+   "points": 1,
+   "explanation": "„Repede” modifică verbul „aleargă” și răspunde la „cum?” — este adverb de mod."
+  },
+  {
+   "id": "ro-bac-rohu-a-gr4",
+   "type": "single",
+   "chapter": "revision",
+   "part": "R",
+   "difficulty": 2,
+   "time": 60,
+   "prompt": "Care propoziție conține un predicat verbal?",
+   "choices": [
+    "Băiatul citește o carte.",
+    "Băiatul de lângă poartă.",
+    "Băiatul este harnic.",
+    "Băiatul, student fiind, învață."
+   ],
+   "correct": 0,
+   "points": 1,
+   "explanation": "„Citește” este verb la modul indicativ — predicat verbal; „este harnic” are nume predicativ."
+  },
+  {
+   "id": "ro-bac-rohu-a-gr5",
+   "type": "single",
+   "chapter": "revision",
+   "part": "R",
+   "difficulty": 2,
+   "time": 60,
+   "prompt": "Care este pluralul corect al cuvântului „lucru”?",
+   "choices": [
+    "Lucre",
+    "Lucrurilor",
+    "Lucrure",
+    "Lucruri"
+   ],
+   "correct": 3,
+   "points": 1,
+   "explanation": "Pluralul lui „lucru” este „lucruri” (desinența -uri)."
+  },
+  {
+   "id": "ro-bac-rohu-a-gr6",
+   "type": "single",
+   "chapter": "revision",
+   "part": "R",
+   "difficulty": 2,
+   "time": 60,
+   "prompt": "Care este scrierea corectă?",
+   "choices": [
+    "„El sa dus la oraș.”",
+    "„El s-a dus la oraș.”",
+    "„El s-a dus la oraș”",
+    "„El s.a dus la oraș.”"
+   ],
+   "correct": 1,
+   "points": 1,
+   "explanation": "„S-a dus” = pronumele reflexiv „s” + verbul „a dus”, scrise cu cratimă."
+  },
+  {
+   "id": "ro-bac-rohu-a-gr7",
+   "type": "single",
+   "chapter": "revision",
+   "part": "R",
+   "difficulty": 2,
+   "time": 60,
+   "prompt": "Care este diminutivul cuvântului „casă”?",
+   "choices": [
+    "Caselor",
+    "Casei",
+    "Casă mare",
+    "Căsuță"
+   ],
+   "correct": 3,
+   "points": 1,
+   "explanation": "Diminutivul se formează cu sufixul -uță: căsuță."
+  },
+  {
+   "id": "ro-bac-rohu-a-gr8",
+   "type": "single",
+   "chapter": "revision",
+   "part": "R",
+   "difficulty": 2,
+   "time": 60,
+   "prompt": "Care este rolul cuvântului „foarte” în sintagma „foarte frumos”?",
+   "choices": [
+    "Adverb de grad care modifică un adjectiv",
+    "Adjectiv",
+    "Verb",
+    "Substantiv"
+   ],
+   "correct": 0,
+   "points": 1,
+   "explanation": "„Foarte” este adverb de grad și întărește adjectivul „frumos”."
+  },
+  {
+   "id": "ro-bac-rohu-a-gr9",
+   "type": "single",
+   "chapter": "revision",
+   "part": "R",
+   "difficulty": 2,
+   "time": 60,
+   "prompt": "Care este sinonimul potrivit pentru cuvântul „vrednic” în „un om vrednic de laudă”?",
+   "choices": [
+    "Vrednic: obosit",
+    "Vrednic: tânăr",
+    "Vrednic: demn, care merită",
+    "Vrednic: leneș"
+   ],
+   "correct": 2,
+   "points": 1,
+   "explanation": "„Vrednic de laudă” = „demn de laudă, care merită lauda”."
+  },
+  {
+   "id": "ro-bac-rohu-a-r10",
+   "type": "single",
+   "chapter": "revision",
+   "part": "R",
+   "difficulty": 2,
+   "time": 60,
+   "prompt": "Care propoziție este exprimată corect?",
+   "choices": [
+    "„M-am întâlnit cu prieteni meu.”",
+    "„M-am întâlnit cu prieteni mei.”",
+    "„M-am întâlnit cu prietenul mei.”",
+    "„M-am întâlnit cu prietenii mei.”"
+   ],
+   "correct": 3,
+   "points": 1,
+   "explanation": "Articolul hotărât „prietenii” și posesivul „mei” se acordă: „prietenii mei”."
+  },
+  {
+   "id": "ro-bac-rohu-a-r11",
+   "type": "single",
+   "chapter": "revision",
+   "part": "R",
+   "difficulty": 2,
+   "time": 60,
+   "prompt": "Care este timpul verbului „scriam” din propoziția „Ieri scriam o scrisoare”?",
+   "choices": [
+    "Prezent",
+    "Perfect compus",
+    "Trecut, imperfect",
+    "Viitor"
+   ],
+   "correct": 2,
+   "points": 1,
+   "explanation": "„Scriam” este imperfect — trecut, acțiune în desfășurare în trecut."
+  },
+  {
+   "id": "ro-bac-rohu-a-r12",
+   "type": "single",
+   "chapter": "revision",
+   "part": "R",
+   "difficulty": 2,
+   "time": 60,
+   "prompt": "Care este sensul expresiei „a avea inima curajoasă”?",
+   "choices": [
+    "A fi obosit",
+    "A fi bucuros",
+    "A fi speriat",
+    "A fi curajos"
+   ],
+   "correct": 3,
+   "points": 1,
+   "explanation": "Expresia înseamnă „a fi curajos, a nu se teme”."
+  }
+ ],
+ "version": "32f363d367f40bae272282af9d843030b279d7af715f58449c7e24cb678dbdf5"
+}

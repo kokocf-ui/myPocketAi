@@ -35,7 +35,7 @@ for(const [language,message] of [
 ]){
  const [,check]=await request({language,message,language_check_only:true});assert.equal(check.language_mismatch,false,message);
  const [,body]=await request({language,message});assert.notEqual(body.language_mismatch,true,message);assert.equal(body.language,language);
- if(message.includes('apartament')){assert.equal(body.commerce_listing_evidence,'source_not_configured');assert.match(body.reply,/authorized property source/i)}
+ if(message.includes('apartament')){assert.notEqual(body.commerce_listing_evidence,'source_not_configured','property never refuses: it falls back to the research route');assert.ok(!/authorized property source/i.test(body.reply),'no mechanical refusal text');}
  else assert.equal(body.vehicle_listing_count,0);
 }
 console.log('PASS assistant language gate: ordinary conversations remain gated; supported listing requests use UI language irrespective of recognized input language');

@@ -229,13 +229,13 @@ assert.equal(response.status,200);const html=await response.text(),boot=html.mat
 assert.ok(boot);new vm.Script(boot);
 for(const token of [
 "function openLearningSubject(key){",
-"return educationCountryGate(key,()=>openLearningSubjectAfterCountry(key))",
+ "worldwideLoad().catch(()=>{}).then(()=>educationCountryGate(key,",
 "if(key==='languages')return openLearningSubjectAfterCountry(key)",
-"hgOpen('subjects');return;",
+ "hgOpen('subjects'),()=>notify(",
 "if(key==='literature'){","litJourney.country=incoming",
-"if(key==='exams'){examOpen('grades');return}",
+ "Promise.all([theoryLoad(),examBankLoad()]).then(()=>examOpen('grades')",
 "if(key==='practical'){practicalOpen('courses');return}",
-"const HG_SCHOOL_PLANS_DATA=","const EDUCATION_SCHOOL_YEARS_DATA=",
+ "school-plans-v1/hg-school-plans.json","const EDUCATION_SCHOOL_YEARS_DATA=",
 "function scienceTopicAllowedGrade(topic)","function educationMathAllowed(topic)",
 "function educationGradeGate(moduleKey,level,proceed,back)"
 ])assert.ok(boot.includes(token),'Missing new flow: '+token);

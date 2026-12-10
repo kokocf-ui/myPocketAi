@@ -10,7 +10,7 @@ import {chromium} from 'playwright';
 fs.mkdirSync('physics-browser-audit',{recursive:true});
 const server=http.createServer(async(req,res)=>{
  try{
-  if(/^\/education\/study-v1\/(math|physics|chemistry|biology)\.json$/.test(req.url)){res.writeHead(200,{'Content-Type':'application/json'});res.end(fs.readFileSync(new URL('./public'+req.url,import.meta.url)));return}
+  if(req.url==='/education/theory/entries-v1/theory-entries.json'||req.url==='/education/science/physics-v1/physics-pack.json'||/^\/education\/study-v1\/(math|physics|chemistry|biology)\.json$/.test(req.url)){res.writeHead(200,{'Content-Type':'application/json'});res.end(fs.readFileSync(new URL('./public'+req.url,import.meta.url)));return}
   const asset=req.url.match(/^\/education\/science\/shared-v2\/(physics|chemistry|biology|astronomy)\.json$/);
   if(asset){res.writeHead(200,{'Content-Type':'application/json'});res.end(fs.readFileSync(new URL('./public/education/science/shared-v2/'+asset[1]+'.json',import.meta.url)));return}
 
@@ -29,25 +29,29 @@ page.on('pageerror',e=>errors.push(String(e)));
 let lessons=0,practicals=0;
 const dialog=page.locator('#educationPagedLessonDialog');
 const open=async(button)=>{await button.waitFor({state:'attached',timeout:10000});await button.evaluate(e=>e.click());};
+const dismissEducationNotice=async(target)=>{
+ const notice=target.locator('#education-first-use-notice');
+ if(await notice.count()){
+  await open(notice.locator('button').first());
+  await notice.waitFor({state:'detached',timeout:5000});
+ }
+};
 const closeDialog=async()=>{await dialog.locator('.education-theory-head button').first().evaluate(e=>e.click());};
 const back=async()=>{await open(page.locator('#view-module .science-stage-back').first());};
 try{
  await page.goto('http://127.0.0.1:3880/?nativeLaunch=1&physicsQa=1',
   {waitUntil:'domcontentloaded',timeout:30000});
  await open(page.locator('[data-module="learning"]').first());
+ await dismissEducationNotice(page);
  await open(page.locator('#view-module .education-card:has-text("Științe")').first());
  const country=page.locator('#eduCountryInput');
- if(await country.count()&&await country.isVisible()){
-  await country.fill('România');
-  await open(page.locator('#view-module .edu-country-matches button:has-text("România")').first());
-  const continueButton=page.locator('#view-module button:has-text("Continuă")').first();
-  if(await continueButton.count())await open(continueButton);
- }
- if(!((await page.locator('#view-module').innerText()).includes('Fizică'))){
-  const science=page.locator('#view-module button:has-text("Științe")').first();
-  if(await science.count())await open(science);
- }
- await open(page.locator('#view-module .science-subject-tile:has-text("Fizică")').first());
+ await country.waitFor({state:'visible',timeout:15000});
+ await country.fill('România');
+ await open(page.locator('#view-module .edu-country-matches button:has-text("România")').first());
+ await open(page.locator('#view-module button:has-text("Continuă")').first());
+ await country.waitFor({state:'detached',timeout:10000});
+ await page.locator('#view-module .science-subject-tile').first().waitFor({state:'attached',timeout:15000});
+ await open(page.locator('#view-module .science-subject-tile').filter({hasText:/Fizică|Physics/}).first());
  const tiles=page.locator('#view-module .science-year-tile');
  await tiles.first().waitFor({state:'attached',timeout:10000});
  // Country-wide entry-year routing is separately tested against the actual
@@ -116,6 +120,7 @@ try{
  assert.ok(await specialties.count()>=7,'Physics university requires multiple distinct specialisations');
  await open(specialties.first());
  const universityChapters=page.locator('#view-module .science-choice-list > .science-choice-row');
+ await universityChapters.first().waitFor({state:'attached',timeout:15000});
  assert.ok(await universityChapters.count()>=3,'A university study year must contain multiple chapters');
  await open(universityChapters.first());
  const universityActions=page.locator('#view-module .chemistry-section-tile');
@@ -162,17 +167,20 @@ try{
    await countryPage.goto('http://127.0.0.1:3880/?nativeLaunch=1&physicsQa=1',
     {waitUntil:'domcontentloaded',timeout:30000});
    await open(countryPage.locator('[data-module="learning"]').first());
+   await dismissEducationNotice(countryPage);
    await open(countryPage.locator('#view-module .education-card:has-text("Științe")').first());
    const field=countryPage.locator('#eduCountryInput');
+   await field.waitFor({state:'visible',timeout:15000});
    assert.ok(await field.count()&&await field.isVisible(),
     code+' must offer a country input on a fresh installation');
    await field.fill(code);
+   const match=countryPage.locator('#view-module .edu-country-matches button').first();
+   await match.waitFor({state:'visible',timeout:5000});
+   await open(match);
    await open(countryPage.locator('#view-module button:has-text("Continuă")').first());
-   if(!((await countryPage.locator('#view-module').innerText()).includes('Fizică'))){
-    const science=countryPage.locator('#view-module button:has-text("Științe")').first();
-    if(await science.count())await open(science);
-   }
-   await open(countryPage.locator('#view-module .science-subject-tile:has-text("Fizică")').first());
+   await field.waitFor({state:'detached',timeout:10000});
+   await countryPage.locator('#view-module .science-subject-tile').first().waitFor({state:'attached',timeout:15000});
+   await open(countryPage.locator('#view-module .science-subject-tile').filter({hasText:/Fizică|Physics/}).first());
    const yearTiles=countryPage.locator('#view-module .science-year-tile');
    await yearTiles.first().waitFor({state:'attached',timeout:10000});
    assert.ok(await yearTiles.count()>=2,

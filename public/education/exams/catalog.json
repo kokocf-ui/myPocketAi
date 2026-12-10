@@ -6,7 +6,7 @@
    "exam": "alevel",
    "subject": "biology",
    "file": "GB-ENG/alevel-biology.json",
-   "version": "6dcd48de37edb770e574889589881e976e00a3cb1d84a9de46478e9ab7f6a342",
+   "version": "eea2ea17c40e702d55e40203af634ae9e82e3ca6fa2bc97fbd01118dfbf834e8",
    "items": 150,
    "title": "A-level Biology (AQA 7402 model)"
   },
@@ -15,7 +15,7 @@
    "exam": "alevel",
    "subject": "chemistry",
    "file": "GB-ENG/alevel-chemistry.json",
-   "version": "6b6815b133b82ea064e3f5afe80e034af7ac551721ee09e20bbbf6a8bb4ed3f2",
+   "version": "d2cc023764dfcfb879339e0f3eaaf4d8a2a3dfbc042d8ed7b00d7c5397dcf330",
    "items": 152,
    "title": "A-level Chemistry (AQA 7405 model)"
   },
@@ -24,7 +24,7 @@
    "exam": "alevel",
    "subject": "computing",
    "file": "GB-ENG/alevel-computing.json",
-   "version": "ae83a87da51516330bd1401c60b53ee3d7f1f0fd3f8b0973833358ff3da75ae3",
+   "version": "7e7bc2e66104bdee2c4224778e2e9ac096964baebfe18666dfc641ad2814814c",
    "items": 89,
    "title": "A-level Computer Science (AQA 7517 model)"
   },
@@ -33,7 +33,7 @@
    "exam": "alevel",
    "subject": "english",
    "file": "GB-ENG/alevel-english.json",
-   "version": "64be75747d325192f3648c65b54fada8055fe7b250addd8047a10ba3eef4bc8a",
+   "version": "c814461dd092f6b88f1318f852418cab59e69beaffbce6dcf479ad56b3590ee2",
    "items": 58,
    "title": "A-level English Literature (AQA 7712 model)"
   },
@@ -42,7 +42,7 @@
    "exam": "alevel",
    "subject": "foreign",
    "file": "GB-ENG/alevel-foreign.json",
-   "version": "b808b6e82b8f23a17ca58ce1f4b8653ce5536fbc82ac9dccfa767c95adf0bfea",
+   "version": "08162cc515b366ec12228e3b9f6ab3a5724440f66fd2242501c8bcadc7c973ef",
    "items": 70,
    "title": "A-level French (AQA 7652 model)"
   },
@@ -51,7 +51,7 @@
    "exam": "alevel",
    "subject": "geography",
    "file": "GB-ENG/alevel-geography.json",
-   "version": "279e474453e586d1537c5a26d0d40ea8aec9bff45600fa2c4511cba92ab3540b",
+   "version": "fdb4faa33199c6e8c33b07ac598303267218bb8e4e357fdc3f32989c118a07e7",
    "items": 85,
    "title": "A-level Geography (AQA 7037 model)"
   },
@@ -60,7 +60,7 @@
    "exam": "alevel",
    "subject": "history",
    "file": "GB-ENG/alevel-history.json",
-   "version": "110ae1fb319acd325f08f71f2b11ea025f2b93f88a77e6c67224a345e3db0956",
+   "version": "2d29d5bb23ff7ff96bff16ef45f6a13b6f7aad93af4d4df4dd75b63031ef9c59",
    "items": 52,
    "title": "A-level History (AQA 7042 model · 1C Tudors and 2O Germany)"
   },
@@ -69,7 +69,7 @@
    "exam": "alevel",
    "subject": "math",
    "file": "GB-ENG/alevel-math.json",
-   "version": "16b71bcbc680b76d155c6ef76e1e8d1f258bc712eeed43514f11fb024a97f1ce",
+   "version": "8a364bddc571f6b9c3069ede15278a63dca5a2f47c11806ac350369c258414e1",
    "items": 123,
    "title": "A-level Mathematics (AQA 7357 model)"
   },
@@ -78,7 +78,7 @@
    "exam": "alevel",
    "subject": "physics",
    "file": "GB-ENG/alevel-physics.json",
-   "version": "100d71551f16a8f7d7d9b41f43155b0b2bbafdb37e0fc74d6f2e9e3194ab44d6",
+   "version": "26dd73c49e10d23da890da571f1dc36edc792ced02a7aab293e1df81102153c0",
    "items": 165,
    "title": "A-level Physics (AQA 7408 model)"
   },
@@ -87,7 +87,7 @@
    "exam": "gcse",
    "subject": "art",
    "file": "GB-ENG/gcse-art.json",
-   "version": "20d22dc4246083a49008bd045882fa6d864eec07a317c5f74b4201fccd582b61",
+   "version": "b0f0a41228ee1460182e12431fa0a0d4ef41a2c6d1312fec37b72e494cdb5d32",
    "items": 46,
    "title": "GCSE Art and Design (AQA 8201 · knowledge and planning)"
   },
@@ -96,7 +96,7 @@
    "exam": "gcse",
    "subject": "computing",
    "file": "GB-ENG/gcse-computing.json",
-   "version": "5cc3141deffd14a86ce50d3177478b227c5ad8536df4eccd5a68086baadee894",
+   "version": "e48f255a1c93b4897da6b9e6efbfb39232c26fb6177722a26198fd6b992affa7",
    "items": 151,
    "title": "GCSE Computer Science (AQA 8525 model)"
   },
@@ -105,7 +105,7 @@
    "exam": "gcse",
    "subject": "english",
    "file": "GB-ENG/gcse-english.json",
-   "version": "3ee34b4288a01fa99eb04b2d5ffa68d9b8e6df6951361af183c53ac149ca95ff",
+   "version": "e0e76b852b71eeb31a1ff64c365b41c4972d5500600cefd39e7d1acce3d4e0dc",
    "items": 95,
    "title": "GCSE English Language (AQA 8700 model)"
   },
@@ -114,7 +114,7 @@
    "exam": "gcse",
    "subject": "foreign",
    "file": "GB-ENG/gcse-foreign.json",
-   "version": "ff81de36e30adb146115a1300473840818285ede0453345114910bad995002af",
+   "version": "544cfed51e86aeca3cb67810bd7754e5720d592a3b0c79284761683109b2384b",
    "items": 62,
    "title": "GCSE French (AQA 8652 model, Higher tier)"
   },
@@ -123,7 +123,7 @@
    "exam": "gcse",
    "subject": "geography",
    "file": "GB-ENG/gcse-geography.json",
-   "version": "b9b6a38e1860f002e9eb83dc1209772fe745375a55cad21ae5497e27ca6c7433",
+   "version": "767067eb0a8bc5246236d6d8824e26f730ca5003b7c6d564d833c1f9ab833b13",
    "items": 147,
    "title": "GCSE Geography (AQA 8035 model)"
   },
@@ -132,7 +132,7 @@
    "exam": "gcse",
    "subject": "history",
    "file": "GB-ENG/gcse-history.json",
-   "version": "4ea89c55807f9807776515ff9092dce5a7f311bac2c448a973a112079cde31bc",
+   "version": "7d80d9291908e13c282a5ac964c68d5cdc86600c76d4413ec9fb10121e3c855e",
    "items": 70,
    "title": "GCSE History (AQA 8145 model)"
   },
@@ -141,7 +141,7 @@
    "exam": "gcse",
    "subject": "math",
    "file": "GB-ENG/gcse-math.json",
-   "version": "db1ee8a78848ca86e43f5680dbfa07dd74781be9db8e3d364e7ad3e3b07619ba",
+   "version": "658ec90a1f9054f620553cb4e1b626421dea36b870506dbd52306da83654b0f1",
    "items": 96,
    "title": "GCSE Mathematics (AQA 8300 model)"
   },
@@ -150,7 +150,7 @@
    "exam": "gcse",
    "subject": "science",
    "file": "GB-ENG/gcse-science.json",
-   "version": "88561f4461e63d57bd1e22a14ba50efa17bca5a5088aedfa63a4761eca072497",
+   "version": "5ef019aa085b80b3428cf1cd2171c181348e78ff5fb4810c669016ec60ea11a1",
    "items": 252,
    "title": "GCSE Combined Science: Trilogy (AQA 8464 model)"
   },
@@ -159,7 +159,7 @@
    "exam": "ks2",
    "subject": "english",
    "file": "GB-ENG/ks2-english.json",
-   "version": "365ce5d56d14fd607a339acd7699c655b265dbdda4c10e1588fe86d29a6995dc",
+   "version": "bef1822416937f46ec31c79410766934fc39a62e556d9103418daad17d93552a",
    "items": 164,
    "title": "Key Stage 2 tests — English reading; grammar, punctuation and spelling"
   },
@@ -168,7 +168,7 @@
    "exam": "ks2",
    "subject": "math",
    "file": "GB-ENG/ks2-math.json",
-   "version": "7a33213c7b9b5b624b727c506ac06b087da6b69ff09d0a578e895356a2f391e9",
+   "version": "36be94a3f9d4822d256fba066f8ea78b094a1e3ab19ee054eaa29b94967c5331",
    "items": 111,
    "title": "Key Stage 2 tests — Mathematics"
   },
@@ -177,7 +177,7 @@
    "exam": "bac12",
    "subject": "biology",
    "file": "MD/bac12-biology.json",
-   "version": "ca7376efb0429789e36ac87584a786b0d5b10e99c8109c6a77e38fb566d2da20",
+   "version": "d6318cd8ca1d5fa3acc6a7bd1dfaeb3346b58a05f47207a6090573b21511b07e",
    "items": 54,
    "title": "Bacalaureat — Biologia (profil real)"
   },
@@ -186,7 +186,7 @@
    "exam": "bac12",
    "subject": "chemistry",
    "file": "MD/bac12-chemistry.json",
-   "version": "846e6d3ed3bfc4af0fe40dd3ca1378638d8496544f06949f8f0746aa9825e83c",
+   "version": "8ae8066d3582678ab2e5432dc82bfdc11c819970cce57fbb3ffe8fc75e985f23",
    "items": 53,
    "title": "Bacalaureat — Chimia (profil real)"
   },
@@ -195,7 +195,7 @@
    "exam": "bac12",
    "subject": "computing",
    "file": "MD/bac12-computing.json",
-   "version": "b4cf0ac16201ed238b7b46f5ab16bb438c445698dec3880083d75db04ae205c7",
+   "version": "a7ddf76b1fbeb60dd2ad844af5de7fefc750974ba50b8fbc855960ce75a8b1e4",
    "items": 66,
    "title": "Bacalaureat — Informatica (profil real)"
   },
@@ -204,7 +204,7 @@
    "exam": "bac12",
    "subject": "foreign",
    "file": "MD/bac12-foreign.json",
-   "version": "4abe46fda7007154657fa03a0cd3cf4e117684b7d50a2cf1e3a3b7d2eaaba0c1",
+   "version": "78d6fb69406423d3944eb3c81519a9597b9756378b02e73e36e2624bbc06d86a",
    "items": 58,
    "title": "Bacalaureat — Limba engleză"
   },
@@ -213,7 +213,7 @@
    "exam": "bac12",
    "subject": "geography",
    "file": "MD/bac12-geography.json",
-   "version": "dfed1c9bcf533c8a3d02d6cffd5f012e9f42a6f962d30d99894e2b88fd0cd9e9",
+   "version": "f86836174e36cfda1c9569ca375e3a2cc8df4cdbc37df371aafd2b0748abcb27",
    "items": 60,
    "title": "Bacalaureat — Geografia"
   },
@@ -222,7 +222,7 @@
    "exam": "bac12",
    "subject": "history",
    "file": "MD/bac12-history.json",
-   "version": "d99d4824e3a3b5dbdd44b99fe35ee9448253ae92ad5eba67a75e2f4552ae3f5b",
+   "version": "83e47d011952163a46a3d3469ecaeedb8a1326462f448ebc619567f1f62e529c",
    "items": 55,
    "title": "Bacalaureat — Istoria românilor și universală (profil umanist)"
   },
@@ -231,7 +231,7 @@
    "exam": "bac12",
    "subject": "math",
    "file": "MD/bac12-math.json",
-   "version": "4cfea1a53e71951bf01518068a3badac81873d50d47cd389959f65da81ce275f",
+   "version": "853f69950bdfe9784837e626b18745ab2517ab60e62b12dd9c279d34cd5bf7f0",
    "items": 53,
    "title": "Bacalaureat — Matematica (profil real)"
   },
@@ -240,7 +240,7 @@
    "exam": "bac12",
    "subject": "physics",
    "file": "MD/bac12-physics.json",
-   "version": "3a35d0f61c1dcb84d16a7d9bc7c182a1b35ea9e0c441472eccf20ef1a31ee51a",
+   "version": "0988e63db6f3733a9eadedc5e3c9131ecc4f489ff1f2adab7522b2bde0ff0135",
    "items": 53,
    "title": "Bacalaureat — Fizica (profil real)"
   },
@@ -249,7 +249,7 @@
    "exam": "bac12",
    "subject": "romanian",
    "file": "MD/bac12-romanian.json",
-   "version": "8b1cac09bb4af20816f207bcba0947974aa815cae6f2fa3a82cfa9b4dec48068",
+   "version": "5f68a99e449c80962fc03e489f236b7bdd86a3f7ffdaa2f520fc483bcfbe5a49",
    "items": 76,
    "title": "Bacalaureat — Limba și literatura română (profil real)"
   },
@@ -258,7 +258,7 @@
    "exam": "en9",
    "subject": "history",
    "file": "MD/en9-history.json",
-   "version": "2d3585799e9d84411dee4b88e7cc464e0ea66ef3342b3b52165d211ffe04f0cf",
+   "version": "9deb5297192fd8e96bb5195328821510aeffe17e9cc857236b2edf81b7f20773",
    "items": 50,
    "title": "Examen de absolvire a gimnaziului — Istoria românilor și universală"
   },
@@ -267,7 +267,7 @@
    "exam": "en9",
    "subject": "math",
    "file": "MD/en9-math.json",
-   "version": "c737b99877982c502e3244586e6622927d92c11d7b2442300f69f70d4335156b",
+   "version": "205310dfd184ea2b230c7cb70fd90c6587d7344b7019e675fa0e3542181626ee",
    "items": 44,
    "title": "Examen de absolvire a gimnaziului — Matematică"
   },
@@ -276,7 +276,7 @@
    "exam": "en9",
    "subject": "romanian",
    "file": "MD/en9-romanian.json",
-   "version": "cdb7dcb5d4c28d922e344a073cf4dfb8bd02707a5756871963ef03110596590b",
+   "version": "3857231dc8e2705c747e5d54cd9825139eb13d6612242aaf41046f00f114f380",
    "items": 55,
    "title": "Examen de absolvire a gimnaziului — Limba și literatura română"
   },
@@ -285,7 +285,7 @@
    "exam": "bac",
    "subject": "biology",
    "file": "RO/bac-biology.json",
-   "version": "f844cc327fc82b4a24d511ea00f55138e4f236ccecc278f180abb692d96879ed",
+   "version": "e6b927ecf3d8072071ac6792e37cbbc550e82c0da548b7f8e7c2d43b79458739",
    "items": 68,
    "title": "Bacalaureat — Biologie: Anatomie și fiziologie umană, genetică și ecologie umană"
   },
@@ -294,7 +294,7 @@
    "exam": "bac",
    "subject": "chemistry",
    "file": "RO/bac-chemistry.json",
-   "version": "bc091e3d75b2a29b38ce581f0c00576f317a35d8514a90f4f4a653cacd5fc740",
+   "version": "dbd6018ef8898f3866bf5e28cb442d6f7453b5d50ec064d073d4d04b6da2f393",
    "items": 56,
    "title": "Bacalaureat — Chimie organică"
   },
@@ -303,8 +303,8 @@
    "exam": "bac",
    "subject": "computing",
    "file": "RO/bac-computing.json",
-   "version": "0f927408b3b75a20c3dec6daed72313a7941e787146c71644a721ed3f277b10b",
-   "items": 58,
+   "version": "696a0859e9ace9562c075d039e385fd8ed1e536f08da9f4984553e9eb9f1c9d2",
+   "items": 66,
    "title": "Bacalaureat — Informatică C/C++ (matematică-informatică)"
   },
   {
@@ -312,7 +312,7 @@
    "exam": "bac",
    "subject": "foreign",
    "file": "RO/bac-foreign.json",
-   "version": "0d142e63210e943d0ec94fc59e09f1210e0aa5eccd365c66b3401efc92547ac7",
+   "version": "8658e08402223ab7aeb07915172617a64e14db359a3778f105daaacf58ec5d77",
    "items": 59,
    "title": "Bacalaureat — Proba C: limba engleză (B1–B2, citire și scriere)"
   },
@@ -321,7 +321,7 @@
    "exam": "bac",
    "subject": "geography",
    "file": "RO/bac-geography.json",
-   "version": "ed394ad1ffb175749f8097e14b7cbedd52c0c043644067b87b8e77637f9d269b",
+   "version": "1da9237f241eb234d7c7441b040dbe0dd528cae22098696f47e5aaaa63d429e3",
    "items": 59,
    "title": "Bacalaureat — Geografie: Europa, România, Uniunea Europeană"
   },
@@ -330,7 +330,7 @@
    "exam": "bac",
    "subject": "history",
    "file": "RO/bac-history.json",
-   "version": "b4328da8fc5696232694085dc31edcd394f89b06debc161f299fdaac2af4c467",
+   "version": "35556a85900ad86005a51c94b11c84d6eece84433f810b3377610445770d15de",
    "items": 81,
    "title": "Bacalaureat — Istorie (profil umanist / pedagogic)"
   },
@@ -339,7 +339,7 @@
    "exam": "bac",
    "subject": "math",
    "file": "RO/bac-math.json",
-   "version": "78e17e74c8f21340c6a4940323d9b392ae873403f9561c8bdeefb9284f69c9a0",
+   "version": "ac8dcd2c70e1ee50e602e732138366a0a3486e80acfb6f565c5cb89fa335f77c",
    "items": 114,
    "title": "Bacalaureat — Matematică M_mate-info"
   },
@@ -348,7 +348,7 @@
    "exam": "bac",
    "subject": "native",
    "file": "RO/bac-native.json",
-   "version": "afd732bf1a579341e3d077edb23742f80c5e243b927df3f79ac1f65ecd19aa22",
+   "version": "34fd9f4137ed8b2590198ecc594e9d4111154c6166bc64f3b1c31cf772c440a4",
    "items": 87,
    "title": "Bacalaureat — Limba și literatura maghiară maternă (Magyar nyelv és irodalom)"
   },
@@ -357,7 +357,7 @@
    "exam": "bac",
    "subject": "philosophy",
    "file": "RO/bac-philosophy.json",
-   "version": "db4924e6ef14a37fc5b1a11838c0ae56a49cea9eb50b4e08a6cd4b4ed735cf34",
+   "version": "3947d5db80e3f4cda0b881dfdede69b7bd0d4088d710b434dfc589b428fdc2e2",
    "items": 58,
    "title": "Bacalaureat — Filosofie (profil umanist)"
   },
@@ -366,7 +366,7 @@
    "exam": "bac",
    "subject": "physics",
    "file": "RO/bac-physics.json",
-   "version": "8c2d44059b3ad7a5109ca5d111fba591026e10b3c8f13f85b71ae600ee116442",
+   "version": "53041a7fdca201cf4c899164fbdfb49f0783b24199ee39a1905371450762cf07",
    "items": 61,
    "title": "Bacalaureat — Fizică (filiera teoretică, profil real)"
   },
@@ -375,16 +375,25 @@
    "exam": "bac",
    "subject": "romanian",
    "file": "RO/bac-romanian.json",
-   "version": "2f25b224ed23571646636d0a8b4a6a198cc1ec0e9f2542756d78808d1ef1214c",
-   "items": 136,
-   "title": "Bacalaureat — Limba și literatura română (profil real / tehnologic)"
+   "version": "cc74e6890e6c38dd872a62d5cf39981b37473955006b607d29bcc1b5e022a246",
+   "items": 159,
+   "title": "Bacalaureat — Limba și literatura română (real/tehnologic și umanist/pedagogic)"
+  },
+  {
+   "country": "RO",
+   "exam": "bac",
+   "subject": "romanian-hu",
+   "file": "RO/bac-romanian-hu.json",
+   "version": "32f363d367f40bae272282af9d843030b279d7af715f58449c7e24cb678dbdf5",
+   "items": 28,
+   "title": "Limba și literatura română pentru secțiile cu predare în limba maghiară — BAC 2027 (două lucrări fixe)"
   },
   {
    "country": "RO",
    "exam": "en8",
    "subject": "math",
    "file": "RO/en8-math.json",
-   "version": "67745c66ef619f07b4567e15535d821f6bf04db8d6b7a9cb739d427a6ff8f126",
+   "version": "98de6102c7c4a855d2e045e5ce81150bf1a857eb5b3d259b8e03fa1a809176d1",
    "items": 108,
    "title": "Evaluarea Națională clasa a VIII-a — Matematică"
   },
@@ -393,7 +402,7 @@
    "exam": "en8",
    "subject": "native",
    "file": "RO/en8-native.json",
-   "version": "6ba1badc4a8b867901315fae644948309e90c60a6fb0939254f5699f239cd228",
+   "version": "0df393b22e97cad76dce6400fcf4a301b383a57150a5df302d04874a14f14ed6",
    "items": 69,
    "title": "Evaluarea Națională — Limba și literatura maghiară maternă (Magyar nyelv és irodalom)"
   },
@@ -402,10 +411,64 @@
    "exam": "en8",
    "subject": "romanian",
    "file": "RO/en8-romanian.json",
-   "version": "10d7619c0895980149bea6f13e16d677a5a44f1070463c16cbcc9624d868897c",
-   "items": 92,
+   "version": "01f9c06dca42cd2a2323015f6b5311da7e7d3b6fa31bd537cc51ed58ec04a5a8",
+   "items": 128,
    "title": "Evaluarea Națională clasa a VIII-a — Limba și literatura română"
+  },
+  {
+   "country": "RO",
+   "exam": "university",
+   "subject": "biology",
+   "file": "RO/university-biology.json",
+   "version": "4c70f3012853e3cd3b32147ecb31ca8a568de7bf8aa1b14712dede4b8f7b05c6",
+   "items": 48,
+   "title": "Biologie — Admitere (grilă: model UMF Cluj, Iași și Carol Davila)"
+  },
+  {
+   "country": "RO",
+   "exam": "university",
+   "subject": "chemistry",
+   "file": "RO/university-chemistry.json",
+   "version": "155398fee0dca4c30e124292e754f4ea63dab38ff342a2556e88ab6a5a82f600",
+   "items": 48,
+   "title": "Chimie organică — Admitere (grilă: model UMF Cluj, Iași și Carol Davila)"
+  },
+  {
+   "country": "RO",
+   "exam": "university",
+   "subject": "computing",
+   "file": "RO/university-computing.json",
+   "version": "99932f162c05c304c0b288be6e9ba96b5a8072dd516516a51fc5226bf99e1930",
+   "items": 48,
+   "title": "Informatică — Admitere (grilă C/C++: model UAIC și UVT 2026)"
+  },
+  {
+   "country": "RO",
+   "exam": "university",
+   "subject": "philosophy",
+   "file": "RO/university-philosophy.json",
+   "version": "ed9169f10fe9d94166201cb6b084327a671052487b324853504489b8b5efadaa",
+   "items": 96,
+   "title": "Raționament logic — admitere Drept UBB Cluj (după tipurile din subiectele publicate 2021–2025)"
+  },
+  {
+   "country": "RO",
+   "exam": "university",
+   "subject": "math",
+   "file": "RO/university-math.json",
+   "version": "be2ca2e035f73c85d8c9c1766fcf590fd9f7befb2e1e1d522881ce5b004178f4",
+   "items": 48,
+   "title": "Matematică — Admitere (grilă: model UAIC și P1 UPB 2026)"
+  },
+  {
+   "country": "RO",
+   "exam": "university",
+   "subject": "physics",
+   "file": "RO/university-physics.json",
+   "version": "668b53ce0fc65b76b1cb81e61ebc244d470c36f2dda53b24c211d908c30a65c9",
+   "items": 48,
+   "title": "Fizică — Admitere (proba P2 UPB, model Fizică F 2026)"
   }
  ],
- "version": "9d62f87e91b353c1efbbad2004dcbbc63c0297272f304c95a7d11eb996133957"
+ "version": "c40f9751b1944a5a666526cf8156877c789e1fb9bfaaf068da805f5cb456c3ec"
 }

@@ -91,7 +91,7 @@ assert.match(EXTRA_FUN_UI_SCRIPT,/block\.hidden=k!==current/,'Only one day page 
 assert.match(EXTRA_FUN_UI_SCRIPT,/Ziua anterioară/);
 assert.doesNotMatch(EXTRA_FUN_UI_SCRIPT,/extraFunCrossword|extraFunButton\(tabs,'Rebus'/,'Rebus removed at user request');
 assert.match(EXTRA_FUN_UI_SCRIPT,/extraFunIntegrame/,'Separate arrowword grid required');
-assert.match(EXTRA_FUN_UI_SCRIPT,/funGeneratePuzzle\(mode,funPuzzleSeed\(\),difficulty\)/,'Both games must generate a fresh board on demand');
+assert.match(EXTRA_FUN_UI_SCRIPT,/funGeneratePuzzle\(mode,funPuzzleSeed\(\),\'dificil\',arrow\?language:\'ro\'\)/,'Both games must generate a fresh board on demand');
 assert.match(EXTRA_FUN_UI_SCRIPT,/extraFunHelp/,'Beginner game rules required');
 assert.match(EXTRA_FUN_UI_SCRIPT,/extra-fun-library-layout/,'Daily card must stay pinned');
 assert.match(EXTRA_FUN_UI_STYLE,/extra-fun-modal/);

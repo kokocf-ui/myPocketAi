@@ -17,5 +17,10 @@ const manual={url:'https://cars.example/bmw-5-series-manual',title:'BMW 5 Series
 const spec={url:'https://cars.example/bmw-5-series',title:'BMW 5 Series technical specifications'};
 assert.ok(vehicleLeadScore(request,listing)>0);assert.equal(vehicleLeadScore(request,manual),-1);assert.equal(vehicleLeadScore(request,spec),-1);
 const out=vehicleEmptySearchDetails('ro','success',{sourceCount:3,pagesFetched:0},[manual,spec,listing],request);
-assert.ok(!out.includes(url));assert.ok(!out.includes('manual'));assert.ok(!out.includes('technical'));
-console.log('PASS robots failure closed, request-scoped cache and no unverified leads in empty result');
+// DEVICE RULE 2026-12-08 (user): empty results hand the user labelled
+// UNVERIFIED lead links (fallback research), never a bare refusal; manuals
+// and specification pages stay invisible and leads never carry prices.
+assert.match(out,/NEVERIFICATE/);assert.ok(out.includes(url),'the relevant listing is an unverified lead');
+assert.ok(!out.includes('manual'));assert.ok(!out.includes('technical'));
+assert.ok(!/GBP|£[0-9]/.test(out),'leads never carry price claims');
+console.log('PASS robots failure closed, request-scoped cache and unverified-labelled leads in empty result');

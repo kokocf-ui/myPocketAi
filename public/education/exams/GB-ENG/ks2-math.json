@@ -301,7 +301,15 @@
      "a² = a × a",
      "a³ = a × a × a"
     ],
-    "example": "2,346 × 27 = 16,422 + 46,920 = 63,342."
+    "example": "2,346 × 27 = 16,422 + 46,920 = 63,342.",
+    "advanced": {
+     "points": [
+      "Written methods ladder: column addition/subtraction with carrying, long multiplication (grid or column), long division (chunking or bus stop) — method marks even with a wrong answer.",
+      "Order of operations: brackets first, then multiplication/division, then addition/subtraction (BODMAS/PEMDAS); calculators obey it, so mental checks must too.",
+      "Mental strategies: near-round numbers (98 × 7 = 100 × 7 − 14), compensating, partitioning (36 × 4 = 30 × 4 + 6 × 4) — speed comes from structure, not guessing."
+     ],
+     "example": "Dividing 847 ÷ 7: 700 ÷ 7 = 100, 140 ÷ 7 = 20, 7 ÷ 7 = 1 → 121; chunking shows place-value understanding that the bus stop alone can hide."
+    }
    }
   },
   {
@@ -318,7 +326,15 @@
     "formulas": [
      "a/b × c/d = ac/bd"
     ],
-    "example": "15% of 80 = 8 + 4 = 12."
+    "example": "15% of 80 = 8 + 4 = 12.",
+    "advanced": {
+     "points": [
+      "Fraction equivalence: multiply/divide numerator AND denominator by the same number; simplifying = dividing both by the HCF; comparing = common denominators.",
+      "Operations: adding/subtracting with common denominators, multiplying „top × top, bottom × bottom\", dividing by flipping the second fraction (reciprocal) and multiplying.",
+      "Links: fractions ↔ decimals ↔ percentages (3/4 = 0.75 = 75%); finding fractions of amounts (2/5 of 60 = 24) uses division then multiplication."
+     ],
+     "example": "3/4 + 5/6: common denominator 12 → 9/12 + 10/12 = 19/12 = 1 7/12; checking with decimals (0.75 + 0.83̄ ≈ 1.583̄) confirms the fraction."
+    }
    }
   },
   {
@@ -333,7 +349,15 @@
      "Roman numerals: I 1, V 5, X 10, L 50, C 100, D 500, M 1,000."
     ],
     "formulas": [],
-    "example": "3,862,519 to the nearest 100,000 is 3,900,000."
+    "example": "3,862,519 to the nearest 100,000 is 3,900,000.",
+    "advanced": {
+     "points": [
+      "Place value to 1,000,000 and three decimal places; rounding rules (5 up) and estimation by rounding before calculating.",
+      "Negative numbers: temperature, number line, addition/subtraction across zero (−4 + 7 = 3; 3 − 8 = −5); real contexts (bank balance, sea level) anchor understanding.",
+      "Factors, multiples, primes, squares and cubes: prime factorisation (36 = 2² × 3²) supports HCF/LCM and later algebra."
+     ],
+     "example": "HCF of 36 and 48 from prime factors: 36 = 2²×3², 48 = 2⁴×3 → HCF = 2²×3 = 12, LCM = 2⁴×3² = 144; HCF × LCM = 36 × 48 checks the pair."
+    }
    }
   },
   {
@@ -351,7 +375,15 @@
      "one part = total ÷ number of parts",
      "cost = 3 + 2m"
     ],
-    "example": "3 : 5 with 32 children → 8 parts, 4 per part, 20 girls. 4n + 9 = 57 → n = 12."
+    "example": "3 : 5 with 32 children → 8 parts, 4 per part, 20 girls. 4n + 9 = 57 → n = 12.",
+    "advanced": {
+     "points": [
+      "Ratio language: „for every 2 red, 3 blue\" → 2:3; sharing in a ratio (total ÷ parts sum, then multiply); equivalent ratios simplify like fractions.",
+      "Proportion: direct (double recipe quantities) and unitary method (find ONE, then scale — „if 5 pens cost £2, one costs 40p, 8 cost £3.20\").",
+      "Rate problems: speed, price per item, density-lite; scaling on maps (1 cm : 5 km) and in models."
+     ],
+     "example": "Sharing £45 in ratio 2:3 → parts = 2+3 = 5, one part = £9, shares £18 and £27; checking £18 + £27 = £45 completes the unitary chain."
+    }
    }
   },
   {
@@ -370,7 +402,15 @@
      "A = ½ × b × h",
      "V = l × w × h"
     ],
-    "example": "2.4 l = 2,400 ml."
+    "example": "2.4 l = 2,400 ml.",
+    "advanced": {
+     "points": [
+      "Units and conversion: metric (×10, ×100, ×1000 between mm/cm/m/km, g/kg, ml/L) and imperial milestones (miles, pints); converting then calculating is the exam pattern.",
+      "Perimeter and area: rectangle (2(l+w), lw), triangle (½bh), compound shapes (split into rectangles); area units squared (cm²), volume cubed (cm³).",
+      "Time: 24-hour clock, durations across midnight, timetables; money problems with change and multi-buy offers."
+     ],
+     "example": "A 4 m by 3 m garden with a 1 m path around it: total area 6×5 = 30 m², garden 12 m², path 18 m² — compound area with a spatial twist."
+    }
    }
   },
   {
@@ -387,7 +427,15 @@
     "formulas": [
      "(n − 2) × 180°"
     ],
-    "example": "(3, 5) translated 4 left and 2 down → (−1, 3)."
+    "example": "(3, 5) translated 4 left and 2 down → (−1, 3).",
+    "advanced": {
+     "points": [
+      "Angle facts: straight line 180°, triangle 180°, around a point 360°, vertically opposite equal; classifying triangles (equilateral, isosceles, scalene) and quadrilaterals by properties.",
+      "Symmetry and coordinates: lines of symmetry, reflecting in mirror lines, translating/rotating shapes on a grid (rotation about a point with a protractor).",
+      "3D shapes: nets, faces/edges/vertices (Euler: F + V = E + 2 for polyhedra), and recognising prisms vs pyramids."
+     ],
+     "example": "In an isosceles triangle with vertex angle 40°, base angles are (180 − 40) ÷ 2 = 70° each — angle facts plus the equal-base-angles property in one step."
+    }
    }
   },
   {
@@ -404,7 +452,15 @@
     "formulas": [
      "mean = total ÷ count"
     ],
-    "example": "Mean of 52, 48, 55, 61, 49 = 265 ÷ 5 = 53."
+    "example": "Mean of 52, 48, 55, 61, 49 = 265 ÷ 5 = 53.",
+    "advanced": {
+     "points": [
+      "Graphs and tables: bar charts, line graphs, pie charts (angle = frequency ÷ total × 360°), pictograms (one symbol = multiple items) — reading accurately includes the key.",
+      "Averages: mean (sum ÷ count), median (ordered middle), mode (most frequent), range (largest − smallest); knowing WHEN each average suits is the reasoning question.",
+      "Data handling: asking questions, collecting (surveys, tally), representing, and interpreting („sales doubled\") — the full enquiry cycle appears in reasoning papers."
+     ],
+     "example": "Scores 2, 3, 3, 7, 10: mean = 25÷5 = 5, median = 3, mode = 3, range = 8 — the mean being pulled up by 10 shows why median can suit „typical\" better."
+    }
    }
   },
   {
@@ -418,7 +474,15 @@
      "Leave a few minutes to check units and answers."
     ],
     "formulas": [],
-    "example": "Expected standard: scaled score 100 (about half of the 110 marks in recent years)."
+    "example": "Expected standard: scaled score 100 (about half of the 110 marks in recent years).",
+    "advanced": {
+     "points": [
+      "SATs structure: Paper 1 arithmetic (30 min), Papers 2–3 reasoning (40 min each); arithmetic rewards fluent written methods, reasoning rewards showing working.",
+      "Reasoning answer technique: write the calculation, do it, check units; „explain why\" questions need a sentence with a number fact, not just an answer.",
+      "Frequent slips: misreading „how many more\" (difference, not total), forgetting units (cm vs cm²), and not checking the final answer against the question."
+     ],
+     "example": "Weekly mix: 10 arithmetic questions timed, then 2 reasoning papers reviewed with an error log (misread / method / arithmetic) — sorting errors by type targets revision."
+    }
    }
   }
  ],
@@ -2152,5 +2216,5 @@
    "numberFormat": "en"
   }
  ],
- "version": "7a33213c7b9b5b624b727c506ac06b087da6b69ff09d0a578e895356a2f391e9"
+ "version": "36be94a3f9d4822d256fba066f8ea78b094a1e3ab19ee054eaa29b94967c5331"
 }

@@ -475,7 +475,7 @@ function showTwoFieldJourney(choice){
   destinationChip.textContent=text.toConfirmed+': '+String(destination?.label||'');
   const cards=document.createElement('div');
   cards.style.cssText='display:flex;gap:9px;flex-wrap:wrap';
-  cards.append(makeModeCard('transit',art),makeModeCard('drive',carArt));
+  cards.append(makeModeCard('drive',carArt)); // Mixed journeys paused by user; retained below, not exposed.
   actionsWrap.append(back,departure,destinationChip,cards);
   root.replaceChildren(actionsWrap);
   try{for(let element=host;element&&element!==document.body;element=element.parentElement)element.scrollTop=0}catch{}
@@ -497,6 +497,7 @@ function showTwoFieldJourney(choice){
   }
  };
  const runMode=async mode=>{
+  if(mode!=='drive')return; // Do not let a stale mode handler start mixed searches.
   if(state.busy||state.moduleSearchBusy||!destination)return;
   const point=makePoint(destination);
   const from=await resolveOriginPoint();

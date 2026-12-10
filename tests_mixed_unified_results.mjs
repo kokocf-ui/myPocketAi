@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
+import {completeRomanianUrbanAccessLeg} from './ro_urban_walking.mjs';
 import {mixedCompleteGroundJourney} from './mixed_complete_journey.mjs';
 import {transitStopCount} from './transit_stop_counts.mjs';
 import {transportTicketUrl} from './transport_ticket_links.mjs';
@@ -12,8 +13,8 @@ class Element{
 }
 const document={createElement:t=>new Element(t),querySelector:()=>null},body=new Element('main'),state={language:'ro',lastTransitChoice:{mixedJourney:true},lastTransitResponse:null};
 const $=()=>body;let options=[];
-const run=new Function('document','state','$','renderTransitChoices','showTransitRetrySelector','clearTransitOptionsViewport','dialogText','mixedFarePresentation','mixedOperatorName','resolveMixedFlightGroundOptions','transportTicketUrl','mixedCompleteGroundJourney','transitStopCount',frontend.slice(start,end)+';return {renderMixedUnifiedResults};');
-const api=run(document,state,$,list=>{options=list;body.replaceChildren()},()=>{},()=>{},(ro,en)=>ro,()=>'',()=>new Element('a'),()=>{},transportTicketUrl,mixedCompleteGroundJourney,transitStopCount);
+const run=new Function('document','state','$','renderTransitChoices','showTransitRetrySelector','clearTransitOptionsViewport','dialogText','mixedFarePresentation','mixedOperatorName','resolveMixedFlightGroundOptions','transportTicketUrl','mixedCompleteGroundJourney','transitStopCount','completeRomanianUrbanAccessLeg',frontend.slice(start,end)+';return {renderMixedUnifiedResults};');
+const api=run(document,state,$,list=>{options=list;body.replaceChildren()},()=>{},()=>{},(ro,en)=>ro,()=>'',()=>new Element('a'),()=>{},transportTicketUrl,mixedCompleteGroundJourney,transitStopCount,completeRomanianUrbanAccessLeg);
 const a={latitude:47,longitude:22,label:'Origin'},b={latitude:47.01,longitude:22},c={latitude:44,longitude:26},d={latitude:44.01,longitude:26,label:'Destination'};
 const at=n=>new Date(Date.parse('2026-12-02T08:00:00Z')+n*60000).toISOString();
 const walk=(from,to,i,j)=>({mode:'walking',from:'Address',to:'Stop',departurePoint:from,arrivalPoint:to,departureTime:at(i),arrivalTime:at(j),verified:true});
@@ -32,3 +33,7 @@ const missing={...full,legs:[{...full.legs[0],unverifiedConnection:true},...full
 api.renderMixedUnifiedResults({transit:[missing]},choice);assert.equal(options.length,0);
 assert.match(frontend,/const onMixedProgress=\(\)=>\{\}/,'No interim options before final event');
 console.log('PASS mixed results: complete endpoint-anchored journeys only; raw city-to-city and interim options withheld');
+
+api.renderMixedUnifiedResults({flight_search_status:'candidate_results_only',flight_candidates:[{itinerary:{completeDoorToDoor:false}}]},choice);
+assert.ok(body.children.some(c=>c.className==='mixed-flight-search-disclosure'&&/Sursa a returnat zboruri/.test(c.textContent)),
+ 'Do not claim the supplier found no flights when only the ground connections are missing');

@@ -1,3 +1,4 @@
+import {mockOfflineUiTranslation} from './tests_browser_fixture_network.mjs';
 // Regression for the user's phone report: standalone walking works but transit
 // boarding aborted at 8s, and a missed vehicle discarded valid walking geometry.
 // Actual app/map flow with synthetic HTTP responses, not live route coverage.
@@ -25,7 +26,7 @@ function extraFunGames(){`);
 const point=i=>({latitude:51.48+i*.002,longitude:.3+i*.002,label:'Stop '+i});
 const at=n=>new Date(Date.now()+n*60000).toISOString();
 const journey=minutes=>({time_zone:'Europe/London',schedule_status:'scheduled',firstVehicleDepartureTime:at(minutes),startDateTime:at(0),arrivalDateTime:at(80),
- boarding_stop:{...point(1),departure_time:at(minutes)},legs:['walking','train','walking'].map((mode,i)=>({mode,from:'Stop '+i,to:'Stop '+(i+1),departurePoint:point(i),arrivalPoint:point(i+1),departureTime:at(i*20),arrivalTime:at((i+1)*20)}))});
+ boarding_stop:{...point(1),departure_time:at(minutes)},legs:['walking','train','walking'].map((mode,i)=>({mode,from:'Stop '+i,to:'Stop '+(i+1),departurePoint:point(i),arrivalPoint:point(i+1),departureTime:at(i*20),arrivalTime:at((i+1)*20),...(mode==='walking'?{coordinates:[[point(i).longitude,point(i).latitude],[point(i+1).longitude,point(i+1).latitude]],durationMinutes:10,distanceMeters:700}:{} )}))});
 const server=createServer((req,res)=>{res.setHeader('content-type','text/html;charset=utf-8');res.end(html)});
 await new Promise(ok=>server.listen(0,'127.0.0.1',ok));
 const browser=await chromium.launch({executablePath:process.env.CHROMIUM_PATH,headless:true,args:['--no-sandbox']});
@@ -48,6 +49,7 @@ try{
    const entrance={...base,coordinates:[[start.longitude,start.latitude],[end.longitude+.02,end.latitude]],destination:{...end,longitude:end.longitude+.02}};
    try{await r.fulfill({contentType:'application/json',body:JSON.stringify({status:'success',reply:'Walking route',route_available:true,route:entrance,routes:[entrance,base]})})}catch{}
   });
+  await mockOfflineUiTranslation(page);
   await page.goto('http://127.0.0.1:'+server.address().port+'/?nativeLaunch=1');
   await page.evaluate(j=>{window.__selection=window.__walkingParity.init(j)},journey(minutes));
   const layer=page.locator('.transit-full-journey-map');await layer.waitFor();
@@ -72,12 +74,13 @@ try{
   if(r.request().method()!=='POST')return r.request().url().startsWith('http://127.0.0.1:')?r.continue():r.abort();
   calls++;await new Promise(ok=>setTimeout(ok,250));try{await r.fulfill({status:503,body:'{}'})}catch{}
  });
- await page.goto('http://127.0.0.1:'+server.address().port+'/?nativeLaunch=1');
+ await mockOfflineUiTranslation(page);
+  await page.goto('http://127.0.0.1:'+server.address().port+'/?nativeLaunch=1');
  await page.evaluate(j=>{window.__selection=window.__walkingParity.init(j)},journey(60));
  await page.waitForFunction(()=>document.querySelector('.transit-full-journey-map'));
  await page.evaluate(()=>window.__walkingParity.close());const callsAtClose=calls;
  await page.evaluate(()=>window.__selection);await page.waitForTimeout(300);
  assert.equal(await page.locator('.transit-full-journey-map').count(),0);assert.equal(calls,callsAtClose,'No detached transfer requests after closing');assert.ok(calls<=2,'Bounded boarding plus transfer request');
  await page.close();
- console.log('PASS walking parity: >8s response, shared request/context, alternate endpoint selection, initial path reuse, missed departure retains geometry, all transfers and cancellation at 3 phone sizes (synthetic HTTP)');
+ console.log('PASS walking parity: >8s response, shared request/context, alternate endpoint selection, coordinate-only legacy path instruction enrichment without duplicate requests, missed departure retains geometry, all transfers and cancellation at 3 phone sizes (synthetic HTTP)');
 }finally{await browser.close();await new Promise(ok=>server.close(ok))}

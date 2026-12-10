@@ -36,7 +36,7 @@ assert.match(boot,/root\.classList\.add\('extra-tools-active','my-documents-acti
 assert.match(boot,/back\.textContent=learningLabel\('← Înapoi','← Back'\);back\.onclick=renderExtraToolsChoices/,'Back button returns from Documents to Tools');
 assert.match(html,/#view-module\.my-documents-active #moduleContent\{[\s\S]*?grid-column:1\/-1!important/,'Documents use entire width rather than left column');
 assert.match(html,/#view-module\.my-documents-active \.my-documents-batch\{[\s\S]*?display:flex!important/,'Print/share/delete actions remain visible');
-const finalLayout=html.slice(html.lastIndexOf('/* Final bounded-window contract'));
+const finalLayout=html.slice(html.lastIndexOf('main.page:has(#view-module.learning-science.science-scroll-stage.active){'));
 assert.ok(finalLayout.length>5000,'Last-scoped viewport CSS must be present after the legacy style rules');
 assert.match(finalLayout,/main\.page:has\(#view-module\.my-documents-active\.active\)\{[\s\S]*?overflow:hidden!important/,'Document window is fixed, page does not scroll');
 assert.match(finalLayout,/#view-module\.my-documents-active \.my-documents-list\{[\s\S]*?overflow-y:auto!important/,'Only the inner PDF list scrolls');

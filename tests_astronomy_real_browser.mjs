@@ -8,7 +8,7 @@ import {chromium} from 'playwright';
 fs.mkdirSync('astronomy-browser-audit',{recursive:true});
 const server=http.createServer(async(req,res)=>{
  try{
-  if(/^\/education\/study-v1\/(math|physics|chemistry|biology)\.json$/.test(req.url)){res.writeHead(200,{'Content-Type':'application/json'});res.end(fs.readFileSync(new URL('./public'+req.url,import.meta.url)));return}
+  if(req.url==='/education/theory/entries-v1/theory-entries.json'||req.url==='/education/science/physics-v1/physics-pack.json'||/^\/education\/study-v1\/(math|physics|chemistry|biology)\.json$/.test(req.url)){res.writeHead(200,{'Content-Type':'application/json'});res.end(fs.readFileSync(new URL('./public'+req.url,import.meta.url)));return}
   const asset=req.url.match(/^\/education\/science\/shared-v2\/(physics|chemistry|biology|astronomy)\.json$/);
   if(asset){res.writeHead(200,{'Content-Type':'application/json'});res.end(fs.readFileSync(new URL('./public/education/science/shared-v2/'+asset[1]+'.json',import.meta.url)));return}
 
@@ -22,6 +22,10 @@ const browser=await chromium.launch({headless:true,args:['--no-sandbox'],...(pro
 const page=await browser.newPage({viewport:{width:390,height:844},deviceScaleFactor:1,isMobile:true,hasTouch:true,locale:'ro-RO'});
 let testedYears=0,openedLessons=0,upperLessons=0;
 let practicals=0,graphs=0;
+let universityYearsAvailable=0,universityYearsOpened=0;
+let universitySpecialtiesAvailable=0,universitySpecialtiesOpened=0;
+let universityCoursesAvailable=0,universityCoursesOpened=0;
+let openedUniversityLessons=0,universityPracticalTasks=0,universityGraphs=0;
 const upperSvgBodies=[];
 const browserErrors=[];
 page.on('pageerror',e=>browserErrors.push('page error: '+String(e)));
@@ -56,6 +60,7 @@ try{
  // User decision (2 Dec 2026): Romania has no Astronomy discipline with an
  // approved textbook in grades I–XII, so only university years are offered.
  const roTiles=await page.locator('#view-module .science-year-tile').allTextContents();
+ universityYearsAvailable=roTiles.length;
  assert.ok(roTiles.length>=1&&roTiles.every(t=>/universit/i.test(t)),
   'Romanian Astronomy must not offer school years without a national textbook: '+roTiles.join('|'));
  assert.match(await page.locator('#view-module').innerText(),/Clasele apar doar unde materia se predă/);
@@ -168,17 +173,41 @@ try{
  const universityButton=page.locator('#view-module .science-year-tile').filter({hasText:'Anul universitar 1'}).first();
  await universityButton.waitFor({state:'attached',timeout:8000});
  await universityButton.evaluate(el=>el.click());
+ universityYearsOpened++;
  const specs=page.locator('#view-module .science-choice-row');
  await specs.first().waitFor({state:'attached',timeout:15000});
- assert.ok(await specs.count()>=5,'Missing university specialties');
+ universitySpecialtiesAvailable=await specs.count();
+ assert.ok(universitySpecialtiesAvailable>=5,'Missing university specialties');
  await specs.first().evaluate(el=>el.click());
- const course=page.locator('#view-module .science-choice-row').first();
- assert.ok(await course.count(),'University specialty courses missing');
- await course.evaluate(el=>el.click());
+ universitySpecialtiesOpened++;
+ const courses=page.locator('#view-module .science-choice-row');
+ await courses.first().waitFor({state:'attached',timeout:15000});
+ universityCoursesAvailable=await courses.count();
+ assert.ok(universityCoursesAvailable>=1,'University specialty courses missing');
+ await courses.first().evaluate(el=>el.click());
+ universityCoursesOpened++;
+ const universityStudyAction=page.locator('#view-module .chemistry-section-tile').first();
+ await universityStudyAction.waitFor({state:'attached',timeout:10000});
+ assert.equal(await page.locator('#view-module .chemistry-section-tile').count(),3,
+  'University course must expose study, exercises, and activities');
+ await universityStudyAction.evaluate(el=>el.click());
+ const uniLessonCards=page.locator('#view-module .science-inline-theory-item');
+ await uniLessonCards.first().waitFor({state:'attached',timeout:10000});
+ assert.ok(await uniLessonCards.count()>=1,'University course has no actual study lesson');
+ await uniLessonCards.first().evaluate(el=>el.click());
+ const universityDialog=page.locator('#educationPagedLessonDialog');
+ await universityDialog.waitFor({state:'visible',timeout:8000});
+ const universityLessonText=await universityDialog.locator('.education-paged-text').innerText();
+ assert.ok(universityLessonText.length>160,'University Astronomy lesson is empty or only a stub');
+ openedUniversityLessons++;
+ await universityDialog.screenshot({path:'astronomy-browser-audit/university-lesson.png'});
+ await universityDialog.locator('.education-theory-head button').first().evaluate(el=>el.click());
+ await page.locator('#view-module .science-stage-back').first().evaluate(el=>el.click());
  const uniLab=page.locator('#view-module .chemistry-section-tile').nth(2);
  await uniLab.evaluate(el=>el.click());
  const universityTasks=page.locator('#view-module .chemistry-section-tile');
- assert.ok(await universityTasks.count()>=4,
+ universityPracticalTasks=await universityTasks.count();
+ assert.ok(universityPracticalTasks>=4,
   'University lab still only displays the same two graphics');
  await universityTasks.nth(1).evaluate(el=>el.click());
  const uniGraph=page.locator('#astronomyPracticalGraphDialog');
@@ -193,9 +222,22 @@ try{
  assert.ok((await uniGraph.innerText()).includes('Reziduu (%)'),
   'University uncertainty graph has no residual axes');
  await uniGraph.screenshot({path:'astronomy-browser-audit/university-residual-analysis.png'});
- console.log('PASS Chromium Astronomy '+testedYears+' Romanian grades, '+openedLessons+
-  ' opened lessons, '+practicals+' grade-specific practicals, '+graphs+
-  ' labelled and checked school graphs, distinct university model/residual plots');
+ universityGraphs=2;
+ assert.equal(testedYears,roSchoolGrades.length,'Only explicitly offered Romanian school grades count as school coverage');
+ assert.equal(openedLessons,roSchoolGrades.length,'School lesson coverage must match the grades actually navigated');
+ assert.equal(practicals,roSchoolGrades.length,'School practical coverage must match the grades actually navigated');
+ assert.equal(graphs,roSchoolGrades.filter(g=>g>4).length,'School graph coverage must match the grades actually navigated');
+ assert.equal(universityYearsOpened,1);
+ assert.equal(universitySpecialtiesOpened,1);
+ assert.equal(universityCoursesOpened,1);
+ assert.equal(openedUniversityLessons,1);
+ assert.equal(universityGraphs,2);
+ console.log('PASS Chromium Astronomy Romania: '+testedYears+' school years offered (Romanian national school pathway intentionally unavailable), '+
+  universityYearsOpened+'/'+universityYearsAvailable+' university year opened, '+
+  universitySpecialtiesOpened+'/'+universitySpecialtiesAvailable+' specialty opened, '+
+  universityCoursesOpened+'/'+universityCoursesAvailable+' course opened, '+openedUniversityLessons+
+  ' university lesson, '+universityPracticalTasks+' practical tasks and '+universityGraphs+
+  ' distinct university graphs; school practicals/graphs checked: '+practicals+'/'+graphs);
 }catch(error){
  console.error('::error::Astronomy browser: '+String(error).replace(/\r?\n/g,' '));
  try{

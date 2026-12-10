@@ -1444,6 +1444,214 @@ export const EXAM_ORDERED_PATHWAYS={
       "Két tétel, 2 óra, javítókulcs."
     ]
   ],
+  "RO:university:philosophy": [
+    [
+      "games",
+      "Jocuri logice și ordonare",
+      "Raționament analitic: ordonări, poziții, programe, constrângeri."
+    ],
+    [
+      "grouping",
+      "Grupări și selecții",
+      "Distribuiri pe echipe, categorii și zile cu condiții de excludere."
+    ],
+    [
+      "deductive",
+      "Logică deductivă — silogisme",
+      "Premise de tip toți/unii/niciunul și concluzii valabile obligatoriu."
+    ],
+    [
+      "series",
+      "Șiruri și tipare (simboluri, numere, litere)",
+      "Repetiții, progresii și perechi schimbate între două șiruri (tipuri din subiectele publicate 2022 și 2025)."
+    ],
+    [
+      "analogies",
+      "Analogii pe șiruri de cifre",
+      "X este pentru Y ceea ce Z este pentru… — reguli de transformare a șirurilor (tip din subiectele publicate 2022)."
+    ],
+    [
+      "codes",
+      "Coduri secrete",
+      "Coduri numerice cu indicii de tip Mastermind, ● poziție corectă / ○ poziție greșită (tip din subiectele publicate 2025)."
+    ],
+    [
+      "setups",
+      "Configurații: stări și comutatoare",
+      "Deducție din stări succesive cu un element defect — adaptare textuală (tip din subiectele publicate 2022)."
+    ],
+    [
+      "premises",
+      "De la premisă la concluzie",
+      "Seturi de afirmații (1)–(4): setul suficient și necesar pentru concluzie (tip din subiectele publicate 2022)."
+    ],
+    [
+      "text-logic",
+      "Logică din text",
+      "Cutii cu etichete greșite, ordonări și condiționale — puzzle-uri de deducție din text (tip din subiectele publicate 2025)."
+    ],    [
+      "statements",
+      "Propoziții, adevăr și condiționali",
+      "De Morgan, contrapusa, condiții necesare și suficiente."
+    ],
+    [
+      "revision",
+      "Recapitulare",
+      "Model de grilă cronometrat după structura probei de raționament logic."
+    ]
+  ],
+  "RO:university:computing": [
+    [
+      "basics",
+      "Tipuri de date, operatori, expresii",
+      "Evaluarea expresiilor C/C++: împărțire întreagă, rest, conversii."
+    ],
+    [
+      "control",
+      "Structuri de control și funcții",
+      "Buclă for/while, recursivitate, transmiterea argumentelor prin valoare."
+    ],
+    [
+      "arrays",
+      "Șiruri, vectori și matrice",
+      "Indexare de la 0, sizeof/strlen, matrice și diagonale."
+    ],
+    [
+      "algorithms",
+      "Algoritmi, complexitate, recursivitate",
+      "Căutare secvențială și binară, sortare, Euclid, complexități."
+    ],
+    [
+      "revision",
+      "Recapitulare",
+      "Model de grilă cronometrat după structura probelor de Informatică."
+    ]
+  ],
+  "RO:university:math": [
+    [
+      "algebra",
+      "Algebră: complexe, puteri, logaritmi",
+      "Forma a + bi, puterile lui i, logaritmi, radicali, ecuații."
+    ],
+    [
+      "functions",
+      "Funcții: proprietăți și grafice",
+      "Domeniu, valori particulare, simetrii, vârful parabolei."
+    ],
+    [
+      "analysis",
+      "Analiză: limite, derivate, asimptote",
+      "Limite la 0 și infinit, derivate de putere, asimptote."
+    ],
+    [
+      "matrices",
+      "Matrice și vectori în plan",
+      "Determinanți 2×2, suma matricelor, vectori și mijloc."
+    ],
+    [
+      "revision",
+      "Recapitulare",
+      "Model de grilă cronometrat după structura probelor de Matematică."
+    ]
+  ],
+  "RO:university:physics": [
+    [
+      "mechanics",
+      "Mecanică",
+      "Mișcare, forțe, energie, impuls, lucru mecanic."
+    ],
+    [
+      "thermodynamics",
+      "Termodinamică",
+      "Căldură, temperaturi absolute, presiune, gaze perfecte."
+    ],
+    [
+      "electricity",
+      "Electricitate",
+      "Legea lui Ohm, circuite serie/paralel, putere, sarcină."
+    ],
+    [
+      "optics",
+      "Optică",
+      "Reflexie, refracție, reflexie totală, puterea lentilelor."
+    ],
+    [
+      "revision",
+      "Recapitulare",
+      "Model de grilă cronometrat după structura probei P2 Fizică."
+    ]
+  ],
+  "RO:bac:romanian-hu": [
+    [
+      "comprehension",
+      "I — Text nonliterar",
+      "Grilă, A/F, reconstrucția textului, completare cu cuvinte date."
+    ],
+    [
+      "writing",
+      "II–III — Text literar, argumentare și eseu",
+      "Temă și perspectivă narativă; argumentare de minimum 100 de cuvinte; eseu structurat de minimum 300 de cuvinte pe teme din programa oficială."
+    ],
+    [
+      "revision",
+      "Recapitulare",
+      "Grile de vocabular și gramatică pentru diagnostic rapid."
+    ]
+  ],
+  "RO:university:biology": [
+    [
+      "cells",
+      "Celula: structură, diviziuni, metabolism",
+      "Organite, mitoză și meioză, fotosinteză, respirație celulară."
+    ],
+    [
+      "genetics",
+      "Genetică: ereditate, ADN, mutații",
+      "Mendel, perechi complementare, cod genetic, mutații."
+    ],
+    [
+      "anatomy",
+      "Anatomie: sisteme de organe",
+      "Circulație, respirație, digestie, sistem nervos, homeostazie."
+    ],
+    [
+      "ecology",
+      "Ecologie și botanică",
+      "Țesuturi vegetale, lanțuri trofice, cicluri, polenizare."
+    ],
+    [
+      "revision",
+      "Recapitulare",
+      "Model de grilă cronometrat după structura probelor UMF."
+    ]
+  ],
+  "RO:university:chemistry": [
+    [
+      "hydrocarbons",
+      "Hidrocarburi",
+      "Alcani, alchene, alchine, aromatice, izomerie, adiție."
+    ],
+    [
+      "oxygen-compounds",
+      "Compuși cu oxigen",
+      "Alcooli, aldehide, cetone, acizi, esteri, eteri."
+    ],
+    [
+      "nitrogen-compounds",
+      "Compuși cu azot",
+      "Amine, aminoacizi, proteine, legături peptidice."
+    ],
+    [
+      "polymers-analysis",
+      "Polimeri, glucide și identificare",
+      "Polimerizare, celuloză, testul iodului, apa de brom."
+    ],
+    [
+      "revision",
+      "Recapitulare",
+      "Model de grilă cronometrat după structura probelor UMF."
+    ]
+  ],
   "MD:en9:math": [
     [
       "numbers",

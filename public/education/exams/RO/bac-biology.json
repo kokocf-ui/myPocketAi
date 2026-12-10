@@ -102,7 +102,15 @@
      "Insulina scade glicemia; tiroxina crește metabolismul."
     ],
     "formulas": [],
-    "example": "Lipsa insulinei ⇒ diabet zaharat."
+    "example": "Lipsa insulinei ⇒ diabet zaharat.",
+    "advanced": {
+     "points": [
+      "Sistemul nervos: neuronul (dendrite, corp celular, axon) și sinapsa chimică; reflexul are arc: receptor → sensitiv → centru → motor → efector.",
+      "Analizatorii: vizual (retină → nerv optic), auditiv (cohlee), olfactiv, gustativ, tactil — fiecare cu receptor specific.",
+      "Glandele endocrine: hipofiza (mașina de comandă), tiroida (metabolism), pancreasul (insulină/glicagon), suprarenalele (adrenalină) — control prin feedback."
+     ],
+     "example": "Exemplu avansat: reflexul de retragere a mâinii de la un obiect fierbinte: receptor (termic) → nerv sensitiv → măduvă → nerv motor → mușchi — înainte ca senzația să ajungă la creier."
+    }
    }
   },
   {
@@ -117,7 +125,15 @@
      "Rahitism: deficit de vitamina D."
     ],
     "formulas": [],
-    "example": "Entorsa = întinderea ligamentelor; luxația = deplasarea capetelor articulare."
+    "example": "Entorsa = întinderea ligamentelor; luxația = deplasarea capetelor articulare.",
+    "advanced": {
+     "points": [
+      "Osteologia: oase lungi (diafiză + epifize), plate, scurte; articulațiile permit mișcarea (mobile, semimobile, fixe).",
+      "Mușchii striati se contractă la stimul nervos; antagoniștii (biceps/triceps) realizează mișcări opuse; scheletul dă pârghiile.",
+      "Rahitismul (lipsă vitamina D) și osteoporoza (lipsă calciu) sunt bolile-os ale programului."
+     ],
+     "example": "Exemplu avansat: flexia antebrațului: bicepsul se contractă (agonist), tricepsul se relaxează (antagonist); extensia inversează rolurile — perechea antagonistică este esențială."
+    }
    }
   },
   {
@@ -132,7 +148,15 @@
      "Glucoza și aminoacizii → sânge; acizii grași → în principal limfă."
     ],
     "formulas": [],
-    "example": "Amidon → maltoză → glucoză."
+    "example": "Amidon → maltoză → glucoză.",
+    "advanced": {
+     "points": [
+      "Digestia mecanică (masticație, mișcări peristaltice) și cea chimică (enzime): amilaza salivară (amidon), pepsina (proteine), lipaza (grăsimi).",
+      "Absorbția: substanțele mici (aminoacizi, glucoză) prin vilozitățile intestinului subțire; apa și sărurile în gros.",
+      "Ficatul produce bila (emulsionează grăsimile) și detoxifică; pancreasul are și rol exocrin (suc pancreatic)."
+     ],
+     "example": "Exemplu avansat: digestia amidonului: gură (amilază → maltoză) → intestin (maltază → glucoză) → absorbit în sânge — lanțul enzimatic pas cu pas."
+    }
    }
   },
   {
@@ -149,7 +173,15 @@
     "formulas": [
      "Q = VS · f"
     ],
-    "example": "70 mL · 75 = 5,25 L/min."
+    "example": "70 mL · 75 = 5,25 L/min.",
+    "advanced": {
+     "points": [
+      "Inima: 4 camere; circulația mică (ventricul drept → plămâni → atriul stâng) și mare (ventricul stâng → corp → atriul drept).",
+      "Tensiunea arterială: sistolică/diastolică (120/80 mmHg); hipertensiunea afectează vasele; anemia = puține hematii/hemoglobină.",
+      "Grupele sanguine ABO și Rh contează la transfuzii: donator universal 0−, primitor universal AB+."
+     ],
+     "example": "Exemplu avansat: traseul unei molecule de O₂: plămân → venă pulmonară → atriul stâng → ventriculul stâng → aortă → țesuturi — invers decât CO₂."
+    }
    }
   },
   {
@@ -167,7 +199,15 @@
      "CV = VC + VIR + VER",
      "Debit ventilator = VC · frecvență"
     ],
-    "example": "500 + 1500 + 1500 = 3500 mL."
+    "example": "500 + 1500 + 1500 = 3500 mL.",
+    "advanced": {
+     "points": [
+      "Respirația: inspirație (diafragm coboară, aer în) / expirație (pasivă); schimbul gazeos în alveole prin difuziune.",
+      "Excreția: nefronul (filtrare glomerulară → reabsorbție → secreție) → urina; rinichii reglează și presiunea sanguină.",
+      "Ventilația: volumul curent ≈ 500 ml; frecvența respiratorie crește la efort."
+     ],
+     "example": "Exemplu avansat: în nefron, glucoza filtrată este complet reabsorbită la persoanele sănătoase — de aceea nu apare în urină; în diabet, excesul de glucoză depășește pragul de reabsorbție → glucozurie."
+    }
    }
   },
   {
@@ -184,7 +224,15 @@
     "formulas": [
      "Aa × Aa → 1 AA : 2 Aa : 1 aa"
     ],
-    "example": "Lᴬi × Lᴮi ⇒ AB, A, B, O câte 25 %."
+    "example": "Lᴬi × Lᴮi ⇒ AB, A, B, O câte 25 %.",
+    "advanced": {
+     "points": [
+      "Meioză: 2 diviziuni → 4 celule haploide, variabile prin crossing-over și segregare independentă (legile lui Mendel).",
+      "ADN-ul: dubla elice, complementaritate A–T, C–G; replicare semiconservativă; ARNm transcrie informația → sinteza proteinelor.",
+      "Ecologia umană: factori de mediu, poluare, alimentație echilibrată; reproducerea: ciclul ovarian, hormonii (FSH, LH, estrogen, progesteron)."
+     ],
+     "example": "Exemplu avansat: încrucișarea AaBb × AaBb dă 9:3:3:1 fenotipic; dacă genele sunt pe același cromozom și legate, raportul se abate — testul legării se face prin frecvențele de recombinare."
+    }
    }
   },
   {
@@ -199,7 +247,15 @@
      "Programa diferă pentru Biologie vegetală și animală (IX–X)."
     ],
     "formulas": [],
-    "example": "Nota estimată = (punctaj + 10) / 10."
+    "example": "Nota estimată = (punctaj + 10) / 10.",
+    "advanced": {
+     "points": [
+      "Desenează schemele (sistem nervos, circuitele sangvine, ciclul cardiac) — etichetarea activă fixează structurile.",
+      "La grilele cu „toate de mai sus”, verifică fiecare afirmație separat.",
+      "Leagă fiecare proces de organ și de hormonul/ enzima implicată."
+     ],
+     "example": "Exemplu avansat: pentru o întrebare despre diabet, notează: insulina (hormonul), pancreasul (sursa), hiperglicemia (efectul), glucozuria (semnul) — cele patru răspund la orice variantă."
+    }
    }
   }
  ],
@@ -1603,5 +1659,5 @@
    "explanation": "Riscul de nedisjuncție crește cu vârsta mamei."
   }
  ],
- "version": "f844cc327fc82b4a24d511ea00f55138e4f236ccecc278f180abb692d96879ed"
+ "version": "e6b927ecf3d8072071ac6792e37cbbc550e82c0da548b7f8e7c2d43b79458739"
 }

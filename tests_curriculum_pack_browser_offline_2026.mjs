@@ -10,6 +10,12 @@ let updatedPT = false;
 
 const server = http.createServer(async (req, res) => {
   try {
+    if(['/education/math/depth-v1/math-depth.json','/education/theory/entries-v1/theory-entries.json'].includes(req.url)||
+       /^\/education\/study-v1\/(math|physics|chemistry|biology)\.json$/.test(req.url)||
+       /^\/education\/math\/authored\/(?:catalog\.json|[A-Z-]+\/[A-Za-z0-9_-]+\.json)$/.test(req.url)){
+      res.writeHead(200,{'Content-Type':'application/json'});
+      res.end(await readFile(new URL('./public'+req.url,import.meta.url)));return;
+    }
     const asset=req.url.match(/^\/education\/math\/supplements\/([A-Z-]+)\.json$/);
     if(asset){res.writeHead(200,{'Content-Type':'application/json'});res.end(await readFile(new URL('./public/education/math/supplements/'+asset[1]+'.json',import.meta.url)));return}
     if (req.url.startsWith('/api/curriculum-pack')) packRequests++;
@@ -52,13 +58,13 @@ const click = async loc => {
 try {
   // Phase 1: Online load of decoupled packs across RO (Primary + Lycée + Univ), HU, ES, IT, PT
   for (const [countryName, stageIdx, gradeQuery, branchQuery, expectedTitle] of [
-    ['România', 0, '4', 'Aritmetică', '1.000.000'],
-    ['România', 2, '12', 'Analiză', 'Leibniz-Newton'],
-    ['România', 3, '1', 'Analiză', 'Banach'],
+    ['România', 0, '4', 'Aritmetică', '1 000 000'],
+    ['România', 2, '12', 'Analiză', 'Leibniz'],
+    ['România', 3, '1', 'Analiză', 'criteriul lui Leibniz'],
     ['Ungaria', 1, '5', 'Algebră', 'Valoarea pozițională și ordonarea numerelor naturale'],
     ['Ungaria', 3, 'BSc · anul I', 'Algebră liniară', 'Subspații vectoriale și condițiile de închidere'],
     ['Spania', 1, 'ESO4-A', 'Algebră', 'Presupuesto y porcentaje de descuento'],
-    ['Italia', 1, 'M1', 'Geometrie', 'Segmenti e angoli'],
+    ['Italia', 1, 'M1', 'Geometrie', 'Segmenti e loro misure'],
     ['Portugalia', 1, '5', 'Algebră', 'Multiplii și divizorii unui număr']
   ]) {
     await page.goto(origin + '/?nativeLaunch=1&mathQa=1', { waitUntil: 'domcontentloaded', timeout: 30000 });
@@ -75,8 +81,13 @@ try {
     await click(page.locator('#view-module .math-choice-row').nth(stageIdx));
     await page.locator('#view-module .edu-grade-panel input').fill(gradeQuery);
     await click(page.locator('#view-module .edu-grade-choice-grid button').first());
-    await click(page.locator('#view-module .math-choice-row').filter({ hasText: branchQuery }).first());
-    const titles = await page.locator('#view-module .math-choice-row strong').allTextContents();
+    await page.waitForFunction(() => document.querySelector('#view-module .math-national-lessons .math-national-lesson') ||
+      document.querySelector('#view-module .math-choice-list .math-choice-row'), null, { timeout: 15000 });
+    const nationalLessons = page.locator('#view-module .math-national-lessons .math-national-lesson');
+    if (!await nationalLessons.count()) await click(page.locator('#view-module .math-choice-row').filter({ hasText: branchQuery }).first());
+    const titles = await (await nationalLessons.count()
+      ? page.locator('#view-module .math-national-lessons .math-national-lesson strong')
+      : page.locator('#view-module .math-choice-row strong')).allTextContents();
     assert.ok(
       titles.some(t => t.includes(expectedTitle)),
       `Online decoupled pack missing "${expectedTitle}" for ${countryName} (${gradeQuery}); got ${JSON.stringify(titles.slice(0, 5))}`
@@ -96,11 +107,13 @@ try {
   await page.goto(origin+'/?nativeLaunch=1&mathQa=1',{waitUntil:'domcontentloaded'});
   await click(page.locator('[data-module="learning"]').first());
   await click(page.locator('#view-module .education-card').filter({hasText:'Matematică'}).first());
-  if(await page.locator('#eduCountryInput').isVisible()){
-    await page.locator('#eduCountryInput').fill('Portugalia');
-    await click(page.locator('#view-module .edu-country-matches button').filter({hasText:'Portugalia'}).first());
-    await click(page.locator('#view-module button').filter({hasText:'Continuă'}).first());
-  }
+  const updatedCountry=page.locator('#eduCountryInput');
+  await updatedCountry.waitFor({state:'visible',timeout:15000});
+  await updatedCountry.fill('Portugalia');
+  await click(page.locator('#view-module .edu-country-matches button').filter({hasText:'Portugalia'}).first());
+  await click(page.locator('#view-module button').filter({hasText:'Continuă'}).first());
+  await updatedCountry.waitFor({state:'detached',timeout:10000});
+  await page.locator('#view-module .math-choice-row').nth(1).waitFor({state:'attached',timeout:15000});
   await click(page.locator('#view-module .math-choice-row').nth(1));
   await page.locator('#view-module .edu-grade-panel input').fill('5');
   await click(page.locator('#view-module .edu-grade-choice-grid button').first());
@@ -120,9 +133,13 @@ try {
   const missingNotice=missingPage.locator('#education-first-use-notice');
   if(await missingNotice.count()){await missingNotice.locator('button').first().click();await missingNotice.waitFor({state:'detached'})}
   await click(missingPage.locator('#view-module .education-card').filter({hasText:'Matematică'}).first());
-  await missingPage.locator('#eduCountryInput').fill('Ungaria');
+  const missingCountry=missingPage.locator('#eduCountryInput');
+  await missingCountry.waitFor({state:'visible',timeout:15000});
+  await missingCountry.fill('Ungaria');
   await click(missingPage.locator('#view-module .edu-country-matches button').filter({hasText:'Ungaria'}).first());
   await click(missingPage.locator('#view-module button').filter({hasText:'Continuă'}).first());
+  await missingCountry.waitFor({state:'detached',timeout:10000});
+  await missingPage.locator('#view-module .math-choice-row').nth(1).waitFor({state:'attached',timeout:15000});
   await click(missingPage.locator('#view-module .math-choice-row').nth(1));
   await missingPage.locator('#view-module .edu-grade-panel input').fill('5');
   await click(missingPage.locator('#view-module .edu-grade-choice-grid button').first());

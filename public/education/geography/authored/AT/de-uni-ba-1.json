@@ -1,0 +1,934 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "AT",
+ "stage": "advanced",
+ "grade": "uni-ba-1",
+ "version": "2e4da24aeec311f8095b2e8cfeb533ff3f827fcdebdf9285fb2ab71c12fc6279",
+ "source": "https://senat.univie.ac.at/fileadmin/user_upload/s_senat/konsolidierte_Bachelorcurricula/BA_Geographie_Version2016.pdf",
+ "sourceTitle": "Universität Wien, Curriculum für das Bachelorstudium Geographie (Studienkennzahl UA 033 655, Version 2016, Mitteilungsblatt vom 30.06.2016, 44. Stück, Nr. 305, i. d. F. vom 26.06.2020, 25. Stück, Nr. 129), 1. Studienjahr (1. und 2. Semester): StEOP BA GG 1.1 Grundlagen und Konzepte der Physischen Geographie (6 ECTS), BA GG 1.2 Grundlagen und Konzepte der Humangeographie und Raumordnung (6 ECTS), BA GG 1.3 Einführung in die Kartographie und Geoinformation (4 ECTS), BA GG 2.1 Grundlagen Physische Geographie I: Klima, Wasser und Vegetation (8 ECTS), BA GG 3.1 Grundlagen Humangeographie: Bevölkerung, Wirtschaft und Gesellschaft (14 ECTS); andere österreichische Universitäten (Graz, Innsbruck, Salzburg, Klagenfurt) haben eigene Curricula; eigene Materialien, kein Text aus einer Lehrveranstaltung",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Österreich · Geographie · Bachelor, 1. Studienjahr",
+  "Wir lernen",
+  "Eigenes Beispiel",
+  "Erklärung",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Curriculum, keine offizielle Modulprüfung und kein Text aus einer Lehrveranstaltung oder einem Lehrbuch.",
+  "Wenn Sie es nicht verstanden haben: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn Sie fertig sind)"
+ ],
+ "units": [
+  {
+   "title": "Das Fach Geographie und seine Perspektiven",
+   "keys": [
+    "eu-year-at-advanced-uni-ba-1-l01",
+    "eu-year-at-advanced-uni-ba-1-l02",
+    "eu-year-at-advanced-uni-ba-1-l03",
+    "eu-year-at-advanced-uni-ba-1-l04",
+    "eu-year-at-advanced-uni-ba-1-l05"
+   ]
+  },
+  {
+   "title": "Grundlagen der Physischen Geographie: Erdsystem, Klima, Wasser, Vegetation",
+   "keys": [
+    "eu-year-at-advanced-uni-ba-1-l06",
+    "eu-year-at-advanced-uni-ba-1-l07",
+    "eu-year-at-advanced-uni-ba-1-l08",
+    "eu-year-at-advanced-uni-ba-1-l09",
+    "eu-year-at-advanced-uni-ba-1-l10",
+    "eu-year-at-advanced-uni-ba-1-l11"
+   ]
+  },
+  {
+   "title": "Grundlagen der Humangeographie: Bevölkerung, Wirtschaft, Gesellschaft",
+   "keys": [
+    "eu-year-at-advanced-uni-ba-1-l12",
+    "eu-year-at-advanced-uni-ba-1-l13",
+    "eu-year-at-advanced-uni-ba-1-l14",
+    "eu-year-at-advanced-uni-ba-1-l15",
+    "eu-year-at-advanced-uni-ba-1-l16",
+    "eu-year-at-advanced-uni-ba-1-l17",
+    "eu-year-at-advanced-uni-ba-1-l18"
+   ]
+  },
+  {
+   "title": "Kartographie und Geoinformation: Grundlagen",
+   "keys": [
+    "eu-year-at-advanced-uni-ba-1-l19",
+    "eu-year-at-advanced-uni-ba-1-l20",
+    "eu-year-at-advanced-uni-ba-1-l21",
+    "eu-year-at-advanced-uni-ba-1-l22",
+    "eu-year-at-advanced-uni-ba-1-l23",
+    "eu-year-at-advanced-uni-ba-1-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-at-advanced-uni-ba-1-l01": {
+   "de": {
+    "title": "Geographie als Natur- und Sozialwissenschaft",
+    "theory": "Die Geographie verbindet als integrative Raumwissenschaft die Untersuchung physisch-geografischer Systeme mit der Analyse gesellschaftlicher Räume. Ihr Gegenstand ist die räumliche Differenzierung der Erde: Sowohl Klima, Böden und Relief als auch Bevölkerung, Wirtschaft und Kultur werden nach ihrer Verbreitung, ihren Mustern und ihren Wechselwirkungen befragt. Der Bachelorstudium verbindet in der StEOP beide Seiten – die Grundlagen und Konzepte der Physischen Geographie (BA GG 1.1) und der Humangeographie und Raumordnung (BA GG 1.2). Methodisch ergänzen Kartographie und Geoinformation (BA GG 1.3) die analytischen Teildisziplinen als Darstellungs- und Untersuchungswerkzeuge.",
+    "sample": "Eine Studierende vergleicht in einer Übung Niederschlagsdaten einer Klimastation mit einer Wanderung sozialer Schichten in einem Stadtviertel und stellt fest, dass beide Fragen raumbezogen sind, aber unterschiedliche Methoden verlangen (eigenes Beispiel).",
+    "worked": "Das Beispiel verdeutlicht die Integration der Disziplinen: Natur- und Sozialwissenschaft teilen die Raumfrage, trennen sich aber in Operationalisierung, Datentypen und Erklärungsmodellen – die Geographie lebt von der Verbindung beider Zugänge.",
+    "exercises": [
+     "Unterscheide physisch-geografische und humangeographische Fragestellungen.",
+     "Was versteht man unter räumlicher Differenzierung?",
+     "Welche Rolle spielt die Kartographie als Werkzeug der Disziplin?",
+     "Warum gilt die Geographie als integrative Wissenschaft?",
+     "Formuliere je eine eigene Forschungsfrage für beide Teildisziplinen."
+    ],
+    "test": [
+     "Wie nennt man das Verbindungsprinzip von Natur- und Sozialwissenschaft in der Geographie?",
+     "Wie nennt man die Verteilungsmuster phänomene über den Raum?",
+     "Welches Modul der StEOP führt in Kartographie und Geoinformation?",
+     "Welche beiden StEOP-Module bilden die Grundlagen der Disziplin?",
+     "Wie nennt man die kleinste thematische Gliederungseinheit im Curriculum?"
+    ],
+    "steps": [
+     "Ordne zentrale Begriffe den Teildisziplinen zu.",
+     "Vergleiche Erklärungsansätze beider Seiten.",
+     "Prüfe eine Forschungsfrage nach Machbarkeit und Daten.",
+     "Entwickle eine eigene Gliederung für ein Seminarthema.",
+     "Achtung: Raummuster beschreiben noch keine Kausalen Zusammenhänge – beschreibende Kartierung ist der Anfang, nicht das Ende geographischer Analyse."
+    ],
+    "answers": [
+     "Die Geographie als integrative Raumwissenschaft.",
+     "Die räumliche Differenzierung (die Verbreitung und Gliederung von Phänomenen).",
+     "BA GG 1.3 StEOP Einführung in die Kartographie und Geoinformation.",
+     "BA GG 1.1 und BA GG 1.2 (Physische Geographie sowie Humangeographie und Raumordnung).",
+     "Das Modul bzw. die Veranstaltungseinheit im Curriculum."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l02": {
+   "de": {
+    "title": "Raum, Ort und Skala als Schlüsselkonzepte",
+    "theory": "Raum ist in der Geographie weder ein leeres Gefäß noch rein mathematisch: Er wird über Ausdehnung, Lage, Beziehungen und Bedeutung konstituiert. Ort meint gebündelte räumliche Identität, Region einen abgegrenzten Raum mit gemeinsamen Merkmalen, Skala die Beobachtungsebene von lokal bis global. Die Skalenwahl beeinflusst Ergebnisse: Klima statistisch betrachtet zeigt andere Muster als ein einzelnes Tal. Praktisch arbeitet die Disziplin mit Eskalation – der Verbindung unterschiedlicher Ebenen – und mit räumlicher Interaktion, die Distanz, Erreichbarkeit und Verflechtung beschreibt.",
+    "sample": "Bei der Analyse von Pendlerströmen verschiebt sich das Ergebnis, wenn man das Gemeindegebiet, den Ballungsraum oder die Region als Einheit wählt (eigenes Beispiel).",
+    "worked": "Das Beispiel illustriert das Modifiable Areal Unit Problem: Rastergrenzen und Gebietsdefinitionen beeinflussen statistische Aussagen – Raumkonzepte sind damit immer auch methodische Entscheidungen.",
+    "exercises": [
+     "Definiere Raum, Ort und Region nach geographischem Verständnis.",
+     "Was versteht man unter der Skala in der Forschung?",
+     "Wie beeinflusst die Gebietswahl das Ergebnis einer Analyse?",
+     "Was bedeutet Eskalation zwischen den Ebenen?",
+     "Prüfe an einem Datensatz, welche Gebietseinheit sinnvoll ist."
+    ],
+    "test": [
+     "Wie nennt man die Verbindung lokaler, regionaler und globaler Ebene?",
+     "Wie nennt man das Problem statistischer Ergebnisse durch Rastergrenzen?",
+     "Was beschreibt der Begriff Interaktion im Raum?",
+     "Welche Einheit dient als kleinste Verwaltungseinheit in Österreich?",
+     "Wie nennt man einen Raum mit gemeinsamen Merkmalen als analytische Einheit?"
+    ],
+    "steps": [
+     "Operationalisiere einen Raumzugriff für eine Fragestellung.",
+     "Vergleiche zwei Skalen am selben Phänomen.",
+     "Analysiere Wechselwirkungen zwischen Ebenen.",
+     "Bewerte Gebietsdefinitionen für ein eigenes Thema.",
+     "Achtung: Globale Aggregationen verstecken lokale Unterschiede – Aggregation schafft Übersicht, verliert aber genau die Varianz, die Erklärungen oft liefert."
+    ],
+    "answers": [
+     "Räumliche Differenzierung über Ausdehnung, Beziehungen und Bedeutung.",
+     "Die Skala (die Beobachtungsebene von lokal bis global).",
+     "Das Modifiable Areal Unit Problem (die Gebietswahl als Einflussfaktor).",
+     "Die Verbindung mehrerer Ebenen (bottom-up und top-down).",
+     "Die Gemeinde (die politische Gemeinde als Kleinsteinheit)."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l03": {
+   "de": {
+    "title": "Forschungsparadigmen und Erklärungsansätze",
+    "theory": "Geographische Forschung folgt unterschiedlichen Paradigmen: Der positivistische Ansatz sucht allgemeingültige Gesetzmäßigkeiten mit quantitativen Methoden; der interpretativ-hermeneutische versteht Sinn und Bedeutung räumlichen Handelns qualitativ; der kritisch-realistische und die kritische Geographie fragen nach Macht, Raumproduktion und sozialer Ungleichheit. Jedes Paradigma definiert anders, was als Erklärung gilt – und welche Daten zulässig sind. In der Praxis mischen sich die Zugänge: Eine Studie zur Segregation kombiniert quantitative Indizes mit Interviews, weil beide zusammen das Phänomen erfassen.",
+    "sample": "Eine Masterarbeit misst Segregation mit einem Index und ergänzt Bewohnerinnen-Interviews, um die Wahrnehmung des Viertels zu verstehen (eigenes Beispiel).",
+    "worked": "Die Methodentriangulation verbindet Stärken der Zugänge: Statistik zeigt Muster, Interviews zeigen Mechanismen – zusammen entsteht eine belastbarere Erklärung als jede Methode allein.",
+    "exercises": [
+     "Unterscheide positivistischen und interpretativen Forschungsansatz.",
+     "Welche Rolle spielt Macht in der kritischen Geographie?",
+     "Warum braucht man für ein Phänomen oft mehrere Methoden?",
+     "Wie definiert ein Paradigma zulässige Daten?",
+     "Wähle für eine eigene Fragestellung ein passendes Paradigma und begründe."
+    ],
+    "test": [
+     "Wie nennt man den Ansatz, der allgemeine Gesetze sucht?",
+     "Welcher Ansatz fragt nach Sinn und Bedeutung räumlichen Handelns?",
+     "Wie nennt man die Kombination mehrerer Methoden?",
+     "Welche Geographie stellt Gerechtigkeit und Raumproduktion in den Mittelpunkt?",
+     "Was versteht man unter Triangulation?"
+    ],
+    "steps": [
+     "Vergleiche Paradigmen anhand einer Fragestellung.",
+     "Prüfe die Passung von Methode und Theorie.",
+     "Entwickle ein Design mit zwei Methoden.",
+     "Bewerte Stärken und Grenzen jedes Zugangs.",
+     "Achtung: Paradigmen sind nicht beliebig mischbar – Aussagen aus verschiedenen Zugängen widersprechen sich oft, wenn Begriffe nicht gemeinsam definiert werden."
+    ],
+    "answers": [
+     "Der positivistische Ansatz (allgemeine Gesetzmäßigkeiten).",
+     "Der interpretativ-hermeneutische Ansatz (Verstehen von Sinn).",
+     "Die Methodentriangulation.",
+     "Jedes Paradigma legt fest, welche Daten als Beleg gelten.",
+     "Die kritische Geographie (Macht, Ungleichheit, Raumproduktion)."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l04": {
+   "de": {
+    "title": "Wissenschaftliches Arbeiten und Forschungsethik",
+    "theory": "Wissenschaftliches Arbeiten verlangt Nachvollziehbarkeit, Belegbarkeit und Selbstkritik: Quellen werden zitiert, Methoden dokumentiert, Ergebnisse diskutiert. Die Forschungsethik ergänzt dies um Schutz von Personen, informierte Einwilligung, Anonymisierung und die Vermeidung von Manipulation – auch gegenüber eigenen Daten. In der Geographie kommen Besonderheiten hinzu: Kartendaten können Personen reidentifizieren, Feldforschung berührt private Lebensräume, und Forschung in Krisenregionen stellt Sicherheitsfragen. Open Science, Datenmanagementpläne und Transparency-Statements machen Ergebnisse überprüfbar und reproduzierbar.",
+    "sample": "Eine Interviewstudie anonymisiert Zitate so, dass Wohnviertel und Beruf zusammen Rückschlüsse ausschließen (eigenes Beispiel).",
+    "worked": "Das Beispiel zeigt die Abwägung zwischen Dokumentationswert und Schutzpflicht: Je kleiner die Region, desto mehr Merkmale kombinieren sich zu potenzieller Identifizierung – Pseudonymisierung muss vor Veröffentlichung geprüft werden.",
+    "exercises": [
+     "Welche Pflichten entstehen aus informierter Einwilligung?",
+     "Warum sind Kartendaten für den Datenschutz sensibel?",
+     "Was regelt ein Datenmanagementplan?",
+     "Welche Funktion hat die Transparenz von Methoden?",
+     "Prüfe eine eigene Studienidee auf ethische Risiken."
+    ],
+    "test": [
+     "Wie nennt man die Zustimmung von Personen nach Aufklärung über den Forschungszweck?",
+     "Welches Prinzip verlangt Nachvollziehbarkeit von Quellen und Methoden?",
+     "Wie nennt man das Entfernen identifizierender Merkmale?",
+     "Welche Form der Veröffentlichung macht Rohdaten prüfbar?",
+     "Welches Dokument regelt Umgang mit Forschungsdaten im Projekt?"
+    ],
+    "steps": [
+     "Leite ethische Leitlinien für eine Feldstudie ab.",
+     "Bewerte Sicherheitsfragen in sensiblen Regionen.",
+     "Entwickle ein Anonymisierungskonzept.",
+     "Reflektiere eigene Positioniertheit im Forschungsprozess.",
+     "Achtung: Auch anonymisierte Daten können durch Zusammenschaltung reidentifizierbar werden – Datenschutz endet nicht mit dem Entfernen von Namen."
+    ],
+    "answers": [
+     "Die informierte Einwilligung (die Zustimmung nach Aufklärung).",
+     "Der Grundsatz der Nachvollziehbarkeit (Wiederholbarkeit und Belegbarkeit).",
+     "Die Anonymisierung bzw. Pseudonymisierung.",
+     "Open Science (offene Daten und offene Methoden).",
+     "Der Forschungs- oder Datenmanagementplan."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l05": {
+   "de": {
+    "title": "Regionale Forschung und die Rolle des Geländes",
+    "theory": "Regionale Forschung verbindet Theorie mit Beobachtung vor Ort: Das Gelände ist nicht nur Datenquelle, sondern Prüfstein für Modellannahmen. Geländearbeit umfasst systematische Aufnahmen, Profilaufnahmen, Interviews vor Ort und die Kontextualisierung von Daten. In der physisch-geografischen Tradition steht das Geländepraktikum im Curriculum; in der Humangeographie ergänzen Walks, Mapping und teilnehmende Beobachtung die Datenerhebung. Herausforderungen sind Vergleichbarkeit, Witterungsabhängigkeit, subjektive Auswahl und die Übertragbarkeit regionaler Befunde auf andere Räume.",
+    "sample": "Bei einem Geländepraktikum in den Ostalpen werden Fließgewässerprofiler vermessen und parallel Landnutzungskarten per GPS erstellt (eigenes Beispiel).",
+    "worked": "Die Kombination physischer Messungen und raumanalytischer Kartierung zeigt, wie die Disziplin vor Ort zusammenwirkt – die Vergleichbarkeit der Profile entsteht erst durch standardisierte Protokolle.",
+    "exercises": [
+     "Welche Rolle spielt das Gelände in der geographischen Forschung?",
+     "Welche Verfahren der Geländearbeit gibt es?",
+     "Welche Fehlerquellen treten bei Feldarbeit auf?",
+     "Wie sorgt man für Vergleichbarkeit von Profilaufnahmen?",
+     "Entwirf ein Aufnahmeprotokoll für einen eigenen Geländetermin."
+    ],
+    "test": [
+     "Wie nennt man die Forschung mit Beobachtung vor Ort?",
+     "Welches GPS-Gerät misst Höhen und Koordinaten im Feld?",
+     "Wie nennt man die Darstellung eines Profils in der Längsrichtung?",
+     "Was macht Witterung zu einer Fehlerquelle bei Geländemessungen?",
+     "Welches Modul des Curriculums sieht ein Geländepraktikum vor?"
+    ],
+    "steps": [
+     "Plane eine Geländeaufnahme mit Zeit- und Materialplan.",
+     "Standardisiere Messprotokolle für Vergleichbarkeit.",
+     "Dokumentiere Abweichungen und Fehlerquellen.",
+     "Übertrage Feldbeobachtungen in raumanalytische Aussagen.",
+     "Achtung: Feldnotizen sind Daten – ohne zeitliche Verankerung und Koordinaten verlieren sie später jeden Erklärungswert."
+    ],
+    "answers": [
+     "Das Gelände als Prüfstein für Theorieannahmen.",
+     "Feldmessungen, Profilaufnahmen, GPS-Erfassung und teilnehmende Beobachtung.",
+     "Witterung, subjektive Auswahl und Ausreißer bei kleinen Stichproben.",
+     "Durch standardisierte Protokolle und wiederholte Aufnahmen.",
+     "BA GG 2.3 bzw. das physiogeographische Geländepraktikum."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l06": {
+   "de": {
+    "title": "Das Erdsystem: Energie- und Stoffkreisläufe",
+    "theory": "Die Geographie betrachtet die Erde als System aus Atmosphäre, Hydrosphäre, Lithosphäre und Biosphäre, die durch Energie- und Stoffkreisläufe verbunden sind. Die Sonnenstrahlung treibt Wärmekreisläufe und Verdunstung; der Wasser-, Kohlenstoff- und Stickstoffkreislauf transportieren Materie zwischen den Speichern. Systemgrenzen und Rückkopplungen bestimmen die Dynamik: Verstärkende Prozesse (z. B. Eis-Albedo-Rückkopplung) können in Kipppunkte münden, ausgleichende Prozesse stabilisieren das System. Für die StEOP BA GG 1.1 bildet dieses Verständnis den Rahmen, in dem Klima, Wasser und Vegetation (BA GG 2.1) anschließend vertieft werden.",
+    "sample": "Eine Bodenprobe zeigt anhand von Kohlenstoffgehalt und Bodenatmung, wie schnell der Stoffkreislauf in einem Ökosystem arbeitet (eigenes Beispiel).",
+    "worked": "Die Bodenprobe verbindet Lithosphäre und Biosphäre: Boden ist zugleich Speicher, Umschlagsort und Filter im globalen Kohlenstoffkreislauf – ein Beispiel für die Systemverflechtung, die geographische Forschung leitet.",
+    "exercises": [
+     "Welche vier Erdsphären gibt es und wie hängen sie zusammen?",
+     "Wie funktioniert der Wasserkreislauf in Systemdarstellung?",
+     "Was versteht man unter einer Rückkopplung im Erdsystem?",
+     "Welche Bedeutung hat der Kohlenstoffkreislauf für das Klima?",
+     "Analysiere ein konkretes Systembeispiel anhand von Flüssen und Speichern."
+    ],
+    "test": [
+     "Wie nennt man die Wechselwirkungen zwischen den Erdsphären?",
+     "Welcher Kreislauf verbindet Ozean, Atmosphäre und Land über Verdunstung?",
+     "Wie nennt man eine Verstärkung einer Veränderung im System?",
+     "In welcher Speicherform liegt der größte Anteil des globalen Kohlenstoffs?",
+     "Welches Konzept beschreibt plötzliche irreversible Systemwechsel?"
+    ],
+    "steps": [
+     "Zeichne einen Stoffkreislauf mit Speichern und Flüssen ein.",
+     "Definiere Systemgrenzen für einen eigenen Untersuchungsraum.",
+     "Analysiere Rückkopplungen an einem Beispiel.",
+     "Bewerte die Bedeutung von Kipppunkten für die Forschung.",
+     "Achtung: Modelle des Erdsystems beruhen auf Annahmen und Messlücken – jede Rückkopplung kann unter- oder überschätzt werden, wenn Daten unvollständig sind."
+    ],
+    "answers": [
+     "Die vier Erdsphären mit Energie- und Stoffaustausch.",
+     "Der globale Wasserkreislauf.",
+     "Die Rückkopplung (die Verstärkung einer Wirkung).",
+     "In fossilen Brennstoffen, Ozeanen und Böden.",
+     "Das Konzept der planetaren Kipppunkte."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l07": {
+   "de": {
+    "title": "Das Klimasystem: Energiebilanz und Zirkulation",
+    "theory": "Das Klimasystem entsteht aus dem Zusammenspiel von Sonnenstrahlung, atmosphärischer und ozeanischer Zirkulation sowie Land-Ozean-Verteilung. Die einfallende Strahlung wird absorbiert, reflektiert und als Langwellenstrahlung abgegeben; Treibhausgase regulieren die Abstrahlung. Globale Zirkulationssysteme – Hadley-, Ferrel- und Polarzellen, Westwinde, Passat – verteilen Wärme und Feuchtigkeit. Meeresströmungen wie der Golfstrom übertragen Energie zwischen den Breiten. Klimaklassifikationen (Köppen-Geiger) fassen die resultierenden Muster zusammen und bilden die Grundlage für Klimadiagramme und Standortanalysen in BA GG 2.1.",
+    "sample": "Die Analyse zweier Klimadiagramme aus Wien und Bregenz zeigt Unterschiede in Temperaturspanne und Niederschlagsverteilung, die sich aus Meeresnähe und Tallage ableiten lassen (eigenes Beispiel).",
+    "worked": "Die Gegenüberstellung übersetzt das globale Modell in regionale Lesart: Zirkulation und Landschaftsformen erklären die konkreten Werte, die am Messort ankommen – Klima wird als Ergebnis von Prozessen sichtbar.",
+    "exercises": [
+     "Wie entsteht die Energiebilanz der Erde?",
+     "Welche Rolle spielen die Hadley-Zellen?",
+     "Wie beeinflusst der Golfstrom das Klima Europas?",
+     "Wie klassifiziert das System nach Köppen-Geiger?",
+     "Analysiere ein Klimadiagramm nach Prozessbezug."
+    ],
+    "test": [
+     "Wie nennt man die horizontale und vertikale Bewegung der Atmosphäre?",
+     "Welcher Windgürtel bringt in den Tropen feuchte Luftmassen?",
+     "Wie nennt man die warme Meeresströmung des Atlantiks?",
+     "Wie viele Großklimazonen unterscheidet Köppen-Geiger ungefähr?",
+     "Welche Größe zeigt in Klimadiagrammen die Temperatur am besten an?"
+    ],
+    "steps": [
+     "Leite aus der Energiebilanz die Zirkulation ab.",
+     "Kartiere Zirkulationszonen und Winde.",
+     "Vergleiche zwei Standorte prozessbasiert.",
+     "Bewerte Klimaklassifikationen nach Nutzen und Grenzen.",
+     "Achtung: Klimaklassifikationen sind schematisch – Übergangszonen und Standortspezifik (Tal, Küste, Höhe) fallen im Schema notwendig unter den Tisch."
+    ],
+    "answers": [
+     "Die Energiebilanz aus einfallender und abgestrahlter Energie.",
+     "Die Hadley-, Ferrel- und Polarzellen (die atmosphärische Zirkulation).",
+     "Der Nordatlantikstrom (Golfstrom) mit mildem Europa-Klima.",
+     "Die Großklimazonen (tropisch, subtropisch, gemäßigt, polar).",
+     "Die Temperatur (als Leitgröße des Diagramms)."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l08": {
+   "de": {
+    "title": "Atmosphärische Prozesse und Wetterbildung",
+    "theory": "Wetter entsteht in der Troposphäre aus Wechselwirkung von Luftmassen, Fronten, Konvektion und orografischem Eingriff. Luftdruckunterschiede treiben Winde; feuchte Luft steigt, kondensiert und erzeugt Niederschlag – konvektiv im Sommer, frontal an Kaltluftgrenzen. Im Gebirge erzwingt Hebung orografischen Niederschlag und fördert Lee-Föhneffekte. Wetterphänomene wie Gewitter, Nebel und Eisdämme folgen physikalischen Regeln, ihre Vorhersage bleibt dennoch unsicher, weil chaotische Systeme sensitiv auf Anfangsbedingungen reagieren. Die Unterscheidung von Wetter (kurzfristig) und Klima (langfristig) ist methodisch zentral.",
+    "sample": "Nach einem Gewitter über der Alpenkette zeigen Messstationen im Lee trockenere, wärmere Luft – der Föhn ist an zwei Stationen gleichzeitig nachweisbar (eigenes Beispiel).",
+    "worked": "Das Beispiel verbindet Frontendynamik und Orografie: Die Absinkender Luft im Lee erklärt Temperatur- und Niederschlagsunterschiede über kurze Distanzen – ein klassischer Auftrag geographischer Standortanalyse.",
+    "exercises": [
+     "Wie entstehen Fronten und welche Typen gibt es?",
+     "Was verursacht orografischen Niederschlag?",
+     "Warum ist Wettervorhersage prinzipiell unsicher?",
+     "Wie unterscheiden sich Wetter und Klima?",
+     "Interpretiere eine Wetterkarte mit Fronten und Isobaren."
+    ],
+    "test": [
+     "Wie nennt man die Grenze zwischen zwei Luftmassen?",
+     "Welcher Effekt beschreibt wärmere und trockenere Luft im Lee von Gebirgen?",
+     "Nach wie vielen Jahren spricht man klimatologisch von Klima?",
+     "Welche Einheit misst den Luftdruck?",
+     "Wie nennt man den vertikalen Luftaufstieg mit Abkühlung?"
+    ],
+    "steps": [
+     "Analysiere eine Wetterlage nach Luftmassen und Fronten.",
+     "Leite Standorteffekte aus der Orografie ab.",
+     "Vergleiche Vorhersageunsicherheit nach Zeithorizont.",
+     "Reflektiere die Grenze zwischen Witterung und Klimastatistik.",
+     "Achtung: Ein einzelnes Extremwetter ist noch kein Klimabeweis – erst Langzeitserien erlauben Aussagen über Klimaveränderungen."
+    ],
+    "answers": [
+     "Die Frontenbildung (Warm- und Kaltfront).",
+     "Der orografische Niederschlag (die Gebirgseffekte).",
+     "Chaotische Anfangsbedingungen begrenzen die Vorhersagbarkeit.",
+     "Das Klima ist der langfristige statistische Mittelwert des Wetters.",
+     "Der Hektobar (Millibar bzw. hPa)."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l09": {
+   "de": {
+    "title": "Hydrologie: Wasserkreislauf und Gewässersysteme",
+    "theory": "Die Hydrologie untersucht den Weg des Wassers über Land: Niederschlag wird verdunstet, versickert, abfließt oder gespeichert. Einzugsgebiete definieren die Einheit der Analyse; Abflussregime (pluvial, nival, glazial) beschreiben die zeitliche Verteilung der Abflüsse. Grundwasser entsteht durch Infiltration und speist Quellen nach Hysterese und Laufzeit. Anthropogene Eingriffe – Kanalisierung, Versiegelung, Entnahme – verändern Hochwasser und Trockenzeit. Für die StEOP-Grundlagen (BA GG 2.1) sind Wasserbilanz, Abflussbildung und Gewässertypen die Kernbegriffe, in denen Klima und Landschaft zusammenspielen.",
+    "sample": "Nach Starkregen steigt ein Bach in einer versiegelten Stadt stärker und schneller an als in einem bewaldeten Einzugsgebiet mit identischem Niederschlag (eigenes Beispiel).",
+    "worked": "Der Vergleich isoliert die Landnutzung als Einflussfaktor: Versiegelung erhöht die schnelle Oberflächenabflussrate, Wald und Boden dämpfen den Spitzenwert – die Wasserbilanz bleibt gleich, die Abflusskurve verändert sich radikal.",
+    "exercises": [
+     "Was umfasst die Wasserbilanz eines Einzugsgebiets?",
+     "Wie entsteht Grundwasser und wie lange dauert die Nachlieferung?",
+     "Welche Abflussregime gibt es?",
+     "Wie verändert Versiegelung das Hochwasserrisiko?",
+     "Berechne eine vereinfachte Wasserbilanz für einen Beispielraum."
+    ],
+    "test": [
+     "Wie nennt man das Gebiet, in dem Wasser zu einem Gewässer abfließt?",
+     "Welcher Abflussregime dominiert in schneegeprägten Alpenbächen im Frühsommer?",
+     "Wie nennt man die Speicherung von Wasser im Untergrund?",
+     "Welcher Prozess beschreibt den Weg von Niederschlag in den Boden?",
+     "Welche Größe gibt in mm Niederschlag pro Fläche an?"
+    ],
+    "steps": [
+     "Zeichne die Wasserbilanz eines Einzugsgebiets.",
+     "Vergleiche Abflusskurven nach Landnutzung.",
+     "Analysiere Grundwasserneubildung unter Klimawandel.",
+     "Bewerte Eingriffe nach Hochwasserschutz und ökologischer Funktion.",
+     "Achtung: Die Wasserbilanz lässt sich nur mit Messungen schließen – ohne Verdunstungs- und Infiltrationsdaten bleiben Restglieder groß und interpretatorisch riskant."
+    ],
+    "answers": [
+     "Niederschlag, Verdunstung, Speicherung und Abfluss.",
+     "Die Infiltration und langsame Grundwasserneubildung.",
+     "Pluvial-, nival- und glazialregime.",
+     "Sie erhöht den schnellen Oberflächenabfluss und die Hochwasserspitze.",
+     "Die Einzugsgebietsgröße (die Fläche)."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l10": {
+   "de": {
+    "title": "Vegetationsgeographie und Ökologie",
+    "theory": "Die Vegetationsgeographie beschreibt die Verbreitung pflanzlicher Gemeinschaften und ihre Abhängigkeit von Klima, Boden, Tierwelt und menschlichem Eingriff. Höhenstufen, Waldgrenze und Vegetationszonierung vom Äquator bis zu den Polen folgen Temperatur- und Feuchtegradienten; Standortfaktoren wie Exposition und Substrat überlagern die Großmuster. Ökologische Konzepte wie Nische, Sukzession und Grenzwert erklären, warum Arten an bestimmten Orten auftreten. Anthropogene Landnutzung – Abholzung, Anbau, Feuer – verändert Zusammensetzung und Funktion der Vegetation, was Rückkopplungen auf Klima und Wasserhaushalt auslöst.",
+    "sample": "Die Waldgrenze in den Ostalpen verlagert sich messbar nach oben; Begleitarten und Bodenfeuchte reagieren verzögert (eigenes Beispiel).",
+    "worked": "Die versetzte Reaktion zeigt die Differenzierung von Reaktionszeiten: Baumgrenze, Krautschicht und Bodenprozesse folgen unterschiedlichen Geschwindigkeiten – Vegetationswandel ist kein synchroner Prozess.",
+    "exercises": [
+     "Welche Standortfaktoren bestimmen die Vegetation?",
+     "Wie erklärt die Nischenlehre Artenvorkommen?",
+     "Was versteht man unter Sukzession?",
+     "Wie verändert Landnutzung die Vegetationsstruktur?",
+     "Analysiere die Höhenstufengliederung eines Gebirges."
+    ],
+    "test": [
+     "Wie nennt man die obere Waldgrenze mit Klimabezug?",
+     "Welches Ökosystem zeigt die höchste Artenvielfalt?",
+     "Wie nennt man den natürlichen Aufbau einer Gemeinschaft nach Störung?",
+     "Welcher Menscheneingriff ist der häufigste Treiber von Vegetationsveränderung?",
+     "Wie nennt man die Anpassung einer Art an ihren Lebensraum?"
+    ],
+    "steps": [
+     "Kartiere Vegetationseinheiten mit Standortbezug.",
+     "Leite Grenzwerte aus Klimadaten ab.",
+     "Analysiere Sukzessionsstufen an einem Standort.",
+     "Bewerte Landnutzungseffekte auf Biodiversität.",
+     "Achtung: Aktuelle Vorkommen spiegeln nicht nur heutige Klimabedingungen – Wanderungsgeschwindigkeit und Historie hinterlassen Versatz zwischen Klima und Vegetation."
+    ],
+    "answers": [
+     "Klima, Boden, Tierwelt, Relief und menschliche Nutzung.",
+     "Die ökologische Nische (die Summe der Lebensbedingungen).",
+     "Die Sukzession (der Aufbau nach Störung).",
+     "Die Zersiedelung, der Anbau und die Nutzungsumwandlung.",
+     "Die Höhenstufengliederung (die Vertikalzonenierung)."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l11": {
+   "de": {
+    "title": "Böden als Ergebnis von Klima, Gestein und Zeit",
+    "theory": "Boden entsteht aus der Wechselwirkung von Ausgangsgestein, Klima, Organismen, Relief und Zeit – das Bodenbildungsprozess. Horizonte (A-, B-, C-Horizont) dokumentieren die Prozessgeschichte; Bodenarten (Lehm, Ton, Sand) bestimmen Speicherfähigkeit, Durchlässigkeit und Nährstoffhaushalt. Pedogenese dauert Jahrhunderte bis Jahrtausende, Erosion und Versiegelung zerstören sie in Jahrzehnten. Bodengeographie verbindet Klimazonierung mit regionalem Substrat und Landnutzung; in der Geographie ist Boden zugleich Produkt, Filter und Speicher – für Wasser, Nährstoffe und Kohlenstoff. Diese Grundlagen (BA GG 2.2) vertiefen die StEOP-Einführung in die physischen Systeme.",
+    "sample": "Ein Profil in der Steppe zeigt dunkelgrünen Humushorizont, während im Regenwald dünne, nährstoffarme Böden dominiert (eigenes Beispiel).",
+    "worked": "Die Gegenüberstellung zeigt die Zeit-Prozess-Relation: Unter kühlerer, feuchterer Klimabedingung sammelt sich organisches Material langsamer an, während Starkregen im Tropenraum auswascht und akkumuliert – Boden ist ein Klimaarchiv.",
+    "exercises": [
+     "Welche fünf Faktoren bestimmen die Bodenbildung?",
+     "Welche Funktion erfüllt der A-Horizont?",
+     "Wie unterscheiden sich Sand- und Tonböden in der Wasserspeicherung?",
+     "Welche Prozesse zerstören Böden am schnellsten?",
+     "Interpretiere ein Bodenprofil mit Horizontbeschreibung."
+    ],
+    "test": [
+     "Wie nennt man die Gesamtheit bodenbildender Faktoren?",
+     "Welcher Horizont enthält die meiste organische Substanz?",
+     "Welcher Boden leitet Wasser am schnellsten ab?",
+     "Wie nennt man den Abtrag von Boden durch Wasser und Wind?",
+     "Wie lange dauert die Bildung von einem Zentimeter Boden ungefähr?"
+    ],
+    "steps": [
+     "Leite Faktorenkombinationen für einen Standort ab.",
+     "Vergleiche Bodenarten nach Nutzbarkeit.",
+     "Analysiere Erosionsrisiken an Hangprofilen.",
+     "Bewerte Bodenschutzmaßnahmen im Einzugsgebiet.",
+     "Achtung: Bodenordnungen und Horizonte sind Idealtypen – reale Profile zeigen Übergänge, Störungen und Spuren früherer Nutzungen, die die Klassifikation erschweren."
+    ],
+    "answers": [
+     "Klima, Gestein, Organismen, Relief und Zeit.",
+     "Der Humushorizont (die organische Anreicherung).",
+     "Sandböden (höhere Durchlässigkeit, geringere Speicherung).",
+     "Erosion, Versiegelung und chemische Verunreinigung.",
+     "Mehrere hundert Jahre bis Jahrtausende."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l12": {
+   "de": {
+    "title": "Humangeographische Konzepte: Raum, Ort, Skala",
+    "theory": "Die Humangeographie untersucht, wie Menschen Räume produzieren, nutzen und wahrnehmen. Zentrale Konzepte sind Raum als soziales Konstrukt (Lefebvre), Ort als verdichtete Bedeutung, Skala als politische Ebene und die räumliche Interaktion zwischen Akteuren. Regionalisierung fasst Homogenitäten und Relationen zusammen; die Differenzierung zwischen Zentrum und Peripherie, Metropole und Land strukturiert die Analyse. Für BA GG 1.2 bilden diese Begriffe das Rüstzeug, mit denen Bevölkerung, Wirtschaft und Gesellschaft (BA GG 3.1) räumlich gelesen werden – von der Pendlerkarte bis zur Globalisierungskritik.",
+    "sample": "Eine Nachbarschaft wird in einer Karte als „Kiez“ kartiert, obwohl ihre Grenzen amtlich anders verlaufen (eigenes Beispiel).",
+    "worked": "Das Beispiel zeigt die soziale Konstruktion von Raum: Amtliche und erlebte Grenzen fallen auseinander – Humangeographie muss beide Datenquellen kennen, bevor sie Räume definiert.",
+    "exercises": [
+     "Was bedeutet Raum als soziales Konstrukt?",
+     "Wie unterscheiden sich Ort und Region analytisch?",
+     "Welche Rolle spielt die Skala in der politischen Geographie?",
+     "Wie wirkt sich Zentrum-Peripherie auf Ressourcen aus?",
+     "Kartiere ein Phänomen nach amtlichen und erlebten Grenzen."
+    ],
+    "test": [
+     "Wie nennt man die Produktion von Raum durch Gesellschaft?",
+     "Wie nennt man verdichtete Bedeutung an einem Punkt?",
+     "Welche Ebene regelt in der EU die Regionalpolitik?",
+     "Was beschreibt das Zentrum-Peripherie-Konzept?",
+     "Wie nennt man die Gleichverteilung eines Merkmals im Raum?"
+    ],
+    "steps": [
+     "Definiere zentrale Raumkonzepte.",
+     "Vergleiche administrative und soziale Raumwahrnehmung.",
+     "Analysiere Skaleneffekte an einem Politikbeispiel.",
+     "Entwickle eine eigene Regionalisierung.",
+     "Achtung: Jede Raumdefinition ist eine Auswahl – Karten und Regionen sind Argumente, keine neutralen Abbilder; wer Grenzen zieht, entscheidet über Ein- und Ausschlüsse."
+    ],
+    "answers": [
+     "Die soziale Produktion von Räumen (Raum als Konstrukt).",
+     "Der Ort (verdichtete räumliche Identität und Bedeutung).",
+     "Die regionalstaatliche Ebene (Regionen in der EU-Struktur).",
+     "Die räumliche Ungleichheit zwischen Zentrum und Peripherie.",
+     "Die Homogenisierung (die Gleichverteilung von Merkmalen)."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l13": {
+   "de": {
+    "title": "Bevölkerungsgeographie: Demographie und Migration",
+    "theory": "Bevölkerungsgeographie analysiert Geburten, Sterben, Wanderungen und Alterung räumlich differenziert. Bevölkerungspyramiden, Rate und Kohortenverfolgung beschreiben Struktur und Dynamik; Demographischer Wandel verschiebt Erwerbsbasen und Versorgungsaufgaben. Migration folgt Push- und Pull-Faktoren und hinterlässt räumliche Muster – von Binnenmigration in Städte bis zu internationalen Diasporen. Remittances, Brain Drain und Brain Gain verbinden Wanderung mit Entwicklung. Methodisch kombiniert die Disziplin Registerdaten, Volkszählung und Erhebungen; die räumliche Aggregation entscheidet über die Aussagekraft.",
+    "sample": "Ein Vergleich der Pyramiden eines Alpentals und einer Universitätsstadt zeigt gegenläufige Strukturen bei gleicher Gesamtbevölkerung (eigenes Beispiel).",
+    "worked": "Die Gegenüberstellung verdeutlicht die Wirkung von Standortfaktoren auf Bevölkerungsbilanz: Pflegebedarf und Abwanderung einerseits, Studierendenzuwanderung andererseits – gleiche Größe, völlig unterschiedliche Planungsaufgaben.",
+    "exercises": [
+     "Welche vier Elemente bestimmen die Bevölkerungsbilanz?",
+     "Wie liest man eine Bevölkerungspyramide?",
+     "Was treibt die interne Migration in Städte?",
+     "Welche Folgen hat Remittances für Herkunftsländer?",
+     "Vergleiche zwei Raumtypen nach Bevölkerungsstruktur."
+    ],
+    "test": [
+     "Wie nennt man Geburten minus Sterbefälle in einem Zeitraum?",
+     "Wie nennt man den Anteil der Älteren an der Bevölkerung?",
+     "Welcher Faktor beschreibt Abwanderung aus Sicht der Herkunft?",
+     "Wie nennt man die Abwanderung qualifizierter Menschen?",
+     "Welche Statistik erfasst Wohnbevölkerung nach Gemeinden?"
+    ],
+    "steps": [
+     "Interpretiere Pyramiden nach Raumtyp.",
+     "Analysiere Wanderungsströme und ihre Motive.",
+     "Bewerte demographische Folgen für Versorgung und Bildung.",
+     "Entwickle eine räumliche Bevölkerungsprognose.",
+     "Achtung: Bevölkerungsstatistiken bilden nur registrierte Personen ab – irreguläre Migration und zeitweise Anwesenheit bleiben in den Daten systematisch unsichtbar."
+    ],
+    "answers": [
+     "Die natürliche Bevölkerungsbilanz (Geburten minus Sterbefälle).",
+     "Die Alterungsquote (der Anteil der Älteren an der Bevölkerung).",
+     "Die Push-Faktoren (die Abwanderungstreiber aus Herkunftssicht).",
+     "Der Brain Drain (die Abwanderung qualifizierter Menschen).",
+     "Die Volkszählung bzw. das Melderegister (Wohnbevölkerungsstatistik)."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l14": {
+   "de": {
+    "title": "Wirtschaftsgeographie: Standort, Region, Globalisierung",
+    "theory": "Wirtschaftsgeographie erklärt die räumliche Ordnung wirtschaftlicher Aktivitäten: Standorttheorien (Weber, Christaller, Neue Ökonomische Geographie) leiten aus Kosten, Nachfrage und Agglomeration die Ansiedlung ab; Branchenstruktur und Innovation prägen Regionen. Globalisierung zerlegt Produktionsprozesse in internationale Wertschöpfungsketten, deren Steuerung zwischen Konzernen, Standorten und Regulierung erfolgt. Klein- und mittelständische Netzwerke, Cluster und Wissensregionen bilden die regionalökonomische Seite. Die Grundlagen (BA GG 3.1) verbinden Bevölkerung, Wirtschaft und Gesellschaft zu einem räumlichen Wohlstands- und Entwicklungsverständnis.",
+    "sample": "Ein Cluster aus Zulieferern, Forschung und Bildung in einer Region senkt Innovationskosten und bindet Fachkräfte stärker als isolierte Betriebe (eigenes Beispiel).",
+    "worked": "Das Beispiel illustriert Agglomerationseffekte: Nähe erzeugt Wissensabfluss, gemeinsame Infrastruktur und Spezialarbeit – die Standortvorteile erklären, warum sich Wirtschaft konzentriert statt gleichmäßig verteilt.",
+    "exercises": [
+     "Welche Faktoren bestimmen den Standort eines Betriebs?",
+     "Was beschreibt die Neue Ökonomische Geographie?",
+     "Wie funktionieren Wertschöpfungsketten international?",
+     "Welche Rolle spielen Cluster für Regionen?",
+     "Analysiere die Standortlogik eines eigenen Beispiels."
+    ],
+    "test": [
+     "Wie nennt man die räumliche Konzentration verwandter Betriebe?",
+     "Welcher Theoretiker verbindet Nachfrage und Transportkosten mit Standortwahl?",
+     "Wie nennt man die Aufteilung eines Produkts auf mehrere Länder?",
+     "Wie nennt man das Know-how-Netzwerk in einer Region?",
+     "Welcher Faktor beschreibt die Nähe zu Absatzmärkten?"
+    ],
+    "steps": [
+     "Vergleiche Standorttheorien anhand eines Betriebes.",
+     "Zeichne eine Wertschöpfungskette mit Länderbezug.",
+     "Analysiere Agglomerationseffekte einer Region.",
+     "Bewerte Globalisierung nach Kosten und Risiken.",
+     "Achtung: Standorttheorien unterstellen rationale Akteure – Institutionen, Politik und Zufall verschieben Ansiedlungen regelmäßig von der modellreinen Lösung ab."
+    ],
+    "answers": [
+     "Die Agglomeration (die räumliche Konzentration verwandter Betriebe).",
+     "Paul Krugman (die Neue Ökonomische Geographie).",
+     "Die internationale Arbeitsteilung (die Wertschöpfungskette).",
+     "Cluster und wissensbasierte Netzwerke.",
+     "Die Marktnähe."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l15": {
+   "de": {
+    "title": "Sozial- und Kulturgeographie: Ungleichheit, Identität, Macht",
+    "theory": "Sozial- und Kulturgeographie untersuchen, wie soziale Ungleichheit, Identitäten und Machtverhältnisse im Raum wirken. Räumliche Segregation, Gentrifizierung und Ausschluss mechanismen beschreiben Städte; kulturgeographisch verhandeln sie Bedeutungen, Erinnerung und Aneignung von Räumen. Feministische und postkoloniale Perspektiven fragen nach Positionierung und der Produktion von Wissen über Räume. Praktisch fließt dies in Sozialraumanalysen, Quartiersentwicklung und Beteiligungsverfahren ein – die Grundlagen (BA GG 3.1) verbinden Gesellschaft und Raum zu kritischer Analyse.",
+    "sample": "In einem aufgewerteten Quartier steigen Mieten und Kulturangebot, während langjährige Bewohnerinnen verdrängt werden (eigenes Beispiel).",
+    "worked": "Das Beispiel zeigt Gentrifizierung als räumlichen Verteilungskonflikt: Aufwertung erzeugt Gewinner und Verlierer – sozialgeographische Analyse muss beide Seiten und ihre Bewegungen kartieren, bevor Wirkung bewertet wird.",
+    "exercises": [
+     "Wie entsteht räumliche Segregation?",
+     "Was kennzeichnet Gentrifizierung?",
+     "Welche Rolle spielt Positionierung in der Forschung?",
+     "Wie wirkt Macht auf Raumproduktion?",
+     "Analysiere einen Quartierswandel anhand von Miet- und Nutzungsdaten."
+    ],
+    "test": [
+     "Wie nennt man die räumliche Trennung sozialer Gruppen?",
+     "Wie nennt man den Aufwertungs- und Verdrängungsprozess in Innenstädten?",
+     "Welches Konzept beschreibt die soziale Konstruktion von Raum nach Lefebvre?",
+     "Welche Perspektive fragt nach kolonialen Wissensmustern?",
+     "Wie nennt man die Beteiligung von Bewohnern an Planung?"
+    ],
+    "steps": [
+     "Kartiere soziale Raummuster mit Indikatoren.",
+     "Interpretiere Quartiersentwicklung über Zeitreihen.",
+     "Reflektiere eigene Positionierung im Themenfeld.",
+     "Bewerte Beteiligungsverfahren nach Zugang und Wirkung.",
+     "Achtung: Soziale Daten an kleinen Einheiten bergen Datenschutzrisiken – Aggregation und Zufallsraster sind nötig, bevor Kartierungen veröffentlicht werden."
+    ],
+    "answers": [
+     "Segregation (die räumliche Trennung sozialer Gruppen).",
+     "Gentrifizierung (Aufwertung mit Verdrängung).",
+     "Die soziale Produktion von Räumen (das Raumkonzept von Lefebvre).",
+     "Die postkoloniale Geographie (Kritik kolonialer Wissensmuster).",
+     "Die Quartiersbeteiligung (partizipative Verfahren)."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l16": {
+   "de": {
+    "title": "Raumordnung als Disziplin und Aufgabe",
+    "theory": "Raumordnung koordiniert die räumliche Entwicklung: Sie verbindet Ziele für Siedlung, Verkehr, Freiraum und Infrastruktur zu Leitbildern und wirkt über Flächenwidmung, Entwicklungskonzepte und Wirkungskontrolle. In Österreich regelt das Raumordnungsgesetz den Prozess; Regionalpläne und Raumordnungskonzepte der Länder konkretisieren. Gegenwartsprobleme sind Klimaanpassung, Bodenverbrauch, Zersiedelung und die Gleichwertigkeit der Lebensbedingungen. Als Studiengegenstand verbindet Raumordnung normative Ziele mit geographischer Analyse – in BA GG 1.2 wird der institutionelle Rahmen eingeführt, in BA GG 3.3 vertieft.",
+    "sample": "Eine Gemeinde verdichtet entlang der Bahnstation, um Boden zu sparen und Wege zu verkürzen, während der Regionalplan Freiräume sichert (eigenes Beispiel).",
+    "worked": "Das Beispiel zeigt die Zusammenarbeit von Ebenen: Lokale Baupolitik und regionaler Freiraumschutz greifen nur ineinander, wenn Flächen ausgewiesen und Ziele gemeinsam verbindlich gemacht werden.",
+    "exercises": [
+     "Welche Aufgaben hat die Raumordnung?",
+     "Wie wirkt das Raumordnungsgesetz in Österreich?",
+     "Was regelt die Flächenwidmung?",
+     "Welche Rolle spielen Leitbilder und Wirkungskontrolle?",
+     "Prüfe ein kommunales Konzept auf Zielkonflikte."
+    ],
+    "test": [
+     "Wie nennt man die übergeordnete Planungsebene der Länder?",
+     "Welches Bundesgesetz regelt Raumordnung in Österreich?",
+     "Wie nennt man die Festlegung der baulichen Nutzung einer Fläche?",
+     "Was beschreibt die Gleichwertigkeit der Lebensbedingungen?",
+     "Welches Problem beschreibt die Ausdehnung von Siedlungen ins Freie?"
+    ],
+    "steps": [
+     "Vergleiche Planungsebenen und ihre Instrumente.",
+     "Analysiere Zielkonflikte (Verdichtung versus Freiraum).",
+     "Interpretiere eine Flächenwidmungskarte.",
+     "Bewerte ein Leitbild nach Umsetzbarkeit.",
+     "Achtung: Raumordnung beschreibt Zukunft, keine Gegenwart – Pläne wirken nur mit Wirkungskontrolle, sonst bleiben Ziele ohne Überprüfung Papier."
+    ],
+    "answers": [
+     "Leitbildplanung, Flächenwidmung, Entwicklungskonzepte und Wirkungskontrolle.",
+     "Das Raumordnungsgesetz (ROG) mit Ländergesetzen.",
+     "Die Festlegung von Bau-, Nutz- und Schutzzonen.",
+     "Das Prinzip gleicher Chancen über den Raum hinweg.",
+     "Die Zersiedelung (der Siedlungswachstum ins Freie)."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l17": {
+   "de": {
+    "title": "Grundlagen der Arbeitsmethoden in der Geographie",
+    "theory": "Arbeitsmethoden verbinden Datenerhebung, Aufbereitung und Auswertung: Quantitativ handelt es sich um Erhebungen, Sensorik, Sekundärdaten und Statistik; qualitativ um Interviews, teilnehmende Beobachtung und Dokumentenanalyse. Geoinformationen verknüpfen beides über räumliche Datenbanken. Methodenkompetenz umfasst die Reflexion von Fehlern, Validität und Reproduzierbarkeit – Grundlagen der Arbeitsmethoden (BA GG 5.1) begleiten die gesamte Kernphase. In der StEOP reicht die Kompetenz, Quellenkritik zu üben, Messkonzepte zu lesen und einen einfachen Forschungsablauf zu planen.",
+    "sample": "Eine Übung vergleicht zwei Kartierungen desselben Merkmals und findet Unterschiede in Stichprobendichte und Klassengrenzen (eigenes Beispiel).",
+    "worked": "Der Vergleich trainiert Quellenkritik anstatt sie theoretisch zu behaupten: Unterschiede in der Erhebung erklären Differenzen im Ergebnis – die erste Frage jeder geographischen Analyse lautet, wie die Daten entstanden sind.",
+    "exercises": [
+     "Unterscheide quantitative und qualitative Datenerhebung.",
+     "Welche Rolle spielt Sekundärdatenkritik?",
+     "Wie beeinflusst Klassierung Kartenaussagen?",
+     "Was macht einen Forschungsablauf reproduzierbar?",
+     "Entwirf ein einfaches methodisches Design für eine Fragestellung."
+    ],
+    "test": [
+     "Wie nennt man die Prüfung von Quellen nach Herkunft und Zweck?",
+     "Wie nennt man die Zusammenfassung von Werten in Klassen?",
+     "Welche Methode eignet sich für wenige, tiefe Einblicke?",
+     "Was beschreibt die Messbarkeit dessen, was gemessen werden soll?",
+     "Welches Werkzeug verknüpft Daten räumlich?"
+    ],
+    "steps": [
+     "Wähle Methoden passend zur Fragestellung.",
+     "Plane eine Datenerhebung mit Zeit- und Ressourcenrahmen.",
+     "Übe Quellenkritik an einem realen Datensatz.",
+     "Reflektiere Validität und Grenzen des Designs.",
+     "Achtung: Die Methode prägt das Ergebnis – dieselbe Frage mit anderen Klassengrenzen oder Stichproben liefert andere Karten und andere Schlussfolgerungen."
+    ],
+    "answers": [
+     "Die Quellenkritik (Prüfung von Herkunft und Zweck).",
+     "Die Klassierung (die Zusammenfassung von Werten in Klassen).",
+     "Die qualitative Interviewmethode (tiefe Einblicke bei kleinen Stichproben).",
+     "Die Validität (die Messbarkeit des Gemeinten).",
+     "Ein geographisches Informationssystem (GIS)."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l18": {
+   "de": {
+    "title": "Regionalgeographie als synoptischer Ansatz",
+    "theory": "Regionalgeographie verbindet alle Teildisziplinen zu einem Bild eines Raumes: Sie beschreibt Naturraum, Bevölkerung, Wirtschaft und Kultur in ihrer Verflechtung und folgt damit der klassischen Synthese der Disziplin. Methodisch arbeitet sie mit Kartierung, Vergleich und Typenbildung – Regionen entstehen als Homogenitätsräume oder als funktional verbundene Räume. Die Grundlagen der Humangeographie (BA GG 3.1) und die physischen Grundlagen (BA GG 2.1) greifen hier ineinander: Erst das Zusammenspiel von Standortfaktoren, Erreichbarkeit und historischer Entwicklung erklärt, warum sich ein Raum so entwickelt hat wie er.",
+    "sample": "Ein Vergleich zweier Alpentäler mit ähnlichem Klima, aber unterschiedlicher Verkehrsanbindung zeigt unterschiedliche Bevölkerungs- und Wirtschaftsentwicklung (eigenes Beispiel).",
+    "worked": "Das kontrollierte Vergleichsdesign isoliert den Erreichbarkeitsfaktor: Bei gleicher physischer Ausstattung trennt die Anbindung die Entwicklungswege – der Kern regionalgeographischer Analyse.",
+    "exercises": [
+     "Welche Merkmale bilden eine Region im synoptischen Sinn?",
+     "Wie verbindet Regionalgeographie Natur- und Sozialwissenschaft?",
+     "Welche Rolle spielt der Vergleich regionaler Typen?",
+     "Wie erklärt Erreichbarkeit regionale Entwicklung?",
+     "Erstelle eine Gliederung für eine eigene Region."
+    ],
+    "test": [
+     "Wie nennt man die beschreibende Zusammenführung aller Merkmale eines Raumes?",
+     "Welche Rolle spielen Standortfaktoren in der Regionalsynthese?",
+     "Wie nennt man die Vergleichsbasis typischer Regionen?",
+     "Welche Verbindung erklärt die Funktionale Region über Pendlerbeziehungen?",
+     "Welches Dokument fasst Regionalwissen systematisch zusammen?"
+    ],
+    "steps": [
+     "Wähle Merkmale passend zur Fragestellung.",
+     "Vergleiche zwei Regionen mit kontrollierter Auswahl.",
+     "Leite eine Typenbildung aus Daten ab.",
+     "Formuliere eine regionale These mit Begründung.",
+     "Achtung: Regionen sind ausgewählt, nicht vorgegeben – jede Typuswahl setzt die Kriterien fest, nach denen Ähnlichkeiten überhaupt sichtbar werden."
+    ],
+    "answers": [
+     "Die Synthese aus physischen, humangeographischen und kulturellen Merkmalen.",
+     "Die Kombination von Standortfaktoren und historischer Entwicklung.",
+     "Die Vergleichstypen (die idealtypischen Raumfiguren).",
+     "Die funktionale Verflechtung (die Verbundregion über Pendler und Märkte).",
+     "Das Regionalportrait bzw. die raumkundliche Darstellung."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l19": {
+   "de": {
+    "title": "Kartenprojektionen, Maßstäbe und Kartengrundlagen",
+    "theory": "Karten übertragen die gekrümmte Erdoberfläche auf eine Fläche – jedes Kartenbild birgt notwendige Verzerrung in Form, Fläche, Winkel oder Richtung. Projektionen wie Mercator (winkeltreu, flächenverzerrend), Peters (flächentreu) oder Lambert (ausgewogen) dienen unterschiedlichen Zwecken. Maßstab beschreibt das Verhältnis von Karten- zu Wirklichkeitsstrecke; Generalisierung reduziert Details alters- und zweckabhängig. Als Grundlage jeder geographischen Darstellung ist die kritische Lesung von Projektion, Maßstab und Legende die erste Kompetenz in BA GG 1.3 – die Wahl der Darstellung ist eine inhaltliche Entscheidung, keine technische Nebensache.",
+    "sample": "Ein Flächenvergleich der Länder in einer Mercator-Karte vergrößert polar gelegene Staaten dramatisch gegenüber tropischen (eigenes Beispiel).",
+    "worked": "Die Verzerrung zeigt die politische Wirkung scheinbar neutraler Darstellung: Projektionen entscheiden visuell über Größenverhältnisse und damit über die Wahrnehmung geopolitischer Bedeutung.",
+    "exercises": [
+     "Wodurch entsteht Verzerrung bei der Weltkartenprojektion?",
+     "Welche Eigenschaft hat die Mercator-Projektion?",
+     "Wie wird der Maßstab notiert und gelesen?",
+     "Was regelt die Generalisierung?",
+     "Bewerte zwei Projektionen für ein eigenes Darstellungsziel."
+    ],
+    "test": [
+     "Wie nennt man die Übertragung der Erdkugel auf eine Fläche?",
+     "Welche Karte ist flächentreu, aber nicht winkeltreu?",
+     "Wie nennt man das Verhältnis von Kartenstrecke zu Wirklichkeitsstrecke?",
+     "Was beschreibt der Maßstab 1:25 000 für Geländekarten?",
+     "Welcher Meridian bildet in vielen Projektionen die Mittelachse ab?"
+    ],
+    "steps": [
+     "Vergleiche Projektionen nach Verzerrungstyp.",
+     "Wähle einen Maßstab passend zum Kartenzweck.",
+     "Wende Generalisierung auf einen Kartenausschnitt an.",
+     "Reflektiere die politische Wirkung von Kartenbildern.",
+     "Achtung: Keine Projektion ist „richtig“ – jede optimiert einen Fehler; Karten ohne Angabe von Projektion und Maßstab sind für wissenschaftliche Nutzung unbrauchbar."
+    ],
+    "answers": [
+     "Die Projektion (die Abbildung der Erdkugel auf die Ebene).",
+     "Die Mercator-Projektion (winkeltreu, aber flächenverzerrend).",
+     "Das Verhältnis von Kartenstrecke zu Wirklichkeitsstrecke (z. B. 1:25 000).",
+     "Geländeanzeige im Detail (1 cm entspricht 250 Metern).",
+     "Der Nullmeridian als Ausrichtungsbezug."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l20": {
+   "de": {
+    "title": "Thematische Darstellung und kartografische Gestaltung",
+    "theory": "Thematische Kartierung visualisiert Verteilungen und Zusammenhänge: Choropleth-Karten füllen Gebiete nach Werten, Punktsymbole zeigen Ereignisdichte, Diagramme ergänzen Zeit, Netzdarstellungen Verbindungen. Wichtig sind Klassenzahl, Klassenbreite (gleich, quantil, geometrisch) und Farbwahl – sie beeinflussen den Eindruck stärker als die Daten selbst. Schrift, Legende, Nordpfeil und Rahmen vervollständigen die Gestaltung; Barrierefreiheit und Farbwahl für Farbenfehlsichtigkeit gehören zum Standard. Die kartografische Gestaltung (BA GG 1.3) verbindet damit Informationsdesign mit geographischer Aussage.",
+    "sample": "Zwei Karten desselben Arbeitslosigkeitsdatensatzes mit gleich breiten versus Quantilklassen zeigen völlig verschiedene Raster der „Problemräume“ (eigenes Beispiel).",
+    "worked": "Die Gegenüberstellung macht Klassifikation als Interpretation sichtbar: Die Daten sind identisch, die Aussage unterscheidet sich – Klassenzahl und -grenzen sind geographische Argumentationsmittel.",
+    "exercises": [
+     "Welche Kartentypen eignen sich für Verteilungsdaten?",
+     "Wie wirken sich Klassenzahl und -breite auf die Aussage aus?",
+     "Welche Farbwahlen sind für Choropleth sinnvoll?",
+     "Welche Elemente gehören zu jeder Karte?",
+     "Gestalte ein eigenes Thema mit zwei Klassierungen und vergleiche."
+    ],
+    "test": [
+     "Wie nennt man die Gebietskarte mit abgestuften Farbtönen?",
+     "Welches Klassenschema verteilt gleich viele Gebiete je Klasse?",
+     "Wie nennt man die Abstufung von Farbhelligkeit für Mengen?",
+     "Welches Symbol zeigt Ereignisse mit Punktmarken?",
+     "Welches Element erklärt Farben und Symbole auf der Karte?"
+    ],
+    "steps": [
+     "Wähle Kartentypen passend zum Datentyp.",
+     "Experimentiere mit Klassierungen und vergleiche Wirkung.",
+     "Gestalte nach Lesbarkeit und Barrierefreiheit.",
+     "Reflektiere, wie Darstellung Meinung prägt.",
+     "Achtung: Choropleth-Karten zeigen Flächen, nicht Menschen – große, dünn besiedelte Gebiete wirken optisch dominant, obwohl wenig Personen betroffen sind."
+    ],
+    "answers": [
+     "Die Choropleth-Karte (Gebietskarte mit abgestuften Farbtönen).",
+     "Die Quantilklassen (gleiche Anzahl Einheiten je Klasse).",
+     "Die sequenziellen Helligkeitsstufen.",
+     "Die Punkt- oder Häufigkeitssymbole.",
+     "Die Legende."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l21": {
+   "de": {
+    "title": "GIS-Grundlagen: Datenmodelle und räumliche Analyse",
+    "theory": "Geographische Informationssysteme verwalten, analysieren und visualisieren räumliche Daten. Das Vektormodell speichert Punkte, Linien und Flächen mit Attributen; das Rastermodell bildet Flächen in Zellen ab – jede Art bringt eigene Genauigkeit und Speicherfragen mit. Räumliche Analyse umfasst Overlay, Puffer, Nächster-Nachbar, Interpolation und Netzanalyse. Qualitätsmerkmale wie Herkunft, Aktualität und Genauigkeit bestimmen die Aussagekraft; Koordinatensysteme und Projektionen müssen zusammenpassen. In BA GG 1.3 werden diese Grundlagen für die spätere Kernphase gelegt, in der GIS als Standardwerkzeug in allen Teildisziplinen dient.",
+    "sample": "Ein Overlay von Bodenkarte, Steilhang und Siedlung ergibt ein Eignungsprofil für eine Wohnbaufläche (eigenes Beispiel).",
+    "worked": "Das Beispiel zeigt die klassische GIS-Analyse: Mehrere Ebenen werden kombiniert, um einen neuen Raum zu erzeugen – die Ergebnisqualität hängt unmittelbar von der Qualität jeder Einzelebene ab.",
+    "exercises": [
+     "Unterscheide Vektor- und Rasterdatenmodell.",
+     "Was bewirkt ein Overlay in der Analyse?",
+     "Welche Rolle spielen Koordinatensysteme?",
+     "Wie prüft man die Qualität räumlicher Daten?",
+     "Plane eine Overlay-Analyse für eine eigene Frage."
+    ],
+    "test": [
+     "Wie nennt man die Speicherung von Punkten, Linien und Flächen mit Attributen?",
+     "Welches Modell bildet die Fläche in Zellen ab?",
+     "Wie nennt man die Zusammenführung mehrerer Ebenen?",
+     "Welches Gerät erfasst Punkte im Gelände?",
+     "Was beschreibt die Genauigkeit einer Koordinatenangabe?"
+    ],
+    "steps": [
+     "Wähle das passende Datenmodell für einen Datentyp.",
+     "Führe eine einfache räumliche Analyse durch.",
+     "Prüfe Metadaten und Herkunft.",
+     "Bewerte Ergebnisse vor dem Hintergrund der Datenqualität.",
+     "Achtung: GIS rechnet fehlerhafte Daten präzise zu falschen Ergebnissen – technische Ausgabequalität sagt nichts über die Wahrheit der Eingangsdaten aus."
+    ],
+    "answers": [
+     "Das Vektormodell (Punkte, Linien, Polygone mit Attributen).",
+     "Das Rastermodell (Zellenraster mit Werten je Zelle).",
+     "Das Overlay (die räumliche Zusammenführung von Ebenen).",
+     "Ein GPS-Empfänger (das GNSS-Gerät).",
+     "Die geometrische und thematische Genauigkeit."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l22": {
+   "de": {
+    "title": "Fernerkundung und GPS als Datenquelle",
+    "theory": "Fernerkundung erfasst die Erdoberfläche aus der Distanz: Satelliten und Flugzeuge messen reflektierte oder emittierte Strahlung in verschiedenen Spektralbereichen; multispektrale und hyperspektrale Sensoren trennen Bodenbedeckung, Pflanzengesundheit oder Wassertemperatur. Radar durchdringt Wolken und misst Oberflächenveränderungen (InSAR). GPS bzw. GNSS liefert positionsgenaue Punkte für Feldarbeit und Logistik. Die Auswertung verlangt atmosphärische Korrektur, Referenzflächen und die Kenntnis sensorischer Grenzen – Grundlagen in BA GG 1.3, vertieft über die Kernphase in Gelände- und Laborarbeit.",
+    "sample": "Nach Starkregen zeigen InSAR-Aufnahmen Bodenbewegungen an Hängen, die am Boden erst Wochen später sichtbar werden (eigenes Beispiel).",
+    "worked": "Das Beispiel demonstriert den Mehrwert der Distanzmessung: Früherkennung und flächige Erfassung ergänzen punktuelle Feldkontrolle – Fernerkundung ersetzt das Gelände nicht, sondern strukturiert die Suche.",
+    "exercises": [
+     "Wie funktioniert multispektrale Fernerkundung?",
+     "Welchen Vorteil bietet Radar gegenüber optischen Sensoren?",
+     "Was leistet InSAR für geologische Anwendung?",
+     "Welche Rolle spielt GNSS in der Feldforschung?",
+     "Bewerte die Grenzen satellitengestützter Daten für ein Thema."
+    ],
+    "test": [
+     "Wie nennt man die Messung von Strahlung aus der Distanz?",
+     "Welcher Sensortyp durchdringt Wolken und Nebel?",
+     "Wie nennt man die Verwendung von Radarinterferometrie für Bodenbewegungen?",
+     "Wie viele Satellitensysteme decken die GNSS-Navigation ab (Beispiele)?",
+     "Was versteht man unter einer Referenzfläche in der Auswertung?"
+    ],
+    "steps": [
+     "Wie funktioniert der Messweg von Sensor zur Bodenbedeckung?",
+     "Vergleiche optische und Radar-Daten nach Nutzen.",
+     "Plane eine Kombination aus Fernerkundung und Feldkontrolle.",
+     "Bewerte Auflösungsgrenzen und Wiederholraten.",
+     "Achtung: Satellitendaten haben zeitliche und räumliche Auflösungsgrenzen – was zu selten oder zu grob gemessen wird, bleibt in der Analyse unsichtbar."
+    ],
+    "answers": [
+     "Die Strahlungsmessung in sichtbaren und unsichtbaren Spektralbereichen.",
+     "Der Radar-Sensor (Mikrowellen, wolkenunabhängig).",
+     "Die Interferometrie (InSAR zur Messung von Bodenbewegungen).",
+     "GPS, GLONASS, Galileo und BeiDou.",
+     "Die Referenzflächen (verifizierte Bodenbedeckung zur Kalibrierung)."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l23": {
+   "de": {
+    "title": "Karten lesen als geographische Kompetenz",
+    "theory": "Karten lesen verlangt mehr als Objektsuche: Titel, Maßstab, Legende, Projektion und Quelle strukturieren die Aufnahme; Generalisierung und Kartierungsgeschichte erklären Auslassungen. Thematische Karten erfordern die Übersetzung von Farben und Symbolen in Aussagen, kartografische Kritik die Prüfung, ob Darstellung und Inhalt zusammenpassen. In der akademischen Ausbildung ist diese Kompetenz die Brücke zwischen Daten und Argument – sie verbindet in BA GG 1.3 Technik mit kritischer Mediennutzung und bereitet auf jede spätere Kartenaufgabe in den Kernmodulen vor.",
+    "sample": "Eine historische Karte zeigt Siedlungsgrenzen, die heute anders verlaufen; die Differenz erklärt Siedlungswandel über Jahrzehnte (eigenes Beispiel).",
+    "worked": "Die Gegenüberstellung zweier Kartenstände macht die Zeitdimension geographischer Daten sichtbar – Kartengeschichte ist eine Quelle für Wandel, nicht nur ein Illustrationsmaterial.",
+    "exercises": [
+     "Welche Angaben braucht jede wissenschaftliche Karte?",
+     "Wie beeinflusst Generalisierung die Wahrnehmung?",
+     "Wie liest man Choropleth-Klassen kritisch?",
+     "Welche Rolle spielt die Kartengeschichte als Quelle?",
+     "Prüfe eine reale Karte auf Quelle, Maßstab und Aussage."
+    ],
+    "test": [
+     "Wie nennt man die Herkunfts- und Datumsangabe einer Karte?",
+     "Welches Kartenelement erklärt Symbole und Farben?",
+     "Welcher Maßstab eignet sich für Stadtplanung?",
+     "Wie verändert eine neue Klassierung die sichtbare Armutskarte?",
+     "Welche Institution veröffentlicht amtliche Katasterkarten?"
+    ],
+    "steps": [
+     "Entwickle eine Checkliste fürs Kartenlesen.",
+     "Vergleiche zwei Kartenstände desselben Gebiets.",
+     "Analysiere Darstellungsfehler und ihre Wirkung.",
+     "Bewerte eine Karte als Beleg in einer Diskussion.",
+     "Achtung: Karten sind selektiv – was nicht kartiert wurde, fehlt in jeder darauf aufbauenden Analyse; Auslassungen sind Aussagen über Datenverfügbarkeit, nicht über die Realität."
+    ],
+    "answers": [
+     "Die Quellen- und Datumsangabe (Quelle, Datum, Autor).",
+     "Die Legende (das erklärende Kartenelement).",
+     "Ein großdimensionierter Maßstab (etwa 1:25 000).",
+     "Andere Klassengrenzen zeigen andere Schwerpunkte.",
+     "Das Bundesamt für Eich- und Vermessungswesen (BEV) bzw. die Katastralgemeinden."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l24": {
+   "de": {
+    "title": "Digitale Kartierung und Web-GIS",
+    "theory": "Die Digitalisierung verlagert Kartierung in vernetzte Systeme: Web-GIS verbindet serverbasierte Kartendienste mit lokaler Analyse; Open-Data-Portale stellen Amtsdaten bereit, APIs ermöglichen automatisierte Aktualisierung. Kollaborative Kartierung (Crowdmapping) ergänzt amtliche Grundlagen um Ereignisdaten – mit allen Fragen der Qualitätssicherung. Für die StEOP-Kartographie (BA GG 1.3) zählt das Verständnis dieser Werkzeuge: Wer Karten digital erstellt, muss Lizenzen, Aktualität, Metadaten und die Wirkung von Nutzerbeiträgen beurteilen können – technische Bedienung folgt auf das kritische Verständnis.",
+    "sample": "Ein Kataster-Webdienst liefert Flächeninformationen live in eine Analyse, deren Stand aber je Layer unterschiedlich aktuell ist (eigenes Beispiel).",
+    "worked": "Das Beispiel zeigt die typische Web-GIS-Frage: Aktualität ist eine Eigenschaft jeder Ebene, nicht des Gesamtbildes – Metadatenprüfung bleibt auch in digitalen Ketten die Grundlage geographischer Sorgfalt.",
+    "exercises": [
+     "Welche Vorteile bringt ein Web-GIS gegenüber Desktop-GIS?",
+     "Was regeln Lizenzen bei Open Data?",
+     "Welche Qualitätssicherung braucht Crowdmapping?",
+     "Wie prüft man die Aktualität digitaler Kartendienste?",
+     "Entwirf eine einfache Web-Karte mit drei Ebenen."
+    ],
+    "test": [
+     "Wie nennt man die serverbasierte Bereitstellung räumlicher Daten?",
+     "Welches Portal stellt österreichische Amtsdaten bereit?",
+     "Wie nennt man die Mitwirkung vieler Nutzer an Kartendaten?",
+     "Was beschreibt die Aktualität einer Datenquelle?",
+     "Welches Format tauscht Kartendienste im Web aus?"
+    ],
+    "steps": [
+     "Wähle Dienste passend zum Datenbedarf.",
+     "Prüfe Lizenzen und Nutzungsbedingungen.",
+     "Plane eine Qualitätskontrolle für Nutzerdaten.",
+     "Bewerte Metadaten nach Herkunft und Stand.",
+     "Achtung: Digitale Karten wirken automatisch aktuell – ohne Prüfdatum und Quelle verliert auch die schönste Webkarte ihren wissenschaftlichen Wert."
+    ],
+    "answers": [
+     "Die serverbasierte Auslieferung räumlicher Daten (Web-GIS).",
+     "Das Datenportal Austria (data.gv.at) bzw. die Fachportale.",
+     "Das Crowdmapping (kollaborative Kartierung).",
+     "Der Datenstand bzw. die Metadatenangabe zur Aktualität.",
+     "Das Web-Feature-Service-Format (WFS bzw. WMTS)."
+    ]
+   }
+  }
+ }
+}

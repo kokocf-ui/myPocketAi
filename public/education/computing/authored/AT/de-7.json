@@ -1,0 +1,1082 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "AT",
+ "stage": "lower",
+ "grade": "7",
+ "version": "cc4b3a98a01282b695dfb81b08af9f59f6c57f66e5620b268ce1b92b3d8792c0",
+ "source": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007850",
+ "sourceTitle": "Lehrplan der Mittelschulen und der AHS-Unterstufe (BGBl. II Nr. 185/2012 bzw. Nr. 88/1985, i. d. F. BGBl. II Nr. 1/2023), Pflichtgegenstand Digitale Grundbildung, 3. Klasse (7. Schulstufe): Zahlen und Diagramme (übersichtliche Tabellen, Diagramme, Zahlenformate, bedingte Formatierung, Sortieren, Formeln und absolute Adressierung, Excel-Funktionen, Zeitberechnung, Tabellen verknüpfen, Training und Extraseiten) und Mediengestaltung (GIMP, Pixel und Dateiformate, Bildbearbeitung, Bildbereiche und Farben/Filter, Audacity, Sound- und Videobearbeitung). Kapitelabfolge nach dem approbierten Schulbuch vernetzt – Digitale Grundbildung, Schulbuch mit E-Book (Walter Fikisz, Katharina Bucher, Heinz Joachim Ciprina, Marianne Meyer, Uschi Rottinger, Jochen Schmid; öbv, Wien 2023), Schulbuchnummer 211005, approbiert mit Bescheid des BMBWF vom 10. Juli 2023 (GZ 2022-0.325.894) für die 1. Klasse, empfohlen für die 1. bis 4. Klasse, Lehrplan 2023; eigene Materialien, kein Text aus dem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Österreich · Digitale Grundbildung · 3. Klasse Mittelschule/AHS (7. Schulstufe)",
+  "Wir lernen",
+  "Eigenes Beispiel",
+  "Erklärung",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach Lehrplan und Schulbuch-Abfolge, kein offizieller Test und kein Text aus dem Schulbuch.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Zahlen und Diagramme – Tabellen gestalten und auswerten",
+   "keys": [
+    "eu-year-at-lower-7-l01",
+    "eu-year-at-lower-7-l02",
+    "eu-year-at-lower-7-l03",
+    "eu-year-at-lower-7-l04",
+    "eu-year-at-lower-7-l05",
+    "eu-year-at-lower-7-l06",
+    "eu-year-at-lower-7-l07"
+   ]
+  },
+  {
+   "title": "Zahlen und Diagramme – Zeit, Verknüpfungen und eigene Tabellen",
+   "keys": [
+    "eu-year-at-lower-7-l08",
+    "eu-year-at-lower-7-l09",
+    "eu-year-at-lower-7-l10",
+    "eu-year-at-lower-7-l11",
+    "eu-year-at-lower-7-l12",
+    "eu-year-at-lower-7-l13",
+    "eu-year-at-lower-7-l14"
+   ]
+  },
+  {
+   "title": "Mediengestaltung – Bilder bearbeiten",
+   "keys": [
+    "eu-year-at-lower-7-l15",
+    "eu-year-at-lower-7-l16",
+    "eu-year-at-lower-7-l17",
+    "eu-year-at-lower-7-l18",
+    "eu-year-at-lower-7-l19",
+    "eu-year-at-lower-7-l20"
+   ]
+  },
+  {
+   "title": "Mediengestaltung – Ton, Video und Projekte",
+   "keys": [
+    "eu-year-at-lower-7-l21",
+    "eu-year-at-lower-7-l22",
+    "eu-year-at-lower-7-l23",
+    "eu-year-at-lower-7-l24",
+    "eu-year-at-lower-7-l25",
+    "eu-year-at-lower-7-l26",
+    "eu-year-at-lower-7-l27",
+    "eu-year-at-lower-7-l28"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-at-lower-7-l01": {
+   "de": {
+    "title": "Excel-Tabellen übersichtlich gestalten",
+    "theory": "Eine übersichtliche Tabelle hat klare Spaltenüberschriften, einheitliche Zahlenformate, sinnvolle Spaltenbreiten und Randlinien. Über das Zellenformat stellt man Ausrichtung, Schrift und Rahmen ein. Überblick entsteht durch Strichlinien statt voller Rasterflächen und durch leere Zeilen zwischen Datenblöcken.",
+    "sample": "Eine Notentabelle mit fett gesetzter Kopfzeile, rechtsbündigen Zahlen und dünnen Trennlinien (eigenes Beispiel).",
+    "worked": "Das Gestalten folgt der Regel von oben nach unten: erst Überschriften festlegen, dann Zahlen ausrichten, zuletzt Linien sparsam ziehen. Rechtsbündige Zahlen lassen Stellen direkt vergleichen – ein Detail, das Tabellen deutlich lesbarer macht.",
+    "exercises": [
+     "Woran machst du eine Tabelle auf den ersten Blick erkennbar?",
+     "Über welchen Menüpunkt richtet man Zahlenwerte aus?",
+     "Wozu dienen Randlinien?",
+     "Warum Zahlen rechtsbündig stellen?",
+     "Was sorgt zwischen Datenblöcken für Ruhe?"
+    ],
+    "test": [
+     "Woran erkennt man eine übersichtliche Tabelle?",
+     "Wie richtet man Zahlen in Zellen aus?",
+     "Wozu dienen Randlinien in einer Tabelle?",
+     "Warum werden Zahlen rechtsbündig gesetzt?",
+     "Was trennt Datenblöcke visuell?"
+    ],
+    "steps": [
+     "Öffne eine Notentabelle mit fünf Fächern.",
+     "Setze die Kopfzeile fett und zentriere sie.",
+     "Stelle alle Zahlenwerte rechtsbündig.",
+     "Ziehe dünne Randlinien unter die Kopfzeile.",
+     "Achtung: Volle Gitternetze aus allen Zellenlinien wirken schnell unruhig – Linien nur dort ziehen, wo sie Struktur schaffen."
+    ],
+    "answers": [
+     "Klare Überschriften, ausgerichtete Zahlen und sparsame Linien.",
+     "Über das Zellenformat mit Ausrichtung und Rahmen.",
+     "Sie gliedern die Tabelle in lesbare Bereiche.",
+     "Weitläufige Ziffern lassen Höhen und Tiefen sofort erkennen.",
+     "Leere Zeilen oder ein Abstand in der Formatierung."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l02": {
+   "de": {
+    "title": "Werte in Diagrammen darstellen",
+    "theory": "Diagramme machen Zahlen sichtbar: Säulen für Vergleiche, Linien für Verläufe, Kreis für Anteile. Excel erzeugt sie über Einfügen → Diagramm aus dem gewählten Zellbereich. Titel, Achsenbeschriftung und Legende erklären das Bild – ohne sie ist ein Diagramm nur Dekoration.",
+    "sample": "Eine Säule je Fach zeigt die Durchschnittsnote der Klasse (eigenes Beispiel).",
+    "worked": "Die Diagrammwahl folgt der Frage: Was soll man sehen? Vergleich → Säulen, Entwicklung über Zeit → Linie, Anteil am Ganzen → Kreis. Danach kommen Titel, Achsen und Legende – in dieser Reihenfolge, damit das Diagramm ohne Erklärung verständlich wird.",
+    "exercises": [
+     "Welche Diagrammart passt zu Vergleichen?",
+     "Wann greift man für einen Verlauf zum Liniendiagramm?",
+     "Was erklärt ein Kreisdiagramm?",
+     "Welche drei Bestandteile braucht jedes Diagramm?",
+     "Aus welchem Bereich erzeugt Excel ein Diagramm?"
+    ],
+    "test": [
+     "Welche Diagrammart passt zum Vergleich mehrerer Werte?",
+     "Wann eignet sich ein Liniendiagramm?",
+     "Was zeigt ein Kreisdiagramm?",
+     "Welche drei Bestandteile braucht ein verständliches Diagramm?",
+     "Aus welchem Zellbereich entsteht das Diagramm?"
+    ],
+    "steps": [
+     "Markiere eine Spalte mit fünf Werten.",
+     "Erstelle ein Säulendiagramm über Einfügen → Diagramm.",
+     "Ergänze Titel, Achsenbeschriftung und Legende.",
+     "Wechsle die Diagrammart und beobachte die Aussage.",
+     "Achtung: Ein Kreisdiagramm mit zehn Segmenten ist nicht lesbar – Anteile erst ab drei, höchstens vier Teilen verwenden."
+    ],
+    "answers": [
+     "Das Säulendiagramm.",
+     "Wenn Werte über Zeit oder Stufen hinweg angezeigt werden sollen.",
+     "Den Anteil einzelner Teile am Gesamtwert.",
+     "Titel, Achsenbeschriftung und Legende.",
+     "Aus dem zuvor markierten Zellbereich."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l03": {
+   "de": {
+    "title": "Zahlen passend formatieren",
+    "theory": "Zahlenformate bestimmen die Anzeige: Nachkommastellen, Prozentzeichen, Währung, Tausendertrennzeichen. Das Format verändert nur die Darstellung, nicht den gespeicherten Wert – hinter 12,5 % steht 0,125. Einheitliche Formate pro Spalte machen Vergleiche möglich und verhindern das gemischte 17 und 17,00.",
+    "sample": "Preise mit zwei Nachkommastellen und Euro-Zeichen, Noten mit einer Nachkommastelle (eigenes Beispiel).",
+    "worked": "Die Faustregel lautet: Format folgt der Bedeutung. Geld braucht feste Nachkommastellen, Quoten Prozent, Zählwerte ganze Zahlen. Wer das Format vor der Eingabe festlegt, spart sich Nacharbeit und sieht Eingabefehler sofort.",
+    "exercises": [
+     "Was verändert ein Zahlenformat?",
+     "Wie viel Nachkommastellen haben Währungsbeträge üblich?",
+     "Was macht das Prozentformat aus einem Dezimalwert?",
+     "Warum einheitliche Formate in einer Spalte?",
+     "Was bedeutet das Tausendertrennzeichen?"
+    ],
+    "test": [
+     "Was verändert ein Zahlenformat am gespeicherten Wert?",
+     "Wie viele Nachkommastellen haben Beträge in Euro meist?",
+     "Wozu dient das Prozentformat?",
+     "Warum sollten Werte einer Spalte gleich formatiert sein?",
+     "Wozu dient das Tausendertrennzeichen?"
+    ],
+    "steps": [
+     "Formate drei Spalten: Noten, Preise und Prozente.",
+     "Gib 0,125 ein und stelle Prozentformat mit einer Nachkommastelle.",
+     "Runde eine Preisspalte auf zwei Nachkommastellen.",
+     "Vergleiche die Anzeige mit dem Zellwert in der Bearbeitungsleiste.",
+     "Achtung: Das Format ändert nur die Anzeige – der gespeicherte Wert bleibt unangetastet, Rechnungen verwenden also den vollen Wert."
+    ],
+    "answers": [
+     "Nur die Anzeige, nicht den gespeicherten Wert.",
+     "Zwei Nachkommastellen mit Währungszeichen.",
+     "Damit Verhältnisse als Prozente lesbar werden.",
+     "Weil nur so Werte direkt vergleichbar sind.",
+     "Er gliedert große Zahlen in lesbare Gruppen."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l04": {
+   "de": {
+    "title": "Bedingte Formatierung",
+    "theory": "Bedingte Formatierung färbt Zellen nach Regeln: Werte über Schwellen rot, unter Grenzen grün, Datenbalken für Größenvergleiche. Die Regel wird einmal definiert und gilt für den ganzen Bereich – bei neuen Werten aktualisiert sie sich automatisch. So erkennt man Auffälligkeiten ohne jede Zelle zu prüfen.",
+    "sample": "Noten unter 4 erscheinen rot hinterlegt, alles darüber grün (eigenes Beispiel).",
+    "worked": "Der Aufbau einer Regel hat drei Teile: Bereich wählen, Bedingung formulieren (zum Beispiel kleiner als 4), Format festlegen (rote Füllung). Datenbalken ersetzen bei langen Listen sogar ein Diagramm, weil die Balkenlänge den Wert sofort zeigt.",
+    "exercises": [
+     "Aus welchen Bausteinen baut man eine Formatierungsregel?",
+     "Wann werden Zellen rot hinterlegt?",
+     "Was zeigen Datenbalken?",
+     "Warum aktualisiert sich die Regel bei neuen Werten?",
+     "Wann ersetzt ein Datenbalken ein Diagramm?"
+    ],
+    "test": [
+     "Aus welchen drei Teilen besteht eine Formatierungsregel?",
+     "Wann werden Zellen typischerweise rot hinterlegt?",
+     "Was machen Datenbalken sichtbar?",
+     "Was passiert mit neuen Werten unter derselben Regel?",
+     "Wann sind Datenbalken statt eines Diagramms sinnvoll?"
+    ],
+    "steps": [
+     "Wähle die Notenspalte als Bereich.",
+     "Lege die Regel fest: unter 4 → rote Füllung.",
+     "Ergänze Datenbalken für eine Leistungsspalte.",
+     "Trage einen neuen Wert ein und beobachte die Färbung.",
+     "Achtung: Bedingte Formatierung verändert nicht den Wert – Farbe ist ein Hinweis, kein Ergebnis und keine Notenänderung."
+    ],
+    "answers": [
+     "Bereich, Bedingung und Format.",
+     "Wenn der Wert unter einer festgelegten Grenze liegt.",
+     "Sie zeigen die Größenverhältnisse der Zellenwerte.",
+     "Die Färbung oder der Balken erscheint sofort.",
+     "Bei langen Wertelisten, wenn Größen verglichen werden sollen."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l05": {
+   "de": {
+    "title": "Werte sortieren",
+    "theory": "Sortieren ordnet Zeilen nach einer Spalte: alphabetisch, aufsteigend oder absteigend. Vor dem Sortieren markiert man die ganze Tabelle inklusive Kopfzeile, damit keine Werte auseinandergerissen werden. Mehrfachsortierung sortiert zuerst nach der Hauptspalte, dann nach der Nebenspalte.",
+    "sample": "Eine Klassenliste wird zuerst nach Klasse, dann nach Nachnamen geordnet (eigenes Beispiel).",
+    "worked": "Die Sicherheitsregel lautet: ganze Tabelle markieren, Kopfzeile kennzeichnen, sortieren. Ohne diese Schritte wandern nur einzelne Spalten und die Zeilenbeziehung – Name zu Note – geht verloren. Mehrfachsortierung folgt der Reihenfolge der Kriterien.",
+    "exercises": [
+     "Was passiert beim Sortieren mit den Zeilen?",
+     "Warum vor dem Sortieren die ganze Tabelle markieren?",
+     "Was ist eine Mehrfachsortierung?",
+     "Wie ordnet man Werte von groß nach klein?",
+     "Wann sortiert man nach zweitem Kriterium?"
+    ],
+    "test": [
+     "Was passiert beim Sortieren mit verbundenen Zeilen?",
+     "Warum muss die ganze Tabelle markiert sein?",
+     "Wie funktioniert eine Mehrfachsortierung?",
+     "Wie sortiert man absteigend?",
+     "Wann braucht man ein zweites Sortierkriterium?"
+    ],
+    "steps": [
+     "Sortiere eine Notentabelle nach einer Fachspalte aufsteigend.",
+     "Prüfe nach dem Sortieren, ob Namen zu ihren Noten gehörig blieben.",
+     "Wende eine Mehrfachsortierung auf zwei Spalten an.",
+     "Sortiere eine Namensliste absteigend.",
+     "Achtung: Eine nur teilweise markierte Spalte trennt Zeilen auseinander – vor dem Sortieren immer prüfen, ob die ganze Tabelle markiert ist."
+    ],
+    "answers": [
+     "Zeilen werden als Einheit neu geordnet.",
+     "Weil sonst nur eine Spalte wandert und Zeilenbeziehungen zerstört werden.",
+     "Erst nach der Hauptspalte, dann nach der Nebenspalte.",
+     "Über das Sortierdialog mit absteigender Reihenfolge.",
+     "Wenn nach Gruppen innerhalb einer Gruppe geordnet werden soll."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l06": {
+   "de": {
+    "title": "Formeln und absolute Adressierung",
+    "theory": "Formeln rechnen mit Zelladressen: relativ (B2) wandert beim Weiterkopieren, absolut ($B$2) bleibt fest. Die Dollarzeichen fixieren Zeile, Spalte oder beide. Damit lässt sich ein Faktor für alle Zeilen einmal eingeben und überall verwenden – die Grundlage für saubere Tabellenkalkulation.",
+    "sample": "In jeder Zeile steht =C2*$H$1, wobei $H$1 den festen Rabatt von 10 Prozent trägt (eigenes Beispiel).",
+    "worked": "Der Unterschied zwischen relativ und absolut entscheidet über korrekte Kopien: Beim Ziehen der Formel wandert C2 zu C3, während $H$1 stehen bleibt. Die Taste F4 beim Eintippen der Adresse setzt die Dollarzeichen automatisch.",
+    "exercises": [
+     "Was bedeuten die Dollarzeichen in einer Adresse?",
+     "Wann fixiert man eine Zelle?",
+     "Welche Taste setzt die Dollarzeichen?",
+     "Was wandert beim Weiterkopieren relativer Formeln?",
+     "Wozu dient eine feste Hilfszelle?"
+    ],
+    "test": [
+     "Was bedeuten die Dollarzeichen in einer Zelladresse?",
+     "Wann fixiert man eine Adresse mit Dollarzeichen?",
+     "Welche Taste setzt beim Eintippen die Dollarzeichen?",
+     "Was wandert beim Weiterkopieren einer relativen Formel?",
+     "Wozu dient eine fest verankerte Hilfszelle?"
+    ],
+    "steps": [
+     "Schreibe eine Formel mit relativer Adresse und ziehe sie nach unten.",
+     "Setze mit F4 eine absolute Adresse ein und kopiere erneut.",
+     "Lege einen festen Faktor in eine Hilfszelle an.",
+     "Prüfe beide Ergebnisse mit der Formelansicht.",
+     "Achtung: Ein fehlendes Dollarzeichen wandert still mit der Formel – Ergebnisse wirken plausibel, stimmen aber nur in der ersten Zeile."
+    ],
+    "answers": [
+     "Sie fixieren Zeile, Spalte oder beides.",
+     "Wenn dieselbe Zelle in vielen Formeln derselben Bedeutung dienen soll.",
+     "Mit der Taste F4.",
+     "Die Adressbestandteile ohne Dollarzeichen.",
+     "Sie speichert einen einmal festgelegten Faktor für alle Zeilen."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l07": {
+   "de": {
+    "title": "Excel-Funktionen erleichtern die Arbeit",
+    "theory": "Funktionen fassen Rechenregeln zusammen: =MITTELWERT(B1:B10) berechnet den Durchschnitt, =MIN und =MAX die Extreme, =ANZAHL zählt Werte. Funktionen bestehen aus Name, Klammer und Argumenten. Zeigt Excel #NAME?, ist der Funktionsname falsch geschrieben.",
+    "sample": "Der Klassendurchschnitt entsteht mit =MITTELWERT über die Notenspalte (eigenes Beispiel).",
+    "worked": "Der Aufbau folgt immer dem Muster Name(Argumente). Argumente sind Werte oder Bereiche, getrennt durch Semikolon. Wer das Muster kennt, kann neue Funktionen erschließen – und die Fehlermeldungen deuten: #NAME? auf Schreibfehler, #WERT! auf falsche Datentypen.",
+    "exercises": [
+     "Wie ist eine Funktion aufgebaut?",
+     "Welche Rolle spielen Argumente in einer Funktion?",
+     "Mit welcher Funktion ermittelt man den Mittelwert?",
+     "Wozu dienen MIN und MAX?",
+     "Wofür steht die Fehlermeldung #NAME? in Excel?"
+    ],
+    "test": [
+     "Wie ist eine Funktion in Excel aufgebaut?",
+     "Was sind Argumente einer Funktion?",
+     "Welche Funktion berechnet einen Durchschnitt?",
+     "Wozu dienen die Funktionen MIN und MAX?",
+     "Was bedeutet die Meldung #NAME?"
+    ],
+    "steps": [
+     "Berechne den Durchschnitt von fünf Werten mit MITTELWERT.",
+     "Ergänze MIN und MAX für denselben Bereich.",
+     "Prüfe die Argumente mit der Funktionshilfe.",
+     "Interpretiere eine absichtlich falsche Schreibweise.",
+     "Achtung: Argumente werden im Deutschen mit Semikolon getrennt – ein Komma führt zu Fehlern, wenn die Region anders eingestellt ist."
+    ],
+    "answers": [
+     "Name, runde Klammern und Argumente.",
+     "Werte oder Zellbereiche, die die Funktion verarbeitet.",
+     "=MITTELWERT(Bereich).",
+     "Sie zeigen den kleinsten und größten Wert eines Bereichs.",
+     "Der Funktionsname ist falsch geschrieben oder unbekannt."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l08": {
+   "de": {
+    "title": "Zeitberechnung",
+    "theory": "Excel rechnet mit Zeit als Zahlen: 1899-12-31 ist der Nullpunkt, eine volle Zeit ohne Datum entspricht einem Tag. Für Zeitdifferenzen subtrahiert man Zeiten, für Anfang plus Dauer addiert man. Das Format hh:mm:ss oder [h]:mm:ss zeigt die Dauer, auch wenn sie über einen Tag hinausgeht.",
+    "sample": "Schulbeginn 08:15 minus Aufwachzeit 07:00 ergibt 01:15 Stunden (eigenes Beispiel).",
+    "worked": "Die Zeitarithmetik folgt zwei Mustern: Differenz = Ende – Anfang, Ende = Anfang + Dauer. Das Zeitformat entscheidet, was angezeigt wird – ein bloßer Zeitstempel zeigt keine Dauer, erst das Format [h]:mm macht Überstunden sichtbar.",
+    "exercises": [
+     "Wie speichert Excel Uhrzeiten?",
+     "Wie findet man heraus, wie lange eine Aufgabe dauert?",
+     "Wie rechnet man eine Dauer aus Anfang und Start?",
+     "Wozu dient das Format [h]:mm?",
+     "Was passiert bei negativen Zeitdifferenzen?"
+    ],
+    "test": [
+     "Wie speichert Excel Uhrzeiten intern?",
+     "Wie berechnet man eine Zeitdifferenz?",
+     "Wie findet man das Ende aus Anfang und Dauer?",
+     "Was zeigt das Zeitformat [h]:mm?",
+     "Was erscheint bei einer negativen Zeitdifferenz?"
+    ],
+    "steps": [
+     "Trage Aufwachzeit und Schulbeginn ein und berechne die Dauer.",
+     "Addiere 45 Minuten Übungsdauer zur Anfangszeit.",
+     "Formate eine Dauer über einen Tag mit [h]:mm.",
+     "Prüfe das Ergebnis gegen eine Schätzung.",
+     "Achtung: Zeiten nach Mitternacht brauchen ein vollständiges Datum – sonst rechnet Excel mit dem falschen Tag und die Dauer wird gigantisch."
+    ],
+    "answers": [
+     "Als Zahlenwert mit dem Nullpunkt 1899-12-31.",
+     "Ende minus Anfang.",
+     "Anfang plus Dauer.",
+     "Es zeigt Dauern von mehr als 24 Stunden vollständig an.",
+     "Excel zeigt ##### oder einen unerwarteten Wert an."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l09": {
+   "de": {
+    "title": "Tabellen verknüpfen und ausdrucken",
+    "theory": "Werte aus einer zweiten Tabelle holt man mit Suchfunktionen oder Direktverweisen: =VERWEIS(Kriterium; Suchbereich; Spaltenindex; Wahr) sucht in einer Tabelle und liefert den passenden Wert. Für den Ausdruck legt man Seitenränder, Ausrichtung und Kopfzeilen fest – die Druckvorschau verhindert Papierverschnitt.",
+    "sample": "Aus einer Artikelliste wird der Preis per VERWEIS in die Rechnung übernommen (eigenes Beispiel).",
+    "worked": "Die Verknüpfung folgt dem Muster Suchwert – Bereich – Ergebnisspalte. Sauber vorbereitet (Schlüsselspalte links, Ergebnis rechts) liefert sie auch bei langen Listen verlässliche Werte. Der Ausdruck folgt danach: erst Bildschirm prüfen, dann Papier.",
+    "exercises": [
+     "Was macht die Suchfunktion VERWEIS in einer Tabelle?",
+     "Wozu braucht man eine Schlüsselspalte bei der Suche?",
+     "Welche vier Argumente hat VERWEIS?",
+     "Welche drei Dinge sieht man vor dem Drucken in der Vorschau?",
+     "Wie legt man Kopfzeilen für den Ausdruck fest?"
+    ],
+    "test": [
+     "Wie funktioniert die Suchfunktion VERWEIS?",
+     "Was ist eine Schlüsselspalte?",
+     "Wie viele Argumente hat VERWEIS im Beispiel?",
+     "Was prüft die Druckvorschau?",
+     "Was wiederholt sich auf jeder Ausdruckseite durch die Kopfzeile?"
+    ],
+    "steps": [
+     "Lege eine Artikelliste mit Preisen an.",
+     "Hole mit VERWEIS einen Preis in eine Rechnung.",
+     "Prüfe das Ergebnis gegen die Quelltabelle.",
+     "Stelle Seitenränder und Kopfzeile für den Ausdruck ein.",
+     "Achtung: Stimmt der Suchbereich nicht, liefert VERWEIS stillschweigend falsche oder leere Werte – Ergebnisse immer gegen die Quelle prüfen."
+    ],
+    "answers": [
+     "Er sucht einen Wert im Bereich und liefert den Wert aus einer bestimmten Spalte.",
+     "Die Spalte mit den eindeutigen Suchbegriffen links im Suchbereich.",
+     "Vier: Suchbereich, Suchwert, Spaltenindex und Vergleichsart.",
+     "Ob alles sichtbar wird und wie die Umbrüche liegen.",
+     "Der Titel der Tabelle mit Datum und Seitenzahl."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l10": {
+   "de": {
+    "title": "Training: Zahlen und Diagramme",
+    "theory": "Dieses Training fasst Zelladressen, Formeln, Funktionen, Formate, Sortieren, bedingte Formatierung, Diagramme und Zeitberechnung zusammen. Es wechselt zwischen Wissen, Verfahren und Beurteilung. Bearbeite alle Aufgaben zuerst ohne Lösungshilfe und markiere offene Punkte.",
+    "sample": "Ein Übungsblatt kombiniert eine Adressaufgabe, eine MITTELWERT-Berechnung und einen Diagrammfall (eigenes Beispiel).",
+    "worked": "Die drei Aufgabentypen prüfen unterschiedliches: Adressen und Fehlermeldungen (Wissen), Formeln und Sortieren (Verfahren), Diagrammwahl und Formate (Urteil). Erst die vollständige Bearbeitung zeigt, welcher Bereich noch Wiederholung braucht.",
+    "exercises": [
+     "Ordne vier Adressarten ihren Bedeutungen zu.",
+     "Berechne Durchschnitt und Extreme aus fünf Werten.",
+     "Welche Diagrammart passt zu einem Vergleich?",
+     "Woran erkennt man eine gelungene Tabelle?",
+     "Welche Übung möchtest du ein zweites Mal probieren?"
+    ],
+    "test": [
+     "Wie viele Kapitelbereiche fasst dieses Training zusammen?",
+     "Welche drei Funktionen berechnen Durchschnitt, Minimum und Maximum?",
+     "Welche Diagrammart eignet sich für einen Vergleich?",
+     "Was macht eine Tabelle übersichtlich?",
+     "Wann ist eine zweite Wiederholungsrunde sinnvoll?"
+    ],
+    "steps": [
+     "Bearbeite die Adressaufgabe aus dem Gedächtnis.",
+     "Schreibe die Formeln mit korrekten Bezügen auf.",
+     "Prüfe eine eigene Tabelle mit der Checkliste.",
+     "Notiere zwei offene Punkte für die Wiederholung.",
+     "Achtung: Erst alle Aufgaben bearbeiten, dann die Lösungen vergleichen – sonst übt man Ablesen statt Erinnern."
+    ],
+    "answers": [
+     "Relativ B2, absolut $B$2, gemischt $B2 und B$2.",
+     "MITTELWERT, MIN und MAX.",
+     "Das Säulendiagramm.",
+     "Einheitliche Formate, klare Überschriften und sparsame Linien.",
+     "Wenn einzelne Aufgaben beim ersten Durchgang offen bleiben."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l11": {
+   "de": {
+    "title": "Tiere entdecken",
+    "theory": "Diese Extraseite verbindet Excel mit einer Recherche zu Tieren: Die Klasse sammelt Größe, Gewicht und Herkunft in einer Tabelle, sortiert sie und stellt Ergebnisse als Diagramm dar. Die Übung trainiert Datenrecherche, Zahlenformate und die Wahl passender Diagramme – echte Werte aus verlässlichen Quellen inklusive Quellenangabe.",
+    "sample": "Eine Tabelle mit fünf Tierarten, Gewicht in Kilogramm und Herkunftskontinent (eigenes Beispiel).",
+    "worked": "Der Projektlauf folgt der Kette Recherche – Tabelle – Auswertung – Quelle. Ohne Quellenangabe sind Zahlen wertlos, mit Quelle wird die Tabelle überprüfbar. Das Diagramm zeigt anschließend, welche Tierart am schwersten ist – eine Aussage, die in der Rohliste untergeht.",
+    "exercises": [
+     "Was gehört als Spalten in eine Tabelle über Tiere?",
+     "Woher stammen verlässliche Werte?",
+     "Welches Diagramm vergleicht Gewichte?",
+     "Was gehört unter die Tabelle als Abschluss?",
+     "Wie sortiert man die Liste nach Gewicht?"
+    ],
+    "test": [
+     "Welche Spalten braucht eine Tier-Tabelle?",
+     "Woher stammen verlässliche Zahlenwerte?",
+     "Welches Diagramm eignet sich zum Vergleich der Gewichte?",
+     "Was gehört ans Ende einer Recherche-Tabelle?",
+     "Wie ordnet man die Tabelle nach Gewicht?"
+    ],
+    "steps": [
+     "Recherchiere fünf Tierarten mit Größe und Gewicht.",
+     "Trage die Werte mit Einheit in die Tabelle ein.",
+     "Sortiere nach Gewicht absteigend.",
+     "Erstelle ein Diagramm und nenne die Quelle.",
+     "Achtung: Gewichte aus dem Gedächtnis sind schnell falsch – für jede Zahl die Quelle mit Datum notieren."
+    ],
+    "answers": [
+     "Tierart, Gewicht, Größe und Herkunft.",
+     "Aus verlässlichen Quellen mit Angabe im Dokument.",
+     "Das Säulendiagramm.",
+     "Die Quellenangabe.",
+     "Über das Sortierdialog nach der Gewichtsspalte."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l12": {
+   "de": {
+    "title": "Mein persönlicher Vokabeltrainer",
+    "theory": "Diese Extraseite baut einen Vokabelspeicher in Excel: Spalten für Ausgangssprache, Zielsprache, Thema und einen eigenen Schwierigkeitswert. Mit Sortieren und Filtern trainiert man gezielt die schwierigsten Einträge. Die Tabelle wächst mit jeder Lerneinheit und wird zur persönlichen Lernstatistik.",
+    "sample": "Vokabelliste mit 30 Einträgen, Spalte Schwierigkeit von 1 bis 3 (eigenes Beispiel).",
+    "worked": "Der Trainer folgt dem Prinzip gezielter Wiederholung: zuerst sortieren nach Schwierigkeit, dann die Top-Einträge abfragen, gelernte Einträge markieren. Aus der Tabelle entsteht so ein Lernplan, der sich an den eigenen Lücken ausrichtet statt an der Reihenfolge des Buchs.",
+    "exercises": [
+     "Was erfasst ein Vokabeltrainer pro Eintrag?",
+     "Wie kennzeichnet man bereits gelernte Vokabeln?",
+     "Wofür nutzt man die Spalte zur Schwierigkeit?",
+     "Wie kommt man gezielt an die schweren Einträge?",
+     "Was speichert man nach jeder Lerneinheit ab?"
+    ],
+    "test": [
+     "Welche Spalten hat ein Vokabeltrainer?",
+     "Wie markiert man gelernte Einträge?",
+     "Wozu dient die Schwierigkeitsspalte?",
+     "Wie trainiert man gezielt die Lücken?",
+     "Was wächst mit jeder Lerneinheit?"
+    ],
+    "steps": [
+     "Lege eine Vokabelliste mit vier Spalten an.",
+     "Trage zehn Vokabeln mit Thema ein.",
+     "Sortiere nach Schwierigkeit und abfragen.",
+     "Markiere fünf Einträge als gelernt.",
+     "Achtung: Ohne Sortierung nach Schwierigkeit trainiert man immer dieselben leichten Vokabeln – die Liste erst sortieren, dann abfragen."
+    ],
+    "answers": [
+     "Ausgangssprache, Zielsprache, Thema und Schwierigkeit.",
+     "Mit einer Statusspalte oder Haken.",
+     "Sie kennzeichnet die schwersten Einträge.",
+     "Durch Sortieren nach der Schwierigkeitsspalte zuerst.",
+     "Die Vokabelliste mit Einträgen und Status."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l13": {
+   "de": {
+    "title": "Bewerbungen verwalten",
+    "theory": "Diese Extraseite führt eine Bewerbungsliste: Unternehmen, Datum, Kontakt, Status und Rückmeldung in einer Tabelle. Mit Sortieren nach Datum und bedingter Formatierung für offene Fälle behält man den Überblick über viele Bewerbungen. Die Übung trainiert Datumsformate, Sortieren und Statusfarben.",
+    "sample": "Sechs Bewerbungen mit Status offen, in Bearbeitung und abgeschlossen, offene Fälle rot (eigenes Beispiel).",
+    "worked": "Der Verwaltungsablauf folgt der Kette Eintrag – Status – Rückmeldung – Archiv. Klare Statusbegriffe (offen, in Bearbeitung, abgeschlossen) verhindern Mehrdeutigkeit, und die Datumsformatierung macht Fristen sichtbar, bevor sie überschritten werden.",
+    "exercises": [
+     "Was erfasst man pro Bewerbung in der Liste?",
+     "Wie markiert man Bewerbungen ohne Rückmeldung?",
+     "Wozu braucht man ein einheitliches Datumsformat?",
+     "Woran orientiert man sich zuerst beim Sortieren?",
+     "Wie behandelt man bereits erledigte Bewerbungen?"
+    ],
+    "test": [
+     "Welche Spalten hat eine Bewerbungsliste?",
+     "Wie kennzeichnet man offene Fälle?",
+     "Wozu dient die Datumsformatierung?",
+     "Nach welcher Spalte sortiert man zuerst?",
+     "Was passiert mit abgeschlossenen Einträgen?"
+    ],
+    "steps": [
+     "Lege eine Liste mit fünf Bewerbungen an.",
+     "Setze Statuswerte und eine Statusspalte.",
+     "Wende bedingte Formatierung auf offene Fälle an.",
+     "Sortiere nach Datum aufsteigend.",
+     "Achtung: Statusbegriffe immer einheitlich schreiben – „offen\" und „Offen\" gelten beim Filtern als zwei verschiedene Zustände."
+    ],
+    "answers": [
+     "Unternehmen, Datum, Kontakt, Status und Rückmeldung.",
+     "Durch rote Hinterlegung der Statusspalte.",
+     "Damit Fristen als Datum lesbar werden.",
+     "Nach dem Eingangsdatum.",
+     "Sie werden gefiltert und später ins Archiv verschoben."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l14": {
+   "de": {
+    "title": "Excel-Funktionen für Mathematik nutzen",
+    "theory": "Diese Extraseite verbindet Tabellenkalkulation mit Mathe: Mit PRODUKT, WURZEL, POTENZ und RUNDEN löst man Rechnungen, die im Heft lange dauern. Tabellen eignen sich für Musterreihen und Wertetabellen, mit denen sich Funktionen visualisieren lassen. Das Ergebnis wird mit der Handrechnung gegengeprüft.",
+    "sample": "Die ersten zehn Glieder der Reihe a(n) = 3n + 2 in einer Spalte mit Wertetabelle (eigenes Beispiel).",
+    "worked": "Der Prüfweg ist die Kette Formel – Wertetabelle – Gegenprobe. Wer die Formel aus der Wertetabelle liest, versteht den Zusammenhang zwischen Term und Zahl; wer die Handrechnung gegenprüft, erkennt Eingabefehler sofort.",
+    "exercises": [
+     "Welche vier Funktionen lösen Matheaufgaben in Excel?",
+     "Wie dokumentiert man eine Funktionsreihe?",
+     "Wie überzeugt man sich, dass das Ergebnis stimmt?",
+     "Wann setzt man die RUNDEN-Funktion ein?",
+     "Wie zeigt man eine Funktion grafisch?"
+    ],
+    "test": [
+     "Welche Funktionen braucht man für Matheaufgaben?",
+     "Was ist eine Wertetabelle?",
+     "Wie prüft man ein Excel-Ergebnis?",
+     "Wozu dient die RUNDEN-Funktion?",
+     "Wie visualisiert man eine Funktion?"
+    ],
+    "steps": [
+     "Löse eine Potenzrechnung mit der POTENZ-Funktion.",
+     "Berechne die ersten zehn Glieder einer Reihe.",
+     "Runde ein Ergebnis auf zwei Nachkommastellen.",
+     "Vergleiche ein Ergebnis mit der Handrechnung.",
+     "Achtung: Excel rechnet in der Reihenfolge der Operatoren – Klammern in der Formel setzen wie im Matheheft."
+    ],
+    "answers": [
+     "PRODUKT, WURZEL, POTENZ und RUNDEN.",
+     "Eine Spalte mit Index und zugehörigem Funktionswert.",
+     "Durch Gegenrechnung mit dem Heft.",
+     "Sie passt Anzeige und Rundung an die Aufgabe an.",
+     "Mit einer Wertetabelle und einem Liniendiagramm."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l15": {
+   "de": {
+    "title": "Zeichnen mit GIMP",
+    "theory": "GIMP ist ein freies Bildbearbeitungsprogramm: Es öffnet Fotos, zeigt Werkzeuge links und Ebenen rechts. Mit Pinsel, Auswahl und Ebene entstehen Collagen und Retuschen. Ebenen trennen Bestandteile des Bildes, sodass sich jeder Teil einzeln bearbeiten lässt, ohne das Original zu zerstören.",
+    "sample": "Ein Porträt wird als neue Ebene in ein Gruppenfoto eingefügt und in die Größe gebracht (eigenes Beispiel).",
+    "worked": "Der GIMP-Ablauf folgt der Ebenenlogik: erst Ebene anlegen, dann Element auf die Ebene, dann positionieren und skalieren. Wer direkt ins Hintergrundbild malt, kann später nichts korrigieren – deshalb arbeitet man immer in eigenen Ebenen.",
+    "exercises": [
+     "Was macht GIMP als Bildprogramm aus?",
+     "Wozu dienen Ebenen?",
+     "Welche Werkzeuge befinden sich in der Werkzeugkiste?",
+     "Warum nie direkt ins Hintergrundbild malen?",
+     "Wie fügt man ein zweites Bild hinzu?"
+    ],
+    "test": [
+     "Was ist die Besonderheit von GIMP?",
+     "Wozu dienen Ebenen im Bildbearbeitungsprogramm?",
+     "Welche Werkzeuge bietet die Werkzeugkiste?",
+     "Warum arbeitet man in eigenen Ebenen?",
+     "Wie fügt man ein zweites Bild als Ebenenobjekt hinzu?"
+    ],
+    "steps": [
+     "Öffne ein Bild und lege eine neue Ebene an.",
+     "Füge ein zweites Bild als Ebene ein.",
+     "Skaliere und positioniere die Ebene.",
+     "Speichere das Ergebnis als neue Datei.",
+     "Achtung: GIMP speichert im eigenen Format XCF – für Weitergabe zusätzlich als JPG oder PNG exportieren, sonst sehen andere das Bild nicht."
+    ],
+    "answers": [
+     "Freie Bildbearbeitung mit Ebenen und Werkzeugen.",
+     "Sie trennen Bildteile für getrennte Bearbeitung.",
+     "Pinsel, Auswahl, Radierer, Text und Maßwerkzeug.",
+     "Weil das Original dann dauerhaft verändert wäre.",
+     "Über Datei → Als einfügen oder Drag-and-drop in das Fenster."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l16": {
+   "de": {
+    "title": "Pixel und Dateiformate",
+    "theory": "Jedes Digitalfoto besteht aus Pixeln – kleinen Bildpunkten mit Farbwert. Die Auflösung in Pixel pro Zoll (dpi) bestimmt die Druckschärfe, die Pixelanzahl die Dateiengröße. Formate unterscheiden sich: JPG gut für Fotos, PNG für Grafiken mit Transparenz, GIF für einfache Animationen, WebP für das Web.",
+    "sample": "Ein Bild mit 1920 mal 1080 Pixeln hat eine Auflösung von etwa zwei Megapixel (eigenes Beispiel).",
+    "worked": "Die Kette Pixel – Auflösung – Format – Dateigröße steuert die Qualität: Mehr Pixel sehen am Bildschirm schärfer aus, vergrößern aber die Datei. Das richtige Format spares Bytes, ohne die Qualität zu opfern – JPG für Fotos, PNG für Logos.",
+    "exercises": [
+     "Aus wie vielen Teilen besteht ein digitales Bild?",
+     "Was bedeutet dpi?",
+     "Für welche Bilddatei wählt man JPG?",
+     "Wozu dient das PNG-Format?",
+     "Wie rechnet man aus Pixelmaßen die Megapixel?"
+    ],
+    "test": [
+     "Woraus besteht ein Digitalfoto?",
+     "Was bedeutet die Einheit dpi?",
+     "Welches Format eignet sich für Fotos?",
+     "Wozu dient das PNG-Format besonders?",
+     "Wie berechnet man die Megapixelzahl?"
+    ],
+    "steps": [
+     "Miss die Pixelmaße eines Bildes.",
+     "Berechne die Megapixel aus Breite und Höhe.",
+     "Wähle für drei Bilder das passende Format.",
+     "Prüfe die dpi-Zahl für einen Druck.",
+     "Achtung: Ein aufgezoomtes kleines Bild bleibt unscharf – Auflösung lässt sich nicht ohne Qualitätsverlust vergrößern."
+    ],
+    "answers": [
+     "Aus vielen kleinen Bildpunkten mit Farbwert.",
+     "Pixel pro Zoll als Maß der Druckschärfe.",
+     "JPG oder JPEG.",
+     "Für Grafiken, Logos und Transparenz.",
+     "Breite mal Höhe, geteilt durch eine Million."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l17": {
+   "de": {
+    "title": "Bilder einfügen und bearbeiten",
+    "theory": "Bilder werden eingefügt, verschoben, skaliert und zugeschnitten. Das Zuschneiden entfernt störende Randbereiche, die Perspektivkorrektur richtet schiefe Aufnahmen gerade. Wichtig ist, immer mit einer Kopie zu arbeiten und das Original unangetastet zu lassen.",
+    "sample": "Ein Schulweg-Foto wird zugeschnitten, damit die Straße mittig steht (eigenes Beispiel).",
+    "worked": "Die Bearbeitungskette lautet: Kopie anlegen, zuschneiden, ausrichten, speichern. Der Zuschnitt verändert die Bildaussage – wer zu viel abschneidet, verliert wichtige Teile. Deshalb erst grob prüfen, dann fein nachjustieren.",
+    "exercises": [
+     "Welche vier Bearbeitungsschritte nennt das Beispiel?",
+     "Was bewirkt das Zuschneiden am Bild?",
+     "Mit welchem Werkzeug richtet man gekippte Aufnahmen aus?",
+     "Warum mit einer Kopie arbeiten?",
+     "Was verändert der Zuschnitt an der Aussage?"
+    ],
+    "test": [
+     "Welche Bearbeitungsschritte nennt das Beispiel?",
+     "Wozu dient das Zuschneiden?",
+     "Wie richtet man schiefe Bilder gerade?",
+     "Warum arbeitet man mit einer Kopie?",
+     "Was bewirkt ein zu großer Zuschnitt?"
+    ],
+    "steps": [
+     "Füge ein Bild ein und verschiebe es.",
+     "Schneide den Rand mit dem Zuschneidewerkzeug ab.",
+     "Richte ein leicht schiefes Foto gerade.",
+     "Speichere das Ergebnis unter neuem Namen.",
+     "Achtung: Skalieren nach oben macht das Bild weich – lieber zuschneiden als künstlich vergrößern."
+    ],
+    "answers": [
+     "Einfügen, Verschieben, Skalieren und Zuschneiden.",
+     "Er entfernt störende Randbereiche.",
+     "Mit dem Perspektiv- und Ausrichtungswerzeug.",
+     "Weil das Original so erhalten bleibt.",
+     "Er verliert Bildteile und damit Informationen."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l18": {
+   "de": {
+    "title": "Bildbereiche markieren und bearbeiten",
+    "theory": "Auswahlen begrenzen Bearbeitungen auf einen Bereich: Rechteck, Freihand, Zauberstab und Farbwahl wählen Pixel aus. Nach der Auswahl wirken nur diese Bereiche – Füllung, Kopie oder Filter. Die Auswahl lässt sich umkehren, weichzeichnen oder speichern. Genauigkeit entscheidet über saubere Kanten.",
+    "sample": "Nur der Himmel eines Fotos wird heller, der Rest bleibt unverändert (eigenes Beispiel).",
+    "worked": "Der Auswahl-Ablauf lautet Werkzeug wählen, Bereich aufziehen, ggf. verfeinern, wirken lassen, aufheben. Der Zauberstab griff bei gleichmäßigen Flächen gut, scheitert an Farbverläufen – dort hilft die Freihand oder eine größere Toleranz.",
+    "exercises": [
+     "Nenne vier Werkzeuge zum Markieren von Bildbereichen.",
+     "Was passiert, wenn man die Auswahl umkehrt?",
+     "Wann eignet sich der Zauberstab?",
+     "Was verbindet die Auswahlkanten?",
+     "Wann ist die Markierung nach der Bearbeitung überflüssig?"
+    ],
+    "test": [
+     "Nenne vier Auswahlwerkzeuge.",
+     "Wozu dient die Umkehrung einer Auswahl?",
+     "Wann eignet sich der Zauberstab besonders?",
+     "Was macht die weiche Auswahlkante?",
+     "Wann hebt man eine Auswahl auf?"
+    ],
+    "steps": [
+     "Wähle mit dem Rechteckwerkzeug einen Bildausschnitt.",
+     "Wähle eine gleichmäßige Farbfläche mit dem Zauberstab.",
+     "Kehre die Auswahl um und dunkle den Rest ab.",
+     "Hebe die Auswahl nach der Bearbeitung auf.",
+     "Achtung: Eine harte Kante wirkt ausgeschnitten – für natürliche Übergänge die Auswahl leicht weichzeichnen."
+    ],
+    "answers": [
+     "Rechteck, Ellipse, Freihand und Zauberstab.",
+     "Damit Bearbeitungen außerhalb des gewünschten Bereichs wirken.",
+     "Bei gleichmäßigen Farbflächen wie Himmel oder Wand.",
+     "Sie macht den Übergang sanfter.",
+     "Nach der Bearbeitung über Auswahl → Aufheben."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l19": {
+   "de": {
+    "title": "Farben verändern und Filter nutzen",
+    "theory": "Farbanpassungen heben Details hervor: Helligkeit, Kontrast und Sättigung lassen ein Bild lebendiger oder ruhiger wirken. Filter wie Weichzeichner oder Scharfzeichner verändern den Charakter. Vorsicht bei starken Effekten – Überkorrektur zerstört die natürliche Wirkung. Vorher-Nachher-Vergleiche schaffen Sicherheit.",
+    "sample": "Ein trüber Winterhimmel gewinnt durch etwas mehr Kontrast an Tiefe (eigenes Beispiel).",
+    "worked": "Die Regel lautet: erst der kleine Schritt, dann prüfen, dann wiederholen. Wer die Regler weit nach rechts zieht, sieht das Bild schnell kaputt. Ein Vorher-Nachher-Split zeigt, ob die Verbesserung die Aussage stärkt oder nur Effekt ist.",
+    "exercises": [
+     "Nenne drei Regler zur Farbverbesserung.",
+     "Wofür ist der Regler für die Farbintensität gut?",
+     "In welcher Situation hilft ein Bildfilter?",
+     "Wie erkennt man, ob eine Änderung wirklich besser ist?",
+     "Was bedeutet Überkorrektur?"
+    ],
+    "test": [
+     "Nenne drei Farbanpassungen.",
+     "Was macht der Sättigungsregler?",
+     "Wann greift man zu einem Filter?",
+     "Wozu dient der Vorher-Nachher-Vergleich?",
+     "Was ist Überkorrektur bei Bildbearbeitung?"
+    ],
+    "steps": [
+     "Passe Helligkeit und Kontrast deines Fotos leicht an.",
+     "Erhöhe die Sättigung in kleinen Schritten.",
+     "Wende einen Weichzeichner auf einen Hintergrund an.",
+     "Vergleiche Original und Bearbeitung nebeneinander.",
+     "Achtung: Einmal gespeicherte Überbearbeitung lässt sich nur schwer rückgängig machen – als neue Datei speichern und Original behalten."
+    ],
+    "answers": [
+     "Helligkeit, Kontrast und Sättigung.",
+     "Er macht Farben kräftiger oder blasser.",
+     "Wenn Details betont oder Unschärfen ausgeglichen werden sollen.",
+     "Er zeigt, ob die Änderung die Aussage verbessert.",
+     "Zu starke Reglerwerte, die Bildaussage und Natürlichkeit zerstören."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l20": {
+   "de": {
+    "title": "Bildbearbeitung für Fortgeschrittene",
+    "theory": "Ebenen werden dupliziert, gruppiert und mit Deckkraft gemischt. Ebenenmasken verstecken Teile, ohne sie zu löschen – damit bleibt jede Änderung umkehrbar. Ebenenstil, Verlauf und Klone erweitern die Möglichkeiten. Das Prinzip: zerstörungsfreies Arbeiten, jeder Schritt bleibt korrigierbar.",
+    "sample": "Ein Weichzeichner wird als Ebenenmaske nur in den Hintergrund gesetzt (eigenes Beispiel).",
+    "worked": "Der Fortschritt von der einfachen Bearbeitung zur Ebenenarbeit bedeutet: Nichts wird gelöscht, alles wird verdeckt. Mit Masken, Gruppen und Deckkraft entstehen komplexe Bildkompositionen, die sich Schritt für Schritt zurücknehmen lassen.",
+    "exercises": [
+     "Wie funktioniert eine Ebenenmaske in der Bildbearbeitung?",
+     "Wofür setzt man beim Komponieren Ebenenmasken ein?",
+     "Womit regelt man die optische Mischung zweier Ebenen?",
+     "Warum gilt: nichts wird gelöscht, alles bleibt änderbar?",
+     "Wann lohnt es sich, eine Ebene zu kopieren?"
+    ],
+    "test": [
+     "Was ist eine Ebenenmaske?",
+     "Wozu dienen Ebenenmasken?",
+     "Wie mischt man Ebenen optisch?",
+     "Was bedeutet zerstörungsfreies Arbeiten?",
+     "Wann dupliziert man eine Ebene?"
+    ],
+    "steps": [
+     "Dupliziere eine Ebene und ändere die Deckkraft.",
+     "Male mit einer Ebenenmaske einen Bereich frei.",
+     "Gruppiere verwandte Ebenen zusammen.",
+     "Nehme einen Schritt mit der Maske zurück.",
+     "Achtung: Löschen in der Maske ist nicht dasselbe wie Radieren am Bild – die Maske verdeckt nur, das Bild bleibt vollständig erhalten."
+    ],
+    "answers": [
+     "Ein Graustufenbereich, der Teile einer Ebene verdeckt oder freigibt.",
+     "Damit Änderungen umkehrbar bleiben und Teile nur verdeckt werden.",
+     "Über Deckkraft und Mischmodi.",
+     "Nichts wird dauerhaft gelöscht, alles bleibt änderbar.",
+     "Wenn ein Bearbeitungsschritt als Ausgangspunkt dienen soll."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l21": {
+   "de": {
+    "title": "Sounds mit Audacity",
+    "theory": "Audacity ist ein freies Audio-Programm: Aufnehmen, Schneiden, Lautstärke anpassen und exportieren. Die Wellenform zeigt Pegel und Pausen. Ausschnitte markiert man mit der Maus und entfernt sie mit Entf; die Rauschunterdrückung bereinigt Hintergrundgeräusch. Das Ergebnis exportiert man als MP3 oder WAV.",
+    "sample": "Eine Begrüßung wird aufgenommen, Stille am Anfang geschnitten und als MP3 exportiert (eigenes Beispiel).",
+    "worked": "Die Audiokette lautet Aufnehmen – Schneiden – Pegel prüfen – Export. Die Wellenform ist dabei der Blick auf den Ton: zu flache Ausschläge klingen leise, übersteuerte Spitzen verzerrn. Erst die Wellenform im grünen Bereich, dann exportieren.",
+    "exercises": [
+     "Welche Schritte führen zu einer sauberen Sprachaufnahme?",
+     "Woran erkennt man in der Kurve eine zu laute Aufnahme?",
+     "Wie entfernt man eine Pause?",
+     "In welchem Format speichert man Ton fürs Handy?",
+     "Was entfernt die Rauschunterdrückung aus der Aufnahme?"
+    ],
+    "test": [
+     "Wie nimmt man Ton in Audacity auf?",
+     "Was zeigt die Wellenform?",
+     "Wie entfernt man eine Pause im Ton?",
+     "Welche Formate eignen sich zum Export?",
+     "Wozu dient die Rauschunterdrückung?"
+    ],
+    "steps": [
+     "Nimm eine 20-Sekunden-Aufnahme vom Handy oder Mikrofon auf.",
+     "Schneide die Stille am Anfang ab.",
+     "Prüfe die Pegel in der Wellenform.",
+     "Exportiere das Ergebnis als MP3.",
+     "Achtung: Aufnahmen mit übersteuenden Spitzen (roter Bereich) klingen dauerhaft verzerrt – lieber neu aufnehmen als nachträglich korrigieren."
+    ],
+    "answers": [
+     "Über das Aufnahme-Symbol mit ausgewähltem Mikrofon.",
+     "Sie zeigt Pegel, Pausen und Verzerrungen als Ausschläge.",
+     "Den Bereich markieren und mit Entf entfernen.",
+     "MP3 für Weitergabe, WAV für Weiterbearbeitung.",
+     "Sie entfernt gleichmäßiges Hintergrundgeräusch wie Rauschen."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l22": {
+   "de": {
+    "title": "Soundbearbeitung",
+    "theory": "Nach dem Schneiden folgt die Klangpflege: Pegel angleichen, Verzerrungen entfernen, Übergänge einblenden. Effekte wie Hall oder Echo setzen Akzente, werden aber sparsam eingesetzt. Die Regel ist, dass Sprache verständlich bleibt – Musik darf nie die Stimme überdecken. Am Ende folgt der Export im passenden Format.",
+    "sample": "Eine Podcast-Einblendung wird leiser gefadet, während die Stimme gleich laut bleibt (eigenes Beispiel).",
+    "worked": "Die Klangkette lautet Pegel – Übergang – Balance – Export. Der Fading-Effekt an den Rändern verhindert harte Ein- und Ausstiege. Bei Sprache plus Musik gilt die 6-dB-Regel: Die Musik liegt spürbar unter der Stimme, damit jedes Wort verständlich bleibt.",
+    "exercises": [
+     "Was bedeutet Fading?",
+     "Wie laut darf Musik unter einer Stimme sein?",
+     "Wann ist Hall angebracht?",
+     "Was hört man vor dem Export noch einmal ab?",
+     "Warum pegelt man verschiedene Aufnahmen gleich?"
+    ],
+    "test": [
+     "Was bedeutet Fading beim Ton?",
+     "Welche Regel gilt für Sprache und Musik?",
+     "Wann ist ein Hall-Effekt angebracht?",
+     "Was prüft man vor dem Export?",
+     "Wozu dient das Angleichen der Pegel?"
+    ],
+    "steps": [
+     "Fade die Einblendung einer Minute am Anfang aus.",
+     "Setze die Musik drei Dezibel unter die Stimme.",
+     "Prüfe einen Ausschnitt mit Kopfhörern.",
+     "Exportiere in konsistenter Lautstärke.",
+     "Achtung: Effekte klingen am Bildschirm oft besser als im Auto oder draußen – finale Kontrolle immer über zwei verschiedene Geräte hören."
+    ],
+    "answers": [
+     "Ein sanftes An- und Abschalten der Lautstärke.",
+     "Die Musik bleibt spürbar unter der Stimme.",
+     "Bei kurzen Übergängen und Zitaten.",
+     "Lautstärke, Verständlichkeit und Dateiformat.",
+     "Damit alle Teile gleich laut klingen."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l23": {
+   "de": {
+    "title": "Videobearbeitung",
+    "theory": "Videos werden geschnitten, angeordnet und mit Ton, Text und Übergängen versehen. Die Timeline zeigt Spuren für Bild und Ton getrennt. Wichtig sind kurze Einstellungen, saubere Schnitte an Bewegungsübergängen und ein Rhythmus, der zur Aussage passt. Titel und Untertitel erklären, was zu sehen ist.",
+    "sample": "Ein Schulprojekt wird aus drei Clips zu einer 90-Sekunden-Sequenz (eigenes Beispiel).",
+    "worked": "Der Schnittablauf lautet Sichten – Ausschneiden – Anordnen – Ton – Titel. Lange Einstellungen langweilen, harte Sprünge verwirren – deshalb wird an Bewegungs- und Blickübergängen geschnitten. Der Tonspur widmet man dieselbe Sorgfalt wie dem Bild.",
+    "exercises": [
+     "Woraus besteht eine Timeline?",
+     "Wo im Material setzt man die besten Schnitte?",
+     "Was macht der Rhythmus eines Videos?",
+     "Auf welcher Timeline-Spur liegt die Musik?",
+     "Wofür sorgen Anfangstitel und Untertitel?"
+    ],
+    "test": [
+     "Woraus besteht eine Timeline beim Videoschnitt?",
+     "An welchen Stellen schneidet man am besten?",
+     "Was macht der Rhythmus eines Videos aus?",
+     "Welche Spur trägt den Ton?",
+     "Wozu dienen Titel und Untertitel?"
+    ],
+    "steps": [
+     "Ordne drei Clips in der Timeline an.",
+     "Schneide einen langen Clip an einer Bewegung.",
+     "Ergänze Titel und Untertitel.",
+     "Prüfe Tonspur und Übergänge im Gesamtablauf.",
+     "Achtung: Der Export braucht Zeit – nicht mitten im Bearbeiten auf Speichern vergessen, sonst droht der Verlust ganzer Schnitte."
+    ],
+    "answers": [
+     "Getrennte Spuren für Bild, Ton und Text.",
+     "An Bewegungs-, Blick- und Szenenübergängen.",
+     "Er bestimmt Tempo und Aufmerksamkeit des Zuschauers.",
+     "In einer eigenen Tonspur unter dem Bild.",
+     "Sie erklären Szenen und machen Inhalte ohne Ton verständlich."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l24": {
+   "de": {
+    "title": "Training: Mediengestaltung",
+    "theory": "Dieses Training fasst GIMP, Pixel und Formate, Bildbearbeitung, Farben, Audacity, Sound- und Videobearbeitung zusammen. Es wechselt zwischen Begriffen, Arbeitsabläufen und Beurteilungen. Bearbeite alle Aufgaben zuerst ohne Lösungshilfe und markiere Stellen für die Wiederholung.",
+    "sample": "Ein Übungsblatt kombiniert eine Formatzuordnung, einen Ebenenablauf und einen Schnittfall (eigenes Beispiel).",
+    "worked": "Die drei Aufgabentypen prüfen Wissen (Formate und Werkzeuge), Verfahren (Ebenen und Schnitt) und Urteil (Wirkung und Verständlichkeit). Erst die vollständige Bearbeitung zeigt, welcher Bereich noch Wiederholung braucht.",
+    "exercises": [
+     "Ordne vier Formate ihren Einsatzzwecken zu.",
+     "Stelle den Ebenenablauf einer Collage in Reihenfolge.",
+     "Woran erkennt man eine gute Tonbalance?",
+     "Was macht ein gelungener Videoschnitt aus?",
+     "Was möchtest du wiederholen?"
+    ],
+    "test": [
+     "Wie viele Arbeitsbereiche umfasst dieses Training?",
+     "Welches Format eignet sich für Fotos, welches für transparente Grafiken?",
+     "Wie viel Dezibel liegt die Musik unter der Stimme?",
+     "An welchen Stellen schneidet man Videos am besten?",
+     "Wann lohnt sich ein zweiter Durchgang der Aufgaben?"
+    ],
+    "steps": [
+     "Bearbeite die Formatzuordnung aus dem Gedächtnis.",
+     "Schreibe die Ebenenfolge in vier Schritten.",
+     "Prüfe eine eigene Aufnahme mit der Checkliste.",
+     "Notiere zwei offene Punkte für die Wiederholung.",
+     "Achtung: Erst alle Aufgaben bearbeiten, dann die Lösungen vergleichen – sonst übt man Ablesen statt Erinnern."
+    ],
+    "answers": [
+     "JPG für Fotos, PNG für Grafik mit Transparenz, GIF für Animation, MP3 für Ton.",
+     "Ebene anlegen, Element einfügen, positionieren, speichern.",
+     "Rund sechs Dezibel unter der Stimme.",
+     "An Bewegungs-, Blick- und Szenenübergängen.",
+     "Wenn einzelne Aufgaben beim ersten Durchgang offen bleiben."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l25": {
+   "de": {
+    "title": "Stop-Motion-Filme",
+    "theory": "Diese Extraseite erklärt Stop-Motion: Ein Objekt wird Bild für Bild minimal bewegt und je Position fotografiert. Aus 12 bis 25 Einzelbildern entsteht Bewegung. Wichtig sind feste Kameraposition, gleichmäßige Beleuchtung und Geduld – jedes Bild ein kleiner Schritt. Am Ende setzt die Software die Fotos zu einem Film zusammen.",
+    "sample": "Ein Knettier wandert in 60 Bildern über den Tisch (eigenes Beispiel).",
+    "worked": "Die Produktion folgt der Kette Aufbau – Position – Foto – nächster Schritt. Eine wandernde Lampe oder ein wackelnder Untergrund zerstört den Effekt; deshalb werden Kamera, Licht und Hintergrund fixiert. Nur das Objekt bewegt sich zwischen den Aufnahmen.",
+    "exercises": [
+     "Wie entsteht die Illusion von Bewegung im Stop-Motion?",
+     "Wie viele Bilder braucht eine Sekunde Bewegung?",
+     "Was muss zwischen zwei Standbildern stabil bleiben?",
+     "Warum bleibt die Kamera während der Aufnahmen stehen?",
+     "Aus welchen Einzelteilen baut die Software den Film?"
+    ],
+    "test": [
+     "Was ist ein Stop-Motion-Film?",
+     "Wie viele Bilder braucht eine Sekunde Bewegung ungefähr?",
+     "Was darf sich zwischen den Aufnahmen nicht verändern?",
+     "Wozu dient die feste Kameraposition?",
+     "Wie entsteht der fertige Film?"
+    ],
+    "steps": [
+     "Baue eine kleine Szene mit Knete oder Bausteinen.",
+     "Fotografiere 20 Positionen mit minimalem Fortschritt.",
+     "Achte auf gleichmäßiges Licht.",
+     "Setze die Bilder in der Software zum Film zusammen.",
+     "Achtung: Ein einzelnes verrutschtes Bild reißt in den Film eine sichtbare Lücke – lieber nachfotografieren als später schneiden."
+    ],
+    "answers": [
+     "Ein Film aus einzeln fotografierten Standbildern.",
+     "Zwischen zwölf und fünfundzwanzig Bildern.",
+     "Licht, Hintergrund und Kamera.",
+     "Damit der Hintergrund zwischen den Bildern stabil bleibt.",
+     "Die Reihenfolge der Fotos wird als Videosequenz abgespielt."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l26": {
+   "de": {
+    "title": "Kunstunterricht am Computer",
+    "theory": "Diese Extraseite verbindet Kunst und Technik: Mit GIMP entstehen digitale Collagen, Farbverläufe und Muster nach kunsthistorischen Vorbildern. Ebenen, Formen und Farbwähler ersetzen Schere und Klebstoff. Das Ergebnis wird ausgedruckt oder als Datei präsentiert – mit Begründung der gestalterischen Entscheidungen.",
+    "sample": "Eine Collage im Stil des Konstruktivismus aus Formen, Farben und Textfragmenten (eigenes Beispiel).",
+    "worked": "Der Werkstattablauf lautet Idee – Vorlage – Formen – Farben – Reflektion. Wer zuerst die Idee formuliert, arbeitet gezielter als beim beliebigen Ausprobieren. Die Begründung am Ende macht sichtbar, welche Gestaltungsprinzipien bewusst eingesetzt wurden.",
+    "exercises": [
+     "Mit welchen digitalen Werkzeugen arbeitet man in der Collage?",
+     "Was trennt die Ebenen in der digitalen Collage?",
+     "Woran sieht man bewusste Gestaltungsentscheidungen?",
+     "Welche drei Gestaltungsprinzipien nennt das Beispiel?",
+     "Wie zeigt man die fertige Collage der Klasse?"
+    ],
+    "test": [
+     "Welche Werkzeuge ersetzen Schere und Klebstoff?",
+     "Wozu dienen Ebenen in der digitalen Collage?",
+     "Was gehört zur Begründung der Arbeit?",
+     "Welche Gestaltungsprinzipien nennt das Beispiel?",
+     "Wie präsentiert man das Ergebnis?"
+    ],
+    "steps": [
+     "Wähle eine gestalterische Idee und eine Vorlage.",
+     "Baue die Collage aus Formen und Farben in Ebenen.",
+     "Begründe drei bewusste Gestaltungsentscheidungen.",
+     "Exportiere das Werk und präsentiere es der Klasse.",
+     "Achtung: Digitale Kunst ist auch nach dem Speichern änderbar – eine signierte Endfassung separat exportieren, damit sie erhalten bleibt."
+    ],
+    "answers": [
+     "Auswahl, Formen, Farbwähler und Ebenen.",
+     "Sie trennen Hintergrund, Formen und Text für getrennte Bearbeitung.",
+     "Idee, Umsetzung und drei begründete Entscheidungen.",
+     "Kontrast, Balance und Bewegung.",
+     "Als ausgedrucktes Blatt oder gezeigte Datei mit Erklärung."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l27": {
+   "de": {
+    "title": "Eine Hörgeschichte erstellen",
+    "theory": "Diese Extraseite führt von der schriftlichen Geschichte zur Audiofassung: Text schreiben, Rollen verteilen, in Audacity aufnehmen, Schnitte setzen, Musik und Geräusche untermalen. Die Reihenfolge ist wichtig – erst der fertige Text, dann die Aufnahme. Verständlichkeit zählt mehr als Effekte.",
+    "sample": "Eine dreiminütige Hörgeschichte mit Erzählstimme, zwei Figuren und Hintergrundmusik (eigenes Beispiel).",
+    "worked": "Die Produktion folgt der Kette Text – Aufnahme – Schnitt – Untermalung – Export. Die Stimmen brauchen Pausen zwischen den Sätzen, sonst lässt sich später nicht sauber schneiden. Die Musik startet leise und endet vor dem letzten Satz.",
+    "exercises": [
+     "In welcher Reihenfolge entsteht eine Hörgeschichte?",
+     "Warum lässt man zwischen den Sätzen Pausen stehen?",
+     "Wie mischt man Hintergrundmusik unter die Erzählung?",
+     "Was gilt es vor dem Aufnahmeknopf zu klären?",
+     "In welchem Format gibt man die Hörgeschichte ab?"
+    ],
+    "test": [
+     "Welche Schritte hat eine Hörgeschichte?",
+     "Wozu dienen Pausen in der Aufnahme?",
+     "Wie ordnet man Musik der Stimme unter?",
+     "Was ist vor der Aufnahme wichtig?",
+     "Wie exportiert man das Ergebnis?"
+    ],
+    "steps": [
+     "Schreibe eine kurze Geschichte mit drei Figuren.",
+     "Nimm jede Figur mit eigener Stimme auf.",
+     "Schneide Pausen und Fehler heraus.",
+     "Unterlege die Geschichte mit leiser Musik und exportiere.",
+     "Achtung: Die Musik darf die Stimme nicht überdecken – im Zweifel die Musikspur weiter herunterdrehen und neu abhören."
+    ],
+    "answers": [
+     "Text, Aufnahme, Schnitt, Untermalung und Export.",
+     "Damit später sauber geschnitten werden kann.",
+     "Deutlich leiser als die Stimme, mit Fading an den Rändern.",
+     "Ein fertiger Text mit Rollenverteilung.",
+     "Als MP3 oder WAV über die Exportfunktion."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l28": {
+   "de": {
+    "title": "Unser Schul-Podcast",
+    "theory": "Diese Extraseite startet einen Klassenpodcast: Redaktionsplan, Rubriken, feste Erscheinungszeit und Aufnahmerotation. Jede Folge hat einen Aufbau – Begrüßung, Thema, Gespräch, Abschluss. Technisch genügen Mikrofon, Audacity und ein fester Ordner pro Folge. Regeln für Lautstärke und Ansagen halten die Folgen einheitlich.",
+    "sample": "Folge 1 mit Begrüßung, Nachricht der Woche, Interview und Hörertipp (eigenes Beispiel).",
+    "worked": "Der Podcast-Ablauf folgt Redaktion – Aufnahme – Schnitt – Veröffentlichung. Feste Rubriken geben wiederkehrenden Hörern Orientierung, die Rotation verteilt die Arbeit. Die Absage-Regel vor dem Aufnahmeknopf verhindert, dass Notizen mit ins Mikrofon kommen.",
+    "exercises": [
+     "Woraus besteht die Einleitung der ersten Folge?",
+     "Wer macht im Team welche Aufgabe?",
+     "Was plant die Redaktion vor der Aufnahme?",
+     "Was prüft man technisch vor jeder Folge?",
+     "Wie bereitet man den Aufnahmeort vor?"
+    ],
+    "test": [
+     "Welche Rubriken hat die Beispielfolge?",
+     "Wie teilt sich die Klasse die Arbeit auf?",
+     "Was gehört in den Redaktionsplan?",
+     "Welche technische Vorbereitung braucht jede Folge?",
+     "Was verhindert Störgeräusche beim Aufnehmen?"
+    ],
+    "steps": [
+     "Erstelle einen Redaktionsplan mit vier Rubriken.",
+     "Verteile Rollen für Aufnahme, Schnitt und Ansage.",
+     "Nimm eine Probe-Rubrik mit zwei Personen auf.",
+     "Lege einen Ordner pro Folge mit Datum an.",
+     "Achtung: Ohne feste Ansagen und Lautstärkeprüfung klingen die Folgen unruhig – jedes Mal dieselbe Reihenfolge prüfen: Mikrofon, Pegel, Aufnahme."
+    ],
+    "answers": [
+     "Begrüßung, Nachricht, Interview und Hörertipp.",
+     "Über eine Rotation mit festen Rollen pro Folge.",
+     "Rubriken, Sprecherinnen und Sprecher, Termine.",
+     "Mikrofoncheck, Pegelprüfung und Ordnerstruktur.",
+     "Der Pegelcheck vor jeder Aufnahme."
+    ]
+   }
+  }
+ }
+}

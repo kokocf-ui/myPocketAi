@@ -415,7 +415,15 @@
     "formulas": [
      "Monitoring · prediction · protection · planning"
     ],
-    "example": "A 9-mark question needs knowledge, application and a supported judgement; one Section A question also earns 3 SPaG marks."
+    "example": "A 9-mark question needs knowledge, application and a supported judgement; one Section A question also earns 3 SPaG marks.",
+    "advanced": {
+     "points": [
+      "Natural hazards: tectonic (earthquakes, volcanoes at plate boundaries), meteorological (tropical storms, drought), and their physical and human causes of risk (exposure, vulnerability).",
+      "The disaster risk equation: risk = hazard × vulnerability ÷ capacity; reducing vulnerability (building codes) or raising capacity (early warning) lowers risk even if the hazard is unchanged.",
+      "Case-study structure for each hazard: location and cause, effects (primary/secondary, short/long term), responses (immediate aid, long-term management)."
+     ],
+     "example": "The 2010 Haiti earthquake (destructive plate boundary) killed far more than the similar-magnitude Chile quake — lower capacity (poor construction, weak governance) explains the difference, a textbook risk-equation answer."
+    }
    }
   },
   {
@@ -430,7 +438,15 @@
      "Cold environments: permafrost; Alaska and the Trans-Alaska Pipeline."
     ],
     "formulas": [],
-    "example": "Use named examples for every 6- and 9-mark answer."
+    "example": "Use named examples for every 6- and 9-mark answer.",
+    "advanced": {
+     "points": [
+      "Living world: ecosystems, tropical rainforests (hot, wet, layered vegetation, nutrient-poor soil), and deserts — adaptation of plants/animals to each.",
+      "Deforestation causes (logging, agriculture, fuel) and effects (biodiversity loss, carbon release, soil erosion); management includes sustainable forestry and ecotourism.",
+      "Interdependence: removing one species cascades (pollinators, keystone species); food webs show indirect links exam questions love to probe."
+     ],
+     "example": "In the Amazon, nutrient cycling keeps biomass high but soil poor: clearing for cattle releases stored carbon and leaches the soil within years — both an ecological and a climate answer."
+    }
    }
   },
   {
@@ -445,7 +461,15 @@
      "Management: hard (sea walls, groynes, rock armour), soft (beach nourishment, dunes), managed retreat; Mappleton on the Holderness coast."
     ],
     "formulas": [],
-    "example": "For processes, explain the sequence step by step."
+    "example": "For processes, explain the sequence step by step.",
+    "advanced": {
+     "points": [
+      "Coastal processes: erosion (hydraulic action, abrasion, attrition, solution), transport (traction, saltation, suspension, solution), deposition.",
+      "Landforms: cliffs and wave-cut platforms, caves/arches/stacks (erosion), spits, bars, beaches (deposition) — link each to process and geology.",
+      "Coastal management: hard engineering (sea walls, groynes — expensive, effective) vs soft engineering (beach nourishment, managed retreat — cheaper, sustainable); conflict between homeowners and planners."
+     ],
+     "example": "Old Harry Rocks (Dorset): limestone headland eroded into cave → arch → stack, all through hydraulic action and abrasion — one location demonstrates the full erosion sequence."
+    }
    }
   },
   {
@@ -462,7 +486,15 @@
     "formulas": [
      "Discharge = cross-sectional area × velocity"
     ],
-    "example": "Waterfall questions: hard rock over soft rock, undercutting, overhang collapses, retreat forms a gorge."
+    "example": "Waterfall questions: hard rock over soft rock, undercutting, overhang collapses, retreat forms a gorge.",
+    "advanced": {
+     "points": [
+      "River course: upper (V-shaped valley, erosion dominant), middle (meanders begin), lower (floodplain, deposition); long profile shows decreasing gradient.",
+      "Hydrographs: discharge response to rainfall; urbanisation steepens the rising limb (impermeable surfaces), forests and floodplains dampen the peak.",
+      "Flood management: hard (dams, levees) vs soft (afforestation, floodplain zoning, wetland restoration); cost–benefit and sustainability are the judging criteria."
+     ],
+     "example": "Building a dam on the Three Gorges controls flooding and generates power but displaces communities and traps sediment — a standard evaluative case where benefits and costs must both be credited."
+    }
    }
   },
   {
@@ -477,7 +509,15 @@
      "Sustainable cities: water and energy conservation, waste recycling, green space, integrated transport (Freiburg)."
     ],
     "formulas": [],
-    "example": "The 9-mark Section A question also earns 3 SPaG marks."
+    "example": "The 9-mark Section A question also earns 3 SPaG marks.",
+    "advanced": {
+     "points": [
+      "Urban models: Burgess (concentric), Hoyt (sector), multiple nuclei — each explains city land-use patterns; most cities deviate from any single model.",
+      "Urbanisation causes (rural–urban migration, natural increase) and challenges (housing, transport, congestion, pollution) in both HICs and NEEs.",
+      "Regeneration: waterfront redevelopment, cultural quarters, transport upgrades; evaluate by jobs, housing quality, displacement of original residents (gentrification)."
+     ],
+     "example": "London Docklands: 1980s regeneration created finance hubs and transport links but displaced working-class communities — a balanced answer credits economic gain AND social cost."
+    }
    }
   },
   {
@@ -492,7 +532,15 @@
      "NEE (e.g. Nigeria): TNCs such as Shell, aid; UK: deindustrialisation, science parks, the north–south divide."
     ],
     "formulas": [],
-    "example": "Evaluate strategies — who benefits, and what are the limits?"
+    "example": "Evaluate strategies — who benefits, and what are the limits?",
+    "advanced": {
+     "points": [
+      "Economic development measures: GDP per capita, HDI (health, education, income), and their limitations (averages hide inequality).",
+      "Changing economic sectors: primary → secondary → tertiary → quaternary; employment shifts explain urban growth and rural decline.",
+      "Globalisation: TNCs, trade, outsourcing — opportunities (jobs, investment) and challenges (leakage of profits, poor conditions, cultural homogenisation)."
+     ],
+     "example": "A TNC factory in an NEE brings jobs and infrastructure but profits often leave the country — explaining „leakage\" separates grade 6 from grade 9 answers in evaluations."
+    }
    }
   },
   {
@@ -507,7 +555,15 @@
      "Sustainable supply: conservation, groundwater management, recycling; local schemes such as the Wakel river basin."
     ],
     "formulas": [],
-    "example": "Learn one large-scale and one local scheme with facts."
+    "example": "Learn one large-scale and one local scheme with facts.",
+    "advanced": {
+     "points": [
+      "Resource management: food, water, energy — distribution is uneven; demand rises with population and development.",
+      "Energy mix: fossil fuels (reliable, polluting), renewables (clean, intermittent), nuclear (low carbon, waste issues); „energy gap\" debates weigh each trade-off.",
+      "Food security: yields, water stress, trade dependency, and strategies from GM crops to urban farming."
+     ],
+     "example": "UK energy strategy shifting from coal to offshore wind plus nuclear: low-carbon baseload (nuclear) covers wind intermittency — a two-resource answer that models the trade-off."
+    }
    }
   },
   {
@@ -526,7 +582,15 @@
      "Range = highest − lowest",
      "Percentage = part ÷ whole × 100"
     ],
-    "example": "The two booklets here are fictional practice cases — the real booklet is published by AQA 12 weeks before the exam."
+    "example": "The two booklets here are fictional practice cases — the real booklet is published by AQA 12 weeks before the exam.",
+    "advanced": {
+     "points": [
+      "Geographical skills: interpreting maps, graphs, GIS data, photos, and fieldwork data; „application\" means applying theory to a NEW stimulus (image, graph, article).",
+      "Fieldwork enquiry structure: question → method → data presentation → analysis → conclusion → evaluation; every stage is marked.",
+      "Geographic concepts to apply everywhere: scale (local to global), interdependence, sustainability, physical–human interaction, decision-making."
+     ],
+     "example": "Given a photo of a managed coastline, applying the concept of sustainability means asking who benefits, who pays, and what happens after the 50-year design life — moving from description to evaluation."
+    }
    }
   },
   {
@@ -540,7 +604,15 @@
      "Leave time for the 9-mark questions, which also carry SPaG marks."
     ],
     "formulas": [],
-    "example": "The grade shown is an orientative estimate — real boundaries are set on the total of all three papers and change every year."
+    "example": "The grade shown is an orientative estimate — real boundaries are set on the total of all three papers and change every year.",
+    "advanced": {
+     "points": [
+      "Case-study bank: one detailed example per topic (location, causes, effects, responses) — the same case can answer different command words if framed to fit.",
+      "Command words: identify (one feature), describe (pattern/detail), explain (mechanism, „because\" chains), evaluate (balanced judgement with evidence).",
+      "Common errors: describing without explaining, missing data references in skills questions, and case studies without named places or figures."
+     ],
+     "example": "Revision card template: front — the question („impacts of deforestation\"); back — three causes, three effects, two responses, one named place and one figure — the exam-ready packet."
+    }
    }
   }
  ],
@@ -3649,5 +3721,5 @@
    "explanation": "Strengths, weaknesses and a judgement."
   }
  ],
- "version": "b9b6a38e1860f002e9eb83dc1209772fe745375a55cad21ae5497e27ca6c7433"
+ "version": "767067eb0a8bc5246236d6d8824e26f730ca5003b7c6d564d833c1f9ab833b13"
 }

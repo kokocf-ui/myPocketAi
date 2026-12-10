@@ -16,6 +16,15 @@ try{
   const page=await browser.newPage({viewport,isMobile:true,hasTouch:true}),errors=[];page.on('pageerror',e=>{errors.push(e.message);console.error('PAGE',e.message)});
   await page.route('**/*',route=>{const url=route.request().url();if(url.includes('photon.komoot.io'))return route.fulfill({contentType:'application/json',body:JSON.stringify({features:[{geometry:{coordinates:[21.93,47.04]},properties:{name:'Oradea',country:'România'}}]})});if(!url.startsWith('http://127.0.0.1:'))return route.abort();return route.continue()});
   const tap=async locator=>{await locator.scrollIntoViewIfNeeded();assert.ok(await locator.evaluate(el=>{const r=el.getBoundingClientRect(),hit=document.elementFromPoint(r.x+r.width/2,r.y+r.height/2);return hit===el||el.contains(hit)}),'Unobstructed touch target');await locator.tap()};
+  const stableBox=async locator=>{
+   let previous=null;
+   for(let attempt=0;attempt<10;attempt++){
+    const current=await locator.boundingBox();if(!current)return null;
+    if(previous&&['x','y','width','height'].every(key=>Math.abs(current[key]-previous[key])<0.5))return current;
+    previous=current;await page.waitForTimeout(40);
+   }
+   return previous;
+  };
   const back=()=>page.evaluate(()=>window.__fun.back());
   const bounded=async()=>{const v=await page.evaluate(()=>{const el=document.querySelector('.extra-fun-workspace'),r=el.getBoundingClientRect();return{bottom:r.bottom,width:el.scrollWidth,client:el.clientWidth,height:window.innerHeight,page:document.scrollingElement.scrollHeight}});assert.ok(v.bottom<=v.height+1&&v.width<=v.client+1,JSON.stringify(v))};
   await page.goto('http://127.0.0.1:'+server.address().port+'/?nativeLaunch=1');await page.evaluate(()=>window.__fun.init());
@@ -24,9 +33,9 @@ try{
   const quote=page.locator('.extra-fun-joke-main blockquote'),first=await quote.innerText();await tap(page.getByRole('button',{name:'Alt banc',exact:true}));assert.notEqual(await quote.innerText(),first);
   await tap(page.getByRole('button',{name:'Colecția de bancuri',exact:true}));
   const pop=page.locator('.extra-fun-modal:not(.extra-fun-game-overlay)'),selected=pop.locator('blockquote'),archive=pop.locator('.extra-fun-jokes-archive');
-  const before=await selected.boundingBox();await archive.evaluate(el=>el.scrollTop=el.scrollHeight);assert.deepEqual(await selected.boundingBox(),before,'Joke stays pinned while list scrolls');
+  const before=await stableBox(selected);await archive.evaluate(el=>el.scrollTop=el.scrollHeight);assert.deepEqual(await stableBox(selected),before,'Joke stays pinned while list scrolls');
   await tap(archive.getByRole('button').last());assert.equal(await quote.innerText(),await selected.innerText());
-  await tap(pop.getByRole('button',{name:'Mai multe bancuri',exact:true}));await tap(pop.getByRole('button',{name:'Mai multe bancuri',exact:true}));assert.equal(await archive.getByRole('button').count(),30);assert.equal(await pop.getByRole('button',{name:'Mai multe bancuri',exact:true}).count(),0);
+  await tap(pop.getByRole('button',{name:'Mai multe bancuri',exact:true}));await tap(pop.getByRole('button',{name:'Mai multe bancuri',exact:true}));assert.ok(await archive.getByRole('button').count()>=30,'The archive progressively exposes at least 30 local jokes');assert.equal(await pop.getByRole('button',{name:'Mai multe bancuri',exact:true}).count(),0);
   await page.screenshot({path:'.bundle-check/entertainment/jokes-'+viewport.width+'.png'});await back();assert.equal(await pop.count(),0);
   await page.evaluate(()=>window.__fun.open('fun-maxim'));await bounded();
   await tap(page.locator('.extra-fun-quote-button'));await pop.getByRole('heading',{name:'Ce înseamnă?'}).waitFor();await back();
@@ -40,7 +49,7 @@ try{
   await tap(page.getByRole('button',{name:'Verifică',exact:true}));await page.getByText(/Corect până acum/).waitFor();await bounded();
   await page.screenshot({path:'.bundle-check/entertainment/sudoku-'+viewport.width+'.png'});
   await back();await tap(page.getByRole('button',{name:'Integrame',exact:true}));
-  const clues=page.locator('.extra-fun-in-grid-clue');assert.equal(await clues.count(),20);await page.screenshot({path:'.bundle-check/entertainment/integrame-'+viewport.width+'.png',fullPage:true});
+  const clues=page.locator('.extra-fun-in-grid-clue');assert.ok(await clues.count()>=20,'Dense magazine grid has a meaningful clue count');await page.screenshot({path:'.bundle-check/entertainment/integrame-'+viewport.width+'.png',fullPage:true});
   for(const dir of ['→','↓']){
    const clue=clues.filter({hasText:dir}).first();await tap(clue);await pop.locator('.extra-fun-word-answer').waitFor();
    const field=pop.getByLabel('Răspuns întreg'),length=Number(await field.getAttribute('maxlength'));

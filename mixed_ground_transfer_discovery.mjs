@@ -1,3 +1,4 @@
+import {transportRequestSignal} from './transit_deadline.mjs';
 // Independent geographic discovery of surface-transport hubs.
 // Geoapify Places supplies LOCATION candidates, never schedules, fares or
 // proof that two independently named stops are the same interchange.
@@ -65,7 +66,7 @@ export async function discoverGroundTransferCandidates(env,location,{
   url.searchParams.set('apiKey',key);
   try{
    const response=await fetcher(url,{headers:{Accept:'application/json'},
-    signal:signal?AbortSignal.any([signal,AbortSignal.timeout(6500)]):AbortSignal.timeout(6500)});
+    signal:transportRequestSignal(signal,6500)});
    if(!response.ok)return {status:'provider_http_'+response.status,items:[]};
    return {status:'candidates_only',items:normalizeGroundTransferCandidates(
     await response.json(),p,category)};

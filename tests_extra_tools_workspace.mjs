@@ -9,7 +9,7 @@ import {EXAM_LOCAL_BANK} from './exam_practice_bank.mjs';
 import {EXAM_SUBJECTS} from './exam_curriculum_europe.mjs';
 
 new vm.Script(EXTRA_TOOLS_WORKSPACE_SCRIPT,{filename:'extra-tools-workspace.js'});
-const pure=new Function(EXTRA_TOOLS_WORKSPACE_SCRIPT+';return {numbers:extraToolsNumbers,stats:extraToolsStats};')();
+const pure=new Function('window',EXTRA_TOOLS_WORKSPACE_SCRIPT+';return {numbers:extraToolsNumbers,stats:extraToolsStats};')({});
 assert.deepEqual(pure.numbers('10; 12,5; 14'),[10,12.5,14]);
 assert.deepEqual(pure.numbers('1 2 3'),[1,2,3]);
 assert.equal(pure.numbers('1+1;2'),null,'Do not evaluate code as arithmetic');

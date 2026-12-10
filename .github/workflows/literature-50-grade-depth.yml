@@ -40,12 +40,17 @@ permissions:
   contents: read
 jobs:
   grade-curriculum:
-    runs-on: ubuntu-latest
+    # The actual mobile-browser checks use Playwright 1.56, supported on Ubuntu 24.04.
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Install project and browser-test dependencies
+        run: npm install --ignore-scripts --no-audit --no-fund --no-package-lock
+      - name: Install supported Chromium
+        run: npx playwright install --with-deps chromium
       - name: Syntax checks
         run: |
           node --check literature_curriculum_europe.mjs
@@ -79,6 +84,7 @@ jobs:
           node --check tests_literature_europe_authored_material.mjs
       - name: National coverage and existing literature regressions
         run: |
+          export CHROMIUM_EXECUTABLE_PATH="$(node --input-type=module -e 'import {chromium} from "playwright";console.log(chromium.executablePath())')"
           node scripts/build_literature_profiles.mjs --verify
           node scripts/build_literature_authored_packs.mjs --verify
           node scripts/build_literature_national_packs.mjs

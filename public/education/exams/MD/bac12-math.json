@@ -201,7 +201,15 @@
      "|a + bi| = √(a² + b²)",
      "det[[a, b], [c, d]] = ad − bc"
     ],
-    "example": "log₁/₂ x > 1 ⇔ 0 < x < 1/2 (sensul se schimbă)."
+    "example": "log₁/₂ x > 1 ⇔ 0 < x < 1/2 (sensul se schimbă).",
+    "advanced": {
+     "points": [
+      "Relațiile lui Vieta: pentru x² + px + q = 0, x₁ + x₂ = −p și x₁·x₂ = q; permit rezolvarea problemelor fără calculul rădăcinilor.",
+      "Inegalitatea |x − a| < b echivalează cu a − b < x < a + b (b > 0); |x − a| ≥ b are soluția x ≤ a − b sau x ≥ a + b.",
+      "Polinoame: împărțirea P(x):(x − a) dă restul P(a) (teorema lui Bézout); x − a este factor ⇔ P(a) = 0."
+     ],
+     "example": "Dacă x₁ și x₂ sunt rădăcinile lui x² − 5x + 6 = 0, atunci 1/x₁ + 1/x₂ = (x₁+x₂)/(x₁x₂) = 5/6 — calculul prin Vieta este instantaneu."
+    }
    }
   },
   {
@@ -219,7 +227,15 @@
      "cos(a ± b) = cos a cos b ∓ sin a sin b",
      "A = ½·b·c·sin A"
     ],
-    "example": "Triunghi 7–8–13: cel mai mare unghi are cos = −1/2 ⇒ 120°."
+    "example": "Triunghi 7–8–13: cel mai mare unghi are cos = −1/2 ⇒ 120°.",
+    "advanced": {
+     "points": [
+      "Ecuația dreptei în plan: y = mx + b (m = pantă); distanța dintre două puncte A(x₁,y₁), B(x₂,y₂) este √((x₂−x₁)² + (y₂−y₁)²).",
+      "În spațiu, volumul prismei = aria bazei × înălțimea; piramida = (1/3) × aria bazei × înălțimea; cilindrul = πR²h, conul = (1/3)πR²h.",
+      "Asemănarea triunghiurilor (AA): raportul ariilor este pătratul raportului de similitudine; se aplică la umbre, înălțimi indirecte și hărți."
+     ],
+     "example": "Un triunghi dreptunghic cu catetele 6 și 8 are ipotenuza 10 (Pitagora); aria este 24, iar raza cercului înscris r = (a+b−c)/2 = 2."
+    }
    }
   },
   {
@@ -237,7 +253,15 @@
      "(uv)′ = u′v + uv′",
      "(eˣ)′ = eˣ; (ln x)′ = 1/x"
     ],
-    "example": "f(x) = x·eˣ: f′ = (x + 1)eˣ ⇒ minim în x = −1."
+    "example": "f(x) = x·eˣ: f′ = (x + 1)eˣ ⇒ minim în x = −1.",
+    "advanced": {
+     "points": [
+      "Derivata: (xⁿ)' = n·xⁿ⁻¹; f'(x) > 0 ⇔ f crește; punctele de extrem se găsesc din f'(x) = 0 cu schimbare de semn.",
+      "Limite: lim(x→∞) (ax+b)/(cx+d) = a/c; formele nedeterminate (0/0) se rezolvă prin factorizare sau conjugare.",
+      "Interpretarea derivatei: dacă s(t) este distanța, atunci s'(t) = viteza; dacă C(x) este costul, C'(x) este costul marginal."
+     ],
+     "example": "Pentru f(x) = x³ − 3x, f'(x) = 3x² − 3 = 0 la x = ±1; f' schimbă semnul de la + la − în x = −1 (maxim local) și de la − la + în x = 1 (minim local)."
+    }
    }
   },
   {
@@ -254,7 +278,15 @@
     "formulas": [
      "C(n,k) = n!/(k!(n − k)!)"
     ],
-    "example": "Termenul liber: exponentul lui x din termenul general = 0."
+    "example": "Termenul liber: exponentul lui x din termenul general = 0.",
+    "advanced": {
+     "points": [
+      "Formule: aranjamente A(n,k) = n!/(n−k)!, combinații C(n,k) = n!/(k!(n−k)!); combinațiile nu țin cont de ordine, aranjamentele da.",
+      "Probabilitatea condiționată P(A|B) = P(A∩B)/P(B); regula înmulțirii pentru evenimente independente, regula adunării pentru evenimente incompatibile.",
+      "Media, dispersia și abaterea standard descriu distribuțiile; abaterea standard mare = date răspândite în jurul mediei."
+     ],
+     "example": "Dintr-un grup de 8 elevi se aleg 3 pentru o echipă: C(8,3) = 56 de posibilități; dacă ordinea (cine este căpitan) contează, atunci A(8,3) = 336."
+    }
    }
   },
   {
@@ -268,7 +300,15 @@
      "Lasă timp pentru itemul 10 (24 de puncte)."
     ],
     "formulas": [],
-    "example": "Notă estimată după un barem de convertire orientativ (100 de puncte)."
+    "example": "Notă estimată după un barem de convertire orientativ (100 de puncte).",
+    "advanced": {
+     "points": [
+      "Strategie BAC matematică: subiectul I (grile), II (probleme de nivel mediu), III (problemă de sinteză); timpul se împarte proporțional, iar subiectul I se rezervă pentru verificare rapidă.",
+      "La fiecare problemă se scrie formula, apoi înlocuirea, apoi răspunsul; parțialele se punctează, deci merită scris orice raionament corect.",
+      "Erori frecvente: uitarea condițiilor de existență (radical ⇒ x ≥ 0, numitor ≠ 0), derivate greșite la puteri negative și răspunsuri fără unitate sau fără domeniu."
+     ],
+     "example": "Simulare: 180 de minute, 3 subiecte; se rezervă ultimele 20 de minute pentru verificarea condițiilor de existență și a calculelor elementare (acestea „costă\" cele mai multe puncte pierdute inutil)."
+    }
    }
   }
  ],
@@ -1479,5 +1519,5 @@
    "explanation": "Fețele pare sunt 2, 4, 6: 3 din 6."
   }
  ],
- "version": "4cfea1a53e71951bf01518068a3badac81873d50d47cd389959f65da81ce275f"
+ "version": "853f69950bdfe9784837e626b18745ab2517ab60e62b12dd9c279d34cd5bf7f0"
 }

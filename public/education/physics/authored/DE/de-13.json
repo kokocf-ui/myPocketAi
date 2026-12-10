@@ -3,9 +3,9 @@
  "country": "DE",
  "stage": "medium",
  "grade": "13",
- "version": "66ebc0a9eb9e244f68db703ef97bdd72e5f370c1e245c4827ba7cdd2e6e812a6",
- "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2024-11/kerncurriculum_gymnasiale_oberstufe-physik.pdf",
- "sourceTitle": "Hessisches Kerncurriculum gymnasiale Oberstufe Physik (ab 2024/25), Qualifikationsphase Q3/Q4: Quantenobjekte, Atomphysik, Kernphysik sowie Wahlthemen spezielle Relativitätstheorie und Astrophysik; eigene Materialien, kein Text aus einem Schulbuch",
+ "version": "788a3a09d0b91d42674cbd0581d6697fdedf57abacbc72d5fb34dbf4cbc7f966",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2025-10/kernkurriculum_gymnasiale_oberstufe-physik.pdf",
+ "sourceTitle": "Hessisches Kerncurriculum gymnasiale Oberstufe Physik (KCGO, Ausgabe 2024, Stand 01.08.2025), Q3: Elektromagnetische Wellen und Quantenphysik (Themenfelder Q3.1–Q3.3); Q4: Struktur von Materie, Raum und Zeit, einschließlich des verbindlichen Themenfelds Q4.1 Quantenobjekte. Die Halbjahreszuordnung ist eine thematische Orientierung; je nach Länge und Kursstruktur kann die konkrete Behandlung zwischen benachbarten Halbjahren verschoben werden. Die eigenen Materialien sind eine Ergänzung, keine vollständige Kurs- oder Abiturplanung und kein Text aus einem Schulbuch.",
  "status": "partial-original-material-independent-review-pending",
  "sourceLanguage": "de",
  "labels": [
@@ -21,19 +21,20 @@
  ],
  "units": [
   {
-   "title": "Quantenobjekte",
+   "title": "Q3.1: Elektromagnetische Wellen und optische Anwendungen",
+   "keys": [
+    "eu-year-de-medium-13-l26",
+    "eu-year-de-medium-13-l27",
+    "eu-year-de-medium-13-l28",
+    "eu-year-de-medium-13-l29"
+   ]
+  },
+  {
+   "title": "Q3.2/Q3.3: Welle-Teilchen-Dualismus und Atomvorstellungen",
    "keys": [
     "eu-year-de-medium-13-l01",
     "eu-year-de-medium-13-l02",
     "eu-year-de-medium-13-l03",
-    "eu-year-de-medium-13-l04",
-    "eu-year-de-medium-13-l05",
-    "eu-year-de-medium-13-l06"
-   ]
-  },
-  {
-   "title": "Atomphysik",
-   "keys": [
     "eu-year-de-medium-13-l07",
     "eu-year-de-medium-13-l08",
     "eu-year-de-medium-13-l09",
@@ -43,27 +44,25 @@
    ]
   },
   {
-   "title": "Kernphysik",
+   "title": "Q4.1: Quantenobjekte (verbindliches Themenfeld)",
+   "keys": [
+    "eu-year-de-medium-13-l04",
+    "eu-year-de-medium-13-l05",
+    "eu-year-de-medium-13-l06"
+   ]
+  },
+  {
+   "title": "Q4: Kernphysik, spezielle Relativität und Astrophysik",
    "keys": [
     "eu-year-de-medium-13-l13",
     "eu-year-de-medium-13-l14",
     "eu-year-de-medium-13-l15",
     "eu-year-de-medium-13-l16",
     "eu-year-de-medium-13-l17",
-    "eu-year-de-medium-13-l18"
-   ]
-  },
-  {
-   "title": "Spezielle Relativitätstheorie",
-   "keys": [
+    "eu-year-de-medium-13-l18",
     "eu-year-de-medium-13-l19",
     "eu-year-de-medium-13-l20",
-    "eu-year-de-medium-13-l21"
-   ]
-  },
-  {
-   "title": "Astrophysik",
-   "keys": [
+    "eu-year-de-medium-13-l21",
     "eu-year-de-medium-13-l22",
     "eu-year-de-medium-13-l23",
     "eu-year-de-medium-13-l24",
@@ -944,6 +943,146 @@
      "etwa 3 km",
      "2015",
      "Schwingungen der Raumzeit"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l26": {
+   "de": {
+    "title": "Elektromagnetische Wellen",
+    "theory": "Ein Schwingkreis mit offener Bauform, der Hertzsche Dipol, strahlt elektromagnetische Wellen ab. Elektrisches und magnetisches Feld schwingen senkrecht zueinander und zur Ausbreitungsrichtung; die Wellen sind transversal und polarisierbar. Sie breiten sich im Vakuum mit c ≈ 3 · 10⁸ m/s aus. Maxwell sagte sie theoretisch voraus, Hertz wies sie 1886 nach.",
+    "sample": "Ein UKW-Sender strahlt auf 100 MHz.",
+    "worked": "Die Wellenlänge beträgt λ = 3 · 10⁸ : 10⁸ m = 3 m. Eine passende Dipolantenne ist etwa 1,5 m lang.",
+    "exercises": [
+     "Berechne die Wellenlänge eines WLAN-Signals mit 5 GHz.",
+     "Zeige die Polarisation von Mikrowellen mit einem Gitter.",
+     "Wer sagte elektromagnetische Wellen voraus?",
+     "Warum hat eine Dipolantenne die halbe Wellenlänge?",
+     "Beschreibe stehende Mikrowellen vor einer Metallplatte."
+    ],
+    "test": [
+     "Was strahlt elektromagnetische Wellen ab?",
+     "Wie schwingen E- und B-Feld?",
+     "Welche Wellenlänge hat der UKW-Sender?",
+     "Wer wies elektromagnetische Wellen nach?",
+     "Sind elektromagnetische Wellen polarisierbar?"
+    ],
+    "steps": [
+     "Bestimme die Frequenz.",
+     "Danach: Wende λ = c : f an.",
+     "Bestimme die Antennenlänge.",
+     "Prüfe den Spektralbereich."
+    ],
+    "answers": [
+     "ein Hertzscher Dipol",
+     "senkrecht zueinander und zur Ausbreitung",
+     "3 m",
+     "Heinrich Hertz",
+     "ja, weil sie transversal sind"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l27": {
+   "de": {
+    "title": "Licht am Doppelspalt",
+    "theory": "Young zeigte 1802 mit dem Doppelspalt, dass Licht Welleneigenschaften hat. Hinter zwei engen Spalten entsteht auf einem Schirm ein Muster aus hellen und dunklen Streifen. Für helle Streifen gilt der Gangunterschied Δs = k · λ; für kleine Winkel folgt λ = d · a_k : (k · e), mit Spaltabstand d, Streifenabstand a_k und Schirmabstand e.",
+    "sample": "Rotes Laserlicht fällt auf einen Doppelspalt mit d = 0,2 mm; der Schirm ist 3 m entfernt, der erste helle Streifen liegt 1 cm neben der Mitte.",
+    "worked": "Es ergibt sich λ = 0,2 · 10⁻³ · 0,01 : 3 m ≈ 667 nm. Das passt zu rotem Licht.",
+    "exercises": [
+     "Bestimme die Wellenlänge eines grünen Lasers aus Messdaten.",
+     "Wie ändert sich das Muster bei kleinerem Spaltabstand?",
+     "Leite die Bedingung für helle Streifen her.",
+     "Warum braucht man kohärentes Licht?",
+     "Was bewies Youngs Experiment historisch?"
+    ],
+    "test": [
+     "Wer führte den Doppelspaltversuch zuerst durch?",
+     "Welches Muster entsteht am Doppelspalt?",
+     "Welche Wellenlänge ergibt das Beispiel?",
+     "Welche Bedingung gilt für helle Streifen?",
+     "Was zeigte der Versuch über die Natur des Lichts?"
+    ],
+    "steps": [
+     "Miss Spaltabstand, Schirmabstand und Streifenabstand.",
+     "Wende die Näherung für kleine Winkel an.",
+     "Danach: Berechne die Wellenlänge λ.",
+     "Zum Schluss: Ordne die Farbe zu."
+    ],
+    "answers": [
+     "Thomas Young",
+     "helle und dunkle Streifen",
+     "etwa 667 nm",
+     "Δs = k · λ",
+     "es hat Welleneigenschaften"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l28": {
+   "de": {
+    "title": "Das optische Gitter und Spektren",
+    "theory": "Ein optisches Gitter besteht aus sehr vielen äquidistanten Spalten. Die hellen Maxima sind schärfer und heller als beim Doppelspalt. Es gilt d · sin α_k = k · λ. Weißes Licht wird in ein Spektrum zerlegt, weil jede Wellenlänge unter einem anderen Winkel abgelenkt wird. Gitterspektrometer bestimmen so Wellenlängen sehr genau.",
+    "sample": "Ein Gitter mit 500 Strichen pro mm wird mit Licht von 589 nm beleuchtet.",
+    "worked": "Mit d = 2 µm gilt sin α₁ = 589 nm : 2000 nm ≈ 0,29, also α₁ ≈ 17°. Das zweite Maximum liegt bei etwa 36°.",
+    "exercises": [
+     "Berechne den Winkel des ersten Maximums für 450 nm an diesem Gitter.",
+     "Bis zu welcher Ordnung sieht man Maxima?",
+     "Erkläre, warum eine CD in Regenbogenfarben schimmert.",
+     "Vergleiche Gitter- und Prismenspektrum.",
+     "Bestimme die Wellenlängen einer Quecksilberdampflampe."
+    ],
+    "test": [
+     "Woraus besteht ein optisches Gitter?",
+     "Wie lautet die Gittergleichung?",
+     "Unter welchem Winkel liegt das erste Maximum im Beispiel?",
+     "Warum entsteht aus weißem Licht ein Spektrum?",
+     "Wodurch unterscheiden sich Gittermaxima von Doppelspaltmaxima?"
+    ],
+    "steps": [
+     "Bestimme die Gitterkonstante d.",
+     "Setze in d · sin α = k · λ ein.",
+     "Berechne den Winkel.",
+     "Prüfe, ob sin α kleiner als 1 ist."
+    ],
+    "answers": [
+     "aus vielen äquidistanten Spalten",
+     "d · sin α_k = k · λ",
+     "etwa 17°",
+     "jede Wellenlänge wird anders abgelenkt",
+     "sie sind schärfer und heller"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l29": {
+   "de": {
+    "title": "Interferenz an dünnen Schichten",
+    "theory": "Fällt Licht auf eine dünne Schicht, etwa eine Seifenhaut oder einen Ölfilm, wird es an der Ober- und an der Unterseite reflektiert. Die beiden Teilwellen haben einen Gangunterschied, der von Schichtdicke, Brechzahl und Wellenlänge abhängt. Je nach Dicke verstärken oder schwächen sich bestimmte Farben. Entspiegelte Brillengläser nutzen destruktive Interferenz.",
+    "sample": "Eine Seifenblase schillert in wechselnden Farben, kurz vor dem Platzen wird sie oben dunkel.",
+    "worked": "Die Schichtdicke ändert sich ständig, damit auch die verstärkten Farben. Ist sie sehr dünn, löschen sich die reflektierten Wellen aus.",
+    "exercises": [
+     "Erkläre die Farben einer Seifenhaut.",
+     "Warum schillert ein Ölfilm auf einer Pfütze?",
+     "Wie funktioniert eine Entspiegelungsschicht?",
+     "Wie dick muss eine Schicht mit n = 1,38 für 550 nm Entspiegelung sein?",
+     "Untersuche Interferenzfarben an einer Seifenhaut im Drahtrahmen."
+    ],
+    "test": [
+     "Wo wird das Licht an einer dünnen Schicht reflektiert?",
+     "Wovon hängt der Gangunterschied ab?",
+     "Warum wird die Seifenblase kurz vor dem Platzen dunkel?",
+     "Welche Interferenz nutzt eine Entspiegelung?",
+     "Warum ändern sich die Farben der Seifenblase?"
+    ],
+    "steps": [
+     "Bestimme Schichtdicke und Brechzahl.",
+     "Berechne den Gangunterschied.",
+     "Berücksichtige Phasensprünge bei der Reflexion.",
+     "Entscheide über Verstärkung oder Auslöschung."
+    ],
+    "answers": [
+     "an der Ober- und Unterseite",
+     "von Dicke, Brechzahl und Wellenlänge",
+     "die Wellen löschen sich aus",
+     "destruktive Interferenz",
+     "die Schichtdicke ändert sich"
     ]
    }
   }

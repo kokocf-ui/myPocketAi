@@ -279,7 +279,15 @@
      "b² − 4ac > 0 two roots · = 0 one · < 0 none",
      "|a| = √(x² + y² + z²)"
     ],
-    "example": "Always finish a proof with a concluding statement."
+    "example": "Always finish a proof with a concluding statement.",
+    "advanced": {
+     "points": [
+      "Algebraic fractions, partial fractions (distinct/repeated linear factors), and proof methods (direct, contradiction, induction — induction for series and divisibility).",
+      "Quadratic theory: discriminant for roots, completing the square for max/min, parametric quadratics (roots conditions in terms of parameter).",
+      "Series: arithmetic (nth = a + (n−1)d, Sn = n/2(2a + (n−1)d)), geometric (nth = arⁿ⁻¹, Sn = a(1−rⁿ)/(1−r), S∞ = a/(1−r), |r| < 1)."
+     ],
+     "example": "Proof by induction that 7ⁿ − 1 is divisible by 6: base n = 1 (6), assume for k, then 7ᵏ⁺¹ − 1 = 7(7ᵏ − 1) + 6 — both terms divisible by 6; the inductive step structure is the mark."
+    }
    }
   },
   {
@@ -296,7 +304,15 @@
     "formulas": [
      "ⁿCᵣ = n! ÷ (r!(n − r)!)"
     ],
-    "example": "Check the validity condition whenever n is negative or a fraction."
+    "example": "Check the validity condition whenever n is negative or a fraction.",
+    "advanced": {
+     "points": [
+      "Sequence types: linear/quadratic (constant first/second differences), geometric, recurrence (Fibonacci-type), and sigma notation for sums.",
+      "Modelling with sequences: growth and decay (compound interest, depreciation), and limits of recursive sequences (solve L = f(L) for convergence).",
+      "Binomial expansion (nCk aⁿ⁻ᵏ bᵏ) for positive integer n, and (1 + x)ⁿ for |x| < 1 with general n — factorial formula for coefficients."
+     ],
+     "example": "The sequence defined by uₙ₊₁ = 0.5uₙ + 3 converges to L = 6 (solve L = 0.5L + 3): iteration, limit algebra and stability (|f′(L)| < 1) in one question."
+    }
    }
   },
   {
@@ -314,7 +330,15 @@
      "sin(A ± B) = sin A cos B ± cos A sin B",
      "cos(A ± B) = cos A cos B ∓ sin A sin B"
     ],
-    "example": "Adjust the interval when solving for multiple angles like 2x or 3θ."
+    "example": "Adjust the interval when solving for multiple angles like 2x or 3θ.",
+    "advanced": {
+     "points": [
+      "Radians: arc length s = rθ, sector area ½r²θ; small angle approximations (sin θ ≈ θ, tan θ ≈ θ, cos θ ≈ 1 − θ²/2).",
+      "Identities: Pythagorean (sin² + cos² = 1, 1 + tan² = sec²), double angle (sin 2A = 2 sin A cos A; cos 2A in three forms), and Rsin(x ± α) for combining waves.",
+      "Solving equations: general solutions (sin x = k gives x = α + 2nπ, π − α + 2nπ), and transforming equations to quadratics in sin/cos/tan."
+     ],
+     "example": "Writing 3sin x + 4cos x as Rsin(x + α): R = 5, α = 0.927 rad — amplitude 5 becomes readable at once; the identity transforms a sum into one wave."
+    }
    }
   },
   {
@@ -331,7 +355,15 @@
     "formulas": [
      "aˣ = b ⟹ x = ln b ÷ ln a"
     ],
-    "example": "Reject solutions that make a logarithm of a negative number."
+    "example": "Reject solutions that make a logarithm of a negative number.",
+    "advanced": {
+     "points": [
+      "Exponential and logarithmic laws: aˣ = y ⇔ x = log_a y; ln is log base e; solving equations with unknowns in base or exponent (take logs of both sides).",
+      "Modelling: exponential growth/decay (N = N₀eᵏᵗ), half-life, Newton’s law of cooling, and logistic growth limits.",
+      "Transforming data: y = aeᵇˣ linearises to ln y = bx + ln a — using straight-line graphs to estimate constants from data."
+     ],
+     "example": "A population doubling every 5 years: N = N₀e^(0.1386t) (k = ln2/5 ≈ 0.1386); after 12 years N ≈ 2.30 N₀ — modelling, log manipulation and interpretation in one chain."
+    }
    }
   },
   {
@@ -349,7 +381,15 @@
      "Product rule: (uv)′ = u′v + uv′",
      "Quotient rule: (u/v)′ = (u′v − uv′)/v²"
     ],
-    "example": "Normal gradient = −1 ÷ tangent gradient."
+    "example": "Normal gradient = −1 ÷ tangent gradient.",
+    "advanced": {
+     "points": [
+      "Derivative toolkit: product rule (uv′ + vu′), quotient rule, chain rule (dy/dx = dy/du × du/dx); implicit differentiation for circles; parametric (dy/dx = (dy/dt)/(dx/dt)).",
+      "Applications: tangents and normals, increasing/decreasing (f′ sign), stationary points (second derivative test), modelling rates of change.",
+      "Differentiating from first principles: limit of (f(x+h) − f(x))/h — exam-cult standard for sin, x²; shows the definition behind the rules."
+     ],
+     "example": "For y = x²eˣ: product rule gives dy/dx = 2xeˣ + x²eˣ = xeˣ(2 + x); stationary points at x = 0 and x = −2, classified by y″ — the full stationary-point protocol."
+    }
    }
   },
   {
@@ -367,7 +407,15 @@
      "∫u dv = uv − ∫v du",
      "Newton–Raphson: xₙ₊₁ = xₙ − f(xₙ)/f′(xₙ)"
     ],
-    "example": "Areas below the x-axis come out negative — split the integral."
+    "example": "Areas below the x-axis come out negative — split the integral.",
+    "advanced": {
+     "points": [
+      "Techniques: standard forms, reverse chain rule (recognise f′(x)/f(x) → ln|f(x)|), substitution, by parts (∫u dv = uv − ∫v du), partial fractions for rational functions.",
+      "Definite integrals: area under curve (∫f dx), area between curves (∫(top − bottom)), and volumes of revolution (π∫y² dx).",
+      "Differential equations: separation of variables (dy/dx = ky → y = Aeᵏˣ), initial conditions determining constants — modelling context required."
+     ],
+     "example": "∫x eˣ dx by parts (u = x, dv = eˣ dx): x eˣ − ∫eˣ dx = eˣ(x − 1) + C — choosing u as the algebraic factor is the tabular trick that prevents sign errors."
+    }
    }
   },
   {
@@ -384,7 +432,15 @@
     "formulas": [
      "v = u + at · s = ut + ½at² · v² = u² + 2as · s = ½(u + v)t"
     ],
-    "example": "Draw a force diagram first."
+    "example": "Draw a force diagram first.",
+    "advanced": {
+     "points": [
+      "Constant acceleration (SUVAT), projectiles (horizontal constant, vertical g), forces with Newton’s laws (F = ma), connected particles and pulleys.",
+      "Friction (F ≤ μR, F = μR at slipping), statics and dynamics problems resolved along/perpendicular to planes.",
+      "Momentum and impulse (m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂, impulse = Δmv), coefficient of restitution (e = relative separation ÷ relative approach)."
+     ],
+     "example": "A ball dropped from 20 m rebounds with e = 0.6: first impact v = √(2 × 9.8 × 20) ≈ 19.8 m/s, rebound 11.9 m/s, height 7.2 m — restitution chained with energy loss."
+    }
    }
   },
   {
@@ -402,7 +458,15 @@
      "P(B | A) = P(A ∩ B) ÷ P(A)",
      "X̄ ~ N(μ, σ²/n)"
     ],
-    "example": "Conclusions: ‘there is (in)sufficient evidence that…’, in context."
+    "example": "Conclusions: ‘there is (in)sufficient evidence that…’, in context.",
+    "advanced": {
+     "points": [
+      "Statistical measures: variance/SD from Σx² formula, coding (mean/SD shift and scale rules), and linear interpolation for percentiles from grouped data.",
+      "Probability: conditional P(A|B) = P(A∩B)/P(B), independence (P(A∩B) = P(A)P(B)), mutually exclusive, Venn and tree representations, binomial distribution B(n, p).",
+      "Hypothesis testing: binomial tests with critical regions, significance level α, one- vs two-tailed, and stated conclusions in context."
+     ],
+     "example": "A die rolled 12 times testing fairness with 3 sixes: under H₀ (p = 1/6), P(X ≥ 3) ≈ 0.29 > 0.05 — insufficient evidence to reject fairness; the conclusion must be in context, never „accept H₀\"."
+    }
    }
   },
   {
@@ -416,7 +480,15 @@
      "Give answers to 3 significant figures unless told otherwise."
     ],
     "formulas": [],
-    "example": "The grade shown is an orientative estimate — real boundaries are set on the total of the three papers and change every year."
+    "example": "The grade shown is an orientative estimate — real boundaries are set on the total of the three papers and change every year.",
+    "advanced": {
+     "points": [
+      "Paper structure (typical Edexcel): Paper 1 pure, Paper 2 pure + stats/mechanics, Paper 3 pure + mechanics/stats — mixed-topic questions are where papers differentiate.",
+      "Maths exam technique: method marks from clear working (formula → substitution → answer), exact values (π, surds) unless decimal specified, and checking domain restrictions.",
+      "Frequent slips: chain rule omissions (forgetting inner derivative), sign errors in integration by parts, and dropping +C in indefinite integrals."
+     ],
+     "example": "Weekly mixed set: 3 pure, 2 mechanics, 2 statistics under timed conditions, then redo only the wrong ones — error-log repetition beats blanket re-reading."
+    }
    }
   }
  ],
@@ -2679,5 +2751,5 @@
    "explanation": "The critical region is the largest tail with probability below 5%."
   }
  ],
- "version": "16b71bcbc680b76d155c6ef76e1e8d1f258bc712eeed43514f11fb024a97f1ce"
+ "version": "8a364bddc571f6b9c3069ede15278a63dca5a2f47c11806ac350369c258414e1"
 }

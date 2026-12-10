@@ -80,7 +80,15 @@
     "formulas": [
      "NE = (2C + 2 − H)/2"
     ],
-    "example": "C₄H₁₀ are doi izomeri: n-butan și izobutan."
+    "example": "C₄H₁₀ are doi izomeri: n-butan și izobutan.",
+    "advanced": {
+     "points": [
+      "Izomerii: de catenă (butan/izobutan), de poziție (1-propanol/2-propanol), de funcțiune (alcool/eter), geometrici (cis/trans la alchene).",
+      "Formula moleculară vs structurală: aceeași compoziție, structuri diferite → proprietăți diferite (puncte de fierbere, reactivitate).",
+      "Nomenclatura IUPAC: cea mai lungă catenă + poziția substituenților; radicalii: metil, etil, propil."
+     ],
+     "example": "Exemplu avansat: C₄H₁₀ are doi izomeri (butan și izobutan); C₃H₈O are doi izomeri de funcțiune: 1-propanol (alcool) și etil-metil-eter — puncte de fierbere diferite."
+    }
    }
   },
   {
@@ -97,7 +105,15 @@
     "formulas": [
      "CₙH₂ₙ₊₂ + (3n+1)/2 O₂ → nCO₂ + (n+1)H₂O"
     ],
-    "example": "Arderea a 2 mol de propan consumă 10 mol O₂ (224 L)."
+    "example": "Arderea a 2 mol de propan consumă 10 mol O₂ (224 L).",
+    "advanced": {
+     "points": [
+      "Alcanii: substituție cu halogeni în lumină (CH₄ + Cl₂ → CH₃Cl + HCl); ardere completă → CO₂ + H₂O.",
+      "Alchenele: adiție (H₂, X₂, HX, H₂O); regula lui Markovnikov: H se atașează la carbonul cu mai mulți H; polimerizare prin adiție.",
+      "Alchinele: adiție în doi pași (C₂H₂ + 2Br₂ → C₂H₂Br₄); nucleul benzenului: substituție electrofilă (nitrare, sulfonare)."
+     ],
+     "example": "Exemplu avansat: C₃H₆ + HBr → CH₃CHBrCH₃ (Markovnikov: Br la carbonul mai substituit); produsul majoritar se verifică prin stabilitatea carbocationului."
+    }
    }
   },
   {
@@ -114,7 +130,15 @@
     "formulas": [
      "CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O"
     ],
-    "example": "92 g etanol (2 mol) → 120 g acid acetic teoretic; la η = 75 % → 90 g."
+    "example": "92 g etanol (2 mol) → 120 g acid acetic teoretic; la η = 75 % → 90 g.",
+    "advanced": {
+     "points": [
+      "Alcooli: oxidare (primar → aldehidă → acid; secundar → cetonă); deshidratare la alchene; esterificarea cu acizi.",
+      "Aldehide și cetone: grupa carbonil; aldehidele reduc Tollens (oglindă de argint) și Fehling (precipitat roșu); cetonele nu.",
+      "Acizi carboxilici: acizi slabi, reacționează cu baze (sare + apă), cu alcooli (esteri), cu carbonați (CO₂)."
+     ],
+     "example": "Exemplu avansat: CH₃CH₂OH --[O]--> CH₃CHO --[O]--> CH₃COOH — oxidarea în trepte a etanolului; testul Tollens pozitiv doar la aldehidă."
+    }
    }
   },
   {
@@ -131,7 +155,15 @@
     "formulas": [
      "C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂"
     ],
-    "example": "Gly–Gly: 2·75 − 18 = 132 g/mol."
+    "example": "Gly–Gly: 2·75 − 18 = 132 g/mol.",
+    "advanced": {
+     "points": [
+      "Aminoacizii: grupă amino + grupă carboxil; legătura peptidică se formează prin condensare; n aminoacizi → n−1 legături și n−1 apă.",
+      "Proteinele: structură primară (secvență), secundară (α-helix), terțiară; hidroliza întoarce aminoacizii; biuretul colorează violet.",
+      "Zaharidele: monozaharide (glucoză, fructoză), dizaharide (zaharoză), polizaharide (amidon, celuloză); amidonul + iod = albastru-închis."
+     ],
+     "example": "Exemplu avansat: un tripeptid (glicil-alanil-cisteină) are 2 legături peptide și la hidroliză dă 3 aminoacizi — bilanțul de apă verifică răspunsul."
+    }
    }
   },
   {
@@ -150,7 +182,15 @@
      "V = n·22,4 L",
      "η = m_p/m_t · 100"
     ],
-    "example": "O alchenă cu M = 56 g/mol: 14n = 56 ⇒ C₄H₈."
+    "example": "O alchenă cu M = 56 g/mol: 14n = 56 ⇒ C₄H₈.",
+    "advanced": {
+     "points": [
+      "Masa molară: suma maselor atomice (C = 12, H = 1, O = 16, N = 14); n = m/M; la gaze, V = n·22,4 L (CN).",
+      "Randamentul: % = (masa efectivă / masa teoretică)·100; reactivul limitant dictează masa produsului.",
+      "Concentrații: c = n/V (mol/L); procente m/m; diluarea păstrează numărul de moli."
+     ],
+     "example": "Exemplu avansat: 8 g CH₄ (M = 16) → n = 0,5 mol → la ardere: CH₄ + 2O₂ → CO₂ + 2H₂O → 0,5 mol CO₂ = 11,2 L (CN); verifică raportul molar 1:1."
+    }
    }
   },
   {
@@ -165,7 +205,15 @@
      "Lasă 15 minute pentru verificarea unităților."
     ],
     "formulas": [],
-    "example": "Nota estimată = (punctaj + 10) / 10."
+    "example": "Nota estimată = (punctaj + 10) / 10.",
+    "advanced": {
+     "points": [
+      "Harta reacțiilor: funcția → reactiv → produs → test de identificare.",
+      "Verifică bilanțul de atomi la fiecare ecuație; echilibrează întâi C, apoi H, apoi O.",
+      "Condițiile (temperatură, catalizator) se memorează împreună cu reacția."
+     ],
+     "example": "Exemplu avansat: pentru sinteza esterului CH₃COOC₂H₅: acid acetic + etanol, H₂SO₄ concentrat, încălzire — fiecare condiție din enunț are rol (catalizor și deshidratant)."
+    }
    }
   }
  ],
@@ -1311,5 +1359,5 @@
    "explanation": "Masa molară este suma maselor atomice din formulă."
   }
  ],
- "version": "bc091e3d75b2a29b38ce581f0c00576f317a35d8514a90f4f4a653cacd5fc740"
+ "version": "dbd6018ef8898f3866bf5e28cb442d6f7453b5d50ec064d073d4d04b6da2f393"
 }

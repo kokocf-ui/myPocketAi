@@ -12,8 +12,8 @@ import {BOTTOM_NAV_STEP_STYLE,BOTTOM_NAV_STEP_SCRIPT} from './bottom_nav_step_ui
 //  - Acasă: the six cards share the whole work area in three equal rows.
 const html=await (await app.fetch(new Request('https://example.test/'),{})).text();
 assert.ok(Buffer.byteLength(html)<8_000_000,'offline HTML stays under 8,000,000 bytes');
-const tools=html.indexOf('More tools header: [‹ step back]');
-const style=html.indexOf('Shared: ✕ (main screen) and ‹ (one step back) keep the original button height.');
+const tools=html.indexOf('html body #view-module.pocket-tools-nav.active:not(#pocket-frame-a):not(#pocket-frame-b){');
+const style=html.indexOf('html body .pocket-dock-close:not(#pocket-frame-a):not(#pocket-frame-b){');
 assert.ok(tools>0&&style>tools,'dock-page rules come after the tools rules');
 assert.ok(style<html.indexOf('</style>',style),'dock-page rules are inside a stylesheet');
 assert.equal(html.split('window.__pocketBottomNavStep=true').length,2,'dock-page script injected exactly once');

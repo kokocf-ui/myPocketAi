@@ -14,7 +14,8 @@ assert.doesNotMatch(CREATOR_SITE_SCRIPT,/completează descrierea în engleză/i)
 assert.doesNotMatch(CREATOR_SITE_AI_SCRIPT,/f\.descEn/);
 assert.match(CREATOR_SITE_AI_SCRIPT,/validateManagement\?\.\(\)/,'Managed sites require completed maintenance terms');
 globalThis.learningLabel=(ro,en)=>ro;
-const functions=new Function(EXTRA_TOOLS_WORKSPACE_SCRIPT+';return {generate:extraCreatorLocalHtml,validate:extraCreatorManagementValidate,agreement:extraCreatorManagementAgreement};')();
+const browserWindow={},browserDocument={};
+const functions=new Function('window','document',EXTRA_TOOLS_WORKSPACE_SCRIPT+';return {generate:extraCreatorLocalHtml,validate:extraCreatorManagementValidate,agreement:extraCreatorManagementAgreement};')(browserWindow,browserDocument);
 assert.equal(functions.validate({mode:'owner'}),'','Owner-admin does not require a paid maintenance contract');
 const contract={
  mode:'shared',client:'Pensiunea Aramis',creator:'Firma Demo',monthly:'45',currency:'GBP',edits:'4',

@@ -195,7 +195,15 @@
     "formulas": [
      "V = lățime · înălțime · adâncime de culoare"
     ],
-    "example": "1024 · 768 · 24 biți = 2304 KiB."
+    "example": "1024 · 768 · 24 biți = 2304 KiB.",
+    "advanced": {
+     "points": [
+      "Conversia binar–zecimal: fiecare poziție este o putere a lui 2 (…16, 8, 4, 2, 1); 1011₂ = 8+0+2+1 = 11₁₀. Hexazecimalul grupează biții câte 4 (F = 1111₂ = 15₁₀).",
+      "Complementul față de 2 reprezintă numerele negative pe 8 biți: se inversează biții și se adaugă 1; 5 = 00000101, −5 = 11111011.",
+      "Capacitatea: 1 octet = 8 biți = 256 de valori (0–255); un text de n caractere ocupă n octeți în ASCII, iar în UTF-8 caracterele românești pot ocupa 2 octeți."
+     ],
+     "example": "Pentru a stoca un număr între 0 și 1000 sunt suficienți 10 biți (2¹⁰ = 1024 valori); pe 8 biți (maxim 255) numărul 1000 s-ar depăși — criteriu de alegere a tipului."
+    }
    }
   },
   {
@@ -212,7 +220,15 @@
      "ord, chr, succ, pred, length, copy, pos."
     ],
     "formulas": [],
-    "example": "17 div 5 = 3; 17 mod 5 = 2."
+    "example": "17 div 5 = 3; 17 mod 5 = 2.",
+    "advanced": {
+     "points": [
+      "Tipurile de bază (întreg, real, boolean, șir) au operatori specifici; împărțirea întreagă (div) și restul (mod) funcționează doar cu întregi.",
+      "Conversiile implicite pierd precizie: 7/2 = 3 la întregi, 3,5 la reali; conversia explicită (cast) se folosește pentru a controla pierderea.",
+      "Matricele (tablouri bidimensionale) se parcurg cu două bucle imbricate; accesul este O(1), parcurgerea completă O(n·m)."
+     ],
+     "example": "Pentru media a n note stocate într-un tablou, se folosește un acumulator (sumă) și un contor; dacă notele sunt întregi, media se convertește la real înainte de împărțire pentru a nu pierde zecimalele."
+    }
    }
   },
   {
@@ -228,7 +244,15 @@
      "La urmărire, notează valorile variabilelor la fiecare pas."
     ],
     "formulas": [],
-    "example": "Pentru „BAC 2025”, inversul fără spații este „5202CAB”."
+    "example": "Pentru „BAC 2025”, inversul fără spații este „5202CAB”.",
+    "advanced": {
+     "points": [
+      "Structurile de control: secvență, selecție (if–else), repetiție (for/while); orice algoritm se construiește din aceste trei — principiul structurării.",
+      "Recursivitatea: o funcție se apelează pe sine cu o problemă mai mică și are un caz de bază; factorial(n) = n × factorial(n−1), factorial(0) = 1.",
+      "Complexitatea: căutarea liniară este O(n), cea binară (pe tablou sortat) O(log n); alegerea algoritmului contează la volume mari."
+     ],
+     "example": "Pentru a găsi maximul dintr-un tablou: se pornește cu primul element ca maxim curent, se parcurge restul și se actualizează când se găsește unul mai mare — O(n) comparații, nici una în plus."
+    }
    }
   },
   {
@@ -243,7 +267,15 @@
      "SQL: SELECT … FROM … WHERE … ORDER BY …."
     ],
     "formulas": [],
-    "example": "SELECT Nume FROM ELEVI WHERE Media >= 9 ORDER BY Nume;"
+    "example": "SELECT Nume FROM ELEVI WHERE Media >= 9 ORDER BY Nume;",
+    "advanced": {
+     "points": [
+      "Operațiile cu fișiere: deschidere (citire/scriere/adaugare), parcurgere linie cu linie, închidere; resursele se eliberează chiar și la erori.",
+      "Structurile de date: stiva (LIFO — ultimul intrat, primul ieșit) pentru parantezare/expresii, coada (FIFO) pentru programări, lista pentru colecții dinamice.",
+      "Validarea intrărilor: datele din fișier pot fi incomplete sau incorecte; un program robust verifică tipul și domeniul înainte de calcul."
+     ],
+     "example": "La procesarea unui fișier cu note (câte una pe linie), se citește fiecare linie, se convertește la număr, se sare peste valorile incorecte și se calculează media doar a valorilor valide."
+    }
    }
   },
   {
@@ -257,7 +289,15 @@
      "Testează mental programul pe un exemplu."
     ],
     "formulas": [],
-    "example": "Notă estimată după un barem de convertire orientativ (100 de puncte)."
+    "example": "Notă estimată după un barem de convertire orientativ (100 de puncte).",
+    "advanced": {
+     "points": [
+      "Strategie probă practică: se citește întregul enunț, se scrie pseudocodul pe hârtie, apoi se codifică; testarea cu date mici (3–5 valori) prinde majoritatea erorilor.",
+      "Cazuri de frontieră: tablou gol, un singur element, valori egale, valori negative — acestea sunt cele care „strică\" soluțiile aparent corecte.",
+      "Erori frecvente: condiții cu < în loc de ≤, bucle infinite (contor neincrementat), indexare de la 0 vs 1 și confuzia atribuirii (=) cu egalitatea (==)."
+     ],
+     "example": "Simulare: se rezolvă un subiect de tip „suma elementelor pare dintr-un tablou\" — condiția (x mod 2 = 0), acumulatorul și testul cu tabloul [1,2,3,4] (rezultat 6) confirmă soluția."
+    }
    }
   }
  ],
@@ -2525,5 +2565,5 @@
    "explanation": "rewrite creează (sau golește) fișierul și îl deschide pentru scriere."
   }
  ],
- "version": "b4cf0ac16201ed238b7b46f5ab16bb438c445698dec3880083d75db04ae205c7"
+ "version": "a7ddf76b1fbeb60dd2ad844af5de7fefc750974ba50b8fbc855960ce75a8b1e4"
 }

@@ -152,6 +152,7 @@ test('Worker uses verified GPS country, blocks transborder and never falls back 
 test('Oracle image packages the full local import closure',()=>{
  const docker=readFileSync('oracle-romania-transport/Dockerfile','utf8');
  const copy=docker.split('\n').find(l=>l.startsWith('COPY '));
+ assert.match(copy,/^COPY --chown=10001:10001 /,'Docker flags must precede source filenames');
  const pending=['ro_urban_server.mjs'],seen=new Set();
  while(pending.length){const f=pending.pop();if(seen.has(f))continue;seen.add(f);assert.ok(copy.includes(f),f+' missing from image');
   for(const m of readFileSync(f,'utf8').matchAll(/from ['"]\.\/([^'"]+)['"]/g))pending.push(m[1]);

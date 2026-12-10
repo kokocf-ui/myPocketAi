@@ -1,0 +1,934 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "AT",
+ "stage": "medium",
+ "grade": "10",
+ "version": "2c8e284a65e10015b70edb305be3907d4729349aa0db921601242b5b6e60fb5b",
+ "source": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008568",
+ "sourceTitle": "Lehrplan der allgemeinbildenden höheren Schulen, Oberstufe (BGBl. Nr. 88/1985 i. d. F. BGBl. II Nr. 219/2016), Pflichtgegenstand Geographie und Wirtschaftskunde, 6. Klasse (10. Schulstufe): Räume und Regionen der Erde: Europa als Wirtschaftsraum, die Erdteile Amerika, Afrika, Asien und Ozeanien im Vergleich, Österreich als Wirtschaftsstandort, Weltwirtschaft in Zahlen. Kapitelabfolge nach dem approbierten Schulbuch global 6, Geographie und Wirtschaftskunde (Elisabeth Dittrich, Johannes Dorfinger, Christian Fridrich, Bettina Fuhrmann u. a.; öbv, Wien), Schulbuchnummer 180816, approbiert mit Bescheid des BMB vom 13. Juni 2017 (GZ BMBF-5.018/0050-IT/3/2016) gemäß Lehrplan 2017 für die 6. Klasse der AHS-Oberstufe; eigene Materialien, kein Text aus dem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Österreich · Geographie und Wirtschaftskunde · 6. Klasse AHS-Oberstufe (10. Schulstufe)",
+  "Wir lernen",
+  "Eigenes Beispiel",
+  "Erklärung",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach Lehrplan und Schulbuch-Abfolge, keine offizielle Reifeprüfungsaufgabe und kein Text aus dem Schulbuch.",
+  "Wenn Sie es nicht verstanden haben: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn Sie fertig sind)"
+ ],
+ "units": [
+  {
+   "title": "Europa als Wirtschaftsraum",
+   "keys": [
+    "eu-year-at-medium-10-l01",
+    "eu-year-at-medium-10-l02",
+    "eu-year-at-medium-10-l03",
+    "eu-year-at-medium-10-l04",
+    "eu-year-at-medium-10-l05"
+   ]
+  },
+  {
+   "title": "Die Erdteile im Vergleich",
+   "keys": [
+    "eu-year-at-medium-10-l06",
+    "eu-year-at-medium-10-l07",
+    "eu-year-at-medium-10-l08",
+    "eu-year-at-medium-10-l09",
+    "eu-year-at-medium-10-l10",
+    "eu-year-at-medium-10-l11",
+    "eu-year-at-medium-10-l12"
+   ]
+  },
+  {
+   "title": "Österreich als Wirtschaftsstandort",
+   "keys": [
+    "eu-year-at-medium-10-l13",
+    "eu-year-at-medium-10-l14",
+    "eu-year-at-medium-10-l15",
+    "eu-year-at-medium-10-l16",
+    "eu-year-at-medium-10-l17",
+    "eu-year-at-medium-10-l18"
+   ]
+  },
+  {
+   "title": "Weltwirtschaft in Zahlen",
+   "keys": [
+    "eu-year-at-medium-10-l19",
+    "eu-year-at-medium-10-l20",
+    "eu-year-at-medium-10-l21",
+    "eu-year-at-medium-10-l22",
+    "eu-year-at-medium-10-l23",
+    "eu-year-at-medium-10-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-at-medium-10-l01": {
+   "de": {
+    "title": "Europa gliedern: Staaten, Staatenverbund und Nachbarschaft",
+    "theory": "Europa umfasst rund 50 Staaten und über 450 Millionen Menschen und wird in Nord-, Süd-, Ost- und Westeuropa sowie Osteuropa gegliedert. Politisch prägt die Europäische Union den Kontinent: 27 Mitgliedstaaten teilen Binnenmarkt, Teile der Wirtschafts- und Währungspolitik, während Länder wie die Schweiz oder Norwegen über bilaterale Verträge eingebunden sind. Nachbarregionen im Süden (Nordafrika) und Osten (Ostpartnerchaft) sind eng per Handel, Migration und Energie verflochten. Die Gliederung nach Staaten, Sprachen und Wirtschaftsleistung macht Europa zum vielfältigsten, aber auch am stärksten verflochtenen Kontinent.",
+    "sample": "Ein Pendler wohnt in Slowenien und arbeitet in Österreich; die Grenze überschreitet er täglich ohne Kontrolle (eigenes Beispiel).",
+    "worked": "Das Beispiel zeigt die Wirkung des Schengen-Raums: Grenzkontrollen entfallen für den Alltag, Waren und Dienstleistungen zirkulieren im Binnenmarkt – Europa ist damit ein Raum enger Verflechtung geworden.",
+    "exercises": [
+     "Unterscheide Süd-, Nord-, Ost- und Westeuropa nach Lage und Wirtschaftsleistung.",
+     "Wie viele Mitgliedstaaten hat die Europäische Union aktuell?",
+     "Welche Staaten stehen außerhalb der EU, sind aber eng eingebunden?",
+     "Was regelt der Schengen-Raum im Alltag der Menschen?",
+     "Ordne drei Nachbarstaaten Österreichs ihrer europäischen Region zu."
+    ],
+    "test": [
+     "Wie viele Staaten hat Europa ungefähr?",
+     "Wie viele Mitgliedstaaten zählt die EU?",
+     "Wie nennt man den Raum ohne Binnengrenzkontrollen?",
+     "Welches Land hat die EU 2016 per Referendum verlassen?",
+     "Wie nennt man die enge Verflechtung von Wirtschaft und Politik über Staaten hinweg?"
+    ],
+    "steps": [
+     "Zeichne eine schematische Gliederung Europas ein.",
+     "Vergleiche EU-Mitglieder und Nachbarn außerhalb.",
+     "Prüfe Folgen von Binnenmarkt und Währungsunion.",
+     "Bewerte die Europäische Union als Wirtschaftsraum.",
+     "Achtung: Europa und die EU sind nicht deckungsgleich – Norwegen, die Schweiz und die Ukraine gehören zu Europa, aber nicht zur Union."
+    ],
+    "answers": [
+     "Rund 50 Staaten.",
+     "27.",
+     "Der Schengen-Raum (Freiheit von Kontrollen an den Binnengrenzen).",
+     "Das Vereinigte Königreich (Großbritannien).",
+     "Die europäische Integration (enge Verflechtung von Wirtschaft und Politik)."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l02": {
+   "de": {
+    "title": "Die Europäische Union: Institutionen und der Binnenmarkt",
+    "theory": "Die EU arbeitet nach dem Prinzip geteilter Gewalten: Der Europäische Rat legt die politischen Leitlinien fest, das Europäische Parlament wird direkt gewählt und stimmt über Gesetze ab, die Europäische Kommission schlägt Gesetze vor und wacht über die Verträge, der Europäische Gerichtshof entscheidet über Rechtsstreitigkeiten. Wichtigstes wirtschaftliches Projekt ist der Binnenmarkt mit den vier Freiheiten: freier Waren-, Dienstleistungs-, Kapital- und Personenverkehr. Wer Waren im Binnenmarkt verkauft, braucht keine zusätzlichen Zölle oder unterschiedlichen Produktnormen – das senkt Kosten und stärkt den Wettbewerb.",
+    "sample": "Ein Möbelhändler in Wien liefert ohne Zölle nach Polen; die CE-Kennzeichnung genügt für den Verkauf in allen Mitgliedstaaten (eigenes Beispiel).",
+    "worked": "Die einheitliche Normung spart Prüfungen und Grenzformalitäten: ohne Binnenmarkt wären unterschiedliche nationale Vorschriften Handelshemmnisse mit direkten Preisfolgen für Konsumenten.",
+    "exercises": [
+     "Welche vier Institutionen der EU und ihre Aufgaben sind zentral?",
+     "Was sind die vier Freiheiten des Binnenmarkts?",
+     "Welches Verfahren beschließt EU-Gesetze gemeinsam von Parlament und Rat?",
+     "Welche Rolle spielt der EuGH?",
+     "Prüfe an einem Alltagsprodukt, welche EU-Normen sichtbar werden."
+    ],
+    "test": [
+     "Wie nennt man die direkt gewählte Versammlung der EU?",
+     "Wie nennt man die Behörde, die EU-Recht initiiert und überwacht?",
+     "Wie viele Freiheiten hat der Binnenmarkt?",
+     "Was ist ein Zoll?",
+     "Welches Kürzel steht für die CE-Kennzeichnung?"
+    ],
+    "steps": [
+     "Ordne den EU-Organen ihre Funktionen zu.",
+     "Welchen Nutzen bringen einheitliche Normen?",
+     "Unterscheide Binnenmarkt und Zollunion.",
+     "Bewerte Vor- und Nachteile der Rechtssetzung auf EU-Ebene.",
+     "Achtung: Der Binnenmarkt gilt nicht vollständig für alle Mitgliedstaaten – Irland und Dänemark haben Ausnahmen, etwa beim Steuer- und Rechtsraum."
+    ],
+    "answers": [
+     "Das Europäische Parlament.",
+     "Die Europäische Kommission.",
+     "Vier (Waren-, Dienstleistungs-, Kapital- und Personenverkehr).",
+     "Eine Abgabe auf Waren an der Grenze (Einfuhrzoll).",
+     "CE (Conformité Européenne)."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l03": {
+   "de": {
+    "title": "Der Euroraum und die Europäische Zentralbank",
+    "theory": "20 Länder der EU nutzen den Euro als Gemeinschaftswährung, verwaltet von der Europäischen Zentralbank (EZB) in Frankfurt am Main. Die EZB verfolgt mit dem Primärziel Preisstabilität und setzt die Leitzinsen: Niedrige Zinsen stimulieren Kredit und Konjunktur, hohe Zinsen bremsen Inflation. Der Euro als Reserve- und Handelswährung erleichtert grenzüberschreitenden Handel und schützt vor Wechselkursrisiken; zugleich verliert ein Land mit der Währungsunion die eigene Geld- und Wechselkurspolitik. Die Stabilitäts- und Wachstumspakt regelt Budgetgrenzen, und der ESM dient als Rettungsschirm bei Staatsschuldenkrisen.",
+    "sample": "Eine Reisende zahlt in Italien, Spanien und Österreich mit derselben Währung; der Preisvergleich ohne Wechselkursänderung ist dadurch unmittelbar möglich (eigenes Beispiel).",
+    "worked": "Preistransparenz und entfallende Umtauschkosten sind handfeste Vorteile; die gemeinsame Geldpolitik verlangt aber, dass unterschiedliche Konjunkturlagen mit anderen Instrumenten als dem Wechselkurs ausgeglichen werden.",
+    "exercises": [
+     "Welche Aufgabe hat die EZB primär?",
+     "Wie viele Länder verwenden den Euro?",
+     "Welche Wirkung haben Leitzinsänderungen auf Kredite und Sparen?",
+     "Welche Nachteile hat ein Land ohne eigene Währungspolitik?",
+     "Was regelt der Stabilitäts- und Wachstumspakt?"
+    ],
+    "test": [
+     "In welcher Stadt sitzt die EZB?",
+     "Wie nennt man das oberste Preisstabilitätsziel der EZB?",
+     "Wie nennt man die Währung der Eurozone?",
+     "Welcher Rettungsschirm schützt Euro-Länder bei Schuldenkrisen?",
+     "Wie heißt die europäische Zentralbank auf englisch abgekürzt?"
+    ],
+    "steps": [
+     "Prüfe Auftrag und Instrumente der Geldpolitik.",
+     "Vergleiche Vor- und Nachteile der Währungsunion.",
+     "Ordne Leitzins, Inflation und Kreditschlagkraft zueinander.",
+     "Bewerte nationale Spielräume ohne eigene Währung.",
+     "Achtung: Die EZB darf Staaten nicht direkt finanzieren – der Ankauf von Staatsanleihen am Sekundärmarkt ist an Bedingungen gebunden."
+    ],
+    "answers": [
+     "Frankfurt am Main.",
+     "Die Preisstabilität (dauerhaft niedrige Inflation).",
+     "Der Euro.",
+     "Der Europäische Stabilitätsmechanismus (ESM).",
+     "ECB (European Central Bank)."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l04": {
+   "de": {
+    "title": "Mobilität in Europa: Arbeit, Bildung und Wanderung",
+    "theory": "Binnenmarkt und EU-Bürgerrechte ermöglichen freien Personenverkehr: EU-Bürger dürfen in jedem Mitgliedstaaten arbeiten, studieren und leben; Abschlüsse und Berufsqualifikationen werden gegenseitig anerkannt. Programme wie Erasmus+ fördern Austausch von Studierenden und Lehrenden; entsandte Arbeitnehmerinnen und Arbeitnehmer unterliegen dem Prinzip gleicher Lohn für gleiche Arbeit am selben Arbeitsplatz. Zugleich wandern Menschen auch außerhalb der EU nach Europa – aus Arbeitssuche, Familienzusammenführung oder Schutzgründen. Mobilität bringt Fachkräfte und kulturellen Austausch, wirft aber auch Fragen nach sozialer Absicherung, Wohnraum und Integration auf.",
+    "sample": "Eine Studentin aus Österreich verbringt ein Semester in Portugal und lässt sich die anrechneten ECTS-Lehrveranstaltungen an der Heimatuniversität anerkennen (eigenes Beispiel).",
+    "worked": "Die Anerkennung von Leistungen ist die Voraussetzung für gelingenden Austausch: Ohne transparente Kreditpunktesysteme blieben Mobilitätspläne ohne praktische Wirkung.",
+    "exercises": [
+     "Welche Rechte haben EU-Bürger in anderen Mitgliedstaaten?",
+     "Wie funktioniert das Erasmus+-Programm?",
+     "Was bedeutet gegenseitige Anerkennung von Abschlüssen?",
+     "Welche Rolle spielt die Arbeitnehmerfreizügigkeit für den Arbeitsmarkt?",
+     "Werte vier Gründe für Migration innerhalb und nach Europa."
+    ],
+    "test": [
+     "Wie nennt man das Recht, in jedem EU-Staat zu arbeiten und zu leben?",
+     "Welches Programm fördert Bildungsaustausch in Europa?",
+     "Wie nennt man gleichen Lohn für gleiche Arbeit am selben Ort?",
+     "Welche Einheit misst studienleistungsbezogene Punkte?",
+     "Welche EU-Agentur koordiniert die Arbeitsvermittlung europaweit?"
+    ],
+    "steps": [
+     "Prüfe rechtliche Grundlagen der Freizügigkeit.",
+     "Analysiere Chancen für Arbeit und Bildung.",
+     "Werte soziale Spannungen durch Mobilität.",
+     "Entwickle ein eigenes Austausch- oder Arbeitsplankonzept.",
+     "Achtung: Freizügigkeit gilt für EU-Bürger und begünstigte Drittstaaten – für andere Herkunftsländer gelten Visums- und Aufnahmeregelungen."
+    ],
+    "answers": [
+     "Die Niederlassungsfreiheit und die Freizügigkeit der Arbeitnehmer.",
+     "Erasmus+ (und andere EU-Programme).",
+     "Die gegenseitige Anerkennung von Zeugnissen.",
+     "Die ECTS-Leistungspunkte.",
+     "Die Europäische Arbeitsagentur (EURES)."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l05": {
+   "de": {
+    "title": "Brexit und die Zukunft der europäischen Integration",
+    "theory": "2016 entschied sich das Vereinigte Königreich per Referendum für den Austritt aus der EU; zum 31. Jänner 2020 verließ es die Union (Handelsabkommen zum 1. Jänner 2021). Brexit zeigte, wie eng Wirtschaft, Lieferketten und Rechte verwoben waren: Zollformalitäten, Registrierungen für Händler und Visumsfragen für Reisende kehrten zurück, Nordirland wurde zum besonderen Fall mit Warenkontrollen in der irischen See. Zugleich stärkte der Austritt den Zusammenhalt der verbleibenden 27 und öffnete Debatten über die Zukunft der Integration: engere politische Union, erweiterte Währungszusammenarbeit oder stärkere Eigenständigkeit der Staaten.",
+    "sample": "Ein britisches Autozulieferwerk bestellte Teile aus der EU; seit 2021 braucht jede Lieferung Zollpapiere, was Lager und Kosten erhöhte (eigenes Beispiel).",
+    "worked": "Die Rückkehr von Handelshemmnissen veranschaulicht den Wert des Binnenmarkts – und dass politische Austrittsentscheidungen unmittelbar zu Preis- und Organisationskosten in der Wirtschaft führen.",
+    "exercises": [
+     "Wann trat das Vereinigte Königreich aus der EU aus?",
+     "Welche wirtschaftlichen Folgen hatte der Brexit für Handel und Verkehr?",
+     "Warum ist Nordirland ein Sonderfall des Austritts?",
+     "Welche Zukunftsszenarien diskutiert die EU nach dem Brexit?",
+     "Prüfe die Auswirkungen des Brexit auf ein konkretes österreichisches Exportunternehmen."
+    ],
+    "test": [
+     "In welchem Jahr fand das Brexit-Referendum statt?",
+     "Wann endete die Übergangsphase nach dem EU-Austritt?",
+     "Wie nennt man den Handelsvertrag zwischen UK und EU ab 2021?",
+     "Wie viele Mitgliedstaaten hat die EU seit dem Austritt?",
+     "Welche Meerenge trennt Großbritannien vom europäischen Festland?"
+    ],
+    "steps": [
+     "Rekonstruiere den Austrittsprozess und seine Termine.",
+     "Werte wirtschaftliche Folgen für Handel und Arbeitsmarkt.",
+     "Analysiere den Nordirland-Sonderfall.",
+     "Bewerte integrationspolitische Zukunftsoptionen.",
+     "Achtung: Der EU-Austritt des Vereinigten Königreichs betrifft nicht die EFTA und nicht die Schweiz – beide sind weiter mit der EU verbunden, aber nie Mitglied gewesen."
+    ],
+    "answers": [
+     "2016.",
+     "Zum 1. Jänner 2021.",
+     "Das Handels- und Kooperationsabkommen (TCA).",
+     "27 (der verbleibenden Mitgliedstaaten).",
+     "Der Ärmelkanal (English Channel)."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l06": {
+   "de": {
+    "title": "Nordamerika: Vereinigte Staaten, Kanada und Mexiko",
+    "theory": "Nordamerika reicht von der Arktis bis zum Tropengürtel und umfasst die USA als größte Volkswirtschaft des Kontinents, Kanada mit reichen Rohstoffen und Mexiko als aufstrebendes Produktionsland. Die NAFTA bzw. Nachfolge USMCA verbindet die drei Märkte zu einem der größten Handelsräume der Erde. Prägend sind Great Plains und Mississippi-Einzug, die Rocky Mountains, die Great Lakes und die Megacity-Regionen an Ost- und Westküste. Herausforderungen sind Einkommensunterschiede, Migrationsfragen an der Südgrenze, Hurricanes im Golf von Mexiko und der starke Energieverbrauch pro Kopf.",
+    "sample": "Ein US-Unternehmen verlagert Teile der Montage nach Mexiko; fertige Bauteile überqueren die Grenze mehrfach, bevor das Endprodukt verkauft wird (eigenes Beispiel).",
+    "worked": "Das Beispiel zeigt die nordamerikanische Arbeitsteilung: Design und Forschung im Norden, Montage im Süden – NAFTA/USMCA hat diese Ketten entstanden lassen und politisch stabilisiert.",
+    "exercises": [
+     "Welche drei großen Staaten Nordamerikas mit ihren Hauptstädten gibt es?",
+     "Welche Bedeutung hat der Mississippi für Landwirtschaft und Verkehr?",
+     "Wie verbinden NAFTA/USMCA die drei Volkswirtschaften?",
+     "Welche Umweltprobleme treffen die Golfküste regelmäßig?",
+     "Untersuche die Wirtschaftsstrukturen der USA, Kanadas und Mexikos."
+    ],
+    "test": [
+     "Wie nennt man den größten See Nordamerikas?",
+     "Welches Gebirge durchzieht den Westen des Kontinents?",
+     "Wie heißt der Nachfolgevertrag der NAFTA?",
+     "Welche tropischen Wirbelstürme treffen regelmäßig die Golfküste?",
+     "Wie viele Bundesstaaten haben die USA?"
+    ],
+    "steps": [
+     "Ordne Staaten, Hauptstädte und Räume zu.",
+     "Analysiere Handelsverflechtung im NAFTA-Raum.",
+     "Vergleiche Wirtschaftsstrukturen der drei Länder.",
+     "Bewerte Umwelt- und Sozialkonflikte.",
+     "Achtung: Kanada ist flächenmäßig zweitgrößtes Land der Erde, hat aber nur rund 40 Millionen Einwohner – die Bevölkerung konzentriert sich im Süden nahe der US-Grenze."
+    ],
+    "answers": [
+     "Die Großen Seen (v. a. der Oberste See).",
+     "Die Rocky Mountains.",
+     "Der USMCA (United States-Mexico-Canada Agreement).",
+     "Hurricanes, Sturmfluten und Ölkatastrophen.",
+     "50."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l07": {
+   "de": {
+    "title": "Lateinamerika: Süd- und Mittelamerika zwischen Ressourcen und Urbanisierung",
+    "theory": "Lateinamerika umfasst über 30 Staaten mit spanisch- und portugiesischsprachiger Prägung; Brasilien ist die größte Volkswirtschaft, Argentinien und Chile wichtige Agrar- und Rohstoffexporteure. Die Region vereint gewaltige Rohstoffreichtümer (Erdöl in Venezuela und Mexiko, Erze in Chile und Brasilien, Soja und Rindfleisch in Argentinien und Brasilien) mit hoher Urbanisierung: Über 80 Prozent der Menschen leben in Städten, viele in Großraum-Slums wie favelas. Armutsbekämpfung, Ungleichheit, politische Instabilität und Klimafolgen (Trockenheit, Überschwemmungen) prägen die Entwicklungsagenda, während Handels- und Investitionsbeziehungen zu China wachsen.",
+    "sample": "Ein chinesisches Unternehmen baut in Peru eine Erzmine und eine Bahnstrecke zum Hafen; Chile exportiert Kupfer nach China in große Mengen (eigenes Beispiel).",
+    "worked": "Der Rohstoffboom verbindet Lateinamerika eng mit Asien, bringt aber Volatilität: Fällt der Rohstoffpreis, geraten Staatshaushalte und Investitionspläne unter Druck.",
+    "exercises": [
+     "Welche drei großen Staaten Lateinamerikas mit Hauptstädten sind wichtig?",
+     "Welche Rohstoffe sind für Chile, Venezuela und Brasilien zentral?",
+     "Was bedeutet die hohe Urbanisierung für Siedlungsstruktur?",
+     "Welche Klimafolgen treffen die Region besonders?",
+     "Prüfe die Bedeutung chinesischer Investitionen für einen Andenstaat."
+    ],
+    "test": [
+     "Wie nennt man die Armenviertel in brasilianischen Städten?",
+     "Welches Land exportiert am meisten Kupfer?",
+     "Wie viele Prozent der Lateinamerikaner leben in Städten?",
+     "Welcher tropische Regenwald liegt überwiegend in Brasilien?",
+     "Wie heißt die größte Stadt Südamerikas?"
+    ],
+    "steps": [
+     "Ordne die Staaten auf einer Karte zu.",
+     "Vergleiche Rohstoffstruktur und Exportabhängigkeit.",
+     "Analysiere städtische Armutsprobleme.",
+     "Bewerte Chancen und Risiken des Rohstoffbooms.",
+     "Achtung: Lateinamerika ist nicht mit Südamerika identisch – Mittelamerika und die Karibik gehören dazu, Mexiko oft schon zu Nordamerika."
+    ],
+    "answers": [
+     "Favelas und informelle Siedlungen.",
+     "Chile.",
+     "Über 80 Prozent der Bevölkerung lebt in Städten.",
+     "Der Amazonas-Regenwald.",
+     "São Paulo (Brasilien)."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l08": {
+   "de": {
+    "title": "Afrika: Bevölkerungswachstum, Rohstoffe und Aufbruch",
+    "theory": "Afrika umfasst 54 Staaten und rund 1,4 Milliarden Menschen; die Bevölkerung wächst weltweit am schnellsten, die Bevölkerungspyramide hat eine breite Basis. Im Norden dominieren Wüsten und Mittelmeerstaaten, in der Sahelzone Trockenheit, östlich die Großen Seen und das Ostafrikanische Grabensystem, südlich die gemäßigteren Zonen Südafrikas. Reiche Bodenschätze (Kobalt und Coltan in der DR Kongo, Erdöl in Nigeria und Angola, Diamanten und Platin) stehen neben extremer Armut und oft schwacher Infrastruktur. Gleichzeitig wachsen Städte wie Lagos, Nairobi und Addis Abeba dynamisch, Mobile Banking und erneuerbare Energien schaffen neue Entwicklungspfade.",
+    "sample": "Ein Kleinbetrieb in Kenia verkauft Produkte über ein Mobiltelefon-Bezahlsystem, ohne je eine Bankfiliale besucht zu haben (eigenes Beispiel).",
+    "worked": "M-Pesa und vergleichbare Dienste zeigen, wie digitale Technologie Infrastruktlücken überspringt: Zahlungen, Kredite und Versicherungen werden mobil abgewickelt, was Handel und Sparen erstmals breit zugänglich macht.",
+    "exercises": [
+     "Welche vier großen Regionen Afrikas mit ihren Kennzeichen gibt es?",
+     "Warum wächst die Bevölkerung Afrikas so schnell?",
+     "Welche Rolle spielen Kobalt und Coltan für die Weltwirtschaft?",
+     "Wie wirken sich Mobile-Banking-Dienste auf Entwicklung aus?",
+     "Prüfe am Beispiel Kenias die Chancen digitaler Wirtschaft."
+    ],
+    "test": [
+     "Wie viele Staaten hat Afrika?",
+     "In welchem Land liegt die größte Ölproduktion Afrikas?",
+     "Welches Mineral wird für Akkus und Elektronik aus der DR Kongo gefördert?",
+     "Wie nennt man die größte Stadt Nigerias?",
+     "Welches afrikanische Land ist durch Mobile Banking (M-Pesa) bekannt?"
+    ],
+    "steps": [
+     "Gliedere Afrika nach Großräumen.",
+     "Welche demografischen Treiber des Wachstums gibt es?",
+     "Bewerte Rohstoffe als Chance und Abhängigkeit.",
+     "Analysiere digitale Entwicklungssprünge.",
+     "Achtung: Afrika ist kein einheitlicher Kontinent – Nord- und Südafrika unterscheiden sich klimatisch, wirtschaftlich und sprachlich stark vom zentralen Afrika."
+    ],
+    "answers": [
+     "54 Staaten.",
+     "Nigeria.",
+     "Kobalt und Coltan (auch Kupfer).",
+     "Lagos.",
+     "Kenia (bekannt durch M-Pesa)."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l09": {
+   "de": {
+    "title": "Asien: China und Japan als Industrieländer, Indien als aufsteigender Gigant",
+    "theory": "Asien ist der bevölkerungsreichste und flächenmäßig größte Kontinent. China ist nach dem Kaufkraftvergleich die größte Volkswirtschaft der Erde und die „Werkbank der Welt“ mit hochentwickelten Exportzentren; Japan und Südkorea zählen zu den technologisch führenden Industrieländern. Indien mit über 1,4 Milliarden Menschen verbindet rasches Wachstum, IT-Dienstleistungen und einen großen Agrarsektor; Südasien insgesamt steht vor der Herausforderung, Millionen Menschen aus Armut zu heben. Präsent sind auch hochmoderne Stadtstaaten wie Singapur und der Wohlstand der Golfstaaten, der auf Erdöl beruht. Die Region trägt den größten Anteil an globalen Emissionen und ist zugleich am stärksten von Klimafolgen betroffen.",
+    "sample": "Ein indischer Softwareentwickler erarbeitet für ein europäisches Unternehmen Lösungen im Offshore-Modell; die Zeitverschiebung ermöglicht rund um die Uhr Weiterarbeit (eigenes Beispiel).",
+    "worked": "Dienstleistungsexporte zeigen Indiens Stärke: Bildung und Sprache schaffen internationale Wettbewerbsfähigkeit, während die Industrialisierung in anderen asiatischen Ländern über Exportmärkte erfolgte.",
+    "exercises": [
+     "Vergleiche die Wirtschaftswege Chinas, Japans und Indiens.",
+     "Welche Rolle spielt der Export als Wachstumsmotor Ostasiens?",
+     "Warum ist Indiens IT-Sektor international wettbewerbsfähig?",
+     "Welche Klimarisiken treffen Südasien besonders?",
+     "Untersuche die Bedeutung von „Made in China 2025“ für den Handel."
+    ],
+    "test": [
+     "Welches Land hat die größte Bevölkerung der Erde gemeinsam mit China?",
+     "Wie nennt man Chinas Rolle als größter Exporteur von Fertigwaren?",
+     "Welche Stadt Indiens ist als IT-Metropole bekannt?",
+     "Welche Klimafolgen treffen Bangladesch besonders?",
+     "Welches ostasiatische Land ist Weltmarktführer bei Automobil- und Elektronikmarken?"
+    ],
+    "steps": [
+     "Vergleiche drei Wirtschaftsmodelle der Region.",
+     "Analysiere Handelsbeziehungen und Abhängigkeiten.",
+     "Bewerte Wachstum und soziale Folgen.",
+     "Prüfe Klima- und Bevölkerungsrisiken.",
+     "Achtung: Asien umfasst weit mehr als China, Japan und Indien – der Nahe Osten, Südostasien und Zentralasien haben eigene Wirtschafts- und Klimaprobleme."
+    ],
+    "answers": [
+     "Indien (Neu-Delhi).",
+     "Die Exportindustrie / die Weltfabrik.",
+     "Bangalore (Bengaluru).",
+     "Überflutung, Zyklone und Hitzebelastung.",
+     "China."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l10": {
+   "de": {
+    "title": "Russland und der Nahe Osten: Energie, Konflikte und Verflechtung",
+    "theory": "Russland erstreckt sich über elf Zeitzonen und besitzt die größten Erdgas- und Erdölreserven der Erde; Energieexporte nach Europa und Asien sind ein zentrales Machtinstrument. Der Nahe Osten (Saudi-Arabien, Iran, Irak, Vereinigte Arabische Emirate) konzentriert einen großen Teil der weltweiten Erdölreserven, das regionale Klima ist überwiegend trocken und Wasser knapp. Politische Konflikte, Sanktionen und die Umstrukturierung hin zu erneuerbaren Energien verändern die Region; parallel wächst die Bevölkerung und die Städte wie Dubai oder Riad diversifizieren ihre Wirtschaft. Für Europa bedeutet die Abhängigkeit von russischem Gas nach der Ukraine-Krise einen beschleunigten Umbau der Energieversorgung.",
+    "sample": "Nach Krieg und Sanktionen verlagerte Europa Gasimporte auf LNG aus anderen Ländern und beschleunigte den Ausbau von Wind und Solar (eigenes Beispiel).",
+    "worked": "Die Energiekrise zeigt geopolitische Verflechtung: Energie wird zum Instrument der Außenpolitik, und Empfängerländer reagieren mit Diversifizierung, Effizienz und Erneuerbaren.",
+    "exercises": [
+     "Welche Energiemengen besitzen Russland und der Nahe Osten?",
+     "Wie wirken sich Sanktionen auf Energiehandel aus?",
+     "Warum ist Wasser in der Golfregion so kritisch?",
+     "Welche Maßnahmen ergriffen EU-Länder nach der Energiekrise?",
+     "Prüfe die Bedeutung der Straße von Hormus für den Ölhandel."
+    ],
+    "test": [
+     "Welches Land hat die größten Erdgasreserven der Erde?",
+     "Wie nennt man flüssig verflüssigtes Erdgas im Transport?",
+     "Welche Meerenge ist für den Ölexport des Persischen Golfs zentral?",
+     "Welche Inselstaatengruppe ist besonders vom Meeresspiegelanstieg bedroht?",
+     "Wie nennt man die Reduktion von Abhängigkeiten durch mehrere Lieferanten?"
+    ],
+    "steps": [
+     "Ordne Energievorkommen und Exportwege.",
+     "Analysiere geopolitische Instrumente.",
+     "Bewerte Transformationsdruck auf Energiewirtschaften.",
+     "Entwickle ein Sicherheitskonzept für Energieempfänger.",
+     "Achtung: Russland liegt geografisch überwiegend in Asien – für die europäische Geographie wird es dennoch oft als europäisches Land behandelt, wegen Politik und Wirtschaftsraum."
+    ],
+    "answers": [
+     "Russland.",
+     "Flüssiggas (LNG).",
+     "Die Straße von Hormus.",
+     "Die kleinen Pazifikstaaten (Atolle wie Tuvalu und Kiribati).",
+     "Die Diversifizierung."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l11": {
+   "de": {
+    "title": "Australien und Ozeanien: Kontinent, Inseln und Klima",
+    "theory": "Australien ist zugleich Staat und Kontinent: Die Wüste und Halbwüste des Inneren prägen das Land, die fruchtbaren Randzonen im Südosten und Südwesten tragen Bevölkerung und Landwirtschaft. Die Nachbarstaaten Neuseeland und die Inselstaaten des Pazifik (Fidschi, Papua-Neuguinea, Salomonen) bilden Ozeanien mit enormer maritimer Ausdehnung. Herausforderungen sind Dürren und Buschfeuer, die Ausbeutung der Korallenriffe (Great Barrier Reef) und die besonders hohe Verletzlichkeit kleiner Inselstaaten durch den Meeresspiegelanstieg. Wirtschaftlich zählen Bergbau (Eisen, Kohle, Gold), Landwirtschaft und Dienstleistungen; zudem ist die Region stark auf Handelsbeziehungen zu China angewiesen.",
+    "sample": "Nach einer Dürreperiode erleidet Australien großflächige Buschfeuer; die Feuer zerstören Lebensräume, bedrohen Städte und setzen gewaltige CO₂-Mengen frei (eigenes Beispiel).",
+    "worked": "Buschfeuer und Korallenbleiche zeigen die Klimasensibilität der Region: Schon heute treten Extremereignisse häufiger auf, und der Schaden wächst mit jeder Erwärmungsstufe.",
+    "exercises": [
+     "Unterscheide Australien und Neuseelen nach Lage und Klima.",
+     "Welche Rolle spielen die Inselstaaten des Pazifik?",
+     "Warum sind kleine Inselstaaten vom Meeresspiegelanstieg besonders betroffen?",
+     "Welche Rohstoffe prägen die australische Exportwirtschaft?",
+     "Prüfe die Klimawirkungen von Buschfeuern und Korallenbleiche."
+    ],
+    "test": [
+     "Wie nennt man das große Riff vor der Ostküste Australiens?",
+     "Welches Meer trennt Australien von Asien?",
+     "Welche Hauptstadt hat Australien?",
+     "Welches Nachbarland Australiens im Ozeanien besteht aus zwei Inseln?",
+     "Wie nennt man die Abhängigkeit von einzelnen Exportmärkten?"
+    ],
+    "steps": [
+     "Gliedere Ozeanien nach Inselgruppen.",
+     "Welche Klima- und Naturgefahren hat die Region?",
+     "Bewerte Rohstoffexport und Handelsabhängigkeit.",
+     "Analysiere Anpassungsstrategien kleiner Inselstaaten.",
+     "Achtung: Ozeanien umfasst Tausende Inseln und den größten Ausschließlichen Wirtschaftsraum der Erde – Landfläche und Meeresträume stehen in keinem Verhältnis."
+    ],
+    "answers": [
+     "Das Great Barrier Reef.",
+     "Die Timorsee / die Arafurasee.",
+     "Canberra (nicht Sydney).",
+     "Neuseeland.",
+     "Die Exportabhängigkeit (Einzel-Abhängigkeit)."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l12": {
+   "de": {
+    "title": "Die Antarktis: Forschung statt Ausbeutung",
+    "theory": "Die Antarktis ist der kälteste, windigste und trockenste Kontinent, bedeckt von einer Eisschicht, die rund 90 Prozent des Süßwassers der Erde speichert. Kein Staat besitzt das Gebiet: Der Antarktisvertrag von 1959 sichert Friedensnutzung, wissenschaftliche Forschungsfreiheit und ein Verbot von Waffen und bergbaulicher Ausbeutung. Forschungsstationen mehrerer Länder untersuchen Eisschmelze, Klimaarchive in Bohrlöchern und einzigartige Ökosysteme wie Krill und Pinguine. Der Antarktisvertrag begrenzt territoriale Ansprüche und macht die Region zu einem Modell internationaler Kooperation – bei steigendem Interesse an Ressourcen und Schifffahrtsrouten durch das Schmelzwasser.",
+    "sample": "In einer Forschungsstation werden aus Eisbohrkernen Jahrtausende Klimaveränderungen rekonstruiert; die Daten fließen in globale Klimamodelle ein (eigenes Beispiel).",
+    "worked": "Eiskerne sind Zeitarchive: Schicht für Schicht eingelagerte Luft und Staub erlauben die Rekonstruktion von Temperatur und Atmosphärenzusammensetzung weit vor der Messzeit.",
+    "exercises": [
+     "Welche besonderen Klimaverhältnisse herrschen in der Antarktis?",
+     "Was regelt der Antarktisvertrag von 1959?",
+     "Warum ist das Süßwasser der Antarktis so bedeutend?",
+     "Welche Forschungsfragen stehen im Mittelpunkt?",
+     "Werte die Frage, ob Bergbau in der Antarktis erlaubt werden sollte."
+    ],
+    "test": [
+     "Wie nennt man den kältesten Kontinent der Erde?",
+     "In welchem Jahr trat der Antarktisvertrag in Kraft?",
+     "Welches Tier gilt als Leitart der antarktischen Nahrungskette?",
+     "Wie viele Prozent des Süßwassers der Erde speist das antarktische Eisschild?",
+     "Wie nennt man die internationale wissenschaftliche Zusammenarbeit in der Antarktis?"
+    ],
+    "steps": [
+     "Wie sind die Naturbedingungen der Antarktis?",
+     "Erläutere den Rechtsrahmen des Vertrags.",
+     "Prüfe Forschungsergebnisse und ihre Bedeutung.",
+     "Diskutiere Zukunftsszenarien mit Schutz und Nutzung.",
+     "Achtung: Die Antarktis ist kein Eisblock ohne Leben – in den sommerlichen Küstengebieten leben Krill, Pinguine und Robben in produktiven Nahrungsketten."
+    ],
+    "answers": [
+     "Die Antarktis.",
+     "1959.",
+     "Der Krill (Grundlage der Nahrungskette).",
+     "Rund 90 Prozent.",
+     "Die Antarktiskooperation (der Antarktisvertrag)."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l13": {
+   "de": {
+    "title": "Standortfaktoren: Warum Wirtschaft in Österreich ansässig ist",
+    "theory": "Standortfaktoren erklären, warum Betriebe sich an bestimmten Orten ansiedeln. Nahfaktoren umfassen Arbeitskräfte (Qualifikation, Lohnkosten), Kapital, Rohstoffe, Infrastruktur und den Markt in der Nähe; Fernfaktoren zählen Klima, Natur, Bildungslandschaft, Forschung und politische Rahmenbedingungen wie Rechtssicherheit und Steuern. Österreich punktet mit gut ausgebildeten Fachkräften, zentraler Lage im EU-Binnenmarkt, hoher Infrastrukturqualität und Forschungsuniversitäten; hohe Lohnkosten und ein enger Arbeitsmarkt sind dagegen Belastungen. Betriebe reagieren mit Spezialisierung, hoher Automatisierung und Verlagerung einzelner Stufen in Länder mit niedrigeren Kosten.",
+    "sample": "Ein Maschinenbauunternehmen in Oberösterreich fertigt hochspezialisierte Anlagen, verlegt aber einfache Baugruppen nach Mitteleuropa (eigenes Beispiel).",
+    "worked": "Die Arbeitsteilung folgt Standortfaktoren: Im Inland bleiben Wertschöpfung und Entwicklung, wo Fachwissen und Zulieferernetze den Ausschlag geben – die Kostenfrage entscheidet über die restlichen Stufen.",
+    "exercises": [
+     "Unterscheide Nah- und Fernfaktoren mit je drei Beispielen.",
+     "Welche Standortvorteile hat Österreich im EU-Binnenmarkt?",
+     "Welche Standortnachteile erwachsen aus hohen Lohnkosten?",
+     "Wie reagieren Betriebe auf ungünstige Standortfaktoren?",
+     "Prüfe einen Betrieb deiner Region nach zentralen Standortfaktoren."
+    ],
+    "test": [
+     "Wie nennt man die Gesamtheit aller günstigen Standortbedingungen?",
+     "Welcher Faktor umfasst Ausbildung und Fachkräftequalität?",
+     "Welches Land zieht bei niedrigen Lohnkosten Betriebe an?",
+     "Wie nennt man die verlagerte Fertigung ins Ausland?",
+     "Welcher Standortvorteil entsteht aus der Lage Österreichs in der Mitte Europas?"
+    ],
+    "steps": [
+     "Sammle Standortfaktoren für einen eigenen Betrieb.",
+     "Vergleiche zwei Standorte nach Faktoren.",
+     "Analysiere Verlagerungsentscheidungen.",
+     "Entwickle Standortargumente für die eigene Region.",
+     "Achtung: Standortfaktoren verändern sich – früher zählte Kohle und Wasser, heute zählen Wissen, Glasfaser und Lebensqualität."
+    ],
+    "answers": [
+     "Nahfaktoren und Fernfaktoren.",
+     "Die Bildungslandschaft und Qualifikation der Arbeitskräfte.",
+     "Länder mit niedrigen Lohnkosten (z. B. Südosteuropa und Asien).",
+     "Die Verlagerung ins Ausland (Outsourcing).",
+     "Die zentrale EU-Lage."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l14": {
+   "de": {
+    "title": "Branchenstruktur: Industrie, Tourismus und Dienstleistungen",
+    "theory": "Österreichs Wirtschaft wird von Dienstleistungen dominiert – über zwei Drittel der Beschäftigten arbeiten in Handel, Gesundheit, Bildung, Finanzdienstleistungen und Verwaltung. Die Industrie konzentriert sich auf Maschinen- und Anlagenbau, Elektrotechnik, Chemie und Lebensmittel; die Bauwirtschaft folgt konjunkturabhängig. Der Tourismus ist mit Millionen Übernachtungen ein wichtiger Standortfaktor, besonders in den Alpen und in Wien. Landwirtschaft und Forstwirtschaft beschäftigen zwar wenige, prägen aber Landschaft und Regionalentwicklung. Die Branchenstruktur spiegelt sich in der Arbeitsplatzverteilung zwischen den Bundesländern und in der Spezialisierung auf Qualitätsexporte.",
+    "sample": "Ein oberösterreichischer Sensorikhersteller exportiert in über 60 Länder; gleichzeitig sichert eine Klinikkette Tausende Arbeitsplätze im Gesundheitsbereich (eigenes Beispiel).",
+    "worked": "Das Beispiel zeigt die zwei Seiten der Struktur: exportorientierte Industrie bringt Devisen, die wachsenden Dienstleistungen binden die meisten Beschäftigten im Inland.",
+    "exercises": [
+     "Welche Anteile haben Dienstleistungen, Industrie und Landwirtschaft an der Beschäftigung?",
+     "Welche drei wichtigen Industriezweige Österreichs gibt es?",
+     "Welche Bedeutung hat der Tourismus für die Regionen?",
+     "Wie unterscheiden sich die Bundesländer in ihrer Branchenstruktur?",
+     "Prüfe die Branche deiner Eltern oder Bekannten im Strukturvergleich."
+    ],
+    "test": [
+     "Wie viel Prozent der Beschäftigten arbeiten in Dienstleistungen (Größenordnung)?",
+     "In welchem Bundesland ist die Automobilzulieferindustrie besonders stark?",
+     "Wie viele Übernachtungen zählt der österreichische Tourismus ungefähr?",
+     "Welcher Zweig beschäftigt in Österreich die wenigsten Menschen, prägt aber die Landschaft?",
+     "Wie nennt man den Anteil eines Wirtschaftszweigs an der Gesamtwertschöpfung?"
+    ],
+    "steps": [
+     "Differenziere die drei Wirtschaftssektoren.",
+     "Ordne Branchen den Bundesländern zu.",
+     "Analysiere Beschäftigungseffekte.",
+     "Bewerte Spezialisierung und Verwundbarkeit.",
+     "Achtung: Sektoranteile beziehen sich auf Beschäftigung und Wertschöpfung – ein kleiner Sektor kann trotzdem exportstärker sein als ein großer."
+    ],
+    "answers": [
+     "Über zwei Drittel in Dienstleistungen, rund ein Fünftel Industrie, wenig Landwirtschaft.",
+     "In Oberösterreich und Niederösterreich (Zuliefercluster).",
+     "Rund 150 Millionen (Größenordnung).",
+     "Die Landwirtschaft (und Forstwirtschaft).",
+     "Der Sektoranteil."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l15": {
+   "de": {
+    "title": "Verkehr und Infrastruktur: Öffentlicher Verkehr und Logistik",
+    "theory": "Österreich liegt im Kreuzungspunkt europäischer Verkehrsachsen: Nord-Süd (Brenner, Tauern) und Ost-West (Semmering, Burgenland) verbinden die Hafenräume Nord- und Süditaliens mit Deutschland und dem Osten. Das Schienennetz mit Railjet und regionalen Verbindungen, die Autobahnen und die Donau als Wasserstraße bilden das Rückgrat; der Flughafen Wien ist Drehkreuz für Passagiere und Fracht. Herausforderungen sind Staus an Alpentransit, Lärm, Emissionen und die Feinstaubbelastung in Tälern. Verkehrspolitisch versucht Österreich mit Ausbau des ÖPNV, Schiene statt Straße, Maut und Verkehrsvermeidung, die Balance zwischen Mobilität und Umwelt zu halten.",
+    "sample": "Ein Spediteur wählt für Güter von Hamburg nach Italien die Bahn über den Brenner statt der LKW-Strecke; Lärm und CO₂ je Tonne sinken deutlich (eigenes Beispiel).",
+    "worked": "Modal Shift – die Verlagerung auf umweltfreundlichere Verkehrsmittel – ist das Kerninstrument alpiner Verkehrspolitik; nur mit Kapazität und Zuverlässigkeit der Bahn gelingt die Umstellung.",
+    "exercises": [
+     "Welche Verkehrsachsen kreuzen sich in Österreich?",
+     "Welche Rolle spielen Brenner und Semmering?",
+     "Welche Verkehrsmittel bilden den Hauptverkehr im Gütertransport Österreichs?",
+     "Welche Maßnahmen senken Verkehrsemissionen?",
+     "Prüfe den eigenen Schulweg nach Sicherheit, Emissionen und Alternativen."
+    ],
+    "test": [
+     "Wie nennt man den Alpenübergang zwischen Österreich und Italien im Westen?",
+     "Welcher Fluss bildet eine internationale Wasserstraße durch Österreich?",
+     "Wie nennt man die Verlagerung von Verkehr auf Schiene?",
+     "Welches Verkehrsmittel verursacht pro Tonne am wenigsten CO₂ im Güterverkehr?",
+     "Welche Maßnahmen senken Verkehrsemissionen am wirksamsten?"
+    ],
+    "steps": [
+     "Zeichne die Hauptachsen auf einer Karte ein.",
+     "Vergleiche Verkehrsmittel nach Kosten und Emissionen.",
+     "Analysiere Konflikte in Alpentalen.",
+     "Entwickle Verbesserungsvorschläge für den eigenen Schulweg.",
+     "Achtung: Die Alpentäler sind enge Transportkorridore – jede zusätzliche Lkw-Fahrt wirkt sich stärker aus als in flachen Regionen."
+    ],
+    "answers": [
+     "Der Brenner.",
+     "Die Donau.",
+     "Der Modal Shift (Verlagerung auf die Schiene).",
+     "Die Eisenbahn (Schiene).",
+     "ÖPNV-Ausbau, Schiene, Maut und Verkehrsvermeidung."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l16": {
+   "de": {
+    "title": "Arbeitsmarkt und Berufsbildung",
+    "theory": "Der österreichische Arbeitsmarkt zeichnet sich durch hohe Beschäftigung, eine geringe Arbeitslosigkeit im EU-Vergleich und zugleich offene Stellen in vielen Branchen aus. Prägend ist das duale Bildungssystem: Berufsschule und Lehrbetrieb verbinden sich zu einer Lehre, die über 50 Prozent der Jugendlichen absolvieren; Berufsschulen, höhere Schulen und Universitäten bilden alternative Wege. Herausforderungen sind der Fachkräftemangel in Handel, Handwerk, Pflege und Technik, die älter werdende Belegschaft, Lohnunterschiede zwischen den Regionen und die Folgen der Digitalisierung auf Tätigkeiten. Weiterbildung, Umschulung und Zuwanderung qualifizierter Menschen sollen die Lücken schließen.",
+    "sample": "Eine Lehrbetrieb bildet Metalltechnikerin aus; nach der Lehrabschlussprüfung führt die Berufsmatura den Weg zur Hochschule weiter (eigenes Beispiel).",
+    "worked": "Das duale System verbindet Theorie und Praxis und senkt die Einstiegshürden für Jugendliche; der berufliche Abschluss bleibt aber lebenslang durch Weiterbildung ergänzungsbedürftig.",
+    "exercises": [
+     "Wie funktioniert die duale Berufsausbildung?",
+     "Welche Bedeutung hat die Lehrabschlussprüfung?",
+     "Welche Branchen klagen über Fachkräftemangel?",
+     "Wie wirkt sich die Alterung der Belegschaft auf den Arbeitsmarkt aus?",
+     "Entwickle einen eigenen Bildungs- und Berufsweg mit drei Stationen."
+    ],
+    "test": [
+     "Wie nennt man die Kombination aus Lehrbetrieb und Berufsschule?",
+     "Wie viel Prozent der Jugendlichen beginnen eine Lehre (Größenordnung)?",
+     "Welcher Sektor braucht besonders viele Pflegekräfte?",
+     "Wie nennt man die Weiterqualifizierung im Erwerbsleben?",
+     "Welches Zentralorgan verhandelt Löhne in Österreich?"
+    ],
+    "steps": [
+     "Wie unterscheiden sich die Ausbildungsgänge?",
+     "Vergleiche Lehre, Berufsmatura und Hochschulweg.",
+     "Analysiere Fachkräftelücken.",
+     "Leite einen eigenen Ausbildungsplan ab.",
+     "Achtung: Ein Lehrabschluss ist kein Endpunkt – ohne Weiterbildung verlieren Qualifikationen mit technischem Wandel an Wert."
+    ],
+    "answers": [
+     "Lehrbetrieb und Berufsschule parallel.",
+     "Rund die Hälfte bis etwas mehr.",
+     "Der Gesundheits- und Pflegesektor.",
+     "Die Weiterbildung / das lebenslange Lernen.",
+     "Die Sozialpartner (Gewerkschaften und Arbeitgeberverbände)."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l17": {
+   "de": {
+    "title": "Räumliche Wirtschaftsstruktur der Bundesländer",
+    "theory": "Die neun Bundesländer unterscheiden sich deutlich in Wirtschaftskraft und Struktur: Wien mit Dienstleistungen, Verwaltung und Tourismus hat das höchste Bruttoinlandsprodukt pro Kopf; Niederösterreich und Oberösterreich profitieren von Industrie und Agglomeration rund um Wien und Linz; die Alpenländer Tirol, Salzburg, Kärnten und Vorarlberg leben stark von Tourismus und spezialisierter Industrie, das Burgenland von Landwirtschaft und grenzüberschreitender Wirtschaft. Die Raumordnung folgt dem Prinzip der Gleichwertigkeit der Lebensbedingungen; Förderungen und Infrastruktur sollen Regionen mit geringer Zentrenfunktion stärken. Gleichzeitig zieht die Agglomeration Österreichs Fachkräfte und Investitionen an – ein Spannungsfeld zwischen Dynamik und Ausgleich.",
+    "sample": "Ein Forschungszentrum in Wien verlagert ein Labor nach Niederösterreich, wo Fläche und Förderungen günstiger sind, während die Zentrale in der Stadt bleibt (eigenes Beispiel).",
+    "worked": "Die Zentralisierung von Hochschulen und Spitzenmedizin in Wien steht gegen dezentrale Lebensqualität – Standortpolitik versucht, mit Teilstandorten und Infrastruktur beides zu verbinden.",
+    "exercises": [
+     "Vergleiche Wien und ein Bergland nach Wirtschaftsleistung und Struktur.",
+     "Welche Rolle spielen Agglomerationen rund um Wien und Linz?",
+     "Was schreibt die Raumordnung hinsichtlich gleichwertiger Lebensbedingungen vor?",
+     "Welche Förderinstrumente stärken periphere Regionen?",
+     "Prüfe die Wirtschaftsstruktur deines Bundeslandes anhand von drei Kennzahlen."
+    ],
+    "test": [
+     "Welches Bundesland hat das höchste BIP pro Kopf?",
+     "Wie nennt man das Wachstumsgebiet rund um die Bundeshauptstadt?",
+     "Wie viele Bundesländer hat Österreich?",
+     "Welches Bundesland ist geografisch am kleinsten?",
+     "Welcher Sektor dominiert in den Alpenländern?"
+    ],
+    "steps": [
+     "Ordne Wirtschaftszweige den Bundesländern zu.",
+     "Vergleiche Kennzahlen der Wirtschaftsleistung.",
+     "Analysiere Zentralisierung und Ausgleich.",
+     "Bewerte Fördermaßnahmen für den eigenen Raum.",
+     "Achtung: BIP pro Kopf misst nicht Lebensqualität – Wohnkosten, Freizeit und Umweltqualität fehlen in der Rechnung."
+    ],
+    "answers": [
+     "Wien.",
+     "Die Agglomeration (Metropolregion Wien).",
+     "Neun.",
+     "Wien (das flächenmäßig kleinste Bundesland).",
+     "Tourismus und spezialisierte Industrie."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l18": {
+   "de": {
+    "title": "Forschung, Innovation und Bildung als Standortfaktor",
+    "theory": "Wissen und Innovation sind der wichtigste Standortfaktor moderner Volkswirtschaften. Österreich investiert über ein Prozent des BIP in Forschung und Entwicklung, getragen von Universitäten, der Österreichischen Forschungsförderungsgesellschaft (FFG), technologischen Instituten wie AIT und dem Kompetenzzentrum Österreichische Industrieanlagen. Patente und Publikationen messen den Ertrag; Hochschulabsolventinnen und Absolventen speisen den Fachkräftemarkt. Der internationale Vergleich zeigt, dass Spitzenländer wie Schweden und Südkorea deutlich mehr investieren – Forschungsintensität korreliert mit Produktivität und Exportfähigkeit. Gleichzeitig braucht es Transfer: Erst wenn Erkenntnisse in Produkte und Prozesse gelangen, wirken sie sich auf Wohlstand und Beschäftigung aus.",
+    "sample": "Ein Spin-off-Unternehmen einer Universität bringt ein Sensorik-Verfahren aus der Grundlagenforschung in den Markt; Patente sichern die Investition, Exporte schaffen neue Arbeitsplätze (eigenes Beispiel).",
+    "worked": "Das Beispiel illustriert den Innovationspfad: Grundlagenforschung, Anwendung, Patent, Markteintritt – ohne Transfer bleiben wissenschaftliche Ergebnisse wirkungslos, ohne Grundlagenforschung fehlt die nächste Innovation.",
+    "exercises": [
+     "Wie viel Prozent des BIP investiert Österreich in Forschung und Entwicklung?",
+     "Welche Einrichtungen fördern angewandte Forschung in Österreich?",
+     "Woran misst man den Ertrag von Forschung?",
+     "Welche Rolle spielt der Transfer von Wissen in die Wirtschaft?",
+     "Vergleiche die Forschungsintensität Österreichs mit Schweden und Südkorea."
+    ],
+    "test": [
+     "Wie nennt man den Anteil des BIP, der in Forschung und Entwicklung fließt?",
+     "Welche Förderagentur begleitet Forschungsprojekte in Österreich?",
+     "Wie nennt man die rechtliche Absicherung einer technischen Erfindung?",
+     "Wie nennt man die Gründung eines Unternehmens aus der Hochschule?",
+     "Welche Universität Österreichs hat die längste Tradition (gegründet 1365)?"
+    ],
+    "steps": [
+     "Prüfe F&E-Ausgaben nach Sektoren (Staat, Unternehmen).",
+     "Analysiere den Weg von der Idee zum Produkt.",
+     "Bewerte Bildung als langfristigen Standortfaktor.",
+     "Entwickle eine eigene Innovationsidee mit Transferweg.",
+     "Achtung: Hohe Forschungsausgaben garantieren keinen Wohlstand – entscheidend sind auch Bildungsqualität, Unternehmertum und die Bereitschaft, Ideen in den Markt zu tragen."
+    ],
+    "answers": [
+     "Rund 1 Prozent (etwas darüber).",
+     "Die FFG, Universitäten, technologische Institute und das AIT.",
+     "Das Patent.",
+     "Das Spin-off (die Ausgründung aus der Hochschule).",
+     "Die Universität Wien."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l19": {
+   "de": {
+    "title": "Bruttoinlandsprodukt und volkswirtschaftliche Kennzahlen",
+    "theory": "Das Bruttoinlandsprodukt (BIP) misst den Wert aller Güter und Dienstleistungen, die innerhalb eines Jahres in einem Land erzeugt werden. Pro Kopf gerechnet zeigt es den Wohlstandsstand, veränderte Preise werden über Preisindizes bereinigt (reales BIP). Weitere zentrale Kennzahlen sind die Arbeitslosenquote, das Preisniveau (Inflation), die Außenhandelsbilanz und die Staatsschuldenquote. Internationale Vergleiche nutzt die Kaufkraftparität, denn ein Dollar in den USA bringt weniger als in vielen Entwicklungsländern. Kennzahlen helfen, Konjunktur und Entwicklung einzuschätzen, sagen aber wenig über Verteilung und Umweltqualität aus.",
+    "sample": "Das BIP Österreichs wächst um 1,5 Prozent nominal, die Inflation beträgt 2 Prozent – real bleiben rund ein halbes Prozent Wohlstandszuwachs (eigenes Beispiel).",
+    "worked": "Nominale und reale Werte auseinanderzuhalten ist zentral: Erst die Bereinigung um Preise zeigt, ob tatsächlich mehr produziert wurde oder nur höhere Preise bezahlt wurden.",
+    "exercises": [
+     "Wie definiert man das Bruttoinlandsprodukt?",
+     "Worin unterscheiden sich nominales und reales BIP?",
+     "Welche Kennzahl misst die Kaufkraft unterschiedlicher Währungen?",
+     "Welche vier Kennzahlen beschreiben die wirtschaftliche Lage?",
+     "Prüfe, warum BIP pro Kopf die Verteilung ausblendet."
+    ],
+    "test": [
+     "Wie nennt man den Wert aller in einem Jahr erzeugten Güter und Dienstleistungen?",
+     "Welches Verfahren bereinigt Werte um Preisveränderungen?",
+     "Wie nennt man das Verhältnis von Staatsschulden zum BIP?",
+     "Wie viele Prozent der Erwerbsfähigen gelten laut Statistik als arbeitslos?",
+     "Welcher Index misst die Preisentwicklung für Konsumenten?"
+    ],
+    "steps": [
+     "Definiere die wichtigsten Volkswirtschaftsgrößen.",
+     "Interpretiere Wachstums- und Preisdaten.",
+     "Vergleiche Länder mit Kaufkraftparität.",
+     "Bewerte Grenzen der BIP-Rechnung.",
+     "Achtung: Das BIP zählt auch Katastrophenfolgen als Wertschöpfung – Nachbau nach Unwettern erhöht das BIP, obwohl Wohlstand verloren ging."
+    ],
+    "answers": [
+     "Das Bruttoinlandsprodukt (BIP).",
+     "Die Inflationsbereinigung (deflaktierte Werte).",
+     "Die Staatsschuldenquote.",
+     "Die Arbeitslosenquote.",
+     "Der Verbraucherpreisindex (VPI)."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l20": {
+   "de": {
+    "title": "Inflation, Zinsen und die Kaufkraft des Geldes",
+    "theory": "Inflation beschreibt eine allgemeine, anhaltende Preissteigerung; gemessen wird sie am Verbraucherpreisindex. Ursachen liegen auf der Angebotsseite (Energiepreise, Rohstoffe, Lohnkosten) und der Nachfrageseite (Kreditgeld, Steigerung der Kaufkraft). Geld verliert bei 3 Prozent Inflation nach etwa 23 Jahren die Hälfte seiner Kaufkraft. Die EZB steuert über den Leitzins die Kreditkosten: Höhere Zinsen dämpfen Nachfrage und Preise, niedrige Zinsen fördern Investitionen. Für Sparerinnen und Sparer bedeutet negative Realzinsen Kaufkraftverlust, für Schuldner entlastende Schuldenabbau bei steigenden Einkommen.",
+    "sample": "Ein Sparkonto mit 1 Prozent Zinsen bei 3 Prozent Inflation verliert real 2 Prozent jährlich an Kaufkraft (eigenes Beispiel).",
+    "worked": "Rechnerisch ist der Realzins Nominalzins minus Inflation; das Beispiel zeigt, warum sichere Guthaben in Inflationszeiten schrumpfen und warum Geldpolitik Preisstabilität oberstes Ziel hat.",
+    "exercises": [
+     "Was versteht man unter Inflation und wie wird sie gemessen?",
+     "Welche beiden großen Ursachenbereiche hat Inflation?",
+     "Wie wirkt sich der Leitzins der EZB auf die Wirtschaft aus?",
+     "Was bedeutet der Realzins für Sparer und Schuldner?",
+     "Berechne die Kaufkraft nach fünf Jahren bei 2 Prozent jährlicher Inflation."
+    ],
+    "test": [
+     "Wie nennt man eine anhaltende allgemeine Preissteigerung?",
+     "Welche Geldfunktion leidet bei hoher Inflation am stärksten?",
+     "Wie berechnet man den Realzins?",
+     "Wie viele Prozent Kaufkraft verliert Geld bei 100 Prozent Inflation über eine Periode?",
+     "Welches Organ bestimmt den Leitzins im Euroraum?"
+    ],
+    "steps": [
+     "Analysiere Preisentwicklung nach Sektoren.",
+     "Vergleiche Geldpolitik-Wirkungen.",
+     "Rechne Realzins und Kaufkraftverlust.",
+     "Bewerte Folgen für unterschiedliche Gruppen.",
+     "Achtung: Inflation trifft Menschen mit geringem Vermögen stärker, weil Bargeld und Sparguthaben den größeren Teil ausmachen – wohlhabende Haushalte halten Sachwerte."
+    ],
+    "answers": [
+     "Die Inflation (Verbraucherpreisindex).",
+     "Die Wertaufbewahrungsfunktion des Geldes.",
+     "Nominalzins minus Inflation (Realzins).",
+     "Etwa die Hälfte (die Kaufkraft halbiert sich).",
+     "Die Europäische Zentralbank (EZB)."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l21": {
+   "de": {
+    "title": "Die Konjunktur: Aufschwung, Überhitzung, Abschwung, Erholung",
+    "theory": "Die Konjunktur beschreibt die Schwankungen der Wirtschaftstätigkeit um einen langfristigen Trend. Im Aufschwung steigen Produktion, Beschäftigung und Investitionen; Überhitzung zeigt sich in Engpässen, steigenden Preisen und Löhnen; im Abschrumpfen sinken Aufträge und die Arbeitslosigkeit steigt; die Erholung folgt über erneute Nachfrage. Gemessen wird die Konjunktur am BIP-Wachstum, Auftragsindizes, Industrieproduktion und Stimmungsindizes. Gegenläufige Effekte wie Sparneigung im Abschwung können die Krise vertiefen (paradoxes Sparen); deshalb greifen automatische Stabilisatoren (Arbeitslosengeld, Steuern) und Konjunkturpakete des Staates ein.",
+    "sample": "Nach einem Einbruch beschleunigt eine Abschlagsentwicklung für Investitionen die Erholung; gleichzeitig füllen sich die Arbeitslosenkasse erst verzögert (eigenes Beispiel).",
+    "worked": "Automatische Stabilisatoren federn Schwankungen ab, ohne neue Gesetze: Steuereinnahmen sinken mit der Konjunktur, Sozialausgaben steigen – das stabilisiert das Einkommen der Haushalte.",
+    "exercises": [
+     "Wie ordnen sich die vier Konjunkturphasen aneinander?",
+     "Welche Indikatoren zeigen die Konjunkturlage an?",
+     "Was bewirkt das paradoxe Sparen?",
+     "Welche Rolle spielen automatische Stabilisatoren?",
+     "Prüfe an aktuellen Daten, in welcher Phase sich die österreichische Wirtschaft befindet."
+    ],
+    "test": [
+     "Wie nennt man den Abschwung der Wirtschaftstätigkeit?",
+     "Welches Gut ist das zentrale Konjunkturaggregat?",
+     "Wie nennt man geld- und finanzpolitische Gegenmaßnahmen in der Krise?",
+     "Welches Phänomen beschreibt, dass mehr Sparen die Gesamtnachfrage senkt?",
+     "Wie nennt man das langfristige Wachstumstrend der Wirtschaft?"
+    ],
+    "steps": [
+     "Ordne die Konjunkturphasen chronologisch.",
+     "Interpretiere Indikatoren und Frühindikatoren.",
+     "Analysiere Wechselwirkungen von Konjunktur und Arbeitsmarkt.",
+     "Bewerte fiskalische Stabilisierung.",
+     "Achtung: Konjunkturschwankungen sind normal – erst dauerhafte Stagnation oder Überhitzung erfordern massive politische Reaktionen."
+    ],
+    "answers": [
+     "Der Abschwung (die Rezession).",
+     "Das Bruttoinlandsprodukt (BIP-Wachstum).",
+     "Konjunkturpakete / automatische Stabilisatoren.",
+     "Das paradoxe Sparen.",
+     "Der Wachstumstrend."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l22": {
+   "de": {
+    "title": "Arbeitslosigkeit und ihre Ursachen",
+    "theory": "Arbeitslosigkeit bezeichnet Menschen, die verfügbar, suchend und ohne Arbeit sind. Unterschieden werden konjunkturelle Arbeitslosigkeit (weniger Aufträge), strukturelle Arbeitslosigkeit (fehlende Qualifikation, Standortabbau), saisonale Arbeitslosigkeit (Tourismus, Landwirtschaft) und frictionale Arbeitslosigkeit (Übergänge zwischen Jobs). Folgen sind Einkommensverlust, soziale Ausgrenzung und sinkende Steuereinnahmen; lange Arbeitslosigkeit schwächt die Erwerbsfähigkeit durch Erfahrungsverlust. Gegenmaßnahmen sind aktive Arbeitsmarktpolitik (Bildung, Umschulung, Entgeltsicherung), Ausbildung und Nachfragesteigerung. Die gemeldete Arbeitslosigkeit unterscheidet sich von der EU-harmonisierten Quote, was internationale Vergleiche erschwert.",
+    "sample": "Nach der Werkschließung qualifizieren sich Teile der Belegschaft in einem Umschulungskurs um; nach Monaten finden sie in der regionenansässigen Elektronikindustrie neue Stellen (eigenes Beispiel).",
+    "worked": "Umschulung adressiert strukturelle Arbeitslosigkeit direkt: Ohne Anpassung der Qualifikation an neue Branchen bleiben Stellen und Menschen gleichzeitig unbesetzt und unbeschäftigtes.",
+    "exercises": [
+     "Welche vier Arten der Arbeitslosigkeit mit Beispielen gibt es?",
+     "Welche Folgen hat lange Arbeitslosigkeit für Betroffene?",
+     "Welche Instrumente der Arbeitsmarktpolitik wirken gegen strukturelle Arbeitslosigkeit?",
+     "Warum ist der Begriff „verfügbar“ wichtig für die Definition?",
+     "Untersuche die Arbeitslosenquote deines Wohnbundeslandes."
+    ],
+    "test": [
+     "Wie nennt man Arbeitslosigkeit durch schwache Nachfrage?",
+     "Wie nennt man Arbeitslosigkeit durch Qualifikationsmismatch?",
+     "Welches Amt vermittelt in Österreich Arbeitslose?",
+     "Wie nennt man die Umqualifizierung für neue Branchen?",
+     "Welche Jahreszeit zeigt in Tourismusregionen die höchste gemeldete Arbeitslosigkeit?"
+    ],
+    "steps": [
+     "Differenziere die Arbeitslosigkeitsarten.",
+     "Werte soziale und wirtschaftliche Folgen.",
+     "Bewerte Politikmaßnahmen im Vergleich.",
+     "Leite persönliche Absicherungsstrategien ab.",
+     "Achtung: Nicht jeder, der nicht arbeitet, ist arbeitslos – Studierende, Pensionisten und Menschen ohne Arbeitssuche fehlen in der Statistik."
+    ],
+    "answers": [
+     "Die konjunkturelle Arbeitslosigkeit.",
+     "Die strukturelle Arbeitslosigkeit.",
+     "Das Arbeitsmarktservice (AMS).",
+     "Die Umschulung (Requalifizierung).",
+     "Der Winter (Saisonende)."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l23": {
+   "de": {
+    "title": "Wirtschaftspolitik: Geld, Finanzen und ihre Ziele",
+    "theory": "Wirtschaftspolitik verfolgt vier große Ziele: nachhaltiges Wachstum, Preisstabilität, hohe Beschäftigung und außenwirtschaftliches Gleichgewicht. Sie bedient sich dreier Instrumente: die Geldpolitik (EZB, Leitzins, Geldmenge), die Finanzpolitik (Staatshaushalt, Steuern, Ausgaben) und die Lohn- und Einkommenspolitik (Sozialpartner). Konflikte zwischen den Zielen sind häufig – hohe Beschäftigung kann Preise treiben, Klimaschutz kann kurzfristig wachsen kosten. Die Unabhängigkeit der Zentralbank soll politische Konjunkturzyklen vermeiden, während fiskalische Regeln (Schuldenbremse, Stabilitätspakt) dauerhafte Finanzierung sichern sollen.",
+    "sample": "In einer Krise senkt die EZB die Zinsen, während der Staat Steuern senkt und investiert – beide Instrumente wirken in dieselbe Richtung (eigenes Beispiel).",
+    "worked": "Die Abstimmung von Geld- und Finanzpolitik erhöht die Wirkung; zu viele Programme gleichzeitig können die Nachfrage jedoch überhitern und Inflation auslösen.",
+    "exercises": [
+     "Welche vier Ziele der Wirtschaftspolitik gibt es?",
+     "Welche drei großen Politikbereiche gibt es?",
+     "Warum ist die Unabhängigkeit der Zentralbank wichtig?",
+     "Welche Rolle spielen Sozialpartner in Österreich?",
+     "Bewerte einen Zielkonflikt zwischen Wachstum und Klimaschutz."
+    ],
+    "test": [
+     "Welche vier Ziele verfolgt die Wirtschaftspolitik?",
+     "Wie nennt man die Regeln für Staatshaushalte in der EU?",
+     "Welches Gremium verhandelt in Österreich Löhne?",
+     "Wie nennt man die Kombination aus Zinssenkung und Steuersenkung?",
+     "Welches Ziel steht in der Zielhierarchie der EZB an erster Stelle?"
+    ],
+    "steps": [
+     "Definiere die Wirtschaftspolitikziele.",
+     "Unterscheide Geld- und Finanzpolitik.",
+     "Analysiere Zielkonflikte.",
+     "Bewerte institutionelle Regeln wie Zentralbankunabhängigkeit.",
+     "Achtung: Geldpolitik wirkt mit Zeitverzug – Zinsänderungen brauchen oft über ein Jahr, bis sie vollständig in Preisen und Investitionen ankommen."
+    ],
+    "answers": [
+     "Wachstum, Preisstabilität, Beschäftigung und Außenwirtschaftsgleichgewicht.",
+     "Der Stabilitäts- und Wachstumspakt (Schuldenregeln).",
+     "Die Sozialpartner (Gewerkschaften und Arbeitgeberverbände).",
+     "Der stimulierende Mix aus Geld- und Finanzpolitik.",
+     "Die Preisstabilität."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l24": {
+   "de": {
+    "title": "Außenhandel, Wechselkurse und Handelspolitik",
+    "theory": "Außenhandel entsteht, wenn Länder Güter und Dienstleistungen über Grenzen hinweg tauschen – jeder Export ist für den Partner ein Import. Begünstigt wird Tausch durch absolute und komparative Kostenvorteile; nationale Spezialisierung erhöht den Gesamtnutzen. Wechselkurse bestimmen die relative Preisstellung: Ein stärkerer Euro macht Importe billiger und Exporte teurer. Handelspolitik wirkt über Zölle, Quoten und Handelsabkommen; die WTO regelt multilaterale Regeln und schlichtet Streitigkeiten. Österreich ist als kleine, offene Volkswirtschaft stark vom Außenhandel abhängig – die EU-Binnenmarktmitgliedschaft ist deshalb ein zentraler Standortfaktor.",
+    "sample": "Ein Wiener Maschinenexporteur rechnet in Euro, der Käufer in Australien zahlt zum aktuellen Wechselkurs – steigt der Euro, wird die Maschine für den Partner teurer (eigenes Beispiel).",
+    "worked": "Der Wechselkurs wirkt wie ein automatischer Preisregler: Aufwertung dämpft Exporte und befeuert Importe, Abwertung kehrt das um – für exportorientierte Volkswirtschaften ein zentrales Thema.",
+    "exercises": [
+     "Was begünstigt den internationalen Handel theoretisch?",
+     "Wie wirken sich Zölle auf Handelsströme aus?",
+     "Welche Funktion hat die WTO?",
+     "Was passiert mit den Exporten bei Aufwertung des eigenen Geldes?",
+     "Prüfe die Handelsbilanz Österreichs nach Waren und Dienstleistungen."
+    ],
+    "test": [
+     "Wie nennt man den Vorteil, ein Gut zu geringsten Kosten zu produzieren?",
+     "Wie nennt man den Preis einer Währung in anderer Währung?",
+     "Wie viele Zollstellen braucht eine Ware im EU-Binnenmarkt (theoretisch)?",
+     "Welche Organisation schlichtet Handelsstreitigkeiten?",
+     "Wie nennt man das Verhältnis von Export zu Import?"
+    ],
+    "steps": [
+     "Erläutere Handelstheorie und Spezialisierung.",
+     "Analysiere Wechselkurseffekte.",
+     "Bewerte Handelshemmnisse und Abkommen.",
+     "Interpretiere die österreichische Handelsbilanz.",
+     "Achtung: Handel ist kein Nullsummenspiel – beide Seiten gewinnen durch Spezialisierung, doch die Verteilung der Gewinne innerhalb der Länder kann ungleich ausfallen."
+    ],
+    "answers": [
+     "Die komparativen Kostenvorteile.",
+     "Der Wechselkurs.",
+     "Keine (im Binnenmarkt entfallen die Zollgrenzen).",
+     "Die Welthandelsorganisation (WTO).",
+     "Die Handelsbilanz (Exporte minus Importe)."
+    ]
+   }
+  }
+ }
+}

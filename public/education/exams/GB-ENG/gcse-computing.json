@@ -290,7 +290,15 @@
     "formulas": [
      "Binary search on n items: at most about log₂ n + 1 checks"
     ],
-    "example": "For 1,000 items a binary search needs at most 10 checks, because 2¹⁰ = 1,024."
+    "example": "For 1,000 items a binary search needs at most 10 checks, because 2¹⁰ = 1,024.",
+    "advanced": {
+     "points": [
+      "Computational thinking: decomposition (break down), abstraction (ignore irrelevant detail), pattern recognition, and algorithm design — exam questions map almost every task to one of these.",
+      "Linear search checks every item (O(n)); binary search halves the range each step (O(log n)) but requires sorted data — knowing the precondition is as important as knowing the complexity.",
+      "Trace tables: follow the algorithm line by line, updating each variable; most lost marks come from skipping a step rather than from not knowing the code."
+     ],
+     "example": "Binary search on 1,024 sorted items needs at most 10 comparisons (2¹⁰ = 1,024), while linear search may need 1,024 — the same task, a hundredfold difference in worst case."
+    }
    }
   },
   {
@@ -307,7 +315,15 @@
     "formulas": [
      "17 % 5 = 2 · 17 // 5 = 3 · 2 ** 5 = 32"
     ],
-    "example": "Answer code questions in Python, C# or VB.NET — whichever language you studied. Clear logic matters more than perfect syntax."
+    "example": "Answer code questions in Python, C# or VB.NET — whichever language you studied. Clear logic matters more than perfect syntax.",
+    "advanced": {
+     "points": [
+      "Constructs: sequence, selection (IF/ELSE), iteration (FOR count-controlled, WHILE condition-controlled), plus procedures/functions with parameters and return values.",
+      "Debugging: syntax errors stop the run; logic errors run but give wrong output; testing uses normal, boundary and erroneous data — boundary values catch the most bugs.",
+      "DRY principles: functions remove repeated code and let you test one unit; a well-named function is evidence of decomposition in exam answers."
+     ],
+     "example": "A function validating an age input must handle 0 and 150 (boundary), a negative (erroneous) and a normal value like 25 — three test classes, written down before coding."
+    }
    }
   },
   {
@@ -325,7 +341,15 @@
      "Image size (bits) = width × height × colour depth",
      "Sound size (bits) = sample rate × resolution × seconds"
     ],
-    "example": "Divide bits by 8 for bytes, then by 1,000 for kilobytes."
+    "example": "Divide bits by 8 for bytes, then by 1,000 for kilobytes.",
+    "advanced": {
+     "points": [
+      "Types: integer, real, Boolean, character, string, date; casting converts between types (INT(\"42\") → 42), and type mismatch is a common runtime error.",
+      "Binary arithmetic: two’s complement represents negatives (invert + add 1); shifts multiply/divide by powers of two; hexadecimal is shorthand for 4-bit groups.",
+      "Units: bit, nibble, byte; 1 KB = 1,024 bytes, 1 MB = 1,024 KB; file size = resolution × colour depth for images, sample rate × bit depth × time for audio."
+     ],
+     "example": "A 100×100 pixel image at 8 bits per pixel needs 100 × 100 × 8 = 80,000 bits = 10,000 bytes ≈ 9.8 KB uncompressed — the standard file-size calculation practised in Paper 2."
+    }
    }
   },
   {
@@ -340,7 +364,15 @@
      "CPU: ALU, control unit, clock, cache; the fetch–execute cycle; RAM/ROM; HDD, SSD and optical storage; embedded systems."
     ],
     "formulas": [],
-    "example": "Performance depends on clock speed, number of cores and cache size."
+    "example": "Performance depends on clock speed, number of cores and cache size.",
+    "advanced": {
+     "points": [
+      "Hardware vs software: system software (OS, utilities, translators) manages the machine; application software serves user tasks; the OS handles memory, processes, files and I/O.",
+      "Storage: magnetic (cheap, slow, sequential-ish), optical (CD/DVD, cheap distribution), solid state (fast, no moving parts, limited write cycles) — compare on cost, speed, capacity, durability.",
+      "Embedded systems are dedicated computers inside devices (washing machine, ABS): constrained resources, real-time response, reliability over flexibility."
+     ],
+     "example": "An ABS controller is embedded: it must respond in milliseconds with fixed functionality — arguing for solid-state storage and real-time OS makes the standard comparison marks."
+    }
    }
   },
   {
@@ -355,7 +387,15 @@
      "TCP/IP layers: application, transport, internet, link."
     ],
     "formulas": [],
-    "example": "Always apply your answer to the scenario in the question."
+    "example": "Always apply your answer to the scenario in the question.",
+    "advanced": {
+     "points": [
+      "LAN vs WAN: LAN is local (one site, high speed, private ownership), WAN spans sites (leased public links); the Internet is the largest WAN using TCP/IP.",
+      "Topologies: star (central switch — one failure isolated, switch is a single point of failure), mesh (redundant paths), bus (cheap, backbone failure kills all).",
+      "Protocols: TCP/IP (addressing and reliable delivery), HTTP/HTTPS (web), FTP (file transfer), SMTP/POP3/IMAP (email); DNS resolves names to IP addresses."
+     ],
+     "example": "Sending an email from London to Leeds: composed in an email client, sent via SMTP to the mail server, routed across the WAN by TCP/IP, retrieved by the recipient via IMAP — naming each protocol is what earns the mark."
+    }
    }
   },
   {
@@ -370,7 +410,15 @@
      "Protection: penetration testing, biometrics, strong passwords, CAPTCHA, email confirmation, automatic updates, firewalls, anti-malware."
     ],
     "formulas": [],
-    "example": "For each threat, be ready to explain how it works AND how to prevent it."
+    "example": "For each threat, be ready to explain how it works AND how to prevent it.",
+    "advanced": {
+     "points": [
+      "Threats: malware (virus, worm, trojan, ransomware), phishing, SQL injection, denial of service; prevention: firewalls, access control, encryption, updates, backups, training.",
+      "Encryption: symmetric (one shared key, fast) vs asymmetric (public/private key pair, used for key exchange and signatures); hashing verifies integrity, not secrecy.",
+      "Social engineering targets people, not machines — the strongest technical defence fails if a user hands over credentials; training and policy are exam-required mitigations."
+     ],
+     "example": "A phishing email that mimics a bank is countered not by antivirus but by user training and two-factor authentication — explaining WHY the control fits the threat is the higher-mark answer."
+    }
    }
   },
   {
@@ -387,7 +435,15 @@
     "formulas": [
      "SELECT field(s) FROM table(s) WHERE condition ORDER BY field ASC/DESC"
     ],
-    "example": "Text values go in quotation marks; numbers do not."
+    "example": "Text values go in quotation marks; numbers do not.",
+    "advanced": {
+     "points": [
+      "Relational design: tables of records; primary key uniquely identifies a row; foreign key links tables; normalisation removes duplication (1NF atomic values, 2NF no partial dependency, 3NF no transitive).",
+      "Advantages over flat files: reduced redundancy, consistency, shared access, security per user; cost: design effort, specialist software, training.",
+      "CRUD operations and simple SQL-style queries: SELECT … WHERE … AND …, plus calculated fields; always state the table and fields involved."
+     ],
+     "example": "Splitting a customer-and-orders flat file into Customers (key: CustomerID) and Orders (foreign key: CustomerID) removes repeated addresses — a concrete normalisation example."
+    }
    }
   },
   {
@@ -402,7 +458,15 @@
      "Cyber security and mobile technology raise privacy issues."
     ],
     "formulas": [],
-    "example": "Use a balanced argument with examples, then a clear conclusion."
+    "example": "Use a balanced argument with examples, then a clear conclusion.",
+    "advanced": {
+     "points": [
+      "Ethical/legal: the Data Protection Act and GDPR give rights over personal data; copyright protects creative work; computer misuse legislation criminalises unauthorised access.",
+      "Environmental: e-waste, energy use of data centres, planned obsolescence; mitigation includes recycling, cloud efficiency and longer device lifetimes.",
+      "Digital divide: unequal access affects education and employment; solutions discussed in exams include public access, affordable connectivity and digital skills programmes."
+     ],
+     "example": "A company moving email to the cloud reduces its own energy use but shifts it to the data centre — a life-cycle argument (transport, cooling, disposal) is what reaches the top band."
+    }
    }
   },
   {
@@ -416,7 +480,15 @@
      "Read programs line by line and keep a trace table."
     ],
     "formulas": [],
-    "example": "The grade shown is an orientative estimate — real boundaries change every year."
+    "example": "The grade shown is an orientative estimate — real boundaries change every year.",
+    "advanced": {
+     "points": [
+      "Paper split: Paper 1 is theory (algorithms, data, networks, security, impacts); Paper 2 is programming-focused (trace tables, code writing, testing, databases).",
+      "Command words: state (one line), describe (what happens), explain (why/how, with mechanism), compare (both sides, explicitly linked) — the verb decides the detail required.",
+      "Frequent errors: confusing LAN/WAN with topology, mixing up hashing and encryption, and pseudocode answers missing variable initialisation."
+     ],
+     "example": "Practice: take one topic (e.g. networks) and write one answer per command word — state what DNS is, describe resolution, explain why caching speeds it up, compare DNS with hosts files."
+    }
    }
   }
  ],
@@ -3442,5 +3514,5 @@
    "passage": "shop"
   }
  ],
- "version": "5cc3141deffd14a86ce50d3177478b227c5ad8536df4eccd5a68086baadee894"
+ "version": "e48f255a1c93b4897da6b9e6efbfb39232c26fb6177722a26198fd6b992affa7"
 }

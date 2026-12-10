@@ -13,9 +13,9 @@ import {ORGANIZE_STEP_NAV_STYLE,ORGANIZE_STEP_NAV_SCRIPT} from './organize_step_
 const html=await (await app.fetch(new Request('https://example.test/'),{})).text();
 assert.ok(Buffer.byteLength(html)<8_000_000,'offline HTML stays under 8,000,000 bytes');
 
-const frame=html.indexOf('Fixed app frame (2026-12-01)');
-const edu=html.indexOf('Education header: [‹ step back] [title] [✕ main screen]');
-const style=html.indexOf('Organisation header: [‹ step back] [title ⓘ] [✕ main screen] / [voice status 🎙️].');
+const frame=html.indexOf('html body>main.page{flex:1 1 0%!important');
+const edu=html.indexOf('html body #view-module.pocket-edu-nav.active:not(#pocket-frame-a):not(#pocket-frame-b){');
+const style=html.indexOf('html body #view-module.pocket-org-nav.active:not(#pocket-frame-a):not(#pocket-frame-b){');
 assert.ok(frame>0&&edu>frame&&style>edu,'organisation rules come after the fixed-frame and Education rules');
 assert.equal(html.split('window.__pocketOrgStepNav=true').length,2,'organisation navigation script injected exactly once');
 assert.ok(html.indexOf('window.__pocketOrgStepNav=true')>html.indexOf('window.__pocketEduStepNav=true'),'script runs after the Education one');

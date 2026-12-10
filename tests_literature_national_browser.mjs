@@ -10,8 +10,8 @@ import os from 'node:os';
 import path from 'node:path';
 
 const paths=['google-chrome','google-chrome-stable','chromium','chromium-browser'];
-let executable='';
-for(const candidate of paths){const p=spawnSync('which',[candidate],{encoding:'utf8'});if(p.status===0){executable=p.stdout.trim();break}}
+let executable=process.env.CHROMIUM_EXECUTABLE_PATH||process.env.CHROMIUM_PATH||'';
+if(!executable)for(const candidate of paths){const p=spawnSync('which',[candidate],{encoding:'utf8'});if(p.status===0){executable=p.stdout.trim();break}}
 assert.ok(executable,'Chromium/Chrome is required: cannot replace an actual browser test with mocks');
 const response=await frontend.fetch(new Request('https://pocket.example/'));
 assert.equal(response.status,200);
@@ -24,6 +24,11 @@ html=html.replace('function litOpen(stage){',
 const served=[];
 const server=createServer(async(req,res)=>{
  if(req.url==='/favicon.ico'){res.writeHead(204);res.end();return}
+ if(req.url==='/education/worldwide/schemes-v1/worldwide-schemes.json'){
+  try{const data=await readFile(new URL('./public/education/worldwide/schemes-v1/worldwide-schemes.json',import.meta.url));res.writeHead(200,{'Content-Type':'application/json'});res.end(data)}
+  catch{res.writeHead(404);res.end()}
+  return;
+ }
  const asset=req.url.match(/^\/education\/literature\/profiles\/([A-Z-]+)\.json$/);
  if(asset){
   try{const data=await readFile(new URL('./public/education/literature/profiles/'+asset[1]+'.json',import.meta.url));res.writeHead(200,{'Content-Type':'application/json'});res.end(data)}

@@ -2,7 +2,8 @@ import {EXAM_HUB_UI_TRANSLATIONS} from './exam_hub_locales.mjs';
 import {EDUCATION_EUROPE_COUNTRIES,EDUCATION_SCHOOL_STAGES,
  educationCountrySchoolYears,educationSubjectSchoolPlan} from './education_all_country_subject_matrix.mjs';
 import {physicsCountryGradePlan} from './physics_europe_frameworks.mjs';
-import {EDUCATION_TEACHING_YEARS_SCRIPT} from './education_teaching_years.mjs';
+import {EDUCATION_TEACHING_YEARS_SCRIPT,DE_HESSEN_AUTHORED_SUBJECT_YEARS} from './education_teaching_years.mjs';
+import {DE_HESSEN_G9_PROFILE_NOTE} from './education_germany_hessen.mjs';
 import {chemistryCountryGradePlan} from './chemistry_country_alignment.mjs';
 import {MATH_THEOREMS_UI_SCRIPT} from './math_theorems_ui.mjs';
 import {mathCountryGradeAreas,mathCountryStudyYears} from './math_country_grade_areas.mjs';
@@ -40,8 +41,13 @@ const EDU_MATH_GRADE_NOTES={};
 const EDU_MATH_COUNTRY_NOTES={};
 const EDU_MATH_GRADE_PHASES={};
 for(const code of EDUCATION_EUROPE_COUNTRIES)for(const stage of EDUCATION_SCHOOL_STAGES){
- const years=mathCountryStudyYears({country:code,stage,years:educationCountrySchoolYears(code,stage).years});
- EDU_MATH_COUNTRY_YEARS[code+'|'+stage]=years.map(({id,ro,en,it,es,native,nativeLang})=>({id,ro,en,...(it?{it}:{}),...(es?{es}:{}),...(native?{native,nativeLang}:{})}));
+ const schoolYears=educationCountrySchoolYears(code,stage).years;
+ const years=mathCountryStudyYears({country:code,stage,years:schoolYears});
+ EDU_MATH_COUNTRY_YEARS[code+'|'+stage]=years.map(({id,ro,en,it,es,native,nativeLang})=>{
+  const localYear=code==='DE'?schoolYears.find(x=>String(x.id)===String(id)):null;
+  const nativeLabel=localYear?.native||native,nativeLanguage=localYear?.nativeLang||nativeLang;
+  return {id,ro,en,...(it?{it}:{}),...(es?{es}:{}),...(nativeLabel?{native:nativeLabel,nativeLang:nativeLanguage}:{})};
+ });
  for(const year of years){
   const path=mathCountryGradeAreas({country:code,stage,grade:year.id,years});
   // The existing UI reads only id, ro, and en. Keep complete pedagogical
@@ -77,6 +83,14 @@ for(const code of EDUCATION_EUROPE_COUNTRIES)for(const stage of EDUCATION_SCHOOL
   const key=code+'|'+stage+'|'+year.id+'|'+subject;
   if(plan.status==='framework-verified')EDU_FRAMEWORK_GRADE_KEYS.push(key);
   else if(plan.status==='grade-content-unverified')EDU_AUTHORED_GRADE_KEYS.push(key);
+ }
+}
+const EDU_DE_HESSEN_AUTHORED_GRADE_KEYS=[];
+for(const [subject,grades] of Object.entries(DE_HESSEN_AUTHORED_SUBJECT_YEARS)){
+ const clientSubject=subject==='math'?'mathematics':subject;
+ for(const grade of grades){
+  const value=Number(grade),stage=value<=4?'beginner':value<=10?'lower':'medium';
+  EDU_DE_HESSEN_AUTHORED_GRADE_KEYS.push('DE|'+stage+'|'+grade+'|'+clientSubject);
  }
 }
 function serializeCompactStringMap(obj){
@@ -283,6 +297,8 @@ function portugalMath2026Lessons({grade,topic}={}){return eduPackTopicLessons('m
  'function englandY34TopicLessons(grade,topic){return (ENGLAND_Y34_COURSES[String(grade||\'\')]||[]).filter(row=>row.topic===String(topic||\'\'));}\n'+
  'const ENGLAND_KS4_LESSONS='+JSON.stringify(ENGLAND_KS4_LESSONS)+';\n'+
   'const ENGLAND_KS4_EXCLUDED_TITLES='+JSON.stringify(ENGLAND_KS4_EXCLUDED_TITLES)+';\n'+
+ 'const EDU_DE_HESSEN_PROFILE_NOTE='+JSON.stringify(DE_HESSEN_G9_PROFILE_NOTE)+';\n'+
+ 'const EDU_DE_HESSEN_AUTHORED_GRADE_KEYS='+serializeCompactSet(EDU_DE_HESSEN_AUTHORED_GRADE_KEYS)+';\n'+
  'const EDU_VERIFIED_GRADE_KEYS='+serializeCompactSet(EDU_FRAMEWORK_GRADE_KEYS)+';\n'+
  'const EDU_AUTHORED_GRADE_KEYS='+serializeCompactSet(EDU_AUTHORED_GRADE_KEYS)+';\n'+
  'const EDU_UNMAPPED_STAGE_KEYS='+serializeCompactSet(EDU_UNMAPPED_STAGE_KEYS)+';\n'+
@@ -960,6 +976,11 @@ function educationCountryGate(moduleKey,proceed){
  else if(!lastConfirmed&&state.locationStarted&&typeof getCurrentCoordinates==='function')getCurrentCoordinates(false).then(autoDetectFromCoords).catch(savedFallback);
  else if(typeof budgetDetectedCountry==='string'&&budgetDetectedCountry)suggest(eduCountryFromCode(budgetDetectedCountry,null),'detected');
 }
+function eduCountryCurriculumNote(country){
+ if(String(country||'').toUpperCase()!=='DE')return '';
+ const note=EDU_DE_HESSEN_PROFILE_NOTE||{};
+ return state.language==='de'&&note.de?note.de:eduUiLabel(note.ro||'Hessen · Gymnasium G9',note.en||'Hesse · Gymnasium G9');
+}
 // Preserve every other subject, filtering only standalone Physics picker.
 function eduYearOptions(code,level,moduleKey){
  const rows=eduTaughtYearsOnly(code,level,moduleKey,eduYearOptionsUnfiltered(code,level,moduleKey));
@@ -1063,7 +1084,7 @@ function eduCurriculumEvidence(country,level,grade,moduleKey){
  const stage=level==='primary'?'beginner':level==='intermediate'?'medium':level;
  const subject=eduActiveSubjectCode(moduleKey),key=country+'|'+stage+'|'+grade+'|'+subject;
  if(EDU_VERIFIED_GRADE_KEYS.has(key))return 'framework-verified';
- if(EDU_AUTHORED_GRADE_KEYS.has(key))return 'grade-content-unverified';
+ if(EDU_AUTHORED_GRADE_KEYS.has(key)||EDU_DE_HESSEN_AUTHORED_GRADE_KEYS.has(key))return 'grade-content-unverified';
  return 'general-learning';
 }
 function educationGradeGate(moduleKey,level,proceed,back){
@@ -1107,12 +1128,12 @@ function educationGradeGate(moduleKey,level,proceed,back){
   const previous=document.createElement('button');previous.type='button';previous.className='secondary-btn';previous.textContent=eduUiLabel('← Înapoi','← Back');previous.onclick=back;toolbar.append(previous);host.append(toolbar);
   const panel=document.createElement('section');panel.className='math-choice-panel science-choice-panel lit-panel edu-grade-panel computing-grade-panel';
   const heading=document.createElement('h2');heading.textContent=eduUiLabel('Alege clasa / anul de studiu','Choose grade / school year');
-  const notice=document.createElement('p');notice.textContent=educationCountrySelection.label+' · '+eduUiLabel('Materia se adaptează clasei selectate.','Learning content follows the selected school year.');
+  const notice=document.createElement('p');notice.textContent=educationCountrySelection.label+' · '+eduUiLabel('Materia se adaptează clasei selectate.','Learning content follows the selected school year.')+(eduCountryCurriculumNote(country)?' '+eduCountryCurriculumNote(country):'');
   const grid=document.createElement('div');grid.className='computing-grade-choice-list';
   for(const option of options){
    const btn=document.createElement('button');btn.type='button';btn.className='secondary-btn computing-grade-choice-tile';
    const art=document.createElement('span');art.className='computing-grade-icon';art.setAttribute('aria-hidden','true');art.textContent='🎓';
-   const label=document.createElement('strong');label.textContent=eduUiLabel(option.ro,option.en);
+   const label=document.createElement('strong');label.textContent=state.language===option.nativeLang&&option.native?option.native:eduUiLabel(option.ro,option.en);
    btn.append(art,label);btn.onclick=()=>startYear(option.id);grid.append(btn);
   }
   panel.append(heading,notice,grid);host.append(panel);return;
@@ -1126,6 +1147,7 @@ function educationGradeGate(moduleKey,level,proceed,back){
  const worldInfo=worldwideSchoolNotice(country);
  const mappedNational=options.length>0&&options.every(o=>eduCurriculumEvidence(country,level,o.id,moduleKey)==='framework-verified');
  context.textContent=educationCountrySelection.label+' · '+eduUiLabel('Materia se adaptează clasei selectate.','Learning content follows the selected school year.')+
+  (eduCountryCurriculumNote(country)?' '+eduCountryCurriculumNote(country):'')+
   (!mappedNational?' '+eduUiLabel('Traseu de studiu orientativ, nu programa oficială verificată pentru țara și clasa selectate.','Advisory study sequence, not an officially verified national curriculum for this country and school year.'):'' );
  context.setAttribute('aria-live','polite');
  const search=document.createElement('input');search.type='search';search.className='lit-input';search.placeholder=eduUiLabel('Scrie clasa sau anul…','Type a grade or year…');search.setAttribute('aria-label',h.textContent);
@@ -1137,7 +1159,7 @@ function educationGradeGate(moduleKey,level,proceed,back){
   list.replaceChildren();const text=eduCountryFold(search.value);
   const filtered=options.filter(o=>!text||eduCountryFold(o.ro).includes(text)||eduCountryFold(o.en).includes(text)||eduCountryFold(o.it).includes(text)||eduCountryFold(o.es).includes(text)||eduCountryFold(o.native).includes(text)||eduCountryFold(o.id).includes(text));
   if(page>=filtered.length)page=0;
-  filtered.slice(page,page+4).forEach(o=>{const b=document.createElement('button');b.type='button';b.className='secondary-btn';b.textContent=moduleKey==='math'&&country==='IT'&&state.language==='it'&&o.it?o.it:moduleKey==='math'&&country==='ES'&&state.language==='es'&&o.es?o.es:moduleKey==='math'&&o.native&&state.language===o.nativeLang?o.native:eduUiLabel(o.ro,o.en);b.style.cssText='min-height:52px;text-align:center;width:100%;min-width:0;padding:8px;white-space:normal;overflow-wrap:anywhere;';b.onclick=()=>startYear(o.id);list.append(b)});
+  filtered.slice(page,page+4).forEach(o=>{const b=document.createElement('button');b.type='button';b.className='secondary-btn';b.textContent=moduleKey==='math'&&country==='IT'&&state.language==='it'&&o.it?o.it:moduleKey==='math'&&country==='ES'&&state.language==='es'&&o.es?o.es:state.language===o.nativeLang&&o.native?o.native:eduUiLabel(o.ro,o.en);b.style.cssText='min-height:52px;text-align:center;width:100%;min-width:0;padding:8px;white-space:normal;overflow-wrap:anywhere;';b.onclick=()=>startYear(o.id);list.append(b)});
   const arithmeticGradesOnly=moduleKey==='math'&&typeof mathJourney!=='undefined'&&mathJourney.topic==='arithmetic';
   if(!filtered.length){const p=document.createElement('p');p.textContent=arithmeticGradesOnly
    ?eduUiLabel('Pentru Aritmetică, alege una dintre clasele primare disponibile.','For Arithmetic, choose one of the available primary-school grades.')

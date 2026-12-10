@@ -176,3 +176,129 @@ def uni_hist_meta(n,semesters,modules):
      sourceTitle=UNI_HIST_SRC_TITLE+str(n)+'. Studienjahr ('+semesters+'): '+modules+
       '; andere österreichische Universitäten (Graz, Innsbruck, Salzburg, Klagenfurt, Linz) haben eigene Curricula; eigene Materialien, kein Text aus einer Lehrveranstaltung',
      labels=uni_hist_labels(n))
+
+# Geographie und wirtschaftliche Bildung (GWB): MS/AHS-Unterstufe 1.–4. Klasse (5.–8. Schulstufe), Lehrplan 2023
+# (BGBl. II Nr. 185/2012 bzw. Nr. 88/1985 i. d. F. BGBl. II Nr. 1/2023).
+GWB_SEK_LP_TITLE=('Lehrplan der Mittelschulen und der AHS-Unterstufe (BGBl. II Nr. 185/2012 bzw. Nr. 88/1985, '
+ 'i. d. F. BGBl. II Nr. 1/2023), Pflichtgegenstand Geographie und wirtschaftliche Bildung, ')
+GWB_SEK_BOOKS={
+ '5':('unterwegs. Geographie und wirtschaftliche Bildung 1, Schulbuch (Christian Fridrich u. a.; öbv, Wien), Schulbuchnummer 210247, '
+      'approbiert mit Bescheid des BMBWF vom 12. Mai 2023 (GZ 2021-0.727.775) für die 1. Klasse an Mittelschulen und AHS (Unterstufe), Lehrplan 2023'),
+ '6':('unterwegs. Geographie und wirtschaftliche Bildung 2, Schulbuch (Christian Fridrich u. a.; öbv, Wien), Schulbuchnummer 215248, '
+      'approbiert mit Bescheid des BMBWF vom 23. Jänner 2024 (GZ 2022-0.733.585) für die 2. Klasse an Mittelschulen und AHS (Unterstufe), Lehrplan 2023'),
+ '7':('unterwegs. Geographie und wirtschaftliche Bildung 3, Schulbuch (Christian Fridrich u. a.; öbv, Wien), Schulbuchnummer 220386, '
+      'approbiert mit Bescheid des BMB vom 3. April 2025 (GZ 2023-0.753.899) für die 3. Klasse an Mittelschulen und AHS (Unterstufe), Lehrplan 2023'),
+ '8':('unterwegs. Geographie und wirtschaftliche Bildung 4, Schulbuch (Christian Fridrich u. a.; öbv, Wien 2026), Schulbuchnummer 225341 '
+      '(Lehrplan 2023; Vorgängerausgabe SBNr 180092, Bescheid vom 21. September 2016, GZ BMBF-5.018/0116-B/8/2015, aktualisiert GZ 2021-0.378.942) '
+      'für die 4. Klasse an Mittelschulen und AHS (Unterstufe)'),
+}
+
+def gwb_sek_labels(grade):
+    return ['Eigene Übungsaktivität · Österreich · Geographie und wirtschaftliche Bildung · '+SEK_KLASSE[grade]+'. Klasse Mittelschule/AHS ('+grade+'. Schulstufe)',
+     'Wir lernen','Eigenes Beispiel','Erklärung','Übungen','Teste dich',
+     'Eigene Übungen nach Lehrplan und Schulbuch-Abfolge, kein offizieller Test und kein Text aus dem Schulbuch.',
+     'Wenn du es nicht verstanden hast: Schritt für Schritt','Lösungen (erst nachschauen, wenn du fertig bist)']
+
+def gwb_sek_meta(grade,focus):
+    return dict(subject='geography',country='AT',lang='de',stage='lower',grade=grade,source=SEK_LP,
+     sourceTitle=GWB_SEK_LP_TITLE+SEK_KLASSE[grade]+'. Klasse ('+grade+'. Schulstufe): '+focus+
+      '. Kapitelabfolge nach dem approbierten Schulbuch '+GWB_SEK_BOOKS[grade]+'; eigene Materialien, kein Text aus dem Schulbuch',
+     labels=gwb_sek_labels(grade))
+
+# AHS-Oberstufe Geographie und Wirtschaftskunde (GW), Lehrplan 2016 (BGBl. II Nr. 219/2016, semestriert ab 6. Klasse).
+# Der neue AHS-Oberstufenlehrplan (BGBl. II Nr. 323/2026) tritt erst ab 1. 9. 2027 aufsteigend in Kraft.
+GWB_OS_LP_TITLE=('Lehrplan der allgemeinbildenden höheren Schulen, Oberstufe (BGBl. Nr. 88/1985 i. d. F. BGBl. II Nr. 219/2016), '
+ 'Pflichtgegenstand Geographie und Wirtschaftskunde, ')
+GWB_OS_BOOKS={
+ '9':('global 5, Geographie und Wirtschaftskunde (Elisabeth Dittrich, Johannes Dorfinger, Christian Fridrich, Bettina Fuhrmann u. a.; öbv, Wien), '
+      'Schulbuchnummer 180202, approbiert mit Bescheid des BMB vom Juli 2017 (GZ BMBF-5.018/0050-IT/3/2016; aktualisiert GZ 2020-0.379.730) gemäß Lehrplan 2017 für die 5. Klasse der AHS-Oberstufe'),
+ '10':('global 6, Geographie und Wirtschaftskunde (Elisabeth Dittrich, Johannes Dorfinger, Christian Fridrich, Bettina Fuhrmann u. a.; öbv, Wien), '
+      'Schulbuchnummer 180816, approbiert mit Bescheid des BMB vom 13. Juni 2017 (GZ BMBF-5.018/0050-IT/3/2016) gemäß Lehrplan 2017 für die 6. Klasse der AHS-Oberstufe'),
+ '11':('global 7, Geographie und Wirtschaftskunde (Elisabeth Dittrich, Johannes Dorfinger, Christian Fridrich, Bettina Fuhrmann u. a.; öbv, Wien), '
+      'Schulbuchnummer 185719, approbiert mit Bescheid des BMBWF vom 27. August 2021 (GZ 2021-0.428.12) gemäß Lehrplan 2017 für die 7. Klasse der AHS-Oberstufe'),
+ '12':('global 8, Geographie und Wirtschaftskunde (Elisabeth Dittrich, Johannes Dorfinger, Christian Fridrich, Bettina Fuhrmann u. a.; öbv, Wien), '
+      'Schulbuchnummer 190804, approbiert mit Bescheid des BMBWF vom 19. Juli 2022 (GZ 2022-0.405.986) gemäß Lehrplan 2018 für die 8. Klasse der AHS-Oberstufe'),
+}
+
+def gwb_os_labels(grade):
+    return ['Eigene Übungsaktivität · Österreich · Geographie und Wirtschaftskunde · '+OS_KLASSE[grade]+'. Klasse AHS-Oberstufe ('+grade+'. Schulstufe)',
+     'Wir lernen','Eigenes Beispiel','Erklärung','Übungen','Teste dich',
+     'Eigene Übungen nach Lehrplan und Schulbuch-Abfolge, keine offizielle Reifeprüfungsaufgabe und kein Text aus dem Schulbuch.',
+     'Wenn Sie es nicht verstanden haben: Schritt für Schritt','Lösungen (erst nachschauen, wenn Sie fertig sind)']
+
+def gwb_os_meta(grade,focus):
+    return dict(subject='geography',country='AT',lang='de',stage='medium',grade=grade,source=OS_LP,
+     sourceTitle=GWB_OS_LP_TITLE+OS_KLASSE[grade]+'. Klasse ('+grade+'. Schulstufe): '+focus+
+      '. Kapitelabfolge nach dem approbierten Schulbuch '+GWB_OS_BOOKS[grade]+'; eigene Materialien, kein Text aus dem Schulbuch',
+     labels=gwb_os_labels(grade))
+
+# Universität Wien, Bachelorstudium Geographie (UA 033 655), Curriculum Version 2016
+# (MBl. 30.06.2016, 44. Stück, Nr. 305, i. d. F. 26.06.2020, 25. Stück, Nr. 129).
+UNI_GEO_SRC='https://senat.univie.ac.at/fileadmin/user_upload/s_senat/konsolidierte_Bachelorcurricula/BA_Geographie_Version2016.pdf'
+UNI_GEO_SRC_TITLE=('Universität Wien, Curriculum für das Bachelorstudium Geographie (Studienkennzahl UA 033 655, Version 2016, '
+ 'Mitteilungsblatt vom 30.06.2016, 44. Stück, Nr. 305, i. d. F. vom 26.06.2020, 25. Stück, Nr. 129), ')
+
+def uni_geo_labels(n):
+    return ['Eigene Übungsaktivität · Österreich · Geographie · Bachelor, '+str(n)+'. Studienjahr',
+     'Wir lernen','Eigenes Beispiel','Erklärung','Übungen','Teste dich',
+     'Eigene Übungen nach dem Curriculum, keine offizielle Modulprüfung und kein Text aus einer Lehrveranstaltung oder einem Lehrbuch.',
+     'Wenn Sie es nicht verstanden haben: Schritt für Schritt','Lösungen (erst nachschauen, wenn Sie fertig sind)']
+
+def uni_geo_meta(n,semesters,modules):
+    return dict(subject='geography',country='AT',lang='de',stage='advanced',grade='uni-ba-'+str(n),source=UNI_GEO_SRC,
+     sourceTitle=UNI_GEO_SRC_TITLE+str(n)+'. Studienjahr ('+semesters+'): '+modules+
+      '; andere österreichische Universitäten (Graz, Innsbruck, Salzburg, Klagenfurt) haben eigene Curricula; eigene Materialien, kein Text aus einer Lehrveranstaltung',
+     labels=uni_geo_labels(n))
+
+# Digitale Grundbildung (Pflichtgegenstand 5. bis 8. Schulstufe, Lehrplan 2023) und
+# Informatik (Pflichtgegenstand der 5. Klasse AHS-Oberstufe, 9. Schulstufe).
+DGB_SEK_LP_TITLE=('Lehrplan der Mittelschulen und der AHS-Unterstufe (BGBl. II Nr. 185/2012 bzw. Nr. 88/1985, '
+ 'i. d. F. BGBl. II Nr. 1/2023), Pflichtgegenstand Digitale Grundbildung, ')
+DGB_BOOK=('vernetzt – Digitale Grundbildung, Schulbuch mit E-Book (Walter Fikisz, Katharina Bucher, Heinz Joachim Ciprina, '
+ 'Marianne Meyer, Uschi Rottinger, Jochen Schmid; öbv, Wien 2023), Schulbuchnummer 211005, '
+ 'approbiert mit Bescheid des BMBWF vom 10. Juli 2023 (GZ 2022-0.325.894) für die 1. Klasse, empfohlen für die 1. bis 4. Klasse, Lehrplan 2023')
+
+def dgb_sek_labels(grade):
+    return ['Eigene Übungsaktivität · Österreich · Digitale Grundbildung · '+SEK_KLASSE[grade]+'. Klasse Mittelschule/AHS ('+grade+'. Schulstufe)',
+     'Wir lernen','Eigenes Beispiel','Erklärung','Übungen','Teste dich',
+     'Eigene Übungen nach Lehrplan und Schulbuch-Abfolge, kein offizieller Test und kein Text aus dem Schulbuch.',
+     'Wenn du es nicht verstanden hast: Schritt für Schritt','Lösungen (erst nachschauen, wenn du fertig bist)']
+
+def dgb_meta(grade,focus):
+    return dict(subject='computing',country='AT',lang='de',stage='lower',grade=grade,source=SEK_LP,
+     sourceTitle=DGB_SEK_LP_TITLE+SEK_KLASSE[grade]+'. Klasse ('+grade+'. Schulstufe): '+focus+
+      '. Kapitelabfolge nach dem approbierten Schulbuch '+DGB_BOOK+'; eigene Materialien, kein Text aus dem Schulbuch',
+     labels=dgb_sek_labels(grade))
+
+INF_OS_LP_TITLE=('Lehrplan der allgemeinbildenden höheren Schulen, Oberstufe (BGBl. Nr. 88/1985 i. d. F. BGBl. II Nr. 219/2016), '
+ 'Pflichtgegenstand Informatik, ')
+
+def inf9_labels():
+    return ['Eigene Übungsaktivität · Österreich · Informatik · 5. Klasse AHS-Oberstufe (9. Schulstufe)',
+     'Wir lernen','Eigenes Beispiel','Erklärung','Übungen','Teste dich',
+     'Eigene Übungen nach dem Lehrplan, keine offizielle Reifeprüfungsaufgabe und kein Text aus einem Schulbuch.',
+     'Wenn Sie es nicht verstanden haben: Schritt für Schritt','Lösungen (erst nachschauen, wenn Sie fertig sind)']
+
+def inf9_meta(focus):
+    return dict(subject='computing',country='AT',lang='de',stage='medium',grade='9',source=OS_LP,
+     sourceTitle=INF_OS_LP_TITLE+'5. Klasse (9. Schulstufe): '+focus+
+      '. Kapitelabfolge nach den drei Bereichen des Lehrplans (Informatik, Mensch und Gesellschaft; Informatiksysteme; Praktische Informatik); eigene Materialien, kein Text aus einem Schulbuch',
+     labels=inf9_labels())
+
+# Universität Wien, Bachelorstudium Informatik (UA 033 521), Curriculum Version 2022
+# (Mitteilungsblatt vom 24.06.2022, 44. Stück, Nr. 230, i. d. F. 27.06.2025, 27. Stück, Nr. 178).
+UNI_INF_SRC='https://senat.univie.ac.at/fileadmin/user_upload/s_senat/konsolidierte_Bachelorcurricula/BA_Informatik_Version2022.pdf'
+UNI_INF_SRC_TITLE=('Universität Wien, Curriculum für das Bachelorstudium Informatik (Studienkennzahl UA 033 521, Version 2022, '
+ 'Mitteilungsblatt vom 24.06.2022, 44. Stück, Nr. 230, i. d. F. vom 27.06.2025, 27. Stück, Nr. 178), ')
+
+def uni_inf_labels(n):
+    return ['Eigene Übungsaktivität · Österreich · Informatik · Bachelor, '+str(n)+'. Studienjahr',
+     'Wir lernen','Eigenes Beispiel','Erklärung','Übungen','Teste dich',
+     'Eigene Übungen nach dem Curriculum, keine offizielle Modulprüfung und kein Text aus einer Lehrveranstaltung oder einem Lehrbuch.',
+     'Wenn Sie es nicht verstanden haben: Schritt für Schritt','Lösungen (erst nachschauen, wenn Sie fertig sind)']
+
+def uni_inf_meta(n,semesters,modules):
+    return dict(subject='computing',country='AT',lang='de',stage='advanced',grade='uni-ba-'+str(n),source=UNI_INF_SRC,
+     sourceTitle=UNI_INF_SRC_TITLE+str(n)+'. Studienjahr ('+semesters+'): '+modules+
+      '; andere österreichische Hochschulen (TU Wien, Graz, Innsbruck, Salzburg) haben eigene Curricula; eigene Materialien, kein Text aus einer Lehrveranstaltung',
+     labels=uni_inf_labels(n))

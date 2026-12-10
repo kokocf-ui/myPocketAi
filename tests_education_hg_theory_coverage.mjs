@@ -36,7 +36,7 @@ assert.ok(source,'HTML embeds full script');
 new vm.Script(source,{filename:'hg-theory.js'});
 assert.match(source,/function hgLessonSections\(topic\)/);
 assert.match(source,/buildHgThemeGuide\(\[topic.id,topic.ro,topic.en,topic.query/);
-assert.match(source,/const HG_THEME_DATA=/);
+assert.match(source,/let HG_THEME_DATA=/);
 // Full approved Physics lesson banks add authored offline texts to the HTML.
 // Keep an explicit size budget rather than incorrectly treating the richer curriculum as missing.
 assert.ok(html.length<8000000,'Offline Education HTML exceeds 8 MB curriculum payload budget: '+html.length);

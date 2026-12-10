@@ -8,7 +8,7 @@ import {chromium} from 'playwright';
 fs.mkdirSync('chemistry-browser-audit',{recursive:true});
 const server=http.createServer(async(req,res)=>{
  try{
-  if(/^\/education\/study-v1\/(math|physics|chemistry|biology)\.json$/.test(req.url)){res.writeHead(200,{'Content-Type':'application/json'});res.end(fs.readFileSync(new URL('./public'+req.url,import.meta.url)));return}
+  if(req.url==='/education/theory/entries-v1/theory-entries.json'||req.url==='/education/science/physics-v1/physics-pack.json'||/^\/education\/study-v1\/(math|physics|chemistry|biology)\.json$/.test(req.url)){res.writeHead(200,{'Content-Type':'application/json'});res.end(fs.readFileSync(new URL('./public'+req.url,import.meta.url)));return}
   const asset=req.url.match(/^\/education\/science\/shared-v2\/(physics|chemistry|biology|astronomy)\.json$/);
   if(asset){res.writeHead(200,{'Content-Type':'application/json'});res.end(fs.readFileSync(new URL('./public/education/science/shared-v2/'+asset[1]+'.json',import.meta.url)));return}
 
@@ -28,17 +28,24 @@ const navigate=async(page,code)=>{
  await page.goto('http://127.0.0.1:3881/?nativeLaunch=1&chemistryQa=1',
   {waitUntil:'domcontentloaded',timeout:30000});
  await open(page.locator('[data-module="learning"]').first());
+ const disclosure=page.locator('#education-first-use-notice');
+ if(await disclosure.count()){
+  await open(disclosure.locator('button').first());
+  await disclosure.waitFor({state:'detached',timeout:5000});
+ }
  await open(page.locator('#view-module .education-card:has-text("Științe")').first());
  const field=page.locator('#eduCountryInput');
+ await field.waitFor({state:'visible',timeout:15000});
  if(await field.count()&&await field.isVisible()){
   await field.fill(code);
+  const match=page.locator('#view-module .edu-country-matches button').first();
+  await match.waitFor({state:'visible',timeout:5000});
+  await open(match);
   await open(page.locator('#view-module button:has-text("Continuă")').first());
+  await field.waitFor({state:'detached',timeout:10000});
+  await page.locator('#view-module .science-subject-tile').first().waitFor({state:'attached',timeout:10000});
  }
- if(!((await page.locator('#view-module').innerText()).includes('Chimie'))){
-  const science=page.locator('#view-module button:has-text("Științe")').first();
-  if(await science.count())await open(science);
- }
- await open(page.locator('#view-module .science-subject-tile:has-text("Chimie")').first());
+ await open(page.locator('#view-module .science-subject-tile').filter({hasText:/Chimie|Chemistry/}).first());
  const tiles=page.locator('#view-module .science-year-tile');
  await tiles.first().waitFor({state:'attached',timeout:12000});
  return tiles;
@@ -79,8 +86,8 @@ try{
   const backButton=page.locator('#view-module .pocket-inline-back').first();
   if(await backButton.count()){
    const [b,r]=await Promise.all([backButton.boundingBox(),page.locator('#view-module').boundingBox()]);
-   if(b&&r)assert.ok(b.x+b.width/2>=r.x+r.width/2,
-    'Back must stay to the right; left side must not contain a second Home');
+   if(b&&r)assert.ok(b.x+b.width/2<=r.x+r.width/2,
+    'Education Back stays on the left; Home/close remains on the right');
   }
   assert.equal(new Set(chapterLabels).size,chapterLabels.length);
   if(lastChapters&&grade===8)assert.notDeepEqual(chapterLabels,lastChapters,
@@ -100,8 +107,8 @@ try{
   const backInReader=header.locator('button.pocket-nav-return').first();
   if(await backInReader.count()){
    const [btn,area]=await Promise.all([backInReader.boundingBox(),header.boundingBox()]);
-   if(btn&&area)assert.ok(btn.x+btn.width/2>=area.x+area.width/2,
-    'Lesson reader Back button must always be in the right-hand portion');
+   if(btn&&area)assert.ok(btn.x+btn.width/2<=area.x+area.width/2,
+    'Lesson reader Back stays left; the close action remains on the right');
   }
   const body=await dialog.locator('.education-paged-text').innerText();
   assert.ok(body.length>=200,'One-paragraph Chemistry lesson '+grade);
@@ -139,10 +146,30 @@ try{
    assert.ok(await countryTiles.count()>=2,code+' Chemistry missing school years');
    await open(countryTiles.first());
    const chapters=p.locator('#view-module .science-choice-list > .science-choice-row');
-   await chapters.first().waitFor({state:'attached',timeout:15000});
+   const authoredLessons=p.locator('#view-module .math-national-lessons .math-national-lesson');
+   await p.waitForFunction(()=>document.querySelector('#view-module .science-choice-list > .science-choice-row')||
+    document.querySelector('#view-module .math-national-lessons .math-national-lesson'),null,{timeout:15000});
+   const heading=p.locator('#moduleContent h2').first();
+   if((await heading.count())&&/Alege specializarea|Choose university specialization/i.test(await heading.innerText())){
+    assert.ok(await chapters.count()>=1,code+' Chemistry has no university specialization choices');
+    await open(chapters.first());
+    await p.waitForFunction(()=>document.querySelector('#view-module .science-choice-list > .science-choice-row')||
+     document.querySelector('#view-module .math-national-lessons .math-national-lesson'),null,{timeout:15000});
+   }
+   if(await authoredLessons.count()){
+    await open(authoredLessons.first());
+    const activities=p.locator('#view-module .math-national-actions .math-national-action');
+    await activities.first().waitFor({state:'attached',timeout:10000});
+    assert.ok(await activities.count()>=4,
+     code+' authored Chemistry lesson must offer its real study/exercise/test actions');
+    checked++;
+    continue;
+   }
    assert.ok(await chapters.count()>=1,code+' Chemistry has no chapter in first offered school year');
    await open(chapters.first());
-   assert.equal(await p.locator('#view-module .chemistry-section-tile').count(),3,
+   const sectionTiles=p.locator('#view-module .chemistry-section-tile');
+   await sectionTiles.first().waitFor({state:'attached',timeout:10000});
+   assert.equal(await sectionTiles.count(),3,
     code+' Chemistry chapter menu is missing expected actions');
    checked++;
   }catch(e){

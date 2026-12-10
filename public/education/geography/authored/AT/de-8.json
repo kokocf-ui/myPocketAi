@@ -1,0 +1,934 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "AT",
+ "stage": "lower",
+ "grade": "8",
+ "version": "654175b13cbac9f292c19b531e042bc8e4a07ab55b8f9709a6d8d391907d5da8",
+ "source": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007850",
+ "sourceTitle": "Lehrplan der Mittelschulen und der AHS-Unterstufe (BGBl. II Nr. 185/2012 bzw. Nr. 88/1985, i. d. F. BGBl. II Nr. 1/2023), Pflichtgegenstand Geographie und wirtschaftliche Bildung, 4. Klasse (8. Schulstufe): Leben und Wirtschaften in einer globalisierten Welt: Mensch und Natursysteme, Europa und europäische Integration, Entwicklungen in einer globalisierten Welt, Das eigene Ich in einer vernetzten Welt. Kapitelabfolge nach dem approbierten Schulbuch unterwegs. Geographie und wirtschaftliche Bildung 4, Schulbuch (Christian Fridrich u. a.; öbv, Wien 2026), Schulbuchnummer 225341 (Lehrplan 2023; Vorgängerausgabe SBNr 180092, Bescheid vom 21. September 2016, GZ BMBF-5.018/0116-B/8/2015, aktualisiert GZ 2021-0.378.942) für die 4. Klasse an Mittelschulen und AHS (Unterstufe); eigene Materialien, kein Text aus dem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Österreich · Geographie und wirtschaftliche Bildung · 4. Klasse Mittelschule/AHS (8. Schulstufe)",
+  "Wir lernen",
+  "Eigenes Beispiel",
+  "Erklärung",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach Lehrplan und Schulbuch-Abfolge, kein offizieller Test und kein Text aus dem Schulbuch.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Mensch und Natursysteme",
+   "keys": [
+    "eu-year-at-lower-8-l01",
+    "eu-year-at-lower-8-l02",
+    "eu-year-at-lower-8-l03",
+    "eu-year-at-lower-8-l04",
+    "eu-year-at-lower-8-l05",
+    "eu-year-at-lower-8-l06"
+   ]
+  },
+  {
+   "title": "Europa und europäische Integration",
+   "keys": [
+    "eu-year-at-lower-8-l07",
+    "eu-year-at-lower-8-l08",
+    "eu-year-at-lower-8-l09",
+    "eu-year-at-lower-8-l10",
+    "eu-year-at-lower-8-l11",
+    "eu-year-at-lower-8-l12"
+   ]
+  },
+  {
+   "title": "Entwicklungen in einer globalisierten Welt",
+   "keys": [
+    "eu-year-at-lower-8-l13",
+    "eu-year-at-lower-8-l14",
+    "eu-year-at-lower-8-l15",
+    "eu-year-at-lower-8-l16",
+    "eu-year-at-lower-8-l17",
+    "eu-year-at-lower-8-l18"
+   ]
+  },
+  {
+   "title": "Das eigene Ich in einer vernetzten Welt",
+   "keys": [
+    "eu-year-at-lower-8-l19",
+    "eu-year-at-lower-8-l20",
+    "eu-year-at-lower-8-l21",
+    "eu-year-at-lower-8-l22",
+    "eu-year-at-lower-8-l23",
+    "eu-year-at-lower-8-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-at-lower-8-l01": {
+   "de": {
+    "title": "Mensch-Umwelt-Beziehungen im Anthropozän und Belastungsgrenzen der Erde",
+    "theory": "Seit der Industrialisierung greift der Mensch so tief in Atmosphäre, Wasserkreislauf, Böden und Biosphäre ein, dass Fachleute unser Erdzeitalter als „Anthropozän“ (Menschenzeitalter) diskutieren. Das wissenschaftliche Konzept der planetaren Belastungsgrenzen beschreibt neun globale Erdsystemprozesse – darunter Klimawandel, Verlust der Biodiversität (Artensterben), Stickstoff- und Phosphorkreisläufe, Landnutzungswandel, Süßwassernutzung und neuartige Schadstoffe wie Mikroplastik –, innerhalb derer die Menschheit sicher wirtschaften kann. Werden mehrere Grenzen dauerhaft überschritten, drohen unumkehrbare Kipppunkte wie das Abschmelzen großer Eisschilde oder das Absterben tropischer Korallenriffe.",
+    "sample": "In einer Flusslandschaft führten Begradigung, intensive Düngung und Bodenversiegelung zu Hochwasserspitzen und Artenverlust; durch Renaturierung von Auwäldern entstehen wieder Rückhalteräume und Lebensräume für Amphibien und Vögel (eigenes Beispiel).",
+    "worked": "Das Beispiel zeigt beide Seiten des Mensch-Natur-Verhältnisses: Menschliches Wirtschaften kann Natursysteme überlasten, aber durch ökologische Raumplanung und Renaturierung auch gezielt regenerieren.",
+    "exercises": [
+     "Was drückt der Begriff „Anthropozän“ über die Rolle des Menschen auf der Erde aus?",
+     "Nenne vier der planetaren Belastungsgrenzen des Erdsystems.",
+     "Was versteht man in der Klimaforschung unter einem „Kippelement“ bzw. „Kipppunkt“?",
+     "Wie hängen Landnutzungswandel, Schadstoffeintrag und Artensterben miteinander zusammen?",
+     "Untersuche an einem Beispiel aus deiner Wohnregion, wo Natursysteme belastet oder wiederhergestellt werden."
+    ],
+    "test": [
+     "Welcher Fachbegriff bezeichnet das vom Menschen stark geprägte Erdzeitalter?",
+     "Wie viele planetare Belastungsgrenzen unterscheidet das bekannte Erdsystemmodell?",
+     "Was beschreibt ein Kipppunkt im Klimasystem?",
+     "Welche winzigen Kunststoffpartikel reichern sich heute in Böden, Flüssen und Meeren an?",
+     "Wie nennt man die naturnahe Wiederherstellung begradigter Flüsse oder entwässerter Moore?"
+    ],
+    "steps": [
+     "Beschreibe den konkreten menschlichen Eingriff in Luft, Wasser, Boden oder Lebensraum.",
+     "Prüfe, welche planetare oder regionale Belastungsgrenze betroffen ist.",
+     "Analysiere Folgen für Ökosysteme, Landwirtschaft, Gesundheit und Wirtschaftskosten.",
+     "Entwickle Schutz- und Regenerationsmaßnahmen vom lokalen Handeln bis zu internationalen Abkommen.",
+     "Achtung: Umweltschutz und Wirtschaft sind keine Gegensätze auf Dauer – intakte Ökosysteme wie Bestäubung, sauberes Wasser und stabiles Klima sind das Fundament jedes Wirtschaftens."
+    ],
+    "answers": [
+     "Anthropozän.",
+     "Neun.",
+     "Eine Schwelle, ab der sich eine Veränderung selbst verstärkt und kaum mehr rückgängig zu machen ist.",
+     "Mikroplastik.",
+     "Renaturierung."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l02": {
+   "de": {
+    "title": "Klimawandel, Energiewende und Konzepte nachhaltigen Wirtschaftens",
+    "theory": "Die globale Durchschnittstemperatur ist seit vorindustrieller Zeit bereits um mehr als 1 °C gestiegen – im Alpenraum Österreichs sogar etwa doppelt so stark (rund +2 °C und mehr), was Hitzetage, Trockenperioden, Starkregen und Gletscherschwund verschärft. Im Pariser Klimaabkommen (2015) vereinbarte die Staatengemeinschaft, die Erderwärmung deutlich unter 2 °C, möglichst auf 1,5 °C zu begrenzen. Dafür braucht es Klimaschutz (Mitigation: Dekarbonisierung durch erneuerbare Energien, öffentlichen Verkehr, Gebäudesanierung, Kreislaufwirtschaft) und Klimawandelanpassung (Adaptation: Stadtbegrünung gegen Hitzeinseln, Hochwasserschutz, trockenheitsresistente Baumarten). Die 17 Nachhaltigkeitsziele der UNO (SDGs, Agenda 2030) verbinden Umwelt-, Sozial- und Wirtschaftsziele weltweit.",
+    "sample": "Eine Stadt entsiegelt einen asphaltierten Platz, pflanzt großkronige Schattenbäume mit Versickerungsmulden („Schwammstadt“-Prinzip) und baut Fernwärme aus Geothermie aus (eigenes Beispiel).",
+    "worked": "Die Geothermie-Fernwärme senkt CO₂-Emissionen (Klimaschutz), während das Schwammstadt-Prinzip Starkregen speichert und Sommertemperaturen im Grätzl spürbar kühlt (Klimawandelanpassung).",
+    "exercises": [
+     "Warum erwärmt sich der Alpenraum stärker als der globale Durchschnitt?",
+     "Unterscheide Klimaschutz (Mitigation) und Klimawandelanpassung (Adaptation) mit je drei Beispielen.",
+     "Welches Hauptziel verfolgt das Pariser Klimaabkommen von 2015?",
+     "Erkläre das Prinzip der Kreislaufwirtschaft im Gegensatz zur linearen Wegwerfwirtschaft.",
+     "Wähle drei der 17 UN-Nachhaltigkeitsziele (SDGs) aus und zeige ihre Verbindung zu Österreich."
+    ],
+    "test": [
+     "In welchem Jahr wurde das Pariser Klimaabkommen beschlossen?",
+     "Auf wie viel Grad soll die globale Erwärmung laut Pariser Abkommen möglichst begrenzt werden?",
+     "Wofür steht die Abkürzung SDGs der Vereinten Nationen (17 Ziele)?",
+     "Wie nennt man das Prinzip, bei dem Stadtbäume und Böden Regenwasser wie ein Schwamm aufnehmen und verdunsten?",
+     "Ist das Pflanzen hitzeverträglicher Stadtbäume vor allem Klimaschutz oder Klimawandelanpassung?"
+    ],
+    "steps": [
+     "Unterscheide Ursachenbekämpfung (Treibhausgase senken) und Folgenbewältigung (Schäden mindern).",
+     "Prüfe, in welchen Sektoren (Verkehr, Gebäude, Industrie, Energie, Ernährung) die größten Hebel liegen.",
+     "Vergleiche freiwilliges Konsumhandeln mit gesetzlichen Rahmenbedingungen (z. B. CO₂-Preis, Sanierungsoffensive).",
+     "Bewerte soziale Fairness beim Umbau („Just Transition“).",
+     "Achtung: Individueller Fußabdruck und politische Rahmenbedingungen gehören zusammen – einzelne Menschen allein können kein Bahnnetz und kein Stromnetz bauen."
+    ],
+    "answers": [
+     "2015.",
+     "Möglichst auf 1,5 °C (deutlich unter 2 °C).",
+     "Sustainable Development Goals (Ziele für nachhaltige Entwicklung).",
+     "Das Schwammstadt-Prinzip.",
+     "Vor allem Klimawandelanpassung (und zusätzlich lokaler Mikroklimaschutz)."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l03": {
+   "de": {
+    "title": "Globale Klima- und Vegetationszonen im Überblick",
+    "theory": "Vom Äquator bis zu den Polen gliedert sich die Erde durch den unterschiedlichen Einfallswinkel der Sonnenstrahlen in große Klima- und Vegetationszonen: die immerfeuchten Tropen (tropischer Regenwald), die wechselfeuchten Tropen (Savannen), die subtropisch-randtropischen Trockengebiete (Wüsten und Halbwüsten), die winterfeuchten Subtropen (Hartlaubvegetation wie im Mittelmeerraum), die gemäßigte Zone (Laub- und Mischwälder, Steppen sowie nördlicher Nadelwald / Taiga) und die subpolare sowie polare Zone (Tundra und Kältewüsten). Diese Zonen bestimmen Anbauzeiten, Wasserverfügbarkeit und natürliche Lebensräume – und verschieben sich durch die Erderwärmung spürbar polwärts und bergwärts.",
+    "sample": "Während im Amazonasbecken ganzjährig hohe Temperaturen und tägliche Zenitalregen üppigen Regenwald ermöglichen, herrscht in der Sahara rund um den Wendekreis unter absinkender trockener Luft extreme Trockenheit (eigenes Beispiel).",
+    "worked": "Die atmosphärische Zirkulation (Passatkreislauf / Innertropische Konvergenzzone) erklärt, warum auf Regenwälder am Äquator nördlich und südlich die großen Wendekreiswüsten folgen.",
+    "exercises": [
+     "Zähle die wichtigsten Klima- und Vegetationszonen der Erde vom Äquator bis zum Pol in der richtigen Reihenfolge auf.",
+     "Warum erwärmt dieselbe Sonnenstrahlung die Erdoberfläche am Äquator viel stärker als in Polnähe?",
+     "Vergleiche ein Klimadiagramm der immerfeuchten Tropen (Tageszeitenklima) mit einem Diagramm der gemäßigten Zone (Jahreszeitenklima).",
+     "Welche Folgen hat die großflächige Rodung tropischer Regenwälder für das Weltklima und die Artenvielfalt?",
+     "Wie verschieben sich Vegetationsgrenzen durch den aktuellen Klimawandel?"
+    ],
+    "test": [
+     "Wie heißt der große boreale Nadelwaldgürtel der nördlichen gemäßigten Zone?",
+     "Wie nennt man die baumlose Kältesteppe mit Dauerfrostboden nördlich der Waldgrenze?",
+     "Herrscht am Äquator ein ausgeprägtes Jahreszeitenklima oder ein Tageszeitenklima?",
+     "Welche Klimazone kennzeichnet den Mittelmeerraum mit heißen, trockenen Sommern und milden, feuchten Wintern?",
+     "Warum sind Böden im gerodeten tropischen Regenwald nach wenigen Jahren Ackerbau oft rasch ausgelaugt?"
+    ],
+    "steps": [
+     "Lies im Klimadiagramm Jahresmitteltemperatur, Temperaturschwankung sowie Summe und Verteilung der Niederschläge ab.",
+     "Unterscheide humide Monate (Niederschlagskurve über Temperaturkurve) und aride Monate (Trockenheit).",
+     "Ordne das Diagramm begründet einer Klimazone und Halbkugel zu.",
+     "Untersuche landwirtschaftliche Nutzungsgrenzen und ökologische Verwundbarkeit der Zone.",
+     "Achtung: Auf der Südhalbkugel liegen die wärmsten Sommermonate im Dezember, Jänner und Februar – die Temperaturkurve hat dort in der Jahresmitte ein Tal!"
+    ],
+    "answers": [
+     "Taiga (borealer Nadelwald).",
+     "Tundra.",
+     "Ein Tageszeitenklima.",
+     "Die winterfeuchten Subtropen (Mittelmeerklima).",
+     "Weil die Nährstoffe im Regenwald fast vollständig in der lebenden Biomasse und einem raschen Kreislauf stecken, nicht dauerhaft im tiefen Boden."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l04": {
+   "de": {
+    "title": "Süßwasser als knappe Ressource: Wasserkonflikte, Bewässerung und Meerwasserentsalzung",
+    "theory": "Wasser ist ein Menschenrecht, doch der Zugang zu sauberem Süßwasser ist weltweit extrem ungleich verteilt. Rund 70 Prozent des weltweit entnommenen Süßwassers fließen in die Bewässerungslandwirtschaft – oft für wasserintensive Exportkulturen wie Baumwolle, Avocados, Mandeln oder Tomaten in Trockenregionen. Wo Flüsse wie Nil, Euphrat und Tigris, Jordan oder Colorado mehrere Staaten durchfließen, entstehen politische Nutzungskonflikte um Staudämme am Oberlauf. Sinkende Grundwasserspiegel, Versalzung von Böden und das Austrocknen ganzer Binnenseen (etwa des Aralsees) warnen vor Übernutzung; Tröpfchenbewässerung und solarbetriebene Entsalzung bieten technische Teillösungen.",
+    "sample": "Rund um den ehemaligen Aralsee in Zentralasien wurde für riesige Baumwollfelder so viel Flusswasser aus Amudarja und Syrdarja abgeleitet, dass der Großteil des Sees zur giftigen Salzwüste austrocknete (eigenes Beispiel).",
+    "worked": "Kurzfristige Rekordernten ohne Rücksicht auf den Wasserhaushalt zerstörten Fischerei, Gesundheit und Regionalklima nachhaltig – ein Lehrstück für ökologische Belastungsgrenzen.",
+    "exercises": [
+     "Welcher Wirtschaftssektor verbraucht weltweit mit rund 70 Prozent den größten Anteil des entnommenen Süßwassers?",
+     "Erkläre am Beispiel des Aralsees oder eines grenzüberschreitenden Flusses, wie Wassernutzungskonflikte entstehen.",
+     "Wie spart moderne Tröpfchenbewässerung gegenüber offenen Bewässerungsrinnen große Wassermengen ein?",
+     "Warum führt falsche Bewässerung in heißen Trockengebieten häufig zur Bodenversalzung?",
+     "Welche Vor- und Nachteile hat die Entsalzung von Meerwasser für Küstenstädte?"
+    ],
+    "test": [
+     "Welcher Sektor verbraucht weltweit das meiste Süßwasser: private Haushalte, Industrie oder Landwirtschaft?",
+     "Welcher ehemals riesige Binnensee in Zentralasien schrumpfte durch Baumwollbewässerung drastisch zusammen?",
+     "Wie heißt die wassersparende Methode, bei der Schläuche Wasser direkt an die Pflanzenwurzeln abgeben?",
+     "Können große Staudämme am Oberlauf eines Flusses Konflikte mit Nachbarstaaten am Unterlauf auslösen?",
+     "Was bleibt als Umweltproblem übrig, wenn Meerwasser entsalzt wird und viel Energie benötigt?"
+    ],
+    "steps": [
+     "Verorte das Flusssystem oder Trockengebiet und bestimme Oberlieger- und Unterliegerstaaten.",
+     "Erfasse Wasserangebot (Niederschlag, Gletscher, Grundwasser) und Hauptverbraucher.",
+     "Analysiere ökologische Folgen von Übernutzung (Grundwasserabsenkung, Versalzung).",
+     "Bewerte technische Einsparung, angepasste Kulturpflanzen und internationale Wasserabkommen.",
+     "Achtung: Beim Import von Gemüse und Kleidung aus Dürregebieten importieren wir unsichtbar („virtuelles Wasser“) auch deren Wasserknappheit mit."
+    ],
+    "answers": [
+     "Die Landwirtschaft (rund 70 Prozent).",
+     "Der Aralsee.",
+     "Tröpfchenbewässerung.",
+     "Ja, weil den Unterliegerstaaten dadurch Wasser und fruchtbarer Schlamm fehlen können.",
+     "Stark salzhaltige Lauge (Sole) und hoher Energiebedarf."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l05": {
+   "de": {
+    "title": "Böden, Desertifikation und Welternährung zwischen Hunger und Überfluss",
+    "theory": "Weltweit werden heute rechnerisch genügend Kalorien erzeugt, um alle über acht Milliarden Menschen zu ernähren. Dennoch leiden hunderte Millionen Menschen an chronischem Hunger oder „verstecktem Hunger“ (Mangel an Vitaminen und Mineralstoffen), während gleichzeitig in wohlhabenden Ländern Übergewicht zunimmt und weltweit rund ein Drittel aller Lebensmittel entlang der Kette verdirbt oder weggeworfen wird. Dürren, Überweidung, Abholzung und falsche Bodenbearbeitung führen in Trockengebieten wie der Sahelzone zu Bodenerosion und Wüstenausbreitung (Desertifikation). Zudem stehen Flächen für Nahrung, Tierfutter und Energiepflanzen (Agrosprit) in Konkurrenz („Teller – Trog – Tank“).",
+    "sample": "In der westafrikanischen Sahelzone errichten Dorfgemeinschaften flache Steinwälle entlang der Höhenlinien („Zaï“-Pflanzgruben) und pflanzen schattenspendende Akazien zwischen Hirsefeldern („Grüne Mauer“) (eigenes Beispiel).",
+    "worked": "Einfache, lokal verankerte Agrarökologie bremst den Regenwasserabfluss, hebt den Grundwasserspiegel wieder an und steigert Hirseernten ohne teure Importe.",
+    "exercises": [
+     "Warum gibt es auf der Erde Hunger, obwohl global rechnerisch genug Nahrung wächst?",
+     "Was versteht man unter „Desertifikation“ und welche menschlichen Eingriffe beschleunigen sie?",
+     "Erkläre den Flächenkonflikt „Teller, Trog oder Tank“ in der globalen Landwirtschaft.",
+     "Was ist „Land Grabbing“ (großflächiger Aufkauf oder Pacht von Ackerland in armen Ländern)?",
+     "Welche Maßnahmen stärken Ernährungssouveränität und bodenschonende Landwirtschaft weltweit?"
+    ],
+    "test": [
+     "Wie nennt man das Fortschreiten wüstenähnlicher Verhältnisse durch Übernutzung und Dürre?",
+     "Welche Übergangszone südlich der Sahara ist besonders stark von Dürren und Desertifikation betroffen?",
+     "Welche drei Nutzungsrichtungen beschreibt das Schlagwort „Teller – Trog – Tank“?",
+     "Wie nennt man es, wenn ausländische Konzerne oder Staaten riesige Ackerflächen im Globalen Süden pachten oder kaufen?",
+     "Geht weltweit ein erheblicher Teil der erzeugten Lebensmittel durch Verlust und Verschwendung verloren?"
+    ],
+    "steps": [
+     "Untersuche natürliche Bedingungen (Niederschlagsvariabilität, Böden) der betroffenen Region.",
+     "Trenne klimatische Ursachen von menschlicher Übernutzung und politischen Konflikten.",
+     "Prüfe Verteilungsgerechtigkeit, Weltmarktpreise und Exportorientierung.",
+     "Bewerte nachhaltige Landnutzungsmethoden wie Agroforstwirtschaft und Bodenschutz.",
+     "Achtung: Hunger ist heute selten ein reines Mengenproblem der Natur, sondern meist ein Problem von Armut, Krieg, fehlendem Marktzugang und ungleicher Verteilung."
+    ],
+    "answers": [
+     "Desertifikation (Wüstenbildung / Bodenverwüstung).",
+     "Die Sahelzone.",
+     "Menschliche Nahrung (Teller), Tierfutter (Trog) und Energiepflanzen/Biotreibstoffe (Tank).",
+     "Land Grabbing (Landnahme).",
+     "Ja, rund ein Viertel bis ein Drittel aller Lebensmittel weltweit."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l06": {
+   "de": {
+    "title": "Meere, Küsten und Polarregionen unter Nutzungsdruck",
+    "theory": "Die Weltmeere bedecken über 70 Prozent der Erdoberfläche, speichern riesige Mengen Wärme sowie CO₂, liefern Fisch als Eiweißquelle für Milliarden Menschen und tragen rund 90 Prozent des interkontinentalen Güterhandels. Gleichzeitig leiden die Ozeane unter Überfischung durch industrielle Fangflotten, Plastikmüll, Nährstoffeinträgen (Todeszonen), Erwärmung und Versauerung (Gefahr für Korallenriffe). In der Arktis lässt der rasche Rückgang des Meereises neue Schifffahrtsrouten und Rohstoffbegehrlichkeiten entstehen, gefährdet aber indigene Lebensweisen und globale Meeresströmungen; die Antarktis ist durch den Antarktisvertrag als Kontinent des Friedens und der Forschung geschützt.",
+    "sample": "Aufgrund steigender Meeresspiegel durch schmelzendes Landeis und Wärmeausdehnung des Wassers müssen tief liegende Inselstaaten im Pazifik und Küstenländer wie die Niederlande ihre Küsten immer aufwendiger schützen (eigenes Beispiel).",
+    "worked": "Was in Arktis und Antarktis abschmilzt, verändert tausende Kilometer entfernt Küstenlinien, Süßwasserlinsen von Inseln und Sturmflutrisiken.",
+    "exercises": [
+     "Welche zentralen Funktionen erfüllen die Weltmeere für Klima, Ernährung und Welthandel?",
+     "Was versteht man unter „Überfischung“ und wie sollen Fangquoten und Meeresschutzgebiete gegensteuern?",
+     "Warum lässt schmelzendes Landeis (Grönland, Antarktis, Gebirgsgletscher) den Meeresspiegel stärker steigen als schmelzendes Meereis?",
+     "Vergleiche Arktis (Nordpolarmeer) und Antarktis (Südkontinent) geographisch und politisch.",
+     "Was regelt das UN-Hochseeabkommen zum Schutz der biologischen Vielfalt auf hoher See?"
+    ],
+    "test": [
+     "Wie viel Prozent der Erdoberfläche sind ungefähr von Meeren bedeckt?",
+     "Ist die Arktis rund um den Nordpol ein eisbedecktes Meer oder ein felsiger Kontinent?",
+     "Ist die Antarktis rund um den Südpol ein Meer oder ein eisbedeckter Kontinent?",
+     "Welcher internationale Vertrag reserviert die Antarktis für friedliche Forschung und verbietet dort Rohstoffabbau?",
+     "Warum versauern die Weltmeere bei steigendem CO₂-Gehalt der Luft allmählich?"
+    ],
+    "steps": [
+     "Verorte wichtige Meeresräume, Meerengen (Suez, Panama, Straße von Malakka) und Polarregionen.",
+     "Analysiere wirtschaftliche Nutzungen (Fischerei, Schifffahrt, Offshore-Wind, Tiefseebergbau-Pläne).",
+     "Untersuche ökologische Belastungen für Korallenriffe, Fischbestände und Küsten.",
+     "Beurteile internationale Schutzverträge und nachhaltige Fischereisiegel.",
+     "Achtung: Nur abschmelzendes Eis auf dem Festland (Grönland, Antarktis, Gletscher) sowie die Wärmeausdehnung des Meerwassers heben den Meeresspiegel direkt an."
+    ],
+    "answers": [
+     "Über 70 Prozent (rund 71 Prozent).",
+     "Ein teilweise eisbedecktes Meer (Nordpolarmeer), umgeben von Kontinenten.",
+     "Ein eisbedeckter Kontinent.",
+     "Der Antarktisvertrag.",
+     "Weil das Meerwasser große Mengen Kohlenstoffdioxid aus der Atmosphäre aufnimmt und sich dabei Kohlensäure bildet."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l07": {
+   "de": {
+    "title": "Europa vielfältig gliedern und in Geomedien kritisch hinterfragen",
+    "theory": "„Europa“ lässt sich nicht mit einer einzigen unumstrittenen Linie abgrenzen: Physisch-geographisch gilt Europa als westliche Halbinsel Eurasiens bis zu Uralgebirge, Uralfluss, Kaspischem Meer, Kaukasus/Manytschniederung, Schwarzem Meer und Bosporus. Politisch zählen rund 47 Staaten zum Europarat (Menschenrechte), während die Europäische Union (EU) aktuell 27 Mitgliedstaaten umfasst; nicht alle EU-Staaten gehören zur Eurozone oder zum grenzkontrollfreien Schengenraum, und umgekehrt sind Nicht-EU-Staaten wie die Schweiz oder Norwegen Teil von Schengen. Auch regionale Gliederungen wie „West-, Mittel-, Nord-, Süd- oder Osteuropa“ spiegeln historische und mediale Blickwinkel wider.",
+    "sample": "Zwei Karten zeigen „Europa“: Karte A färbt nur die 27 EU-Mitgliedstaaten bunt und lässt die Schweiz, Norwegen, Großbritannien und den Westbalkan grau; Karte B zeigt den gesamten Kontinent bis zum Ural (eigenes Beispiel).",
+    "worked": "Karte A setzt ungenau „EU“ mit „Europa“ gleich. Kritische Kartenkompetenz prüft immer Kartentitel, Auswahl, Farbgebung und Perspektive.",
+    "exercises": [
+     "Warum ist die Ostgrenze Europas eher eine kulturell-historische Konvention als eine scharfe Naturgrenze?",
+     "Unterscheide klar zwischen Kontinent Europa, Europäischer Union (EU), Eurozone und Schengenraum.",
+     "Wie viele Mitgliedstaaten hat die Europäische Union derzeit und seit welchem Jahr ist Österreich Mitglied?",
+     "Nenne zwei europäische Staaten, die geografisch mitten in Europa liegen, aber nicht Mitglied der EU sind.",
+     "Analysiere kritisch, wie Farben und Kartenausschnitte unsere Wahrnehmung Europas beeinflussen."
+    ],
+    "test": [
+     "Wie viele Mitgliedstaaten zählt die Europäische Union aktuell?",
+     "Seit welchem Jahr (1. Jänner) ist Österreich Mitglied der Europäischen Union?",
+     "Gehört die Schweiz zur Europäischen Union?",
+     "Was regelt das Schengener Abkommen im Alltag von Reisenden?",
+     "Welcher Staat trat 2020 als bisher einziger Mitgliedstaat aus der EU aus („Brexit“)?"
+    ],
+    "steps": [
+     "Lies Titel, Quelle und Legende der Europakarte genau.",
+     "Prüfe, welches „Europa“ gemeint ist (geographischer Raum, EU-27, Eurozone, Schengen).",
+     "Untersuche naturräumliche Vielfalt von Skandinavien über Mitteleuropa bis zum Mittelmeerraum.",
+     "Hinterfrage pauschale Einteilungen und Farbwertungen in Medienkarten.",
+     "Achtung: Verwechsle niemals die Europäische Union (27 Staaten) mit dem Kontinent Europa oder den Europarat (Menschenrechtsgerichtshof in Straßburg) mit dem Europäischen Rat der Staats- und Regierungschefs."
+    ],
+    "answers": [
+     "27 Mitgliedstaaten.",
+     "Seit 1995 (1. Jänner 1995).",
+     "Nein (sie ist aber über Verträge und den Schengenraum eng angebunden).",
+     "Den Wegfall systematischer Personenkontrollen an den Binnengrenzen des Schengenraums.",
+     "Das Vereinigte Königreich (Großbritannien und Nordirland)."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l08": {
+   "de": {
+    "title": "Werte, vier Grundfreiheiten und Institutionen der Europäischen Union",
+    "theory": "Die Europäische Union entstand nach den Zerstörungen des Zweiten Weltkriegs als Friedens- und Wirtschaftsgemeinschaft (ab 1951/1957) und stützt sich auf gemeinsame Grundwerte: Menschenwürde, Freiheit, Demokratie, Gleichheit, Rechtsstaatlichkeit und Menschenrechte (Art. 2 EUV). Herzstück der wirtschaftlichen Integration ist der EU-Binnenmarkt mit den vier Grundfreiheiten: freier Verkehr von Waren, Personen, Dienstleistungen und Kapital. Gemeinsame Vorteile im Alltag sind der Euro (Bargeld seit 2002), Wegfall von Roaminggebühren, das Bildungsprogramm Erasmus+, hohe Verbraucherschutz- und Umweltstandards sowie Regionalförderungen. Gesetze entstehen im Zusammenspiel von Europäischer Kommission (Vorschlag/Hüterin der Verträge), direkt gewähltem Europäischem Parlament und Rat der EU (Ministerrat).",
+    "sample": "Eine österreichische Studentin absolviert mit Erasmus+ ein Semester in Bologna, bezahlt ohne Geldwechsel in Euro, nutzt ihren Handytarif ohne Roamingaufschlag und kann später ohne Arbeitserlaubnis in Italien oder Deutschland arbeiten (eigenes Beispiel).",
+    "worked": "An einer einzigen Biografie werden Personenfreizügigkeit, gemeinsame Währung, Bildungskooperation und Verbraucherschutz der EU greifbar.",
+    "exercises": [
+     "Nenne die gemeinsamen Grundwerte der Europäischen Union und begründe ihre Bedeutung für Frieden in Europa.",
+     "Zähle die vier Grundfreiheiten des EU-Binnenmarkts auf und gib zu jeder ein Alltagsbeispiel.",
+     "Seit wann ist Österreich EU-Mitglied und seit wann zahlen wir in Österreich mit Euro-Bargeld?",
+     "Erkläre kurz die Aufgaben von Europäischer Kommission, Europäischem Parlament und Rat der EU.",
+     "Wie profitieren Jugendliche in Schule, Lehre und Studium vom Programm Erasmus+?"
+    ],
+    "test": [
+     "Welche vier Grundfreiheiten gelten im EU-Binnenmarkt?",
+     "In welchem Jahr wurde das Euro-Bargeld in Österreich eingeführt?",
+     "Welches Organ der EU wird alle fünf Jahre direkt von den Unionsbürgerinnen und Unionsbürgern gewählt?",
+     "Welches EU-Programm fördert Auslandsaufenthalte für Schülerinnen, Lehrlinge und Studierende?",
+     "Welches EU-Organ schlägt neue Rechtsakte vor und achtet auf die Einhaltung der Verträge?"
+    ],
+    "steps": [
+     "Ordne ein EU-Thema einer Grundfreiheit oder einem Politikbereich zu.",
+     "Prüfe, welches EU-Organ vorschlägt, mitentscheidet oder kontrolliert.",
+     "Untersuche die konkreten Auswirkungen auf Alltag, Betriebe und Regionen in Österreich.",
+     "Reflektiere Rechte und Pflichten als Unionsbürgerin bzw. Unionsbürger.",
+     "Achtung: In Österreich sind Jugendliche bereits ab 16 Jahren auch bei den Wahlen zum Europäischen Parlament aktiv wahlberechtigt."
+    ],
+    "answers": [
+     "Freier Verkehr von Waren, Personen, Dienstleistungen und Kapital.",
+     "Im Jahr 2002 (1. Jänner 2002).",
+     "Das Europäische Parlament.",
+     "Erasmus+.",
+     "Die Europäische Kommission."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l09": {
+   "de": {
+    "title": "Chancen, Disparitäten und gemeinsame Herausforderungen der europäischen Integration",
+    "theory": "Zwischen den Regionen der Europäischen Union bestehen deutliche wirtschaftliche und soziale Unterschiede (Disparitäten) – etwa zwischen wirtschaftsstarken Metropolregionen wie München, Paris, Wien oder Mailand und strukturschwachen ländlichen oder altindustriellen Räumen in Süd- und Osteuropa. Mit ihrer Regional- und Kohäsionspolitik fördert die EU Infrastruktur, Forschung, grüne Transformation und grenzüberschreitende Zusammenarbeit (z. B. Interreg an Österreichs Grenzen). Zugleich steht die EU vor großen gemeinsamen Aufgaben, die kein Einzelstaat allein lösen kann: Klimaneutralität („European Green Deal“), digitale Souveränität und KI-Regulierung, gemeinsame Außen- und Sicherheitspolitik, Schutz der Rechtsstaatlichkeit sowie eine menschenrechtskonforme Asyl- und Migrationspolitik.",
+    "sample": "Im österreichisch-tschechisch-slowakischen Grenzraum finanzieren EU-Regionalfonds gemeinsam mit den Ländern grenzüberschreitende Bahnverbindungen, Hochwasserschutz an der March und zweisprachige Bildungsprojekte (eigenes Beispiel).",
+    "worked": "Wo vor 1989 der Eiserne Vorhang Regionen zu Sackgassen machte, schafft europäische Kohäsionspolitik heute vernetzte Lebens- und Wirtschaftsräume.",
+    "exercises": [
+     "Was bedeutet „regionale Disparität“ innerhalb der Europäischen Union?",
+     "Wie versucht die EU-Regional- und Kohäsionspolitik schwächere Regionen zu stärken?",
+     "Warum können Klimaschutz, Regulierung großer Digitalplattformen oder Krisenvorsorge auf EU-Ebene wirksamer gelöst werden als national allein?",
+     "Warum dauern Entscheidungen in der EU manchmal lange, wenn Einstimmigkeit aller 27 Staaten verlangt wird?",
+     "Diskutiere Chancen und Herausforderungen einer möglichen Erweiterung der EU um Staaten des Westbalkans."
+    ],
+    "test": [
+     "Wie nennt man räumliche Ungleichheiten bei Einkommen, Infrastruktur und Arbeitsplätzen?",
+     "Welches große EU-Strategieprogramm zielt darauf ab, Europa bis 2050 klimaneutral zu machen?",
+     "Wie heißt die Politik der EU zur Verringerung regionaler Entwicklungsunterschiede?",
+     "Was trennte Österreich und seine östlichen Nachbarländer bis 1989 politisch und militärisch?",
+     "Welche Abstimmungsregel im Rat kann durch das Veto eines einzelnen Staates blockiert werden?"
+    ],
+    "steps": [
+     "Vergleiche regionale Kennzahlen (BIP pro Kopf, Arbeitslosigkeit, Erreichbarkeit) auf einer EU-Karte.",
+     "Analysiere Instrumente des Ausgleichs (Strukturfonds, Verkehrsnetze, Bildung).",
+     "Stelle nationale Einzelinteressen und europäischen Mehrwert bei globalen Krisen gegenüber.",
+     "Formuliere ein abgewogenes Urteil mit Pro- und Kontra-Argumenten.",
+     "Achtung: „Brüssel hat beschlossen“ verkürzt unzulässig – in Brüssel und Straßburg entscheiden gewählte Abgeordnete und die Regierungsmitglieder aller Mitgliedstaaten, auch Österreichs, mit."
+    ],
+    "answers": [
+     "Regionale Disparitäten.",
+     "Der European Green Deal.",
+     "Kohäsions- und Regionalpolitik.",
+     "Der Eiserne Vorhang.",
+     "Das Einstimmigkeitsprinzip."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l10": {
+   "de": {
+    "title": "Österreich in der EU: Beitritt 1995, Binnenmarkt und Mitbestimmung",
+    "theory": "Nach dem Ende des Kalten Krieges beantragte Österreich die Mitgliedschaft in der Europäischen Gemeinschaft; bei der Volksabstimmung am 12. Juni 1994 stimmten 66,6 Prozent der Österreicherinnen und Österreicher mit Ja, sodass Österreich am 1. Jänner 1995 gemeinsam mit Schweden und Finnland der EU beitrat. Seitdem profitiert Österreichs exportorientierte Wirtschaft vom Wegfall der Grenzzölle und gemeinsamen Normen, die Landwirtschaft von EU-Kofinanzierungen für Umwelt- und Bergbauernprogramme und Grenzregionen vom Zusammenwachsen mit den Nachbarn seit den EU-Erweiterungen ab 2004. Österreich gestaltet EU-Recht über das Europäische Parlament, den Rat der EU, den Europäischen Rat und je ein Kommissionsmitglied aktiv mit.",
+    "sample": "Ein mittelständischer Lebensmittelbetrieb aus dem Burgenland liefert Bio-Säfte ohne Zollformulare nach Ungarn, Slowenien, Italien und Deutschland und erhält EU-Fördermittel für seine Photovoltaikanlage (eigenes Beispiel).",
+    "worked": "Gerade für kleine und mittlere Volkswirtschaften mitten in Europa ersetzt der große EU-Heimmarkt mit rund 450 Millionen Menschen enge nationale Zollschranken.",
+    "exercises": [
+     "Wann fand in Österreich die Volksabstimmung über den EU-Beitritt statt und an welchem Datum trat Österreich bei?",
+     "Welche zwei weiteren Staaten traten am 1. Jänner 1995 gemeinsam mit Österreich der EU bei?",
+     "Wie veränderte die EU-Osterweiterung 2004 die wirtschaftliche Lage Ostösterreichs?",
+     "Auf welchen Wegen wirkt Österreich an Entscheidungen der Europäischen Union mit?",
+     "Was bedeutet es, dass Österreich Nettozahler im EU-Budget ist, gleichzeitig aber wirtschaftlich stark vom Binnenmarkt profitiert?"
+    ],
+    "test": [
+     "An welchem genauen Datum trat Österreich der Europäischen Union bei?",
+     "Wie viel Prozent stimmten bei der österreichischen Volksabstimmung 1994 ungefähr für den EU-Beitritt?",
+     "Welche zwei nordeuropäischen Staaten traten 1995 zeitgleich mit Österreich der EU bei?",
+     "Welche sechs Nachbarstaaten Österreichs sind heute ebenfalls Mitgliedstaaten der EU?",
+     "Bleibt Österreichs immerwährende Neutralität trotz EU-Mitgliedschaft verfassungsrechtlich bestehen?"
+    ],
+    "steps": [
+     "Ordne Österreichs Weg in die EU historisch (1989 Ostöffnung, 1994 Volksabstimmung, 1995 Beitritt, 2002 Euro-Bargeld, 2004 Erweiterung) ein.",
+     "Prüfe konkrete Vor- und Nachteile der Mitgliedschaft für Haushalte, Betriebe, Landwirtschaft und Regionen.",
+     "Unterscheide EU-Budgetbeiträge vom viel größeren wirtschaftlichen Nutzen des Binnenmarkts.",
+     "Verfolge, wie eine EU-Richtlinie in österreichisches Recht umgesetzt wird.",
+     "Achtung: Bei einer EU-Verordnung gilt der Rechtstext unmittelbar in allen Mitgliedstaaten; eine EU-Richtlinie gibt verbindliche Ziele vor, die der Nationalrat bzw. die Landtage in nationale Gesetze gießen."
+    ],
+    "answers": [
+     "Am 1. Jänner 1995.",
+     "Rund zwei Drittel (66,6 Prozent).",
+     "Schweden und Finnland.",
+     "Deutschland, Tschechien, Slowakei, Ungarn, Slowenien und Italien (Schweiz und Liechtenstein sind Nicht-EU-Staaten).",
+     "Ja (mit Beistandsregelung unter Wahrung des besonderen Charakters der Sicherheits- und Verteidigungspolitik neutraler Staaten)."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l11": {
+   "de": {
+    "title": "Der Euro, die Europäische Zentralbank und Preisstabilität",
+    "theory": "Zwanzig EU-Mitgliedstaaten (darunter Österreich; Stand Mitte der 2020er-Jahre über 20 Staaten der Eurozone) nutzen den Euro als gemeinsame Währung. Geldpolitik für den gesamten Euroraum betreibt unabhängig von Regierungen die Europäische Zentralbank (EZB) mit Sitz in Frankfurt am Main gemeinsam mit den nationalen Zentralbanken wie der Oesterreichischen Nationalbank (OeNB). Vorrangiges Ziel der EZB ist Preisstabilität: Eine mittelfristige Inflationsrate von rund 2 Prozent vermeidet sowohl starke Geldentwertung (hohe Inflation) als auch gefährlichen Preisverfall mit Wirtschaftslähmung (Deflation). Wichtigstes Instrument ist der Leitzins.",
+    "sample": "Als die Inflation im Euroraum stark anstieg, hob die EZB ihre Leitzinsen an: Kredite für Hausbau und Firmen wurden teurer, gleichzeitig stiegen wieder die Sparzinsen (eigenes Beispiel).",
+    "worked": "Höhere Zinsen dämpfen kreditfinanzierte Nachfrage und bremsen so den Preisauftrieb, verlangen aber Fingerspitzengefühl, um Investitionen und Arbeitsplätze nicht abzuwürgen.",
+    "exercises": [
+     "Wo hat die Europäische Zentralbank (EZB) ihren Sitz und wie heißt die nationale Notenbank Österreichs?",
+     "Welches Hauptziel verfolgt die EZB und warum strebt sie mittelfristig rund 2 Prozent Inflation statt 0 Prozent an?",
+     "Erkläre, wie eine Erhöhung oder Senkung des Leitzinses auf Sparer, Kreditnehmer und Konjunktur wirkt.",
+     "Welche Vorteile bringt der gemeinsame Euro auf Reisen und im Außenhandel?",
+     "Was unterscheidet Inflation von Deflation?"
+    ],
+    "test": [
+     "In welcher Stadt hat die Europäische Zentralbank (EZB) ihren Hauptsitz?",
+     "Wie heißt die Zentralbank der Republik Österreich (Abkürzung und voller Name)?",
+     "Welchen Inflationswert peilt die EZB mittelfristig als Ziel für Preisstabilität an?",
+     "Werden Bankkredite bei einer Anhebung des EZB-Leitzinses tendenziell teurer oder billiger?",
+     "Warum darf die EZB ihre Zinsentscheidungen unabhängig von kurzfristigen Wünschen einzelner Regierungen treffen?"
+    ],
+    "steps": [
+     "Unterscheide Geldpolitik (EZB, Zinsen, Geldmenge) von Budget-/Fiskalpolitik (Regierungen, Steuern, Staatsausgaben).",
+     "Verfolge die Wirkungskette einer Leitzinsänderung auf Geschäftsbanken, Haushalte und Unternehmen.",
+     "Vergleiche Vor- und Nachteile einer gemeinsamen Währung für wirtschaftlich unterschiedliche Staaten.",
+     "Prüfe, wie Wechselkurse (z. B. Euro zu US-Dollar oder Schweizer Franken) Exporte und Urlaube beeinflussen.",
+     "Achtung: Ist der Euro gegenüber dem US-Dollar stark, werden Reisen in die USA und Ölimporte für uns günstiger, europäische Exporte in die USA aber teurer."
+    ],
+    "answers": [
+     "In Frankfurt am Main.",
+     "OeNB – Oesterreichische Nationalbank.",
+     "Rund 2 Prozent pro Jahr.",
+     "Tendenziell teurer.",
+     "Damit Geldwertstabilität nicht für kurzfristige Wahlgeschenke oder Staatsfinanzierung aufs Spiel gesetzt wird."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l12": {
+   "de": {
+    "title": "Europäische Raumstrukturen: Metropolräume, Peripherien und Transeuropäische Netze",
+    "theory": "Räumlich zeigt Europa ein starkes wirtschaftliches Kernband mit hoher Bevölkerungsdichte, Forschungsstärke und Verkehrsdichte – klassisch beschrieben als „Blaue Banane“ von Südengland über Benelux, das Rheintal und Süddeutschland bis Norditalien, ergänzt um ein polyzentrisches Städtenetz mit Paris, Skandinavien, Wien–Bratislava–Prag–Warschau und Madrid. Demgegenüber kämpfen periphere Insel-, Gebirgs- und Grenzräume oft mit Abwanderung jüngerer Menschen („Braindrain“) oder einseitiger Abhängigkeit vom Badetourismus. Mit den Transeuropäischen Verkehrs- und Energienetzen (TEN-V, TEN-E) schließt die EU grenzüberschreitende Lücken bei Hochgeschwindigkeitsbahnen und Stromleitungen.",
+    "sample": "Entlang des Baltisch-Adriatischen TEN-V-Korridors fahren Güterzüge von Danzig über Wien, Graz und Klagenfurt bis zu den Adriahäfen Triest und Koper (eigenes Beispiel).",
+    "worked": "Österreich rückt durch europäische Bahnkorridore von einer Randlage vor 1989 zur zentralen Drehscheibe zwischen Nord-, Ost- und Südeuropa auf.",
+    "exercises": [
+     "Was beschreibt das bekannte Raummodell der „Blauen Banane“ in Europa – und warum reicht es heute allein nicht mehr aus?",
+     "Was versteht man unter „Braindrain“ in strukturschwachen Regionen Süd- und Osteuropas?",
+     "Welche Ziele verfolgt der Ausbau der Transeuropäischen Verkehrsnetze (TEN-V)?",
+     "Welche wirtschaftlichen Stärken und Verwundbarkeiten prägen viele Mittelmeerregionen Europas?",
+     "Welche Rolle spielt der Donauraum als europäische Verbindungsachse von Süddeutschland bis zum Schwarzen Meer?"
+    ],
+    "test": [
+     "Wie heißt das bekannte wirtschaftsgeographische Modell des europäischen Verdichtungsbandes von Nordwesteuropa bis Norditalien?",
+     "Wie nennt man die Abwanderung gut ausgebildeter junger Fachkräfte aus einer Region?",
+     "Wofür steht die Abkürzung TEN-V in der europäischen Infrastrukturplanung?",
+     "Durch wie viele Staaten fließt die Donau als internationalster Strom Europas (zehn Anrainerstaaten)?",
+     "Welcher slowenische oder norditalienische Adriahafen ist für Österreichs Überseehandel besonders wichtig?"
+    ],
+    "steps": [
+     "Analysiere eine Karte des BIP pro Kopf in Kaufkraftstandards der europäischen Regionen (NUTS-2).",
+     "Identifiziere europäische Metropolräume, Aufholregionen und periphere Räume.",
+     "Untersuche die Rolle grenzüberschreitender Bahn- und Energienetze für den Zusammenhalt.",
+     "Bewerte Strategien gegen regionale Abwanderung (Universitäten, Digitalisierung, Regionalfonds).",
+     "Achtung: Vergleiche Wohlstand zwischen Ländern immer in „Kaufkraftstandards“ (KKS), weil 1 000 Euro in Ländern mit niedrigerem Preisniveau mehr Güter kaufen als in Hochpreisländern."
+    ],
+    "answers": [
+     "Blaue Banane.",
+     "Braindrain (Talentabwanderung).",
+     "Transeuropäisches Verkehrsnetz.",
+     "Durch zehn Staaten.",
+     "Triest (Italien) und Koper (Slowenien)."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l13": {
+   "de": {
+    "title": "Globale Bevölkerungsdynamik und weltweite Urbanisierung",
+    "theory": "Die Weltbevölkerung überschritt im November 2022 die Marke von 8 Milliarden Menschen, entwickelt sich regional aber völlig unterschiedlich: Während in vielen Staaten Afrikas südlich der Sahara sowie Teilen Südasiens eine sehr junge Bevölkerung rasch wächst, stagnieren oder schrumpfen Bevölkerungen in Europa und Ostasien (etwa Japan oder Südkorea) bei rascher Alterung. Das Modell des demographischen Übergangs erklärt den Wandel von hohen Geburten- und Sterberaten zu niedrigen Raten durch medizinischen Fortschritt, Bildung (besonders von Mädchen und Frauen), soziale Sicherung und Verstädterung. Gleichzeitig lebt bereits mehr als die Hälfte der Menschheit in Städten (Urbanisierung); in Afrika, Asien und Lateinamerika wachsen Millionenmetropolen und Megacitys oft schneller als Wohnbau, Wasserversorgung und öffentlicher Verkehr, sodass informelle Siedlungen entstehen.",
+    "sample": "In einer rasch wachsenden westafrikanischen Küstenmetropole ziehen jährlich Hunderttausende junge Menschen auf Arbeitssuche zu, während eine ländliche Präfektur in Japan wegen Überalterung Schulen schließt (eigenes Beispiel).",
+    "worked": "Dieselbe Welt erlebt gleichzeitig Wachstumsdruck auf Schulen und Arbeitsmärkte im Globalen Süden und Fachkräftemangel sowie Pflegebedarf im Globalen Norden.",
+    "exercises": [
+     "Wie viele Milliarden Menschen leben heute ungefähr auf der Erde und wo findet das stärkste Wachstum statt?",
+     "Erkläre die Grundidee des Modells des demographischen Übergangs.",
+     "Warum senken Bildungschancen für Mädchen und Frauen sowie Altersvorsorge langfristig hohe Geburtenraten?",
+     "Unterscheide die Begriffe „Urbanisierung“, „Megacity“ und „Global City“.",
+     "Welche Herausforderungen entstehen in rasch wachsenden Millionenstädten des Globalen Südens bei Wohnen, Wasser und Verkehr?"
+    ],
+    "test": [
+     "Wie viele Milliarden Menschen überschritt die Weltbevölkerung Ende 2022?",
+     "Auf welchem Kontinent wächst die Bevölkerung derzeit prozentuell am stärksten?",
+     "Lebt heute weltweit mehr oder weniger als die Hälfte der Menschheit in Städten?",
+     "Welche Städte wie London, New York oder Tokio steuern als Finanz- und Dienstleistungszentren die Weltwirtschaft?",
+     "Welcher soziale Faktor beeinflusst die Geburtenentwicklung besonders stark?"
+    ],
+    "steps": [
+     "Vergleiche Geburtenrate, Sterberate und Altersmedian zweier Weltregionen.",
+     "Ordne die Regionen den Phasen des demographischen Übergangs zu.",
+     "Untersuche Ursachen der Land-Stadt-Wanderung und das Wachstum städtischer Teilräume.",
+     "Bewerte Konzepte nachhaltiger Stadtentwicklung (ÖPNV, Trinkwasser, Aufwertung informeller Viertel).",
+     "Achtung: Hohes Bevölkerungswachstum bedeutet nicht automatisch höchsten Ressourcenverbrauch – der Pro-Kopf-CO₂-Ausstoß ist in reichen Industriestaaten um ein Vielfaches höher als in armen Ländern."
+    ],
+    "answers": [
+     "8 Milliarden Menschen.",
+     "In Afrika.",
+     "Mehr als die Hälfte.",
+     "Global Cities (Weltstädte).",
+     "Bildung und Gleichberechtigung von Mädchen und Frauen (sowie Zugang zu Gesundheit und sozialer Sicherung)."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l14": {
+   "de": {
+    "title": "Globalisierung und Deglobalisierung: Welthandel, Konzerne und internationale Akteure",
+    "theory": "Wirtschaftliche Globalisierung bezeichnet die weltweite Verflechtung von Waren-, Dienstleistungs-, Kapital-, Daten- und Arbeitsmärkten. Möglich wurde sie durch Containerschifffahrt, Luftfracht, Internet und den Abbau von Zöllen im Rahmen der Welthandelsorganisation (WTO). Hauptakteure sind transnationale Konzerne (TNK / „Multis“), Staaten, Wirtschaftsbündnisse (wie EU, USMCA, ASEAN), internationale Organisationen (UNO, IWF, Weltbank, ILO) sowie Nichtregierungsorganisationen (NGOs) und soziale Bewegungen. Seit Pandemie, geopolitischen Konflikten und neuen Handelszöllen gewinnen jedoch auch Gegenbewegungen an Gewicht: Reshoring/Nearshoring (Rückverlagerung kritischer Produktion wie Mikrochips oder Medikamente), Lieferkettengesetze und Debatten um „Deglobalisierung“ oder krisenfeste Globalisierung.",
+    "sample": "Ein europäischer Elektronikhersteller bezieht Bauteile nicht mehr ausschließlich aus einer einzigen Überseeregion, sondern baut ein zweites Werk in Mitteleuropa auf, um Lieferausfälle zu vermeiden (eigenes Beispiel).",
+    "worked": "Reine Kostenminimierung („Just in time“) weicht zunehmend einer Abwägung aus Effizienz, Versorgungssicherheit (Resilienz), Klimaschutz und Menschenrechten.",
+    "exercises": [
+     "Welche technischen und politischen Entwicklungen haben die Globalisierung seit dem späten 20. Jahrhundert beschleunigt?",
+     "Welche Ziele und welche Machtmittel haben transnationale Konzerne, Staaten und NGOs im Vergleich?",
+     "Wer zählt zu den Gewinnerinnen und Gewinnern, wer zu den Verliererinnen und Verlierern globalisierter Märkte?",
+     "Was bedeuten Begriffe wie „Nearshoring“, „Lieferkettenresilienz“ und „Deglobalisierung“?",
+     "Diskutiere Chancen und Risiken von Freihandel gegenüber Schutzzöllen (Protektionismus)."
+    ],
+    "test": [
+     "Welche Erfindung im Seeverkehr senkte die Transportkosten im Welthandel drastisch?",
+     "Wofür steht die Abkürzung NGO (auf Deutsch NRO)?",
+     "Welche internationale Organisation überwacht Regeln für den Welthandel (Abkürzung)?",
+     "Wie nennt man große Unternehmen mit Standorten und Tochterfirmen in vielen Staaten?",
+     "Wie heißt die Politik, heimische Märkte durch hohe Zölle gegen ausländische Konkurrenz abzuschotten?"
+    ],
+    "steps": [
+     "Kartiere die Standorte (Zentrale, Forschung, Fertigung, Absatz) eines globalen Netzwerks.",
+     "Analysiere Interessen und Machtverhältnisse zwischen Konzernen, Regierungen, Gewerkschaften und NGOs.",
+     "Untersuche Verwundbarkeiten durch Monopole, Handelskonflikte oder Krisen.",
+     "Beurteile Regeln für fairen und ökologischen Welthandel.",
+     "Achtung: Globalisierung ist kein Naturgesetz – ihre sozialen und ökologischen Wirkungen hängen von politischen Regeln, Steuern und Standards ab."
+    ],
+    "answers": [
+     "Der genormte Überseecontainer (Containerschifffahrt).",
+     "Non-Governmental Organization (Nichtregierungsorganisation).",
+     "WTO (Welthandelsorganisation).",
+     "Transnationale Konzerne (Multinationale Unternehmen).",
+     "Protektionismus."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l15": {
+   "de": {
+    "title": "Ungleiche Entwicklung, Ressourcenkonflikte, Flucht und Entwicklungszusammenarbeit",
+    "theory": "Zwischen und innerhalb von Weltregionen bestehen tiefe Entwicklungsunterschiede bei Einkommen, Gesundheit, Bildung und Sicherheit. Um menschliche Entwicklung breiter als nur mit dem BIP pro Kopf zu messen, kombiniert der Index der menschlichen Entwicklung (HDI) der UNO Lebenserwartung, Bildungsdauer und Bruttonationaleinkommen pro Kopf. Einseitige Rohstoffabhängigkeit, koloniales Erbe, unfaire Handelsstrukturen, Korruption, bewaffnete Konflikte und Klimafolgen verschärfen Armut und lösen Flucht- und Migrationsbewegungen aus (wobei die meisten Geflüchteten weltweit im eigenen Land als Binnenvertriebene oder in unmittelbaren Nachbarstaaten Schutz suchen). Moderne Entwicklungszusammenarbeit (EZA) setzt statt bloßer Almosen auf partnerschaftliche „Hilfe zur Selbsthilfe“, Bildung, fairen Handel, Entschuldung und Klimafinanzierung.",
+    "sample": "In einer kleinbäuerlichen Region Ostafrikas finanziert ein österreichisches EZA-Projekt mit einer lokalen Frauenkooperative solarbetriebene Bewässerungspumpen, Saatgutbanken und Buchhaltungskurse (eigenes Beispiel).",
+    "worked": "Entscheidend für dauerhaften Erfolg ist, dass die lokale Gemeinschaft Technik und Organisation selbst verwaltet und Wertschöpfung vor Ort bleibt.",
+    "exercises": [
+     "Welche drei Dimensionen vereint der Human Development Index (HDI) der Vereinten Nationen?",
+     "Warum schneiden manche rohstoffreichen Staaten beim Wohlstand der breiten Bevölkerung dennoch schlecht ab?",
+     "Wo findet weltweit der größte Teil aller Fluchtbewegungen räumlich statt?",
+     "Was unterscheidet humanitäre Soforthilfe nach Katastrophen von langfristiger Entwicklungszusammenarbeit (EZA)?",
+     "Erkläre den Grundsatz „Hilfe zur Selbsthilfe“ anhand eines konkreten Beispiels."
+    ],
+    "test": [
+     "Welche drei Bereiche misst der Human Development Index (HDI)?",
+     "Was schützt die Genfer Flüchtlingskonvention völkerrechtlich?",
+     "Wie nennt man Menschen, die vor Krieg oder Katastrophen fliehen müssen, aber innerhalb ihres eigenen Staates bleiben?",
+     "Auf welches Prinzip stützt sich nachhaltige Entwicklungszusammenarbeit statt dauerhafter Abhängigkeit?",
+     "Warum ersetzt der Begriff „Globaler Süden / Globaler Norden“ heute oft das veraltete Wort „Dritte Welt“?"
+    ],
+    "steps": [
+     "Prüfe Entwicklungsindikatoren (HDI, Kindersterblichkeit, Alphabetisierung, Einkommensverteilung) kritisch.",
+     "Untersuche historische, politische, ökonomische und ökologische Ursachen der Ungleichheit.",
+     "Unterscheide rechtlich und sachlich zwischen Arbeitsmigration, Binnenvertreibung und Asylsuche nach Verfolgung.",
+     "Bewerte Wirksamkeit und Partnerschaftlichkeit von EZA- und Handelsmaßnahmen.",
+     "Achtung: Kein Kontinent ist einheitlich „nur arm und krisenhaft“ – differenziere immer nach Staaten, Regionen und sozialen Gruppen statt in Klischees zu verfallen."
+    ],
+    "answers": [
+     "Gesundheit (Lebenserwartung), Bildung und Lebensstandard (Pro-Kopf-Einkommen).",
+     "Menschen, die aus begründeter Furcht vor Verfolgung fliehen, insbesondere vor Zurückweisung in Gefahr (Non-Refoulement).",
+     "Binnenvertriebene (Internally Displaced Persons, IDPs).",
+     "Auf Hilfe zur Selbsthilfe (Partnerschaft auf Augenhöhe).",
+     "Weil „Dritte Welt“ aus dem Kalten Krieg stammt und abwertend sowie ungenau wirkt."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l16": {
+   "de": {
+    "title": "Wirtschaftsmächte im Wandel: USA, China, Indien und multipolare Weltordnung",
+    "theory": "Die Weltwirtschaft des 21. Jahrhunderts ist multipolar: Neben den Vereinigten Staaten (USA) als führender Technologie-, Finanz- und Konsummacht mit Weltleitwährung US-Dollar und der Europäischen Union als großem Binnenmarkt ist China seit den Wirtschaftsreformen ab 1978 zur „Werkbank der Welt“, zweitgrößten Volkswirtschaft und führenden Exportmacht bei Elektronik, Batterien, Solarzellen und E-Autos aufgestiegen („Neue Seidenstraße“ / Belt and Road Initiative). Gleichzeitig holt Indien als bevölkerungsreichster Staat der Erde mit junger Bevölkerung, IT-Dienstleistungen und Pharmaindustrie rasant auf, ebenso Schwellenländer in Südostasien und Lateinamerika (BRICS+-Staaten).",
+    "sample": "Das Silicon Valley in Kalifornien entwickelt Betriebssysteme und KI-Modelle, Taiwan fertigt hochmoderne Halbleiterchips, Shenzhen in Südchina baut Elektronikgeräte zusammen und Bangalore in Indien betreibt globale Softwarezentren (eigenes Beispiel).",
+    "worked": "Hochtechnologie entsteht in hochgradig spezialisierten Clustern rund um den Pazifik und Indischen Ozean – geopolitische Spannungen in einer dieser Regionen betreffen sofort die gesamte Weltwirtschaft.",
+    "exercises": [
+     "Vergleiche die wirtschaftlichen Stärken und Herausforderungen der USA, Chinas und der Europäischen Union.",
+     "Was versteht man unter einem „Schwellenland“ im Unterschied zu traditionellen Industriestaaten und den am wenigsten entwickelten Ländern (LDCs)?",
+     "Welche Ziele verfolgt China mit seiner Infrastrukturinitiative „Neue Seidenstraße“ (Belt and Road Initiative)?",
+     "Warum wächst Indiens wirtschaftliches Gewicht in IT, Dienstleistungen und Industrie derzeit besonders stark?",
+     "Welche Risiken birgt der technologische und handelspolitische Wettbewerb zwischen Großmächten für Exportländer wie Österreich?"
+    ],
+    "test": [
+     "Welcher Staat hat China inzwischen als bevölkerungsreichstes Land der Erde abgelöst?",
+     "Wie heißt das weltbekannte kalifornische Zentrum der US-amerikanischen IT- und Hightech-Branche?",
+     "Wofür steht das Akronym BRICS ursprünglich (fünf große Schwellenländer)?",
+     "Wie nennt man Chinas weltweites Hafen-, Bahn- und Infrastrukturprogramm in Asien, Afrika und Europa?",
+     "Auf welcher ostasiatischen Insel wird ein Großteil der weltweit modernsten Mikrochips gefertigt?"
+    ],
+    "steps": [
+     "Vergleiche Kennzahlen (Bevölkerung, BIP gesamt vs. BIP pro Kopf, Exporte, CO₂-Ausstoß) großer Wirtschaftsräume.",
+     "Unterscheide wirtschaftliche Gesamtgröße eines Riesenstaates vom durchschnittlichen Lebensstandard pro Kopf.",
+     "Analysiere strategische Abhängigkeiten bei Rohstoffen, Energie und Schlüsseltechnologien.",
+     "Beurteile Europas Strategie, offen zu handeln, aber einseitige Abhängigkeiten abzubauen.",
+     "Achtung: Ein riesiges Gesamt-BIP macht ein Land geopolitisch mächtig, sagt aber allein noch nichts über Einkommensverteilung, Freiheitsrechte oder Wohlstand pro Kopf aus."
+    ],
+    "answers": [
+     "Indien.",
+     "Silicon Valley.",
+     "Brasilien, Russland, Indien, China und Südafrika.",
+     "Neue Seidenstraße (Belt and Road Initiative, BRI).",
+     "Auf Taiwan."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l17": {
+   "de": {
+    "title": "Digitalisierung, Plattformökonomie und Künstliche Intelligenz in der Arbeitswelt",
+    "theory": "Digitale Plattformen, Cloud-Computing und Künstliche Intelligenz (KI) verändern Wirtschaft und Raum tiefgreifend. Große Plattformunternehmen vermitteln Handel, Suche, Videos, Fahrten oder Unterkünfte, ohne selbst Fabriken oder Hotels besitzen zu müssen, und gewinnen durch Netzwerkeffekte („The winner takes it all“) enorme Marktmacht und Datenmengen. In der „Gig-Economy“ arbeiten Fahrradbotinnen, Fahrer oder Klickarbeiter flexibel über Apps, oft aber mit unsicherem Sozialschutz. Generative KI unterstützt beim Programmieren, Übersetzen, Auswerten und Entwerfen, verlangt jedoch kritisches Prüfen auf Fehler („Halluzinationen“), Urheberrecht, Datenschutz (DSGVO) und faire Regeln wie den europäischen AI Act.",
+    "sample": "Eine Grafikdesignerin nutzt KI-Werkzeuge für schnelle Rohentwürfe, überprüft aber Markenrechte, Kundenstrategie und Druckdaten fachlich selbst; die EU schreibt Transparenz für KI-Systeme vor (eigenes Beispiel).",
+    "worked": "KI ersetzt hier nicht das Fachwissen, sondern verändert das Anforderungsprofil: Routinearbeit sinkt, Urteilskraft, Kreativität und Qualitätskontrolle werden wichtiger.",
+    "exercises": [
+     "Erkläre den „Netzwerkeffekt“, durch den digitale Plattformen so rasch Quasimonopole bilden können.",
+     "Welche Chancen und welche Risiken bringt plattformvermittelte Arbeit („Gig-Economy“) für Beschäftigte?",
+     "Wo erleichtert Künstliche Intelligenz heute bereits Medizin, Mobilität, Industrie und Lernen?",
+     "Welche Gefahren entstehen durch KI-Fehlantworten, Deepfakes und algorithmische Verzerrungen (Bias)?",
+     "Warum hat die Europäische Union mit DSGVO, Digital Services Act und AI Act weltweit beachtete Digitalregeln geschaffen?"
+    ],
+    "test": [
+     "Wie nennt man den Effekt, dass eine Plattform umso nützlicher wird, je mehr Menschen sie bereits nutzen?",
+     "Wie bezeichnet man kurzfristige, per App vermittelte Einzelaufträge (z. B. Essenszustellung)?",
+     "Wie nennt man täuschend echt gefälschte KI-Videos oder Stimmimitationen realer Personen?",
+     "Wofür steht die Abkürzung DSGVO in der Europäischen Union?",
+     "Erfindet ein KI-Sprachmodell manchmal plausibel klingende, aber falsche Fakten?"
+    ],
+    "steps": [
+     "Prüfe das Geschäftsmodell einer digitalen Plattform (Gebühren, Werbung, Datennutzung).",
+     "Untersuche Auswirkungen auf lokale Geschäfte, Wohnungsmarkt und Arbeitsrecht.",
+     "Nutze KI-Werkzeuge als Lern- und Arbeitshilfe, überprüfe Fakten und Quellen aber immer eigenständig.",
+     "Beachte Datenschutz, Urheberrecht und Kennzeichnungspflichten.",
+     "Achtung: KI-Chatbots „wissen“ Dinge nicht wie ein Mensch, sondern berechnen wahrscheinliche Wortfolgen – ungeprüfte Zahlen, Zitate oder Rechtsauskünfte können frei erfunden sein."
+    ],
+    "answers": [
+     "Netzwerkeffekt.",
+     "Gig-Economy (Plattformarbeit).",
+     "Deepfakes.",
+     "Datenschutz-Grundverordnung.",
+     "Ja, man nennt das KI-Halluzinationen – Fakten müssen daher überprüft werden."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l18": {
+   "de": {
+    "title": "Fairer Handel, Lieferkettengesetze und nachhaltige Globalisierung gestalten",
+    "theory": "Damit Globalisierung nicht auf Kosten von Menschenrechten, Kinderarbeit und Regenwäldern geht, greifen freiwillige Initiativen und verbindliche Gesetze ineinander. Der Faire Handel (z. B. Fairtrade, Weltläden) sichert Kleinbäuerinnen und Plantagenarbeitern im Globalen Süden garantierte Mindestpreise gegen Weltmarktschwankungen, eine Fairtrade-Prämie für Schulen oder Brunnen, das Verbot ausbeuterischer Kinderarbeit sowie Förderung des Biolandbaus. Weil freiwillige Siegel allein den Gesamtmarkt nicht abdecken, verpflichten europäische Sorgfaltspflichten- und Entwaldungsregeln große Unternehmen dazu, Menschenrechts- und Umweltrisiken in ihren Lieferketten aktiv zu prüfen und abzustellen.",
+    "sample": "Kakaobauernfamilien einer Genossenschaft in Ghana erhalten trotz gefallenem Weltmarktpreis den garantierten Fairtrade-Mindestpreis plus Prämie und investieren gemeinsam in Fermentationsanlagen für höhere Kakaoqualität (eigenes Beispiel).",
+    "worked": "Stabile Einnahmen ermöglichen den Schulbesuch der Kinder statt Feldarbeit und steigern durch Weiterverarbeitung vor Ort die eigene Wertschöpfung.",
+    "exercises": [
+     "Welche konkreten Instrumente unterscheiden den Fairen Handel vom konventionellen Welthandel?",
+     "Warum arbeiten weltweit noch immer Millionen Kinder auf Feldern, in Minen oder Werkstätten statt zur Schule zu gehen?",
+     "Warum reichen freiwillige Gütesiegel allein nicht aus, um alle globalen Lieferketten fair zu machen?",
+     "Was verlangt ein Lieferkettengesetz (Sorgfaltspflichtengesetz) im Kern von großen Unternehmen?",
+     "Wie können Konsumentinnen, öffentliche Beschaffung (Gemeinden/Schulen) und Politik gemeinsam faire Standards stärken?"
+    ],
+    "test": [
+     "Was schützt Kakaobauern im Fairen Handel, wenn der Weltmarktpreis stark abstürzt?",
+     "Wofür wird die zusätzliche Fairtrade-Prämie einer Kooperative häufig eingesetzt?",
+     "Ist ausbeuterische Kinderarbeit in zertifizierten Fairtrade-Lieferketten erlaubt oder verboten?",
+     "Bei welchen Alltagsprodukten begegnet uns Fairer Handel in Österreich besonders häufig (nenne zwei)?",
+     "Wen nimmt ein Lieferkettengesetz rechtlich in die Pflicht: einzelne Schulkinder oder große Unternehmen?"
+    ],
+    "steps": [
+     "Verfolge Rohstoffherkunft und Preisaufteilung eines kolonial geprägten Welthandelsguts (Kaffee, Kakao, Bananen, Baumwolle).",
+     "Prüfe Kriterien unabhängiger Sozial- und Umweltsiegel.",
+     "Vergleiche die Wirkung freiwilliger Konsumentscheidungen mit gesetzlichen Mindeststandards für alle Anbieter.",
+     "Entwickle Beschaffungsideen für Schule, Verein oder Gemeinde (z. B. Fairtrade-Schule / Fairtrade-Gemeinde).",
+     "Achtung: Ein genereller Boykott armer Produktionsländer nimmt Familien oft sofort das einzige Einkommen – wirksamer sind durchgesetzte Arbeitsrechte, existenzsichernde Löhne und langfristige faire Partnerschaften."
+    ],
+    "answers": [
+     "Ein garantierter Mindestpreis.",
+     "Für Gemeinschaftsprojekte wie Schulen, Trinkwasser, Gesundheitsstationen oder Qualitätsverbesserung.",
+     "Streng verboten.",
+     "Zum Beispiel bei Schokolade/Kakao, Kaffee, Bananen, Tee, Rosen oder Baumwolle.",
+     "Große Unternehmen entlang ihrer Lieferkette."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l19": {
+   "de": {
+    "title": "Eigene Zukunftsperspektiven, Finanzplanung und Lebensentwürfe",
+    "theory": "Am Übergang von der Sekundarstufe I in weiterführende Schulen oder Lehrberufe gestalten Jugendliche ihre eigene Biografie in einer vernetzten, sich rasch wandelnden Welt. Dazu gehört, persönliche Stärken, Werte und Vorstellungen eines „guten Lebens“ mit realen Ausbildungswegen, Arbeitsmarkttrends und finanziellen Rahmenbedingungen abzugleichen. Finanzkompetenz umfasst im Jugend- und jungen Erwachsenenalter das Planen erster eigener Fixkosten (Mobilität, Ausbildung, später eigene Wohnung mit Kaution und Betriebskosten), den Aufbau eines Sicherheitspolsters, das Verstehen von Inflation und Zinseszins sowie den Schutz vor Überschuldung, Kryptospekulation oder unseriösen Finanzversprechen in sozialen Medien („Finfluencer“).",
+    "sample": "Eine 14-Jährige vergleicht für die nächsten vier Jahre zwei Pläne: Besuch einer weiterführenden Schule am Nachbarort oder Beginn einer Lehre mit eigenem Lehrlingsentgelt, Jugendticket und regelmäßigem Sparauftrag (eigenes Beispiel).",
+    "worked": "Beide Lebensentwürfe haben unterschiedliche Zeitpunkte für eigenes Einkommen und spätere Verdienstchancen; bewusste Finanz- und Bildungsplanung macht Entscheidungen selbstbestimmt.",
+    "exercises": [
+     "Welche persönlichen, beruflichen und gesellschaftlichen Ziele gehören für dich zu einem gelingenden Leben in zehn Jahren?",
+     "Welche laufenden und einmaligen Kosten kommen beim ersten eigenen Haushalt auf junge Erwachsene zu?",
+     "Erkläre, wie Inflation die Kaufkraft von unverzinstem Bargeld über mehrere Jahre verändert.",
+     "Warum sollte man Finanztipps auf Social Media („Finfluencer“) besonders kritisch prüfen?",
+     "Wo finden Jugendliche in Österreich kostenlose und unabhängige Schulden- und Bildungsberatung?"
+    ],
+    "test": [
+     "Wie nennt man die Hinterlegung von meist drei Monatsmieten als Sicherheit beim Einzug in eine Mietwohnung?",
+     "Was passiert mit der Kaufkraft von Ersparnissen, wenn die Inflation höher ist als der Sparzinssatz?",
+     "Wie nennt man es, wenn Zinsen mitgespart werden und in den Folgejahren selbst wieder Zinsen bringen?",
+     "Welche unabhängigen Stellen bieten in Österreich kostenlose Hilfe bei Überschuldung an?",
+     "Heißt das monatliche Einkommen von Lehrlingen in Österreich rechtlich „Lehrlingslohn“ oder „Lehrlingseinkommen“?"
+    ],
+    "steps": [
+     "Kläre kurz-, mittel- und langfristige Lebens- und Ausbildungsziele.",
+     "Stelle künftige Einnahmen sowie fixe und variable Lebenshaltungskosten realistisch gegenüber.",
+     "Prüfe Finanzprodukte nach Kosten, Risiko, Seriosität und Aufsicht (z. B. FMA in Österreich).",
+     "Hole vor weitreichenden Verträgen unabhängige Informationen ein.",
+     "Achtung: Wohlstand misst sich nicht an Statussymbolen auf Social Media – finanzielle Unabhängigkeit beginnt mit Überblick über die eigenen Ausgaben."
+    ],
+    "answers": [
+     "Kaution.",
+     "Die reale Kaufkraft sinkt.",
+     "Zinseszinseffekt.",
+     "Die staatlich anerkannten Schuldenberatungen.",
+     "Lehrlingseinkommen (früher Lehrlingsentschädigung)."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l20": {
+   "de": {
+    "title": "Gemeinsame Herausforderungen und politische Mitgestaltung von lokal bis global",
+    "theory": "Globale Zukunftsfragen – Klimakrise, Energiewende, digitaler Wandel, sozialer Zusammenhalt, Frieden und Demokratie – treffen immer konkret vor Ort in Gemeinde, Schule und Region auf unseren Alltag („glokal“: global denken, lokal handeln). Als mündige Bürgerinnen und Bürger können Jugendliche nicht nur durch Konsum- und Mobilitätsentscheidungen wirken, sondern vor allem politische und gesellschaftliche Prozesse aktiv mitgestalten: über Schülervertretung, Jugendgemeinderäte, Vereine, Bürgerinitiativen, Petitionen, friedliche Demonstrationen, Volksbegehren und in Österreich bereits ab 16 Jahren durch das aktive Wahlrecht auf Gemeinde-, Landes-, Bundes- und EU-Ebene.",
+    "sample": "Jugendliche einer Marktgemeinde erheben mit einer digitalen Karte gefährliche Radweg-Lücken zum Bahnhof, präsentieren ihren Vorschlag im Jugendgemeinderat und erreichen die Aufnahme ins Gemeindebudget (eigenes Beispiel).",
+    "worked": "Räumliche Analyse mit Geomedien, Kostenblick und demokratische Beteiligung verbinden hier alle Teilbereiche von Geographie und wirtschaftlicher Bildung zu wirksamem Handeln.",
+    "exercises": [
+     "Was bedeutet das Kunstwort „glokal“ für den Zusammenhang zwischen Weltproblemen und eigenem Wohnort?",
+     "Nenne fünf konkrete Möglichkeiten, wie Jugendliche unter und ab 16 Jahren in Österreich politisch mitgestalten können.",
+     "Ab welchem Lebensjahr gilt in Österreich das allgemeine aktive Wahlrecht bei Nationalrats-, Landtags-, Gemeinderats- und EU-Wahlen?",
+     "Worin unterscheiden sich individuelles Konsumhandeln und gemeinsames politisches Handeln in ihrer Reichweite?",
+     "Entwickle eine kurze Projektidee, wie deine Klasse ein Umwelt- oder Wirtschaftsthema an der Schule verbessern kann."
+    ],
+    "test": [
+     "Ab welchem Alter darf man in Österreich bei allgemeinen Wahlen wählen („Wählen mit 16“)?",
+     "Ab welchem Alter kann man in Österreich ein Volksbegehren unterstützen?",
+     "Wie nennt man die Verbindung von globalem Denken und lokalem Handeln in einem Begriff?",
+     "Welches Gremium vertritt die Anliegen der Schülerinnen und Schüler direkt an der Schule?",
+     "Gehört das Einbringen begründeter Vorschläge in der Gemeinde zur gelebten Demokratie?"
+    ],
+    "steps": [
+     "Identifiziere ein konkretes Raum-, Umwelt- oder Wirtschaftsanliegen im eigenen Umfeld.",
+     "Sammle überprüfbare Daten, Kartenbelege und unterschiedliche Sichtweisen der Betroffenen.",
+     "Kläre die zuständige politische Ebene (Schule, Gemeinde, Land, Bund, EU).",
+     "Wähle passende demokratische Beteiligungsformen und suche Bündnispartner.",
+     "Achtung: Wer nicht mitredet und nicht wählt, überlässt Entscheidungen über Klima, Bildung, Wohnen und Steuern vollständig anderen."
+    ],
+    "answers": [
+     "Ab 16 Jahren.",
+     "Ebenfalls ab 16 Jahren (Wahlberechtigung zum Nationalrat).",
+     "Glokal (Glokalisierung).",
+     "Die Schülervertretung (Klassensprecherinnen/Klassensprecher, Schulsprecherteam).",
+     "Ja, unmittelbare Beteiligung stärkt die Demokratie."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l21": {
+   "de": {
+    "title": "Medienkompetenz: Raum- und Wirtschaftsbilder, Statistiken und Fake News prüfen",
+    "theory": "Unser Wissen über ferne Länder, Migration, Klimakrise oder Wirtschaftslage stammt größtenteils aus Medien, Karten, Diagrammen und Social-Media-Feeds. Algorithmen sozialer Netzwerke bevorzugen zugespitzte, empörende Inhalte, wodurch Verzerrungen, Desinformation (absichtlich falsche Meldungen) und einseitige „Filterblasen“ entstehen. Auch echte Zahlen können täuschen, wenn Diagrammachsen abgeschnitten, unpassende Maßstäbe gewählt oder Korrelation (gleichzeitiges Auftreten) mit Kausalität (Ursache-Wirkung) verwechselt werden. Geographische und ökonomische Medienkompetenz prüft daher immer Quelle, Auftraggeber, Erhebungsmethode, Achsenskalierung und Gegenperspektiven.",
+    "sample": "Ein geteiltes Balkendiagramm im Netz lässt einen Anstieg von 4,1 auf 4,4 Prozent wie eine Verdreifachung aussehen, weil die senkrechte Achse erst bei 4,0 Prozent beginnt (eigenes Beispiel).",
+    "worked": "Die Zahlen selbst sind korrekt, doch die abgeschnittene Achse manipuliert den optischen Eindruck – ein Blick auf den Nullpunkt entlarvt den Trick sofort.",
+    "exercises": [
+     "Unterscheide unbeabsichtigte Falschinformation (Misinformation) von gezielter Desinformation.",
+     "Nenne vier häufige Manipulationstricks bei Diagrammen und thematischen Karten.",
+     "Was ist der Unterschied zwischen Korrelation und Kausalität (mit einem anschaulichen Beispiel)?",
+     "Warum verstärken Empfehlungsalgorithmen auf Social Media oft extremere oder empörende Beiträge?",
+     "Mit welchen Schritten („Faktencheck“) überprüfst du eine spektakuläre Wirtschafts- oder Umweltmeldung am Smartphone?"
+    ],
+    "test": [
+     "Wie beginnt die senkrechte Achse eines seriösen Säulendiagramms normalerweise, damit Größenverhältnisse stimmen?",
+     "Wie nennt man gezielt gestreute Falschnachrichten mit Täuschungsabsicht?",
+     "Bedeutet das gleichzeitige Auftreten zweier Trends (Korrelation) automatisch, dass einer den anderen verursacht (Kausalität)?",
+     "Welche Frage sollte man bei jeder Statistik zuerst stellen („Wer hat die Daten wann und wie erhoben?“)?",
+     "Hilft die Rückwärtssuche von Bildern, aus dem Zusammenhang gerissene alte Katastrophenfotos zu erkennen?"
+    ],
+    "steps": [
+     "Prüfe Absender, Impressum, Veröffentlichungsdatum und Originalquelle (z. B. Statistik Austria, Eurostat, GeoSphere Austria).",
+     "Kontrolliere bei Grafiken Achsenbeginn, Einheiten, Bezugsgröße (absolut vs. pro Kopf) und Zeitraum.",
+     "Suche mindestens eine zweite, unabhängige Qualitätsquelle zum selben Sachverhalt.",
+     "Teile dramatische Meldungen niemals ungeprüft im Affekt weiter.",
+     "Achtung: Auch korrekte Einzelzahlen wirken irreführend, wenn Vergleichsgrößen fehlen – 10 000 Euro oder Tonnen bedeuten für Luxemburg etwas völlig anderes als für Indien."
+    ],
+    "answers": [
+     "Bei null (0).",
+     "Desinformation (Fake News).",
+     "Nein, Korrelation beweist noch keine Kausalität.",
+     "Die Frage nach der Quelle, dem Erhebungszeitraum und der Methode.",
+     "Ja, damit erkennt man rasch alte oder manipulierte Aufnahmen."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l22": {
+   "de": {
+    "title": "Soziale Sicherheit, Versicherungen und Vorsorge im Lebenslauf",
+    "theory": "Niemand ist vor Krankheit, Unfall, Berufsunfähigkeit, Arbeitslosigkeit oder Schäden am Eigentum völlig gefeit. In Österreich bildet die gesetzliche Pflichtversicherung nach dem Solidaritätsprinzip das Fundament: Beiträge richten sich nach der Höhe des Einkommens, medizinische Hilfe erhalten aber alle Versicherten nach Bedarf (mit der e-card). Ergänzend schließen Haushalte private Individualversicherungen nach dem Äquivalenzprinzip ab, bei denen sich die Prämie nach dem individuellen Risiko und der Versicherungssumme richtet – besonders wichtig ist eine private Haushalts- und Haftpflichtversicherung, die vor existenzbedrohenden Schadenersatzforderungen schützt. Für das Alter stützt das Drei-Säulen-Modell aus staatlicher Pension, betrieblicher Vorsorge und privatem Sparen.",
+    "sample": "Beim Radfahren übersieht ein Schüler unabsichtlich eine Fußgängerin, die stürzt und sich verletzt; die Privathaftpflichtversicherung in der Haushaltsversicherung der Eltern übernimmt die berechtigten Schadenersatz- und Heilungskosten (eigenes Beispiel).",
+    "worked": "Ohne Haftpflichtversicherung müsste man für unabsichtlich verursachte Personenschäden oft jahrelang mit dem eigenen Vermögen und Einkommen haften.",
+    "exercises": [
+     "Erkläre den Unterschied zwischen gesetzlicher Sozialversicherung (Solidaritätsprinzip) und privater Versicherung (Äquivalenzprinzip).",
+     "Welche Karte dient in Österreich als Schlüssel zur gesetzlichen Krankenversicherung und als Bürgerkarten-Funktion?",
+     "Warum gilt eine Privathaftpflichtversicherung (meist in der Haushaltsversicherung inkludiert) als wichtigste private Versicherung?",
+     "Welche drei Säulen umfasst die Altersvorsorge in Österreich?",
+     "Wie unterscheidet man existenziell wichtige Versicherungen von teuren, verzichtbaren Kleinversicherungen (z. B. Handy-Displayversicherung)?"
+    ],
+    "test": [
+     "Nach welchem Prinzip funktioniert die gesetzliche Krankenversicherung in Österreich: Solidaritätsprinzip oder Äquivalenzprinzip?",
+     "Mit welcher grünen bzw. mit Foto ausgestatteten Chipkarte weist man sich in Österreich in Arztpraxen als versichert aus?",
+     "Welche private Versicherung schützt davor, unabsichtlich Dritten zugefügte Schäden selbst bezahlen zu müssen?",
+     "Aus wie vielen Säulen besteht das Modell der österreichischen Altersvorsorge?",
+     "Sollte man zuerst existenzbedrohende Großrisiken oder kleine Bagatellschäden versichern?"
+    ],
+    "steps": [
+     "Prüfe zuerst, welche Risiken bereits über die gesetzliche Sozialversicherung abgedeckt sind.",
+     "Sichere existenzbedrohende Haftungs- und Wohnrisiken (Haushalts-/Privathaftpflichtversicherung) vorrangig ab.",
+     "Vergleiche vor Abschluss Versicherungssumme, Selbstbehalt, Ausschlüsse und Jahresprämie mehrerer Anbieter.",
+     "Vermeide unnötige Doppel- und Kleinstversicherungen und baue stattdessen einen eigenen Notgroschen auf.",
+     "Achtung: Grobe Fahrlässigkeit (z. B. brennende Kerzen stundenlang unbeaufsichtigt lassen) oder Vorsatz führen dazu, dass Versicherungen die Zahlung kürzen oder ablehnen!"
+    ],
+    "answers": [
+     "Nach dem Solidaritätsprinzip.",
+     "Mit der e-card.",
+     "Die Privathaftpflichtversicherung (oft Teil der Haushaltsversicherung).",
+     "Aus drei Säulen (staatliche, betriebliche und private Vorsorge).",
+     "Zuerst existenzbedrohende Großrisiken."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l23": {
+   "de": {
+    "title": "Mobilitätsentscheidungen und vernetzte Lebensstile zwischen Wunsch und Wirklichkeit",
+    "theory": "Wie wir uns im Alltag fortbewegen, wo wir wohnen, was wir essen und wie wir kommunizieren, verbindet persönliche Bedürfnisse unmittelbar mit globalen Stoffströmen. Aktive Mobilität (Zu-Fuß-Gehen, Radfahren) fördert die Gesundheit und verbraucht kaum Fläche; öffentlicher Verkehr bündelt Wege energieeffizient; Carsharing und E-Mobilität ergänzen dort, wo kein dichter Takt möglich ist. Gleichzeitig prägen Vorbilder in Medien und Freundeskreis Konsum- und Reisewünsche. Ein reflektierter Lebensstil prüft ehrlich, welche Gewohnheiten Lebensfreude und Gemeinschaft wirklich stärken – oft sind das Zeit, Freundschaft, Sport und Natur statt kurzlebiger Statusgüter.",
+    "sample": "Eine Jugendgruppe organisiert für den Sommerurlaub eine Interrail-Bahnrundreise durch Nachbarländer Österreichs statt mehrerer Billigflüge und teilt sich Jugendherbergen (eigenes Beispiel).",
+    "worked": "Die Bahnfahrt macht Übergänge zwischen Landschaften und Kulturen Europas erlebbar, schont das Reisebudget und senkt die Treibhausgasemissionen um ein Vielfaches.",
+    "exercises": [
+     "Vergleiche Fuß- und Radverkehr, öffentlichen Verkehr, Pkw und Flugzeug nach Flächenbedarf, Gesundheit und Klimawirkung.",
+     "Was ist das Prinzip „Nutzen statt Besitzen“ (Sharing Economy, z. B. Carsharing, Leihrad, Bibliothek der Dinge)?",
+     "Wie beeinflussen Freundeskreis und soziale Medien unsere Vorstellungen von Urlaub, Mode und Status?",
+     "Was bietet die europäische Initiative „DiscoverEU“ bzw. das Interrail-Ticket jungen Menschen?",
+     "Entwirf drei realistische Grundsätze für klimafreundliche und leistbare Alltagsmobilität in deiner Region."
+    ],
+    "test": [
+     "Welche Formen der Fortbewegung fasst man unter „aktiver Mobilität“ zusammen?",
+     "Wie heißt das Bahn-Pass-Ticket, mit dem man flexibel durch über 30 europäische Länder reisen kann?",
+     "Spart Carsharing gegenüber vielen selten genutzten Privat-Pkw wertvollen Parkraum in Städten?",
+     "Welches Verkehrsmittel benötigt pro beförderter Person in der Stadt am meisten Straßen- und Parkfläche?",
+     "Was beschreibt das Prinzip „Nutzen statt Besitzen“?"
+    ],
+    "steps": [
+     "Erfasse eigene Alltags- und Freizeitwege einer Woche nach Länge, Zweck und Verkehrsmittel.",
+     "Prüfe Kombinationsmöglichkeiten (Rad + Bahn, Fußweg, Mitfahrgemeinschaft).",
+     "Rechne Vollkosten eines eigenen Fahrzeugs (Anschaffung, Versicherung, Steuer, Treibstoff, Reparatur) ehrlich durch.",
+     "Triff bewusste Entscheidungen zwischen Komfort, Kosten, Zeit und Umweltwirkung.",
+     "Achtung: Beim Autofahren werden im Alltag oft nur die Tankkosten bedacht – Wertverlust, Versicherung und Werkstatt machen meist mehr als die Hälfte der wahren Kilometerkosten aus."
+    ],
+    "answers": [
+     "Zu-Fuß-Gehen und Radfahren (sowie Roller/Scooter mit Muskelkraft).",
+     "Interrail.",
+     "Ja, ein geteiltes Auto kann mehrere dauerhaft parkende Privat-Pkw ersetzen.",
+     "Der Pkw (insbesondere wenn nur eine Person darin sitzt).",
+     "Gegenstände oder Fahrzeuge bei Bedarf auszuleihen oder zu teilen, statt sie selten genutzt allein zu besitzen."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l24": {
+   "de": {
+    "title": "Friedenssicherung, Menschenrechte und die Vereinten Nationen (UNO)",
+    "theory": "Frieden, Rechtsstaatlichkeit und Menschenrechte sind die Grundvoraussetzung für jedes menschliche Wohlergehen und nachhaltiges Wirtschaften. Nach 1945 wurden die Vereinten Nationen (UNO) gegründet, um Weltfrieden zu sichern, Völkerrecht zu schützen und globale Krisen gemeinsam zu bearbeiten; die Allgemeine Erklärung der Menschenrechte (1948) formuliert unveräußerliche Rechte für alle Menschen. Wien ist neben New York, Genf und Nairobi einer der vier offiziellen Amtssitze der UNO (Vienna International Centre / „UNO-City“, Sitz u. a. von IAEO und UNODC). Dennoch bremsen Großmachtkonflikte und das Vetorecht der fünf ständigen Mitglieder im UN-Sicherheitsrat oft rasches Eingreifen.",
+    "sample": "In der Wiener UNO-City an der Donau überwachen Fachleute der Internationalen Atomenergie-Organisation (IAEO/IAEA) weltweit die friedliche Nutzung von Kernmaterial und medizinischer Strahlentechnik (eigenes Beispiel).",
+    "worked": "Als neutraler Staat ist Österreich ein wichtiger Ort internationaler Diplomatie und beteiligt sich seit Jahrzehnten an friedenserhaltenden UN-Missionen.",
+    "exercises": [
+     "Wann und mit welchen Hauptzielen wurden die Vereinten Nationen (UNO) gegründet?",
+     "Welche vier Städte weltweit sind offizielle Amtssitze der Vereinten Nationen?",
+     "Welche fünf Staaten besitzen im UN-Sicherheitsrat ein ständiges Sitz- und Vetorecht – und warum führt das oft zu Blockaden?",
+     "Welche Bedeutung hat die Allgemeine Erklärung der Menschenrechte von 1948 für unseren Alltag?",
+     "Welche Rolle spielt Wien als Sitz internationaler Organisationen (UNO-City, OSZE, OPEC)?"
+    ],
+    "test": [
+     "In welchem Wiener Gemeindebezirk jenseits der Donau steht das Vienna International Centre („UNO-City“)?",
+     "Wie viele offizielle Amtssitze hat die UNO weltweit (New York, Genf, Wien und Nairobi)?",
+     "In welchem Jahr verkündete die UN-Generalversammlung die Allgemeine Erklärung der Menschenrechte?",
+     "Welches Gremium der UNO kann völkerrechtlich verbindliche Beschlüsse zur Friedenssicherung fassen?",
+     "Welche Organisation mit Sitz in Wien kontrolliert weltweit die friedliche Nutzung der Kernenergie?"
+    ],
+    "steps": [
+     "Kläre Aufgaben und Aufbau der UNO (Generalversammlung, Sicherheitsrat, Sonderorganisationen).",
+     "Untersuche an einem aktuellen Konflikt Völkerrechtsgrundsätze, humanitäre Hilfe und Interessen der Großmächte.",
+     "Würdige die Rolle Wiens und Österreichs als Ort des Dialogs.",
+     "Begründe, warum Demokratie und Menschenrechte täglich geschützt werden müssen.",
+     "Achtung: Die UNO ist keine Weltregierung mit eigener Armee, sondern immer nur so handlungsfähig, wie ihre Mitgliedstaaten zusammenarbeiten."
+    ],
+    "answers": [
+     "Im 22. Wiener Gemeindebezirk (Donaustadt).",
+     "Vier offizielle Amtssitze.",
+     "Im Jahr 1948 (10. Dezember 1948).",
+     "Der UN-Sicherheitsrat.",
+     "Die Internationale Atomenergie-Organisation (IAEO / IAEA)."
+    ]
+   }
+  }
+ }
+}

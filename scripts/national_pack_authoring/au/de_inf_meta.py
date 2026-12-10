@@ -1,4 +1,4 @@
-SRC_KCGO='https://kultus.hessen.de/sites/kultus.hessen.de/files/2024-11/kerncurriculum_gymnasiale_oberstufe-informatik.pdf'
+SRC_KCGO='https://kultus.hessen.de/sites/kultus.hessen.de/files/2025-10/kernkurriculum_gymnasiale_oberstufe-informatik.pdf'
 SRC_UNI='https://www.uni-frankfurt.de/143118225/Informatik__BSc__nichtamtliche_Lesefassung.pdf'
 def meta(grade,stage,label,src,title):
     return dict(subject='computing',country='DE',lang='de',stage=stage,grade=grade,source=src,sourceTitle=title,

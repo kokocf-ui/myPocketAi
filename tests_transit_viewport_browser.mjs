@@ -1,3 +1,4 @@
+import {mockOfflineUiTranslation} from './tests_browser_fixture_network.mjs';
 import assert from 'node:assert/strict';
 import {createServer} from 'node:http';
 import {chromium} from 'playwright-core';
@@ -42,6 +43,7 @@ try{
    if(route.request().method()==='POST'){walkingRequests++;return route.fulfill({status:walkingSuccess?200:503,contentType:'application/json',body:JSON.stringify(walkingSuccess?{status:'success',route_available:true,route:{profile:'walk',coordinates:[[.3,51.48],[.302,51.482]],destination:{latitude:51.482,longitude:.302},durationSeconds:180,distanceMeters:300}}:{})})}
    return route.request().url().startsWith('http://127.0.0.1:')?route.continue():route.abort();
   });
+  await mockOfflineUiTranslation(page);
   await page.goto('http://127.0.0.1:'+server.address().port+'/?nativeLaunch=1');
   await page.evaluate(o=>window.__viewport.init(o),options);
   const body=page.locator('#moduleLayerBody');

@@ -93,11 +93,10 @@ assert.equal(pick.root.children.length,3,'Destination field, clear button undern
 assert.equal(pick.root.children[0],pick.input,'The confirmed destination stays in the input');
 assert.equal(pick.root.children[1],pick.clear,'Clear button remains directly underneath the input');
 assert.equal(pick.input.value,'Strada Nufărului 1, Oradea, România');
-assert.equal(pick.root.children[2].children.length,3,'Visible departure context and exactly two mode cards');
+assert.equal(pick.root.children[2].children.length,2,'Visible departure context and car-only card while mixed is paused');
 assert.match(pick.root.children[2].children[0].textContent,/Plecarea|undefined/, 'Origin context is visible before selection');
 assert.equal(pick.root.children[2].children[1].textContent,'','Illustration card caption is a separate element');
-assert.ok(pick.root.children[2].children[1].children[0].innerHTML.includes('<svg'),'Multimodal train, coach and plane are drawn');
-assert.ok(pick.root.children[2].children[2].children[0].innerHTML.includes('<svg'),'Unbranded frontal car is drawn');
+assert.ok(pick.root.children[2].children[1].children[0].innerHTML.includes('<svg'),'Unbranded frontal car is drawn');
 pick.input.emit('click');
 assert.equal(pick.root.children.length,7,'Tapping destination reopens address editing without a new window');
 pick.clear.onclick();

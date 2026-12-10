@@ -10,6 +10,7 @@ const profile=await readFile(new URL('./public/education/literature/profiles/RO.
 let current=JSON.stringify(grade),serviceCalls=0,frontendAssetCalls=0;
 const contentEnv={ASSETS:{fetch:async req=>{
  const name=new URL(req.url).pathname;
+ if(name==='/education/exams/GB-ENG/alevel-biology.json')return new Response('{"country":"GB-ENG"}',{status:200});
  if(name===packPath)return new Response(current,{status:200});
  if(name==='/education/literature/profiles/RO.json')return new Response(profile,{status:200});
  return new Response('Missing',{status:404});
@@ -31,6 +32,7 @@ assert.equal(frontendAssetCalls,0);
 const noService={ASSETS:env.ASSETS};
 assert.equal(await(await frontend.fetch(new Request(origin+'/education/literature/profiles/RO.json'),noService)).text(),'frontend asset');
 assert.equal(await(await frontend.fetch(new Request(origin+'/avatar-v4.html'),noService)).text(),'frontend asset');
+assert.equal((await service.fetch(new Request(origin+'/education/exams/GB-ENG/alevel-biology.json'),contentEnv)).status,200,'Existing GB-ENG banks must not block content staging/publication');
 for(const bad of ['/avatar-v4.html','/education/math/supplements/../../avatar-v4.html','/packs/not-a-pack.json','/education/science/shared/other.json'])
  assert.equal((await service.fetch(new Request(origin+bad),contentEnv)).status,404,bad);
 assert.equal((await service.fetch(new Request(origin+packPath,{method:'POST'}),contentEnv)).status,405);

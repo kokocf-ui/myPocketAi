@@ -111,7 +111,15 @@
      "L = F·d·cos α, P = L/Δt = F·v",
      "v² = v₀² + 2a·d"
     ],
-    "example": "Corp lăsat liber de la 45 m: v = √(2·10·45) = 30 m/s."
+    "example": "Corp lăsat liber de la 45 m: v = √(2·10·45) = 30 m/s.",
+    "advanced": {
+     "points": [
+      "Legea a II-a: F = m·a; pe plan înclinat, componentele greutății sunt G·sin α și G·cos α — axează mereu pe plan.",
+      "Energia cinetică Ecin = mv²/2 și cea potențială Ep = mgh se transformă una în alta fără frecare; energia mecanică totală se păstrează.",
+      "Impulsul p = m·v se conservă la ciocniri izolate; forța medie F = Δp/Δt."
+     ],
+     "example": "Exemplu avansat: o bilă de 0,5 kg cade de la 5 m: v = √(2gh) = 10 m/s; Ep inițială = 0,5·10·5 = 25 J = Ecin la sol (0,5·0,5·100 = 25 J) ✓."
+    }
    }
   },
   {
@@ -132,7 +140,15 @@
      "C_p = C_V + R",
      "η = L/Q₁, η_C = 1 − T₂/T₁"
     ],
-    "example": "2 mol, încălzire izocoră 300 K → 600 K: Q = 2·1,5·8,31·300 ≈ 7479 J."
+    "example": "2 mol, încălzire izocoră 300 K → 600 K: Q = 2·1,5·8,31·300 ≈ 7479 J.",
+    "advanced": {
+     "points": [
+      "Q = m·c·ΔT pentru schimbări de temperatură; Q = m·L pentru schimbări de fază (topire, vaporizare) — se calculează separat.",
+      "Primul principiu: ΔU = Q + W; la gaze ideale, transformarea izotermă are p·V = constant, izobara V/T = constant, izocora p/T = constant.",
+      "Randamentul motorului termic η = W/Qᵢₙ < 1 — a doua lege interzice randamentul 100%."
+     ],
+     "example": "Exemplu avansat: 0,2 kg de gheață la 0°C topită: Q = m·L = 0,2·334 000 = 66 800 J — fără ΔT, doar căldura latentă."
+    }
    }
   },
   {
@@ -152,7 +168,15 @@
      "R = ρℓ/S",
      "P = U·I = I²R"
     ],
-    "example": "E = 12 V, r = 1 Ω, R = 5 Ω ⇒ I = 2 A, U = 10 V."
+    "example": "E = 12 V, r = 1 Ω, R = 5 Ω ⇒ I = 2 A, U = 10 V.",
+    "advanced": {
+     "points": [
+      "Legea lui Ohm: I = U/R; în serie R = R₁ + R₂ + …, în paralel 1/R = Σ1/Rᵢ; puterea P = U·I = I²R = U²/R.",
+      "Rezistența unui conductor R = ρ·l/S depinde de lungime și secțiune; curentul electric I = q/t este deplasarea sarcinii.",
+      "Energie electrică W = P·t; pentru consum: kWh = 3,6·10⁶ J."
+     ],
+     "example": "Exemplu avansat: bec 60 W la 220 V → I = P/U ≈ 0,27 A; rezistența becului R = U²/P ≈ 807 Ω; consumul în 4 ore = 0,24 kWh."
+    }
    }
   },
   {
@@ -173,7 +197,15 @@
      "hν = L + Ec_max",
      "i = λD/(2ℓ)"
     ],
-    "example": "f = 20 cm, obiect la 30 cm ⇒ imagine reală la 60 cm, β = −2."
+    "example": "f = 20 cm, obiect la 30 cm ⇒ imagine reală la 60 cm, β = −2.",
+    "advanced": {
+     "points": [
+      "Reflexia: unghiul de incidență = unghiul de reflexie; refracția: n = c/v și legea lui Snell (n₁ sin i = n₂ sin r).",
+      "Oglinzile sferice: 1/f = 1/d + 1/i (f = R/2); imagine reală dacă i > 0, virtuală dacă i < 0.",
+      "Lentilele convergente (f > 0) focalizează razele paralele; divergentele (f < 0) le împrăștie; puterea P = 1/f (dioptrii)."
+     ],
+     "example": "Exemplu avansat: lumină din aer (n = 1) în sticlă (n = 1,5) la i = 30°: sin r = sin 30°/1,5 = 1/3 → r ≈ 19,5° — lumina se apropie de normală în mediul mai dens."
+    }
    }
   },
   {
@@ -188,7 +220,15 @@
      "Verifică ordinele de mărime (o viteză de 3000 m/s pentru un corp căzut de 45 m este o greșeală)."
     ],
     "formulas": [],
-    "example": "Nota estimată = (punctaj + 10) / 10."
+    "example": "Nota estimată = (punctaj + 10) / 10.",
+    "advanced": {
+     "points": [
+      "Verifică unitățile în SI (m, kg, s, A, K) — grilele mizează pe conversii (cm → m, g → kg, h → s).",
+      "La grafice, panta și aria au sens fizic: panta x–t = viteza, aria F–x = lucrul mecanic.",
+      "Valorile de ordin de mărime separă rapid variantele: 10⁻³ vs 10³."
+     ],
+     "example": "Exemplu avansat: 72 km/h = 72/3,6 = 20 m/s — conversia repetată corect evită erorile de 3,6 la viteze și distanțe."
+    }
    }
   }
  ],
@@ -1374,5 +1414,5 @@
    "passage": "optics"
   }
  ],
- "version": "8c2d44059b3ad7a5109ca5d111fba591026e10b3c8f13f85b71ae600ee116442"
+ "version": "53041a7fdca201cf4c899164fbdfb49f0783b24199ee39a1905371450762cf07"
 }

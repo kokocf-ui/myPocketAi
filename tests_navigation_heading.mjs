@@ -15,9 +15,12 @@ const nearest=ctx.nearestRouteBearing({coordinates:[[0,51],[0.01,51]]},51,0.003)
 assert.ok(nearest>80&&nearest<100,'route-aligned fallback heading');
 assert.match(source,/current\.navigating\?'0px'/,'navigation overlay reaches screen bottom');
 assert.match(source,/pocket-navigation-fullscreen \.bottom-nav\{display:none/,'bottom bar hidden in navigation');
-assert.match(source,/map=L\.map\(host,\{rotate:rotateReady\}\)/,'rotation enabled for route maps');
+assert.match(source,/map=L\.map\(host,\{rotate:rotateReady&&route.profile!=='drive',dragRotate:false,touchRotate:false\}\)/,'Driving stays north-up; non-driving maps retain controlled rotation');
 assert.match(source,/current\.map\?\.setHeading\?\.\(heading\)/,'heading applied to map');
 assert.ok((source.match(/showView\(/g)||[]).length>=3,'multiple navigation paths use centralized showView cleanup');
 assert.match(source,/function showView\(name\)\{document\.getElementById\('pocketStandaloneChoices'\)\?\.remove\(\);state\.assistantStructuredDestination=false;closeLongChoice\(\);cancelTransitAccess\(true\);closeRouteMap\(false\);closeAnswerReader\(false\)/,'Home, Settings and other bottom navigation close weather and route overlays');
 assert.match(source,/function closeRouteMap\(restoreFocus=true\)\{[^\n]*stopRouteTracking\(current(?:,undefined,false)?\)/,'close stops tracking');
+assert.match(source,/current\.map\?\.setBearing\?\.\(0\)/,'Stopping resets actual map bearing, not only the heading animation');
+assert.doesNotMatch(source,/route-north-up/,'User requested no north-up button in the header');
+assert.match(source,/header.append\(previous,title,returning\)/,'Route header contains only Back, title and Close');
 console.log('navigation heading, fullscreen and Home assertions passed');

@@ -95,7 +95,7 @@ assert.equal(EDUCATION_EUROPE_COUNTRIES.length,50);
 assert.ok(yearChecks>=500&&courseChecks>=1500&&labChecks>=6000,
  'Insufficient cross-country original practical coverage');
 const html=await(await frontend.fetch(new Request('https://physics-school-practicals.test/'))).text();
-assert.ok(html.includes('const PHYSICS_PRACTICAL_PROTOCOLS=')&&
+assert.ok(html.includes('let PHYSICS_PRACTICAL_PROTOCOLS;')&&
  html.includes('const physicsLaboratoryYearInvestigations=')&&
  html.includes('const investigations=physicsLaboratoryYearInvestigations({'),
  'Year-sensitive lab protocols are not connected to the actual Android WebView');

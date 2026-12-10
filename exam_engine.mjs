@@ -68,7 +68,12 @@ export function examEngineGrade(item,answer){
  }
  if(item.type==='open'){
   const ticked=[...new Set((Array.isArray(answer)?answer:[]).map(Number))].filter(i=>i>=0&&i<item.barem.length);
-  const score=ticked.reduce((s,i)=>s+(Number(item.barem[i].points)||0),0);
+  let score=ticked.reduce((s,i)=>s+(Number(item.barem[i].points)||0),0);
+  for(const group of item.rubricGroups||[]){
+   const subtotal=group.indices.filter(i=>ticked.includes(i)).reduce((s,i)=>s+(Number(item.barem[i]?.points)||0),0);
+   const allowed=group.allowed.filter(n=>n<=subtotal);
+   score-=subtotal-(allowed.length?Math.max(...allowed):0);
+  }
   return {score,max,ok:score===max,answered:ticked.length>0,selfAssessed:true};
  }
  return {score:0,max,ok:false,answered:false};
@@ -96,6 +101,18 @@ export function examEngineBuildSimulation(bank,seed,paper){
  const passages=Object.keys(bank.passages||{});
  const passage=passages.length?examEngineShuffle(passages,seed)[0]:null;
  sim.parts.forEach((part,pi)=>{
+  // Authored fixed papers keep every task, its points and the shared text pair.
+  // Fail closed rather than silently substitute an unrelated item on bad metadata.
+  if(Array.isArray(part.itemIds)){
+   if(part.itemIds.length!==part.take)throw Error('Invalid fixed-paper size: '+part.id);
+   for(const id of part.itemIds){
+    const x=bank.items.find(q=>q.id===id&&q.part===part.id);
+    if(!x||used.has(id)||(part.types&&!part.types.includes(x.type)))throw Error('Invalid fixed-paper item: '+id);
+    used.add(id);out.push({...x,simPart:part.id});
+   }
+   return;
+  }
+
   let pool=bank.items.filter(x=>x.part===part.id&&!used.has(x.id)&&(!part.types||part.types.includes(x.type)));
   if(part.passage){const own=Array.isArray(part.passages)&&part.passages.length?examEngineShuffle(part.passages.filter(k=>bank.passages?.[k]),seed+pi*7)[0]:passage;const linked=pool.filter(x=>x.passage===own);const rest=pool.filter(x=>!x.passage);pool=[...linked,...rest];
    // A random subset of the linked items, kept in authored order (the tasks of one text stay numbered).
@@ -186,7 +203,20 @@ export function examEngineValidBank(x){
   if(item.type==='numeric')return item.answer!==undefined&&(typeof item.answer==='number'||text(item.answer));
   if(item.type==='match')return Array.isArray(item.pairs)&&item.pairs.length>=3&&item.pairs.every(p=>Array.isArray(p)&&p.length===2&&p.every(text));
   if(item.type==='order')return Array.isArray(item.sequence)&&item.sequence.length>=3&&item.sequence.every(text);
-  if(item.type==='open')return Array.isArray(item.barem)&&item.barem.length>=2&&item.barem.every(b=>b&&text(b.text)&&Number(b.points)>0);
+  if(item.type==='open'){
+   if(!Array.isArray(item.barem)||item.barem.length<2||!item.barem.every(b=>b&&text(b.text)&&Number(b.points)>0))return false;
+   if(item.rubricGroups){
+    if(!Array.isArray(item.rubricGroups))return false;
+    const used=new Set();
+    for(const g of item.rubricGroups){
+     if(!g||!Array.isArray(g.indices)||!g.indices.length||!Array.isArray(g.allowed)||!g.allowed.includes(0))return false;
+     for(const i of g.indices){if(!Number.isInteger(i)||i<0||i>=item.barem.length||used.has(i))return false;used.add(i)}
+     const max=g.indices.reduce((s,i)=>s+Number(item.barem[i].points),0);
+     if(!g.allowed.includes(max)||g.allowed.some(n=>!Number.isInteger(n)||n<0||n>max))return false;
+    }
+   }
+   return true;
+  }
   return false;
  };
  return Boolean(x&&x.schema==='mypocket-exam-bank/v1'&&text(x.country)&&text(x.exam)&&text(x.subject)&&Array.isArray(x.chapters)&&Array.isArray(x.items)&&x.items.length>0&&x.items.every(typed));
