@@ -14,7 +14,7 @@ export function structuredDataScripts(html){
  jsonScripts(tree);
  // Standard product metadata is useful when a detail page has neither
  // JSON-LD nor microdata. Require an explicit product type and individual URL.
- const metadata={},canonicals=[];
+ const metadata=Object.create(null),canonicals=[];
  function head(n){
   const a=attrs(n);
   if(n.tagName==='meta'&&a.property&&a.content){const k=a.property.toLowerCase();(metadata[k]??=[]).push(a.content)}

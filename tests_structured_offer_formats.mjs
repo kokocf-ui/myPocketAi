@@ -7,7 +7,7 @@ const offers=extractPropertyOffers(html,url);assert.equal(offers.length,1);asser
 const rdfa=`<main vocab="https://schema.org/" typeof="Product" about="https://shop.example/product/123"><h1 property="name">Example drill</h1><div property="offers" typeof="Offer"><meta property="price" content="120"><meta property="priceCurrency" content="EUR"></div></main>`;
 assert.equal(extractSourcedCommerceOffers(rdfa,'https://shop.example/product/123')[0].price,120);
 const og=`<html><head><meta property="og:type" content="product"><meta property="og:url" content="https://shop.example/product/123"><meta property="og:title" content="Example drill"><meta property="product:price:amount" content="120"><meta property="product:price:currency" content="EUR"></head></html>`;
-assert.equal(extractSourcedCommerceOffers(og,'https://shop.example/product/123')[0].evidenceFormat,'opengraph-product');
+assert.equal(extractSourcedCommerceOffers(og.replace('</head>','<meta property=constructor content=ignored></head>'),'https://shop.example/product/123')[0].evidenceFormat,'opengraph-product');
 assert.equal(extractSourcedCommerceOffers(og.replace('</head>','<meta property="product:availability" content="out of stock"></head>'),'https://shop.example/product/123').length,0);
 assert.equal(extractSourcedCommerceOffers(og,'https://shop.example/product/999').length,0);
 const related=html.replace(url,'https://agency.example/property/other-house-999999');assert.equal(extractPropertyOffers(related,url).length,0,'never inherit page URL for another entity');
