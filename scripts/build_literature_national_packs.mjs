@@ -50,6 +50,8 @@ const SUBJECT_KNOWN={history:{'RO':{beginner:['4'],lower:['5','6','7','8'],mediu
   // Austria: Geschichte und Politische Bildung MS/AHS 2.-4. Klasse (Schulstufe 6-8, Lehrplan 2023), AHS-Oberstufe (Schulstufe 9-12), Bachelor Geschichte years 1..3.
   'AT':{lower:['6','7','8'],medium:['9','10','11','12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}},
  geography:{'RO':{beginner:['4'],lower:['5','6','7','8'],medium:['9','10','11','12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // Austria: Geographie 5-8 (Pflichtschule), Geographie 9-12 (AHS-Oberstufe), Bachelor Geographie years 1..3 (Uni Wien UA 033 655).
+  'AT':{lower:['5','6','7','8'],medium:['9','10','11','12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
   // Germany (Hessen G9): Erdkunde Sek I 5-10, Oberstufe E/Q1-Q4 = 11-13, Bachelor Geographie years 1..3.
   'DE':{lower:['5','6','7','8','9','10'],medium:['11','12','13'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
   // France: géographie from CM1 (cycle 3), collège 6e-3e, lycée 2nde/1re/Terminale, Licence Géographie et aménagement L1-L3 (Sorbonne).
