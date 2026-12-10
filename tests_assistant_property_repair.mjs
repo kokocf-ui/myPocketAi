@@ -83,7 +83,7 @@ console.log('4. backend wiring');
   assert.ok(backend.includes('Source cell MUST be a markdown link'),'listing source cell is a link');
   assert.ok(backend.includes('never answer with an empty refusal'),'no empty refusal rule');
   assert.ok(backend.includes('PROPRIETATE | Zonă')||backend.includes('Proprietate | Zonă | Suprafață | Camere | Preț | Sursă'),'RO property columns');
-  assert.match(backend,/const API_VERSION = "v227"/,'API version bumped');
+  assert.match(backend,/const API_VERSION = "v228"/,'API version bumped');
   const vehicles=readFileSync(new URL('./vehicle_listing_evidence.mjs',import.meta.url),'utf8');
   assert.ok(vehicles.includes("cap.kind==='range'")&&vehicles.includes("cap.kind==='min'")&&vehicles.includes("row.price<cap.min"),'vehicle filter understands min/range');
   assert.ok(vehicles.includes("(a.price??Infinity)-(b.price??Infinity)"),'vehicle rows ordered by price ascending');

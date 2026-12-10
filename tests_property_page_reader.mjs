@@ -1,0 +1,12 @@
+import assert from 'node:assert/strict';
+import {createPropertyPageReader} from './property_page_reader.mjs';
+let calls=0;const reader=createPropertyPageReader({maxPerHost:2,fetcher:async()=>{calls++;return new Response('ok')}});
+assert.equal((await reader('https://agency.example/1')).status,200);
+assert.equal((await reader('https://agency.example/2')).status,200);
+assert.equal((await reader('https://agency.example/3')).status,429);assert.equal(calls,2);
+const entries=new Map();const cache={match:async k=>entries.get(k.url)?.clone(),put:async(k,r)=>entries.set(k.url,r)};
+let limitedCalls=0;const limited=()=>createPropertyPageReader({cache,fetcher:async()=>{limitedCalls++;return new Response('',{status:429,headers:{'Retry-After':'600'}})}});
+assert.equal((await limited()('https://agency.example/1')).status,429);
+assert.equal((await limited()('https://agency.example/2')).status,429);assert.equal(limitedCalls,1,'cross-request publisher cooldown; no retry');
+assert.equal([...entries.values()][0].headers.get('cache-control'),'public, max-age=600');
+console.log('PASS property publisher limit: max2 direct reads per host/request, 429 stops reads and shares Retry-After cooldown; no bypass');

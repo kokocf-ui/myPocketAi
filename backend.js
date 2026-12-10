@@ -1,3 +1,4 @@
+import {createPropertyPageReader} from './property_page_reader.mjs';
 import {selectRomanianUrbanAlternatives} from './ro_urban_alternatives.mjs';
 import {pistonTradersQuery,searchPistonTraders} from './pistontraders_vehicle_source.mjs';
 import {propertyRequest,propertyDiscoveryQuery,propertyVarietyQueries,propertyDetailDiscoveryQuery,propertyLeadRelevant,extractPropertyOffers,extractPropertyDetailLinksFromHtml,extractPropertyDetailLinksFromSources,classifyPropertyUrl,isPropertyDetailUrl,propertyRows,propertyReply,propertySourceAuthorized,attachRetrievedTableSourceLinks} from './property_listing_evidence.mjs';
@@ -1391,7 +1392,7 @@ const ROUTE_REPLY_TEXT={
 
 async function handleBackendRequest(request, env, runtime={}) {
     if(request.signal?.aborted)return Response.json({status:"error",reason:"search_timeout",transit:[]},{status:408});
-    const API_VERSION = "v227";
+    const API_VERSION = "v228";
     // The previous FP8 model took 32–55 seconds on live mobile requests.
     // Keep the supported fast 8B default; allow only a deployed, active fast model as an override.
     const allowedTextModels=["@cf/meta/llama-3.1-8b-instruct-fast","@cf/meta/llama-3.3-70b-instruct-fp8-fast"];
@@ -9339,6 +9340,7 @@ async function handleBackendRequest(request, env, runtime={}) {
         // Fetch a small number of original pages for additional evidence. Redirects are not followed;
         // non-HTML pages and unavailable pages remain explicitly unverified.
         const vehicleRobots=(individualVehicleSearch||individualCommerceSearch)?createVehicleRobotsChecker():null;
+        const propertyPageRead=propertySearch?createPropertyPageReader({cache:typeof caches!=='undefined'?caches.default:null}):null;
         // Indexed offers do not need page reads and must not consume the
         // separate budget reserved for other publishers in a mixed search.
         const sourcesToFetch=webSources.filter(source=>source.pageFetchStatus!=='provider_index').slice(0,eventResearchIntent?1:recipeInstruction?Math.min(12,Math.max(5,culinaryRequest.count*3)):(individualVehicleSearch||individualCommerceSearch)?12:2);
@@ -9352,7 +9354,7 @@ async function handleBackendRequest(request, env, runtime={}) {
             }
             const opts={headers:{"Accept":"text/html,application/xhtml+xml,text/plain;q=0.9",...((individualVehicleSearch||individualCommerceSearch)?{"User-Agent":"PocketAIBot"}:{})},
               redirect:"manual",signal:AbortSignal.timeout(eventResearchIntent?2000:3000)};
-            let response=await fetch(source.url,opts);
+            let response=await (propertyPageRead||fetch)(source.url,opts);
             if(recipeInstruction&&[301,302,303,307,308].includes(response.status)){
               const target=response.headers.get("location");
               if(target){
@@ -9362,7 +9364,7 @@ async function handleBackendRequest(request, env, runtime={}) {
                 const host=new URL(source.url).hostname.replace(/^www\./,'');
                 if(url&&resolved.hostname.replace(/^www\./,'')===host){
                   if(individualVehicleSearch&&(isGenericVehicleUrl(url)||!await vehicleRobots(url))){source.pageFetchStatus='redirected_to_hub_or_denied';return;}
-                  response=await fetch(url,{...opts,signal:AbortSignal.timeout(3000)});
+                  response=await (propertyPageRead||fetch)(url,{...opts,signal:AbortSignal.timeout(3000)});
                   if(individualVehicleSearch)source.url=url;
                 }
               }
@@ -9377,7 +9379,7 @@ async function handleBackendRequest(request, env, runtime={}) {
                 const host=new URL(source.url).hostname.replace(/^www\./,'');
                 if(url&&resolved.hostname.replace(/^www\./,'')===host){
                   if(individualVehicleSearch&&(isGenericVehicleUrl(url)||!await vehicleRobots(url))){source.pageFetchStatus='redirected_to_hub_or_denied';return;}
-                  response=await fetch(url,{...opts,signal:AbortSignal.timeout(3000)});
+                  response=await (propertyPageRead||fetch)(url,{...opts,signal:AbortSignal.timeout(3000)});
                   if(individualVehicleSearch||propertySearch)source.url=url;
                 }
               }
@@ -9466,9 +9468,9 @@ async function handleBackendRequest(request, env, runtime={}) {
                 return {...lead,pageFetchStatus:'parent_anchor_lead'};
               }
               try{
-                const response=await fetch(lead.url,{headers:{'Accept':'text/html,application/xhtml+xml','User-Agent':'PocketAIBot'},redirect:'manual',signal:AbortSignal.timeout(3000)});
+                const response=await propertyPageRead(lead.url,{headers:{'Accept':'text/html,application/xhtml+xml','User-Agent':'PocketAIBot'},redirect:'manual',signal:AbortSignal.timeout(3000)});
                 if(!response.ok||response.status>=300||!/text\/html|xhtml/i.test(response.headers.get('content-type')||'')){
-                  return {...lead,pageFetchStatus:'parent_anchor_lead'};
+                  return {...lead,pageFetchStatus:'parent_anchor_lead',pageHttpStatus:response.status};
                 }
                 let body=(await response.text()).slice(0,350000);
                 const propertyOffers=extractPropertyOffers(body,lead.url);
@@ -9549,7 +9551,7 @@ async function handleBackendRequest(request, env, runtime={}) {
       // Never turn unverified search hits into a replacement offer list. The
       // deterministic no-match view shows applied criteria, not mixed raw URLs.
       return json({app:'Pocket AI',version:API_VERSION,status:'success',language:lang,message_received:originalMessage,
-        reply:propertySearch?propertyReply(rows,lang,originalMessage):sourcedCommerceReply(rows,lang),commerce_listing_count:rows.length,commerce_listing_evidence:rows.length?'individual_page_schema':'no_verified_matches',
+        reply:propertySearch?propertyReply(rows,lang,originalMessage)+(!rows.length&&webSources.some(s=>s.pageHttpStatus===429)?'\n\n'+(lang==='ro'?'Verificarea sursei este limitată temporar (HTTP 429 / limită de citire). Acesta este un blocaj de acces, nu dovada că lipsesc proprietăți potrivite.':'Source verification is temporarily rate-limited (HTTP 429 / read limit). This is an access limitation, not evidence that matching properties do not exist.'):''):sourcedCommerceReply(rows,lang),commerce_listing_count:rows.length,commerce_listing_evidence:rows.length?'individual_page_schema':'no_verified_matches',
         sources:rows.map(r=>({title:r.title,url:r.url})),web_search_status:webSearchStatus,
         ...(propertySearch&&data.property_diagnostic===true?{property_diagnostic:{configured:propertyListingSourcesConfigured,stages:webSources.map(s=>({url:s.url,status:s.pageFetchStatus||'not_attempted',http:s.pageHttpStatus||null,offers:s.propertyOffers?.length||0,facts:(s.propertyOffers||[]).slice(0,1).map(r=>({mode:r.mode,kind:r.kind,bedrooms:r.bedrooms,address:r.address,locality:r.locality})),formats:[...new Set((s.propertyOffers||[]).map(r=>r.evidenceFormat||'jsonld'))]}))}}:{}),
         web_search_diagnostics:webSearchDiagnostics,ai_generated:false,ai_connected:Boolean(env.AI)});
