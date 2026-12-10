@@ -14,9 +14,10 @@ for(const url of ['https://colubrid.co.uk/property/dovestone-close-west-thurrock
   notice('page',{url,status:r.status,bytes:html.length,schemas,samples,offers:extractPropertyOffers(html,url)});
  }catch(e){notice('page',{url,error:e.name})}
 }
-if(process.argv.includes('--backend'))for(const message of ['Case de vânzare cu 2-3 camere în zona West Thurrock','Apartamente de vânzare cu 2 camere în zona West Thurrock','Case de închiriat în zona West Thurrock','Apartamente de închiriat în zona Thurrock']){
+if(process.argv.includes('--backend'))for(const message of ['Case de vânzare cu 2-3 camere în zona West Thurrock','Apartamente de vânzare cu 2 camere în zona West Thurrock','Case de închiriat în zona West Thurrock','Apartamente de închiriat în zona Thurrock','Apartamente de vânzare cu 2 camere în Aveley']){
  try{
   const r=await fetch('https://lifewise-ai-api.kokocf.workers.dev/api/chat',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({module:'assistant',language:'ro',message,property_diagnostic:true}),signal:AbortSignal.timeout(40000)});
-  const d=await r.json();notice('backend',{message,http:r.status,version:d.version,status:d.status,count:d.commerce_listing_count,evidence:d.commerce_listing_evidence,diagnostic:d.property_diagnostic,search:d.web_search_diagnostics,sources:d.sources,reply:d.reply?.slice(0,1400),error:d.error});
+  const d=await r.json();notice('backend',{message,http:r.status,version:d.version,status:d.status,count:d.commerce_listing_count,evidence:d.commerce_listing_evidence,search:d.web_search_diagnostics,sources:d.sources,reply:d.reply?.slice(0,600),error:d.error});
+  for(const stage of d.property_diagnostic?.stages||[])if(stage.status==='fetched'||stage.http||stage.url?.includes('colubrid'))notice('stage',{message,...stage});
  }catch(e){notice('backend',{message,error:e.name})}
 }

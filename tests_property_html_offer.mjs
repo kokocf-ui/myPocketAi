@@ -16,3 +16,20 @@ assert.equal(extractPropertyOffers(html({mode:'rent',price:'&pound;1,500'}),url)
 assert.equal(extractPropertyOffers(html({heading:'Property search'}),url).length,0);
 assert.equal(classifyPropertyUrl(url),'detail');
 console.log('PASS PropertyHive HTML: same-URL sale/rent house/flat facts; no JSON-LD required; inactive, mismatched, archive and ambiguous-rent rejection');
+
+// End-to-end: a readable agency page must get a fetch slot even behind many
+// portal results. Fetch/HTML extraction/filtering/link identity must all run.
+const {default:worker}=await import('./backend.js');
+const previous=globalThis.fetch;let pageReads=0;
+globalThis.fetch=async(input,opts)=>{
+ const u=typeof input==='string'?input:input.url;
+ if(u==='https://api.exa.ai/search')return Response.json({results:[...Array.from({length:30},(_,i)=>({url:`https://portal.example/properties/${100000+i}`,title:'House property West Thurrock',highlights:['West Thurrock property']})),{url,title:'House West Thurrock',highlights:['Property West Thurrock']} ]});
+ if(u==='https://colubrid.co.uk/robots.txt')return new Response('User-agent: *\nDisallow: /wp-admin/');
+ if(u===url){pageReads++;return new Response(html(),{headers:{'content-type':'text/html'}})}
+ throw Error('unreviewed page must not be read: '+u);
+};
+try{
+ const response=await worker.fetch(new Request('https://app.example/api/chat',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({module:'assistant',language:'ro',message:'Case de vânzare cu 2-3 camere în zona West Thurrock',property_diagnostic:true})}),{EXA_API_KEY:'test',PROPERTY_APPROVED_HOSTS:'colubrid.co.uk',AI:{run:async()=>{throw Error('No generated listings')}}});
+ const data=await response.json();assert.equal(data.commerce_listing_count,1,JSON.stringify(data));assert.equal(data.sources[0].url,url);assert.match(data.reply,/GBP 300000/);assert.equal(pageReads,1);assert.ok(data.property_diagnostic.stages.some(s=>s.url===url&&s.status==='fetched'&&s.formats.includes('propertyhive-html')));
+}finally{globalThis.fetch=previous}
+console.log('PASS Worker HTML pipeline: readable agency beats 30 portal hits, real fetch + deterministic HTML extraction + exact row URL');

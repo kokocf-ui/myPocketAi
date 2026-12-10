@@ -1391,7 +1391,7 @@ const ROUTE_REPLY_TEXT={
 
 async function handleBackendRequest(request, env, runtime={}) {
     if(request.signal?.aborted)return Response.json({status:"error",reason:"search_timeout",transit:[]},{status:408});
-    const API_VERSION = "v225";
+    const API_VERSION = "v226";
     // The previous FP8 model took 32–55 seconds on live mobile requests.
     // Keep the supported fast 8B default; allow only a deployed, active fast model as an override.
     const allowedTextModels=["@cf/meta/llama-3.1-8b-instruct-fast","@cf/meta/llama-3.3-70b-instruct-fp8-fast"];
@@ -9381,6 +9381,7 @@ async function handleBackendRequest(request, env, runtime={}) {
                 }
               }
             }
+            source.pageHttpStatus=response.status;
             const type=response.headers.get("content-type")||"";
             if(!response.ok||response.status>=300||!/(?:text\/html|application\/xhtml\+xml|text\/plain)/i.test(type)){source.pageFetchStatus="not_fetched";return;}
             let body=(await response.text()).slice(0,350000);
@@ -9549,7 +9550,7 @@ async function handleBackendRequest(request, env, runtime={}) {
       return json({app:'Pocket AI',version:API_VERSION,status:'success',language:lang,message_received:originalMessage,
         reply:propertySearch?propertyReply(rows,lang,originalMessage):sourcedCommerceReply(rows,lang),commerce_listing_count:rows.length,commerce_listing_evidence:rows.length?'individual_page_schema':'no_verified_matches',
         sources:rows.map(r=>({title:r.title,url:r.url})),web_search_status:webSearchStatus,
-        ...(propertySearch&&data.property_diagnostic===true?{property_diagnostic:{configured:propertyListingSourcesConfigured,stages:webSources.map(s=>({url:s.url,status:s.pageFetchStatus||'not_attempted',offers:s.propertyOffers?.length||0,formats:[...new Set((s.propertyOffers||[]).map(r=>r.evidenceFormat||'jsonld'))]}))}}:{}),
+        ...(propertySearch&&data.property_diagnostic===true?{property_diagnostic:{configured:propertyListingSourcesConfigured,stages:webSources.map(s=>({url:s.url,status:s.pageFetchStatus||'not_attempted',http:s.pageHttpStatus||null,offers:s.propertyOffers?.length||0,facts:(s.propertyOffers||[]).slice(0,1).map(r=>({mode:r.mode,kind:r.kind,bedrooms:r.bedrooms,address:r.address,locality:r.locality})),formats:[...new Set((s.propertyOffers||[]).map(r=>r.evidenceFormat||'jsonld'))]}))}}:{}),
         web_search_diagnostics:webSearchDiagnostics,ai_generated:false,ai_connected:Boolean(env.AI)});
       }
     }

@@ -12,6 +12,7 @@ export function extractPropertyHiveOffer(html,url){
  const canonical=canonicalTag?.match(/\bhref=["']([^"']+)["']/i)?.[1];
  try{const u=new URL(url);if(u.protocol!=='https:'||u.username||u.password)return [];if(canonical){const c=new URL(canonical,url);if(c.origin+c.pathname.replace(/\/$/,'')!==u.origin+u.pathname.replace(/\/$/,''))return []}}catch{return []}
  const main=raw.slice(raw.search(/<body\b/i)).split(/<(?:footer)\b|id=["'](?:footer|related-properties)["']/i)[0];
+ const documentTitle=text(raw.match(/<title\b[^>]*>([\s\S]*?)<\/title>/i)?.[1]).replace(/\s+[–—|]\s+[^–—|]+$/,'');
  const title=text(main.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)?.[1]);
  const headings=[...main.matchAll(/<h2\b[^>]*>([\s\S]*?)<\/h2>/gi)].map(m=>text(m[1]));
  const summary=headings.find(s=>/^\d{1,2}\s+Bedroom\s+/i.test(s));if(!title||!summary)return [];
@@ -24,5 +25,5 @@ export function extractPropertyHiveOffer(html,url){
  const prices=[...new Set(priceHeadings.map(s=>Number(s.match(/^£\s*([\d,.]+)/)[1].replace(/,/g,''))))];
  if(prices.length!==1||!Number.isFinite(prices[0])||prices[0]<=0)return [];
  let period='';if(rent){const label=priceHeadings[0];period=/\b(?:pcm|per calendar month|per month)\b/i.test(label)?'month':/\b(?:pw|per week)\b/i.test(label)?'week':'';if(!period)return []}
- return [{url,title,kind:flat?'flat':'house',mode:rent?'rent':'sale',price:prices[0],currency:'GBP',period,address:title,country:'GB',locality:'',bedrooms:beds,bathrooms:null,seller:new URL(url).hostname.replace(/^www\./,''),phone:'',email:'',evidenceFormat:'propertyhive-html'}];
+ return [{url,title,kind:flat?'flat':'house',mode:rent?'rent':'sale',price:prices[0],currency:'GBP',period,address:title,country:'GB',locality:documentTitle.includes(',')?documentTitle:'',bedrooms:beds,bathrooms:null,seller:new URL(url).hostname.replace(/^www\./,''),phone:'',email:'',evidenceFormat:'propertyhive-html'}];
 }

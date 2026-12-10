@@ -182,7 +182,7 @@ export function propertyRows(message,sources,{countryCodeForName=null,requestedC
    // A country name in the request can be in another language than schema's
    // addressCountry. For city/region text keep the existing exact address check.
    if(locationCountry){if((countryCodeForName?.(r.country)||'')!==locationCountry)continue;}
-   else if(!new RegExp('(?:^|[^\\p{L}\\p{N}])'+q.location.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'(?:$|[^\\p{L}\\p{N}])','u').test(fold(r.address)))continue;
+   else if(!new RegExp('(?:^|[^\\p{L}\\p{N}])'+q.location.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'(?:$|[^\\p{L}\\p{N}])','u').test(fold([r.address,r.locality].filter(Boolean).join(', '))))continue;
   }
   if(q.bedrooms!==null&&(r.bedrooms===null||(q.minimum?r.bedrooms<q.bedrooms:r.bedrooms!==q.bedrooms)))continue;
   if(q.bedroomsMax!=null&&(r.bedrooms===null||r.bedrooms>q.bedroomsMax))continue;
