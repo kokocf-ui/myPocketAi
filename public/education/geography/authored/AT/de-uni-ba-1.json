@@ -3,7 +3,7 @@
  "country": "AT",
  "stage": "advanced",
  "grade": "uni-ba-1",
- "version": "078fc843db104f247c47310c5fce45d42cb3e5948fc75f56768eba42555397b8",
+ "version": "2e4da24aeec311f8095b2e8cfeb533ff3f827fcdebdf9285fb2ab71c12fc6279",
  "source": "https://senat.univie.ac.at/fileadmin/user_upload/s_senat/konsolidierte_Bachelorcurricula/BA_Geographie_Version2016.pdf",
  "sourceTitle": "Universität Wien, Curriculum für das Bachelorstudium Geographie (Studienkennzahl UA 033 655, Version 2016, Mitteilungsblatt vom 30.06.2016, 44. Stück, Nr. 305, i. d. F. vom 26.06.2020, 25. Stück, Nr. 129), 1. Studienjahr (1. und 2. Semester): StEOP BA GG 1.1 Grundlagen und Konzepte der Physischen Geographie (6 ECTS), BA GG 1.2 Grundlagen und Konzepte der Humangeographie und Raumordnung (6 ECTS), BA GG 1.3 Einführung in die Kartographie und Geoinformation (4 ECTS), BA GG 2.1 Grundlagen Physische Geographie I: Klima, Wasser und Vegetation (8 ECTS), BA GG 3.1 Grundlagen Humangeographie: Bevölkerung, Wirtschaft und Gesellschaft (14 ECTS); andere österreichische Universitäten (Graz, Innsbruck, Salzburg, Klagenfurt) haben eigene Curricula; eigene Materialien, kein Text aus einer Lehrveranstaltung",
  "status": "partial-original-material-independent-review-pending",
@@ -218,7 +218,7 @@
     "worked": "Die Kombination physischer Messungen und raumanalytischer Kartierung zeigt, wie die Disziplin vor Ort zusammenwirkt – die Vergleichbarkeit der Profile entsteht erst durch standardisierte Protokolle.",
     "exercises": [
      "Welche Rolle spielt das Gelände in der geographischen Forschung?",
-     "Welche Verfahren der Geländearbeit kennst du?",
+     "Welche Verfahren der Geländearbeit gibt es?",
      "Welche Fehlerquellen treten bei Feldarbeit auf?",
      "Wie sorgt man für Vergleichbarkeit von Profilaufnahmen?",
      "Entwirf ein Aufnahmeprotokoll für einen eigenen Geländetermin."

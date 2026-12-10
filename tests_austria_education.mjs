@@ -13,12 +13,16 @@ assert.equal(at('beginner')[1].ro,'Volksschule · 2. Schulstufe');
 assert.equal(at('lower')[0].ro,'Mittelschule/AHS · 1. Klasse (5. Schulstufe)');
 assert.equal(at('medium')[0].ro,'AHS-Oberstufe · 5. Klasse (9. Schulstufe)');
 assert.match(at('medium').at(-1).ro,/^BHS/);
+// University ladder: Universität Wien Bachelor years 1–3 (UNIVERSITY_HG_YEARS.AT).
+assert.deepEqual(at('advanced').map(x=>x.id),['higher-education-year-1','higher-education-year-2','higher-education-year-3']);
+assert.equal(at('advanced')[0].ro,'Universität · Bachelor Jahr 1');
+assert.equal(at('advanced')[2].en,'University · Bachelor year 3');
 assert.ok(!at('lower').some(x=>/Klasse 5$/.test(x.ro)),'no German-style "Klasse 5" for the 1st MS class');
 
 // 2) Official plan from the Stundentafeln.
 const off=EDUCATION_OFFICIAL_YEARS.AT;
 assert.deepEqual(off.history.school,['6','7','8','9','10','11','12'],'GPB starts in the 2nd MS/AHS class');
-assert.deepEqual(off.geography.school[0],'5');
+assert.deepEqual([...off.geography.school],['5','6','7','8','9','10','11','12'],'Geographie und wirtschaftliche Bildung 5–8 + Geographie und Wirtschaftskunde 9–12');
 assert.deepEqual(off.chemistry.school,['8','11','12']);
 assert.deepEqual(off.computing.school,['5','6','7','8','9']);
 assert.deepEqual([...off.astronomy.school],[]);
@@ -84,6 +88,9 @@ if(!EDUCATION_TEACHING_YEARS.AT.math)assert.equal(educationSubjectYearVisible('A
 // Robust to key order (math may be authored later): the AT literature entry lists the authored years.
 const scriptAt=EDUCATION_TEACHING_YEARS_SCRIPT.match(/"AT":\{[^}]*?"literature":(\[[^\]]*\])/);
 assert.ok(scriptAt,'browser registry carries AT literature');
+const scriptAtGeo=EDUCATION_TEACHING_YEARS_SCRIPT.match(/"AT":\{[^}]*?"geography":(\[[^\]]*\])/);
+assert.ok(scriptAtGeo,'browser registry carries AT geography');
+assert.deepEqual(JSON.parse(scriptAtGeo[1]),[...EDUCATION_TEACHING_YEARS.AT.geography.school]);
 assert.deepEqual(JSON.parse(scriptAt[1]),[...EDUCATION_TEACHING_YEARS.AT.literature.school]);
 
 // 4) Packs follow the approved textbooks (bibliographic data only) in tutor format:
@@ -178,6 +185,54 @@ const hu=n=>JSON.stringify(JSON.parse(readFileSync(`public/education/history/aut
 for(const t of ['Droysen','Quellenkritik','Annales','Hermeneutik','Plagiat','Carnuntum','Privilegium minus'])assert.match(hu(1),new RegExp(t),'history uni-ba-1 '+t);
 for(const t of ['Canossa','Konfessionalisierung','Marienthal','Joan W. Scott','Guided Reading','Proseminar','Staatsarchiv'])assert.match(hu(2),new RegExp(t),'history uni-ba-2 '+t);
 for(const t of ['Rothfels','Hilberg','Vranitzky','Galizien','Pomeranz','Schorske','Bachelorarbeit','Oral History'])assert.match(hu(3),new RegExp(t),'history uni-ba-3 '+t);
+// Geographie und wirtschaftliche Bildung (MS/AHS 5–8) + Geographie und Wirtschaftskunde (AHS-Oberstufe 9–12).
+assert.deepEqual([...EDUCATION_TEACHING_YEARS.AT.geography.school],['5','6','7','8','9','10','11','12']);
+for(const g of ['5','6','7','8','9','10','11','12'])assert.equal(educationSubjectYearVisible('AT','geography',g),true,'AT geography '+g);
+assert.equal(educationSubjectYearVisible('AT','geography','1'),false,'no geography in Volksschule');
+assert.equal(educationSubjectYearVisible('AT','geography','13'),false,'BHS 13 not authored');
+const geoUnits={5:['Leben und Wirtschaften im eigenen Umfeld','Leben und Wirtschaften in der Welt','Leben und Wirtschaften zur nachhaltigen Ernährung','Leben und Wirtschaften mit Naturereignissen und Naturgefahren'],
+ 9:['Erde als System: Klima und Biome','Natur- und umweltbedingte Probleme','Nachhaltige Entwicklung','Regionale Entwicklung und Räume'],
+ 11:['Geld, Banken und Finanzmärkte','Staat und Abgaben','Wirtschaftsordnung, Eigentum und Wettbewerb','Arbeit, Einkommen und internationale Märkte'],
+ 12:['Bevölkerung und Gesellschaft','Wirtschaft und Umwelt','Weltwirtschaft und internationale Ordnung','Europa und Österreich im Wandel']};
+const geoKeywords={5:['Gemeinde','Naturgefahren'],8:['Mobilität','UNO'],11:['EZB','Planwirtschaft','VKI'],12:['Korruptionsindex','Rechnungshof','Schwarzmeerregion']};
+for(const g of ['5','6','7','8','9','10','11','12']){
+ const p=JSON.parse(readFileSync(`public/education/geography/authored/AT/de-${g}.json`,'utf8'));
+ const upper=Number(g)>=9;
+ assert.equal(p.stage,upper?'medium':'lower');assert.equal(p.grade,g);assert.equal(p.sourceLanguage,'de');
+ if(upper){assert.match(p.sourceTitle,/BGBl\. II Nr\. 219\/2016/);assert.match(p.sourceTitle,/Geographie und Wirtschaftskunde/);assert.match(p.labels[0],/Geographie und Wirtschaftskunde · [5-8]\. Klasse AHS-Oberstufe/);assert.match(p.labels[7],/Sie/);}
+ else{assert.match(p.sourceTitle,/BGBl\. II Nr\. 185\/2012/);assert.match(p.sourceTitle,/Geographie und wirtschaftliche Bildung/);assert.match(p.labels[0],/Geographie und wirtschaftliche Bildung · [1-4]\. Klasse Mittelschule\/AHS/);assert.match(p.labels[7],/du/);}
+ assert.match(p.source,/ris\.bka\.gv\.at/);
+ assert.ok(p.units.length>=2,'AT geography '+g+' units');
+ if(geoUnits[g])assert.deepEqual(p.units.map(u=>u.title),geoUnits[g],'AT geography '+g+' unit order');
+ const keys=Object.keys(p.chapters);assert.ok(keys.length>=24&&keys.length<=40,'AT geography '+g+' has '+keys.length+' lessons');
+ for(const k of keys){
+  const r=p.chapters[k].de;
+  assert.equal(r.exercises.length,5);assert.equal(r.test.length,5);assert.equal(r.answers.length,5);
+  assert.match(r.steps.at(-1),/^Achtung:/,'last step = common mistake ('+k+')');
+  if(upper){assert.doesNotMatch(r.theory+r.worked,/\b(du|dein|deine)\b/,'Sie-Form in geography '+g);assert.doesNotMatch(r.exercises.join(' '),/\b(Nenne|Erkläre|Beschreibe) /);}
+ }
+ const t=JSON.stringify(p.chapters);assert.equal((t.match(/Januar/g)||[]).length,0,'Jänner in geography '+g);
+ for(const kw of geoKeywords[g]||[])assert.ok(t.includes(kw),'AT geography '+g+' keyword '+kw);
+}
+// Universität Wien, BA Geographie (UA 033 655, Curriculum Version 2016): StEOP, Kernphase, Spezialisierungsphase.
+assert.deepEqual(Array.from(EDUCATION_AUTHORED_UNI_YEARS.geography.AT),['uni-ba-1','uni-ba-2','uni-ba-3']);
+const geoUniUnits={1:[/^Das Fach Geographie/,/^Grundlagen der Physischen Geographie/,/^Grundlagen der Humangeographie/,/^Kartographie und Geoinformation/],
+ 2:[/^Physische Geographie II/,/^Vertiefung Physische Geographie/,/^Humangeographie I/,/^Stadtgeographie und Raumordnung/],
+ 3:[/^Spezialisierungsphase/,/^Wissenschaftliches Arbeiten/,/^Bachelorarbeit und Wissenschaftskommunikation/,/^Aktuelle Forschungsthemen/]};
+for(const n of [1,2,3]){
+ const u=JSON.parse(readFileSync(`public/education/geography/authored/AT/de-uni-ba-${n}.json`,'utf8'));
+ assert.equal(u.stage,'advanced');assert.equal(u.grade,'uni-ba-'+n);
+ assert.match(u.labels[0],new RegExp('Geographie · Bachelor, '+n+'\\. Studienjahr'));
+ assert.match(u.sourceTitle,/UA 033 655/);assert.match(u.sourceTitle,/Version 2016/);assert.match(u.source,/^https:\/\/senat\.univie\.ac\.at\//);
+ assert.equal(u.units.length,4);u.units.forEach((x,i)=>assert.match(x.title,geoUniUnits[n][i],'geography uni-ba-'+n+' unit '+i));
+ const keys=Object.keys(u.chapters);assert.ok(keys.length>=24&&keys.length<=40);
+ for(const k of keys){const r=u.chapters[k].de;assert.equal(r.test.length,5);assert.equal(r.answers.length,5);assert.match(r.steps.at(-1),/^Achtung:/);assert.doesNotMatch(r.theory+r.worked+r.exercises.join(' '),/\b(du|dein|deine)\b/,'Sie-Form in geography uni-ba-'+n);assert.doesNotMatch(r.exercises.join(' '),/\b(Nenne|Erkläre|Beschreibe) /);}
+ const t=JSON.stringify(u.chapters);assert.equal((t.match(/Januar/g)||[]).length,0,'Jänner in geography uni-ba-'+n);
+}
+const gu=n=>JSON.stringify(JSON.parse(readFileSync(`public/education/geography/authored/AT/de-uni-ba-${n}.json`,'utf8')).chapters);
+for(const t of ['StEOP','BA GG 1.3','Köppen','Crowdmapping'])assert.match(gu(1),new RegExp(t),'geography uni-ba-1 '+t);
+for(const t of ['BA GG 2.2','Gentrifizierung','LEADER','Schwammstadt'])assert.match(gu(2),new RegExp(t),'geography uni-ba-2 '+t);
+for(const t of ['Preregistrierung','Bachelorarbeit','Spezialisierung','Lieferketten'])assert.match(gu(3),new RegExp(t),'geography uni-ba-3 '+t);
 const p3=JSON.stringify(JSON.parse(readFileSync('public/education/literature/authored/AT/de-3.json','utf8')).chapters);
 assert.match(p3,/Mitvergangenheit/,'Austrian tense name for the Präteritum');
-console.log('PASS tests_austria_education: AT school years, official ∩ authored registry, Deutsch VS 1–4 + MS/AHS 1.–4. Klasse + AHS-Oberstufe 5.–8. Klasse after approved textbooks + Universität Wien BA Deutsche Philologie years 1–3 + GPB 6–12 + Universität Wien BA Geschichte years 1–3');
+console.log('PASS tests_austria_education: AT school years, official ∩ authored registry, Deutsch VS 1–4 + MS/AHS 1.–4. Klasse + AHS-Oberstufe 5.–8. Klasse after approved textbooks + Universität Wien BA Deutsche Philologie years 1–3 + GPB 6–12 + Universität Wien BA Geschichte years 1–3 + Geographie und wirtschaftliche Bildung/Wirtschaftskunde 5–12 + Universität Wien BA Geographie years 1–3');

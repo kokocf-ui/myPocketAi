@@ -68,8 +68,9 @@ Terminologie austriacă respectată: Jänner, Mitvergangenheit (Präteritum) / V
 - `scripts/national_pack_authoring/au/at_meta.py`, `at_literature_2.py` … `at_literature_12.py`, `at_literature_uni_1.py` … `at_literature_uni_3.py` — surse (rulare: `python3 scripts/national_pack_authoring/mk.py <fișier>`).
 - `public/education/literature/authored/AT/de-1..12.json`, `de-uni-ba-1..3.json` + `catalog.json`.
 - `scripts/national_pack_authoring/au/at_history_6*.py` … `at_history_12*.py`, `at_history_uni_1..3.py` → `public/education/history/authored/AT/de-6..12.json`, `de-uni-ba-1..3.json` (`SUBJECT_KNOWN.history.AT`).
+- `scripts/national_pack_authoring/au/at_geography_5.py` … `at_geography_12.py`, `at_geography_uni_1..3.py` → `public/education/geography/authored/AT/de-5..12.json`, `de-uni-ba-1..3.json` (`SUBJECT_KNOWN.geography.AT`; Curriculum UA 033 655, Version 2016).
 - `tests_austria_education.mjs` (în `deploy-cloudflare.yml` și `build-android-apk.yml`).
 
 ## Ordinea următoare
 
-Deutsch complet (1–12 + uni-ba-1..3) · GPB complet (6–12 + uni-ba-1..3) → GWB 5–12 → DGB 5–8 + Informatik 9 → Mathematik 1–12 (rescriere pe manual) → Physik → Chemie → Biologie. Statut pachete: `partial-original-material-independent-review-pending`.
+Deutsch complet (1–12 + uni-ba-1..3) · GPB complet (6–12 + uni-ba-1..3) · GWB complet (5–12 + uni-ba-1..3) → DGB 5–8 + Informatik 9 → Mathematik 1–12 (rescriere pe manual) → Physik → Chemie → Biologie. Statut pachete: `partial-original-material-independent-review-pending`.

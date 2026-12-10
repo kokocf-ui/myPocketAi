@@ -1,5 +1,5 @@
 // University (Bologna first cycle, Licență/Laurea/Licence/BA-BSc) history and
-// geography year-paths for the finished countries: RO, GB-ENG, MD, FR, IT, PL.
+// geography year-paths for the finished countries: RO, GB-ENG, MD, FR, IT, PL, AT.
 // National frameworks set the cycle and the disciplinary fields; universities
 // own the annual study plans, so the ordering below is an original advisory
 // arc over the official disciplinary fields and is never marked as a mandated
@@ -42,6 +42,13 @@ export const UNIVERSITY_HG_YEARS={
   {id:'higher-education-year-3',ro:'Uniwersytet · Licencjat rok III',en:'University · Bachelor year 3'}
  ],
  'DE':[
+  {id:'higher-education-year-1',ro:'Universität · Bachelor Jahr 1',en:'University · Bachelor year 1'},
+  {id:'higher-education-year-2',ro:'Universität · Bachelor Jahr 2',en:'University · Bachelor year 2'},
+  {id:'higher-education-year-3',ro:'Universität · Bachelor Jahr 3',en:'University · Bachelor year 3'}
+ ],
+ // Austria: Universität Wien Bachelor (UA 033 603 Geschichte, UA 033 655 Geographie,
+ // UA 033 617 Deutsche Philologie) — 6 Semester / 180 ECTS, Studienjahre 1–3.
+ 'AT':[
   {id:'higher-education-year-1',ro:'Universität · Bachelor Jahr 1',en:'University · Bachelor year 1'},
   {id:'higher-education-year-2',ro:'Universität · Bachelor Jahr 2',en:'University · Bachelor year 2'},
   {id:'higher-education-year-3',ro:'Universität · Bachelor Jahr 3',en:'University · Bachelor year 3'}

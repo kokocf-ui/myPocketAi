@@ -1,6 +1,6 @@
 {
  "schema": "mypocket-literature-authored-catalog/v1",
- "version": "ce34c0ce60f38a272ad1038354e48bacce242cc5ce8edafafead5232dbb3ce25",
+ "version": "7ce4406890a9413d6a31c69fc766d30a988c90ff0f43fab445f6b3b1235b2d62",
  "years": [
   {
    "country": "AT",
@@ -11,7 +11,7 @@
      "lang": "de",
      "name": "Deutsch",
      "file": "de-uni-ba-1",
-     "version": "078fc843db104f247c47310c5fce45d42cb3e5948fc75f56768eba42555397b8"
+     "version": "2e4da24aeec311f8095b2e8cfeb533ff3f827fcdebdf9285fb2ab71c12fc6279"
     }
    ]
   },
