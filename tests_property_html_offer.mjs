@@ -15,6 +15,12 @@ assert.equal(extractPropertyOffers(html().replace('on-market-yes','on-market-no'
 assert.equal(extractPropertyOffers(html({mode:'rent',price:'&pound;1,500'}),url).length,0,'do not guess rent period');
 assert.equal(extractPropertyOffers(html({heading:'Property search'}),url).length,0);
 assert.equal(classifyPropertyUrl(url),'detail');
+// Agency H1 can use the postal town while the document title identifies the
+// smaller locality. Both must belong to this same canonical property page.
+const postalTownHtml=html().replace('<head>','<head><title>Example Road, West Thurrock, Grays – Colubrid</title>').replace(/<h1>[^<]+<\/h1>/,'<h1>Example Road, Grays, RM20 1AA</h1>');
+const postalRows=extractPropertyOffers(postalTownHtml,url);
+assert.equal(propertyRows('Case de vânzare cu 2-3 camere în West Thurrock',[{url,pageFetchStatus:'fetched',propertyOffers:postalRows}]).length,1);
+assert.equal(propertyRows('Case de vânzare cu 2-3 camere în Oxford',[{url,pageFetchStatus:'fetched',propertyOffers:postalRows}]).length,0);
 console.log('PASS PropertyHive HTML: same-URL sale/rent house/flat facts; no JSON-LD required; inactive, mismatched, archive and ambiguous-rent rejection');
 
 // End-to-end: a readable agency page must get a fetch slot even behind many

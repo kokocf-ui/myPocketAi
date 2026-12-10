@@ -11,13 +11,12 @@ for(const url of ['https://colubrid.co.uk/property/dovestone-close-west-thurrock
   const r=await fetch(url,{headers:{'User-Agent':'PocketAIBot',Accept:'text/html'},redirect:'manual',signal:AbortSignal.timeout(12000)});const html=(await r.text()).slice(0,350000);
   const schemas=[...html.matchAll(/<script\b[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)].map(m=>{try{const x=JSON.parse(m[1]);return {type:x['@type'],keys:Object.keys(x),graph:x['@graph']?.map(n=>({type:n['@type'],keys:Object.keys(n)}))}}catch{return null}});
   const samples=[...html.matchAll(/(?:.{0,130}(?:property[-_](?:price|status|type|bedrooms)|price[-_](?:value|qualifier)|\bFor Sale\b|\bTo Let\b|\bSold STC\b|\bLet Agreed\b|<h[12]\b|£|&pound;).{0,200})/gi)].slice(0,28).map(m=>m[0]);
-  notice('page',{url,status:r.status,bytes:html.length,schemas,samples,offers:extractPropertyOffers(html,url)});
+  notice('page',{url,status:r.status,bytes:html.length,schemas,samples:samples.slice(0,5),offers:extractPropertyOffers(html,url)});
  }catch(e){notice('page',{url,error:e.name})}
 }
 if(process.argv.includes('--backend'))for(const message of ['Case de vânzare cu 2-3 camere în zona West Thurrock','Apartamente de vânzare cu 2 camere în zona West Thurrock','Case de închiriat în zona West Thurrock','Apartamente de închiriat în zona Thurrock','Apartamente de vânzare cu 2 camere în Aveley']){
  try{
   const r=await fetch('https://lifewise-ai-api.kokocf.workers.dev/api/chat',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({module:'assistant',language:'ro',message,property_diagnostic:true}),signal:AbortSignal.timeout(40000)});
-  const d=await r.json();notice('backend',{message,http:r.status,version:d.version,status:d.status,count:d.commerce_listing_count,evidence:d.commerce_listing_evidence,search:d.web_search_diagnostics,sources:d.sources,reply:d.reply?.slice(0,600),error:d.error});
-  for(const stage of d.property_diagnostic?.stages||[])if(stage.status==='fetched'||stage.http||stage.url?.includes('colubrid'))notice('stage',{message,...stage});
+  const d=await r.json();notice('backend',{message,http:r.status,version:d.version,status:d.status,count:d.commerce_listing_count,evidence:d.commerce_listing_evidence,search:d.web_search_diagnostics,sources:d.sources?.slice(0,3),stages:d.property_diagnostic?.stages?.filter(s=>s.url.includes('colubrid')).slice(0,12).map(s=>({path:new URL(s.url).pathname,status:s.status,http:s.http,offers:s.offers,facts:s.facts})),error:d.error});
  }catch(e){notice('backend',{message,error:e.name})}
 }

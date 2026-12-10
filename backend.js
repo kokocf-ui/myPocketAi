@@ -1391,7 +1391,7 @@ const ROUTE_REPLY_TEXT={
 
 async function handleBackendRequest(request, env, runtime={}) {
     if(request.signal?.aborted)return Response.json({status:"error",reason:"search_timeout",transit:[]},{status:408});
-    const API_VERSION = "v226";
+    const API_VERSION = "v227";
     // The previous FP8 model took 32–55 seconds on live mobile requests.
     // Keep the supported fast 8B default; allow only a deployed, active fast model as an override.
     const allowedTextModels=["@cf/meta/llama-3.1-8b-instruct-fast","@cf/meta/llama-3.3-70b-instruct-fp8-fast"];
@@ -9009,7 +9009,8 @@ async function handleBackendRequest(request, env, runtime={}) {
       const localVehicleTavilyQuery=individualVehicleSearch?europeanListingDiscovery(vehicleTavilyQuery(message),{country:searchCountry,kind:'vehicle'}):'';
       const propertyApprovedSites=propertySearch?String(env.PROPERTY_APPROVED_HOSTS||'').split(',').map(x=>x.trim()).filter(x=>/^(?:[a-z0-9-]+\.)+[a-z]{2,}$/.test(x)).filter(x=>!x.startsWith('www.')).slice(0,3):[];
       const localPropertyQuery=propertySearch?europeanListingDiscovery(commerceQuery,{country:searchCountry,kind:'property',mode:propertyConstraints?.mode}):'';
-      const readablePropertyQuery=propertySearch&&propertyApprovedSites.length?(localPropertyQuery||commerceQuery)+' ('+propertyApprovedSites.map(h=>'site:'+h).join(' OR ')+')':localPropertyQuery;
+      const propertyBedroomQuery=propertyConstraints?.bedroomsMin!=null&&propertyConstraints?.bedroomsMax!=null&&propertyConstraints.bedroomsMax-propertyConstraints.bedroomsMin<=4?' ('+Array.from({length:propertyConstraints.bedroomsMax-propertyConstraints.bedroomsMin+1},(_,i)=>(propertyConstraints.bedroomsMin+i)+' bedroom').join(' OR ')+')':propertyConstraints?.bedrooms!=null?' '+propertyConstraints.bedrooms+' bedroom':'';
+      const readablePropertyQuery=propertySearch&&propertyApprovedSites.length?(localPropertyQuery||commerceQuery)+propertyBedroomQuery+' ('+propertyApprovedSites.map(h=>'site:'+h).join(' OR ')+')':localPropertyQuery;
       // Public read-only inventory API, alongside (not instead of) web search.
       // Only activate for the adapter's explicitly supported request shape.
       if(individualVehicleSearch&&pistonTradersQuery(originalMessage))providerTasks.push((async()=>{
@@ -9313,7 +9314,7 @@ async function handleBackendRequest(request, env, runtime={}) {
         if(individualVehicleSearch)remainingRanked.sort((a,b)=>Number(Boolean(b.vehicleListings?.length))-Number(Boolean(a.vehicleListings?.length))||vehicleLeadScore(originalMessage,b)-vehicleLeadScore(originalMessage,a));
         else if(individualCommerceSearch){
           const relevant=source=>sourcedCommerceRelevant(originalMessage,source)||(propertySearch&&propertyLeadRelevant(source));
-          const propRank=source=>propertySearch?((propertySourceAuthorized(source.url,env.PROPERTY_APPROVED_HOSTS)?10:0)+(classifyPropertyUrl(source.url)==='detail'?2:classifyPropertyUrl(source.url)==='unknown'?1:0)):0;
+          const propRank=source=>propertySearch?((propertySourceAuthorized(source.url,env.PROPERTY_APPROVED_HOSTS)?1000:0)+(propertyConstraints?.location&&normalizeGeoName([source.title,source.url].join(' ')).includes(normalizeGeoName(propertyConstraints.location))?100:0)+(classifyPropertyUrl(source.url)==='detail'?2:classifyPropertyUrl(source.url)==='unknown'?1:0)):0;
           remainingRanked.sort((a,b)=>Number(relevant(b))-Number(relevant(a))||propRank(b)-propRank(a));
         }
         const recipeRanked=recipeInstruction
