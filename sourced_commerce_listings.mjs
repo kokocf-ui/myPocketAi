@@ -1,3 +1,4 @@
+import {structuredDataScripts,consistentStructuredOffers} from './structured_offer_data.mjs';
 import {listingPriceConstraint} from './listing_price_constraint.mjs';
 // Generic, conservative public Product/Service offer evidence; a search result
 // is only a lead, never itself a confirmed offer or a source for contact data.
@@ -13,16 +14,17 @@ export function isSourcedCommerceRequest(message){
 }
 export function extractSourcedCommerceOffers(html,sourceUrl){
  const result=[];
- for(const script of String(html||'').slice(0,350000).matchAll(/<script\b[^>]*\btype\s*=\s*["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script\s*>/gi)){
+ for(const script of structuredDataScripts(html)){
   let payload;try{payload=JSON.parse(script[1])}catch{continue}
   for(const item of graph(payload)){
    const type=(Array.isArray(item['@type'])?item['@type']:[item['@type']]).map(x=>String(x||'').toLowerCase());
    if(!type.some(t=>t==='product'||t==='service'))continue;
    const offer=one(item.offers);if(!offer||typeof offer!=='object'||/aggregateoffer/i.test(String(offer['@type']||'')))continue;
-   if(/outofstock|soldout|discontinued/i.test(String(offer.availability||'')))continue;
+
    const itemUrl=clean(item.url)||clean(offer.url)||clean(item.mainEntityOfPage?.['@id']);
    if(!itemUrl||key(itemUrl,sourceUrl)!==key(sourceUrl,sourceUrl))continue;
    if(offer.url&&key(offer.url,sourceUrl)!==key(sourceUrl,sourceUrl))continue;
+   if(/outofstock|soldout|discontinued/i.test(String(offer.availability||''))){result.push({url:sourceUrl,evidenceUnavailable:true});continue;}
    const title=clean(item.name);if(!title)continue;
    const priceRaw=offer.price??offer.priceSpecification?.price;
    const price=priceRaw==null||priceRaw===''?null:Number(priceRaw);
@@ -35,11 +37,11 @@ export function extractSourcedCommerceOffers(html,sourceUrl){
    const extras=Array.isArray(item.additionalProperty)?item.additionalProperty.slice(0,6):[];
    const facts=extras.map(x=>x&&typeof x==='object'&&typeof x.value!=='object'&&clean(x.name)&&clean(String(x.value??''))?clean(x.name)+': '+clean(String(x.value)):null);
    const details=[brand&&('Brand: '+brand),model&&('Model: '+model),condition&&('Condition: '+condition),...facts].filter(Boolean).join('; ');
-   result.push({url:sourceUrl,title,price,currency,details,seller:seller&&typeof seller==='object'?clean(seller.name):'',address,
+   result.push({evidenceFormat:script[2]||'jsonld',url:sourceUrl,title,price,currency,details,seller:seller&&typeof seller==='object'?clean(seller.name):'',address,
     phone:seller&&typeof seller==='object'?clean(seller.telephone):'',email:seller&&typeof seller==='object'?clean(seller.email):''});
   }
  }
- return result;
+ return consistentStructuredOffers(result);
 }
 // A weak topical check only. It does not verify exact requested specifications,
 // location, condition, stock or price; these remain for the user to confirm.

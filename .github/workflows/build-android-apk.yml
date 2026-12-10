@@ -194,6 +194,7 @@ jobs:
           run_checked node tests_sourced_commerce_listings.mjs
           run_checked node tests_listing_price_constraint.mjs
           run_checked node tests_property_listing_evidence.mjs
+          run_checked node tests_structured_offer_formats.mjs
           run_checked node tests_property_page_reader.mjs
           run_checked node tests_property_html_offer.mjs
           run_checked node tests_property_device_20261210.mjs

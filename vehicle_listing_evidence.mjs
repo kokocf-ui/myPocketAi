@@ -1,3 +1,4 @@
+import {structuredDataScripts} from './structured_offer_data.mjs';
 import {listingPriceConstraint} from './listing_price_constraint.mjs';
 // Source-grounded public vehicle listings. Never turn search snippets, category
 // pages, brochures, or a seller's generic site footer into individual offers.
@@ -89,7 +90,7 @@ export function extractVehicleListings(html,sourceUrl){
  // Keep this exact host disabled until its data and reuse rights are reviewed.
  try{if(new URL(sourceUrl).hostname.toLowerCase()==='kfz-wolfram.qualitaetshaendler.de')return []}catch{return []}
  const found=[];
- for(const match of String(html||'').slice(0,350000).matchAll(/<script\b[^>]*\btype\s*=\s*["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script\s*>/gi)){
+ for(const match of structuredDataScripts(html)){
   let parsed;try{parsed=JSON.parse(match[1])}catch{continue}
   for(const item of nodes(parsed)){
    const types=(Array.isArray(item['@type'])?item['@type']:[item['@type']]).map(v=>String(v||'').toLowerCase());
