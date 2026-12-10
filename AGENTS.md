@@ -2,6 +2,16 @@
 
 
 
+
+## Actualizare 10 decembrie — APIv229 publicat, nu remediere imobiliară integrală
+
+- Ultima cerere: extractor multi-format pentru căutări și filtre echilibrate/corecte. Backend **v229**, sursăa6de26d, deploy48629796806 **SUCCESS**; APK rămâne502015/UI1.0.198, fără reinstalare pentru fixurileserver.
+- Ingress comunJSON-LD/microdata/RDFa/OpenGraphprodus, parserHTMLparse5fix7.3.0, integrat în property/commerce/vehicle. Nu suportați implicit oriceJSONproprietar, oriceformat sau site; păstrați adaptoarele și validările de identitate.
+- `propertyAssessment`: matched/uncertain/rejected; candidații cu date numerice lipsă pot fi afișați separat NUMAI cu localitate/tip/operațiune stabilite; nu se numără ca potriviri. Bug „sub” prins în localitate reparat; bugete chirie week/month comparate52/12 cu explicație.
+- Testele noi și Workerul cu fetchsimulat trec, dar **nu s-au rulat noi probe live după429** și nu se declară problema pieței/surselor rezolvată. Contoare/motive separate înAPI. Documentație: `docs/PROPERTY_INCIDENT_2026-12-10.md` secțiuneav229 și prima intrare `VERSION_JOB_AUDIT.md`.
+- Fizică/astronomie universitară Austria încă nefinalizate. Utilizatorul a reproșat APK-ul prematur; nu se repetă o livrare declarată completă pe baza metadatelor sau a testelor simulate.
+
+
 ## PRIORITATE ACTUALĂ — 10 decembrie, după testarea APK502015: Asistent imobiliar ÎNCĂ NEVALIDAT
 
 - Ultimul feedback al utilizatorului: toate căutările case/apartamente vânzare/închiriere au0rezultate; continuarea Asistentului autorizată. A reproșat explicit livrarea APK înaintea finalizării fizicii+astronomiei universitare. Nu repetați: metadatele de program nu sunt cursuri finalizate.

@@ -4,6 +4,17 @@ Acest fișier se completează la fiecare lucrare finalizată. Intrările sunt is
 
 
 
+
+## 2026-12-10 — APIv229: extractor multi-format comun și filtre care disting lipsurile de contradicții
+
+- Cerere utilizator: suport dincolo deJSON-LD pentru căutări și filtre corecte, nu doar stricte. Implementare8428fd5, întărirea6de26d; **deploy48629796806 SUCCESS**, backend-only. FărăAPKnou.
+- ParserHTML parse5fix7.3.0, ingress comun JSON-LD/microdata/RDFa/OpenGraphprodus în imobiliare, produse/servicii, vehicule; adaptoarele specifice rămân, nu se promite oriceformat/oricesite. IdentitateURL, codificări contradictorii și stări inactive verificate.
+- Filtre cu3stări: matched/uncertain/rejected; candidate numerice lipsă în secțiune separată, max5, numai cu localitate/operațiune/tip stabilite. Niciodată4dormitoare ca potrivire2–3 sau altezone drept rezultate. Contoare și motive API separate.
+- Reparat contaminarea numelui localității cu „sub” din buget; chirie săptămânală/lunară comparată la52/12 cu explicație. Fără presupunere de monedă sau curs.
+- Teste multi-format + Worker cu surse simulate PASS; regresii property/commerce/vehicle/capturi/robots/boot PASS. **Fără noi probe live după429; acoperirea și funcționarea cap-coadă pentru cererile reale rămân nevalidate.** Nu raportați remedierea integrală doar pentru că noua logică trece teste.
+- Detalii: `docs/PROPERTY_INCIDENT_2026-12-10.md`, secțiuneav229. Austria universitară fizică/astronomie rămâne neterminată.
+
+
 ## 2026-12-10 — După testarea APK502015: incident imobiliar CONFIRMAT NEREZOLVAT integral
 
 - Capturile utilizatorului: case/apartamente, vânzare/închiriere →0 rezultate. Utilizatorul a cerut continuarea Asistentului și a reproșat, justificat, livrarea APK înaintea terminării fizicii+astronomiei universitare. Acestea rămân neterminate; nu redenumiți metadatele drept cursuri complete.

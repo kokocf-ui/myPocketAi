@@ -432,3 +432,7 @@ v146 / frontend 1.0.109 — new museum/park/zoo quick searches, combined bars/ca
 - Backend-only5809e82/run48627014395 SUCCESS. Adaptor PropertyHiveHTML, configurare și prioritizare surse citibile, diagnostic HTTP/localitate, plafon3citiri/host și cooldownRetry-After. FărăAPKnou.
 - **Nerezolvat integral:** probele live au trecut de la0 la11pagini citite, dar0rânduri conforme pentru cererile exacte; apoiHTTP429. Nu există validare live pozitivă cap-coadă. Detalii și continuare: `docs/PROPERTY_INCIDENT_2026-12-10.md`.
 - Corecție de statut: fizica+astronomia universitare Austria NU sunt finalizate. Utilizatorul a reproșat livrarea prematură; nu se raportează drept complete.
+
+## 2026-12-10 — APIv229, fărăAPKnou
+- Ingress comun JSON-LD/microdata/RDFa/OpenGraphprodus; separare property matched/uncertain/rejected, candidați etichetați și numărați separat. Bugul localitate+„sub” și echivalența bugetului săptămânal/lunar reparate.
+- Deploy48629796806 SUCCESS, a6de26d; teste noi multi-format/Worker și regresii PASS. Fără noi probe live; limitarea surselor și validarea reală WestThurrock NU sunt declarate rezolvate. Detalii în jurnal și docs/PROPERTY_INCIDENT_2026-12-10.md.
