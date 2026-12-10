@@ -1399,3 +1399,11 @@ node tests_44_language_localization_2026.mjs
 node tests_education_hg_theory_coverage.mjs
 gh release list --limit 3
 ```
+
+
+## 2026-12-10 — Închidere zi: APK 1.0.199 publicat, backend v230
+- La cererea explicită a utilizatorului de a încheia azi cu un APK: publicat prerelease `education-test-48631125746`, sursă aplicație `604a3d36679a22bdc9059659980093ba43711ee7`. APK semnat permanent, 86.392.769 bytes: https://github.com/kokocf-ui/myPocketAi/releases/download/education-test-48631125746/myPocketAI-signed-education-test.apk . API GitHub confirmă draft=false și asset uploaded.
+- Build48631125746: validare/bundle, verificări mobile, semnare, certificat/identitate/versiune/snapshot și artifact upload reușite; publicarea inițială a eșuat 403. Recovery48632824647 SUCCESS a recuperat exact artifactul, fără rebuild, după verificarea ramurii, ancestralității, etapelor originale și draftului cu aceeași sursă; publicare finală prin gh owner. Fișier de proveniență `myPocketAI-build-info.txt` inclus în release.
+- Backend v230 deploy48631120329 SUCCESS: prioritizare lead-uri după localitate/tip/dormitoare; citiri serializate per host și oprire după publisher429; diagnostic distinge limita internă de citire de429 al publisherului. Testele de ranking/reader și regresiile țintite au trecut. Parser multi-format și separarea matched/uncertain/rejected din v229 păstrate.
+- Control live unic48631632298 SUCCESS tehnic: HTTP200/v230, 73raw/71unique, 2pagini citite, **0 potriviri**. Pagina Aveley fără oferte; apartament South Ockendon exclus corect pentru altă zonă. Alte citiri oprite de buget intern. Acceptanța funcțională imobiliară NU este îndeplinită; nu promitem reparare completă sau disponibilitate neverificată.
+- Fizica și astronomia universitare Austria rămân NEFINALIZATE; metadatele nu reprezintă lecții complete. APK livrat acum numai în baza autorizării explicite de final de zi. Nu se inventează manuale pentru anii lipsă; chimia rămâne amânată.
