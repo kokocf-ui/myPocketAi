@@ -104,6 +104,10 @@ assert.match(backend,/Never invent prices, model years, trims/,'anti-fabrication
 assert.match(backend,/never pad a list to look complete/,'list padding is forbidden (live-test fix)');
 assert.match(backend,/fabrication red flags/,'uniform repeated prices flagged as fabrication');
 assert.match(backend,/Never reference app buttons, downloads, PDF exports/,'no fake UI references (live-test fix)');
+assert.match(backend,/MULTI-RESULT = TABLE/,'multi-result answers must be markdown tables (EN)');
+assert.match(backend,/REZULTATE MULTIPLE = TABEL/,'multi-result answers must be markdown tables (RO)');
+assert.match(backend,/chiar și unul singur/,'the table rule covers a single result too');
+assert.match(backend,/chiar dacă utilizatorul nu a cerut/,'the table rule applies without the word table');
 assert.match(backend,/prices may vary/,'boilerplate phrases explicitly forbidden');
 assert.match(backend,/shorten earlier sections rather than cut mid-sentence/,'complete final sentence rule');
 assert.match(backend,/researchDetailQueries\.length\?10:6/,'Exa widens results when depth queries are active');
@@ -113,7 +117,7 @@ assert.match(backend,/const API_VERSION = "v222"/,'API version bumped for the as
 // ── 8. Frontend wiring: paginated reader for long answers ──
 const frontend=readFileSync(new URL('./index.js',import.meta.url),'utf8');
 assert.match(frontend,/ANSWER_PAGES_UI_SCRIPT/,'answer pages script is imported and injected');
-assert.match(frontend,/answerPaged=renderAnswerPages\(/,'reader pages long answers');
+assert.match(frontend,/answerPaged=typeof renderAnswerPages==='function'&&renderAnswerPages\(/,'reader pages long answers (guarded against a missing pager script)');
 assert.match(frontend,/!recipePaged&&!answerPaged&&!appendRecipeReaderText/,'unpaginated fallback preserved');
 assert.match(frontend,/!recipePaged&&!answerPaged&&!/,'paged answers disable auto-scroll');
 assert.match(frontend,/version: "1\.0\.196"/,'UI version bumped');

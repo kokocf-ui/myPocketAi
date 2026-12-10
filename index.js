@@ -24733,13 +24733,13 @@ function appendAnswerInline(host,text){
   for(const match of piece.matchAll(pattern)){
    const url=(match[2]||match[3]||'').replace(/[.,;!?)]+$/,'');
    if(!url)continue;
-   host.append(document.createTextNode(piece.slice(offset,match.index)));
+   host.append(document.createTextNode(piece.slice(offset,match.index).replace(/\\*/g,'')));
    const link=document.createElement('a');
    link.href=url;link.target='_blank';link.rel='noopener noreferrer';
-   link.textContent=match[1]||url;host.append(link);
+   link.textContent=(match[1]||url).replace(/\\*/g,'');host.append(link);
    offset=match.index+match[0].length;
   }
-  host.append(document.createTextNode(piece.slice(offset)));
+  host.append(document.createTextNode(piece.slice(offset).replace(/\\*/g,'')));
  }
 }
 
@@ -25017,7 +25017,7 @@ function openAnswerReader(text,origin,fileRequest){
  const speedLabel=document.createElement('label');speedLabel.textContent=t.speed+' ';
  const speed=document.createElement('select');speed.setAttribute('aria-label',t.speed);
  for(const value of [.5,1,1.5]){const option=document.createElement('option');option.value=String(value);option.textContent=String(value)+'×';speed.append(option)}speed.value='1';speedLabel.append(speed);controls.append(pause,restart,speedLabel);
- const body=document.createElement('div');body.className='answer-reader-body';body.tabIndex=0;body.setAttribute('aria-label',readerTitle);layer.append(header,controls);const fileActions=assistantFileExportRow(String(text),fileRequest);if(fileActions){fileActions.style.padding='0 14px 10px';layer.append(fileActions)}layer.append(body);if(listingData)controls.style.display='none';let recipePaged=false,answerPaged=false;if(!appendAssistantListingCards(body,listingData)&&!(state.lastPresentationResponse?.reply===String(text).trim()&&appendAdaptivePresentation(body,state.lastPresentationResponse))&&!(state.lastStructuredResponse?.reply===String(text).trim()&&appendStructuredCollectionTable(body,state.lastStructuredResponse))&&!(typeof appendTravelModeOverview==='function'&&appendTravelModeOverview(body,String(text)))&&!(typeof appendTransitOverview==='function'&&appendTransitOverview(body,String(text)))){if(typeof appendRouteReaderActions==='function')appendRouteReaderActions(body,String(text));recipePaged=renderRecipePages(layer,body,String(text),appendRecipeReaderText,appendAnswerText);if(!recipePaged){const renderPagedBlock=(host,pageText)=>{if(!appendRecipeReaderText(host,pageText)&&!appendAnswerCodeBlocks(host,pageText))appendAnswerText(host,pageText);compactTablesForNarrowScreens(host);};answerPaged=renderAnswerPages(layer,body,String(text),renderPagedBlock);}if(!recipePaged&&!answerPaged&&!appendRecipeReaderText(body,String(text))&&!appendAnswerCodeBlocks(body,String(text)))appendAnswerText(body,String(text));compactTablesForNarrowScreens(body);}
+ const body=document.createElement('div');body.className='answer-reader-body';body.tabIndex=0;body.setAttribute('aria-label',readerTitle);layer.append(header,controls);const fileActions=assistantFileExportRow(String(text),fileRequest);if(fileActions){fileActions.style.padding='0 14px 10px';layer.append(fileActions)}layer.append(body);if(listingData)controls.style.display='none';let recipePaged=false,answerPaged=false;if(!appendAssistantListingCards(body,listingData)&&!(state.lastPresentationResponse?.reply===String(text).trim()&&appendAdaptivePresentation(body,state.lastPresentationResponse))&&!(state.lastStructuredResponse?.reply===String(text).trim()&&appendStructuredCollectionTable(body,state.lastStructuredResponse))&&!(typeof appendTravelModeOverview==='function'&&appendTravelModeOverview(body,String(text)))&&!(typeof appendTransitOverview==='function'&&appendTransitOverview(body,String(text)))){if(typeof appendRouteReaderActions==='function')appendRouteReaderActions(body,String(text));recipePaged=typeof renderRecipePages==='function'&&renderRecipePages(layer,body,String(text),appendRecipeReaderText,appendAnswerText);if(!recipePaged){const renderPagedBlock=(host,pageText)=>{if(!appendRecipeReaderText(host,pageText)&&!appendAnswerCodeBlocks(host,pageText))appendAnswerText(host,pageText);compactTablesForNarrowScreens(host);};answerPaged=typeof renderAnswerPages==='function'&&renderAnswerPages(layer,body,String(text),renderPagedBlock);}if(!recipePaged&&!answerPaged&&!appendRecipeReaderText(body,String(text))&&!appendAnswerCodeBlocks(body,String(text)))appendAnswerText(body,String(text));compactTablesForNarrowScreens(body);}
  const geoRecord=state.lastLocationAnswer?.reply===String(text).trim()?state.lastLocationAnswer:null;
  if(geoRecord){
   // A location result is an address and a map, not a scrolling article.
@@ -25064,6 +25064,26 @@ function openAnswerReader(text,origin,fileRequest){
  reader.cleanup=()=>{geoCleanup?.();document.removeEventListener('keydown',keydown);document.removeEventListener('visibilitychange',visibility);window.removeEventListener('resize',resize);window.visualViewport?.removeEventListener('resize',resize)};
  resize();update();close.focus({preventScroll:true});reader.frame=requestAnimationFrame(tick);
 }
+function plainAnswerMarkdown(text){
+ // Preview plain text: markdown collapses to clean prose, never raw asterisks or pipes.
+ const fence=String.fromCharCode(96).repeat(3);
+ const parts=String(text||'').split(fence);
+ let out='';
+ for(let pi=0;pi<parts.length;pi++)out+=parts[pi];
+ return out
+  .replace(/\\[([^\\]\\n]+)\\]\\((https?:\\/\\/[^)\\s]+)\\)/g,'$1')
+  .replace(/\\*\\*([^*\\n]+)\\*\\*/g,'$1')
+  .replace(/\\*([^*\\n]+)\\*/g,'$1')
+  .replace(/~~([^~\\n]+)~~/g,'$1')
+  .replace(/^#{1,6}\\s+/gm,'')
+  .replace(/^\\s*\\|?\\s*:?-{3,}:?\\s*(?:\\|\\s*:?-{3,}:?\\s*)+\\|?\\s*$/gm,'')
+  .replace(/[ \\t]*\\|[ \\t]*/g,' · ')
+  .replace(/^\\s*·\\s*/gm,'')
+  .replace(/\\s*·\\s*$/gm,'')
+  .replace(/\\*/g,'')
+  .replace(/\\n{3,}/g,'\\n\\n')
+  .trim();
+}
 function prepareAnswerReader(content,bubble,text,autoOpen,fileRequest){
  // Math teaching answers remain fully readable in the same subject, never a second popup.
  if(state.currentModule==='learning'&&activeLearningSubject?.[0]==='math'&&state.currentView==='module')return;
@@ -25071,7 +25091,7 @@ function prepareAnswerReader(content,bubble,text,autoOpen,fileRequest){
  const listing=assistantListingData(text);
  const hasFileAction=Boolean(assistantFileExportRow(String(text),fileRequest));
  if(!content.isConnected||(!listing&&!hasFileAction&&!answerExceedsFourLines(content)&&!currentLocationReply&&!(state.lastStructuredResponse?.reply===String(text).trim()&&state.lastStructuredResponse.list?.type==='news')))return;
- content.textContent=listing?dialogText('Am găsit '+listing.items.length+' rezultate. Deschide lista pentru detalii.','Found '+listing.items.length+' results. Open the list for details.'):String(text);content.className+=' answer-preview';
+ content.textContent=listing?dialogText('Am găsit '+listing.items.length+' rezultate. Deschide lista pentru detalii.','Found '+listing.items.length+' results. Open the list for details.'):plainAnswerMarkdown(String(text));content.className+=' answer-preview';
  const button=document.createElement('button');button.type='button';button.className='answer-reader-open';button.textContent=readerLabels().open;button.onclick=()=>openAnswerReader(text,button,fileRequest);bubble.append(button);
  if((autoOpen||currentLocationReply)&&(state.currentView==='assistant'||state.currentView==='module'))openAnswerReader(text,button,fileRequest);
 }
@@ -26248,7 +26268,33 @@ if(routeLoadingRequested&&routeLoadingProfile!=='transit'&&validMapRoute(data.ro
  return;
 }
 if(routePickerFromPlace||(routeLoadingRequested&&routeLoadingProfile!=='transit'&&(data.route_error_code==='route_arrival_street_unverified'||data.needs_destination_access_verification))){state.messages.push({role:'assistant',text:reply});state.lastReply=reply;state.messages=state.messages.slice(-40);saveActiveHistory();showDedicatedRouteIssue(reply);setStatus(dialogText('Traseu indisponibil.','Route unavailable.'));return;}
-const weatherSummary=reply;const answerBubble=addBubble(weatherSummary,'assistant',false,{autoOpen:!(data.needs_travel_mode||data.needs_destination_clarification||data.needs_location_clarification||data.weather_ok)});if(data.weather_ok&&data.weather){const weather=data.weather,host=document.createElement('div'),narrative=document.createElement('div'),toggle=document.createElement('button'),hourly=document.createElement('div'),grid=document.createElement('div');host.style.cssText='display:flex;flex-direction:column;gap:12px';narrative.style.cssText='white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.55';narrative.textContent=weatherSummary;toggle.type='button';toggle.className='transit-choice-action';toggle.style.cssText='min-height:52px;touch-action:manipulation;cursor:pointer;text-align:center';toggle.textContent=dialogText('🌦️ Vezi prognoza pe ore','🌦️ View hourly forecast');hourly.hidden=true;hourly.style.cssText='max-height:55vh;overflow-y:auto';const location=document.createElement('p');location.textContent=String(weather.location||'')+' · '+String(weather.date||'')+' ('+String(weather.timezone||'')+')';hourly.append(location);grid.style.cssText='display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px';const icon=code=>code===0?'☀️':code<=3?'⛅':code===45||code===48?'🌫️':code>=51&&code<=67?'🌧️':code>=71&&code<=77?'❄️':code>=80&&code<=82?'🌦️':code>=95?'⛈️':'☁️';for(const h of weather.hourly||[]){const cell=document.createElement('div'),label=document.createElement('div'),precip=document.createElement('div');cell.style.cssText='border:1px solid #53798b;border-radius:10px;padding:10px;text-align:center';label.textContent=h.time+' '+icon(h.weather_code)+' '+Math.round(h.temperature)+'°C';precip.textContent='💧 '+(h.precipitation_probability??'—')+'% · '+(h.precipitation_mm??'—')+' mm';cell.append(label,precip);grid.append(cell)}hourly.append(grid);toggle.addEventListener('click',event=>{event.preventDefault();event.stopPropagation();const opening=hourly.hidden;hourly.hidden=!opening;narrative.hidden=opening;toggle.textContent=opening?dialogText('← Înapoi la rezumat','← Back to summary'):dialogText('🌦️ Vezi prognoza pe ore','🌦️ View hourly forecast');const body=host.closest('.answer-reader-body');if(body)body.scrollTop=0});host.append(narrative,toggle,hourly);answerBubble.remove();openStandaloneChoicePanel(host,dialogText('Prognoză meteo','Weather forecast'),{keepOpen:true});}if(data.weather_choices?.length){answerBubble.remove();openPocketSelectionPanel(data.weather_choices,dialogText('Alege localitatea pentru prognoză','Choose a forecast location'),option=>{closeLongChoice();inputEl.value=String(option.number);submitMessage()})}showAnswerDuration(answerBubble,clientRequestStartedAt);if(routeDestination?.approximation&&validMapRoute(data.route))routeApproximationNotices.set(data.route,routeDestination.approximation);retainRouteResult(data,answerBubble);
+const weatherSummary=reply;const answerBubble=addBubble(weatherSummary,'assistant',false,{autoOpen:!(data.needs_travel_mode||data.needs_destination_clarification||data.needs_location_clarification||data.weather_ok)});if(data.weather_ok&&data.weather){const weather=data.weather,host=document.createElement('div'),narrative=document.createElement('div'),toggle=document.createElement('button'),hourly=document.createElement('div'),grid=document.createElement('div');host.style.cssText='display:flex;flex-direction:column;gap:12px';narrative.style.cssText='white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.55';narrative.textContent=weatherSummary;toggle.type='button';toggle.className='transit-choice-action';toggle.style.cssText='min-height:52px;touch-action:manipulation;cursor:pointer;text-align:center';toggle.textContent=dialogText('🌦️ Vezi prognoza pe ore','🌦️ View hourly forecast');hourly.hidden=true;hourly.style.cssText='max-height:55vh;overflow-y:auto';const location=document.createElement('p');location.textContent=String(weather.location||'')+' · '+(Array.isArray(weather.days)&&weather.days.length?String(weather.days[0].date)+' → '+String(weather.days[weather.days.length-1].date):String(weather.date||''))+' ('+String(weather.timezone||'')+')';hourly.append(location);grid.style.cssText='display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px';const icon=code=>code===0?'☀️':code<=3?'⛅':code===45||code===48?'🌫️':code>=51&&code<=67?'🌧️':code>=71&&code<=77?'❄️':code>=80&&code<=82?'🌦️':code>=95?'⛈️':'☁️';
+const hourCell=h=>{const cell=document.createElement('div'),label=document.createElement('div'),precip=document.createElement('div');cell.style.cssText='border:1px solid #53798b;border-radius:10px;padding:10px;text-align:center';label.textContent=h.time+' '+icon(h.weather_code)+' '+Math.round(h.temperature)+'°C';precip.textContent='💧 '+(h.precipitation_probability??'—')+'% · '+(h.precipitation_mm??'—')+' mm';cell.append(label,precip);return cell};
+const rangeDays=Array.isArray(weather.days)&&weather.days.length>1?weather.days:null;
+let dayBox=null;
+if(rangeDays){
+ dayBox=document.createElement('div');dayBox.style.cssText='display:flex;flex-direction:column;gap:8px';
+ const wMin=Math.min.apply(null,rangeDays.map(d=>d.minimum)),wMax=Math.max.apply(null,rangeDays.map(d=>d.maximum)),wSpan=Math.max(1,wMax-wMin);
+ const fmtDay=iso=>{try{return new Intl.DateTimeFormat(state.language||'ro',{weekday:'short',day:'2-digit',month:'2-digit',timeZone:'UTC'}).format(new Date(iso+'T12:00:00Z'))}catch{return iso}};
+ for(const d of rangeDays){
+  const row=document.createElement('div');row.style.cssText='border:1px solid #53798b;border-radius:12px;padding:10px 12px;display:flex;flex-direction:column;gap:7px;background:#0c293c';
+  const top=document.createElement('div');top.style.cssText='display:flex;justify-content:space-between;gap:8px;align-items:baseline';
+  const dayName=document.createElement('span');dayName.style.cssText='font-weight:650';dayName.textContent=fmtDay(d.date);
+  const dayTemps=document.createElement('span');dayTemps.textContent=Math.round(d.minimum)+'…'+Math.round(d.maximum)+'°C';
+  top.append(dayName,dayTemps);
+  const bar=document.createElement('div');bar.style.cssText='position:relative;height:8px;border-radius:6px;background:#123247;overflow:hidden';
+  const fill=document.createElement('div');const barLeft=((d.minimum-wMin)/wSpan)*100,barWidth=Math.max(4,((d.maximum-d.minimum)/wSpan)*100);
+  fill.style.cssText='position:absolute;top:0;bottom:0;left:'+barLeft.toFixed(1)+'%;width:'+barWidth.toFixed(1)+'%;background:linear-gradient(90deg,#3aa7c9,#f2b45c);border-radius:6px';
+  bar.append(fill);
+  const meta=document.createElement('div');meta.style.cssText='display:flex;justify-content:space-between;gap:8px;font-size:13px;color:#b6c9d9';
+  meta.textContent=icon(d.weather_code)+' · ☔ '+(d.precipitation_probability??'—')+'% · 💨 '+(d.wind_max??'—')+' km/h';
+  row.append(top,bar,meta);dayBox.append(row);
+ }
+}
+if(weather.hourly&&weather.hourly.length){for(const h of weather.hourly){grid.append(hourCell(h))}}
+else if(weather.hourly_by_day&&weather.hourly_by_day.length){for(const grp of weather.hourly_by_day){const head=document.createElement('div');head.style.cssText='grid-column:1/-1;font-weight:650;padding-top:6px;color:#91e8f5';head.textContent=grp.date;grid.append(head);for(const h of grp.hours){grid.append(hourCell(h))}}}
+else{toggle.hidden=true}
+hourly.append(grid);toggle.addEventListener('click',event=>{event.preventDefault();event.stopPropagation();const opening=hourly.hidden;hourly.hidden=!opening;narrative.hidden=opening;if(dayBox)dayBox.hidden=opening;toggle.textContent=opening?dialogText('← Înapoi la rezumat','← Back to summary'):dialogText('🌦️ Vezi prognoza pe ore','🌦️ View hourly forecast');const body=host.closest('.answer-reader-body');if(body)body.scrollTop=0});host.append(narrative);if(dayBox)host.append(dayBox);host.append(toggle,hourly);answerBubble.remove();openStandaloneChoicePanel(host,dialogText('Prognoză meteo','Weather forecast'),{keepOpen:true});}if(data.weather_choices?.length){answerBubble.remove();openPocketSelectionPanel(data.weather_choices,dialogText('Alege localitatea pentru prognoză','Choose a forecast location'),option=>{closeLongChoice();inputEl.value=String(option.number);submitMessage()})}showAnswerDuration(answerBubble,clientRequestStartedAt);if(routeDestination?.approximation&&validMapRoute(data.route))routeApproximationNotices.set(data.route,routeDestination.approximation);retainRouteResult(data,answerBubble);
  appendOfficialUKJourneySources(data,answerBubble);
  if(Array.isArray(data.transit)&&data.transit.length&&state.navigationReturnContext){answerBubble.remove();showTransitChoices(data.transit)}else appendTransitChoiceAction(data,answerBubble);
  if(state.tripCountryOnChoice&&Array.isArray(data.destination_candidates)&&data.destination_candidates.length){
