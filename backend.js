@@ -5,7 +5,7 @@ import {europeanListingDiscovery} from './european_listing_discovery.mjs';
 import {listingPriceConstraint} from './listing_price_constraint.mjs';
 import {isSourcedCommerceRequest,extractSourcedCommerceOffers,sourcedCommerceRelevant,sourcedCommerceRows,sourcedCommerceReply} from './sourced_commerce_listings.mjs';
 import {createVehicleRobotsChecker} from './vehicle_crawl_policy.mjs';
-import {extractVehicleListings,matchingVehicleListings,vehicleListingsReply,vehicleDiscoveryQuery,vehicleDiscoveryQueries,vehicleTavilyQuery,vehicleEmptySearchDetails,vehicleLeadScore,vehicleDetailLinks,asksManufacturingYear} from './vehicle_listing_evidence.mjs';
+import {extractVehicleListings,matchingVehicleListings,vehicleListingsReply,vehicleDiscoveryQuery,vehicleDiscoveryQueries,vehicleTavilyQuery,vehicleEmptySearchDetails,vehicleLeadScore,vehicleDetailLinks,asksManufacturingYear,isVehicleListingRequest,isGenericVehicleUrl} from './vehicle_listing_evidence.mjs';
 import {detectAssistantLanguage,languageGateReply,detectLanguageChangeRequest} from './assistant_language_gate.mjs';
 import {classifySocialTurn,socialTurnReply} from './assistant_social_turns.mjs';
 import {planIrailNationalJourney} from './irail_national_transit.mjs';
@@ -1391,7 +1391,7 @@ const ROUTE_REPLY_TEXT={
 
 async function handleBackendRequest(request, env, runtime={}) {
     if(request.signal?.aborted)return Response.json({status:"error",reason:"search_timeout",transit:[]},{status:408});
-    const API_VERSION = "v222";
+    const API_VERSION = "v223";
     // The previous FP8 model took 32–55 seconds on live mobile requests.
     // Keep the supported fast 8B default; allow only a deployed, active fast model as an override.
     const allowedTextModels=["@cf/meta/llama-3.1-8b-instruct-fast","@cf/meta/llama-3.3-70b-instruct-fp8-fast"];
@@ -3587,7 +3587,7 @@ async function handleBackendRequest(request, env, runtime={}) {
     const messageFold=message.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
     const documentIntent=/\bpdf\b|\bdocuments?\b|\bfile\b|\bfisier\b|\bfitxer\b|\bdokument\b|\bdatei\b|\barchivo\b/.test(messageFold)||Boolean(propertyRequest(message));
     const vehicleIntent=/\b(?:for sale|used (?:car|cars|vehicle|vehicles|van|vans)|second[- ]?hand|car sales|dealership|autoturisme|dezmembrari|de vanzare|in vanzare|v[ai]ndut(?:e|a|i)?|vanzare (?:masini|auto)|coches? (?:de segunda|en venta)|cotxes? (?:de segona|en venda)|te koop|zu verkaufen|annonces?|bilar|begagnad)/.test(messageFold);
-    const individualVehicleSearch=(vehicleIntent||isSourcedCommerceRequest(message)||/\b(?:en venda|en venta|for sale|de vanzare|in vanzare|te koop|zu verkaufen)\b/.test(messageFold))&&/\b(?:car|cars|vehicle|vehicles|van|vans|masina|masini|autoturism|autoturisme|cotxe|cotxes|coche|coches|bmw|audi|mercedes|toyota|ford|volkswagen|volvo|vauxhall|opel|renault|peugeot|skoda|tesla|nissan|honda|kia|hyundai)\b/.test(messageFold);
+    const individualVehicleSearch=isVehicleListingRequest(message)||(vehicleIntent||isSourcedCommerceRequest(message)||/\b(?:en venda|en venta|for sale|de vanzare|in vanzare|te koop|zu verkaufen)\b/.test(messageFold))&&/\b(?:car|cars|vehicle|vehicles|van|vans|masina|masini|autoturism|autoturisme|cotxe|cotxes|coche|coches|bmw|audi|mercedes|toyota|ford|volkswagen|volvo|vauxhall|opel|renault|peugeot|skoda|tesla|nissan|honda|kia|hyundai|byd|mg|dacia|seat|cupra|mazda|suzuki|lexus|jeep|fiat|citroen|porsche|polestar)\b/.test(messageFold);
     const propertySearch=!individualVehicleSearch&&Boolean(propertyRequest(message));
     const individualCommerceSearch=!individualVehicleSearch&&(propertySearch||isSourcedCommerceRequest(message));
     const supportedLanguages = Object.keys(POCKET_LANGUAGE_NAMES);
@@ -6838,7 +6838,7 @@ async function handleBackendRequest(request, env, runtime={}) {
           const fetchedAtRange=now.toISOString(),retrievedRange=new Intl.DateTimeFormat(lang,{timeZone:tz,dateStyle:'short',timeStyle:'short'}).format(now);
           const replyRange=`${t[0]} — ${point.label}\n${rows[0].date} → ${rows.at(-1).date} (${tz})\n\n${lines.join('\n')}\n\n${summary}\nOpen-Meteo · ${t[6]}: ${retrievedRange} (${tz}).`;
           responseWeatherContext={query:weather.query,period:'daily',offset:0,date:'',range:weather.range,count:weather.count||0,weekday:null,pending:false};
-          return sendWeather(replyRange,{weather_ok:true,weather:{provider:'Open-Meteo',location:point.label,latitude:point.latitude,longitude:point.longitude,timezone:tz,period:'range',range:weather.range,days:rows,hourly_by_day:hourlyByDay,retrieved_at:fetchedAtRange},sources:[{title:'Open-Meteo',url:'https://open-meteo.com/',retrieved_at:fetchedAtRange}]});
+          return sendWeather(replyRange,{weather_ok:true,weather:{provider:'Open-Meteo',location:point.label,latitude:point.latitude,longitude:point.longitude,timezone:tz,period:'range',summary,source_note:'Open-Meteo · '+t[6]+': '+retrievedRange+' ('+tz+').',range:weather.range,days:rows,hourly_by_day:hourlyByDay,retrieved_at:fetchedAtRange},sources:[{title:'Open-Meteo',url:'https://open-meteo.com/',retrieved_at:fetchedAtRange}]});
         }
         const date=weather.date||(Number.isInteger(weather.weekday)&&resolvedDates[0])||day.toISOString().slice(0,10),days=(new Date(date+'T12:00:00Z')-new Date(today+'T12:00:00Z'))/86400000;
         if(!Number.isInteger(days)||days<0||days>15||new Date(date+'T12:00:00Z').toISOString().slice(0,10)!==date)return sendWeather(t[10]);
@@ -9357,8 +9357,11 @@ async function handleBackendRequest(request, env, runtime={}) {
                 const resolved=new URL(target,source.url);
                 const url=safeSourceUrl(resolved.toString());
                 const host=new URL(source.url).hostname.replace(/^www\./,'');
-                if(url&&resolved.hostname.replace(/^www\./,'')===host)
+                if(url&&resolved.hostname.replace(/^www\./,'')===host){
+                  if(individualVehicleSearch&&(isGenericVehicleUrl(url)||!await vehicleRobots(url))){source.pageFetchStatus='redirected_to_hub_or_denied';return;}
                   response=await fetch(url,{...opts,signal:AbortSignal.timeout(3000)});
+                  if(individualVehicleSearch)source.url=url;
+                }
               }
             }
             if((individualVehicleSearch||individualCommerceSearch)&&[301,302,303,307,308].includes(response.status)){
@@ -9369,8 +9372,11 @@ async function handleBackendRequest(request, env, runtime={}) {
                 const resolved=new URL(target,source.url);
                 const url=safeSourceUrl(resolved.toString());
                 const host=new URL(source.url).hostname.replace(/^www\./,'');
-                if(url&&resolved.hostname.replace(/^www\./,'')===host)
+                if(url&&resolved.hostname.replace(/^www\./,'')===host){
+                  if(individualVehicleSearch&&(isGenericVehicleUrl(url)||!await vehicleRobots(url))){source.pageFetchStatus='redirected_to_hub_or_denied';return;}
                   response=await fetch(url,{...opts,signal:AbortSignal.timeout(3000)});
+                  if(individualVehicleSearch)source.url=url;
+                }
               }
             }
             const type=response.headers.get("content-type")||"";
@@ -9417,8 +9423,11 @@ async function handleBackendRequest(request, env, runtime={}) {
                 if(target){
                   const resolved=new URL(target,source.url);
                   const host=new URL(source.url).hostname.replace(/^www\./,'');
-                  if(safeSourceUrl(resolved.toString())&&resolved.hostname.replace(/^www\./,'')===host)
+                  if(safeSourceUrl(resolved.toString())&&resolved.hostname.replace(/^www\./,'')===host){
+                    if(isGenericVehicleUrl(resolved.toString())||!await vehicleRobots(resolved.toString()))return null;
+                    source.url=resolved.toString();
                     response=await fetch(resolved.toString(),{headers:{'Accept':'text/html,application/xhtml+xml','User-Agent':'PocketAIBot'},redirect:'manual',signal:AbortSignal.timeout(3000)});
+                  }
                 }
               }
               if(!response.ok||response.status>=300||!/text\/html|xhtml/i.test(response.headers.get('content-type')||''))return null;
@@ -9517,11 +9526,10 @@ async function handleBackendRequest(request, env, runtime={}) {
     if(individualVehicleSearch&&shouldSearchWeb&&['ro','en','ca'].includes(lang)){
       const listings=matchingVehicleListings(originalMessage,webSources,{requestedCountry:searchCountry,countryCodeForName:value=>countryNameCodes.get(normalizeGeoName(value))||''});
       const interpretation=/\bv[ai]ndut(?:e|a|i)?\b/.test(messageFold)?(lang==='ro'?'Am interpretat cererea ca anunțuri de vânzare actuale, nu ca istoric al vânzărilor.\n\n':lang==='ca'?'He interpretat la sol·licitud com a anuncis actuals, no com a historial de vendes.\n\n':'I interpreted the request as current offers, not historical sales.\n\n'):'';
-      const manufactureNote=asksManufacturingYear(originalMessage)&&/\b(?:19|20)\d{2}\b/.test(originalMessage)?'\n\n'+(lang==='ro'?'Anul modelului, anul din anunț sau prima înmatriculare nu confirmă anul fabricației.':lang==='ca'?'L’any del model, l’any anunciat o la primera matriculació no confirmen l’any de fabricació.':'Model year, advertised year or first registration do not confirm the year of manufacture.'):'';
       const priceConstraint=listingPriceConstraint(originalMessage);
       // USER RULE 2026-12-07: a price bound is a filter (max/min/range), never a
       // mechanical refusal; ambiguous bounds keep rows with visible prices.
-      const reply=interpretation+vehicleListingsReply(listings,lang)+manufactureNote+(listings.length?'':'\n\n'+vehicleEmptySearchDetails(lang,webSearchStatus,webSearchDiagnostics,webSources,originalMessage));
+      const reply=interpretation+vehicleListingsReply(listings,lang)+(listings.length?'':'\n\n'+vehicleEmptySearchDetails(lang,webSearchStatus,webSearchDiagnostics,webSources,originalMessage));
       return json({app:'Pocket AI',version:API_VERSION,status:'success',language:lang,message_received:originalMessage,
         reply,vehicle_listing_count:listings.length,vehicle_listing_evidence:listings.some(r=>r.evidenceProvider==='PistonTraders')?(listings.some(r=>!r.evidenceProvider)?'mixed_index_and_individual_pages':'provider_index'):'individual_page_schema',
         sources:listings.map(r=>({title:r.title,url:r.url,...(r.evidenceProvider?{provider:r.evidenceProvider}:{})})),web_search_status:webSearchStatus,
@@ -9531,13 +9539,14 @@ async function handleBackendRequest(request, env, runtime={}) {
     if(individualCommerceSearch&&shouldSearchWeb&&['ro','en','ca'].includes(lang)){
       const rows=propertySearch?propertyRows(originalMessage,webSources,{requestedCountry:searchCountry,countryCodeForName:value=>countryNameCodes.get(normalizeGeoName(value))||''}):sourcedCommerceRows(originalMessage,webSources);
       // USER RULE 2026-12-07: the structured listing route answers ONLY when it
-      // has verified rows; otherwise the request continues through the amplified
-      // research route (search results, source links, unverified prices marked),
-      // never an empty "nothing found" reply.
-      if(rows.length||!propertySearch){
+      // has verified rows. Otherwise return clearly separated discovery links,
+      // never a generated table with guessed prices or guessed per-row sources.
+      {
+      const propertyLeads=propertySearch&&!rows.length?webSources.filter(s=>/^https:\/\//.test(s.url||'')).slice(0,8):[];
+      const leadsNote=propertyLeads.length?'\n\n'+(lang==='ro'?'Pagini găsite pentru verificare (nu oferte confirmate):':lang==='ca'?'Pàgines per comprovar (no són ofertes confirmades):':'Pages to check (not confirmed offers):')+'\n'+propertyLeads.map(s=>'- ['+String(s.title||new URL(s.url).hostname).replace(/[\[\]]/g,'')+']('+s.url+')').join('\n'):'';
       return json({app:'Pocket AI',version:API_VERSION,status:'success',language:lang,message_received:originalMessage,
-        reply:propertySearch?propertyReply(rows,lang,originalMessage):sourcedCommerceReply(rows,lang),commerce_listing_count:rows.length,commerce_listing_evidence:'individual_page_schema',
-        sources:rows.map(r=>({title:r.title,url:r.url})),web_search_status:webSearchStatus,
+        reply:propertySearch?propertyReply(rows,lang,originalMessage)+leadsNote:sourcedCommerceReply(rows,lang),commerce_listing_count:rows.length,commerce_listing_evidence:rows.length?'individual_page_schema':'search_leads_only',
+        sources:propertyLeads.length?propertyLeads.map(s=>({title:s.title,url:s.url})):rows.map(r=>({title:r.title,url:r.url})),web_search_status:webSearchStatus,
         web_search_diagnostics:webSearchDiagnostics,ai_generated:false,ai_connected:Boolean(env.AI)});
       }
     }

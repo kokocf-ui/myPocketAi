@@ -48,7 +48,7 @@ globalThis.fetch=async(input,opts)=>{const u=typeof input==='string'?input:input
 };
 const ask=async(message,env)=>{const r=await worker.fetch(new Request('https://example.test/api/chat',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({module:'assistant',language:'ro',message})}),{...env,AI:{run:async()=>{ai++;return {response:'invented'}}}});return r.json()};
 try{
- let data=await ask(noFilter,{});assert.ok(!data.commerce_listing_count,'no structured rows without an approved host — the research route answers instead');assert.notEqual(data.commerce_listing_evidence,'source_not_configured','the refusal marker is gone');assert.equal(count,0);assert.doesNotMatch(data.reply,/sursă imobiliară autorizată/,'no mechanical refusal');assert.equal(ai,1,'the research fallback made exactly one model call');
+ let data=await ask(noFilter,{});assert.ok(!data.commerce_listing_count,'no structured rows without an approved host — the research route answers instead');assert.notEqual(data.commerce_listing_evidence,'source_not_configured','the refusal marker is gone');assert.equal(count,0);assert.doesNotMatch(data.reply,/sursă imobiliară autorizată/,'no mechanical refusal');assert.equal(ai,0,'no generated property offers without evidence');
  const env={EXA_API_KEY:'test',PROPERTY_APPROVED_HOSTS:'homes.example'};
  const aiBefore=ai;
  data=await ask(noFilter,env);assert.equal(data.commerce_listing_count,3,JSON.stringify(data));assert.match(data.reply,/Agent 1/);assert.match(data.reply,/Agent 3/);assert.equal(ai,aiBefore,'the structured rows answer deterministically — no extra model call');

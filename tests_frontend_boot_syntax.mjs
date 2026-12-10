@@ -60,6 +60,6 @@ console.log('PASS frontend boot: generated inline JavaScript compiles without du
  const list=wrap._replacedWith;
  assert.ok(list&&list.className==='answer-list-compact','table replaced with the compact list');
  assert.equal(list.children.length,2,'two visible rows (the empty-source row still lists)');
- assert.ok(!/Adresă|Preț|Sursă/.test(list.textContent),'no label prefixes in the compact rows');
+ assert.match(list.textContent,/Preț/,'column labels retained so values have meaning');
  assert.ok(list.textContent.includes('£995 pcm')&&list.textContent.includes('Rightmove'),'values and source link kept');
 }

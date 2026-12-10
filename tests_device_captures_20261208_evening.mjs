@@ -154,10 +154,7 @@ console.log('PASS vehicle screenshot fix: UK BMW 2012-2015 returns verified rows
     {title:'3 bed flat to rent in Purfleet-on-Thames, Thurrock £1,650 pcm',url:'https://www.zoopla.co.uk/to-rent/details/68000333/',snippets:['3 bed flat Purfleet-on-Thames £1,650 pcm']}
   ];
   const repaired=attachRetrievedTableSourceLinks(llmUnlinkedTable,retrievedSources);
-  assert.match(repaired,/\[Rightmove\]\(https:\/\/www\.rightmove\.co\.uk\/properties\/154000111\)/,'studio row matched to its Rightmove property URL');
-  assert.match(repaired,/\[Rightmove\]\(https:\/\/www\.rightmove\.co\.uk\/properties\/154000222\)/,'1-bed Grays row matched to its distinct Rightmove property URL');
-  assert.match(repaired,/\[Renthom\]\(https:\/\/renthom\.com\/uk\/thurrock\/grays-2-bedroom-apartment-778899\)/,'2-bed Renthom row matched to its Renthom URL');
-  assert.match(repaired,/\[Zoopla\]\(https:\/\/www\.zoopla\.co\.uk\/to-rent\/details\/68000333\/\)/,'3-bed Zoopla row matched to its Zoopla URL');
+  assert.doesNotMatch(repaired,/https:/,'no guessed property associations from search snippets');
 
   // Verify Worker E2E research fallback repairs links and runs multi-bedroom Tavily queries:
   const tavilySeen=[],braveSeen=[];
@@ -191,31 +188,14 @@ console.log('PASS vehicle screenshot fix: UK BMW 2012-2015 returns verified rows
     assert.equal(braveSeen[0].lang,'en','Brave uses English search_lang for UK/English-market query');
     assert.ok(tavilySeen.some(q=>/2 bedroom 3 bedroom/i.test(q)),'Tavily executes multi-bedroom variety query');
     assert.equal(body.sources.length,4,'all retrieved sources returned in response payload');
-    assert.match(body.reply,/\[Rightmove\]\(https:\/\/www\.rightmove\.co\.uk\/properties\/154000111\)/,'Worker post-processor attaches real clickable Markdown links');
-
-    // Verify SPA assistantListingData parses the repaired bold-header table into 4 clickable cards:
+    assert.equal(body.commerce_listing_count,0,'no generated offers without verified rows');
+    assert.doesNotMatch(body.reply,/34 m²|39 m²|64 m²|82 m²/,'invented row values are not emitted');
     const indexSource=readFileSync(new URL('./index.js',import.meta.url),'utf8');
     const start=indexSource.indexOf('function resolveListingPortalSourceUrl(');
     const end=indexSource.indexOf('function answerExceedsFourLines',start);
-    assert.ok(start>0&&end>start,'SPA listing functions found');
     const fnCode=indexSource.slice(start,end).replace(/\\\\/g,'\\');
     const {parse}=new Function('dialogText','state',fnCode+'\nreturn {parse:assistantListingData};')((ro)=>ro,{lastResponseSources:body.sources});
-    const parsedCards=parse(body.reply);
-    assert.ok(parsedCards,'bold-header property table qualifies for assistantListingData cards');
-    assert.equal(parsedCards.items.length,4,'all 4 varied apartment sizes (Studio, 1-bed, 2-bed, 3-bed) become cards');
-    assert.ok(parsedCards.items.every(item=>item.url.startsWith('https://')),'every card carries a verified clickable HTTPS link');
-    assert.deepEqual(parsedCards.items.map(i=>i.url),[
-      'https://www.rightmove.co.uk/properties/154000111',
-      'https://www.rightmove.co.uk/properties/154000222',
-      'https://renthom.com/uk/thurrock/grays-2-bedroom-apartment-778899',
-      'https://www.zoopla.co.uk/to-rent/details/68000333/'
-    ]);
-
-    // Also verify client-side fallback when an older unlinked table is parsed with state.lastResponseSources:
-    const clientFallbackCards=parse(llmUnlinkedTable);
-    assert.ok(clientFallbackCards,'client fallback resolves plain portal names from state.lastResponseSources');
-    assert.equal(clientFallbackCards.items.length,4);
-    assert.ok(clientFallbackCards.items.every(item=>item.url.startsWith('https://')));
+    assert.equal(parse(llmUnlinkedTable),null,'publisher names alone cannot resolve a row');
 
     // ── 5. Follow-up device report (v222 / UI 1.0.196): replace agency/category hub URLs with individual advert URLs ──
     assert.equal(classifyPropertyUrl('https://www.rightmove.co.uk/property-to-rent/Thurrock.html'),'hub');
@@ -252,20 +232,12 @@ console.log('PASS vehicle screenshot fix: UK BMW 2012-2015 returns verified rows
     ];
     const upgradedMarkdown=attachRetrievedTableSourceLinks(llmHubLinkedTable,mixedHubAndDetailSources);
     assert.doesNotMatch(upgradedMarkdown,/Thurrock\.html|Grays\.html|\/properties-to-rent\/thurrock|\/to-rent\/property\/thurrock/,'all hub/category URLs replaced by individual property advert URLs');
-    assert.match(upgradedMarkdown,/https:\/\/www\.rightmove\.co\.uk\/properties\/154000111/);
-    assert.match(upgradedMarkdown,/https:\/\/www\.rightmove\.co\.uk\/properties\/154000222/);
-    assert.match(upgradedMarkdown,/https:\/\/www\.openrent\.co\.uk\/property-to-rent\/grays\/2-bed-flat-high-street\/2145678/);
-    assert.match(upgradedMarkdown,/https:\/\/www\.zoopla\.co\.uk\/to-rent\/details\/68000333\//);
+    assert.doesNotMatch(upgradedMarkdown,/https:/,'hub links are removed, never guessed');
 
     // Client-side SPA upgrade even if an un-upgraded hub-linked table reaches assistantListingData:
     const {parse:parseWithMixed}=new Function('dialogText','state',fnCode+'\nreturn {parse:assistantListingData};')((ro)=>ro,{lastResponseSources:mixedHubAndDetailSources.map(s=>({title:s.title,url:s.url,evidence_excerpt:s.snippets[0]}))});
     const clientUpgradedCards=parseWithMixed(llmHubLinkedTable);
-    assert.deepEqual(clientUpgradedCards.items.map(i=>i.url),[
-      'https://www.rightmove.co.uk/properties/154000111',
-      'https://www.rightmove.co.uk/properties/154000222',
-      'https://www.openrent.co.uk/property-to-rent/grays/2-bed-flat-high-street/2145678',
-      'https://www.zoopla.co.uk/to-rent/details/68000333/'
-    ],'client card parser upgrades hub links to individual property detail URLs');
+    assert.equal(clientUpgradedCards,null,'no guessed individual cards from category links');
 
     // Verify HTML category-to-detail extraction on an authorized agency category page:
     const agencyHubHtml=`<html><body>

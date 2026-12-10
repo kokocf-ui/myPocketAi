@@ -258,64 +258,11 @@ export function attachRetrievedTableSourceLinks(replyText,sources){
     out.push(row.raw);
     continue;
    }
-   const cleanLabel=extractCellLabel(cell);
-   let portalKey=fold(cleanLabel).replace(/[^a-z0-9]/g,'');
-   if(existingUrl&&(!portalKey||portalKey.length<3)){
-    try{portalKey=new URL(existingUrl).hostname.replace(/^www\./,'').split('.')[0].replace(/[^a-z0-9]/g,'')}catch{}
-   }
-   if(!cleanLabel&&!existingUrl){out.push(row.raw);continue;}
-   if(!existingUrl&&/^(?:—|-|n\/a|none|necunoscut|neconfirmat|unknown|not confirmed)$/i.test(cleanLabel)){out.push(row.raw);continue;}
-   const rowTokens=fold(row.vals.filter((_,idx)=>idx!==sourceCol).join(' '))
-    .replace(/[£€$]/g,' ')
-    .split(/[^a-z0-9]+/)
-    .filter(tok=>tok.length>=3&&!/^(?:pcm|month|luna|camere|camera|bedroom|bedrooms|bed|flat|apartment|apartament|apartamente|sq|ft|mp|ron|eur|gbp|neconfirmat|neverificat)$/.test(tok));
-   const bedMatch=fold(row.vals.filter((_,idx)=>idx!==sourceCol).join(' ')).match(/\b(studio|garsonier\w*|[1-6])\s*(?:camera|camere|dormitor|dormitoare|bed|bedroom|bedrooms|room|rooms)?\b/);
-   const bedToken=bedMatch?(bedMatch[1].startsWith('garson')||bedMatch[1]==='studio'?'studio':bedMatch[1]):'';
-   const priceNums=[...row.vals.join(' ').matchAll(/\b\d[\d,.]{2,}\b/g)].map(m=>m[0].replace(/[,.]/g,'')).filter(n=>n.length>=3);
-   const hostMatches=validSources.filter(s=>{
-    const hostCompact=s.host.replace(/[^a-z0-9]/g,''),rootCompact=s.root.replace(/[^a-z0-9]/g,'');
-    return portalKey.length>=3&&(hostCompact.includes(portalKey)||portalKey.includes(rootCompact)&&rootCompact.length>=4);
-   });
-   const detailHostMatches=hostMatches.filter(s=>s.detail);
-   const anyDetailSources=validSources.filter(s=>s.detail);
-   // Prefer detail URLs on the named portal; if that portal only returned a hub
-   // page in search results, check if another retrieved detail URL matches the
-   // exact price + location/bedroom tokens of this row; otherwise fall back to hostMatches.
-   let pool=detailHostMatches.length?detailHostMatches:[];
-   if(!pool.length&&anyDetailSources.length){
-    const crossPortalMatches=anyDetailSources.filter(cand=>{
-     const hayDigits=cand.hay.replace(/[,.]/g,'');
-     const priceHit=priceNums.length>0&&priceNums.some(num=>hayDigits.includes(num));
-     const tokenHits=rowTokens.filter(tok=>cand.hay.includes(tok)).length;
-     return (priceHit&&tokenHits>=1)||tokenHits>=3;
-    });
-    if(crossPortalMatches.length)pool=crossPortalMatches;
-   }
-   if(!pool.length)pool=hostMatches.length?hostMatches:(validSources.length===1?validSources:[]);
-   if(!pool.length){out.push(row.raw);continue;}
-   let best=null,bestScore=-1e9;
-   for(const cand of pool){
-    let score=cand.kind==='detail'?30:cand.kind==='unknown'?5:-15;
-    if(!usedUrls.has(cand.url))score+=8;
-    const hayDigits=cand.hay.replace(/[,.]/g,'');
-    for(const num of priceNums)if(hayDigits.includes(num))score+=14;
-    if(bedToken){
-     if(bedToken==='studio'&&/\bstudio\b/.test(cand.hay))score+=8;
-     else if(new RegExp('\\b'+bedToken+'\\s*(?:bed|bedroom|bedrooms|camere|camera|room|rooms)\\b').test(cand.hay))score+=8;
-    }
-    for(const tok of rowTokens)if(cand.hay.includes(tok))score+=4;
-    if(score>bestScore){bestScore=score;best=cand;}
-   }
-   if(best){
-    usedUrls.add(best.url);
-    const useCandidateHost=hostMatches.length===0||best.host!==hostMatches[0]?.host;
-    const label=(useCandidateHost?best.host:(cleanLabel.slice(0,60)||best.host));
-    const nextVals=[...row.vals];
-    nextVals[sourceCol]=`[${label}](${best.url})`;
-    out.push('| '+nextVals.join(' | ')+' |');
-   }else{
-    out.push(row.raw);
-   }
+   // A portal name, matching price or similar locality cannot establish row identity.
+   // Keep the field explicitly unresolved rather than attach another property's URL.
+   const vals=[...row.vals];
+   vals[sourceCol]='—';
+   out.push('| '+vals.join(' | ')+' |');
   }
   i=j;
  }

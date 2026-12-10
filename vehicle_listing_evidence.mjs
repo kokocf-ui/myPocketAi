@@ -2,6 +2,7 @@ import {listingPriceConstraint} from './listing_price_constraint.mjs';
 // Source-grounded public vehicle listings. Never turn search snippets, category
 // pages, brochures, or a seller's generic site footer into individual offers.
 const text=x=>typeof x==='string'?x.replace(/\s+/g,' ').trim().slice(0,240):'';
+const VEHICLE_BRANDS=['BMW','Audi','Mercedes','Toyota','Ford','Volkswagen','Volvo','Vauxhall','Opel','Renault','Peugeot','Skoda','Tesla','Nissan','Honda','Kia','Hyundai','BYD','MG','Dacia','Seat','Cupra','Mazda','Suzuki','Lexus','Jeep','Fiat','Citroen','Porsche','Polestar','Renault','Subaru','Isuzu','Land Rover','Range Rover'];
 const normalize=x=>text(x).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 const safe=x=>text(x).replace(/[|\r\n]/g,' ');
 const one=x=>Array.isArray(x)?(x.length===1?x[0]:null):x;
@@ -65,16 +66,16 @@ function extractVehicleAdvert(html,sourceUrl){
  const titleRaw=(h1||(raw.match(/<title\b[^>]*>([\s\S]*?)<\/title\s*>/i)||[])[1]||'').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim();
   if(isCategoryTitle(titleRaw))return null;
  const title=titleRaw.split(/\s+[|·–-]{1,2}\s+(?:AutoTrader|Motors|Gumtree|eBay|PistonHeads|Cazoo|AA Cars|CarGurus|Exchange and Mart)\b/i)[0].trim();
- if(!title||title.length<6)return null;
+ if(!title||title.length<6||cardJunk.test(title))return null;
  const priceMatch=[...visible.matchAll(/(?:^|[^0-9])([£€$])\s?([0-9][0-9,.]{2,})(?:\.[0-9]{2})?(?![0-9])/g)]
   .map(m=>({currency:m[1]==='£'?'GBP':m[1]==='€'?'EUR':'USD',value:Number(m[2].replace(/[, ]/g,''))}))
   .find(p=>Number.isFinite(p.value)&&p.value>=200);
  if(!priceMatch)return null;
- const yearMatch=title.match(/\b((?:19|20)\d{2})\b/)||visible.match(/\b((?:19|20)\d{2})\b/);
+ const yearMatch=title.match(/\b((?:19|20)\d{2})\b/)||visible.match(/\b(?:year|registration|model year|an(?:ul)?)\s*[:–-]?\s*((?:19|20)\d{2})\b/i);
  const mileage=(visible.match(/\b([0-9][0-9,]{2,})\s*(?:miles?|mi\b)/i)||[])[1]||'';
  const fuel=(visible.match(/\b(petrol|diesel|hybrid|electric|plug-?in)\b/i)||[])[1]||'';
  const transmission=(visible.match(/\b(manual|automatic|semi-?automatic|auto)\b/i)||[])[1]||'';
- const brands=['BMW','Audi','Mercedes','Toyota','Ford','Volkswagen','Volvo','Vauxhall','Opel','Renault','Peugeot','Skoda','Tesla','Nissan','Honda','Kia','Hyundai'];
+ const brands=VEHICLE_BRANDS;
  const brand=brands.find(b=>new RegExp('\\b'+b+'\\b','i').test(title))||'';
  return {url:sourceUrl,title:title.slice(0,220),brand,model:'',year:null,modelYear:null,
   advertisedYear:yearMatch?Number(yearMatch[1]):null,registrationYear:null,
@@ -93,7 +94,7 @@ export function extractVehicleListings(html,sourceUrl){
   for(const item of nodes(parsed)){
    const types=(Array.isArray(item['@type'])?item['@type']:[item['@type']]).map(v=>String(v||'').toLowerCase());
    const itemBrand=text(typeof item.brand==='object'?item.brand.name:item.brand);
-   const namedVehicleProduct=types.includes('product')&&/^(?:bmw|audi|mercedes|toyota|ford|volkswagen|volvo|vauxhall|opel|renault|peugeot|skoda|tesla|nissan|honda|kia|hyundai)$/i.test(itemBrand)
+   const namedVehicleProduct=types.includes('product')&&/^(?:bmw|audi|mercedes|toyota|ford|volkswagen|volvo|vauxhall|opel|renault|peugeot|skoda|tesla|nissan|honda|kia|hyundai|byd|mg|dacia|seat|cupra|mazda|suzuki|lexus|jeep|fiat|citroen|porsche|polestar)$/i.test(itemBrand)
      &&/\b(?:used|for sale)\b/i.test(text(item.name))&&/\b(?:19|20)\d{2}\b/.test(text(item.name));
    if(!types.some(t=>['car','vehicle'].includes(t))&&!(types.includes('product')&&(item.mileageFromOdometer||item.vehicleIdentificationNumber||item.vehicleModelDate||item.dateVehicleFirstRegistered))&&!namedVehicleProduct)continue;
    const offer=one(item.offers);if(!offer||typeof offer!=='object'||/aggregateoffer/i.test(String(offer['@type']||'')))continue;
@@ -107,7 +108,7 @@ export function extractVehicleListings(html,sourceUrl){
    if(itemUrl){try{const abs=new URL(itemUrl,sourceUrl);
     if(abs.protocol==='https:'&&!abs.username&&!abs.password){
      const selfKey=urlKey(abs.href,sourceUrl),pageKey=urlKey(sourceUrl,sourceUrl);
-     if(selfKey&&selfKey===pageKey)rowUrl=sourceUrl;
+     if(selfKey&&selfKey===pageKey&&!isGenericVehicleUrl(sourceUrl))rowUrl=sourceUrl;
      else if(isVehicleAdvertUrl(abs.href)){abs.search='';abs.hash='';rowUrl=abs.href;}
     }}catch{}}
    if(!rowUrl||isCategoryTitle(text(item.name)))continue;
@@ -131,10 +132,10 @@ export function extractVehicleListings(html,sourceUrl){
     const date=new Date(Date.UTC(y,m-1,d));
     if(date.getUTCFullYear()===y&&date.getUTCMonth()===m-1&&date.getUTCDate()===d)registrationYear=parseYear(iso[1]);
    }else if(monthYear)registrationYear=parseYear(monthYear[2]);
-   const advertisedYear=namedVehicleProduct?parseYear(text(item.name).match(/\b(?:19|20)\d{2}\b/)?.[0]):null;
+   const advertisedYear=parseYear(text(item.name).match(/\b(?:19|20)\d{2}\b/)?.[0]);
    const brand=text(typeof item.brand==='object'?item.brand.name:item.brand),model=text(item.model);
    const title=pistonHeadsCaption(html,sourceUrl,brand,advertisedYear)||text(item.name);
-   if(!title||!Number.isFinite(price)||price<=0||!/^([A-Z]{3})$/.test(currency))continue;
+   if(!title||cardJunk.test(title)||!Number.isFinite(price)||price<=0||!/^([A-Z]{3})$/.test(currency))continue;
    const seller=one(offer.seller)||one(item.seller)||null;
    const address=seller&&typeof seller==='object'?seller.address:null;
    const addressText=typeof address==='string'?text(address):address&&typeof address==='object'?
@@ -159,9 +160,11 @@ export function extractVehicleListings(html,sourceUrl){
  // adverts (own URL + publisher-visible price). They become rows only when
  // the card shows its own price text; promo/category links never do.
  if(!found.length)found.push(...extractVehicleCards(html,sourceUrl));
- return found;
+ const identities=new Map();
+ for(const r of found){const key=urlKey(r.url,r.url);const ids=identities.get(key)||new Set();ids.add(normalize(r.title)+'|'+r.price+'|'+r.currency);identities.set(key,ids);}
+ return found.filter(r=>identities.get(urlKey(r.url,r.url)).size===1);
 }
-const cardJunk=/^(?:view|see|show|browse|load|more|details?|contact|call|email|text|book|reserve|compare|home|next|prev(?:ious)?|back|close|read|learn|apply|check|find|search|watch|play|share|save|print|download|get|request|start|click|tap|open|go|sold|reserved)\b/i;
+const cardJunk=/^(?:visit|view|see|show|browse|load|more|details?|contact|call|email|text|book|reserve|compare|home|next|prev(?:ious)?|back|close|read|learn|apply|check|find|search|watch|play|share|save|print|download|get|request|start|click|tap|open|go|sold|reserved)\b/i;
 function extractVehicleCards(rawHtml,sourceUrl){
  const found=[],seen=new Set(),pageKey=urlKey(sourceUrl,sourceUrl);
  const html=String(rawHtml||'').slice(0,350000);
@@ -184,11 +187,11 @@ function extractVehicleCards(rawHtml,sourceUrl){
    .find(p=>Number.isFinite(p.value)&&p.value>=200);
   if(!priceMatch)continue;
   if(/\b(?:sold|reserved|out of stock)\b/i.test(title+' '+cardText))continue;
-  const yearMatch=clean.match(/\b((?:19|20)\d{2})\b/)||cardText.match(/\b((?:19|20)\d{2})\b/);
+  const yearMatch=clean.match(/\b((?:19|20)\d{2})\b/)||cardText.match(/\b(?:year|registration|model year)\s*[:–-]?\s*((?:19|20)\d{2})\b/i);
   const mileage=(cardText.match(/\b([0-9][0-9,]{2,})\s*(?:miles?|mi\b)/i)||[])[1]||'';
   const fuel=(cardText.match(/\b(petrol|diesel|hybrid|electric|plug-?in)\b/i)||[])[1]||'';
   const transmission=(cardText.match(/\b(manual|automatic|semi-?automatic|auto)\b/i)||[])[1]||'';
-  const brands=['BMW','Audi','Mercedes','Toyota','Ford','Volkswagen','Volvo','Vauxhall','Opel','Renault','Peugeot','Skoda','Tesla','Nissan','Honda','Kia','Hyundai'];
+  const brands=VEHICLE_BRANDS;
   const brand=brands.find(b=>new RegExp('\\b'+b+'\\b','i').test(clean))||'';
   seen.add(key);
   found.push({url:u.href,title:clean,brand,model:'',year:null,modelYear:null,
@@ -205,7 +208,7 @@ function extractVehicleCards(rawHtml,sourceUrl){
 export function vehicleDetailLinks(html,sourceUrl,request){
  let base;try{base=new URL(sourceUrl);if(base.protocol!=='https:')return []}catch{return []}
  const q=normalize(request),years=[...q.matchAll(/\b(?:19|20)\d{2}\b/g)].map(m=>Number(m[0]));
- const brand=['bmw','audi','mercedes','toyota','ford','volkswagen','volvo','vauxhall','opel','renault','peugeot','skoda','tesla','nissan','honda','kia','hyundai'].find(b=>new RegExp('\\b'+b+'\\b').test(q));
+ const brand=VEHICLE_BRANDS.map(b=>b.toLowerCase()).find(b=>new RegExp('\\b'+b+'\\b').test(q));
  // DEVICE FIX 2026-12-08: brand and years are optional filters, not gatekeepers.
  const found=new Map();
  const htmlPrefix=String(html||'').slice(0,350000);
@@ -245,7 +248,7 @@ export function vehicleDetailLinks(html,sourceUrl,request){
 // Keep the original provider query as a second path; this targeted query uses
 // the market's language and never claims the search covers the whole market.
 export function vehicleDiscoveryQuery(request,{yearOverride=null}={}){
- const q=normalize(request),brands=['bmw','audi','mercedes','toyota','ford','volkswagen','volvo','vauxhall','opel','renault','peugeot','skoda','tesla','nissan','honda','kia','hyundai'];
+ const q=normalize(request),brands=VEHICLE_BRANDS.map(b=>b.toLowerCase());
  const brand=brands.find(b=>new RegExp('\\b'+b+'\\b').test(q));
  if(!brand)return text(request)+' used cars for sale classified advertisements';
  const series=q.match(/\b(?:seria|serie|series)\s*[- ]?(\d)\b|\b(\d)\s*(?:seria|series)\b/);
@@ -285,7 +288,7 @@ export function asksManufacturingYear(request){
 }
 export function matchingVehicleListings(request,sources,{requestedCountry='',countryCodeForName=null}={}){
  const q=normalize(request),years=[...q.matchAll(/\b(?:19|20)\d{2}\b/g)].map(m=>Number(m[0])),manufactureRequired=asksManufacturingYear(q);
- const brands=['bmw','audi','mercedes','toyota','ford','volkswagen','volvo','vauxhall','opel','renault','peugeot','skoda','tesla','nissan','honda','kia','hyundai'];
+ const brands=VEHICLE_BRANDS.map(b=>b.toLowerCase());
  const brand=brands.find(b=>new RegExp('\\b'+b+'\\b').test(q));
  const uk=/\b(?:uk|united kingdom|great britain|britain|england|anglia|regne unit|regatul unit)\b/i.test(q);
  const result=[],seen=new Set(),cap=listingPriceConstraint(request);
@@ -296,11 +299,17 @@ export function matchingVehicleListings(request,sources,{requestedCountry='',cou
   if(cap.kind==='min'&&(row.currency!==cap.currency||!Number.isFinite(row.price)||row.price<cap.value))continue;
   if(cap.kind==='range'&&(row.currency!==cap.currency||!Number.isFinite(row.price)||row.price<cap.min||row.price>cap.max))continue;
   const hay=normalize([row.title,row.brand,row.model].filter(Boolean).join(' '));
-  if(brand&&!hay.includes(brand))continue;
+  if(brand&&!new RegExp('\\b'+brand+'\\b').test(hay))continue;
+  if(/\b(?:electric|electrica|electrice|electrical)\b/.test(q)&&!/\bhybrid|hibrid/.test(q)&&(!/\belectric\b/.test(normalize(row.fuel))||/hybrid|hibrid|petrol|diesel/.test(normalize(row.fuel))))continue;
+  if(/\b(?:hybrid|hibrid[a-z]*)\b/.test(q)&&!/hybrid|hibrid/.test(normalize(row.fuel)))continue;
+  if(brand==='byd'){
+   const requested=q.match(/\b(?:atto\s*[23]|sealion\s*[57]|seal\s*(?:u|6)|dolphin)\b/);
+   if(requested&&!hay.replace(/[- ]/g,'').includes(requested[0].replace(/[- ]/g,'')))continue;
+  }
   if(/\b(?:diesel|motorina)\b/.test(q)&&!/\bdiesel\b/.test(normalize(row.fuel)))continue;
   if(/\b(?:automatic|automata|automatica)\b/.test(q)&&!/\b(?:auto|automatic|automata|automatica)\b/.test(normalize(row.transmission)))continue;
   if(/\b(?:manual|manuala)\b/.test(q)&&!/\b(?:manual|manuala)\b/.test(normalize(row.transmission)))continue;
-  const availableYear=manufactureRequired?row.year:(row.year??row.modelYear??row.advertisedYear??row.registrationYear);
+  const availableYear=row.advertisedYear??row.year??row.modelYear??row.registrationYear;
   const yearRange=requestedYearRange(q);
   if(years.length>=2&&(!availableYear||(yearRange?(availableYear<Math.min(...years)||availableYear>Math.max(...years)):!years.includes(availableYear))))continue;
   if(years.length===1&&availableYear!==years[0])continue;
@@ -314,6 +323,7 @@ export function matchingVehicleListings(request,sources,{requestedCountry='',cou
   const countryCode=countryCodeForName?.(country)||(/^(?:gb|uk|united kingdom|great britain|england|scotland|wales|northern ireland)$/i.test(country)?'GB':'');
   const target=String(requestedCountry|| (uk?'GB':'')).toUpperCase();
   if(target&&countryCode&&countryCode!==target)continue;
+  if(target==='GB'&&row.currency!=='GBP'||target==='US'&&row.currency!=='USD')continue;
   // Preserve the old UK fail-closed behaviour for an explicit, unknown country.
   if(target==='GB'&&country&&!countryCode)continue;
   const key=urlKey(row.url,row.url);if(!key||seen.has(key))continue;seen.add(key);result.push({...row,countryUnconfirmed:!!target&&!countryCode,requestedCountry:target});
@@ -330,10 +340,10 @@ export function vehicleListingsReply(rows,language='en',translatedLabels=null){
  const hasUnknownUk=rows.some(r=>r.countryUnconfirmed&&r.requestedCountry==='GB');
  const hasUnknownOther=rows.some(r=>r.countryUnconfirmed&&r.requestedCountry!=='GB');
  const unconfirmed=(hasUnknownUk?(language==='ro'?' Unele anunțuri nu indică țara vânzătorului; locația UK nu este confirmată.':language==='ca'?' En alguns anuncis no consta el país del venedor; la ubicació al Regne Unit no està confirmada.':' Some listings do not state the seller country; a UK location is not confirmed.'):'')+(hasUnknownOther?(language==='ro'?' Pentru unele anunțuri țara cerută nu este confirmată.':language==='ca'?' En alguns anuncis el país sol·licitat no està confirmat.':' For some listings the requested country is not confirmed.'):'');
- const indexed=rows.some(r=>r.evidenceProvider==='PistonTraders')?(language==='ro'?' Unele oferte provin din PistonTraders, motor independent care indexează stocurile dealerilor UK; prețul, disponibilitatea și anul afișat trebuie confirmate la dealer. Anul afișat nu confirmă fabricația.':language==='ca'?' Algunes ofertes provenen de PistonTraders, un índex independent de concessionaris del Regne Unit; confirma preu, disponibilitat i any al concessionari.':' Some listings come from PistonTraders, an independent index of UK dealers; confirm price, availability and year with the dealer. The advertised year does not confirm manufacture.') : '';
+ const indexed=rows.some(r=>r.evidenceProvider==='PistonTraders')?(language==='ro'?' Unele oferte provin din PistonTraders, motor independent care indexează stocurile dealerilor UK; prețul, disponibilitatea și anul afișat trebuie confirmate la dealer.':language==='ca'?' Algunes ofertes provenen de PistonTraders, un índex independent de concessionaris del Regne Unit; confirma preu, disponibilitat i any al concessionari.':' Some listings come from PistonTraders, an independent index of UK dealers; confirm price, availability and year with the dealer.') : '';
  const line=values=>'| '+values.map(v=>safe(v)||labels.unknown).join(' | ')+' |';
  const lines=[labels.intro+unconfirmed+indexed,'',line(labels.headers),line(labels.headers.map(()=>'---'))];
- for(const r of rows)lines.push(line([r.year?String(r.year):labels.unknown+(r.modelYear?' ('+(language==='ro'?'an model':language==='ca'?'any model':'model year')+' '+r.modelYear+')':r.advertisedYear?' ('+(language==='ro'?'an în anunț, fabricație neconfirmată':language==='ca'?'any anunciat, fabricació no confirmada':'advertised year, manufacture unconfirmed')+' '+r.advertisedYear+')':r.registrationYear?' ('+(language==='ro'?'prima înmatriculare':language==='ca'?'primera matriculació':'first registration')+' '+r.registrationYear+')':''),r.title,(r.currency==='GBP'?'£':r.currency==='EUR'?'€':r.currency==='USD'?'$':r.currency+' ')+String(r.price).replace(/\B(?=(\d{3})+(?!\d))/g,','),r.mileage,r.fuel,r.transmission,r.seller,r.address+(r.addressIsLocalityOnly?(language==='ro'?' (localitate; adresa completă nespecificată)':language==='ca'?' (localitat; adreça completa no indicada)':' (locality; full address not stated)'):''),r.phone,r.email,(function(u){try{return '['+new URL(String(u)).hostname.replace(/^www\./,'')+']('+String(u)+')'}catch{return String(u||'')}})(r.url)]));
+ for(const r of rows)lines.push(line([(r.advertisedYear?String(r.advertisedYear):r.year?String(r.year):r.modelYear?String(r.modelYear)+' ('+(language==='ro'?'an model':'model year')+')':r.registrationYear?String(r.registrationYear)+' ('+(language==='ro'?'prima înmatriculare':'first registration')+')':labels.unknown),r.title,(r.currency==='GBP'?'£':r.currency==='EUR'?'€':r.currency==='USD'?'$':r.currency+' ')+String(r.price).replace(/\B(?=(\d{3})+(?!\d))/g,','),r.mileage,r.fuel,r.transmission,r.seller,r.address+(r.addressIsLocalityOnly?(language==='ro'?' (localitate; adresa completă nespecificată)':language==='ca'?' (localitat; adreça completa no indicada)':' (locality; full address not stated)'):''),r.phone,r.email,(function(u){try{return '['+new URL(String(u)).hostname.replace(/^www\./,'')+']('+String(u)+')'}catch{return String(u||'')}})(r.url)]));
  return lines.join('\n');
 }
 
@@ -343,7 +353,7 @@ export function vehicleLeadScore(request,source){
  const q=normalize(request),title=normalize(source?.title||''),url=normalize(source?.url||'');
  const hay=title+' '+url+' '+normalize((source?.snippets||[]).join(' '));
  if(/\b(?:manual|handbook|brochure|technical specifications|specifications|review|repair|workshop)\b/.test(title+' '+url))return -1;
- const brands=['bmw','audi','mercedes','toyota','ford','volkswagen','volvo','vauxhall','opel','renault','peugeot','skoda','tesla','nissan','honda','kia','hyundai'];
+ const brands=VEHICLE_BRANDS.map(b=>b.toLowerCase());
  const brand=brands.find(b=>new RegExp('\\b'+b+'\\b').test(q));
  if(brand&&!new RegExp('\\b'+brand+'\\b').test(hay))return -1;
  const series=q.match(/\b(?:seria|serie|series)\s*[- ]?(\d)\b|\b(\d)\s*(?:seria|series)\b/);
@@ -376,4 +386,16 @@ export function vehicleEmptySearchDetails(language,status,diagnostics,leads=[],r
   en:'\n\nPromising pages found (UNVERIFIED links \u2014 prices and availability are not confirmed; open each listing for details):',
   ca:'\n\nP\u00e0gines prometedores trobades (enlla\u00e7os NO VERIFICATS \u2014 els preus i la disponibilitat no estan confirmats; obre cada anunci per a detalls):'}[language]||'';
  return messages[language]+(picks.length?leadIntro+'\n'+picks.map(x=>'- ['+String(x.lead.title).replace(/\[/g,'(').replace(/\]/g,')')+']('+x.lead.url+')').join('\n'):'');
+}
+
+// A source is a candidate, never a licence to link every vehicle to a dealer hub.
+export function isGenericVehicleUrl(value){
+ try{const u=new URL(value),p=u.pathname.replace(/\/+$/,'');
+  return !p||/^\/(?:cars?|vehicles?|stock|inventory|used-cars?|search|results|dealers?)(?:\/(?:search|results|used|new|for-sale|bmw|byd|audi))?$/i.test(p);
+ }catch{return true}
+}
+export function isVehicleListingRequest(request){
+ const q=normalize(request);
+ const brand=VEHICLE_BRANDS.some(b=>new RegExp('\\b'+b.toLowerCase()+'\\b').test(q));
+ return brand&&/\b(?:caut[a-z]*|gaseste|arata|lista|oferte|cumpar[a-z]*|vanzare|vandut[a-z]*|find|search|show|buy|sale|used)\b/.test(q);
 }

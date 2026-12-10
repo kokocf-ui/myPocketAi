@@ -1,3 +1,4 @@
+import {WEATHER_FORECAST_UI_SCRIPT} from './weather_forecast_ui.mjs';
 import {DRIVING_TRACKING_SCRIPT} from './driving_tracking.mjs';
 import {completeRomanianUrbanAccessLeg} from './ro_urban_walking.mjs';
 import {mixedCompleteGroundJourney} from './mixed_complete_journey.mjs';
@@ -148,7 +149,7 @@ import {FOREIGN_TOPIC_EXAMPLES,FOREIGN_CLASSICAL_VARIANTS} from './foreign_langu
  */
 const APP = Object.freeze({
   name: "myPocket AI",
-    version: "1.0.196",
+    version: "1.0.197",
   apiUrl: "/api/chat",
   defaultLanguage: "ro",
   maxMessageLength: 4000,
@@ -24642,6 +24643,7 @@ function compactTablesForNarrowScreens(host){
     if(!text)return;
     if(used){const sep=document.createElement('span');sep.textContent=' · ';sep.style.opacity='.55';line.append(sep);}
     const seg=document.createElement('span');
+    if(i>0&&!td.querySelector('a')&&header[i]){const field=document.createElement('span');field.textContent=header[i]+': ';seg.append(field);}
     if(i===0)seg.style.fontWeight='700';
     while(td.firstChild)seg.append(td.firstChild);
     if(!seg.textContent.trim()&&!seg.querySelector('a')){while(seg.firstChild)seg.removeChild(seg.firstChild);return;}
@@ -24842,57 +24844,10 @@ function appendRecipeReaderText(host,rawText){
 
 // Convert source-backed Markdown tables to compact, independent result cards.
 // Only tables with a real source URL qualify; other answers retain their renderer.
-function resolveListingPortalSourceUrl(label,rowTokens,usedSet){
- const isHub=rawUrl=>{
-  let u;try{u=new URL(String(rawUrl||''));if(u.protocol!=='https:'||u.username||u.password)return true}catch{return true}
-  const p=u.pathname.replace(/\\/+$/,'').toLowerCase();
-  if(!p)return true;
-  if(/(?:^|\\/|\\b)(?:find-agents?|estate-agents?|letting-agents?|agents?|branches?|branch|offices?|about(?:-us)?|contact(?:-us)?|valuation|landlords?|tenants?|blog|news|guides?|area-guide|house-prices|market-trends|search|results|saved|login|register)(?:\\/|$)/i.test(p))return true;
-  if(/^\\/(?:lettings?|sales|rentals?|to-let|for-sale|to-rent|properties|our-properties|available-properties)(?:\\/[a-z-]+)?$/i.test(p)&&!/\\d{4,}/.test(p)&&p.split('/').filter(Boolean).every(seg=>seg.length<22))return true;
-  if(/\\/property-(?:to-rent|for-sale)(?:\\/|$)/i.test(p)&&!/(?:\\/|property-)\\d{5,}(?:\\.html)?(?:\\/|$)/i.test(p))return true;
-  if(/\\/(?:to-rent|for-sale)\\/(?:property|flats|apartments|houses|bungalows|studios|rooms|commercial|branch|uk)(?:\\/|$)/i.test(p))return true;
-  if(/\\/(?:to-rent|for-sale)\\/(?!details\\/)/i.test(p)&&!/\\d{6,}/.test(p))return true;
-  if(/\\/properties-(?:to-rent|for-sale)(?:\\/|$)/i.test(p)&&!/\\/\\d{5,}(?:\\/|$)/.test(p))return true;
-  return false;
- };
- const isDetail=rawUrl=>{
-  if(isHub(rawUrl))return false;
-  let u;try{u=new URL(String(rawUrl||''))}catch{return false}
-  const p=u.pathname.replace(/\\/+$/,'').toLowerCase();
-  if(/\\d{5,}/.test(p.split('/').filter(Boolean).at(-1)||''))return true;
-  if(/\\/(?:properties|details|property|listing|listings|advert|ad|oferta|anunt|itm)\\/[a-z0-9/_-]*\\d{5,}/i.test(p))return true;
-  const segs=p.split('/').filter(Boolean),leaf=segs.at(-1)||'';
-  return segs.length>=2&&leaf.length>=22&&/\\b(?:\\d+-bed(?:room)?|studio|garsoniera|\\d+-camere|flat|apartment|apartament|house|casa|maisonette)\\b/.test(leaf.replace(/[-_]/g,' '));
- };
- const clean=String(label||'').replace(/\\*+/g,'').replace(/\\[([^\\]]+)\\]\\([^)]*\\)/g,'$1').replace(/[\\[\\]()]/g,'').trim();
- let key=clean.toLowerCase().replace(/[^a-z0-9]/g,'');
- if(/^https?:\\/\\//i.test(clean)){try{key=new URL(clean).hostname.replace(/^www\\./,'').split('.')[0].replace(/[^a-z0-9]/g,'')}catch{}}
- if(key.length<3||/^(?:na|none|necunoscut|neconfirmat|unknown|notconfirmed)$/.test(key))return '';
- const list=typeof state==='object'&&Array.isArray(state?.lastResponseSources)?state.lastResponseSources:[];
- if(!list.length)return '';
- const hostCandidates=[],allDetailCandidates=[];
- for(const item of list){
-  let u;try{u=new URL(String(item?.url||''));if(u.protocol!=='https:'||u.username||u.password)continue}catch{continue}
-  const host=u.hostname.toLowerCase().replace(/^www\\./,''),root=host.split('.')[0]||'';
-  const hostCompact=host.replace(/[^a-z0-9]/g,''),rootCompact=root.replace(/[^a-z0-9]/g,'');
-  const hay=(String(item?.title||'')+' '+u.pathname.replace(/[/._-]+/g,' ')+' '+String(item?.evidence_excerpt||'')).toLowerCase().replace(/[,.]/g,'');
-  const detail=isDetail(u.href),hub=isHub(u.href);
-  let score=detail?30:(hub?-15:5);
-  if(usedSet&&!usedSet.has(u.href))score+=8;
-  let tokenHits=0;
-  for(const rawTok of rowTokens||[]){
-   const tok=String(rawTok||'').replace(/[,.]/g,'');
-   if(tok.length>=3&&hay.includes(tok)){score+=/^\\d{3,}$/.test(tok)?14:4;tokenHits++;}
-  }
-  if(detail&&tokenHits>=2)allDetailCandidates.push({url:u.href,score});
-  if(hostCompact.includes(key)||(rootCompact.length>=4&&key.includes(rootCompact))){
-   hostCandidates.push({url:u.href,score,detail});
-  }
- }
- const detailHost=hostCandidates.filter(c=>c.detail);
- const pool=detailHost.length?detailHost:(allDetailCandidates.length?allDetailCandidates:hostCandidates);
- pool.sort((a,b)=>b.score-a.score);
- return pool[0]?.url||'';
+function resolveListingPortalSourceUrl(){
+ // A shared publisher name is not evidence that a listing belongs to a row.
+ // Only explicit per-row URLs are rendered; never guess a replacement advert.
+ return '';
 }
 function assistantListingData(raw){
  const isHubUrl=rawUrl=>{
@@ -24925,7 +24880,7 @@ function assistantListingData(raw){
   const hasHttpLike=value=>/https?:\\/\\//i.test(String(value||''));
   if(rows.some(row=>row.some((value,n)=>n!==titleIndex&&hasHttpLike(value)&&!safeUrl(value)))){prose.push(lines[i++]);continue}
   const resolvePortal=typeof resolveListingPortalSourceUrl==='function'?resolveListingPortalSourceUrl:()=>'';
-  const rowHasSource=row=>row.some((value,n)=>n!==titleIndex&&safeUrl(value))||(sourceIndex>=0&&Boolean(resolvePortal(row[sourceIndex],row.filter((_,idx)=>idx!==sourceIndex).join(' ').toLowerCase().split(/[^a-z0-9]+/))));
+  const rowHasSource=row=>row.some((value,n)=>n!==titleIndex&&safeUrl(value)&&!isHubUrl(safeUrl(value)))||(sourceIndex>=0&&Boolean(resolvePortal(row[sourceIndex],row.filter((_,idx)=>idx!==sourceIndex).join(' ').toLowerCase().split(/[^a-z0-9]+/))));
   if(titleIndex<0||!rows.some(rowHasSource)){prose.push(lines[i++]);continue}
   flush();const usedGroupUrls=new Set();const group=rows.map((values,index)=>{
    let title=stripMd(values[titleIndex]).replace(/^used\\s+/i,'').replace(/\\s+for sale$/i,'').trim();
@@ -24936,8 +24891,9 @@ function assistantListingData(raw){
     const rawLink=safeUrl(value);
     const resolveFn=typeof resolveListingPortalSourceUrl==='function'?resolveListingPortalSourceUrl:()=>'';
     const upgradedHub=n===sourceIndex&&rawLink&&isHubUrl(rawLink)?resolveFn(value,rowTokens,usedGroupUrls):'';
-    const link=(upgradedHub&&!isHubUrl(upgradedHub)?upgradedHub:rawLink)||(n===sourceIndex?resolveFn(value,rowTokens,usedGroupUrls):'');
+    const link=(upgradedHub&&!isHubUrl(upgradedHub)?upgradedHub:rawLink&&!isHubUrl(rawLink)?rawLink:'')||(n===sourceIndex?resolveFn(value,rowTokens,usedGroupUrls):'');
     if(link){usedGroupUrls.add(link);if(!url)url=link;else fields.push({label:headers[n],value:link});return}
+    if(rawLink&&isHubUrl(rawLink))return;
     const cleanVal=stripMd(value);
     const y=cleanVal.match(/^(?:Nespecificat|Not stated|No indicat)\\s*\\((?:an în anunț, fabricație neconfirmată|advertised year, manufacture unconfirmed|any anunciat, fabricació no confirmada)\\s+(\\d{4})\\)$/i);
     if(y){fields.push({label:dialogText('An în anunț','Advertised year'),value:y[1]});return}
@@ -24948,13 +24904,21 @@ function assistantListingData(raw){
    });
    return {title:title||dialogText('Articol','Item')+' '+(index+1),fields,url};
   });
-  found=true;items.push(...group);segments.push({items:group});i=j;
+  const linked=group.filter(item=>item.url&&!isHubUrl(item.url));
+  found=true;items.push(...linked);segments.push({items:linked});i=j;
  }
  flush();return found?{items,segments}:null;
 }
 function assistantListingText(raw){
  const list=assistantListingData(raw);if(!list)return String(raw||'');
  return list.segments.map(segment=>segment.text||segment.items.map(item=>[item.title,...item.fields.map(f=>f.label+': '+f.value),item.url?dialogText('Sursă: ','Source: ')+item.url:''].filter(Boolean).join('\\n')).join('\\n\\n')).join('\\n\\n');
+}
+function assistantListingFieldText(label,value){
+ const text=String(value||'').trim(),name=String(label||'').trim();
+ if(!text)return '';
+ const key=name.toLocaleLowerCase();
+ if(['an','year','any','an model','model year','an în anunț','advertised year','dormitoare','dormitor','bedrooms','bedroom','dormitoris','băi','bai','bathrooms','bathroom','banys','camere','rooms','kilometraj','mileage','combustibil','fuel','cutie','transmission','suprafață','area'].includes(key))return name+': '+text;
+ return text;
 }
 function appendAssistantListingCards(host,list){
  if(!list)return false;
@@ -24966,7 +24930,7 @@ function appendAssistantListingCards(host,list){
    const title=document.createElement('h3');title.textContent=item.title;card.append(title);
    // Compact single line: price first (bold), then the rest as ' · ' separated values.
    // No repeated 'Label:' prefixes — the values speak for themselves (device capture 2026-12-08).
-   const pairs=item.fields.map(f=>({text:String(f.value||'').trim(),isPrice:/[£€$]|\b(?:GBP|EUR|USD|RON)\b/.test(String(f.value||''))})).filter(p=>p.text);
+   const pairs=item.fields.map(f=>({text:assistantListingFieldText(f.label,f.value),isPrice:/[£€$]|\b(?:GBP|EUR|USD|RON)\b/.test(String(f.value||''))})).filter(p=>p.text);
    const price=pairs.find(p=>p.isPrice)||null;
    const ordered=price?[price,...pairs.filter(p=>p!==price)]:pairs;
    if(ordered.length){
@@ -25436,12 +25400,13 @@ function openPocketSelectionPanel(options,titleText,onSelect,{keepOpen=false}={}
  }else items.forEach((option,i)=>decorate(option,buttons[i]));
  openStandaloneChoicePanel(host,titleText,{keepOpen});
 }
-function openStandaloneChoicePanel(host,titleText,{keepOpen=false}={}){
+${WEATHER_FORECAST_UI_SCRIPT}
+function openStandaloneChoicePanel(host,titleText,{keepOpen=false,onBack=null}={}){
  dismissSelectionKeyboard();closeAnswerReader(false);
  const old=document.getElementById('pocketStandaloneChoices');if(old)old.remove();
  const panel=document.createElement('section');panel.id='pocketStandaloneChoices';panel.className='answer-reader';panel.setAttribute('role','dialog');panel.setAttribute('aria-modal','true');
  const header=document.createElement('div');header.className='answer-reader-header';const title=document.createElement('h2');title.textContent=titleText||dialogText('Alege o opțiune','Choose an option');
- const close=document.createElement('button');close.type='button';close.className='answer-reader-close';close.textContent=dialogText("Închide","Close");close.setAttribute('aria-label',close.textContent);close.onclick=()=>{if(state.assistantStructuredDestination===true)state.assistantStructuredDestination=false;panel.remove();};
+ const close=document.createElement('button');close.type='button';close.className='answer-reader-close';close.textContent=onBack?dialogText("Înapoi","Back"):dialogText("Închide","Close");close.setAttribute('aria-label',close.textContent);close.onclick=()=>{if(onBack){onBack();return;}if(state.assistantStructuredDestination===true)state.assistantStructuredDestination=false;panel.remove();};
  header.append(title,close);const body=document.createElement('div');body.className='answer-reader-body';body.style.whiteSpace='normal';
  while(host.firstChild)body.append(host.firstChild);
  if(state.encyclopediaTripActive&&state.lastEncyclopediaArticle&&titleText!==state.lastEncyclopediaArticle.title){
@@ -26268,33 +26233,7 @@ if(routeLoadingRequested&&routeLoadingProfile!=='transit'&&validMapRoute(data.ro
  return;
 }
 if(routePickerFromPlace||(routeLoadingRequested&&routeLoadingProfile!=='transit'&&(data.route_error_code==='route_arrival_street_unverified'||data.needs_destination_access_verification))){state.messages.push({role:'assistant',text:reply});state.lastReply=reply;state.messages=state.messages.slice(-40);saveActiveHistory();showDedicatedRouteIssue(reply);setStatus(dialogText('Traseu indisponibil.','Route unavailable.'));return;}
-const weatherSummary=reply;const answerBubble=addBubble(weatherSummary,'assistant',false,{autoOpen:!(data.needs_travel_mode||data.needs_destination_clarification||data.needs_location_clarification||data.weather_ok)});if(data.weather_ok&&data.weather){const weather=data.weather,host=document.createElement('div'),narrative=document.createElement('div'),toggle=document.createElement('button'),hourly=document.createElement('div'),grid=document.createElement('div');host.style.cssText='display:flex;flex-direction:column;gap:12px';narrative.style.cssText='white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.55';narrative.textContent=weatherSummary;toggle.type='button';toggle.className='transit-choice-action';toggle.style.cssText='min-height:52px;touch-action:manipulation;cursor:pointer;text-align:center';toggle.textContent=dialogText('🌦️ Vezi prognoza pe ore','🌦️ View hourly forecast');hourly.hidden=true;hourly.style.cssText='max-height:55vh;overflow-y:auto';const location=document.createElement('p');location.textContent=String(weather.location||'')+' · '+(Array.isArray(weather.days)&&weather.days.length?String(weather.days[0].date)+' → '+String(weather.days[weather.days.length-1].date):String(weather.date||''))+' ('+String(weather.timezone||'')+')';hourly.append(location);grid.style.cssText='display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px';const icon=code=>code===0?'☀️':code<=3?'⛅':code===45||code===48?'🌫️':code>=51&&code<=67?'🌧️':code>=71&&code<=77?'❄️':code>=80&&code<=82?'🌦️':code>=95?'⛈️':'☁️';
-const hourCell=h=>{const cell=document.createElement('div'),label=document.createElement('div'),precip=document.createElement('div');cell.style.cssText='border:1px solid #53798b;border-radius:10px;padding:10px;text-align:center';label.textContent=h.time+' '+icon(h.weather_code)+' '+Math.round(h.temperature)+'°C';precip.textContent='💧 '+(h.precipitation_probability??'—')+'% · '+(h.precipitation_mm??'—')+' mm';cell.append(label,precip);return cell};
-const rangeDays=Array.isArray(weather.days)&&weather.days.length>1?weather.days:null;
-let dayBox=null;
-if(rangeDays){
- dayBox=document.createElement('div');dayBox.style.cssText='display:flex;flex-direction:column;gap:8px';
- const wMin=Math.min.apply(null,rangeDays.map(d=>d.minimum)),wMax=Math.max.apply(null,rangeDays.map(d=>d.maximum)),wSpan=Math.max(1,wMax-wMin);
- const fmtDay=iso=>{try{return new Intl.DateTimeFormat(state.language||'ro',{weekday:'short',day:'2-digit',month:'2-digit',timeZone:'UTC'}).format(new Date(iso+'T12:00:00Z'))}catch{return iso}};
- for(const d of rangeDays){
-  const row=document.createElement('div');row.style.cssText='border:1px solid #53798b;border-radius:12px;padding:10px 12px;display:flex;flex-direction:column;gap:7px;background:#0c293c';
-  const top=document.createElement('div');top.style.cssText='display:flex;justify-content:space-between;gap:8px;align-items:baseline';
-  const dayName=document.createElement('span');dayName.style.cssText='font-weight:650';dayName.textContent=fmtDay(d.date);
-  const dayTemps=document.createElement('span');dayTemps.textContent=Math.round(d.minimum)+'…'+Math.round(d.maximum)+'°C';
-  top.append(dayName,dayTemps);
-  const bar=document.createElement('div');bar.style.cssText='position:relative;height:8px;border-radius:6px;background:#123247;overflow:hidden';
-  const fill=document.createElement('div');const barLeft=((d.minimum-wMin)/wSpan)*100,barWidth=Math.max(4,((d.maximum-d.minimum)/wSpan)*100);
-  fill.style.cssText='position:absolute;top:0;bottom:0;left:'+barLeft.toFixed(1)+'%;width:'+barWidth.toFixed(1)+'%;background:linear-gradient(90deg,#3aa7c9,#f2b45c);border-radius:6px';
-  bar.append(fill);
-  const meta=document.createElement('div');meta.style.cssText='display:flex;justify-content:space-between;gap:8px;font-size:13px;color:#b6c9d9';
-  meta.textContent=icon(d.weather_code)+' · ☔ '+(d.precipitation_probability??'—')+'% · 💨 '+(d.wind_max??'—')+' km/h';
-  row.append(top,bar,meta);dayBox.append(row);
- }
-}
-if(weather.hourly&&weather.hourly.length){for(const h of weather.hourly){grid.append(hourCell(h))}}
-else if(weather.hourly_by_day&&weather.hourly_by_day.length){for(const grp of weather.hourly_by_day){const head=document.createElement('div');head.style.cssText='grid-column:1/-1;font-weight:650;padding-top:6px;color:#91e8f5';head.textContent=grp.date;grid.append(head);for(const h of grp.hours){grid.append(hourCell(h))}}}
-else{toggle.hidden=true}
-hourly.append(grid);toggle.addEventListener('click',event=>{event.preventDefault();event.stopPropagation();const opening=hourly.hidden;hourly.hidden=!opening;narrative.hidden=opening;if(dayBox)dayBox.hidden=opening;toggle.textContent=opening?dialogText('← Înapoi la rezumat','← Back to summary'):dialogText('🌦️ Vezi prognoza pe ore','🌦️ View hourly forecast');const body=host.closest('.answer-reader-body');if(body)body.scrollTop=0});host.append(narrative);if(dayBox)host.append(dayBox);host.append(toggle,hourly);answerBubble.remove();openStandaloneChoicePanel(host,dialogText('Prognoză meteo','Weather forecast'),{keepOpen:true});}if(data.weather_choices?.length){answerBubble.remove();openPocketSelectionPanel(data.weather_choices,dialogText('Alege localitatea pentru prognoză','Choose a forecast location'),option=>{closeLongChoice();inputEl.value=String(option.number);submitMessage()})}showAnswerDuration(answerBubble,clientRequestStartedAt);if(routeDestination?.approximation&&validMapRoute(data.route))routeApproximationNotices.set(data.route,routeDestination.approximation);retainRouteResult(data,answerBubble);
+const weatherSummary=reply;const answerBubble=addBubble(weatherSummary,'assistant',false,{autoOpen:!(data.needs_travel_mode||data.needs_destination_clarification||data.needs_location_clarification||data.weather_ok)});if(data.weather_ok&&data.weather){answerBubble.remove();showWeatherForecast(data.weather,weatherSummary);}if(data.weather_choices?.length){answerBubble.remove();openPocketSelectionPanel(data.weather_choices,dialogText('Alege localitatea pentru prognoză','Choose a forecast location'),option=>{closeLongChoice();inputEl.value=String(option.number);submitMessage()})}showAnswerDuration(answerBubble,clientRequestStartedAt);if(routeDestination?.approximation&&validMapRoute(data.route))routeApproximationNotices.set(data.route,routeDestination.approximation);retainRouteResult(data,answerBubble);
  appendOfficialUKJourneySources(data,answerBubble);
  if(Array.isArray(data.transit)&&data.transit.length&&state.navigationReturnContext){answerBubble.remove();showTransitChoices(data.transit)}else appendTransitChoiceAction(data,answerBubble);
  if(state.tripCountryOnChoice&&Array.isArray(data.destination_candidates)&&data.destination_candidates.length){

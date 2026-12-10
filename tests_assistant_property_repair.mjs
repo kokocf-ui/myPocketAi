@@ -74,7 +74,7 @@ console.log('4. backend wiring');
   assert.ok(!backend.includes('Nu pot interpreta sigur bugetul'),'mechanical budget refusal removed');
   assert.ok(!backend.includes('Nu am momentan o sursă imobiliară autorizată'),'property refusal removed');
   assert.ok(backend.includes('propertyListingSourcesConfigured'),'property fallback flag present');
-  assert.ok(backend.includes('if(rows.length||!propertySearch)'),'structured route only with rows, otherwise research fallback');
+  assert.ok(backend.includes('propertyLeads'),'unverified discovery links remain separate from verified rows');
   assert.ok(backend.includes('answerFocus.mode!==\'research_report\''),'compactDeep no longer truncates research answers');
   assert.ok(backend.includes('ORDERING: every multi-item list is deliberately ordered'),'ordering rule in prompt');
   assert.ok(backend.includes('by price ascending'),'price-ascending ordering');
