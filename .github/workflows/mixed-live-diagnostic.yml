@@ -479,5 +479,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Install shared HTML parser dependencies
+        run: npm install --ignore-scripts --no-audit --no-fund --no-package-lock
       - name: Bounded public agency inspection and four property searches
         run: node scripts/diagnose_property_flow.mjs --allow-network --backend ${{ inputs.property_smoke_only && '--smoke' || '' }}
