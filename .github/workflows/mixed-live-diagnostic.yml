@@ -28,6 +28,11 @@ on:
         required: false
         default: false
         type: boolean
+      inspect_property_flow:
+        description: 'Bounded public agency inspection plus four property searches; no AI generation or transport'
+        required: false
+        default: false
+        type: boolean
       inspect_trellistate:
         description: 'Three read-only public property API searches; no transport'
         required: false
@@ -153,7 +158,7 @@ jobs:
           retention-days: 7
           if-no-files-found: ignore
   live-mixed:
-    if: github.event_name == 'workflow_dispatch' && inputs.approve_live_quota == true && (inputs.incident_cases == '' && inputs.probe_oradea_readonly != true && inputs.inspect_vehicle_example != true && inputs.inspect_property_and_vehicle != true && inputs.inspect_exact_vehicle != true && inputs.inspect_dealer_schema != true && inputs.inspect_germany_vehicle != true && inputs.inspect_trellistate != true && inputs.inspect_dealermax != true && inputs.test_listing_browser != true && inputs.inspect_manufacture != true)
+    if: github.event_name == 'workflow_dispatch' && inputs.approve_live_quota == true && (inputs.inspect_property_flow != true && inputs.incident_cases == '' && inputs.probe_oradea_readonly != true && inputs.inspect_vehicle_example != true && inputs.inspect_property_and_vehicle != true && inputs.inspect_exact_vehicle != true && inputs.inspect_dealer_schema != true && inputs.inspect_germany_vehicle != true && inputs.inspect_trellistate != true && inputs.inspect_dealermax != true && inputs.test_listing_browser != true && inputs.inspect_manufacture != true)
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -457,3 +462,17 @@ jobs:
           node-version: '22'
       - name: Compare explicit and generic year searches
         run: node scripts/diagnose_manufacture_live.mjs --allow-network
+
+  property-flow-diagnostic:
+    if: github.event_name == 'workflow_dispatch' && inputs.approve_live_quota == true && inputs.inspect_property_flow == true
+    permissions:
+      contents: read
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Bounded public agency inspection and four property searches
+        run: node scripts/diagnose_property_flow.mjs --allow-network --backend
