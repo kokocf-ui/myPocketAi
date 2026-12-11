@@ -7,6 +7,33 @@ const clean=x=>typeof x==='string'?x.replace(/\s+/g,' ').trim().slice(0,300):'';
 const fold=x=>String(x||'').slice(0,4000).replace(/\s+/g,' ').trim().normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 const type=x=>(Array.isArray(x)?x:[x]).map(v=>String(v||'').replace(/^.*[/#]/,'').toLowerCase());
 const one=x=>Array.isArray(x)?x.length===1?x[0]:null:x;
+// Place comparison ignores punctuation, hyphens and diacritics: a page saying
+// "Cluj Napoca" must satisfy a request for "Cluj-Napoca" (live probe 2026-12-11
+// rejected three real Florești/Cluj adverts for exactly this reason).
+const placeTokens=value=>fold(value).replace(/[^a-z0-9]+/g,' ').trim();
+const placeMatches=(text,location)=>{
+ const needle=placeTokens(location);if(!needle)return true;
+ return (' '+placeTokens(text)+' ').includes(' '+needle+' ');
+};
+// Facts a page states in its own heading or address slug. A live advert always
+// names the transaction and usually the rooms; structured data often omits them.
+// This reads only text that is on the page, never the search snippet.
+function factsFromText(text){
+ const t=fold(text).replace(/[-_/]+/g,' ');
+ const kind=/\b(?:garsonier\w*|studio|apartment|apartament\w*|flat|wohnung|appartement|piso|appartamento|apartamento)\b/.test(t)?'flat'
+  :/\b(?:house|home|casa|case|vila|villa|maison|haus|chalet|moradia|vivienda)\b/.test(t)?'house'
+  :/\b(?:land|plot|terrain|terreno|grundstuck|teren|terenuri|perceal\w*)\b/.test(t)?'land'
+  :/\b(?:office|commercial|retail|birou|biro|spatiu comercial|spatii comerciale|magazin|local comercial)\b/.test(t)?'commercial':'';
+ const bed=t.match(/\b(\d{1,2})\s*(?:camere?|rooms?|bedrooms?|beds?|zimmer|pieces?|habitaciones?|stanze|quartos?)\b/);
+ const area=t.match(/\b(\d{2,4})\s*(?:m2|m²|mp|sqm|metri patrati|kvadratmeter|sq ft)\b/);
+ const period=/\b(?:per night|pe noapte|noapte|nightly|\/night|nacht|par nuit|por noche)\b/.test(t)?'night'
+  :/\b(?:pcm|per month|pe luna|\/luna|lunar|monthly|monat|mois|par mois|mese|al mes|mensal)\b/.test(t)?'month'
+  :/\b(?:per week|pe saptamana|weekly|pw|woche|par semaine|por semana|settimanale)\b/.test(t)?'week':'';
+ return {kind,bedrooms:bed?Number(bed[1]):null,area:area?Number(area[1]):null,period};
+}
+// Nightly and weekly holiday lets are not a monthly rental: the difference is a
+// contradiction, not a missing fact.
+const PERIOD_RANK={night:0,week:1,month:2,total:3};
 const key=(x,base)=>{try{const u=new URL(x,base);if(u.protocol!=='https:'||u.username||u.password)return '';u.hash='';return u.origin+u.pathname.replace(/\/$/,'')+u.search}catch{return ''}};
 const nodes=(x,out=[])=>{if(Array.isArray(x)){for(const a of x)nodes(a,out)}else if(x&&typeof x==='object'){out.push(x);if(x['@graph'])nodes(x['@graph'],out);if(x.mainEntity)nodes(x.mainEntity,out)}return out};
 // Real-estate intent, rewritten 2026-12-11 after the phone report
@@ -260,6 +287,99 @@ function pageCanonical(rawHtml,base){
  }
  return '';
 }
+// Generic visible-advert extraction (2026-12-11). The live probe showed real
+// portal pages (olx.ro: HTTP 200, three JSON-LD blocks, twenty price literals,
+// zero RealEstateListing; Dexters/Rightmove pages read but no structured offer)
+// that are readable yet produced no row. This reads ONE advert from the block
+// around its own heading and refuses everything ambiguous:
+//  * no heading that names the transaction -> no row (a cookie banner or a
+//    teaser price cannot become an advert);
+//  * more than one distinct price inside the advert block -> no row (a list, a
+//    price range or a "similar properties" strip is not this advert);
+//  * the price must be visible text, not only a number inside a widget script;
+//  * the page URL is the evidence page, never a link found on it.
+// £1,500 / 1.500 € / 300,000 EUR — a symbol has no word boundary after it, so
+// the amount is matched directly instead of relying on \b.
+const MONEY=/(?:£|€|\$)\s?(\d[\d.,]*)(?!\d)|\b(\d[\d.,]*)\s?(?:£|€|\$)(?!\d)|\b(\d[\d.,]*)\s?(?:EUR|GBP|RON|lei|USD)\b/gi;
+const ASKING_MARKERS=/(?:pcm|per month|pe luna|pe lună|lunar|\/luna|\/lună|per week|\bpw\b|asking|guide price|offers over|price|pret|preț)/i;
+const CURRENCY_BY_SYMBOL={'£':'GBP','€':'EUR','$':'USD'};
+function moneyValue(raw){
+ const text=String(raw||'').replace(/\s/g,'').replace(/[.,]$/,'');
+ let cleaned=text;
+ if(/^\d{1,3}(?:\.\d{3})+(?:,\d+)?$/.test(cleaned))cleaned=cleaned.replace(/\./g,'').replace(',','.');   // 1.500 / 550.000 / 1.500,50
+ else if(/^\d{1,3}(?:,\d{3})+(?:\.\d+)?$/.test(cleaned))cleaned=cleaned.replace(/,/g,'');                  // 1,500,000 / 1,500.50
+ else if(/,\d{2}$/.test(cleaned))cleaned=cleaned.replace(/,(?=\d{2}$)/,'.');                                // 1500,50
+ else cleaned=cleaned.replace(/[.,]/g,'');                                                                  // 1500
+ const value=Number(cleaned.replace(/[^0-9.]/g,''));
+ return Number.isFinite(value)&&value>0?value:0;
+}
+function stripTags(html){
+ return String(html||'').replace(/<script\b[\s\S]*?<\/script>/gi,' ').replace(/<style\b[\s\S]*?<\/style>/gi,' ')
+  .replace(/<noscript\b[\s\S]*?<\/noscript>/gi,' ').replace(/<!--[\s\S]*?-->/g,' ').replace(/<[^>]+>/g,' ')
+  .replace(/&nbsp;/gi,' ').replace(/&pound;/gi,'£').replace(/&euro;/gi,'€').replace(/&amp;/gi,'&')
+  .replace(/\s+/g,' ').trim();
+}
+function priceAppearsInText(text,price){
+ // The integer part is enough: a page stating "1.500,50" also states "1.500".
+ const plain=String(Math.floor(price));
+ const grouped=plain.replace(/\B(?=(\d{3})+(?!\d))/g,',');
+ const dotted=plain.replace(/\B(?=(\d{3})+(?!\d))/g,'.');
+ return [plain,grouped,dotted,grouped.replace(/,/g,' ')].some(form=>form&&text.includes(form));
+}
+export function extractVisiblePropertyAdvert(html,url){
+ const source=String(html||'').slice(0,400000);
+ const headingMatch=source.match(/<h1[^>]*>([\s\S]{0,400}?)<\/h1>/i);
+ const titleMatch=source.match(/<title[^>]*>([\s\S]{0,400}?)<\/title>/i);
+ const heading=clean(stripTags(headingMatch?headingMatch[1]:''));
+ const titleTag=clean(stripTags(titleMatch?titleMatch[1]:''));
+ const name=heading||titleTag;
+ if(!name)return [];
+ // The advert block: from the heading to a bounded distance after it. This keeps
+ // sidebars, footers and "similar properties" out of the price evidence.
+ const blockStart=headingMatch?source.indexOf(headingMatch[0]):0;
+ const block=source.slice(Math.max(0,blockStart),Math.max(0,blockStart)+9000);
+ const blockText=stripTags(block);
+ const facts=factsFromText(name+' '+blockText+' '+(()=>{try{return new URL(url).pathname}catch{return ''}})());
+ const headerText=fold(name+' '+blockText.slice(0,1200));
+ const forRent=/\b(?:to rent|for rent|to let|de inchiriat|de închiriat|inchiriere|chirie|zu vermieten|mieten|a louer|à louer|location|en alquiler|alquiler|affitto|arrendamento|te huur|huren)\b/.test(headerText);
+ const forSale=/\b(?:for sale|to buy|de vanzare|de vânzare|vanzare|vânzare|zu verkaufen|kaufen|a vendre|à vendre|en venta|vendita|venda|te koop|kopen)\b/.test(headerText);
+ if(forRent===forSale)return [];
+ const buffer=fold(stripTags(source.slice(0,60000)));
+ if(/\b(?:sold stc|sold subject|let agreed|under offer|withdrawn|no longer available|property not found|listing removed|anunt sters|anunt șters|indisponibil)\b/.test(buffer))return [];
+ const prices=[];
+ for(const match of block.matchAll(MONEY)){
+  const value=moneyValue((match[1]||match[2]||match[3]||''));
+  if(!value||value<50)continue;
+  const symbol=match[0].match(/[£€$]/)?.[0];
+  const word=match[0].match(/\b(EUR|GBP|RON|lei|USD)\b/i)?.[1];
+  const currency=symbol?CURRENCY_BY_SYMBOL[symbol]:(word?(word.toUpperCase()==='LEI'?'RON':word.toUpperCase()):'');
+  if(!currency)continue;
+  // A deposit, a fee or a mortgage example sits in the same advert block. Only
+  // an amount the page presents as the asking price can become the price:
+  // periods and asking wording follow the amount ("£1,500 pcm"), while a
+  // deposit or a fee is labelled before it ("Deposit £1,730").
+  const at=match.index||0;
+  const before=block.slice(Math.max(0,at-40),at);
+  const after=block.slice(at+match[0].length,at+match[0].length+40);
+  const labelledNotPrice=/\b(?:deposit|depozit|garan[tț]ie|fee|taxa|tax[ăa]|avans|bond|caution|monthly cost|running cost)\b/i.test(before);
+  const strong=!labelledNotPrice&&(ASKING_MARKERS.test(after)||ASKING_MARKERS.test(before));
+  prices.push({value,currency,strong});
+ }
+ const distinctOf=list=>[...new Map(list.map(item=>[`${item.currency} ${item.value}`,item])).values()];
+ const strong=distinctOf(prices.filter(item=>item.strong));
+ const all=distinctOf(prices);
+ const price=strong.length===1?strong[0]:all.length===1?all[0]:null;
+ if(!price)return [];
+ if(!priceAppearsInText(blockText,price.value))return [];
+ const period=facts.period||(/(?:pcm|per month|pe luna|pe lună|lunar|monthly|mois|monat)/.test(headerText)?'month':
+  /(?:\bpw\b|per week|pe saptamana|pe săptămână|weekly|woche|semaine)/.test(headerText)?'week':
+  /(?:per night|pe noapte|noapte|nightly|nacht|nuit|noche)/.test(headerText)?'night':'');
+ return [{evidenceFormat:'html-visible-advert',url,evidencePage:url,title:name,
+  kind:facts.kind,mode:forRent?'rent':'sale',price:price.value,currency:price.currency,period,
+  address:'',country:'',locality:'',bedrooms:facts.bedrooms,bathrooms:null,area:facts.area,
+  seller:'',phone:'',email:'',derivedFacts:['price','mode']}];
+}
+
 export function extractPropertyOffers(html,url){
  const result=[];if(!key(url,url))return result;
  // Listing state in visible page content overrides stale embedded JSON-LD.
@@ -315,10 +435,26 @@ export function extractPropertyOffers(html,url){
    const seller=one(offer.seller)||one(item.seller)||one(item.provider)||null;
    const beds=object.numberOfBedrooms==null?null:Number(object.numberOfBedrooms),baths=object.numberOfBathroomsTotal==null?null:Number(object.numberOfBathroomsTotal);
    const country=clean(typeof addr?.addressCountry==='object'?addr.addressCountry?.name:addr?.addressCountry);
-   result.push({evidenceFormat:m[2]||'jsonld',url:advertUrl||url,evidencePage:url,...(advertUrl?{advertUrl}:{}),title,kind,mode,price:value,currency,period,address,country,locality:clean(addr?.addressLocality),bedrooms:Number.isInteger(beds)&&beds>=0&&beds<=30?beds:null,bathrooms:Number.isInteger(baths)&&baths>=0&&baths<=30?baths:null,seller:clean(seller?.name),phone:clean(seller?.telephone),email:clean(seller?.email)});
+   // Facts the structured data omitted but the page states in its heading or
+   // address slug are evidence too (title = the advert's own name).
+   const fromPage=factsFromText(title+' '+(advertUrl||url));
+   const floorArea=Number(one(object.floorSize)?.value??object.floorSize?.value??NaN);
+   const derived=[];
+   const filedKind=kind||fromPage.kind,filedBeds=Number.isInteger(beds)&&beds>=0&&beds<=30?beds:fromPage.bedrooms,
+    filedArea=Number.isFinite(floorArea)&&floorArea>0?floorArea:fromPage.area,
+    filedPeriod=period||(mode==='rent'?fromPage.period:'');
+   if(!kind&&fromPage.kind)derived.push('kind');if(!(Number.isInteger(beds)&&beds>=0&&beds<=30)&&fromPage.bedrooms!=null)derived.push('bedrooms');
+   if(!Number.isFinite(floorArea)&&fromPage.area!=null)derived.push('area');if(!period&&filedPeriod)derived.push('period');
+   result.push({evidenceFormat:m[2]||'jsonld',url:advertUrl||url,evidencePage:url,...(advertUrl?{advertUrl}:{}),title,kind:filedKind,mode,price:value,currency,period:filedPeriod,address,country,locality:clean(addr?.addressLocality),bedrooms:filedBeds,bathrooms:Number.isInteger(baths)&&baths>=0&&baths<=30?baths:null,area:filedArea??null,seller:clean(seller?.name),phone:clean(seller?.telephone),email:clean(seller?.email),...(derived.length?{derivedFacts:derived}:{})});
   }
  }
- return result.length?consistentStructuredOffers(result):extractPropertyHiveOffer(html,url);
+ if(result.length)return consistentStructuredOffers(result);
+ const hive=extractPropertyHiveOffer(html,url);
+ if(hive.length)return hive;
+ // Last resort, still evidence-only: one advert whose single stated price and
+ // transaction are on the page itself (live probe: readable portals without
+ // schema.org produced no row at all).
+ return extractVisiblePropertyAdvert(html,url);
 }
 // Missing evidence is not a contradiction. Unknown candidates are kept
 // separate, never counted as confirmed matches or mixed into their table.
@@ -341,13 +477,11 @@ export function propertyAssessment(message,sources,{countryCodeForName=null,requ
   const observedCountry=countryCodeForName?.(r.country)||(/^[A-Z]{2}$/.test(r.country||'')?r.country:'');
   compare('country',requestedCountry||locationCountry,observedCountry);
   if(q.location&&!locationCountry){
-   const needle=q.location.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
-   const stated=fold([r.address,r.locality,...(r.adminAreas||[])].filter(Boolean).join(', '));
-   const inside=new RegExp('(?:^|[^\\p{L}\\p{N}])'+needle+'(?:$|[^\\p{L}\\p{N}])','u').test(stated);
+   const stated=[r.address,r.locality,...(r.adminAreas||[])].filter(Boolean).join(', ');
    // A page that names another town contradicts the request; a page that names
-   // no place at all only leaves the area to be confirmed.
-   if(!inside&&stated.trim())conflicts.push('location');
-   else if(!inside)missing.push('location');
+   // no place at all only leaves the area to be confirmed. Punctuation and
+   // diacritics never decide it ("Cluj-Napoca" == "Cluj Napoca").
+   if(!placeMatches(stated,q.location)){if(stated.trim())conflicts.push('location');else missing.push('location')}
   }
   if(q.bedrooms!==null||q.bedroomsMax!=null||q.bedroomsMin!=null){
    if(r.bedrooms==null)missing.push('bedrooms');
@@ -363,6 +497,7 @@ export function propertyAssessment(message,sources,{countryCodeForName=null,requ
    let price=r.price;
    if(q.mode==='rent'){
     if(!r.period)missing.push('period');
+    else if(r.period==='night'&&q.budget.period!=='night')conflicts.push('period');
     else if(r.period!==q.budget.period){
      if(r.period==='week'&&q.budget.period==='month')price=price*52/12;
      else if(r.period==='month'&&q.budget.period==='week')price=price*12/52;
@@ -390,21 +525,21 @@ export function propertyRows(message,sources,options={}){return propertyAssessme
 
 const PROPERTY_TEXT={
  ro:{property:'Proprietate',price:'Preț',source:'Sursă',reason:'De ce nu corespunde',
-  confirm:'de confirmat',month:'lună',week:'săptămână',total:'total',per:'/',rooms:n=>n===1?'1 dormitor':`${n} dormitoare`,baths:n=>n===1?'1 baie':`${n} băi`,
+  confirm:'de confirmat',month:'lună',week:'săptămână',night:'noapte',total:'total',per:'/',rooms:n=>n===1?'1 dormitor':`${n} dormitoare`,baths:n=>n===1?'1 baie':`${n} băi`,
   type:{flat:'apartament',house:'casă',land:'teren',commercial:'spațiu comercial',room:'cameră','':'imobil'},
   missing:{mode:'tipul tranzacției',kind:'tipul locuinței',country:'țara',location:'zona',bedrooms:'numărul de camere',bathrooms:'băile',currency:'moneda',price:'prețul',period:'perioada prețului',area:'suprafața'},
   confirmTitle:'De confirmat — anunțuri reale, cu un detaliu care lipsește din pagină',
   rejectTitle:'Nu corespund cerinței — le arăt ca să nu ascund ce există',
   noOffers:'prețul nu apare în pagină'},
  en:{property:'Property',price:'Price',source:'Source',reason:'Why it differs',
-  confirm:'to confirm',month:'month',week:'week',total:'total',per:'/',rooms:n=>n===1?'1 bedroom':`${n} bedrooms`,baths:n=>n===1?'1 bathroom':`${n} bathrooms`,
+  confirm:'to confirm',month:'month',week:'week',night:'night',total:'total',per:'/',rooms:n=>n===1?'1 bedroom':`${n} bedrooms`,baths:n=>n===1?'1 bathroom':`${n} bathrooms`,
   type:{flat:'flat',house:'house',land:'land',commercial:'commercial unit',room:'room','':'property'},
   missing:{mode:'transaction type',kind:'property type',country:'country',location:'area',bedrooms:'number of rooms',bathrooms:'bathrooms',currency:'currency',price:'price',period:'price period',area:'floor area'},
   confirmTitle:'To confirm — real adverts with one detail missing from the page',
   rejectTitle:'Do not match the request — shown so nothing is hidden',
   noOffers:'price not stated on the page'},
  ca:{property:'Propietat',price:'Preu',source:'Font',reason:'Per què no encaixa',
-  confirm:'a confirmar',month:'mes',week:'setmana',total:'total',per:'/',rooms:n=>n===1?'1 habitació':`${n} habitacions`,baths:n=>n===1?'1 bany':`${n} banys`,
+  confirm:'a confirmar',month:'mes',week:'setmana',night:'nit',total:'total',per:'/',rooms:n=>n===1?'1 habitació':`${n} habitacions`,baths:n=>n===1?'1 bany':`${n} banys`,
   type:{flat:'pis',house:'casa',land:'terreny',commercial:'local comercial',room:'habitació','':'immoble'},
   missing:{mode:'tipus de transacció',kind:'tipus d’habitatge',country:'país',location:'zona',bedrooms:'nombre d’habitacions',bathrooms:'banys',currency:'moneda',price:'preu',period:'període del preu',area:'superfície'},
   confirmTitle:'A confirmar — anuncis reals amb una dada absent a la pàgina',
@@ -422,7 +557,7 @@ function moneyCell(row,lang,pending){
  if(row?.price==null||!Number.isFinite(Number(row.price))){
   return (pending||[]).includes('price')||!row?.price?t.confirm:`${t.confirm} (${row?.currency||''})`.trim();
  }
- const period=row.period==='month'?t.month:row.period==='week'?t.week:row.period==='total'?t.total:'';
+ const period=row.period==='month'?t.month:row.period==='week'?t.week:row.period==='night'?t.night:row.period==='total'?t.total:'';
  return `${row.currency||''} ${groupDigits(row.price,lang)}${period?t.per+period:''}`.trim();
 }
 function propertyNameCell(row,lang){
