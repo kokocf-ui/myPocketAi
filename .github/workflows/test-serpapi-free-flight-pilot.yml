@@ -34,6 +34,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Install project dependencies
+        run: npm install --no-package-lock --no-audit --no-fund
       - name: Verify strict free-only flight candidate search
         run: |
           node --check serpapi_flight_pilot.mjs

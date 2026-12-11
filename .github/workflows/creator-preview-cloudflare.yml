@@ -19,6 +19,8 @@ jobs:
       contents: read
     steps:
       - uses: actions/checkout@v4
+      - name: Install project dependencies
+        run: npm install --no-package-lock --no-audit --no-fund
       - name: Validate quota before deployment
         run: |
           node --check creator_preview_worker.mjs

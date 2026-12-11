@@ -63,7 +63,15 @@ try{
  universityYearsAvailable=roTiles.length;
  assert.ok(roTiles.length>=1&&roTiles.every(t=>/universit/i.test(t)),
   'Romanian Astronomy must not offer school years without a national textbook: '+roTiles.join('|'));
- assert.match(await page.locator('#view-module').innerText(),/Clasele apar doar unde materia se predă/);
+ // The years screen must explain why only university years exist instead of
+ // silently hiding school grades. Astronomy now uses its subject-specific
+ // caveat (older programmes do not expire, astronomy is often integrated into
+ // other disciplines) instead of the generic "years appear only where the
+ // subject is taught" note used by the other sciences.
+ assert.match(await page.locator('#view-module').innerText(),
+  /Astronomia poate fi integrată în alte discipline; o programă mai veche nu încetează automat să fie valabilă/);
+ assert.doesNotMatch(await page.locator('#view-module').innerText(),/Clasa\s+(?:a\s+)?(?:IX|X|XI|XII)\b/,
+  'Romanian Astronomy must not offer school grades without a national textbook');
  const roSchoolGrades=[];
 
  for(const grade of roSchoolGrades){

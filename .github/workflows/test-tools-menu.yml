@@ -26,6 +26,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Install project dependencies
+        run: npm install --no-package-lock --no-audit --no-fund
       - name: Check menu JS and test nested navigation
         run: |
           node --check extra_tools_six_nav.mjs

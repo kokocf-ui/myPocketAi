@@ -13,6 +13,18 @@ import {readFileSync,readdirSync,writeFileSync} from 'node:fs';
 import {fileURLToPath,pathToFileURL} from 'node:url';
 import {dirname,resolve} from 'node:path';
 const root=resolve(dirname(fileURLToPath(import.meta.url)),'..');
+// The rendered document contains day-specific content (daily maxim, horoscope,
+// clock greeting, puzzle seed), so harvesting it with the real clock produced a
+// catalogue that changed every few minutes and left `--check` red forever.
+// Pin the clock and the time zone to one documented reference instant.
+const REFERENCE_NOW=Date.UTC(2026,0,5,9,0,0);
+process.env.TZ='UTC';
+const RealDate=Date;
+class FixedDate extends RealDate{
+ constructor(...args){if(!args.length)super(REFERENCE_NOW);else super(...args)}
+ static now(){return REFERENCE_NOW}
+}
+globalThis.Date=FixedDate;
 const MAX=600;
 const files=readdirSync(root).filter(name=>name==='index.js'||(!name.startsWith('test')&&/(?:_ui|_workspace|_practice)\.mjs$/.test(name))).sort();
 const strings=new Set();
@@ -44,7 +56,16 @@ function harvest(source){
 }
 for(const file of files)harvest(readFileSync(resolve(root,file),'utf8'));
 const {default:app}=await import(pathToFileURL(resolve(root,'index.js')).href);
-const html=await (await app.fetch(new Request('https://catalog.invalid/'),{})).text();
+const rawHtml=await (await app.fetch(new Request('https://catalog.invalid/'),{})).text();
+// The boot document carries per-process values: a random UI boot token in
+// data-pocket-ui-version and the current interface version in the settings
+// line. Neither is a translatable label, and harvesting them rewrote the
+// catalogue on every run (and on every version bump), so `--check` could never
+// stay green.
+const interfaceVersion=(readFileSync(resolve(root,'index.js'),'utf8').match(/version:\s*"([0-9][0-9.]*)"/)||[])[1];
+const html=rawHtml
+ .replace(/data-pocket-ui-version="[^"]*"/g,'data-pocket-ui-version=""')
+ .replace(interfaceVersion?new RegExp(interfaceVersion.replace(/\./g,'\\.'),'g'):/^$/,'[version]');
 harvest(html);
 for(const m of html.matchAll(/`((?:\\.|[^`\\]){2,8000})`/g)){
  for(const piece of m[1].replace(/\$\{(?:[^{}]|\{[^{}]*\})*\}/g,'\u0000').replace(/<[^<>]*>/g,'\u0000').split('\u0000'))add(piece.replace(/^['"]|['"]$/g,''));
