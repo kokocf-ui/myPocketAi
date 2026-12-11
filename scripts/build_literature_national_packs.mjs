@@ -128,6 +128,10 @@ const SUBJECT_KNOWN={history:{'RO':{beginner:['4'],lower:['5','6','7','8'],mediu
   // Italy: Fisica within Scienze della natura M1-M3, separate Fisica in licei S1-S5 (DM 211/2010), Laurea in Fisica (Sapienza) anni 1..3.
   'IT':{lower:['M1','M2','M3'],medium:['S1','S2','S3','S4','S5'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}},
  chemistry:{'RO':{lower:['7','8'],medium:['9','10','11','12']},
+  // Austria: Chemie only in the 4. Klasse (8. Schulstufe) of Mittelschule/AHS-Unterstufe
+  // and in the 7./8. Klasse (11./12. Schulstufe) of the AHS-Oberstufe; Universität Wien
+  // Bachelor Chemie (033 662, Version 2024) Studienjahre 1..3.
+  'AT':{lower:['8'],medium:['11','12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
   'DE':{lower:['8','9','10'],medium:['11','12','13'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
   // France: physique-chimie cycle 4 5e-3e, 2nde, 1re spé, Terminale spé (chimie part); Licence Chimie L1-L3 (Sorbonne).
   'FR':{lower:['5e','4e','3e'],medium:['2nde','1re','terminale'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},

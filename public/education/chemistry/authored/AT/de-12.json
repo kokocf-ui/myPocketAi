@@ -1,0 +1,1398 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "AT",
+ "stage": "medium",
+ "grade": "12",
+ "version": "beca2ff19d9a4813f3d1ef70286cc0ee75c84068f98f0c4bfb7076ac78b1e0ce",
+ "source": "https://www.oebv.at/produkte/el-mo-2-molekuele-schulbuch-mit-e-book",
+ "sourceTitle": "EL-MO II Moleküle (öbv), Schulbuch mit E-Book, Produktnummer 320910740; AHS-Oberstufe 8. Klasse = 12. Schulstufe, Lehrplan 2018. Approbation: laut Verlag approbiert für AHS-Oberstufe, Chemie, 8. Klasse; Lehrwerk für den Lehrplan 2018 neu überarbeitet; Doppelband EL-MO Elemente und Moleküle, Produktnummer 320910738. Eigene ergänzende Erklärungen aus dem eigenen Bestand, nach österreichischer Themenfolge ausgewählt und gruppiert; keine Texte oder Aufgaben aus dem Schulbuch, keine vollständige Buchabdeckung, keine unabhängige Fachbegutachtung. Wirtschaftskundliches Realgymnasium und neunjährige Formen verteilen Chemie auf andere Schulstufen und können abweichen. Ob Chemie in einer konkreten Oberstufenklasse tatsächlich als Pflichtgegenstand geführt wird, ergibt sich aus der Stundentafel der jeweiligen Schulform und schulautonomen Regelungen; ein Anspruch auf Chemieunterricht in jeder Oberstufenklasse wird nicht behauptet.",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Österreich · Chemie · 12. Schulstufe",
+  "Wir lernen",
+  "Eigenes Beispiel",
+  "Erklärung",
+  "Übungen",
+  "Teste dich",
+  "Originale ergänzende Übungen zu Lehrbuchthemen; keine offiziellen Prüfungsaufgaben und kein Ersatz für das Schulbuch.",
+  "Wenn Sie es nicht verstanden haben: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn Sie fertig sind)"
+ ],
+ "units": [
+  {
+   "title": "Kohlenwasserstoffe",
+   "keys": [
+    "eu-year-at-medium-12-l01",
+    "eu-year-at-medium-12-l02",
+    "eu-year-at-medium-12-l03",
+    "eu-year-at-medium-12-l04",
+    "eu-year-at-medium-12-l05",
+    "eu-year-at-medium-12-l06"
+   ]
+  },
+  {
+   "title": "Sauerstoffverbindungen der Organik",
+   "keys": [
+    "eu-year-at-medium-12-l07",
+    "eu-year-at-medium-12-l08",
+    "eu-year-at-medium-12-l09",
+    "eu-year-at-medium-12-l10",
+    "eu-year-at-medium-12-l11"
+   ]
+  },
+  {
+   "title": "Fette, Tenside, Kunststoffe und Energieträger",
+   "keys": [
+    "eu-year-at-medium-12-l12",
+    "eu-year-at-medium-12-l13",
+    "eu-year-at-medium-12-l14",
+    "eu-year-at-medium-12-l15"
+   ]
+  },
+  {
+   "title": "Funktionelle Gruppen und Nomenklatur",
+   "keys": [
+    "eu-year-at-medium-12-l16",
+    "eu-year-at-medium-12-l17",
+    "eu-year-at-medium-12-l18",
+    "eu-year-at-medium-12-l19",
+    "eu-year-at-medium-12-l20"
+   ]
+  },
+  {
+   "title": "Reaktionsmechanismen",
+   "keys": [
+    "eu-year-at-medium-12-l21",
+    "eu-year-at-medium-12-l22",
+    "eu-year-at-medium-12-l23"
+   ]
+  },
+  {
+   "title": "Aromaten und Farbstoffe",
+   "keys": [
+    "eu-year-at-medium-12-l24",
+    "eu-year-at-medium-12-l25",
+    "eu-year-at-medium-12-l26",
+    "eu-year-at-medium-12-l27",
+    "eu-year-at-medium-12-l28"
+   ]
+  },
+  {
+   "title": "Naturstoffe und Biochemie",
+   "keys": [
+    "eu-year-at-medium-12-l29",
+    "eu-year-at-medium-12-l30",
+    "eu-year-at-medium-12-l31",
+    "eu-year-at-medium-12-l32"
+   ]
+  },
+  {
+   "title": "Analytik und Strukturaufklärung",
+   "keys": [
+    "eu-year-at-medium-12-l33",
+    "eu-year-at-medium-12-l34",
+    "eu-year-at-medium-12-l35",
+    "eu-year-at-medium-12-l36",
+    "eu-year-at-medium-12-l37"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-at-medium-12-l01": {
+   "de": {
+    "title": "Eigenschaften der Alkane und Isomerie",
+    "theory": "Alkane sind unpolar. Zwischen ihren Molekülen wirken nur Van-der-Waals-Kräfte, die mit der Kettenlänge wachsen. Deshalb steigen Siede- und Schmelztemperaturen: Kurze Alkane sind Gase, mittlere Flüssigkeiten, lange fest wie Kerzenwachs. Alkane sind wasserunlöslich und brennbar. Ab Butan gibt es Isomere: gleiche Summenformel, verschiedene Struktur, etwa n-Butan und Isobutan.",
+    "sample": "n-Pentan siedet bei 36 °C, das verzweigte Neopentan bei 10 °C (eigenes Beispiel).",
+    "worked": "Verzweigte Moleküle sind kugeliger und haben weniger Kontaktfläche. Die Van-der-Waals-Kräfte sind schwächer, die Siedetemperatur niedriger.",
+    "exercises": [
+     "Zeichne alle Isomere von Pentan.",
+     "Erkläre den Anstieg der Siedetemperatur mit der Kettenlänge.",
+     "Benenne 2-Methylpropan nach IUPAC.",
+     "Warum mischt sich Benzin nicht mit Wasser?",
+     "Warum ist Kerzenwachs fest?"
+    ],
+    "test": [
+     "Welche Kräfte wirken zwischen Alkanmolekülen?",
+     "Wie ändert sich die Siedetemperatur mit der Kettenlänge?",
+     "Was sind Isomere?",
+     "Ab welchem Alkan gibt es Isomere?",
+     "Warum siedet Neopentan niedriger als n-Pentan?"
+    ],
+    "steps": [
+     "Zeichne die Strukturformel.",
+     "Bestimme Kettenlänge und Verzweigung.",
+     "Vergleiche die Kontaktfläche.",
+     "Leite die Siedetemperatur ab."
+    ],
+    "answers": [
+     "Van-der-Waals-Kräfte",
+     "sie steigt",
+     "Stoffe mit gleicher Summenformel und verschiedener Struktur",
+     "ab Butan",
+     "es ist kugeliger und hat weniger Kontaktfläche"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l02": {
+   "de": {
+    "title": "Reaktionen der Alkane",
+    "theory": "Alkane verbrennen mit ausreichend Sauerstoff vollständig zu Kohlenstoffdioxid und Wasser: CH₄ + 2 O₂ → CO₂ + 2 H₂O. Bei Sauerstoffmangel entstehen giftiges Kohlenstoffmonooxid und Ruß. Mit Halogenen reagieren Alkane unter Licht in einer Substitution: Ein Wasserstoffatom wird durch ein Halogenatom ersetzt, etwa CH₄ + Br₂ → CH₃Br + HBr.",
+    "sample": "Hexan wird mit Bromwasser im Licht geschüttelt (eigenes Beispiel).",
+    "worked": "Die braune Farbe verschwindet langsam, und feuchtes Indikatorpapier färbt sich rot. Es hat sich Bromwasserstoff gebildet: eine Substitution.",
+    "exercises": [
+     "Formuliere die vollständige Verbrennung von Propan.",
+     "Warum ist Kohlenstoffmonooxid gefährlich?",
+     "Beschreibe die Bromierung von Methan.",
+     "Warum braucht die Substitution Licht?",
+     "Wie verhindert man unvollständige Verbrennung in Heizungen?"
+    ],
+    "test": [
+     "Was entsteht bei der vollständigen Verbrennung von Alkanen?",
+     "Was entsteht bei Sauerstoffmangel?",
+     "Was passiert bei einer Substitution?",
+     "Woran erkennt man die Bromierung?",
+     "Welches Gas färbt das Indikatorpapier rot?"
+    ],
+    "steps": [
+     "Zuerst: Bestimme das Alkan.",
+     "Wähle den Reaktionspartner.",
+     "Ordne Verbrennung oder Substitution zu.",
+     "Stelle die Reaktionsgleichung auf."
+    ],
+    "answers": [
+     "Kohlenstoffdioxid und Wasser",
+     "Kohlenstoffmonooxid und Ruß",
+     "ein H-Atom wird durch ein anderes Atom ersetzt",
+     "Bromwasser wird entfärbt",
+     "Bromwasserstoff"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l03": {
+   "de": {
+    "title": "Alkene und Alkine",
+    "theory": "Alkene enthalten eine C=C-Doppelbindung und haben die Formel CₙH₂ₙ, etwa Ethen. Alkine haben eine Dreifachbindung, etwa Ethin. Diese Mehrfachbindungen machen die Stoffe reaktiver. Typisch ist die Addition: Brom lagert sich an die Doppelbindung an und Bromwasser wird schnell entfärbt, auch im Dunkeln. So unterscheidet man ungesättigte von gesättigten Kohlenwasserstoffen.",
+    "sample": "Ethen wird in Bromwasser eingeleitet (eigenes Beispiel).",
+    "worked": "Die Lösung entfärbt sich sofort. Es entsteht 1,2-Dibromethan durch Addition an die Doppelbindung.",
+    "exercises": [
+     "Zeichne die Strukturformeln von Ethen, Propen und Ethin.",
+     "Vergleiche Substitution und Addition.",
+     "Wie unterscheidet man Hexan und Hexen experimentell?",
+     "Wofür nutzt man Ethen in der Industrie?",
+     "Warum lässt Ethen Obst reifen?"
+    ],
+    "test": [
+     "Welche Bindung kennzeichnet Alkene?",
+     "Wie lautet die allgemeine Formel der Alkene?",
+     "Was ist eine Addition?",
+     "Was entsteht aus Ethen und Brom?",
+     "Welche Bindung kennzeichnet Alkine?"
+    ],
+    "steps": [
+     "Prüfe auf Mehrfachbindungen.",
+     "Danach: Gib Bromwasser zu.",
+     "Beobachte die Entfärbungsgeschwindigkeit.",
+     "Ordne gesättigt oder ungesättigt zu."
+    ],
+    "answers": [
+     "eine C=C-Doppelbindung",
+     "CₙH₂ₙ",
+     "die Anlagerung an eine Mehrfachbindung",
+     "1,2-Dibromethan",
+     "eine Dreifachbindung"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l04": {
+   "de": {
+    "title": "Erdöl und Erdgas",
+    "theory": "Erdöl und Erdgas sind fossile Rohstoffe aus Resten von Meereslebewesen, die vor Millionen Jahren unter Luftabschluss umgewandelt wurden. Erdöl ist ein Gemisch vieler Kohlenwasserstoffe. In der Raffinerie trennt man es durch fraktionierte Destillation in Gas, Benzin, Kerosin, Diesel, Heizöl und Bitumen. Durch Cracken spaltet man lange Moleküle in kürzere, begehrtere Benzinmoleküle.",
+    "sample": "Im Destillationsturm steigen die Dämpfe nach oben und kühlen ab (eigenes Beispiel).",
+    "worked": "Stoffe mit niedriger Siedetemperatur kondensieren weit oben, langkettige weiter unten. So erhält man die Fraktionen.",
+    "exercises": [
+     "Zeichne einen Destillationsturm mit Fraktionen.",
+     "Was passiert beim Cracken?",
+     "Wie ist Erdöl entstanden?",
+     "Nenne Produkte, die aus Erdöl hergestellt werden.",
+     "Warum sind fossile Rohstoffe begrenzt?"
+    ],
+    "test": [
+     "Woraus ist Erdöl entstanden?",
+     "Wie trennt man Erdöl in der Raffinerie?",
+     "Wo kondensieren Stoffe mit niedriger Siedetemperatur?",
+     "Was ist Cracken?",
+     "Ist Erdöl ein Reinstoff?"
+    ],
+    "steps": [
+     "Zuerst: Nenne die Fraktion.",
+     "Bestimme ihre Kettenlänge.",
+     "Ordne die Siedetemperatur zu.",
+     "Nenne die Verwendung."
+    ],
+    "answers": [
+     "aus Resten von Meereslebewesen",
+     "durch fraktionierte Destillation",
+     "weit oben im Turm",
+     "das Spalten langer Moleküle in kürzere",
+     "nein, ein Gemisch"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l05": {
+   "de": {
+    "title": "Radikalische Substitution",
+    "theory": "Alkane reagieren mit Halogenen unter Licht in einer radikalischen Substitution. Start: Licht spaltet Halogenmoleküle homolytisch in Radikale. Kettenfortpflanzung: Ein Halogenradikal entreißt dem Alkan ein H-Atom, das Alkylradikal reagiert mit einem Halogenmolekül, wobei ein neues Halogenradikal entsteht. Abbruch: Zwei Radikale vereinigen sich. Es entstehen Gemische mehrfach substituierter Produkte.",
+    "sample": "Methan reagiert mit Chlor im Licht (eigenes Beispiel).",
+    "worked": "Cl₂ wird zu 2 Cl·. Cl· + CH₄ → HCl + CH₃·; CH₃· + Cl₂ → CH₃Cl + Cl·. Die Kette läuft, bis sich Radikale treffen.",
+    "exercises": [
+     "Formuliere alle Schritte der Bromierung von Ethan.",
+     "Was ist eine homolytische Spaltung?",
+     "Warum entstehen Produktgemische?",
+     "Formuliere drei mögliche Abbruchreaktionen.",
+     "Warum läuft die Reaktion im Dunkeln nicht ab?"
+    ],
+    "test": [
+     "Was startet die radikalische Substitution?",
+     "Was ist ein Radikal?",
+     "Was passiert bei der Kettenfortpflanzung?",
+     "Wie endet die Kettenreaktion?",
+     "Welches Produkt entsteht zuerst aus Methan und Chlor?"
+    ],
+    "steps": [
+     "Formuliere die Startreaktion.",
+     "Formuliere die Kettenfortpflanzung.",
+     "Formuliere Abbruchreaktionen.",
+     "Benenne die Produkte."
+    ],
+    "answers": [
+     "Licht spaltet Halogenmoleküle",
+     "ein Teilchen mit ungepaartem Elektron",
+     "Radikale werden immer neu gebildet",
+     "zwei Radikale vereinigen sich",
+     "Chlormethan"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l06": {
+   "de": {
+    "title": "Elektrophile Addition",
+    "theory": "Die elektronenreiche Doppelbindung der Alkene wird von Elektrophilen angegriffen. Bei der Bromaddition wird ein Brommolekül polarisiert; das positive Ende bildet mit der Doppelbindung ein Bromonium-Ion, das ein Bromid-Ion von der Rückseite angreift (trans-Addition). Halogenwasserstoffe und Wasser addieren ebenfalls; nach der Regel von Markownikow geht das H-Atom an das wasserstoffreichere C-Atom.",
+    "sample": "Propen reagiert mit Bromwasserstoff (eigenes Beispiel).",
+    "worked": "Das Proton bindet an das endständige C-Atom, das stabilere sekundäre Carbokation entsteht. Hauptprodukt ist 2-Brompropan.",
+    "exercises": [
+     "Formuliere den Mechanismus der Bromaddition an Ethen.",
+     "Warum ist die Doppelbindung elektronenreich?",
+     "Wende die Markownikow-Regel auf But-1-en mit HCl an.",
+     "Wie stellt man Ethanol aus Ethen her?",
+     "Warum entsteht bei Bromwasser auch Bromalkohol?"
+    ],
+    "test": [
+     "Welches Teilchen greift die Doppelbindung an?",
+     "Welches Zwischenprodukt entsteht bei der Bromaddition?",
+     "Was besagt die Markownikow-Regel?",
+     "Welches Hauptprodukt entsteht aus Propen und HBr?",
+     "Von welcher Seite greift das Bromid-Ion an?"
+    ],
+    "steps": [
+     "Erkenne die Doppelbindung.",
+     "Bestimme das Elektrophil.",
+     "Formuliere das Zwischenprodukt.",
+     "Formuliere den nukleophilen Angriff."
+    ],
+    "answers": [
+     "ein Elektrophil",
+     "ein Bromonium-Ion",
+     "H geht an das wasserstoffreichere C-Atom",
+     "2-Brompropan",
+     "von der Rückseite"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l07": {
+   "de": {
+    "title": "Ethanol und alkoholische Gärung",
+    "theory": "Ethanol C₂H₅OH ist der bekannteste Alkohol. Er entsteht bei der alkoholischen Gärung: Hefepilze wandeln Zucker unter Luftabschluss in Ethanol und Kohlenstoffdioxid um. Ethanol ist eine farblose, brennbare Flüssigkeit, die sich mit Wasser mischt. Er ist ein Zellgift; Alkoholkonsum schädigt besonders bei Jugendlichen Gehirn und Leber.",
+    "sample": "Traubensaft mit Hefe steht einige Tage warm in einem Gefäß mit Gärröhrchen (eigenes Beispiel).",
+    "worked": "Es steigen Gasblasen auf, die Kalkwasser trüben. Im Saft entsteht Ethanol, das man durch Destillation abtrennen kann.",
+    "exercises": [
+     "Formuliere die Wortgleichung der alkoholischen Gärung.",
+     "Wie weist man das Gas bei der Gärung nach?",
+     "Warum ist Alkohol für Jugendliche besonders schädlich?",
+     "Wie trennt man Ethanol aus einer Maische ab?",
+     "Wofür wird Ethanol außer in Getränken verwendet?"
+    ],
+    "test": [
+     "Welche Formel hat Ethanol?",
+     "Welche Lebewesen bewirken die alkoholische Gärung?",
+     "Welche Produkte entstehen bei der Gärung?",
+     "Mischt sich Ethanol mit Wasser?",
+     "Welche Organe schädigt Alkohol besonders?"
+    ],
+    "steps": [
+     "Nenne die Edukte der Gärung.",
+     "Nenne die Bedingungen.",
+     "Danach: Nenne die Produkte.",
+     "Beschreibe den Nachweis."
+    ],
+    "answers": [
+     "C₂H₅OH",
+     "Hefepilze",
+     "Ethanol und Kohlenstoffdioxid",
+     "ja",
+     "Gehirn und Leber"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l08": {
+   "de": {
+    "title": "Die Hydroxygruppe und die Alkanole",
+    "theory": "Alkohole enthalten die Hydroxygruppe –OH als funktionelle Gruppe. Die Alkanole bilden eine homologe Reihe: Methanol, Ethanol, Propanol, Butanol. Die Hydroxygruppe ist polar und bildet Wasserstoffbrücken, deshalb haben Alkohole höhere Siedetemperaturen als Alkane ähnlicher Größe. Kurze Alkohole mischen sich mit Wasser, mit wachsender Kette überwiegt der unpolare Rest.",
+    "sample": "Ethanol siedet bei 78 °C, das etwa gleich schwere Propan bei −42 °C (eigenes Beispiel).",
+    "worked": "Ethanolmoleküle bilden über ihre Hydroxygruppen Wasserstoffbrücken. Um sie zu trennen, braucht man viel mehr Energie.",
+    "exercises": [
+     "Zeichne die Strukturformeln von Methanol bis Butanol.",
+     "Erkläre die Löslichkeit der Alkanole in Wasser und Benzin.",
+     "Warum ist Methanol gefährlich?",
+     "Was sind mehrwertige Alkohole? Nenne Glycerin als Beispiel.",
+     "Ordne Alkanole nach steigender Siedetemperatur."
+    ],
+    "test": [
+     "Wie heißt die funktionelle Gruppe der Alkohole?",
+     "Warum sieden Alkohole höher als Alkane?",
+     "Wie ändert sich die Wasserlöslichkeit mit der Kettenlänge?",
+     "Bei welcher Temperatur siedet Ethanol?",
+     "Wie heißt der einfachste Alkohol?"
+    ],
+    "steps": [
+     "Erkenne die Hydroxygruppe.",
+     "Bestimme die Kettenlänge.",
+     "Benenne den Alkohol.",
+     "Leite Siedetemperatur und Löslichkeit ab."
+    ],
+    "answers": [
+     "Hydroxygruppe",
+     "sie bilden Wasserstoffbrücken",
+     "sie nimmt ab",
+     "bei 78 °C",
+     "Methanol"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l09": {
+   "de": {
+    "title": "Oxidation von Alkoholen",
+    "theory": "Primäre Alkohole lassen sich oxidieren. Ethanol wird zuerst zu Ethanal (einem Aldehyd mit der Gruppe –CHO) und weiter zu Ethansäure (Essigsäure) oxidiert. Im Labor nutzt man heißes Kupferoxid, das dabei zu Kupfer reduziert wird. Im Alltag oxidieren Essigsäurebakterien Wein zu Essig. In der Leber baut der Körper Ethanol über Ethanal ab.",
+    "sample": "Ein heißes, schwarzes Kupferblech wird in Ethanol getaucht (eigenes Beispiel).",
+    "worked": "Es wird wieder kupferrot, und es riecht stechend nach Ethanal. Ethanol wurde oxidiert, Kupferoxid reduziert.",
+    "exercises": [
+     "Formuliere die Oxidation von Ethanol zu Ethanal.",
+     "Wie entsteht Essig aus Wein?",
+     "Warum führt Alkohol zu einem Kater?",
+     "Kennzeichne Oxidation und Reduktion beim Kupferoxid-Versuch.",
+     "Zeichne die Aldehydgruppe."
+    ],
+    "test": [
+     "Was entsteht bei der ersten Oxidation von Ethanol?",
+     "Was entsteht bei der weiteren Oxidation?",
+     "Welche Farbe hat das Kupferblech nach dem Eintauchen?",
+     "Welche Bakterien machen Wein zu Essig?",
+     "Welche funktionelle Gruppe hat Ethanal?"
+    ],
+    "steps": [
+     "Bestimme den Alkohol.",
+     "Wähle das Oxidationsmittel.",
+     "Bestimme das Oxidationsprodukt.",
+     "Formuliere die Gleichung."
+    ],
+    "answers": [
+     "Ethanal",
+     "Ethansäure",
+     "kupferrot",
+     "Essigsäurebakterien",
+     "die Aldehydgruppe –CHO"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l10": {
+   "de": {
+    "title": "Carbonsäuren",
+    "theory": "Carbonsäuren enthalten die Carboxygruppe –COOH. In Wasser geben sie das Proton der Carboxygruppe ab, deshalb sind ihre Lösungen sauer. Die Alkansäuren bilden eine homologe Reihe: Methansäure (Ameisensäure), Ethansäure (Essigsäure), Propansäure, Butansäure. Carbonsäuren reagieren mit unedlen Metallen, Kalk und Laugen. Ihre Salze heißen bei der Essigsäure Acetate.",
+    "sample": "Essigsäure wird zu Kalkstein gegeben (eigenes Beispiel).",
+    "worked": "Es schäumt, das Gas trübt Kalkwasser. Essig löst Kalk; deshalb entkalkt man Wasserkocher mit Essig.",
+    "exercises": [
+     "Zeichne die Carboxygruppe und erkläre die saure Reaktion.",
+     "Warum entkalkt Essig den Wasserkocher?",
+     "Wo kommt Ameisensäure in der Natur vor?",
+     "Nenne Carbonsäuren in Lebensmitteln.",
+     "Formuliere die Reaktion von Essigsäure mit Natronlauge in Worten."
+    ],
+    "test": [
+     "Wie heißt die funktionelle Gruppe der Carbonsäuren?",
+     "Warum sind Carbonsäurelösungen sauer?",
+     "Wie heißt Ethansäure im Alltag?",
+     "Was passiert, wenn Essigsäure auf Kalk trifft?",
+     "Wie heißen die Salze der Essigsäure?"
+    ],
+    "steps": [
+     "Erkenne die Carboxygruppe.",
+     "Danach: Benenne die Säure.",
+     "Formuliere die Protonenabgabe.",
+     "Nenne typische Reaktionen."
+    ],
+    "answers": [
+     "Carboxygruppe",
+     "sie geben ein Proton ab",
+     "Essigsäure",
+     "es entsteht Kohlenstoffdioxid",
+     "Acetate"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l11": {
+   "de": {
+    "title": "Ester",
+    "theory": "Carbonsäuren und Alkohole reagieren unter Abspaltung von Wasser zu Estern. Diese Veresterung ist eine Kondensationsreaktion und wird durch Schwefelsäure katalysiert; sie ist umkehrbar. Ester riechen oft fruchtig und werden als Aromastoffe verwendet, etwa Ethansäureethylester (Klebstofflösungsmittel) oder Pentylacetat (Bananenaroma). Auch Fette und Wachse sind Ester.",
+    "sample": "Ethanol und Essigsäure werden mit etwas Schwefelsäure erwärmt (eigenes Beispiel).",
+    "worked": "Es entsteht ein Stoff mit klebstoffartigem Geruch: Ethansäureethylester und Wasser.",
+    "exercises": [
+     "Formuliere die Veresterung von Essigsäure mit Ethanol.",
+     "Welche Rolle spielt die Schwefelsäure?",
+     "Wo werden Ester im Alltag verwendet?",
+     "Was ist eine Hydrolyse von Estern?",
+     "Benenne den Ester aus Methanol und Butansäure."
+    ],
+    "test": [
+     "Was entsteht aus Carbonsäure und Alkohol?",
+     "Welcher Stoff wird bei der Veresterung abgespalten?",
+     "Wie riechen viele Ester?",
+     "Was katalysiert die Veresterung?",
+     "Welcher Ester riecht nach Banane?"
+    ],
+    "steps": [
+     "Nenne Säure und Alkohol.",
+     "Spalte Wasser zwischen den Gruppen ab.",
+     "Verbinde zur Estergruppe.",
+     "Zum Schluss: Benenne den Ester."
+    ],
+    "answers": [
+     "ein Ester",
+     "Wasser",
+     "fruchtig",
+     "Schwefelsäure",
+     "Pentylacetat"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l12": {
+   "de": {
+    "title": "Seifen und Tenside",
+    "theory": "Seifen entstehen, wenn man Fette mit Natronlauge kocht (Verseifung). Seifen-Anionen haben einen unpolaren Kohlenwasserstoffschwanz und einen polaren Kopf. Solche Tenside senken die Oberflächenspannung des Wassers. Der Schwanz löst sich im Fett, der Kopf im Wasser; so werden Fetttröpfchen in Micellen eingeschlossen und abgewaschen. In hartem Wasser bildet Seife Kalkseife.",
+    "sample": "Ein Tropfen Spülmittel wird auf Wasser mit Pfefferkörnern gegeben (eigenes Beispiel).",
+    "worked": "Der Pfeffer weicht schlagartig zum Rand aus. Das Tensid hat die Oberflächenspannung gesenkt.",
+    "exercises": [
+     "Zeichne ein Seifen-Anion und eine Micelle.",
+     "Beschreibe die Herstellung von Seife.",
+     "Warum wäscht Seife in hartem Wasser schlecht?",
+     "Erkläre den Waschvorgang Schritt für Schritt.",
+     "Warum sind Tenside für Gewässer problematisch?"
+    ],
+    "test": [
+     "Wie entsteht Seife?",
+     "Welcher Teil des Tensids ist unpolar?",
+     "Was bewirken Tenside an der Wasseroberfläche?",
+     "Was ist eine Micelle?",
+     "Was entsteht aus Seife in hartem Wasser?"
+    ],
+    "steps": [
+     "Beschreibe den Bau des Tensids.",
+     "Ordne Kopf und Schwanz Wasser und Fett zu.",
+     "Erkläre die Micellenbildung.",
+     "Erkläre das Ablösen des Schmutzes."
+    ],
+    "answers": [
+     "durch Kochen von Fett mit Natronlauge",
+     "der Kohlenwasserstoffschwanz",
+     "sie senken die Oberflächenspannung",
+     "ein Kügelchen aus Tensiden um Fett",
+     "Kalkseife"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l13": {
+   "de": {
+    "title": "Polymerisation und Polykondensation",
+    "theory": "Bei der Polymerisation verbinden sich Monomere mit Doppelbindung zu langen Ketten, ohne dass etwas abgespalten wird: Aus Ethen entsteht Polyethen, aus Propen Polypropen. Bei der Polykondensation reagieren Monomere mit zwei funktionellen Gruppen unter Abspaltung kleiner Moleküle wie Wasser, etwa zu Polyestern (PET) oder Polyamiden (Nylon).",
+    "sample": "Viele Ethenmoleküle werden mit einem Starter verbunden (eigenes Beispiel).",
+    "worked": "Die Doppelbindungen öffnen sich, und die Moleküle verketten sich zu Polyethen, aus dem Plastiktüten bestehen.",
+    "exercises": [
+     "Zeichne einen Ausschnitt aus Polyethen.",
+     "Vergleiche Polymerisation und Polykondensation.",
+     "Stelle Nylon aus zwei Lösungen her (Nylonseiltrick).",
+     "Welche Monomere braucht man für PET?",
+     "Warum braucht Polymerisation eine Doppelbindung?"
+    ],
+    "test": [
+     "Was passiert bei der Polymerisation?",
+     "Welcher Kunststoff entsteht aus Ethen?",
+     "Was wird bei der Polykondensation abgespalten?",
+     "Welche Kunststoffe entstehen durch Polykondensation?",
+     "Welche Monomere eignen sich für die Polymerisation?"
+    ],
+    "steps": [
+     "Erkenne die funktionellen Gruppen oder Doppelbindungen.",
+     "Ordne die Reaktionsart zu.",
+     "Verknüpfe die Monomere.",
+     "Zeichne einen Kettenausschnitt."
+    ],
+    "answers": [
+     "Monomere verketten sich ohne Abspaltung",
+     "Polyethen",
+     "kleine Moleküle wie Wasser",
+     "Polyester und Polyamide",
+     "Monomere mit Doppelbindung"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l14": {
+   "de": {
+    "title": "Kunststoffe und Umwelt",
+    "theory": "Kunststoffe zersetzen sich in der Natur nur sehr langsam; Mikroplastik gelangt in Meere und Nahrungsketten. Möglichkeiten sind Vermeidung, Mehrweg, werkstoffliches Recycling (Einschmelzen sortenreiner Thermoplaste), rohstoffliches Recycling (Zerlegen in Grundstoffe) und energetische Verwertung (Verbrennung). Biobasierte und biologisch abbaubare Kunststoffe sind Alternativen, aber nicht in jedem Fall besser.",
+    "sample": "Eine PET-Flasche wird gesammelt und recycelt (eigenes Beispiel).",
+    "worked": "Sie wird zerkleinert, gewaschen, eingeschmolzen und zu neuen Flaschen oder Fasern verarbeitet. Das spart Erdöl und Energie.",
+    "exercises": [
+     "Vergleiche die drei Recyclingwege.",
+     "Wie entsteht Mikroplastik?",
+     "Was bedeuten die Recyclingcodes auf Verpackungen?",
+     "Bewerte biologisch abbaubare Kunststoffe.",
+     "Erstelle einen Plan zur Plastikvermeidung in deiner Klasse."
+    ],
+    "test": [
+     "Warum sind Kunststoffe in der Umwelt problematisch?",
+     "Was ist werkstoffliches Recycling?",
+     "Was ist rohstoffliches Recycling?",
+     "Was passiert bei der energetischen Verwertung?",
+     "Was geschieht mit einer recycelten PET-Flasche?"
+    ],
+    "steps": [
+     "Nenne den Kunststoff.",
+     "Prüfe Vermeidung und Wiederverwendung.",
+     "Wähle einen Verwertungsweg.",
+     "Bewerte ökologische Folgen."
+    ],
+    "answers": [
+     "sie zersetzen sich nur sehr langsam",
+     "Einschmelzen sortenreiner Thermoplaste",
+     "Zerlegen in Grundstoffe",
+     "der Kunststoff wird verbrannt",
+     "sie wird zu neuen Flaschen oder Fasern"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l15": {
+   "de": {
+    "title": "Treibstoffe und Biokraftstoffe",
+    "theory": "Benzin und Diesel sind Gemische aus Kohlenwasserstoffen. Die Klopffestigkeit von Benzin wird mit der Oktanzahl angegeben. Biokraftstoffe wie Bioethanol und Biodiesel werden aus Pflanzen hergestellt; bei ihrer Verbrennung wird nur so viel CO₂ frei, wie die Pflanzen gebunden haben. Ihr Anbau kann aber mit Nahrungsmitteln um Flächen konkurrieren.",
+    "sample": "E10-Benzin enthält bis zu 10 % Bioethanol (eigenes Beispiel).",
+    "worked": "Ein Teil des fossilen Benzins wird durch Ethanol aus Zuckerrüben oder Getreide ersetzt. Das senkt die CO₂-Bilanz etwas.",
+    "exercises": [
+     "Erkläre, warum ein Benzin mit hoher Oktanzahl seltener klopft.",
+     "Wie wird Biodiesel aus Rapsöl hergestellt?",
+     "Bewerte Biokraftstoffe aus ökologischer und sozialer Sicht.",
+     "Was bedeutet E10?",
+     "Vergleiche den Energiegehalt von Ethanol und Benzin."
+    ],
+    "test": [
+     "Woraus bestehen Benzin und Diesel?",
+     "Was gibt die Oktanzahl an?",
+     "Woraus wird Bioethanol hergestellt?",
+     "Was ist ein Problem beim Anbau von Energiepflanzen?",
+     "Wie viel Bioethanol enthält E10?"
+    ],
+    "steps": [
+     "Nenne den Kraftstoff.",
+     "Bestimme seine Herkunft.",
+     "Danach: Bilanziere das CO₂.",
+     "Bewerte Vor- und Nachteile."
+    ],
+    "answers": [
+     "aus Kohlenwasserstoffgemischen",
+     "die Klopffestigkeit",
+     "aus Zuckerrüben oder Getreide",
+     "Konkurrenz mit Nahrungsmitteln",
+     "bis zu 10 %"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l16": {
+   "de": {
+    "title": "Nomenklatur organischer Verbindungen",
+    "theory": "Nach den IUPAC-Regeln sucht man die längste Kohlenstoffkette (Stammname), nummeriert sie so, dass funktionelle Gruppen oder Verzweigungen möglichst kleine Nummern erhalten, und nennt Seitenketten alphabetisch mit ihrer Position. Die funktionelle Gruppe mit der höchsten Priorität bestimmt die Endung: -säure, -al, -on, -ol. Mehrere gleiche Gruppen kennzeichnet man mit di-, tri-, tetra-.",
+    "sample": "Gesucht ist der Name von CH₃–CH(OH)–CH₂–CH₃ (eigenes Beispiel).",
+    "worked": "Die längste Kette hat vier C-Atome (Butan), die OH-Gruppe sitzt am C2. Der Name lautet Butan-2-ol.",
+    "exercises": [
+     "Benenne CH₃–CH(CH₃)–CH₂–OH.",
+     "Zeichne 3-Methylpentan-2-on.",
+     "Warum nummeriert man von der Seite der funktionellen Gruppe?",
+     "Benenne CH₃–CH₂–CHO.",
+     "Zeichne Propan-1,2,3-triol und nenne den Trivialnamen."
+    ],
+    "test": [
+     "Was bestimmt den Stammnamen?",
+     "Welche Endung haben Alkohole?",
+     "Welche Endung haben Ketone?",
+     "Wie lautet der Name von CH₃–CH(OH)–CH₂–CH₃?",
+     "Wie kennzeichnet man zwei gleiche Gruppen?"
+    ],
+    "steps": [
+     "Suche die längste Kette.",
+     "Bestimme die funktionelle Gruppe mit höchster Priorität.",
+     "Nummeriere mit kleinsten Positionen.",
+     "Setze den Namen zusammen."
+    ],
+    "answers": [
+     "die längste Kohlenstoffkette",
+     "-ol",
+     "-on",
+     "Butan-2-ol",
+     "mit der Vorsilbe di-"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l17": {
+   "de": {
+    "title": "Oxidationszahlen in organischen Molekülen",
+    "theory": "Oxidationszahlen zeigen, wie die Bindungselektronen formal verteilt sind. Man ordnet jedes Bindungselektronenpaar dem elektronegativeren Partner zu; bei gleichen Atomen wird geteilt. Die Oxidationszahl ist die Differenz zwischen Valenzelektronen des freien Atoms und zugeordneten Elektronen. Steigt die Oxidationszahl, liegt eine Oxidation vor. Am C-Atom der funktionellen Gruppe steigt sie von Alkohol (−I) über Aldehyd (+I) zur Säure (+III).",
+    "sample": "Ethanol wird zu Ethanal oxidiert (eigenes Beispiel).",
+    "worked": "Das C-Atom mit der OH-Gruppe hat in Ethanol die Oxidationszahl −I, in Ethanal +I. Es hat zwei Elektronen abgegeben.",
+    "exercises": [
+     "Bestimme die Oxidationszahlen aller C-Atome in Ethansäure.",
+     "Stelle die Redoxgleichung für Ethanol mit Kupferoxid auf.",
+     "Welche Oxidationszahl hat C in Methan und in CO₂?",
+     "Warum lässt sich ein tertiärer Alkohol nicht leicht oxidieren?",
+     "Bestimme die Oxidationszahl des Carbonyl-C in Propanon."
+    ],
+    "test": [
+     "Wem ordnet man Bindungselektronen zu?",
+     "Was zeigt eine steigende Oxidationszahl an?",
+     "Welche Oxidationszahl hat das funktionelle C-Atom in Ethanol?",
+     "Welche Oxidationszahl hat es in Ethanal?",
+     "Wie werden Elektronen zwischen gleichen Atomen verteilt?"
+    ],
+    "steps": [
+     "Zeichne die Strukturformel.",
+     "Ordne jedes Bindungspaar dem elektronegativeren Atom zu.",
+     "Zähle die zugeordneten Elektronen.",
+     "Berechne die Oxidationszahl."
+    ],
+    "answers": [
+     "dem elektronegativeren Partner",
+     "eine Oxidation",
+     "−I",
+     "+I",
+     "sie werden geteilt"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l18": {
+   "de": {
+    "title": "Primäre, sekundäre und tertiäre Alkohole",
+    "theory": "Alkohole unterscheidet man nach der Zahl der C-Atome, die an das C-Atom mit der Hydroxygruppe gebunden sind. Primäre Alkohole werden zu Aldehyden und weiter zu Carbonsäuren oxidiert, sekundäre zu Ketonen; tertiäre Alkohole lassen sich mit milden Oxidationsmitteln nicht oxidieren. Mit angesäuerter Kaliumdichromatlösung (orange → grün) unterscheidet man sie.",
+    "sample": "Butan-1-ol, Butan-2-ol und 2-Methylpropan-2-ol werden mit Kaliumdichromat erwärmt (eigenes Beispiel).",
+    "worked": "Die ersten beiden färben die Lösung grün, das tertiäre nicht. Butan-2-ol liefert Butanon, Butan-1-ol Butanal.",
+    "exercises": [
+     "Ordne Propan-1-ol, Propan-2-ol und 2-Methylpropan-2-ol zu.",
+     "Formuliere die Oxidationsprodukte von Butan-2-ol.",
+     "Warum ist ein tertiärer Alkohol schwer oxidierbar?",
+     "Beschreibe den Farbumschlag des Dichromats.",
+     "Welche Isomere von C₄H₁₀O sind Alkohole?"
+    ],
+    "test": [
+     "Wonach unterscheidet man primäre, sekundäre und tertiäre Alkohole?",
+     "Was entsteht bei der Oxidation eines sekundären Alkohols?",
+     "Welche Alkohole sind schwer oxidierbar?",
+     "Welche Farbe zeigt Dichromat nach der Reaktion?",
+     "Was entsteht aus Butan-1-ol bei milder Oxidation?"
+    ],
+    "steps": [
+     "Suche das C-Atom mit der OH-Gruppe.",
+     "Zähle die gebundenen C-Atome.",
+     "Ordne die Alkoholklasse zu.",
+     "Leite das Oxidationsprodukt ab."
+    ],
+    "answers": [
+     "nach den C-Nachbarn des OH-tragenden C-Atoms",
+     "ein Keton",
+     "tertiäre Alkohole",
+     "grün",
+     "Butanal"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l19": {
+   "de": {
+    "title": "Aldehyde und Ketone",
+    "theory": "Aldehyde und Ketone enthalten die Carbonylgruppe C=O. Bei Aldehyden steht sie am Kettenende (–CHO), bei Ketonen innerhalb der Kette. Aldehyde wirken reduzierend: Die Fehling-Probe ergibt einen ziegelroten Niederschlag, die Tollens-Probe einen Silberspiegel. Ketone reagieren negativ. Methanal ist ein Konservierungsmittel, Propanon (Aceton) ein wichtiges Lösungsmittel.",
+    "sample": "Eine unbekannte Probe gibt mit Tollens-Reagenz einen Silberspiegel (eigenes Beispiel).",
+    "worked": "Die Probe enthält eine Aldehydgruppe. Sie wurde zur Carbonsäure oxidiert, während Silber-Ionen zu Silber reduziert wurden.",
+    "exercises": [
+     "Zeichne Ethanal und Propanon.",
+     "Beschreibe die Fehling-Probe.",
+     "Wie unterscheidet man Propanal und Propanon?",
+     "Warum zeigt Glucose eine positive Fehling-Probe?",
+     "Wofür wird Aceton verwendet?"
+    ],
+    "test": [
+     "Welche Gruppe enthalten Aldehyde und Ketone?",
+     "Wo steht die Carbonylgruppe bei Aldehyden?",
+     "Was zeigt ein Silberspiegel an?",
+     "Was beobachtet man bei positiver Fehling-Probe?",
+     "Welches Keton ist ein bekanntes Lösungsmittel?"
+    ],
+    "steps": [
+     "Führe die Nachweisprobe durch.",
+     "Beobachte Niederschlag oder Silberspiegel.",
+     "Ordne Aldehyd oder Keton zu.",
+     "Formuliere die Redoxreaktion."
+    ],
+    "answers": [
+     "die Carbonylgruppe",
+     "am Kettenende",
+     "eine Aldehydgruppe",
+     "einen ziegelroten Niederschlag",
+     "Propanon"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l20": {
+   "de": {
+    "title": "Säurestärke von Carbonsäuren",
+    "theory": "Carbonsäuren geben das Proton der Carboxygruppe ab; das entstehende Carboxylat-Anion ist durch Mesomerie stabilisiert. Die Säurestärke wird mit dem pKs-Wert angegeben: Je kleiner, desto stärker die Säure. Elektronenziehende Substituenten wie Chlor erhöhen die Säurestärke (Chloressigsäure ist stärker als Essigsäure), längere Alkylreste senken sie leicht.",
+    "sample": "Essigsäure hat pKs 4,76, Trichloressigsäure pKs 0,7 (eigenes Beispiel).",
+    "worked": "Die drei Chloratome ziehen Elektronen ab und stabilisieren das Anion. Trichloressigsäure ist viel stärker.",
+    "exercises": [
+     "Ordne Methansäure, Ethansäure und Propansäure nach Säurestärke.",
+     "Erkläre die Mesomerie im Acetat-Ion.",
+     "Warum ist Chloressigsäure stärker als Essigsäure?",
+     "Was bedeutet ein kleiner pKs-Wert?",
+     "Vergleiche Säurestärke von Ethanol und Essigsäure."
+    ],
+    "test": [
+     "Was gibt der pKs-Wert an?",
+     "Was stabilisiert das Carboxylat-Anion?",
+     "Wie wirken elektronenziehende Substituenten?",
+     "Welche Säure ist im Beispiel stärker?",
+     "Wie wirken längere Alkylreste?"
+    ],
+    "steps": [
+     "Zeichne Säure und Anion.",
+     "Prüfe die Stabilisierung des Anions.",
+     "Berücksichtige Substituenten.",
+     "Vergleiche die pKs-Werte."
+    ],
+    "answers": [
+     "die Säurestärke",
+     "die Mesomerie",
+     "sie erhöhen die Säurestärke",
+     "Trichloressigsäure",
+     "sie senken die Säurestärke leicht"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l21": {
+   "de": {
+    "title": "Nukleophile Substitution",
+    "theory": "Halogenalkane besitzen ein positiv polarisiertes C-Atom, an das Nukleophile wie OH⁻ angreifen. Das Halogenid wird als Abgangsgruppe verdrängt. Beim SN2-Mechanismus geschieht das in einem Schritt mit Rückseitenangriff, typisch für primäre Halogenalkane. Beim SN1-Mechanismus bildet sich zuerst ein Carbokation; das ist bei tertiären Halogenalkanen begünstigt.",
+    "sample": "Brommethan reagiert mit Natronlauge (eigenes Beispiel).",
+    "worked": "Das Hydroxid-Ion greift von der Rückseite an, gleichzeitig verlässt Bromid das Molekül. Es entsteht Methanol (SN2).",
+    "exercises": [
+     "Formuliere den SN2-Mechanismus für Bromethan und OH⁻.",
+     "Formuliere den SN1-Mechanismus für 2-Brom-2-methylpropan.",
+     "Warum reagieren tertiäre Halogenalkane bevorzugt nach SN1?",
+     "Was ist ein Nukleophil?",
+     "Warum ist das C-Atom am Halogen positiv polarisiert?"
+    ],
+    "test": [
+     "Was ist eine Abgangsgruppe?",
+     "Welche Halogenalkane reagieren bevorzugt nach SN2?",
+     "Welches Zwischenprodukt tritt bei SN1 auf?",
+     "Was entsteht aus Brommethan und Natronlauge?",
+     "Wie verläuft der Angriff beim SN2-Mechanismus?"
+    ],
+    "steps": [
+     "Erkenne das polarisierte C-Atom.",
+     "Wähle das Nukleophil.",
+     "Entscheide SN1 oder SN2.",
+     "Formuliere den Mechanismus."
+    ],
+    "answers": [
+     "die Gruppe, die das Molekül verlässt",
+     "primäre",
+     "ein Carbokation",
+     "Methanol",
+     "als Rückseitenangriff in einem Schritt"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l22": {
+   "de": {
+    "title": "Eliminierung",
+    "theory": "Bei der Eliminierung werden aus einem Molekül zwei Atome oder Gruppen benachbarter C-Atome abgespalten, und es entsteht eine Doppelbindung. Alkohole spalten beim Erhitzen mit konzentrierter Schwefelsäure Wasser ab (Dehydratisierung), Halogenalkane spalten mit starken Basen Halogenwasserstoff ab. Eliminierung konkurriert mit der Substitution; hohe Temperaturen begünstigen sie.",
+    "sample": "Ethanol wird mit konzentrierter Schwefelsäure auf 170 °C erhitzt (eigenes Beispiel).",
+    "worked": "Es entsteht Ethen und Wasser. Das Gas entfärbt Bromwasser und beweist die Doppelbindung.",
+    "exercises": [
+     "Formuliere die Dehydratisierung von Propan-2-ol.",
+     "Vergleiche Eliminierung und Addition.",
+     "Welche Bedingungen begünstigen Eliminierung gegenüber Substitution?",
+     "Welche Produkte entstehen aus 2-Brombutan mit Kaliumhydroxid in Ethanol?",
+     "Wie weist man das entstandene Alken nach?"
+    ],
+    "test": [
+     "Was entsteht bei einer Eliminierung?",
+     "Was wird bei der Dehydratisierung abgespalten?",
+     "Welches Produkt entsteht aus Ethanol bei 170 °C mit Schwefelsäure?",
+     "Womit konkurriert die Eliminierung?",
+     "Was begünstigt die Eliminierung?"
+    ],
+    "steps": [
+     "Erkenne die abspaltbaren Gruppen.",
+     "Prüfe die Nachbarstellung.",
+     "Formuliere die Doppelbindung.",
+     "Nenne die Reaktionsbedingungen."
+    ],
+    "answers": [
+     "eine Doppelbindung",
+     "Wasser",
+     "Ethen",
+     "mit der Substitution",
+     "hohe Temperaturen"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l23": {
+   "de": {
+    "title": "Veresterung und Esterhydrolyse",
+    "theory": "Die Veresterung ist eine Kondensation: Das O-Atom des Alkohols greift nukleophil am Carbonyl-C der protonierten Carbonsäure an, Wasser wird abgespalten. Säuren katalysieren den Vorgang. Die Rückreaktion, die Esterhydrolyse, liefert wieder Säure und Alkohol. Mit Laugen verläuft die Hydrolyse vollständig, weil das Carboxylat-Anion nicht mehr zurückreagiert (Verseifung).",
+    "sample": "Markiert man den Sauerstoff des Alkohols mit dem Isotop ¹⁸O, findet man ihn im Ester, nicht im Wasser (eigenes Beispiel).",
+    "worked": "Das zeigt, dass die OH-Gruppe aus der Säure stammt. Der Alkohol liefert nur sein H-Atom zum Wasser.",
+    "exercises": [
+     "Formuliere den Mechanismus der säurekatalysierten Veresterung.",
+     "Warum ist die alkalische Esterhydrolyse vollständig?",
+     "Was beweist das Isotopenexperiment?",
+     "Wie kann man die Esterausbeute erhöhen?",
+     "Formuliere die Verseifung von Ethylacetat."
+    ],
+    "test": [
+     "Was wird bei der Veresterung abgespalten?",
+     "Was katalysiert die Veresterung?",
+     "Wie heißt die Rückreaktion?",
+     "Woher stammt die OH-Gruppe im abgespaltenen Wasser?",
+     "Warum verläuft die Verseifung vollständig?"
+    ],
+    "steps": [
+     "Protoniere die Carbonsäure.",
+     "Formuliere den nukleophilen Angriff des Alkohols.",
+     "Danach: Spalte Wasser ab.",
+     "Deprotoniere zum Ester."
+    ],
+    "answers": [
+     "Wasser",
+     "Säuren",
+     "Esterhydrolyse",
+     "aus der Carbonsäure",
+     "das Carboxylat reagiert nicht zurück"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l24": {
+   "de": {
+    "title": "Benzol und das Mesomeriemodell",
+    "theory": "Benzol C₆H₆ ist ein ringförmiges Molekül aus sechs Kohlenstoffatomen. Kekulé schlug abwechselnde Einfach- und Doppelbindungen vor, doch alle Bindungen sind gleich lang (139 pm) und Benzol entfärbt Bromwasser nicht. Erklärung: Die sechs π-Elektronen sind über den ganzen Ring delokalisiert. Man beschreibt das mit mesomeren Grenzformeln oder einem Kreis im Sechseck.",
+    "sample": "Die Hydrierung von Cyclohexen setzt 120 kJ/mol frei, die von Benzol nur 208 kJ/mol statt erwarteter 360 kJ/mol (eigenes Beispiel).",
+    "worked": "Benzol ist um etwa 150 kJ/mol energieärmer als ein hypothetisches Cyclohexatrien. Diese Mesomerieenergie erklärt seine Stabilität.",
+    "exercises": [
+     "Zeichne die beiden Kekulé-Grenzformeln von Benzol.",
+     "Berechne die Mesomerieenergie aus Hydrierungsenthalpien.",
+     "Warum entfärbt Benzol Bromwasser nicht?",
+     "Was bedeutet Delokalisierung?",
+     "Warum ist Benzol gesundheitsschädlich?"
+    ],
+    "test": [
+     "Welche Summenformel hat Benzol?",
+     "Wie lang sind die C–C-Bindungen im Benzol?",
+     "Wie viele π-Elektronen sind delokalisiert?",
+     "Wie groß ist die Mesomerieenergie etwa?",
+     "Wer schlug die Ringformel mit Doppelbindungen vor?"
+    ],
+    "steps": [
+     "Zeichne die Grenzformeln.",
+     "Vergleiche Bindungslängen.",
+     "Vergleiche die Hydrierungsenthalpien.",
+     "Erkläre die Stabilität mit Delokalisierung."
+    ],
+    "answers": [
+     "C₆H₆",
+     "139 pm, alle gleich",
+     "sechs",
+     "etwa 150 kJ/mol",
+     "Kekulé"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l25": {
+   "de": {
+    "title": "Aromatizität und Hückel-Regel",
+    "theory": "Aromatisch ist ein Molekül, wenn es ringförmig, planar und vollständig konjugiert ist und (4n + 2) π-Elektronen enthält (Hückel-Regel), also 2, 6, 10 und so weiter. Benzol (6), Naphthalin (10) und Pyridin sind aromatisch; Cyclobutadien mit 4 π-Elektronen ist es nicht. Aromaten kommen in Arzneimitteln, Farbstoffen, Kunststoffen und Biomolekülen wie DNA-Basen vor.",
+    "sample": "Pyridin ist ein Sechsring mit einem Stickstoffatom (eigenes Beispiel).",
+    "worked": "Es ist planar und hat sechs delokalisierte π-Elektronen, das freie Elektronenpaar am Stickstoff gehört nicht dazu. Pyridin ist aromatisch.",
+    "exercises": [
+     "Prüfe Naphthalin auf Aromatizität.",
+     "Warum ist Cyclooctatetraen nicht aromatisch?",
+     "Nenne aromatische Biomoleküle.",
+     "Zeichne Phenol und Toluol.",
+     "Prüfe das Cyclopentadienyl-Anion mit der Hückel-Regel."
+    ],
+    "test": [
+     "Wie lautet die Hückel-Regel?",
+     "Welche Voraussetzungen muss ein aromatischer Ring erfüllen?",
+     "Ist Cyclobutadien aromatisch?",
+     "Wie viele π-Elektronen hat Naphthalin?",
+     "Ist Pyridin aromatisch?"
+    ],
+    "steps": [
+     "Prüfe, ob der Ring planar ist.",
+     "Prüfe die durchgehende Konjugation.",
+     "Zähle die π-Elektronen.",
+     "Wende die Hückel-Regel an."
+    ],
+    "answers": [
+     "(4n + 2) π-Elektronen",
+     "ringförmig, planar, konjugiert",
+     "nein",
+     "zehn",
+     "ja"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l26": {
+   "de": {
+    "title": "Elektrophile aromatische Substitution",
+    "theory": "Aromaten reagieren bevorzugt durch Substitution, weil dabei das aromatische System erhalten bleibt. Bei der Bromierung von Benzol polarisiert ein Katalysator wie FeBr₃ das Brommolekül. Das Elektrophil Br⁺ greift den Ring an, es bildet sich ein mesomeriestabilisierter σ-Komplex; durch Abspaltung eines Protons entsteht wieder ein Aromat, Brombenzol. Ähnlich verlaufen Nitrierung und Sulfonierung.",
+    "sample": "Benzol reagiert mit Brom nur in Gegenwart von Eisen(III)-bromid (eigenes Beispiel).",
+    "worked": "Ohne Katalysator ist Brom kein ausreichend starkes Elektrophil. FeBr₃ erzeugt Br⁺, das den stabilen Ring angreifen kann.",
+    "exercises": [
+     "Formuliere den Mechanismus der Bromierung von Benzol.",
+     "Warum findet keine Addition statt?",
+     "Formuliere die Bildung des Nitronium-Ions bei der Nitrierung.",
+     "Zeichne die Grenzformeln des σ-Komplexes.",
+     "Vergleiche die Reaktion von Benzol und Cyclohexen mit Brom."
+    ],
+    "test": [
+     "Warum reagieren Aromaten durch Substitution?",
+     "Welche Rolle spielt FeBr₃?",
+     "Welches Zwischenprodukt tritt auf?",
+     "Was entsteht bei der Bromierung von Benzol?",
+     "Welches Elektrophil wirkt bei der Nitrierung?"
+    ],
+    "steps": [
+     "Erzeuge das Elektrophil.",
+     "Formuliere den Angriff auf den Ring.",
+     "Formuliere den σ-Komplex.",
+     "Spalte das Proton ab."
+    ],
+    "answers": [
+     "das aromatische System bleibt erhalten",
+     "es polarisiert das Brommolekül",
+     "ein σ-Komplex",
+     "Brombenzol",
+     "das Nitronium-Ion NO₂⁺"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l27": {
+   "de": {
+    "title": "Licht und Farbe",
+    "theory": "Weißes Licht enthält alle Wellenlängen von etwa 400 bis 750 nm. Ein Stoff erscheint farbig, wenn er einen Teil des sichtbaren Lichts absorbiert; wir sehen die Komplementärfarbe. Absorbiert ein Stoff Licht um 450 nm (blau), erscheint er gelb-orange. Ein Absorptionsspektrum zeigt, welche Wellenlängen wie stark absorbiert werden.",
+    "sample": "Eine Lösung absorbiert am stärksten bei 520 nm (grün) (eigenes Beispiel).",
+    "worked": "Sie erscheint in der Komplementärfarbe Purpur. Am Farbkreis liegt Purpur gegenüber Grün.",
+    "exercises": [
+     "Bestimme die Farbe eines Stoffes mit Absorption bei 600 nm.",
+     "Erkläre den Farbkreis.",
+     "Nimm ein Absorptionsspektrum einer Farbstofflösung auf.",
+     "Warum erscheint Chlorophyll grün?",
+     "Was ist der Unterschied zwischen additiver und subtraktiver Farbmischung?"
+    ],
+    "test": [
+     "Welchen Wellenlängenbereich umfasst sichtbares Licht?",
+     "Wann erscheint ein Stoff farbig?",
+     "Welche Farbe sieht man bei Absorption von Blau?",
+     "Was zeigt ein Absorptionsspektrum?",
+     "Welche Farbe hat die Lösung aus dem Beispiel?"
+    ],
+    "steps": [
+     "Bestimme das Absorptionsmaximum.",
+     "Ordne die absorbierte Farbe zu.",
+     "Suche die Komplementärfarbe.",
+     "Benenne die wahrgenommene Farbe."
+    ],
+    "answers": [
+     "etwa 400 bis 750 nm",
+     "wenn er einen Teil des Lichts absorbiert",
+     "Gelb-Orange",
+     "welche Wellenlängen absorbiert werden",
+     "Purpur"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l28": {
+   "de": {
+    "title": "Farbigkeit und Molekülstruktur",
+    "theory": "Organische Farbstoffe besitzen ausgedehnte konjugierte π-Elektronensysteme (Chromophore). Je länger das konjugierte System, desto kleiner ist der Energieabstand zwischen den Elektronenzuständen und desto langwelliger das absorbierte Licht. Elektronenschiebende (Auxochrome wie –NH₂, –OH) und elektronenziehende Gruppen (Antiauxochrome wie –NO₂) an den Enden verstärken diesen Effekt.",
+    "sample": "β-Carotin besitzt elf konjugierte Doppelbindungen (eigenes Beispiel).",
+    "worked": "Es absorbiert blaues Licht bei etwa 450 nm und erscheint orange. Kurze Polyene mit zwei Doppelbindungen sind farblos.",
+    "exercises": [
+     "Erkläre mit dem Elektronengasmodell die Farbe von Polyenen.",
+     "Was sind Chromophore und Auxochrome?",
+     "Warum ist Benzol farblos, β-Carotin aber orange?",
+     "Welche Wirkung hat eine zusätzliche Aminogruppe?",
+     "Berechne die Energie eines Photons bei 450 nm."
+    ],
+    "test": [
+     "Was ist ein Chromophor?",
+     "Wie wirkt eine Verlängerung des konjugierten Systems?",
+     "Was sind Auxochrome?",
+     "Wie viele konjugierte Doppelbindungen hat β-Carotin?",
+     "Welche Farbe hat β-Carotin?"
+    ],
+    "steps": [
+     "Bestimme das konjugierte System.",
+     "Suche Auxochrome und Antiauxochrome.",
+     "Schätze die Absorption ab.",
+     "Zum Schluss: Leite die Farbe ab."
+    ],
+    "answers": [
+     "ein konjugiertes π-System, das Licht absorbiert",
+     "das Absorptionsmaximum wird langwelliger",
+     "elektronenschiebende Gruppen",
+     "elf",
+     "orange"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l29": {
+   "de": {
+    "title": "Disaccharide und Polysaccharide",
+    "theory": "Zwei Monosaccharide verbinden sich unter Wasserabspaltung über eine glykosidische Bindung zu Disacchariden: Maltose (zwei Glucose, α-1,4), Saccharose (Glucose und Fructose) und Lactose. Polysaccharide sind Makromoleküle: Stärke aus Amylose und Amylopektin dient als Speicher, Cellulose mit β-1,4-Bindungen bildet Pflanzenfasern. Stärke weist man mit Iod-Kaliumiodid nach (blauviolett).",
+    "sample": "Saccharose ist Fehling-negativ, Maltose Fehling-positiv (eigenes Beispiel).",
+    "worked": "In Saccharose sind beide reduzierenden Gruppen an der glykosidischen Bindung beteiligt, der Ring kann sich nicht öffnen. Maltose hat ein freies halbacetalisches C-Atom.",
+    "exercises": [
+     "Zeichne Maltose mit der α-1,4-glykosidischen Bindung.",
+     "Warum kann der Mensch Cellulose nicht verdauen?",
+     "Weise Stärke in einer Kartoffel nach.",
+     "Vergleiche Amylose und Amylopektin.",
+     "Erkläre, warum Saccharose nicht reduzierend wirkt."
+    ],
+    "test": [
+     "Wie heißt die Bindung zwischen Monosacchariden?",
+     "Aus welchen Bausteinen besteht Saccharose?",
+     "Welche Bindung liegt in Cellulose vor?",
+     "Womit weist man Stärke nach?",
+     "Welches Disaccharid ist Fehling-negativ?"
+    ],
+    "steps": [
+     "Bestimme die Bausteine.",
+     "Bestimme die Art der glykosidischen Bindung.",
+     "Prüfe auf freie reduzierende Gruppen.",
+     "Leite Eigenschaften ab."
+    ],
+    "answers": [
+     "glykosidische Bindung",
+     "Glucose und Fructose",
+     "β-1,4-glykosidische Bindungen",
+     "mit Iod-Kaliumiodid",
+     "Saccharose"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l30": {
+   "de": {
+    "title": "Aminosäuren",
+    "theory": "Aminosäuren tragen eine Amino- und eine Carboxygruppe am selben C-Atom (α-Aminosäuren). Proteine bestehen aus 20 proteinogenen Aminosäuren, die sich in ihrem Rest unterscheiden. In Wasser liegen sie als Zwitterionen vor; am isoelektrischen Punkt ist die Nettoladung null. In saurer Lösung sind sie positiv, in alkalischer negativ geladen. Bis auf Glycin sind sie chiral; in Proteinen kommen L-Aminosäuren vor.",
+    "sample": "Alanin wird in einer Elektrophorese bei pH 2 untersucht (eigenes Beispiel).",
+    "worked": "Bei pH 2 liegt Alanin als Kation vor und wandert zur Kathode. Am isoelektrischen Punkt (pH 6,0) würde es nicht wandern.",
+    "exercises": [
+     "Zeichne Alanin als Zwitterion.",
+     "Formuliere die Ladungszustände von Glycin bei pH 1, 6 und 12.",
+     "Warum ist Glycin nicht chiral?",
+     "Trenne Aminosäuren durch Elektrophorese.",
+     "Was sind essenzielle Aminosäuren?"
+    ],
+    "test": [
+     "Welche funktionellen Gruppen besitzen Aminosäuren?",
+     "Wie viele proteinogene Aminosäuren gibt es?",
+     "Was ist ein Zwitterion?",
+     "Was gilt am isoelektrischen Punkt?",
+     "Welche Aminosäure ist nicht chiral?"
+    ],
+    "steps": [
+     "Zeichne die Aminosäure.",
+     "Bestimme den pH-Wert der Umgebung.",
+     "Bestimme den Ladungszustand.",
+     "Leite das Verhalten im elektrischen Feld ab."
+    ],
+    "answers": [
+     "Amino- und Carboxygruppe",
+     "20",
+     "ein Molekül mit positiver und negativer Ladung",
+     "die Nettoladung ist null",
+     "Glycin"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l31": {
+   "de": {
+    "title": "Peptidbindung und Proteinstruktur",
+    "theory": "Aminosäuren verknüpfen sich unter Wasserabspaltung über Peptidbindungen –CO–NH– zu Peptiden und Proteinen. Die Peptidbindung ist durch Mesomerie planar. Die Primärstruktur ist die Aminosäuresequenz, die Sekundärstruktur entsteht durch Wasserstoffbrücken (α-Helix, β-Faltblatt), die Tertiärstruktur durch Wechselwirkungen der Reste (Disulfidbrücken, Ionenbindungen, Van-der-Waals), die Quartärstruktur durch Zusammenlagerung mehrerer Ketten.",
+    "sample": "Ein Ei wird gekocht und das Eiweiß wird fest und weiß (eigenes Beispiel).",
+    "worked": "Die Hitze zerstört Sekundär- und Tertiärstruktur der Proteine: Sie denaturieren. Die Primärstruktur bleibt erhalten.",
+    "exercises": [
+     "Formuliere die Bildung des Dipeptids Gly-Ala.",
+     "Warum ist die Peptidbindung planar?",
+     "Beschreibe die vier Strukturebenen am Beispiel Hämoglobin.",
+     "Weise Proteine mit der Biuretreaktion nach.",
+     "Welche Faktoren denaturieren Proteine?"
+    ],
+    "test": [
+     "Wie heißt die Bindung zwischen Aminosäuren?",
+     "Was ist die Primärstruktur?",
+     "Welche Bindungen stabilisieren die Sekundärstruktur?",
+     "Was passiert beim Kochen eines Eis?",
+     "Was ist die Quartärstruktur?"
+    ],
+    "steps": [
+     "Verknüpfe die Aminosäuren.",
+     "Bestimme die Strukturebene.",
+     "Nenne die stabilisierenden Wechselwirkungen.",
+     "Erkläre die Wirkung von Denaturierung."
+    ],
+    "answers": [
+     "Peptidbindung",
+     "die Aminosäuresequenz",
+     "Wasserstoffbrücken",
+     "die Proteine denaturieren",
+     "die Zusammenlagerung mehrerer Ketten"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l32": {
+   "de": {
+    "title": "Chiralität und optische Aktivität",
+    "theory": "Moleküle mit einem asymmetrischen C-Atom (vier verschiedene Substituenten) sind chiral: Sie verhalten sich zueinander wie Bild und Spiegelbild (Enantiomere). Enantiomere drehen die Ebene linear polarisierten Lichts um den gleichen Betrag in entgegengesetzte Richtungen. In Lebewesen wirken sie oft unterschiedlich, weil Enzyme und Rezeptoren selbst chiral sind; das ist für Arzneimittel wichtig.",
+    "sample": "Milchsäure besitzt ein asymmetrisches C-Atom (eigenes Beispiel).",
+    "worked": "Es gibt L- und D-Milchsäure. Im Muskel entsteht L-Milchsäure, ein Gemisch beider Formen dreht das Licht nicht (Racemat).",
+    "exercises": [
+     "Markiere asymmetrische C-Atome in Glucose.",
+     "Zeichne die Enantiomere der Milchsäure in Fischer-Projektion.",
+     "Erkläre, warum ein Racemat optisch inaktiv ist.",
+     "Wie funktioniert ein Polarimeter?",
+     "Warum ist Chiralität bei Arzneimitteln wichtig?"
+    ],
+    "test": [
+     "Wann ist ein C-Atom asymmetrisch?",
+     "Was sind Enantiomere?",
+     "Wie wirken Enantiomere auf polarisiertes Licht?",
+     "Was ist ein Racemat?",
+     "Welche Form der Milchsäure entsteht im Muskel?"
+    ],
+    "steps": [
+     "Suche C-Atome mit vier verschiedenen Substituenten.",
+     "Zeichne die Spiegelbilder.",
+     "Bestimme die Konfiguration.",
+     "Beurteile die optische Aktivität."
+    ],
+    "answers": [
+     "wenn es vier verschiedene Substituenten trägt",
+     "Bild- und Spiegelbildmoleküle",
+     "sie drehen in entgegengesetzte Richtungen",
+     "ein 1:1-Gemisch der Enantiomere",
+     "L-Milchsäure"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l33": {
+   "de": {
+    "title": "Fotometrie und Lambert-Beer-Gesetz",
+    "theory": "Mit einem Fotometer misst man, wie viel Licht einer bestimmten Wellenlänge eine Lösung absorbiert. Die Extinktion E ist proportional zur Konzentration c und zur Schichtdicke d: E = ε · c · d (Lambert-Beer-Gesetz), ε ist der stoffspezifische Extinktionskoeffizient. Mit einer Kalibriergeraden aus Lösungen bekannter Konzentration bestimmt man unbekannte Konzentrationen.",
+    "sample": "Eine Farbstofflösung zeigt E = 0,45; die Kalibriergerade hat die Steigung 0,9 L/mmol (eigenes Beispiel).",
+    "worked": "c = 0,45 : 0,9 L/mmol = 0,5 mmol/L. Die Messung erfolgt beim Absorptionsmaximum.",
+    "exercises": [
+     "Erstelle eine Kalibriergerade aus fünf Messwerten.",
+     "Berechne c bei E = 0,3, ε = 15000 L/(mol·cm), d = 1 cm.",
+     "Warum misst man beim Absorptionsmaximum?",
+     "Bestimme den Farbstoffgehalt eines Getränks.",
+     "Wo gilt das Lambert-Beer-Gesetz nicht mehr?"
+    ],
+    "test": [
+     "Was misst ein Fotometer?",
+     "Wie lautet das Lambert-Beer-Gesetz?",
+     "Was ist ε?",
+     "Welche Konzentration ergibt sich im Beispiel?",
+     "Wozu dient eine Kalibriergerade?"
+    ],
+    "steps": [
+     "Wähle die Messwellenlänge.",
+     "Erstelle die Kalibriergerade.",
+     "Miss die Extinktion der Probe.",
+     "Berechne die Konzentration."
+    ],
+    "answers": [
+     "die Lichtabsorption einer Lösung",
+     "E = ε · c · d",
+     "der Extinktionskoeffizient",
+     "0,5 mmol/L",
+     "zur Bestimmung unbekannter Konzentrationen"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l34": {
+   "de": {
+    "title": "Chromatografische Verfahren",
+    "theory": "Bei der Chromatografie verteilen sich Stoffe unterschiedlich zwischen einer stationären und einer mobilen Phase und wandern deshalb verschieden schnell. In der Dünnschichtchromatografie bestimmt man den Rf-Wert = Laufstrecke des Stoffes : Laufstrecke des Laufmittels. Die Gaschromatografie trennt flüchtige Stoffe in einer Säule und identifiziert sie über die Retentionszeit.",
+    "sample": "Ein Farbstoff wandert 3,6 cm, das Laufmittel 6,0 cm (eigenes Beispiel).",
+    "worked": "Rf = 3,6 : 6,0 = 0,6. Durch Vergleich mit Referenzsubstanzen auf derselben Platte kann man den Stoff identifizieren.",
+    "exercises": [
+     "Berechne Rf-Werte aus einem Chromatogramm.",
+     "Erkläre die Trennung mit Polarität von Phasen und Stoffen.",
+     "Beschreibe den Aufbau eines Gaschromatografen.",
+     "Wie identifiziert man Stoffe im Gaschromatogramm?",
+     "Wo wird Chromatografie in der Dopinganalytik genutzt?"
+    ],
+    "test": [
+     "Worauf beruht die chromatografische Trennung?",
+     "Wie berechnet man den Rf-Wert?",
+     "Welchen Rf-Wert hat der Farbstoff im Beispiel?",
+     "Welche Stoffe trennt die Gaschromatografie?",
+     "Woran erkennt man Stoffe im Gaschromatogramm?"
+    ],
+    "steps": [
+     "Wähle stationäre und mobile Phase.",
+     "Trage die Probe und Referenzen auf.",
+     "Entwickle das Chromatogramm.",
+     "Berechne Rf-Werte und vergleiche."
+    ],
+    "answers": [
+     "auf unterschiedlicher Verteilung zwischen zwei Phasen",
+     "Laufstrecke Stoff : Laufstrecke Laufmittel",
+     "0,6",
+     "flüchtige Stoffe",
+     "an der Retentionszeit"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l35": {
+   "de": {
+    "title": "Infrarotspektroskopie",
+    "theory": "Infrarotstrahlung regt Schwingungen von Bindungen an. Jede Bindungsart absorbiert bei typischen Wellenzahlen: O–H breit um 3300 cm⁻¹, C–H um 2900 cm⁻¹, C=O stark um 1700 cm⁻¹. Ein IR-Spektrum zeigt daher, welche funktionellen Gruppen ein Molekül enthält. Der Fingerprint-Bereich unter 1500 cm⁻¹ ist für jeden Stoff charakteristisch.",
+    "sample": "Ein Spektrum zeigt eine starke Bande bei 1715 cm⁻¹, aber keine bei 3300 cm⁻¹ (eigenes Beispiel).",
+    "worked": "Die Probe enthält eine Carbonylgruppe, aber keine OH-Gruppe. Es könnte ein Keton wie Propanon sein, keine Carbonsäure.",
+    "exercises": [
+     "Ordne die Banden im IR-Spektrum von Ethanol zu.",
+     "Unterscheide Propanal und Propan-1-ol mit IR.",
+     "Warum ist die O–H-Bande breit?",
+     "Was ist der Fingerprint-Bereich?",
+     "Woran erkennt man eine Carbonsäure im IR-Spektrum?"
+    ],
+    "test": [
+     "Was regt Infrarotstrahlung an?",
+     "Wo absorbiert eine C=O-Gruppe?",
+     "Wo liegt die O–H-Bande?",
+     "Was zeigt das Spektrum im Beispiel?",
+     "Wozu dient der Fingerprint-Bereich?"
+    ],
+    "steps": [
+     "Suche die stärksten Banden.",
+     "Ordne sie Bindungen zu.",
+     "Schließe auf funktionelle Gruppen.",
+     "Vergleiche mit Referenzspektren."
+    ],
+    "answers": [
+     "Schwingungen von Bindungen",
+     "um 1700 cm⁻¹",
+     "um 3300 cm⁻¹",
+     "eine Carbonylgruppe ohne OH-Gruppe",
+     "zur Identifizierung des Stoffes"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l36": {
+   "de": {
+    "title": "Massenspektrometrie",
+    "theory": "Im Massenspektrometer werden Moleküle ionisiert, oft zerbrechen sie in Fragmente. Die Ionen werden nach ihrem Masse-Ladungs-Verhältnis m/z getrennt. Der Molekülionenpeak liefert die molare Masse, das Fragmentmuster Hinweise auf die Struktur. Isotopenmuster verraten Elemente: Chlor zeigt zwei Peaks im Abstand von 2 im Verhältnis 3 : 1, Brom 1 : 1.",
+    "sample": "Ein Spektrum zeigt Peaks bei m/z = 78 und 80 im Verhältnis 3 : 1 (eigenes Beispiel).",
+    "worked": "Das deutet auf ein Chloratom hin (³⁵Cl und ³⁷Cl). Mögliche Verbindung: 2-Chlorpropan mit M = 78 g/mol.",
+    "exercises": [
+     "Deute das Massenspektrum von Ethanol.",
+     "Woran erkennt man Brom im Massenspektrum?",
+     "Was ist der Basispeak?",
+     "Wie kombiniert man GC und MS?",
+     "Berechne m/z für das Molekülion von Propanon."
+    ],
+    "test": [
+     "Wonach trennt ein Massenspektrometer Ionen?",
+     "Was liefert der Molekülionenpeak?",
+     "Welches Isotopenmuster zeigt Chlor?",
+     "Welches Element vermutet man im Beispiel?",
+     "Was liefert das Fragmentmuster?"
+    ],
+    "steps": [
+     "Suche den Molekülionenpeak.",
+     "Prüfe Isotopenmuster.",
+     "Deute wichtige Fragmente.",
+     "Schlage eine Struktur vor."
+    ],
+    "answers": [
+     "nach m/z",
+     "die molare Masse",
+     "zwei Peaks im Verhältnis 3 : 1",
+     "Chlor",
+     "Hinweise auf die Struktur"
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l37": {
+   "de": {
+    "title": "NMR-Spektroskopie",
+    "theory": "In der Kernresonanzspektroskopie (¹H-NMR) liefern Wasserstoffkerne in einem starken Magnetfeld Signale. Die chemische Verschiebung δ zeigt die chemische Umgebung: Elektronenziehende Nachbarn verschieben zu höheren Werten. Die Fläche eines Signals ist proportional zur Zahl der H-Atome. Die Aufspaltung nach der (n + 1)-Regel verrät die Zahl benachbarter H-Atome.",
+    "sample": "Ethanol zeigt drei Signale mit dem Flächenverhältnis 3 : 2 : 1 (eigenes Beispiel).",
+    "worked": "Sie gehören zu CH₃ (Triplett), CH₂ (Quartett) und OH. So lässt sich die Struktur eindeutig bestätigen.",
+    "exercises": [
+     "Sage das ¹H-NMR-Spektrum von Propanon voraus.",
+     "Erkläre die (n + 1)-Regel am Beispiel Ethanol.",
+     "Was bedeutet chemische Verschiebung?",
+     "Unterscheide Propan-1-ol und Propan-2-ol mit NMR.",
+     "Wofür nutzt die Medizin die Kernresonanz?"
+    ],
+    "test": [
+     "Welche Kerne liefern im ¹H-NMR Signale?",
+     "Was zeigt die chemische Verschiebung?",
+     "Was gibt die Signalfläche an?",
+     "Wie spaltet ein Signal mit drei Nachbar-H auf?",
+     "Wie viele Signale zeigt Ethanol?"
+    ],
+    "steps": [
+     "Bestimme die Zahl verschiedener H-Umgebungen.",
+     "Ordne chemische Verschiebungen zu.",
+     "Werte Flächen und Aufspaltung aus.",
+     "Bestätige die Struktur."
+    ],
+    "answers": [
+     "Wasserstoffkerne",
+     "die chemische Umgebung",
+     "die Zahl der H-Atome",
+     "in ein Quartett",
+     "drei"
+    ]
+   }
+  }
+ }
+}

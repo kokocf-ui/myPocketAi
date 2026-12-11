@@ -8,7 +8,8 @@ const html=await(await app.fetch(new Request('https://account-ui.test/'))).text(
 for(const id of ['pocketAccountOpen','pocketAccountDialog','pocketAccountEmail','pocketAccountName','pocketAccountDob','pocketAccountBirthdayNotify','pocketAccountSex','pocketAccountSave']){
  assert.ok(html.includes('id="'+id+'"'),'Missing account control '+id);
 }
-assert.ok(html.includes('Versiunea interfeței 1.0.196'),'Settings shows the current interface revision');
+const interfaceVersion=readFileSync('index.js','utf8').match(/version: "(1\.0\.\d+)"/)[1];
+assert.ok(html.includes('Versiunea interfeței '+interfaceVersion),'Settings shows the current interface revision ('+interfaceVersion+')');
 assert.ok(html.includes('id="pocketNativeVersion"'),'Settings reserves a separate row for the installed APK version');
 assert.ok(html.includes('Cont</button>'),'Account entry is visibly labeled');
 assert.ok(!html.includes('id="pocketAccountAge"'),'Age must not be shown in the account');

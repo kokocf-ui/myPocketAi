@@ -8,6 +8,8 @@ import {astronomyUniversityYears} from './astronomy_university_courses.mjs';
 import {scienceGradeTopicPlan} from './science_grade_progression.mjs';
 import {PHYSICS_TOPICS} from './physics_curriculum.mjs';
 import {PHYSICS_NOT_OFFERED_LOWER_YEARS} from './physics_europe_frameworks.mjs';
+import {worldwideSchoolYears} from './education_worldwide_paths.mjs';
+import {EDUCATION_TEACHING_YEARS_SCRIPT} from './education_teaching_years.mjs';
 
 const html=await(await app.fetch(new Request('https://science-year-layout.test/'))).text();
 const script=html.match(/<script>([\s\S]*?)<\/script>/)?.[1];
@@ -52,6 +54,19 @@ assert.ok(uk[0].ids.includes('Y7'),'England lower secondary uses country-specifi
 assert.ok(uk[1].ids.includes('Y10'),'England upper-secondary years are not Romanian grade numbers');
 assert.deepEqual(uk[2].ids,['univ-1','univ-2','univ-3'],'England example BSc has three actual academic years');
 assert.equal(new Set(uk.flatMap(x=>x.ids)).size,uk.flatMap(x=>x.ids).length,'no duplicate years');
+// Austria: the year cards come from the worldwide Schulstufen scheme filtered by
+// the verified teaching years, so this case uses the real path, not the stub.
+const austrian=vm.createContext({EDUCATION_SCHOOL_YEARS_DATA:EDUCATION_SCHOOL_YEARS,
+ worldwideSchoolYears,scienceGradeTopicPlan,PHYSICS_TOPIC_DATA:PHYSICS_TOPICS,
+ scienceJourney:{subject:'chemistry',universityRoute:null},educationCountrySelection:{code:'AT'}});
+vm.runInContext(EDUCATION_TEACHING_YEARS_SCRIPT,austrian);
+vm.runInContext(EDUCATION_COUNTRY_UI_SCRIPT.slice(first,last),austrian);
+vm.runInContext(script.slice(start,end),austrian);
+const austriaChem=JSON.parse(vm.runInContext(
+ "JSON.stringify(scienceYearGroups().map(g=>({stage:g.schoolStage,ids:g.years.map(y=>String(y.id))})))",austrian));
+assert.deepEqual(austriaChem.slice(0,2).map(x=>x.ids),[['8'],['11','12']],
+ 'Austrian Chemistry only where the Stundentafel provides it (4. Klasse, 7./8. Klasse)');
+assert.ok(austriaChem.every(x=>x.stage!=='primary'),'Austria has no standalone Chemistry in primary school');
 fn.country.code='AD';fn.journey.subject='physics';
 const advisory=groups();
 assert.deepEqual(advisory.slice(0,2).map(x=>x.ids.length),[4,4],
