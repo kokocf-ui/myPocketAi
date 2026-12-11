@@ -51,7 +51,10 @@ assert.ok(schoolYears>=300&&schoolCards>=800&&labs>=300,
 let universityPrograms=0,universityCourses=0;
 for(const country of EDUCATION_EUROPE_COUNTRIES){
  const routes=astronomyUniversityRoutes(country);
- assert.deepEqual([...routes.map(x=>x.years)].sort(),[3,4]);
+ // Austria publishes one astronomy bachelor (Vienna, 6 semesters / 180 ECTS);
+ // the advisory 3+4 pair applies to every other jurisdiction.
+ assert.deepEqual([...routes.map(x=>x.years)].sort(),country==='AT'?[3]:[3,4],
+  country==='AT'?'AT keeps the documented three-year Astronomy BSc':'Europe-wide 3/4-year comparison');
  assert.ok(astronomyUniversityRoute(country).years>=3);
  for(const route of routes){
   const years=astronomyUniversityYears(country,route.id);
