@@ -3,6 +3,17 @@
 Acest fișier se completează la fiecare lucrare finalizată. Intrările sunt istorice, nu înlocuiesc verificarea GitHub și a ramurii active la începutul lucrării. Procedura este în `AGENTS.md`. Un APK cu versionCode mai mare poate totuși conține surse mai vechi: comparați și commiturile, nu numai numărul versiunii.
 
 
+
+## 2026-12-11 — Backend v231 PUBLICAT (contract JSON de eroare + extractor mărginit)
+
+- **Acord explicit utilizator:** „Ai acordul meu pentru publicarea backend-ului, și dacă este necesar și apk nou”.
+- **Ramură/sursă:** `arena/2d0d46ca-mypocketai`; cod `189e2f4` (API v231) → `2face78` (scripturi live fără pin de versiune). Bază sesiune `a365e944`. Fără merge în `main`, fără deploy de frontend.
+- **Deploy:** `deploy-cloudflare.yml`, `workflow_dispatch`, `approve_live_quota=true`, `backend_only=true` → run **48758683067**; pasul **„Deploy backend” SUCCESS**. Run-ul apare roșu **numai** din două probe live: `smoke_mixed_progress_protocol.mjs` și `smoke_digitransit_worker_live.mjs` fixau `version==='v209'` (moștenite din PR #608, niciodată verzi din 10.12) — nu o regresie de serviciu. Corectat în `2face78` (verifică forma `^v\d{3,4}$`), plus același pin în `scripts/diagnose_manufacture_live.mjs`.
+- **Verificare live fără republicare:** run **48759291750** (`verify_only=true`, `backend_only=true`, `approve_live_quota=true`) — **SUCCESS**, toate probele verzi: traducere same-origin + Eva catalană; protocol mixed progresiv prin frontendul existent (răspuns 200 `application/x-ndjson`, eveniment `started` + `result` 400, zero evenimente `progress`, versiune raportată de backend în formă nouă); ruta legacy `/api/communication` răspunde 410 `communication_moved_to_oracle`; corecții Eva/vreme/locație; transport public Finlanda + Estonia prin Digitransit. Deoarece pasul de deploy a fost sărit în acest run, probele au lovit backendul deja publicat — deci **v231 este live și răspunde JSON**.
+- **APK:** NU este necesar unul nou. `education-test-48756489427` (versionCode 502017, UI 1.0.200) conține deja clientul nou, iar schimbarea de azi este exclusiv pe server. Dacă se cere totuși un build nou, se refolosește `build-android-apk.yml` pe ramură.
+- **Stare separată:** cod = pe ramură (nemerged); **backend = v231 LIVE**; frontend web = **nepublicat** (browserul vede clientul vechi, fără normalizarea proxy și fără butonul „Reîncearcă” — APK-ul de test nu este afectat, servește pagina din el); APK = 502017/1.0.200 publicat ca prerelease.
+- **Limite:** cele cinci cereri din capturi nu au fost re-verificate de aici cu furnizori reali (sandbox fără acces la domeniul Workerului; `live-poi-diagnostic.yml` scrie doar în log, care nu este lizibil din spațiul de lucru). Verificarea reală rămâne pe telefon. Dacă o căutare mai eșuează, `error_code` + `diagnostic_id` din mesaj indică intrarea din logul Workerului; `backend_non_json_response` ar însemna terminare la nivel de platformă (limită de resurse), nu excepție de cod.
+- **Următorul pas:** test pe telefon al farmacii/fast-food/muzee/imobiliare/auto cu APK 502017; dacă e curat, se poate cere merge în `main` pentru frontend (buton Reîncearcă și pentru utilizatorii din browser).
 ## 2026-12-11 — APK de test SEMNAT (release) 502017 / UI 1.0.200 pentru verificarea pe telefon
 
 - **Cerere utilizator:** „Aș vrea să testez aplicația după modificări, aș vrea un APK nou, dar nu debug, întotdeauna release signed.”
