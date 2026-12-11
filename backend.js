@@ -9554,7 +9554,8 @@ async function handleBackendRequest(request, env, runtime={}) {
       // keeps meaning "checked advert"). Only a search that produced nothing at
       // all gets this section — rejected or half-known offers stay in their own
       // separated views above.
-      const nothingAtAll=!rows.length&&!assessedProperties.uncertain.length&&!assessedProperties.rejected.length;
+      // Commerce (non-property) leads have no property assessment at all.
+      const nothingAtAll=Boolean(propertySearch)&&!rows.length&&!assessedProperties.uncertain.length&&!assessedProperties.rejected.length;
       const discoveryLinks=propertySearch&&nothingAtAll?propertyDiscoveryLinks(originalMessage,webSources):[];
       const discoveryReply=discoveryLinks.length?propertyDiscoveryReply(discoveryLinks,lang):'';
       const candidateRows=propertySearch&&candidateReply?assessedProperties.uncertain.filter(c=>c.reasons.length&&c.reasons.every(r=>['bedrooms','price','currency','period'].includes(r))).slice(0,5).map(c=>c.row):[];
