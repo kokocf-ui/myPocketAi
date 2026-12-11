@@ -416,3 +416,24 @@ def uni_chem_meta(n,semesters,modules):
       'Lehrveranstaltung und keine amtliche Jahresprüfung; Wahlbereich und Erweiterungscurricula sind nicht als '
       'Pflichtmodule dargestellt; eigene ergänzende Materialien, unabhängige fachliche Prüfung ausständig',
      labels=uni_chem_labels(n))
+
+UNI_BIO_SRC='https://senat.univie.ac.at/fileadmin/user_upload/senat/Curricularkommission/Bachelorstudien/BA_Biologie_Version2015.pdf'
+
+def uni_bio_labels(n):
+    return ['Eigene Übungsaktivität · Österreich · Biologie · Universität Wien · Bachelor, '+str(n)+'. Studienjahr',
+     'Wir lernen','Eigenes Beispiel','Erklärung','Übungen','Teste dich',
+     'Eigene ergänzende Übungen nach dem Curriculum (Version 2015, Stand Juli 2021), keine offizielle Modulprüfung, kein Skriptum- oder Vorlesungstext.',
+     'Wenn Sie es nicht verstanden haben: Schritt für Schritt','Lösungen (erst nachschauen, wenn Sie fertig sind)']
+
+def uni_bio_meta(n,modules):
+    return dict(subject='biology',country='AT',lang='de',stage='advanced',grade='uni-ba-'+str(n),source=UNI_BIO_SRC,
+     sourceTitle='Universität Wien, Bachelorstudium Biologie (Studienkennzahl UA 033 630), Curriculum Version 2015, '
+      'Stand Juli 2021, Mitteilungsblatt vom 26. Juni 2015, 28. Stück, Nr. 198, mit Änderungen bis 25. Juni 2021; '
+      '180 ECTS, sechs Semester, Aufnahmeverfahren vor der Zulassung (1.030 Studienplätze), durchschnittliche '
+      'Studiendauer 8,4 Semester (Datenstand Dezember 2024). Aufbau: StEOP 16 ECTS (BIO 1, BIO 2), '
+      'Pflichtmodulgruppe 44 ECTS (BIO 3–BIO 10), alternative Pflichtmodulgruppe 120 ECTS mit einem von sieben '
+      'Schwerpunkten, darin biologische Wahlfächer 10, Bachelorarbeit 10 und wissenschaftliche '
+      'Zusatzqualifikationen 15 ECTS. '+str(n)+'. Studienjahr: '+modules+
+      '. Die Gruppierung folgt Voraussetzungen und Modulreihenfolge, ist also didaktisch und keine amtliche '
+      'Semesterzuordnung; eigene ergänzende Materialien, unabhängige fachliche Prüfung ausständig',
+     labels=uni_bio_labels(n))

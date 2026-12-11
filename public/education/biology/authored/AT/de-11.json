@@ -1,0 +1,1141 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "AT",
+ "stage": "medium",
+ "grade": "11",
+ "version": "476feeba8564968c45c48675f1a9a531d53c62de4a13c55c842e194d97b38ebf",
+ "source": "https://www.veritas.at/bioatschool-7-neu-lehrplan-2018-978-3-7101-4266-6",
+ "sourceTitle": "bio@school 7 (Veritas), SBN 210.039, ISBN 978-3-7101-4266-6; AHS-Oberstufe 7. Klasse = 11. Schulstufe, Lehrplan 2018. Approbation: laut Verlag approbiert für AHS-Oberstufe, Biologie und Umweltkunde, 11. Schulstufe; Lehrwerk für den Lehrplan 2018. Eigene ergänzende Erklärungen aus dem eigenen Bestand, nach österreichischer Themenfolge ausgewählt und gruppiert; keine Texte oder Aufgaben aus dem Schulbuch, keine vollständige Buchabdeckung, keine unabhängige Fachbegutachtung. Stundentafel: Biologie ist im Gymnasium in der 5., 6. und 8. Klasse mit je zwei Wochenstunden verpflichtend, in der 7. Klasse dagegen nicht; im Realgymnasium wird sie in allen vier Oberstufenklassen unterrichtet. Schulautonome Stundentafeln und andere Schulformen können abweichen; ein Anspruch auf Biologieunterricht in jeder Oberstufenklasse wird nicht behauptet.",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Österreich · Biologie · 11. Schulstufe",
+  "Wir lernen",
+  "Eigenes Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Originale ergänzende Übungen zu Lehrbuchthemen; keine offiziellen Prüfungsaufgaben und kein Ersatz für das Schulbuch oder die Experimente unter Aufsicht.",
+  "Wenn Sie es nicht verstanden haben: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn Sie fertig sind)"
+ ],
+ "units": [
+  {
+   "title": "Sinne und Wahrnehmung",
+   "keys": [
+    "eu-year-at-medium-11-l01",
+    "eu-year-at-medium-11-l02",
+    "eu-year-at-medium-11-l03",
+    "eu-year-at-medium-11-l04",
+    "eu-year-at-medium-11-l05"
+   ]
+  },
+  {
+   "title": "Bau und Funktion des Nervensystems",
+   "keys": [
+    "eu-year-at-medium-11-l06",
+    "eu-year-at-medium-11-l07",
+    "eu-year-at-medium-11-l08",
+    "eu-year-at-medium-11-l09",
+    "eu-year-at-medium-11-l10"
+   ]
+  },
+  {
+   "title": "Hormone und Regulation",
+   "keys": [
+    "eu-year-at-medium-11-l11",
+    "eu-year-at-medium-11-l12",
+    "eu-year-at-medium-11-l13",
+    "eu-year-at-medium-11-l14",
+    "eu-year-at-medium-11-l15"
+   ]
+  },
+  {
+   "title": "Erregungsleitung und Synapsen",
+   "keys": [
+    "eu-year-at-medium-11-l16",
+    "eu-year-at-medium-11-l17",
+    "eu-year-at-medium-11-l18",
+    "eu-year-at-medium-11-l19"
+   ]
+  },
+  {
+   "title": "Gehirn, Plastizität und Methoden",
+   "keys": [
+    "eu-year-at-medium-11-l20",
+    "eu-year-at-medium-11-l21",
+    "eu-year-at-medium-11-l22",
+    "eu-year-at-medium-11-l23",
+    "eu-year-at-medium-11-l24",
+    "eu-year-at-medium-11-l25"
+   ]
+  },
+  {
+   "title": "Nerven, Gesundheit und Gesellschaft",
+   "keys": [
+    "eu-year-at-medium-11-l26",
+    "eu-year-at-medium-11-l27",
+    "eu-year-at-medium-11-l28",
+    "eu-year-at-medium-11-l29",
+    "eu-year-at-medium-11-l30"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-at-medium-11-l01": {
+   "de": {
+    "title": "Reiz, Sinneszelle, Wahrnehmung",
+    "theory": "Sinnesorgane nehmen Reize aus der Umwelt auf: Licht, Schall, Druck, Temperatur oder chemische Stoffe. Jede Sinneszelle ist auf eine Reizart spezialisiert (adäquater Reiz). Sie wandelt den Reiz in elektrische Signale um, die über Nerven zum Gehirn laufen. Erst im Gehirn entsteht die Wahrnehmung. Deshalb kann das Gehirn auch getäuscht werden, wie optische Täuschungen zeigen.",
+    "sample": "Ein Schlag auf das geschlossene Auge erzeugt Lichtblitze (eigenes Beispiel).",
+    "worked": "Die Lichtsinneszellen werden durch Druck erregt. Das Gehirn deutet jedes Signal aus dem Auge als Licht.",
+    "exercises": [
+     "Ordne fünf Sinnesorganen ihre adäquaten Reize zu.",
+     "Beschreibe den Weg vom Reiz zur Wahrnehmung.",
+     "Erkläre eine optische Täuschung.",
+     "Warum hört man mit dem Auge keine Töne?",
+     "Warum entsteht die Wahrnehmung im Gehirn?"
+    ],
+    "test": [
+     "Was ist ein adäquater Reiz?",
+     "Was macht eine Sinneszelle mit dem Reiz?",
+     "Wo entsteht die Wahrnehmung?",
+     "Warum sieht man bei Druck aufs Auge Licht?",
+     "Was zeigen optische Täuschungen?"
+    ],
+    "steps": [
+     "Zuerst: Nenne den Reiz.",
+     "Nenne das Sinnesorgan.",
+     "Beschreibe die Umwandlung.",
+     "Beschreibe die Verarbeitung im Gehirn."
+    ],
+    "answers": [
+     "die Reizart, für die eine Sinneszelle spezialisiert ist",
+     "sie wandelt ihn in elektrische Signale um",
+     "im Gehirn",
+     "das Gehirn deutet Signale aus dem Auge als Licht",
+     "dass das Gehirn getäuscht werden kann"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l02": {
+   "de": {
+    "title": "Das Auge",
+    "theory": "Licht fällt durch Hornhaut, Pupille und Linse auf die Netzhaut. Die Linse erzeugt ein verkleinertes, umgekehrtes Bild. Auf der Netzhaut liegen Stäbchen für Hell-Dunkel-Sehen und Zapfen für Farbsehen, besonders dicht im gelben Fleck. Am blinden Fleck verlässt der Sehnerv das Auge, dort gibt es keine Sinneszellen. Die Iris regelt die Pupillenweite (Adaptation), der Ziliarmuskel die Linsenwölbung (Akkommodation).",
+    "sample": "Man kommt aus der hellen Sonne in einen dunklen Raum (eigenes Beispiel).",
+    "worked": "Zuerst sieht man fast nichts. Die Pupillen erweitern sich, und die Stäbchen werden empfindlicher – nach einigen Minuten sieht man wieder.",
+    "exercises": [
+     "Beschrifte einen Querschnitt durch das Auge.",
+     "Finde deinen blinden Fleck mit einem Testbild.",
+     "Unterscheide Adaptation und Akkommodation.",
+     "Warum sieht man nachts keine Farben?",
+     "Wie korrigiert eine Brille Kurzsichtigkeit?"
+    ],
+    "test": [
+     "Wo entsteht das Bild im Auge?",
+     "Welche Sinneszellen sehen Farben?",
+     "Was ist der blinde Fleck?",
+     "Was passiert beim Betreten eines dunklen Raums?",
+     "Was regelt die Iris?"
+    ],
+    "steps": [
+     "Verfolge den Lichtweg.",
+     "Beschreibe die Bildentstehung.",
+     "Nenne die Sinneszellen.",
+     "Beschreibe die Anpassung."
+    ],
+    "answers": [
+     "auf der Netzhaut",
+     "die Zapfen",
+     "die Austrittsstelle des Sehnervs ohne Sinneszellen",
+     "die Pupillen erweitern sich",
+     "die Pupillenweite"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l03": {
+   "de": {
+    "title": "Das Ohr",
+    "theory": "Schallwellen gelangen durch den Gehörgang zum Trommelfell und versetzen es in Schwingung. Die Gehörknöchelchen Hammer, Amboss und Steigbügel verstärken die Schwingung und übertragen sie auf das ovale Fenster der Schnecke. In der flüssigkeitsgefüllten Schnecke reizen die Schwingungen Haarsinneszellen. Im Innenohr liegt auch das Gleichgewichtsorgan. Laute Musik kann Haarsinneszellen dauerhaft zerstören.",
+    "sample": "Nach einem lauten Konzert pfeift es im Ohr (eigenes Beispiel).",
+    "worked": "Die Haarsinneszellen wurden überlastet. Häufiger Lärm kann sie dauerhaft schädigen; Gehörschutz beugt vor.",
+    "exercises": [
+     "Beschrifte das Ohr in Außen-, Mittel- und Innenohr.",
+     "Beschreibe den Weg des Schalls.",
+     "Wozu dienen die Gehörknöchelchen?",
+     "Ab welcher Lautstärke wird Lärm schädlich?",
+     "Warum wird einem beim Karussellfahren schwindelig?"
+    ],
+    "test": [
+     "Was schwingt zuerst im Ohr?",
+     "Wie heißen die Gehörknöchelchen?",
+     "Wo liegen die Haarsinneszellen?",
+     "Warum pfeift es nach dem Konzert?",
+     "Wo liegt das Gleichgewichtsorgan?"
+    ],
+    "steps": [
+     "Beginne beim Gehörgang.",
+     "Verfolge die Schwingung.",
+     "Beschreibe die Reizung der Sinneszellen.",
+     "Zum Schluss: Nenne Gefährdungen."
+    ],
+    "answers": [
+     "das Trommelfell",
+     "Hammer, Amboss und Steigbügel",
+     "in der Schnecke",
+     "die Haarsinneszellen wurden überlastet",
+     "im Innenohr"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l04": {
+   "de": {
+    "title": "Haut, Nase und Zunge",
+    "theory": "Die Haut enthält Sinneskörperchen für Druck, Berührung, Wärme, Kälte und Schmerz; in den Fingerspitzen liegen sie besonders dicht. Riechsinneszellen in der Nasenschleimhaut erkennen Tausende Duftstoffe. Die Zunge schmeckt süß, sauer, salzig, bitter und umami. Viel von dem, was wir als Geschmack empfinden, ist eigentlich Geruch – bei Schnupfen schmeckt das Essen fade.",
+    "sample": "Mit zugehaltener Nase kann man Apfel und Kartoffel kaum unterscheiden (eigenes Beispiel).",
+    "worked": "Die Zunge meldet bei beiden nur leicht süß. Erst der Geruch macht den Unterschied.",
+    "exercises": [
+     "Prüfe die Zweipunktschwelle an Fingerspitze und Rücken.",
+     "Führe den Apfel-Kartoffel-Versuch durch.",
+     "Nenne die fünf Geschmacksqualitäten.",
+     "Warum schmeckt Essen bei Schnupfen fade?",
+     "Wozu dient der Schmerzsinn?"
+    ],
+    "test": [
+     "Wo liegen besonders viele Tastkörperchen?",
+     "Welche Geschmacksqualitäten gibt es?",
+     "Wo liegen die Riechsinneszellen?",
+     "Warum kann man Apfel und Kartoffel nicht unterscheiden?",
+     "Wozu dient der Schmerz?"
+    ],
+    "steps": [
+     "Zuerst: Plane den Versuch.",
+     "Führe ihn blind durch.",
+     "Notiere die Ergebnisse.",
+     "Zum Schluss: Deute sie."
+    ],
+    "answers": [
+     "in den Fingerspitzen",
+     "süß, sauer, salzig, bitter, umami",
+     "in der Nasenschleimhaut",
+     "der Geruch fehlt",
+     "er warnt vor Verletzungen"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l05": {
+   "de": {
+    "title": "Sinnesleistungen bei Tieren",
+    "theory": "Tiere haben Sinne, die an ihre Lebensweise angepasst sind. Fledermäuse orientieren sich mit Ultraschall-Echoortung, Bienen sehen UV-Licht, Klapperschlangen spüren Infrarotstrahlung, Haie elektrische Felder und Zugvögel das Magnetfeld der Erde. Hunde riechen viel besser als Menschen. So nehmen verschiedene Arten dieselbe Umwelt ganz unterschiedlich wahr.",
+    "sample": "Eine Blüte sieht für uns einfarbig gelb aus (eigenes Beispiel).",
+    "worked": "Im UV-Licht zeigt sie ein Muster, das zum Nektar führt. Bienen sehen dieses Saftmal, wir nicht.",
+    "exercises": [
+     "Ordne fünf Tieren besondere Sinnesleistungen zu.",
+     "Erkläre die Echoortung der Fledermaus.",
+     "Warum sehen Bienen Saftmale?",
+     "Wie findet eine Klapperschlange Mäuse im Dunkeln?",
+     "Vergleiche die Sinne von Mensch und Hund."
+    ],
+    "test": [
+     "Welches Licht sehen Bienen?",
+     "Wie orientieren sich Fledermäuse?",
+     "Was spüren Klapperschlangen?",
+     "Was sehen Bienen auf der gelben Blüte?",
+     "Woran orientieren sich Zugvögel?"
+    ],
+    "steps": [
+     "Zuerst: Nenne das Tier.",
+     "Nenne seinen besonderen Sinn.",
+     "Beschreibe den Nutzen.",
+     "Erkläre die Angepasstheit."
+    ],
+    "answers": [
+     "UV-Licht",
+     "mit Ultraschall",
+     "Infrarotstrahlung",
+     "ein Saftmal",
+     "am Magnetfeld"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l06": {
+   "de": {
+    "title": "Bau des Nervensystems",
+    "theory": "Das Nervensystem besteht aus dem Zentralnervensystem (Gehirn und Rückenmark) und dem peripheren Nervensystem (Nerven im Körper). Sensorische Nerven leiten Informationen zum Zentralnervensystem, motorische Nerven Befehle zu den Muskeln. Das vegetative Nervensystem steuert unbewusst Herz, Atmung und Verdauung; Sympathikus und Parasympathikus wirken dabei als Gegenspieler.",
+    "sample": "Vor einem Referat schlägt das Herz schnell und der Mund ist trocken (eigenes Beispiel).",
+    "worked": "Der Sympathikus bereitet den Körper auf Leistung vor. Nach dem Referat beruhigt der Parasympathikus Herz und Atmung.",
+    "exercises": [
+     "Zeichne eine Übersicht über das Nervensystem.",
+     "Unterscheide sensorische und motorische Nerven.",
+     "Vergleiche Sympathikus und Parasympathikus.",
+     "Nenne drei Organe, die unbewusst gesteuert werden.",
+     "Warum ist eine Rückenmarksverletzung so gefährlich?"
+    ],
+    "test": [
+     "Was gehört zum Zentralnervensystem?",
+     "Wohin leiten motorische Nerven?",
+     "Was steuert das vegetative Nervensystem?",
+     "Welcher Teil wirkt vor dem Referat?",
+     "Was macht der Parasympathikus?"
+    ],
+    "steps": [
+     "Nenne den Teil des Nervensystems.",
+     "Beschreibe seine Lage.",
+     "Nenne seine Aufgabe.",
+     "Ordne ein Beispiel zu."
+    ],
+    "answers": [
+     "Gehirn und Rückenmark",
+     "zu den Muskeln",
+     "Herz, Atmung und Verdauung unbewusst",
+     "der Sympathikus",
+     "er beruhigt den Körper"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l07": {
+   "de": {
+    "title": "Die Nervenzelle",
+    "theory": "Nervenzellen (Neuronen) leiten Informationen als elektrische Impulse. Eine Nervenzelle hat einen Zellkörper, kurze Dendriten, die Signale empfangen, und einen langen Fortsatz, das Axon, das Signale weiterleitet. Eine Myelinscheide isoliert viele Axone und beschleunigt die Leitung. An den Endknöpfchen werden Signale an Synapsen mit Botenstoffen (Transmittern) auf die nächste Zelle übertragen.",
+    "sample": "Ein Signal läuft vom Rückenmark bis zum großen Zeh (eigenes Beispiel).",
+    "worked": "Ein einziges Axon kann über einen Meter lang sein. Dank Myelinscheide erreicht das Signal bis zu 100 m pro Sekunde.",
+    "exercises": [
+     "Zeichne eine Nervenzelle und beschrifte sie.",
+     "Wozu dient die Myelinscheide?",
+     "Was passiert an einer Synapse?",
+     "Wie lange braucht ein Signal für 1 m bei 100 m/s?",
+     "Wie wirken manche Drogen an Synapsen?"
+    ],
+    "test": [
+     "Was empfängt Signale an der Nervenzelle?",
+     "Was leitet Signale weiter?",
+     "Was beschleunigt die Leitung?",
+     "Wie schnell kann das Signal im Beispiel sein?",
+     "Womit wird ein Signal an der Synapse übertragen?"
+    ],
+    "steps": [
+     "Beginne an den Dendriten.",
+     "Verfolge das Signal durch den Zellkörper.",
+     "Verfolge es entlang des Axons.",
+     "Beschreibe die Übertragung an der Synapse."
+    ],
+    "answers": [
+     "die Dendriten",
+     "das Axon",
+     "die Myelinscheide",
+     "bis zu 100 m pro Sekunde",
+     "mit Botenstoffen"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l08": {
+   "de": {
+    "title": "Reflexe",
+    "theory": "Ein Reflex ist eine schnelle, unbewusste Reaktion auf einen Reiz. Beim Kniesehnenreflex wird ein Dehnungsrezeptor im Oberschenkelmuskel gereizt; das Signal läuft über einen sensorischen Nerv zum Rückenmark und dort direkt auf einen motorischen Nerv zurück zum Muskel, der sich zusammenzieht. Dieser Reflexbogen läuft ohne Gehirn ab und schützt den Körper.",
+    "sample": "Man greift versehentlich auf eine heiße Herdplatte (eigenes Beispiel).",
+    "worked": "Die Hand zuckt zurück, bevor man den Schmerz bewusst spürt. Der Reflex läuft über das Rückenmark und spart Zeit.",
+    "exercises": [
+     "Zeichne den Reflexbogen des Kniesehnenreflexes.",
+     "Teste den Lidschlussreflex bei einem Partner.",
+     "Warum ist ein Reflex schneller als eine bewusste Reaktion?",
+     "Nenne drei Schutzreflexe.",
+     "Miss deine Reaktionszeit mit dem Linealtest."
+    ],
+    "test": [
+     "Was ist ein Reflex?",
+     "Über welches Organ läuft der Kniesehnenreflex?",
+     "Warum zuckt die Hand von der Herdplatte zurück?",
+     "Ist das Gehirn am Reflexbogen beteiligt?",
+     "Was ist der Nutzen von Reflexen?"
+    ],
+    "steps": [
+     "Zuerst: Nenne den Reiz.",
+     "Beschreibe den sensorischen Weg.",
+     "Beschreibe die Umschaltung im Rückenmark.",
+     "Beschreibe die Reaktion des Muskels."
+    ],
+    "answers": [
+     "eine schnelle, unbewusste Reaktion",
+     "über das Rückenmark",
+     "durch einen Schutzreflex",
+     "nein",
+     "sie schützen den Körper"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l09": {
+   "de": {
+    "title": "Das Gehirn",
+    "theory": "Das Gehirn besteht aus Großhirn, Zwischenhirn, Kleinhirn und Hirnstamm. Das Großhirn ist Sitz von Denken, Lernen, Gedächtnis und bewusster Wahrnehmung; seine Rinde ist in Felder für Sehen, Hören, Sprache und Bewegung gegliedert. Das Kleinhirn koordiniert Bewegungen und Gleichgewicht. Der Hirnstamm steuert Atmung und Herzschlag. Beim Lernen werden Verbindungen zwischen Nervenzellen verstärkt.",
+    "sample": "Ein Patient kann nach einem Schlaganfall Wörter verstehen, aber nicht mehr sprechen (eigenes Beispiel).",
+    "worked": "Das Sprachzentrum für das Sprechen in der Großhirnrinde wurde geschädigt. Das Verstehen liegt in einem anderen Feld.",
+    "exercises": [
+     "Beschrifte die Teile des Gehirns.",
+     "Ordne Aufgaben den Hirnteilen zu.",
+     "Wie funktioniert Lernen im Gehirn?",
+     "Warum schützt ein Fahrradhelm?",
+     "Welche Lernstrategien helfen dem Gedächtnis?"
+    ],
+    "test": [
+     "Welcher Hirnteil ist Sitz des Denkens?",
+     "Was koordiniert das Kleinhirn?",
+     "Was steuert der Hirnstamm?",
+     "Warum kann der Patient nicht mehr sprechen?",
+     "Was passiert beim Lernen?"
+    ],
+    "steps": [
+     "Zuerst: Nenne den Hirnteil.",
+     "Nenne seine Aufgabe.",
+     "Danach: Ordne Ausfälle zu.",
+     "Leite Schutzmaßnahmen ab."
+    ],
+    "answers": [
+     "das Großhirn",
+     "Bewegungen und Gleichgewicht",
+     "Atmung und Herzschlag",
+     "das Sprechzentrum ist geschädigt",
+     "Verbindungen zwischen Nervenzellen werden verstärkt"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l10": {
+   "de": {
+    "title": "Drogen und Nervensystem",
+    "theory": "Drogen wie Alkohol, Nikotin, Cannabis oder Medikamente beeinflussen die Signalübertragung an den Synapsen. Viele wirken auf das Belohnungssystem im Gehirn, das den Botenstoff Dopamin ausschüttet. Daraus kann eine Abhängigkeit entstehen. Alkohol verlangsamt Reaktionen und schädigt bei Jugendlichen das noch reifende Gehirn. Das Gehirn ist erst mit etwa 25 Jahren vollständig ausgereift.",
+    "sample": "Nach zwei Gläsern Bier reagiert ein Fahrer beim Linealtest deutlich langsamer (eigenes Beispiel).",
+    "worked": "Alkohol hemmt die Signalübertragung im Nervensystem. Der Bremsweg verlängert sich, das Unfallrisiko steigt.",
+    "exercises": [
+     "Erkläre, wie Drogen an Synapsen wirken.",
+     "Was ist das Belohnungssystem?",
+     "Warum ist Alkohol für Jugendliche besonders schädlich?",
+     "Nenne Warnzeichen einer Abhängigkeit.",
+     "Gestalte eine Präventionskampagne."
+    ],
+    "test": [
+     "Wo wirken Drogen im Nervensystem?",
+     "Welcher Botenstoff gehört zum Belohnungssystem?",
+     "Wie wirkt Alkohol auf die Reaktionszeit?",
+     "Warum reagiert der Fahrer langsamer?",
+     "Wann ist das Gehirn ausgereift?"
+    ],
+    "steps": [
+     "Zuerst: Nenne die Droge.",
+     "Beschreibe den Wirkort.",
+     "Beschreibe die Wirkung.",
+     "Zum Schluss: Nenne Risiken."
+    ],
+    "answers": [
+     "an den Synapsen",
+     "Dopamin",
+     "sie verlängert sich",
+     "Alkohol hemmt die Signalübertragung",
+     "mit etwa 25 Jahren"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l11": {
+   "de": {
+    "title": "Hormone als Botenstoffe",
+    "theory": "Hormone sind Botenstoffe, die von Hormondrüsen ins Blut abgegeben werden und an bestimmten Zielzellen wirken. Sie passen wie ein Schlüssel ins Schloss zu Rezeptoren dieser Zellen. Hormone wirken langsamer, aber länger als Nervensignale. Wichtige Drüsen sind Hypophyse, Schilddrüse, Bauchspeicheldrüse, Nebennieren und Geschlechtsdrüsen. Die Hypophyse steuert viele andere Drüsen.",
+    "sample": "In einer Schrecksituation schütten die Nebennieren Adrenalin aus (eigenes Beispiel).",
+    "worked": "Herzschlag und Atmung beschleunigen sich, Zucker wird ins Blut freigesetzt. Der Körper ist bereit zu Flucht oder Kampf.",
+    "exercises": [
+     "Vergleiche Nerven- und Hormonsystem.",
+     "Ordne fünf Hormone ihren Drüsen zu.",
+     "Erkläre das Schlüssel-Schloss-Prinzip bei Hormonen.",
+     "Welche Wirkungen hat Adrenalin?",
+     "Warum heißt die Hypophyse Steuerzentrale?"
+    ],
+    "test": [
+     "Wohin geben Hormondrüsen ihre Hormone ab?",
+     "Wo wirken Hormone?",
+     "Welches Hormon wirkt bei Schreck?",
+     "Wie wirkt Adrenalin auf das Herz?",
+     "Welche Drüse steuert viele andere?"
+    ],
+    "steps": [
+     "Zuerst: Nenne die Drüse.",
+     "Danach: Nenne das Hormon.",
+     "Nenne die Zielzellen.",
+     "Beschreibe die Wirkung."
+    ],
+    "answers": [
+     "ins Blut",
+     "an Zielzellen mit passenden Rezeptoren",
+     "Adrenalin",
+     "es schlägt schneller",
+     "die Hypophyse"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l12": {
+   "de": {
+    "title": "Regulation des Blutzuckers",
+    "theory": "Der Blutzuckerspiegel wird in engen Grenzen gehalten. Nach einer Mahlzeit steigt er; die Bauchspeicheldrüse schüttet Insulin aus, das Zellen zur Aufnahme von Zucker veranlasst und Leber und Muskeln Glykogen speichern lässt. Sinkt der Spiegel, schüttet sie Glukagon aus, das Zucker aus der Leber freisetzt. Insulin und Glukagon sind Gegenspieler in einem Regelkreis.",
+    "sample": "Nach einem Teller Nudeln steigt der Blutzucker deutlich an (eigenes Beispiel).",
+    "worked": "Insulin wird ausgeschüttet, Zellen nehmen Zucker auf, der Spiegel sinkt nach etwa zwei Stunden wieder auf den Normalwert.",
+    "exercises": [
+     "Zeichne den Regelkreis des Blutzuckers.",
+     "Vergleiche Insulin und Glukagon.",
+     "Werte eine Blutzuckerkurve nach einer Mahlzeit aus.",
+     "Was ist Glykogen?",
+     "Warum ist ein konstanter Blutzucker wichtig?"
+    ],
+    "test": [
+     "Wo werden Insulin und Glukagon gebildet?",
+     "Was bewirkt Insulin?",
+     "Was bewirkt Glukagon?",
+     "Warum sinkt der Blutzucker nach den Nudeln wieder?",
+     "Wo wird Glykogen gespeichert?"
+    ],
+    "steps": [
+     "Beschreibe die Abweichung vom Sollwert.",
+     "Nenne das ausgeschüttete Hormon.",
+     "Beschreibe seine Wirkung.",
+     "Beschreibe die Rückkehr zum Sollwert."
+    ],
+    "answers": [
+     "in der Bauchspeicheldrüse",
+     "Zellen nehmen Zucker auf",
+     "Zucker wird aus der Leber freigesetzt",
+     "Insulin lässt Zellen Zucker aufnehmen",
+     "in Leber und Muskeln"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l13": {
+   "de": {
+    "title": "Diabetes mellitus",
+    "theory": "Bei Diabetes ist die Regulation des Blutzuckers gestört. Bei Typ-1-Diabetes zerstört das Immunsystem die insulinbildenden Zellen; Betroffene müssen Insulin spritzen. Bei Typ-2-Diabetes reagieren die Zellen schlecht auf Insulin; Übergewicht und Bewegungsmangel sind Risikofaktoren. Dauerhaft hoher Blutzucker schädigt Gefäße, Augen, Nieren und Nerven. Ernährung, Bewegung und Medikamente helfen.",
+    "sample": "Ein Jugendlicher mit Typ-1-Diabetes misst vor dem Sport seinen Blutzucker (eigenes Beispiel).",
+    "worked": "Weil Sport Zucker verbraucht, isst er vorher etwas oder spritzt weniger Insulin. So vermeidet er eine Unterzuckerung.",
+    "exercises": [
+     "Vergleiche Typ-1- und Typ-2-Diabetes.",
+     "Welche Folgen hat dauerhaft hoher Blutzucker?",
+     "Wie kann man Typ-2-Diabetes vorbeugen?",
+     "Was ist eine Unterzuckerung?",
+     "Wie hilft eine Insulinpumpe?"
+    ],
+    "test": [
+     "Was fehlt bei Typ-1-Diabetes?",
+     "Was ist bei Typ-2-Diabetes gestört?",
+     "Nenne einen Risikofaktor für Typ 2.",
+     "Warum isst der Jugendliche vor dem Sport etwas?",
+     "Welche Organe schädigt hoher Blutzucker?"
+    ],
+    "steps": [
+     "Nenne den Diabetestyp.",
+     "Beschreibe die Ursache.",
+     "Beschreibe die Folgen.",
+     "Nenne Behandlung und Vorbeugung."
+    ],
+    "answers": [
+     "Insulin",
+     "die Zellen reagieren schlecht auf Insulin",
+     "Übergewicht",
+     "um eine Unterzuckerung zu vermeiden",
+     "Gefäße, Augen, Nieren und Nerven"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l14": {
+   "de": {
+    "title": "Hormone und Pubertät",
+    "theory": "Die Pubertät wird durch Hormone ausgelöst. Der Hypothalamus regt die Hypophyse an, die Hormone FSH und LH auszuschütten. Diese bringen Eierstöcke und Hoden dazu, Östrogen, Progesteron und Testosteron zu bilden. Diese Geschlechtshormone bewirken die körperlichen Veränderungen und steuern den Menstruationszyklus. Ein Regelkreis mit negativer Rückkopplung hält die Hormonspiegel im Gleichgewicht.",
+    "sample": "Im Zyklus steigt der Östrogenspiegel kurz vor der Mitte stark an (eigenes Beispiel).",
+    "worked": "Das löst eine LH-Ausschüttung aus, die den Eisprung bewirkt. Danach bereitet Progesteron die Gebärmutter auf eine Einnistung vor.",
+    "exercises": [
+     "Zeichne die Hormonkette Hypothalamus–Hypophyse–Keimdrüse.",
+     "Welche Wirkungen hat Testosteron?",
+     "Erkläre die Rolle von LH beim Eisprung.",
+     "Was ist negative Rückkopplung?",
+     "Wie wirkt die Pille als Verhütungsmittel?"
+    ],
+    "test": [
+     "Was löst die Pubertät aus?",
+     "Welche Drüse bildet FSH und LH?",
+     "Welche Hormone bilden die Eierstöcke?",
+     "Was löst den Eisprung aus?",
+     "Was bewirkt Progesteron?"
+    ],
+    "steps": [
+     "Beginne beim Hypothalamus.",
+     "Nenne die Hypophysenhormone.",
+     "Nenne die Geschlechtshormone.",
+     "Beschreibe ihre Wirkungen."
+    ],
+    "answers": [
+     "Hormone",
+     "die Hypophyse",
+     "Östrogen und Progesteron",
+     "eine LH-Ausschüttung",
+     "es bereitet die Gebärmutter auf eine Einnistung vor"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l15": {
+   "de": {
+    "title": "Stress",
+    "theory": "Stress ist eine Reaktion des Körpers auf Belastungen. Kurzfristig schütten die Nebennieren Adrenalin aus, längerfristig Cortisol; der Körper wird leistungsbereit. Positiver Stress kann anspornen. Dauerstress ohne Erholung schwächt jedoch das Immunsystem und kann zu Schlafstörungen, Kopfschmerzen und Erschöpfung führen. Bewegung, Pausen, Planung und soziale Kontakte helfen beim Abbau.",
+    "sample": "Eine Schülerin hat in einer Woche vier Klassenarbeiten und schläft schlecht (eigenes Beispiel).",
+    "worked": "Der Cortisolspiegel bleibt hoch, sie wird anfälliger für Erkältungen. Ein Lernplan und Sport verringern die Belastung.",
+    "exercises": [
+     "Beschreibe die körperliche Stressreaktion.",
+     "Unterscheide positiven und negativen Stress.",
+     "Erstelle einen Lernplan für eine Prüfungswoche.",
+     "Nenne fünf Methoden zum Stressabbau.",
+     "Warum schwächt Dauerstress die Abwehr?"
+    ],
+    "test": [
+     "Welche Hormone werden bei Stress ausgeschüttet?",
+     "Was bewirkt Stress kurzfristig?",
+     "Welche Folgen hat Dauerstress?",
+     "Warum wird die Schülerin häufiger krank?",
+     "Was hilft beim Stressabbau?"
+    ],
+    "steps": [
+     "Zuerst: Nenne den Stressor.",
+     "Beschreibe die Reaktion des Körpers.",
+     "Danach: Bewerte die Dauer.",
+     "Wähle Bewältigungsstrategien."
+    ],
+    "answers": [
+     "Adrenalin und Cortisol",
+     "Leistungsbereitschaft",
+     "geschwächtes Immunsystem und Erschöpfung",
+     "ihr Cortisolspiegel bleibt hoch",
+     "Bewegung, Pausen und Planung"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l16": {
+   "de": {
+    "title": "Das Ruhepotential",
+    "theory": "An der Membran einer ruhenden Nervenzelle liegt eine Spannung von etwa −70 mV an, innen negativ. Sie entsteht, weil innen viel K⁺ und negativ geladene Proteine, außen viel Na⁺ und Cl⁻ vorliegen und die Membran in Ruhe vor allem für K⁺ durchlässig ist. K⁺ diffundiert hinaus, bis elektrische Anziehung und Konzentrationsgefälle sich die Waage halten. Die Natrium-Kalium-Pumpe erhält die Gradienten.",
+    "sample": "Eine Mikroelektrode wird in ein Riesenaxon des Tintenfischs eingestochen (eigenes Beispiel).",
+    "worked": "Das Messgerät zeigt sofort etwa −70 mV an. Die Innenseite ist gegenüber der Außenseite negativ geladen.",
+    "exercises": [
+     "Erkläre die Entstehung des Ruhepotentials.",
+     "Welche Rolle spielen Kaliumkanäle?",
+     "Warum braucht die Zelle die Natrium-Kalium-Pumpe?",
+     "Was passiert bei erhöhter K⁺-Konzentration außen?",
+     "Zeichne die Ionenverteilung an der Membran."
+    ],
+    "test": [
+     "Wie groß ist das Ruhepotential?",
+     "Welche Ionen sind innen stark konzentriert?",
+     "Für welches Ion ist die Membran in Ruhe durchlässig?",
+     "Was zeigt das Messgerät im Beispiel?",
+     "Was erhält die Ionengradienten?"
+    ],
+    "steps": [
+     "Nenne die Ionenverteilung.",
+     "Beschreibe die Durchlässigkeit.",
+     "Beschreibe die Diffusion.",
+     "Erkläre das Gleichgewicht."
+    ],
+    "answers": [
+     "etwa −70 mV",
+     "K⁺",
+     "für K⁺",
+     "etwa −70 mV",
+     "die Natrium-Kalium-Pumpe"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l17": {
+   "de": {
+    "title": "Das Aktionspotential",
+    "theory": "Wird die Membran über den Schwellenwert von etwa −50 mV depolarisiert, öffnen sich spannungsgesteuerte Na⁺-Kanäle; Na⁺ strömt ein, die Spannung steigt auf etwa +30 mV (Depolarisation). Dann schließen die Na⁺-Kanäle, K⁺-Kanäle öffnen sich, K⁺ strömt aus (Repolarisation) und die Spannung sinkt kurz unter das Ruhepotential (Hyperpolarisation). Das Aktionspotential folgt dem Alles-oder-Nichts-Gesetz; in der Refraktärzeit ist keine neue Erregung möglich.",
+    "sample": "Ein Reiz depolarisiert die Membran nur bis −60 mV (eigenes Beispiel).",
+    "worked": "Der Schwellenwert wird nicht erreicht, es entsteht kein Aktionspotential. Ein stärkerer Reiz erzeugt kein größeres, sondern häufigere Aktionspotentiale.",
+    "exercises": [
+     "Zeichne den Verlauf eines Aktionspotentials und beschrifte die Phasen.",
+     "Erkläre das Alles-oder-Nichts-Gesetz.",
+     "Wozu dient die Refraktärzeit?",
+     "Wie unterscheiden sich schwacher und starker Reiz am Axon?",
+     "Wie wirkt das Gift Tetrodotoxin?"
+    ],
+    "test": [
+     "Wo liegt der Schwellenwert?",
+     "Welche Ionen strömen bei der Depolarisation ein?",
+     "Was passiert bei der Repolarisation?",
+     "Entsteht im Beispiel ein Aktionspotential?",
+     "Wie wird Reizstärke codiert?"
+    ],
+    "steps": [
+     "Prüfe den Schwellenwert.",
+     "Beschreibe den Na⁺-Einstrom.",
+     "Beschreibe den K⁺-Ausstrom.",
+     "Beschreibe die Rückkehr zum Ruhepotential."
+    ],
+    "answers": [
+     "bei etwa −50 mV",
+     "Na⁺",
+     "K⁺ strömt aus",
+     "nein",
+     "über die Frequenz der Aktionspotentiale"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l18": {
+   "de": {
+    "title": "Erregungsleitung",
+    "theory": "Aktionspotentiale breiten sich entlang des Axons aus, weil Ausgleichsströme benachbarte Membranbereiche über den Schwellenwert depolarisieren. Die Refraktärzeit verhindert ein Zurücklaufen. In marklosen Axonen läuft die Erregung kontinuierlich und langsam. In myelinisierten Axonen springt sie von Schnürring zu Schnürring (saltatorische Erregungsleitung) und erreicht bis zu 120 m/s. Bei Multipler Sklerose wird das Myelin zerstört.",
+    "sample": "Ein markloses Axon leitet mit 1 m/s, ein myelinisiertes gleichen Durchmessers mit 100 m/s (eigenes Beispiel).",
+    "worked": "Für 1 m braucht das marklose Axon 1 s, das myelinisierte 10 ms. Myelin macht schnelle Reaktionen bei großen Tieren möglich.",
+    "exercises": [
+     "Vergleiche kontinuierliche und saltatorische Erregungsleitung.",
+     "Warum läuft die Erregung nur in eine Richtung?",
+     "Berechne die Zeit für 0,8 m bei 80 m/s.",
+     "Erkläre die Folgen von Multipler Sklerose.",
+     "Wie erreichen Tintenfische ohne Myelin schnelle Leitung?"
+    ],
+    "test": [
+     "Was breitet sich entlang des Axons aus?",
+     "Warum läuft die Erregung nicht zurück?",
+     "Was ist saltatorische Erregungsleitung?",
+     "Wie lange braucht das myelinisierte Axon für 1 m?",
+     "Was wird bei Multipler Sklerose zerstört?"
+    ],
+    "steps": [
+     "Beschreibe die Ausgleichsströme.",
+     "Beschreibe die Depolarisation der Nachbarregion.",
+     "Unterscheide mit und ohne Myelin.",
+     "Berechne die Leitungszeit."
+    ],
+    "answers": [
+     "das Aktionspotential",
+     "wegen der Refraktärzeit",
+     "springende Leitung von Schnürring zu Schnürring",
+     "10 ms",
+     "das Myelin"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l19": {
+   "de": {
+    "title": "Die chemische Synapse",
+    "theory": "An einer chemischen Synapse wird die Erregung auf die nächste Zelle übertragen. Ein Aktionspotential öffnet am Endknöpfchen Ca²⁺-Kanäle; Ca²⁺ löst die Ausschüttung des Transmitters (etwa Acetylcholin) aus Vesikeln in den synaptischen Spalt aus. Der Transmitter bindet an Rezeptoren der postsynaptischen Membran und öffnet Ionenkanäle; es entsteht ein postsynaptisches Potential. Enzyme wie die Acetylcholinesterase bauen den Transmitter ab.",
+    "sample": "Das Nervengift E 605 hemmt die Acetylcholinesterase (eigenes Beispiel).",
+    "worked": "Acetylcholin bleibt im Spalt und erregt den Muskel dauerhaft. Es kommt zu Krämpfen und schließlich Atemlähmung.",
+    "exercises": [
+     "Beschreibe die Vorgänge an einer Synapse in fünf Schritten.",
+     "Welche Rolle spielt Calcium?",
+     "Erkläre die Wirkung von E 605.",
+     "Wie wirkt das Pfeilgift Curare?",
+     "Warum leiten Synapsen nur in eine Richtung?"
+    ],
+    "test": [
+     "Was löst die Transmitterausschüttung aus?",
+     "Wo bindet der Transmitter?",
+     "Was baut die Acetylcholinesterase ab?",
+     "Warum führt E 605 zu Krämpfen?",
+     "In welche Richtung leiten Synapsen?"
+    ],
+    "steps": [
+     "Beschreibe die Ankunft des Aktionspotentials.",
+     "Beschreibe die Ausschüttung.",
+     "Beschreibe die Bindung am Rezeptor.",
+     "Beschreibe den Abbau."
+    ],
+    "answers": [
+     "der Ca²⁺-Einstrom",
+     "an Rezeptoren der postsynaptischen Membran",
+     "Acetylcholin",
+     "Acetylcholin wird nicht abgebaut",
+     "nur von prä- nach postsynaptisch"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l20": {
+   "de": {
+    "title": "Verrechnung an Synapsen und Neuroplastizität",
+    "theory": "Eine Nervenzelle erhält Signale von Tausenden Synapsen. Erregende Synapsen erzeugen EPSPs, hemmende IPSPs. Am Axonhügel werden sie zeitlich und räumlich summiert; nur wenn der Schwellenwert erreicht wird, entsteht ein Aktionspotential. Lernen beruht auf Neuroplastizität: Häufig genutzte Synapsen werden verstärkt (Langzeitpotenzierung), selten genutzte abgebaut. Im Hippocampus werden neue Gedächtnisinhalte verarbeitet.",
+    "sample": "Drei erregende Synapsen erzeugen je +8 mV, eine hemmende −6 mV; Ruhe −70 mV, Schwelle −50 mV (eigenes Beispiel).",
+    "worked": "Summe: −70 + 24 − 6 = −52 mV. Die Schwelle wird knapp nicht erreicht, es entsteht kein Aktionspotential.",
+    "exercises": [
+     "Erkläre zeitliche und räumliche Summation.",
+     "Berechne das Membranpotential bei vier EPSPs zu je +6 mV.",
+     "Was ist Langzeitpotenzierung?",
+     "Welche Rolle spielt der Hippocampus?",
+     "Warum hilft Wiederholen beim Lernen?"
+    ],
+    "test": [
+     "Was ist ein IPSP?",
+     "Wo werden Signale summiert?",
+     "Welches Membranpotential ergibt sich im Beispiel?",
+     "Was passiert mit häufig genutzten Synapsen?",
+     "Wo werden neue Gedächtnisinhalte verarbeitet?"
+    ],
+    "steps": [
+     "Notiere das Ruhepotential.",
+     "Danach: Addiere alle EPSPs.",
+     "Danach: Ziehe die IPSPs ab.",
+     "Vergleiche mit dem Schwellenwert."
+    ],
+    "answers": [
+     "ein hemmendes postsynaptisches Potential",
+     "am Axonhügel",
+     "−52 mV, unter der Schwelle",
+     "sie werden verstärkt",
+     "im Hippocampus"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l21": {
+   "de": {
+    "title": "Lichtsinneszellen und Fototransduktion",
+    "theory": "In den Stäbchen der Netzhaut liegt das Sehpigment Rhodopsin aus Opsin und Retinal. Licht verändert die Form des Retinals; über ein G-Protein wird eine Enzymkaskade aktiviert, die cGMP abbaut. Dadurch schließen sich Na⁺-Kanäle, die Zelle hyperpolarisiert und schüttet weniger Transmitter aus. Diese Signalkaskade verstärkt den Reiz enorm: Ein einziges Photon kann ein Signal auslösen.",
+    "sample": "Stäbchen sind im Dunkeln depolarisiert und schütten ständig Transmitter aus (eigenes Beispiel).",
+    "worked": "Bei Licht hyperpolarisieren sie und hemmen die Ausschüttung. Das ist anders als bei den meisten Sinneszellen, die durch Reize depolarisieren.",
+    "exercises": [
+     "Beschreibe die Fototransduktion in Stäbchen.",
+     "Warum ist die Enzymkaskade wichtig?",
+     "Vergleiche die Reaktion von Stäbchen und Haarsinneszellen.",
+     "Welche Rolle spielt Vitamin A beim Sehen?",
+     "Wie entsteht Farbsehen mit drei Zapfentypen?"
+    ],
+    "test": [
+     "Woraus besteht Rhodopsin?",
+     "Was passiert bei Licht mit den Na⁺-Kanälen?",
+     "Was baut die Kaskade ab?",
+     "Wie verhalten sich Stäbchen im Dunkeln?",
+     "Wie viele Photonen können ein Signal auslösen?"
+    ],
+    "steps": [
+     "Beschreibe die Lichtabsorption.",
+     "Beschreibe die Kaskade.",
+     "Beschreibe die Wirkung auf die Kanäle.",
+     "Beschreibe die Signalweitergabe."
+    ],
+    "answers": [
+     "aus Opsin und Retinal",
+     "sie schließen sich",
+     "cGMP",
+     "sie sind depolarisiert",
+     "eines"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l22": {
+   "de": {
+    "title": "Codierung von Reizen",
+    "theory": "Sinneszellen wandeln Reize in Rezeptorpotentiale um, deren Größe mit der Reizstärke wächst (amplitudencodiert). Am Axon werden sie in Aktionspotentiale übersetzt, deren Frequenz die Reizstärke angibt (frequenzcodiert). Viele Sinneszellen adaptieren: Bei gleichbleibendem Reiz sinkt die Frequenz. Welche Qualität wahrgenommen wird, hängt davon ab, in welchem Hirnareal das Signal ankommt.",
+    "sample": "Man legt eine Uhr an das Handgelenk und spürt sie nach kurzer Zeit nicht mehr (eigenes Beispiel).",
+    "worked": "Die Druckrezeptoren adaptieren; ihre Aktionspotentialfrequenz sinkt. So bleibt die Aufmerksamkeit frei für neue Reize.",
+    "exercises": [
+     "Unterscheide Amplituden- und Frequenzcodierung.",
+     "Warum riecht man das eigene Parfüm bald nicht mehr?",
+     "Zeichne Rezeptorpotential und Aktionspotentiale bei starkem und schwachem Reiz.",
+     "Woher weiß das Gehirn, ob ein Signal Licht oder Schall bedeutet?",
+     "Nenne ein Beispiel für Adaptation im Alltag."
+    ],
+    "test": [
+     "Wie ist das Rezeptorpotential codiert?",
+     "Wie wird Reizstärke am Axon codiert?",
+     "Was ist Adaptation?",
+     "Warum spürt man die Uhr nicht mehr?",
+     "Was bestimmt die Qualität der Wahrnehmung?"
+    ],
+    "steps": [
+     "Beschreibe den Reiz.",
+     "Beschreibe das Rezeptorpotential.",
+     "Beschreibe die Aktionspotentialfrequenz.",
+     "Zum Schluss: Erkläre Adaptation."
+    ],
+    "answers": [
+     "amplitudencodiert",
+     "über die Frequenz",
+     "sinkende Antwort bei gleichem Reiz",
+     "die Druckrezeptoren adaptieren",
+     "das Hirnareal, in dem das Signal ankommt"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l23": {
+   "de": {
+    "title": "Neuropharmaka und Drogen",
+    "theory": "Viele Stoffe wirken an Synapsen. Agonisten ahmen einen Transmitter nach, Antagonisten blockieren Rezeptoren. Wiederaufnahmehemmer verlängern die Wirkung eines Transmitters im Spalt, etwa Antidepressiva bei Serotonin oder Kokain bei Dopamin. Nikotin wirkt als Agonist an Acetylcholinrezeptoren. Bei Dauerkonsum passt sich das Gehirn an (Toleranz), beim Absetzen treten Entzugserscheinungen auf.",
+    "sample": "Kokain blockiert die Dopamin-Transporter in der präsynaptischen Membran (eigenes Beispiel).",
+    "worked": "Dopamin bleibt länger im Spalt und erregt das Belohnungssystem stark. Langfristig werden Rezeptoren abgebaut; ohne Kokain fühlt sich der Konsument niedergeschlagen.",
+    "exercises": [
+     "Unterscheide Agonist und Antagonist.",
+     "Erkläre die Wirkung von Wiederaufnahmehemmern.",
+     "Erkläre Toleranz und Entzug neurobiologisch.",
+     "Wie wirkt Nikotin an Synapsen?",
+     "Warum ist das jugendliche Gehirn besonders gefährdet?"
+    ],
+    "test": [
+     "Was macht ein Antagonist?",
+     "Was blockiert Kokain?",
+     "Wie wirkt Nikotin?",
+     "Warum wird der Kokainkonsument ohne Droge niedergeschlagen?",
+     "Was ist Toleranz?"
+    ],
+    "steps": [
+     "Zuerst: Nenne den Stoff.",
+     "Bestimme den Wirkort.",
+     "Bestimme den Wirkmechanismus.",
+     "Beschreibe die Folgen."
+    ],
+    "answers": [
+     "er blockiert Rezeptoren",
+     "die Dopamin-Transporter",
+     "als Agonist an Acetylcholinrezeptoren",
+     "Rezeptoren wurden abgebaut",
+     "Gewöhnung mit nachlassender Wirkung"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l24": {
+   "de": {
+    "title": "Hormon- und Nervensystem im Vergleich",
+    "theory": "Nervensystem und Hormonsystem steuern den Körper gemeinsam. Nervensignale sind schnell, kurz und gezielt; Hormone wirken langsamer, länger und an allen Zellen mit passendem Rezeptor. Der Hypothalamus verbindet beide Systeme: Er empfängt Nervensignale und steuert über die Hypophyse viele Hormondrüsen. Hormone wirken entweder über Rezeptoren auf der Membran mit second messenger (cAMP) oder als Steroide direkt im Zellkern.",
+    "sample": "Adrenalin bindet an einen Membranrezeptor einer Leberzelle (eigenes Beispiel).",
+    "worked": "Im Inneren entsteht cAMP als second messenger. Eine Enzymkaskade setzt Glucose aus Glykogen frei. Ein Hormonmolekül bewirkt so die Freisetzung von Millionen Glucosemolekülen.",
+    "exercises": [
+     "Vergleiche Nerven- und Hormonsystem tabellarisch.",
+     "Erkläre die Signalübertragung mit second messenger.",
+     "Welche Rolle spielt der Hypothalamus?",
+     "Warum können Steroidhormone die Membran durchqueren?",
+     "Warum verstärkt eine Kaskade das Signal?"
+    ],
+    "test": [
+     "Welches System wirkt schneller?",
+     "Was verbindet beide Systeme?",
+     "Was ist cAMP?",
+     "Was bewirkt Adrenalin in der Leberzelle?",
+     "Wo wirken Steroidhormone?"
+    ],
+    "steps": [
+     "Zuerst: Nenne das Signal.",
+     "Danach: Nenne den Rezeptor.",
+     "Beschreibe die Weiterleitung in der Zelle.",
+     "Zum Schluss: Nenne die Wirkung."
+    ],
+    "answers": [
+     "das Nervensystem",
+     "der Hypothalamus",
+     "ein second messenger",
+     "die Freisetzung von Glucose",
+     "im Zellkern"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l25": {
+   "de": {
+    "title": "Bildgebende Verfahren und Hirnforschung",
+    "theory": "Die Hirnforschung nutzt verschiedene Methoden. Das EEG misst elektrische Aktivität an der Kopfhaut mit hoher zeitlicher Auflösung. Die funktionelle Magnetresonanztomografie (fMRT) zeigt aktive Hirnareale über den Sauerstoffverbrauch mit guter räumlicher Auflösung. Läsionsstudien bei Patienten zeigen, welche Funktion ein Areal hat. Alle Methoden haben Grenzen; aktive Areale bedeuten nicht automatisch Ursache.",
+    "sample": "Probanden lösen im fMRT Rechenaufgaben (eigenes Beispiel).",
+    "worked": "Bereiche im Scheitellappen werden stärker durchblutet. Das zeigt eine Beteiligung am Rechnen, beweist aber nicht, dass sie allein dafür verantwortlich sind.",
+    "exercises": [
+     "Vergleiche EEG und fMRT.",
+     "Was lernte man aus dem Fall des Patienten H. M.?",
+     "Warum bedeutet Aktivität nicht Ursache?",
+     "Wofür nutzt man das EEG in der Medizin?",
+     "Plane ein einfaches Experiment zur Reaktionszeit."
+    ],
+    "test": [
+     "Was misst das EEG?",
+     "Was zeigt die fMRT?",
+     "Welche Methode hat die bessere zeitliche Auflösung?",
+     "Was zeigt die Durchblutung im Beispiel?",
+     "Was zeigen Läsionsstudien?"
+    ],
+    "steps": [
+     "Formuliere die Fragestellung.",
+     "Danach: Wähle die Methode.",
+     "Werte die Daten aus.",
+     "Beachte die Grenzen."
+    ],
+    "answers": [
+     "elektrische Hirnaktivität",
+     "aktive Hirnareale über den Sauerstoffverbrauch",
+     "das EEG",
+     "eine Beteiligung am Rechnen",
+     "die Funktion geschädigter Areale"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l26": {
+   "de": {
+    "title": "Die Blut-Hirn-Schranke",
+    "theory": "Die Blut-Hirn-Schranke schützt das Gehirn vor schädlichen Stoffen. Endothelzellen der Kapillaren sind über Tight Junctions verbunden, Astrozyten stützen die Barriere. Kleine, fettlösliche Moleküle passieren leicht, größere brauchen Transporter. Bei Entzündungen kann die Barriere durchlässiger werden, was Chancen und Risiken für Medikamente schafft.",
+    "sample": "Ein Medikament wirkt im Blut, aber nicht im Gehirn (eigenes Beispiel).",
+    "worked": "Wenn das Molekül groß oder wasserlöslich ist, überwindet es die Barriere kaum. Fettlösliche Stoffe gelangen leichter hinein. Genau deshalb werden Arzneistoffe für neurologische Erkrankungen gezielt auf ihre Schranken-Gängigkeit geprüft.",
+    "exercises": [
+     "Welche Aufgabe hat die Blut-Hirn-Schranke?",
+     "Welche Zellen bilden sie?",
+     "Warum passieren fettlösliche Stoffe leichter?",
+     "Was passiert bei Entzündungen?",
+     "Warum ist die Barriere für die Medikamentenentwicklung wichtig?"
+    ],
+    "test": [
+     "Was sind Tight Junctions?",
+     "Welche Rolle spielen Astrozyten?",
+     "Was bedeutet Permeabilität?",
+     "Welche Stoffe brauchen Transporter?",
+     "Warum ist Glukoseversorgung gesichert?"
+    ],
+    "steps": [
+     "Bestimmen Sie die Moleküleigenschaften.",
+     "Prüfen Sie Transportweg.",
+     "Vergleichen Sie mit der Barriere.",
+     "Leiten Sie Konsequenzen für Arzneimittel ab.",
+     "Achtung: „Blut-Hirn-Schranke“ ist keine Mauer, sondern eine selektive Barriere."
+    ],
+    "answers": [
+     "Schutz vor Schadstoffen und Erregern.",
+     "Endothelzellen und Astrozyten.",
+     "Weil sie Membranen leicht durchqueren.",
+     "Sie wird durchlässiger.",
+     "Weil nur schranken-gängige Stoffe im Gehirn wirken."
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l27": {
+   "de": {
+    "title": "Lernen und Gedächtnis",
+    "theory": "Lernen verändert die Stärke synaptischer Verbindungen. Langzeitpotenzierung verstärkt Übertragung, Langzeitdepression schwächt sie. Gedächtnis wird in Kurz- und Langzeitgedächtnis unterschieden, beim Menschen zusätzlich in deklaratives und prozedurales Gedächtnis. Wiederholung, Schlaf und emotionale Bedeutung beeinflussen, was gespeichert wird.",
+    "sample": "Vokabeln werden am Abend gelernt und über Nacht gefestigt (eigenes Beispiel).",
+    "worked": "Im Schlaf werden Inhalte konsolidiert und mit Bestehendem verknüpft. Wer am Morgen wiederholt, findet mehr davon wieder. Der Effekt zeigt, dass Lernen ein biologischer Prozess ist und nicht nur Willenskraft.",
+    "exercises": [
+     "Was bedeutet synaptische Plastizität?",
+     "Was ist Langzeitpotenzierung?",
+     "Welche Gedächtnisarten unterscheidet man?",
+     "Warum hilft Schlaf beim Lernen?",
+     "Warum ist Wiederholung wirksam?"
+    ],
+    "test": [
+     "Was ist eine Synapse?",
+     "Was bedeutet Konsolidierung?",
+     "Was ist das Arbeitsgedächtnis?",
+     "Welche Rolle spielt der Hippocampus?",
+     "Was ist Vergessen?"
+    ],
+    "steps": [
+     "Beschreiben Sie den Stimulus.",
+     "Verfolgen Sie die synaptische Änderung.",
+     "Unterscheiden Sie kurz- und langfristig.",
+     "Verknüpfen Sie mit Alltagserfahrung.",
+     "Achtung: „Gedächtnis ist ein Speicher“ ist ein Bild, kein Mechanismus."
+    ],
+    "answers": [
+     "Die veränderbare Stärke von Synapsen.",
+     "Eine dauerhafte Verstärkung der Übertragung.",
+     "Kurz- und Langzeitgedächtnis, deklarativ und prozedural.",
+     "Weil Inhalte im Schlaf konsolidiert werden.",
+     "Weil sie die Verbindungen stabilisiert."
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l28": {
+   "de": {
+    "title": "Chronobiologie: die innere Uhr",
+    "theory": "Der circadiane Rhythmus steuert Schlaf, Temperatur, Hormone und Stoffwechsel. Der Nucleus suprachiasmaticus ist die zentrale Uhr und wird über Licht synchronisiert. Fast jede Zelle hat eigene Uhren, die über Signale abgestimmt werden. Störungen durch Schichtarbeit oder Bildschirmlicht können den Rhythmus verschieben.",
+    "sample": "Eine Person arbeitet dauerhaft nachts (eigenes Beispiel).",
+    "worked": "Die innere Uhr bleibt zunächst an den Tag gebunden, während Schlaf und Arbeit verschoben sind. Das kann Schlafqualität, Verdauung und Aufmerksamkeit beeinträchtigen. Anpassung braucht Zeit und konsequente Lichtexposition; sie gelingt nicht bei jedem gleich gut.",
+    "exercises": [
+     "Welche Funktionen steuert die innere Uhr?",
+     "Welche Rolle spielt Licht?",
+     "Was ist der Nucleus suprachiasmaticus?",
+     "Warum belastet Schichtarbeit den Rhythmus?",
+     "Welche Maßnahmen können helfen?"
+    ],
+    "test": [
+     "Was bedeutet circadian?",
+     "Was ist ein Zeitgeber?",
+     "Was ist Melatonin?",
+     "Was bedeutet Phasenverschiebung?",
+     "Warum ist regelmäßiger Schlaf wichtig?"
+    ],
+    "steps": [
+     "Bestimmen Sie den Rhythmus.",
+     "Prüfen Sie Lichtexposition.",
+     "Vergleichen Sie mit dem Arbeitsrhythmus.",
+     "Leiten Sie Anpassungen ab.",
+     "Achtung: Ein später Abendtyp ist keine Erkrankung per se."
+    ],
+    "answers": [
+     "Schlaf, Temperatur, Hormone und Stoffwechsel.",
+     "Es synchronisiert die Uhr mit dem Tag-Nacht-Wechsel.",
+     "Die zentrale Uhr im Hypothalamus.",
+     "Weil Arbeit und innere Uhr gegenläufig sind.",
+     "Regelmäßige Zeiten, helles Licht am Morgen, dunkle Umgebung am Abend."
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l29": {
+   "de": {
+    "title": "Motorik: Bewegung steuern",
+    "theory": "Bewegung entsteht aus dem Zusammenspiel von Motoneuronen, spinalen Schaltkreisen und Gehirn. Der Muskel kontrahiert durch Aktin-Myosin-Interaktion nach Calciumfreisetzung. Reflexe laufen über das Rückenmark, willkürliche Bewegungen werden im Cortex geplant und im Kleinhirn abgestimmt. Rückmeldung aus Propriozeptoren korrigiert laufend.",
+    "sample": "Ein Fußballer trifft trotz Störung das Tor (eigenes Beispiel).",
+    "worked": "Kleinhirn und Basalganglien korrigieren die Bewegung anhand von Rückmeldung. Die Bewegung wird nicht nachträglich berechnet, sondern vorausschauend angepasst. Training verbessert diese Vorhersage, weshalb geübte Bewegungen präziser wirken.",
+    "exercises": [
+     "Welche Strukturen steuern Bewegung?",
+     "Wie kontrahiert ein Muskel?",
+     "Was ist ein Reflex?",
+     "Welche Rolle spielt das Kleinhirn?",
+     "Was leisten Propriozeptoren?"
+    ],
+    "test": [
+     "Was ist eine motorische Einheit?",
+     "Was ist Acetylcholin?",
+     "Was bedeutet willkürlich?",
+     "Welche Rolle spielen Basalganglien?",
+     "Was ist Muskeltonus?"
+    ],
+    "steps": [
+     "Bestimmen Sie Ebene: Reflex, Muster oder Planung.",
+     "Verfolgen Sie den Signalweg.",
+     "Prüfen Sie Rückmeldung und Korrektur.",
+     "Verknüpfen Sie mit Trainingseffekten.",
+     "Achtung: „Muskel zieht sich zusammen“ erklärt den Mechanismus nicht."
+    ],
+    "answers": [
+     "Motoneurone, Rückenmark, Cortex, Kleinhirn.",
+     "Über Aktin-Myosin-Interaktion nach Calciumfreisetzung.",
+     "Eine unwillkürliche Reaktion auf einen Reiz.",
+     "Abstimmung und Korrektur von Bewegungen.",
+     "Sie melden Stellung und Spannung von Muskeln und Gelenken."
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l30": {
+   "de": {
+    "title": "Public Health: Prävention und Gesundheitssystem",
+    "theory": "Public Health betrachtet Gesundheit auf Bevölkerungsebene. Prävention setzt vor der Krankheit an: Impfungen, Bewegung, Ernährung, Rauchstopp, Sicherheit im Verkehr. Wirksamkeit wird mit epidemiologischen Daten geprüft, nicht mit Einzelberichten. Gesundheitspolitik muss Wirksamkeit, Nebenwirkungen, Kosten und Gerechtigkeit abwägen.",
+    "sample": "Eine Stadt führt ein Rauchverbot in Lokalen ein (eigenes Beispiel).",
+    "worked": "Nach der Einführung sinken Herzinfarktaufnahmen in Studien, während die Gastronomie Umsatzverluste meldet. Beide Effekte sind real und müssen getrennt bewertet werden. Eine Maßnahme ist nicht dadurch widerlegt, dass sie Kosten verursacht.",
+    "exercises": [
+     "Was ist Prävention?",
+     "Wie prüft man die Wirksamkeit einer Maßnahme?",
+     "Warum sind Einzelberichte kein Beleg?",
+     "Welche Kriterien braucht eine politische Abwägung?",
+     "Was bedeutet Gesundheitsgerechtigkeit?"
+    ],
+    "test": [
+     "Was ist Inzidenz?",
+     "Was ist eine Kohortenstudie?",
+     "Was bedeutet Risikofaktor?",
+     "Welche Rolle spielt Screening?",
+     "Was ist ein Präventionsparadox?"
+    ],
+    "steps": [
+     "Bestimmen Sie Ziel und Maßnahme.",
+     "Prüfen Sie die Evidenz.",
+     "Wägen Sie Nutzen, Kosten und Rechte ab.",
+     "Bewerten Sie Verteilungseffekte.",
+     "Achtung: „Es hat mir geholfen“ ist keine Evidenz."
+    ],
+    "answers": [
+     "Maßnahmen vor dem Auftreten von Krankheit.",
+     "Mit kontrollierten Studien und Populationsdaten.",
+     "Weil sie selektiv erinnert und nicht repräsentativ sind.",
+     "Wirksamkeit, Nebenwirkungen, Kosten, Autonomie.",
+     "Gleicher Zugang zu Gesundheitsleistungen für alle."
+    ]
+   }
+  }
+ }
+}

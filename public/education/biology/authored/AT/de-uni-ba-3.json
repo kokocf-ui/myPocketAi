@@ -1,0 +1,341 @@
+{
+ "subject": "biology",
+ "country": "AT",
+ "lang": "de",
+ "stage": "advanced",
+ "grade": "uni-ba-3",
+ "source": "https://senat.univie.ac.at/fileadmin/user_upload/senat/Curricularkommission/Bachelorstudien/BA_Biologie_Version2015.pdf",
+ "sourceTitle": "Universität Wien, Bachelorstudium Biologie (Studienkennzahl UA 033 630), Curriculum Version 2015, Stand Juli 2021, Mitteilungsblatt vom 26. Juni 2015, 28. Stück, Nr. 198, mit Änderungen bis 25. Juni 2021; 180 ECTS, sechs Semester, Aufnahmeverfahren vor der Zulassung (1.030 Studienplätze), durchschnittliche Studiendauer 8,4 Semester (Datenstand Dezember 2024). Aufbau: StEOP 16 ECTS (BIO 1, BIO 2), Pflichtmodulgruppe 44 ECTS (BIO 3–BIO 10), alternative Pflichtmodulgruppe 120 ECTS mit einem von sieben Schwerpunkten, darin biologische Wahlfächer 10, Bachelorarbeit 10 und wissenschaftliche Zusatzqualifikationen 15 ECTS. 3. Studienjahr: Module: eine der sieben alternativen Pflichtmodulgruppen (Anthropologie, Botanik, Mikrobiologie und Genetik, Molekulare Biologie, Ökologie, Paläobiologie, Zoologie), biologische Wahlfächer, wissenschaftliche Zusatzqualifikationen und Bachelorarbeit. Die Gruppierung folgt Voraussetzungen und Modulreihenfolge, ist also didaktisch und keine amtliche Semesterzuordnung; eigene ergänzende Materialien, unabhängige fachliche Prüfung ausständig",
+ "labels": [
+  "Eigene Übungsaktivität · Österreich · Biologie · Universität Wien · Bachelor, 3. Studienjahr",
+  "Wir lernen",
+  "Eigenes Beispiel",
+  "Erklärung",
+  "Übungen",
+  "Teste dich",
+  "Eigene ergänzende Übungen nach dem Curriculum (Version 2015, Stand Juli 2021), keine offizielle Modulprüfung, kein Skriptum- oder Vorlesungstext.",
+  "Wenn Sie es nicht verstanden haben: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn Sie fertig sind)"
+ ],
+ "schema": "mypocket-literature-authored/v2",
+ "version": "e2260f61c24a3574e2f31b60d3844ac87c44e26b570bb411576c66f12c5902df",
+ "sourceLanguage": "de",
+ "status": "partial-original-material-independent-review-pending",
+ "units": [
+  {
+   "title": "Mikrobiologie und Immunbiologie",
+   "keys": [
+    "eu-year-at-advanced-uni-ba-3-l01",
+    "eu-year-at-advanced-uni-ba-3-l02"
+   ]
+  },
+  {
+   "title": "Ökologie und Naturschutz",
+   "keys": [
+    "eu-year-at-advanced-uni-ba-3-l03",
+    "eu-year-at-advanced-uni-ba-3-l04"
+   ]
+  },
+  {
+   "title": "Evolution und Entwicklung",
+   "keys": [
+    "eu-year-at-advanced-uni-ba-3-l05"
+   ]
+  },
+  {
+   "title": "Verhalten und Biodiversität",
+   "keys": [
+    "eu-year-at-advanced-uni-ba-3-l06",
+    "eu-year-at-advanced-uni-ba-3-l07"
+   ]
+  },
+  {
+   "title": "Bachelorarbeit",
+   "keys": [
+    "eu-year-at-advanced-uni-ba-3-l08"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-at-advanced-uni-ba-3-l01": {
+   "de": {
+    "title": "Bau und Vielfalt der Bakterien",
+    "theory": "Bakterien sind Prokaryoten mit Zellwand aus Murein (Peptidoglykan). Die Gramfärbung unterscheidet grampositive Bakterien mit dicker Mureinschicht von gramnegativen mit dünner Schicht und äußerer Membran. Weitere Strukturen sind Geißeln, Pili, Kapseln und Endosporen. Archaeen ähneln Bakterien äußerlich, unterscheiden sich aber in Membranlipiden, Zellwand und Transkriptionsapparat und bilden eine eigene Domäne.",
+    "sample": "Ein Ausstrich wird gramgefärbt; die Zellen erscheinen violett (eigenes Beispiel).",
+    "worked": "Sie sind grampositiv: Die dicke Mureinschicht hält den Kristallviolett-Iod-Komplex beim Entfärben zurück. Gramnegative erscheinen nach Gegenfärbung rot.",
+    "exercises": [
+     "Beschreibe die Schritte der Gramfärbung.",
+     "Vergleiche grampositive und gramnegative Zellwände.",
+     "Was sind Endosporen?",
+     "Unterscheide Bakterien und Archaeen.",
+     "Warum wirkt Penicillin vor allem auf grampositive Bakterien?"
+    ],
+    "test": [
+     "Woraus besteht die bakterielle Zellwand?",
+     "Welche Farbe zeigen grampositive Bakterien?",
+     "Was haben gramnegative Bakterien zusätzlich?",
+     "Was sind die drei Domänen des Lebens?",
+     "Was hält den Farbstoff zurück?"
+    ],
+    "steps": [
+     "Färbe mit Kristallviolett.",
+     "Danach: Fixiere mit Iod.",
+     "Entfärbe mit Alkohol.",
+     "Färbe gegen und beurteile."
+    ],
+    "answers": [
+     "aus Murein",
+     "violett",
+     "eine äußere Membran",
+     "Bakterien, Archaeen und Eukaryoten",
+     "die dicke Mureinschicht"
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-3-l02": {
+   "de": {
+    "title": "Immunsystem",
+    "theory": "Das angeborene Immunsystem reagiert schnell und unspezifisch: Fresszellen, Komplementsystem, Entzündung und natürliche Killerzellen. Das adaptive Immunsystem reagiert spezifisch: B-Zellen bilden Antikörper, zytotoxische T-Zellen töten infizierte Zellen, T-Helferzellen koordinieren. Antigene werden über MHC-Moleküle präsentiert. Die klonale Selektion vermehrt passende Lymphozyten; Gedächtniszellen ermöglichen eine schnellere Sekundärantwort.",
+    "sample": "Bei einer zweiten Infektion mit demselben Erreger ist die Antikörperantwort schneller und stärker (eigenes Beispiel).",
+    "worked": "Gedächtnis-B-Zellen aus der ersten Infektion werden sofort aktiviert. Dieses Prinzip nutzen Impfungen.",
+    "exercises": [
+     "Vergleiche angeborene und adaptive Immunität.",
+     "Erkläre die klonale Selektion.",
+     "Wie präsentieren MHC-Moleküle Antigene?",
+     "Beschreibe den Aufbau eines Antikörpers.",
+     "Warum ist die Sekundärantwort stärker?"
+    ],
+    "test": [
+     "Was bilden B-Zellen?",
+     "Was tun zytotoxische T-Zellen?",
+     "Worüber werden Antigene präsentiert?",
+     "Warum ist die zweite Antwort im Beispiel schneller?",
+     "Was koordinieren T-Helferzellen?"
+    ],
+    "steps": [
+     "Erkenne das Antigen.",
+     "Aktiviere passende Lymphozyten.",
+     "Beschreibe die Effektorfunktion.",
+     "Beschreibe die Gedächtnisbildung."
+    ],
+    "answers": [
+     "Antikörper",
+     "sie töten infizierte Zellen",
+     "über MHC-Moleküle",
+     "Gedächtniszellen werden aktiviert",
+     "die Immunantwort"
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-3-l03": {
+   "de": {
+    "title": "Populationsdynamik und Modelle",
+    "theory": "Populationsdynamik wird mit Modellen beschrieben. Das logistische Modell dN/dt = rN(1 − N/K) berücksichtigt die Kapazitätsgrenze. Lotka-Volterra-Gleichungen beschreiben Räuber-Beute- und Konkurrenzbeziehungen. Lebenstafeln erfassen Überlebens- und Fortpflanzungsraten nach Altersklassen; daraus berechnet man die Nettoreproduktionsrate R₀. Metapopulationen bestehen aus Teilpopulationen, die durch Migration verbunden sind.",
+    "sample": "Eine Lebenstafel ergibt eine Nettoreproduktionsrate von R₀ = 1,2 (eigenes Beispiel).",
+    "worked": "Jedes Weibchen ersetzt sich im Mittel durch 1,2 Töchter. Die Population wächst um 20 % pro Generation.",
+    "exercises": [
+     "Berechne R₀ aus einer einfachen Lebenstafel.",
+     "Erkläre das logistische Modell und seine Annahmen.",
+     "Beschreibe ein Beispiel für eine Metapopulation in einer Teichlandschaft.",
+     "Zeichne die drei Typen von Überlebenskurven.",
+     "Wie verhält sich eine Population bei R₀ < 1?"
+    ],
+    "test": [
+     "Was beschreibt R₀?",
+     "Wie wächst die Population im Beispiel?",
+     "Was erfassen Lebenstafeln?",
+     "Was ist eine Metapopulation?",
+     "Was berücksichtigt das logistische Modell?"
+    ],
+    "steps": [
+     "Erstelle die Lebenstafel.",
+     "Multipliziere Überleben und Fruchtbarkeit.",
+     "Danach: Summiere zu R₀.",
+     "Zum Schluss: Deute das Ergebnis."
+    ],
+    "answers": [
+     "die mittlere Zahl weiblicher Nachkommen pro Weibchen",
+     "um 20 % pro Generation",
+     "Überlebens- und Fortpflanzungsraten",
+     "durch Migration verbundene Teilpopulationen",
+     "die Kapazitätsgrenze"
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-3-l04": {
+   "de": {
+    "title": "Naturschutzbiologie",
+    "theory": "Die Naturschutzbiologie untersucht, wie Biodiversität erhalten werden kann. Kleine Populationen sind durch Inzucht, genetische Drift und Zufallsereignisse gefährdet; die minimale überlebensfähige Population wird mit Gefährdungsanalysen geschätzt. Habitatfragmentierung isoliert Populationen; Korridore verbinden sie. Instrumente sind Rote Listen, Schutzgebiete, Artenhilfsprogramme und die Fauna-Flora-Habitat-Richtlinie der EU.",
+    "sample": "Eine Wildkatzenpopulation ist durch eine Autobahn in zwei Teile getrennt (eigenes Beispiel).",
+    "worked": "Eine Grünbrücke ermöglicht wieder Austausch. Der Genfluss verringert Inzucht und erhöht die Überlebenschancen beider Teilpopulationen.",
+    "exercises": [
+     "Erkläre die Gefahren kleiner Populationen.",
+     "Was ist eine Gefährdungsanalyse?",
+     "Wie wirken Grünbrücken und Korridore?",
+     "Was regelt die FFH-Richtlinie?",
+     "Erstelle ein Schutzkonzept für eine gefährdete Art in Hessen."
+    ],
+    "test": [
+     "Wodurch sind kleine Populationen gefährdet?",
+     "Was ist Habitatfragmentierung?",
+     "Was bewirkt die Grünbrücke im Beispiel?",
+     "Was ist die FFH-Richtlinie?",
+     "Was verbinden Korridore?"
+    ],
+    "steps": [
+     "Analysiere die Gefährdung.",
+     "Bestimme die Ursachen.",
+     "Danach: Wähle Maßnahmen.",
+     "Plane eine Erfolgskontrolle."
+    ],
+    "answers": [
+     "durch Inzucht, Drift und Zufallsereignisse",
+     "die Zerschneidung von Lebensräumen",
+     "sie ermöglicht Genfluss",
+     "eine EU-Richtlinie zum Schutz von Lebensräumen und Arten",
+     "getrennte Teilpopulationen"
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-3-l05": {
+   "de": {
+    "title": "Evolution und Entwicklung (Evo-Devo)",
+    "theory": "Evo-Devo untersucht, wie Veränderungen von Entwicklungsprogrammen neue Formen hervorbringen. Viele Steuergene sind in allen Tieren konserviert (genetischer Werkzeugkasten); neue Merkmale entstehen oft durch veränderte Regulation statt neuer Gene. Pax6 steuert die Augenentwicklung bei Fliege und Maus. Änderungen in cis-regulatorischen Elementen erklären etwa den Verlust der Bauchstacheln bei Süßwasserstichlingen.",
+    "sample": "Das Maus-Pax6-Gen wird in Fliegenbeinen aktiviert (eigenes Beispiel).",
+    "worked": "An den Beinen entstehen Fliegen-Facettenaugen. Das Steuergen ist so konserviert, dass es das fliegeneigene Augenprogramm startet.",
+    "exercises": [
+     "Erkläre den Begriff genetischer Werkzeugkasten.",
+     "Was zeigt das Pax6-Experiment?",
+     "Warum führen regulatorische Änderungen oft zu neuen Formen?",
+     "Erkläre den Verlust der Bauchstacheln bei Stichlingen.",
+     "Was sind tiefe Homologien?"
+    ],
+    "test": [
+     "Was untersucht Evo-Devo?",
+     "Welches Gen steuert die Augenentwicklung?",
+     "Was entsteht an den Fliegenbeinen im Beispiel?",
+     "Wodurch entstehen neue Merkmale oft?",
+     "Was verloren Süßwasserstichlinge?"
+    ],
+    "steps": [
+     "Zuerst: Nenne das Merkmal.",
+     "Bestimme das Steuergen.",
+     "Beschreibe die regulatorische Änderung.",
+     "Erkläre die evolutionäre Folge."
+    ],
+    "answers": [
+     "den Zusammenhang von Entwicklung und Evolution",
+     "Pax6",
+     "Facettenaugen",
+     "durch veränderte Genregulation",
+     "die Bauchstacheln"
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-3-l06": {
+   "de": {
+    "title": "Verhaltensbiologie",
+    "theory": "Die Verhaltensbiologie fragt nach den Ursachen von Verhalten auf vier Ebenen (Tinbergen): Mechanismus, Entwicklung, Funktion und Evolution. Angeborene Verhaltensweisen werden durch Schlüsselreize ausgelöst, Lernen umfasst Prägung, klassische und operante Konditionierung. Die Verhaltensökologie erklärt Verhalten aus Kosten-Nutzen-Abwägungen, etwa beim optimalen Nahrungserwerb. Altruismus wird durch Verwandtenselektion (Hamilton-Regel r·B > C) erklärt.",
+    "sample": "Bei Honigbienen verzichten Arbeiterinnen auf eigene Fortpflanzung (eigenes Beispiel).",
+    "worked": "Durch die Haplodiploidie sind Schwestern zu 75 % verwandt. Sie geben mehr eigene Gene weiter, wenn sie Schwestern aufziehen – Verwandtenselektion.",
+    "exercises": [
+     "Nenne Tinbergens vier Fragen am Beispiel des Vogelgesangs.",
+     "Unterscheide klassische und operante Konditionierung.",
+     "Erkläre die Hamilton-Regel.",
+     "Was ist optimaler Nahrungserwerb?",
+     "Erkläre den Altruismus der Arbeiterinnen."
+    ],
+    "test": [
+     "Was sind Tinbergens vier Ebenen?",
+     "Was löst angeborenes Verhalten aus?",
+     "Wie lautet die Hamilton-Regel?",
+     "Wie eng sind Bienenschwestern verwandt?",
+     "Was ist Prägung?"
+    ],
+    "steps": [
+     "Beschreibe das Verhalten.",
+     "Frage nach dem Mechanismus.",
+     "Frage nach der Funktion.",
+     "Frage nach der Evolution."
+    ],
+    "answers": [
+     "Mechanismus, Entwicklung, Funktion, Evolution",
+     "Schlüsselreize",
+     "r·B > C",
+     "zu 75 %",
+     "eine frühe, schnelle Lernform in einer sensiblen Phase"
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-3-l07": {
+   "de": {
+    "title": "Biodiversität und Biogeografie",
+    "theory": "Biodiversität ist ungleich verteilt: Die Artenzahl nimmt zu den Tropen hin zu (Breitengradient). Biodiversitäts-Hotspots wie Madagaskar oder die Anden vereinen viele endemische Arten auf kleiner Fläche. Die Biogeografie erklärt Verbreitungsmuster durch Plattentektonik, Ausbreitung und Klimageschichte. Die Wallace-Linie trennt die asiatische von der australischen Fauna. Eiszeiten haben die Verbreitung europäischer Arten stark geprägt.",
+    "sample": "Auf Bali leben Affen und Spechte, auf dem nur 35 km entfernten Lombok kaum (eigenes Beispiel).",
+    "worked": "Zwischen beiden Inseln verläuft die Wallace-Linie, ein tiefer Meeresgraben, der auch in Eiszeiten nicht trockenfiel. Die Faunen entwickelten sich getrennt.",
+    "exercises": [
+     "Erkläre den Breitengradienten der Artenvielfalt.",
+     "Was sind Biodiversitäts-Hotspots?",
+     "Erkläre die Wallace-Linie.",
+     "Wie prägten Eiszeiten die Verbreitung europäischer Arten?",
+     "Welche Rolle spielt die Plattentektonik für die Verbreitung der Beuteltiere?"
+    ],
+    "test": [
+     "Wo ist die Artenzahl am höchsten?",
+     "Was ist ein Hotspot?",
+     "Was trennt die Wallace-Linie?",
+     "Warum unterscheiden sich Bali und Lombok?",
+     "Was ist Endemismus?"
+    ],
+    "steps": [
+     "Beschreibe das Verbreitungsmuster.",
+     "Nenne historische Ursachen.",
+     "Nenne ökologische Ursachen.",
+     "Zum Schluss: Erkläre das Muster."
+    ],
+    "answers": [
+     "in den Tropen",
+     "ein Gebiet mit vielen endemischen Arten auf kleiner Fläche",
+     "die asiatische von der australischen Fauna",
+     "ein tiefer Meeresgraben trennte sie dauerhaft",
+     "das Vorkommen nur in einem begrenzten Gebiet"
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-3-l08": {
+   "de": {
+    "title": "Wissenschaftliches Schreiben",
+    "theory": "Die Bachelorarbeit folgt dem Aufbau eines Fachartikels: Zusammenfassung, Einleitung mit Fragestellung, Material und Methoden, Ergebnisse, Diskussion, Literaturverzeichnis. Die Einleitung führt vom Allgemeinen zur konkreten Hypothese. Methoden werden so beschrieben, dass andere sie wiederholen können. Ergebnisse werden ohne Deutung berichtet; die Diskussion interpretiert, vergleicht mit Literatur und nennt Grenzen. Jede Übernahme wird zitiert.",
+    "sample": "Im Ergebnisteil schreibt ein Student: \"Die Behandlung wirkt also offensichtlich gegen Stress.\" (eigenes Beispiel).",
+    "worked": "Das ist eine Deutung und gehört in die Diskussion. Im Ergebnisteil steht nur, was gemessen wurde, etwa: \"Die Prolinkonzentration war nach Behandlung um 40 % niedriger (p = 0,01).\"",
+    "exercises": [
+     "Beschreibe den Aufbau einer Bachelorarbeit.",
+     "Was gehört in die Einleitung?",
+     "Formuliere einen Ergebnissatz ohne Deutung.",
+     "Was gehört in die Diskussion?",
+     "Wie vermeidet man Plagiate?"
+    ],
+    "test": [
+     "Was steht im Methodenteil?",
+     "Wohin gehört die Deutung im Beispiel?",
+     "Wie ist die Einleitung aufgebaut?",
+     "Was nennt die Diskussion außer der Deutung?",
+     "Was muss zitiert werden?"
+    ],
+    "steps": [
+     "Gliedere die Arbeit.",
+     "Schreibe Methoden und Ergebnisse.",
+     "Schreibe die Diskussion.",
+     "Formuliere Einleitung und Zusammenfassung zuletzt."
+    ],
+    "answers": [
+     "eine wiederholbare Beschreibung des Vorgehens",
+     "in die Diskussion",
+     "vom Allgemeinen zur konkreten Hypothese",
+     "Grenzen und Vergleich mit Literatur",
+     "jede Übernahme fremder Gedanken"
+    ]
+   }
+  }
+ }
+}

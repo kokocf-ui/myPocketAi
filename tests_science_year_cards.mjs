@@ -67,6 +67,11 @@ const austriaChem=JSON.parse(vm.runInContext(
 assert.deepEqual(austriaChem.slice(0,2).map(x=>x.ids),[['8'],['11','12']],
  'Austrian Chemistry only where the Stundentafel provides it (4. Klasse, 7./8. Klasse)');
 assert.ok(austriaChem.every(x=>x.stage!=='primary'),'Austria has no standalone Chemistry in primary school');
+vm.runInContext("scienceJourney.subject='biology'",austrian);
+const austriaBio=JSON.parse(vm.runInContext(
+ "JSON.stringify(scienceYearGroups().map(g=>({stage:g.schoolStage,ids:g.years.map(y=>String(y.id))})))",austrian));
+assert.deepEqual(austriaBio.slice(0,2).map(x=>x.ids),[['5','6','7','8'],['9','10','11','12']],
+ 'Austrian Biology runs through every Unterstufe class and the whole Oberstufe');
 fn.country.code='AD';fn.journey.subject='physics';
 const advisory=groups();
 assert.deepEqual(advisory.slice(0,2).map(x=>x.ids.length),[4,4],
