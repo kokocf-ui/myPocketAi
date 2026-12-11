@@ -145,7 +145,9 @@ def announce(level: str, title: str, text: str) -> None:
 
 def probe_api(api: str) -> None:
     for label, message in QUERIES:
-        body = json.dumps({"module": "assistant", "language": "ro", "message": message}).encode()
+        body = json.dumps(
+            {"module": "assistant", "language": "ro", "message": message, "property_diagnostic": True}
+        ).encode()
         request = urllib.request.Request(
             api, data=body, headers={"Content-Type": "application/json", "User-Agent": UA}
         )
@@ -160,6 +162,22 @@ def probe_api(api: str) -> None:
             announce("error", f"PROP-API {label}", f"request failed: {exc}")
             continue
         summary = payload.get("commerce_filter_summary") or {}
+        # Per-page diagnosis: which URL was read, and how many offers the reader
+        # got out of it. Without this the answer "0 rows" cannot be attributed to
+        # robots, a WAF page, or structured data that simply is not there.
+        stages = ((payload.get("property_diagnostic") or {}).get("stages")) or []
+        stage_lines = []
+        for stage in stages[:16]:
+            host = ""
+            try:
+                host = urllib.parse.urlsplit(stage.get("url") or "").netloc.replace("www.", "")
+            except Exception:  # noqa: BLE001
+                host = ""
+            stage_lines.append(
+                f"{host}:{stage.get('status')}/o{stage.get('offers')}"
+                + (f"/{','.join(stage.get('formats') or [])}" if stage.get("formats") else "")
+            )
+        offers_total = sum(int(stage.get("offers") or 0) for stage in stages)
         hosts = sorted({(link.get("host") or "") for link in payload.get("discovery_links") or [] if link.get("host")})
         reply = " | ".join(str(payload.get("reply") or "").splitlines())
         lines = [
@@ -168,6 +186,7 @@ def probe_api(api: str) -> None:
             f"matched={summary.get('matched')} confirm={summary.get('needs_verification')} rejected={summary.get('rejected')} pages_read={summary.get('pages_read')} unverified={summary.get('unverified_evidence')}",
             f"reasons={summary.get('reasons')}",
             f"hosts={','.join(hosts[:8])}",
+            f"stages_offers={offers_total} " + " ".join(stage_lines[:12]),
             f"reply={reply[:900]}",
         ]
         announce("notice" if payload.get("status") == "success" else "error", f"PROP-API {label}", " ;; ".join(lines))

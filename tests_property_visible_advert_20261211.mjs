@@ -80,4 +80,20 @@ const rentPage=(body,url='https://www.dexters.co.uk/property-for-rent/flat-to-re
  const answer=propertyAnswer({message:'Apartament 2 camere de închiriat în Cluj-Napoca',assessment,lang:'ro',readStats:{pagesRead:1,pagesFound:1}});
  assert.match(answer,/perioada prețului/);
 }
-console.log('PASS generic visible-advert extraction: one advert, one asking price, deposits and lists refused; place matching and nightly lets fixed');
+// 6. A row whose page has no address block still shows the town from its own
+// headline, and the headline satisfies the requested area (the live probe left
+// these rows as "missing area" while the title said "Florești").
+{
+ const page='https://www.imopedia.ro/anunt/apartament-2-camere-floresti';
+ const html=`<html><head><title>Apartament 2 camere de vânzare Florești, Cluj</title></head><body><h1>Apartament 2 camere de vânzare Florești, Cluj</h1><div>Preț: 105.000 EUR</div></body></html>`;
+ const sources=[{url:page,pageFetchStatus:'fetched',propertyOffers:extractPropertyOffers(html,page)}];
+ assert.equal(sources[0].propertyOffers.length,1);
+ assert.equal(sources[0].propertyOffers[0].address,'');
+ const request='Apartament 2 camere de vânzare în Florești, buget 120.000 euro';
+ const assessment=propertyAssessment(request,sources);
+ assert.equal(assessment.matched.length,1,'the headline names the town, so the area is not missing');
+ const answer=propertyAnswer({message:request,assessment,lang:'ro',readStats:{pagesRead:1,pagesFound:1}});
+ assert.match(answer,/Florești/,'the advert headline replaces an empty address');
+ assert.match(answer,/EUR 105\.000/);
+}
+console.log('PASS generic visible-advert extraction: one advert, one asking price, deposits and lists refused; place matching, headline fallback and nightly lets fixed');
