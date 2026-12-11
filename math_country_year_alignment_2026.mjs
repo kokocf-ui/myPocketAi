@@ -141,6 +141,15 @@ export function mathCountryPhasePlan({country,stage,grade,years=[]}={}){
  // Primary learning must never accelerate age 7–9 into the sixth-year
  // fractions/percentages just because a country's primary stage is shorter.
  // The remaining material belongs to later school years, not to grade III.
+ // Austria: the advanced stage lists the three Studienjahre of the Vienna BSc
+ // and the decoupled mathematics packs are authored per study year
+ // (univ-1..univ-3). Study year k therefore maps to phase k; the generic
+ // shorter-stage rule pushed year 3 into the final phase and offered a
+ // statistics branch that has no pack lessons (2026-12-11 regression).
+ if(level==='advanced'&&code==='AT'){
+  const phase=Math.max(1,Math.min(count,index+1));
+  return {phase,phases:[phase],yearIndex:index};
+ }
  const n=years.length;
  if(level==='beginner'&&n<count){
   const phase=index+1;

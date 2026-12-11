@@ -13,7 +13,7 @@ for(const mode of ['rent','sale']){
  const sources=pages.map(p=>({url:p.url,pageFetchStatus:'fetched',propertyOffers:extractPropertyOffers(html(p),p.url)}));
  const rows=propertyRows(msg,sources);
  assert.deepEqual(rows.map(r=>r.url),[url(2),url(1)],'only matching houses, sorted by price');
- const reply=propertyReply(rows,'ro',msg);assert.match(reply,/Proprietate.*Detalii/);assert.match(reply,/Adresă:/);assert.match(reply,/Dormitoare: 3/);assert.match(reply,/Sursă/);
+ const reply=propertyReply(rows,'ro',msg);assert.match(reply,/Proprietate.*Detalii/);assert.match(reply,/Adresă:/);assert.match(reply,/3 dormitoare/,'explicit units, never a bare "3 2"');assert.match(reply,/b\u0103i/,'bathrooms are labelled, never a bare number');assert.match(reply,/\]\(https:\/\/agency\.example/,'the link opens the advert itself');assert.match(reply,/Sursă/);
  assert.doesNotMatch(reply,/Agency [3-6]/);
  for(const status of ['Let agreed','Sold STC','Withdrawn','Property not found','Listing removed'])assert.equal(extractPropertyOffers(`<div class="property-status">${status}</div>`+html(good),good.url).length,0,status);
  const expired=structuredClone(good);expired.offers.validThrough='2020-01-01';assert.equal(extractPropertyOffers(html(expired),expired.url).length,0);
