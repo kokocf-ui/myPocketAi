@@ -44,12 +44,15 @@ globalThis.fetch=async input=>{
 try{
  for(const scenario of ['matched','unknown','mismatch']){
   page=scenario==='unknown'?html.replace('<meta itemprop="numberOfBedrooms" content="3">',''):scenario==='mismatch'?html.replace('content="3"','content="4"'):html;
-  const response=await worker.fetch(new Request('https://app.example/api/chat',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({module:'assistant',language:'ro',message:request})}),{EXA_API_KEY:'test',PROPERTY_APPROVED_HOSTS:'agency.example',AI:{run:async()=>{throw Error('No invented listings')}}});
+  const response=await worker.fetch(new Request('https://app.example/api/chat',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({module:'assistant',language:'ro',message:request})}),{EXA_API_KEY:'test',AI:{run:async()=>{throw Error('No invented listings')}}});
   const d=await response.json();
   assert.equal(d.commerce_listing_count,scenario==='matched'?1:0,JSON.stringify(d));
   assert.equal(d.commerce_listing_candidate_count,scenario==='unknown'?1:0,JSON.stringify(d));
-  if(scenario==='unknown'){assert.match(d.reply,/NU potriviri confirmate/);assert.equal(d.sources[0].url,url);assert.equal(d.commerce_filter_summary.needs_verification,1)}
-  if(scenario==='mismatch'){assert.equal(d.commerce_filter_summary.rejected,1);assert.deepEqual(d.sources,[])}
+  // 2026-12-11: a real advert the page does not fully describe is shown with
+  // the exact missing fact, and an advert the page contradicts is shown with
+  // its reason instead of being deleted from the answer.
+  if(scenario==='unknown'){assert.match(d.reply,/De confirmat/);assert.match(d.reply,/numărul de camere/);assert.equal(d.sources[0].url,url);assert.equal(d.commerce_filter_summary.needs_verification,1)}
+  if(scenario==='mismatch'){assert.equal(d.commerce_filter_summary.rejected,1);assert.match(d.reply,/Nu corespund cerinței/);assert.match(d.reply,/numărul de camere/);assert.equal(d.sources[0].url,url)}
  }
 }finally{globalThis.fetch=previous}
 console.log('PASS actual Worker: confirmed matches, missing-room candidates and explicit mismatches remain separate in response and counts');

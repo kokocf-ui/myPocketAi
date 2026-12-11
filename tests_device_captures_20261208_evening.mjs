@@ -184,12 +184,17 @@ console.log('PASS vehicle screenshot fix: UK BMW 2012-2015 returns verified rows
     });
     const body=await res.json();
     assert.equal(res.status,200);
-    assert.equal(braveSeen[0].q,'flats apartments to rent thurrock','Brave searches English property query');
+    // 2026-12-11: the first provider query is the plain English one whenever no
+    // local market wording exists, and it names the requested rooms.
+    assert.match(braveSeen[0].q,/flats apartments for rent in Thurrock/,'Brave searches the English property query');
     assert.equal(braveSeen[0].lang,'en','Brave uses English search_lang for UK/English-market query');
     assert.ok(tavilySeen.some(q=>/2 bedroom 3 bedroom/i.test(q)),'Tavily executes multi-bedroom variety query');
     assert.equal(body.sources.length,0,'unverified hits and hub pages must not leak as individual offers');
     assert.equal(body.commerce_listing_evidence,'no_verified_matches');
-    assert.match(body.reply,/Căutare aplicată/);
+    // 2026-12-11: real portal pages that could not be read are listed as pages
+    // to open instead of the bare criteria table.
+    assert.match(body.reply,/Pagini reale găsite/);
+    assert.ok(body.discovery_links.length>0,'the real portals are not an empty dead end');
     assert.equal(body.commerce_listing_count,0,'no generated offers without verified rows');
     assert.doesNotMatch(body.reply,/34 m²|39 m²|64 m²|82 m²/,'invented row values are not emitted');
     const indexSource=readFileSync(new URL('./index.js',import.meta.url),'utf8');
