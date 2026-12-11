@@ -5,5 +5,5 @@ for(const [kind,message] of [['explicit',base.replace('2012-2017','fabricație 2
  const response=await fetch('https://lifewise-ai-api.kokocf.workers.dev/api/chat',{method:'POST',headers:{'content-type':'application/json'},signal:AbortSignal.timeout(60000),body:JSON.stringify({module:'assistant',language:'ro',history:[],message})});
  const body=await response.json();const summary={kind,http:response.status,version:body.version,count:body.vehicle_listing_count,hasManufactureNote:/prima înmatriculare nu confirmă anul fabricației/.test(body.reply||''),search:body.web_search_status,providers:body.web_search_diagnostics?.providers};
  console.log('::notice title=Manufacture live::'+JSON.stringify(summary).replace(/%/g,'%25').replace(/\n/g,'%0A'));
- if(!response.ok||body.version!=='v209'||typeof body.vehicle_listing_count!=='number'||kind==='explicit'&&!summary.hasManufactureNote)process.exitCode=1;
+ if(!response.ok||!/^v\d{3,4}$/.test(String(body.version))||typeof body.vehicle_listing_count!=='number'||kind==='explicit'&&!summary.hasManufactureNote)process.exitCode=1;
 }

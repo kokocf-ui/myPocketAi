@@ -14,7 +14,7 @@ if(!process.argv.includes('--allow-network')){
  const events=(await response.text()).trim().split('\n').map(line=>JSON.parse(line));
  assert.equal(events[0].type,'started');
  const final=events.find(e=>e.type==='result');assert.ok(final);assert.equal(final.status,400);
- assert.equal(final.data.version,'v209');assert.match(final.data.error,/Mesaj invalid/);
+ assert.match(String(final.data.version),/^v\d{3,4}$/,'live backend reports a version, not a fixed v209');assert.match(final.data.error,/Mesaj invalid/);
  assert.equal(events.filter(e=>e.type==='progress').length,0,'Invalid input must not start provider discovery');
  const report={status:'pass',endpoint,version:final.data.version,event_types:events.map(e=>e.type),
   validation_status:final.status,elapsed_ms:Date.now()-started,provider_search_requested:false};
