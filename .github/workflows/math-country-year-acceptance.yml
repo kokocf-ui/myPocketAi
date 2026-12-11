@@ -144,17 +144,36 @@ jobs:
           node tests_math_batch7_southeast_east_2026.mjs
           node tests_math_batch8_microstates_eurasia_2026.mjs
           node tests_math_ro_textbook_correlation_2026.mjs
-      - name: Verify actual mobile Chromium navigation
+      - name: Prepare mobile Chromium
+        id: chromium
         run: |
           npm install --no-package-lock --no-audit --no-fund
           npx playwright install --with-deps chromium
-          export CHROMIUM_EXECUTABLE_PATH="$(node -e "console.log(require('playwright').chromium.executablePath())")"
-          node tests_math_az_reader_browser.mjs
-          node tests_math_real_browser.mjs
-          node tests_math_country_supplements_browser.mjs
-          node tests_math_ro9_browser_2026.mjs
-          node tests_math_reader_locale_2026.mjs
-          node tests_curriculum_pack_browser_offline_2026.mjs
+          echo "path=$(node -e "console.log(require('playwright').chromium.executablePath())")" >> "$GITHUB_OUTPUT"
+      - name: Mobile Chromium — math az reader browser
+        env:
+          CHROMIUM_EXECUTABLE_PATH: ${{ steps.chromium.outputs.path }}
+        run: node scripts/ci_run_annotated.mjs tests_math_az_reader_browser.mjs
+      - name: Mobile Chromium — math real browser
+        env:
+          CHROMIUM_EXECUTABLE_PATH: ${{ steps.chromium.outputs.path }}
+        run: node scripts/ci_run_annotated.mjs tests_math_real_browser.mjs
+      - name: Mobile Chromium — math country supplements browser
+        env:
+          CHROMIUM_EXECUTABLE_PATH: ${{ steps.chromium.outputs.path }}
+        run: node scripts/ci_run_annotated.mjs tests_math_country_supplements_browser.mjs
+      - name: Mobile Chromium — math ro9 browser 2026
+        env:
+          CHROMIUM_EXECUTABLE_PATH: ${{ steps.chromium.outputs.path }}
+        run: node scripts/ci_run_annotated.mjs tests_math_ro9_browser_2026.mjs
+      - name: Mobile Chromium — math reader locale 2026
+        env:
+          CHROMIUM_EXECUTABLE_PATH: ${{ steps.chromium.outputs.path }}
+        run: node scripts/ci_run_annotated.mjs tests_math_reader_locale_2026.mjs
+      - name: Mobile Chromium — curriculum pack browser offline 2026
+        env:
+          CHROMIUM_EXECUTABLE_PATH: ${{ steps.chromium.outputs.path }}
+        run: node scripts/ci_run_annotated.mjs tests_curriculum_pack_browser_offline_2026.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
