@@ -112,9 +112,9 @@ console.log('8. backend and version wiring');
   assert.ok(backend.includes('directives:answerDirectives'),'directives drive the focus plan');
   assert.ok(backend.includes('criteriaSearchFragment(answerDirectives'),'search queries are criteria-filtered');
   assert.ok(backend.includes('if(answerDirectives.any)systemMessage+=directivePromptBlock('),'directives reach the system prompt');
-  assert.match(backend,/const API_VERSION = "v222"/,'API version bumped');
+  assert.match(backend,/const API_VERSION = "v2(?:2[2-9]|[3-9]\d)"/,'API version is at least v222 (exact pins break on every delivery)');
   const frontend=readFileSync(new URL('./index.js',import.meta.url),'utf8');
-  assert.match(frontend,/version: "1\.0\.196"/,'UI version bumped');
+  assert.match(frontend,/version: "1\.0\.(?:19[6-9]|[2-9]\d\d)"/,'UI version is at least 1.0.196');
 }
 
 console.log('PASS: intent triggers work from natural phrasing (table, all, filters)');

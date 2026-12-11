@@ -153,7 +153,7 @@ const chatRequest=(body,url='https://t.invalid/api/chat')=>new Request(url,{meth
       assert.equal(parsed.status,'success',body.message+': '+text.slice(0,200));
       assert.equal(typeof parsed.reply,'string');
       assert.ok(parsed.reply.trim().length>0);
-      assert.equal(parsed.version,'v230');
+      assert.match(String(parsed.version),/^v2(?:3[1-9]|[4-9]\d)$/,'backend reports a version at least v231');
     }
   }finally{globalThis.fetch=originalFetch}
 }
