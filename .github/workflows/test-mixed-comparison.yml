@@ -19,6 +19,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Install project dependencies
+        run: npm install --no-package-lock --no-audit --no-fund
       - name: Syntax validation
         run: node --check index.js && node --check mixed_transport_comparison.mjs && node --check tests_mixed_transport_comparison.mjs && node --check tests_mixed_transport_ui.mjs
       - name: Route comparisons and UI isolation

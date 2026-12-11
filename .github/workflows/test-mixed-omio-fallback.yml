@@ -19,5 +19,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Install project dependencies
+        run: npm install --no-package-lock --no-audit --no-fund
       - run: node --check backend.js && node --check index.js && node --check tests_mixed_omio_fallback.mjs
       - run: node tests_mixed_omio_fallback.mjs && node tests_mixed_international_regression.mjs && node tests_transport_departure_entrypoints.mjs && node tests_mixed_transport_comparison.mjs && node tests_mixed_transport_ui.mjs
