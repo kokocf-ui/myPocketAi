@@ -29,7 +29,7 @@ export const NATIONAL_PACK_LANGUAGE_NAMES={
 // RO university (Faculty of Letters, Licență I–III) uses the study-year ids
 // of the university selector (literature_university_years.mjs).
 export const SUBJECT=(process.argv.find(a=>a.startsWith('--subject='))||'').slice(10)||'literature';
-if(!['literature','history','geography','computing','math','physics','chemistry','biology'].includes(SUBJECT))throw Error('unknown subject '+SUBJECT);
+if(!['literature','history','geography','computing','math','physics','chemistry','biology','astronomy'].includes(SUBJECT))throw Error('unknown subject '+SUBJECT);
 // Years displayed by the History/Geography selector (index.js hgYearGroups):
 // in Romania History starts in grade 4.
 const SUBJECT_KNOWN={history:{'RO':{beginner:['4'],lower:['5','6','7','8'],medium:['9','10','11','12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
@@ -109,7 +109,10 @@ const SUBJECT_KNOWN={history:{'RO':{beginner:['4'],lower:['5','6','7','8'],mediu
   'IT':{beginner:['P1','P2','P3','P4','P5'],lower:['M1','M2','M3'],medium:['S1','S2','S3','S4','S5'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}},
  // Sciences (index.js scienceYearGroups): RO Biology primary = Științe ale
  // naturii III–IV, Biology from grade 5, Physics from 6, Chemistry from 7.
- physics:{'AT':{lower:['6','7','8'],medium:['9','10','11','12']},'RO':{lower:['6','7','8'],medium:['9','10','11','12']},
+ physics:{// Austria: Physik MS/AHS 6-12; Universität Wien Bachelor Physik (033 676,
+  // Curriculum Version 2026) Studienjahre 1..3 -> uni-ba-1..3.
+  'AT':{lower:['6','7','8'],medium:['9','10','11','12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  'RO':{lower:['6','7','8'],medium:['9','10','11','12']},
   // Germany (Hessen G9): Physik Sek I 7-10, Oberstufe E/Q1-Q4 = 11-13, Bachelor Physik years 1..3.
   'DE':{lower:['7','8','9','10'],medium:['11','12','13'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
   // France: physique-chimie cycle 4 5e-3e (BO 31/2020), 2nde, 1re spé, Terminale spé (physique part); Licence Physique L1-L3 (Sorbonne).
@@ -151,7 +154,12 @@ const SUBJECT_KNOWN={history:{'RO':{beginner:['4'],lower:['5','6','7','8'],mediu
   // England (National Curriculum for England): Biology from Year 7 (Key Stage 3) to Year 13.
   'GB-ENG':{lower:['Y7','Y8','Y9'],medium:['Y10','Y11','Y12','Y13']},
   // Italy: Scienze della natura P1-P5, Scienze M1-M3, Biologia in licei S1-S5 (DM 211/2010), Laurea in Biologia (Sapienza) anni 1..3.
-  'IT':{beginner:['P1','P2','P3','P4','P5'],lower:['M1','M2','M3'],medium:['S1','S2','S3','S4','S5'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}}};
+  'IT':{beginner:['P1','P2','P3','P4','P5'],lower:['M1','M2','M3'],medium:['S1','S2','S3','S4','S5'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}},
+ // Astronomy exists as a university subject only: Universitaet Wien Bachelor
+ // Astronomie (033 661, Curriculum Version 2023) Studienjahre 1..3. Austria
+ // teaches astronomy inside other subjects at school, so this subject has no
+ // school year list and no advisory school band.
+ astronomy:{'AT':{advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}}};
 const LITERATURE_KNOWN={'RO':{beginner:['1','2','3','4'],lower:['5','6','7','8'],medium:['9','10','11','12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
  'GB-ENG':{beginner:['Y1','Y2','Y3','Y4','Y5','Y6'],lower:['Y7','Y8','Y9'],medium:['Y10','Y11','Y12','Y13']},
  // France: Français is taught from CP to Première (Terminale has no Français; EAF in 1re).
@@ -171,6 +179,11 @@ export const slugOf=grade=>String(grade).toLowerCase().replace(/[^a-z0-9-]/g,'-'
 export const packVersion=pack=>createHash('sha256').update(JSON.stringify(pack.units?[pack.labels||null,pack.chapters,pack.units]:[pack.labels||null,pack.chapters])).digest('hex');
 // Textbook-sequence packs: one lesson per textbook unit/week, grouped by unit.
 export const TEXTBOOK_PACK_MIN_LESSONS=24,TEXTBOOK_PACK_MAX_LESSONS=40;
+// University (advanced) years are module-based, not one-lesson-per-textbook-week:
+// a Bachelor year holds 8-20 supplementary lessons that follow the curriculum
+// modules of that study year. Requiring the school textbook minimum there would
+// force padding, which the project forbids.
+export const UNIVERSITY_PACK_MIN_LESSONS=8,UNIVERSITY_PACK_MAX_LESSONS=40;
 export const packLessonKeys=pack=>Object.keys(pack.chapters||{});
 
 const root=fileURLToPath(new URL('../public/education/'+SUBJECT+'/',import.meta.url));
@@ -220,7 +233,10 @@ export async function collectNationalPacks(){
     // Chapter ids stay stable (l01..lNN) for learner history; units define the
     // curriculum's presentation order, which may differ when quarters are
     // grouped more accurately than the original lesson-key sequence.
-    if(!(keys.length>=TEXTBOOK_PACK_MIN_LESSONS&&keys.length<=TEXTBOOK_PACK_MAX_LESSONS))fail('textbook pack needs '+TEXTBOOK_PACK_MIN_LESSONS+'-'+TEXTBOOK_PACK_MAX_LESSONS+' lessons, found '+keys.length);
+    const university=pack.stage==='advanced';
+    const minLessons=university?UNIVERSITY_PACK_MIN_LESSONS:TEXTBOOK_PACK_MIN_LESSONS;
+    const maxLessons=university?UNIVERSITY_PACK_MAX_LESSONS:TEXTBOOK_PACK_MAX_LESSONS;
+    if(!(keys.length>=minLessons&&keys.length<=maxLessons))fail((university?'university pack needs ':'textbook pack needs ')+minLessons+'-'+maxLessons+' lessons, found '+keys.length);
     parts=keys.map(k=>k.slice(prefix.length));
     if(!keys.every((k,i)=>k===prefix+'l'+String(i+1).padStart(2,'0')))fail('textbook lesson keys must be '+prefix+'l01.. in order');
     if(!(Array.isArray(pack.units)&&pack.units.length>=2&&pack.units.every(u=>u&&typeof u.title==='string'&&u.title.trim().length>=4&&Array.isArray(u.keys)&&u.keys.length)))fail('units');
@@ -303,6 +319,6 @@ if(isMain){
  }
  const langs=new Set(packs.map(p=>p.country+':'+p.lang));
  const lessons=packs.reduce((n,p)=>n+packLessonKeys(p.pack).length,0),textbookPacks=packs.filter(p=>p.pack.units).length;
- console.log('Verified '+packs.length+' national '+(SUBJECT==='literature'?'Literature':SUBJECT==='history'?'History':SUBJECT==='computing'?'Computing':SUBJECT==='math'?'Math':SUBJECT==='physics'?'Physics':SUBJECT==='chemistry'?'Chemistry':SUBJECT==='biology'?'Biology':'Geography')+' packs ('+lessons+' lessons; '+textbookPacks+' in textbook sequence), '+catalog.years.length+' years, '+
+ console.log('Verified '+packs.length+' national '+(SUBJECT==='literature'?'Literature':SUBJECT==='history'?'History':SUBJECT==='computing'?'Computing':SUBJECT==='math'?'Math':SUBJECT==='physics'?'Physics':SUBJECT==='chemistry'?'Chemistry':SUBJECT==='biology'?'Biology':SUBJECT==='astronomy'?'Astronomy':'Geography')+' packs ('+lessons+' lessons; '+textbookPacks+' in textbook sequence), '+catalog.years.length+' years, '+
   new Set(packs.map(p=>p.country)).size+' systems, '+langs.size+' country-languages'+(write?' — written':''));
 }

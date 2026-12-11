@@ -9,12 +9,24 @@ a claim that astronomy topics do not occur in national school physics curricula.
 Physics and Astronomy are one implementation batch, with distinct university
 programmes. APK after the completed batch, before Chemistry.
 
-Implemented so far: **7 Austrian school Physics packs / 195 lessons**, with five
-application exercises and five review questions/answers per lesson (975 + 975).
-Years 6–12 only. No Austrian primary Physics pack, school year 5 or 13, university
-Physics pack, or national Astronomy pack is claimed by this phase. University
-work remains unfinished; do not call the combined batch complete or build its
-completion APK yet.
+Status 11 December 2026: **7 Austrian school Physics packs / 195 lessons** plus
+the first Austrian university packs, each lesson with five application exercises,
+five review questions and five answers:
+
+| Subject | Packs | Study years | Lessons | Curriculum |
+|---|---:|---|---:|---|
+| Physics (school) | 7 | Schulstufe 6–12 | 195 | Approved textbooks (table below) |
+| Physics (university) | 3 | Universität Wien, Bachelor 1–3 | 36 | 033 676, Version 2026 |
+| Astronomy (university only) | 3 | Universität Wien, Bachelor 1–3 | 27 | 033 661, Version 2023 |
+
+No Austrian primary Physics pack and no school year 5 or 13 is claimed. The
+university packs are **supplementary authored exercises**, not lecture notes and
+not official module exams; the independent subject review is still pending
+(`status: partial-original-material-independent-review-pending`). The university
+year split follows the curriculum's module order where the recommended semester
+table was readable; for Physics 2026 that table (pages 31–34) was not retrievable,
+so the grouping is declared in each pack's `sourceTitle` as a didactic grouping,
+not as an official semester allocation.
 
 | Schulstufe | Pack lessons | Textbook reference | Verified evidence |
 |---|---:|---|---|
@@ -92,7 +104,19 @@ PDF chunk0 gives overview; chunk3 gives ANA2/3 and statistics plus EP2 start.
 **Parser stops at page30 of34; the recommended semester appendix is beyond that
 limit.** Obtain semester schedule through the SSC/current course list or another
 accessible official representation; do not invent Austrian year allocation from
-German university packs. None has been authored yet.
+German university packs.
+
+Authored (`au/at_physics_uni_{1,2,3}.py` → `public/education/physics/authored/AT/de-uni-ba-{1,2,3}.json`):
+
+| Studienjahr | Pack lessons | Grouped chapters (own didactic grouping) |
+|---|---:|---|
+| 1. (Sem. 1–2) | 13 | StEOP und Messen; EP1 Mechanik; EP1 Wärmelehre; Mathematik für Physiker (LA/ANA1–2); Scientific Computing (PROG, Numerik) |
+| 2. (Sem. 3–4) | 12 | EP2 Optik; EP2 Elektromagnetismus; EP2 Relativitätstheorie; TP1 Lagrange/Hamilton; TP2 Elektrodynamik; Analysis 3 und Praktikum |
+| 3. (Sem. 5–6) | 11 | EP3 Quanten/Atom/Kern; EP4 Kondensierte Materie; TP3/TP5 Quantenmechanik; TP4 Thermodynamik/Statistik; Bachelorprojekt und wissenschaftliche Praxis |
+
+The German Frankfurt Bachelor layout was **not** used as a template for the
+semester split. Where the curriculum does not state a semester (e.g. Bachelor
+project placement), the grouping is declared as didactic in the pack metadata.
 
 ### Astronomy: Universität Wien, 033 661
 
@@ -112,15 +136,33 @@ Full recommended path obtained from PDF **chunk6**, pages18–19:
 | 6 | observatory practical4; radiative processes/quantum6; bachelor seminar9; specialisation or EC8 (27ECTS) |
 
 The observatory practical spans semesters5/6. Do not turn optional specialisation
-or EC into compulsory astronomy modules. National Astronomy packs require adding
-`astronomy` to the existing catalog/loader/science renderer allowlists; the Austrian
-university-only selector now identifies the specific Vienna Astronomy 2023
-programme and displays the six-semester recommended plan and official source.
+or EC into compulsory astronomy modules.
+
+Authored (`au/at_astronomy_uni_{1,2,3}.py` → `public/education/astronomy/authored/AT/de-uni-ba-{1,2,3}.json`,
+9 lessons each = 27):
+
+| Studienjahr | Lessons | Chapters (from the recommended plan above) |
+|---|---:|---|
+| 1. (Sem. 1–2) | 9 | Himmelskugel/Koordinaten; Strahlung und Spektroskopie; Teleskope und Detektoren; Lineare Algebra; Analysis 1; Programmieren; Theoretische Mechanik; Optik/Elektromagnetismus; Kalibrierung und Fehlerbudget |
+| 2. (Sem. 3–4) | 9 | Interstellares Medium und Sternentstehung; Sterne und Entwicklung; Planetensysteme/Exoplaneten; Statistik und Datenanalyse; Geräte inkl. Radiointerferometrie; Astronomisches Praktikum; Galaktische Struktur; Gravitationsdynamik; Analysis 3 |
+| 3. (Sem. 5–6) | 9 | Kosmologie; Hintergrundstrahlung und Strukturbildung; Hydrodynamik/Plasma; Numerische Methoden; Strahlungsprozesse; Extragalaktik; Observatoriumspraktikum; Wissenschaft und Gesellschaft; Bachelorseminar |
+
+Wiring delivered with the packs: `astronomy` is now in the subject allowlists of
+`literature_authored_pack_loader.mjs`, `science_national_packs.mjs` and
+`scripts/build_literature_national_packs.mjs`; `education_teaching_years.mjs`
+reads the astronomy catalogue, so `EDUCATION_AUTHORED_UNI_YEARS.astronomy.AT` is
+`uni-ba-1..3`; `index.js` shows those study years through
+`scienceNationalUniYears`/`scienceUniAuthoredYear`. Astronomy keeps **no school
+years** anywhere (`educationSubjectYearVisible` stays false for grades 1–13), and
+Austrian school Astronomy bands stay explicitly advisory. University years are
+module-based, so the pack builder now applies an 8–20 lesson range to
+`stage: 'advanced'` packs (`UNIVERSITY_PACK_MIN_LESSONS`) instead of padding
+school-sized 24–40 sequences.
+
 Vienna Physics 2026 is a separately documented programme. Neither Austrian
 selector offers a fictitious four-year version of the chosen Vienna degree.
-This verifies programme metadata only: the lesson bank is still supplementary,
-and institution-specific university lesson packs remain unfinished. No complete
-course coverage or academic accreditation is claimed.
+This remains supplementary material: no complete course coverage, no official
+exam and no academic accreditation is claimed.
 
 ## Reproduce and test this phase
 
@@ -128,7 +170,9 @@ course coverage or academic accreditation is claimed.
 python3 scripts/national_pack_authoring/au/build_at_physics_sources.py --check
 python3 -m unittest discover -s scripts/national_pack_authoring/tests -p 'test_at_physics*.py'
 node scripts/build_literature_national_packs.mjs --subject=physics
+node scripts/build_literature_national_packs.mjs --subject=astronomy
 node tests_austria_physics.mjs
+node tests_austria_university_packs.mjs
 node tests_astronomy_university_only.mjs
 node tests_austria_university_routes.mjs
 node tests_science_national_packs.mjs

@@ -39,7 +39,7 @@ function scienceNationalButton(text,small,fn,extra,icon){
 function scienceNationalRender(stage,host){
  if(typeof SCIENCE_NATIONAL!=='object'||!host)return false;
  const key=scienceNationalKey();
- if(!key.country||key.country==='OTHER'||!key.grade||!['physics','chemistry','biology'].includes(key.subject))return false;
+ if(!key.country||key.country==='OTHER'||!key.grade||!['physics','chemistry','biology','astronomy'].includes(key.subject))return false;
  if(typeof literatureLoadAuthoredCatalog!=='function'||typeof literatureLoadNationalYear!=='function')return false;
  const pack=SCIENCE_NATIONAL.id===key.id?SCIENCE_NATIONAL.pack:null;
  if(!pack){
@@ -71,7 +71,7 @@ function scienceNationalRender(stage,host){
  const panel=document.createElement('div');panel.className='math-choice-panel math-national-panel';
  const where=String(educationCountrySelection?.label||pack.country);
  const roman=['','I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII'];
- const subjectName={physics:['Fizică','Physics'],chemistry:['Chimie','Chemistry'],biology:['Biologie','Biology']}[key.subject];
+ const subjectName={physics:['Fizică','Physics'],chemistry:['Chimie','Chemistry'],biology:['Biologie','Biology'],astronomy:['Astronomie','Astronomy']}[key.subject];
  const discipline=key.subject==='biology'&&pack.stage==='beginner'?['Științe ale naturii','Natural sciences']:subjectName;
  // Outside Romania keep the country's own year wording from the pack (e.g. DE "Klasse 8").
  const ownYear=pack.country!=='RO'&&Array.isArray(pack.labels)?String(pack.labels[0]||'').split(' · ').pop():'';

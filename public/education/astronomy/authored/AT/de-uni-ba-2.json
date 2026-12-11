@@ -1,0 +1,374 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "AT",
+ "stage": "advanced",
+ "grade": "uni-ba-2",
+ "version": "17473a28312931f8114d979ced3fc1895a8b1c6bac15789f46f02749a441c4e9",
+ "source": "https://senat.univie.ac.at/fileadmin/user_upload/senat/Curricularkommission/Bachelorstudien/BA_Astronomie_Version2023.pdf",
+ "sourceTitle": "Universität Wien, Bachelorstudium Astronomie (Studienkennzahl UA 033 661), Curriculum Version 2023, Stand Juni 2023, Mitteilungsblatt vom 4. Mai 2023 Nr. 107; 180 ECTS, sechs Semester. 2. Studienjahr (3.–4. Semester): Interstellares Medium und Sternentstehung, Sterne und Planetensysteme, Statistik und Datenanalyse, Astronomische Geräte, Analysis 3, Wissenschaftliches Schreiben, Astronomisches Praktikum, Galaktische Struktur und Dynamik, Gravitationsdynamik. Didaktische Auswahl nach dem im Curriculum angegebenen empfohlenen Studienverlauf; keine vollständige Lehrveranstaltung und keine amtliche Jahresprüfung; Wahlfächer und Erweiterungscurricula sind nicht als Pflichtmodule dargestellt; eigene ergänzende Materialien, unabhängige fachliche Prüfung ausständig",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Österreich · Astronomie · Universität Wien · Bachelor, 2. Studienjahr",
+  "Wir lernen",
+  "Eigenes Beispiel",
+  "Erklärung",
+  "Übungen",
+  "Teste dich",
+  "Eigene ergänzende Übungen nach dem Curriculum (Version 2023), keine offizielle Modulprüfung, kein Skriptum- oder Vorlesungstext.",
+  "Wenn Sie es nicht verstanden haben: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn Sie fertig sind)"
+ ],
+ "units": [
+  {
+   "title": "Sterne und interstellares Medium",
+   "keys": [
+    "eu-year-at-advanced-uni-ba-2-l01",
+    "eu-year-at-advanced-uni-ba-2-l02",
+    "eu-year-at-advanced-uni-ba-2-l03"
+   ]
+  },
+  {
+   "title": "Datenanalyse und Geräte",
+   "keys": [
+    "eu-year-at-advanced-uni-ba-2-l04",
+    "eu-year-at-advanced-uni-ba-2-l05",
+    "eu-year-at-advanced-uni-ba-2-l06"
+   ]
+  },
+  {
+   "title": "Galaktische und gravitative Dynamik",
+   "keys": [
+    "eu-year-at-advanced-uni-ba-2-l07",
+    "eu-year-at-advanced-uni-ba-2-l08",
+    "eu-year-at-advanced-uni-ba-2-l09"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-at-advanced-uni-ba-2-l01": {
+   "de": {
+    "title": "Interstellares Medium und Sternentstehung",
+    "theory": "Der Raum zwischen den Sternen ist nicht leer: er enthält Gas, Staub und kosmische Strahlung mit Dichten von wenigen Teilchen pro Kubikzentimeter. Kalte Molekülwolken sind instabil gegen gravitativen Kollaps, sobald die Jeans-Masse überschritten wird. Beim Kollaps steigt Dichte und Temperatur, bis im Kern Wasserstoff fusioniert. Junge Sterne ionisieren ihre Umgebung, treiben Jets und formen HII-Regionen, deren Leuchten die Sternentstehung sichtbar macht.",
+    "sample": "Eine Molekülwolke mit 10⁴ Sonnenmassen und 10 K wird auf Stabilität geprüft (eigenes Beispiel).",
+    "worked": "Die Jeans-Masse liegt bei diesen Bedingungen in der Größenordnung von einigen hundert Sonnenmassen; die Wolke ist also deutlich schwerer und kollabiert. Fragmentierung teilt sie in mehrere Kerne, weshalb Sternhaufen statt Einzelsterne entstehen.",
+    "exercises": [
+     "Erklären Sie, warum Staub die Beobachtung von Sternentstehungsgebieten erschwert.",
+     "Berechnen Sie die Jeans-Masse qualitativ für höhere Temperatur.",
+     "Warum entstehen Sterne meist in Haufen?",
+     "Was zeigt das Spektrum einer HII-Region?",
+     "Welche Rolle spielen Magnetfelder beim Kollaps?"
+    ],
+    "test": [
+     "Welche Zustandsgrößen beschreiben das interstellare Medium?",
+     "Welche Massegrenze entscheidet über den Kollaps?",
+     "Welche Strahlung ionisiert Wasserstoff in HII-Regionen?",
+     "Welche Linie dominiert das Leuchten von HII-Regionen?",
+     "Welche Wellenlänge zeigt kalten Staub?"
+    ],
+    "steps": [
+     "Bestimmen Sie Dichte und Temperatur der Wolke.",
+     "Vergleichen Sie mit der Jeans-Masse.",
+     "Prüfen Sie, ob Fragmentation zu erwarten ist.",
+     "Verknüpfen Sie mit beobachtbaren Linien.",
+     "Achtung: Der Kollaps wird durch Rotation, Magnetfeld und Turbulenz gebremst."
+    ],
+    "answers": [
+     "Höhere Temperatur erhöht die Jeans-Masse, kleine Wolken kollabieren dann nicht.",
+     "Weil Fragmentation viele Kerne gleichzeitig bildet.",
+     "Rekombinationslinien und freifreie Kontinuumstrahlung.",
+     "Sie verzögern den Kollaps und prägen die Form der Wolke.",
+     "Millimeter- bis Submillimeterbereich."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-2-l02": {
+   "de": {
+    "title": "Sterne: Zustandsgrößen, Spektralklassen und Entwicklung",
+    "theory": "Sterne werden durch das Gleichgewicht von Gravitation und Gasdruck getragen; die Leuchtkraft folgt aus der Fusionsrate im Kern. Das Hertzsprung-Russell-Diagramm ordnet Leuchtkraft gegen Temperatur und zeigt Hauptreihe, Riesen und Weiße Zwerge. Die Spektralklassen O bis M spiegeln die Temperatur, die Leuchtkraftklassen unterscheiden Riesen von Zwergen. Die Entwicklung hängt fast nur von der Anfangsmasse ab: massearme Sterne enden als Weiße Zwerge, massereiche als Neutronensterne oder Schwarze Löcher.",
+    "sample": "Zwei Sterne gleicher Temperatur, aber unterschiedlicher Leuchtkraft werden verglichen (eigenes Beispiel).",
+    "worked": "Bei gleicher Temperatur folgt aus L = 4πR²σT⁴, dass der leuchtkräftigere Stern größer ist. Ein Riese mit 100-facher Leuchtkraft hat den zehnfachen Radius. Die Lage im HR-Diagramm verrät also die Größe, ohne dass der Radius direkt gemessen werden muss.",
+    "exercises": [
+     "Bestimmen Sie den Radius eines Sterns mit 4-facher Sonnenleuchtkraft und gleicher Temperatur.",
+     "Erklären Sie, warum die Hauptreihe eine Schrägstellung hat.",
+     "Warum leben massereiche Sterne kürzer?",
+     "Welche Endstadien sind für massearme Sterne möglich?",
+     "Wie liest man die Leuchtkraftklasse aus einem Spektrum?"
+    ],
+    "test": [
+     "Welche Größen trägt das HR-Diagramm auf?",
+     "Welche Beziehung verknüpft Leuchtkraft, Radius und Temperatur?",
+     "Welche Spektralklasse ist am heißesten?",
+     "Wovon hängt die Lebensdauer eines Sterns ab?",
+     "Was bleibt am Ende eines sonnenähnlichen Sterns?"
+    ],
+    "steps": [
+     "Bestimmen Sie Temperatur und Leuchtkraft.",
+     "Nutzen Sie L = 4πR²σT⁴.",
+     "Vergleichen Sie mit der Hauptreihe.",
+     "Prüfen Sie die Größenordnung des Radius.",
+     "Achtung: Die Spektralklasse allein sagt nichts über die Größe, erst mit der Leuchtkraftklasse."
+    ],
+    "answers": [
+     "Doppelter Sonnenradius.",
+     "Weil heiße Sterne viel leuchtkräftiger sind und daher oben links liegen.",
+     "Weil ihre Fusionsrate überproportional mit der Masse wächst.",
+     "Weiße Zwerge, nach Abwurf eines planetarischen Nebels.",
+     "Über die Linienbreiten, die den Druck und damit die Größe anzeigen."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-2-l03": {
+   "de": {
+    "title": "Planetensysteme und Exoplaneten",
+    "theory": "Planeten entstehen in protoplanetaren Scheiben durch Staubagglomeration, Planetesimale und schließlich Gasakkretion. Die Masse entscheidet, ob ein Gesteins- oder Gasplanet entsteht. Exoplaneten findet man über Transit, Radialgeschwindigkeit, Mikrolinseneffekte und direkte Bildgebung; jede Methode hat eigene Bias. Transits liefern Radius, Radialgeschwindigkeiten liefern Masse, zusammen ergibt sich die Dichte. Atmosphären untersucht man über Transmissionsspektren während des Vorübergangs.",
+    "sample": "Ein Planet zieht alle 4 Tage vor seinem Stern und senkt dessen Helligkeit um ein Prozent (eigenes Beispiel).",
+    "worked": "Aus der Periodendauer folgt über das dritte Keplergesetz ein Bahnradius von etwa 0,045 AE für einen sonnenähnlichen Stern. Die Transitiefe von einem Prozent entspricht einem Planetenradius von etwa einem Zehntel des Sternradius, also ungefähr Erdgröße bei einem sonnenähnlichen Stern.",
+    "exercises": [
+     "Berechnen Sie den Bahnradius für eine Periode von 10 Tagen.",
+     "Erklären Sie, warum Transits nur bei bestimmten Bahnneigungen sichtbar sind.",
+     "Wie kombiniert man Transit und Radialgeschwindigkeit zur Dichte?",
+     "Welche Bias hat die Radialgeschwindigkeitsmethode?",
+     "Was zeigt ein Transmissionsspektrum?"
+    ],
+    "test": [
+     "Welche Methoden entdecken Exoplaneten?",
+     "Welche Größe liefert ein Transit?",
+     "Welche Größe liefert die Radialgeschwindigkeit?",
+     "Welches Gesetz verknüpft Periode und Bahnradius?",
+     "Welche Planeten haben die höchste Transitwahrscheinlichkeit?"
+    ],
+    "steps": [
+     "Bestimmen Sie die Periode in Tagen.",
+     "Rechnen Sie in astronomische Einheiten um.",
+     "Verwenden Sie die Transitiefe für den Radius.",
+     "Prüfen Sie Inklinationsbedingungen.",
+     "Achtung: Ein Transit allein liefert keine Masse, nur den Radius."
+    ],
+    "answers": [
+     "Etwa 0,09 AE.",
+     "Weil die Bahnebene fast genau in Blickrichtung liegen muss.",
+     "Radius aus Transit, Masse aus Radialgeschwindigkeit, Dichte als Quotient.",
+     "Sie bevorzugt massereiche Planeten auf kurzen Bahnen.",
+     "Die Absorption der Sternatmosphäre durch die Planetenatmosphäre."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-2-l04": {
+   "de": {
+    "title": "Statistik und Datenanalyse in der Astronomie",
+    "theory": "Astronomische Daten sind verrauscht, unvollständig und oft als Zählungen verteilt. Der Poisson-Fehler √N beschreibt den Zählrauschanteil, der Hintergrund dominiert bei schwachen Quellen. Mittelwert, Median und Streuung beschreiben Verteilungen, wobei der Median robuster gegen Ausreißer ist. Signifikanzprüfungen brauchen Vorab-Festlegung der Teststatistik, sonst entstehen Scheinkorrelationen. Bei kleinen Stichproben ist die Unsicherheit selbst unsicher.",
+    "sample": "Ein schwacher Quellensignal von 120 Zählungen steht auf einem Hintergrund von 4000 Zählungen (eigenes Beispiel).",
+    "worked": "Der Poisson-Fehler des Signals beträgt √120 ≈ 11, der des Hintergrunds 63. Nach Hintergrundabzug bleibt ein Signal von 120 ± 64, also nur knapp zwei Sigma. Das ist kein Nachweis; mit vierfacher Belichtungszeit sänke der relative Fehler um die Hälfte.",
+    "exercises": [
+     "Berechnen Sie den Poisson-Fehler für 25 Zählungen.",
+     "Warum ist der Median robuster als der Mittelwert?",
+     "Bestimmen Sie die Signifikanz für 100 Signal- und 100 Hintergrundzählungen.",
+     "Erklären Sie, warum man Testkriterien vor der Analyse festlegt.",
+     "Welche Rolle spielt die Nachweisgrenze bei Nicht-Detektionen?"
+    ],
+    "test": [
+     "Welche Verteilung beschreibt Zählereignisse?",
+     "Welcher Fehler gehört zu N Zählungen?",
+     "Welche statistische Größe ist robust gegen Ausreißer?",
+     "Was bedeutet ein 3-Sigma-Ergebnis?",
+     "Welche Größe begrenzt die Nachweisbarkeit schwacher Quellen?"
+    ],
+    "steps": [
+     "Bestimmen Sie Signal und Hintergrund getrennt.",
+     "Quadrieren Sie die Fehler vor der Addition.",
+     "Bilden Sie das Verhältnis Signal zu Fehler.",
+     "Prüfen Sie die Annahmen der Verteilung.",
+     "Achtung: Fehler des Hintergrunds sind nicht null, auch wenn das Signal klein ist."
+    ],
+    "answers": [
+     "±5 Zählungen.",
+     "Weil einzelne Extremwerte ihn kaum verschieben.",
+     "Etwa 7 Sigma, ein klarer Nachweis.",
+     "Weil nachträgliche Kriterien das Ergebnis verzerren.",
+     "Sie sagt, welcher obere Grenzwert noch mit den Daten verträglich ist."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-2-l05": {
+   "de": {
+    "title": "Astronomische Geräte: Spektrographen, CCDs und Radiointerferometrie",
+    "theory": "Moderne Astronomie nutzt mehrere Techniken parallel: Spektrographen für Wellenlängen, CCDs für Photometrie, Interferometer für Winkelauflösung. Bei der Interferometrie kombinieren mehrere Antennen Signale; die Auflösung entspricht der größten Basislinie, nicht der Einzelantenne. Rauscheigenschaften, Linearität und Kalibrierbarkeit entscheiden über die erreichbare Messgenauigkeit. Adaptive Optik korrigiert Wellenfronten mit deformierbaren Spiegeln und Wellenfrontsensoren.",
+    "sample": "Ein Radiointerferometer mit 20 km Basislinie beobachtet bei 21 cm Wellenlänge (eigenes Beispiel).",
+    "worked": "Die Auflösung ist λ/B = 0,21/20 000 rad ≈ 1·10⁻⁵ rad, rund 2 Bogensekunden. Das übertrifft ein Einzelantennenteleskop gleicher Größe deutlich, weil die Auflösung an der Basislinie hängt. Die Empfindlichkeit dagegen wächst mit der Gesamtfläche aller Antennen.",
+    "exercises": [
+     "Berechnen Sie die Auflösung für eine 1-km-Basislinie bei 6 cm.",
+     "Erklären Sie, warum Interferometrie keine einfache Addition von Bildern ist.",
+     "Warum braucht man mehrere Frequenzbänder?",
+     "Wie funktioniert adaptive Optik?",
+     "Welche Kalibrierung braucht ein CCD?"
+    ],
+    "test": [
+     "Welche Größe bestimmt die Auflösung eines Interferometers?",
+     "Welche Wellenlänge nutzt die 21-cm-Linie?",
+     "Welche Bauteile korrigieren die Atmosphäre?",
+     "Welche Eigenschaft macht CCDs für Photometrie geeignet?",
+     "Was begrenzt die Empfindlichkeit eines Radioteleskops?"
+    ],
+    "steps": [
+     "Bestimmen Sie Wellenlänge und Basislinie.",
+     "Rechnen Sie den Winkel in Bogensekunden um.",
+     "Vergleichen Sie mit einem Einzelteleskop.",
+     "Prüfen Sie die Auflösungsgrenze.",
+     "Achtung: Auflösung und Empfindlichkeit sind verschiedene Größen."
+    ],
+    "answers": [
+     "Etwa 12 Bogensekunden.",
+     "Weil die Signale phasenkohärent kombiniert werden müssen.",
+     "Weil verschiedene Prozesse in verschiedenen Bändern leuchten.",
+     "Mit Wellenfrontsensoren und deformierbaren Spiegeln.",
+     "Dunkelbild, Flatfield und Linearität."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-2-l06": {
+   "de": {
+    "title": "Astronomisches Praktikum: Beobachtung und Datenreduktion",
+    "theory": "Ein Praktikum verbindet Theorie mit Messpraxis: Teleskop aufbauen, Objekt finden, belichten, kalibrieren und reduzieren. Der Ablauf ist standardisiert, weil jede Auslassung später nicht rekonstruierbar ist. Wetter, Mondlicht und Seeing gehören ins Protokoll, ebenso Belichtungszeiten und Filter. Die Reduktion folgt dokumentierten Schritten; Abweichungen vom erwarteten Ergebnis werden berichtet, nicht geglättet.",
+    "sample": "Eine Nachtmessung eines veränderlichen Sterns zeigt eine Helligkeitsabweichung von 0,3 mag gegenüber dem Katalog (eigenes Beispiel).",
+    "worked": "Der erste Verdacht gilt der Kalibrierung: Ein nicht korrigiertes Flatfield kann 0,2 mag erzeugen. Nach Korrektur bleibt 0,1 mag, was innerhalb der kombinierten Unsicherheit liegt. Ein echter Ausbruch wäre nur bei Bestätigung durch eine zweite Nacht zu behaupten.",
+    "exercises": [
+     "Beschreiben Sie den Ablauf einer Beobachtungsnacht.",
+     "Welche Kalibrieraufnahmen sind Pflicht?",
+     "Berechnen Sie die Gesamtunsicherheit aus 0,05 und 0,08 mag.",
+     "Warum protokolliert man das Seeing?",
+     "Wie berichtet man eine Abweichung, die nicht erklärt ist?"
+    ],
+    "test": [
+     "Welche Aufnahmeart dient der Pixelkorrektur?",
+     "Welche Aufnahmeart entfernt den Ausleseuntergrund?",
+     "Welche Größe beschreibt die Luftunruhe?",
+     "Welche Angaben gehören in ein Beobachtungsprotokoll?",
+     "Welche Datei enthält die Rohdaten?"
+    ],
+    "steps": [
+     "Planen Sie Ziel, Filter und Belichtungszeiten.",
+     "Führen Sie Kalibrieraufnahmen durch.",
+     "Reduzieren Sie mit dokumentierten Schritten.",
+     "Prüfen Sie das Ergebnis gegen Katalogwerte.",
+     "Achtung: Ohne Kalibrierung sind Helligkeiten nicht vergleichbar."
+    ],
+    "answers": [
+     "Flatfield.",
+     "Dunkelbild.",
+     "Das Seeing in Bogensekunden.",
+     "Ziel, Zeit, Filter, Belichtung, Wetter und Gerät.",
+     "Die unveränderte Rohdatei."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-2-l07": {
+   "de": {
+    "title": "Galaktische Struktur und Rotation",
+    "theory": "Die Milchstraße besteht aus Scheibe, Bulge und Halo, wobei die Scheibe Spiralarme und Sternentstehungsgebiete enthält. Sterne bewegen sich auf nahezu Kreisbahnen um das galaktische Zentrum; die Rotationskurve beschreibt die Geschwindigkeit als Funktion des Radius. Aus der Rotationskurve folgt die Massenverteilung: Sie bleibt außen nahezu flach, was auf zusätzliche, nicht leuchtende Materie hinweist. Kugelsternhaufen und alte Sterne im Halo erzählen die Frühgeschichte der Galaxie.",
+    "sample": "Die Rotationsgeschwindigkeit bleibt bei großen Radien bei etwa 220 km/s konstant (eigenes Beispiel).",
+    "worked": "Bei einer Keplerbewegung müsste v mit 1/√r abfallen. Die beobachtete Flachheit bedeutet, dass die eingeschlossene Masse proportional zum Radius wächst, also eine ausgedehnte Massenkomponente existiert. Diese wird als dunkle Materie bezeichnet, weil sie nicht durch Sternlicht auffällt.",
+    "exercises": [
+     "Berechnen Sie die eingeschlossene Masse innerhalb von 20 kpc bei 220 km/s.",
+     "Warum fällt die Rotationskurve nicht wie bei Kepler ab?",
+     "Welche Komponenten hat die Milchstraße?",
+     "Wie bestimmt man die Rotationskurve observationell?",
+     "Was unterscheidet Halo- von Scheibensternen?"
+    ],
+    "test": [
+     "Welche Komponenten bilden eine Spiralgalaxie?",
+     "Wie lautet die Kreisbahngeschwindigkeit im Gravitationsfeld?",
+     "Was zeigt eine flache Rotationskurve?",
+     "Welche Materieform wird daraus abgeleitet?",
+     "Welche Sterne dominieren den Halo?"
+    ],
+    "steps": [
+     "Bestimmen Sie den Radius in Metern.",
+     "Berechnen Sie die Masse aus v²r/G.",
+     "Vergleichen Sie mit der sichtbaren Masse.",
+     "Prüfen Sie die Einheiten.",
+     "Achtung: Die Rotationskurve beschreibt die Gesamtmasse, nicht nur Sterne und Gas."
+    ],
+    "answers": [
+     "Etwa 2·10¹¹ Sonnenmassen.",
+     "Weil die Massendichte langsamer abfällt als bei einer Punktmasse.",
+     "Scheibe, Bulge und Halo.",
+     "Über Dopplerverschiebungen von Gaswolken und Sternen in verschiedenen Richtungen.",
+     "Halo-Sterne sind älter, metallärmer und bewegen sich auf ungeordneten Bahnen."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-2-l08": {
+   "de": {
+    "title": "Gravitationsdynamik: Relaxation, Stabilität und dunkle Materie",
+    "theory": "Ein Sternsystem ist ein Vielkörperproblem; statt einzelner Bahnen beschreibt man die Verteilungsfunktion im Phasenraum. Zwei-Körper-Streuung führt langsam zur Relaxation, deren Zeitskala mit der Teilchenzahl wächst. Systeme können instabil werden, etwa durch Spiralinstabilitäten oder durch Gezeitenwechselwirkung. Dunkle Materie beeinflusst Strukturbildung, weil sie früher relaxiert als Gas und die Gravitationspotentiale vorgibt.",
+    "sample": "Ein Kugelsternhaufen mit 10⁵ Sternen wird auf Relaxationszeit abgeschätzt (eigenes Beispiel).",
+    "worked": "Die Relaxationszeit liegt bei einigen Milliarden Jahren, vergleichbar mit dem Alter des Haufens. Deshalb sind die Sterne im Kern energetisch thermalisiert, während der äußere Bereich noch nicht relaxiert ist. Einzelne Sterne können durch Stöße den Haufen verlassen.",
+    "exercises": [
+     "Vergleichen Sie Relaxationszeit für 10³ und 10⁶ Sterne.",
+     "Erklären Sie, warum ein Sternhaufen verdampfen kann.",
+     "Welche Rolle spielt dunkle Materie bei der Strukturbildung?",
+     "Was ist eine Verteilungsfunktion im Phasenraum?",
+     "Wie wirken Gezeitenkräfte auf ein Sternsystem?"
+    ],
+    "test": [
+     "Welche Wechselwirkung dominiert die Dynamik eines Sternsystems?",
+     "Wie skaliert die Relaxationszeit mit der Teilchenzahl?",
+     "Welche Kraft wirkt bei nahen Vorübergängen?",
+     "Welche Komponente relaxiert zuerst?",
+     "Was bedeutet Verdampfung eines Haufens?"
+    ],
+    "steps": [
+     "Bestimmen Sie Teilchenzahl und Größe.",
+     "Schätzen Sie die Relaxationszeit ab.",
+     "Vergleichen Sie mit dem Systemalter.",
+     "Prüfen Sie Stabilität und Gezeiten.",
+     "Achtung: Die Gravitation ist langreichweitig, deshalb ist die Relaxation langsam."
+    ],
+    "answers": [
+     "Ungefähr proportional zur Teilchenzahl, also um Faktor 1000 Unterschied.",
+     "Weil Sterne durch Stöße Energie gewinnen und die Bindungsenergie überschreiten.",
+     "Sie bildet die Potentiale, in denen Gas und Sterne später zusammenfallen.",
+     "Sie gibt die Dichte im Ort-Impuls-Raum an.",
+     "Sie entreißen äußere Sterne und verformen das System."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-2-l09": {
+   "de": {
+    "title": "Analysis 3: Vektoranalysis und partielle Differentialgleichungen",
+    "theory": "Viele astrophysikalische Felder gehorchen partiellen Differentialgleichungen: das Gravitationspotential der Poisson-Gleichung, der Strahlungstransport einer Integro-Differentialgleichung, die Hydrodynamik den Euler-Gleichungen. Vektoranalysis liefert die lokale Sprache dafür: Divergenz als Quellenstärke, Rotation als Wirbelstärke, Laplace-Operator als Diffusion und Potential. Randbedingungen entscheiden über die Lösung ebenso wie die Gleichung selbst.",
+    "sample": "Das Gravitationspotential einer kugelsymmetrischen Massenverteilung soll berechnet werden (eigenes Beispiel).",
+    "worked": "Für konstante Dichte im Inneren folgt aus der Poisson-Gleichung ein Potential, das quadratisch im Radius verläuft; außen gilt das Newtonsche Potential 1/r mit der Gesamtmasse. Beide Lösungen werden am Rand stetig und differenzierbar verklebt, was die Randbedingungen liefern.",
+    "exercises": [
+     "Lösen Sie die Poisson-Gleichung für eine Punktmasse.",
+     "Erklären Sie den Unterschied zwischen Euler- und Navier-Stokes-Gleichung.",
+     "Welche Randbedingung gilt an einer Sternoberfläche?",
+     "Formulieren Sie die Kontinuitätsgleichung.",
+     "Warum braucht der Strahlungstransport eine Integro-Differentialgleichung?"
+    ],
+    "test": [
+     "Welche Gleichung verknüpft Potential und Dichte?",
+     "Welche Operation beschreibt Quellen eines Feldes?",
+     "Welche Gleichung beschreibt Massenerhaltung?",
+     "Welche Näherung vernachlässigt Reibung?",
+     "Welche Bedingung muss an Grenzflächen gelten?"
+    ],
+    "steps": [
+     "Bestimmen Sie Symmetrie und Koordinaten.",
+     "Stellen Sie Gleichung und Randbedingungen auf.",
+     "Lösen Sie abschnittsweise.",
+     "Verkleben Sie die Lösungen stetig und differenzierbar.",
+     "Achtung: Ohne Randbedingungen ist die Lösung nicht eindeutig."
+    ],
+    "answers": [
+     "φ = −GM/r.",
+     "Die Navier-Stokes-Gleichung enthält Viskosität, die Euler-Gleichung nicht.",
+     "Druck und Fluss müssen stetig sein.",
+     "∂ρ/∂t + ∇·(ρv) = 0.",
+     "Weil die Intensität in alle Richtungen von der lokalen Verteilung abhängt."
+    ]
+   }
+  }
+ }
+}
