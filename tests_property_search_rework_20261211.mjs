@@ -20,7 +20,11 @@ assert.equal(rent.mode,'rent');assert.equal(rent.kind,'flat');assert.equal(rent.
 assert.equal(rent.location,'cluj-napoca');assert.equal(rent.budget.value,400);assert.equal(rent.budget.currency,'EUR');assert.equal(rent.budget.period,'month');
 
 const sale=propertyRequest('Apartament 2 camere de vânzare în Florești, judetul Cluj, maxim 120.000 euro');
-assert.equal(sale.mode,'sale');assert.equal(sale.kind,'flat');assert.equal(sale.bedrooms,2);
+assert.equal(sale.mode,'sale');assert.equal(sale.kind,'flat');
+// Romanian "2 camere" counts the living room: two rooms, one bedroom. The probe
+// showed real adverts ("apartament 2 camere ... 1 dormitor") being rejected
+// against a literal two-bedroom reading of the request.
+assert.equal(sale.rooms,2);assert.equal(sale.bedrooms,1);
 assert.equal(sale.budget.value,120000);assert.equal(sale.budget.period,'total','a sale price is a total, not a monthly rent');
 
 const land=propertyRequest('Terenuri de vânzare lângă Brașov, peste 500 m2');
@@ -47,7 +51,7 @@ const roQueries=propertySearchQueries('Apartament 2 camere de închiriat în Clu
 assert.ok(roQueries.length>=2&&roQueries.length<=4,JSON.stringify(roQueries));
 assert.ok(roQueries.every(q=>!/site:/.test(q.query)),'no allow-list operators');
 assert.ok(roQueries.some(q=>/apartamente de inchiriat 2/i.test(q.query)),'Romanian market wording with the requested rooms');
-assert.ok(roQueries.some(q=>/^2 bedroom/i.test(q.query)),'a plain English query');
+assert.ok(roQueries.some(q=>/^2 room/i.test(q.query)),'a plain English query that keeps the Romanian room count');
 const gbQueries=propertySearchQueries('flats to rent in Grays',{country:'GB'});
 assert.ok(gbQueries.some(q=>/flats to rent/i.test(q.query)));
 assert.ok(gbQueries.some(q=>/"property details"/.test(q.query)),'one query targets individual advert pages');

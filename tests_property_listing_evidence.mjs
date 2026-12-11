@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import {propertyRequest,propertyDiscoveryQuery,propertySearchQueries,extractPropertyOffers,propertyRows,propertyReply,propertyAnswer,propertyAssessment} from './property_listing_evidence.mjs';
 const noFilter='Apartament sau flat de închiriat în zona Grays, prezintă-le într-un tabel pdf';
-assert.deepEqual(propertyRequest(noFilter),{mode:'rent',kind:'flat',bedrooms:null,minimum:false,bedroomsMax:null,bedroomsMin:null,bathrooms:null,areaMin:null,areaMax:null,location:'grays',budget:null});
+assert.deepEqual(propertyRequest(noFilter),{mode:'rent',kind:'flat',bedrooms:null,rooms:null,minimum:false,bedroomsMax:null,bedroomsMin:null,bathrooms:null,areaMin:null,areaMax:null,location:'grays',budget:null});
 const min='Apartament sau flat de închiriat în zona grays, cu 2 sau mai multe dormitoare, prezintă-le într-un tabel pdf';
 assert.equal(propertyRequest(min).bedrooms,2);assert.equal(propertyRequest(min).minimum,true);
 assert.equal(propertyRequest('Case de vânzare în zona grays, prezintă-le într-un tabel pdf').mode,'sale');
