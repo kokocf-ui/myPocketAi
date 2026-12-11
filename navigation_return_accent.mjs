@@ -153,8 +153,12 @@ button.pocket-nav-return:focus-visible{outline:3px solid #ffd6e0!important;outli
 #view-module.learning-active .education-toolbar button.pocket-nav-return{
  margin-left:auto!important;
 }
+/* The paged lesson reader is an Education window, not the Maps header: its
+   Back control follows the same rule as every other Education screen (compact
+   back on the LEFT, close/print actions on the right), as asserted by the real
+   Chromium Chemistry gate. */
 .education-paged-dialog .education-theory-head > button.pocket-nav-return{
- order:99!important;margin-left:auto!important;
+ order:-1!important;margin-left:0!important;margin-right:auto!important;
 }
 #moduleQuickLayer .module-quick-header button.pocket-nav-return{
  order:99!important;margin-left:auto!important;

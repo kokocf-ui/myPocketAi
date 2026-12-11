@@ -146,7 +146,7 @@ jobs:
           node tests_math_ro_textbook_correlation_2026.mjs
       - name: Verify actual mobile Chromium navigation
         run: |
-          npm install --no-save --no-package-lock playwright@1.56.1
+          npm install --no-package-lock --no-audit --no-fund
           npx playwright install --with-deps chromium
           export CHROMIUM_EXECUTABLE_PATH="$(node -e "console.log(require('playwright').chromium.executablePath())")"
           node tests_math_az_reader_browser.mjs

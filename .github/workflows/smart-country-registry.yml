@@ -66,6 +66,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Install project dependencies
+        run: npm install --no-package-lock --no-audit --no-fund
       - name: Syntax check
         run: |
           node --check backend.js
@@ -113,6 +115,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Install project dependencies
+        run: npm install --no-package-lock --no-audit --no-fund
       - name: Check preview shell
         run: node --check registry_preview_worker.mjs
       - name: Verify Cloudflare credentials without touching production
