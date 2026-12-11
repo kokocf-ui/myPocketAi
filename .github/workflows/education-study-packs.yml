@@ -78,16 +78,75 @@ jobs:
           npx wrangler deploy --config wrangler-frontend.toml --dry-run --outdir .bundle-check
           node scripts/check_bundled_browser_names.mjs .bundle-check/index.js
           node scripts/check_education_study_bundle.mjs .bundle-check/index.js
-          export CHROMIUM_PATH="$(node --input-type=module -e "import {chromium} from 'playwright';console.log(chromium.executablePath())")"
-          export POCKET_BUNDLE=./.bundle-check/index.check.mjs
-          node tests_education_mobile_containment_browser.mjs
-          node tests_practical_workshops_browser.mjs
-          node tests_foreign_language_resources_browser.mjs
-          node tests_foreign_language_practice_browser.mjs
-          node tests_communication_delivery_browser.mjs
-          node tests_entertainment_mobile_browser.mjs
-          node tests_education_study_browser.mjs
-          node tests_science_source_browser.mjs
-          node tests_education_workspace_browser.mjs
-          node tests_exam_hub_browser.mjs
-          node tests_education_input_browser.mjs
+      - name: Locate the installed Chromium
+        id: chromium
+        run: |
+          path="$(node --input-type=module -e "import {chromium} from 'playwright';console.log(chromium.executablePath())")"
+          echo "path=$path" >> "$GITHUB_OUTPUT"
+      - name: Mobile reader — education mobile containment
+        env:
+          WRANGLER_SEND_METRICS: 'false'
+          CHROMIUM_PATH: ${{ steps.chromium.outputs.path }}
+          POCKET_BUNDLE: ./.bundle-check/index.check.mjs
+        run: node scripts/ci_run_annotated.mjs tests_education_mobile_containment_browser.mjs
+      - name: Mobile reader — practical workshops
+        env:
+          WRANGLER_SEND_METRICS: 'false'
+          CHROMIUM_PATH: ${{ steps.chromium.outputs.path }}
+          POCKET_BUNDLE: ./.bundle-check/index.check.mjs
+        run: node scripts/ci_run_annotated.mjs tests_practical_workshops_browser.mjs
+      - name: Mobile reader — foreign language resources
+        env:
+          WRANGLER_SEND_METRICS: 'false'
+          CHROMIUM_PATH: ${{ steps.chromium.outputs.path }}
+          POCKET_BUNDLE: ./.bundle-check/index.check.mjs
+        run: node scripts/ci_run_annotated.mjs tests_foreign_language_resources_browser.mjs
+      - name: Mobile reader — foreign language practice
+        env:
+          WRANGLER_SEND_METRICS: 'false'
+          CHROMIUM_PATH: ${{ steps.chromium.outputs.path }}
+          POCKET_BUNDLE: ./.bundle-check/index.check.mjs
+        run: node scripts/ci_run_annotated.mjs tests_foreign_language_practice_browser.mjs
+      - name: Mobile reader — communication delivery
+        env:
+          WRANGLER_SEND_METRICS: 'false'
+          CHROMIUM_PATH: ${{ steps.chromium.outputs.path }}
+          POCKET_BUNDLE: ./.bundle-check/index.check.mjs
+        run: node scripts/ci_run_annotated.mjs tests_communication_delivery_browser.mjs
+      - name: Mobile reader — entertainment mobile
+        env:
+          WRANGLER_SEND_METRICS: 'false'
+          CHROMIUM_PATH: ${{ steps.chromium.outputs.path }}
+          POCKET_BUNDLE: ./.bundle-check/index.check.mjs
+        run: node scripts/ci_run_annotated.mjs tests_entertainment_mobile_browser.mjs
+      - name: Mobile reader — education study
+        env:
+          WRANGLER_SEND_METRICS: 'false'
+          CHROMIUM_PATH: ${{ steps.chromium.outputs.path }}
+          POCKET_BUNDLE: ./.bundle-check/index.check.mjs
+        run: node scripts/ci_run_annotated.mjs tests_education_study_browser.mjs
+      - name: Mobile reader — science source
+        env:
+          WRANGLER_SEND_METRICS: 'false'
+          CHROMIUM_PATH: ${{ steps.chromium.outputs.path }}
+          POCKET_BUNDLE: ./.bundle-check/index.check.mjs
+        run: node scripts/ci_run_annotated.mjs tests_science_source_browser.mjs
+      - name: Mobile reader — education workspace
+        env:
+          WRANGLER_SEND_METRICS: 'false'
+          CHROMIUM_PATH: ${{ steps.chromium.outputs.path }}
+          POCKET_BUNDLE: ./.bundle-check/index.check.mjs
+        run: node scripts/ci_run_annotated.mjs tests_education_workspace_browser.mjs
+      - name: Mobile reader — exam hub
+        env:
+          WRANGLER_SEND_METRICS: 'false'
+          CHROMIUM_PATH: ${{ steps.chromium.outputs.path }}
+          POCKET_BUNDLE: ./.bundle-check/index.check.mjs
+        run: node scripts/ci_run_annotated.mjs tests_exam_hub_browser.mjs
+      - name: Mobile reader — education input
+        env:
+          WRANGLER_SEND_METRICS: 'false'
+          CHROMIUM_PATH: ${{ steps.chromium.outputs.path }}
+          POCKET_BUNDLE: ./.bundle-check/index.check.mjs
+        run: node scripts/ci_run_annotated.mjs tests_education_input_browser.mjs
+

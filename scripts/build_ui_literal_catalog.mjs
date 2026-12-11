@@ -13,6 +13,18 @@ import {readFileSync,readdirSync,writeFileSync} from 'node:fs';
 import {fileURLToPath,pathToFileURL} from 'node:url';
 import {dirname,resolve} from 'node:path';
 const root=resolve(dirname(fileURLToPath(import.meta.url)),'..');
+// The rendered document contains day-specific content (daily maxim, horoscope,
+// clock greeting, puzzle seed), so harvesting it with the real clock produced a
+// catalogue that changed every few minutes and left `--check` red forever.
+// Pin the clock and the time zone to one documented reference instant.
+const REFERENCE_NOW=Date.UTC(2026,0,5,9,0,0);
+process.env.TZ='UTC';
+const RealDate=Date;
+class FixedDate extends RealDate{
+ constructor(...args){if(!args.length)super(REFERENCE_NOW);else super(...args)}
+ static now(){return REFERENCE_NOW}
+}
+globalThis.Date=FixedDate;
 const MAX=600;
 const files=readdirSync(root).filter(name=>name==='index.js'||(!name.startsWith('test')&&/(?:_ui|_workspace|_practice)\.mjs$/.test(name))).sort();
 const strings=new Set();
