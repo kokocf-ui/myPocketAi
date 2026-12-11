@@ -522,9 +522,15 @@ jobs:
           set -euo pipefail
           TAG="v1.0.${GITHUB_RUN_NUMBER}"
           cp android/app/build/outputs/apk/release/app-release.apk myPocketAI-signed-release.apk
-          gh release create "$TAG" myPocketAI-signed-release.apk \
+          # A phone browser hands back the file it already saved under the same
+          # name, so "the new APK" silently stayed the old one. Every release now
+          # also carries a version-stamped copy, and the notes spell out both links.
+          cp android/app/build/outputs/apk/release/app-release.apk "myPocketAI-${TAG}.apk"
+          UI_VERSION=$(sed -n 's/.*version: "\([0-9][0-9.]*\)".*/\1/p' index.js | head -1)
+          NOTES=$(printf 'Signed Android production APK built from main (%s); versionCode %s; interface %s.\n\nDirect mobile download (version-stamped, never reused):\nhttps://github.com/%s/releases/download/%s/myPocketAI-%s.apk\n\nSame file under the stable name:\nhttps://github.com/%s/releases/download/%s/myPocketAI-signed-release.apk\n\nIf the phone already saved myPocketAI-signed-release.apk from an older release, open one of the two links above or delete the old file first.\n' "$GITHUB_SHA" "$POCKET_VERSION_CODE" "$UI_VERSION" "$GITHUB_REPOSITORY" "$TAG" "$TAG" "$GITHUB_REPOSITORY" "$TAG")
+          gh release create "$TAG" myPocketAI-signed-release.apk "myPocketAI-${TAG}.apk" \
             --title "myPocketAI Signed Release (${TAG})" \
-            --notes "Signed Android production APK built from main (${GITHUB_SHA}); versionCode ${POCKET_VERSION_CODE}. Direct mobile download: tap myPocketAI-signed-release.apk below." \
+            --notes "$NOTES" \
             --latest
       - name: Remove temporary private signing key
         if: always()
