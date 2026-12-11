@@ -1,3 +1,12 @@
+## 2026-12-11 — Imobiliare: listă de hosturi ștearsă, interpretare nouă a căutărilor, toate anunțurile reale afișate — UI 1.0.206 / API v237 / APK v1.0.1977
+- **RAPORT:** utilizatorul (telefon) a raportat că rezultatele imobiliare arată doar „Criteriu | Căutare aplicată” cu 0 anunțuri și a cerut ștergerea tuturor filtrelor și reinterpretarea căutărilor.
+- **CAUZE:** allow-list `PROPERTY_APPROVED_HOSTS` (un singur portal UK) → `source_not_authorized` pe orice alt domeniu; faptele lipsă scoteau anunțul din răspuns (`uncertain` ascuns sub 5 rânduri, `rejected` niciodată afișat); interogare unică, engleză, cu `site:host`.
+- **COD:** `property_listing_evidence.mjs` — `propertyRequest` rescris (RO+EN: garsonieră, camere/interval, băi, suprafață, buget cu monedă și perioadă, vânzare=total, locație finală, excludere drept/impozit/contract), `propertySearchQueries` nou (≤4 interogări, piață RO/GB/DE/AT/FR/ES/IT/PT/NL → engleză → anunț individual, fără `site:`), `propertyAssessment` returnează `matched`/`uncertain`/`rejected`/`unverified` fără a ascunde anunțuri reale, `propertyAnswer` nou (trei grupe + tabel `Proprietate | Preț | Sursă` + linkuri pentru paginile necitite), `propertyCandidateReply` afișează până la 12 rânduri cu motivul, `propertySourceAuthorized` eliminat, extracția JSON-LD recunoaște modul/tipul în română.
+- **BACKEND:** fără `PROPERTY_APPROVED_HOSTS` și fără bonus de domeniu; două interogări Exa pentru proprietăți (limba pieței + engleză); shortlist round-robin pe hosturi înainte de cele 12 sloturi de citire; `readStats` (pagini citite/găsite, blocaje) și `commerce_filter_summary` extins (`pages_read`, `unverified_evidence`); nota robots/429 o singură dată; ruta răspunde și când nimic nu a putut fi citit (criterii + linkuri), cade pe research doar dacă nu există niciun rezultat; prompt actualizat (`propertyListingSourcesConfigured` = există furnizor de căutare).
+- **POLITICĂ:** `LISTING_EVIDENCE_POLICY.md` rescris (orice portal public HTTPS, robots obligatoriu, buget per host, cooldown 429, fără redirect cross-host, fără ocolirea autentificării; fără licență de conținut implicită). `wrangler-backend.toml` curățat.
+- **TESTE:** nou `tests_property_search_rework_20261211.mjs` (în deploy, APK și `npm test`); actualizate `tests_property_listing_evidence`, `tests_structured_offer_formats`, `tests_property_device_20261210`, `tests_property_regression_20261211`, `tests_property_html_offer`, `tests_property_discovery_links_20261211`, `tests_device_captures_20261208_evening`, `tests_request_failure_contract_20261211`. Verzi local: `npm run check`, suita imobiliară (25 fișiere), `tests_release_provenance`, `tests_ci_workflow_dependencies` (40 workflow-uri / 912 rulări).
+- **LIVRARE:** PR **#625** → `58c8610`; deploy **48835760802** SUCCESS (backend v237 + frontend 1.0.206); APK **48835761209** SUCCESS → release **`v1.0.1977`**, 57.332.758 bytes, SHA-256 `40e313cd03595e271cf093e4a9f92ff574a0c94cc751797e9e59f5960a3507cb`, versionCode **502025**: https://github.com/kokocf-ui/myPocketAi/releases/download/v1.0.1977/myPocketAI-signed-release.apk
+- **LIMITE:** testele de browser și comportamentul portalurilor reale nu pot fi rulate în sandbox (fără Chromium, rețea doar GitHub/npm/PyPI); verificarea pe telefon rămâne la utilizator. Termenii fiecărui portal citit rămân în responsabilitatea operatorului; rezultatele nu sunt inventar complet de piață.
 
 ## 2026-12-11 — Biologie Austria (5.–12. Schulstufe + universitate), UI 1.0.205 / APIv236 / APK v1.0.1969
 - **LIVRAT:** 8 pachete școlare × 30 lecții = 240 (`de-5`…`de-12`) și 3 ani universitari = 26 (`de-uni-ba-1..3`); fiecare lecție cu teorie, exemplu propriu „(eigenes Beispiel)”, explicația exemplului, 5 exerciții, 5 întrebări, 5 răspunsuri și pași de rezolvare în limbaj natural (≥20 caractere per pas, conform validatorului).
@@ -24,9 +33,6 @@
 # Jurnal de lucrări și proveniență — myPocketAI
 
 Acest fișier se completează la fiecare lucrare finalizată. Intrările sunt istorice, nu înlocuiesc verificarea GitHub și a ramurii active la începutul lucrării. Procedura este în `AGENTS.md`. Un APK cu versionCode mai mare poate totuși conține surse mai vechi: comparați și commiturile, nu numai numărul versiunii.
-
-
-
 
 ## 2026-12-11 — Imobiliare: pagini reale în loc de răspuns gol; backend v232 LIVE, APK 502018; frontend web BLOCAT
 
