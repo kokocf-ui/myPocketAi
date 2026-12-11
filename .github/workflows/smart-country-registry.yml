@@ -136,8 +136,14 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           WRANGLER_SEND_METRICS: "false"
         run: |
+          set -o pipefail
           echo "Deploying only lifewise-ai-registry-preview"
-          npx --no-install wrangler deploy --config wrangler-registry-preview.toml
+          npx --no-install wrangler deploy --config wrangler-registry-preview.toml 2>&1 | tee /tmp/registry-preview-deploy.log
+          status=${PIPESTATUS[0]}
+          if [ "$status" -ne 0 ]; then
+            echo "::error::Preview worker deploy failed: $(tail -c 600 /tmp/registry-preview-deploy.log | tr '\n' ' ')"
+            exit "$status"
+          fi
       - name: Live Oradea preview search (no AI required)
         if: ${{ github.event_name == 'workflow_dispatch' && inputs.approve_live_quota == true }}
         run: |

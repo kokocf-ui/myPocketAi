@@ -85,41 +85,41 @@ jobs:
       - name: National coverage and existing literature regressions
         run: |
           export CHROMIUM_EXECUTABLE_PATH="$(node --input-type=module -e 'import {chromium} from "playwright";console.log(chromium.executablePath())')"
-          node scripts/build_literature_profiles.mjs --verify
-          node scripts/build_literature_authored_packs.mjs --verify
-          node scripts/build_literature_national_packs.mjs
-          node scripts/build_literature_national_packs.mjs --subject=history
-          node tests_history_national_packs.mjs
-          node scripts/build_literature_national_packs.mjs --subject=geography
-          node tests_geography_national_packs.mjs
-          node scripts/build_literature_national_packs.mjs --subject=computing
-          node tests_computing_national_packs.mjs
-          node scripts/build_literature_national_packs.mjs --subject=math
-          node tests_math_national_packs.mjs
-          node scripts/build_literature_national_packs.mjs --subject=biology
-          node scripts/build_literature_national_packs.mjs --subject=physics
-          node scripts/build_literature_national_packs.mjs --subject=chemistry
-          node tests_science_national_packs.mjs
-          node tests_literature_national_packs.mjs
-          node tests_literature_country_profiles.mjs
-          node tests_literature_authored_packs.mjs
-          node tests_literature_france_cp.mjs
-          node tests_education_source_translation.mjs
-          node tests_literature_all_country_depth.mjs
-          node tests_literature_selected_stage_2026.mjs
-          node tests_literature_chapter_activities_2026.mjs
-          node tests_literature_hungary_grade1.mjs
-          node tests_literature_hungary_primary_batch.mjs
-          node tests_literature_readiness_gate.mjs
-          node tests_literature_europe_authored_material.mjs
-          node tests_literature_compact_html.mjs
-          node tests_literature_compact_catalog.mjs
-          node tests_literature_quick_reference.mjs
-          node tests_literature_android_corrections.mjs
-          node tests_literature_reference_catalog.mjs
-          node tests_literature_real_browser.mjs
-          node tests_literature_national_browser.mjs
-          node tests_literature_europe.mjs
-          node tests_literature_ro_grade_progression.mjs
-          node tests_seven_europe_literature.mjs
-          node tests_literature_completion.mjs
+          node scripts/ci_run_annotated.mjs scripts/build_literature_profiles.mjs --verify
+          node scripts/ci_run_annotated.mjs scripts/build_literature_authored_packs.mjs --verify
+          node scripts/ci_run_annotated.mjs scripts/build_literature_national_packs.mjs
+          node scripts/ci_run_annotated.mjs scripts/build_literature_national_packs.mjs --subject=history
+          node scripts/ci_run_annotated.mjs tests_history_national_packs.mjs
+          node scripts/ci_run_annotated.mjs scripts/build_literature_national_packs.mjs --subject=geography
+          node scripts/ci_run_annotated.mjs tests_geography_national_packs.mjs
+          node scripts/ci_run_annotated.mjs scripts/build_literature_national_packs.mjs --subject=computing
+          node scripts/ci_run_annotated.mjs tests_computing_national_packs.mjs
+          node scripts/ci_run_annotated.mjs scripts/build_literature_national_packs.mjs --subject=math
+          node scripts/ci_run_annotated.mjs tests_math_national_packs.mjs
+          node scripts/ci_run_annotated.mjs scripts/build_literature_national_packs.mjs --subject=biology
+          node scripts/ci_run_annotated.mjs scripts/build_literature_national_packs.mjs --subject=physics
+          node scripts/ci_run_annotated.mjs scripts/build_literature_national_packs.mjs --subject=chemistry
+          node scripts/ci_run_annotated.mjs tests_science_national_packs.mjs
+          node scripts/ci_run_annotated.mjs tests_literature_national_packs.mjs
+          node scripts/ci_run_annotated.mjs tests_literature_country_profiles.mjs
+          node scripts/ci_run_annotated.mjs tests_literature_authored_packs.mjs
+          node scripts/ci_run_annotated.mjs tests_literature_france_cp.mjs
+          node scripts/ci_run_annotated.mjs tests_education_source_translation.mjs
+          node scripts/ci_run_annotated.mjs tests_literature_all_country_depth.mjs
+          node scripts/ci_run_annotated.mjs tests_literature_selected_stage_2026.mjs
+          node scripts/ci_run_annotated.mjs tests_literature_chapter_activities_2026.mjs
+          node scripts/ci_run_annotated.mjs tests_literature_hungary_grade1.mjs
+          node scripts/ci_run_annotated.mjs tests_literature_hungary_primary_batch.mjs
+          node scripts/ci_run_annotated.mjs tests_literature_readiness_gate.mjs
+          node scripts/ci_run_annotated.mjs tests_literature_europe_authored_material.mjs
+          node scripts/ci_run_annotated.mjs tests_literature_compact_html.mjs
+          node scripts/ci_run_annotated.mjs tests_literature_compact_catalog.mjs
+          node scripts/ci_run_annotated.mjs tests_literature_quick_reference.mjs
+          node scripts/ci_run_annotated.mjs tests_literature_android_corrections.mjs
+          node scripts/ci_run_annotated.mjs tests_literature_reference_catalog.mjs
+          node scripts/ci_run_annotated.mjs tests_literature_real_browser.mjs
+          node scripts/ci_run_annotated.mjs tests_literature_national_browser.mjs
+          node scripts/ci_run_annotated.mjs tests_literature_europe.mjs
+          node scripts/ci_run_annotated.mjs tests_literature_ro_grade_progression.mjs
+          node scripts/ci_run_annotated.mjs tests_seven_europe_literature.mjs
+          node scripts/ci_run_annotated.mjs tests_literature_completion.mjs

@@ -17,7 +17,7 @@ const files = readdirSync(dir).filter(name => name.endsWith('.yml') || name.ends
 // modules (and therefore their packages), `npm run *` scripts are test chains,
 // and `wrangler` bundles the real worker with its imports resolved.
 const needsDependencies = source =>
-  /(?:^|\s)node (?:tests_|tests\.mjs|scripts\/build_|scripts\/check_)/m.test(source) ||
+  /(?:^|\s)node (?:tests_(?!ci_workflow)|tests\.mjs|scripts\/build_|scripts\/check_|scripts\/ci_run_annotated\.mjs)/m.test(source) ||
   /(?:^|\s)npm run /m.test(source) ||
   /(?:^|\s)npx wrangler /m.test(source);
 
@@ -31,12 +31,12 @@ for (const file of files) {
   const source = readFileSync(`${dir}/${file}`, 'utf8');
   if (!needsDependencies(source)) continue;
   consumingWorkflows++;
-  declaredRuns += [...source.matchAll(/(?:^|\s)node (?:tests_|tests\.mjs)/gm)].length;
+  declaredRuns += [...source.matchAll(/(?:^|\s)node (?:tests_(?!ci_workflow)|tests\.mjs|scripts\/ci_run_annotated\.mjs)/gm)].length;
   if (!installsDependencies(source)) offenders.push(file);
 }
 
-assert.ok(consumingWorkflows >= 38,
-  `Expected at least 38 dependency-consuming workflows, saw ${consumingWorkflows}`);
+assert.ok(consumingWorkflows >= 40,
+  `Expected at least 40 dependency-consuming workflows, saw ${consumingWorkflows}`);
 assert.ok(declaredRuns >= 300,
   `Expected the workflows to declare hundreds of test runs, saw ${declaredRuns}`);
 assert.deepEqual(offenders, [],
@@ -51,5 +51,12 @@ assert.match(generator, /REFERENCE_NOW=Date\.UTC\(/,
   'The UI label catalogue must harvest a fixed reference instant, not the wall clock');
 assert.match(generator, /globalThis\.Date=FixedDate/,
   'The catalogue generator must freeze Date while it renders the app document');
+// Two per-process values in the rendered boot document also changed the
+// catalogue on every run: the random data-pocket-ui-version token and the
+// interface version inside the settings line.
+assert.match(generator, /data-pocket-ui-version="\[\^"\]\*"/,
+  'The catalogue generator must neutralise the random UI boot token');
+assert.match(generator, /interfaceVersion=.*match\(\/version/,
+  'The catalogue generator must neutralise the interface version string');
 
 console.log(`PASS CI workflow dependencies: ${consumingWorkflows} workflows (${declaredRuns} declared test runs) install package.json packages, and the label catalogue generator is clock-stable`);
