@@ -3,15 +3,37 @@ import {parse} from 'parse5';
 // Never execute page scripts or infer prices from arbitrary page text.
 const attrs=n=>Object.fromEntries((n.attrs||[]).map(a=>[a.name,a.value]));
 const text=n=>n.nodeName==='#text'?n.value:['script','style','template'].includes(n.tagName)?'':(n.childNodes||[]).map(text).join(' ');
-export function structuredDataScripts(html){
- const raw=String(html||'').slice(0,350000),out=[];
- const tree=parse(raw),found=[];
- function jsonScripts(n){
-  if(n.tagName==='template')return;
-  if(n.tagName==='script'&&(attrs(n).type||'').toLowerCase()==='application/ld+json')out.push([null,(n.childNodes||[]).map(c=>c.value||'').join(''),'jsonld']);
-  for(const c of n.childNodes||[])jsonScripts(c);
+// REPORTED 2026-12-11: ordinary mobile searches ended with "serverul a trimis un
+// răspuns care nu poate fi citit" (no usable answer). The full DOM parser added
+// on 2026-12-10 ran on every fetched page (up to 12 pages × 350 KB), costing
+// 40–140 ms of CPU per page, while the same JSON-LD can be read directly.
+// A whole-document parse is now used ONLY when the page really carries
+// microdata, RDFa or product OpenGraph metadata; JSON-LD-only pages (the
+// common case for portals and agencies) take the bounded direct path.
+const LD_JSON_SCRIPT=/<script\b[^>]*\btype\s*=\s*["']?application\/ld\+json["']?[^>]*>([\s\S]*?)<\/script\s*>/gi;
+const MARKER_MICRODATA=/\bitemtype\s*=/i;
+const MARKER_RDFA=/\btypeof\s*=/i;
+const MARKER_VOCAB=/\bvocab\s*=\s*["']?https?:\/\/schema\.org\b/i;
+const MARKER_OPENGRAPH=/\bproperty\s*=\s*["']?(?:og:type|og:url|product:price)/i;
+function jsonLdScripts(raw){
+ const out=[];
+ LD_JSON_SCRIPT.lastIndex=0;
+ let match;
+ while((match=LD_JSON_SCRIPT.exec(raw))){
+  out.push([null,match[1],'jsonld']);
+  if(out.length>=40)break;
  }
- jsonScripts(tree);
+ return out;
+}
+export function structuredDataScripts(html){
+ const raw=String(html||'').slice(0,350000);
+ const jsonLd=jsonLdScripts(raw);
+ // Nothing structured at all: never pay for a DOM.
+ if(!jsonLd.length&&!MARKER_MICRODATA.test(raw)&&!MARKER_RDFA.test(raw)&&!MARKER_VOCAB.test(raw)&&!MARKER_OPENGRAPH.test(raw))return [];
+ if(!MARKER_MICRODATA.test(raw)&&!MARKER_RDFA.test(raw)&&!MARKER_VOCAB.test(raw)&&!MARKER_OPENGRAPH.test(raw))return jsonLd;
+ let tree=null;
+ try{tree=parse(raw)}catch{return jsonLd}
+ const out=[],found=[];
  // Standard product metadata is useful when a detail page has neither
  // JSON-LD nor microdata. Require an explicit product type and individual URL.
  const metadata=Object.create(null),canonicals=[];
@@ -21,7 +43,7 @@ export function structuredDataScripts(html){
   if(n.tagName==='link'&&a.rel?.toLowerCase()==='canonical'&&a.href)canonicals.push(a.href);
   for(const c of n.childNodes||[])head(c);
  }
- const headNode=tree.childNodes?.find(n=>n.tagName==='html')?.childNodes?.find(n=>n.tagName==='head');if(headNode)head(headNode);
+ const headNode=tree.childNodes?.find(n=>n.tagName==='html')?.childNodes?.find(n=>n.tagName==='head');if(headNode)try{head(headNode)}catch{/* a malformed head must not fail the page */}
  const unique=k=>{const values=[...new Set(metadata[k]||[])];return values.length===1?values[0]:null};
  const productUrl=unique('og:url'),productType=unique('og:type');
  if(productType==='product'&&productUrl&&(!canonicals.length||canonicals.every(u=>u===productUrl))){
@@ -67,9 +89,11 @@ export function structuredDataScripts(html){
   if(a.typeof){const data=scope(n,true,v);if(data)found.push({data,format:'html-rdfa'})}
   for(const child of n.childNodes||[])walk(child,v);
  }
- walk(tree);
+ // A pathologically deep document used to raise "Maximum call stack size
+ // exceeded" and abort the whole search; the JSON-LD already read stays valid.
+ try{walk(tree)}catch{}
  for(const object of found)out.push([null,JSON.stringify(object.data),object.format]);
- return out;
+ return [...jsonLd,...out];
 }
 
 // Multiple encodings for one page must corroborate, not win by parser order.

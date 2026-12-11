@@ -23763,10 +23763,14 @@ async function fetchQuickPlaceResponse(body,query,signal,retryTemporary=false,on
    try{result=body.mixed_journey?await readMixedProgressResponse(response,onProgress,signal):await response.json()}catch(error){
     if(body.mixed_journey&&signal?.aborted)throw new DOMException('Search cancelled','AbortError');
     if(body.mixed_journey&&/^(?:mixed_search_interrupted|mixed_search_timeout)$/.test(String(error?.message||'')))throw error;
-    throw new Error(dialogText('Serverul a trimis un răspuns care nu poate fi citit.','The server returned an unreadable response.'));
+    const unreadable=new Error(dialogText('Serverul a trimis un răspuns care nu poate fi citit.','The server returned an unreadable response.'));unreadable.code='SERVER_RESPONSE_UNREADABLE';throw unreadable;
    }
-   if(!response.ok||(result.status&&result.status!=='success'))
-    throw new Error(result.error||result.message||'HTTP '+response.status);
+   if(!response.ok||(result.status&&result.status!=='success')){
+    const failure=new Error(result.error||result.message||'HTTP '+response.status);
+    if(result.error_code)failure.code=String(result.error_code);
+    failure.httpStatus=response.status;failure.retryable=result.retryable===true;
+    throw failure;
+   }
    return result;
   }catch(error){
    const temporary=/failed to fetch|networkerror|network request failed|load failed/i.test(String(error?.message||error));
@@ -23806,7 +23810,7 @@ state.moduleSearchResults=Array.isArray(data.places)?data.places:[];if(Array.isA
  moduleStatus(mixedInterrupted?dialogText('Căutarea a fost întreruptă înainte de finalizare. Nu afișăm variante parțiale; încearcă din nou.','The search was interrupted before completion. Partial options are not shown; please try again.'):missingOrigin?dialogText('Nu pot confirma punctul de plecare GPS. Verifică permisiunea de localizare sau alege o plecare explicită.','Could not confirm the GPS departure. Check location access or choose an explicit origin.'):expired?
   dialogText('Căutarea nu a primit răspuns în timpul disponibil ('+limitSeconds+' s).','Search did not receive a response in time ('+limitSeconds+' s).'):
   temporary?dialogText('Conexiunea cu serviciul de căutare nu este disponibilă.','The search connection is unavailable.'):
-  dialogText('Căutarea nu s-a putut finaliza.','The search could not be completed.'));
+  dialogText('Căutarea nu s-a putut finaliza.','The search could not be completed.')+(error?.code?' · '+String(error.code).slice(0,48):''));
  console.error('myPocket AI module search failed:',{category:choice.placeCategory||'',errorName:error?.name||'Error',detail});
 }}finally{if(searchGeneration===state.moduleSearchGeneration)state.moduleSearchBusy=false}}
 function returnToModuleLanding(){
@@ -26223,7 +26227,7 @@ const newsFollowupText=String(message).normalize('NFD').replace(/[\\u0300-\\u036
 const newsContextRequested=Boolean(state.newsConversationContext)&&/(?:surs\\w*|source\\w*|link\\w*|confirmat\\w*|neclar\\w*|verificat\\w*|confirmed|unclear|unverified|original)/i.test(newsFollowupText);
 const browserNow=new Date();
 const clientLocalDay=[browserNow.getFullYear(),String(browserNow.getMonth()+1).padStart(2,'0'),String(browserNow.getDate()).padStart(2,'0')].join('-');
-const backendRequestStartedAt=performance.now();let backendResponseHeadersAt=0;const response=await fetch(CLIENT_CONFIG.apiUrl,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message,language:state.language,user_profile:window.__pocketNativeProfile||undefined,selected_entity_kind:selectedEntityKind,selected_geographic_entity:selectedGeographicEntity,history,news_context:newsContextRequested?state.newsConversationContext:null,client_local_day:clientLocalDay,module:state.currentView==='module'?state.currentModule:'assistant',route_context:assistantGeoAllowed?(state.routeSearchContext||null):null,travel_mode:travelMode,corner_shop_walk:cornerShopWalk,transit_count:state.requestedTransitCount||undefined,route_destination:routeDestination,transit_destination:travelMode==='transit'?routeDestination:undefined,transit_query:travelMode==='transit'?(state.routeSearchContext?.destination?.label||state.routeSearchContext?.destination_query||undefined):undefined,route_profile:routeStart?'walk':travelMode==='transit'?undefined:travelMode|| (routeDestination?(/driving|rutier|masina/i.test(message)?'drive':'walk'):undefined),route_start:routeStart,route_via_query:assistantGeoAllowed?routeViaQuery:undefined,route_compare:assistantGeoAllowed&&routeCompare,weather_context:assistantGeoAllowed?(state.weatherSearchContext||null):null,place_context:assistantGeoAllowed?(state.placeSearchContext||null):null,distance_context:assistantGeoAllowed?(state.distanceSearchContext||null):null,location_requested:locationIntent,location:coordinates,coordinates,location_error:locationIntent&&!coordinates?(locationErrorText||'Nu s-au obținut coordonate GPS valide.'):undefined})});backendResponseHeadersAt=performance.now();let data;try{data=await response.json()}catch{throw new Error(dialogText('Serverul a trimis un răspuns care nu poate fi citit.','The server returned an unreadable response.'))}state.lastRequestTimings={total_ms:Math.round(performance.now()-clientRequestStartedAt),gps_ms:gpsElapsedMs,backend_round_trip_ms:Math.round(performance.now()-backendRequestStartedAt),time_to_headers_ms:Math.round(backendResponseHeadersAt-backendRequestStartedAt),response_read_ms:Math.round(performance.now()-backendResponseHeadersAt),server_total_ms:data.server_total_ms??null,backend_version:String(data.version||''),backend_latency:data.latency_breakdown||null};console.info('Pocket AI request timing',state.lastRequestTimings);if(data.error_code==='AI_QUOTA_EXCEEDED'){const quotaError=new Error(data.error||'Daily AI quota exceeded.');quotaError.code='AI_QUOTA_EXCEEDED';throw quotaError;}if(!response.ok||data.status!=='success'||typeof data.reply!=='string'||!data.reply.trim())throw new Error(data.error||data.message||('Serverul nu a returnat un răspuns utilizabil (HTTP '+response.status+').'));if(data.place_lookup)console.info('Pocket AI destination lookup',JSON.stringify(data.place_lookup));if(farewellTurn)data.reply=evaFarewellReply(data.reply,state.language);const reply=String(data.reply).trim();
+const backendRequestStartedAt=performance.now();let backendResponseHeadersAt=0;const response=await fetch(CLIENT_CONFIG.apiUrl,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message,language:state.language,user_profile:window.__pocketNativeProfile||undefined,selected_entity_kind:selectedEntityKind,selected_geographic_entity:selectedGeographicEntity,history,news_context:newsContextRequested?state.newsConversationContext:null,client_local_day:clientLocalDay,module:state.currentView==='module'?state.currentModule:'assistant',route_context:assistantGeoAllowed?(state.routeSearchContext||null):null,travel_mode:travelMode,corner_shop_walk:cornerShopWalk,transit_count:state.requestedTransitCount||undefined,route_destination:routeDestination,transit_destination:travelMode==='transit'?routeDestination:undefined,transit_query:travelMode==='transit'?(state.routeSearchContext?.destination?.label||state.routeSearchContext?.destination_query||undefined):undefined,route_profile:routeStart?'walk':travelMode==='transit'?undefined:travelMode|| (routeDestination?(/driving|rutier|masina/i.test(message)?'drive':'walk'):undefined),route_start:routeStart,route_via_query:assistantGeoAllowed?routeViaQuery:undefined,route_compare:assistantGeoAllowed&&routeCompare,weather_context:assistantGeoAllowed?(state.weatherSearchContext||null):null,place_context:assistantGeoAllowed?(state.placeSearchContext||null):null,distance_context:assistantGeoAllowed?(state.distanceSearchContext||null):null,location_requested:locationIntent,location:coordinates,coordinates,location_error:locationIntent&&!coordinates?(locationErrorText||'Nu s-au obținut coordonate GPS valide.'):undefined})});backendResponseHeadersAt=performance.now();let data;try{data=await response.json()}catch{const unreadable=new Error(dialogText('Serverul a trimis un răspuns care nu poate fi citit.','The server returned an unreadable response.'));unreadable.code='SERVER_RESPONSE_UNREADABLE';throw unreadable}state.lastRequestTimings={total_ms:Math.round(performance.now()-clientRequestStartedAt),gps_ms:gpsElapsedMs,backend_round_trip_ms:Math.round(performance.now()-backendRequestStartedAt),time_to_headers_ms:Math.round(backendResponseHeadersAt-backendRequestStartedAt),response_read_ms:Math.round(performance.now()-backendResponseHeadersAt),server_total_ms:data.server_total_ms??null,backend_version:String(data.version||''),backend_latency:data.latency_breakdown||null};console.info('Pocket AI request timing',state.lastRequestTimings);if(data.error_code==='AI_QUOTA_EXCEEDED'){const quotaError=new Error(data.error||'Daily AI quota exceeded.');quotaError.code='AI_QUOTA_EXCEEDED';throw quotaError;}if(!response.ok||data.status!=='success'||typeof data.reply!=='string'||!data.reply.trim()){const failure=new Error(data.error||data.message||('Serverul nu a returnat un răspuns utilizabil (HTTP '+response.status+').'));if(data.error_code)failure.code=String(data.error_code);failure.httpStatus=response.status;failure.retryable=data.retryable===true;throw failure}if(data.place_lookup)console.info('Pocket AI destination lookup',JSON.stringify(data.place_lookup));if(farewellTurn)data.reply=evaFarewellReply(data.reply,state.language);const reply=String(data.reply).trim();
  state.lastLocationAnswer=data.current_location===true&&data.location_received===true&&coordinates&&Number.isFinite(Number(coordinates.latitude))&&Number.isFinite(Number(coordinates.longitude))?{reply,coordinates:{latitude:Number(coordinates.latitude),longitude:Number(coordinates.longitude),accuracy:coordinates.accuracy,updatedAt:coordinates.updatedAt},postcode:data.postcode||null,street:data.street||null}:null;
  state.lastResponseSources=Array.isArray(data.sources)?data.sources:[];
  state.lastStructuredResponse=data.structured_list?{reply,list:data.structured_list,sources:data.sources||[]}:null;
@@ -26285,11 +26289,14 @@ const weatherSummary=reply;const answerBubble=addBubble(weatherSummary,'assistan
   else{appendTravelConfirmation(data,answerBubble)}
  }else{appendTravelModeChoices(data,answerBubble);appendTravelConfirmation(data,answerBubble);appendConversationChoices(data,answerBubble)}state.messages.push({role:'assistant',text:reply});state.lastReply=reply;state.messages=state.messages.slice(-40);saveActiveHistory();setStatus('Răspuns primit.');if(state.voiceMode||fromVoice){speakText(reply,{continuous:state.voiceMode})}else if(state.messages.length===2){/* first reply only: text remains the default */}}catch(error){loading.remove();console.warn('Pocket AI request failed timing',{total_ms:Math.round(performance.now()-clientRequestStartedAt),gps_ms:typeof gpsElapsedMs==='number'?gpsElapsedMs:null,api_elapsed_ms:typeof backendRequestStartedAt==='number'?Math.round(performance.now()-backendRequestStartedAt):null,stage:typeof backendRequestStartedAt==='number'?'api_or_read':'gps_or_preflight'});if(generation===state.conversationGeneration&&(state.currentView==='assistant'||state.currentView==='module')){const messageText=String(error?.message||'Eroare necunoscută.');
   const transportError=/failed to fetch|networkerror|network request failed|load failed/i.test(messageText);
+  // REPORTED 2026-12-11: an internal server failure used to be shown as a dead end.
+  // Server-side errors are retryable here; the diagnostic id stays visible.
+  const retryable=transportError||error?.retryable===true||['SERVER_RESPONSE_UNREADABLE','internal_error','backend_non_json_response','AI_CALL_FAILED'].includes(String(error?.code||''));
   const reason=error?.code==='AI_QUOTA_EXCEEDED'?messageText:transportError
    ? (dialogText("Conexiunea cu serverul a fost întreruptă. Răspunsul nu a ajuns la aplicație.","The connection to the server was interrupted. The reply did not reach the app."))
    : (dialogText("Nu am putut obține un răspuns. ","Unable to get a response. "))+messageText;
   const bubble=addBubble(reason,'assistant',true,{autoOpen:false});
-  if(transportError){
+  if(retryable){
    const retry=document.createElement('button');retry.type='button';retry.className='transit-choice-action';
    retry.textContent=dialogText("Reîncearcă întrebarea","Retry the question");
    retry.style.cssText='margin-top:10px;max-width:100%;';
@@ -28377,6 +28384,50 @@ function uiVersion(){
  for(let i=0;i<content.length;i++){hash=Math.imul(hash^content.charCodeAt(i),16777619)}
  return (hash>>>0).toString(36);
 }
+/* REPORTED 2026-12-11 (phone screenshots): searches showed
+   "Serverul a trimis un răspuns care nu poate fi citit" / "Cererea nu a reușit".
+   A Worker crash or a Cloudflare resource-limit page is HTML, not JSON, so the
+   client could not render anything and the cause stayed invisible. Every
+   upstream answer is now normalized to the JSON contract the clients expect,
+   keeping the real HTTP status and a diagnostic id for the Worker logs. */
+function upstreamDiagnosticId(){
+ try { const id=globalThis.crypto?.randomUUID?.(); if(typeof id==='string'&&id)return id; } catch {}
+ return 'up-'+Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,10);
+}
+const UPSTREAM_ERROR_TEXT={
+ ro:'Serverul a răspuns cu o eroare internă, nu cu un rezultat. Încearcă din nou; dacă se repetă, trimite codul de diagnostic.',
+ en:'The server answered with an internal error instead of a result. Try again; if it repeats, send the diagnostic code.',
+ fr:'Le serveur a répondu par une erreur interne au lieu d’un résultat. Réessayez ; si cela se répète, envoyez le code de diagnostic.',
+ de:'Der Server hat mit einem internen Fehler statt mit einem Ergebnis geantwortet. Bitte erneut versuchen; wiederholt es sich, den Diagnosecode senden.',
+ it:'Il server ha risposto con un errore interno invece di un risultato. Riprova; se si ripete, invia il codice di diagnostica.',
+ es:'El servidor respondió con un error interno en lugar de un resultado. Inténtalo de nuevo; si se repite, envía el código de diagnóstico.',
+ pt:'O servidor respondeu com um erro interno em vez de um resultado. Tente novamente; se repetir, envie o código de diagnóstico.',
+ nl:'De server antwoordde met een interne fout in plaats van een resultaat. Probeer opnieuw; herhaalt het zich, stuur dan de diagnoscode.',
+ pl:'Serwer odpowiedział błędem wewnętrznym zamiast wynikiem. Spróbuj ponownie; jeśli się powtórzy, wyślij kod diagnostyczny.',
+ ru:'Сервер вернул внутреннюю ошибку вместо результата. Попробуйте ещё раз; если повторится, пришлите код диагностики.'
+};
+function requestedLanguage(body){
+ try { const language=String(JSON.parse(body)?.language||'').trim().slice(0,5); return Object.hasOwn(UPSTREAM_ERROR_TEXT,language)?language:'en'; } catch { return 'en' }
+}
+async function normalizeUpstreamJson(response,context={}){
+ if(!response)return response;
+ const type=String(response.headers.get('content-type')||'').toLowerCase();
+ if(type.includes('json'))return response;
+ let snippet='';
+ try { snippet=(await response.text()).slice(0,400); } catch {}
+ const diagnosticId=upstreamDiagnosticId();
+ console.error('Pocket AI upstream returned a non-JSON body',JSON.stringify({
+  diagnosticId,path:String(context.path||''),source:String(context.source||''),
+  httpStatus:response.status,contentType:type||null,
+  snippet:snippet.replace(/\s+/g,' ').slice(0,140),timestamp:new Date().toISOString()
+ }));
+ const status=response.status>=400?response.status:502;
+ return new Response(JSON.stringify({
+  app:'Pocket AI',status:'error',error_code:'backend_non_json_response',
+  backend_http_status:response.status,diagnostic_id:diagnosticId,retryable:true,
+  error:UPSTREAM_ERROR_TEXT[context.language]||UPSTREAM_ERROR_TEXT.en
+ }),{status,headers:{'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store','Access-Control-Allow-Origin':'*'}});
+}
 export default {
  async fetch(request,env) {
   const url = new URL(request.url);
@@ -28393,13 +28444,13 @@ export default {
     for(let attempt=0;attempt<2;attempt++){
      try{
       const response=await env.POCKET_API.fetch(backendRequest());
-      if(![502,503,504].includes(response.status))return response;
+      if(![502,503,504].includes(response.status))return await normalizeUpstreamJson(response,{path:url.pathname,source:'binding',language:requestedLanguage(body)});
       lastError=new Error('binding_http_'+response.status);
      }catch(error){lastError=error}
      if(attempt===0)await new Promise(resolve=>setTimeout(resolve,250));
     }
    }
-   try{return await fetch(backendRequest())}
+   try{return await normalizeUpstreamJson(await fetch(backendRequest()),{path:url.pathname,source:'public',language:requestedLanguage(body)})}
    catch(error){
     console.error('Pocket backend connection failed:',String(lastError?.name||'binding_unavailable'),String(error?.name||'public_unavailable'));
     return Response.json({status:'error',error:'internal_api_unavailable'},{status:502});
@@ -28434,10 +28485,10 @@ export default {
    if(env?.POCKET_API){
     try{
      const upstream=await env.POCKET_API.fetch(makeRequest());
-     if(![502,503,504].includes(upstream.status))return upstream;
+     if(![502,503,504].includes(upstream.status))return await normalizeUpstreamJson(upstream,{path:url.pathname,source:'binding'});
     }catch(error){console.warn('Pocket auxiliary binding unavailable:',url.pathname,String(error?.name||'error'))}
    }
-   try{return await fetch(makeRequest())}
+   try{return await normalizeUpstreamJson(await fetch(makeRequest()),{path:url.pathname,source:'public'})}
    catch(error){console.warn('Pocket auxiliary endpoint unavailable:',url.pathname,String(error?.name||'error'));return Response.json({status:'error',error:'auxiliary_api_unavailable'},{status:502})}
   }
   // UI catalogue is versioned with the frontend, never with an independent education service.

@@ -10383,4 +10383,62 @@ systemMessage += lang!=="ro"
       }, quotaExceeded?429:502);
     }
 }
-export default {fetch:handleBackendRequest};
+// REPORTED 2026-12-11 (phone screenshots): ordinary searches ended with
+// "Serverul a trimis un răspuns care nu poate fi citit", "Cererea nu a reușit".
+// The Worker had no global error boundary, so any unexpected exception — or a
+// platform-level termination such as a resource-limit error page — reached the
+// Android client as a non-JSON body and could not be reported, retried or
+// distinguished from "no results". Every /api/chat request now answers with a
+// JSON contract that carries a stable diagnostic id, so the interface shows an
+// honest, localized message and the exact cause can be found in Worker logs.
+const REQUEST_ERROR_TEXT={
+ ro:"Serverul a întâmpinat o eroare internă la această căutare, iar răspunsul nu a putut fi livrat. Încearcă din nou; dacă se repetă, trimite codul de diagnostic.",
+ en:"The server hit an internal error for this search and the answer could not be delivered. Try again; if it repeats, send the diagnostic code.",
+ fr:"Le serveur a rencontré une erreur interne pour cette recherche. Réessayez ; si cela se répète, envoyez le code de diagnostic.",
+ de:"Beim Server ist bei dieser Suche ein interner Fehler aufgetreten. Bitte erneut versuchen; falls es sich wiederholt, den Diagnosecode senden.",
+ it:"Il server ha riscontrato un errore interno per questa ricerca. Riprova; se si ripete, invia il codice di diagnostica.",
+ es:"El servidor ha sufrido un error interno en esta búsqueda. Inténtalo de nuevo; si se repite, envía el código de diagnóstico.",
+ pt:"O servidor teve um erro interno nesta pesquisa. Tente novamente; se repetir, envie o código de diagnóstico.",
+ nl:"De server kreeg een interne fout bij deze zoekopdracht. Probeer opnieuw; herhaalt het zich, stuur dan de diagnoscode.",
+ pl:"Serwer napotkał błąd wewnętrzny przy tym wyszukiwaniu. Spróbuj ponownie; jeśli się powtórzy, wyślij kod diagnostyczny."
+};
+const requestErrorCors={
+ "Access-Control-Allow-Origin":"*",
+ "Access-Control-Allow-Methods":"GET, POST, OPTIONS",
+ "Access-Control-Allow-Headers":"Content-Type, Authorization, X-Pocket-Id, X-Pocket-Timestamp, X-Pocket-Nonce, X-Pocket-Signature",
+ "Content-Type":"application/json; charset=utf-8","Cache-Control":"no-store"};
+function requestDiagnosticId(){
+ try{const id=globalThis.crypto?.randomUUID?.();if(typeof id==="string"&&id)return id}catch{}
+ return "req-"+Date.now().toString(36)+"-"+Math.random().toString(36).slice(2,10);
+}
+async function requestLanguage(request){
+ try{
+  const text=await request.clone().text();
+  const parsed=JSON.parse(text);
+  const language=typeof parsed?.language==="string"?parsed.language.trim().slice(0,5):"";
+  return Object.hasOwn(REQUEST_ERROR_TEXT,language)?language:"en";
+ }catch{return "en"}
+}
+async function safeHandleBackendRequest(request, env, runtime={}){
+ // The body is cloned before handling so the failing reply can still be
+ // localized; a consumed body later would leave only a generic message.
+ const languagePromise=requestLanguage(request).catch(()=>"en");
+ try{
+  return await handleBackendRequest(request,env,runtime);
+ }catch(error){
+  const diagnosticId=requestDiagnosticId();
+  const errorName=error&&error.name?String(error.name).slice(0,80):"UnknownError";
+  const errorMessage=error&&error.message?String(error.message).slice(0,240):String(error).slice(0,240);
+  console.error("Pocket AI unhandled request error",JSON.stringify({
+   diagnosticId,stage:"request_unhandled_error",errorName,errorMessage,
+   path:new URL(request.url).pathname,method:request.method,timestamp:new Date().toISOString()
+  }));
+  const language=await languagePromise;
+  return new Response(JSON.stringify({
+   app:"Pocket AI",status:"error",
+   error:REQUEST_ERROR_TEXT[language]||REQUEST_ERROR_TEXT.en,
+   error_code:"internal_error",error_name:errorName,diagnostic_id:diagnosticId,retryable:true
+  }),{status:500,headers:requestErrorCors});
+ }
+}
+export default {fetch:safeHandleBackendRequest};
