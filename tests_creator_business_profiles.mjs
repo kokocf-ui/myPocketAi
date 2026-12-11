@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import {CREATOR_BUSINESS_PROFILES as profiles} from './creator_business_profiles.mjs';
 import {EXTRA_TOOLS_WORKSPACE_SCRIPT} from './extra_tools_workspace.mjs';
-const api=new Function(EXTRA_TOOLS_WORKSPACE_SCRIPT+';return {make:extraCreatorLocalHtml,facts:extraCreatorBusinessFacts,profile:extraCreatorBusinessProfile,categories:extraCreatorGalleryCategoryOptions};')();
+const api=new Function('window',EXTRA_TOOLS_WORKSPACE_SCRIPT+';return {make:extraCreatorLocalHtml,facts:extraCreatorBusinessFacts,profile:extraCreatorBusinessProfile,categories:extraCreatorGalleryCategoryOptions};')({});
 assert.equal(Object.keys(profiles).length,10);
 for(const kind of Object.keys(profiles)){
  const p=profiles[kind],details=Object.fromEntries(p.fields.map(([id])=>[id,'Date verificate '+id]));

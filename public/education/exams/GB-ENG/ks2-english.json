@@ -249,7 +249,15 @@
     "formulas": [
      "Point → Evidence → Explanation"
     ],
-    "example": "\"How does the writer show Mole is joyful?\" → actions (\"Jumping off all his four legs at once\") + explanation."
+    "example": "\"How does the writer show Mole is joyful?\" → actions (\"Jumping off all his four legs at once\") + explanation.",
+    "advanced": {
+     "points": [
+      "Inference questions („What does this tell us about…?\") need evidence PLUS interpretation: quote the clue, then say what it suggests — two marks, two halves.",
+      "Retrieval vs inference vs summarising: retrieval copies from the text, inference reads between the lines, summarising compresses the whole — children should label which they are doing.",
+      "Vocabulary in context: replace the word with a synonym and test if the sentence still works; the context clue (before/after) often contains the answer."
+     ],
+     "example": "„The boy slammed the door and stomped upstairs.\" — inference: he is angry; evidence: „slammed\" and „stomped\"; explaining BOTH parts is what moves an answer from one mark to two."
+    }
    }
   },
   {
@@ -266,7 +274,15 @@
     "formulas": [
      "subject + verb + object"
     ],
-    "example": "\"If I were taller…\" is the subjunctive."
+    "example": "\"If I were taller…\" is the subjunctive.",
+    "advanced": {
+     "points": [
+      "Word classes: noun, verb, adjective, adverb, preposition, conjunction; expanded noun phrases („the ancient, crumbling castle\") build description.",
+      "Tense consistency: present, past and future with progressive („is walking\") and perfect („has walked\") forms; mixing tenses unintentionally breaks meaning.",
+      "Sentence types: simple, compound (FANBOYS), complex (subordinating conjunctions: because, although, when); fronted adverbials („Slowly, the tide crept in.\") add variety."
+     ],
+     "example": "Upgrading „The dog barked\" → „Although the stranger approached, the huge dog barked fiercely.\" — subordination, expanded noun phrase and adverb: one sentence, three grammar features."
+    }
    }
   },
   {
@@ -281,7 +297,15 @@
      "Inverted commas go around the words actually spoken."
     ],
     "formulas": [],
-    "example": "\"Can we go now?\" asked Ben."
+    "example": "\"Can we go now?\" asked Ben.",
+    "advanced": {
+     "points": [
+      "Core punctuation: capital letters, full stops, question/exclamation marks, commas (lists, fronted adverbials, clauses), apostrophes (possession vs contraction).",
+      "Possessive apostrophes: singular „the girl’s book\", plural „the girls’ books\", irregular plurals „children’s\"; contractions „it’s\" = it is/has — never possession.",
+      "Speech punctuation: „…,\" spoken words,\" + capital; new speaker = new line; exclamation/question marks inside the inverted commas."
+     ],
+     "example": "„The children’s shoes were muddy, but Jo’s were clean.\" — plural possessive (children’s) and singular possessive (Jo’s) in one line: the apostrophe contrast examiners look for."
+    }
    }
   },
   {
@@ -296,7 +320,15 @@
      "In the real test the word is read aloud; this app shows four spellings instead."
     ],
     "formulas": [],
-    "example": "accommodate: double c, double m."
+    "example": "accommodate: double c, double m.",
+    "advanced": {
+     "points": [
+      "Spelling rules: suffixes (doubling „running\", dropping silent e „hopping\", y → i „carried\"), prefixes (un-, dis-, mis-, re-), and homophones (their/there/they’re).",
+      "Morphology: word families („act\", „action\", „active\") and Latin roots help spell AND understand vocabulary — spelling and reading reinforce each other.",
+      "Proofreading routine: read backwards for single words, forwards for sense; personal spelling log of the same errors beats generic lists."
+     ],
+     "example": "„The magician’s disappearance was a complete illusion.\" — suffixes (-ian, -ance), root „appear\", and the homophone trap „illusion/ilusion\" resolved by word history."
+    }
    }
   },
   {
@@ -310,7 +342,15 @@
      "Spelling: check the tricky part of each word."
     ],
     "formulas": [],
-    "example": "Expected standard: scaled score 100."
+    "example": "Expected standard: scaled score 100.",
+    "advanced": {
+     "points": [
+      "SATs reading paper: 60 minutes, 3 texts (one literary, one non-fiction, one poetry) — time per question ≈ 2 minutes; skip and return beats dwelling.",
+      "GPS (grammar, punctuation, spelling) paper: grammar questions are short and precise; the spelling test is 20 words in context — practise in sentence context, not lists.",
+      "Common slips: „its\" vs „it’s\", comma-less lists, missing capitals after speech marks, and answering retrieval when the question asks inference."
+     ],
+     "example": "Practice routine: one past-paper extract weekly under timed conditions, then mark with a two-colour check (green = evidence quoted, orange = explanation) — the colours show which half is missing."
+    }
    }
   }
  ],
@@ -3413,5 +3453,5 @@
    "explanation": "\"shoulder\" is on the Years 5–6 statutory spelling list (or follows its patterns). Learn the tricky part of the word."
   }
  ],
- "version": "365ce5d56d14fd607a339acd7699c655b265dbdda4c10e1588fe86d29a6995dc"
+ "version": "bef1822416937f46ec31c79410766934fc39a62e556d9103418daad17d93552a"
 }

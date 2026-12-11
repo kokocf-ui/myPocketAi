@@ -1,5 +1,5 @@
 SRC_SEK1='https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-06/kerncurriculum_erdkunde_gymnasium.pdf'
-SRC_KCGO='https://kultus.hessen.de/sites/kultus.hessen.de/files/2024-11/kerncurriculum_gymnasiale_oberstufe-erdkunde.pdf'
+SRC_KCGO='https://kultus.hessen.de/sites/kultus.hessen.de/files/2025-10/kernkurriculum_gymnasiale_oberstufe-geographie.pdf'
 SRC_UNI='https://www.uni-frankfurt.de/geographie'
 def meta(grade,stage,label,src,title):
     return dict(subject='geography',country='DE',lang='de',stage=stage,grade=grade,source=src,sourceTitle=title,

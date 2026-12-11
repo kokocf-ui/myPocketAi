@@ -570,7 +570,15 @@
      "magnification = image ÷ real",
      "% change = change ÷ start × 100"
     ],
-    "example": "An image of 12 mm at ×400 → 0.03 mm = 30 µm."
+    "example": "An image of 12 mm at ×400 → 0.03 mm = 30 µm.",
+    "advanced": {
+     "points": [
+      "Animal vs plant cells: both have nucleus, cytoplasm, membrane, mitochondria, ribosomes; plants add cell wall, chloroplasts, permanent vacuole — the wall explains shape, the chloroplasts photosynthesis.",
+      "Exchange surfaces follow surface-area-to-volume rules: small cuboids lose heat fast; adaptations (microvilli, alveoli, root hairs) raise area relative to volume.",
+      "Osmosis is water movement across a partially permeable membrane down the water potential gradient; in plant cells, plasmolysis occurs in concentrated solutions."
+     ],
+     "example": "A root hair cell has a large surface area and thin wall to absorb water and ions; a red blood cell is biconcave to maximise surface area for oxygen diffusion — same principle, different function."
+    }
    }
   },
   {
@@ -587,7 +595,15 @@
     "formulas": [
      "rate = 1000 ÷ time"
     ],
-    "example": "Biuret turns from blue to purple when protein is present."
+    "example": "Biuret turns from blue to purple when protein is present.",
+    "advanced": {
+     "points": [
+      "Cell → tissue → organ → organ system → organism: e.g. muscle cells → muscle tissue → stomach → digestive system.",
+      "The digestive system: mechanical (teeth, churning) and chemical digestion (amylase, protease, lipase) with absorption in the small intestine (villi).",
+      "Enzymes: globular proteins with an active site; temperature and pH affect the rate — denaturation changes the active site shape so substrate no longer fits."
+     ],
+     "example": "Amylase in the mouth breaks starch into maltose at pH 7 and ~37 °C; in the stomach, protease works at pH 2 — the same food passes through different optimal pH zones, a standard enzyme-application answer."
+    }
    }
   },
   {
@@ -602,7 +618,15 @@
      "New drugs: preclinical testing, then clinical trials (double-blind, placebo)."
     ],
     "formulas": [],
-    "example": "A vaccine contains a dead or inactive pathogen, so the body makes antibodies in advance."
+    "example": "A vaccine contains a dead or inactive pathogen, so the body makes antibodies in advance.",
+    "advanced": {
+     "points": [
+      "Pathogens: bacteria (treated with antibiotics), viruses (antibiotics ineffective — they lack cell walls/metabolism), fungi, protists.",
+      "Body defences: skin barrier, mucous membranes, stomach acid, white blood cells (phagocytosis, antibody production, antitoxins).",
+      "Drug development: preclinical (lab/animal), clinical trials (phase 1–3 with placebos and blind trials), then monitoring — ethics and efficacy both assessed."
+     ],
+     "example": "Antibiotics kill bacteria but not viruses; overuse breeds resistance (MRSA) — explaining why doctors withhold antibiotics for flu is a classic „application of knowledge\" question."
+    }
    }
   },
   {
@@ -619,7 +643,15 @@
     "formulas": [
      "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂"
     ],
-    "example": "24 cm³ of oxygen in 8 minutes → 3 cm³/min."
+    "example": "24 cm³ of oxygen in 8 minutes → 3 cm³/min.",
+    "advanced": {
+     "points": [
+      "Photosynthesis: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂, in chloroplasts; limiting factors: light intensity, CO₂ concentration, temperature.",
+      "Respiration: aerobic (glucose + oxygen → CO₂ + water, ~38 ATP) vs anaerobic in muscles (glucose → lactic acid, 2 ATP, oxygen debt).",
+      "Metabolic rate: measured by oxygen uptake; exercise raises it — the crossover from bioenergetics to homeostasis topics is common in exam questions."
+     ],
+     "example": "A plant in shade grows slower because light limits photosynthesis; adding CO₂ without more light changes nothing — identifying the FIRST limiting factor is the required logic."
+    }
    }
   },
   {
@@ -634,7 +666,15 @@
      "Menstrual cycle: FSH, LH, oestrogen and progesterone; hormonal and barrier contraception."
     ],
     "formulas": [],
-    "example": "Touching a hot plate: the hand moves away before you feel pain."
+    "example": "Touching a hot plate: the hand moves away before you feel pain.",
+    "advanced": {
+     "points": [
+      "Homeostasis maintains internal conditions: blood glucose (insulin/glucagon, negative feedback), temperature (vasodilation, sweating, shivering), water balance (ADH, kidneys).",
+      "Negative feedback: receptor detects change, coordinator (brain/pancreas) responds, effector reverses the change — the loop resets the norm.",
+      "Type 1 diabetes (autoimmune, insulin-dependent) vs Type 2 (lifestyle-linked, managed by diet/drugs) — treatment differences are exam favourites."
+     ],
+     "example": "After a meal, rising blood glucose is detected by the pancreas: insulin is secreted, cells take up glucose, glycogen is stored in the liver — glucose falls and insulin stops: a complete negative-feedback loop."
+    }
    }
   },
   {
@@ -651,7 +691,15 @@
     "formulas": [
      "Ff × Ff → FF : Ff : ff = 1 : 2 : 1"
     ],
-    "example": "Two carriers of cystic fibrosis have a 1 in 4 chance of an affected child."
+    "example": "Two carriers of cystic fibrosis have a 1 in 4 chance of an affected child.",
+    "advanced": {
+     "points": [
+      "DNA → gene → chromosome: DNA is a double helix of bases (A-T, C-G); a gene is a base sequence coding for a protein.",
+      "Genetics: dominant/recessive alleles, homozygous/heterozygous, phenotype/genotype; monohybrid crosses use Punnett squares (3:1 for heterozygous parents).",
+      "Variation: genetic (mutation, sexual reproduction) and environmental (diet, climate); most traits are both."
+     ],
+     "example": "Crossing two heterozygous purple-flowered plants (Pp × Pp): 25% PP, 50% Pp, 25% pp → 75% purple (PP, Pp) and 25% white (pp) — the classic 3:1 phenotype ratio."
+    }
    }
   },
   {
@@ -668,7 +716,15 @@
     "formulas": [
      "population ≈ mean per m² × area"
     ],
-    "example": "A mean of 24 daisies per m² in a 400 m² field → about 9,600 daisies."
+    "example": "A mean of 24 daisies per m² in a 400 m² field → about 9,600 daisies.",
+    "advanced": {
+     "points": [
+      "Levels: organism → population → community → ecosystem → biome; abiotic (light, temperature) and biotic (competition, predation) factors distribute them.",
+      "Cycle knowledge: carbon cycle (photosynthesis, respiration, combustion), water cycle — human impacts (deforestation, fossil fuels) disturb both.",
+      "Sampling: quadrats (plants), transects (gradients), mark-release-recapture (mobile animals) — representativeness and repeats make data valid."
+     ],
+     "example": "Estimating a field’s dandelions with ten 1 m² quadrats averaging 14 plants → 14 plants/m²; random sampling avoids bias near the path where trampling skews the count."
+    }
    }
   },
   {
@@ -686,7 +742,15 @@
      "neutrons = mass number − atomic number",
      "Ar = Σ(% × mass) ÷ 100"
     ],
-    "example": "75 % Cl-35 and 25 % Cl-37 → Ar = 35.5."
+    "example": "75 % Cl-35 and 25 % Cl-37 → Ar = 35.5.",
+    "advanced": {
+     "points": [
+      "Periodic table: groups share outer-electron count (Group 1 alkali metals react with water, Group 7 halogens, Group 0 noble gases unreactive); periods = electron shells.",
+      "Trends: Group 1 reactivity increases down the group; Group 7 reactivity decreases down; alkali metals store under oil because they react with air/water.",
+      "History: Mendeleev left gaps and predicted elements — the predictive power of the table is a required „nature of science\" point."
+     ],
+     "example": "Lithium fizzes gently in water, sodium melts into a ball, potassium ignites with a lilac flame — the trend down Group 1 is reactivity increasing as the outer electron is further from the nucleus."
+    }
    }
   },
   {
@@ -701,7 +765,15 @@
      "Metals: delocalised electrons conduct electricity and heat; layers slide, so metals are malleable."
     ],
     "formulas": [],
-    "example": "Graphite conducts because each carbon has one delocalised electron; diamond has none."
+    "example": "Graphite conducts because each carbon has one delocalised electron; diamond has none.",
+    "advanced": {
+     "points": [
+      "Ionic bonding: metal + non-metal, electron transfer, giant lattices with high melting points, conduct when molten/dissolved.",
+      "Covalent bonding: non-metals share electrons; simple molecules (low mp) vs giant covalent (diamond, graphite — graphite conducts via delocalised electrons).",
+      "Metallic bonding: lattice of positive ions in a „sea of delocalised electrons\" — explains conductivity and malleability."
+     ],
+     "example": "Sodium chloride melts at 801 °C (ionic lattice) while methane (CH₄) melts at −182 °C (simple molecule) — the bonding type explains the 1,000-degree difference."
+    }
    }
   },
   {
@@ -719,7 +791,15 @@
      "moles = mass ÷ Mr",
      "concentration = mass ÷ volume"
     ],
-    "example": "4 g of H₂ = 2 mol → 2 mol H₂O = 36 g."
+    "example": "4 g of H₂ = 2 mol → 2 mol H₂O = 36 g.",
+    "advanced": {
+     "points": [
+      "Moles: n = mass ÷ Mr; concentration = moles ÷ volume; yield = actual ÷ theoretical × 100%.",
+      "Conservation of mass: balance equations first, then calculate; state symbols (s, l, g, aq) keep track of phases.",
+      "Gas calculations: 1 mole of gas = 24 dm³ at room conditions; reacting gas volumes follow the same ratio as moles."
+     ],
+     "example": "Burning 2 g of hydrogen (Mr = 2) = 1 mol; from 2H₂ + O₂ → 2H₂O, 1 mol H₂ makes 1 mol H₂O (18 g) — mass, moles and equation ratios in one chain."
+    }
    }
   },
   {
@@ -736,7 +816,15 @@
     "formulas": [
      "acid + base → salt + water"
     ],
-    "example": "Electrolysis of molten lead bromide → lead (cathode) + bromine (anode)."
+    "example": "Electrolysis of molten lead bromide → lead (cathode) + bromine (anode).",
+    "advanced": {
+     "points": [
+      "Physical changes (melting, dissolving) keep the substance; chemical changes (rusting, burning) make new substances — energy changes mark the difference.",
+      "Reactivity series: K > Na > Ca > Mg > Zn > Fe > Cu; more reactive metals displace less reactive ones from their compounds.",
+      "Electrolysis: cations go to the cathode (reduction), anions to the anode (oxidation); extraction of aluminium and purification of copper are the exam examples."
+     ],
+     "example": "Iron nails in copper sulfate solution: iron (more reactive) displaces copper — the blue solution fades and copper deposits on the nail; mass changes confirm a chemical reaction."
+    }
    }
   },
   {
@@ -753,7 +841,15 @@
     "formulas": [
      "ΔH = Σ(bonds broken) − Σ(bonds made)"
     ],
-    "example": "H₂ + Cl₂ → 2HCl: 679 − 864 = −185 kJ/mol (exothermic)."
+    "example": "H₂ + Cl₂ → 2HCl: 679 − 864 = −185 kJ/mol (exothermic).",
+    "advanced": {
+     "points": [
+      "Exothermic reactions release energy (temperature rises: combustion, neutralisation); endothermic absorb it (thermal decomposition, photosynthesis).",
+      "Reaction profiles: exothermic profiles show products below reactants (energy released = difference); activation energy is the initial hump.",
+      "Energy units: joules (J) or kilojoules (kJ); bond energies calculate ΔH (energy in bonds broken minus energy in bonds made)."
+     ],
+     "example": "In a reaction profile, raising the temperature increases the fraction of particles above activation energy (collision theory) — rate rises without changing ΔH: the standard rate-vs-energy distinction."
+    }
    }
   },
   {
@@ -770,7 +866,15 @@
     "formulas": [
      "mean rate = quantity ÷ time"
     ],
-    "example": "60 cm³ of gas in 30 s → 2 cm³/s."
+    "example": "60 cm³ of gas in 30 s → 2 cm³/s.",
+    "advanced": {
+     "points": [
+      "Rate factors: temperature (particles move faster, more successful collisions), concentration/pressure (more frequent collisions), surface area (more exposed particles), catalysts (lower activation energy).",
+      "Measuring rate: mass loss (gas escaped), volume of gas, colour change (colorimetry), precipitation (cross disappearance).",
+      "Catalysts speed both directions equally and are not used up — catalytic converters (platinum/rhodium) are the industrial example."
+     ],
+     "example": "Powdered calcium carbonate reacts faster with acid than a single lump at the same temperature: surface area increases collision frequency — but the final mass of CO₂ is identical, only the rate changed."
+    }
    }
   },
   {
@@ -787,7 +891,15 @@
     "formulas": [
      "CₙH₂ₙ₊₂"
     ],
-    "example": "Pentane has 5 carbons → C₅H₁₂."
+    "example": "Pentane has 5 carbons → C₅H₁₂.",
+    "advanced": {
+     "points": [
+      "Organic basics: crude oil fractions (separated by fractional distillation — boiling points increase with chain length), alkanes (CₙH₂ₙ₊₂, saturated) vs alkenes (CₙH₂ₙ, unsaturated, C=C).",
+      "Cracking breaks long chains into shorter alkanes plus alkenes (catalytic/steam) — supplying fuels and feedstock for polymers.",
+      "Alcohols (–OH), carboxylic acids (–COOH), esters (alcohol + acid) — functional groups decide reactions and are named in exam answers."
+     ],
+     "example": "Ethene (C₂H₄) polymerises to poly(ethene); ethanol oxidises to ethanoic acid — the same two-carbon skeleton passing through three functional-group states."
+    }
    }
   },
   {
@@ -804,7 +916,15 @@
     "formulas": [
      "Rf = substance distance ÷ solvent distance"
     ],
-    "example": "3.0 cm ÷ 7.5 cm → Rf = 0.4."
+    "example": "3.0 cm ÷ 7.5 cm → Rf = 0.4.",
+    "advanced": {
+     "points": [
+      "Analysis methods: chromatography (Rf = distance moved by spot ÷ by solvent), flame tests (Li crimson, Na yellow, K lilac, Cu green), precipitation (copper blue, iron(II) green, iron(III) brown).",
+      "Pure substances have sharp melting/boiling points; mixtures show ranges and separate by chromatography or distillation.",
+      "Instrumental analysis (mass spectrometry, gas chromatography) gives precise identification — advantages over wet tests are speed, sensitivity and small sample size."
+     ],
+     "example": "A green flame test plus a blue precipitate with NaOH identifies a copper compound; chromatography then shows one spot (pure) or two (mixture) — the paired method separates identification from purity."
+    }
    }
   },
   {
@@ -819,7 +939,15 @@
      "Climate change effects: sea-level rise, extreme weather, changes to ecosystems."
     ],
     "formulas": [],
-    "example": "Burning sulfur impurities in fuels → sulfur dioxide → acid rain."
+    "example": "Burning sulfur impurities in fuels → sulfur dioxide → acid rain.",
+    "advanced": {
+     "points": [
+      "Atmospheric history: early CO₂-rich atmosphere → photosynthesising algae/oxygen → ozone layer allowed life on land; today ~78% N₂, 21% O₂.",
+      "Greenhouse effect (natural: keeps Earth habitable) vs enhanced effect (extra CO₂/methane → warming, sea-level rise, extreme weather).",
+      "Pollutants: CO (toxic, from incomplete combustion), SO₂ (acid rain), NOₓ (smog), particulates (respiratory damage)."
+     ],
+     "example": "Volcanic CO₂ warms over millennia, but industrial emissions since 1750 raise concentration faster than natural sinks absorb — rate of change, not just level, drives the climate argument."
+    }
    }
   },
   {
@@ -834,7 +962,15 @@
      "Higher: phytomining and bioleaching extract metals from low-grade ores."
     ],
     "formulas": [],
-    "example": "Plastic vs paper bags — compare every stage of the LCA."
+    "example": "Plastic vs paper bags — compare every stage of the LCA.",
+    "advanced": {
+     "points": [
+      "Life-cycle assessments: raw material extraction, manufacture, use, disposal — reduce impact by recycling, lighter design, longer lifetime.",
+      "Potable water: filtration and chlorination (making safe to drink) vs desalination (distillation/reverse osmosis) — energy cost is the trade-off.",
+      "Alloys (steel = iron + carbon; brass = copper + zinc) have altered properties (harder, corrosion-resistant) because different-sized atoms disrupt layer sliding."
+     ],
+     "example": "Recycling aluminium saves ~95% of the energy of electrolytic extraction — quoting that figure turns a generic „recycling is good\" answer into a quantitative argument."
+    }
    }
   },
   {
@@ -854,7 +990,15 @@
      "ΔE = m c Δθ",
      "P = E ÷ t"
     ],
-    "example": "2 kg of water heated by 10 °C needs 2 × 4,200 × 10 = 84,000 J."
+    "example": "2 kg of water heated by 10 °C needs 2 × 4,200 × 10 = 84,000 J.",
+    "advanced": {
+     "points": [
+      "Energy resources: non-renewable (coal, oil, gas, nuclear — finite, high output) vs renewable (wind, solar, hydro, tidal, geothermal — clean, often intermittent).",
+      "Efficiency = useful output ÷ total input (×100%); wasted energy dissipates as heat and sound.",
+      "National Grid: transformers step voltage up (high voltage reduces transmission losses) and down for distribution — I²R losses justify the high-voltage grid."
+     ],
+     "example": "A power station at 40% efficiency that delivers 600 MW needs 1,500 MW of thermal input (600 ÷ 0.4) — the 900 MW difference is waste heat: efficiency arithmetic with units."
+    }
    }
   },
   {
@@ -873,7 +1017,15 @@
      "P = V I",
      "Q = I t"
     ],
-    "example": "4 Ω + 8 Ω in series on 6 V → I = 6 ÷ 12 = 0.5 A."
+    "example": "4 Ω + 8 Ω in series on 6 V → I = 6 ÷ 12 = 0.5 A.",
+    "advanced": {
+     "points": [
+      "Current (I, A) is charge flow per second; voltage (V) is energy per charge; resistance (Ω) opposes flow. V = IR, P = VI, E = Pt, Q = It.",
+      "Series circuits: current the same everywhere, voltages add; parallel: voltage the same, currents add — drawing first prevents ratio errors.",
+      "Mains electricity: 230 V AC, 50 Hz; safety: fuses (melt on excess current), circuit breakers, earth wires, double insulation."
+     ],
+     "example": "A 1,200 W kettle on 240 V draws I = P/V = 5 A; running 3 minutes costs E = Pt = 1,200 × 180 = 216 kJ — power, current and energy from one rating."
+    }
    }
   },
   {
@@ -891,7 +1043,15 @@
      "ρ = m ÷ V",
      "E = m L"
     ],
-    "example": "540 g ÷ 200 cm³ = 2.7 g/cm³."
+    "example": "540 g ÷ 200 cm³ = 2.7 g/cm³.",
+    "advanced": {
+     "points": [
+      "States of matter: solid (fixed shape/volume), liquid (fixed volume), gas (fills container); heating increases particle kinetic energy; melting/boiling points are flat sections on heating curves.",
+      "Diffusion: particles move from high to low concentration; temperature and mass affect rate (ammonia diffuses faster than HCl).",
+      "Pressure in gases: more collisions with the container walls raise pressure; compressing a gas (Boyle’s law relationship) raises collision frequency."
+     ],
+     "example": "On a heating curve of ice at −10 °C, the temperature rises to 0 °C, plateaus during melting (energy breaks forces, not speed), then rises again — the plateau is the classic „explain\" question."
+    }
    }
   },
   {
@@ -906,7 +1066,15 @@
      "Half-life: time for the number of nuclei (or activity) to halve."
     ],
     "formulas": [],
-    "example": "800 Bq with a half-life of 2 h → after 6 h: 100 Bq."
+    "example": "800 Bq with a half-life of 2 h → after 6 h: 100 Bq.",
+    "advanced": {
+     "points": [
+      "Radiation types: alpha (stopped by paper, +2 charge, helium nucleus), beta (stopped by 3 mm aluminium, fast electron), gamma (penetrating, lead/concrete).",
+      "Half-life: time for count rate to halve; half-life questions use graph reading or repeated halving (100 g → 50 g → 25 g over two half-lives).",
+      "Uses and risks: medical tracers (gamma, short half-life), carbon dating (C-14, ~5,700 years), radiotherapy vs contamination risk — risk–benefit framing scores the top band."
+     ],
+     "example": "Iodine-131 (half-life 8 days) suits thyroid scans: enough activity to image, gone within weeks; its gamma escapes the body — one case answering both use and safety."
+    }
    }
   },
   {
@@ -926,7 +1094,15 @@
      "v² − u² = 2 a s",
      "p = m v"
     ],
-    "example": "0 → 20 m/s in 8 s → a = 2.5 m/s²."
+    "example": "0 → 20 m/s in 8 s → a = 2.5 m/s².",
+    "advanced": {
+     "points": [
+      "Newton’s laws: 1st (inertia), 2nd (F = ma), 3rd (equal and opposite); weight = mass × g (9.8 N/kg on Earth).",
+      "Forces and motion: speed = distance ÷ time; acceleration = Δvelocity ÷ time; stopping distance = thinking + braking distance (speed, road, tyres, driver condition).",
+      "Moments: moment = force × perpendicular distance; balanced objects have Σclockwise = Σanticlockwise; pressure = force ÷ area."
+     ],
+     "example": "A 1,000 kg car accelerating at 2 m/s² needs F = ma = 2,000 N; at double the speed, braking distance roughly quadruples (kinetic energy ∝ v²) — two standard links in one scenario."
+    }
    }
   },
   {
@@ -943,7 +1119,15 @@
     "formulas": [
      "v = f λ"
     ],
-    "example": "50 Hz × 0.2 m = 10 m/s."
+    "example": "50 Hz × 0.2 m = 10 m/s.",
+    "advanced": {
+     "points": [
+      "Wave basics: amplitude, wavelength, frequency, wave speed = frequency × wavelength; transverse (light, water) vs longitudinal (sound).",
+      "Electromagnetic spectrum (radio → gamma): all travel at c in a vacuum; uses and dangers per band (microwaves cook, UV burns, X-rays image).",
+      "Reflection (angle i = angle r), refraction (speed change bends light — air to glass bends towards normal), diffraction (waves spread through gaps comparable to wavelength)."
+     ],
+     "example": "A 50 Hz wave at 340 m/s has wavelength 340 ÷ 50 = 6.8 m; halving the gap in a barrier increases diffraction — arithmetic plus concept in one exam stem."
+    }
    }
   },
   {
@@ -960,7 +1144,15 @@
     "formulas": [
      "F = B I l"
     ],
-    "example": "0.5 T × 2 A × 0.3 m = 0.3 N."
+    "example": "0.5 T × 2 A × 0.3 m = 0.3 N.",
+    "advanced": {
+     "points": [
+      "Magnetic fields: field lines run north to south outside a magnet; induced fields by current (right-hand rule); electromagnets strengthen with current, turns, soft iron core.",
+      "The motor effect: F = BIL (force on a current-carrying conductor in a field); Fleming’s left-hand rule gives direction.",
+      "Electromagnetic induction: moving a magnet in a coil induces voltage (Faraday); transformers use alternating flux: Vp/Vs = Np/Ns — the national grid link."
+     ],
+     "example": "Doubling the turns on a transformer’s secondary coil doubles the output voltage (Vp/Vs = Np/Ns); a step-down transformer between pylons and homes drops 400 kV to 230 V — the standard induction application."
+    }
    }
   },
   {
@@ -974,7 +1166,15 @@
      "For 6-mark answers, write a logical sequence of linked points."
     ],
     "formulas": [],
-    "example": "The grade shown is an orientative double-award estimate for the Higher tier — real boundaries change every year."
+    "example": "The grade shown is an orientative double-award estimate for the Higher tier — real boundaries change every year.",
+    "advanced": {
+     "points": [
+      "Combined science is three disciplines with separate mark schemes (biology, chemistry, physics) — revise all three; the required practicals (8–9) appear in every paper.",
+      "Practical skills: variables (independent, dependent, controlled), reliability (repeats, averages), accuracy (better apparatus), validity (tests the intended question).",
+      "Six-markers: point → evidence (data/graph) → science explanation (mechanism) → link back; write in paragraphs, not bullets, for full marks."
+     ],
+     "example": "Revision cycle: one topic card per sub-topic (definition, equation, example, graph), then a past-paper question per card — active recall plus application beats re-reading notes."
+    }
    }
   }
  ],
@@ -6577,5 +6777,5 @@
    "numberFormat": "en"
   }
  ],
- "version": "88561f4461e63d57bd1e22a14ba50efa17bca5a5088aedfa63a4761eca072497"
+ "version": "5ef019aa085b80b3428cf1cd2171c181348e78ff5fb4810c669016ec60ea11a1"
 }

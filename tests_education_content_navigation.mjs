@@ -108,7 +108,7 @@ const html=await response.text();
 const boot=html.match(/<script>([\s\S]*?)<\/script>/)?.[1];
 assert.ok(boot,'Generated browser script missing');
 new vm.Script(boot,{filename:'pocket-education-content.js'});
-for(const fragment of ['const HG_LOCAL_GUIDES_DATA=','function hgLessonSections(topic){',
+for(const fragment of ['let HG_LOCAL_GUIDES_DATA=','function hgLessonSections(topic){',
  'function hgShowCoreLesson(panel,guide){','className=\'hg-offline-lesson\'',
  'className=\'hg-local-toc\'','className=\'hg-lesson-suggestions\'',
  'const guide=hgGuaranteedSections(topic);const lessonView=hgShowCoreLesson(panel,guide);']){

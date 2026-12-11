@@ -50,6 +50,8 @@ const SUBJECT_KNOWN={history:{'RO':{beginner:['4'],lower:['5','6','7','8'],mediu
   // Austria: Geschichte und Politische Bildung MS/AHS 2.-4. Klasse (Schulstufe 6-8, Lehrplan 2023), AHS-Oberstufe (Schulstufe 9-12), Bachelor Geschichte years 1..3.
   'AT':{lower:['6','7','8'],medium:['9','10','11','12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}},
  geography:{'RO':{beginner:['4'],lower:['5','6','7','8'],medium:['9','10','11','12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // Austria: Geographie 5-8 (Pflichtschule), Geographie 9-12 (AHS-Oberstufe), Bachelor Geographie years 1..3 (Uni Wien UA 033 655).
+  'AT':{lower:['5','6','7','8'],medium:['9','10','11','12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
   // Germany (Hessen G9): Erdkunde Sek I 5-10, Oberstufe E/Q1-Q4 = 11-13, Bachelor Geographie years 1..3.
   'DE':{lower:['5','6','7','8','9','10'],medium:['11','12','13'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
   // France: géographie from CM1 (cycle 3), collège 6e-3e, lycée 2nde/1re/Terminale, Licence Géographie et aménagement L1-L3 (Sorbonne).
@@ -68,6 +70,8 @@ const SUBJECT_KNOWN={history:{'RO':{beginner:['4'],lower:['5','6','7','8'],mediu
  // two national tracks per year: mate-info intensive Informatics (9..12) and
  // TIC for the other profiles (tic-9..tic-12); university = Licență I–III.
  computing:{'RO':{lower:['5','6','7','8'],medium:['9','10','11','12','tic-9','tic-10','tic-11','tic-12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // Austria: Digitale Grundbildung (Pflichtgegenstand 5.–8. Schulstufe, Lehrplan 2023), Informatik AHS 5. Klasse (9. Schulstufe), Bachelor Informatik years 1..3 (Uni Wien UA 033 521).
+  'AT':{lower:['5','6','7','8'],medium:['9'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
   // Germany (Hessen): Informatik is only a Wahlpflichtfach in Sek I, so the course starts in the Oberstufe E/Q1-Q4 = 11-13; Bachelor Informatik years 1..3.
   'DE':{medium:['11','12','13'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
   // France: SNT in 2nde, spécialité NSI in 1re/Terminale (BO spécial 2019), Licence Informatique L1-L3 (Sorbonne).
@@ -86,7 +90,8 @@ const SUBJECT_KNOWN={history:{'RO':{beginner:['4'],lower:['5','6','7','8'],mediu
  // 9-SCI keeps its own course), university Licență I-III (selector years
  // 1..3 are mapped to uni-ba-1..3 by math_national_packs.mjs). Gimnaziu 5-8
  // (lower) follow OMEN 3393/2017; the older RO5/RO678 course is only a fallback.
- math:{'RO':{beginner:['1','2','3','4'],lower:['5','6','7','8'],medium:['9','10','11','12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+ math:{'AT':{beginner:['1','2','3','4'],lower:['5','6','7','8'],medium:['9','10','11','12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  'RO':{beginner:['1','2','3','4'],lower:['5','6','7','8'],medium:['9','10','11','12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
   // Germany (Hessen): Grundschule 1-4, Sek I 5-10, Oberstufe 11-13 (G9), Bachelor Mathematik years 1..3.
   'DE':{beginner:['1','2','3','4'],lower:['5','6','7','8','9','10'],medium:['11','12','13'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
   // France: cycle 2 CP-CE2 (BO 41/2024), cycle 3 CM1-6e (BO 16/2025), cycle 4 5e-3e, lycée 2nde/1re spé/Terminale spé, Licence L1-L3 (Sorbonne).
@@ -104,7 +109,7 @@ const SUBJECT_KNOWN={history:{'RO':{beginner:['4'],lower:['5','6','7','8'],mediu
   'IT':{beginner:['P1','P2','P3','P4','P5'],lower:['M1','M2','M3'],medium:['S1','S2','S3','S4','S5'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}},
  // Sciences (index.js scienceYearGroups): RO Biology primary = Științe ale
  // naturii III–IV, Biology from grade 5, Physics from 6, Chemistry from 7.
- physics:{'RO':{lower:['6','7','8'],medium:['9','10','11','12']},
+ physics:{'AT':{lower:['6','7','8'],medium:['9','10','11','12']},'RO':{lower:['6','7','8'],medium:['9','10','11','12']},
   // Germany (Hessen G9): Physik Sek I 7-10, Oberstufe E/Q1-Q4 = 11-13, Bachelor Physik years 1..3.
   'DE':{lower:['7','8','9','10'],medium:['11','12','13'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
   // France: physique-chimie cycle 4 5e-3e (BO 31/2020), 2nde, 1re spé, Terminale spé (physique part); Licence Physique L1-L3 (Sorbonne).
@@ -212,13 +217,18 @@ export async function collectNationalPacks(){
    const textbook=pack.units!==undefined;
    let parts=NATIONAL_PACK_PARTS;
    if(textbook){
-    // Lessons follow the official programme/textbook sequence; the selector
-    // takes them from the pack, so they need not exist in the profile.
+    // Chapter ids stay stable (l01..lNN) for learner history; units define the
+    // curriculum's presentation order, which may differ when quarters are
+    // grouped more accurately than the original lesson-key sequence.
     if(!(keys.length>=TEXTBOOK_PACK_MIN_LESSONS&&keys.length<=TEXTBOOK_PACK_MAX_LESSONS))fail('textbook pack needs '+TEXTBOOK_PACK_MIN_LESSONS+'-'+TEXTBOOK_PACK_MAX_LESSONS+' lessons, found '+keys.length);
     parts=keys.map(k=>k.slice(prefix.length));
     if(!keys.every((k,i)=>k===prefix+'l'+String(i+1).padStart(2,'0')))fail('textbook lesson keys must be '+prefix+'l01.. in order');
     if(!(Array.isArray(pack.units)&&pack.units.length>=2&&pack.units.every(u=>u&&typeof u.title==='string'&&u.title.trim().length>=4&&Array.isArray(u.keys)&&u.keys.length)))fail('units');
-    else if(pack.units.flatMap(u=>u.keys).join('|')!==keys.join('|'))fail('units must cover every lesson once, in order');
+    else{
+     const unitKeys=pack.units.flatMap(u=>u.keys),chapterKeys=new Set(keys);
+     if(unitKeys.length!==keys.length||new Set(unitKeys).size!==keys.length||unitKeys.some(k=>!chapterKeys.has(k)))
+      fail('units must cover every lesson exactly once');
+    }
     if(new Set((pack.units||[]).map(u=>u.title)).size!==(pack.units||[]).length)fail('duplicated unit title');
    }else if(keys.length!==NATIONAL_PACK_PARTS.length)fail('expected 10 chapters, found '+keys.length);
    const samples=new Set(),titles=new Set();

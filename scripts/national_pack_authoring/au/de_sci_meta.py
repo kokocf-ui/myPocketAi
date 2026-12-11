@@ -1,7 +1,7 @@
 KS='https://kultus.hessen.de/sites/kultus.hessen.de/files/'
-SRC={'physics':(KS+'2024-02/kc_physik_uesekii_201102-uea.pdf',KS+'2024-11/kerncurriculum_gymnasiale_oberstufe-physik.pdf','https://www.uni-frankfurt.de/de/fachbereich-13/studium-lehre/studium/bachelor-physik/studienordnung'),
-     'chemistry':(KS+'2021-06/kerncurriculum_chemie_gymnasium-1.pdf',KS+'2024-11/kerncurriculum_gymnasiale_oberstufe-chemie.pdf','https://www.fb14.uni-frankfurt.de/76851730/Studienaufbau'),
-     'biology':(KS+'2021-06/kerncurriculum_biologie_gymnasium.pdf',KS+'2024-11/kerncurriculum_gymnasiale_oberstufe-biologie.pdf','https://www.uni-frankfurt.de/142540073/BSC_Biowissenschaften_2023_09_13.pdf')}
+SRC={'physics':(KS+'2024-02/kc_physik_uesekii_201102-uea.pdf',KS+'2025-10/kernkurriculum_gymnasiale_oberstufe-physik.pdf','https://www.uni-frankfurt.de/de/fachbereich-13/studium-lehre/studium/bachelor-physik/studienordnung'),
+     'chemistry':(KS+'2021-06/kerncurriculum_chemie_gymnasium-1.pdf',KS+'2026-07/kcgo_chemie_21.04.2026.pdf','https://www.fb14.uni-frankfurt.de/76851730/Studienaufbau'),
+     'biology':(KS+'2021-06/kerncurriculum_biologie_gymnasium.pdf',KS+'2025-10/kerncurriculum_gymnasiale_oberstufe-biologie.pdf','https://www.uni-frankfurt.de/142540073/BSC_Biowissenschaften_2023_09_13.pdf')}
 NAME={'physics':'Physik','chemistry':'Chemie','biology':'Biologie'}
 UNI={'physics':'Bachelor Physik','chemistry':'Bachelor Chemie','biology':'Bachelor Biowissenschaften'}
 def meta(subject,grade,title):

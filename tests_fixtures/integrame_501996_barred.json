@@ -1,0 +1,733 @@
+{
+ "mode": "integrame",
+ "seed": 2,
+ "width": 10,
+ "height": 8,
+ "grid": [
+  {
+   "letter": "",
+   "hint": {
+    "clue": "Îl respiri fără să-l vezi",
+    "dir": "across"
+   },
+   "hints": [
+    {
+     "clue": "Îl respiri fără să-l vezi",
+     "dir": "across"
+    }
+   ]
+  },
+  {
+   "letter": "A",
+   "hint": null,
+   "barBottom": true
+  },
+  {
+   "letter": "E",
+   "hint": null,
+   "barBottom": true
+  },
+  {
+   "letter": "R",
+   "hint": null,
+   "barBottom": true
+  },
+  {
+   "letter": "",
+   "hint": {
+    "clue": "Felină dungată",
+    "dir": "across"
+   },
+   "hints": [
+    {
+     "clue": "Felină dungată",
+     "dir": "across"
+    },
+    {
+     "clue": "Vas pe aragaz",
+     "dir": "down"
+    }
+   ]
+  },
+  {
+   "letter": "T",
+   "hint": null
+  },
+  {
+   "letter": "I",
+   "hint": null,
+   "barBottom": true
+  },
+  {
+   "letter": "G",
+   "hint": null,
+   "barBottom": true
+  },
+  {
+   "letter": "R",
+   "hint": null,
+   "barBottom": true
+  },
+  {
+   "letter": "U",
+   "hint": null,
+   "barBottom": true
+  },
+  {
+   "letter": "",
+   "hint": {
+    "clue": "Are bănci și alei",
+    "dir": "across"
+   },
+   "hints": [
+    {
+     "clue": "Are bănci și alei",
+     "dir": "across"
+    }
+   ]
+  },
+  {
+   "letter": "P",
+   "hint": null,
+   "barBottom": true
+  },
+  {
+   "letter": "A",
+   "hint": null,
+   "barBottom": true
+  },
+  {
+   "letter": "R",
+   "hint": null,
+   "barBottom": true
+  },
+  {
+   "letter": "C",
+   "hint": null
+  },
+  {
+   "letter": "",
+   "hint": {
+    "clue": "Neagră, pe țărmul românesc",
+    "dir": "across"
+   },
+   "hints": [
+    {
+     "clue": "Neagră, pe țărmul românesc",
+     "dir": "across"
+    }
+   ]
+  },
+  {
+   "letter": "M",
+   "hint": null
+  },
+  {
+   "letter": "A",
+   "hint": null,
+   "barBottom": true
+  },
+  {
+   "letter": "R",
+   "hint": null,
+   "barBottom": true
+  },
+  {
+   "letter": "E",
+   "hint": null,
+   "barBottom": true
+  },
+  {
+   "letter": "",
+   "hint": {
+    "clue": "Ne încălzește de la 150 de milioane de km",
+    "dir": "across"
+   },
+   "hints": [
+    {
+     "clue": "Ne încălzește de la 150 de milioane de km",
+     "dir": "across"
+    }
+   ]
+  },
+  {
+   "letter": "S",
+   "hint": null,
+   "barBottom": true
+  },
+  {
+   "letter": "O",
+   "hint": null,
+   "barBottom": true
+  },
+  {
+   "letter": "A",
+   "hint": null,
+   "barBottom": true
+  },
+  {
+   "letter": "R",
+   "hint": null
+  },
+  {
+   "letter": "E",
+   "hint": null,
+   "barBottom": true
+  },
+  {
+   "letter": "",
+   "hint": {
+    "clue": "Se spune că a căzut pe Newton",
+    "dir": "across"
+   },
+   "hints": [
+    {
+     "clue": "Se spune că a căzut pe Newton",
+     "dir": "across"
+    }
+   ]
+  },
+  {
+   "letter": "M",
+   "hint": null,
+   "barBottom": true
+  },
+  {
+   "letter": "A",
+   "hint": null,
+   "barBottom": true
+  },
+  {
+   "letter": "R",
+   "hint": null,
+   "barBottom": true
+  },
+  {
+   "letter": "",
+   "hint": {
+    "clue": "Atlanticul, de exemplu",
+    "dir": "across"
+   },
+   "hints": [
+    {
+     "clue": "Atlanticul, de exemplu",
+     "dir": "across"
+    }
+   ]
+  },
+  {
+   "letter": "O",
+   "hint": null,
+   "barBottom": true
+  },
+  {
+   "letter": "C",
+   "hint": null,
+   "barBottom": true
+  },
+  {
+   "letter": "E",
+   "hint": null,
+   "barBottom": true
+  },
+  {
+   "letter": "A",
+   "hint": null
+  },
+  {
+   "letter": "N",
+   "hint": null
+  },
+  {
+   "letter": "",
+   "hint": {
+    "clue": "Iubește mierea",
+    "dir": "across"
+   },
+   "hints": [
+    {
+     "clue": "Iubește mierea",
+     "dir": "across"
+    },
+    {
+     "clue": "Locul viselor",
+     "dir": "down"
+    }
+   ]
+  },
+  {
+   "letter": "U",
+   "hint": null,
+   "barBottom": true
+  },
+  {
+   "letter": "R",
+   "hint": null,
+   "barBottom": true
+  },
+  {
+   "letter": "S",
+   "hint": null,
+   "barBottom": true
+  },
+  {
+   "letter": "",
+   "hint": {
+    "clue": "Loc de acostare",
+    "dir": "across"
+   },
+   "hints": [
+    {
+     "clue": "Loc de acostare",
+     "dir": "across"
+    }
+   ]
+  },
+  {
+   "letter": "P",
+   "hint": null,
+   "barBottom": true
+  },
+  {
+   "letter": "O",
+   "hint": null,
+   "barBottom": true
+  },
+  {
+   "letter": "R",
+   "hint": null,
+   "barBottom": true
+  },
+  {
+   "letter": "T",
+   "hint": null
+  },
+  {
+   "letter": "",
+   "hint": {
+    "clue": "Are clape albe și negre",
+    "dir": "across"
+   },
+   "hints": [
+    {
+     "clue": "Are clape albe și negre",
+     "dir": "across"
+    }
+   ]
+  },
+  {
+   "letter": "P",
+   "hint": null
+  },
+  {
+   "letter": "I",
+   "hint": null,
+   "barBottom": true
+  },
+  {
+   "letter": "A",
+   "hint": null,
+   "barBottom": true
+  },
+  {
+   "letter": "N",
+   "hint": null,
+   "barBottom": true
+  },
+  {
+   "letter": "",
+   "hint": {
+    "clue": "Are pupilă",
+    "dir": "across"
+   },
+   "hints": [
+    {
+     "clue": "Are pupilă",
+     "dir": "across"
+    }
+   ]
+  },
+  {
+   "letter": "O",
+   "hint": null,
+   "barBottom": true
+  },
+  {
+   "letter": "C",
+   "hint": null,
+   "barBottom": true
+  },
+  {
+   "letter": "H",
+   "hint": null,
+   "barBottom": true
+  },
+  {
+   "letter": "I",
+   "hint": null
+  },
+  {
+   "letter": "",
+   "hint": {
+    "clue": "A șaptea e filmul",
+    "dir": "across"
+   },
+   "hints": [
+    {
+     "clue": "A șaptea e filmul",
+     "dir": "across"
+    }
+   ]
+  },
+  {
+   "letter": "A",
+   "hint": null
+  },
+  {
+   "letter": "R",
+   "hint": null,
+   "barBottom": true
+  },
+  {
+   "letter": "T",
+   "hint": null,
+   "barBottom": true
+  },
+  {
+   "letter": "A",
+   "hint": null,
+   "barBottom": true
+  },
+  {
+   "letter": "",
+   "hint": {
+    "clue": "Umflă pânzele",
+    "dir": "across"
+   },
+   "hints": [
+    {
+     "clue": "Umflă pânzele",
+     "dir": "across"
+    }
+   ]
+  },
+  {
+   "letter": "V",
+   "hint": null,
+   "barBottom": true
+  },
+  {
+   "letter": "A",
+   "hint": null,
+   "barBottom": true
+  },
+  {
+   "letter": "N",
+   "hint": null,
+   "barBottom": true
+  },
+  {
+   "letter": "T",
+   "hint": null
+  },
+  {
+   "letter": "",
+   "hint": {
+    "clue": "Eiffel, la Paris",
+    "dir": "across"
+   },
+   "hints": [
+    {
+     "clue": "Eiffel, la Paris",
+     "dir": "across"
+    }
+   ]
+  },
+  {
+   "letter": "T",
+   "hint": null
+  },
+  {
+   "letter": "U",
+   "hint": null,
+   "barBottom": true
+  },
+  {
+   "letter": "R",
+   "hint": null,
+   "barBottom": true
+  },
+  {
+   "letter": "N",
+   "hint": null,
+   "barBottom": true
+  },
+  {
+   "letter": "",
+   "hint": {
+    "clue": "Casa creioanelor",
+    "dir": "across"
+   },
+   "hints": [
+    {
+     "clue": "Casa creioanelor",
+     "dir": "across"
+    }
+   ]
+  },
+  {
+   "letter": "P",
+   "hint": null
+  },
+  {
+   "letter": "E",
+   "hint": null
+  },
+  {
+   "letter": "N",
+   "hint": null
+  },
+  {
+   "letter": "A",
+   "hint": null
+  },
+  {
+   "letter": "R",
+   "hint": null
+  },
+  {
+   "letter": "",
+   "hint": {
+    "clue": "Are formula H₂O",
+    "dir": "across"
+   },
+   "hints": [
+    {
+     "clue": "Are formula H₂O",
+     "dir": "across"
+    }
+   ]
+  },
+  {
+   "letter": "A",
+   "hint": null
+  },
+  {
+   "letter": "P",
+   "hint": null
+  },
+  {
+   "letter": "A",
+   "hint": null
+  }
+ ],
+ "entries": [
+  {
+   "word": "AER",
+   "clue": "Îl respiri fără să-l vezi",
+   "row": 0,
+   "col": 1,
+   "dir": "across",
+   "hintRow": 0,
+   "hintCol": 0,
+   "number": 1
+  },
+  {
+   "word": "TIGRU",
+   "clue": "Felină dungată",
+   "row": 0,
+   "col": 5,
+   "dir": "across",
+   "hintRow": 0,
+   "hintCol": 4,
+   "number": 2
+  },
+  {
+   "word": "PARC",
+   "clue": "Are bănci și alei",
+   "row": 1,
+   "col": 1,
+   "dir": "across",
+   "hintRow": 1,
+   "hintCol": 0,
+   "number": 3
+  },
+  {
+   "word": "MARE",
+   "clue": "Neagră, pe țărmul românesc",
+   "row": 1,
+   "col": 6,
+   "dir": "across",
+   "hintRow": 1,
+   "hintCol": 5,
+   "number": 4
+  },
+  {
+   "word": "SOARE",
+   "clue": "Ne încălzește de la 150 de milioane de km",
+   "row": 2,
+   "col": 1,
+   "dir": "across",
+   "hintRow": 2,
+   "hintCol": 0,
+   "number": 5
+  },
+  {
+   "word": "MAR",
+   "clue": "Se spune că a căzut pe Newton",
+   "row": 2,
+   "col": 7,
+   "dir": "across",
+   "hintRow": 2,
+   "hintCol": 6,
+   "number": 6
+  },
+  {
+   "word": "OCEAN",
+   "clue": "Atlanticul, de exemplu",
+   "row": 3,
+   "col": 1,
+   "dir": "across",
+   "hintRow": 3,
+   "hintCol": 0,
+   "number": 7
+  },
+  {
+   "word": "URS",
+   "clue": "Iubește mierea",
+   "row": 3,
+   "col": 7,
+   "dir": "across",
+   "hintRow": 3,
+   "hintCol": 6,
+   "number": 8
+  },
+  {
+   "word": "PORT",
+   "clue": "Loc de acostare",
+   "row": 4,
+   "col": 1,
+   "dir": "across",
+   "hintRow": 4,
+   "hintCol": 0,
+   "number": 9
+  },
+  {
+   "word": "PIAN",
+   "clue": "Are clape albe și negre",
+   "row": 4,
+   "col": 6,
+   "dir": "across",
+   "hintRow": 4,
+   "hintCol": 5,
+   "number": 10
+  },
+  {
+   "word": "OCHI",
+   "clue": "Are pupilă",
+   "row": 5,
+   "col": 1,
+   "dir": "across",
+   "hintRow": 5,
+   "hintCol": 0,
+   "number": 11
+  },
+  {
+   "word": "ARTA",
+   "clue": "A șaptea e filmul",
+   "row": 5,
+   "col": 6,
+   "dir": "across",
+   "hintRow": 5,
+   "hintCol": 5,
+   "number": 12
+  },
+  {
+   "word": "VANT",
+   "clue": "Umflă pânzele",
+   "row": 6,
+   "col": 1,
+   "dir": "across",
+   "hintRow": 6,
+   "hintCol": 0,
+   "number": 13
+  },
+  {
+   "word": "TURN",
+   "clue": "Eiffel, la Paris",
+   "row": 6,
+   "col": 6,
+   "dir": "across",
+   "hintRow": 6,
+   "hintCol": 5,
+   "number": 14
+  },
+  {
+   "word": "PENAR",
+   "clue": "Casa creioanelor",
+   "row": 7,
+   "col": 1,
+   "dir": "across",
+   "hintRow": 7,
+   "hintCol": 0,
+   "number": 15
+  },
+  {
+   "word": "APA",
+   "clue": "Are formula H₂O",
+   "row": 7,
+   "col": 7,
+   "dir": "across",
+   "hintRow": 7,
+   "hintCol": 6,
+   "number": 16
+  },
+  {
+   "word": "CRATITA",
+   "clue": "Vas pe aragaz",
+   "row": 1,
+   "col": 4,
+   "dir": "down",
+   "hintRow": 0,
+   "hintCol": 4,
+   "number": 17
+  },
+  {
+   "word": "PAT",
+   "clue": "Locul viselor",
+   "row": 4,
+   "col": 6,
+   "dir": "down",
+   "hintRow": 3,
+   "hintCol": 6,
+   "number": 18
+  }
+ ],
+ "density": 1,
+ "style": "dense-barred",
+ "layout": {
+  "rows": 8,
+  "separators": [
+   4,
+   5,
+   6,
+   6,
+   5,
+   5,
+   5,
+   6
+  ],
+  "verticals": [
+   {
+    "col": 4,
+    "row": 1,
+    "length": 7
+   },
+   {
+    "col": 6,
+    "row": 4,
+    "length": 3
+   }
+  ]
+ }
+}

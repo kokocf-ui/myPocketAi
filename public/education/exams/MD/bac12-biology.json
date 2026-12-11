@@ -194,7 +194,15 @@
      "Caractere progresive: homeotermie, inima cu 4 camere."
     ],
     "formulas": [],
-    "example": "Broasca: coloana din 4 regiuni, respirație pulmonară și cutanată."
+    "example": "Broasca: coloana din 4 regiuni, respirație pulmonară și cutanată.",
+    "advanced": {
+     "points": [
+      "Diferența procariote/eucariote: procariotele (bacterii) nu au nucleu delimitat de membrană și nici organite; eucariotele (plante, animale, fungi) au nucleu și organite membranare.",
+      "Virusurile nu sunt celule: au material genetic (ADN sau ARN) învelit de capsidă și se reproduc numai în celula gazdă, fiind paraziți obligatorii.",
+      "Clasificarea modernă folosește cinci regnuri (Monera, Protista, Fungi, Plantae, Animalia), iar criteriile sunt: tip de celulă, nutriție, organizare și înmulțire."
+     ],
+     "example": "Bacteriile care produc boli (de exemplu Mycobacterium tuberculosis) sunt procariote tratate cu antibiotice, iar virusurile gripale — cu antivirale; antibioticele nu acționează asupra virusurilor deoarece acestea nu au structură celulară proprie."
+    }
    }
   },
   {
@@ -209,7 +217,15 @@
      "Anemia — hemoglobină scăzută; diabet — glicemie crescută."
     ],
     "formulas": [],
-    "example": "Definiție completă = gen proxim + diferență specifică."
+    "example": "Definiție completă = gen proxim + diferență specifică.",
+    "advanced": {
+     "points": [
+      "Homeostazia este menținerea constantă a mediului intern (temperatură ~37°C, glicemie, pH sanguin 7,35–7,45) prin mecanisme de reglare nervoasă și hormonală.",
+      "Reflexul (de exemplu reflexul de retragere) are arc: receptor → nerv senzitiv → centru nervos → nerv motor → efector; răspunsul este involuntar și rapid.",
+      "Schimbul de gaze la nivel alveolar funcționează prin difuziune: oxigenul trece din alveolă în sânge (concentrație mare → mică), dioxidul de carbon invers."
+     ],
+     "example": "La efort fizic, frecvența cardiacă crește deoarece mușchii consumă mai mult oxigen; inima pompează mai mult sânge pentru a menține livrarea de O₂ și eliminarea CO₂ — un exemplu de homeostazie."
+    }
    }
   },
   {
@@ -224,7 +240,15 @@
      "Problema: date, părinți, gameți, grilaj, fenotipuri, calcule, răspuns."
     ],
     "formulas": [],
-    "example": "AaBb × aabb → 1 : 1 : 1 : 1."
+    "example": "AaBb × aabb → 1 : 1 : 1 : 1.",
+    "advanced": {
+     "points": [
+      "În dihibridism (AaBb × AaBb), conform segregării independente, raportul fenotipic este 9:3:3:1; abaterile indică legarea genelor sau letalitatea unor combinații.",
+      "Încrucișarea-test (testcross) cu individ homozigot recesiv dezvăluie genotipul: dacă descendenții sunt 50%–50%, individul testat este heterozigot.",
+      "Mutațiile (substituții, inserții, deleții) modifică secvența ADN; cele din celulele germinale se transmit descendenților, cele somatice nu."
+     ],
+     "example": "Dacă din încrucișarea a doi porumbei gri (Gg) rezultă 25% albi (gg), acesta este raportul mendelian 3:1; porumbelul alb confirmă că griul era heterozigot (Gg), nu homozigot dominant."
+    }
    }
   },
   {
@@ -239,7 +263,15 @@
      "Arii protejate și Cartea Roșie."
     ],
     "formulas": [],
-    "example": "Răspunsurile argumentate primesc 2 puncte doar dacă explică „de ce”."
+    "example": "Răspunsurile argumentate primesc 2 puncte doar dacă explică „de ce”.",
+    "advanced": {
+     "points": [
+      "În lanțul trofic, transferul de energie este de circa 10% de la un nivel la altul; de aceea lanțurile au 3–5 verigi, iar piramidele de energie sunt mereu ascendente.",
+      "Succesiunea ecologică: un teren abandonat este colonizat de plante pionier (mușchi, ierburi), apoi de arbuști și în final de pădure — comunitatea devine tot mai stabilă.",
+      "Ciclu azotului: bacteriile fixatoare (Rhizobium) transformă N₂ în compuși asimilați; denitrificarea înapoiază azotul în atmosferă."
+     ],
+     "example": "Într-un ecosistem de câmpie, șoarecele consumă cereale, iar șarpele consumă șoareci: dacă producătorii oferă 10 000 kcal, la nivelul șarpelui ajung circa 100 kcal — regula celor 10% explică de ce prădătorii de vârf sunt puțini."
+    }
    }
   },
   {
@@ -253,7 +285,15 @@
      "Gestionează timpul: ~12 minute pe item."
     ],
     "formulas": [],
-    "example": "Notă estimată după un barem de convertire orientativ (100 de puncte)."
+    "example": "Notă estimată după un barem de convertire orientativ (100 de puncte).",
+    "advanced": {
+     "points": [
+      "Strategie BAC: subiectele cu imagine (microscop, diagramă, schemă) cer citirea legendei înainte de răspuns; multe răspunsuri corecte sunt chiar din diagramă.",
+      "Timpul: circa 2 minute pe item grilă, restul pentru structură; se verifică întotdeauna întrebarea („care NU este corect?\" schimbă complet răspunsul).",
+      "Erori frecvente: confuzia mitoză/meioză, a ADN/ARN, a genotip/fenotip și uitarea condițiilor („la om\", „la plante\") din enunț."
+     ],
+     "example": "Exercițiu de recapitulare: se descrie un ecosistem lacustru cu producători (alge), consumatori (pești) și descompunători (bacterii) — legăturile explică fluxul de energie și ciclul materiei."
+    }
    }
   }
  ],
@@ -2181,5 +2221,5 @@
    "explanation": "Excesul de nitrați și fosfați stimulează algele, iar apa sărăcește în oxigen."
   }
  ],
- "version": "ca7376efb0429789e36ac87584a786b0d5b10e99c8109c6a77e38fb566d2da20"
+ "version": "d6318cd8ca1d5fa3acc6a7bd1dfaeb3346b58a05f47207a6090573b21511b07e"
 }

@@ -218,7 +218,15 @@
      "Numără cuvintele la rezumat și la opinie."
     ],
     "formulas": [],
-    "example": "Întrebare: „Ce a sădit bunicul?” — Răspuns: „Bunicul a sădit un nuc împreună cu nepotul său.”"
+    "example": "Întrebare: „Ce a sădit bunicul?” — Răspuns: „Bunicul a sădit un nuc împreună cu nepotul său.”",
+    "advanced": {
+     "points": [
+      "Înțelegerea textului: ideea principală se deduce din titlu, prima/ultima propoziție și repetiții; detaliile sprijină ideea, nu o înlocuiesc.",
+      "Inferențele (concluzii care nu sunt scrise direct) se justifică din text: un personaj „curajos\" se dovedește astfel prin faptele sale, nu prin eticheta autorului.",
+      "În textele nonliterare (articol, reportaj), structura este: enunț – dovezi – concluzie; cifrele și citatele sunt argumente de încredere."
+     ],
+     "example": "Într-un text despre un voluntar care a strâns donații, ideea principală este implicarea (dedusă din final), nu suma strânsă (detaliu) — distincția apare des la grile."
+    }
    }
   },
   {
@@ -233,7 +241,15 @@
      "Câmpul semantic: cuvinte legate de aceeași temă."
     ],
     "formulas": [],
-    "example": "„Lumina cunoașterii” — sens figurat al cuvântului „lumină”."
+    "example": "„Lumina cunoașterii” — sens figurat al cuvântului „lumină”.",
+    "advanced": {
+     "points": [
+      "Câmpul lexical se organizează în jurul unui nucleu de sens (familia „carte\": cititor, bibliotecă, lectură); derivarea cu prefixe și sufixe extinde familia.",
+      "Sensul contextual se stabilește din propoziția în care apare cuvântul; sinonimele și antonimele din context sunt indicii directe.",
+      "Expresiile frazeologice („a căuta nod în papură\") au sens unitar; la grile, se alege varianta care explică sensul figurat, nu cel literal."
+     ],
+     "example": "În propoziția „Era un om aspru, dar cu suflet mare\", „aspru\" este antonimul contextual al sintagmei „suflet mare\" — contrastul explică sensul lui „aspru\" (sever, nu rău)."
+    }
    }
   },
   {
@@ -248,7 +264,15 @@
      "Ortograma cu cratimă = două cuvinte (pronume + verb)."
     ],
     "formulas": [],
-    "example": "„S-au bucurat” = „se + au”; „sau” = „ori”."
+    "example": "„S-au bucurat” = „se + au”; „sau” = „ori”.",
+    "advanced": {
+     "points": [
+      "Propoziția are un predicat (verb conjugat); fraza are două sau mai multe propoziții legate prin conjuncții sau pronume relative.",
+      "Analiza frazei: predicatul se găsește întâi, apoi subordonatele prin întrebări („ce?\", „care?\", „când?\"); funcțiile se confirmă prin substituție.",
+      "Ortografie: „să\" (conjuncție de subordonare sau auxiliar de viitor) vs „sa\" (adjectiv posesiv); „i\" vs „ii\" la verbe și pronume — reguli de bază la examen."
+     ],
+     "example": "În fraza „Vreau să citesc cartea pe care mi-ai recomandat-o\", „să citesc...\" este completivă directă, iar „pe care mi-ai recomandat-o\" — atributivă (răspunde la „care carte?\")."
+    }
    }
   },
   {
@@ -263,7 +287,15 @@
      "Titlurile operelor se scriu între ghilimele, cu majusculă."
     ],
     "formulas": [],
-    "example": "Corectitudinea limbii: 0 greșeli = 5p; 1–2 = 4p; 3–4 = 3p; 5–6 = 2p; 7–8 = 1p."
+    "example": "Corectitudinea limbii: 0 greșeli = 5p; 1–2 = 4p; 3–4 = 3p; 5–6 = 2p; 7–8 = 1p.",
+    "advanced": {
+     "points": [
+      "Compunerea argumentativă: teză, 2 argumente cu exemple, contraargument și respingere, concluzie — 4 părți clare, fiecare cu rolul ei.",
+      "Coeziunea se realizează prin conectori („de asemenea\", „pe de altă parte\", „în concluzie\") și prin repetarea cuvintelor-cheie; fiecare paragraf are o idee.",
+      "Narațiunea: subiect (cine?), loc, timp, conflict, deznodământ; timpul trecut și detaliile senzoriale dau veridicitate textului."
+     ],
+     "example": "Pe tema „Prietenia adevărată\", compunerea are: teză (prietenia se bazează pe încredere), 2 argumente (sprijin la nevoie, sinceritate — cu exemple), contraargument (prietenii de interes) cu respingere, concluzie."
+    }
    }
   },
   {
@@ -277,7 +309,15 @@
      "Recitește lucrarea pentru greșelile de ortografie."
     ],
     "formulas": [],
-    "example": "Notă estimată după un barem de convertire orientativ."
+    "example": "Notă estimată după un barem de convertire orientativ.",
+    "advanced": {
+     "points": [
+      "Strategie Evaluare Națională: subiectul I (înțelegere text), II (gramatică pe text), III (compunere); timpul 120 minute: 25/35/50 + 10 verificare.",
+      "La compunere, planul de 5 minute (idei-cheie pentru fiecare paragraf) previne repetițiile și textul fără structură.",
+      "Erori frecvente: confuzia propoziției cu fraza, acordul greșit („sunt\" vs „este\"), compunerea fără concluzie și ortografia (să/sa, i/ii, â/î)."
+     ],
+     "example": "Simulare: se citește textul o dată pentru idei, a doua oară pentru detalii; la subiectul III se scrie întâi concluzia pe ciornă (știind unde ajunge textul, argumentele se organizează mai bine)."
+    }
    }
   }
  ],
@@ -1738,5 +1778,5 @@
    "explanation": "Ordinea clasică a momentelor subiectului începe cu expozițiunea și se încheie cu deznodământul."
   }
  ],
- "version": "cdb7dcb5d4c28d922e344a073cf4dfb8bd02707a5756871963ef03110596590b"
+ "version": "3857231dc8e2705c747e5d54cd9825139eb13d6612242aaf41046f00f114f380"
 }

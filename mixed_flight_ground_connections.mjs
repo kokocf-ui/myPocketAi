@@ -1,3 +1,4 @@
+import {transportRequestSignal} from './transit_deadline.mjs';
 import {mixedCompleteGroundJourney} from './mixed_complete_journey.mjs';
 import {beforeTransitAbort} from './transit_deadline.mjs';
 import {transportTicketUrl} from './transport_ticket_links.mjs';
@@ -124,7 +125,7 @@ export async function resolveAirportZone(env,airport,at,{
  url.searchParams.set('at',at);
  try{
   const r=await fetcher(url,{headers:{'x-api-key':key,'Accept':'application/json'},
-   signal:signal?AbortSignal.any([signal,AbortSignal.timeout(6500)]):AbortSignal.timeout(6500)});
+   signal:transportRequestSignal(signal,6500)});
   if(!r.ok)return null;
   const zones=(await r.json())?.timezones;
   if(!Array.isArray(zones)||zones.length!==1)return null;

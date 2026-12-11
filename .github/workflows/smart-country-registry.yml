@@ -49,6 +49,12 @@ on:
       - 'tests_country_uk_registry_only.mjs'
       - '.github/workflows/smart-country-registry.yml'
   workflow_dispatch:
+    inputs:
+      approve_live_quota:
+        description: 'Explicit user approval for THIS run to consume shared AI/provider quota'
+        type: boolean
+        required: true
+        default: false
 permissions:
   contents: read
 jobs:
@@ -129,6 +135,7 @@ jobs:
           echo "Deploying only lifewise-ai-registry-preview"
           npx --no-install wrangler deploy --config wrangler-registry-preview.toml
       - name: Live Oradea preview search (no AI required)
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.approve_live_quota == true }}
         run: |
           set -euo pipefail
           url='https://lifewise-ai-registry-preview.kokocf.workers.dev/api/chat'
@@ -136,6 +143,7 @@ jobs:
           test "$code" = 200 || { echo "::error::Preview HTTP $code"; head -c 700 /tmp/registry-preview-search.json; exit 1; }
           node --input-type=module -e "import fs from 'node:fs'; const d=JSON.parse(fs.readFileSync('/tmp/registry-preview-search.json','utf8'));if(d.search_ok!==true && !d.needs_location_clarification) {console.error('Preview did not reach place search:',String(d.reply).slice(0,700));process.exit(1)} console.log('Preview live POI search succeeded; results:',d.places?.length||0)"
       - name: Live Grays ambiguous locality selection and resume
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.approve_live_quota == true }}
         run: node tests_registry_preview_grays_live.mjs
       - name: Verify deployed preview health
         run: |

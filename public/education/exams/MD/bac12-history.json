@@ -236,7 +236,15 @@
      "Cantemir: Luțk și Stănilești (1711); Brâncoveanu: executat în 1714."
     ],
     "formulas": [],
-    "example": "Comparație = concluzie (identice/diferite) + criteriu + argumente din ambele surse."
+    "example": "Comparație = concluzie (identice/diferite) + criteriu + argumente din ambele surse.",
+    "advanced": {
+     "points": [
+      "Statul Moldovei: întemeierea (1359, Dragoș), consolidarea sub Alexandru cel Bun și apogeul sub Ștefan cel Mare (1457–1504) — luptele cu otomanii, polonii și ungurii.",
+      "Instituțiile medievale: domnia (puterea militară și judecătorească), biserica (viața spirituală și culturală), sfatul domnesc și marea boierime.",
+      "Europa medievală: feudalismul, relația suzeran–vasal, cruciadele (1096–1291) și comerțul care leagă Orientul de Occident."
+     ],
+     "example": "Victoria de la Vaslui (1475) împotriva otomanilor și construcția mănăstirilor fortificate (Voroneț, Putna) arată dubla strategie a lui Ștefan cel Mare: apărare militară și afirmare cultural-religioasă."
+    }
    }
   },
   {
@@ -251,7 +259,15 @@
      "„Apreciază” = judecată de valoare + argument cu exemplu."
     ],
     "formulas": [],
-    "example": "Determinarea formei de guvernământ se sprijină pe un citat din sursă."
+    "example": "Determinarea formei de guvernământ se sprijină pe un citat din sursă.",
+    "advanced": {
+     "points": [
+      "Antichitatea: civilizațiile Egiptului, Greciei (democrația ateniană) și Romei (dreptul roman) stau la baza culturii europene.",
+      "Imperiul Roman: expansiune, administrație, apoi criza secolului III și împărțirea (395) în Imperiul de Apus (cădere 476) și de Răsărit (Bizanț până în 1453).",
+      "Evul Mediu universal: creștinismul se răspândește, apar universitățile (Bologna, Paris), iar Renașterea (secolele XIV–XVI) reîntoarce la valorile antice."
+     ],
+     "example": "Codul lui Iustinian (529) a sistematizat dreptul roman — influența lui se regăsește în sistemele de drept continentale de astăzi, inclusiv în cel românesc."
+    }
    }
   },
   {
@@ -266,7 +282,15 @@
      "Folosește atât legenda hărții, cât și informații care nu sunt pe hartă."
     ],
     "formulas": [],
-    "example": "Utilizează: 1p hartă + 2p cunoștințe anterioare."
+    "example": "Utilizează: 1p hartă + 2p cunoștințe anterioare.",
+    "advanced": {
+     "points": [
+      "Epoca modernă (secolele XVI–XIX): Reforma, Revoluția Franceză (1789 — Declarația Drepturilor Omului) și Revoluția Industrială transformă societatea.",
+      "România modernă: Revoluția 1848, Unirea Principatelor (1859, Alexandru Ioan Cuza), independența (1877–1878), regatul (1881) și reforma agrară (1921).",
+      "Diplomația europeană: Congresul de la Viena (1815), alianțele și naționalismul care modelează harta Europei până în 1914."
+     ],
+     "example": "Unirea din 1859 a fost posibilă prin alegerea lui Cuza ca domn în Moldova și Țara Românească și prin recunoașterea internațională a dublei alegeri — un act de diplomație și voință politică."
+    }
    }
   },
   {
@@ -281,7 +305,15 @@
      "Sursele se integrează în text, nu se copiază."
     ],
     "formulas": [],
-    "example": "Barem orientativ: argumente 10p, cauză–efect 6p, surse 4p, timp/spațiu 4p, personalitate 2p, structură 7p, corectitudine 2p."
+    "example": "Barem orientativ: argumente 10p, cauză–efect 6p, surse 4p, timp/spațiu 4p, personalitate 2p, structură 7p, corectitudine 2p.",
+    "advanced": {
+     "points": [
+      "Secolul XX: Primul Război Mondial (1914–1918) și România Mare (1918), Al Doilea Război Mondial (1939–1945) și consecințele lui (frontiere, regimuri comuniste).",
+      "Basarabia: 1918 (unirea cu România), 1940 (ultimatumul sovietic), 1941–1944, perioada sovietică (RSSM), Mișcarea de Renaștere Națională și independența (27 august 1991).",
+      "Căderea comunismului (1989) în Europa Centrală și de Est: revoluțiile din Polonia, Ungaria, RDG, Cehoslovacia, România; tranziția spre economia de piață și integrarea europeană."
+     ],
+     "example": "Declararea independenței Republicii Moldova (27 august 1991) a urmat puciului eșuat de la Moscova; recunoașterea internațională și primele alegeri libere au consolidat statalitatea."
+    }
    }
   },
   {
@@ -295,7 +327,15 @@
      "La fiecare „argumentează”, dă un exemplu concret."
     ],
     "formulas": [],
-    "example": "Notă estimată după un barem de convertire orientativ (100 de puncte)."
+    "example": "Notă estimată după un barem de convertire orientativ (100 de puncte).",
+    "advanced": {
+     "points": [
+      "Strategie BAC la istorie: subiectele de tip eseu cer structură (teză–argumente–concluzie) și cel puțin două exemple datate; grilele cer cronologie exactă.",
+      "Cronologia esențială: 1359, 1457, 1600, 1848, 1859, 1877, 1918, 1940, 1989, 1991 — reperele fixe răspund la majoritatea subiectelor de sinteză.",
+      "Erori frecvente: confuzia secolelor (1918 = secolul XX, nu XIX), plasarea greșită a evenimentelor între războaie și răspunsuri fără argumentare (doar enumerări)."
+     ],
+     "example": "Simulare eseu: „Republica Moldova pe drumul independenței (1989–1991)\" — teză (ruptura de URSS), 3 argumente cu date (mitinguri 1989, alegeri 1990, declarația 1991), concluzie; structura aduce punctajul de organizare."
+    }
    }
   }
  ],
@@ -2044,5 +2084,5 @@
    "explanation": "Convenția (1858) prevedea două domnii separate; românii au ales același domn în ambele."
   }
  ],
- "version": "d99d4824e3a3b5dbdd44b99fe35ee9448253ae92ad5eba67a75e2f4552ae3f5b"
+ "version": "83e47d011952163a46a3d3469ecaeedb8a1326462f448ebc619567f1f62e529c"
 }

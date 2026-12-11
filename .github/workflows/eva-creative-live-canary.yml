@@ -1,17 +1,13 @@
 name: Eva creative live quality canary
 
 on:
-  push:
-    branches:
-      - feature/eva-creative-quality-20261119
-    paths:
-      - 'scripts/eva-creative-live-canary.mjs'
-      - 'backend.js'
-      - 'storybook_generation.mjs'
-      - 'eva_ai_orchestrator.mjs'
-      - 'eva_creative_quality.mjs'
-      - '.github/workflows/eva-creative-live-canary.yml'
   workflow_dispatch:
+    inputs:
+      approve_live_quota:
+        description: 'Explicit user approval for THIS run to consume shared AI/provider quota'
+        type: boolean
+        required: true
+        default: false
 
 permissions:
   contents: read
@@ -22,6 +18,7 @@ concurrency:
 
 jobs:
   compare-creative-quality:
+    if: ${{ github.event_name == 'workflow_dispatch' && inputs.approve_live_quota == true }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:

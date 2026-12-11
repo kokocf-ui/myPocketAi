@@ -51,7 +51,7 @@ for(const [topic,specialty] of Object.entries(specialties)){
 const html=await(await frontend.fetch(new Request('https://physics-university-review.test/'))).text();
 const script=html.match(/<script>([\s\S]*?)<\/script>/)?.[1]||'';
 new vm.Script(script);
-for(const item of ['const PHYSICS_UNIVERSITY_STUDIES=',
+for(const item of ['let PHYSICS_UNIVERSITY_STUDIES;',
  'science-review-exercise-choice','currentExercise().prompt','selectedExercise.guide',
  'if(subject===\'physics\'&&PHYSICS_UNIVERSITY_STUDIES[topic])'])
  assert.ok(script.includes(item),'University review UI must use chosen exercise-specific question and rubric: '+item);

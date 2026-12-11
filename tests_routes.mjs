@@ -11,7 +11,7 @@ globalThis.fetch=async input=>{
   if(mode==='failed')throw Error('offline');
   if(mode==='overseas'||mode==='empty')return Response.json({features:[]});
   if(mode==='ambiguous')return Response.json({features:[local,{properties:{...local.properties,lat:51.5,lon:.3,formatted:'Lakeside Shopping Centre, other mapped entrance, United Kingdom'}}]});
-  if(u.searchParams.get('categories')==='accommodation.hotel')return Response.json({features:[{properties:{name:'Hotel test',lat:51.481,lon:.282,accommodation:{stars:'4'},datasource:{raw:{tourism:'hotel'}}},geometry:{coordinates:[.282,51.481]}}]});
+  if(['accommodation','accommodation.hotel'].includes(u.searchParams.get('categories')))return Response.json({features:[{properties:{name:'Hotel test',lat:51.481,lon:.282,categories:['accommodation.hotel'],accommodation:{stars:'4'},datasource:{raw:{tourism:'hotel'}}},geometry:{coordinates:[.282,51.481]}}]});
   return Response.json({features:[local]});
  }
  if(u.pathname==='/v1/geocode/search'){

@@ -1,0 +1,18 @@
+import assert from 'node:assert/strict';
+import {drivingFix,drivingOffRoute,drivingProjection} from './driving_tracking.mjs';
+const now=Date.now(),route={profile:'drive',coordinates:[[0,51],[.01,51],[.02,51]],distanceMeters:1400};
+const position=(latitude=51,longitude=.005,accuracy=6,timestamp=now)=>({timestamp,coords:{latitude,longitude,accuracy,heading:90,speed:10}});
+const exact=drivingFix(route,position());assert.ok(exact.accepted&&exact.snapped);assert.ok(exact.projection.away<.1);
+const small=drivingFix(route,position(51.00008));assert.ok(small.accepted&&small.snapped);assert.equal(small.display[0],51,'A small GPS offset is matched to verified route geometry');
+const field=drivingFix(route,position(51.001));assert.ok(field.accepted&&!field.snapped);assert.ok(field.projection.away>100);assert.equal(field.display[0],51.001,'Do not fake an on-road position for a genuine deviation');
+for(const p of [position(51,0,100),position(51,0,NaN),position(51,0,6,now-30000),position(51,0,6,now+10000)])assert.equal(drivingFix(route,p).accepted,false,'Reject poor, stale or future GPS before marker/heading updates');
+assert.equal(drivingFix(route,position(51,.005,6,now-1),exact).accepted,false,'Out-of-order fixes do not move the marker');
+assert.equal(drivingFix(route,position(51.01,.005,6,now+1000),exact,now+1000).reason,'jump','An impossible jump cannot pan the map or start rerouting');
+const memory={};assert.equal(drivingOffRoute(memory,field,now),false);assert.equal(drivingOffRoute(memory,field,now+3000),false);assert.equal(drivingOffRoute(memory,field,now+6000),true);
+memory.rerouteController={};assert.equal(drivingOffRoute(memory,field,now+9000),false,'Only one provider request at a time');memory.rerouteController=null;memory.rerouteNotBefore=now+60000;assert.equal(drivingOffRoute(memory,field,now+10000),false,'Cooldown limits provider usage');
+drivingOffRoute(memory,exact,now+11000);assert.equal(memory.offRouteCount,0);assert.equal(memory.offRouteSince,null);
+drivingOffRoute(memory,field,now+12000);drivingOffRoute(memory,{accepted:false},now+15000);assert.equal(memory.offRouteCount,0,'A bad fix breaks the consecutive deviation sequence');
+const loop={coordinates:[[0,51],[.01,51],[.01,51.001],[0,51.001],[0,51.00003],[.01,51.00003]],distanceMeters:5000};
+const old={...exact,timestamp:now,projection:{alongMeters:350}};
+const proj=drivingProjection(loop,{latitude:51.00002,longitude:.005,timestamp:now+1000},old);assert.equal(proj.segment,0,'Near-parallel return leg cannot jump progress to the end of a route');
+console.log('PASS driving phone regression: GPS quality/order/jumps, bounded route matching, raw genuine deviation, confirmed off-route debounce, single-flight/cooldown, loop progress');

@@ -41,6 +41,8 @@ const api=vm.runInNewContext(run,{
  document:dom,window:{addEventListener(){}},
  $:id=>els[id]||null,
  learningLabel:(ro,en)=>ro,
+ learningLabelNative:(ro,en,native='',nativeLang='')=>native&&nativeLang==='ro'?native:ro,
+ state:{language:'ro'},
  LIT_COUNTRIES:[['RO','România','Romania','ro']],
  LIT_LANGUAGES:[['ro','Română','Romanian']],
  LIT_EUROPE_PROGRAMS:{RO:{byLevel:{},byGrade:{},verified:{},regions:false}},

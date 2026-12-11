@@ -213,7 +213,15 @@
     "formulas": [
      "Q1 ≈ 5 min · Q2 ≈ 10 min · Q3 ≈ 10 min · Q4 ≈ 20 min"
     ],
-    "example": "\"Dark spruce forest frowned\" — personification makes the landscape seem hostile, as if it disapproves of the travellers."
+    "example": "\"Dark spruce forest frowned\" — personification makes the landscape seem hostile, as if it disapproves of the travellers.",
+    "advanced": {
+     "points": [
+      "Language analysis uses the feature → method → effect chain: name the device (metaphor), quote the method („his words were daggers\"), explain the effect on the reader (violence of speech).",
+      "Narrative voice and perspective shape meaning: first person limits knowledge and creates intimacy; third person omniscient can reveal multiple minds.",
+      "Structure analysis: sentence length variation, paragraph focus shifts, cyclical endings, juxtaposition of scenes — structure marks are separate from language marks."
+     ],
+     "example": "In a description of a storm, a shift from long rolling sentences to short fragments („Then silence.\") mirrors the abrupt calm after chaos — a structural effect, not a language one."
+    }
    }
   },
   {
@@ -230,7 +238,15 @@
     "formulas": [
      "Q2 ≈ 8 min · Q3 ≈ 12 min · Q4 ≈ 20 min"
     ],
-    "example": "Kingsley mocks herself (\"a colossal ass\"), whereas Shackleton records the danger with grave understatement."
+    "example": "Kingsley mocks herself (\"a colossal ass\"), whereas Shackleton records the danger with grave understatement.",
+    "advanced": {
+     "points": [
+      "Non-fiction texts (articles, speeches, letters, travel writing) have purpose and audience baked in: identify both before analysing the methods chosen.",
+      "Persuasive methods: rhetorical questions, statistics, anecdote, direct address, repetition (anaphora), emotive language; top-band answers track how these build across the text.",
+      "Comparison questions demand paired comments: what each text does about the SAME point (e.g. both use anecdote, but one for sympathy, the other for credibility)."
+     ],
+     "example": "Comparing a charity appeal with a newspaper report on homelessness: both use case studies, but the appeal personalises to provoke donation while the report cites figures to inform — purpose explains the method choice."
+    }
    }
   },
   {
@@ -245,7 +261,15 @@
      "Always link the effect back to the question."
     ],
     "formulas": [],
-    "example": "\"fog-wreaths came crawling\" — the verb \"crawling\" personifies the fog as a slow, creeping creature."
+    "example": "\"fog-wreaths came crawling\" — the verb \"crawling\" personifies the fog as a slow, creeping creature.",
+    "advanced": {
+     "points": [
+      "Grammar for effect: embedded clauses add detail mid-sentence; semicolons link parallel ideas; fragments create urgency — accuracy is marked alongside range.",
+      "Lexical fields: a cluster of words from one semantic area (decay, rust, rot) creates atmosphere without explicit statement.",
+      "Sound devices (alliteration, assonance, plosives) work in spoken pieces and in vivid description; explain the phonetic effect, not just the label."
+     ],
+     "example": "Opening with „Rust, rot, ruin.\" uses a lexical field of decay and a tricolon of monosyllables — the reader feels the collapse before any scene is described."
+    }
    }
   },
   {
@@ -262,7 +286,15 @@
     "formulas": [
      "24 (AO5 content + organisation) + 16 (AO6 technical accuracy) = 40"
     ],
-    "example": "Opening a description with a single-sentence paragraph (\"The storm was coming.\") creates immediate tension."
+    "example": "Opening a description with a single-sentence paragraph (\"The storm was coming.\") creates immediate tension.",
+    "advanced": {
+     "points": [
+      "Paper 1 writing is descriptive/narrative; Paper 2 is argumentative/persuasive — each has its own success criteria (imagery and structure vs argument and tone).",
+      "Planning (5 minutes): hook, 2–3 developed paragraphs/ideas, deliberate ending; writing „into the wind\" without a plan visibly loses structure marks.",
+      "Openings and endings carry disproportionate weight: the opening sets voice and register; the ending should resonate (image echo, twist, or direct call to action)."
+     ],
+     "example": "An argumentative piece on school uniforms: hook with a provocative question, thesis, two paragraphs (equality, focus) with evidence and anecdote, counterargument with rebuttal, ending with a call to „vote for focus, not fashion.\""
+    }
    }
   },
   {
@@ -276,7 +308,15 @@
      "Leave time to proofread Question 5."
     ],
     "formulas": [],
-    "example": "The grade shown is an estimate from orientative boundaries — real grade boundaries change every year."
+    "example": "The grade shown is an estimate from orientative boundaries — real grade boundaries change every year.",
+    "advanced": {
+     "points": [
+      "Unseen practice is the highest-yield revision: 10 minutes annotating a fresh extract daily beats re-reading set texts.",
+      "Checklists per question type: language (quote + method + effect × 3), structure (overview + 2 shifts), comparison (paired points), writing (purpose, audience, 3+ methods, accurate spelling).",
+      "Common drops: feature-spotting without effect, „the reader feels engaged\" with no specificity, and writing tasks with no paragraphing."
+     ],
+     "example": "Timed rehearsal: 4 minutes annotating, 16 minutes writing a language answer with three developed paragraphs — rehearsing the ratio prevents over-annotation in the exam."
+    }
    }
   }
  ],
@@ -2578,5 +2618,5 @@
    "explanation": "A colon introduces a list or explanation after a complete clause."
   }
  ],
- "version": "3ee34b4288a01fa99eb04b2d5ffa68d9b8e6df6951361af183c53ac149ca95ff"
+ "version": "e0e76b852b71eeb31a1ff64c365b41c4972d5500600cefd39e7d1acce3d4e0dc"
 }

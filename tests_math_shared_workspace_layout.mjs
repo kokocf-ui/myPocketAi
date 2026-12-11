@@ -30,7 +30,7 @@ assert.ok(explain>=0&&explain<solve&&solve<graph,'Explain | Solve | Graph places
 assert.ok(workspace.includes("'primary-btn math-action-solve'"),'central primary button has its own accent');
 assert.ok(workspace.includes("button.onclick=()=>mathEducationRun(mode)"),'actions retain the real math engine');
 
-const scoped=html.slice(html.indexOf('/* 2026-11-13: shared Maths workspace compact layout'));
+const scoped=html.slice(html.indexOf('#view-module.learning-active.learning-math.math-workspace-header.active{'));
 assert.ok(scoped.includes('#view-module.learning-active.learning-math.math-workspace-header.active'), 'styles apply to every maths exercise');
 assert.ok(scoped.includes('grid-column:1/-1!important;grid-row:1!important'), 'header spans the entire screen');
 assert.ok(scoped.includes('grid-template-columns:minmax(0,1fr) minmax(0,1.2fr) minmax(0,1fr)'), 'balanced three-column header');

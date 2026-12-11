@@ -55,6 +55,6 @@ assert.ok(grade6.length>=10&&physicsGrade6Formula('Determinarea volumului').form
 const response=await frontend.fetch(new Request('https://pedagogy-f7.test/'));
 const html=await response.text(),js=html.match(/<script>([\s\S]*?)<\/script>/)?.[1]||'';
 new vm.Script(js);
-assert.ok(js.includes('const PHYSICS_GRADE7_GUIDES=')&&js.includes('const PHYSICS_GRADE8_GUIDES='));
+assert.ok(js.includes('let PHYSICS_GRADE7_GUIDES;')&&js.includes('let PHYSICS_GRADE8_GUIDES;'));
 assert.ok(js.includes('const physicsGrade7TeacherGuide=')&&js.includes('const physicsGrade8TeacherGuide='));
 console.log('PASS Physics pedagogy: '+checked+' Romanian lessons grades VI–VIII, '+withFormula+' quantitative guided formulas, formula-before-example, AI assessment aligned, WebView compiled');

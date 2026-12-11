@@ -14,8 +14,8 @@ const html=await (await app.fetch(new Request('https://example.test/'),{})).text
 assert.ok(Buffer.byteLength(html)<8_000_000,'offline HTML stays under 8,000,000 bytes');
 
 // Injected once, after the fixed-frame rules, so it wins over older education styles.
-const frame=html.indexOf('Fixed app frame (2026-12-01)');
-const style=html.indexOf('Education header: [‹ step back] [title] [✕ main screen]');
+const frame=html.indexOf('html body>main.page{flex:1 1 0%!important');
+const style=html.indexOf('html body #view-module.pocket-edu-nav.active:not(#pocket-frame-a):not(#pocket-frame-b){');
 assert.ok(frame>0&&style>frame,'education rules come after the fixed-frame rules');
 assert.equal(html.split('window.__pocketEduStepNav=true').length,2,'education navigation script injected exactly once');
 assert.ok(html.indexOf('window.__pocketEduStepNav=true')>html.indexOf('function pocketMeasureDock'),'script runs after the frame measurement');

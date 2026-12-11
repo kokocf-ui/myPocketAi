@@ -55,3 +55,27 @@ Citește acest fișier, examinează PR-ul / ramura ultimei materii, rezultatele 
 - Un modul cu titluri de capitole, fără conținut sau cu exemple copiate de la alte vârste, nu este complet. Se verifică textul efectiv al lecției, reprezentările, rezolvarea, PDF, Înapoi, layout, audio și funcționarea pe Android.
 - APK-ul este livrat **numai după** trecerea testelor interne și încheierea celor patru materii; testarea utilizatorului validează închiderea. Defectele descoperite atunci trebuie corectate înainte de marcarea „capitol închis”.
 - Această decizie înlocuiește prevederile mai vechi despre testarea manuală numai după întreaga Educație și despre oprirea alinierii curriculare la celelalte materii.
+
+## Domeniul universitar România — selecție restrânsă confirmată (6 decembrie 2026)
+- Priorități aprobate: **Informatică, Drept, Medicină, Arhitectură, Litere/Literatură și Studii economice**.
+- Se aleg instituții mari și programe relevante din România; nu se acoperă toate facultățile/specializările și nu se restrânge catalogul internațional prin această decizie.
+- Selecția instituțiilor este delegată agentului; planul și limitele sunt în `UNIVERSITY_RO_PRIORITY_SCOPE_2026-12-06.md`.
+- Admiterea, examenul de curs și licența rămân contexte distincte, documentate pe instituție/program/an/sesiune. Nu generaliza probele sau bibliografia de la o facultate la toate celelalte.
+- Această prioritizare nu certifică materialele existente și nu închide remedierea literaturii pentru Evaluarea Națională/BAC.
+
+## Bibliografii de pregătire (cerere confirmată, 6 decembrie 2026)
+- Admitere: după instituția și programul ales, cu documentele și bibliografia sesiunii aplicabile. Același mecanism pentru BAC și Evaluarea Națională, separat pe materie/profil când este relevant.
+- Separă tematica/documentele oficiale, bibliografia indicată, recomandările și aprofundarea suplimentară. Nu prezenta o lectură suplimentară ca obligatorie.
+- Linkurile se verifică și pentru relevanța conținutului; se păstrează data consultării și avertizarea pentru documente istorice sau sesiuni neconfirmate.
+- Nu inventa ediții, pagini, titluri obligatorii, PDF-uri gratuite sau echivalențe între facultăți. Un link către sursa bibliografiei nu este acces la cartea integrală; indică accesul legal și eventual biblioteca.
+- Bibliografiile incomplete rămân marcate ca atare. Nu se folosesc AI ori scanări consumatoare de cote în fundal pentru consultarea listei.
+
+
+### Programe și modele RO2027 — delimitare obligatorie
+
+`EXAM_RO_2027_ALIGNMENT.md` consemnează ordinul BAC5211/2026 și ordinele EN5757/5815, modelele/baremele consultate și gazdele copiilor. Verificarea aplicabilității unei **programe** nu certifică toți itemii proprii sau toate profilele. Pentru EN este implementată o singură variantă fixă de antrenament,18cerințe/38+32+20+10p, nu o colecție de variante oficiale. Baremul deschis este autoevaluat manual; condițiile de cuvinte/conținut nu sunt un evaluator automat. Datele de consultare se păstrează după proveniența efectivă (instrument UTC2026-12-07 aici), fără retrodatare. Nu prezenta copiile Edupedu ca URL-uri găzduite de minister.
+
+
+### Completarea curentă BAC și bibliografii
+
+Două lucrări BAC română standard, cu profiluri și bareme III distincte, nu una reală prezentată drept umanistă. 17 fișe de autori sunt comentarii originale, nu texte autentice sau unice titluri obligatorii. Scorurile pe bareme deschise rămân autoevaluate manual, inclusiv condițiile de cuvinte; treptele fixe de statut sunt implementate separat. Istoricul BAC română se separă pe profil/sesiune. Bibliografia are 50referințe/45URL-uri, inclusiv programe individuale la 9discipline. Litere dosar2026 și ASE metodă informativă2027 sunt afișate concret, nu înlocuite cu avertismente generice ori probele altei facultăți. Nu extrapola documentele istorice sau metodele informative la regulamente încă nepublicate; nu declara întregul catalog educațional finalizat. Detalii și teste: `EXAM_RO_2027_ALIGNMENT.md`.

@@ -77,6 +77,8 @@ export function mathCountryStudyYears({country,stage,years=[]}={}){
  if(code==='RO')return ['I','II','III'].map((r,i)=>({id:String(i+1),ro:'Licență Matematică · anul '+r,
   en:'Mathematics bachelor · Year '+(i+1),curriculumVerified:false,nationalYearVerified:false}));
  // Germany: Bachelor Mathematik (6 semesters, 180 CP); selector years 1..3 -> pack grades uni-ba-1..3.
+ if(code==='AT')return [1,2,3].map(n=>({id:String(n),ro:'Universität Wien · Bachelor Mathematik · '+n+'. Studienjahr',
+  en:'University of Vienna · Mathematics bachelor · Year '+n,curriculumVerified:false,nationalYearVerified:false}));
  if(code==='DE')return [1,2,3].map(n=>({id:String(n),ro:'Bachelor Mathematik · '+n+'. Studienjahr',
   en:'Mathematics bachelor · Year '+n,curriculumVerified:false,nationalYearVerified:false}));
  // France: Licence de mathématiques (3 years, 180 ECTS, Sorbonne Université); selector years 1..3 -> pack grades uni-ba-1..3.

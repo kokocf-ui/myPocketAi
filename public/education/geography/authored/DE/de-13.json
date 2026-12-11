@@ -3,9 +3,9 @@
  "country": "DE",
  "stage": "medium",
  "grade": "13",
- "version": "51bcb8fa27e1b04af31aacf6da515a0b2d95d6f003737a13d0c7cab69934cc96",
- "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2024-11/kerncurriculum_gymnasiale_oberstufe-erdkunde.pdf",
- "sourceTitle": "Hessisches Kerncurriculum Gymnasiale Oberstufe Erdkunde (ab 2024/25), Qualifikationsphase Q3 (Nachhaltige Raumentwicklung: Tourismus, Regionalentwicklung, Europa) und Q4 (Globale Herausforderungen: Risiken, Resilienz, Anthropozän; Vertiefung einer Region); Abiturvorbereitung; eigene Materialien, kein Text aus einem Schulbuch",
+ "version": "3eaa9f6d25eec645c56814db3fef7eed4b4ba84913041c747db93ebd352ae202",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2025-10/kernkurriculum_gymnasiale_oberstufe-geographie.pdf",
+ "sourceTitle": "Hessisches Kerncurriculum gymnasiale Oberstufe Geographie (KCGO, Ausgabe 2024, Stand 01.08.2025), Q3: Globalisierte Wirtschaft und nachhaltige Entwicklung im 21. Jahrhundert; Q4: Nachhaltige Zukunftsgestaltung in einer globalisierten Welt mit den Themenfeldern EU, Bevölkerung/Migration und nachhaltige Nahrungsmittelproduktion. Die Halbjahreszuordnung ist eine thematische Orientierung; je nach Länge und Kursstruktur kann die konkrete Behandlung zwischen benachbarten Halbjahren verschoben werden. Eigene Ergänzungsmaterialien, kein vollständiger oder zertifizierter Kurs-/Abiturplan und kein Text aus einem Schulbuch.",
  "status": "partial-original-material-independent-review-pending",
  "sourceLanguage": "de",
  "labels": [
@@ -21,7 +21,25 @@
  ],
  "units": [
   {
-   "title": "Q3: Nachhaltigkeit in Raumkonflikten",
+   "title": "Q3: Globalisierte Wirtschaft und nachhaltige Entwicklung",
+   "keys": [
+    "eu-year-de-medium-13-l25",
+    "eu-year-de-medium-13-l26",
+    "eu-year-de-medium-13-l27",
+    "eu-year-de-medium-13-l28",
+    "eu-year-de-medium-13-l07"
+   ]
+  },
+  {
+   "title": "Q4: Nachhaltige Zukunftsgestaltung",
+   "keys": [
+    "eu-year-de-medium-13-l29",
+    "eu-year-de-medium-13-l30",
+    "eu-year-de-medium-13-l31"
+   ]
+  },
+  {
+   "title": "Ergänzende Raumkonflikte und Nachhaltigkeitsfälle",
    "keys": [
     "eu-year-de-medium-13-l01",
     "eu-year-de-medium-13-l02",
@@ -30,16 +48,15 @@
    ]
   },
   {
-   "title": "Q3: Tourismus und Regionalentwicklung",
+   "title": "Ergänzende Fallstudien zu Tourismus und Regionalentwicklung",
    "keys": [
     "eu-year-de-medium-13-l05",
     "eu-year-de-medium-13-l06",
-    "eu-year-de-medium-13-l07",
     "eu-year-de-medium-13-l08"
    ]
   },
   {
-   "title": "Q4: geographische Risiken und Resilienz",
+   "title": "Risiken und Resilienz: geographische Fallbeispiele",
    "keys": [
     "eu-year-de-medium-13-l09",
     "eu-year-de-medium-13-l10",
@@ -49,7 +66,7 @@
    ]
   },
   {
-   "title": "Q4: Zukunftsfragen des Anthropozäns",
+   "title": "Anthropozän und globale Zukunftsfragen (Q4-Bezüge)",
    "keys": [
     "eu-year-de-medium-13-l14",
     "eu-year-de-medium-13-l15",
@@ -59,7 +76,7 @@
    ]
   },
   {
-   "title": "Q4: Geographie einer gewählten Region",
+   "title": "Ergänzende Regionalanalysen",
    "keys": [
     "eu-year-de-medium-13-l19",
     "eu-year-de-medium-13-l20",
@@ -67,7 +84,7 @@
    ]
   },
   {
-   "title": "Prüfungswerkstatt",
+   "title": "Abiturwerkstatt und Methoden",
    "keys": [
     "eu-year-de-medium-13-l22",
     "eu-year-de-medium-13-l23",
@@ -913,6 +930,251 @@
      "Physische und Humangeographie",
      "in Planung und Klimaanpassung",
      "Nachrichten und Entscheidungen"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l25": {
+   "de": {
+    "title": "Globale Wertschöpfungsketten und nachhaltiger Wettbewerb",
+    "theory": "Globale Wertschöpfungsketten verbinden Rohstoffgewinnung, Verarbeitung, Montage, Transport und Verkauf über mehrere Räume. Unternehmen vergleichen Standorte nach Kosten, Wissen, Infrastruktur und Zugang zu Märkten. Daraus entstehen Arbeitsplätze und Abhängigkeiten, aber auch Fragen zu Löhnen, Arbeitsrechten, Emissionen, Ressourcen und der Verteilung von Gewinnen. Eine geographische Bewertung verfolgt die Kette und prüft ihre sozialen, ökologischen und ökonomischen Wirkungen.",
+    "sample": "Ein Smartphone wird mit Bauteilen aus mehreren Ländern hergestellt. Die Lieferkette kann durch eine Karte, Unternehmensberichte und Angaben zu Transportwegen untersucht werden; fehlende Daten müssen sichtbar bleiben.",
+    "worked": "Markiere die Stufen der Produktion und ordne die belegten Standorte zu. Frage, wer Entscheidungen trifft und wo Wertschöpfung verbleibt. Vergleiche anschließend zwei Verbesserungsoptionen, etwa längere Produktnutzung oder strengere Lieferstandards, nach Wirkung und Umsetzbarkeit.",
+    "exercises": [
+     "Welche Stufen gehören zu einer globalen Wertschöpfungskette?",
+     "Warum verteilen Unternehmen Produktionsschritte auf verschiedene Räume?",
+     "Welche sozialen Folgen kann ein Standortwechsel haben?",
+     "Wie können Lieferketten ihre Umweltwirkungen verringern?",
+     "Warum müssen fehlende Herkunftsdaten in einer Analyse genannt werden?"
+    ],
+    "test": [
+     "Was ist eine Wertschöpfungskette?",
+     "Nenne zwei mögliche Standortfaktoren.",
+     "Nenne eine soziale und eine ökologische Wirkung globaler Produktion.",
+     "Welche Information hilft, die Verteilung von Gewinnen zu untersuchen?",
+     "Warum belegt eine Karte allein noch keine nachhaltige Lieferkette?"
+    ],
+    "steps": [
+     "Zerlege das Produkt in Rohstoff-, Produktions-, Transport- und Verkaufsstufen.",
+     "Ordne nur belegte Standorte zu und markiere Datenlücken ausdrücklich.",
+     "Untersuche Macht, Arbeitsbedingungen, Ressourcen und Umweltfolgen entlang der Kette.",
+     "Vergleiche Verbesserungsoptionen nach Wirkung, Zielkonflikten und Umsetzbarkeit."
+    ],
+    "answers": [
+     "Gewinnung, Verarbeitung, Montage, Transport und Verkauf.",
+     "Zum Beispiel Kosten, Wissen, Infrastruktur und Marktzugang.",
+     "Zum Beispiel veränderte Beschäftigung, Löhne oder Arbeitsbedingungen.",
+     "Unternehmensberichte, Beschäftigungsdaten oder nachvollziehbare Lieferkettenangaben.",
+     "Sie zeigt Lage, aber nicht automatisch Arbeitsbedingungen oder vollständige Umweltwirkungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l26": {
+   "de": {
+    "title": "Entwicklungszusammenarbeit und Agenda 2030",
+    "theory": "Entwicklungszusammenarbeit umfasst staatliche und nichtstaatliche Partnerschaften. Die Agenda 2030 bündelt globale Ziele, die soziale Teilhabe, wirtschaftliche Möglichkeiten und ökologische Tragfähigkeit verbinden. Projekte wirken in konkreten Räumen und können ungleiche Machtverhältnisse fortschreiben, wenn lokale Gruppen nicht beteiligt werden. Geographische Urteile prüfen Ziele, beteiligte Akteure, Maßstab, Finanzierung, Konfliktkontext und langfristige Folgen.",
+    "sample": "Eine Partnerschaft unterstützt in einer Region den Zugang zu sauberem Wasser. Für die Bewertung werden Zuständigkeiten, lokale Beteiligung, Instandhaltung und mögliche Nutzungskonflikte untersucht.",
+    "worked": "Formuliere zuerst das Ziel und benenne die betroffenen Gruppen. Prüfe, wer das Vorhaben plant und betreibt und wie Kosten und Nutzen verteilt werden. Beurteile danach, ob die Maßnahme lokale Handlungsmöglichkeiten stärkt und welche Risiken offenbleiben.",
+    "exercises": [
+     "Was verbindet die Agenda 2030 mit nachhaltiger Entwicklung?",
+     "Warum ist lokale Beteiligung bei einem Entwicklungsprojekt wichtig?",
+     "Welche Akteure können an Entwicklungszusammenarbeit beteiligt sein?",
+     "Wie lassen sich Kosten und Nutzen eines Projekts räumlich vergleichen?",
+     "Warum darf ein einzelner Erfolgsindikator nicht als Gesamturteil gelten?"
+    ],
+    "test": [
+     "Wofür steht die Agenda 2030 im geographischen Zusammenhang?",
+     "Nenne zwei mögliche Akteursgruppen eines Projekts.",
+     "Was bedeutet lokale Beteiligung?",
+     "Nenne einen möglichen Zielkonflikt eines Infrastrukturprojekts.",
+     "Welche Information sollte bei einer Wirkungseinschätzung transparent bleiben?"
+    ],
+    "steps": [
+     "Beschreibe das räumliche Problem und die betroffenen Gruppen.",
+     "Prüfe Ziele, Akteure, Finanzierung, lokale Mitentscheidung und Konfliktlagen.",
+     "Vergleiche erwartete Wirkungen und mögliche Nebenfolgen auf mehreren Maßstabsebenen.",
+     "Formuliere ein begründetes Urteil und kennzeichne verbleibende Unsicherheit."
+    ],
+    "answers": [
+     "Sie bündelt Ziele für sozial, wirtschaftlich und ökologisch nachhaltige Entwicklung.",
+     "Zum Beispiel öffentliche Stellen, lokale Initiativen, Unternehmen oder NGOs.",
+     "Betroffene Menschen können Entscheidungen und Umsetzung mitgestalten.",
+     "Zum Beispiel Wasserzugang gegenüber Landrechten oder Naturschutz.",
+     "Datenlücken, Zeitraum und unterschiedliche Interessen."
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l27": {
+   "de": {
+    "title": "Landwirtschaft in Industrieländern: nachhaltige Bewirtschaftung",
+    "theory": "Landwirtschaft in Industrieländern ist durch Technik, Märkte, Förderpolitik und unterschiedliche Betriebsformen geprägt. Nachhaltige Bewirtschaftung muss Ertrag und Einkommen mit Bodenschutz, Wasserqualität, Biodiversität, Klima und Tierwohl abwägen. Eine Maßnahme ist nicht allein wegen ihrer Bezeichnung nachhaltig: Entscheidend sind Standort, Produktionsweise, messbare Folgen und die Verteilung von Kosten und Nutzen.",
+    "sample": "Ein Betrieb prüft, ob eine Fruchtfolge mit Zwischenbegrünung zu Boden, Niederschlag und Absatzmöglichkeiten am Standort passt. Die Bewertung braucht Vergleichsdaten und einen klaren Zeitraum.",
+    "worked": "Vergleiche Ausgangslage und geplante Maßnahme. Prüfe erwartete Folgen für Boden, Wasser, Artenvielfalt, Ertrag und Einkommen. Benenne Zielkonflikte und erkläre, welche zusätzlichen Daten für ein belastbares Urteil nötig wären.",
+    "exercises": [
+     "Welche Ziele muss nachhaltige Landwirtschaft miteinander verbinden?",
+     "Wie kann eine Fruchtfolge den Boden beeinflussen?",
+     "Warum hängen landwirtschaftliche Maßnahmen vom Standort ab?",
+     "Welche Rolle spielen Märkte und Förderpolitik?",
+     "Welche Daten helfen, ökologische Wirkungen zu beurteilen?"
+    ],
+    "test": [
+     "Nenne zwei ökologische Kriterien einer Bewirtschaftung.",
+     "Was ist eine Fruchtfolge?",
+     "Warum sind Ertrag und Nachhaltigkeit nicht automatisch Gegensätze?",
+     "Nenne einen möglichen Zielkonflikt in der Landwirtschaft.",
+     "Warum muss ein Vergleich einen Zeitraum angeben?"
+    ],
+    "steps": [
+     "Beschreibe Betrieb, Standort, Produktionsweise und relevante Rahmenbedingungen.",
+     "Lege soziale, ökologische und ökonomische Kriterien für den Vergleich fest.",
+     "Prüfe für jedes Kriterium Daten, Zeitraum und mögliche Nebenwirkungen.",
+     "Begründe ein Urteil und nenne Bedingungen für eine Verbesserung."
+    ],
+    "answers": [
+     "Zum Beispiel Einkommen, Bodenschutz, Wasser, Biodiversität und Klima.",
+     "Der planmäßige Wechsel verschiedener Kulturpflanzen auf einer Fläche.",
+     "Weil Produktivität und Ressourcenschutz durch passende Verfahren gemeinsam verbessert werden können.",
+     "Zum Beispiel Ertragssicherheit gegenüber Flächen- oder Wasserverbrauch.",
+     "Weil Erträge und ökologische Folgen saisonal und langfristig variieren."
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l28": {
+   "de": {
+    "title": "Strukturwandel und Industrie 4.0",
+    "theory": "Strukturwandel verändert Branchen, Tätigkeiten und Standortbeziehungen. Digitalisierung, Automatisierung und vernetzte Produktion können Arbeitsabläufe und Qualifikationsanforderungen verschieben, führen aber nicht überall zu denselben Folgen. Altindustrielle Regionen verfügen über Infrastruktur und Wissen, erleben zugleich aber Pfadabhängigkeiten. Eine Raumanalyse vergleicht Beschäftigung, Betriebe, Verkehr, Forschung und politische Maßnahmen vor und nach einer Transformation.",
+    "sample": "Eine frühere Industrieregion plant die Umnutzung eines Werksgeländes. Ob daraus neue Beschäftigung entsteht, hängt unter anderem von Qualifikation, Verkehrsanbindung, Investitionen und lokalen Zulieferern ab.",
+    "worked": "Unterscheide technische Veränderung von ihren räumlichen Folgen. Ermittle betroffene Branchen und Beschäftigtengruppen, vergleiche vorhandene Fähigkeiten mit neuen Anforderungen und bewerte Maßnahmen zur Weiterbildung und Flächennutzung.",
+    "exercises": [
+     "Was bedeutet Strukturwandel?",
+     "Wie kann Digitalisierung Produktionsstandorte verändern?",
+     "Was ist eine Pfadabhängigkeit in einer Industrieregion?",
+     "Welche Gruppen können von Automatisierung unterschiedlich betroffen sein?",
+     "Woran lässt sich der Erfolg einer regionalen Transformationsstrategie messen?"
+    ],
+    "test": [
+     "Nenne einen Treiber des Strukturwandels.",
+     "Was kann Industrie 4.0 an Produktionsabläufen verändern?",
+     "Nenne einen Standortfaktor für einen neuen Betrieb.",
+     "Warum ist Weiterbildung für eine Region wichtig?",
+     "Warum genügt die Zahl neu angesiedelter Firmen nicht als Erfolgsmaß?"
+    ],
+    "steps": [
+     "Vergleiche Branchen, Arbeitsplätze und Standortfaktoren im Zeitverlauf.",
+     "Ordne Veränderungen technischen, wirtschaftlichen oder politischen Ursachen zu.",
+     "Prüfe Folgen für Beschäftigte, Zulieferer, Infrastruktur und Flächennutzung.",
+     "Bewerte eine Maßnahme nach Teilhabe, Tragfähigkeit und messbaren Ergebnissen."
+    ],
+    "answers": [
+     "Zum Beispiel Digitalisierung, Automatisierung oder veränderte Nachfrage.",
+     "Sie kann Prozesse vernetzen, Daten nutzen und Arbeitsschritte automatisieren.",
+     "Zum Beispiel qualifizierte Arbeitskräfte, Logistik, Forschung oder Marktnähe.",
+     "Sie unterstützt den Wechsel zu neuen Tätigkeiten und kann Zugangschancen verbessern.",
+     "Weil Qualität, Dauerhaftigkeit und Verteilung der Arbeitsplätze wichtig sind."
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l29": {
+   "de": {
+    "title": "Nachhaltige Entwicklung in der Europäischen Union",
+    "theory": "Nachhaltige Entwicklung in der Europäischen Union verbindet Umweltziele mit sozialem Zusammenhalt und wirtschaftlicher Teilhabe. Gemeinsame Regeln und Förderinstrumente wirken in Mitgliedstaaten und Regionen unterschiedlich, weil Ausgangslagen, Branchen und politische Prioritäten verschieden sind. Eine geographische Analyse vergleicht Maßstabsebenen und fragt, wer von einer Maßnahme profitiert, wer Kosten trägt und welche räumlichen Unterschiede bestehen bleiben.",
+    "sample": "Eine europäische Fördermaßnahme unterstützt den Ausbau einer Bahnverbindung. Regionen können unterschiedlich von besserer Erreichbarkeit profitieren; zugleich sind Flächenbedarf, Kosten und alternative Verkehrsangebote zu prüfen.",
+    "worked": "Ordne die Maßnahme einem Nachhaltigkeitsziel zu. Vergleiche betroffene Regionen und Akteure, prüfe Nutzen und Belastungen und bewerte, ob die Förderung räumliche Unterschiede verringert oder neue Konflikte erzeugt.",
+    "exercises": [
+     "Welche drei Dimensionen nachhaltiger Entwicklung sind zu berücksichtigen?",
+     "Warum wirken gemeinsame EU-Regeln regional unterschiedlich?",
+     "Welche Akteure können von einer Verkehrsförderung profitieren?",
+     "Welche räumlichen Folgen sollte eine Bewertung untersuchen?",
+     "Wie kann eine Maßnahme Zielkonflikte zwischen Regionen auslösen?"
+    ],
+    "test": [
+     "Nenne die drei Nachhaltigkeitsdimensionen.",
+     "Warum müssen Regionen innerhalb der EU verglichen werden?",
+     "Nenne einen möglichen Nutzen einer Bahnverbindung.",
+     "Nenne eine mögliche Belastung des Ausbaus.",
+     "Welche Information hilft, Gewinner und Kostenträger zu erkennen?"
+    ],
+    "steps": [
+     "Bestimme Ziel, Maßstabsebene und betroffene Räume.",
+     "Erfasse Nutzen, Kosten und Folgen für verschiedene Bevölkerungsgruppen.",
+     "Vergleiche regionale Ausgangslagen und Zugänge zu den Fördermitteln.",
+     "Beurteile Zielkonflikte und formuliere eine begründete Alternative oder Ergänzung."
+    ],
+    "answers": [
+     "Ökologie, Soziales und Wirtschaft.",
+     "Weil Lage, Infrastruktur, Branchen und Ausgangsbedingungen verschieden sind.",
+     "Zum Beispiel Pendlerinnen, Unternehmen oder abgelegene Orte entlang der Strecke.",
+     "Flächenverbrauch, Lärm, Kosten und Veränderungen der Erreichbarkeit.",
+     "Aufgeschlüsselte Daten zu Förderung, Kosten, Zugang und Wirkung."
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l30": {
+   "de": {
+    "title": "Bevölkerung und Migration",
+    "theory": "Bevölkerungsentwicklung entsteht aus Geburten, Sterbefällen und Wanderungen. Migration kann freiwillig oder erzwungen sein und wird durch persönliche Entscheidungen, soziale Netzwerke, Konflikte, Arbeit, Umweltbedingungen und staatliche Regeln beeinflusst. In Räumen verändern sich Altersstruktur, Arbeitsmärkte und Infrastrukturbedarf. Geographische Erklärungen vermeiden einfache Push-Pull-Schablonen und trennen belegte Daten von Zuschreibungen über Menschen und Gruppen.",
+    "sample": "Eine Stadt verzeichnet gleichzeitig Zuzug junger Erwachsener und Abwanderung mancher Familien ins Umland. Bevölkerungsstatistik und Interviews beantworten unterschiedliche Fragen und dürfen nicht gleichgesetzt werden.",
+    "worked": "Vergleiche die Entwicklung nach Alter, Herkunft und Zeitraum, sofern diese Angaben vorliegen. Untersuche mehrere Ursachen und Folgen auf lokaler und überregionaler Ebene. Berücksichtige die Perspektiven der Migrantinnen und Migranten sowie Grenzen der Datenerhebung.",
+    "exercises": [
+     "Welche drei Prozesse bestimmen die Bevölkerungsentwicklung?",
+     "Warum ist Migration nicht allein mit einem wirtschaftlichen Grund zu erklären?",
+     "Wie kann Zuwanderung den Infrastrukturbedarf verändern?",
+     "Warum müssen Daten nach Zeitraum und Maßstab eingeordnet werden?",
+     "Welche Perspektive fehlt häufig in rein statistischen Erklärungen?"
+    ],
+    "test": [
+     "Nenne die Bestandteile der Bevölkerungsentwicklung.",
+     "Nenne zwei unterschiedliche mögliche Migrationsgründe.",
+     "Nenne einen möglichen Einfluss auf den lokalen Arbeitsmarkt.",
+     "Warum kann dieselbe Veränderung in zwei Stadtteilen verschieden wirken?",
+     "Was ist bei Interviews und Bevölkerungsdaten zu beachten?"
+    ],
+    "steps": [
+     "Lege Raum, Zeitraum und verfügbare Bevölkerungsdaten offen.",
+     "Unterscheide Geburten, Sterbefälle und verschiedene Wanderungsbewegungen.",
+     "Untersuche Ursachen und Folgen aus Sicht mehrerer betroffener Gruppen.",
+     "Prüfe alternative Erklärungen, Datenlücken und Maßstabseffekte."
+    ],
+    "answers": [
+     "Geburten, Sterbefälle und Wanderungen.",
+     "Zum Beispiel Arbeit, Familie, Bildung, Sicherheit oder Umweltbedingungen.",
+     "Zum Beispiel zusätzliche Beschäftigte, neue Qualifikationen oder veränderte Nachfrage.",
+     "Weil Ausgangslagen, Angebote und Bevölkerungsgruppen unterschiedlich sind.",
+     "Zeitraum, Auswahl der Befragten, Datenschutz und mögliche Verzerrungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l31": {
+   "de": {
+    "title": "Nachhaltige Nahrungsmittelproduktion",
+    "theory": "Nachhaltige Nahrungsmittelproduktion betrachtet den Weg von Anbau und Tierhaltung über Verarbeitung und Transport bis zum Zugang zu Nahrung. Sie muss Boden, Wasser, Klima und Biodiversität schützen und zugleich tragfähige Einkommen sowie sichere Versorgung ermöglichen. Ertragssteigerung ist nicht das einzige Kriterium: Auch Zugang, Verluste, Arbeitsbedingungen, Flächennutzung und Widerstandsfähigkeit gegenüber Krisen zählen. Geeignete Lösungen hängen vom Standort und den beteiligten Gruppen ab.",
+    "sample": "Eine Region vergleicht Bewässerung, vielfältigere Fruchtfolgen und kürzere Lieferwege. Jede Option kann Vorteile bringen, verursacht aber auch Kosten und hängt von lokalen Böden, Wasser und Märkten ab.",
+    "worked": "Zeichne das Ernährungssystem vom Feld bis zum Haushalt. Vergleiche Optionen mit denselben Kriterien zu Ertrag, Ressourcen, Zugang und Einkommen. Markiere, welche Daten fehlen, und begründe, warum eine Maßnahme für eine Region passt oder dort neue Konflikte erzeugt.",
+    "exercises": [
+     "Welche Stationen umfasst ein Ernährungssystem?",
+     "Warum reicht die Ertragsmenge als Maß für Ernährungssicherheit nicht aus?",
+     "Wie kann eine Fruchtfolge zur Bodengesundheit beitragen?",
+     "Welche Folgen kann Bewässerung haben?",
+     "Warum muss nachhaltige Produktion standortbezogen bewertet werden?"
+    ],
+    "test": [
+     "Nenne zwei ökologische Kriterien der Nahrungsmittelproduktion.",
+     "Was beschreibt der Zugang zu Nahrung?",
+     "Nenne eine mögliche Folge nicht angepasster Bewässerung.",
+     "Warum sind Arbeitsbedingungen Teil einer Nachhaltigkeitsbewertung?",
+     "Welche Daten helfen beim Vergleich zweier Produktionsweisen?"
+    ],
+    "steps": [
+     "Beschreibe Produktionsweise, Raum, Lieferwege und betroffene Gruppen.",
+     "Wähle ökologische, soziale und ökonomische Vergleichskriterien.",
+     "Prüfe Daten zu Ertrag, Boden, Wasser, Zugang, Einkommen und Verlusten.",
+     "Bewerte Zielkonflikte und nenne Bedingungen für eine standortgerechte Lösung."
+    ],
+    "answers": [
+     "Zum Beispiel Bodenfruchtbarkeit, Wasserverbrauch, Klima oder Biodiversität.",
+     "Ob Haushalte Nahrung tatsächlich erhalten und bezahlen können.",
+     "Sie kann Bodenerosion mindern und Nährstoffe im Boden unterstützen.",
+     "Bei falscher Wasserführung drohen Wasserknappheit oder Versalzung.",
+     "Weil Böden, Klima, Wasser, Märkte und soziale Bedingungen variieren."
     ]
    }
   }

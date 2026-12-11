@@ -7,6 +7,10 @@ import {chromium} from 'playwright';
 const origin='http://127.0.0.1:4391';
 const server=http.createServer(async(req,res)=>{
  try{
+  if(['/education/math/depth-v1/math-depth.json','/education/theory/entries-v1/theory-entries.json'].includes(req.url)||
+   /^\/education\/study-v1\/(math|physics|chemistry|biology)\.json$/.test(req.url)){
+   res.writeHead(200,{'Content-Type':'application/json'});res.end(await readFile(new URL('./public'+req.url,import.meta.url)));return;
+  }
   const asset=req.url.match(/^\/education\/math\/supplements\/([A-Z-]+)\.json$/);
   if(asset){res.writeHead(200,{'Content-Type':'application/json'});res.end(await readFile(new URL('./public/education/math/supplements/'+asset[1]+'.json',import.meta.url)));return}
   const result=await frontend.fetch(new Request(origin+req.url),{

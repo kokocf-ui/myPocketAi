@@ -43,10 +43,10 @@ assert.match(service,/navigationMode="drive".equals/);
 assert.match(service,/notification\(\)/);
 assert.match(service,/ServiceInfo.FOREGROUND_SERVICE_TYPE_LOCATION/);
 assert.match(service,/START_STICKY/);
-// Driving alert thresholds are exact, independently announced 800/200/100m.
-assert.match(service,/int band=remaining<=100\?100:remaining<=200\?200:800/);
-assert.match(service,/if\(say\(phrase\)\)announced.add\(key\)/);
-assert.match(service,/now-lastSpokenAt<3500\)return false/);
+// Driving speech is short, speed-aware and once for close/roundabout maneuvers.
+assert.match(service,/DrivingVoicePolicy.Cue cue=drivingVoice.guidance/);
+assert.match(service,/cue!=null&&say\(cue.text\)\)drivingVoice.accepted\(cue\)/);
+assert.match(service,/speechGate.ready\(now,speaking\)/);
 const turnUI=snippet('function pocketDrivingTurnIcon(', 'function stopRouteTracking(');
 const turns={};
 vm.createContext(turns);
@@ -59,8 +59,7 @@ assert.equal(turns.pocketDrivingTurnIcon('Continue','StayLeft'),'↰');
 assert.match(backend,/maneuverType=rc.profile==='drive'/);
 assert.match(backend,/ExitLeft\|ExitRight\|StayLeft\|StayRight\|MergeLeft\|MergeRight/);
 assert.match(native,/maneuverType:\/\^\(\?:ExitLeft\|ExitRight/);
-assert.match(service,/private String drivingApproach\(Maneuver maneuver,int band\)/);
-assert.match(service,/String phrase=drivingApproach\(m,band\)/);
+assert.doesNotMatch(service,/drivingApproach/);
 assert.match(app,/route.profile==='drive'\?'#872d4c':'#087fd9'/);
 const turnCue={hidden:true,style:{display:'none'}},turnIcon={textContent:''},turnDistance={textContent:''};
 const current={navigating:true,turnCue,turnCueIcon:turnIcon,turnCueDistance:turnDistance,route:{
@@ -78,7 +77,7 @@ assert.match(app,/pocketNativeRouteCommand\('mute',null,next\)/);
 assert.match(app,/voiceButton:route.profile==='drive'\?voiceButton:null/);
 assert.match(service,/getBoolean\("muted"/);
 assert.match(service,/EXTRA_MUTED="muted"/);
-assert.match(service,/if\(muted&&speech!=null\)speech.stop\(\)/);
+assert.match(service,/if\(muted&&speech!=null\)\{speech.stop\(\)/);
 assert.match(activity,/PocketNavigationService\.EXTRA_MUTED/);
 assert.match(activity,/window\.__pocketNavigationMuted/);
 turns.window={PocketAndroidRouteGuidance:{postMessage(){}}};

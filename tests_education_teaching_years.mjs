@@ -5,7 +5,8 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import vm from 'node:vm';
 import {EDUCATION_TEACHING_YEARS,EDUCATION_AUTHORED_YEARS,EDUCATION_AUTHORED_UNI_YEARS,EDUCATION_TEACHING_YEARS_SCRIPT,
- educationSubjectYearVisible,educationSubjectKey} from './education_teaching_years.mjs';
+ educationSubjectYearVisible,educationSubjectKey,DE_HESSEN_AUTHORED_SUBJECT_YEARS} from './education_teaching_years.mjs';
+import {DE_HESSEN_G9_FRAMEWORK_GRADE_IDS} from './education_germany_hessen.mjs';
 import {EDUCATION_COUNTRY_UI_SCRIPT} from './education_country_ui.mjs';
 import {EDUCATION_EUROPE_COUNTRIES} from './education_all_country_subject_matrix.mjs';
 import {EDUCATION_SCHOOL_YEARS} from './education_school_paths.mjs';
@@ -31,14 +32,18 @@ for(const g of ['1','2','3','4'])assert.equal(educationSubjectYearVisible('RO','
 assert.equal(educationSubjectYearVisible('RO','computing','5'),true);
 assert.equal(educationSubjectYearVisible('RO','physics','5'),false);
 assert.equal(educationSubjectYearVisible('RO','astronomy','9'),false);
-assert.equal(educationSubjectYearVisible('DE','computing','7'),false,'No German lessons yet: hidden, not invented');
+assert.equal(educationSubjectYearVisible('DE','computing','7'),false,'No authored lower-secondary Informatik pack; this is not a claim about every school');
 assert.equal(educationSubjectYearVisible('DE','physics','7'),true,'Authored German Physik Klasse 7 (Hessen KC)');
-assert.equal(educationSubjectYearVisible('DE','physics','6'),false,'Physik is not taught in Hessen Klasse 6');
+assert.equal(educationSubjectYearVisible('DE','physics','6'),false,'No Hessen grade-6 Physics lesson pack is mapped');
 assert.equal(educationSubjectYearVisible('DE','chemistry','8'),true,'Authored German Chemie Klasse 8 (Hessen KC)');
-assert.equal(educationSubjectYearVisible('DE','chemistry','7'),false,'Chemie starts in Hessen Klasse 8');
+assert.equal(educationSubjectYearVisible('DE','chemistry','7'),false,'No Hessen grade-7 Chemistry pack; the authored sequence begins at 8');
 assert.equal(educationSubjectYearVisible('DE','biology','5'),true,'Authored German Biologie Klasse 5 (Hessen KC)');
-assert.equal(educationSubjectYearVisible('DE','biology','8'),false,'Biologie is not taught in Hessen G9 Klasse 8');
+assert.equal(educationSubjectYearVisible('DE','biology','8'),false,'No authored Biology grade-8 pack; this does not imply Biology is not taught in grade 8');
+assert.ok(DE_HESSEN_G9_FRAMEWORK_GRADE_IDS.biology.includes('8'),'Hessen Biology Sek-I framework scope includes grade 8');
+assert.ok(!DE_HESSEN_AUTHORED_SUBJECT_YEARS.biology.includes('8'),'Biology grade 8 is curriculum-scope coverage without an authored lesson pack');
 assert.equal(educationSubjectYearVisible('DE','math','7'),true,'Mathematics keeps per-country packs');
+assert.equal(educationSubjectYearVisible('DE','math','20'),false,'Hessen Mathematics does not accept unmapped custom school grades');
+assert.equal(educationSubjectYearVisible('DE','math','uni-ba-1'),true,'University Mathematics stays available separately');
 assert.equal(educationSubjectYearVisible('DE','literature','1'),true,'Authored German grade-1 literature pack');
 assert.equal(educationSubjectYearVisible('DE','literature','2'),true,'Authored German grade-2 literature pack (Hessen KC)');
 assert.equal(educationSubjectYearVisible('DE','literature','uni-ba-1'),false);
@@ -83,7 +88,7 @@ assert.deepEqual(ids('RO','lower','science'),['7','8']);
 assert.match(COMPUTING_UI_SCRIPT,/const taughtLevels=COMPUTING_LEVELS_DATA\.filter\(x=>x\.id==='advanced'\|\|/);
 assert.match(COMPUTING_UI_SCRIPT,/computingChoices\(panel,taughtLevels\.map\(/);
 const index=fs.readFileSync(new URL('./index.js',import.meta.url),'utf8');
-assert.match(index,/const scienceGroups=scienceYearGroups\(\);\n  if\(scienceGroups\.every\(g=>g\.schoolStage==='advanced'\)/);
+assert.match(index,/const scienceGroups=scienceYearGroups\(\);\n  if\(scienceJourney\.subject!=='astronomy'&&scienceGroups\.every\(g=>g\.schoolStage==='advanced'\)/);
 assert.match(index,/const hgGroups=hgYearGroups\(\);\n  if\(hgGroups\.every\(g=>g\.level==='advanced'\)/);
 assert.match(index,/\.filter\(c=>c\.id==='advanced'\|\|litGradeIdsFor\(litJourney\.country,c\.id\)\.length>0\)/);
 assert.match(index,/const grades=litGradeIdsFor\(litJourney\.country,litJourney\.level\);/);
@@ -103,6 +108,17 @@ assert.deepEqual(Array.from(lit.f('DE','beginner')),span(1,4));
 assert.deepEqual(Array.from(lit.f('DE','lower')),span(5,10));
 assert.deepEqual(Array.from(lit.f('DE','medium')),span(11,13));
 assert.deepEqual(Array.from(lit.f('RO','advanced')),['Universitate / cercetare']);
+// A loaded country literature profile is authoritative when worldwide schemes
+// are unavailable/offline; the authored-year filter still hides unwritten grades.
+const huOffline={
+ worldwideSchoolYears:()=>[{id:'P1'},{id:'P2'}],
+ LIT_EUROPE_PROGRAMS:{HU:{grades:{beginner:['1','2','3','4'],lower:['5','6','7','8']}}}
+};
+vm.runInNewContext(EDUCATION_TEACHING_YEARS_SCRIPT+index.slice(ls,le)+'\nthis.f=litGradeIdsFor;',huOffline);
+assert.deepEqual(Array.from(huOffline.f('HU','beginner')),span(1,4),
+ 'Hungarian authored primary lessons stay reachable even when worldwide data is unavailable');
+assert.deepEqual(Array.from(huOffline.f('HU','lower')),[],
+ 'Profile grades without authored literature packs remain hidden');
 console.log('education teaching years: OK');
 
 // Authored literature files kept outside the catalog are part of the registry.

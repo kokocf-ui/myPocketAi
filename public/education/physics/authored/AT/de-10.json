@@ -1,0 +1,1162 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "AT",
+ "stage": "medium",
+ "grade": "10",
+ "version": "637933e734d631c950b89a3f1ca1a3567ebbaabdeda0084ef59f95a0189544bf",
+ "source": "https://www.oebv.at/flippingbook/9783209086419/",
+ "sourceTitle": "Sexl Physik 6 RG; ältere approbierte Ausgabe; Themenfolge RG, nicht G, ISBN 9783209086419, SBN 180218; 6. Klasse AHS-Oberstufe = 10. Schulstufe. Approbation: BMBF-5.018/0114-B/8/2015 (Verlagsimpressum). Themenabgleich mit dem Verlagsinhaltsverzeichnis https://www.oebv.at/flippingbook/9783209086419/3/ . Eigene ergänzende Materialien aus dem eigenen DE-Bestand und neue Originallektionen, keine Buchtexte. Didaktische Themenauswahl, keine vollständige Buchabdeckung, keine unabhängige Fachbegutachtung. Andere Schulformen und neuere Ausgaben können abweichen.",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Österreich · Physik · 10. Schulstufe",
+  "Wir lernen",
+  "Eigenes Beispiel",
+  "Erklärung",
+  "Übungen",
+  "Teste dich",
+  "Originale ergänzende Übungen zu Lehrbuchthemen; keine offiziellen Prüfungsaufgaben und kein Ersatz für das Schulbuch.",
+  "Wenn Sie es nicht verstanden haben: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Erhaltungssätze",
+   "keys": [
+    "eu-year-at-medium-10-l01",
+    "eu-year-at-medium-10-l02",
+    "eu-year-at-medium-10-l03",
+    "eu-year-at-medium-10-l04"
+   ]
+  },
+  {
+   "title": "Mechanische Schwingungen und Wellen",
+   "keys": [
+    "eu-year-at-medium-10-l05",
+    "eu-year-at-medium-10-l06",
+    "eu-year-at-medium-10-l07",
+    "eu-year-at-medium-10-l08",
+    "eu-year-at-medium-10-l09",
+    "eu-year-at-medium-10-l10",
+    "eu-year-at-medium-10-l11",
+    "eu-year-at-medium-10-l12",
+    "eu-year-at-medium-10-l13"
+   ]
+  },
+  {
+   "title": "Ladung, Spannung und Stromkreis",
+   "keys": [
+    "eu-year-at-medium-10-l14",
+    "eu-year-at-medium-10-l15",
+    "eu-year-at-medium-10-l16",
+    "eu-year-at-medium-10-l17",
+    "eu-year-at-medium-10-l18",
+    "eu-year-at-medium-10-l19",
+    "eu-year-at-medium-10-l20",
+    "eu-year-at-medium-10-l21",
+    "eu-year-at-medium-10-l22",
+    "eu-year-at-medium-10-l23",
+    "eu-year-at-medium-10-l24",
+    "eu-year-at-medium-10-l25"
+   ]
+  },
+  {
+   "title": "Elektrisches Feld und Magnetfeld",
+   "keys": [
+    "eu-year-at-medium-10-l26",
+    "eu-year-at-medium-10-l27",
+    "eu-year-at-medium-10-l28",
+    "eu-year-at-medium-10-l29",
+    "eu-year-at-medium-10-l30",
+    "eu-year-at-medium-10-l31"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-at-medium-10-l01": {
+   "de": {
+    "title": "Impuls und Impulserhaltung",
+    "theory": "Der Impuls eines Körpers ist das Produkt aus Masse und Geschwindigkeit, p = m · v, eine vektorielle Größe mit der Einheit kg · m/s. In einem abgeschlossenen System bleibt der Gesamtimpuls erhalten. Eine Kraft ändert den Impuls: F · Δt = Δp (Kraftstoß).",
+    "sample": "Ein Wagen mit 2 kg und 3 m/s stößt auf einen ruhenden Wagen mit 1 kg; beide koppeln (eigenes Beispiel).",
+    "worked": "Der Gesamtimpuls 6 kg·m/s bleibt erhalten. Die gemeinsame Geschwindigkeit ist 6 : 3 = 2 m/s.",
+    "exercises": [
+     "Berechne die Rückstoßgeschwindigkeit eines Gewehrs.",
+     "Warum haben Autos Knautschzonen?",
+     "Bestimme die Kraft bei einem Stoß mit Δp = 10 kg·m/s in 0,02 s.",
+     "Wie bewegt sich eine Rakete nach dem Impulssatz?",
+     "Untersuche Stöße auf der Luftkissenbahn."
+    ],
+    "test": [
+     "Wie ist der Impuls definiert?",
+     "Was bleibt in einem abgeschlossenen System erhalten?",
+     "Welche gemeinsame Geschwindigkeit ergibt sich im Beispiel?",
+     "Was ist ein Kraftstoß?",
+     "Welche Einheit hat der Impuls?"
+    ],
+    "steps": [
+     "Bestimme alle Impulse vorher.",
+     "Stelle den Impulserhaltungssatz auf.",
+     "Löse nach der Unbekannten.",
+     "Zum Schluss: Prüfe die Richtung."
+    ],
+    "answers": [
+     "p = m · v",
+     "der Gesamtimpuls",
+     "2 m/s",
+     "F · Δt = Δp",
+     "kg · m/s"
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l02": {
+   "de": {
+    "title": "Elastische und unelastische Stöße",
+    "theory": "Beim vollkommen elastischen Stoß bleiben Impuls und kinetische Energie erhalten. Beim vollkommen unelastischen Stoß bewegen sich die Körper danach gemeinsam weiter; der Impuls bleibt erhalten, ein Teil der kinetischen Energie wird zu innerer Energie. Stoßen gleiche Massen elastisch zentral, tauschen sie ihre Geschwindigkeiten.",
+    "sample": "Beim Billard trifft die weiße Kugel zentral eine ruhende Kugel gleicher Masse (eigenes Beispiel).",
+    "worked": "Die weiße Kugel bleibt fast stehen, die getroffene rollt mit deren Geschwindigkeit weiter.",
+    "exercises": [
+     "Berechne den Energieverlust beim unelastischen Stoß im Kopplungsbeispiel.",
+     "Erkläre das Kugelstoßpendel (Newton-Wiege).",
+     "Welche Größen bleiben beim elastischen Stoß erhalten?",
+     "Untersuche Stöße mit Federn und Klettband auf der Fahrbahn.",
+     "Warum ist ein Auffahrunfall ein unelastischer Stoß?"
+    ],
+    "test": [
+     "Was bleibt beim elastischen Stoß erhalten?",
+     "Was passiert beim vollkommen unelastischen Stoß?",
+     "Was passiert mit der weißen Billardkugel?",
+     "Bleibt beim unelastischen Stoß der Impuls erhalten?",
+     "Was tauschen gleiche Massen beim elastischen Stoß?"
+    ],
+    "steps": [
+     "Bestimme den Stoßtyp.",
+     "Stelle die Erhaltungssätze auf.",
+     "Löse das Gleichungssystem.",
+     "Vergleiche die Energien vorher und nachher."
+    ],
+    "answers": [
+     "Impuls und kinetische Energie",
+     "die Körper bewegen sich gemeinsam weiter",
+     "sie bleibt fast stehen",
+     "ja",
+     "ihre Geschwindigkeiten"
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l03": {
+   "de": {
+    "title": "Impuls, Drehimpuls und Systeme von Massenpunkten",
+    "theory": "Für ein System von Massenpunkten bewegt sich der Schwerpunkt so, als ob die gesamte äußere Kraft an der Gesamtmasse angriffe. Ohne äußere Kräfte ist der Gesamtimpuls erhalten. Der Drehimpuls L = r × p ändert sich durch das Drehmoment M = r × F; ohne äußeres Drehmoment ist er erhalten. Bei Zentralkräften bleibt der Drehimpuls stets erhalten.",
+    "sample": "Eine Eiskunstläuferin zieht bei einer Pirouette die Arme an (eigenes Beispiel).",
+    "worked": "Ihr Trägheitsmoment sinkt, der Drehimpuls bleibt erhalten. Deshalb steigt ihre Winkelgeschwindigkeit deutlich.",
+    "exercises": [
+     "Berechne den Schwerpunkt eines Systems aus drei Massenpunkten.",
+     "Zeige, dass bei Zentralkräften der Drehimpuls erhalten ist.",
+     "Erkläre die Pirouette quantitativ mit L = I · ω.",
+     "Behandle einen elastischen Stoß im Schwerpunktsystem.",
+     "Warum folgt aus der Drehimpulserhaltung das zweite Keplersche Gesetz?"
+    ],
+    "test": [
+     "Wie bewegt sich der Schwerpunkt?",
+     "Wann ist der Gesamtimpuls erhalten?",
+     "Wie ist der Drehimpuls definiert?",
+     "Warum dreht sich die Läuferin schneller?",
+     "Wann bleibt der Drehimpuls immer erhalten?"
+    ],
+    "steps": [
+     "Bestimme die äußeren Kräfte und Momente.",
+     "Prüfe die Erhaltungsbedingungen.",
+     "Stelle die Erhaltungssätze auf.",
+     "Löse nach der gesuchten Größe."
+    ],
+    "answers": [
+     "wie ein Massenpunkt mit Gesamtmasse",
+     "ohne äußere Kräfte",
+     "L = r × p",
+     "ihr Trägheitsmoment sinkt",
+     "bei Zentralkräften"
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l04": {
+   "de": {
+    "title": "Starre Körper und Rotation",
+    "theory": "Ein starrer Körper rotiert um eine Achse mit der Winkelgeschwindigkeit ω. Sein Trägheitsmoment I = ∫r² dm hängt von der Massenverteilung und der Achse ab; der Satz von Steiner verschiebt die Achse: I = I_S + m · d². Die Rotationsenergie ist ½ · I · ω², die Bewegungsgleichung M = I · dω/dt. Bei beliebigen Achsen tritt der Trägheitstensor an die Stelle von I.",
+    "sample": "Ein Vollzylinder und ein Hohlzylinder gleicher Masse rollen eine schiefe Ebene hinab (eigenes Beispiel).",
+    "worked": "Der Vollzylinder hat I = ½mR², der Hohlzylinder mR². Der Vollzylinder steckt weniger Energie in Rotation und kommt zuerst unten an.",
+    "exercises": [
+     "Berechne das Trägheitsmoment einer Vollkugel.",
+     "Wende den Satz von Steiner auf einen Stab an, der um sein Ende rotiert.",
+     "Bestimme die Beschleunigung eines rollenden Vollzylinders auf der schiefen Ebene.",
+     "Erkläre die Präzession eines Kreisels.",
+     "Was ist der Trägheitstensor?"
+    ],
+    "test": [
+     "Wie ist das Trägheitsmoment definiert?",
+     "Was besagt der Satz von Steiner?",
+     "Welcher Zylinder kommt zuerst unten an?",
+     "Wie groß ist die Rotationsenergie?",
+     "Wie lautet die Bewegungsgleichung der Rotation?"
+    ],
+    "steps": [
+     "Wähle die Drehachse.",
+     "Berechne das Trägheitsmoment.",
+     "Stelle die Energie- oder Momentenbilanz auf.",
+     "Löse nach der gesuchten Größe."
+    ],
+    "answers": [
+     "I = ∫r² dm",
+     "I = I_S + m · d²",
+     "der Vollzylinder",
+     "½ · I · ω²",
+     "M = I · dω/dt"
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l05": {
+   "de": {
+    "title": "Harmonische Schwingungen",
+    "theory": "Eine Schwingung heißt harmonisch, wenn die rücktreibende Kraft proportional zur Auslenkung ist, F = −D · s. Dann gilt s(t) = ŝ · sin(ω · t) mit ω = √(D : m). Die Periodendauer eines Federpendels ist T = 2π · √(m : D), die eines Fadenpendels bei kleinen Auslenkungen T = 2π · √(l : g).",
+    "sample": "Ein Körper mit 0,5 kg hängt an einer Feder mit D = 50 N/m (eigenes Beispiel).",
+    "worked": "Die Periodendauer ist T = 2π · √(0,5 kg : 50 N/m) = 2π · 0,1 s ≈ 0,63 s, die Frequenz also etwa 1,6 Hz.",
+    "exercises": [
+     "Bestimme D aus der statischen Dehnung und berechne T.",
+     "Wie lang muss ein Fadenpendel für T = 2 s sein?",
+     "Zeige, dass die Periodendauer nicht von der Amplitude abhängt.",
+     "Untersuche die Abhängigkeit T(m) experimentell.",
+     "Stelle s(t), v(t) und a(t) in einem Diagramm dar."
+    ],
+    "test": [
+     "Wann heißt eine Schwingung harmonisch?",
+     "Wie lautet die Periodendauer eines Federpendels?",
+     "Welche Periodendauer ergibt das Beispiel?",
+     "Wie lautet die Periodendauer des Fadenpendels?",
+     "Hängt T von der Amplitude ab?"
+    ],
+    "steps": [
+     "Prüfe das lineare Kraftgesetz.",
+     "Danach: Bestimme D und m.",
+     "Danach: Berechne ω und T.",
+     "Vergleiche mit der Messung."
+    ],
+    "answers": [
+     "wenn die Rückstellkraft proportional zur Auslenkung ist",
+     "T = 2π · √(m : D)",
+     "etwa 0,63 s",
+     "T = 2π · √(l : g)",
+     "nein"
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l06": {
+   "de": {
+    "title": "Gedämpfte und erzwungene Schwingungen",
+    "theory": "Durch Reibung verliert ein schwingendes System Energie; die Amplitude nimmt ab, die Schwingung ist gedämpft. Wird ein System periodisch angeregt, schwingt es nach einer Einschwingzeit mit der Erregerfrequenz. Stimmt diese mit der Eigenfrequenz überein, tritt Resonanz auf; bei geringer Dämpfung wird die Amplitude sehr groß.",
+    "sample": "Die Tacoma-Narrows-Brücke stürzte 1940 bei Wind ein (eigenes Beispiel).",
+    "worked": "Der Wind regte die Brücke zu immer stärkeren Schwingungen an, bis sie zerbrach. Heute berücksichtigt man solche Effekte bei der Konstruktion.",
+    "exercises": [
+     "Nimm eine Resonanzkurve mit dem Pohlschen Rad auf.",
+     "Wie beeinflusst die Dämpfung die Resonanzkurve?",
+     "Wie verhindern Schwingungstilger in Hochhäusern Resonanz?",
+     "Erkläre die Einschwingzeit.",
+     "Nenne erwünschte und unerwünschte Resonanzen."
+    ],
+    "test": [
+     "Was passiert bei einer gedämpften Schwingung?",
+     "Mit welcher Frequenz schwingt ein erzwungenes System?",
+     "Wann tritt Resonanz auf?",
+     "Was geschah mit der Tacoma-Brücke?",
+     "Wie wirkt geringe Dämpfung auf die Resonanzamplitude?"
+    ],
+    "steps": [
+     "Bestimme die Eigenfrequenz.",
+     "Variiere die Erregerfrequenz.",
+     "Danach: Miss die Amplitude.",
+     "Zeichne die Resonanzkurve."
+    ],
+    "answers": [
+     "die Amplitude nimmt ab",
+     "mit der Erregerfrequenz",
+     "wenn Erreger- und Eigenfrequenz übereinstimmen",
+     "sie stürzte durch Schwingungen ein",
+     "sie wird sehr groß"
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l07": {
+   "de": {
+    "title": "Stehende Wellen und Eigenschwingungen",
+    "theory": "Überlagern sich zwei gleiche Wellen, die gegeneinander laufen, etwa eine Welle und ihre Reflexion, entsteht eine stehende Welle mit ortsfesten Knoten und Bäuchen. Der Abstand zweier Knoten ist λ/2. Eine an beiden Enden eingespannte Saite der Länge l schwingt in den Eigenfrequenzen f_n = n · c : (2l). Darauf beruhen Saiten- und Blasinstrumente.",
+    "sample": "Eine Gitarrensaite von 65 cm Länge schwingt mit dem Grundton 110 Hz (eigenes Beispiel).",
+    "worked": "Die Wellenlänge des Grundtons ist 1,3 m, also ist c = 1,3 m · 110 Hz = 143 m/s. Die Obertöne liegen bei 220 Hz, 330 Hz usw.",
+    "exercises": [
+     "Erzeuge stehende Wellen auf einem Gummiseil und miss den Knotenabstand.",
+     "Berechne die ersten drei Eigenfrequenzen einer Saite mit 50 cm und c = 200 m/s.",
+     "Warum wird ein Ton höher, wenn man die Saite verkürzt?",
+     "Bestimme die Schallgeschwindigkeit mit einer Resonanzröhre.",
+     "Was unterscheidet stehende von fortschreitenden Wellen?"
+    ],
+    "test": [
+     "Wie entsteht eine stehende Welle?",
+     "Wie groß ist der Abstand zweier Knoten?",
+     "Welche Ausbreitungsgeschwindigkeit hat die Welle auf der Beispielsaite?",
+     "Wie lauten die Eigenfrequenzen einer eingespannten Saite?",
+     "Wo liegen die Obertöne im Beispiel?"
+    ],
+    "steps": [
+     "Bestimme die Randbedingungen.",
+     "Bestimme die möglichen Wellenlängen.",
+     "Berechne die Eigenfrequenzen.",
+     "Vergleiche mit der Messung."
+    ],
+    "answers": [
+     "durch Überlagerung gegenläufiger Wellen",
+     "λ/2",
+     "143 m/s",
+     "f_n = n · c : (2l)",
+     "bei 220 Hz, 330 Hz usw."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l08": {
+   "de": {
+    "title": "Mechanische Wellen",
+    "theory": "Eine Welle ist die Ausbreitung einer Schwingung im Raum, bei der Energie, aber keine Materie transportiert wird. Bei Transversalwellen schwingen die Teilchen senkrecht, bei Longitudinalwellen parallel zur Ausbreitungsrichtung. Für die Ausbreitungsgeschwindigkeit gilt c = λ · f. Schall ist eine Longitudinalwelle.",
+    "sample": "Eine Wasserwelle hat eine Wellenlänge von 2 m und eine Frequenz von 0,5 Hz (eigenes Beispiel).",
+    "worked": "Sie breitet sich mit c = 2 m · 0,5 Hz = 1 m/s aus. Ein schwimmender Korken bewegt sich dabei nur auf und ab.",
+    "exercises": [
+     "Unterscheide Transversal- und Longitudinalwellen an Beispielen.",
+     "Berechne die Wellenlänge eines Tons von 440 Hz in Luft.",
+     "Erzeuge mit einer Schraubenfeder beide Wellenarten.",
+     "Warum transportiert eine Welle keine Materie?",
+     "Was ist eine stehende Welle?"
+    ],
+    "test": [
+     "Was transportiert eine Welle?",
+     "Wie schwingen Teilchen bei einer Transversalwelle?",
+     "Wie schnell ist die Wasserwelle im Beispiel?",
+     "Welche Art Welle ist Schall?",
+     "Wie lautet die Grundgleichung der Wellenausbreitung?"
+    ],
+    "steps": [
+     "Bestimme Wellenlänge und Frequenz.",
+     "Danach: Wende c = λ · f an.",
+     "Bestimme die Schwingungsrichtung.",
+     "Ordne die Wellenart zu."
+    ],
+    "answers": [
+     "Energie",
+     "senkrecht zur Ausbreitung",
+     "1 m/s",
+     "eine Longitudinalwelle",
+     "c = λ · f"
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l09": {
+   "de": {
+    "title": "Interferenz und Beugung",
+    "theory": "Treffen Wellen aufeinander, überlagern sie sich ungestört (Superposition). Treffen Berg auf Berg, verstärken sie sich (konstruktive Interferenz); treffen Berg auf Tal, löschen sie sich aus (destruktive Interferenz). An Hindernissen und Öffnungen breiten sich Wellen auch in den Schattenraum aus; diese Beugung ist umso deutlicher, je kleiner die Öffnung im Vergleich zur Wellenlänge ist.",
+    "sample": "Zwei Lautsprecher senden den gleichen Ton aus; an manchen Stellen im Raum ist es fast still (eigenes Beispiel).",
+    "worked": "Dort ist der Gangunterschied eine halbe Wellenlänge, die Wellen löschen sich aus. An anderen Stellen verstärken sie sich.",
+    "exercises": [
+     "Untersuche Interferenz in der Wellenwanne mit zwei Erregern.",
+     "Wann tritt destruktive Interferenz auf?",
+     "Erkläre, warum man um Ecken hören, aber nicht sehen kann.",
+     "Wie funktionieren Kopfhörer mit Geräuschunterdrückung?",
+     "Zeichne das Interferenzmuster zweier Kreiswellen."
+    ],
+    "test": [
+     "Was ist Superposition?",
+     "Wann verstärken sich Wellen?",
+     "Welcher Gangunterschied führt zur Auslöschung?",
+     "Wann ist Beugung besonders deutlich?",
+     "Warum ist es im Beispiel an manchen Stellen still?"
+    ],
+    "steps": [
+     "Bestimme die Wege beider Wellen.",
+     "Berechne den Gangunterschied.",
+     "Vergleiche mit Vielfachen von λ/2.",
+     "Entscheide über Verstärkung oder Auslöschung."
+    ],
+    "answers": [
+     "die ungestörte Überlagerung",
+     "bei Gangunterschied k · λ",
+     "eine halbe Wellenlänge",
+     "wenn die Öffnung klein gegen λ ist",
+     "die Wellen löschen sich aus"
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l10": {
+   "de": {
+    "title": "Wellengeschwindigkeit, Frequenz und Wellenlänge",
+    "theory": "Eine mechanische Welle breitet eine Störung und Energie aus, während das Material im Mittel nicht mit der Welle wandert. Die Frequenz f wird durch die Quelle bestimmt; die Wellenlänge λ beschreibt den Abstand gleicher Phasen. Bei gleichförmiger Ausbreitung gilt v = f · λ. Einheiten müssen zusammenpassen: m/s, Hz und m.",
+    "sample": "Auf einer Wasseroberfläche beträgt der Abstand zweier aufeinanderfolgender Wellenberge 0,40 m. Die gemessene Frequenz der Quelle ist 2,0 Hz (eigenes Beispiel).",
+    "worked": "Setze λ = 0,40 m und f = 2,0 Hz in v = f · λ ein. Die Ausbreitungsgeschwindigkeit beträgt 0,80 m/s. Prüfe die Einheit: Hz · m = s⁻¹ · m = m/s.",
+    "exercises": [
+     "Was beschreibt die Wellenlänge?",
+     "Wie hängt die Frequenz einer Welle mit ihrer Quelle zusammen?",
+     "Berechne v bei f = 5 Hz und λ = 0,60 m.",
+     "Was passiert mit λ, wenn sich v ändert, die Quelle aber dieselbe Frequenz behält?",
+     "Warum muss die Einheit des Ergebnisses geprüft werden?"
+    ],
+    "test": [
+     "Wie lautet die Beziehung zwischen v, f und λ?",
+     "Welche Einheit hat die Frequenz?",
+     "Welche Geschwindigkeit ergibt sich aus f = 2 Hz und λ = 0,5 m?",
+     "Was transportiert eine mechanische Welle?",
+     "Warum wandert das Material nicht dauerhaft mit der Welle?"
+    ],
+    "steps": [
+     "Notiere Frequenz und Wellenlänge in passenden SI-Einheiten.",
+     "Wähle v = f · λ und setze die Größen mit Einheiten ein.",
+     "Berechne das Produkt und vereinfache die Einheit.",
+     "Prüfe, ob die Annahme gleichförmiger Ausbreitung zur Aufgabe passt."
+    ],
+    "answers": [
+     "Abstand gleicher Phasenpunkte, zum Beispiel zweier Wellenberge.",
+     "Sie bestimmt die Frequenz der ankommenden Welle.",
+     "3,0 m/s.",
+     "Die Wellenlänge passt sich an die neue Ausbreitungsgeschwindigkeit an.",
+     "Damit einheitenbedingte Rechenfehler auffallen."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l11": {
+   "de": {
+    "title": "Reflexion und Brechung mechanischer Wellen",
+    "theory": "Mechanische Wellen können an einer Grenze reflektiert oder in einen Bereich mit anderer Ausbreitungsgeschwindigkeit übertragen werden. Bei Reflexion gilt für idealisierte ebene Wellen Einfallswinkel gleich Reflexionswinkel. Bei Brechung bleibt die Frequenz an einer ruhenden Grenze durch die Quelle festgelegt; wenn sich die Geschwindigkeit ändert, ändert sich auch die Wellenlänge. Die Richtung hängt von den Ausbreitungseigenschaften beider Bereiche ab.",
+    "sample": "Wasserwellen treffen schräg auf einen flacheren Bereich. Hinter der Grenze laufen sie langsamer und ihre Wellenfront dreht sich (eigenes Beispiel).",
+    "worked": "Zeichne zuerst die Grenzlinie und das Lot. Markiere die einlaufende und reflektierte Richtung und prüfe beim übertragenen Strahl, wie die geänderte Geschwindigkeit bei gleichbleibender Frequenz die Wellenlänge beeinflusst.",
+    "exercises": [
+     "Was ist eine Reflexion einer Welle?",
+     "Wie wird der Reflexionswinkel bei einer idealen ebenen Welle gemessen?",
+     "Welche Größe bleibt an einer ruhenden Grenze durch die Quelle festgelegt?",
+     "Wie ändert sich die Wellenlänge bei kleinerer Ausbreitungsgeschwindigkeit und gleicher Frequenz?",
+     "Warum zeichnet man bei einer Grenzfläche ein Lot?"
+    ],
+    "test": [
+     "Was wird an einer Grenzfläche reflektiert?",
+     "Wie verhalten sich Einfalls- und Reflexionswinkel im idealen Modell?",
+     "Nenne eine Ursache für die Brechung einer Welle.",
+     "Was geschieht mit λ, wenn v sinkt und f konstant bleibt?",
+     "Welche Skizzenlinie steht senkrecht auf der Grenzfläche?"
+    ],
+    "steps": [
+     "Zeichne die Grenzfläche und konstruiere das Lot am Auftreffpunkt.",
+     "Trage Einfalls- und Reflexionswinkel zum Lot ein.",
+     "Vergleiche die Wellengeschwindigkeiten in beiden Bereichen.",
+     "Leite bei gleichbleibender Frequenz die Änderung der Wellenlänge ab."
+    ],
+    "answers": [
+     "Ein Teil der Welle kehrt in den ursprünglichen Bereich zurück.",
+     "Sie sind gleich groß und werden zum Lot gemessen.",
+     "Eine Änderung der Ausbreitungsgeschwindigkeit im neuen Medium.",
+     "Sie wird kleiner, weil v = f · λ und f gleich bleibt.",
+     "Das Lot definiert die Winkelrichtung unabhängig von der Oberfläche."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l12": {
+   "de": {
+    "title": "Dopplereffekt bei Schallwellen",
+    "theory": "Bewegt sich eine Schallquelle relativ zu einer ruhenden Beobachtung, ändern sich die Abstände der ankommenden Wellenfronten. Beim Annähern treffen sie häufiger ein, beim Entfernen seltener. Für eine ruhende Beobachtung und eine Quelle, die sich entlang der Verbindungslinie bewegt, gilt näherungsweise f_beob = f_0 · c/(c − v_s) beim Annähern. Die Formel setzt gleichförmige Bewegung und v_s < c voraus.",
+    "sample": "Ein gleichmäßig fahrendes Einsatzfahrzeug sendet einen gleichbleibenden Ton aus. Vorbeigehende Menschen hören vor dem Vorbeifahren eine höhere und danach eine niedrigere Tonhöhe (eigenes Beispiel).",
+    "worked": "Erst lege die Bewegungsrichtung fest. Für eine nähernde Quelle ist der Abstand zwischen aufeinanderfolgenden Wellenfronten kleiner, also steigt die beobachtete Frequenz. Für eine quantitative Rechnung nutze die passende Formel und dokumentiere die Näherung für c.",
+    "exercises": [
+     "Was verursacht den Dopplereffekt bei einer bewegten Schallquelle?",
+     "Wie verändert sich die gehörte Tonhöhe beim Annähern?",
+     "Warum ändert sich die Frequenz nach dem Vorbeifahren?",
+     "Welche Größen müssen für die vereinfachte Formel bekannt sein?",
+     "Warum gilt die Formel nicht, wenn die Quelle schneller als Schall ist?"
+    ],
+    "test": [
+     "Was beschreibt f_0 in der Formel?",
+     "Was bedeutet c?",
+     "Was passiert mit der Wellenlänge vor dem Fahrzeug?",
+     "Welche Beobachtung hört man beim Entfernen der Quelle?",
+     "Nenne eine Annahme des vereinfachten Modells."
+    ],
+    "steps": [
+     "Bestimme, ob sich Quelle und Beobachtung annähern oder entfernen.",
+     "Wähle das dazu passende Vorzeichen in der Modellformel.",
+     "Setze Frequenz, Schallgeschwindigkeit und Quellgeschwindigkeit mit Einheiten ein.",
+     "Prüfe die Bedingungen des Modells und interpretiere die Frequenzänderung."
+    ],
+    "answers": [
+     "Die relative Bewegung verändert die zeitlichen Abstände der eintreffenden Wellenfronten.",
+     "Sie steigt.",
+     "Nach dem Passieren entfernt sich die Quelle, sodass die Frequenz sinkt.",
+     "f_0, c und v_s sowie die Bewegungsrichtung.",
+     "Die hergeleitete Näherung setzt eine Quelle unterhalb der Schallgeschwindigkeit voraus."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l13": {
+   "de": {
+    "title": "Schallintensität und Dezibelpegel",
+    "theory": "Die Schallintensität beschreibt die übertragene Schallleistung pro Fläche. Der Pegel in Dezibel ist logarithmisch definiert: L = 10 · log₁₀(I/I₀), wobei I₀ eine festgelegte Referenzintensität ist. Eine zehnfache Intensität entspricht einer Pegeländerung von 10 dB. Der Pegel ist keine lineare Skala; Aussagen über Wahrnehmung benötigen zusätzliche Bedingungen wie Frequenz und Messsituation.",
+    "sample": "Zwei Messungen erfolgen unter vergleichbaren Bedingungen. In der zweiten Messung ist die Intensität zehnmal so groß wie in der ersten (eigenes Beispiel).",
+    "worked": "Setze das Verhältnis I₂/I₁ = 10 in die Pegeländerung ΔL = 10 · log₁₀(I₂/I₁) ein. Es folgt ΔL = 10 dB. Daraus allein folgt nicht, dass die Lautheit subjektiv exakt verdoppelt wahrgenommen wird.",
+    "exercises": [
+     "Wie ist Schallintensität definiert?",
+     "Warum ist der Dezibelpegel logarithmisch?",
+     "Wie groß ist die Pegeländerung bei zehnfacher Intensität?",
+     "Warum lässt sich aus dem Pegel nicht ohne Weiteres die subjektive Lautheit ableiten?",
+     "Welche Bedingungen sollte man bei zwei Messungen vergleichbar halten?"
+    ],
+    "test": [
+     "Welche Einheit kann für Intensität verwendet werden?",
+     "Was bedeutet eine zehnfache Intensität im idealen Pegelvergleich?",
+     "Ist die Dezibelskala linear?",
+     "Nenne eine Einflussgröße auf die Wahrnehmung von Schall.",
+     "Warum ist ein Messort im Vergleich zu dokumentieren?"
+    ],
+    "steps": [
+     "Notiere die Intensitäten und bilde das Verhältnis I₂/I₁.",
+     "Berechne ΔL = 10 · log₁₀(I₂/I₁).",
+     "Prüfe, ob Messbedingungen und Frequenzbereich vergleichbar sind.",
+     "Trenne den physikalischen Pegelwert von Aussagen über subjektive Wahrnehmung."
+    ],
+    "answers": [
+     "Leistung des Schalls je Fläche, zum Beispiel in W/m².",
+     "Sie bildet große Intensitätsverhältnisse in handlichen Pegeländerungen ab.",
+     "10 dB.",
+     "Wahrnehmung hängt auch von Frequenz, Dauer und Bedingungen ab.",
+     "Abstand, Raum, Messgerät und Frequenzbereich."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l14": {
+   "de": {
+    "title": "Positive und negative Ladung",
+    "theory": "Es gibt zwei Arten elektrischer Ladung: positive und negative. Gleichnamige Ladungen stoßen sich ab, ungleichnamige ziehen sich an. Atome bestehen aus einem positiv geladenen Kern und negativ geladenen Elektronen. Reibt man zwei Stoffe aneinander, können Elektronen übergehen; ein Körper wird negativ, der andere positiv.",
+    "sample": "Ein an einem Pullover geriebener Luftballon bleibt an der Wand haften (eigenes Beispiel).",
+    "worked": "Elektronen sind vom Pullover auf den Ballon übergegangen. Der negativ geladene Ballon zieht Ladungen in der Wand an.",
+    "exercises": [
+     "Reibe einen Kunststoffstab und nähere ihn kleinen Papierschnipseln.",
+     "Erkläre, warum sich zwei geriebene Ballons abstoßen.",
+     "Warum bekommt man manchmal an einer Türklinke einen Schlag?",
+     "Zeichne ein Atom mit Kern und Elektronen.",
+     "Was passiert beim Reiben mit den Elektronen?"
+    ],
+    "test": [
+     "Welche zwei Ladungsarten gibt es?",
+     "Was machen ungleichnamige Ladungen?",
+     "Woraus besteht ein Atom?",
+     "Welche Ladung haben Elektronen?",
+     "Warum haftet der Ballon an der Wand?"
+    ],
+    "steps": [
+     "Reibe die beiden Stoffe aneinander.",
+     "Bestimme, wohin die Elektronen wandern.",
+     "Gib die Ladung beider Körper an.",
+     "Erkläre Anziehung oder Abstoßung."
+    ],
+    "answers": [
+     "positive und negative",
+     "sie ziehen sich an",
+     "aus Kern und Elektronen",
+     "negativ",
+     "er ist geladen und zieht Ladungen an"
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l15": {
+   "de": {
+    "title": "Strom als fließende Ladung",
+    "theory": "Elektrischer Strom ist die gerichtete Bewegung von Ladungsträgern. In Metallen bewegen sich freie Elektronen vom Minuspol zum Pluspol der Quelle. Die technische Stromrichtung wurde früher festgelegt und verläuft von Plus nach Minus. Eine Spannungsquelle hält die Ladungstrennung aufrecht und treibt den Strom an.",
+    "sample": "In einem Draht stoßen Elektronen ständig an Atomrümpfe, wandern aber insgesamt langsam vorwärts (eigenes Beispiel).",
+    "worked": "Trotzdem leuchtet die Lampe sofort, weil sich alle Elektronen im Draht gleichzeitig in Bewegung setzen.",
+    "exercises": [
+     "Erkläre den Strom mit dem Wassermodell.",
+     "Unterscheide Elektronenrichtung und technische Stromrichtung.",
+     "Warum leuchtet die Lampe sofort?",
+     "Welche Aufgabe hat die Batterie?",
+     "Zeichne die Elektronenbewegung in einem Stromkreis."
+    ],
+    "test": [
+     "Was ist elektrischer Strom?",
+     "Welche Ladungsträger bewegen sich in Metallen?",
+     "Wie verläuft die technische Stromrichtung?",
+     "Was macht eine Spannungsquelle?",
+     "Warum geht das Licht beim Einschalten ohne Verzögerung an?"
+    ],
+    "steps": [
+     "Zeichne Quelle mit Plus- und Minuspol.",
+     "Zeichne den geschlossenen Kreis.",
+     "Markiere die Elektronenrichtung.",
+     "Markiere die technische Stromrichtung."
+    ],
+    "answers": [
+     "gerichtete Bewegung von Ladungsträgern",
+     "freie Elektronen",
+     "von Plus nach Minus",
+     "sie treibt den Strom an",
+     "alle Elektronen bewegen sich gleichzeitig"
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l16": {
+   "de": {
+    "title": "Die elektrische Stromstärke",
+    "theory": "Die Stromstärke I gibt an, wie viel Ladung pro Sekunde durch einen Leiterquerschnitt fließt. Ihre Einheit ist das Ampere (A). Man misst sie mit einem Amperemeter, das in Reihe in den Stromkreis geschaltet wird. In einem unverzweigten Stromkreis ist die Stromstärke überall gleich.",
+    "sample": "Vor und hinter einer Lampe wird jeweils 0,3 A gemessen (eigenes Beispiel).",
+    "worked": "Die Stromstärke ist überall gleich; in der Lampe wird kein Strom verbraucht, sondern Energie umgewandelt.",
+    "exercises": [
+     "Miss die Stromstärke an verschiedenen Stellen eines Stromkreises.",
+     "Wie schaltet man ein Amperemeter?",
+     "Rechne 250 mA in A um.",
+     "Warum wird Strom in der Lampe nicht verbraucht?",
+     "Wie groß ist die Stromstärke in einer Parallelschaltung im Hauptzweig?"
+    ],
+    "test": [
+     "Was gibt die Stromstärke an?",
+     "Welche Einheit hat die Stromstärke?",
+     "Wie wird ein Amperemeter geschaltet?",
+     "Wie groß ist die Stromstärke hinter der Lampe im Beispiel?",
+     "Wird Strom in einer Lampe verbraucht?"
+    ],
+    "steps": [
+     "Öffne den Stromkreis an der Messstelle.",
+     "Schalte das Amperemeter in Reihe.",
+     "Wähle den größten Messbereich zuerst.",
+     "Zum Schluss: Lies den Wert ab."
+    ],
+    "answers": [
+     "die Ladung pro Sekunde",
+     "Ampere",
+     "in Reihe",
+     "0,3 A",
+     "nein, Energie wird umgewandelt"
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l17": {
+   "de": {
+    "title": "Die elektrische Spannung",
+    "theory": "Die Spannung U ist der Antrieb des Stroms; sie gibt an, wie viel Energie die Ladung von der Quelle erhält. Ihre Einheit ist das Volt (V). Man misst sie mit einem Voltmeter, das parallel zum Bauteil geschaltet wird. Batterien haben 1,5 V oder 9 V, die Steckdose 230 V.",
+    "sample": "An einer Batterie misst man 1,5 V, an zwei hintereinander geschalteten 3 V (eigenes Beispiel).",
+    "worked": "In Reihe geschaltete Quellen addieren ihre Spannungen. So erreichen Geräte die nötige Spannung.",
+    "exercises": [
+     "Miss die Spannung verschiedener Batterien.",
+     "Wie schaltet man ein Voltmeter?",
+     "Welche Spannung haben drei in Reihe geschaltete 1,5-V-Batterien?",
+     "Warum ist die Steckdose gefährlich?",
+     "Vergleiche Spannung und Stromstärke mit dem Wassermodell."
+    ],
+    "test": [
+     "Was gibt die Spannung an?",
+     "Welche Einheit hat die Spannung?",
+     "Wie wird ein Voltmeter geschaltet?",
+     "Welche Spannung haben zwei Batterien in Reihe im Beispiel?",
+     "Welche Spannung hat die Steckdose?"
+    ],
+    "steps": [
+     "Lasse den Stromkreis geschlossen.",
+     "Schalte das Voltmeter parallel zum Bauteil.",
+     "Danach: Beachte die Polung.",
+     "Zum Schluss: Lies den Wert ab."
+    ],
+    "answers": [
+     "den Antrieb des Stroms",
+     "Volt",
+     "parallel",
+     "3 V",
+     "230 V"
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l18": {
+   "de": {
+    "title": "Der elektrische Widerstand",
+    "theory": "Der elektrische Widerstand R gibt an, wie stark ein Bauteil den Strom hemmt: R = U : I. Die Einheit ist das Ohm (Ω). Der Widerstand eines Drahtes ist größer, je länger und dünner er ist, und hängt vom Material ab. Kupfer hat einen kleinen, Konstantan einen großen spezifischen Widerstand.",
+    "sample": "An einem Bauteil liegen 12 V, es fließen 0,5 A (eigenes Beispiel).",
+    "worked": "Sein Widerstand ist R = 12 V : 0,5 A = 24 Ω. Bei 6 V würden dann nur noch 0,25 A fließen.",
+    "exercises": [
+     "Berechne den Widerstand bei 6 V und 0,2 A.",
+     "Wie hängt der Widerstand von Länge und Querschnitt ab?",
+     "Warum bestehen Kabel aus Kupfer?",
+     "Wofür braucht man große Widerstände?",
+     "Untersuche den Widerstand verschieden langer Drähte."
+    ],
+    "test": [
+     "Wie berechnet man den Widerstand?",
+     "Welche Einheit hat der Widerstand?",
+     "Wie groß ist der Widerstand im Beispiel?",
+     "Wie verändert ein längerer Draht den Widerstand?",
+     "Warum nutzt man Kupfer für Kabel?"
+    ],
+    "steps": [
+     "Miss die Spannung am Bauteil.",
+     "Miss die Stromstärke.",
+     "Danach: Teile U durch I.",
+     "Zum Schluss: Gib R in Ohm an."
+    ],
+    "answers": [
+     "R = U : I",
+     "Ohm",
+     "24 Ω",
+     "er wird größer",
+     "weil es einen kleinen Widerstand hat"
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l19": {
+   "de": {
+    "title": "Das Ohmsche Gesetz",
+    "theory": "Bei vielen metallischen Leitern ist die Stromstärke proportional zur Spannung, wenn die Temperatur konstant bleibt. Das ist das Ohmsche Gesetz: U = R · I mit konstantem R. Im I-U-Diagramm ergibt sich eine Ursprungsgerade. Eine Glühlampe gehorcht dem Gesetz nicht, weil ihr Draht heiß wird.",
+    "sample": "Messwerte: 2 V – 0,1 A, 4 V – 0,2 A, 6 V – 0,3 A (eigenes Beispiel).",
+    "worked": "Der Quotient U : I ist immer 20 Ω. Es gilt das Ohmsche Gesetz.",
+    "exercises": [
+     "Prüfe Messwerte auf Proportionalität.",
+     "Zeichne die I-U-Kennlinie eines Widerstands.",
+     "Warum gilt das Ohmsche Gesetz bei einer Glühlampe nicht?",
+     "Berechne die Stromstärke bei 9 V und 45 Ω.",
+     "Berechne die Spannung bei 2 A und 110 Ω."
+    ],
+    "test": [
+     "Was besagt das Ohmsche Gesetz?",
+     "Welche Form hat die Kennlinie?",
+     "Welcher Widerstand ergibt sich aus den Beispielwerten?",
+     "Unter welcher Bedingung gilt das Gesetz?",
+     "Warum gilt es bei der Glühlampe nicht?"
+    ],
+    "steps": [
+     "Nimm eine Messreihe auf.",
+     "Berechne jeweils U : I.",
+     "Zeichne das I-U-Diagramm.",
+     "Prüfe auf eine Ursprungsgerade."
+    ],
+    "answers": [
+     "I ist proportional zu U",
+     "eine Ursprungsgerade",
+     "20 Ω",
+     "bei konstanter Temperatur",
+     "ihr Draht wird heiß"
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l20": {
+   "de": {
+    "title": "Spannung und Stromstärke messen in der Praxis",
+    "theory": "Mit einem Vielfachmessgerät (Multimeter) misst man Spannung, Stromstärke und Widerstand. Man wählt Messgröße und Messbereich, beginnt beim größten Bereich und schaltet dann herunter. Für Strommessung wird das Gerät in Reihe, für Spannungsmessung parallel angeschlossen; falsches Anschließen kann die Sicherung des Geräts zerstören.",
+    "sample": "Beim Messen der Spannung einer Batterie zeigt das Multimeter -1,52 V (eigenes Beispiel).",
+    "worked": "Die Messleitungen sind vertauscht. Der Betrag stimmt; vertauscht man die Leitungen, erscheint +1,52 V.",
+    "exercises": [
+     "Miss mit einem Multimeter die Spannung einer Flachbatterie.",
+     "Warum beginnt man mit dem größten Messbereich?",
+     "Was bedeutet ein Minuszeichen in der Anzeige?",
+     "Was passiert, wenn man im Strommessbereich parallel misst?",
+     "Erstelle eine Anleitung zum sicheren Messen."
+    ],
+    "test": [
+     "Was misst ein Multimeter?",
+     "Mit welchem Messbereich beginnt man?",
+     "Was zeigt das Minuszeichen im Beispiel?",
+     "Wie misst man mit dem Multimeter die Stromstärke?",
+     "Was kann bei falschem Anschließen passieren?"
+    ],
+    "steps": [
+     "Wähle die Messgröße.",
+     "Stelle den größten Messbereich ein.",
+     "Schließe das Gerät richtig an.",
+     "Schalte den Bereich herunter und lies ab."
+    ],
+    "answers": [
+     "Spannung, Stromstärke und Widerstand",
+     "mit dem größten",
+     "die Leitungen sind vertauscht",
+     "in Reihe",
+     "die Gerätesicherung wird zerstört"
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l21": {
+   "de": {
+    "title": "Reihenschaltung von Widerständen",
+    "theory": "In der Reihenschaltung fließt durch alle Widerstände derselbe Strom. Die Teilspannungen addieren sich zur Gesamtspannung: U = U₁ + U₂. Der Gesamtwiderstand ist die Summe der Einzelwiderstände: R = R₁ + R₂. Am größeren Widerstand liegt die größere Teilspannung.",
+    "sample": "Zwei Widerstände mit 10 Ω und 20 Ω liegen in Reihe an 6 V (eigenes Beispiel).",
+    "worked": "Der Gesamtwiderstand ist 30 Ω, die Stromstärke 0,2 A. An R₁ liegen 2 V, an R₂ 4 V.",
+    "exercises": [
+     "Berechne Gesamtwiderstand und Stromstärke für 15 Ω und 45 Ω an 12 V.",
+     "Bestimme die Teilspannungen in einer Reihenschaltung.",
+     "Warum liegt am größeren Widerstand mehr Spannung?",
+     "Baue einen Spannungsteiler.",
+     "Was passiert, wenn ein Widerstand ausfällt?"
+    ],
+    "test": [
+     "Wie groß ist der Strom in einer Reihenschaltung?",
+     "Wie addieren sich die Spannungen?",
+     "Wie berechnet man den Gesamtwiderstand?",
+     "Welche Teilspannung liegt an R₂ im Beispiel?",
+     "Wie groß ist die Stromstärke im Beispiel?"
+    ],
+    "steps": [
+     "Addiere die Widerstände.",
+     "Danach: Berechne I = U : R.",
+     "Berechne jede Teilspannung U = R · I.",
+     "Prüfe, ob die Summe stimmt."
+    ],
+    "answers": [
+     "überall gleich",
+     "sie addieren sich zur Gesamtspannung",
+     "R = R₁ + R₂",
+     "4 V",
+     "0,2 A"
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l22": {
+   "de": {
+    "title": "Parallelschaltung von Widerständen",
+    "theory": "In der Parallelschaltung liegt an allen Zweigen dieselbe Spannung. Die Teilströme addieren sich zum Gesamtstrom: I = I₁ + I₂. Der Gesamtwiderstand ist kleiner als jeder Einzelwiderstand: 1/R = 1/R₁ + 1/R₂. Je mehr Geräte parallel laufen, desto größer wird der Gesamtstrom.",
+    "sample": "Zwei Widerstände mit je 20 Ω liegen parallel an 10 V (eigenes Beispiel).",
+    "worked": "Durch jeden fließen 0,5 A, insgesamt 1 A. Der Gesamtwiderstand ist 10 Ω.",
+    "exercises": [
+     "Berechne den Gesamtwiderstand von 30 Ω und 60 Ω parallel.",
+     "Bestimme die Teilströme in einer Parallelschaltung.",
+     "Warum springt die Sicherung, wenn zu viele Geräte laufen?",
+     "Vergleiche Reihen- und Parallelschaltung in einer Tabelle.",
+     "Miss die Ströme in einer Parallelschaltung."
+    ],
+    "test": [
+     "Wie groß ist die Spannung in allen Zweigen?",
+     "Wie addieren sich die Ströme?",
+     "Ist der Gesamtwiderstand größer oder kleiner als die Einzelwiderstände?",
+     "Wie groß ist der Gesamtstrom im Beispiel?",
+     "Welcher Gesamtwiderstand ergibt sich im Beispiel?"
+    ],
+    "steps": [
+     "Berechne jeden Teilstrom I = U : R.",
+     "Addiere die Teilströme.",
+     "Berechne den Gesamtwiderstand.",
+     "Prüfe mit 1/R = 1/R₁ + 1/R₂."
+    ],
+    "answers": [
+     "überall gleich",
+     "sie addieren sich",
+     "kleiner",
+     "1 A",
+     "10 Ω"
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l23": {
+   "de": {
+    "title": "Elektrische Leistung",
+    "theory": "Die elektrische Leistung gibt an, wie viel Energie ein Gerät pro Sekunde umwandelt: P = U · I. Die Einheit ist das Watt (W). Auf jedem Gerät steht die Nennleistung, zum Beispiel 2000 W beim Wasserkocher oder 8 W bei einer LED-Lampe.",
+    "sample": "Ein Föhn an 230 V nimmt 8 A auf (eigenes Beispiel).",
+    "worked": "Seine Leistung beträgt P = 230 V · 8 A = 1840 W. In einer Minute wandelt er also rund 110 000 J um.",
+    "exercises": [
+     "Berechne die Leistung einer Lampe bei 12 V und 2 A.",
+     "Welche Stromstärke nimmt ein 2300-W-Wasserkocher an 230 V auf?",
+     "Vergleiche die Leistung von Geräten im Haushalt.",
+     "Warum haben Elektroherde besondere Anschlüsse?",
+     "Lies das Typenschild eines Geräts ab."
+    ],
+    "test": [
+     "Wie berechnet man die elektrische Leistung?",
+     "Welche Einheit hat die Leistung?",
+     "Welche Leistung hat der Föhn im Beispiel?",
+     "Wo steht die Nennleistung?",
+     "Welche Leistung hat eine typische LED-Lampe?"
+    ],
+    "steps": [
+     "Notiere Spannung und Stromstärke.",
+     "Multipliziere U und I.",
+     "Gib die Leistung in Watt an.",
+     "Vergleiche mit dem Typenschild."
+    ],
+    "answers": [
+     "P = U · I",
+     "Watt",
+     "1840 W",
+     "auf dem Typenschild",
+     "etwa 8 W"
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l24": {
+   "de": {
+    "title": "Elektrische Energie und Stromkosten",
+    "theory": "Die umgewandelte elektrische Energie ist Leistung mal Zeit: E = P · t. Im Haushalt misst man sie in Kilowattstunden (kWh); 1 kWh ist die Energie, die ein 1000-W-Gerät in einer Stunde umwandelt. Der Stromzähler zählt die kWh, der Preis pro kWh bestimmt die Kosten.",
+    "sample": "Ein Fernseher mit 100 W läuft täglich 4 Stunden (eigenes Beispiel).",
+    "worked": "Pro Tag sind das 0,4 kWh, im Jahr 146 kWh. Bei 35 Cent pro kWh kostet das etwa 51 Euro.",
+    "exercises": [
+     "Berechne die Jahreskosten einer 10-W-Lampe, die täglich 5 h brennt.",
+     "Wie viel Energie wandelt ein 2-kW-Heizlüfter in 3 h um?",
+     "Lies einen Stromzähler ab.",
+     "Vergleiche Glühlampe und LED über ein Jahr.",
+     "Wie viel kostet der Standby-Betrieb eines Geräts mit 5 W pro Jahr?"
+    ],
+    "test": [
+     "Wie berechnet man elektrische Energie?",
+     "Was ist eine Kilowattstunde?",
+     "Wie viel Energie braucht der Fernseher pro Tag?",
+     "Was misst der Stromzähler?",
+     "Was kostet der Fernseher im Jahr ungefähr?"
+    ],
+    "steps": [
+     "Rechne die Leistung in kW um.",
+     "Bestimme die Betriebszeit in h.",
+     "Multipliziere zu kWh.",
+     "Multipliziere mit dem Preis."
+    ],
+    "answers": [
+     "E = P · t",
+     "die Energie eines 1000-W-Geräts in einer Stunde",
+     "0,4 kWh",
+     "die kWh",
+     "etwa 51 Euro"
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l25": {
+   "de": {
+    "title": "Sicherungen und Schutzmaßnahmen",
+    "theory": "Ein Kurzschluss entsteht, wenn der Strom unter Umgehung des Verbrauchers fließt; der Widerstand ist sehr klein, die Stromstärke riesig. Leitungen können sich dann gefährlich erhitzen. Sicherungen unterbrechen den Stromkreis bei zu großer Stromstärke. Schutzleiter und Fehlerstromschutzschalter schützen Menschen.",
+    "sample": "In einem Stromkreis mit 16-A-Sicherung laufen ein Wasserkocher (2300 W) und ein Heizlüfter (2000 W) (eigenes Beispiel).",
+    "worked": "Zusammen fließen etwa 18,7 A. Die Sicherung löst aus und verhindert eine Überhitzung der Leitung.",
+    "exercises": [
+     "Erkläre, was bei einem Kurzschluss passiert.",
+     "Berechne, ob drei Geräte an einer 16-A-Sicherung laufen dürfen.",
+     "Wie funktioniert eine Schmelzsicherung?",
+     "Wozu dient der Schutzleiter?",
+     "Warum darf man Sicherungen nicht überbrücken?"
+    ],
+    "test": [
+     "Was ist ein Kurzschluss?",
+     "Was macht eine Sicherung?",
+     "Welche Stromstärke ergibt sich im Beispiel?",
+     "Was verbindet der Schutzleiter mit der Erde?",
+     "Warum löst die Sicherung im Beispiel aus?"
+    ],
+    "steps": [
+     "Berechne die Leistungen aller Geräte.",
+     "Berechne die Gesamtstromstärke.",
+     "Vergleiche mit dem Sicherungswert.",
+     "Ziehe eine Folgerung."
+    ],
+    "answers": [
+     "Strom fließt unter Umgehung des Verbrauchers",
+     "sie unterbricht bei zu großem Strom",
+     "etwa 18,7 A",
+     "das Metallgehäuse eines Geräts",
+     "die Stromstärke ist zu groß"
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l26": {
+   "de": {
+    "title": "Ladung und Coulombsches Gesetz",
+    "theory": "Elektrische Ladung ist gequantelt: Jede Ladung ist ein ganzzahliges Vielfaches der Elementarladung e ≈ 1,602 · 10⁻¹⁹ C. Zwei Punktladungen üben aufeinander die Kraft F = Q₁ · Q₂ : (4π · ε₀ · r²) aus, mit ε₀ ≈ 8,85 · 10⁻¹² C²/(N·m²). Die Kraft ist abstoßend bei gleichen und anziehend bei ungleichen Vorzeichen.",
+    "sample": "Zwei Kugeln mit je 10 nC sind 10 cm voneinander entfernt (eigenes Beispiel).",
+    "worked": "Die Kraft beträgt etwa 9 · 10⁹ · 10⁻⁸ · 10⁻⁸ : 0,01 N ≈ 9 · 10⁻⁵ N. Sie ist abstoßend.",
+    "exercises": [
+     "Berechne die Kraft zwischen Proton und Elektron im Wasserstoffatom (r ≈ 5,3 · 10⁻¹¹ m).",
+     "Vergleiche elektrische und Gravitationskraft zwischen zwei Protonen.",
+     "Wie ändert sich die Kraft bei halbem Abstand?",
+     "Wie viele Elektronen bilden eine Ladung von 1 nC?",
+     "Beschreibe den Aufbau einer Coulomb-Drehwaage."
+    ],
+    "test": [
+     "Wie groß ist die Elementarladung?",
+     "Wie lautet das Coulombsche Gesetz?",
+     "Wie groß ist die Kraft im Beispiel?",
+     "Was bedeutet: Ladung ist gequantelt?",
+     "Wie verändert sich die Kraft mit dem Abstand?"
+    ],
+    "steps": [
+     "Notiere Ladungen und Abstand in SI-Einheiten.",
+     "Setze in das Coulombsche Gesetz ein.",
+     "Rechne mit Zehnerpotenzen.",
+     "Bestimme die Richtung der Kraft."
+    ],
+    "answers": [
+     "etwa 1,602 · 10⁻¹⁹ C",
+     "F = Q₁ · Q₂ : (4π · ε₀ · r²)",
+     "etwa 9 · 10⁻⁵ N",
+     "sie ist ein Vielfaches von e",
+     "sie nimmt mit dem Quadrat des Abstands ab"
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l27": {
+   "de": {
+    "title": "Die elektrische Feldstärke",
+    "theory": "Um eine Ladung herum besteht ein elektrisches Feld. Seine Stärke ist die Kraft auf eine positive Probeladung geteilt durch diese Ladung: E = F : q, Einheit N/C oder V/m. Feldlinien beginnen an positiven und enden an negativen Ladungen. Zwischen zwei parallelen geladenen Platten ist das Feld homogen.",
+    "sample": "Auf eine Probeladung von 2 nC wirkt im Feld eine Kraft von 6 · 10⁻⁵ N (eigenes Beispiel).",
+    "worked": "Die Feldstärke beträgt E = 6 · 10⁻⁵ N : 2 · 10⁻⁹ C = 30 000 N/C.",
+    "exercises": [
+     "Zeichne das Feldlinienbild zweier ungleichnamiger Punktladungen.",
+     "Berechne die Feldstärke im Abstand 1 m von 1 µC.",
+     "Wie macht man Feldlinien mit Grieß in Öl sichtbar?",
+     "Warum ist das Feld zwischen Kondensatorplatten homogen?",
+     "Welche Kraft erfährt ein Elektron bei 10⁴ V/m?"
+    ],
+    "test": [
+     "Wie ist die elektrische Feldstärke definiert?",
+     "Welche Einheit hat die Feldstärke?",
+     "Wie groß ist die Feldstärke im Beispiel?",
+     "Wo beginnen und enden Feldlinien?",
+     "Wo ist ein Feld homogen?"
+    ],
+    "steps": [
+     "Bestimme Kraft und Probeladung.",
+     "Danach: Teile F durch q.",
+     "Gib die Richtung an.",
+     "Zeichne die Feldlinien."
+    ],
+    "answers": [
+     "E = F : q",
+     "N/C bzw. V/m",
+     "30 000 N/C",
+     "an positiven und negativen Ladungen",
+     "zwischen parallelen Platten"
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l28": {
+   "de": {
+    "title": "Spannung, Potential und Energie im Feld",
+    "theory": "Verschiebt man eine Ladung q im elektrischen Feld, wird Arbeit verrichtet. Die Spannung zwischen zwei Punkten ist diese Arbeit pro Ladung: U = W : q. Im homogenen Feld eines Plattenkondensators gilt E = U : d. Ein Elektron, das die Spannung U durchläuft, gewinnt die Energie e · U; 1 eV ≈ 1,6 · 10⁻¹⁹ J.",
+    "sample": "Ein Elektron wird aus der Ruhe mit 100 V beschleunigt (eigenes Beispiel).",
+    "worked": "Es gewinnt 100 eV. Aus ½ · m · v² = e · U folgt v ≈ 5,9 · 10⁶ m/s.",
+    "exercises": [
+     "Berechne die Feldstärke zwischen Platten mit 2 cm Abstand an 500 V.",
+     "Wie schnell wird ein Elektron nach 1000 V?",
+     "Rechne 5 keV in Joule um.",
+     "Was sind Äquipotentialflächen?",
+     "Warum ist das Elektronvolt in der Atomphysik praktisch?"
+    ],
+    "test": [
+     "Wie ist die Spannung definiert?",
+     "Wie hängen E, U und d im Plattenkondensator zusammen?",
+     "Welche Geschwindigkeit erreicht das Elektron im Beispiel?",
+     "Wie viel Joule sind 1 eV?",
+     "Welche Energie gewinnt ein Elektron bei der Spannung U?"
+    ],
+    "steps": [
+     "Bestimme die durchlaufene Spannung.",
+     "Berechne den Energiegewinn e · U.",
+     "Setze ihn gleich der kinetischen Energie.",
+     "Zum Schluss: Löse nach v auf."
+    ],
+    "answers": [
+     "U = W : q",
+     "E = U : d",
+     "etwa 5,9 · 10⁶ m/s",
+     "etwa 1,6 · 10⁻¹⁹ J",
+     "e · U"
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l29": {
+   "de": {
+    "title": "Der Kondensator",
+    "theory": "Ein Kondensator speichert Ladung und Energie. Seine Kapazität ist C = Q : U, Einheit Farad (F). Für einen Plattenkondensator gilt C = ε₀ · εᵣ · A : d. Ein Dielektrikum erhöht die Kapazität um den Faktor εᵣ. Die gespeicherte Energie beträgt E = ½ · C · U².",
+    "sample": "Ein Kondensator mit 470 µF wird auf 12 V geladen (eigenes Beispiel).",
+    "worked": "Er trägt Q = 5,6 mC und speichert E = ½ · 470 · 10⁻⁶ · 144 J ≈ 34 mJ.",
+    "exercises": [
+     "Berechne die Kapazität eines Plattenkondensators mit 0,1 m² und 1 mm Abstand.",
+     "Wie ändert sich die Kapazität bei doppeltem Plattenabstand?",
+     "Wozu dienen Kondensatoren in Blitzgeräten?",
+     "Was bewirkt ein Dielektrikum?",
+     "Berechne die Energie in einem 1-F-Kondensator bei 5 V."
+    ],
+    "test": [
+     "Wie ist die Kapazität definiert?",
+     "Wie berechnet man die Kapazität eines Plattenkondensators?",
+     "Wie viel Energie speichert der Kondensator im Beispiel?",
+     "Um welchen Faktor ändert ein Dielektrikum die Kapazität?",
+     "In welcher Einheit misst man Kapazität?"
+    ],
+    "steps": [
+     "Bestimme Fläche und Abstand.",
+     "Berechne die Kapazität.",
+     "Berechne die Ladung Q = C · U.",
+     "Berechne die gespeicherte Energie."
+    ],
+    "answers": [
+     "C = Q : U",
+     "C = ε₀ · εᵣ · A : d",
+     "etwa 34 mJ",
+     "um den Faktor εᵣ",
+     "in Farad"
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l30": {
+   "de": {
+    "title": "Das magnetische Feld und die Flussdichte",
+    "theory": "Die Stärke eines Magnetfelds beschreibt die magnetische Flussdichte B, Einheit Tesla (T). Auf einen stromdurchflossenen Leiter der Länge l senkrecht zum Feld wirkt F = I · l · B. Im Inneren einer langen Spule gilt B = µ₀ · N · I : l mit µ₀ = 4π · 10⁻⁷ T·m/A. Das Erdmagnetfeld hat etwa 50 µT.",
+    "sample": "Eine Spule mit 500 Windungen und 25 cm Länge führt 2 A (eigenes Beispiel).",
+    "worked": "In ihrem Inneren beträgt B = 4π · 10⁻⁷ · 500 · 2 : 0,25 T ≈ 5 mT.",
+    "exercises": [
+     "Berechne B in einer Spule mit 1000 Windungen, 50 cm und 0,5 A.",
+     "Bestimme B mit einer Stromwaage.",
+     "Wie stark ist das Erdmagnetfeld im Vergleich?",
+     "Wie hängt B von der Windungsdichte ab?",
+     "Miss B mit einer Hallsonde."
+    ],
+    "test": [
+     "Was beschreibt die Flussdichte B?",
+     "Wie groß ist die Kraft auf einen Leiter im Feld?",
+     "Wie groß ist B im Beispiel?",
+     "Welche Flussdichte hat das Erdmagnetfeld etwa?",
+     "Wie berechnet man B in einer langen Spule?"
+    ],
+    "steps": [
+     "Bestimme N, I und l.",
+     "Setze in die Spulenformel ein.",
+     "Danach: Rechne mit µ₀.",
+     "Zum Schluss: Gib B in Tesla an."
+    ],
+    "answers": [
+     "die Stärke des Magnetfelds",
+     "F = I · l · B",
+     "etwa 5 mT",
+     "etwa 50 µT",
+     "B = µ₀ · N · I : l"
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l31": {
+   "de": {
+    "title": "Die Lorentzkraft und Elektronen im Magnetfeld",
+    "theory": "Auf eine Ladung q, die sich mit v senkrecht zu einem Magnetfeld bewegt, wirkt die Lorentzkraft F = q · v · B senkrecht zu v und B. Sie verrichtet keine Arbeit, ändert also nur die Richtung. Ein Elektron beschreibt deshalb eine Kreisbahn mit dem Radius r = m · v : (e · B). Im Fadenstrahlrohr macht man diese Bahn sichtbar.",
+    "sample": "Elektronen mit 2,1 · 10⁷ m/s bewegen sich in einem Feld von 1 mT (eigenes Beispiel).",
+    "worked": "Der Bahnradius beträgt r = 9,1 · 10⁻³¹ · 2,1 · 10⁷ : (1,6 · 10⁻¹⁹ · 10⁻³) m ≈ 12 cm.",
+    "exercises": [
+     "Leite r = m · v : (e · B) aus F_L = F_Z her.",
+     "Bestimme die spezifische Ladung e/m mit dem Fadenstrahlrohr.",
+     "Warum verrichtet die Lorentzkraft keine Arbeit?",
+     "Wie bestimmt man die Richtung der Lorentzkraft mit der Drei-Finger-Regel?",
+     "Erkläre, wie Polarlichter entstehen."
+    ],
+    "test": [
+     "Wie berechnet man die Lorentzkraft?",
+     "Welche Bahn beschreibt ein Elektron senkrecht zum Feld?",
+     "Welcher Bahnradius ergibt sich im Beispiel?",
+     "Ändert die Lorentzkraft den Betrag der Geschwindigkeit?",
+     "Womit macht man die Elektronenbahn sichtbar?"
+    ],
+    "steps": [
+     "Setze Lorentzkraft gleich Zentripetalkraft.",
+     "Danach: Löse nach r auf.",
+     "Setze die Werte ein.",
+     "Prüfe die Richtung mit der Drei-Finger-Regel."
+    ],
+    "answers": [
+     "F = q · v · B",
+     "eine Kreisbahn",
+     "etwa 12 cm",
+     "nein",
+     "mit dem Fadenstrahlrohr"
+    ]
+   }
+  }
+ }
+}

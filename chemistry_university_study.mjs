@@ -8,7 +8,7 @@ export const CHEMISTRY_UNIVERSITY_SPECIALTY_YEARS=Object.freeze([3,4,4,5]);
 export const CHEMISTRY_UNIVERSITY_COURSE_COUNT=CHEMISTRY_UNIVERSITY_CORE.length+CHEMISTRY_SPECIALTY_TOPICS.length;
 export function chemistryUniversityCourseChoices({year=0,specialty=''}={}){
  const y=Number(year),track=String(specialty);
- if(y<1||y>5||!track)return [];
+ if(y<1||y>5)return [];
  const cores=CHEMISTRY_UNIVERSITY_CORE.filter(x=>x.year===y).map(x=>({
   id:'uni-chem-core-'+x.id,courseId:x.id,originalTopic:x.topic,
   ro:x.ro,en:x.en||x.ro,sourceLanguage:x.sourceLanguage,level:'advanced',year:y,courseType:'core'

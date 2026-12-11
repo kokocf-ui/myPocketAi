@@ -1,0 +1,1244 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "AT",
+ "stage": "advanced",
+ "grade": "uni-ba-2",
+ "version": "7bb0122973553f62f48760d659c23c902e7a1533e196ea26796a6399c6196354",
+ "source": "https://senat.univie.ac.at/fileadmin/user_upload/senat/Curricularkommission/Bachelorstudien/BA_Mathematik_Vers2021.pdf",
+ "sourceTitle": "Universität Wien, Bachelorstudium Mathematik (033 621), Curriculum Version 2021, Stand August 2022, Mitteilungsblatt 10.05.2021 Nr. 123, Änderung 24.06.2022 Nr. 238; 180 ECTS, sechs Semester. 2. Studienjahr: Core – Numerische Mathematik; Core – Algebra; Core – Integration und Stochastik; Foundation – Auswahl Wahrscheinlichkeitstheorie; Foundation – Auswahl Analysis 3; Foundation – Auswahl Differentialgleichungen und Modellierung. Didaktische Auswahl nach dem empfohlenen Studienverlauf, keine vollständige Lehrveranstaltung und keine amtliche Jahresprüfung; Wahlmodule sind als Auswahl zu verstehen, andere Hochschulen haben eigene Curricula; eigene ergänzende Materialien, unabhängige fachliche Prüfung ausständig",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Österreich · Mathematik · Universität Wien · Bachelor, 2. Studienjahr",
+  "Wir lernen",
+  "Eigenes Beispiel",
+  "Erklärung",
+  "Übungen",
+  "Teste dich",
+  "Eigene ergänzende Übungen nach dem Curriculum, keine offizielle Universitätsprüfung.",
+  "Wenn Sie es nicht verstanden haben: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn Sie fertig sind)"
+ ],
+ "units": [
+  {
+   "title": "Core – Numerische Mathematik",
+   "keys": [
+    "eu-year-at-advanced-uni-ba-2-l01",
+    "eu-year-at-advanced-uni-ba-2-l02",
+    "eu-year-at-advanced-uni-ba-2-l03",
+    "eu-year-at-advanced-uni-ba-2-l04",
+    "eu-year-at-advanced-uni-ba-2-l05",
+    "eu-year-at-advanced-uni-ba-2-l06"
+   ]
+  },
+  {
+   "title": "Core – Algebra",
+   "keys": [
+    "eu-year-at-advanced-uni-ba-2-l07",
+    "eu-year-at-advanced-uni-ba-2-l08",
+    "eu-year-at-advanced-uni-ba-2-l09",
+    "eu-year-at-advanced-uni-ba-2-l10",
+    "eu-year-at-advanced-uni-ba-2-l11",
+    "eu-year-at-advanced-uni-ba-2-l12",
+    "eu-year-at-advanced-uni-ba-2-l13"
+   ]
+  },
+  {
+   "title": "Core – Integration und Stochastik",
+   "keys": [
+    "eu-year-at-advanced-uni-ba-2-l14",
+    "eu-year-at-advanced-uni-ba-2-l15",
+    "eu-year-at-advanced-uni-ba-2-l16",
+    "eu-year-at-advanced-uni-ba-2-l17",
+    "eu-year-at-advanced-uni-ba-2-l18",
+    "eu-year-at-advanced-uni-ba-2-l19",
+    "eu-year-at-advanced-uni-ba-2-l20",
+    "eu-year-at-advanced-uni-ba-2-l21",
+    "eu-year-at-advanced-uni-ba-2-l22"
+   ]
+  },
+  {
+   "title": "Foundation – Auswahl Wahrscheinlichkeitstheorie",
+   "keys": [
+    "eu-year-at-advanced-uni-ba-2-l23",
+    "eu-year-at-advanced-uni-ba-2-l24"
+   ]
+  },
+  {
+   "title": "Foundation – Auswahl Analysis 3",
+   "keys": [
+    "eu-year-at-advanced-uni-ba-2-l25",
+    "eu-year-at-advanced-uni-ba-2-l26",
+    "eu-year-at-advanced-uni-ba-2-l27",
+    "eu-year-at-advanced-uni-ba-2-l28"
+   ]
+  },
+  {
+   "title": "Foundation – Auswahl Differentialgleichungen und Modellierung",
+   "keys": [
+    "eu-year-at-advanced-uni-ba-2-l29",
+    "eu-year-at-advanced-uni-ba-2-l30",
+    "eu-year-at-advanced-uni-ba-2-l31",
+    "eu-year-at-advanced-uni-ba-2-l32",
+    "eu-year-at-advanced-uni-ba-2-l33"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-at-advanced-uni-ba-2-l01": {
+   "de": {
+    "title": "Gleitkommazahlen, Rundungsfehler und Kondition",
+    "theory": "Rechner nutzen Gleitkommazahlen mit Maschinengenauigkeit eps (doppelt genau ≈ 1,1 · 10⁻¹⁶). Die Kondition eines Problems misst, wie stark relative Eingabefehler verstärkt werden: κ = |x f′(x)/f(x)|. Auslöschung entsteht beim Subtrahieren fast gleicher Zahlen. Stabile Algorithmen vermeiden unnötige Fehlerverstärkung.",
+    "sample": "Berechne 1 − cos x für x = 10⁻⁸ stabil (eigenes Beispiel).",
+    "worked": "Direkt: cos x rundet auf 1, Ergebnis 0 (Auslöschung). Stabil: 1 − cos x = 2 sin²(x/2) ≈ 2 · (5 · 10⁻⁹)² = 5 · 10⁻¹⁷.",
+    "exercises": [
+     "Bestimme die Kondition von f(x) = √x.",
+     "Formuliere die Lösungsformel für x² − 10⁸x + 1 = 0 auslöschungsfrei.",
+     "Erkläre, warum die Subtraktion schlecht konditioniert sein kann.",
+     "Berechne die Konditionszahl einer 2×2-Matrix deiner Wahl.",
+     "Warum ist Σ 1/k vorwärts summiert ungenauer als rückwärts?"
+    ],
+    "test": [
+     "Was misst die Kondition?",
+     "Was ist Auslöschung?",
+     "Wie groß ist eps bei doppelter Genauigkeit etwa?",
+     "Ist die Multiplikation gut konditioniert?",
+     "Was ist ein stabiler Algorithmus?"
+    ],
+    "steps": [
+     "Erkenne kritische Subtraktionen fast gleicher Zahlen.",
+     "Forme algebraisch um (Erweitern, Additionstheoreme).",
+     "Vergleiche beide Rechenwege numerisch.",
+     "Achtung: beurteile Kondition und Stabilität getrennt."
+    ],
+    "answers": [
+     "die Verstärkung relativer Eingabefehler",
+     "Verlust gültiger Stellen beim Subtrahieren fast gleicher Zahlen",
+     "Antwort: 10⁻¹⁶.",
+     "Antwort: Ja.",
+     "einer, der Fehler nicht unnötig verstärkt"
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-2-l02": {
+   "de": {
+    "title": "LR-Zerlegung und Pivotisierung",
+    "theory": "Gauß-Elimination liefert A = LR mit unterer Dreiecksmatrix L (Einsen auf der Diagonale) und oberer R. Dann löst man Ax = b durch Vorwärts- (Ly = b) und Rückwärtseinsetzen (Rx = y). Spaltenpivotisierung (PA = LR) verbessert die Stabilität. Aufwand ≈ 2n³/3 Operationen.",
+    "sample": "Zerlege A = ((2, 1), (4, 5)) (eigenes Beispiel).",
+    "worked": "l₂₁ = 4/2 = 2. Zeile 2 − 2·Zeile 1: (0, 3). L = ((1, 0), (2, 1)), R = ((2, 1), (0, 3)). Probe: LR = A.",
+    "exercises": [
+     "Bestimme die LR-Zerlegung einer 3×3-Matrix deiner Wahl.",
+     "Löse Ax = (3, 9) mit der Zerlegung aus dem Beispiel.",
+     "Zeige an ((10⁻²⁰, 1), (1, 1)), warum Pivotisierung nötig ist.",
+     "Wie viele Operationen spart man, wenn man für viele rechte Seiten dieselbe Zerlegung nutzt?",
+     "Was ist die Cholesky-Zerlegung und wann existiert sie?"
+    ],
+    "test": [
+     "Wofür stehen L und R?",
+     "Wie löst man Ly = b?",
+     "Warum pivotisiert man?",
+     "Wie wächst der Aufwand der LR-Zerlegung?",
+     "Für welche Matrizen gibt es die Cholesky-Zerlegung?"
+    ],
+    "steps": [
+     "Eliminiere spaltenweise unter der Diagonale.",
+     "Speichere die Faktoren in L.",
+     "Löse Ly = b vorwärts.",
+     "Achtung: löse Rx = y rückwärts."
+    ],
+    "answers": [
+     "untere bzw. obere Dreiecksmatrix",
+     "durch Vorwärtseinsetzen",
+     "für numerische Stabilität",
+     "Antwort: wie n³.",
+     "für symmetrisch positiv definite"
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-2-l03": {
+   "de": {
+    "title": "Nichtlineare Gleichungen: Bisektion und Newton-Verfahren",
+    "theory": "Bisektion halbiert ein Intervall mit Vorzeichenwechsel und konvergiert linear (sicher). Das Newton-Verfahren xₖ₊₁ = xₖ − f(xₖ)/f′(xₖ) konvergiert lokal quadratisch bei einfachen Nullstellen, kann aber bei schlechtem Startwert versagen. Der Banach’sche Fixpunktsatz garantiert Konvergenz kontrahierender Iterationen.",
+    "sample": "Berechne √2 mit Newton für f(x) = x² − 2, x₀ = 1 (eigenes Beispiel).",
+    "worked": "xₖ₊₁ = (xₖ + 2/xₖ)/2. x₁ = 1,5; x₂ = 1,41667; x₃ = 1,4142157. Die Anzahl korrekter Stellen verdoppelt sich ungefähr pro Schritt.",
+    "exercises": [
+     "Führe drei Bisektionsschritte für x³ − x − 1 auf [1, 2] durch.",
+     "Leite das Newton-Verfahren geometrisch über die Tangente her.",
+     "Finde einen Startwert, bei dem Newton für arctan x divergiert.",
+     "Zeige: g(x) = cos x ist auf [0, 1] eine Kontraktion.",
+     "Wie viele Bisektionsschritte braucht man für Genauigkeit 10⁻⁶ auf [0, 1]?"
+    ],
+    "test": [
+     "Welche lokale Konvergenzordnung hat Newton bei einer einfachen Nullstelle unter den üblichen Glattheitsbedingungen?",
+     "Welche Voraussetzungen garantieren bei der Bisektion eine Nullstelle im Startintervall?",
+     "Wie lautet die Newton-Iteration?",
+     "Was garantiert der Banach’sche Fixpunktsatz?",
+     "Konvergiert Newton immer?"
+    ],
+    "steps": [
+     "Prüfe die Voraussetzungen (Vorzeichenwechsel, Differenzierbarkeit).",
+     "Wähle einen geeigneten Startwert.",
+     "Iteriere und beobachte die Änderungen.",
+     "Achtung: brich bei ausreichender Genauigkeit ab."
+    ],
+    "answers": [
+     "Die Konvergenz ist lokal quadratisch.",
+     "Stetigkeit und ein Vorzeichenwechsel zwischen den Intervallenden.",
+     "xₖ₊₁ = xₖ − f(xₖ)/f′(xₖ)",
+     "Konvergenz kontrahierender Iterationen gegen einen eindeutigen Fixpunkt",
+     "Antwort: Nein."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-2-l04": {
+   "de": {
+    "title": "Polynominterpolation",
+    "theory": "Zu n + 1 Stützstellen gibt es genau ein Interpolationspolynom vom Grad ≤ n. Darstellungen: Lagrange-Form und Newton-Form mit dividierten Differenzen. Fehler: f(x) − p(x) = f⁽ⁿ⁺¹⁾(ξ)/(n + 1)! Π(x − xᵢ). Bei äquidistanten Stützstellen kann der Fehler wachsen (Runge-Phänomen); Splines oder Tschebyscheff-Knoten helfen.",
+    "sample": "Interpoliere (0, 1), (1, 3), (2, 7) (eigenes Beispiel).",
+    "worked": "Dividierte Differenzen: [1, 3] = 2, [3, 7] = 4, zweite: (4 − 2)/2 = 1. p(x) = 1 + 2x + x(x − 1) = x² + x + 1.",
+    "exercises": [
+     "Bestimme das Lagrange-Polynom zu (−1, 2), (0, 1), (1, 2).",
+     "Schätze den Interpolationsfehler für sin x auf [0, π/2] mit 3 Knoten ab.",
+     "Beschreibe das Runge-Phänomen für 1/(1 + 25x²).",
+     "Was ist ein kubischer Spline?",
+     "Füge zur Newton-Form im Beispiel den Punkt (3, 13) hinzu."
+    ],
+    "test": [
+     "Wie viele paarweise verschiedene Stützstellen bestimmen ein Interpolationspolynom vom Grad höchstens n eindeutig?",
+     "Was ist das Runge-Phänomen?",
+     "Welcher Vorteil hat die Newton-Form?",
+     "Was hilft gegen das Runge-Phänomen?",
+     "Wie lautet das Polynom im Beispiel?"
+    ],
+    "steps": [
+     "Lege die Stützstellen tabellarisch an.",
+     "Berechne die dividierten Differenzen.",
+     "Schreibe das Polynom in Newton-Form.",
+     "Achtung: prüfe an den Stützstellen."
+    ],
+    "answers": [
+     "Es sind n + 1 Stützstellen.",
+     "große Oszillationen bei äquidistanten Knoten hohen Grades",
+     "Neue Punkte lassen sich leicht ergänzen.",
+     "Splines oder Tschebyscheff-Knoten",
+     "x² + x + 1"
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-2-l05": {
+   "de": {
+    "title": "Numerische Integration",
+    "theory": "Quadraturformeln ersetzen ∫ f durch gewichtete Funktionswerte. Trapezregel: (b − a)(f(a) + f(b))/2, Fehler O(h²) zusammengesetzt. Simpson-Regel: (b − a)/6 (f(a) + 4f(m) + f(b)), exakt bis Grad 3, Fehler O(h⁴). Gauß-Quadratur mit n Knoten ist exakt bis Grad 2n − 1.",
+    "sample": "Approximiere ∫₀¹ eˣ dx mit Trapez- und Simpson-Regel (eigenes Beispiel).",
+    "worked": "Trapez: (1 + e)/2 ≈ 1,8591. Simpson: (1 + 4e^{0,5} + e)/6 ≈ 1,7189. Exakt: e − 1 ≈ 1,71828. Simpson ist deutlich genauer.",
+    "exercises": [
+     "Berechne ∫₀² x³ dx mit Simpson und prüfe die Exaktheit.",
+     "Verwende die zusammengesetzte Trapezregel mit 4 Teilintervallen für ∫₀¹ 1/(1 + x²) dx.",
+     "Wie verringert sich der Fehler der Trapezregel bei Halbierung von h?",
+     "Bestimme die 2-Punkt-Gauß-Knoten auf [−1, 1].",
+     "Erkläre die Idee der Romberg-Extrapolation."
+    ],
+    "test": [
+     "Bis zu welchem Grad ist Simpson exakt?",
+     "Welche Ordnung hat die zusammengesetzte Trapezregel?",
+     "Wie lautet die Simpson-Regel?",
+     "Bis zu welchem Grad ist Gauß mit n Knoten exakt?",
+     "Welche Näherung war im Beispiel genauer?"
+    ],
+    "steps": [
+     "Wähle die Quadraturformel und Schrittweite.",
+     "Werte f an den Knoten aus.",
+     "Bilde die gewichtete Summe.",
+     "Achtung: schätze den Fehler oder vergleiche mit feinerer Schrittweite."
+    ],
+    "answers": [
+     "bis Grad 3",
+     "zweiter Ordnung, O(h²)",
+     "(b − a)/6 · (f(a) + 4f(m) + f(b))",
+     "Antwort: 2n − 1.",
+     "Antwort: Simpson."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-2-l06": {
+   "de": {
+    "title": "Gewöhnliche Differentialgleichungen numerisch",
+    "theory": "Das Anfangswertproblem y′ = f(t, y), y(t₀) = y₀ wird schrittweise gelöst. Explizites Euler-Verfahren: yₖ₊₁ = yₖ + h f(tₖ, yₖ), Ordnung 1. Verbessertes Euler (Heun) hat Ordnung 2, das klassische Runge-Kutta-Verfahren Ordnung 4. Bei steifen Problemen braucht man implizite Verfahren.",
+    "sample": "Löse y′ = y, y(0) = 1 mit Euler, h = 0,5, bis t = 1 (eigenes Beispiel).",
+    "worked": "y₁ = 1 + 0,5 · 1 = 1,5; y₂ = 1,5 + 0,5 · 1,5 = 2,25. Exakt e ≈ 2,718. Der globale Fehler halbiert sich etwa bei Halbierung von h.",
+    "exercises": [
+     "Wiederhole das Beispiel mit h = 0,25 und vergleiche.",
+     "Führe einen Heun-Schritt für y′ = y, h = 0,5 durch.",
+     "Zeige: Euler für y′ = −50y mit h = 0,1 ist instabil.",
+     "Leite das implizite Euler-Verfahren für y′ = λy her.",
+     "Erkläre die Bedeutung der Konsistenzordnung."
+    ],
+    "test": [
+     "Welche Ordnung hat das explizite Euler-Verfahren?",
+     "Wie lautet der Euler-Schritt?",
+     "Welche Ordnung hat das klassische Runge-Kutta-Verfahren?",
+     "Wofür braucht man implizite Verfahren?",
+     "Welchen Wert liefert Euler im Beispiel bei t = 1?"
+    ],
+    "steps": [
+     "Lege Schrittweite und Anzahl der Schritte fest.",
+     "Berechne die Steigung im aktuellen Punkt.",
+     "Gehe einen Schritt weiter.",
+     "Achtung: vergleiche mit der exakten Lösung oder kleinerem h."
+    ],
+    "answers": [
+     "Ordnung 1",
+     "yₖ₊₁ = yₖ + h f(tₖ, yₖ)",
+     "Ordnung 4",
+     "für steife Probleme",
+     "Antwort: 2,25."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-2-l07": {
+   "de": {
+    "title": "Gruppen, Untergruppen und der Satz von Lagrange",
+    "theory": "Eine Gruppe ist eine Menge mit assoziativer Verknüpfung, neutralem Element und Inversen. Untergruppen H ≤ G sind abgeschlossen unter Verknüpfung und Inversenbildung. Satz von Lagrange: In endlichen Gruppen teilt |H| die Gruppenordnung |G|; insbesondere teilt die Ordnung jedes Elements |G|.",
+    "sample": "Bestimme alle Untergruppen von ℤ/6ℤ (eigenes Beispiel).",
+    "worked": "Mögliche Ordnungen nach Lagrange: 1, 2, 3, 6. Die Gruppe ist zyklisch, zu jedem Teiler gibt es genau eine Untergruppe: {0}, {0, 3}, {0, 2, 4}, ℤ/6ℤ.",
+    "exercises": [
+     "Zeige: Jede Gruppe von Primzahlordnung ist zyklisch.",
+     "Bestimme die Ordnungen aller Elemente von S₃.",
+     "Ist (ℤ, −) eine Gruppe?",
+     "Zeige: Der Schnitt zweier Untergruppen ist eine Untergruppe.",
+     "Gibt es in einer Gruppe der Ordnung 15 ein Element der Ordnung 4?"
+    ],
+    "test": [
+     "Welche Axiome hat eine Gruppe?",
+     "Was besagt der Satz von Lagrange?",
+     "Wie viele Elemente hat S₃?",
+     "Ist jede Gruppe kommutativ?",
+     "Wie viele Untergruppen hat ℤ/6ℤ?"
+    ],
+    "steps": [
+     "Prüfe die Gruppenaxiome bzw. Untergruppenkriterien.",
+     "Bestimme mögliche Ordnungen mit Lagrange.",
+     "Suche Erzeuger zu jeder möglichen Ordnung.",
+     "Achtung: liste alle Untergruppen vollständig auf."
+    ],
+    "answers": [
+     "Assoziativität, neutrales Element, Inverse",
+     "|H| teilt |G| bei endlichen Gruppen",
+     "Antwort: 6.",
+     "Antwort: Nein.",
+     "Antwort: vier."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-2-l08": {
+   "de": {
+    "title": "Homomorphismen, Normalteiler und Faktorgruppen",
+    "theory": "Ein Gruppenhomomorphismus φ erfüllt φ(ab) = φ(a)φ(b). Sein Kern ist ein Normalteiler N (gN = Ng für alle g). Zu Normalteilern bildet man die Faktorgruppe G/N. Homomorphiesatz: G/Kern φ ≅ Bild φ.",
+    "sample": "Zeige mit dem Homomorphiesatz: ℤ/nℤ ist das Bild von ℤ (eigenes Beispiel).",
+    "worked": "φ: ℤ → ℤ/nℤ, k ↦ k mod n ist ein surjektiver Homomorphismus mit Kern nℤ. Homomorphiesatz: ℤ/nℤ ≅ Bild φ = ℤ/nℤ, also die Restklassengruppe als Faktorgruppe.",
+    "exercises": [
+     "Zeige: det: GL₂(ℝ) → ℝ* ist ein Homomorphismus und bestimme den Kern.",
+     "Ist {id, (1 2)} ein Normalteiler von S₃?",
+     "Zeige: Jede Untergruppe vom Index 2 ist normal.",
+     "Bestimme alle Homomorphismen ℤ/4ℤ → ℤ/6ℤ.",
+     "Zeige: Das Signum sgn: Sₙ → {±1} hat den Kern Aₙ."
+    ],
+    "test": [
+     "Was ist der Kern eines Homomorphismus?",
+     "Was besagt der Homomorphiesatz?",
+     "Ist der Kern immer ein Normalteiler?",
+     "Was ist der Kern von det auf GL₂(ℝ)?",
+     "Ist A₃ normal in S₃?"
+    ],
+    "steps": [
+     "Prüfe die Homomorphie-Eigenschaft.",
+     "Bestimme Kern und Bild.",
+     "Wende den Homomorphiesatz an.",
+     "Achtung: deute die entstehende Isomorphie."
+    ],
+    "answers": [
+     "die Elemente, die auf das neutrale Element abgebildet werden",
+     "G/Kern φ ≅ Bild φ",
+     "Antwort: Ja.",
+     "Antwort: SL₂(ℝ).",
+     "Antwort: Ja."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-2-l09": {
+   "de": {
+    "title": "Gruppenwirkungen und Sylow-Sätze",
+    "theory": "Eine Gruppe G wirkt auf einer Menge X, wenn g·(h·x) = (gh)·x und e·x = x. Bahnformel: |G·x| = |G|/|Stab(x)|. Sylow-Sätze: Für |G| = pᵃm mit p ∤ m existieren p-Sylowgruppen der Ordnung pᵃ, sie sind konjugiert, und ihre Anzahl nₚ teilt m und erfüllt nₚ ≡ 1 (mod p).",
+    "sample": "Zeige: Jede Gruppe der Ordnung 15 ist zyklisch (eigenes Beispiel).",
+    "worked": "n₃ | 5 und n₃ ≡ 1 (mod 3) ⇒ n₃ = 1; n₅ | 3 und n₅ ≡ 1 (mod 5) ⇒ n₅ = 1. Beide Sylowgruppen sind normal, G ≅ ℤ/3 × ℤ/5 ≅ ℤ/15.",
+    "exercises": [
+     "Bestimme mit der Bahnformel die Anzahl der Drehsymmetrien des Würfels.",
+     "Zeige: Eine Gruppe der Ordnung 21 hat einen Normalteiler der Ordnung 7.",
+     "Zähle mit dem Lemma von Burnside Halsketten aus 4 Perlen in 2 Farben.",
+     "Zeige: Gruppen der Ordnung p² sind abelsch.",
+     "Bestimme die möglichen n₂ für eine Gruppe der Ordnung 12."
+    ],
+    "test": [
+     "Wie lautet die Bahnformel?",
+     "Was teilt nₚ?",
+     "Welche Kongruenz erfüllt nₚ?",
+     "Ist jede Gruppe der Ordnung 15 zyklisch?",
+     "Wie viele Drehsymmetrien hat ein Würfel?"
+    ],
+    "steps": [
+     "Zerlege die Gruppenordnung in Primfaktoren.",
+     "Bestimme mögliche nₚ mit den Teilbarkeits- und Kongruenzbedingungen.",
+     "Folgere Normalität, wenn nₚ = 1.",
+     "Achtung: setze die Struktur der Gruppe zusammen."
+    ],
+    "answers": [
+     "|G·x| = |G|/|Stab(x)|",
+     "den Index m",
+     "nₚ ≡ 1 (mod p)",
+     "Antwort: Ja.",
+     "Antwort: 24."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-2-l10": {
+   "de": {
+    "title": "Ringe, Ideale und Hauptidealringe",
+    "theory": "Ein Ring hat Addition und Multiplikation mit Distributivgesetzen. Ideale I sind additive Untergruppen mit rI ⊆ I. Faktorringe R/I; R/I ist Körper ⇔ I maximal. In euklidischen Ringen (ℤ, K[x]) ist jedes Ideal ein Hauptideal (a), und es gilt eindeutige Primfaktorzerlegung.",
+    "sample": "Ist ℤ/6ℤ ein Körper? Und ℤ/7ℤ? (eigenes Beispiel).",
+    "worked": "In ℤ/6ℤ gilt 2 · 3 = 0: Nullteiler, kein Körper (6ℤ nicht maximal). 7 ist prim, 7ℤ maximal ⇒ ℤ/7ℤ ist ein Körper mit 7 Elementen.",
+    "exercises": [
+     "Bestimme die Einheiten von ℤ/12ℤ.",
+     "Zeige: Das Ideal (2, x) in ℤ[x] ist kein Hauptideal.",
+     "Bestimme den ggT von x³ − 1 und x² − 1 in ℚ[x].",
+     "Zeige: ℤ[i] ist euklidisch mit der Normfunktion.",
+     "Ist (x² + 1) maximal in ℝ[x]?"
+    ],
+    "test": [
+     "Was ist ein Ideal in einem kommutativen Ring R?",
+     "Wann ist R/I ein Körper?",
+     "Ist ℤ/7ℤ ein Körper?",
+     "Ist ℤ ein Hauptidealring?",
+     "Was ist ein Nullteiler?"
+    ],
+    "steps": [
+     "Prüfe die Idealeigenschaften.",
+     "Bestimme, ob das Ideal prim oder maximal ist.",
+     "Folgere die Eigenschaften des Faktorrings.",
+     "Achtung: kontrolliere mit Nullteilern oder Einheiten."
+    ],
+    "answers": [
+     "Eine additive Untergruppe I mit rI ⊆ I für alle r aus R.",
+     "wenn I maximal ist",
+     "Antwort: Ja.",
+     "Antwort: Ja.",
+     "ein a ≠ 0 mit ab = 0 für ein b ≠ 0"
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-2-l11": {
+   "de": {
+    "title": "Polynomringe und Irreduzibilität",
+    "theory": "In K[x] gibt es Division mit Rest. Ein Polynom ist irreduzibel, wenn es nicht Produkt zweier nicht konstanter Polynome ist. Kriterien: Grad 2 und 3 ohne Nullstelle; Eisenstein-Kriterium über ℚ; Reduktion modulo p. K[x]/(f) ist genau dann ein Körper, wenn f irreduzibel ist.",
+    "sample": "Ist x⁴ + 10x + 5 über ℚ irreduzibel? (eigenes Beispiel).",
+    "worked": "Eisenstein mit p = 5: 5 teilt 10 und 5, 5 teilt nicht den Leitkoeffizienten 1, 25 teilt nicht 5. Also irreduzibel über ℚ.",
+    "exercises": [
+     "Ist x³ + x + 1 über 𝔽₂ irreduzibel?",
+     "Zerlege x⁴ − 1 über ℚ, ℝ und ℂ.",
+     "Zeige: xᵖ⁻¹ + ... + x + 1 ist für Primzahlen p irreduzibel (Substitution x + 1).",
+     "Konstruiere einen Körper mit 4 Elementen.",
+     "Führe Polynomdivision von x⁴ + 1 durch x² + x + 1 aus."
+    ],
+    "test": [
+     "Wann ist ein Polynom vom Grad 3 irreduzibel?",
+     "Was verlangt das Eisenstein-Kriterium?",
+     "Ist x² + 1 über ℝ irreduzibel?",
+     "Wann ist K[x]/(f) ein Körper?",
+     "Ist x² + 1 über ℂ irreduzibel?"
+    ],
+    "steps": [
+     "Prüfe zuerst auf Nullstellen.",
+     "Versuche Eisenstein, gegebenenfalls nach Substitution.",
+     "Reduziere modulo einer Primzahl als Alternative.",
+     "Achtung: folgere Irreduzibilität oder gib eine Zerlegung an."
+    ],
+    "answers": [
+     "wenn es keine Nullstelle im Körper hat",
+     "p teilt alle Koeffizienten außer dem führenden, p² nicht den konstanten",
+     "Antwort: Ja.",
+     "wenn f irreduzibel ist",
+     "Antwort: Nein."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-2-l12": {
+   "de": {
+    "title": "Körpererweiterungen und Grad",
+    "theory": "Ist L ⊇ K eine Körpererweiterung, so ist L ein K-Vektorraum mit Dimension [L : K]. Gradsatz: [M : K] = [M : L][L : K]. Für algebraisches α ist [K(α) : K] der Grad des Minimalpolynoms. Anwendung: Unmöglichkeit der Würfelverdoppelung mit Zirkel und Lineal.",
+    "sample": "Bestimme [ℚ(√2, √3) : ℚ] (eigenes Beispiel).",
+    "worked": "[ℚ(√2) : ℚ] = 2. √3 ∉ ℚ(√2) (sonst wäre √3 = a + b√2, Widerspruch), also [ℚ(√2, √3) : ℚ(√2)] = 2. Gradsatz: 4, Basis 1, √2, √3, √6.",
+    "exercises": [
+     "Bestimme das Minimalpolynom von ∛2 über ℚ.",
+     "Zeige: ℚ(√2, √3) = ℚ(√2 + √3).",
+     "Begründe, warum die Würfelverdoppelung mit Zirkel und Lineal unmöglich ist.",
+     "Bestimme [ℚ(e^{2πi/5}) : ℚ].",
+     "Ist π algebraisch über ℚ?"
+    ],
+    "test": [
+     "Was besagt der Gradsatz?",
+     "Wie groß ist [ℚ(√2) : ℚ]?",
+     "Welchen Grad hat ℚ(√2, √3) über ℚ?",
+     "Welchen Grad hat ℚ(∛2) über ℚ?",
+     "Ist ℂ eine endliche Erweiterung von ℝ?"
+    ],
+    "steps": [
+     "Bestimme das Minimalpolynom der adjungierten Elemente.",
+     "Berechne die Grade der Einzelschritte.",
+     "Multipliziere mit dem Gradsatz.",
+     "Achtung: gib eine Basis der Erweiterung an."
+    ],
+    "answers": [
+     "[M : K] = [M : L][L : K]",
+     "Antwort: 2.",
+     "Antwort: 4.",
+     "Antwort: 3.",
+     "Ja, vom Grad 2"
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-2-l13": {
+   "de": {
+    "title": "Endliche Körper",
+    "theory": "Jeder endliche Körper hat pⁿ Elemente (p Primzahl) und ist bis auf Isomorphie eindeutig: 𝔽_{pⁿ}. Man konstruiert ihn als 𝔽_p[x]/(f) mit irreduziblem f vom Grad n. Die multiplikative Gruppe 𝔽*_{pⁿ} ist zyklisch. Anwendungen: Kodierungstheorie und Kryptographie.",
+    "sample": "Konstruiere 𝔽₄ und gib die Multiplikation an (eigenes Beispiel).",
+    "worked": "𝔽₄ = 𝔽₂[x]/(x² + x + 1) mit Elementen 0, 1, α, α + 1 und α² = α + 1. Dann α³ = α² + α = 1: α erzeugt die zyklische Gruppe 𝔽₄* der Ordnung 3.",
+    "exercises": [
+     "Konstruiere 𝔽₈ mit x³ + x + 1.",
+     "Bestimme einen Erzeuger von 𝔽₇*.",
+     "Zeige: In 𝔽_p gilt (a + b)ᵖ = aᵖ + bᵖ.",
+     "Begründe, warum kein Körper mit genau 6 Elementen existiert.",
+     "Bestimme die Anzahl irreduzibler Polynome vom Grad 2 über 𝔽₂."
+    ],
+    "test": [
+     "Welche Anzahl von Elementen hat ein endlicher Körper?",
+     "Ist 𝔽*_{pⁿ} zyklisch?",
+     "Gibt es einen Körper mit 6 Elementen?",
+     "Was ist α² in 𝔽₄ im Beispiel?",
+     "Wie konstruiert man 𝔽_{pⁿ}?"
+    ],
+    "steps": [
+     "Wähle ein irreduzibles Polynom vom Grad n über 𝔽_p.",
+     "Rechne modulo dieses Polynoms.",
+     "Stelle Additions- und Multiplikationstabellen auf.",
+     "Achtung: suche einen Erzeuger der multiplikativen Gruppe."
+    ],
+    "answers": [
+     "eine Primzahlpotenz pⁿ",
+     "Antwort: Ja.",
+     "Antwort: Nein.",
+     "Antwort: α + 1.",
+     "als 𝔽_p[x]/(f) mit irreduziblem f vom Grad n"
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-2-l14": {
+   "de": {
+    "title": "Wahrscheinlichkeitsräume und Kolmogorov-Axiome",
+    "theory": "Ein Wahrscheinlichkeitsraum (Ω, 𝒜, P) besteht aus Ergebnismenge, σ-Algebra der Ereignisse und Wahrscheinlichkeitsmaß P mit P(Ω) = 1 und σ-Additivität für disjunkte Ereignisse. Folgerungen: P(Aᶜ) = 1 − P(A), Monotonie, Siebformel P(A ∪ B) = P(A) + P(B) − P(A ∩ B).",
+    "sample": "Wie groß ist die Wahrscheinlichkeit, dass unter 23 Personen zwei am selben Tag Geburtstag haben? (eigenes Beispiel).",
+    "worked": "Gegenereignis: alle verschieden. P = 365 · 364 · ... · 343 / 365²³ ≈ 0,493. Also ≈ 0,507 für mindestens ein gemeinsames Datum (Laplace-Modell, 365 gleich wahrscheinliche Tage).",
+    "exercises": [
+     "Zeige aus den Axiomen: P(∅) = 0.",
+     "Beweise die Siebformel für drei Ereignisse.",
+     "Wie viele Personen braucht man für P(gemeinsamer Geburtstag) ≥ 0,9?",
+     "Beim Wichteln mit n Personen: Wahrscheinlichkeit, dass niemand sich selbst zieht (n → ∞)?",
+     "Zeige die σ-Subadditivität P(⋃Aₙ) ≤ Σ P(Aₙ)."
+    ],
+    "test": [
+     "Was fordert die σ-Additivität?",
+     "Wie groß ist P(Aᶜ)?",
+     "Was ist ein Laplace-Raum?",
+     "Wie lautet die Siebformel für zwei Ereignisse?",
+     "Gegen welchen Wert strebt die Fixpunktfreiheit beim Wichteln?"
+    ],
+    "steps": [
+     "Lege Ω und das Wahrscheinlichkeitsmaß fest.",
+     "Prüfe, ob ein Laplace-Modell passt.",
+     "Nutze Gegenereignis oder Siebformel.",
+     "Achtung: zähle bzw. berechne und runde sinnvoll."
+    ],
+    "answers": [
+     "P(⋃Aₙ) = Σ P(Aₙ) für paarweise disjunkte Aₙ",
+     "1 − P(A)",
+     "ein endlicher Raum mit gleich wahrscheinlichen Ergebnissen",
+     "P(A ∪ B) = P(A) + P(B) − P(A ∩ B)",
+     "Antwort: 1/e."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-2-l15": {
+   "de": {
+    "title": "Bedingte Wahrscheinlichkeit und Unabhängigkeit",
+    "theory": "P(A | B) = P(A ∩ B)/P(B) für P(B) > 0. Formel der totalen Wahrscheinlichkeit: P(A) = Σ P(A | Bᵢ)P(Bᵢ) für eine Zerlegung (Bᵢ). Satz von Bayes kehrt Bedingungen um. Ereignisse A₁, ..., Aₙ sind unabhängig, wenn die Produktformel für jede Teilfamilie gilt; paarweise Unabhängigkeit reicht nicht.",
+    "sample": "Zwei faire Münzen: A = „erste Kopf“, B = „zweite Kopf“, C = „beide gleich“. Sind sie unabhängig? (eigenes Beispiel).",
+    "worked": "P(A) = P(B) = P(C) = 1/2, paarweise P(A ∩ B) = P(A ∩ C) = P(B ∩ C) = 1/4: paarweise unabhängig. Aber P(A ∩ B ∩ C) = 1/4 ≠ 1/8: nicht gemeinsam unabhängig.",
+    "exercises": [
+     "Ziegenproblem: Begründe mit Bayes, warum Wechseln die Chance auf 2/3 erhöht.",
+     "Zeige: Sind A und B unabhängig, dann auch A und Bᶜ.",
+     "Ein Test hat Sensitivität 99 % und Spezifität 98 %, Prävalenz 0,5 %. Bestimme den positiven Vorhersagewert.",
+     "Gib drei Ereignisse an, für die P(A ∩ B ∩ C) = P(A)P(B)P(C) gilt, die aber nicht paarweise unabhängig sind.",
+     "Formuliere die Formel der totalen Wahrscheinlichkeit für eine Zerlegung in drei Teile."
+    ],
+    "test": [
+     "Wie ist P(A | B) für P(B) > 0 definiert?",
+     "Reicht paarweise Unabhängigkeit für gemeinsame Unabhängigkeit?",
+     "Wie groß ist die Gewinnchance beim Wechseln im Ziegenproblem?",
+     "Wann sind A und B unabhängig?",
+     "Wozu dient der Satz von Bayes?"
+    ],
+    "steps": [
+     "Lege eine Zerlegung des Grundraums fest.",
+     "Notiere die bekannten bedingten Wahrscheinlichkeiten.",
+     "Berechne P(A) mit der totalen Wahrscheinlichkeit.",
+     "Achtung: wende Bayes an und deute das Ergebnis."
+    ],
+    "answers": [
+     "P(A | B) = P(A ∩ B)/P(B).",
+     "Antwort: Nein.",
+     "Antwort: 2/3.",
+     "wenn P(A ∩ B) = P(A)P(B)",
+     "zum Umkehren bedingter Wahrscheinlichkeiten"
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-2-l16": {
+   "de": {
+    "title": "Diskrete Verteilungen",
+    "theory": "Wichtige diskrete Verteilungen: Bernoulli(p), Binomial(n, p), geometrisch (Wartezeit bis zum ersten Erfolg), hypergeometrisch (Ziehen ohne Zurücklegen) und Poisson(λ) mit P(X = k) = e^{−λ}λᵏ/k!. Poisson-Grenzwertsatz: Bin(n, pₙ) → Poi(λ), wenn n pₙ → λ.",
+    "sample": "Ein Callcenter erhält im Mittel 3 Anrufe pro Minute. Wie wahrscheinlich sind in einer Minute höchstens 1 Anruf? (eigenes Beispiel).",
+    "worked": "Modell X ~ Poi(3): P(X ≤ 1) = e^{−3}(1 + 3) = 4e^{−3} ≈ 0,199.",
+    "exercises": [
+     "Zeige, dass die Poisson-Wahrscheinlichkeiten sich zu 1 summieren.",
+     "Bestimme E(X) der geometrischen Verteilung.",
+     "Vergleiche Bin(100; 0,02) und Poi(2) für k = 0, 1, 2.",
+     "Beweise die Gedächtnislosigkeit der geometrischen Verteilung.",
+     "Bestimme P(2 Asse) beim Ziehen von 5 Karten aus 32 (Skat)."
+    ],
+    "test": [
+     "Wie lautet P(X = k) bei Poi(λ)?",
+     "Welche Verteilung beschreibt Ziehen ohne Zurücklegen?",
+     "Welche Verteilung ist gedächtnislos (diskret)?",
+     "Wie groß ist E(X) bei Poi(λ)?",
+     "Wann nähert Poisson die Binomialverteilung gut an?"
+    ],
+    "steps": [
+     "Erkenne die Struktur (Wiederholungen, Wartezeit, seltene Ereignisse).",
+     "Wähle die passende Verteilung mit Parametern.",
+     "Berechne die gesuchten Wahrscheinlichkeiten.",
+     "Achtung: prüfe die Modellannahmen kritisch."
+    ],
+    "answers": [
+     "e^{−λ}λᵏ/k!",
+     "die hypergeometrische",
+     "die geometrische",
+     "Antwort: λ.",
+     "bei großem n und kleinem p"
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-2-l17": {
+   "de": {
+    "title": "Erwartungswert, Varianz und Kovarianz",
+    "theory": "E(X) = Σ x P(X = x) ist linear: E(aX + bY) = aE(X) + bE(Y), auch ohne Unabhängigkeit. Var(X) = E(X²) − E(X)². Kovarianz Cov(X, Y) = E(XY) − E(X)E(Y); für unabhängige X, Y ist sie 0 und Var(X + Y) = Var X + Var Y. Indikatorvariablen vereinfachen Erwartungswerte.",
+    "sample": "Wie viele Fixpunkte hat eine zufällige Permutation von n Elementen im Mittel? (eigenes Beispiel).",
+    "worked": "X = Σ Iᵢ mit Iᵢ = 1, falls i Fixpunkt. P(Iᵢ = 1) = 1/n. Linearität: E(X) = n · 1/n = 1, unabhängig von n.",
+    "exercises": [
+     "Berechne Var(X) für X ~ Bin(n, p) mit Indikatoren.",
+     "Zeige: Var(aX + b) = a² Var(X).",
+     "Gib zwei unkorrelierte, aber abhängige Zufallsgrößen an.",
+     "Wie viele Würfe braucht man im Mittel, um alle 6 Augenzahlen zu sehen (Sammelbilderproblem)?",
+     "Berechne Cov(X, X + Y) für unabhängige X, Y."
+    ],
+    "test": [
+     "Ist der Erwartungswert linear?",
+     "Wie lautet die Verschiebungsformel der Varianz?",
+     "Folgt aus Cov = 0 Unabhängigkeit?",
+     "Wie viele Fixpunkte hat eine zufällige Permutation im Mittel?",
+     "Was ist Var(X + Y) bei unabhängigen X, Y?"
+    ],
+    "steps": [
+     "Zerlege X in eine Summe einfacher Indikatoren.",
+     "Berechne den Erwartungswert jedes Summanden.",
+     "Nutze die Linearität.",
+     "Achtung: für Varianzen: Kovarianzen der Summanden berücksichtigen."
+    ],
+    "answers": [
+     "Antwort: Ja.",
+     "Var X = E(X²) − (E X)²",
+     "Antwort: Nein.",
+     "Antwort: 1.",
+     "Var X + Var Y"
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-2-l18": {
+   "de": {
+    "title": "Stetige Verteilungen und Dichten",
+    "theory": "Eine stetige Zufallsgröße hat eine Dichte f ≥ 0 mit ∫ f = 1 und P(a ≤ X ≤ b) = ∫ₐᵇ f. Wichtige Beispiele: Gleichverteilung U(a, b), Exponentialverteilung Exp(λ) mit f(x) = λe^{−λx}, Normalverteilung N(μ, σ²). E(X) = ∫ x f(x) dx.",
+    "sample": "Die Lebensdauer einer Lampe ist Exp(λ) mit Mittelwert 1000 h. Wie wahrscheinlich hält sie länger als 1500 h? (eigenes Beispiel).",
+    "worked": "E(X) = 1/λ = 1000 ⇒ λ = 0,001. P(X > 1500) = e^{−1,5} ≈ 0,223.",
+    "exercises": [
+     "Berechne E(X) und Var(X) von U(0, 1).",
+     "Zeige die Gedächtnislosigkeit der Exponentialverteilung.",
+     "Bestimme c so, dass f(x) = c x² auf [0, 2] eine Dichte ist.",
+     "Standardisiere X ~ N(100, 15²) und bestimme P(X > 130).",
+     "Bestimme die Verteilungsfunktion von Exp(λ)."
+    ],
+    "test": [
+     "Was muss ∫ f ergeben?",
+     "Wie groß ist P(X = a) bei stetigem X?",
+     "Was ist E(X) bei Exp(λ)?",
+     "Wie standardisiert man X ~ N(μ, σ²)?",
+     "Welche stetige Verteilung ist gedächtnislos?"
+    ],
+    "steps": [
+     "Prüfe, ob f eine Dichte ist (nichtnegativ, Integral 1).",
+     "Schreibe die gesuchte Wahrscheinlichkeit als Integral.",
+     "Berechne das Integral bzw. nutze die Verteilungsfunktion.",
+     "Achtung: deute das Ergebnis im Kontext."
+    ],
+    "answers": [
+     "Antwort: 1.",
+     "Antwort: 0.",
+     "Antwort: 1/λ.",
+     "Z = (X − μ)/σ",
+     "die Exponentialverteilung"
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-2-l19": {
+   "de": {
+    "title": "σ-Algebren und Maße",
+    "theory": "Eine σ-Algebra auf Ω enthält Ω und ist abgeschlossen unter Komplement und abzählbarer Vereinigung. Ein Maß μ ist σ-additiv mit μ(∅) = 0. Das Lebesgue-Maß λ auf der Borel-σ-Algebra des ℝⁿ ordnet Quadern ihr Volumen zu und ist translationsinvariant. Abzählbare Mengen sind Nullmengen.",
+    "sample": "Zeige: Die rationalen Zahlen haben Lebesgue-Maß λ(ℚ) = 0 (eigenes Beispiel).",
+    "worked": "ℚ = {q₁, q₂, ...} abzählbar, λ({qₖ}) = 0. Mit σ-Additivität λ(ℚ) = Σ 0 = 0. Konkret: Überdecke qₖ durch ein Intervall der Länge ε/2ᵏ, Gesamtlänge ≤ ε.",
+    "exercises": [
+     "Zeige: Der Schnitt zweier σ-Algebren ist eine σ-Algebra.",
+     "Zeige: Die Cantor-Menge hat Lebesgue-Maß 0.",
+     "Beweise die Stetigkeit von unten: Aₙ ↑ A ⇒ μ(Aₙ) → μ(A).",
+     "Ist das Zählmaß auf ℕ ein Maß?",
+     "Zeige: Jede Gerade im ℝ² ist eine λ²-Nullmenge."
+    ],
+    "test": [
+     "Was ist eine σ-Algebra?",
+     "Was ist λ([a, b])?",
+     "Ist jede abzählbare Menge eine Nullmenge (Lebesgue)?",
+     "Ist die Cantor-Menge abzählbar?",
+     "Was ist μ(∅)?"
+    ],
+    "steps": [
+     "Prüfe die Axiome der σ-Algebra bzw. des Maßes.",
+     "Zerlege die Menge in abzählbar viele einfache Teile.",
+     "Nutze σ-Additivität oder Überdeckungen.",
+     "Achtung: schätze ab und lasse ε → 0 gehen."
+    ],
+    "answers": [
+     "ein Mengensystem mit Ω, abgeschlossen unter Komplement und abzählbarer Vereinigung",
+     "Antwort: b − a.",
+     "Antwort: Ja.",
+     "Antwort: Nein.",
+     "Antwort: 0."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-2-l20": {
+   "de": {
+    "title": "Messbare Funktionen und das Lebesgue-Integral",
+    "theory": "f ist messbar, wenn Urbilder messbarer Mengen messbar sind. Für einfache Funktionen Σ aᵢ 1_{Aᵢ} ist ∫ = Σ aᵢ μ(Aᵢ); für f ≥ 0 nimmt man das Supremum über einfache Funktionen unterhalb von f. f heißt integrierbar, wenn ∫|f| < ∞. Riemann-integrierbare Funktionen auf [a, b] sind Lebesgue-integrierbar mit gleichem Wert.",
+    "sample": "Berechne das Lebesgue-Integral der Dirichlet-Funktion auf [0, 1] (eigenes Beispiel).",
+    "worked": "f = 1_{ℚ ∩ [0,1]} ist einfach, ∫ f dλ = 1 · λ(ℚ ∩ [0, 1]) = 0. Riemann-integrierbar ist sie nicht, Lebesgue-integrierbar schon.",
+    "exercises": [
+     "Zeige: Stetige Funktionen ℝ → ℝ sind Borel-messbar.",
+     "Berechne ∫ f dμ für das Zählmaß auf ℕ und f(n) = 2⁻ⁿ.",
+     "Zeige: Ist ∫|f| = 0, so ist f = 0 fast überall.",
+     "Ist 1/x auf (0, 1] Lebesgue-integrierbar?",
+     "Erkläre „fast überall“ an einem Beispiel."
+    ],
+    "test": [
+     "Was bedeutet „fast überall“?",
+     "Wie ist ∫ einer einfachen Funktion definiert?",
+     "Ist die Indikatorfunktion der rationalen Zahlen auf [0; 1] Lebesgue-integrierbar?",
+     "Wann heißt f integrierbar?",
+     "Stimmen Riemann- und Lebesgue-Integral auf [a, b] überein?"
+    ],
+    "steps": [
+     "Prüfe die Messbarkeit von f.",
+     "Approximiere f von unten durch einfache Funktionen.",
+     "Berechne deren Integrale.",
+     "Achtung: bilde das Supremum bzw. den Grenzwert."
+    ],
+    "answers": [
+     "außerhalb einer Nullmenge",
+     "als Σ aᵢ μ(Aᵢ)",
+     "Ja, ihr Lebesgue-Integral ist null.",
+     "wenn ∫|f| endlich ist",
+     "Ja, für Riemann-integrierbare Funktionen"
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-2-l21": {
+   "de": {
+    "title": "Konvergenzsätze: monotone und majorisierte Konvergenz",
+    "theory": "Satz von der monotonen Konvergenz: 0 ≤ fₙ ↑ f ⇒ ∫ fₙ → ∫ f. Lemma von Fatou: ∫ liminf fₙ ≤ liminf ∫ fₙ. Satz von der majorisierten Konvergenz (Lebesgue): fₙ → f f. ü. und |fₙ| ≤ g integrierbar ⇒ ∫ fₙ → ∫ f. Diese Sätze erlauben das Vertauschen von Limes und Integral.",
+    "sample": "Bestimme lim ∫₀¹ n x/(1 + n²x²) dx (eigenes Beispiel).",
+    "worked": "fₙ(x) → 0 für jedes x. Mit t = nx: ∫₀¹ fₙ = (1/n)·(1/2)ln(1 + n²) → 0. Alternativ majorisiert: fₙ ≤ 1/2 auf [0, 1] (wegen 2nx ≤ 1 + n²x²), also Grenzwert 0.",
+    "exercises": [
+     "Zeige mit fₙ = n · 1_{(0, 1/n)}, dass man Limes und Integral nicht immer vertauschen darf.",
+     "Berechne lim ∫₀¹ xⁿ dx mit dem Satz von der majorisierten Konvergenz.",
+     "Beweise Σ ∫ fₙ = ∫ Σ fₙ für fₙ ≥ 0.",
+     "Leite unter dem Integral ab: d/dt ∫₀¹ e^{tx} dx, begründe mit Majorante.",
+     "Formuliere das Lemma von Fatou und gib ein Beispiel mit echter Ungleichung."
+    ],
+    "test": [
+     "Was verlangt der Satz von der majorisierten Konvergenz?",
+     "Was besagt monotone Konvergenz?",
+     "Darf man bei fₙ = n · 1_{(0,1/n)} Limes und Integral vertauschen?",
+     "Was ist lim ∫₀¹ xⁿ dx?",
+     "Welche Ungleichung liefert Fatou für nichtnegative messbare Funktionen fₙ?"
+    ],
+    "steps": [
+     "Bestimme den punktweisen Grenzwert f.",
+     "Suche eine integrierbare Majorante g oder Monotonie.",
+     "Wende den passenden Konvergenzsatz an.",
+     "Achtung: berechne zum Schluss das Integral ∫ f."
+    ],
+    "answers": [
+     "punktweise Konvergenz f. ü. und eine integrierbare Majorante",
+     "Bei 0 ≤ fₙ ↑ f konvergieren die Integrale.",
+     "Antwort: Nein.",
+     "Antwort: 0.",
+     "∫ liminf fₙ ≤ liminf ∫ fₙ."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-2-l22": {
+   "de": {
+    "title": "Satz von Fubini und Transformationsformel",
+    "theory": "Fubini–Tonelli: Für integrierbares f auf ℝ² (oder f ≥ 0) gilt ∫ f d(x, y) = ∫(∫ f dy) dx = ∫(∫ f dx) dy. Transformationsformel: Für einen Diffeomorphismus Φ gilt ∫_{Φ(U)} f = ∫_U f(Φ(u)) |det DΦ(u)| du; z. B. Polarkoordinaten mit dem Faktor r.",
+    "sample": "Berechne ∫_ℝ e^{−x²} dx (eigenes Beispiel).",
+    "worked": "I² = ∫∫ e^{−(x²+y²)} d(x, y). Polarkoordinaten: ∫₀^{2π} ∫₀^∞ e^{−r²} r dr dφ = 2π · 1/2 = π. Also I = √π.",
+    "exercises": [
+     "Berechne ∫∫_{[0,1]²} x y² d(x, y).",
+     "Berechne die Fläche des Einheitskreises mit Polarkoordinaten.",
+     "Berechne das Volumen der Einheitskugel mit Kugelkoordinaten.",
+     "Vertausche die Integrationsreihenfolge in ∫₀¹ ∫ₓ¹ e^{y²} dy dx und berechne.",
+     "Zeige an f(x, y) = (x² − y²)/(x² + y²)², dass Fubini ohne Integrierbarkeit scheitern kann."
+    ],
+    "test": [
+     "Was erlaubt Fubini bei absolut integrierbaren Funktionen auf einem Produktraum?",
+     "Welcher Faktor tritt bei Polarkoordinaten auf?",
+     "Wie groß ist ∫ e^{−x²} dx über ℝ?",
+     "Was ist der Faktor bei der Transformationsformel?",
+     "Welches Volumen hat die Einheitskugel im ℝ³?"
+    ],
+    "steps": [
+     "Skizziere den Integrationsbereich.",
+     "Wähle passende Reihenfolge oder Koordinaten.",
+     "Setze den Jacobi-Faktor ein.",
+     "Achtung: berechne die inneren und äußeren Integrale."
+    ],
+    "answers": [
+     "Das iterierte Integrieren in beiden Reihenfolgen mit gleichem Ergebnis.",
+     "Antwort: r.",
+     "Antwort: √π.",
+     "|det DΦ|",
+     "Antwort: 4π/3."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-2-l23": {
+   "de": {
+    "title": "Gesetz der großen Zahlen und Tschebyscheff",
+    "theory": "Tschebyscheff-Ungleichung: P(|X − E X| ≥ ε) ≤ Var X/ε². Schwaches Gesetz der großen Zahlen: Für unabhängige, identisch verteilte Xᵢ mit endlicher Varianz gilt P(|X̄ₙ − μ| ≥ ε) → 0. Damit wird die Häufigkeitsinterpretation der Wahrscheinlichkeit gerechtfertigt.",
+    "sample": "Wie oft muss man eine Münze werfen, damit die relative Kopfhäufigkeit mit mindestens 95 % Wahrscheinlichkeit um weniger als 0,05 von 1/2 abweicht (nach Tschebyscheff)? (eigenes Beispiel).",
+    "worked": "Var(X̄ₙ) = 1/(4n). Tschebyscheff: P(|X̄ₙ − 1/2| ≥ 0,05) ≤ 1/(4n · 0,0025) = 100/n ≤ 0,05 ⇒ n ≥ 2000. (Die Normalapproximation liefert schärfer etwa 385.)",
+    "exercises": [
+     "Beweise die Tschebyscheff-Ungleichung aus der Markov-Ungleichung.",
+     "Beweise das schwache Gesetz der großen Zahlen mit Tschebyscheff.",
+     "Schätze P(|X − 50| ≥ 10) für X ~ Bin(100; 0,5) ab.",
+     "Erkläre den Unterschied zwischen schwachem und starkem Gesetz der großen Zahlen.",
+     "Warum ist die Tschebyscheff-Schranke oft grob?"
+    ],
+    "test": [
+     "Wie lautet die Tschebyscheff-Ungleichung?",
+     "Was besagt das schwache Gesetz der großen Zahlen?",
+     "Welche Voraussetzung über die Varianz braucht der einfache Beweis?",
+     "Wie groß ist Var(X̄ₙ) bei unabhängigen Xᵢ mit gemeinsamer endlicher Varianz σ²?",
+     "Ist die Tschebyscheff-Schranke scharf?"
+    ],
+    "steps": [
+     "Berechne Erwartungswert und Varianz der Zufallsgröße.",
+     "Setze in die Tschebyscheff-Ungleichung ein.",
+     "Löse nach n bzw. ε auf.",
+     "Achtung: vergleiche mit genaueren Methoden."
+    ],
+    "answers": [
+     "P(|X − E X| ≥ ε) ≤ Var X/ε²",
+     "Der Mittelwert konvergiert stochastisch gegen μ.",
+     "endliche Varianz",
+     "Die Varianz beträgt σ²/n.",
+     "meist nicht, sie ist grob"
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-2-l24": {
+   "de": {
+    "title": "Zentraler Grenzwertsatz",
+    "theory": "Sind X₁, X₂, ... unabhängig, identisch verteilt mit μ und σ² ∈ (0, ∞), so gilt für Sₙ = X₁ + ... + Xₙ: P((Sₙ − nμ)/(σ√n) ≤ x) → Φ(x). Spezialfall de Moivre–Laplace für Bin(n, p). Anwendung: Näherungen, Konfidenzintervalle.",
+    "sample": "Ein Würfel wird 600-mal geworfen. Näherungsweise P(Augensumme ≥ 2200)? (eigenes Beispiel).",
+    "worked": "μ = 3,5, σ² = 35/12. E(S) = 2100, σ_S = √(600 · 35/12) ≈ 41,8. P(S ≥ 2200) ≈ 1 − Φ(100/41,8) ≈ 1 − Φ(2,39) ≈ 0,008.",
+    "exercises": [
+     "Bestimme mit de Moivre–Laplace P(X ≥ 60) für X ~ Bin(100; 0,5) mit Stetigkeitskorrektur.",
+     "Konstruiere ein 95-%-Konfidenzintervall für p aus 520 Erfolgen in 1000 Versuchen.",
+     "Erkläre, warum der Grenzwertsatz für Cauchy-verteilte Größen nicht gilt.",
+     "Wie groß muss n sein, damit das Konfidenzintervall für p höchstens 0,04 breit ist?",
+     "Vergleiche die Näherung mit dem exakten Binomialwert für n = 20."
+    ],
+    "test": [
+     "Wie lautet die Standardisierung von Sₙ?",
+     "Welche Grenzverteilung tritt auf?",
+     "Welche Voraussetzung über σ² wird gebraucht?",
+     "Wie heißt der Spezialfall für die Binomialverteilung?",
+     "Wozu dient die Stetigkeitskorrektur?"
+    ],
+    "steps": [
+     "Bestimme μ und σ der Summanden.",
+     "Berechne Erwartungswert und Streuung der Summe.",
+     "Standardisiere die Grenze.",
+     "Achtung: lies den Wert in der Φ-Tabelle ab."
+    ],
+    "answers": [
+     "(Sₙ − nμ)/(σ√n)",
+     "die Standardnormalverteilung",
+     "0 < σ² < ∞",
+     "Satz von de Moivre–Laplace",
+     "zur besseren Näherung diskreter durch stetige Verteilungen"
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-2-l25": {
+   "de": {
+    "title": "Normen, offene Mengen und Konvergenz im ℝⁿ",
+    "theory": "Auf ℝⁿ sind alle Normen äquivalent, z. B. die euklidische Norm ‖x‖₂ und die Maximumsnorm ‖x‖∞. Eine Menge ist offen, wenn sie um jeden Punkt eine Kugel enthält; abgeschlossen, wenn ihr Komplement offen ist. Kompakt heißt im ℝⁿ: abgeschlossen und beschränkt (Heine–Borel).",
+    "sample": "Ist M = {(x, y) : x² + y² < 1} offen? (eigenes Beispiel).",
+    "worked": "Für p ∈ M sei r = 1 − ‖p‖ > 0. Für q mit ‖q − p‖ < r gilt ‖q‖ < ‖p‖ + r = 1, also liegt die Kugel um p in M. M ist offen.",
+    "exercises": [
+     "Zeige: ‖x‖∞ ≤ ‖x‖₂ ≤ √n ‖x‖∞.",
+     "Ist {(x, y) : x ≥ 0} offen, abgeschlossen oder keines?",
+     "Ist ℤ² ⊂ ℝ² kompakt?",
+     "Zeige: Folgen im ℝⁿ konvergieren genau dann, wenn alle Koordinaten konvergieren.",
+     "Bestimme Rand und Inneres von [0, 1) × [0, 1]."
+    ],
+    "test": [
+     "Was besagt Heine–Borel?",
+     "Ist die abgeschlossene Einheitskugel kompakt?",
+     "Sind alle Normen auf ℝⁿ äquivalent?",
+     "Ist ℝⁿ offen?",
+     "Ist eine einpunktige Menge abgeschlossen?"
+    ],
+    "steps": [
+     "Wähle einen beliebigen Punkt der Menge.",
+     "Bestimme einen passenden Radius r > 0.",
+     "Zeige mit der Dreiecksungleichung, dass die Kugel in der Menge liegt.",
+     "Achtung: folgere die Offenheit."
+    ],
+    "answers": [
+     "Kompakt ⇔ abgeschlossen und beschränkt (im ℝⁿ).",
+     "Antwort: Ja.",
+     "Antwort: Ja.",
+     "Antwort: Ja.",
+     "Antwort: Ja."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-2-l26": {
+   "de": {
+    "title": "Partielle Ableitungen und totale Differenzierbarkeit",
+    "theory": "Die partielle Ableitung ∂f/∂xᵢ entsteht durch Ableiten nach xᵢ bei festen übrigen Variablen. f ist total differenzierbar in a, wenn f(a + h) = f(a) + Df(a)h + o(‖h‖). Hinreichend: stetige partielle Ableitungen. Der Gradient ∇f zeigt in Richtung des stärksten Anstiegs.",
+    "sample": "Berechne ∇f für f(x, y) = x²y + eˣʸ und die Richtungsableitung in (1, 0) in Richtung (1, 1)/√2 (eigenes Beispiel).",
+    "worked": "f_x = 2xy + y eˣʸ, f_y = x² + x eˣʸ. In (1, 0): ∇f = (0, 2). Richtungsableitung: ⟨(0, 2), (1, 1)/√2⟩ = √2.",
+    "exercises": [
+     "Berechne alle partiellen Ableitungen von f(x, y, z) = xyz + sin(xz).",
+     "Bestimme die Tangentialebene an z = x² + y² in (1, 1, 2).",
+     "Zeige: f(x, y) = xy/(x² + y²), f(0, 0) = 0 hat partielle Ableitungen in 0, ist aber nicht stetig.",
+     "Berechne die Jacobi-Matrix von F(r, φ) = (r cos φ, r sin φ).",
+     "Wende die mehrdimensionale Kettenregel auf f(x(t), y(t)) an."
+    ],
+    "test": [
+     "Was ist der Gradient?",
+     "Folgt aus der Existenz partieller Ableitungen die Stetigkeit?",
+     "In welche Richtung zeigt ein von null verschiedener Gradient bezüglich der euklidischen Norm?",
+     "Was ist die Jacobi-Matrix?",
+     "Was ist ∂/∂y von x²y?"
+    ],
+    "steps": [
+     "Leite nach jeder Variablen einzeln ab, die anderen sind konstant.",
+     "Fasse die Ableitungen zum Gradienten zusammen.",
+     "Setze den Punkt ein.",
+     "Achtung: bilde für Richtungsableitungen das Skalarprodukt mit dem Einheitsvektor."
+    ],
+    "answers": [
+     "der Vektor der partiellen Ableitungen",
+     "Antwort: Nein.",
+     "In die Richtung des stärksten lokalen Anstiegs.",
+     "die Matrix aller partiellen Ableitungen",
+     "Antwort: x²."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-2-l27": {
+   "de": {
+    "title": "Lokale Extrema in mehreren Variablen",
+    "theory": "Notwendig für ein lokales Extremum in einem inneren Punkt: ∇f(a) = 0. Hinreichend mit der Hesse-Matrix H_f(a): positiv definit ⇒ Minimum, negativ definit ⇒ Maximum, indefinit ⇒ Sattelpunkt. Bei semidefiniter Hesse-Matrix ist keine Aussage möglich.",
+    "sample": "Untersuche f(x, y) = x³ − 3x + y² auf Extrema (eigenes Beispiel).",
+    "worked": "∇f = (3x² − 3, 2y) = 0 ⇒ (±1, 0). Hesse = diag(6x, 2). In (1, 0): diag(6, 2) positiv definit ⇒ Minimum f = −2. In (−1, 0): diag(−6, 2) indefinit ⇒ Sattelpunkt.",
+    "exercises": [
+     "Bestimme die Extrema von f(x, y) = x² + xy + y² − 3y.",
+     "Untersuche f(x, y) = x² − y² im Ursprung.",
+     "Bestimme das Maximum von xy unter x + y = 10 (Lagrange).",
+     "Untersuche f(x, y) = x⁴ + y⁴ in 0 und erkläre, warum die Hesse-Matrix nicht entscheidet.",
+     "Finde die Punkte auf x² + y² = 1 mit maximalem x + 2y."
+    ],
+    "test": [
+     "Was ist an einer inneren Extremstelle einer differenzierbaren Funktion notwendig?",
+     "Was folgt an einem kritischen Punkt einer C²-Funktion aus einer indefiniten Hesse-Matrix?",
+     "Welche Art hat (1, 0) im Beispiel?",
+     "Wie lautet die Lagrange-Bedingung?",
+     "Was folgt an einem kritischen Punkt einer C²-Funktion aus einer positiv definiten Hesse-Matrix?"
+    ],
+    "steps": [
+     "Berechne den Gradienten und setze ihn null.",
+     "Bestimme alle kritischen Punkte.",
+     "Berechne die Hesse-Matrix in jedem Punkt.",
+     "Achtung: entscheide über Definitheit (Eigenwerte oder Hauptminoren)."
+    ],
+    "answers": [
+     "Der Gradient ist dort der Nullvektor.",
+     "Es liegt ein Sattelpunkt vor.",
+     "ein lokales Minimum",
+     "∇f = λ∇g",
+     "Es liegt ein striktes lokales Minimum vor."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-2-l28": {
+   "de": {
+    "title": "Kurvenintegrale und der Satz von Gauß",
+    "theory": "Das Kurvenintegral eines Vektorfelds F längs γ ist ∫ F(γ(t)) · γ′(t) dt. Gradientenfelder (F = ∇φ) sind wegunabhängig: ∫ = φ(Ende) − φ(Anfang). Satz von Gauß: ∫_V div F dV = ∫_{∂V} F · n dS; in der Ebene Satz von Green.",
+    "sample": "Berechne ∫_γ F für F(x, y) = (2xy, x²) längs eines Weges von (0, 0) nach (1, 2) (eigenes Beispiel).",
+    "worked": "F = ∇φ mit φ = x²y (φ_x = 2xy, φ_y = x²). Wegunabhängig: ∫ = φ(1, 2) − φ(0, 0) = 2.",
+    "exercises": [
+     "Berechne ∫_γ (−y, x) längs des Einheitskreises.",
+     "Prüfe, ob F(x, y) = (y, −x) ein Gradientenfeld ist.",
+     "Bestätige den Satz von Gauß für F(x, y, z) = (x, y, z) auf der Einheitskugel.",
+     "Berechne mit Green die Fläche einer Ellipse.",
+     "Zeige: Auf einfach zusammenhängenden Gebieten folgt aus rot F = 0, dass F ein Gradient ist."
+    ],
+    "test": [
+     "Wann ist ein Kurvenintegral wegunabhängig?",
+     "Was ist div (x, y, z)?",
+     "Was besagt der Satz von Gauß?",
+     "Wie groß ist ∫_γ (−y, x) längs des Einheitskreises?",
+     "Welche Bedingung ist für Gradientenfelder im ℝ² notwendig?"
+    ],
+    "steps": [
+     "Prüfe, ob F ein Potential besitzt.",
+     "Falls ja: Potential bestimmen und Endpunkte einsetzen.",
+     "Falls nein: Parametrisiere den Weg und integriere.",
+     "Achtung: bei geschlossenen Flächen: Gauß als Alternative nutzen."
+    ],
+    "answers": [
+     "wenn F ein Gradientenfeld ist",
+     "Antwort: 3.",
+     "Volumenintegral der Divergenz = Fluss durch den Rand",
+     "Antwort: 2π.",
+     "∂F₁/∂y = ∂F₂/∂x"
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-2-l29": {
+   "de": {
+    "title": "Existenz und Eindeutigkeit: Picard–Lindelöf",
+    "theory": "Ist f stetig und lokal Lipschitz-stetig in y, so hat das Anfangswertproblem y′ = f(t, y), y(t₀) = y₀ lokal genau eine Lösung (Picard–Lindelöf). Beweis über den Banach’schen Fixpunktsatz für den Integraloperator. Ohne Lipschitz-Bedingung (Peano) gibt es Existenz, aber eventuell keine Eindeutigkeit.",
+    "sample": "Ist y′ = √|y|, y(0) = 0 eindeutig lösbar? (eigenes Beispiel).",
+    "worked": "y ≡ 0 ist Lösung, ebenso y = t²/4 für t ≥ 0 (und 0 für t < 0). √|y| ist in 0 nicht Lipschitz-stetig, daher keine Eindeutigkeit.",
+    "exercises": [
+     "Führe drei Picard-Iterationen für y′ = y, y(0) = 1 durch.",
+     "Zeige: f(t, y) = t sin y ist global Lipschitz in y.",
+     "Löse y′ = y², y(0) = 1 und bestimme das maximale Existenzintervall.",
+     "Formuliere den Satz von Peano.",
+     "Zeige mit Gronwall die stetige Abhängigkeit von Anfangswerten."
+    ],
+    "test": [
+     "Welche Bedingung garantiert Eindeutigkeit?",
+     "Ist y′ = √|y|, y(0) = 0 eindeutig lösbar?",
+     "Welcher Fixpunktsatz steckt im Beweis?",
+     "Existiert die Lösung von y′ = y², y(0) = 1 für alle t?",
+     "Was liefert der Satz von Peano?"
+    ],
+    "steps": [
+     "Prüfe Stetigkeit und Lipschitz-Bedingung von f.",
+     "Formuliere die äquivalente Integralgleichung.",
+     "Iteriere nach Picard oder wende den Satz an.",
+     "Achtung: bestimme gegebenenfalls das Existenzintervall."
+    ],
+    "answers": [
+     "lokale Lipschitz-Stetigkeit in y",
+     "Antwort: Nein.",
+     "der Banach’sche Fixpunktsatz",
+     "Nein, nur für t < 1",
+     "Existenz, aber nicht unbedingt Eindeutigkeit"
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-2-l30": {
+   "de": {
+    "title": "Elementare Lösungsmethoden",
+    "theory": "Trennung der Variablen: y′ = g(t)h(y) ⇒ ∫ dy/h(y) = ∫ g(t) dt. Lineare Gleichung y′ = a(t)y + b(t): Variation der Konstanten mit y = C(t)e^{A(t)}. Exakte Gleichungen und integrierende Faktoren behandeln weitere Typen.",
+    "sample": "Löse y′ = 2ty, y(0) = 3 (eigenes Beispiel).",
+    "worked": "Trennung: dy/y = 2t dt ⇒ ln|y| = t² + c ⇒ y = Ce^{t²}. Mit y(0) = 3: y = 3e^{t²}.",
+    "exercises": [
+     "Löse y′ = y + t mit Variation der Konstanten.",
+     "Löse die logistische Gleichung y′ = y(1 − y).",
+     "Prüfe, ob (2xy) dx + (x² + 1) dy = 0 exakt ist, und löse.",
+     "Löse y′ = −y/t für t > 0.",
+     "Löse y′ = (1 + y²) mit y(0) = 0."
+    ],
+    "test": [
+     "Wie löst man y′ = g(t)h(y)?",
+     "Wie lautet die Lösung im Beispiel?",
+     "Wie heißt die Methode für inhomogene lineare Gleichungen?",
+     "Was ist die Lösung von y′ = 1 + y², y(0) = 0?",
+     "Welche Gleichgewichte hat y′ = y(1 − y)?"
+    ],
+    "steps": [
+     "Bestimme den Typ der Differentialgleichung.",
+     "Wähle die passende Methode.",
+     "Integriere und löse nach y auf.",
+     "Achtung: setze den Anfangswert ein und prüfe durch Einsetzen."
+    ],
+    "answers": [
+     "durch Trennung der Variablen",
+     "y = 3e^{t²}",
+     "Variation der Konstanten",
+     "y = tan t",
+     "Antwort: 0 und 1."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-2-l31": {
+   "de": {
+    "title": "Lineare Systeme mit konstanten Koeffizienten",
+    "theory": "Das System y′ = Ay hat die Lösung y(t) = e^{tA}y₀. Ist A diagonalisierbar mit Eigenwerten λᵢ und Eigenvektoren vᵢ, so ist y = Σ cᵢ e^{λᵢt} vᵢ. Bei komplexen Eigenwerten entstehen Schwingungen, bei Jordan-Blöcken Terme t e^{λt}.",
+    "sample": "Löse y′ = ((0, 1), (−1, 0)) y (eigenes Beispiel).",
+    "worked": "Eigenwerte ±i. Reelle Lösungen: y(t) = c₁(cos t, −sin t) + c₂(sin t, cos t). Die Bahnen sind Kreise um 0 (Zentrum).",
+    "exercises": [
+     "Löse y′ = ((1, 2), (2, 1)) y.",
+     "Berechne e^{tA} für A = ((λ, 1), (0, λ)).",
+     "Schreibe y″ + 3y′ + 2y = 0 als System und löse.",
+     "Bestimme die allgemeine Lösung von y″ + 4y = 0.",
+     "Löse y″ − 2y′ + y = 0."
+    ],
+    "test": [
+     "Wie lautet die Lösung von y′ = Ay?",
+     "Welche Bahnen hat das Beispiel?",
+     "Welche Lösungen entstehen bei komplexen Eigenwerten?",
+     "Wann treten Terme t e^{λt} auf?",
+     "Welche charakteristische Gleichung hat y″ + 4y = 0?"
+    ],
+    "steps": [
+     "Bestimme Eigenwerte und Eigenvektoren von A.",
+     "Bilde die Fundamentallösungen e^{λt}v.",
+     "Bei komplexen Eigenwerten: Real- und Imaginärteil nehmen.",
+     "Achtung: passe die Konstanten an den Anfangswert an."
+    ],
+    "answers": [
+     "y(t) = e^{tA}y₀",
+     "Antwort: Kreise.",
+     "Schwingungen mit sin und cos",
+     "bei nicht diagonalisierbaren Jordan-Blöcken",
+     "λ² + 4 = 0"
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-2-l32": {
+   "de": {
+    "title": "Stabilität und Phasenporträts",
+    "theory": "Ein Gleichgewicht y* von y′ = f(y) ist asymptotisch stabil, wenn alle Eigenwerte der Jacobi-Matrix Df(y*) negativen Realteil haben (Linearisierung), instabil bei einem Eigenwert mit positivem Realteil. Phasenporträts zeigen Knoten, Sattel, Strudel und Zentren. Lyapunov-Funktionen beweisen Stabilität ohne Linearisierung.",
+    "sample": "Untersuche das Gleichgewicht (0, 0) von x′ = −x + y, y′ = −2y (eigenes Beispiel).",
+    "worked": "Jacobi = ((−1, 1), (0, −2)), Eigenwerte −1 und −2 < 0. Asymptotisch stabiler Knoten.",
+    "exercises": [
+     "Untersuche die Gleichgewichte des gedämpften Pendels x″ + x′ + sin x = 0.",
+     "Klassifiziere (0, 0) für x′ = y, y′ = x.",
+     "Bestimme die Gleichgewichte des Räuber-Beute-Modells von Lotka–Volterra.",
+     "Zeige mit V = x² + y², dass (0, 0) für x′ = −x³, y′ = −y stabil ist.",
+     "Zeichne das Phasenporträt von x′ = y, y′ = −x − y."
+    ],
+    "test": [
+     "Wann ist ein Gleichgewicht asymptotisch stabil (linearisiert)?",
+     "Was für ein Gleichgewicht liegt im Beispiel vor?",
+     "Welcher Typ hat Eigenwerte mit verschiedenen Vorzeichen?",
+     "Wozu dienen Lyapunov-Funktionen?",
+     "Welcher Typ hat rein imaginäre Eigenwerte im linearen Fall?"
+    ],
+    "steps": [
+     "Bestimme die Gleichgewichte aus f(y*) = 0.",
+     "Berechne die Jacobi-Matrix in jedem Gleichgewicht.",
+     "Bestimme die Eigenwerte und klassifiziere.",
+     "Achtung: skizziere das Phasenporträt."
+    ],
+    "answers": [
+     "wenn alle Eigenwerte negativen Realteil haben",
+     "ein stabiler Knoten",
+     "ein Sattel",
+     "zum Stabilitätsnachweis ohne Linearisierung",
+     "ein Zentrum"
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-2-l33": {
+   "de": {
+    "title": "Randwertprobleme und Eigenwertaufgaben",
+    "theory": "Bei Randwertproblemen sind Bedingungen an zwei Stellen gegeben, z. B. y″ + λy = 0, y(0) = y(π) = 0. Lösungen ≠ 0 existieren nur für bestimmte λ (Eigenwerte): λₙ = n² mit yₙ = sin(nx). Solche Sturm-Liouville-Probleme führen auf Fourier-Reihen.",
+    "sample": "Bestimme Eigenwerte und Eigenfunktionen von y″ + λy = 0, y(0) = 0, y(π) = 0 (eigenes Beispiel).",
+    "worked": "Für λ ≤ 0 nur y = 0. Für λ = μ² > 0: y = A cos μx + B sin μx; y(0) = 0 ⇒ A = 0; sin μπ = 0 ⇒ μ = n. Eigenwerte n², Eigenfunktionen sin(nx).",
+    "exercises": [
+     "Löse y″ + λy = 0 mit y′(0) = y′(π) = 0.",
+     "Zeige: Die Eigenfunktionen sin(nx) sind bezüglich ∫₀^π f g dx orthogonal.",
+     "Entwickle f(x) = x auf (0, π) in eine Sinusreihe.",
+     "Hat y″ + y = 0, y(0) = 0, y(π) = 1 eine Lösung?",
+     "Erkläre, wie die Wärmeleitungsgleichung auf dieses Eigenwertproblem führt."
+    ],
+    "test": [
+     "Welche Eigenwerte hat das Beispiel?",
+     "Wie lauten die Eigenfunktionen im Beispiel?",
+     "Gibt es für λ < 0 nichttriviale Lösungen im Beispiel?",
+     "Sind sin(x) und sin(2x) auf [0, π] orthogonal?",
+     "Worauf führen Sturm-Liouville-Probleme?"
+    ],
+    "steps": [
+     "Unterscheide die Fälle λ < 0, λ = 0, λ > 0.",
+     "Löse die Gleichung allgemein in jedem Fall.",
+     "Setze die Randbedingungen ein.",
+     "Achtung: bestimme die erlaubten λ und Eigenfunktionen."
+    ],
+    "answers": [
+     "λₙ = n², n ≥ 1",
+     "Antwort: sin(nx).",
+     "Antwort: Nein.",
+     "Antwort: Ja.",
+     "auf Fourier-Reihen bzw. Eigenfunktionsentwicklungen"
+    ]
+   }
+  }
+ }
+}

@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import frontend from './index.js';
 const html=await(await frontend.fetch(new Request('https://science-viewport-regression.test/'))).text();
 const code=html.match(/<script>([\s\S]*?)<\/script>/)?.[1]||'';
-const css=html.match(/\/\* Science viewport recovery v2:[\s\S]*?<\/style>/)?.[0]||'';
+const css=html.match(/main\.page:has\(#view-module\.learning-science\.active\)\{box-sizing:border-box!important[\s\S]*?<\/style>/)?.[0]||'';
 assert.ok(code.includes('function scienceFitViewport()'));
 const fn=code.slice(code.indexOf('function scienceFitViewport()'),code.indexOf("window.addEventListener('resize',scienceFitViewport"));
 assert.match(fn,/page\.getBoundingClientRect\(\)\.top/,'subtract the actual page top once');

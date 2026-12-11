@@ -141,7 +141,8 @@ const html=await(await app.fetch(new Request('https://europe-batch.test/'))).tex
 const inline=html.match(/<script[^>]*>([\s\S]*?)<\/script>/)?.[1];
 assert.ok(inline);
 new vm.Script(inline);
-assert.ok(inline.includes('o.native&&state.language===o.nativeLang'),
+assert.ok(inline.includes('o.native&&state.language===o.nativeLang')||
+ inline.includes('state.language===o.nativeLang&&o.native?o.native:eduUiLabel(o.ro,o.en)'),
  'National grade picker should use language-matched local year names');
 assert.ok(inline.includes('const MATH_BULK_FIRST_LESSONS=Object.create(null)'), 'Starter bank must not be embedded');
 const bank=Object.assign({},...readdirSync(new URL('./public/education/math/supplements/',import.meta.url)).filter(name=>name.endsWith('.json')).map(name=>JSON.parse(readFileSync(new URL('./public/education/math/supplements/'+name,import.meta.url),'utf8')).banks.bulk));

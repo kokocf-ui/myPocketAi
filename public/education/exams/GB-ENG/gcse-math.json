@@ -165,7 +165,15 @@
      "aᵐ × aⁿ = aᵐ⁺ⁿ",
      "a^(m/n) = (ⁿ√a)ᵐ"
     ],
-    "example": "27^(2/3) = 3² = 9."
+    "example": "27^(2/3) = 3² = 9.",
+    "advanced": {
+     "points": [
+      "Index laws: aᵐ × aⁿ = aᵐ⁺ⁿ, aᵐ ÷ aⁿ = aᵐ⁻ⁿ, (aᵐ)ⁿ = aᵐⁿ, a⁰ = 1, a⁻ⁿ = 1/aⁿ; fractional indices give roots (a^(1/2) = √a).",
+      "Standard form A × 10ⁿ with 1 ≤ A < 10: multiplication multiplies the coefficients and adds the powers; calculators display in standard form via the EXP button.",
+      "Bounds: a measurement rounded to the nearest metre has bounds ±0.5 m; upper and lower bounds drive maximum/minimum answers (e.g. max speed = max distance ÷ min time)."
+     ],
+     "example": "Maximum area of a field measured as 50 m by 30 m to the nearest metre: upper bounds 50.5 × 30.5 = 1,540.25 m² — dividing upper by lower bounds (and vice versa) gives the safe interval."
+    }
    }
   },
   {
@@ -183,7 +191,15 @@
      "x = (−b ± √(b² − 4ac)) / 2a",
      "(x + a)² + b"
     ],
-    "example": "x² + 6x + 2 = (x + 3)² − 7."
+    "example": "x² + 6x + 2 = (x + 3)² − 7.",
+    "advanced": {
+     "points": [
+      "Quadratics: factorise (x² + 5x + 6 = (x+2)(x+3)), complete the square ((x+p)² + q), or use the formula x = (−b ± √(b²−4ac))/(2a); the discriminant tells the root count.",
+      "Simultaneous equations: elimination or substitution; inequalities reverse when multiplying/dividing by a negative — the classic slip.",
+      "Straight lines: y = mx + c (m = gradient = change in y ÷ change in x); parallel lines share m, perpendicular lines have m₁m₂ = −1."
+     ],
+     "example": "Solving x² − 4x − 5 = 0: (x−5)(x+1) = 0 gives x = 5 or x = −1; completing the square yields (x−2)² − 9, so vertex (2, −9) — same curve, three views."
+    }
    }
   },
   {
@@ -201,7 +217,15 @@
      "speed = distance ÷ time",
      "A = P(1 + r/100)ⁿ"
     ],
-    "example": "£2 000 at 3% for 2 years → £2 121.80."
+    "example": "£2 000 at 3% for 2 years → £2 121.80.",
+    "advanced": {
+     "points": [
+      "Ratio and proportion: divide a total in a ratio (parts sum to the total ÷ sum of parts); direct proportion y = kx, inverse proportion y = k/x.",
+      "Rates: speed = distance ÷ time, density = mass ÷ volume, pressure = force ÷ area — units must be consistent before calculating.",
+      "Percentage change: multiplier method (× 1.15 for +15%, × 0.85 for −15%); repeated changes multiply (compound interest = P(1 + r)ⁿ)."
+     ],
+     "example": "£2,000 at 3% compound interest for 4 years: 2,000 × 1.03⁴ ≈ £2,251.02 — the multiplier method avoids four separate percentage steps."
+    }
    }
   },
   {
@@ -220,7 +244,15 @@
      "½ab sin C",
      "V = ⅓πr²h"
     ],
-    "example": "Angle at the centre = 2 × angle at the circumference."
+    "example": "Angle at the centre = 2 × angle at the circumference.",
+    "advanced": {
+     "points": [
+      "Circle theorems: angle at centre = 2× angle at circumference; angles in the same segment equal; angle in semicircle = 90°; tangent ⟂ radius; cyclic quadrilateral opposite angles sum to 180°.",
+      "Similarity and congruence: similarity scales lengths (×k) and areas (×k²); congruence criteria SSS, SAS, ASA, RHS.",
+      "Vectors: adding arrows tip-to-tail, column vectors, and proving lines are parallel/collinear via scalar multiples."
+     ],
+     "example": "Proving three points are collinear with vectors: if AB = k·BC for some scalar k (e.g. (2,4) = 2(1,2)), the segments are parallel and share point B — hence one straight line."
+    }
    }
   },
   {
@@ -237,7 +269,15 @@
     "formulas": [
      "mean = Σfx ÷ Σf"
     ],
-    "example": "5 red, 3 blue, two without replacement: P(same) = 13/28."
+    "example": "5 red, 3 blue, two without replacement: P(same) = 13/28.",
+    "advanced": {
+     "points": [
+      "Averages: mean (all data ÷ count), median (middle value), mode (most frequent); range = max − min; grouped data uses midpoints and assumes uniform distribution.",
+      "Graphs: cumulative frequency (median at 50%, IQR = upper − lower quartile), histograms (frequency density = frequency ÷ class width), scatter (correlation, line of best fit).",
+      "Probability: P(A) + P(not A) = 1; independent events multiply; mutually exclusive events add; tree diagrams organise combined outcomes."
+     ],
+     "example": "On a tree diagram for two biased coins (P(H) = 0.3 each): P(two heads) = 0.09, P(exactly one head) = 0.3×0.7 + 0.7×0.3 = 0.42 — multiplying along branches, then adding across them."
+    }
    }
   },
   {
@@ -251,7 +291,15 @@
      "Check that your answer is sensible and has units."
     ],
     "formulas": [],
-    "example": "The grade shown is an estimate from an orientative table — real grade boundaries change every year."
+    "example": "The grade shown is an estimate from an orientative table — real grade boundaries change every year.",
+    "advanced": {
+     "points": [
+      "Paper strategy: Paper 1 non-calculator — practise written methods (long multiplication, fraction arithmetic); Papers 2/3 calculator — method marks matter more than arithmetic.",
+      "Method marks: show every step („formula → substitution → answer\"); correct answers with no working earn only the result mark.",
+      "Student errors to avoid: ratio shared in wrong order (A:B not B:A), perimeter vs area confusion, calculator in the wrong mode (degrees vs radians — though GCSE stays in degrees)."
+     ],
+     "example": "Timed set: 20 mixed questions in 30 minutes, marked by command word — „calculate\" needs working, „write down\" is one line; training the verb reduces wasted time."
+    }
    }
   }
  ],
@@ -2366,5 +2414,5 @@
    "numberFormat": "en"
   }
  ],
- "version": "db1ee8a78848ca86e43f5680dbfa07dd74781be9db8e3d364e7ad3e3b07619ba"
+ "version": "658ec90a1f9054f620553cb4e1b626421dea36b870506dbd52306da83654b0f1"
 }

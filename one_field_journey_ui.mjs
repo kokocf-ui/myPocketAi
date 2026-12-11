@@ -299,6 +299,7 @@ function showOneFieldJourney(choice){
   for(let element=host;element&&element.id!=='moduleQuickLayer';element=element.parentElement)element.scrollTop=0;
  };
  const runMode=async(mode)=>{
+  if(mode!=='drive')return;
   if(state.busy||state.moduleSearchBusy||!selected)return;
   const point={latitude:selected.latitude,longitude:selected.longitude,label:selected.label,
    country_code:selected.country_code||'',city:String(selected.city||'')};
@@ -394,7 +395,7 @@ function showOneFieldJourney(choice){
   const tip=state.language==='ro'?' Pentru altă plecare, atinge adresa și scrie „de la A la B”.':
    ' To change it, tap the destination and enter “from A to B”.';
   departure.textContent=text.from+': '+(origin?.label||text.fromGPS)+(origin?'':'.'+tip);
-  confirmed.append(departure,makeModeCard('transit',text.transit,mixedArt),
+  confirmed.append(departure,
    makeModeCard('drive',text.drive,carArt));
   root.replaceChildren(input,clearBtn,confirmed);
   resetJourneyScroll();

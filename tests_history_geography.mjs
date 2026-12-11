@@ -10,6 +10,8 @@ assert.deepEqual(HG_SUBJECTS.map(x=>x.id),['history','geography']);
 assert.deepEqual(HG_LEVELS.map(x=>x.id),['beginner','lower','medium','advanced']);
 assert.deepEqual(HG_SCOPES.map(x=>x.id),['world','national','regional']);
 for(const id of ['RO','GB-ENG','GB-SCT','GB-WLS','GB-NIR','OTHER']) assert.ok(HG_COUNTRIES.some(c=>c.id===id),id);
+assert.equal(HG_COUNTRIES.find(c=>c.id==='DE')?.source,'https://kultus.hessen.de/unterricht/kerncurricula-und-lehrplaene',
+ 'Germany is represented by the documented Hessen profile, not a generic KMK link');
 for(const subject of HG_SUBJECTS){
  const topics=subject.id==='history'?HG_HISTORY_TOPICS:HG_GEOGRAPHY_TOPICS;
  assert.ok(topics.length>=10,'full chapter navigation for '+subject.id);
@@ -37,7 +39,7 @@ for(const token of [
  'const HG_SUBJECT_DATA=','const HG_COUNTRY_DATA=','function hgOpen(stage)',
  'function hgLesson(panel)','function hgHistoricalMap(panel,topic)',
  'function hgGeographyMap(panel,topic)','function hgGenerate(extra,output)',
- "hgOpen('subjects');return;"
+ "hgOpen('subjects'),()=>notify("
 ]) assert.ok(script.includes(token),token);
 assert.ok(script.includes("const HG_COUNTRY_PICKER_DATA="));
 assert.ok(script.includes("className='hg-country-matches'"));

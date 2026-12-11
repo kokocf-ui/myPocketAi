@@ -6,6 +6,9 @@ compatibility_date = "2026-10-28"
 # Supplement sparse food results worldwide without a paid Places API.
 # Uses bounded, area-cached public OSM queries. Disable for large-scale traffic.
 [vars]
+# Bounded reads of public agency facts reviewed 2026-12-10; not a licensed
+# feed or blanket scraping permission. robots remains mandatory per request.
+PROPERTY_APPROVED_HOSTS = "colubrid.co.uk,www.colubrid.co.uk"
 # Owner-approved transit fixes only. HERE stays OFF; no provider requests authorized here.
 HERE_TRANSIT_ENABLED = "false"
 # Owner approved commercial terms and FI/EE activation on 2026-11-26. Key stays a Worker Secret.
@@ -25,6 +28,8 @@ SERPAPI_FLIGHTS_TERMS_REVIEWED = "true"
 # urban gaps when the Oracle feed is unavailable (HTTP 503 feed_not_loaded).
 RO_OSM_URBAN_FALLBACK = "true"
 
+# Keep the existing Cloudflare Free plan: no custom [limits] (API 100328).
+# Optional mixed-search fan-out is bounded in backend.js instead.
 [ai]
 binding = "AI"
 

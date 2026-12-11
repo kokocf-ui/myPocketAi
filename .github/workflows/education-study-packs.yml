@@ -41,7 +41,8 @@ permissions:
   contents: read
 jobs:
   mobile-safety:
-    runs-on: ubuntu-latest
+    # Keep Playwright 1.56 on its supported Ubuntu image for browser installation.
+    runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4

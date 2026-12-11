@@ -20,4 +20,24 @@ assert.equal(wideTable.children[0].children[0].children.length,11);
 assert.equal(wideTable.children[1].children[0].children.length,11);
 assert.match(html,/assistant-table-scroller/);assert.match(html,/assistant-list-table thead\{display:table-header-group!important/);
 const safe=create('div');render(safe,'<img src=x onerror=alert(1)>');assert.equal(safe.children[0].tag,'#text');
-console.log('PASS actual generated frontend: safe table, links and accompanying explanation');
+// Bold renders as <strong>, markdown links become anchors and no stray asterisk
+// ever reaches the screen (device capture 2026-12-10: "**3 dormitoare...**" shown raw).
+const rich=create('div');
+render(rich,'**3 dormitoare, RM20 17**: casă cu [Rightmove](https://x.test/listing/1) și rest *decorativ*.');
+const texts=[],strongs=[],anchors=[];
+const walk=node=>{if(node.tag==='#text')texts.push(node.text);if(node.tag==='strong')strongs.push(node.text);if(node.tag==='a')anchors.push(node.href);(node.children||[]).forEach(walk)};
+walk(rich);
+assert.ok(strongs.includes('3 dormitoare, RM20 17'),'**bold** renders as strong with its text');
+assert.ok(anchors.includes('https://x.test/listing/1'),'markdown link renders as a real anchor');
+assert.ok(texts.every(t=>!t.includes('*')),'no asterisk survives in any rendered text node');
+// Preview sanitizer: markdown collapses to clean prose (no *, no |, links keep their label).
+const pStart=html.indexOf('function plainAnswerMarkdown(text){');
+const pEnd=html.indexOf('function prepareAnswerReader(content,bubble,text,autoOpen,fileRequest){');
+assert.ok(pStart>0&&pEnd>pStart,'preview sanitizer exists in the generated page');
+const plain=vm.runInNewContext(html.slice(pStart,pEnd)+';plainAnswerMarkdown',{document,console});
+const preview=plain('**3 dormitoare, RM20 17**: vezi [Rightmove](https://x.test/listing/1)\n## Titlu\n| Proprietate | Preț |\n| --- | --- |\n| 3 camere | £1,750 |');
+assert.ok(!preview.includes('*'),'preview never shows asterisks');
+assert.ok(!preview.includes('|'),'preview never shows raw table pipes');
+assert.ok(preview.includes('3 dormitoare, RM20 17')&&preview.includes('Rightmove'),'preview keeps the content and link labels');
+assert.ok(preview.includes('3 camere · £1,750'),'preview table rows become readable inline cells');
+console.log('PASS actual generated frontend: safe table, links, bold without asterisks, clean preview');

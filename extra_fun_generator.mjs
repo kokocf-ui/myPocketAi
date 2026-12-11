@@ -1,4 +1,12 @@
+import {FUN_CROSSING_WORDS} from './extra_fun_crossword_words.mjs';
+import {FUN_MAGAZINE_LAYOUTS} from './extra_fun_crossword_magazine.mjs';
+import {FUN_ENGLISH_WORDS} from './extra_fun_crossword_en.mjs';
 export const FUN_GENERATOR_SCRIPT=String.raw`// Generative offline entertainment. Every "new puzzle" is composed afresh from definitions.
+const FUN_CROSSING_WORDS=${JSON.stringify(FUN_CROSSING_WORDS)};
+const FUN_MAGAZINE_LAYOUTS=${JSON.stringify(FUN_MAGAZINE_LAYOUTS)};
+const FUN_ENGLISH_WORDS=${JSON.stringify(FUN_ENGLISH_WORDS)};
+function funCrosswordLanguage(language){return String(language||'ro').toLowerCase().split(/[-_]/)[0]}
+function funCrosswordSupported(language){return Object.hasOwn(FUN_MAGAZINE_LAYOUTS,funCrosswordLanguage(language))}
 const FUN_WORDS=[
 ['APA','Lichid fără culoare, necesar vieții'],['AER','Amestecul de gaze pe care îl respirăm'],['SOARE','Steaua Sistemului Solar'],['LUNA','Satelitul natural al Pământului'],['CER','Bolta pe care vedem norii'],['NOR','Masă de picături suspendate'],['PLOAIE','Apă care cade din nori'],['FULG','Cristal mic de zăpadă'],['VANT','Aer pus în mișcare'],['NINSOARE','Cădere de fulgi din nori'],['IARNA','Anotimpul zăpezii'],['VARA','Anotimpul cel mai cald'],['TOAMNA','Anotimpul recoltei'],['MARTIE','Prima lună de primăvară'],['APRILIE','Luna care urmează după martie'],['MAI','Luna dintre aprilie și iunie'],['IUNIE','Prima lună de vară'],['IULIE','Luna dintre iunie și august'],['AUGUST','Ultima lună de vară'],['OCTOMBRIE','Luna dintre septembrie și noiembrie'],
 ['CARTE','Volum cu pagini pentru lectură'],['PAGINA','O față a unei file'],['STILOU','Instrument de scris cu cerneală'],['CREION','Instrument de scris cu mină'],['CAIET','File legate pentru notițe'],['PENAR','Etui pentru instrumente de scris'],['RIGLA','Instrument pentru trasarea liniilor drepte'],['HARTA','Reprezentare a unui teritoriu'],['CLASA','Grupă de elevi care învață împreună'],['SCOALA','Instituție pentru învățământ'],['LECTIE','Unitate de învățare'],['PROFESOR','Persoană care predă la școală'],['ELEV','Copil ori tânăr care frecventează școala'],['LITERA','Semn folosit pentru a scrie un sunet'],['CIFRA','Semn pentru scrierea numerelor'],['NUMAR','Expresie a unei cantități'],['CERC','Figură rotundă delimitată de o circumferință'],['PATRAT','Figură cu patru laturi egale și unghiuri drepte'],['UNGHI','Deschidere formată de două semidrepte'],
@@ -17,7 +25,8 @@ function funTransposePuzzle(p){
  const h=p.height,w=p.width,grid=Array.from({length:p.grid.length},()=>({letter:'',hint:null}));
  for(let r=0;r<h;r++)for(let c=0;c<w;c++){
   const x=p.grid[r*w+c],y={...x};
-  if(x.hint)y.hint={...x.hint,dir:x.hint.dir==='across'?'down':'across'};
+  if(x.hints){y.hints=x.hints.map(h=>({...h,dir:h.dir==='across'?'down':'across',row:h.col,col:h.row}));y.hint=y.hints[0];}
+  else if(x.hint)y.hint={...x.hint,dir:x.hint.dir==='across'?'down':'across'};
   delete y.barBottom;delete y.barRight;
   if(x.barBottom)y.barRight=true;
   if(x.barRight)y.barBottom=true;
@@ -73,9 +82,10 @@ function funWordsByLength(){
  for(const w of FUN_WORDS)(FUN_WORDS_BY_LENGTH[w[0].length]||=[]).push(w);
  return FUN_WORDS_BY_LENGTH;
 }
-function funLatticeLayout(R,W,target,rng){
+function funLatticeLayout(R,W,target,rng,loose){
  const vert=[],passes=new Set(),nv=target-R*2,chosen=[];
  for(const c of funShuffle(Array.from({length:W-1},(_,i)=>i+1),rng))if(!chosen.some(x=>Math.abs(x-c)<2))chosen.push(c);
+ const minV=loose?(R===5?4:6):nv;
  for(const c of chosen.slice(0,2+Math.floor(rng()*3))){
   let s=Math.floor(rng()*2);
   while(s<R-1&&vert.length<nv){
@@ -85,7 +95,7 @@ function funLatticeLayout(R,W,target,rng){
    s=e+1+(rng()<.4?1:0);
   }
  }
- if(vert.length!==nv)return null;
+ if(vert.length<minV)return null;
  const across=[];
  for(let k=0;k<R;k++){
   const row=2*k+1,free=[];
@@ -121,13 +131,107 @@ function funLatticeFill(layout,rng){
  }
  return rec()?words:null;
 }
-function funGeneratePuzzle(mode='rebus',seed=funPuzzleSeed(),difficulty='dificil'){
+// Literal adjacency is the crossword contract: bars never stop a word.
+// Every 2+ run has a definition, and almost all letters belong to BOTH axes.
+let FUN_ARROW_DICTIONARY=null,FUN_ARROW_INDEX=null;
+function funArrowWords(language='ro'){
+ const lang=funCrosswordLanguage(language);
+ if(!funCrosswordSupported(lang))throw Error('CROSSWORD_LANGUAGE_UNAVAILABLE');
+ if(lang==='en')return FUN_ENGLISH_WORDS;
+ if(!FUN_ARROW_DICTIONARY){
+  const words=new Map(FUN_WORDS.map(w=>[w[0],w]));
+  for(const w of FUN_CROSSING_WORDS)if(!words.has(w[0]))words.set(w[0],w);
+  FUN_ARROW_DICTIONARY=[...words.values()];
+ }
+ return FUN_ARROW_DICTIONARY;
+}
+function funArrowSlots(template){
+ const {width:W,height:H,mask}=template,slots=[];
+ for(const dir of ['across','down'])for(let r=1;r<H;r++)for(let c=1;c<W;c++){
+  const dr=dir==='down'?1:0,dc=1-dr;
+  if(mask[r*W+c]!=='1'||mask[(r-dr)*W+c-dc]==='1')continue;
+  const cells=[];
+  for(let rr=r,cc=c;rr<H&&cc<W&&mask[rr*W+cc]==='1';rr+=dr,cc+=dc)cells.push(rr*W+cc);
+  if(cells.length>1)slots.push({row:r,col:c,dir,cells,len:cells.length,hintRow:r-dr,hintCol:c-dc});
+ }
+ if(template.hints){if(template.hints.length!==slots.length)throw Error('Invalid crossword clue mapping');slots.forEach((s,i)=>{s.hintRow=Math.floor(template.hints[i]/W);s.hintCol=template.hints[i]%W})}
+ return slots;
+}
+function funArrowFill(slots,rng,language='ro'){
+ const lang=funCrosswordLanguage(language);
+ if(!FUN_ARROW_INDEX)FUN_ARROW_INDEX={};
+ if(!FUN_ARROW_INDEX[lang]){
+  const by={},at={};
+  for(const w of funArrowWords(lang)){
+   (by[w[0].length]||=[]).push(w);
+   for(let i=0;i<w[0].length;i++)(at[w[0].length+','+i+','+w[0][i]]||=[]).push(w);
+  }
+  FUN_ARROW_INDEX[lang]={by,at};
+ }
+ const {by,at}=FUN_ARROW_INDEX[lang],grid=[],answers=[],used=new Set();let budget=350;
+ function fits(s){
+  let pool=by[s.len]||[];
+  for(let i=0;i<s.cells.length;i++)if(grid[s.cells[i]]){
+   const list=at[s.len+','+i+','+grid[s.cells[i]]]||[];
+   if(list.length<pool.length)pool=list;
+  }
+  return pool.filter(w=>!used.has(w[0])&&s.cells.every((k,i)=>!grid[k]||grid[k]===w[0][i]));
+ }
+ function rec(){
+  if(--budget<0)return false;
+  let best=-1,list=null;
+  for(let i=0;i<slots.length;i++)if(!answers[i]){
+   const f=fits(slots[i]);if(!f.length)return false;
+   if(!list||f.length<list.length){best=i;list=f;if(f.length===1)break;}
+  }
+  if(best<0)return true;
+  const slot=slots[best];
+  for(const word of funShuffle(list,rng)){
+   const prev=slot.cells.map(k=>grid[k]);
+   slot.cells.forEach((k,i)=>grid[k]=word[0][i]);used.add(word[0]);answers[best]=word;
+   if(rec())return true;
+   slot.cells.forEach((k,i)=>grid[k]=prev[i]);used.delete(word[0]);answers[best]=null;
+  }
+  return false;
+ }
+ return rec()?answers:null;
+}
+function funGenerateDenseArrow(seed,language='ro'){
+ const lang=funCrosswordLanguage(language);if(!funCrosswordSupported(lang))throw Error('CROSSWORD_LANGUAGE_UNAVAILABLE');
+ const layouts=FUN_MAGAZINE_LAYOUTS[lang],rng=funRng(seed>>>0),template=layouts[Math.floor(rng()*layouts.length)];
+ const {width:W,height:H}=template,slots=funArrowSlots(template);
+ const dictionary=new Map(funArrowWords(lang).map(w=>[w[0],w]));
+ // A bounded search varies answers. An independently validated full fill is
+ // retained for every geometry: failure NEVER becomes random padding letters.
+ const words=funArrowFill(slots,rng,lang)||template.words.map(w=>dictionary.get(w));
+ const grid=Array.from({length:H*W},()=>({letter:'',hint:null}));
+ grid[0].legend=true;
+ const entries=slots.map((s,i)=>{
+  const word=words[i];if(!word)throw Error('Missing crossword definition');
+  const clue=lang==='ro'?(FUN_HARD_CLUES[word[0]]||word[1]):word[1];
+  s.cells.forEach((k,j)=>{if(grid[k].letter&&grid[k].letter!==word[0][j])throw Error('Crossword crossing mismatch');grid[k].letter=word[0][j]});
+  const hint={clue,dir:s.dir,entryId:i+1,row:s.row,col:s.col},cell=grid[s.hintRow*W+s.hintCol];
+  (cell.hints||=[]).push(hint);cell.hint=cell.hints[0];
+  return {word:word[0],clue,row:s.row,col:s.col,dir:s.dir,hintRow:s.hintRow,hintCol:s.hintCol,number:i+1,entryId:i+1};
+ });
+ if(grid.some(c=>!c.letter&&!c.hint&&!c.legend||c.letter&&c.hint))throw Error('Invalid crossword cell');
+ const board={mode:'integrame',language:lang,seed,width:W,height:H,grid,entries,
+  density:grid.filter(c=>c.letter||c.hint).length/grid.length,style:'magazine',
+  layout:{mask:template.mask}};
+ const key=e=>[e.row,e.col,e.dir,e.word].join(':');
+ const expected=new Set(entries.map(key)),runs=funPuzzleRuns(board);
+ if(runs.length!==entries.length||runs.some(e=>!expected.has(key(e))))throw Error('Undefined adjacent crossword run');
+ return funModulo(seed,2)?funTransposePuzzle(board):board;
+}
+function funGeneratePuzzle(mode='rebus',seed=funPuzzleSeed(),difficulty='dificil',language='ro'){
+ if(mode==='integrame')return funGenerateDenseArrow(seed,language);
  const arrow=mode==='integrame',medium=difficulty==='mediu',rng=funRng(seed>>>0);
- const R=medium?5:6,target=medium?16:20,W=10;
+ const R=medium?5:6;let W=10;
+ const target=arrow?(medium?14+Math.floor(rng()*7):18+Math.floor(rng()*7)):(medium?16:20);
  // Several valid fills are built; the densest (fewest dark squares) is kept.
  let best=null;
  for(let attempt=0,found=0;attempt<900&&found<5;attempt++){
-  const layout=funLatticeLayout(R,W,target,rng);
+  const layout=funLatticeLayout(R,W,target,rng,arrow);
   const words=layout&&funLatticeFill(layout,rng);
   if(!words)continue;found++;
   const letters=new Set(layout.slots.flatMap(s=>s.cells)).size;
@@ -135,8 +239,8 @@ function funGeneratePuzzle(mode='rebus',seed=funPuzzleSeed(),difficulty='dificil
  }
  if(!best)throw Error('Crossword generation failed');
  const clueOf=w=>(!medium&&FUN_HARD_CLUES[w[0]])||w[1];
- const {layout,words}=best,H=layout.H,grid=Array.from({length:H*W},()=>({letter:'',hint:null}));
- const entries=layout.slots.map((s,i)=>{
+ const {layout,words}=best;let H=layout.H,grid=Array.from({length:H*W},()=>({letter:'',hint:null}));
+ let entries=layout.slots.map((s,i)=>{
   const w=words[i],ent={word:w[0],clue:clueOf(w),row:s.row,col:s.col,dir:s.dir,number:0};
   s.cells.forEach((k,j)=>grid[k].letter=w[0][j]);
   const hr=s.dir==='down'?s.row-1:s.row,hc=s.dir==='down'?s.col:s.col-1;
@@ -144,6 +248,12 @@ function funGeneratePuzzle(mode='rebus',seed=funPuzzleSeed(),difficulty='dificil
   return ent;
  });
  for(const cell of grid)if(!cell.letter&&!cell.hint)cell.block=true;
+ {let rmin=grid.length,w=W,rmax=-1,cmin=w,cmax=-1;
+  grid.forEach((cell,idx)=>{if(cell.letter||cell.hint){const rr=Math.floor(idx/w),cc=idx%w;if(rr<rmin)rmin=rr;if(rr>rmax)rmax=rr;if(cc<cmin)cmin=cc;if(cc>cmax)cmax=cc;}});
+  if(rmax>=0){const nW=cmax-cmin+1,nH=rmax-rmin+1,ng=Array.from({length:nW*nH},()=>({letter:'',hint:null,block:false}));
+   for(let r=rmin;r<=rmax;r++)for(let c=cmin;c<=cmax;c++){const s=grid[r*w+c],d=ng[(r-rmin)*nW+(c-cmin)];d.letter=s.letter;d.hint=s.hint;if(!d.letter&&!d.hint)d.block=true;}
+   grid=ng;const nEntries=entries.map(e=>({...e,row:e.row-rmin,col:e.col-cmin,hintRow:e.hintRow!=null?e.hintRow-rmin:e.hintRow,hintCol:e.hintCol!=null?e.hintCol-cmin:e.hintCol}));
+   entries=nEntries;W=nW;H=nH;}}
  const numbered=new Map();
  entries.slice().sort((x,y)=>x.row-y.row||x.col-y.col||(x.dir==='across'?-1:1)).forEach(e=>{
   const k=e.row+','+e.col;
@@ -167,7 +277,8 @@ function funPuzzleRuns(p){
  }
  return runs;
 }
-function funDailyMaximEntry(dateKey){return FUN_QUOTES[funModulo(funDayNumber(dateKey),FUN_QUOTES.length)]}
+const FUN_QUOTES_DAILY=funShuffle(FUN_QUOTES.slice(),funRng(20261206));
+function funDailyMaximEntry(dateKey){return FUN_QUOTES_DAILY[funModulo(funDayNumber(dateKey),FUN_QUOTES_DAILY.length)]}
 function funDailyMaxim(dateKey){return funDailyMaximEntry(dateKey).text}
 function funQuoteEntry(text){return FUN_QUOTES.find(q=>q.text===text)||null}
 function funDailyJoke(dateKey){

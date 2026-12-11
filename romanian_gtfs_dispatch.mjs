@@ -1,3 +1,4 @@
+import {selectRomanianUrbanAlternatives} from './ro_urban_alternatives.mjs';
 // Countrywide *dispatch*, not countrywide timetable coverage. Never stitch
 // feeds by matching stop names or IDs: connections remain within one feed.
 import {recognizedGtfsRegion,pointDistanceMeters} from './regional_gtfs_registry.mjs';
@@ -50,12 +51,7 @@ export function createRomanianGtfsDispatcher(feeds={}){
   const limit=Math.max(1,Math.min(6,Math.floor(Number(body.maxResults))||4));
   journeys.sort((a,b)=>Date.parse(a.arrivalDateTime)-Date.parse(b.arrivalDateTime));
   if(journeys.length){
-   const chosen=journeys.slice(0,limit),busOnly=j=>j.legs?.length&&j.legs.every(l=>['bus','coach','trolleybus'].includes(l.mode));
-   const bus=journeys.find(busOnly);
-   if(limit>1&&bus&&!chosen.some(busOnly)){
-    if(chosen.length>=limit)chosen.pop();chosen.push(bus);
-    chosen.sort((a,b)=>Date.parse(a.arrivalDateTime)-Date.parse(b.arrivalDateTime));
-   }
+   const chosen=selectRomanianUrbanAlternatives(journeys,limit);
    return {status:'success',journeys:chosen,selected_regions:selected.map(([id])=>id),coverage_verified:false};
   }
   if(lines.length)return {status:'route_only',journeys:lines.slice(0,limit),schedule_status:'unavailable',service_today_verified:false,coverage_verified:false};

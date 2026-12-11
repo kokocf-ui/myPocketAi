@@ -1,7 +1,202 @@
 {
  "schema": "mypocket-literature-authored-catalog/v1",
- "version": "6e69ebe7381712bf2bc8950e192df0d54545e7b3c25e184ada3665bcf0b4dbee",
+ "version": "899a3dfb378e33f8b765d596af0aca4008b15435f13431774888ce0e7daba8b3",
  "years": [
+  {
+   "country": "AT",
+   "stage": "advanced",
+   "grade": "uni-ba-1",
+   "languages": [
+    {
+     "lang": "de",
+     "name": "Deutsch",
+     "file": "de-uni-ba-1",
+     "version": "3e0bb066ba02c710ffa3ac389a95a44adfe12cf513938571b79b6f03c9aefd9b"
+    }
+   ]
+  },
+  {
+   "country": "AT",
+   "stage": "advanced",
+   "grade": "uni-ba-2",
+   "languages": [
+    {
+     "lang": "de",
+     "name": "Deutsch",
+     "file": "de-uni-ba-2",
+     "version": "7bb0122973553f62f48760d659c23c902e7a1533e196ea26796a6399c6196354"
+    }
+   ]
+  },
+  {
+   "country": "AT",
+   "stage": "advanced",
+   "grade": "uni-ba-3",
+   "languages": [
+    {
+     "lang": "de",
+     "name": "Deutsch",
+     "file": "de-uni-ba-3",
+     "version": "a1696f8068b18ebc3dfaaeebb05838b8b81fc981421ef29ea9a450613c82464d"
+    }
+   ]
+  },
+  {
+   "country": "AT",
+   "stage": "beginner",
+   "grade": "1",
+   "languages": [
+    {
+     "lang": "de",
+     "name": "Deutsch",
+     "file": "de-1",
+     "version": "aec6e62fdac38619f380bc84086f41d6492e047595333e5ee1ac6bfa71bdba1c"
+    }
+   ]
+  },
+  {
+   "country": "AT",
+   "stage": "beginner",
+   "grade": "2",
+   "languages": [
+    {
+     "lang": "de",
+     "name": "Deutsch",
+     "file": "de-2",
+     "version": "e44a394d6e39c05a4a3129cd867b8b35ad1c5a2e1919c688fd2fd5c1ea2ea78e"
+    }
+   ]
+  },
+  {
+   "country": "AT",
+   "stage": "beginner",
+   "grade": "3",
+   "languages": [
+    {
+     "lang": "de",
+     "name": "Deutsch",
+     "file": "de-3",
+     "version": "7ec39c305b0e5b95c5863b3ed790d0fad4bb91843cee406348afdb5d8b0cb8b7"
+    }
+   ]
+  },
+  {
+   "country": "AT",
+   "stage": "beginner",
+   "grade": "4",
+   "languages": [
+    {
+     "lang": "de",
+     "name": "Deutsch",
+     "file": "de-4",
+     "version": "1436e86ffebdd72e35a47657629d6cb3b1829ae9f5682501e108db88a61351d0"
+    }
+   ]
+  },
+  {
+   "country": "AT",
+   "stage": "lower",
+   "grade": "5",
+   "languages": [
+    {
+     "lang": "de",
+     "name": "Deutsch",
+     "file": "de-5",
+     "version": "2c43009bdb88b7f237038b48ac537a5018c81c067676da1546dd1e8f3de71102"
+    }
+   ]
+  },
+  {
+   "country": "AT",
+   "stage": "lower",
+   "grade": "6",
+   "languages": [
+    {
+     "lang": "de",
+     "name": "Deutsch",
+     "file": "de-6",
+     "version": "54c2ecb5ea12f36d3b16a15a691ac9ac72123b789bd237014faa70ad3533a851"
+    }
+   ]
+  },
+  {
+   "country": "AT",
+   "stage": "lower",
+   "grade": "7",
+   "languages": [
+    {
+     "lang": "de",
+     "name": "Deutsch",
+     "file": "de-7",
+     "version": "7cd990cdefeb93214159b8157c4cfdf272bb46217a58c1f355ad0c302c020d93"
+    }
+   ]
+  },
+  {
+   "country": "AT",
+   "stage": "lower",
+   "grade": "8",
+   "languages": [
+    {
+     "lang": "de",
+     "name": "Deutsch",
+     "file": "de-8",
+     "version": "b75f2c33d29d6ad66f000c22d8cca92ba3a30a565285d1a6469bd99d1fd53ccd"
+    }
+   ]
+  },
+  {
+   "country": "AT",
+   "stage": "medium",
+   "grade": "9",
+   "languages": [
+    {
+     "lang": "de",
+     "name": "Deutsch",
+     "file": "de-9",
+     "version": "bd24332bd35078bb470b61743687a382589949c4ffb32745834f1d8c65e7c65f"
+    }
+   ]
+  },
+  {
+   "country": "AT",
+   "stage": "medium",
+   "grade": "10",
+   "languages": [
+    {
+     "lang": "de",
+     "name": "Deutsch",
+     "file": "de-10",
+     "version": "f27cbe0dd3785d4f8c247b2ec450cc27a2f6bd954cec730748056adb6425839f"
+    }
+   ]
+  },
+  {
+   "country": "AT",
+   "stage": "medium",
+   "grade": "11",
+   "languages": [
+    {
+     "lang": "de",
+     "name": "Deutsch",
+     "file": "de-11",
+     "version": "797a170d7cdd5185e75c848ce3c140865a930b5fa99dfa7a39252a478285a721"
+    }
+   ]
+  },
+  {
+   "country": "AT",
+   "stage": "medium",
+   "grade": "12",
+   "languages": [
+    {
+     "lang": "de",
+     "name": "Deutsch",
+     "file": "de-12",
+     "version": "d762c4d4f5903a94635de7847862c30b7c2f1befb54a38dff481194b2ac26798"
+    }
+   ]
+  },
   {
    "country": "DE",
    "stage": "advanced",

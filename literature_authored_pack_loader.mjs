@@ -76,13 +76,17 @@ export async function literatureLoadNationalYear(entry,language,options={}){
  const parts=['parcurs','intelegere','narativ','poezie','dialog','vocabular','exprimare','redactare','interpretare','verificare'];
  const text=v=>typeof v==='string'&&v.trim().length>0;
  const list=v=>Array.isArray(v)&&v.length>=3&&v.every(text);
+ const hasExactUnitCoverage=(units,chapters)=>{
+  const unitKeys=units.flatMap(u=>u.keys),chapterKeys=Object.keys(chapters||{}),covered=new Set(unitKeys);
+  return unitKeys.length===chapterKeys.length&&covered.size===chapterKeys.length&&chapterKeys.every(k=>covered.has(k));
+ };
  const valid=x=>Boolean(x&&x.schema==='mypocket-literature-authored/v2'&&x.country===c&&x.stage===s&&x.grade===g&&
   x.sourceLanguage===language&&x.version===choice.version&&x.chapters&&typeof x.chapters==='object'&&!Array.isArray(x.chapters)&&
   (x.labels===undefined||(Array.isArray(x.labels)&&(x.labels.length===7||x.labels.length===9)&&x.labels.every(text)))&&
-  // Textbook-sequence packs group their lessons into the units of the
-  // official programme/textbook; every lesson belongs to exactly one unit.
+  // Units carry the pedagogical display order while lesson ids remain stable;
+  // every chapter must occur in exactly one unit, regardless of key order.
   (x.units===undefined||(Array.isArray(x.units)&&x.units.length>0&&x.units.every(u=>u&&text(u.title)&&Array.isArray(u.keys)&&u.keys.length>0&&u.keys.every(k=>x.chapters?.[k]))&&
-   x.units.flatMap(u=>u.keys).join('|')===Object.keys(x.chapters||{}).join('|')))&&
+   hasExactUnitCoverage(x.units,x.chapters)))&&
   Object.keys(x.chapters).length>0&&Object.entries(x.chapters).every(([k,record])=>{
    if(!k.startsWith(prefix)||!(parts.includes(k.slice(prefix.length))||/^l\d{2}$/.test(k.slice(prefix.length))))return false;
    const row=record?.[language];

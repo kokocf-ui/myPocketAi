@@ -1,0 +1,1131 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "AT",
+ "stage": "medium",
+ "grade": "11",
+ "version": "f6b96d527c630c7fa217d0ecbf529c508de2b5fac5455bfe673a70658faf5072",
+ "source": "https://www.oebv.at/flippingbook/9783209086433/",
+ "sourceTitle": "Sexl Physik 7; approbierte Ausgabe Lehrplan 2017, ISBN 9783209086433, SBN 185728; 7. Klasse AHS-Oberstufe = 11. Schulstufe. Approbation: 21. Februar 2018, BMB-5.018/0037-IT/3/2017. Themenabgleich mit dem Verlagsinhaltsverzeichnis https://www.oebv.at/flippingbook/9783209086433/3/ . Eigene ergänzende Materialien aus dem eigenen DE-Bestand und neue Originallektionen, keine Buchtexte. Didaktische Themenauswahl, keine vollständige Buchabdeckung, keine unabhängige Fachbegutachtung. Andere Schulformen und neuere Ausgaben können abweichen.",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Österreich · Physik · 11. Schulstufe",
+  "Wir lernen",
+  "Eigenes Beispiel",
+  "Erklärung",
+  "Übungen",
+  "Teste dich",
+  "Originale ergänzende Übungen zu Lehrbuchthemen; keine offiziellen Prüfungsaufgaben und kein Ersatz für das Schulbuch.",
+  "Wenn Sie es nicht verstanden haben: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Grundlagen der Elektrotechnik und Energieversorgung",
+   "keys": [
+    "eu-year-at-medium-11-l01",
+    "eu-year-at-medium-11-l02",
+    "eu-year-at-medium-11-l03",
+    "eu-year-at-medium-11-l04",
+    "eu-year-at-medium-11-l05",
+    "eu-year-at-medium-11-l06",
+    "eu-year-at-medium-11-l07"
+   ]
+  },
+  {
+   "title": "Halbleiter und elektromagnetische Wellen",
+   "keys": [
+    "eu-year-at-medium-11-l08",
+    "eu-year-at-medium-11-l09",
+    "eu-year-at-medium-11-l10",
+    "eu-year-at-medium-11-l11",
+    "eu-year-at-medium-11-l12"
+   ]
+  },
+  {
+   "title": "Optik",
+   "keys": [
+    "eu-year-at-medium-11-l13",
+    "eu-year-at-medium-11-l14",
+    "eu-year-at-medium-11-l15",
+    "eu-year-at-medium-11-l16",
+    "eu-year-at-medium-11-l17",
+    "eu-year-at-medium-11-l18"
+   ]
+  },
+  {
+   "title": "Klima und Temperaturstrahlung",
+   "keys": [
+    "eu-year-at-medium-11-l19",
+    "eu-year-at-medium-11-l20",
+    "eu-year-at-medium-11-l21"
+   ]
+  },
+  {
+   "title": "Quanten und Atome",
+   "keys": [
+    "eu-year-at-medium-11-l22",
+    "eu-year-at-medium-11-l23",
+    "eu-year-at-medium-11-l24",
+    "eu-year-at-medium-11-l25",
+    "eu-year-at-medium-11-l26",
+    "eu-year-at-medium-11-l27",
+    "eu-year-at-medium-11-l28",
+    "eu-year-at-medium-11-l29",
+    "eu-year-at-medium-11-l30"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-at-medium-11-l01": {
+   "de": {
+    "title": "Induktionsspannung",
+    "theory": "Bewegt man einen Magneten in einer Spule oder ändert sich das Magnetfeld in einer Spule, entsteht an ihren Enden eine Spannung. Diese Erscheinung heißt elektromagnetische Induktion (Faraday 1831). Die Induktionsspannung ist umso größer, je schneller sich das Magnetfeld ändert, je stärker der Magnet ist und je mehr Windungen die Spule hat.",
+    "sample": "Ein Stabmagnet wird schnell in eine Spule hineingestoßen und wieder herausgezogen (eigenes Beispiel).",
+    "worked": "Das Messgerät schlägt beim Hineinstoßen in die eine, beim Herausziehen in die andere Richtung aus. Ruht der Magnet, zeigt es null.",
+    "exercises": [
+     "Untersuche die Induktionsspannung bei verschiedenen Geschwindigkeiten.",
+     "Warum zeigt das Messgerät bei ruhendem Magnet null?",
+     "Wie hängt die Spannung von der Windungszahl ab?",
+     "Wie kann man die Polung der Induktionsspannung umkehren?",
+     "Plane einen Versuch mit zwei Spulen und einem Schalter."
+    ],
+    "test": [
+     "Wann entsteht eine Induktionsspannung?",
+     "Wer entdeckte die Induktion?",
+     "Was zeigt das Messgerät bei ruhendem Magnet?",
+     "Wovon hängt die Größe der Induktionsspannung ab?",
+     "Was ändert sich beim Herausziehen des Magneten?"
+    ],
+    "steps": [
+     "Schließe die Spule an ein Messgerät an.",
+     "Bewege den Magneten.",
+     "Beobachte Ausschlag und Richtung.",
+     "Verändere Geschwindigkeit oder Windungszahl."
+    ],
+    "answers": [
+     "wenn sich das Magnetfeld in einer Spule ändert",
+     "Michael Faraday",
+     "null",
+     "von Änderungsgeschwindigkeit, Magnetstärke und Windungszahl",
+     "die Richtung des Ausschlags"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l02": {
+   "de": {
+    "title": "Die Lenzsche Regel",
+    "theory": "Der induzierte Strom ist stets so gerichtet, dass sein Magnetfeld der Ursache der Induktion entgegenwirkt. Nähert man einer Spule einen Nordpol, entsteht an dieser Seite ebenfalls ein Nordpol, der den Magneten abbremst. Diese Regel ist eine Folge der Energieerhaltung.",
+    "sample": "Ein Magnet fällt durch ein Kupferrohr deutlich langsamer als durch ein Kunststoffrohr (eigenes Beispiel).",
+    "worked": "Im Kupfer werden Ströme induziert, deren Magnetfeld den fallenden Magneten bremst. Im Kunststoff fließt kein Strom.",
+    "exercises": [
+     "Lass einen Magneten durch ein Kupferrohr fallen und miss die Zeit.",
+     "Erkläre den Thomsonschen Ringversuch.",
+     "Warum folgt die Lenzsche Regel aus der Energieerhaltung?",
+     "Wie funktioniert eine Wirbelstrombremse?",
+     "Bestimme den Pol an einer Spule, der sich ein Nordpol nähert."
+    ],
+    "test": [
+     "Was besagt die Lenzsche Regel?",
+     "Welcher Pol entsteht, wenn sich ein Nordpol nähert?",
+     "Warum fällt der Magnet im Kupferrohr langsamer?",
+     "Aus welchem Grundprinzip folgt die Regel?",
+     "Fällt der Magnet im Kunststoffrohr gebremst?"
+    ],
+    "steps": [
+     "Bestimme die Ursache der Induktion.",
+     "Lege fest, wie das Gegenfeld wirken muss.",
+     "Bestimme die Stromrichtung.",
+     "Prüfe die bremsende Wirkung."
+    ],
+    "answers": [
+     "der Induktionsstrom wirkt seiner Ursache entgegen",
+     "ebenfalls ein Nordpol",
+     "induzierte Ströme bremsen ihn",
+     "aus der Energieerhaltung",
+     "nein"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l03": {
+   "de": {
+    "title": "Der Generator",
+    "theory": "Ein Generator wandelt Bewegungsenergie in elektrische Energie um. Eine Spule dreht sich in einem Magnetfeld oder ein Magnet dreht sich in Spulen. Dabei ändert sich das Magnetfeld ständig und es entsteht eine Wechselspannung. In Deutschland hat das Netz eine Frequenz von 50 Hz.",
+    "sample": "Ein Fahrraddynamo lässt die Lampe heller leuchten, je schneller man fährt (eigenes Beispiel).",
+    "worked": "Der Magnet im Dynamo dreht sich schneller, das Feld ändert sich schneller. Die Induktionsspannung wird größer.",
+    "exercises": [
+     "Beschreibe den Aufbau eines Fahrraddynamos.",
+     "Warum entsteht beim Generator Wechselspannung?",
+     "Was bedeutet eine Frequenz von 50 Hz?",
+     "Vergleiche Generator und Elektromotor.",
+     "Nenne Kraftwerke, in denen Generatoren arbeiten."
+    ],
+    "test": [
+     "Welche Energieumwandlung leistet ein Generator?",
+     "Welche Spannung entsteht im Generator?",
+     "Welche Frequenz hat das deutsche Netz?",
+     "Warum leuchtet die Fahrradlampe bei schneller Fahrt heller?",
+     "Was dreht sich im Generator?"
+    ],
+    "steps": [
+     "Beschreibe die Drehbewegung.",
+     "Erkläre die Änderung des Magnetfelds.",
+     "Leite die Induktionsspannung ab.",
+     "Gib die Energieumwandlung an."
+    ],
+    "answers": [
+     "Bewegungsenergie in elektrische Energie",
+     "Wechselspannung",
+     "50 Hz",
+     "die Induktionsspannung wird größer",
+     "eine Spule oder ein Magnet"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l04": {
+   "de": {
+    "title": "Der Transformator",
+    "theory": "Ein Transformator besteht aus zwei Spulen auf einem gemeinsamen Eisenkern. Wechselstrom in der Primärspule erzeugt ein wechselndes Magnetfeld, das in der Sekundärspule eine Spannung induziert. Für die Spannungen gilt näherungsweise U₂ : U₁ = N₂ : N₁. Ladegeräte setzen 230 V auf wenige Volt herunter.",
+    "sample": "Ein Trafo hat 1000 Windungen primär und 50 sekundär und liegt an 230 V (eigenes Beispiel).",
+    "worked": "Die Sekundärspannung beträgt 230 V · 50 : 1000 = 11,5 V. Der Trafo setzt die Spannung also auf ein Zwanzigstel herab.",
+    "exercises": [
+     "Berechne die Sekundärspannung bei 500 und 2000 Windungen an 230 V.",
+     "Warum funktioniert ein Transformator nur mit Wechselspannung?",
+     "Wozu braucht ein Handy-Ladegerät einen Transformator?",
+     "Welches Windungsverhältnis braucht man für 230 V auf 6 V?",
+     "Baue einen Modelltransformator und miss die Spannungen."
+    ],
+    "test": [
+     "Woraus besteht ein Transformator?",
+     "Wie lautet das Spannungsgesetz des Trafos?",
+     "Welche Sekundärspannung ergibt sich im Beispiel?",
+     "Warum braucht ein Trafo Wechselstrom?",
+     "Wofür nutzen Ladegeräte Trafos?"
+    ],
+    "steps": [
+     "Bestimme die Windungszahlen.",
+     "Bilde das Verhältnis N₂ : N₁.",
+     "Multipliziere mit U₁.",
+     "Prüfe, ob herauf- oder heruntertransformiert wird."
+    ],
+    "answers": [
+     "aus zwei Spulen auf einem Eisenkern",
+     "U₂ : U₁ = N₂ : N₁",
+     "11,5 V",
+     "nur ein wechselndes Feld induziert",
+     "um die Spannung herabzusetzen"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l05": {
+   "de": {
+    "title": "Hochspannung und Energieübertragung",
+    "theory": "Bei der Übertragung über lange Leitungen geht Energie als Wärme verloren; die Verluste wachsen mit dem Quadrat der Stromstärke. Deshalb transformiert man die Spannung auf 110 kV bis 380 kV herauf: Bei gleicher Leistung ist die Stromstärke dann viel kleiner. In der Nähe der Verbraucher wird die Spannung wieder heruntertransformiert.",
+    "sample": "Eine Leistung von 1 MW soll übertragen werden, einmal bei 10 kV, einmal bei 100 kV (eigenes Beispiel).",
+    "worked": "Bei 10 kV fließen 100 A, bei 100 kV nur 10 A. Die Wärmeverluste sinken auf ein Hundertstel.",
+    "exercises": [
+     "Berechne die Stromstärke für 2 MW bei 20 kV und bei 200 kV.",
+     "Warum nutzt man Hochspannung für Überlandleitungen?",
+     "Beschreibe die Spannungsebenen vom Kraftwerk zur Steckdose.",
+     "Warum sind Hochspannungsleitungen so hoch aufgehängt?",
+     "Wie wirken sich Verluste auf die Stromkosten aus?"
+    ],
+    "test": [
+     "Womit wachsen die Leitungsverluste?",
+     "Auf welche Spannungen transformiert man herauf?",
+     "Welche Stromstärke fließt im Beispiel bei 100 kV?",
+     "Auf welchen Bruchteil sinken die Verluste im Beispiel?",
+     "Wo wird die Spannung wieder herabgesetzt?"
+    ],
+    "steps": [
+     "Berechne die Stromstärke I = P : U.",
+     "Vergleiche die Stromstärken.",
+     "Bestimme das Verlustverhältnis über I².",
+     "Begründe die Wahl der Spannung."
+    ],
+    "answers": [
+     "mit dem Quadrat der Stromstärke",
+     "auf 110 kV bis 380 kV",
+     "10 A",
+     "auf ein Hundertstel",
+     "in der Nähe der Verbraucher"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l06": {
+   "de": {
+    "title": "Kraftwerke im Überblick",
+    "theory": "In Wärmekraftwerken wird Brennstoff verbrannt oder Kernenergie genutzt, um Wasser zu verdampfen; der Dampf treibt eine Turbine und einen Generator an. Wasser- und Windkraftwerke treiben den Generator direkt an, Photovoltaik wandelt Licht ohne Generator in elektrische Energie um. Wärmekraftwerke haben Wirkungsgrade von etwa 35 bis 60 Prozent.",
+    "sample": "Ein Kohlekraftwerk wandelt aus 100 Teilen chemischer Energie etwa 40 Teile elektrische Energie (eigenes Beispiel).",
+    "worked": "Die übrigen 60 Teile gehen als Abwärme an Kühlturm und Umgebung. Kraft-Wärme-Kopplung nutzt einen Teil davon zum Heizen.",
+    "exercises": [
+     "Zeichne ein Energieflussdiagramm eines Kohlekraftwerks.",
+     "Vergleiche Wärme-, Wasser- und Windkraftwerk.",
+     "Warum braucht ein Wärmekraftwerk einen Kühlturm?",
+     "Was ist Kraft-Wärme-Kopplung?",
+     "Wie funktioniert eine Solarzelle grundsätzlich?"
+    ],
+    "test": [
+     "Was treibt in Wärmekraftwerken die Turbine an?",
+     "Welcher Wirkungsgrad ist für Wärmekraftwerke typisch?",
+     "Wie viel Abwärme entsteht im Beispiel?",
+     "Welche Anlage braucht keinen Generator?",
+     "Was nutzt die Kraft-Wärme-Kopplung?"
+    ],
+    "steps": [
+     "Bestimme die Primärenergie.",
+     "Verfolge die Umwandlungskette.",
+     "Bestimme Nutzenergie und Verluste.",
+     "Berechne den Wirkungsgrad."
+    ],
+    "answers": [
+     "Wasserdampf",
+     "etwa 35 bis 60 Prozent",
+     "60 Teile",
+     "die Photovoltaikanlage",
+     "die Abwärme zum Heizen"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l07": {
+   "de": {
+    "title": "Erneuerbare Energien",
+    "theory": "Erneuerbare Energien stammen aus Quellen, die sich ständig erneuern: Sonne, Wind, Wasser, Biomasse und Erdwärme. In Deutschland liefern sie inzwischen mehr als die Hälfte des Stroms. Herausforderungen sind die schwankende Erzeugung und die Speicherung, etwa in Pumpspeicherwerken, Batterien oder als Wasserstoff.",
+    "sample": "An einem windstillen Winterabend liefern Wind- und Solaranlagen wenig Strom (eigenes Beispiel).",
+    "worked": "Dann müssen Speicher, andere Kraftwerke oder Stromimporte einspringen. Netze und Speicher werden deshalb ausgebaut.",
+    "exercises": [
+     "Nenne fünf erneuerbare Energiequellen und ihre Kraftwerke.",
+     "Warum schwankt die Erzeugung von Wind- und Solarstrom?",
+     "Wie funktioniert ein Pumpspeicherwerk?",
+     "Diskutiere Vor- und Nachteile der Windkraft.",
+     "Recherchiere den Anteil erneuerbarer Energien in Hessen."
+    ],
+    "test": [
+     "Was sind erneuerbare Energien?",
+     "Welchen Anteil am Strom haben sie in Deutschland etwa?",
+     "Was ist die größte Herausforderung?",
+     "Was passiert an einem windstillen Winterabend?",
+     "Nenne eine Speichermöglichkeit."
+    ],
+    "steps": [
+     "Bestimme die Energiequelle.",
+     "Beschreibe die Umwandlung.",
+     "Bewerte Verfügbarkeit und Speicherbarkeit.",
+     "Wäge Vor- und Nachteile ab."
+    ],
+    "answers": [
+     "Energie aus sich erneuernden Quellen",
+     "mehr als die Hälfte",
+     "die schwankende Erzeugung",
+     "es wird wenig Strom erzeugt",
+     "das Pumpspeicherwerk"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l08": {
+   "de": {
+    "title": "Halbleiterphysik",
+    "theory": "In reinen Halbleitern entstehen Ladungsträger durch thermische Anregung von Elektronen ins Leitungsband; zurück bleiben Löcher. Dotierung mit Fremdatomen erzeugt n- oder p-leitende Bereiche mit stark erhöhter Leitfähigkeit. Am pn-Übergang bildet sich eine Raumladungszone; darauf beruhen Dioden, Solarzellen, Leuchtdioden und Transistoren.",
+    "sample": "Silizium wird mit 10¹⁶ Phosphoratomen pro cm³ dotiert (eigenes Beispiel).",
+    "worked": "Die Elektronendichte steigt auf etwa 10¹⁶ cm⁻³, gegenüber 10¹⁰ cm⁻³ im reinen Material. Die Leitfähigkeit wächst um rund sechs Größenordnungen.",
+    "exercises": [
+     "Erkläre n- und p-Dotierung.",
+     "Beschreibe die Entstehung der Raumladungszone.",
+     "Wie funktioniert eine Leuchtdiode?",
+     "Berechne die Leitfähigkeit eines dotierten Halbleiters.",
+     "Warum hängt die intrinsische Ladungsträgerdichte stark von der Temperatur ab?"
+    ],
+    "test": [
+     "Wie entstehen Ladungsträger in reinen Halbleitern?",
+     "Was bewirkt Dotierung?",
+     "Um wie viele Größenordnungen steigt die Leitfähigkeit im Beispiel?",
+     "Was bildet sich am pn-Übergang?",
+     "Welche Bauelemente beruhen auf pn-Übergängen?"
+    ],
+    "steps": [
+     "Bestimme die Dotierkonzentration.",
+     "Berechne die Ladungsträgerdichte.",
+     "Berechne die Leitfähigkeit.",
+     "Vergleiche mit dem reinen Material."
+    ],
+    "answers": [
+     "durch thermische Anregung",
+     "sie erzeugt n- oder p-leitende Bereiche",
+     "um rund sechs",
+     "eine Raumladungszone",
+     "Dioden, Solarzellen, LEDs, Transistoren"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l09": {
+   "de": {
+    "title": "Die Solarzelle",
+    "theory": "Eine Solarzelle besteht aus zwei unterschiedlich dotierten Siliziumschichten. Trifft Licht auf die Grenzschicht, werden Elektronen frei und es entsteht eine Spannung von etwa 0,5 V. Viele Zellen werden zu Modulen verschaltet. Moderne Module wandeln etwa 20 Prozent der Sonnenenergie in elektrische Energie um.",
+    "sample": "Auf ein 2 m² großes Modul fallen bei voller Sonne etwa 2000 W Strahlungsleistung (eigenes Beispiel).",
+    "worked": "Bei 20 Prozent Wirkungsgrad liefert es rund 400 W elektrische Leistung.",
+    "exercises": [
+     "Berechne die Leistung eines 1,7-m²-Moduls bei 1000 W/m² und 21 Prozent.",
+     "Warum schaltet man Solarzellen in Reihe?",
+     "Wie hängt die Leistung vom Einfallswinkel ab?",
+     "Untersuche eine Solarzelle bei verschiedener Beleuchtung.",
+     "Bewerte eine Solaranlage auf dem Schuldach."
+    ],
+    "test": [
+     "Woraus besteht eine Solarzelle?",
+     "Welche Spannung liefert eine Zelle etwa?",
+     "Welche Leistung liefert das Modul im Beispiel?",
+     "Welchen Wirkungsgrad haben moderne Module?",
+     "Wozu verschaltet man viele Zellen zu Modulen?"
+    ],
+    "steps": [
+     "Bestimme Fläche und Einstrahlung.",
+     "Berechne die Strahlungsleistung.",
+     "Multipliziere mit dem Wirkungsgrad.",
+     "Gib die elektrische Leistung an."
+    ],
+    "answers": [
+     "aus zwei dotierten Siliziumschichten",
+     "etwa 0,5 V",
+     "rund 400 W",
+     "etwa 20 Prozent",
+     "um höhere Spannungen und Leistungen zu erhalten"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l10": {
+   "de": {
+    "title": "Der elektromagnetische Schwingkreis",
+    "theory": "Ein Kondensator und eine Spule bilden einen Schwingkreis. Die Energie pendelt zwischen dem elektrischen Feld des Kondensators und dem magnetischen Feld der Spule. Ohne Verluste ergibt sich die Thomsonsche Schwingungsgleichung T = 2π · √(L · C). Durch Ohmsche Verluste ist die Schwingung gedämpft; eine Rückkopplung kann sie ungedämpft erhalten.",
+    "sample": "Ein Schwingkreis besteht aus L = 10 mH und C = 1 µF (eigenes Beispiel).",
+    "worked": "Die Eigenfrequenz beträgt f = 1 : (2π · √(10⁻⁸)) Hz ≈ 1,6 kHz.",
+    "exercises": [
+     "Berechne die Eigenfrequenz für 0,1 H und 10 µF.",
+     "Vergleiche den Schwingkreis mit dem Federpendel.",
+     "Beschreibe die Energieumwandlung während einer Periode.",
+     "Warum ist die Schwingung gedämpft?",
+     "Wie stellt man einen Radioempfänger auf einen Sender ein?"
+    ],
+    "test": [
+     "Woraus besteht ein Schwingkreis?",
+     "Zwischen welchen Feldern pendelt die Energie?",
+     "Welche Frequenz hat der Schwingkreis im Beispiel?",
+     "Wie lautet die Thomsonsche Gleichung?",
+     "Was erhält die Schwingung ungedämpft?"
+    ],
+    "steps": [
+     "Zuerst: Bestimme L und C.",
+     "Setze in die Thomsonsche Gleichung ein.",
+     "Danach: Berechne T und f.",
+     "Vergleiche mit der Messung."
+    ],
+    "answers": [
+     "aus Kondensator und Spule",
+     "zwischen elektrischem und magnetischem Feld",
+     "etwa 1,6 kHz",
+     "T = 2π · √(L · C)",
+     "eine Rückkopplung"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l11": {
+   "de": {
+    "title": "Elektromagnetische Wellen",
+    "theory": "Ein Schwingkreis mit offener Bauform, der Hertzsche Dipol, strahlt elektromagnetische Wellen ab. Elektrisches und magnetisches Feld schwingen senkrecht zueinander und zur Ausbreitungsrichtung; die Wellen sind transversal und polarisierbar. Sie breiten sich im Vakuum mit c ≈ 3 · 10⁸ m/s aus. Maxwell sagte sie theoretisch voraus, Hertz wies sie 1886 nach.",
+    "sample": "Ein UKW-Sender strahlt auf 100 MHz (eigenes Beispiel).",
+    "worked": "Die Wellenlänge beträgt λ = 3 · 10⁸ : 10⁸ m = 3 m. Eine passende Dipolantenne ist etwa 1,5 m lang.",
+    "exercises": [
+     "Berechne die Wellenlänge eines WLAN-Signals mit 5 GHz.",
+     "Zeige die Polarisation von Mikrowellen mit einem Gitter.",
+     "Wer sagte elektromagnetische Wellen voraus?",
+     "Warum hat eine Dipolantenne die halbe Wellenlänge?",
+     "Beschreibe stehende Mikrowellen vor einer Metallplatte."
+    ],
+    "test": [
+     "Was strahlt elektromagnetische Wellen ab?",
+     "Wie schwingen E- und B-Feld?",
+     "Welche Wellenlänge hat der UKW-Sender?",
+     "Wer wies elektromagnetische Wellen nach?",
+     "Sind elektromagnetische Wellen polarisierbar?"
+    ],
+    "steps": [
+     "Bestimme die Frequenz.",
+     "Danach: Wende λ = c : f an.",
+     "Bestimme die Antennenlänge.",
+     "Prüfe den Spektralbereich."
+    ],
+    "answers": [
+     "ein Hertzscher Dipol",
+     "senkrecht zueinander und zur Ausbreitung",
+     "3 m",
+     "Heinrich Hertz",
+     "ja, weil sie transversal sind"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l12": {
+   "de": {
+    "title": "Information mit elektromagnetischen Wellen übertragen",
+    "theory": "Elektromagnetische Wellen können zeitliche Änderungen eines Signals übertragen. Bei einer Funkverbindung verändert der Sender eine Eigenschaft einer Trägerwelle; ein Empfänger gewinnt daraus Information zurück. Mikrowellen werden unter anderem für Funkkommunikation genutzt, sind aber nicht dasselbe wie Schall. Strahlungsart, Leistung, Abstand und Einwirkdauer müssen für eine Risikobeurteilung getrennt betrachtet werden. Geräte werden nicht geöffnet oder verändert; besonders ein Mikrowellenherd darf niemals ohne intakte Abschirmung betrieben werden.",
+    "sample": "Eine Modellnachricht wird übertragen, indem ein Sender die Stärke einer Trägerwelle zwischen zwei vereinbarten Zuständen wechselt (eigenes Beispiel).",
+    "worked": "Die zwei Zustände können symbolisch 0 und 1 bedeuten. Der Empfänger braucht diese Zuordnung und eine zeitliche Abstimmung. Mehr Leistung allein garantiert keine fehlerfreie Information; auch Störungen, Entfernung und Codierung spielen eine Rolle.",
+    "exercises": [
+     "Entwirf ein einfaches zeitlich geordnetes binäres Modulationsschema.",
+     "Unterscheide Sender, Träger, Information und Empfänger.",
+     "Erkläre den Einfluss von Störungen auf eine Nachricht.",
+     "Vergleiche eine Funkverbindung mit einer Schallübertragung.",
+     "Begründe das Verbot, die Abschirmung eines Mikrowellenherds zu verändern."
+    ],
+    "test": [
+     "Welche Art von Welle nutzt Funk?",
+     "Was bedeutet Modulation allgemein?",
+     "Braucht Funk ein Luftmedium wie Schall?",
+     "Garantiert höhere Sendeleistung fehlerfreien Empfang?",
+     "Warum einen Mikrowellenherd nicht öffnen oder umbauen?"
+    ],
+    "answers": [
+     "Eine elektromagnetische Welle.",
+     "Eine Eigenschaft einer Trägerwelle wird entsprechend einem Signal verändert.",
+     "Nein.",
+     "Nein, auch Störungen, Entfernung und Codierung sind wichtig.",
+     "Abschirmung und weitere Schutzfunktionen könnten unwirksam werden; außerdem bestehen elektrische Gefahren."
+    ],
+    "steps": [
+     "Trenne die Information vom physikalischen Träger.",
+     "Lege fest, welche Eigenschaft des Trägers verändert wird.",
+     "Beschreibe die Auswertung am Empfänger.",
+     "Untersuche Geräte nur von außen und ohne Umbau."
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l13": {
+   "de": {
+    "title": "Reflexion am Spiegel",
+    "theory": "Trifft Licht auf eine glatte Fläche, wird es reflektiert. Es gilt das Reflexionsgesetz: Einfallswinkel und Reflexionswinkel sind gleich groß, beide werden zum Lot gemessen. An rauen Flächen wird Licht in alle Richtungen gestreut. Im ebenen Spiegel erscheint das Bild gleich groß und genauso weit hinter dem Spiegel wie der Gegenstand davor.",
+    "sample": "Ein Lichtstrahl trifft unter 30° zum Lot auf einen Spiegel (eigenes Beispiel).",
+    "worked": "Er wird ebenfalls unter 30° zum Lot reflektiert. So kann man mit Spiegeln Licht gezielt umlenken.",
+    "exercises": [
+     "Zeichne die Reflexion eines Strahls mit 40° Einfallswinkel.",
+     "Erkläre, warum ein Blatt Papier Licht streut.",
+     "Wie funktioniert ein Periskop?",
+     "Wo erscheint dein Spiegelbild?",
+     "Lenke mit zwei Spiegeln einen Lichtstrahl um eine Ecke."
+    ],
+    "test": [
+     "Was besagt das Reflexionsgesetz?",
+     "Wozu misst man die Winkel?",
+     "Unter welchem Winkel wird der Beispielstrahl reflektiert?",
+     "Was passiert an rauen Flächen?",
+     "Wie groß ist das Bild im ebenen Spiegel?"
+    ],
+    "steps": [
+     "Zeichne den Spiegel und das Lot.",
+     "Miss den Einfallswinkel.",
+     "Trage den gleichen Winkel auf der anderen Seite ab.",
+     "Zeichne den reflektierten Strahl."
+    ],
+    "answers": [
+     "Einfallswinkel gleich Reflexionswinkel",
+     "zum Lot",
+     "30°",
+     "das Licht wird gestreut",
+     "gleich groß"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l14": {
+   "de": {
+    "title": "Brechung des Lichts",
+    "theory": "Geht Licht schräg von einem Stoff in einen anderen über, etwa von Luft in Wasser, ändert es seine Richtung. Das nennt man Brechung. Beim Übergang in das optisch dichtere Medium wird es zum Lot hin gebrochen, beim Übergang ins dünnere vom Lot weg. Ein Strohhalm im Glas sieht deshalb geknickt aus.",
+    "sample": "Ein Fisch im Teich erscheint höher, als er wirklich ist (eigenes Beispiel).",
+    "worked": "Das Licht vom Fisch wird an der Wasseroberfläche gebrochen. Unser Gehirn verlängert die Strahlen geradlinig zurück.",
+    "exercises": [
+     "Zeichne den Strahlengang von Luft in Glas.",
+     "Erkläre den geknickten Strohhalm.",
+     "Warum muss man beim Speerfischen tiefer zielen?",
+     "Was passiert bei senkrechtem Lichteinfall?",
+     "Untersuche die Brechung mit einem Glasquader."
+    ],
+    "test": [
+     "Was ist Brechung?",
+     "Wohin wird Licht beim Übergang ins dichtere Medium gebrochen?",
+     "Warum erscheint der Fisch höher?",
+     "Was sieht man bei einem Strohhalm im Glas?",
+     "Welches Medium ist optisch dichter, Luft oder Wasser?"
+    ],
+    "steps": [
+     "Zeichne die Grenzfläche und das Lot.",
+     "Zeichne den einfallenden Strahl.",
+     "Entscheide: zum Lot hin oder weg.",
+     "Zeichne den gebrochenen Strahl."
+    ],
+    "answers": [
+     "Richtungsänderung beim Übergang zwischen Stoffen",
+     "zum Lot hin",
+     "wegen der Brechung an der Oberfläche",
+     "er sieht geknickt aus",
+     "Wasser"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l15": {
+   "de": {
+    "title": "Farben und weißes Licht",
+    "theory": "Weißes Licht besteht aus vielen Farben. Ein Prisma zerlegt es in ein Spektrum von Rot über Orange, Gelb, Grün und Blau bis Violett; ein Regenbogen entsteht ebenso in Wassertropfen. Gegenstände erscheinen farbig, weil sie bestimmte Farben zurückwerfen und andere verschlucken.",
+    "sample": "Eine rote Tomate wirft vom weißen Licht vor allem den roten Anteil zurück (eigenes Beispiel).",
+    "worked": "Die anderen Farben werden verschluckt. In blauem Licht erscheint die Tomate deshalb fast schwarz.",
+    "exercises": [
+     "Zerlege Licht mit einem Prisma.",
+     "Nenne die Farben des Spektrums in richtiger Reihenfolge.",
+     "Wie entsteht ein Regenbogen?",
+     "Warum sieht ein grünes Blatt grün aus?",
+     "Welche Farbe hat ein weißes Blatt in rotem Licht?"
+    ],
+    "test": [
+     "Woraus besteht weißes Licht?",
+     "Womit kann man Licht zerlegen?",
+     "Welche Farbe wirft eine Tomate zurück?",
+     "Wie erscheint die Tomate in blauem Licht?",
+     "Wo entsteht ein Regenbogen?"
+    ],
+    "steps": [
+     "Lass weißes Licht auf ein Prisma fallen.",
+     "Fange das Licht auf einem Schirm auf.",
+     "Danach: Benenne die Farben.",
+     "Erkläre, welche Farben ein Gegenstand zurückwirft."
+    ],
+    "answers": [
+     "aus vielen Farben",
+     "mit einem Prisma",
+     "Rot",
+     "fast schwarz",
+     "in Wassertropfen"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l16": {
+   "de": {
+    "title": "Licht am Doppelspalt",
+    "theory": "Young zeigte 1802 mit dem Doppelspalt, dass Licht Welleneigenschaften hat. Hinter zwei engen Spalten entsteht auf einem Schirm ein Muster aus hellen und dunklen Streifen. Für helle Streifen gilt der Gangunterschied Δs = k · λ; für kleine Winkel folgt λ = d · a_k : (k · e), mit Spaltabstand d, Streifenabstand a_k und Schirmabstand e.",
+    "sample": "Rotes Laserlicht fällt auf einen Doppelspalt mit d = 0,2 mm; der Schirm ist 3 m entfernt, der erste helle Streifen liegt 1 cm neben der Mitte (eigenes Beispiel).",
+    "worked": "Es ergibt sich λ = 0,2 · 10⁻³ · 0,01 : 3 m ≈ 667 nm. Das passt zu rotem Licht.",
+    "exercises": [
+     "Bestimme die Wellenlänge eines grünen Lasers aus Messdaten.",
+     "Wie ändert sich das Muster bei kleinerem Spaltabstand?",
+     "Leite die Bedingung für helle Streifen her.",
+     "Warum braucht man kohärentes Licht?",
+     "Was bewies Youngs Experiment historisch?"
+    ],
+    "test": [
+     "Wer führte den Doppelspaltversuch zuerst durch?",
+     "Welches Muster entsteht am Doppelspalt?",
+     "Welche Wellenlänge ergibt das Beispiel?",
+     "Welche Bedingung gilt für helle Streifen?",
+     "Was zeigte der Versuch über die Natur des Lichts?"
+    ],
+    "steps": [
+     "Miss Spaltabstand, Schirmabstand und Streifenabstand.",
+     "Wende die Näherung für kleine Winkel an.",
+     "Danach: Berechne die Wellenlänge λ.",
+     "Zum Schluss: Ordne die Farbe zu."
+    ],
+    "answers": [
+     "Thomas Young",
+     "helle und dunkle Streifen",
+     "etwa 667 nm",
+     "Δs = k · λ",
+     "es hat Welleneigenschaften"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l17": {
+   "de": {
+    "title": "Das optische Gitter und Spektren",
+    "theory": "Ein optisches Gitter besteht aus sehr vielen äquidistanten Spalten. Die hellen Maxima sind schärfer und heller als beim Doppelspalt. Es gilt d · sin α_k = k · λ. Weißes Licht wird in ein Spektrum zerlegt, weil jede Wellenlänge unter einem anderen Winkel abgelenkt wird. Gitterspektrometer bestimmen so Wellenlängen sehr genau.",
+    "sample": "Ein Gitter mit 500 Strichen pro mm wird mit Licht von 589 nm beleuchtet (eigenes Beispiel).",
+    "worked": "Mit d = 2 µm gilt sin α₁ = 589 nm : 2000 nm ≈ 0,29, also α₁ ≈ 17°. Das zweite Maximum liegt bei etwa 36°.",
+    "exercises": [
+     "Berechne den Winkel des ersten Maximums für 450 nm an diesem Gitter.",
+     "Bis zu welcher Ordnung sieht man Maxima?",
+     "Erkläre, warum eine CD in Regenbogenfarben schimmert.",
+     "Vergleiche Gitter- und Prismenspektrum.",
+     "Bestimme die Wellenlängen einer Quecksilberdampflampe."
+    ],
+    "test": [
+     "Woraus besteht ein optisches Gitter?",
+     "Wie lautet die Gittergleichung?",
+     "Unter welchem Winkel liegt das erste Maximum im Beispiel?",
+     "Warum entsteht aus weißem Licht ein Spektrum?",
+     "Wodurch unterscheiden sich Gittermaxima von Doppelspaltmaxima?"
+    ],
+    "steps": [
+     "Bestimme die Gitterkonstante d.",
+     "Setze in d · sin α = k · λ ein.",
+     "Berechne den Winkel.",
+     "Prüfe, ob sin α kleiner als 1 ist."
+    ],
+    "answers": [
+     "aus vielen äquidistanten Spalten",
+     "d · sin α_k = k · λ",
+     "etwa 17°",
+     "jede Wellenlänge wird anders abgelenkt",
+     "sie sind schärfer und heller"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l18": {
+   "de": {
+    "title": "Polarisation und Licht in Materie",
+    "theory": "Licht ist eine Transversalwelle und kann linear, zirkular oder elliptisch polarisiert sein. Ein Polarisator lässt nur eine Schwingungsrichtung durch; für die Intensität gilt das Malussche Gesetz I = I₀ cos² φ. Bei Reflexion unter dem Brewster-Winkel tan α_B = n ist das reflektierte Licht vollständig polarisiert. Doppelbrechende Kristalle und Verzögerungsplatten verändern den Polarisationszustand; die Dispersion n(λ) erklärt die Farbzerlegung im Prisma.",
+    "sample": "Unpolarisiertes Licht fällt auf zwei Polarisatoren, deren Achsen um 60° gedreht sind (eigenes Beispiel).",
+    "worked": "Nach dem ersten ist die Intensität I₀/2, nach dem zweiten I₀/2 · cos² 60° = I₀/8.",
+    "exercises": [
+     "Berechne den Brewster-Winkel für Wasser mit n = 1,33.",
+     "Warum reduzieren Polarisationsbrillen Spiegelungen?",
+     "Erkläre die Wirkung einer λ/4-Platte.",
+     "Wie funktionieren Flüssigkristallanzeigen?",
+     "Was ist normale und anomale Dispersion?"
+    ],
+    "test": [
+     "Wie lautet das Malussche Gesetz?",
+     "Was gilt unter dem Brewster-Winkel?",
+     "Welche Intensität bleibt im Beispiel?",
+     "Welche Polarisationszustände gibt es?",
+     "Was beschreibt die Dispersion?"
+    ],
+    "steps": [
+     "Bestimme die Eingangspolarisation.",
+     "Wende Malus für jeden Polarisator an.",
+     "Multipliziere die Faktoren.",
+     "Gib die Endintensität an."
+    ],
+    "answers": [
+     "I = I₀ cos² φ",
+     "das reflektierte Licht ist vollständig polarisiert",
+     "I₀/8",
+     "linear, zirkular und elliptisch",
+     "die Wellenlängenabhängigkeit von n"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l19": {
+   "de": {
+    "title": "Die Strahlungsbilanz der Erde",
+    "theory": "Die Erde nimmt Sonnenstrahlung auf und gibt Energie überwiegend als Infrarotstrahlung ab. Ein Teil des Sonnenlichts wird reflektiert. Treibhausgase absorbieren und emittieren bestimmte Bereiche der Infrarotstrahlung; dadurch verändert sich der Energietransport und die Temperatur der Oberfläche. Sie erzeugen keine Energie. Für ein langfristiges Gleichgewicht müssen aufgenommene und abgegebene Leistung zusammenpassen. Mehr Treibhausgase können zunächst ein Ungleichgewicht verursachen, auf das sich das Klimasystem mit Erwärmung und Rückkopplungen einstellt.",
+    "sample": "In einem vereinfachten globalen Modell nimmt die Erde im Mittel 240 W pro Quadratmeter auf (eigenes Beispiel).",
+    "worked": "Für ein stationäres Gleichgewicht muss die Abgabe an den Weltraum im selben Mittel ebenfalls 240 W/m² betragen. Bleiben zunächst nur 238 W/m² als Abgabe, werden netto 2 W/m² gespeichert. Daraus folgt ohne weitere Angaben keine sofortige Temperaturänderung in Grad.",
+    "exercises": [
+     "Berechne die Bilanz bei 242 W/m² Aufnahme und 239 W/m² Abgabe.",
+     "Skizziere reflektierte Sonnenstrahlung und thermische Abgabe.",
+     "Erkläre, warum Treibhausgase keine Energiequelle sind.",
+     "Nenne fehlende Angaben für eine Temperaturberechnung aus einer Strahlungsbilanz.",
+     "Vergleiche Gleichgewicht und vorübergehende Energiespeicherung."
+    ],
+    "test": [
+     "Welche Leistung muss im Gleichgewicht abgegeben werden?",
+     "Wie groß ist die Nettospeicherung bei 238 W/m² Abgabe?",
+     "Erzeugen Treibhausgase Energie?",
+     "Warum nicht direkt Watt pro Quadratmeter in Grad umrechnen?",
+     "Welcher Strahlungsbereich ist für die Abgabe der Erde wichtig?"
+    ],
+    "answers": [
+     "240 W/m² im selben räumlichen und zeitlichen Mittel.",
+     "2 W/m².",
+     "Nein, sie verändern Absorption, Emission und Energietransport.",
+     "Es fehlen Wärmekapazitäten, Zeit und Rückkopplungen.",
+     "Infrarotstrahlung."
+    ],
+    "steps": [
+     "Lege die Systemgrenze am gesamten Erdsystem fest.",
+     "Vergleiche aufgenommene und abgegebene Leistung im selben Mittel.",
+     "Bilde die Differenz als Änderung der gespeicherten Energie pro Zeit.",
+     "Unterscheide Energiebilanz und daraus folgende Temperaturentwicklung."
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l20": {
+   "de": {
+    "title": "Klimawandel anhand von Daten beurteilen",
+    "theory": "Eine Klimaaussage benötigt lange, vergleichbare Datenreihen und eine klar definierte Größe. Ein kalter Tag widerlegt keinen langfristigen Erwärmungstrend. Messstationen, Messverfahren und räumliche Mittelung müssen beachtet werden. Temperaturabweichungen werden häufig relativ zu einer ausdrücklich genannten Referenzperiode dargestellt. Menschliche Treibhausgasemissionen verändern die Strahlungsbilanz; ihre Wirkung wird nicht aus einem einzigen Wetterereignis abgeleitet. Klimaschutzmaßnahmen werden nach vermiedenen Emissionen und ihren Randbedingungen bewertet, nicht nur nach Werbeaussagen.",
+    "sample": "Ein erfundener Trainingsdatensatz enthält Jahresabweichungen von 0,1 K, 0,2 K, 0,0 K, 0,3 K und 0,4 K (eigenes Beispiel).",
+    "worked": "Das arithmetische Mittel dieses Übungsdatensatzes ist 1,0 K : 5 = 0,2 K. Die dritte Zahl zeigt, dass einzelne Jahre vom Verlauf abweichen können. Fünf erfundene Werte ersetzen keine reale Klimareihe und dürfen nicht als beobachtete globale Temperaturen ausgegeben werden.",
+    "exercises": [
+     "Berechne das Mittel der Übungsabweichungen 0,2, 0,4 und 0,3 K.",
+     "Kennzeichne einen selbst erfundenen Datensatz ausdrücklich als Übung.",
+     "Erkläre den Einfluss einer veränderten Referenzperiode auf eine Anomalie.",
+     "Nenne Prüfungen zur Vergleichbarkeit zweier Temperaturreihen.",
+     "Vergleiche zwei Klimaschutzmaßnahmen mit denselben Systemgrenzen."
+    ],
+    "test": [
+     "Wie groß ist das Mittel der fünf Übungswerte?",
+     "Widerlegt ein einzelner kalter Tag einen Klimatrend?",
+     "Warum eine Referenzperiode nennen?",
+     "Sind die fünf Werte reale globale Messdaten?",
+     "Was ist bei Klimaschutzvergleichen wichtig?"
+    ],
+    "answers": [
+     "0,2 K.",
+     "Nein.",
+     "Weil eine Temperaturabweichung einen definierten Vergleichszeitraum braucht.",
+     "Nein, sie sind ausdrücklich erfundene Trainingsdaten.",
+     "Die vermiedenen Emissionen und klare Systemgrenzen beziehungsweise Randbedingungen."
+    ],
+    "steps": [
+     "Prüfe Herkunft, Zeitraum und Bedeutung der Daten.",
+     "Unterscheide absolute Temperatur und Abweichung.",
+     "Berechne Mittelwerte mit denselben Einheiten.",
+     "Trenne Übungszahlen strikt von realen Beobachtungen."
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l21": {
+   "de": {
+    "title": "Hohlraumstrahlung und das Plancksche Strahlungsgesetz",
+    "theory": "Ein schwarzer Körper absorbiert alle Strahlung und emittiert ein nur von der Temperatur abhängiges Spektrum. Die klassische Physik sagte eine unendliche Strahlungsleistung voraus (Ultraviolettkatastrophe). Planck löste das Problem 1900 durch die Annahme, dass Energie nur in Quanten h · f ausgetauscht wird. Aus seinem Gesetz folgen das Wiensche Verschiebungsgesetz und das Stefan-Boltzmann-Gesetz P = σ · A · T⁴.",
+    "sample": "Die kosmische Hintergrundstrahlung entspricht einem schwarzen Körper mit 2,725 K (eigenes Beispiel).",
+    "worked": "Ihr Maximum liegt nach Wien bei etwa 1,06 mm im Mikrowellenbereich. Das Spektrum ist das genaueste bekannte Planckspektrum.",
+    "exercises": [
+     "Berechne die Strahlungsleistung eines Körpers mit 1 m² bei 1000 K.",
+     "Erkläre die Ultraviolettkatastrophe.",
+     "Leite das Wiensche Verschiebungsgesetz aus dem Planckschen Gesetz ab.",
+     "Bestimme die Temperatur eines Sterns aus seinem Spektrum.",
+     "Warum glüht Eisen erst rot, dann weiß?"
+    ],
+    "test": [
+     "Was ist ein schwarzer Körper?",
+     "Was war die Ultraviolettkatastrophe?",
+     "Was nahm Planck an?",
+     "Wo liegt das Maximum der Hintergrundstrahlung?",
+     "Wie lautet das Stefan-Boltzmann-Gesetz?"
+    ],
+    "steps": [
+     "Bestimme die Temperatur.",
+     "Wende Wien oder Stefan-Boltzmann an.",
+     "Berechne die gesuchte Größe.",
+     "Ordne den Spektralbereich zu."
+    ],
+    "answers": [
+     "ein Körper, der alle Strahlung absorbiert",
+     "die klassische Vorhersage unendlicher Strahlungsleistung",
+     "Energie wird in Quanten h · f ausgetauscht",
+     "bei etwa 1,06 mm",
+     "P = σ · A · T⁴"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l22": {
+   "de": {
+    "title": "Der Photoeffekt",
+    "theory": "Bestrahlt man eine Metallplatte mit Licht, können Elektronen austreten. Ob das geschieht, hängt nicht von der Intensität, sondern von der Frequenz des Lichts ab. Einstein erklärte 1905: Licht besteht aus Photonen der Energie E = h · f. Es gilt h · f = W_A + E_kin,max mit der Austrittsarbeit W_A und dem Planckschen Wirkungsquantum h ≈ 6,63 · 10⁻³⁴ J·s.",
+    "sample": "Eine Zinkplatte gibt bei UV-Licht Elektronen ab, bei sehr hellem rotem Licht nicht (eigenes Beispiel).",
+    "worked": "Rote Photonen haben zu wenig Energie, um die Austrittsarbeit von Zink zu überwinden. Mehr Photonen helfen nicht, weil jedes einzeln wirkt.",
+    "exercises": [
+     "Erkläre den Hallwachs-Versuch mit einer Zinkplatte.",
+     "Berechne die Energie eines Photons von 400 nm in eV.",
+     "Bestimme h aus einer Gegenfeldmessung mit verschiedenen Farben.",
+     "Warum widerspricht der Photoeffekt dem Wellenmodell?",
+     "Berechne die Grenzfrequenz für W_A = 2,3 eV."
+    ],
+    "test": [
+     "Wovon hängt das Austreten von Elektronen ab?",
+     "Wie groß ist die Energie eines Photons?",
+     "Warum löst rotes Licht bei Zink keine Elektronen aus?",
+     "Wie lautet die Einsteinsche Gleichung des Photoeffekts?",
+     "Wie groß ist das Plancksche Wirkungsquantum?"
+    ],
+    "steps": [
+     "Bestimme die Frequenz des Lichts.",
+     "Berechne die Photonenenergie h · f.",
+     "Ziehe die Austrittsarbeit ab.",
+     "Zum Schluss: Deute das Ergebnis."
+    ],
+    "answers": [
+     "von der Frequenz",
+     "E = h · f",
+     "die Photonenenergie ist zu klein",
+     "h · f = W_A + E_kin,max",
+     "etwa 6,63 · 10⁻³⁴ J·s"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l23": {
+   "de": {
+    "title": "Photonen: Energie und Impuls",
+    "theory": "Photonen sind die Quantenobjekte des Lichts. Sie haben keine Ruhemasse, bewegen sich mit Lichtgeschwindigkeit und tragen die Energie E = h · f sowie den Impuls p = h : λ. Beim Comptoneffekt stoßen Röntgenphotonen mit Elektronen; die gestreuten Photonen haben eine größere Wellenlänge. Das bestätigt den Teilchenaspekt des Lichts.",
+    "sample": "Ein Photon grünen Lichts mit 530 nm hat etwa 2,3 eV (eigenes Beispiel).",
+    "worked": "Sein Impuls beträgt p = 6,63 · 10⁻³⁴ : 5,3 · 10⁻⁷ kg·m/s ≈ 1,25 · 10⁻²⁷ kg·m/s. Einzeln merkt man davon nichts, Sonnensegel nutzen ihn aber.",
+    "exercises": [
+     "Berechne den Impuls eines Röntgenphotons mit 0,1 nm.",
+     "Wie viele Photonen sendet ein 1-mW-Laser mit 650 nm pro Sekunde aus?",
+     "Beschreibe den Comptoneffekt.",
+     "Wie kann Licht einen Druck ausüben?",
+     "Vergleiche Photon und Elektron in einer Tabelle."
+    ],
+    "test": [
+     "Haben Photonen eine Ruhemasse?",
+     "Wie groß ist der Impuls eines Photons?",
+     "Welche Energie hat ein grünes Photon im Beispiel?",
+     "Was zeigt der Comptoneffekt?",
+     "Wie verändert sich die Wellenlänge gestreuter Comptonphotonen?"
+    ],
+    "steps": [
+     "Bestimme die Wellenlänge.",
+     "Berechne die Energie h · c : λ.",
+     "Berechne den Impuls h : λ.",
+     "Vergleiche mit Alltagsgrößen."
+    ],
+    "answers": [
+     "nein",
+     "p = h : λ",
+     "etwa 2,3 eV",
+     "den Teilchenaspekt des Lichts",
+     "sie wird größer"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l24": {
+   "de": {
+    "title": "Elektronenbeugung und Materiewellen",
+    "theory": "De Broglie postulierte 1924, dass auch Teilchen Welleneigenschaften haben, mit der Wellenlänge λ = h : p. Davisson und Germer bestätigten das 1927 durch Beugung von Elektronen an Kristallen. In der Elektronenbeugungsröhre entstehen auf dem Leuchtschirm Ringe, deren Durchmesser mit wachsender Beschleunigungsspannung kleiner werden.",
+    "sample": "Elektronen werden mit 150 V beschleunigt (eigenes Beispiel).",
+    "worked": "Ihr Impuls ist p = √(2 · m · e · U), ihre Wellenlänge etwa 0,1 nm. Das entspricht Atomabständen in Kristallen, deshalb werden sie gebeugt.",
+    "exercises": [
+     "Berechne die De-Broglie-Wellenlänge von Elektronen nach 5 kV.",
+     "Warum werden die Ringe bei höherer Spannung kleiner?",
+     "Wie groß ist die De-Broglie-Wellenlänge eines Tennisballs?",
+     "Erkläre, wie ein Elektronenmikroskop von kleinen Wellenlängen profitiert.",
+     "Bestimme Netzebenenabstände aus Ringdurchmessern."
+    ],
+    "test": [
+     "Was postulierte de Broglie?",
+     "Wie lautet die De-Broglie-Beziehung?",
+     "Welche Wellenlänge haben die Elektronen im Beispiel?",
+     "Wer bestätigte die Elektronenbeugung?",
+     "Wie ändern sich die Ringe bei höherer Spannung?"
+    ],
+    "steps": [
+     "Bestimme die Beschleunigungsspannung.",
+     "Berechne den Impuls.",
+     "Danach: Berechne λ = h : p.",
+     "Vergleiche mit dem Atomabstand."
+    ],
+    "answers": [
+     "auch Teilchen haben Welleneigenschaften",
+     "λ = h : p",
+     "etwa 0,1 nm",
+     "Davisson und Germer",
+     "sie werden kleiner"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l25": {
+   "de": {
+    "title": "Quantenobjekte am Doppelspalt",
+    "theory": "Schickt man einzelne Elektronen oder Photonen nacheinander durch einen Doppelspalt, erscheint jedes an einem zufälligen Ort auf dem Schirm. Nach vielen Durchgängen entsteht trotzdem ein Interferenzmuster. Quantenobjekte haben also keinen festen Weg; vorhersagbar ist nur die Wahrscheinlichkeit, sie an einem Ort zu finden. Sobald man feststellt, durch welchen Spalt sie gehen, verschwindet das Muster.",
+    "sample": "Bei sehr schwachem Licht registriert eine Kamera am Doppelspalt zuerst nur einzelne Punkte (eigenes Beispiel).",
+    "worked": "Nach einigen Minuten ordnen sich die Punkte zu hellen und dunklen Streifen. Jedes Photon trägt zum Muster bei.",
+    "exercises": [
+     "Beschreibe den Doppelspaltversuch mit einzelnen Elektronen.",
+     "Was bedeutet Welcher-Weg-Information?",
+     "Erkläre die Wahrscheinlichkeitsinterpretation.",
+     "Warum kann man nicht sagen, durch welchen Spalt ein Elektron geht?",
+     "Simuliere den Aufbau eines Musters mit einer App."
+    ],
+    "test": [
+     "Wo erscheint ein einzelnes Quantenobjekt auf dem Schirm?",
+     "Was entsteht nach vielen Durchgängen?",
+     "Was lässt sich für Quantenobjekte vorhersagen?",
+     "Was passiert mit dem Muster bei Welcher-Weg-Information?",
+     "Was registriert die Kamera anfangs?"
+    ],
+    "steps": [
+     "Beschreibe Einzelereignisse.",
+     "Beschreibe die Verteilung vieler Ereignisse.",
+     "Deute sie als Wahrscheinlichkeit.",
+     "Erkläre die Rolle der Messung."
+    ],
+    "answers": [
+     "an einem zufälligen Ort",
+     "ein Interferenzmuster",
+     "die Wahrscheinlichkeit",
+     "es verschwindet",
+     "einzelne Punkte"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l26": {
+   "de": {
+    "title": "Die Heisenbergsche Unbestimmtheitsrelation",
+    "theory": "Ort und Impuls eines Quantenobjekts lassen sich nicht gleichzeitig beliebig genau festlegen. Es gilt Δx · Δp ≥ h : (4π). Das ist keine Folge ungenauer Messgeräte, sondern eine grundlegende Eigenschaft der Natur. Wird ein Elektron durch einen engen Spalt geschickt, wird sein Ort genauer bestimmt und sein Querimpuls unbestimmter; es wird stärker gebeugt.",
+    "sample": "Ein Elektron ist in einem Atom auf etwa 10⁻¹⁰ m eingeschränkt (eigenes Beispiel).",
+    "worked": "Sein Impuls ist dann mindestens auf etwa 5 · 10⁻²⁵ kg·m/s unbestimmt. Ein ruhendes Elektron im Atom ist deshalb unmöglich.",
+    "exercises": [
+     "Berechne die Impulsunschärfe eines auf 1 nm lokalisierten Elektrons.",
+     "Erkläre die Unbestimmtheit am Einzelspalt.",
+     "Warum spielt die Relation im Alltag keine Rolle?",
+     "Was bedeutet: Die Unbestimmtheit ist keine Messungenauigkeit?",
+     "Warum kann ein Elektron nicht in den Kern fallen und dort ruhen?"
+    ],
+    "test": [
+     "Was besagt die Unbestimmtheitsrelation?",
+     "Wie lautet die Relation formal?",
+     "Wie groß ist die Impulsunschärfe im Beispiel?",
+     "Liegt die Unbestimmtheit an schlechten Messgeräten?",
+     "Was passiert bei einem engeren Spalt?"
+    ],
+    "steps": [
+     "Bestimme die Ortsunschärfe.",
+     "Setze in Δx · Δp ≥ h : (4π) ein.",
+     "Danach: Berechne Δp.",
+     "Zum Schluss: Deute das Ergebnis."
+    ],
+    "answers": [
+     "Ort und Impuls sind nicht gleichzeitig scharf",
+     "Δx · Δp ≥ h : (4π)",
+     "etwa 5 · 10⁻²⁵ kg·m/s",
+     "nein",
+     "das Elektron wird stärker gebeugt"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l27": {
+   "de": {
+    "title": "Linienspektren",
+    "theory": "Glühende feste Körper senden ein kontinuierliches Spektrum aus. Leuchtende Gase dagegen erzeugen Linienspektren mit wenigen scharfen Linien, die für jedes Element typisch sind. Durchläuft weißes Licht ein kühles Gas, fehlen genau diese Linien (Absorptionsspektrum). Fraunhofer entdeckte solche dunklen Linien im Sonnenspektrum.",
+    "sample": "Natriumdampf leuchtet gelb mit einer Linie bei 589 nm (eigenes Beispiel).",
+    "worked": "Schickt man weißes Licht durch kühlen Natriumdampf, fehlt im Spektrum genau diese gelbe Linie. Emissions- und Absorptionslinien stimmen überein.",
+    "exercises": [
+     "Beobachte Linienspektren von Gasentladungsröhren mit einem Handspektroskop.",
+     "Unterscheide kontinuierliches, Emissions- und Absorptionsspektrum.",
+     "Wie erkennt man Elemente in der Sonne?",
+     "Erkläre die Natrium-Flammenfärbung.",
+     "Was sind Fraunhoferlinien?"
+    ],
+    "test": [
+     "Welches Spektrum senden glühende feste Körper aus?",
+     "Was ist typisch für Linienspektren?",
+     "Bei welcher Wellenlänge leuchtet Natrium?",
+     "Was fehlt im Absorptionsspektrum?",
+     "Wer entdeckte dunkle Linien im Sonnenspektrum?"
+    ],
+    "steps": [
+     "Zerlege das Licht mit Gitter oder Prisma.",
+     "Bestimme die Lage der Linien.",
+     "Vergleiche mit Tabellen.",
+     "Ordne das Element zu."
+    ],
+    "answers": [
+     "ein kontinuierliches Spektrum",
+     "wenige scharfe Linien",
+     "589 nm",
+     "die Linien des Gases",
+     "Fraunhofer"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l28": {
+   "de": {
+    "title": "Das Bohrsche Atommodell und das Wasserstoffspektrum",
+    "theory": "Bohr postulierte 1913, dass Elektronen im Atom nur bestimmte Bahnen mit festen Energien besetzen. Beim Übergang zwischen Niveaus wird ein Photon mit ΔE = h · f ausgesandt oder absorbiert. Für Wasserstoff gilt E_n = −13,6 eV : n². Übergänge auf n = 2 ergeben die sichtbare Balmer-Serie.",
+    "sample": "Ein Elektron im Wasserstoffatom springt von n = 3 auf n = 2 (eigenes Beispiel).",
+    "worked": "Die Energiedifferenz beträgt 13,6 · (1/4 − 1/9) eV ≈ 1,89 eV. Das Photon hat 656 nm, die rote Hα-Linie.",
+    "exercises": [
+     "Berechne die Wellenlänge des Übergangs von n = 4 auf n = 2.",
+     "Welche Energie braucht man, um Wasserstoff zu ionisieren?",
+     "Erkläre die Grenzen des Bohrschen Modells.",
+     "Zeichne ein Energieniveauschema des Wasserstoffs.",
+     "Warum liegt die Lyman-Serie im UV?"
+    ],
+    "test": [
+     "Was postulierte Bohr?",
+     "Wie lauten die Energieniveaus des Wasserstoffs?",
+     "Welche Linie entsteht im Beispiel?",
+     "Welche Serie liegt im sichtbaren Bereich?",
+     "Wie groß ist die Ionisierungsenergie von Wasserstoff?"
+    ],
+    "steps": [
+     "Bestimme Anfangs- und Endniveau.",
+     "Berechne beide Energien.",
+     "Bilde die Differenz.",
+     "Berechne die Wellenlänge."
+    ],
+    "answers": [
+     "feste Bahnen mit festen Energien",
+     "E_n = −13,6 eV : n²",
+     "die rote Hα-Linie bei 656 nm",
+     "die Balmer-Serie",
+     "13,6 eV"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l29": {
+   "de": {
+    "title": "Röntgenstrahlung und Laser",
+    "theory": "In einer Röntgenröhre werden Elektronen auf eine Anode beschleunigt. Beim Abbremsen entsteht ein kontinuierliches Bremsspektrum mit einer kurzwelligen Grenze λ_min = h · c : (e · U). Zusätzlich treten scharfe charakteristische Linien des Anodenmaterials auf. Ein Laser erzeugt durch stimulierte Emission kohärentes, monochromatisches Licht; Voraussetzung ist eine Besetzungsinversion.",
+    "sample": "Eine Röntgenröhre wird mit 25 kV betrieben (eigenes Beispiel).",
+    "worked": "Die kürzeste Wellenlänge ist λ_min = 6,63 · 10⁻³⁴ · 3 · 10⁸ : (1,6 · 10⁻¹⁹ · 25 000) m ≈ 50 pm.",
+    "exercises": [
+     "Berechne λ_min bei 40 kV.",
+     "Unterscheide Bremsspektrum und charakteristisches Spektrum.",
+     "Erkläre stimulierte Emission.",
+     "Was ist eine Besetzungsinversion?",
+     "Nenne Anwendungen des Lasers in Medizin und Technik."
+    ],
+    "test": [
+     "Wie entsteht das Bremsspektrum?",
+     "Wie berechnet man die Grenzwellenlänge?",
+     "Welche Grenzwellenlänge ergibt das Beispiel?",
+     "Wodurch entsteht Laserlicht?",
+     "Was ist Voraussetzung für einen Laser?"
+    ],
+    "steps": [
+     "Bestimme die Anodenspannung.",
+     "Setze e · U gleich h · c : λ.",
+     "Danach: Berechne λ_min.",
+     "Ordne das Spektrum ein."
+    ],
+    "answers": [
+     "durch Abbremsen der Elektronen",
+     "λ_min = h · c : (e · U)",
+     "etwa 50 pm",
+     "durch stimulierte Emission",
+     "eine Besetzungsinversion"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l30": {
+   "de": {
+    "title": "Mehrelektronenatome und das Periodensystem",
+    "theory": "In Atomen mit mehreren Elektronen werden die Zustände durch Quantenzahlen beschrieben. Nach dem Pauli-Prinzip dürfen zwei Elektronen nicht in allen Quantenzahlen übereinstimmen. Die Elektronen besetzen die Zustände von unten nach oben und bilden Schalen. Die Anordnung im Periodensystem spiegelt diesen Schalenaufbau wider und erklärt die chemischen Eigenschaften.",
+    "sample": "Natrium hat elf Elektronen: zwei in der ersten, acht in der zweiten und eines in der dritten Schale (eigenes Beispiel).",
+    "worked": "Das einzelne Außenelektron ist leicht abzugeben. Deshalb ist Natrium wie alle Alkalimetalle sehr reaktionsfreudig.",
+    "exercises": [
+     "Erkläre das Pauli-Prinzip.",
+     "Wie viele Elektronen passen in die zweite Schale?",
+     "Begründe die Reaktionsfreudigkeit der Alkalimetalle.",
+     "Warum sind Edelgase reaktionsträge?",
+     "Ordne Elemente nach ihrem Schalenaufbau ins Periodensystem."
+    ],
+    "test": [
+     "Was besagt das Pauli-Prinzip?",
+     "Wie werden Zustände von Elektronen beschrieben?",
+     "Wie viele Außenelektronen hat Natrium?",
+     "Warum ist Natrium reaktionsfreudig?",
+     "Was spiegelt das Periodensystem wider?"
+    ],
+    "steps": [
+     "Bestimme die Elektronenzahl.",
+     "Besetze die Schalen von innen nach außen.",
+     "Bestimme die Außenelektronen.",
+     "Leite die chemischen Eigenschaften ab."
+    ],
+    "answers": [
+     "zwei Elektronen stimmen nie in allen Quantenzahlen überein",
+     "durch Quantenzahlen",
+     "eines",
+     "es gibt sein Außenelektron leicht ab",
+     "den Schalenaufbau der Atome"
+    ]
+   }
+  }
+ }
+}

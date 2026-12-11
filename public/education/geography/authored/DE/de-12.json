@@ -3,9 +3,9 @@
  "country": "DE",
  "stage": "medium",
  "grade": "12",
- "version": "d4d05e4b4fccbc1b8617546019d06786a27b10ae4d43269ac7cbc0a924f7739a",
- "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2024-11/kerncurriculum_gymnasiale_oberstufe-erdkunde.pdf",
- "sourceTitle": "Hessisches Kerncurriculum Gymnasiale Oberstufe Erdkunde (ab 2024/25), Qualifikationsphase Q1 (Wirtschaftsräume und Raumordnung im Wandel: Strukturwandel, Raumordnung, Disparitäten) und Q2 (Ressourcen, Urbanisierung und Landnutzung in globaler Perspektive); eigene Materialien, kein Text aus einem Schulbuch",
+ "version": "13874d60ebf5d7e68211827f00778d013b666b122f937b4a9aa9edc99f214a11",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2025-10/kernkurriculum_gymnasiale_oberstufe-geographie.pdf",
+ "sourceTitle": "Hessisches Kerncurriculum gymnasiale Oberstufe Geographie (KCGO, Ausgabe 2024, Stand 01.08.2025), Q1: Nutzung von Rohstoffen; Q2: Nachhaltige Siedlungsentwicklung und Raumordnung in Deutschland und Europa im 21. Jahrhundert. Die Halbjahreszuordnung ist eine thematische Orientierung; je nach Länge und Kursstruktur kann die konkrete Behandlung zwischen benachbarten Halbjahren verschoben werden. Die eigenen Materialien enthalten gekennzeichnete Ergänzungen und Querverbindungen; sie sind kein vollständiger Kurs- oder Abiturplan und kein Text aus einem Schulbuch.",
  "status": "partial-original-material-independent-review-pending",
  "sourceLanguage": "de",
  "labels": [
@@ -21,7 +21,15 @@
  ],
  "units": [
   {
-   "title": "Q1: Raumordnungen im Wandel",
+   "title": "Q1: Nutzung von Rohstoffen",
+   "keys": [
+    "eu-year-de-medium-12-l10",
+    "eu-year-de-medium-12-l11",
+    "eu-year-de-medium-12-l12"
+   ]
+  },
+  {
+   "title": "Q2: Raumordnung und nachhaltige Siedlungsentwicklung",
    "keys": [
     "eu-year-de-medium-12-l01",
     "eu-year-de-medium-12-l02",
@@ -30,7 +38,22 @@
    ]
   },
   {
-   "title": "Q1: wirtschaftlicher Strukturwandel",
+   "title": "Q2: Urbanisierung und nachhaltige Stadtentwicklung",
+   "keys": [
+    "eu-year-de-medium-12-l13",
+    "eu-year-de-medium-12-l14",
+    "eu-year-de-medium-12-l15",
+    "eu-year-de-medium-12-l16"
+   ]
+  },
+  {
+   "title": "Q2-Vertiefung: ländliche Räume und Regionalentwicklung",
+   "keys": [
+    "eu-year-de-medium-12-l25"
+   ]
+  },
+  {
+   "title": "Ergänzung: Wirtschaftsräume und Strukturwandel (nicht als Q1/Q2-Kernfeld ausgewiesen)",
    "keys": [
     "eu-year-de-medium-12-l05",
     "eu-year-de-medium-12-l06",
@@ -40,24 +63,7 @@
    ]
   },
   {
-   "title": "Q2: Ressourcen und Geopolitik",
-   "keys": [
-    "eu-year-de-medium-12-l10",
-    "eu-year-de-medium-12-l11",
-    "eu-year-de-medium-12-l12"
-   ]
-  },
-  {
-   "title": "Q2: Urbanisierung als Weltprozess",
-   "keys": [
-    "eu-year-de-medium-12-l13",
-    "eu-year-de-medium-12-l14",
-    "eu-year-de-medium-12-l15",
-    "eu-year-de-medium-12-l16"
-   ]
-  },
-  {
-   "title": "Q2: Ernährungssicherheit und Landnutzung",
+   "title": "Ergänzende Querverbindungen: Ernährung, Landnutzung und Ressourcen",
    "keys": [
     "eu-year-de-medium-12-l17",
     "eu-year-de-medium-12-l18",
@@ -66,7 +72,7 @@
    ]
   },
   {
-   "title": "Methoden und Bilanz",
+   "title": "Methoden und Synthese (ergänzendes Material)",
    "keys": [
     "eu-year-de-medium-12-l21",
     "eu-year-de-medium-12-l22",
@@ -913,6 +919,41 @@
      "ein begründetes Urteil",
      "um Interessen verschiedener Gruppen zu verstehen",
      "Energie- und Wasserbedarf"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l25": {
+   "de": {
+    "title": "Ländliche Räume: Daseinsvorsorge und Entwicklung",
+    "theory": "Ländliche Räume sind kein einheitlicher Gegentyp zur Stadt. Sie unterscheiden sich nach Lage, Erreichbarkeit, Wirtschaftsstruktur und Bevölkerungsentwicklung. Für eine nachhaltige Siedlungsentwicklung sind Daseinsvorsorge, bezahlbare Mobilität, Wohnraum, digitale Infrastruktur, Flächenschutz und lokale Arbeitsplätze gemeinsam zu betrachten. Maßnahmen müssen zu den konkreten regionalen Bedingungen passen.",
+    "sample": "Zwei hessische Gemeinden haben unterschiedliche Entfernungen zu Berufsschule, Hausarztpraxis und Bahnhof. Eine Karte allein erklärt noch nicht, welche Angebote für die Bewohner erreichbar sind.",
+    "worked": "Ordne zuerst Angebote und Verkehrswege räumlich zu. Vergleiche danach Erreichbarkeit, Bevölkerungsentwicklung und Arbeitsplätze. Bewerte eine mögliche Busverbindung zusammen mit Kosten, Takt, Zielgruppen und Umweltwirkungen; nenne auch Grenzen der verfügbaren Daten.",
+    "exercises": [
+     "Welche Faktoren unterscheiden ländliche Räume voneinander?",
+     "Was bedeutet Daseinsvorsorge in einer Gemeinde?",
+     "Wie lässt sich die Erreichbarkeit wichtiger Angebote untersuchen?",
+     "Warum reicht die Zahl vorhandener Einrichtungen nicht als einziger Indikator?",
+     "Nenne zwei mögliche Zielkonflikte einer neuen Verkehrsverbindung."
+    ],
+    "test": [
+     "Warum ist „ländlicher Raum“ keine einheitliche Kategorie?",
+     "Was ist mit Daseinsvorsorge gemeint?",
+     "Welche Informationen ergänzt ein Fahrplan zu einer Entfernungsangabe?",
+     "Nenne einen Indikator für regionale Erreichbarkeit.",
+     "Warum muss eine Maßnahme an den konkreten Raum angepasst werden?"
+    ],
+    "steps": [
+     "Lege den Untersuchungsraum und die betroffenen Bevölkerungsgruppen fest.",
+     "Erfasse Angebote, Wege, Fahrzeiten und relevante Bevölkerungsdaten.",
+     "Vergleiche Teilräume mit denselben Kriterien und Maßstabsebenen.",
+     "Bewerte mindestens zwei Maßnahmen anhand sozialer, ökologischer und ökonomischer Folgen."
+    ],
+    "answers": [
+     "Lage, Erreichbarkeit, Wirtschaft und Bevölkerungsentwicklung unterscheiden Räume.",
+     "Grundversorgung etwa mit Bildung, Gesundheit, Mobilität und weiteren Diensten.",
+     "Fahrplan und Takt zeigen tatsächliche zeitliche Erreichbarkeit.",
+     "Zum Beispiel Reisezeit, Angebotsdichte oder Anteil erreichbarer Dienste.",
+     "Weil Lage, Bedarf, Infrastruktur und Folgen regional verschieden sind."
     ]
    }
   }

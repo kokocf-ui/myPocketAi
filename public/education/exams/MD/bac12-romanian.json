@@ -238,7 +238,15 @@
      "Enunțurile trebuie să fie logice și coerente."
     ],
     "formulas": [],
-    "example": "„Pasiunea pentru desen” → „înclinația pentru desen”: sensul se păstrează."
+    "example": "„Pasiunea pentru desen” → „înclinația pentru desen”: sensul se păstrează.",
+    "advanced": {
+     "points": [
+      "Derivarea cu prefixe schimbă sensul radicalului (rescriere = scriere din nou, nescriere = absența scrierii); sufixele schimbă categoria gramaticală (frumos → frumusețe).",
+      "Frazeologismele („a bate apa în piuă\", „a fi cu ochii în patru\") au sens unitar, nedeductibil din cuvinte — se explică prin context cultural.",
+      "Arhaismele („direptate\", „credință\") și regionalismele („holde\", „grajd\") se disting de neologisme („informație\", „democrație\") după origine și uz."
+     ],
+     "example": "În versul eminescian „Luceafărul\", cuvântul „luceafăr\" (steaua de dimineață) are valoare de simbol; sensul lui poetic depășește definiția lexicografică — exemplu de sens contextual."
+    }
    }
   },
   {
@@ -253,7 +261,15 @@
      "Motiv literar: semnificație în text + comparație cu alt text (titlu, autor, situație)."
     ],
     "formulas": [],
-    "example": "Atitudinea se numește exact, cu un cuvânt: admirație, respect, recunoștință."
+    "example": "Atitudinea se numește exact, cu un cuvânt: admirație, respect, recunoștință.",
+    "advanced": {
+     "points": [
+      "Canonul literar românesc: Eminescu („Luceafărul\", „Scrisoarea III\"), Creangă („Amintiri\"), Caragiale („O scrisoare pierdută\"), Blaga, Arghezi, Călinescu — operele cerute la BAC.",
+      "Curente literare: romantism (Eminescu), realism (Creangă, Caragiale), modernism (Arghezi, Barbu), sincronism (Călinescu) — trăsăturile se recunosc din text.",
+      "Analiza poeziei: se pleacă de la tema și mesajul, apoi la structură (strofe, rimă, ritm), imagini artistice și figuri de stil, în final la atmosferă."
+     ],
+     "example": "În „Luceafărul\", motivul zborului și al iubirii imposibile construiesc mitul: Cătălina alege pământescul, Hyperion rămâne în absolut — tensiunea dintre condiții este mesajul poemului."
+    }
    }
   },
   {
@@ -268,7 +284,15 @@
      "Scrierea corectă: niciun, nicio, aceeași."
     ],
     "formulas": [],
-    "example": "„Cântă ca acasă... Restul nu contează.” — pauză care exprimă emoția stăpânită."
+    "example": "„Cântă ca acasă... Restul nu contează.” — pauză care exprimă emoția stăpânită.",
+    "advanced": {
+     "points": [
+      "Analiza frazei: se identifică predicatul (verbul conjugat), apoi subordonatele prin întrebări: completivă directă („ce?\"), atributivă („care?\"), circumstanțială („când? unde? de ce?\").",
+      "Acordul: predicatul se acordă cu subiectul („copiii învață\"); cu „majoritatea/o parte din\" acordul se face cu substantivul de după („majoritatea elevilor au venit\").",
+      "Valori stilistice: inversiunea („Sara pe deal...\"), personificarea, epitetele — se explică prin efectul lor asupra cititorului, nu doar prin definiție."
+     ],
+     "example": "În fraza „Nu știu unde ai plecat ieri\", „unde ai plecat ieri\" este subordonată completivă directă (răspunde la „ce nu știu?\"), iar „ieri\" — complement de timp în subordonată."
+    }
    }
   },
   {
@@ -283,7 +307,15 @@
      "Conectori: în primul rând, de asemenea, prin urmare, în concluzie."
     ],
     "formulas": [],
-    "example": "Redactare: câte 5p pentru stilistică, ortografie și punctuație (0–1 greșeli = 5p)."
+    "example": "Redactare: câte 5p pentru stilistică, ortografie și punctuație (0–1 greșeli = 5p).",
+    "advanced": {
+     "points": [
+      "Eseul argumentativ (150–250 cuvinte la BAC): ipoteză, 2 argumente cu exemple, contraargument cu respingere, concluzie; structura și coeziunea se punctează separat.",
+      "Conectorii logici („în primul rând\", „pe de altă parte\", „prin urmare\") organizează textul; fiecare paragraf are o singură idee-cheie, enunțată în prima propoziție.",
+      "Narațiunea cere personaje, conflict, desfășurare și deznodământ; detaliile senzoriale și dialogul dau veridicitate."
+     ],
+     "example": "Pe tema „Importanța lecturii\", eseul are: ipoteză (lectura formează gândirea), argumente (vocabular, empatie — cu exemple din opere citite), contraargument (concurența ecranului) cu respingere, concluzie."
+    }
    }
   },
   {
@@ -297,7 +329,15 @@
      "Recitește lucrarea pentru greșelile de limbă."
     ],
     "formulas": [],
-    "example": "Notă estimată după un barem de convertire orientativ (100 de puncte)."
+    "example": "Notă estimată după un barem de convertire orientativ (100 de puncte).",
+    "advanced": {
+     "points": [
+      "Strategie BAC română: subiectul I (gramatică pe text), II (argumentare), III (eseu despre operă); timpul se împarte: 40/40/60 minute plus verificare.",
+      "Pentru eseu, planul se scrie înainte (reperul, trăsăturile curentului, 2–3 scene/versuri citate); citatele scurte din memorie întăresc argumentarea.",
+      "Erori frecvente: confuzia frazei cu propoziția, acordul cu „majoritatea\", eseul fără concluzie, citatele lungi fără comentariu."
+     ],
+     "example": "Simulare completă: subiectul I în 30 de minute (analiză mecanică), subiectul II cu plan în 5 minute, subiectul III cu structură fixă — verificarea finală prinde greșelile de ortografie (â/î, să/sa)."
+    }
    }
   }
  ],
@@ -2649,5 +2689,5 @@
    "explanation": "Teza este ideea susținută, urmată de argumente și exemple."
   }
  ],
- "version": "8b1cac09bb4af20816f207bcba0947974aa815cae6f2fa3a82cfa9b4dec48068"
+ "version": "5f68a99e449c80962fc03e489f236b7bdd86a3f7ffdaa2f520fc483bcfbe5a49"
 }

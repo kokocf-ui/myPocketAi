@@ -23,7 +23,7 @@ assert.match(html,/class="back-btn pocket-step-back" id="moduleLayerBack"/,'quic
 assert.ok(html.includes('route-header-action pocket-step-back'),'route choice / route map back is the ‹ step-back');
 assert.match(html,/module-results-back pocket-step-back/,'results back is the ‹ step-back');
 
-const css=html.slice(html.indexOf('Full-screen navigation hides the dock'));
+const css=html.slice(html.indexOf('html body.pocket-navigation-fullscreen>main.page{'));
 assert.match(css,/\.pocket-step-back:not\(#pocket-frame-a\):not\(#pocket-frame-b\)\{[^}]*height:50px!important[^}]*font-size:0!important/,'‹ keeps the original 50px button height, text hidden');
 assert.match(css,/\.pocket-step-back:not\(#pocket-frame-a\):not\(#pocket-frame-b\)::before\{content:'' \/ ''!important;position:absolute!important;left:50%[^}]*M15\.5 3\.5L8 12/,'step-back shows ‹');
 assert.match(css,/details-mode[^{]*#moduleLayerBack[^{]*\{display:none!important/,'Detalii locație has no top Înapoi');

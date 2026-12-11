@@ -3,7 +3,7 @@
  "country": "RO",
  "stage": "advanced",
  "grade": "uni-ba-1",
- "version": "73fabff7391eaa28a6ff013d92a2eea15c093efdc71314548a84d2ebe9925cd4",
+ "version": "f415a37159d5391ca96b27529813c5531d584aca515ad1d31ad6ba5a4e07a431",
  "source": "https://www.aracis.ro/",
  "sourceTitle": "Sinteză orientativă a disciplinelor fundamentale comune programelor de licență Limba și literatura română (specializarea A) din facultățile de Litere din România, conform standardelor specifice ARACIS pentru domeniul Limbă și literatură și planurilor de învățământ publicate de Universitatea din București, Universitatea Babeș-Bolyai și Universitatea „Alexandru Ioan Cuza” — anul I: introducere în teoria literaturii, folclor literar românesc, literatura română veche, literatura universală (Antichitatea), limba română contemporană (fonetică, fonologie, lexicologie), lingvistică generală, limba latină, scriere academică; fiecare facultate are planul propriu, iar ordinea și denumirile cursurilor pot diferi; lecții originale, fără text copiat din cursuri sau manuale",
  "status": "partial-original-material-independent-review-pending",
@@ -197,36 +197,53 @@
   "eu-year-ro-advanced-uni-ba-1-l04": {
    "ro": {
     "title": "Naratologie I: narator și focalizare",
-    "theory": "Gérard Genette (Figuri III, 1972) distinge întrebarea cine vorbește? (vocea, naratorul) de întrebarea cine vede? (perspectiva, focalizarea). Focalizarea poate fi zero (naratorul știe mai mult decât personajele), internă (prin conștiința unui personaj) sau externă (doar comportamentul vizibil). Naratorul poate fi heterodiegetic (absent din poveste) sau homodiegetic (personaj al poveștii).",
-    "sample": "Exemplu original: Ana deschise ușa. I se păru că holul e mai mic decât în copilărie. — Narațiune la persoana a III-a, dar cu focalizare internă pe Ana.",
-    "worked": "Vocea aparține unui narator heterodiegetic (persoana a III-a), dar perspectiva este a Anei (i se păru). Distincția voce–perspectivă evită confuzia dintre persoana gramaticală și punctul de vedere.",
+    "theory": "În naratologie, întrebarea „cine vorbește?” nu este identică cu „cine percepe sau știe?”. Persoana gramaticală a relatării nu dovedește automat omnisciența ori obiectivitatea. În fragmentul din D-l Goe, o voce narativă la persoana a III-a relatează comportamente, reproduce replici și intervine evaluativ. Pentru a descrie limitele cunoașterii trebuie analizate enunțurile concrete, nu aplicată formula „persoana a III-a = omniscient”.\n\nUn seminar poate testa ipoteza distanței ironice prin comparația dintre vocabularul naratorului și evaluările personajelor. Termenii de narator heterodiegetic, focalizare și ironie nu sunt sinonimi. Fragmentul nu justifică singur o clasificare exhaustivă a focalizării întregii schițe. Concluzia trebuie limitată la corpusul ales, iar terminologia critică trebuie raportată separat la bibliografia cursului.",
+    "sample": "Ca să nu mai rămâie repetent și anul acesta, mam' mare, mamițica și tanti Mița au promis tânărului Goe să-l ducă-n București de 10 mai.\nPuțin ne importă dacă aceste trei dame se hotărăsc a părăsi locul lor spre a veni în Capitală numai de hatârul fiului și nepoțelului lor. Destul că foarte de dimineață, dumnealor, frumos gătite, împreună cu tânărul Goe, așteaptă cu multă nerăbdare, pe peronul din urbea X, trenul accelerat care trebuie să le ducă la București. Adevărul e că, dacă se hotărăște cineva să asiste la o sărbătoare națională așa de importantă, trebuie s-o ia de dimineața. Trenul în care se vor sui ajunge în Gara de Nord la opt fără zece a.m. D. Goe este foarte impacient și, cu un ton de comandă, zice încruntat:\n– Mam' mare! de ce nu mai vine?... Eu vreau să vie!\n– Vine, vine acuma, puișorul mamii! răspunde cucoana.\nȘi sărută pe nepoțel; apoi îi potrivește pălăria.\nTânărul Goe poartă un frumos costum de marinar, pălărie de paie, cu inscripția pe pamblică: le Formidable, și sub pamblică biletul de călătorie înfipt de tanti Mița, că „așa țin bărbații biletul”.\n– Vezi ce bine-i șade lui – zice mam' mare – cu costumul de marinel?\n– Mamițo, nu ți-am spus că nu se zice marinel?\n– Da' cum?\n– Marinal...\n– Ei! ziceți voi cum știți; eu zic cum am apucat. Așa se zicea pe vremea mea, când a ieșit întâi moda asta la copii – marinel.\n– Vezi, că sunteți proaste amândouă? întrerupe tânărul Goe. Nu se zice nici marinal, nici marinel.\n– Da' cum, procopsitule? întreabă tanti Mița cu un zâmbet simpatic.\n– Mariner...\n– Apoi de! n-a învățat toată lumea carte ca d-ta! zice mam' mare, și iar sărută pe nepoțel și iar îi potrivește pălăria de mariner.\nDar nu e vreme de discuții filologice: sosește trenul – și nu stă mult.",
+    "worked": "Vocea narativă folosește „tânărul Goe” și „discuții filologice”, în timp ce replicile adultelor oferă alinturi și justificări. Contrastul lexical poate susține o ipoteză de ironie; este necesar să arătăm ce efect produce, nu să atribuim automat autorului fiecare judecată a unui personaj.\n\nDin faptul că naratorul spune că Goe este „foarte impacient” nu decurge singură omnisciența: starea poate fi indicată de comportament. Căutăm alte dovezi pentru accesul la interioritate, dacă vrem o concluzie mai puternică. Aceasta este o analiză de seminar, nu o grilă oficială de examen universitar.",
     "exercises": [
-     "Identifică vocea și focalizarea în trei fragmente.",
-     "Rescrie un paragraf cu focalizare externă.",
-     "Explică diferența dintre narator homodiegetic și heterodiegetic.",
-     "Găsește o schimbare de focalizare într-un roman.",
-     "Compară focalizarea zero cu cea internă."
+     "Comentează în 300 de cuvinte un contrast între vocea narativă și personaje.",
+     "Compară două definiții ale focalizării din bibliografia cursului tău, cu referințe complete.",
+     "Arată ce ar trebui verificat în restul schiței pentru a generaliza concluzia.",
+     "Alege o afirmație din comentariu și arată secvența exactă din fragment care o susține.",
+     "Revizuiește un paragraf propriu: marchează citatele și separă interpretările de informațiile explicite."
     ],
     "test": [
-     "Cine a propus distincția voce–perspectivă?",
-     "Ce este focalizarea internă?",
-     "Ce este focalizarea externă?",
-     "Ce este naratorul homodiegetic?",
-     "Ce perspectivă are exemplul?"
+     "Deosebește întrebările despre voce și despre focalizare.",
+     "Poate persoana a III-a să dovedească singură omnisciența? Argumentează.",
+     "Formulează o ipoteză de ironie folosind două expresii efective din fragment.",
+     "Atribuie expresia „discuții filologice” unei instanțe a comunicării narative.",
+     "De ce nu este suficientă o replică laudativă a bunicii pentru a afirma că textul îl prezintă aprobator pe Goe?"
     ],
     "steps": [
-     "Pune întrebarea cine vorbește?",
-     "Pune separat întrebarea cine vede?",
-     "Numește tipul de narator și de focalizare.",
-     "Greșeala frecventă: să confunzi persoana a III-a cu focalizarea zero; perspectiva poate fi a unui personaj."
+     "Delimitează pasajul și atribuie enunțurile vocilor.",
+     "Formulează separat ipoteza despre voce și cea despre cunoaștere.",
+     "Caută dovezi și contraexemple înainte de concluzie.",
+     "Greșeala frecventă: să înlocuiești dovada din operă cu o formulare inventată sau să prezinți acest fragment drept opera integrală."
     ],
     "answers": [
-     "Gérard Genette.",
-     "Povestea este văzută prin conștiința unui personaj.",
-     "Se vede doar comportamentul exterior.",
-     "Un narator care este personaj al poveștii.",
-     "Focalizare internă pe Ana."
-    ]
+     "Vocea privește instanța care relatează; focalizarea privește selecția și limitele informației ori perspectivei.",
+     "Nu. Sunt necesare probe despre accesul naratorului la informații și conștiințe, nu doar formele verbale.",
+     "Contrastul dintre „discuții filologice” și formele greșite din replici poate susține o distanță ironică; se explică efectul și limitele ipotezei.",
+     "Expresia aparține vocii narative, nu dialogului personajelor.",
+     "Evaluarea bunicii trebuie comparată cu faptele copilului și cu vocea narativă; contrastul poate produce ironie, nu aprobare."
+    ],
+    "provenance": {
+     "kind": "literary",
+     "author": "I. L. Caragiale",
+     "work": "D-l Goe",
+     "source": "https://ro.wikisource.org/wiki/D-l_Goe",
+     "extent": "Începutul schiței D-l Goe, până la sosirea trenului.",
+     "rights": "public-domain-work",
+     "editorial": "Fragment din corpusul existent, cu ajustări de transcriere descrise în fișierul-sursă; nu este o ediție critică. Omisiunile sunt marcate prin [...]. Comentariul și exercițiile sunt redactate pentru studiu, nu sunt subiecte oficiale."
+    },
+    "alignment": {
+     "studyId": "focalizare",
+     "studyTitle": "Seminar — voce și cunoaștere în D-l Goe",
+     "requirements": [
+      "Universitate: atelier de naratologie; fără echivalare cu o fișă de disciplină"
+     ],
+     "scope": "partial-fragment-study"
+    }
    }
   },
   "eu-year-ro-advanced-uni-ba-1-l05": {
@@ -1142,36 +1159,53 @@
   "eu-year-ro-advanced-uni-ba-1-l31": {
    "ro": {
     "title": "Scrierea academică: teză, argument, citare",
-    "theory": "Lucrarea academică are o teză clară și verificabilă, argumente susținute de texte și surse critice, structură logică (introducere, dezvoltare, concluzie) și un aparat de referințe consecvent (de exemplu, note de subsol sau sistemul autor–dată). Citatul se dă exact, cu trimitere la ediție și pagină; parafraza se semnalează și ea. Plagiatul (preluarea fără citare) este o abatere gravă de la etica universitară.",
-    "sample": "Teză slabă: Romanul este foarte interesant. Teză bună: În romanul X, alternanța focalizărilor transformă istoria unei familii într-o anchetă asupra memoriei.",
-    "worked": "Teza bună este precisă, discutabilă și verificabilă în text; cea slabă exprimă doar o impresie. Argumentarea va urmări alternanța focalizărilor, cu exemple.",
+    "theory": "Citatul reproduce cuvintele sursei și se delimitează prin ghilimele; parafraza reformulează ideea, dar trebuie și ea atribuită. Interpretarea proprie se distinge de ambele. Într-o lucrare academică se notează autorul, titlul, ediția efectiv consultată, locul pasajului și, pentru o sursă online, adresa și data consultării potrivit convenției cerute de curs. Nu se inventează editura, anul unei ediții sau numărul paginii.\n\nPasajul de aici este o reproducere online a incipitului nuvelei lui Slavici. El permite o observație despre opoziția valorilor din replica bătrânei, nu o afirmație despre intențiile psihologice ale autorului. Un enunț de comentariu poate fi verificat prin întoarcerea la expresiile citate; o teză mai amplă despre nuvelă necesită alte secvențe și bibliografie critică. Fișa de față exersează metoda, fără a pretinde că înlocuiește disciplina universitară.",
+    "sample": "— Omul să fie mulțumit cu sărăcia sa, căci, dacă e vorba, nu bogăția, ci liniștea colibei tale te face fericit. Dar voi să faceți după cum vă trage inima, și Dumnezeu să vă ajute și să vă acopere cu aripa bunătății sale. Eu sunt acum bătrână, și fiindcă am avut și am atât de multe bucurii în viață, nu înțeleg nemulțumirile celor tineri și mă tem ca nu cumva, căutând acum la bătrânețe un noroc nou, să pierd pe acela de care am avut parte până în ziua de astăzi și să dau la sfârșitul vieții mele de amărăciunea pe care nu o cunosc decât din frică. Voi știți, voi faceți; de mine să nu ascultați.",
+    "worked": "Citat: bătrâna spune „nu bogăția, ci liniștea colibei tale te face fericit”. Parafrază atribuită: în incipitul nuvelei lui Slavici, bătrâna preferă echilibrul vieții familiale câștigului material. Interpretare: opoziția poate fi citită ca avertisment asupra alegerii ce urmează.\n\nReferința minimă pentru acest exercițiu este: Ioan Slavici, Moara cu noroc, capitolul I, reproducerea Wikisource indicată în fișa sursei. Nu adăugăm o pagină a unei ediții tipărite pe care nu am consultat-o. În lucrarea de curs completăm referința după ediția folosită efectiv și cerințele profesorului.",
     "exercises": [
-     "Transformă trei impresii în teze academice.",
-     "Redactează o notă de subsol pentru o carte și pentru un articol.",
-     "Parafrazează un pasaj critic și indică sursa.",
-     "Construiește planul unei lucrări de seminar.",
-     "Explică diferența dintre citat, parafrază și plagiat."
+     "Scrie un paragraf cu teză, citat scurt și explicație, pe baza incipitului.",
+     "Transformă un citat în parafrază și păstrează atribuirea.",
+     "Compară ortografia fragmentului cu ediția ta, fără a trata automat diferențele editoriale ca greșeli.",
+     "Alege o afirmație din comentariu și arată secvența exactă din fragment care o susține.",
+     "Revizuiește un paragraf propriu: marchează citatele și separă interpretările de informațiile explicite."
     ],
     "test": [
-     "Ce calități are o teză bună?",
-     "Ce conține o trimitere bibliografică?",
-     "Trebuie semnalată parafraza?",
-     "Ce este plagiatul?",
-     "Ce structură are o lucrare academică?"
+     "Deosebește un citat de o parafrază folosind replica bătrânei.",
+     "O parafrază necesită atribuire? Explică.",
+     "Cum indici locul pasajului dacă sursa online nu are paginarea ediției tale tipărite?",
+     "Cui trebuie atribuită replica despre liniștea colibei în analiza narativă?",
+     "Ce probă suplimentară trebuie adusă pentru o teză despre întreaga evoluție a lui Ghiță?"
     ],
     "steps": [
-     "Formulează o teză precisă.",
-     "Susține fiecare argument cu text și surse.",
-     "Verifică citările și consecvența sistemului de referințe.",
-     "Greșeala frecventă: să citezi din memorie sau de pe site-uri neverificate fără ediția exactă."
+     "Separă în notițe citatul, parafraza și interpretarea.",
+     "Verifică fiecare citat în sursa indicată.",
+     "Completează referința numai cu datele ediției consultate.",
+     "Greșeala frecventă: să înlocuiești dovada din operă cu o formulare inventată sau să prezinți acest fragment drept opera integrală."
     ],
     "answers": [
-     "Este precisă, discutabilă și verificabilă.",
-     "Autorul, titlul, editura, locul, anul și pagina.",
-     "Da.",
-     "Preluarea ideilor sau a textului altcuiva fără citare.",
-     "Introducere, dezvoltare, concluzie."
-    ]
+     "Citatul păstrează exact formularea și ghilimelele; parafraza reformulează ideea, cu atribuirea ei textului lui Slavici.",
+     "Da. Schimbarea cuvintelor nu transformă ideea preluată într-o idee proprie.",
+     "Indici capitolul I/incipitul, adresa sursei și datele cerute de convenția cursului; nu inventezi un număr de pagină.",
+     "Bătrânei, personaj care vorbește direct; Slavici este autorul nuvelei, nu vorbitorul replicii.",
+     "Alte scene identificate în opera citită și analizate în relație cu teza; incipitul singur nu dovedește întregul parcurs."
+    ],
+    "provenance": {
+     "kind": "literary",
+     "author": "Ioan Slavici",
+     "work": "Moara cu noroc",
+     "source": "https://ro.wikisource.org/wiki/Moara_cu_noroc",
+     "extent": "Moara cu noroc, capitolul I: prima replică a bătrânei.",
+     "rights": "public-domain-work",
+     "editorial": "Fragment din corpusul existent, cu ajustări de transcriere descrise în fișierul-sursă; nu este o ediție critică. Omisiunile sunt marcate prin [...]. Comentariul și exercițiile sunt redactate pentru studiu, nu sunt subiecte oficiale."
+    },
+    "alignment": {
+     "studyId": "citare",
+     "studyTitle": "Seminar — citat, parafrază și argument în Moara cu noroc",
+     "requirements": [
+      "Universitate: scriere academică; fără echivalare cu bibliografia unei facultăți"
+     ],
+     "scope": "partial-fragment-study"
+    }
    }
   },
   "eu-year-ro-advanced-uni-ba-1-l32": {

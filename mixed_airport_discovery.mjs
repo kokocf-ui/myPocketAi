@@ -1,3 +1,4 @@
+import {transportRequestSignal} from './transit_deadline.mjs';
 // Airport candidate discovery is geographic, not a predetermined list.
 // This module returns LOCATIONS ONLY; it never asserts a scheduled flight,
 // ticket availability, or a verified road/rail connection to an airport.
@@ -68,7 +69,7 @@ export async function discoverAirportCandidates(env,location,{
  url.searchParams.set('limit',String(Math.min(100,Math.max(10,limit))));
  url.searchParams.set('apiKey',apiKey);
  try{
-   const r=await fetcher(url,{headers:{Accept:'application/json'},signal:signal?AbortSignal.any([signal,AbortSignal.timeout(7000)]):AbortSignal.timeout(7000)});
+   const r=await fetcher(url,{headers:{Accept:'application/json'},signal:transportRequestSignal(signal,7000)});
    if(!r.ok)return {status:'provider_http_'+r.status,airports:[]};
    const json=await r.json();
    return {status:'candidates_only',airports:normalizeAirportCandidates(json,p,{limit}),

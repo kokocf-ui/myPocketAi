@@ -7,7 +7,8 @@ import {CREATOR_DESIGN_SCRIPT,CREATOR_DESIGN_STYLE} from './creator_design_galle
 new vm.Script(EXTRA_TOOLS_WORKSPACE_SCRIPT,{filename:'extra-tools-workspace.js'});
 assert.ok(EXTRA_TOOLS_WORKSPACE_SCRIPT.includes(CREATOR_SITE_SCRIPT),'Site UI is included in combined Tools JS');
 assert.ok(EXTRA_TOOLS_WORKSPACE_STYLE.includes(CREATOR_SITE_STYLE),'Site styles are included in Tools');
-const f=new Function(EXTRA_TOOLS_WORKSPACE_SCRIPT+'; return {generate:extraCreatorLocalHtml,details:extraCreatorSiteDetails,styles:extraCreatorVisualStyles};')();
+const browserWindow={},browserDocument={};
+const f=new Function('window','document',EXTRA_TOOLS_WORKSPACE_SCRIPT+'; return {generate:extraCreatorLocalHtml,details:extraCreatorSiteDetails,styles:extraCreatorVisualStyles};')(browserWindow,browserDocument);
 assert.ok(f.styles.length>=10,'The style picker must offer many distinct visual approaches');
 assert.equal(new Set(f.styles.map(s=>s.id)).size,f.styles.length,'Design styles must have unique IDs');
 for(const s of f.styles){assert.ok(s.colors.length===4&&s.ro&&s.en,s.id)}
@@ -18,7 +19,7 @@ assert.deepEqual(facts.counts.map(i=>i.value),['5','10','3']);
 assert.deepEqual(f.details('5 camere single, 10 duble și 3 apartamente.','hotel').counts.map(i=>i.value),['5','10','3']);
 assert.match(CREATOR_SITE_SCRIPT,/extraCreatorGuesthouseControls/);
 const galleryKinds=['hotel','restaurant','services','salon','shop','personal','other'];
-const galleryFns=new Function(EXTRA_TOOLS_WORKSPACE_SCRIPT+';return {options:extraCreatorGalleryCategoryOptions};')();
+const galleryFns=new Function('window','document',EXTRA_TOOLS_WORKSPACE_SCRIPT+';return {options:extraCreatorGalleryCategoryOptions};')(browserWindow,browserDocument);
 for(const kind of galleryKinds){
  const categories=galleryFns.options(kind,'Afacere profesională cu servicii și clienți.');
  assert.ok(categories.length>0,'Business type must propose photo categories: '+kind);

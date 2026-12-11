@@ -1,5 +1,5 @@
 SRC_SEK1='https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-07/kerncurriculum_geschichte_gymnasium.pdf'
-SRC_KCGO='https://kultus.hessen.de/sites/kultus.hessen.de/files/2024-11/kerncurriculum_gymnasiale_oberstufe-geschichte.pdf'
+SRC_KCGO='https://kultus.hessen.de/sites/kultus.hessen.de/files/2025-10/kerncurriculum_gymnasiale_oberstufe-geschichte.pdf'
 def meta(grade,stage,label,src,title):
     return dict(subject='history',country='DE',lang='de',stage=stage,grade=grade,source=src,sourceTitle=title,
      labels=['Eigene Übungsaktivität · Deutschland · Geschichte · '+label,'Wir lernen','Beispiel','Was das Beispiel zeigt','Übungen','Teste dich',

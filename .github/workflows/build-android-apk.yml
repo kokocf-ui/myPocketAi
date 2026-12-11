@@ -2,6 +2,10 @@ name: Build myPocket AI Android APK
 on:
   workflow_dispatch:
     inputs:
+      publish_existing_run:
+        description: 'Recover a verified signed APK artifact after release-publication failure (run ID; no rebuild)'
+        type: string
+        default: ''
       publish_signed_apk:
         description: 'Publish this signed branch-test APK as a prerelease with a direct download link (no production deploy)'
         type: boolean
@@ -50,6 +54,13 @@ on:
       - 'literature_curriculum_europe.mjs'
       - 'education_worldwide_paths.mjs'
       - 'education_country_ui.mjs'
+      - 'education_germany_hessen.mjs'
+      - 'education_school_paths.mjs'
+      - 'education_teaching_years.mjs'
+      - 'tests_education_germany_hessen.mjs'
+      - 'tests_education_teaching_years.mjs'
+      - 'public/education/*/authored/DE/**'
+      - 'public/education/hg/school-plans-v1/hg-school-plans.json'
       - 'tests_seven_europe_literature.mjs'
       - 'backend.js'
       - 'tests_pdf_library_bulk_preview.mjs'
@@ -129,7 +140,7 @@ jobs:
     # Manual only; optional prerelease artifact, never a production deployment.
     permissions:
       contents: write
-    if: github.event_name == 'workflow_dispatch' && github.ref != 'refs/heads/main'
+    if: github.event_name == 'workflow_dispatch' && github.ref != 'refs/heads/main' && inputs.publish_existing_run == ''
     # Playwright 1.56 supports Ubuntu 24.04, not the new ubuntu-latest 26.04.
     runs-on: ubuntu-24.04
     timeout-minutes: 30
@@ -150,41 +161,71 @@ jobs:
       - name: Verify candidate contains latest signed test source
         env:
           GH_TOKEN: ${{ github.token }}
-        run: node tests_release_provenance.mjs && node scripts/check_latest_test_base.mjs
+        run: node tests_release_provenance.mjs && node tests_published_apk_version_codes.mjs && node scripts/check_latest_test_base.mjs
       - name: Validate and bundle branch snapshot
         run: |
-          node --check index.js
-          node tests_android_ui_preview.mjs
-          node tests_frontend_boot_syntax.mjs
-          node tests_vehicle_listing_evidence.mjs
-          node tests_pistontraders_vehicle_source.mjs
-          node tests_vehicle_country_scope.mjs
-          node tests_european_listing_discovery.mjs
-          node tests_sourced_commerce_listings.mjs
-          node tests_listing_price_constraint.mjs
-          node tests_property_listing_evidence.mjs
-          node tests_vehicle_crawl_policy.mjs
-          node tests_assistant_file_export.mjs
-          node tests_assistant_listing_cards.mjs
-          node tests_journey_search_refinements.mjs
-          node tests_education_exercise_tutor.mjs
-          node tests_education_review_2026.mjs
-          node tests_education_input_tools.mjs
-          node tests_walking_address_arrival.mjs
-          node tests_transit_full_journey_native.mjs
-          node tests_route_navigation_ui.mjs
-          npm run test:transit-reported-failures
-          npm run test:mixed-orientation
-          node tests_divertisment_frontend_presence.mjs
-          node tests_education_source_translation.mjs
-          node scripts/build_ui_literal_catalog.mjs --check
-          node tests_translation_engine_current.mjs
-          node tests_translation_coverage_20261202.mjs
-          node tests_science_container_translation.mjs
-          node tests_practical_courses.mjs
-          node tests_practical_workshops.mjs
-          node tests_foreign_language_resources.mjs
-          node scripts/build_android_ui_preview.mjs
+          run_checked() {
+            if "$@" > "$RUNNER_TEMP/snapshot-gate.log" 2>&1; then
+              cat "$RUNNER_TEMP/snapshot-gate.log"
+            else
+              echo "::error::Failed command: $*"
+              head -20 "$RUNNER_TEMP/snapshot-gate.log" | sed 's/^/::error::/'
+              tail -15 "$RUNNER_TEMP/snapshot-gate.log" | sed 's/^/::error::/'
+              return 1
+            fi
+          }
+          run_checked node --check index.js
+          run_checked node tests_android_ui_preview.mjs
+          run_checked node tests_frontend_boot_syntax.mjs
+          run_checked node tests_android_driving_voice.mjs
+          run_checked node tests_all_route_background_navigation.mjs
+          run_checked node tests_driving_phone_feedback.mjs
+          run_checked node tests_driving_reroute_contract.mjs
+          run_checked node tests_transport_incident_20261206.mjs
+          run_checked node --test tests_ro_urban_phone_feedback.mjs tests_ro_urban_walking.mjs
+          run_checked node tests_integrame_real_crossings.mjs
+          run_checked node tests_live_quota_consent.mjs
+          run_checked node tests_fun_generator_2026.mjs
+          run_checked node tests_extra_fun_2026.mjs
+          run_checked node tests_vehicle_listing_evidence.mjs
+          run_checked node tests_pistontraders_vehicle_source.mjs
+          run_checked node tests_vehicle_country_scope.mjs
+          run_checked node tests_european_listing_discovery.mjs
+          run_checked node tests_sourced_commerce_listings.mjs
+          run_checked node tests_listing_price_constraint.mjs
+          run_checked node tests_property_listing_evidence.mjs
+          run_checked node tests_structured_offer_formats.mjs
+          run_checked node tests_property_discovery_ranking.mjs
+          run_checked node tests_property_page_reader.mjs
+          run_checked node tests_property_html_offer.mjs
+          run_checked node tests_property_device_20261210.mjs
+          run_checked node tests_vehicle_crawl_policy.mjs
+          run_checked node tests_device_captures_20261208_evening.mjs
+          run_checked node tests_assistant_file_export.mjs
+          run_checked node tests_assistant_listing_cards.mjs
+          run_checked node tests_journey_search_refinements.mjs
+          run_checked node tests_education_exercise_tutor.mjs
+          run_checked npm run test:exams
+          run_checked node tests_education_review_2026.mjs
+          run_checked node tests_education_input_tools.mjs
+          run_checked node tests_walking_address_arrival.mjs
+          run_checked node tests_transit_full_journey_native.mjs
+          run_checked node tests_route_navigation_ui.mjs
+          run_checked npm run test:transit-reported-failures
+          run_checked npm run test:mixed-orientation
+          run_checked node tests_divertisment_frontend_presence.mjs
+          run_checked node tests_education_source_translation.mjs
+          run_checked node scripts/build_ui_literal_catalog.mjs --check
+          run_checked node scripts/build_computing_curriculum_json.mjs --check
+          run_checked node scripts/build_lazy_data_json.mjs --check
+          run_checked node tests_translation_engine_current.mjs
+          run_checked node tests_translation_coverage_20261202.mjs
+          run_checked node tests_science_container_translation.mjs
+          run_checked node tests_practical_courses.mjs
+          run_checked node tests_practical_workshops.mjs
+          run_checked node tests_foreign_language_resources.mjs
+          run_checked node scripts/build_android_ui_preview.mjs
+          run_checked node scripts/check_android_ro_exam_assets.mjs
       - name: Verify compiled mobile walking and handwriting removal before signing
         env:
           WRANGLER_SEND_METRICS: 'false'
@@ -211,8 +252,15 @@ jobs:
           run_checked node tests_window_nav_20261202.mjs
           run_checked node tests_assistant_social_turns.mjs
           run_checked node tests_card_group_fill_20261202.mjs
-          run_checked node tests_education_teaching_years.mjs
+          run_checked npm run test:education-hessen
           run_checked node tests_austria_education.mjs
+          run_checked node tests_austria_math.mjs
+          run_checked node tests_austria_physics.mjs
+          run_checked node tests_astronomy_university_only.mjs
+          run_checked node tests_austria_university_routes.mjs
+          run_checked python3 scripts/national_pack_authoring/au/build_at_physics_sources.py --check
+          run_checked python3 -m unittest discover -s scripts/national_pack_authoring/tests -p 'test_at_physics*.py'
+          run_checked python3 -m unittest discover -s scripts/national_pack_authoring/tests -p 'test_at_math*.py'
           run_checked node tests_assistant_preflight.mjs
           run_checked node tests_assistant_table_render.mjs
           run_checked node tests_assistant_vehicle_export_browser.mjs
@@ -222,8 +270,14 @@ jobs:
           run_checked node tests_mixed_progress_browser.mjs
           run_checked node tests_transit_walking_parity_browser.mjs
           run_checked node tests_education_input_browser.mjs
+          run_checked node tests_exam_hub_browser.mjs
+          run_checked node tests_exam_bibliography_browser.mjs
+          run_checked node tests_literature_ro_alignment_browser.mjs
           run_checked node tests_transit_viewport_browser.mjs
           run_checked node tests_route_navigation_browser.mjs
+          run_checked node tests_driving_reroute_browser.mjs
+          run_checked node tests_driving_selector_browser.mjs
+          run_checked node tests_integrame_dense_browser.mjs
           run_checked node tests_national_transit_back_browser.mjs
       - name: Check permanent keystore and latest published APK
         env:
@@ -259,7 +313,7 @@ jobs:
           PREVIEW_NOTES=$(gh api "repos/${GITHUB_REPOSITORY}/releases?per_page=100" --jq '.[] | select(.prerelease == true and (.tag_name | startswith("education-test-"))) | .body')
           while read -r PREVIEW_CODE; do
             if [[ "$PREVIEW_CODE" =~ ^[0-9]+$ ]] && test "$PREVIEW_CODE" -gt "$MAX_CODE"; then MAX_CODE=$PREVIEW_CODE; fi
-          done < <(printf '%s\n' "$PREVIEW_NOTES" | sed -nE 's/.*(versionCode|APK)[[:space:]]*([0-9]{5,10}).*/\2/p')
+          done < <(printf '%s\n' "$PREVIEW_NOTES" | node scripts/published_apk_version_codes.mjs)
           test "$MAX_CODE" -lt 2100000000
           echo "POCKET_VERSION_CODE=$((MAX_CODE + 1))" >> "$GITHUB_ENV"
           echo "POCKET_KEY_ALIAS=mypocketai-release" >> "$GITHUB_ENV"
@@ -306,6 +360,7 @@ jobs:
           grep -F 'assets/preview/education/languages/resources-v1/en-GB.json' "$RUNNER_TEMP/preview-files.txt"
           grep -F 'assets/preview/education/ui-label-catalog-v1.json' "$RUNNER_TEMP/preview-files.txt"
           test "$(grep -c 'assets/preview/packs/p-.*\.json' "$RUNNER_TEMP/preview-files.txt")" -ge 3494
+          node scripts/check_android_ro_exam_assets.mjs "$APK"
           cp "$APK" myPocketAI-signed-education-test.apk
           sha256sum myPocketAI-signed-education-test.apk
       - uses: actions/upload-artifact@v4
@@ -340,7 +395,15 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if gh release create "education-test-${GITHUB_RUN_ID}" myPocketAI-signed-education-test.apk myPocketAI-build-info.txt \
+          # A draft can be prepared through the user's GitHub connection when
+          # this repository's Actions token cannot create releases (HTTP 403).
+          # Upload only after verifying exact source and draft status. The
+          # session publishes it after all artifact/signature gates pass.
+          TAG="education-test-${GITHUB_RUN_ID}"
+          if gh release view "$TAG" --json isDraft,targetCommitish > "$RUNNER_TEMP/release-draft.json" 2>/dev/null; then
+            node --input-type=module -e 'import fs from "node:fs";const r=JSON.parse(fs.readFileSync(process.env.RUNNER_TEMP+"/release-draft.json"));if(!r.isDraft||r.targetCommitish!==process.env.GITHUB_SHA)process.exit(1)'
+            gh release upload "$TAG" myPocketAI-signed-education-test.apk myPocketAI-build-info.txt
+          elif gh release create "education-test-${GITHUB_RUN_ID}" myPocketAI-signed-education-test.apk myPocketAI-build-info.txt \
             --target "$GITHUB_SHA" --prerelease --latest=false \
             --title "myPocketAI — test interfață (${GITHUB_RUN_ID})" \
             --notes "Signed branch-test APK from ${GITHUB_SHA}; versionCode ${POCKET_VERSION_CODE}. Includes the reviewed branch UI snapshot and Education assets. The online API remains the currently deployed service; this workflow does not deploy the backend and does not confirm live translation or device behavior. Test prerelease, not the latest production release." > "$RUNNER_TEMP/release-publish.log" 2>&1; then
@@ -353,3 +416,68 @@ jobs:
       - name: Remove temporary key and reference APK
         if: always()
         run: rm -f "$RUNNER_TEMP/pocket-preview-release.jks" "$RUNNER_TEMP/check.csr" "$RUNNER_TEMP/published/myPocketAI-signed-release.apk"
+
+  recover-signed-artifact:
+    if: github.event_name == 'workflow_dispatch' && inputs.publish_existing_run != ''
+    runs-on: ubuntu-24.04
+    permissions:
+      actions: read
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Verify original build gates, branch and source ancestry
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          ORIGINAL_RUN: ${{ inputs.publish_existing_run }}
+        run: |
+          set -euo pipefail
+          [[ "$ORIGINAL_RUN" =~ ^[0-9]+$ ]]
+          gh api "repos/$GH_REPO/actions/runs/$ORIGINAL_RUN" > "$RUNNER_TEMP/original-run.json"
+          gh api "repos/$GH_REPO/actions/runs/$ORIGINAL_RUN/jobs" > "$RUNNER_TEMP/original-jobs.json"
+          python3 - <<'PYVERIFY'
+          import json,os
+          run=json.load(open(os.environ['RUNNER_TEMP']+'/original-run.json'))
+          assert run['head_branch']==os.environ['GITHUB_REF_NAME']
+          jobs=json.load(open(os.environ['RUNNER_TEMP']+'/original-jobs.json'))['jobs']
+          steps=next(j for j in jobs if j['name']=='signed-branch-preview')['steps']
+          required=['Validate and bundle branch snapshot','Verify compiled mobile walking and handwriting removal before signing','Build permanent-key signed branch APK','Verify signing certificate, identity, version and snapshots','Run actions/upload-artifact@v4']
+          assert all(next(s for s in steps if s['name']==name)['conclusion']=='success' for name in required)
+          failures=[s['name'] for s in steps if s.get('conclusion')=='failure']
+          assert failures==['Publish requested signed test APK for direct mobile download']
+          with open(os.environ['GITHUB_ENV'],'a') as f:
+              f.write('ORIGINAL_SOURCE_SHA='+run['head_sha']+'\n')
+              f.write('ORIGINAL_SIGNED_RUN='+str(run['id'])+'\n')
+          PYVERIFY
+          ORIGINAL_SHA=$(gh api "repos/$GH_REPO/actions/runs/$ORIGINAL_RUN" --jq .head_sha)
+          git merge-base --is-ancestor "$ORIGINAL_SHA" HEAD
+      - uses: actions/download-artifact@v4
+        with:
+          name: myPocketAI-signed-education-test
+          run-id: ${{ inputs.publish_existing_run }}
+          github-token: ${{ github.token }}
+          path: recovered-apk
+      - name: Upload exact verified artifact to owner-created matching draft
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          TAG="education-test-$ORIGINAL_SIGNED_RUN"
+          gh release view "$TAG" --json isDraft,targetCommitish > "$RUNNER_TEMP/matching-draft.json"
+          node --input-type=module -e 'import fs from "node:fs";const r=JSON.parse(fs.readFileSync(process.env.RUNNER_TEMP+"/matching-draft.json"));if(!r.isDraft||r.targetCommitish!==process.env.ORIGINAL_SOURCE_SHA)process.exit(1)'
+          APK=recovered-apk/myPocketAI-signed-education-test.apk
+          test -s "$APK"
+          SIGNER=$(find "$ANDROID_HOME/build-tools" -name apksigner | sort -V | tail -1)
+          AAPT=$(find "$ANDROID_HOME/build-tools" -name aapt | sort -V | tail -1)
+          "$SIGNER" verify "$APK"
+          "$AAPT" dump badging "$APK" > "$RUNNER_TEMP/recovered-badging"
+          grep -F "package: name='ai.mypocket.mobile'" "$RUNNER_TEMP/recovered-badging"
+          CODE=$(sed -n "s/.*versionCode='\([0-9]*\)'.*/\1/p" "$RUNNER_TEMP/recovered-badging" | head -1)
+          UI_VERSION=$(git show "$ORIGINAL_SOURCE_SHA:index.js" | sed -n 's/.*version: "\([0-9][0-9.]*\)".*/\1/p' | head -1)
+          HASH=$(sha256sum "$APK" | cut -d' ' -f1)
+          printf 'Source commit: %s\nInterface version: %s\nAndroid versionCode: %s\nOriginal signed build: https://github.com/%s/actions/runs/%s\nAPK SHA-256: %s\nRecovered publication only; APK was not rebuilt.\n' "$ORIGINAL_SOURCE_SHA" "$UI_VERSION" "$CODE" "$GH_REPO" "$ORIGINAL_SIGNED_RUN" "$HASH" > myPocketAI-build-info.txt
+          gh release upload "$TAG" "$APK" myPocketAI-build-info.txt --clobber
+          echo "::notice title=Recovered signed APK::source=$ORIGINAL_SOURCE_SHA UI=$UI_VERSION versionCode=$CODE sha256=$HASH"

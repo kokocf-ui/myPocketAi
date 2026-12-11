@@ -2,6 +2,8 @@ import backend from '../backend.js';
 import {EVA_AI_MODELS} from '../eva_ai_orchestrator.mjs';
 import {mkdir,writeFile} from 'node:fs/promises';
 import {resolve} from 'node:path';
+import {assertLiveQuotaApproval} from './live_quota_approval.mjs';
+assertLiveQuotaApproval();
 const account=process.env.CLOUDFLARE_ACCOUNT_ID;
 const secret=process.env.CLOUDFLARE_AI_TOKEN;
 const nativeFetch=globalThis.fetch;

@@ -1,3 +1,4 @@
+import {selectRomanianUrbanAlternatives} from './ro_urban_alternatives.mjs';
 // Romanian urban GTFS (static timetable) — no external provider calls or invented times.
 // The caller supplies a validated, licensed, locally-loaded GTFS snapshot.
 // Precise walking routes are OUTSIDE this adapter; stop proximity is straight-line only.
@@ -40,6 +41,8 @@ function leg(ride,a,b){
  return {mode:modes.get(String(ride.route?.route_type))||'public_transport',
   stopCount:ride.completeStops?ride.entries.indexOf(b)-ride.entries.indexOf(a):null,
   from:a.stop.stop_name,to:b.stop.stop_name,fromStopId:a.stop.stop_id,toStopId:b.stop.stop_id,
+  departurePoint:{latitude:Number(a.stop.stop_lat),longitude:Number(a.stop.stop_lon)},
+  arrivalPoint:{latitude:Number(b.stop.stop_lat),longitude:Number(b.stop.stop_lon)},
   departureTime:new Date(a.dep).toISOString(),arrivalTime:new Date(b.arr).toISOString(),
   lineNames:[String(ride.route?.route_short_name||ride.route?.route_long_name||ride.trip.trip_headsign||'').slice(0,60)].filter(Boolean),
   operator:String(ride.route?.agency_id||'').slice(0,80)};
@@ -125,13 +128,6 @@ export function planRomanianUrbanGtfs(feed,from,to,options={}){
   }
  }
  result.sort((a,b)=>Date.parse(a.arrivalDateTime)-Date.parse(b.arrivalDateTime)||a.legs.length-b.legs.length);
- const limit=Math.min(6,Math.max(1,Number(options.maxResults)||4)),selected=result.slice(0,limit);
- const busOnly=j=>j.legs.length>0&&j.legs.every(l=>['bus','coach','trolleybus'].includes(l.mode));
- const bus=result.find(busOnly);
- if(limit>1&&bus&&!selected.some(busOnly)){
-  if(selected.length>=limit)selected.pop();
-  selected.push(bus);
-  selected.sort((a,b)=>Date.parse(a.arrivalDateTime)-Date.parse(b.arrivalDateTime));
- }
+ const selected=selectRomanianUrbanAlternatives(result,options.maxResults);
  return {status:selected.length?'success':'no_verified_itinerary',journeys:selected,time_zone:zone,date,schedule_only:true};
 }

@@ -1,14 +1,16 @@
 name: Live journey city-prefix smoke
 on:
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/test-journey-live-city-prefix.yml'
-      - 'backend.js'
-      - 'one_field_journey_ui.mjs'
   workflow_dispatch:
+    inputs:
+      approve_live_quota:
+        description: 'Explicit user approval for THIS run to consume shared AI/provider quota'
+        type: boolean
+        required: true
+        default: false
+
 jobs:
   verify-real-geocoder:
+    if: ${{ github.event_name == 'workflow_dispatch' && inputs.approve_live_quota == true }}
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:

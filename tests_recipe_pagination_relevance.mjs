@@ -60,7 +60,7 @@ assert.match(RECIPE_READER_PAGES_UI_SCRIPT,/Anterioara/);
 assert.match(RECIPE_READER_PAGES_UI_SCRIPT,/Următoarea/);
 const html=readFileSync(new URL('./index.js',import.meta.url),'utf8');
 assert.match(html,/RECIPE_READER_PAGES_UI_SCRIPT/);
-assert.match(html,/recipePaged=renderRecipePages/);
+assert.match(html,/recipePaged=typeof renderRecipePages==='function'&&renderRecipePages/);
 // The auto-scroll runner must stay gated by BOTH the embedded map
 // (geoRecord) and paged recipes (recipePaged); additional presentation/
 // structured-response guards may precede them as the reader evolves.

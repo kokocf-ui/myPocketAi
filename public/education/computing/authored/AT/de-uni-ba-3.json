@@ -1,0 +1,929 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "AT",
+ "stage": "advanced",
+ "grade": "uni-ba-3",
+ "version": "3a0c0db01470965b725f76a80e213cff43eac341cd5cdbaf7524de1effbc6a19",
+ "source": "https://senat.univie.ac.at/fileadmin/user_upload/s_senat/konsolidierte_Bachelorcurricula/BA_Informatik_Version2022.pdf",
+ "sourceTitle": "Universität Wien, Curriculum für das Bachelorstudium Informatik (Studienkennzahl UA 033 521, Version 2022, Mitteilungsblatt vom 24.06.2022, 44. Stück, Nr. 230, i. d. F. vom 27.06.2025, 27. Stück, Nr. 178), 3. Studienjahr (5. und 6. Semester): SE2, RGG, HCI, EST, MM sowie Wahlfächer W1 und W2 und das Softwarepraktikum mit Bachelorarbeit; andere österreichische Hochschulen (TU Wien, Graz, Innsbruck, Salzburg) haben eigene Curricula; eigene Materialien, kein Text aus einer Lehrveranstaltung",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Österreich · Informatik · Bachelor, 3. Studienjahr",
+  "Wir lernen",
+  "Eigenes Beispiel",
+  "Erklärung",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Curriculum, keine offizielle Modulprüfung und kein Text aus einer Lehrveranstaltung oder einem Lehrbuch.",
+  "Wenn Sie es nicht verstanden haben: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn Sie fertig sind)"
+ ],
+ "units": [
+  {
+   "title": "Software Engineering 2 und Qualität",
+   "keys": [
+    "eu-year-at-advanced-uni-ba-3-l01",
+    "eu-year-at-advanced-uni-ba-3-l02",
+    "eu-year-at-advanced-uni-ba-3-l03",
+    "eu-year-at-advanced-uni-ba-3-l04",
+    "eu-year-at-advanced-uni-ba-3-l05",
+    "eu-year-at-advanced-uni-ba-3-l06",
+    "eu-year-at-advanced-uni-ba-3-l07",
+    "eu-year-at-advanced-uni-ba-3-l08"
+   ]
+  },
+  {
+   "title": "Mensch-Computer-Interaktion und Multimedia",
+   "keys": [
+    "eu-year-at-advanced-uni-ba-3-l09",
+    "eu-year-at-advanced-uni-ba-3-l10",
+    "eu-year-at-advanced-uni-ba-3-l11",
+    "eu-year-at-advanced-uni-ba-3-l12",
+    "eu-year-at-advanced-uni-ba-3-l13",
+    "eu-year-at-advanced-uni-ba-3-l14",
+    "eu-year-at-advanced-uni-ba-3-l15",
+    "eu-year-at-advanced-uni-ba-3-l16"
+   ]
+  },
+  {
+   "title": "Recht, Vertiefung und Abschluss",
+   "keys": [
+    "eu-year-at-advanced-uni-ba-3-l17",
+    "eu-year-at-advanced-uni-ba-3-l18",
+    "eu-year-at-advanced-uni-ba-3-l19",
+    "eu-year-at-advanced-uni-ba-3-l20",
+    "eu-year-at-advanced-uni-ba-3-l21",
+    "eu-year-at-advanced-uni-ba-3-l22",
+    "eu-year-at-advanced-uni-ba-3-l23",
+    "eu-year-at-advanced-uni-ba-3-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-at-advanced-uni-ba-3-l01": {
+   "de": {
+    "title": "Agilität und iterative Prozesse",
+    "theory": "Agile Prozesse liefern in kurzen Zyklen: Sprint, Review, Retrospektive, Product Backlog mit Priorisierung. Scrum trennt Rollen, Kanban optimiert den Fluss über WIP-Limits. Iterationen reagieren auf veränderte Anforderungen, Feedback aus dem Review steuert die nächste Runde. Agilität ist kein Freibrief gegen Planung – sie verlagert sie auf kurze Horizonte.",
+    "sample": "Ein Sprint mit vier Story Points, Daily und Review-Retrospektive (eigenes Beispiel).",
+    "worked": "Die Agilitätsanalyse folgt der Kette Zyklus – Artefakt – Rolle – Feedback. WIP-Limits reduzieren Kontextwechsel und machen Engpässe sichtbar. Retrospektiven verbessern den Prozess selbst – die eigentliche Lernschleife. Wer Backlogs ohne Wertkriterien priorisiert, optimiert die falsche Reihenfolge.",
+    "exercises": [
+     "Wie oft liefert ein Sprint ein Ergebnis?",
+     "Vier Scrum-Ereignisse – welche sind es?",
+     "Welchen Zweck verfolgt das WIP-Limit?",
+     "Welches Ergebnis liefert die Retrospektive?",
+     "Woran orientiert sich die Backlog-Reihenfolge?"
+    ],
+    "test": [
+     "Was ist der Takt eines Sprints?",
+     "Welche vier Ereignisse kennt Scrum?",
+     "Wozu dient das WIP-Limit?",
+     "Was erarbeitet die Retrospektive?",
+     "Wie priorisiert man Backlogs sinnvoll?"
+    ],
+    "steps": [
+     "Planen Sie einen Sprint mit vier Zielen.",
+     "Begründen Sie ein WIP-Limit für ein Team.",
+     "Formulieren Sie drei Fragen für eine Retrospektive.",
+     "Gewichten Sie vier Backlog-Einträge nach Wert.",
+     "Achtung: Tägliche Umplanung zerstört den Takt – Änderungen laufen über das Backlog und die nächste Runde, nicht in den laufenden Sprint hinein."
+    ],
+    "answers": [
+     "Die feste Lieferperiode von ein bis zwei Wochen.",
+     "Sprint Planning, Daily, Sprint Review und Retrospektive.",
+     "Er begrenzt offene Aufgaben und macht Engpässe sichtbar.",
+     "Prozessverbesserungen für den nächsten Zyklus.",
+     "Nach Nutzwert, Risiko und Abhängigkeit."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-3-l02": {
+   "de": {
+    "title": "Schätzverfahren und Projektplanung",
+    "theory": "Schätzen unter Unsicherheit: Planning Poker nutzt Konsens, T-Shirt-Größen vermeiden Scheingenauigkeit, historische Velocity liefert Referenz. Puffern nach PERT mit optimistisch-wahrscheinlich-steilschlimm. Der kritische Pfad bestimmt Projektdauer, Abhängigkeiten bestimmen Reihenfolge. Schätzungen sind Hypothesen – Messung nach der Ausführung korrigiert sie.",
+    "sample": "Eine Schätzung mit drei Szenarien und resultierendem Puffer (eigenes Beispiel).",
+    "worked": "Die Planungskette lautet Umfang – Aufwand – Unsicherheit – Abhängigkeit – Puffer. Story Points messen Aufwand relativ, Zeitangaben in Stunden sind das Übel der Festlegung. Der kritische Pfad ohne Puffer ist das Risiko des Gesamtplans – dort zuerst absichern.",
+    "exercises": [
+     "Drei Schätzverfahren – welche nennt das Beispiel?",
+     "Was misst Velocity?",
+     "Aus welchen drei Werten baut PERT den Erwartungswert?",
+     "Wie definiert sich der kritische Pfad?",
+     "Warum sind Schätzungen Hypothesen?"
+    ],
+    "test": [
+     "Welche drei Schätzverfahren nennt das Beispiel?",
+     "Was misst die Velocity?",
+     "Wie berechnet PERT den Erwartungswert?",
+     "Was ist der kritische Pfad?",
+     "Warum sind Schätzungen nur Hypothesen?"
+    ],
+    "steps": [
+     "Schätzen Sie fünf Aufgaben mit Planning Poker.",
+     "Bilden Sie die Velocity aus drei vergangenen Sprints.",
+     "Berechnen Sie einen PERT-Wert mit drei Schätzungen.",
+     "Bestimmen Sie den kritischen Pfad eines kleinen Netzes.",
+     "Achtung: Geschätzte Stunden werden zu Zusagen – wer schätzt, schätzt den Aufwand, nicht das Ergebnis; Erwartungen mit den Auftraggebern explizit machen."
+    ],
+    "answers": [
+     "Planning Poker, T-Shirt-Größen und historische Referenz.",
+     "Wie viele Punkte das Team je Sprint realistisch schafft.",
+     "(optimistisch + 4 × wahrscheinlich + steilschlimm) / 6.",
+     "Der längste Weg durch die Abhängigkeiten, der die Dauer bestimmt.",
+     "Weil sie Annahmen über Umfang und Risiko zusammenfassen."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-3-l03": {
+   "de": {
+    "title": "Architekturbewertung und technische Schuld",
+    "theory": "Architektur bewertet sich an qualitativen Szenarien: Änderung, Ausfall, Performance. Taktische Muster wie Circuit Breaker und Strangler umsetzen Ziele konkret. Technische Schuld wächst mit Shortcut-Entscheidungen und wird durch Refactoring und Tests zurückgezahlt. ATAM-artige Workshops machen Trade-offs zwischen Stakeholdern sichtbar. Ohne Messung bleibt Architektur Meinung.",
+    "sample": "Ein qualitatives Szenario mit Quelle, Reiz, Umgebung und Maß (eigenes Beispiel).",
+    "worked": "Die Bewertungskette lautet Szenario – Qualitätsattribut – Trade-off – Maßnahme. Technische Schuld ist kein moralischer Vorwurf, sondern eine Bilanz: Zinsen zahlt jeder Änderungsaufwand. Wer Schuld quantifiziert (Kopplung, Testlücken), kann Tilgung priorisieren statt raten.",
+    "exercises": [
+     "Welche fünf Teile hat ein qualitatives Szenario?",
+     "Wie verhält sich ein Circuit Breaker bei Fehlern?",
+     "Durch welche Entscheidungen entsteht technische Schuld?",
+     "Wann lohnt sich Tilgung?",
+     "Was leistet ein ATAM-Workshop?"
+    ],
+    "test": [
+     "Woraus besteht ein qualitatives Szenario?",
+     "Was macht der Circuit Breaker?",
+     "Wie entsteht technische Schuld?",
+     "Wann lohnt sich die Tilgung?",
+     "Was leert ein ATAM-Workshop?"
+    ],
+    "steps": [
+     "Formulieren Sie zwei qualitative Szenarien mit allen fünf Teilen.",
+     "Begründen Sie einen Circuit Breaker für einen externen Dienst.",
+     "Bewerten Sie eine Shortcut-Entscheidung als Schuld.",
+     "Planen Sie eine Tilgung mit messbarem Ziel.",
+     "Achtung: Refactoring ohne Business-Nutzen wird verschoben – Tilgung dort, wo Änderungshäufigkeit die Zinsen am höchsten treibt, nicht dort, wo der Code am hässlichsten ist."
+    ],
+    "answers": [
+     "Quelle, Reiz, Umgebung, Qualitätsattribut und Maß.",
+     "Er unterbricht fehlgeschlagene Aufrufe und schützt das System.",
+     "Durch kurzfristige Abkürzungen ohne Tests oder Klärung.",
+     "Wenn Änderungskosten die Tilgung dauerhaft übersteigen.",
+     "Er macht qualitative Trade-offs zwischen Beteiligten nachvollziehbar."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-3-l04": {
+   "de": {
+    "title": "Release-Management und Continuous Delivery",
+    "theory": "Continuous Delivery hält den Pfad zum Release jederzeit offen: automatisierter Build, Tests, Staging, dann manuelle oder automatische Freigabe. Feature Flags steuern Aktivierung ohne Deploy, Blau-Grün und Canary verteilen Risiko auf Rollout-Wellen. Release-Notizen und Versionsnummern (Semantic Versioning) kommunizieren Veränderung. Rollback-Strategien gehören vor dem Release, nicht danach.",
+    "sample": "Ein Pipeline-Lauf mit Canary-Rollout auf fünf Prozent der Nutzenden (eigenes Beispiel).",
+    "worked": "Die Delivery-Kette lautet Build – Test – Artefakt – Ausrollen – Beobachten. Feature Flags entkoppeln Deploy von Aktivierung und ermöglichen Dunkelstarts. Canary-Rollout mit Metriken stoppt schlechte Releases, bevor alle betroffen sind. Semantische Versionen machen Abhängigkeiten berechenbar.",
+    "exercises": [
+     "Unter welcher Bedingung spricht man von Continuous Delivery?",
+     "Welchen Nutzen haben Feature Flags im Betrieb?",
+     "Auf welche Weise verteilt ein Canary-Rollout das Risiko?",
+     "Was regelt Semantic Versioning?",
+     "Warum plant man den Rollback vor dem Release?"
+    ],
+    "test": [
+     "Wann ist Continuous Delivery erreicht?",
+     "Wozu dienen Feature Flags?",
+     "Wie verteilt ein Canary-Rollout Risiko?",
+     "Was regelt das Semantic Versioning?",
+     "Wann plant man den Rollback?"
+    ],
+    "steps": [
+     "Definieren Sie eine Pipeline mit vier Stufen.",
+     "Aktivieren Sie ein Feature per Flag ohne Deploy.",
+     "Planen Sie ein Canary-Rollout mit Abbruchkriterium.",
+     "Leiten Sie die nächste Patch-Version ab.",
+     "Achtung: Rollback muss getestet sein – Datenschemata migrieren oft nur vorwärts; vor jeder Änderung die Rückwärtskompatibilität klären, sonst ist Zurückdrehen ausgeschlossen."
+    ],
+    "answers": [
+     "Wenn Ausrollen und Freigabe automatisiert und wiederholbar sind.",
+     "Sie trennt Deploy von Aktivierung im laufenden Betrieb.",
+     "Er exponiert das neue Verhalten schrittweise mit Metrik-Stopp.",
+     "Versionsnummern und Änderungen nach festen Regeln.",
+     "Vor dem Release, inklusive Datenmigration und Verträgen."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-3-l05": {
+   "de": {
+    "title": "Wartung und Refactoring in Bestandssystemen",
+    "theory": "Wartung dominiert Softwarelebenszyklen: korrektiv (Fehler), adaptiv (Umgebung), perfektiv (Verbesserung). Refactoring verändert Struktur ohne Verhalten, gesichert durch Tests und kleine Schritte. Strangler-Fig ersetzt alte Teile schrittweise, Anti-Corruption-Layer isolieren Altlasten. Dokumentation von Altcode entsteht durch Tests und Explizitmachen von Annahmen – nicht durch Kommentarflut.",
+    "sample": "Ein Modul wird hinter einem Interface schrittweise ersetzt (eigenes Beispiel).",
+    "worked": "Die Wartungskette lautet Diagnose – Testfall – Struktur – Verhalten – Regression. Der Legacy-Teil behält sein Verhalten, bis der Ersatz ihn übernimmt; das Interface ist der Vertrag. Wer ohne Testfall startet, dokumentiert nur hofft – die Reproduktion des Fehlers ist der erste Schritt jeder korrektiven Wartung.",
+    "exercises": [
+     "Drei Wartungsarten – welche sind es?",
+     "Was garantiert Refactoring?",
+     "Wodurch arbeitet die Strangler-Fig?",
+     "Welche Funktion hat ein Anti-Corruption-Layer?",
+     "Weshalb ist der Reproduktionstest der erste Schritt?"
+    ],
+    "test": [
+     "Welche drei Wartungsarten gibt es?",
+     "Was garantiert Refactoring beim Strukturwandel?",
+     "Wie arbeitet die Strangler-Fig?",
+     "Was ist ein Anti-Corruption-Layer?",
+     "Warum ist der Testfall der erste Schritt?"
+    ],
+    "steps": [
+     "Klassifizieren Sie vier Wartungsaufgaben.",
+     "Schreiben Sie einen Regressionstest für einen Fehlerfall.",
+     "Planen Sie den schrittweisen Ersatz eines Altsystems.",
+     "Entwerfen Sie ein schützendes Interface-Modell.",
+     "Achtung: Große Wartungswellen ohne Tests enden im Big-Bang – lieber ein Modul pro Zyklus austauschen und nach jeder Runde die Regression laufen lassen."
+    ],
+    "answers": [
+     "Korrektiv, adaptiv und perfektiv.",
+     "Er sichert das beobachtete Verhalten während des Umbaus.",
+     "Sie ersetzt alte Teile schrittweise hinter stabilen Schnittstellen.",
+     "Er isoliert Altlasten von neuen Modulen.",
+     "Weil ohne reproduzierbares Verhalten keine Verbesserung messbar ist."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-3-l06": {
+   "de": {
+    "title": "Monitoring und Observability",
+    "theory": "Monitoring beobachtet bekannte Zustände über Metriken und Schwellwerte; Observability erschließt unbekannte Zustände über Logs, Traces und Metriken. Der Drei-Säulen-Ansatz verbindet strukturierte Logs, verteilte Traces und Kennzahlen. SLO und Fehlerbudget definieren, wie viel Ausfall erlaubt ist. Alerts müssen handlbar sein – Rauschen trainiert Abstumpfung. Dashboards zeigen Ursachen, nicht nur Symptome.",
+    "sample": "Ein Trace über drei Dienste mit Latenzverteilung und Alert auf p95 (eigenes Beispiel).",
+    "worked": "Die Beobachtbarkeitskette lautet Ereignis – Aufzeichnung – Auswertung – Reaktion. Metriken beantworten wie oft und wie schnell, Logs warum, Traces wo im System. Fehlerbudgets verbinden SRE-Arbeit mit Business-Erwartung: Wer Budget verbraucht, friert Funktionen ein, statt nur hinzunehmen.",
+    "exercises": [
+     "Worin unterscheiden sich Monitoring und Observability?",
+     "Was sind die drei Säulen?",
+     "Welchen Vertragstext bildet ein SLO ab?",
+     "Wann wird ein Alarm als handlbar bewertet?",
+     "Welche Auskunft geben Dashboards?"
+    ],
+    "test": [
+     "Was unterscheidet Monitoring von Observability?",
+     "Was sind die drei Säulen der Beobachtbarkeit?",
+     "Wozu dient ein SLO?",
+     "Wann ist ein Alert handlbar?",
+     "Was zeigen Dashboards?"
+    ],
+    "steps": [
+     "Definieren Sie drei Metriken für einen Webdienst.",
+     "Schreiben Sie einen strukturierten Logeintrag.",
+     "Verfolgen Sie einen Trace über zwei Dienste.",
+     "Formulieren Sie ein SLO mit Fehlerbudget.",
+     "Achtung: Alerts ohne klare Aktion werden ignoriert – jeder Alarm braucht eine definierte Reaktion und Zuständigkeit, sonst entsteht Alarmermüdung."
+    ],
+    "answers": [
+     "Monitoring prüft bekannte Zustände, Observability erschließt unbekannte.",
+     "Metriken, Logs und verteilte Traces.",
+     "Er beschreibt das vertragliche Qualitätsziel einer Dienstleistung.",
+     "Wenn eine eindeutige Folgeaktion und Zuständigkeit dahintersteht.",
+     "Ursachenkette und aktuelle Zustände, nicht nur Alarme."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-3-l07": {
+   "de": {
+    "title": "Konfigurations- und Deploymentsmanagement",
+    "theory": "Konfiguration als Code: Umgebungen werden reproduzierbar über IaC, Container und Orchestrierung.12-Factor-Prinzipien trennen Code, Config und State. Secrets gehören aus dem Code in verwaltete Speicher. Rolling Updates und Blue-Grün halten Verfügbarkeit während Änderungen. Umgebungsunterschiede (Dev, Test, Prod) sind kontrolliert gleich zu halten – Konfigurationsdrift macht Reproduktion zunichte.",
+    "sample": "Ein Container mit gestaffelten Konfigurationsdateien und Secret-Management (eigenes Beispiel).",
+    "worked": "Die Deployment-Kette lautet Artefakt – Konfiguration – Umgebung – Rollout – Verifikation. Bildversionen sind immutabel, Konfiguration strikt getrennt. Drift-Erkennung vergleicht Ist mit Soll und meldet Abweichungen – ohne sie driftet jede Handänderung still in die Produktion.",
+    "exercises": [
+     "Wie definiert sich Infrastructure as Code?",
+     "Welche vier Eigenschaften hat eine gute Config?",
+     "Wo werden Secrets korrekt abgelegt?",
+     "Wodurch sichert Blue-Grün die Verfügbarkeit?",
+     "Wie zeigt sich Konfigurationsdrift?"
+    ],
+    "test": [
+     "Was bedeutet Infrastructure as Code?",
+     "Welche vier Eigenschaften hat eine gute Konfiguration?",
+     "Wohin gehören Secrets?",
+     "Wie sichert Blue-Grün die Verfügbarkeit?",
+     "Was ist Konfigurationsdrift?"
+    ],
+    "steps": [
+     "Definieren Sie eine Umgebung als Code.",
+     "Trennen Sie Code, Config und State an einem Beispiel.",
+     "Legen Sie einen Secret-Ablageort mit Zugriffsrechten fest.",
+     "Vergleichen Sie Rolling und Blue-Grün-Rollout.",
+     "Achtung: In Produktion von Hand geänderte Konfiguration ist der stillste Produktionskiller – jede Abweichung protokollieren und zurück in den Code geben."
+    ],
+    "answers": [
+     "Konfiguration und Infrastruktur werden versioniert und reproduzierbar beschrieben.",
+     "Versioniert, getrennt, minimal und dokumentiert.",
+     "In einem verwalteten Secret-Store mit Zugriffsprotokoll.",
+     "Zwei Umgebungen wechseln kontrolliert den Verkehr.",
+     "Wenn laufende Handänderungen vom Versionstand abweichen."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-3-l08": {
+   "de": {
+    "title": "Sichere Softwareentwicklung",
+    "theory": "Sichere Entwicklung verankert Sicherheit in jeder Phase: Bedrohungsmodellierung (STRIDE), minimale Rechte, Eingabevalidierung, Verschlüsselung an den richtigen Stellen. OWASP-Top-10 katalogisiert typische Web-Schwachstellen. SAST, DAST und Dependency-Scanning prüfen automatisiert. Security-Reviews und Bug-Bounty-Programme ergänzen. Sicherheit als Anforderung mit Testfall, nicht als Nachgedanke.",
+    "sample": "Ein Bedrohungsmodell mit vier STRIDE-Kategorien und Gegenmaßnahmen (eigenes Beispiel).",
+    "worked": "Die Sicherheitskette lautet Modell – Anforderung – Implementierung – Prüfung – Betrieb. Least Privilege begrenzt Schaden, Validierung verhindert Injektion, aktualisierte Dependencies schließen bekannte Lücken. Wer Schwachstellen meldefreundlich behandelt, bekommt mehr Offenheit als bei Stillstand – Prozess schlägt Panik.",
+    "exercises": [
+     "Sechs STRIDE-Kategorien – welche bilden das Akronym?",
+     "Vier OWASP-Fälle – welche nennt das Beispiel?",
+     "Welche Aufgabe übernimmt das Dependency-Scanning?",
+     "Was verlangt Least Privilege?",
+     "Wann ist ein Bug-Bounty-Programm sinnvoll?"
+    ],
+    "test": [
+     "Was bildet STRIDE?",
+     "Welche vier OWASP-Fälle nennt das Beispiel?",
+     "Wozu dient das Dependency-Scanning?",
+     "Was verlangt das Prinzip Least Privilege?",
+     "Wann ist ein Bug-Bounty sinnvoll?"
+    ],
+    "steps": [
+     "Modellieren Sie vier Bedrohungen mit Gegenmaßnahme.",
+     "Prüfen Sie eine Eingabe auf typische Injektionsmuster.",
+     "Aktualisieren Sie eine angreifbare Abhängigkeit.",
+     "Formulieren Sie eine Meldewege-Regel für Schwachstellen.",
+     "Achtung: Verschlüsselung im Transit schützt nicht vor kompromittierten Endpunkten – Sicherheit beginnt bei Zugriffsrechten und Aktualisierung, Kryptografie setzt sie fort."
+    ],
+    "answers": [
+     "Spoofing, Tampering, Repudiation, Information Disclosure, Denial of Service und Elevation of Privilege.",
+     "Injektion, Cross-Site-Scripting, fehlende Zugriffskontrolle und unsichere Konfiguration.",
+     "Er findet bekannte Schwachstellen in verwendeten Bibliotheken.",
+     "Jeder Zugriff erhält nur die nötigsten Rechte.",
+     "Wenn produktiver Betrieb Reifheit zeigt und die Öffentlichkeit helfen soll."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-3-l09": {
+   "de": {
+    "title": "Usability-Grundprinzipien",
+    "theory": "Usability messen sich an Effektivität, Effizienz und Zufriedenheit. Gestaltungsprinzipien – Kohärenz, Feedback, Sichtbarkeit, Fehlertoleranz – leiten Interface-Entscheidungen. Jakob-Nielsen-Heuristiken liefern die Prüfliste, Shneiderman-Aussagen den Gestaltungsrahmen. Konsistenz reduziert Lernzeit, Informationsarchitektur ordnet Wege. Was der Nutzer denken muss, gehört auf den Schirm, nicht ins Handbuch.",
+    "sample": "Ein Formular mit Fortschritt, inline Validierung und klaren Fehlern (eigenes Beispiel).",
+    "worked": "Die Usability-Analyse folgt der Kette Aufgabe – Nutzer – Interface – Messung. Heuristiken finden grobe Fehler schnell, Tests mit Nutzenden die Aufgabenbrüche. Kognitive Last wird minimiert, indem Entscheidungen begrenzt und Muster genutzt werden. Jedes Element braucht einen Zweck – Dekoration kostet Aufmerksamkeit.",
+    "exercises": [
+     "Drei Usability-Dimensionen – welche sind es?",
+     "Vier Heuristiken nach Nielsen – welche fallen ein?",
+     "Wozu dient Informationsarchitektur?",
+     "Auf welche Weise reduziert man kognitive Last?",
+     "Warum ersetzt ein Heuristik-Check keine Nutzertests?"
+    ],
+    "test": [
+     "Was sind die drei Usability-Dimensionen?",
+     "Nennen Sie vier Heuristiken.",
+     "Wozu dient die Informationsarchitektur?",
+     "Wie entlastet man kognitive Last?",
+     "Wann ersetzt ein Heuristik-Check keine Tests?"
+    ],
+    "steps": [
+     "Prüfen Sie einen Bildschirm mit fünf Heuristiken.",
+     "Reduzieren Sie die Anzahl der Entscheidungen je Ansicht.",
+     "Ordnen Sie Inhalte in eine klare Informationsarchitektur.",
+     "Begründen Sie sichtbares Feedback mit einem Fall.",
+     "Achtung: Vertraute Muster brechen nur mit gutem Grund – kreative Abweichung von Standardmustern kostet Lernzeit und erzeugt Fehler bei Gelegenheitsnutzenden."
+    ],
+    "answers": [
+     "Effektivität, Effizienz und Zufriedenheit.",
+     "Sichtbarkeit, Zustimmung, Kontrolle, Konsistenz und Fehlertoleranz.",
+     "Sie ordnet Inhalte und Wege verständlich.",
+     "Durch Begrenzung, Strukturierung und Wiedererkennbarkeit.",
+     "Weil Heuristiken Erfahrungswissen prüfen, nicht reale Aufgaben."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-3-l10": {
+   "de": {
+    "title": "Nutzerforschung: Personas und Interviews",
+    "theory": "Forschung beginnt mit echten Nutzenden: Interviews, Beobachtung, Umfragen. Personas fassen Muster in fiktive Figuren mit Zielen und Frustrationen; sie müssen auf Daten fußen, nicht auf Bauchgefühl. Journey Maps zeigen Touchpoints über die Zeit. Ergebnisse werden als Anforderungen übersetzt – Forschung ohne Ableitung bleibt Anekdoten. Stichprobengröße und Auswahl bestimmen die Aussagekraft.",
+    "sample": "Eine Persona mit drei Zielen und zwei Schmerzpunkten aus acht Interviews (eigenes Beispiel).",
+    "worked": "Die Forschungskette lautet Frage – Methode – Stichprobe – Befund – Anforderung. Offene Interviews fördern Motivation zutage, Beobachtung zeigt tatsächlich Verhalten – Absichten und Taten weichen ab. Triangulation aus mehreren Quellen erhöht Verlässlichkeit; Einzelmeinungen sind Material, kein Beleg.",
+    "exercises": [
+     "Drei Methoden der Nutzerforschung – welche sind es?",
+     "Wodurch wird eine Persona glaubwürdig?",
+     "Welche Information zeigt eine Journey Map?",
+     "Wie entsteht aus Befund eine Anforderung?",
+     "Warum trianguliert man?"
+    ],
+    "test": [
+     "Nennen Sie drei Forschungsmethoden.",
+     "Wann wird eine Persona glaubwürdig?",
+     "Was zeigt eine Journey Map?",
+     "Wie entsteht aus einem Befund eine Anforderung?",
+     "Warum trianguliert man mehrere Quellen?"
+    ],
+    "steps": [
+     "Führen Sie drei problemzentrierte Interviews.",
+     "Bauen Sie eine Persona mit vier Feldern.",
+     "Zeichnen Sie eine Journey Map mit fünf Touchpoints.",
+     "Übersetzen Sie zwei Befunde in Anforderungen.",
+     "Achtung: Familien und Freunde als Stichprobe verzerren systematisch – Auswahl nach Nutzungskontext, nicht nach Bequemlichkeit; kleine, gezielte Stichproben schlagen große zufällige."
+    ],
+    "answers": [
+     "Interview, Beobachtung und Umfrage.",
+     "Wenn sie auf ausreichend Daten und konkreten Zielen basiert.",
+     "Sie zeigt Touchpoints, Emotionen und Brüche über die Zeit.",
+     "Indem der Befund in ein überprüfbares Verhalten übersetzt wird.",
+     "Weil mehrere unabhängige Quellen Zufallsbefunde reduzieren."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-3-l11": {
+   "de": {
+    "title": "Interaktionsdesign und Feedback",
+    "theory": "Interaction Design übersetzt Ziele in Bedienwege: Direktheit, konsistente Metaphern, angemessenes Feedback. Micro-Interactions bestätigen jeden Schritt, Zustände (leer, laden, Fehler, Erfolg) gehören zum vollständigen Design. Gesten und Tastaturkürzel ergänzen Mausbedienung. Zeitliche Aspekte – Reaktionszeit, Progress – bestimmen das Erlebnis. Ein Interface ohne Zustandsdesign ist halbfertig.",
+    "sample": "Eine Schaltfläche mit Ruhe-, Hover-, Aktiv- und Fehlerzustand (eigenes Beispiel).",
+    "worked": "Die Interaktionsanalyse folgt der Kette Ziel – Aktion – Feedback – Zustand. Direktheit bedeutet: Die Wirkung erscheint dort, wo die Ursache lag. Feedback in unter100 Millisekunden fühlt sich unmittelbar an; Fortschrittsanzeigen bei längerer Arbeit beruhigen. Jeder Zustand braucht eine ausgearbeitete Darstellung – inklusive des leeren Falls.",
+    "exercises": [
+     "Wie erklärt sich Direktheit im Interface?",
+     "Vier Zustände eines Bedienelements – welche nennt das Beispiel?",
+     "Wo greifen Micro-Interactions im Ablauf?",
+     "Bis wann sollte Feedback spürbar eintreten?",
+     "Warum braucht der Leerzustand eigene Gestaltung?"
+    ],
+    "test": [
+     "Was bedeutet Direktheit?",
+     "Welche vier Zustände nennt das Beispiel?",
+     "Wann greifen Micro-Interactions?",
+     "Wie lange sollte Feedback dauern?",
+     "Warum braucht auch der Leerzustand Design?"
+    ],
+    "steps": [
+     "Entwerfen Sie vier Zustände einer Schaltfläche.",
+     "Begründen Sie eine Metapher für eine Funktion.",
+     "Setzen Sie eine Ladeanzeige mit Fortschritt um.",
+     "Prüfen Sie die Reaktionszeiten einer Bedienung.",
+     "Achtung: Fehlerzustände sind Teil des Hauptpfads – sie erst nach dem Launch zu entwerfen, erzeugt die schlechtesten Momente der Anwendung genau dann, wenn Nutzende am meisten Hilfe brauchen."
+    ],
+    "answers": [
+     "Die Wirkung erscheint direkt am Ort der Aktion.",
+     "Ruhe, Hover, Aktiv und Fehler.",
+     "Sie bestätigen kleinste Interaktionen sofort.",
+     "Unter 100 Millisekunden für direktes Erleben.",
+     "Weil Nutzende sonst Orientierung und Ausweg vermissen."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-3-l12": {
+   "de": {
+    "title": "Prototyping und Iteration",
+    "theory": "Prototypen machen Ideen testbar: Papier für den ersten Wurf, klickbare Screens für Abläufe, interaktiver Code für kritische Logik. Fidelity folgt der offenen Frage – hochwertige Pixel kosten Zeit, die für Inhalt fehlt. Iteration verbindet Entwurf, Test und Überarbeitung. Der Nutzen liegt im Lernen, nicht im Ausstellen; ein weggeworfener Prototyp hat sich bezahlt gemacht.",
+    "sample": "Ein klickbarer Klickpfad mit fünf Screens vor dem ersten Code (eigenes Beispiel).",
+    "worked": "Die Prototyping-Kette lautet Frage – Modell – Test – Erkenntnis – nächste Version. Papier findet Brüche in Minuten, Code-Prototypen validieren Machbarkeit. Timeboxing begrenzt den Aufwand; was nicht beantwortet wird, gehört nicht in die nächste Fassung. Ablage des Lernstands verhindert Wiederholung alter Irrwege.",
+    "exercises": [
+     "Drei Fidelity-Stufen – welche sind es?",
+     "Wann reicht Papier?",
+     "Welchen Zweck hat Timeboxing beim Prototyp?",
+     "In welchem Sinn ist der Wegwerf-Prototyp nützlich?",
+     "Wie sichert man Erkenntnisse?"
+    ],
+    "test": [
+     "Welche drei Fidelity-Stufen gibt es?",
+     "Wann reicht Papier aus?",
+     "Wozu dient Timeboxing?",
+     "Was ist der Nutzen des Wegwerf-Prototyps?",
+     "Wie sichert man Erkenntnisse aus Prototypen?"
+    ],
+    "steps": [
+     "Bauen Sie einen Papierprototyp mit drei Screens.",
+     "Klicken Sie einen Ablauf in einem Tool durch.",
+     "Zeitboxing Sie die nächste Fassung auf zwei Tage.",
+     "Dokumentieren Sie drei Erkenntnisse mit Änderungsfolge.",
+     "Achtung: Prototypen sind nicht das Produkt – sie dürfen Halbfertiges zeigen, aber niemals als fertige Lösung in die Hand gehen; Ziel und Reifegrad immer ausweisen."
+    ],
+    "answers": [
+     "Papier, klickbar und interaktiv – steigende Ausprägung.",
+     "Wenn Wege und Struktur noch ungeklärt sind.",
+     "Er begrenzt den Aufwand pro Lernschleife.",
+     "Weil er Lernen erzwungen hat, nicht Fertigstellung.",
+     "In einem Erkenntnislog mit Befund und Änderung."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-3-l13": {
+   "de": {
+    "title": "Evaluation: Heuristiken und Usability-Tests",
+    "theory": "Evaluation prüft Gestaltung gegen Ziele: Heuristiken finden Verstöße schnell durch Experten, Usability-Tests mit Nutzenden zeigen Aufgabenbrüche. Aufgaben, Metriken (Erfolgsquote, Zeit, Fehler) und Beobachtung bilden das Protokoll. A/B-Vergleiche messen im Betrieb. Formative Evaluation begleitet die Entwicklung, summative bewertet am Ende. Testaufgaben müssen realistisch und ohne Anleitung sein.",
+    "sample": "Vier Nutzende lösen drei Aufgaben; Erfolgsquote und Zeit als Kennzahlen (eigenes Beispiel).",
+    "worked": "Die Evaluation folgt der Kette Ziel – Aufgabe – Metrik – Beobachtung – Befund – Änderung. Fünf Nutzende decken die häufigsten Probleme ab – berühmte Faustregel, kein Beweis für Vollständigkeit. Denklautes Protokoll macht Gedanken sichtbar, aber überfordert; Beobachtung plus Nachfragen ist der Standard. Priorisierung folgt Schwere und Häufigkeit.",
+    "exercises": [
+     "Was unterscheidet formativ und summativ?",
+     "Drei typische Testmetriken – welche sind es?",
+     "Wie viele Nutzende genügen grob?",
+     "Wie funktioniert das Think-Aloud-Verfahren?",
+     "Nach welchen zwei Kriterien priorisiert man Befunde?"
+    ],
+    "test": [
+     "Was unterscheidet formativ von summativ?",
+     "Welche drei Metriken sind typisch?",
+     "Wie viele Nutzende genügen nach der Faustregel?",
+     "Was ist ein Think-Aloud?",
+     "Wie priorisiert man Befunde?"
+    ],
+    "steps": [
+     "Definieren Sie drei realistische Testaufgaben.",
+     "Messen Sie Erfolgsquote, Zeit und Fehler.",
+     "Führen Sie einen Heuristik-Check durch.",
+     "Priorisieren Sie vier Befunde nach Schwere und Häufigkeit.",
+     "Achtung: Der Test begutachtet das Interface, nicht die Person – Befunde formulieren als Systemproblem, niemals als Nutzerschuld; sonst gibt es beim nächsten Test keine offenen Antworten mehr."
+    ],
+    "answers": [
+     "Formativ begleitet die Entwicklung, summativ bewertet das Ergebnis.",
+     "Erfolgsquote, Bearbeitungszeit und Fehleranzahl.",
+     "Fünf bis acht für die häufigsten Probleme.",
+     "Die laute Ausformulierung des Denkens während der Aufgabe.",
+     "Nach Schwere, Häufigkeit und Reparaturaufwand."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-3-l14": {
+   "de": {
+    "title": "Barrierefreiheit und Inklusion",
+    "theory": "Barrierefreiheit folgt WCAG: wahrnehmbar, bedienbar, verständlich, robust. Kontraste, Alternativtexte, Tastaturbedienung und Screenreader-Kompatibilität sind Grundpflichten. Kognitive Last und Sprachklarheit erweitern die Reichweite für alle. Inklusiv Design denkt von den Rändern her: Wer für extreme Fälle baut, gewinnt den Normalfall. Prüfung mit Werkzeugen und echten assistiven Technologien.",
+    "sample": "Ein Formular mit Beschriftungen, Kontrast geprüft und Tastaturreihenfolge (eigenes Beispiel).",
+    "worked": "Die Zugänglichkeitskette lautet Prinzip – Umsetzung – Werkzeugprüfung – Nutzertest. Alt-Texte beschreiben Zweck, nicht Optik; Fokusreihenfolge folgt der visuellen Logik. Automatische Checker finden Brüche, aber keine falsche Bedeutung. Barrierefreiheit ist Qualitätssicherung mit messbaren Kriterien, kein Zusatzprojekt.",
+    "exercises": [
+     "Vier WCAG-Prinzipien – welche sind es?",
+     "Welchen Zweck erfüllt der Alt-Text?",
+     "Womit prüft man Barrierefreiheit automatisiert?",
+     "Was bleibt trotz Werkzeugprüfung offen?",
+     "Weshalb profitieren alle von inklusivem Design?"
+    ],
+    "test": [
+     "Was sind die vier WCAG-Prinzipien?",
+     "Wozu dient der Alt-Text?",
+     "Wie prüft man automatisiert?",
+     "Was ersetzt die Werkzeugprüfung nicht?",
+     "Warum zahlt sich Inklusion für alle aus?"
+    ],
+    "steps": [
+     "Prüfen Sie einen Bildschirm mit vier WCAG-Kriterien.",
+     "Schreiben Sie aussagekräftige Alt-Texte für drei Bilder.",
+     "Bedienen Sie ein Interface nur mit der Tastatur.",
+     "Testen Sie mit einem Screenreader eine Kernfunktion.",
+     "Achtung: Farbe als einziger Signalträger schließt Menschen aus – zusätzlich Text, Form oder Symbol einsetzen; Kontrast allein löst die Bedeutungsfrage nicht."
+    ],
+    "answers": [
+     "Wahrnehmbar, bedienbar, verständlich und robust.",
+     "Er beschreibt den Zweck des Bildes für nichtsehende Nutzende.",
+     "Mit automatischen Prüfern und Prüfregeln.",
+     "Den Test mit echten Nutzenden und assistiven Technologien.",
+     "Weil klare Struktur, Kontraste und Bedienwege allen die Arbeit erleichtern."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-3-l15": {
+   "de": {
+    "title": "Bildverarbeitung: Pixel und Formate",
+    "theory": "Digitale Bilder bestehen aus Pixelrastern mit Farbwerten; Auflösung, Farbraum und Kompression bestimmen Qualität und Größe. Verlustbehaftete Formate (JPEG) glätten Details, verlustfreie (PNG, WebP) bewahren Kanten. Vektoren skalieren verlustfrei. Bildaufnahme, Bearbeitung und Ausgabe folgen unterschiedlichen Anforderungen an Farbtreue. Für Multimedia-Assets gilt: Zweck vor Form, Größe vor Eleganz.",
+    "sample": "Ein Foto als JPEG für Web und ein Logo als PNG mit Transparenz (eigenes Beispiel).",
+    "worked": "Die Bildkette lautet Aufnahme – Farbraum – Kompression – Ausgabe. Chroma-Subsampling und Qualitätsstufen steuern die Dateigröße; zu starkes Komprimieren erzeugt Blocking-Artefakte. DPI ist für den Druck relevant, Pixelmaße für den Bildschirm – die Vermischung beider Maßstäbe ist die häufigste Fehlerquelle.",
+    "exercises": [
+     "Woraus baut sich ein Rasterbild auf?",
+     "Worin unterscheiden sich JPEG und PNG?",
+     "In welchem Fall eignet sich ein Vektorformat?",
+     "Welche Parameter steuern die Kompressionsqualität?",
+     "Wann ist DPI relevant?"
+    ],
+    "test": [
+     "Woraus besteht ein Rasterbild?",
+     "Was unterscheidet JPEG und PNG?",
+     "Wann eignet sich ein Vektorformat?",
+     "Was steuert die Kompressionsqualität?",
+     "Wann ist die Angabe DPI relevant?"
+    ],
+    "steps": [
+     "Wählen Sie für drei Anwendungsfälle das richtige Format.",
+     "Justieren Sie die JPEG-Qualität anhand einer Dateiengröße.",
+     "Konvertieren Sie ein Rasterlogo in eine Vektorform.",
+     "Prüfen Sie Pixelmaße und DPI für Print und Web.",
+     "Achtung: Mehrfachkomprimieren zerstört Qualität kaskadierend – zwischen Arbeitsstand und Ausgabe nur einmal final komprimieren, niemals fertige Dateien nachbearbeiten."
+    ],
+    "answers": [
+     "Pixelraster mit Farbwert je Zelle.",
+     "JPEG verlustbehaftet für Fotos, PNG verlustfrei für Grafik mit Transparenz.",
+     "Bei Logos und Formen, die beliebig skalieren sollen.",
+     "Über Qualitätsstufe und Chroma-Subsampling.",
+     "Beim Druck, nicht auf dem Bildschirm."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-3-l16": {
+   "de": {
+    "title": "Ton und Kompression: Formate und Streams",
+    "theory": "Audiodaten komprimieren verlustbehaftet (MP3, AAC) oder verlustfrei (FLAC). Bitrate, Kanäle und Abtastrate bestimmen Qualität und Größe. Streaming braucht adaptive Bitrates und Pufferung; Verzögerung und Ruckler entstehen aus Netzschwankungen. Formate für Sprache und Musik unterscheiden sich in der Optimierung. Podcast, Webvideo und Spielton stellen verschiedene Anforderungen an Latenz und Größe.",
+    "sample": "Ein Podcast mit128 kbit/s Stereo und adaptive Bitrate im Stream (eigenes Beispiel).",
+    "worked": "Die Audio-Kette lautet Quelle – Kodierung – Übertragung – Wiedergabe. Verlustbehaftete Verfahren nutzen Hörfähigkeiten aus, um Daten zu sparen; für Archiv und Weiterverarbeitung bleibt Verlustfreiheit die Wahl. Adaptive Bitrates reagieren auf Bandbreite, Pufferregler auf Schwankungen – zusammen ergeben sie stabile Wiedergabe.",
+    "exercises": [
+     "Welche drei Größen bestimmen die Audioqualität?",
+     "Wann ist verlustbehaftete Kodierung ok?",
+     "Wie funktioniert adaptive Bitrate?",
+     "Welche Aufgabe hat der Puffer beim Streaming?",
+     "Welches Format für den Podcast?"
+    ],
+    "test": [
+     "Was bestimmt die Audioqualität?",
+     "Wann ist verlustbehaftete Kodierung angemessen?",
+     "Wie funktioniert die adaptive Bitrate?",
+     "Wozu dient der Puffer?",
+     "Welches Format eignet sich für den Podcast?"
+    ],
+    "steps": [
+     "Vergleichen Sie zwei Bitraten anhand desselben Ausschnitts.",
+     "Wählen Sie Formate für Archiv und Streaming.",
+     "Erklären Sie Ruckler mit Pufferproblemen.",
+     "Stellen Sie einen Kanalwechsel für Sprache um.",
+     "Achtung: Abtastrate und Bitrate sind verschiedene Größen – mehr Hz erhöht Frequenzbereich, mehr kbit/s Detailtiefe; für Sprache genügt eine niedrigere Abtastrate deutlich."
+    ],
+    "answers": [
+     "Bitrate, Kanäle und Abtastrate.",
+     "Wenn kleine Dateigröße wichtiger als Archivqualität ist.",
+     "Sie wechselt die Qualität je nach verfügbarer Bandbreite.",
+     "Er federt Netzschwankungen vor der Wiedergabe ab.",
+     "MP3 oder AAC mit moderater Bitrate."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-3-l17": {
+   "de": {
+    "title": "Rechtliche Grundlagen für Softwareentwicklung",
+    "theory": "Softwareentwicklung berührt Vertrags-, Haftungs- und Urheberrecht: Wer haftet für Mängel, wer trägt Risiken, wem gehört der Code? Auftragsverarbeitung und Gewährleistung werden vertraglich geregelt; Lizenzbestimmungen bestimmen Weitergabe. Open-Source-Lizenzen verbinden Freiheit mit Pflichten. Rechtliche Klarheit vor dem Start spart teure Auslegungsstreitigkeiten – Verträge sind Teil des Systementwurfs.",
+    "sample": "Ein Werkvertrag mit Abnahme, Gewährleistung und Haftungsobergrenze (eigenes Beispiel).",
+    "worked": "Die Rechtsanalyse folgt der Kette Vertrag – Leistung – Mangel – Haftung – Lizenz. Abnahmekriterien sollten messbar sein, sonst wird jeder Mangel streitig. Haftungsausschlüsse haben Grenzen; Vorsatz und Personenschäden bleiben unberührt. Für Open Source zählt die Lizenz als Vertrag mit Dauerschuldcharakter.",
+    "exercises": [
+     "Drei Rechtsgebiete mit Wirkung auf Software – welche?",
+     "Wann gilt die Leistung als abgenommen?",
+     "Wann greift Gewährleistung?",
+     "Welche Weitergabepflicht erzeugt eine Copyleft-Lizenz?",
+     "Warum messbare Abnahmekriterien?"
+    ],
+    "test": [
+     "Welche drei Rechtsgebiete wirken auf Software?",
+     "Was regelt die Abnahme?",
+     "Wann greift die Gewährleistung?",
+     "Welche Pflichten erzeugt eine Copyleft-Lizenz?",
+     "Warum sind messbare Abnahmekriterien wichtig?"
+    ],
+    "steps": [
+     "Lesen Sie einen Werkvertrag auf fünf Schlüsselstellen.",
+     "Formulieren Sie messbare Abnahmekriterien.",
+     "Prüfen Sie eine Lizenz auf Weitergabepflichten.",
+     "Begründen Sie eine Haftungsobergrenze.",
+     "Achtung: Die Verwendung fremder Code-Bausteine ist ein Lizenzvertrag, keine Formalie – fehlende Namensnennung bei CC-BY oder unzulässige Weitergabe bei GPL kann den ganzen Release stoppen."
+    ],
+    "answers": [
+     "Vertragsrecht, Urheberrecht und Haftungsrecht.",
+     "Er festlegt, wann die Leistung als vertragsgemäß gilt.",
+     "Bei Mängeln, die schon bei Übergabe vorlagen.",
+     "Sie verlangt, Änderungen unter denselben Bedingungen offen zu legen.",
+     "Weil Streit sonst über Auslegung und Erwartung entsteht."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-3-l18": {
+   "de": {
+    "title": "Datenschutz und Sicherheit in der Entwicklung",
+    "theory": "DSGVO verankert Datenschutz by Design und by Default: Datenminimierung, Zweckbindung, Löschfristen, Betroffenenrechte. Technische Maßnahmen – Verschlüsselung, Zugriffskontrolle, Protokollierung – und organisatorische Maßnahmen – Schulung, Löschkonzepte – greifen ineinander. Verarbeitungsverzeichnis und Datenschutz-Folgenabschätzung strukturieren die Pflichten. Wer Daten verarbeitet, trägt Rechenschaft – auch gegenüber Behörden.",
+    "sample": "Ein Löschkonzept mit Fristen je Datenkategorie und verantwortlicher Stelle (eigenes Beispiel).",
+    "worked": "Die Datenschutzkette lautet Kategorisierung – Rechtsgrundlage – Maßnahmen – Nachweis – Löschung. Privacy by Design verlangt, Schutz vor der ersten Zeile Code zu entwerfen. Verarbeitungsverzeichnis und Folgenabschätzung sind die auditierbaren Belege – ohne Nachweis zählt der Schutz im Ernstfall nicht.",
+    "exercises": [
+     "Welche Vorgaben macht Privacy by Default?",
+     "Vier technische Maßnahmen – welche nennt das Beispiel?",
+     "Unter welcher Bedingung wird eine Folgenabschätzung fällig?",
+     "Welche Angaben macht das Löschkonzept?",
+     "Wem gegenüber ist Rechenschaft schuld?"
+    ],
+    "test": [
+     "Was verlangt Privacy by Default?",
+     "Welche vier technischen Maßnahmen nennt das Beispiel?",
+     "Wann ist eine Folgenabschätzung nötig?",
+     "Was regelt das Löschkonzept?",
+     "Wem gegenüber wird Rechenschaft abgelegt?"
+    ],
+    "steps": [
+     "Kategorisieren Sie vier Datenarten nach Zweck und Frist.",
+     "Entwerfen Sie ein Löschkonzept mit drei Fristen.",
+     "Prüfen Sie eine Funktion auf Datenschutz by Design.",
+     "Schreiben Sie einen Abschnitt des Verarbeitungsverzeichnisses.",
+     "Achtung: Einwilligungen sind keine Universallösung – sie müssen frei, informiert und widerrufbar sein; wer Daten braucht, sucht die Rechtsgrundlage, nicht das Häkchen."
+    ],
+    "answers": [
+     "Nur notwendige Daten, sinnvolle Voreinstellungen, begrenzte Speicherzeit.",
+     "Verschlüsselung, Zugriffskontrolle, Protokollierung und Pseudonymisierung.",
+     "Bei hohem Risiko für Betroffene, etwa Profilbildung.",
+     "Zweck, Frist, Verantwortliche und Löschweg je Kategorie.",
+     "Gegenüber Betroffenen und Aufsichtsbehörden."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-3-l19": {
+   "de": {
+    "title": "Open Source, Lizenzen und geistiges Eigentum",
+    "theory": "Open-Source-Lizenzen reichen von lax (MIT, Apache) bis copyleft (GPL, AGPL). Verträglichkeitsregeln bestimmen, welche Kombinationen zulässig sind: Copyleft infiziert Weitergabe, permissive Lizenzen erlauben Einbettung. Die vier Freiessenzen definieren den Kern. Für Unternehmen zählen Compliance-Pflichten und Inventare. Urheberrecht bleibt beim Autor – Lizenz ist Erlaubnis, kein Verkauf.",
+    "sample": "Ein Projekt kombiniert MIT-Bibliothek mit GPL-Modul unter Beachtung der Weitergabe (eigenes Beispiel).",
+    "worked": "Die Lizenzanalyse folgt der Kette Quelle – Lizenz – Kombinierbarkeit – Pflicht – Nachweis. Dependency-Inventory und Lizenz-Scanning automatisieren die Prüfung. Rechtssicherheit entsteht durch Namensnennung, Quelloffengelegung bei Pflicht und Dokumentation – auch interne Nutzung unterliegt Bedingungen.",
+    "exercises": [
+     "Wodurch unterscheiden sich permissive und copyleft Lizenzen?",
+     "Wie lautet die Kombinationsregel der GPL?",
+     "Vier Freiheiten der Open-Source-Bewegung – welche sind es?",
+     "Wozu dient ein Lizenz-Inventory?",
+     "Wann wird Namensnennen Pflicht?"
+    ],
+    "test": [
+     "Woran unterscheiden sich permissive und copyleft Lizenzen?",
+     "Was besagt die GPL-Kombinationsregel?",
+     "Welche vier Freiessenzen gibt es?",
+     "Was ist ein Lizenz-Inventory?",
+     "Wann wird die Namensnennen zur Pflicht?"
+    ],
+    "steps": [
+     "Ordnen Sie fünf Lizenzen ihren Klassen zu.",
+     "Prüfen Sie eine Kombination zweier Abhängigkeiten.",
+     "Führen Sie ein Lizenz-Inventory für zehn Pakete.",
+     "Begründen Sie die Wahl einer Lizenz für ein eigenes Projekt.",
+     "Achtung: MIT und GPL-Kombination erlaubt Einbettung, aber Weitergabe des Ganzen unter GPL – die Schwelle zur Auslieferung bestimmt die Pflicht, nicht der interne Gebrauch."
+    ],
+    "answers": [
+     "Permissive erlauben nahezu alles, copyleft schützen Weitergabe unter gleichen Bedingungen.",
+     "Das Kombinationswerk wird bei Weitergabe als Ganzes GPL-pflichtig.",
+     "Freiheit zu nutzen, studieren, verändern und weiterzugeben.",
+     "Es listet alle Komponenten mit Lizenz zur Compliance-Prüfung.",
+     "Wenn die Lizenz Namensnennung ausdrücklich verlangt."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-3-l20": {
+   "de": {
+    "title": "Wissenschaftliches Arbeiten und Zitieren",
+    "theory": "Wissenschaftliches Arbeiten folgt Regeln: Fragestellung, Methodik, Befund, Diskussion. Zitieren belegt Herkunft und macht Ergebnisse überprüfbar – Vollständigkeit und Einheitlichkeit sind Pflicht, nicht Stil. Plagiate entstehen durch Weglassen von Quellen ebenso wie durch unpassende Übernahme. Literaturverwaltung hält Spuren konsistent. Die eigene Leistung wird durch Abgrenzung sichtbar, nicht durch Umfang.",
+    "sample": "Ein Zitat mit Übernahme, Anführung und Quellenangabe im APA-Format (eigenes Beispiel).",
+    "worked": "Die Forschungsarbeit folgt der Kette Frage – Literatur – Methode – Ergebnis – Diskussion – Quellen. Direktes Zitat braucht Anführungen und Seite, Paraphrase eigene Sprache bei gleicher Quelle. Plagiatserkennung vergleicht Ähnlichkeit – die beste Vorsorge ist konsequentes Notieren mit Seitenzahl sofort beim Lesen.",
+    "exercises": [
+     "Was gehört zu jeder Quellenangabe?",
+     "Für welche Zitierart braucht man Seitenzahlen?",
+     "Womit verhindert man Plagiate am wirksamsten?",
+     "Welche vier Gliederungsteile hat eine Arbeit?",
+     "Welchen Nutzen hat Literaturverwaltung?"
+    ],
+    "test": [
+     "Was gehört zu jeder vollständigen Quellenangabe?",
+     "Wann braucht ein direktes Zitat Seitenzahlen?",
+     "Wie verhindert man Plagiate?",
+     "Welche vier Gliederungsteile hat eine wissenschaftliche Arbeit?",
+     "Wozu dient Literaturverwaltung?"
+    ],
+    "steps": [
+     "Setzen Sie ein direktes Zitat und eine Paraphrase.",
+     "Bauen Sie eine Quellenliste in einem einheitlichen Format.",
+     "Prüfen Sie einen Textabschnitt auf Ähnlichkeit mit Quellen.",
+     "Skizzieren Sie die Gliederung einer Arbeit in sechs Punkten.",
+     "Achtung: Zusammenfassen ohne Quelle ist trotz eigener Worte Plagiat – auch sinngemäße Übernahme braucht Nachweis; beim Notieren sofort die Spur mitführen."
+    ],
+    "answers": [
+     "Autor, Titel, Jahr, Fundort und bei Zitaten die Seite.",
+     "Bei wörtlicher Übernahme, um die Stelle zuverlässig zu finden.",
+     "Durch konsequentes Zitieren und eigenständige Formulierung.",
+     "Einleitung, Methodik, Ergebnisse und Diskussion.",
+     "Sie erzeugt konsistente Zitate und verhindert doppelte Arbeit."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-3-l21": {
+   "de": {
+    "title": "Wahlfächer: Vertiefung wählen und nutzen",
+    "theory": "Wahlfächer W1 und W2 bündeln individuelle Schwerpunkte: Vertiefung in Theorie, Praxis oder Anwendungsfeld. Die Wahl folgt Interesse, Profil und Marktnähe – aber auch der realistischen Arbeitslast. Seminare und Übungen fördern Selbstständigkeit über Vorträge und Projekte. Transfer in die Bachelorarbeit verbindet die Fächer zu einem Profil. Recherche nach Lehrveranstaltungsinhalten gehört zur Vorauswahl.",
+    "sample": "Zwei Wahlfächer mit Seminar und Projekt, kombiniert im Themenfeld der Abschlussarbeit (eigenes Beispiel).",
+    "worked": "Die Auswahlkette lautet Interesse – Angebot – Anforderung – Profil – Last. Ein Fach, das nur auf dem Papier interessiert, endet als Notenproblem. Früh mit Lehrenden und Vorlesungsverzeichnissen abgleichen, welche Vorkenntnisse verlangt werden. Das Profil entsteht durch bewusste Kombination, nicht durch Restliste.",
+    "exercises": [
+     "Woran orientiert sich die Wahl?",
+     "Welche Zusatzleistung verlangen Seminare?",
+     "Wann wird ein Wahlfach unrealistisch?",
+     "Auf welchem Weg entsteht ein fachliches Profil?",
+     "Wo findet man Inhalte?"
+    ],
+    "test": [
+     "Woran orientiert sich die Wahl der Wahlfächer?",
+     "Was verlangen Seminare zusätzlich?",
+     "Wann ist ein Fach unrealistisch?",
+     "Wie entsteht ein Profil?",
+     "Wo findet man die Fachinhalte?"
+    ],
+    "steps": [
+     "Vergleichen Sie drei Wahlfächer nach Anforderung und Profil.",
+     "Prüfen Sie Vorkenntnisse im Vorlesungsverzeichnis.",
+     "Planen Sie die Arbeitslast über ein Semester.",
+     "Begründen Sie die Kombination mit der Abschlussarbeit.",
+     "Achtung: Die Last mehrerer Projektfächer kumuliert sich – Prüfungstermine und Abgabefristen vor der Anmeldung in einem Kalender prüfen, nicht danach."
+    ],
+    "answers": [
+     "Interesse, Angebot und das gewünschte Profil.",
+     "Vorträge, Protokolle und eigenständige Projekte.",
+     "Wenn Vorkenntnisse oder Last das Semester übersteigen.",
+     "Durch bewusste Kombination verwandter Fächer.",
+     "Im Vorlesungsverzeichnis und in den Lehrunterlagen der Lehrenden."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-3-l22": {
+   "de": {
+    "title": "Softwarepraktikum: Zusammenarbeit im Team",
+    "theory": "Das Praktikum bringt Theorie in die Praxis: Rollen, Prozesse, Qualitätswerkzeuge im echten Team. Aufgaben verteilen nach Stärken, Kommunikation über feste Formate (Daily, Review). Versionsverwaltung, Code-Review und CI sind Arbeitsalltag, nicht Theorie. Konflikte und Abhängigkeiten werden sichtbar – genau das ist der Lerngegenstand. Reflexion am Ende festigt die Erkenntnis über die Technik hinaus.",
+    "sample": "Ein Team mit zwei Entwicklenden, einem Review-Takt und wöchentlichem Demo (eigenes Beispiel).",
+    "worked": "Die Praktikumsreflexion folgt der Kette Aufgabe – Zusammenarbeit – Werkzeug – Ergebnis – Lernen. Wer nur den Code sieht, verpasst die Prozesslektion: Warum Reviews Zeit sparen, warum kurze Iterationen liefern. Dokumentierte Entscheidungen und ein Abschlussbericht übertragen das Gelernte in die nächste Aufgabe.",
+    "exercises": [
+     "Vier Werkzeuge des Praxisalltags – welche sind es?",
+     "Welchen Nutzen bringt der feste Review-Takt?",
+     "In welcher Situation wird Zusammenarbeit sichtbar?",
+     "Welche vier Teile hat der Abschlussbericht?",
+     "Warum ist Reflexion der Lerngegenstand?"
+    ],
+    "test": [
+     "Welche vier Werkzeuge sind Praxisalltag?",
+     "Was leistet der Review-Takt?",
+     "Wann wird Zusammenarbeit sichtbar?",
+     "Was gehört in den Abschlussbericht?",
+     "Warum ist die Reflexion der eigentliche Lerngegenstand?"
+    ],
+    "steps": [
+     "Beschreiben Sie Ihre Rolle im Team über zwei Wochen.",
+     "Führen Sie einen Review mit konkreten Befunden durch.",
+     "Dokumentieren Sie eine Prozessentscheidung mit Begründung.",
+     "Schreiben Sie drei Reflexionspunkte für den Bericht.",
+     "Achtung: Praktikum ist kein unbezahlter Projektarbeit-Ersatz – Lernziele und Aufgabenlage vorab klären, damit Technik und Teamarbeit den Raum bekommen, der vorgesehen ist."
+    ],
+    "answers": [
+     "Versionsverwaltung, CI, Review und Tracking.",
+     "Er macht Qualität regelmäßig und vor dem Merge sichtbar.",
+     "Bei Abhängigkeiten, Konflikten und geteilten Aufgaben.",
+     "Aufgabe, Vorgehen, Ergebnis und Lessons Learned.",
+     "Weil Erfahrung erst durch Nachdenken zu Kompetenz wird."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-3-l23": {
+   "de": {
+    "title": "Bachelorarbeit: Fragestellung und Gliederung",
+    "theory": "Die Bachelorarbeit beginnt mit der Fragestellung: klar, abgegrenzt, machbar. Gliederung folgt Logik der Antwort, nicht des Materials. Forschungsstand verortet die Arbeit, Methode begründet den Weg zur Antwort. Zeitplan mit Meilensteinen hält den Rahmen. Betreuung dient der Richtungskorrektur – konkrete Zwischenstände sind willkommen, vage Entwürfe nicht.",
+    "sample": "Eine Forschungsfrage mit drei Teilergebnissen und Zeitplan über zwölf Wochen (eigenes Beispiel).",
+    "worked": "Die Arbeitsetappe folgt der Kette Frage – Gliederung – Forschungstand – Methode – Zeitplan. Eine gute Frage ist eine Behauptung, die überprüft werden kann; zu breite Fragen erzeugen Beschreibung statt Analyse. Jedes Kapitel beantwortet eine Teilfrage – die Gliederung ist das Argumentgerüst, nicht das Inhaltsverzeichnis.",
+    "exercises": [
+     "Woran zeigt sich eine tragfähige Forschungsfrage?",
+     "Woran richtet sich die Kapitelgliederung aus?",
+     "Welche Bestandteile hat der Forschungsstand?",
+     "Wie viele Meilensteine verteilen sich auf zwölf Wochen?",
+     "Wann ist Betreuung nötig?"
+    ],
+    "test": [
+     "Woran erkennt man eine gute Forschungsfrage?",
+     "Woran orientiert sich die Gliederung?",
+     "Was gehört in den Forschungsstand?",
+     "Wie viele Meilensteine plant man?",
+     "Wann ist die Betreuung nötig?"
+    ],
+    "steps": [
+     "Formulieren Sie eine abgegrenzte Forschungsfrage.",
+     "Skizzieren Sie die Gliederung mit sechs Kapiteln.",
+     "Verorten Sie den Forschungsstand in fünf Quellen.",
+     "Planen Sie zwölf Wochen mit vier Meilensteinen.",
+     "Achtung: Das Literaturverzeichnis füllt sich nur mit Systematik – beim Lesen direkt zitierfähig notieren (Autor, Jahr, Seite, Fundstelle), sonst kostet das Zusammenstellen am Ende Wochen."
+    ],
+    "answers": [
+     "Sie ist präzise, überprüfbar und eng begrenzt.",
+     "Nach der Logik der Antwort auf die Teilfragen.",
+     "Mit zentralen Quellen und Positionen zur Lücke.",
+     "Vier bis sechs über das Gesamtzeitraum verteilt.",
+     "Bei Abweichung vom Plan oder methodischen Offenfragen."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-3-l24": {
+   "de": {
+    "title": "Bachelorarbeit: Durchführung, Evaluation und Verteidigung",
+    "theory": "Die Durchführung folgt der Methode: Datenerhebung oder Systembau, Evaluation mit definierten Kennzahlen, Dokumentation jeder Entscheidung. Ergebnisse werden gegen die Frage geprüft, nicht schön gerechnet. Die Verteidigung prüft Verständnis und Selbstbewusstsein der Argumentation – fünf Minuten Kern, zehn Minuten Diskussion. Plagiat- und Qualitätssicherung laufen vor der Abgabe, nicht danach.",
+    "sample": "Eine Evaluation mit drei Kennzahlen, Vergleichsgruppe und Fazit zur Forschungsfrage (eigenes Beispiel).",
+    "worked": "Die Abschlusskette lautet Methode – Datenerhebung – Auswertung – Fazit – Verteidigung. Abweichungen vom Plan sind begründungspflichtig, nicht tabu – wissenschaftliche Integrität zeigt sich im Umgang mit unerwarteten Ergebnissen. Die Kernbotschaft der Verteidigung: eine Aussage, ein Beleg, eine Grenze.",
+    "exercises": [
+     "Welche Zielgrößen prüft die Evaluation?",
+     "Wie dokumentiert man eine Planabweichung?",
+     "Aus welchen drei Teilen besteht die Verteidigung?",
+     "Ab wann beginnt die Qualitätssicherung?",
+     "Was ist die Kernbotschaft?"
+    ],
+    "test": [
+     "Was prüft die Evaluation?",
+     "Wie gehen Sie mit Abweichungen vom Plan um?",
+     "Welche drei Teile hat die Verteidigung?",
+     "Wann beginnt die Qualitätssicherung?",
+     "Was ist die Kernbotschaft der Verteidigung?"
+    ],
+    "steps": [
+     "Definieren Sie drei Kennzahlen mit Vergleich.",
+     "Dokumentieren Sie eine Planabweichung mit Begründung.",
+     "Bereiten Sie die Kernbotschaft in drei Sätzen vor.",
+     "Führen Sie eine Selbstprüfung auf Eigenständigkeit durch.",
+     "Achtung: Ergebnisse, die zur Frage nicht passen, bleiben Ergebnisse – das Fazit benennt die Grenze der Aussage, statt die Frage nachträglich umzuschreiben, damit sie passt."
+    ],
+    "answers": [
+     "Sie vergleicht erhobene Daten mit den definierten Zielgrößen.",
+     "Offen dokumentiert mit Ursache und Auswirkung.",
+     "Kernbotschaft, Belege und Grenzen.",
+     "Vor der Abgabe, mit Abstand zum Text.",
+     "Eine Aussage, ein Beleg, eine Grenze – auf den Punkt gebracht."
+    ]
+   }
+  }
+ }
+}

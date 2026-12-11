@@ -22,8 +22,15 @@ const pending=[];let requests=0,readyWaiter=null;
 const nextPending=()=>pending.length?Promise.resolve(pending.shift()):new Promise(resolve=>{readyWaiter=resolve});
 const server=createServer((req,res)=>{
  if(req.method!=='POST'){res.setHeader('Content-Type','text/html;charset=utf-8');res.end(html);return}
- requests++;let text='';req.on('data',chunk=>text+=chunk);req.on('end',()=>{
-  const data=JSON.parse(text);assert.equal(data.mixed_progressive,true);
+ let text='';req.on('data',chunk=>text+=chunk);req.on('end',()=>{
+  const data=JSON.parse(text);
+  // Unrelated automatic UI translation shares /api/chat. Keep it local and
+  // unavailable in this streamed-transit fixture, never count it as a journey.
+  if(data.module==='assistant'&&data.education_translate===true){
+   res.writeHead(503,{'Content-Type':'application/json'});
+   res.end(JSON.stringify({status:'error',error:'UI translation offline in this fixture'}));return;
+  }
+  requests++;assert.equal(data.mixed_progressive,true,JSON.stringify({path:req.url,keys:Object.keys(data),module:data.module}));
   res.writeHead(200,{'Content-Type':'application/x-ndjson; charset=utf-8','Cache-Control':'no-store'});
   res.flushHeaders();
   const first={status:'success',reply:'Partial',operator_options:[coach],flight_search_status:'disabled'};

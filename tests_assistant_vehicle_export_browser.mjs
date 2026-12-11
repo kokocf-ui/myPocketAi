@@ -41,7 +41,9 @@ try{
  assert.equal(await page.locator('.answer-reader .assistant-listing-card').count(),2);
  assert.equal(await page.locator('.answer-reader .assistant-listing-card').first().locator('h3').innerText(),'2012 BMW 5 Series');
  assert.match(await page.locator('.assistant-listing-card').first().innerText(),/120,000 mi/);
- assert.match(await page.locator('.assistant-listing-card').first().innerText(),/An în anunț: 2012/);
+ assert.match(await page.locator('.assistant-listing-card').first().innerText(),/2012/);
+ assert.doesNotMatch(await page.locator('.assistant-listing-card').first().innerText(),/Preț:/,'self-describing price remains compact');
+ assert.match(await page.locator('.assistant-listing-card').first().innerText(),/Kilometraj:/,'mileage retains its field label');
  assert.doesNotMatch(await page.locator('.assistant-listing-card').first().innerText(),/Nespecificat|for sale|fabricație neconfirmată/);
  assert.equal(await page.locator('.assistant-listing-card').first().locator('a').getAttribute('href'),'https://classified.example/one');
  assert.ok(await page.locator('.answer-reader-body').evaluate(el=>el.scrollWidth<=el.clientWidth+1),'cards fit without horizontal scrolling');

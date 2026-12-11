@@ -284,7 +284,15 @@
     "formulas": [
      "Q1–Q3: compare interpretations · Q4 describe · Q5 explain · Q6 which more important"
     ],
-    "example": "Hyperinflation: a loaf cost 200,000 million marks by November 1923."
+    "example": "Hyperinflation: a loaf cost 200,000 million marks by November 1923.",
+    "advanced": {
+     "points": [
+      "Germany 1890–1945: Kaiserreich, defeat 1918, Weimar Republic (flaws of Article 48, hyperinflation 1923, recovery 1924–29), Depression, Nazi rise and consolidation (1933–34).",
+      "Nazi control: Enabling Act, Night of the Long Knives, propaganda (Goebbels), terror (Gestapo, SS) — „consent and coercion\" is the analytical frame examiners want.",
+      "Society under the Nazis: youth groups, women, workers, persecution of minorities (Nuremberg Laws 1935, Kristallnacht 1938) — each group needs specific policies."
+     ],
+     "example": "Explaining Nazi consolidation in 1933–34: the Enabling Act legally ended democracy while the SA was purged in the Night of the Long Knives to reassure the army — legal, political and violent methods used together."
+    }
    }
   },
   {
@@ -301,7 +309,15 @@
     "formulas": [
      "Q1 source inference · Q2 usefulness of two sources · Q3 account · Q4 essay + SPaG"
     ],
-    "example": "Article 231 — the \"war guilt\" clause — was the legal basis for reparations."
+    "example": "Article 231 — the \"war guilt\" clause — was the legal basis for reparations.",
+    "advanced": {
+     "points": [
+      "Conflict topics (WW1, WW2, Cold War, conflict in Asia) require causes (long/short term), key events with dates, and consequences (human, political, territorial).",
+      "Alliance systems, militarism, imperialism and nationalism (MAIN) explain WW1’s outbreak; the July Crisis 1914 is the immediate trigger.",
+      "Historiography adds top-band marks: historians disagree (e.g. Fischer’s „German war guilt\" vs revisionist views) — cite interpretations as evidence."
+     ],
+     "example": "Arguing WW1’s causes: militarism and the naval race created a „cult of the offensive\", alliances turned a Balkan crisis into a continental war — linking structure to trigger is the high-level move."
+    }
    }
   },
   {
@@ -318,7 +334,15 @@
     "formulas": [
      "Factors: war · superstition and religion · chance · government · communication · science and technology · individuals"
     ],
-    "example": "Snow had the Broad Street pump handle removed in 1854."
+    "example": "Snow had the Broad Street pump handle removed in 1854.",
+    "advanced": {
+     "points": [
+      "Health and the people (c.1000–present): medieval medicine (the Church, four humours), Renaissance (Vesalius, Harvey), 19th century (germ theory, Pasteur, Koch, Nightingale), 20th century (NHS, antibiotics).",
+      "Progress factors framework: science/technology, war, government, chance, individuals, communication — apply the same six factors to every period.",
+      "Continuity matters as much as change: folk remedies and superstition persisted alongside breakthroughs — top answers note what did NOT change."
+     ],
+     "example": "Pasteur’s germ theory (1861) transformed treatment only after Koch’s identification of specific bacteria and Lister’s antiseptic methods — showing how one breakthrough needs follow-up work to change practice: science AND technology factors together."
+    }
    }
   },
   {
@@ -335,7 +359,15 @@
     "formulas": [
      "Q1 interpretation · Q2 importance · Q3 account · Q4 historic environment"
     ],
-    "example": "The 1601 Poor Law made every parish responsible for its poor."
+    "example": "The 1601 Poor Law made every parish responsible for its poor.",
+    "advanced": {
+     "points": [
+      "Elizabethan England 1558–88: the Religious Settlement (1559), plots (Mary Queen of Scots, Ridolfi, Throckmorton, Babington), the Spanish Armada (1588).",
+      "Elizabeth’s problems: religion (Catholic vs Puritan), succession, marriage, economy (poverty, inflation), and foreign threats — each with her chosen responses.",
+      "Explaining success: luck (Armada storms), skill (managing Parliament), and the „Cult of Gloriana\" (portraits, processions) as political image management."
+     ],
+     "example": "The 1559 Religious Settlement kept Catholic structure with Protestant doctrine — a deliberate compromise that angered both extremes but preserved stability: pragmatism as policy."
+    }
    }
   },
   {
@@ -349,7 +381,15 @@
      "For essays, plan a line of argument before writing."
     ],
     "formulas": [],
-    "example": "The grade shown is an orientative estimate — real boundaries change every year."
+    "example": "The grade shown is an orientative estimate — real boundaries change every year.",
+    "advanced": {
+     "points": [
+      "Exam structure (typical): Medicine (Paper 1) plus a thematic study and a period depth study; essays mix knowledge (K) and analysis (A) marks — practise both in one plan.",
+      "Paragraph formula (PEEL + evidence): point, evidence (specific fact/date), explain (link to the question), link back — one named historian lifts an essay band.",
+      "Frequent errors: narrative retelling without argument, vague evidence („many people\"), and conclusions that summarise rather than judge."
+     ],
+     "example": "Practice: write three essay plans in 15 minutes — each with a judgement line, two supporting points, one counterpoint and a specific date/figure — speed of planning decides exam essays."
+    }
    }
   }
  ],
@@ -1978,5 +2018,5 @@
    "explanation": "Raleigh organised the voyages; Elizabeth refused to let him sail himself."
   }
  ],
- "version": "4ea89c55807f9807776515ff9092dce5a7f311bac2c448a973a112079cde31bc"
+ "version": "7d80d9291908e13c282a5ac964c68d5cdc86600c76d4413ec9fb10121e3c855e"
 }

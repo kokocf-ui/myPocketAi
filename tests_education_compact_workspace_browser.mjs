@@ -57,12 +57,13 @@ try{
    for(const b of g.buttons)assert.ok(b.hit&&b.r.y>=g.rect.y&&b.r.bottom<=g.rect.bottom+1,'Reachable fixed action '+JSON.stringify(b));
   };
   for(const subject of ['math','history','geography','computing','literature','biology']){
+   const beforeOpening=calls.length;
    const expected=await page.evaluate(s=>window.__compactTest.open(s),subject);await work.waitFor();
    assert.equal(await dialog.locator('h2').count(),1);assert.equal(await work.locator('h3').count(),0,'No duplicate work-area title');
    assert.equal(await dialog.locator('select:visible').count(),1,'Custom problem has one selector, not duplicate custom-task menus');
    assert.equal(await dialog.locator('.edu-compact-tools .edu-input-tools:visible').count(),1,'Only one input tool strip');
    await question.fill('21*56-230');await answer.fill('1176-230=946; ciorna '+subject);await fit();
-   assert.equal(calls.length,0,'Typing and opening a workspace never call the tutor');
+   assert.equal(calls.length,beforeOpening,'Opening and editing a workspace never call the tutor');
    if(subject==='math')await page.screenshot({path:'.bundle-check/compact-workspace/custom-'+viewport.width+'.png'});
    const initial=calls.length;
    await work.getByRole('button',{name:'✓ Verifică rezolvarea',exact:true}).tap();await page.locator('#educationPagedLessonDialog').waitFor();

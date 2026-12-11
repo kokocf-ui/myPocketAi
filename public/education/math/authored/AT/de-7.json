@@ -1,0 +1,1097 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "AT",
+ "stage": "lower",
+ "grade": "7",
+ "version": "7cd990cdefeb93214159b8157c4cfdf272bb46217a58c1f355ad0c302c020d93",
+ "source": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007850",
+ "sourceTitle": "Lehrplan der Mittelschule, Mathematik (BGBl. II Nr. 1/2023), 7. Schulstufe: Einstieg; Ganze Zahlen; Rationale Zahlen; Potenzen; Terme; Gleichungen; Lineare Wachstums- und Abnahmeprozesse; Prozentrechnung; Statistik; Wahrscheinlichkeit; Vielecke und ihre Flächeninhalte; Ähnliche Figuren; Prismen und Pyramiden. Thematische Auswahl in der Kapitelreihenfolge nach Mathe 3 (hpt), ISBN 978-3-230-05536-1, Schulbuchnummer 220940; eigene ergänzende Materialien, kein Schulbuchtext; unabhängige fachliche Prüfung ausständig",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Österreich · Mathematik · 7. Schulstufe",
+  "Wir lernen",
+  "Eigenes Beispiel",
+  "Erklärung",
+  "Übungen",
+  "Teste dich",
+  "Eigene ergänzende Übungen, kein offizieller Test und kein Text aus dem Schulbuch.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Einstieg",
+   "keys": [
+    "eu-year-at-lower-7-l01"
+   ]
+  },
+  {
+   "title": "Ganze Zahlen",
+   "keys": [
+    "eu-year-at-lower-7-l02"
+   ]
+  },
+  {
+   "title": "Rationale Zahlen",
+   "keys": [
+    "eu-year-at-lower-7-l03",
+    "eu-year-at-lower-7-l04",
+    "eu-year-at-lower-7-l05",
+    "eu-year-at-lower-7-l06"
+   ]
+  },
+  {
+   "title": "Potenzen",
+   "keys": [
+    "eu-year-at-lower-7-l07",
+    "eu-year-at-lower-7-l08"
+   ]
+  },
+  {
+   "title": "Terme",
+   "keys": [
+    "eu-year-at-lower-7-l09",
+    "eu-year-at-lower-7-l10",
+    "eu-year-at-lower-7-l11"
+   ]
+  },
+  {
+   "title": "Gleichungen",
+   "keys": [
+    "eu-year-at-lower-7-l12",
+    "eu-year-at-lower-7-l13",
+    "eu-year-at-lower-7-l14"
+   ]
+  },
+  {
+   "title": "Lineare Wachstums- und Abnahmeprozesse",
+   "keys": [
+    "eu-year-at-lower-7-l15"
+   ]
+  },
+  {
+   "title": "Prozentrechnung",
+   "keys": [
+    "eu-year-at-lower-7-l16",
+    "eu-year-at-lower-7-l17",
+    "eu-year-at-lower-7-l18"
+   ]
+  },
+  {
+   "title": "Statistik",
+   "keys": [
+    "eu-year-at-lower-7-l19",
+    "eu-year-at-lower-7-l20"
+   ]
+  },
+  {
+   "title": "Wahrscheinlichkeit",
+   "keys": [
+    "eu-year-at-lower-7-l21"
+   ]
+  },
+  {
+   "title": "Vielecke und ihre Flächeninhalte",
+   "keys": [
+    "eu-year-at-lower-7-l22",
+    "eu-year-at-lower-7-l23"
+   ]
+  },
+  {
+   "title": "Ähnliche Figuren",
+   "keys": [
+    "eu-year-at-lower-7-l24",
+    "eu-year-at-lower-7-l25"
+   ]
+  },
+  {
+   "title": "Prismen und Pyramiden",
+   "keys": [
+    "eu-year-at-lower-7-l26",
+    "eu-year-at-lower-7-l27",
+    "eu-year-at-lower-7-l28"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-at-lower-7-l01": {
+   "de": {
+    "title": "Rechengesetze und Rechenreihenfolge mit Brüchen",
+    "theory": "Auch für Brüche gelten Kommutativgesetz, Assoziativgesetz und Distributivgesetz. Die Reihenfolge bleibt: Klammern zuerst, dann Punkt- vor Strichrechnung, sonst von links nach rechts. Geschicktes Zusammenfassen spart Rechenarbeit.",
+    "sample": "3/4 · 5/7 + 3/4 · 2/7 = 3/4 · (5/7 + 2/7) = 3/4 · 1 = 3/4 (eigenes Beispiel).",
+    "worked": "Mit dem Distributivgesetz wird der gemeinsame Faktor 3/4 ausgeklammert. In der Klammer ergibt sich 7/7 = 1, sodass kaum noch etwas zu rechnen ist.",
+    "exercises": [
+     "Berechne geschickt: 2/5 + 7/9 + 3/5.",
+     "Berechne: 1/2 + 1/2 · 1/3.",
+     "Berechne: (1/2 + 1/3) · 6.",
+     "Berechne geschickt: 5/8 · 4/9 · 8/5.",
+     "Berechne: 2 − 3/4 : 1/2."
+    ],
+    "test": [
+     "Was ist 1/4 + 1/4 · 2?",
+     "Was ist (1/4 + 1/4) · 2?",
+     "Was ist 2/3 · 7/11 · 3/2?",
+     "Was ist 5/6 · 3/5 + 5/6 · 2/5?",
+     "Was ist 1 − 1/2 · 1/2?"
+    ],
+    "steps": [
+     "Rechne zuerst die Klammern aus.",
+     "Dann Punktrechnung vor Strichrechnung.",
+     "Suche Paare, die sich leicht zusammenfassen lassen.",
+     "Achtung: nutze das Distributivgesetz zum Ausklammern."
+    ],
+    "answers": [
+     "Antwort: 3/4.",
+     "Antwort: 1.",
+     "Antwort: 7/11.",
+     "Antwort: 5/6.",
+     "Antwort: 3/4."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l02": {
+   "de": {
+    "title": "Ganze Zahlen im Alltag",
+    "theory": "Die ganzen Zahlen enthalten die natürlichen Zahlen, null und die negativen ganzen Zahlen. Auf der Zahlengeraden liegen negative Zahlen links von null. Die Gegenzahl besitzt denselben Abstand zu null auf der anderen Seite.",
+    "sample": "Ein Thermometer steigt von −4 °C um 7 °C auf +3 °C. (eigenes Beispiel).",
+    "worked": "Vier Schritte führen von −4 bis null. Die übrigen drei Schritte führen zu +3. Die Änderung ist positiv, obwohl die Anfangstemperatur negativ war. Temperatur und Temperaturänderung sind verschiedene Angaben.",
+    "exercises": [
+     "Zeichne die Zahlen von −6 bis +6 auf eine Gerade.",
+     "Beschreibe eine Temperaturänderung von −2 auf +5 Grad.",
+     "Ordne −7, 0, −1 und 4.",
+     "Erfinde eine Kontogeschichte mit einer negativen Zahl.",
+     "Vergleiche Betrag und Gegenzahl von −9."
+    ],
+    "test": [
+     "Welche ganze Zahl ist kleiner: −8 oder −3?",
+     "Welche Gegenzahl hat −6?",
+     "Wie viel ist −5 + 9?",
+     "Wie viel ist 2 − 7?",
+     "Welchen Abstand hat −12 von null?"
+    ],
+    "steps": [
+     "Markiere die Ausgangszahl auf der Zahlengeraden.",
+     "Gehe bei einer positiven Änderung nach rechts, bei einer negativen nach links.",
+     "Achtung: Unter negativen Zahlen hat die kleinere Zahl den größeren Abstand von null."
+    ],
+    "answers": [
+     "Die Zahl −8 ist kleiner.",
+     "Die Gegenzahl ist +6.",
+     "Das Ergebnis ist +4.",
+     "Das Ergebnis ist −5.",
+     "Der Abstand beträgt 12."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l03": {
+   "de": {
+    "title": "Rationale Zahlen, Betrag und Gegenzahl",
+    "theory": "Positive und negative Brüche und Dezimalbrüche zusammen mit 0 heißen rationale Zahlen (ℚ). Der Betrag |a| ist der Abstand einer Zahl von 0 auf der Zahlengeraden: |−4,5| = 4,5. Die Gegenzahl hat denselben Betrag und das andere Vorzeichen: Die Gegenzahl von 3/4 ist −3/4.",
+    "sample": "Ordne: −1,5; 2/3; −2; 0; 1,2 (eigenes Beispiel).",
+    "worked": "Auf der Zahlengeraden von links nach rechts: −2 < −1,5 < 0 < 2/3 < 1,2. Von zwei negativen Zahlen ist die mit dem größeren Betrag die kleinere.",
+    "exercises": [
+     "Gib Betrag und Gegenzahl an: −7; 2,5; −3/8.",
+     "Ordne: −0,7; −3/4; −0,72; 0,07.",
+     "Welche Zahlen haben den Betrag 6?",
+     "Markiere −2,5; −1/2 und 1 3/4 auf der Zahlengeraden.",
+     "Finde eine rationale Zahl zwischen −1 und −0,9."
+    ],
+    "test": [
+     "Wie groß ist der Betrag von −12?",
+     "Wie lautet die Gegenzahl von −0,4?",
+     "Welche Zahl ist kleiner: −3,1 oder −3,01?",
+     "Wie viele Zahlen haben den Betrag 0?",
+     "Ist −5/2 eine rationale Zahl?"
+    ],
+    "steps": [
+     "Stelle dir die Zahlen auf der Zahlengeraden vor.",
+     "Der Betrag ist der Abstand zur 0, also nie negativ.",
+     "Für die Gegenzahl ändere nur das Vorzeichen.",
+     "Achtung: bei negativen Zahlen: größerer Betrag bedeutet kleinere Zahl."
+    ],
+    "answers": [
+     "Antwort: 12.",
+     "Antwort: 0,4.",
+     "Antwort: −3,1.",
+     "eine (die 0)",
+     "Antwort: Ja."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l04": {
+   "de": {
+    "title": "Rationale Zahlen addieren und subtrahieren",
+    "theory": "Gleiche Vorzeichen: Beträge addieren, gemeinsames Vorzeichen behalten: (−3) + (−5) = −8. Verschiedene Vorzeichen: Beträge subtrahieren, Vorzeichen der Zahl mit dem größeren Betrag: (−7) + 4 = −3. Subtrahieren heißt, die Gegenzahl addieren: 5 − (−2) = 5 + 2 = 7.",
+    "sample": "Kontostand −35 €, es kommen 50 € dazu, dann werden 28 € abgebucht (eigenes Beispiel).",
+    "worked": "−35 + 50 = 15 (verschiedene Vorzeichen, 50 hat den größeren Betrag). 15 − 28 = −13. Der Kontostand ist −13 €.",
+    "exercises": [
+     "Berechne (−12) + (−9).",
+     "Berechne (−4,5) + 7,2.",
+     "Berechne 3 − (−8).",
+     "Berechne −2/3 − 1/4.",
+     "Die Temperatur fällt von 4 °C um 9 Grad und steigt dann um 3 Grad. Endtemperatur?"
+    ],
+    "test": [
+     "Was ist (−6) + (−4)?",
+     "Was ist (−9) + 5?",
+     "Was ist 2 − 7?",
+     "Was ist (−3) − (−10)?",
+     "Was ist −1,5 + 1,5?"
+    ],
+    "steps": [
+     "Schreibe jede Subtraktion als Addition der Gegenzahl.",
+     "Prüfe, ob die Vorzeichen gleich oder verschieden sind.",
+     "Addiere oder subtrahiere die Beträge.",
+     "Achtung: gib das passende Vorzeichen an."
+    ],
+    "answers": [
+     "Antwort: −10.",
+     "Antwort: −4.",
+     "Antwort: −5.",
+     "Antwort: 7.",
+     "Antwort: 0."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l05": {
+   "de": {
+    "title": "Rationale Zahlen multiplizieren und dividieren",
+    "theory": "Beim Multiplizieren und Dividieren rechnet man mit den Beträgen und bestimmt das Vorzeichen: gleiche Vorzeichen ergeben ein positives, verschiedene ein negatives Ergebnis. Bei mehreren Faktoren: gerade Anzahl negativer Faktoren → positiv, ungerade → negativ.",
+    "sample": "(−4) · 2,5 · (−3) = 30 (eigenes Beispiel).",
+    "worked": "Beträge: 4 · 2,5 · 3 = 30. Es gibt zwei negative Faktoren, also eine gerade Anzahl: Das Ergebnis ist positiv.",
+    "exercises": [
+     "Berechne (−8) · 7.",
+     "Berechne (−36) : (−4).",
+     "Berechne (−2)³.",
+     "Berechne (−3/4) · (8/9).",
+     "Berechne (−1) · (−2) · (−3) · (−4)."
+    ],
+    "test": [
+     "Was ist (−5) · (−6)?",
+     "Was ist 48 : (−8)?",
+     "Was ist (−2)⁴?",
+     "Was ist (−0,5) · 4?",
+     "Was ist (−1)⁷?"
+    ],
+    "steps": [
+     "Rechne zuerst mit den Beträgen.",
+     "Zähle die negativen Faktoren.",
+     "Gerade Anzahl: plus, ungerade Anzahl: minus.",
+     "Achtung: prüfe das Vorzeichen noch einmal."
+    ],
+    "answers": [
+     "Antwort: 30.",
+     "Antwort: −6.",
+     "Antwort: 16.",
+     "Antwort: −2.",
+     "Antwort: −1."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l06": {
+   "de": {
+    "title": "Rechengesetze und Rechenreihenfolge in ℚ",
+    "theory": "Kommutativ-, Assoziativ- und Distributivgesetz gelten auch für rationale Zahlen. Es gilt weiter: Klammer vor Potenz vor Punkt vor Strich. Ein Minus vor einer Klammer kehrt beim Auflösen alle Vorzeichen in der Klammer um.",
+    "sample": "−3 · (4 − 9) + (−2)² = −3 · (−5) + 4 = 15 + 4 = 19 (eigenes Beispiel).",
+    "worked": "Zuerst die Klammer (4 − 9 = −5), dann die Potenz ((−2)² = 4), dann die Multiplikation (15), zum Schluss die Addition.",
+    "exercises": [
+     "Berechne 12 − 3 · (−4).",
+     "Berechne (−6 + 2) · (−5).",
+     "Berechne geschickt: 25 · (−7) · 4.",
+     "Berechne −(8 − 15) + 3.",
+     "Berechne geschickt: (−17) · 13 + (−17) · 87."
+    ],
+    "test": [
+     "Was ist −2 · 3 + 10?",
+     "Was ist (−2) · (3 + 10)?",
+     "Was ist −3²?",
+     "Was ist (−3)²?",
+     "Was ist 20 : (−4) − 1?"
+    ],
+    "steps": [
+     "Rechne zuerst die Klammern aus.",
+     "Berechne dann Potenzen.",
+     "Danach Punkt- vor Strichrechnung.",
+     "Achtung: achte bei jedem Schritt auf die Vorzeichen."
+    ],
+    "answers": [
+     "Antwort: 4.",
+     "Antwort: −26.",
+     "Antwort: −9.",
+     "Antwort: 9.",
+     "Antwort: −6."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l07": {
+   "de": {
+    "title": "Potenzgesetze",
+    "theory": "Für Potenzen mit gleicher Basis gilt: aᵐ · aⁿ = aᵐ⁺ⁿ, aᵐ : aⁿ = aᵐ⁻ⁿ, (aᵐ)ⁿ = aᵐ·ⁿ. Für gleiche Exponenten: aⁿ · bⁿ = (ab)ⁿ und aⁿ : bⁿ = (a/b)ⁿ. Außerdem a⁰ = 1 und a⁻ⁿ = 1/aⁿ (a ≠ 0).",
+    "sample": "Vereinfache (2x³)² · x⁻⁴ (eigenes Beispiel).",
+    "worked": "(2x³)² = 4x⁶. Dann 4x⁶ · x⁻⁴ = 4x⁶⁻⁴ = 4x². Die Exponenten werden bei gleicher Basis addiert.",
+    "exercises": [
+     "Vereinfache a⁵ · a³ : a⁴.",
+     "Vereinfache (3y²)³.",
+     "Berechne 2⁵ · 5⁵ geschickt.",
+     "Schreibe ohne negative Exponenten: 4x⁻³.",
+     "Vereinfache (x²y)³ : (xy²)."
+    ],
+    "test": [
+     "Was ist 2³ · 2⁴ als Potenz?",
+     "Was ist (5²)³ als Potenz?",
+     "Was ist 7⁰?",
+     "Was ist 3⁻²?",
+     "Was ist 10⁶ : 10⁴?"
+    ],
+    "steps": [
+     "Prüfe, ob gleiche Basen oder gleiche Exponenten vorliegen.",
+     "Bei gleicher Basis: Exponenten addieren oder subtrahieren.",
+     "Bei Potenzen von Potenzen: Exponenten multiplizieren.",
+     "Achtung: schreibe negative Exponenten als Bruch."
+    ],
+    "answers": [
+     "Antwort: 2⁷.",
+     "Antwort: 5⁶.",
+     "Antwort: 1.",
+     "Antwort: 1/9.",
+     "Antwort: 100."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l08": {
+   "de": {
+    "title": "Zehnerpotenzen und wissenschaftliche Schreibweise",
+    "theory": "Sehr große und sehr kleine Zahlen schreibt man mit Zehnerpotenzen: 10³ = 1000, 10⁻³ = 1/1000 = 0,001. Wissenschaftliche Schreibweise: a · 10ⁿ mit 1 ≤ a < 10. Es gilt 10ᵐ · 10ⁿ = 10ᵐ⁺ⁿ und 10ᵐ : 10ⁿ = 10ᵐ⁻ⁿ; außerdem a⁻ⁿ = 1/aⁿ und a⁰ = 1.",
+    "sample": "Die Entfernung Erde–Sonne beträgt etwa 150 000 000 km, ein Bakterium ist etwa 0,000002 m lang (eigenes Beispiel).",
+    "worked": "150 000 000 = 1,5 · 10⁸ (Komma um 8 Stellen nach links). 0,000002 = 2 · 10⁻⁶ (Komma um 6 Stellen nach rechts, deshalb negativer Exponent).",
+    "exercises": [
+     "Schreibe in wissenschaftlicher Schreibweise: 4 700 000 und 0,00035.",
+     "Schreibe als Dezimalzahl: 6,2 · 10⁵ und 3 · 10⁻⁴.",
+     "Berechne (2 · 10³) · (4 · 10⁵).",
+     "Berechne (9 · 10⁸) : (3 · 10²).",
+     "Licht legt etwa 3 · 10⁸ m pro Sekunde zurück. Wie weit in einer Minute?"
+    ],
+    "test": [
+     "Was ist 10⁻²?",
+     "Was ist 5⁰?",
+     "Wie schreibt man 72 000 wissenschaftlich?",
+     "Was ist 10⁴ · 10³?",
+     "Wie schreibt man 2⁻³ als Bruch?"
+    ],
+    "steps": [
+     "Verschiebe das Komma, bis genau eine Ziffer ungleich 0 davor steht.",
+     "Zähle die Stellen der Verschiebung.",
+     "Nach links verschoben: positiver Exponent, nach rechts: negativer.",
+     "Achtung: beim Rechnen: Zahlen und Zehnerpotenzen getrennt verrechnen."
+    ],
+    "answers": [
+     "Antwort: 0,01.",
+     "Antwort: 1.",
+     "7,2 · 10⁴",
+     "Antwort: 10⁷.",
+     "Antwort: 1/8."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l09": {
+   "de": {
+    "title": "Terme aufstellen und berechnen",
+    "theory": "Ein Term ist ein Rechenausdruck aus Zahlen, Variablen und Rechenzeichen, z. B. 3x + 5. Setzt man für die Variable eine Zahl ein, erhält man den Wert des Terms. Mit Termen kann man Sachverhalte allgemein beschreiben, z. B. den Umfang eines Rechtecks: u = 2a + 2b.",
+    "sample": "Ein Taxi kostet 3,50 € Grundgebühr und 2,20 € pro km: Preis = 3,50 + 2,20 · x (eigenes Beispiel).",
+    "worked": "Für x = 10 km ergibt sich 3,50 + 2,20 · 10 = 25,50 €. Die Variable x steht für die gefahrenen Kilometer.",
+    "exercises": [
+     "Stelle einen Term für den Umfang eines Quadrats mit Seite s auf.",
+     "Berechne 4x − 7 für x = 3, x = 0 und x = −2.",
+     "Ein Kino kostet 9 € pro Person plus 4 € für Popcorn. Term für n Personen?",
+     "Lege eine Tabelle für den Term x² − 1 mit x von −2 bis 3 an.",
+     "Beschreibe den Term 2 · (n + 1) in Worten."
+    ],
+    "test": [
+     "Welchen Wert hat 5x + 2 für x = 4?",
+     "Welchen Wert hat x² für x = −3?",
+     "Welcher Term beschreibt „das Dreifache einer Zahl vermindert um 1“?",
+     "Welchen Wert hat 10 − 2a für a = 7?",
+     "Welcher Term beschreibt den Umfang eines Rechtecks?"
+    ],
+    "steps": [
+     "Lies den Text und wähle eine Variable.",
+     "Übersetze Wörter in Rechenzeichen (Doppelte = 2 ·).",
+     "Setze für die Variable Zahlen ein.",
+     "Achtung: rechne nach den Regeln der Rechenreihenfolge."
+    ],
+    "answers": [
+     "Antwort: 22.",
+     "Antwort: 9.",
+     "Antwort: 3x − 1.",
+     "Antwort: −4.",
+     "Antwort: 2a + 2b."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l10": {
+   "de": {
+    "title": "Terme vereinfachen",
+    "theory": "Gleichartige Terme (gleiche Variable, gleiche Potenz) kann man zusammenfassen: 3x + 5x = 8x; 4a − a + 2b = 3a + 2b. Beim Multiplizieren werden Zahlen mit Zahlen und Variablen mit Variablen multipliziert: 3a · 4b = 12ab; x · x = x².",
+    "sample": "5x + 3y − 2x + 7 − y = 3x + 2y + 7 (eigenes Beispiel).",
+    "worked": "Wir ordnen nach Variablen: 5x − 2x = 3x, 3y − y = 2y, die Zahl 7 bleibt. Ungleichartige Terme wie x und y lassen sich nicht zusammenfassen.",
+    "exercises": [
+     "Vereinfache: 7a + 3 − 2a + 9.",
+     "Vereinfache: 4x · 3y.",
+     "Vereinfache: 2x² + 5x − x² + x.",
+     "Vereinfache: 6ab : 2a.",
+     "Finde den Fehler: 3x + 4 = 7x."
+    ],
+    "test": [
+     "Wie lautet 9y − 4y vereinfacht?",
+     "Wie lautet 2a · 5a vereinfacht?",
+     "Wie lautet x + x + x vereinfacht?",
+     "Wie lautet 3m + 2n − m vereinfacht?",
+     "Kann man 4x + 3y zusammenfassen?"
+    ],
+    "steps": [
+     "Markiere gleichartige Terme mit derselben Farbe.",
+     "Fasse die Zahlen vor den gleichen Variablen zusammen.",
+     "Beim Multiplizieren: Zahlen mal Zahlen, Variablen mal Variablen.",
+     "Achtung: ordne das Ergebnis, z. B. alphabetisch."
+    ],
+    "answers": [
+     "Antwort: 5y.",
+     "Antwort: 10a².",
+     "Antwort: 3x.",
+     "Antwort: 2m + 2n.",
+     "Antwort: Nein."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l11": {
+   "de": {
+    "title": "Klammern auflösen und ausklammern",
+    "theory": "Distributivgesetz: a · (b + c) = ab + ac. So löst man Klammern auf (Ausmultiplizieren). Umgekehrt kann man einen gemeinsamen Faktor ausklammern: 6x + 9 = 3 · (2x + 3). Minusklammer: −(a − b) = −a + b.",
+    "sample": "4 · (2x − 3) − (x + 5) = 8x − 12 − x − 5 = 7x − 17 (eigenes Beispiel).",
+    "worked": "Die erste Klammer wird mit 4 multipliziert. Vor der zweiten Klammer steht ein Minus, deshalb drehen sich beide Vorzeichen um. Zum Schluss werden gleichartige Terme zusammengefasst.",
+    "exercises": [
+     "Löse die Klammer auf: 5 · (a + 4).",
+     "Löse auf und vereinfache: 3 · (x − 2) + 2 · (x + 1).",
+     "Klammere aus: 12y + 18.",
+     "Löse auf: −2 · (3 − b).",
+     "Klammere aus: 5x² + 10x."
+    ],
+    "test": [
+     "Wie lautet 3 · (x + 2) aufgelöst?",
+     "Wie lautet −(4 − y) aufgelöst?",
+     "Welchen Faktor kann man aus 8a + 12 ausklammern (größtmöglich)?",
+     "Wie lautet x · (x + 1) aufgelöst?",
+     "Wie lautet 2 · (a − b) aufgelöst?"
+    ],
+    "steps": [
+     "Multipliziere den Faktor vor der Klammer mit jedem Summanden.",
+     "Bei einem Minus vor der Klammer drehen sich alle Vorzeichen.",
+     "Fasse danach gleichartige Terme zusammen.",
+     "Achtung: zum Ausklammern suche den größten gemeinsamen Faktor."
+    ],
+    "answers": [
+     "Antwort: 3x + 6.",
+     "Antwort: −4 + y.",
+     "Antwort: 4.",
+     "Antwort: x² + x.",
+     "Antwort: 2a − 2b."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l12": {
+   "de": {
+    "title": "Lineare Gleichungen lösen",
+    "theory": "Eine Gleichung löst man durch Äquivalenzumformungen: Auf beiden Seiten dasselbe addieren, subtrahieren, mit derselben Zahl (≠ 0) multiplizieren oder durch sie dividieren. Ziel ist, die Variable allein auf eine Seite zu bringen. Am Ende macht man die Probe.",
+    "sample": "Löse die Gleichung 5x − 7 = 2x + 8 (eigenes Beispiel).",
+    "worked": "| −2x: 3x − 7 = 8. | +7: 3x = 15. | :3: x = 5. Probe: 5 · 5 − 7 = 18 und 2 · 5 + 8 = 18. Beide Seiten sind gleich.",
+    "exercises": [
+     "Löse: 4x + 9 = 25.",
+     "Löse: 7 − 2x = 13.",
+     "Löse: 3 · (x − 4) = 2x + 1.",
+     "Löse: x/3 + 2 = 6.",
+     "Löse: 6x − 5 = 4x − 11."
+    ],
+    "test": [
+     "Welche Lösung hat x + 7 = 12?",
+     "Welche Lösung hat 3x = −18?",
+     "Welche Lösung hat 2x − 4 = 10?",
+     "Welche Lösung hat x/5 = 4?",
+     "Welche Lösung hat 9 − x = 2?"
+    ],
+    "steps": [
+     "Löse zuerst Klammern auf und fasse zusammen.",
+     "Bringe alle x-Terme auf eine Seite.",
+     "Bringe alle Zahlen auf die andere Seite.",
+     "Achtung: teile durch die Zahl vor x und mache die Probe."
+    ],
+    "answers": [
+     "Antwort: x = 5.",
+     "Antwort: x = −6.",
+     "Antwort: x = 7.",
+     "Antwort: x = 20.",
+     "Antwort: x = 7."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l13": {
+   "de": {
+    "title": "Sachaufgaben mit Gleichungen",
+    "theory": "Sachaufgaben löst man mit Gleichungen in vier Schritten: Variable festlegen, Gleichung aufstellen, Gleichung lösen, Ergebnis am Text prüfen und Antwortsatz schreiben. Typische Aufgaben sind Zahlenrätsel, Altersaufgaben und Aufgaben zum Umfang.",
+    "sample": "Ein Rechteck ist 4 cm länger als breit und hat 36 cm Umfang (eigenes Beispiel).",
+    "worked": "Breite x, Länge x + 4. Gleichung: 2x + 2(x + 4) = 36, also 4x + 8 = 36, 4x = 28, x = 7. Das Rechteck ist 7 cm breit und 11 cm lang. Probe: 2 · 7 + 2 · 11 = 36.",
+    "exercises": [
+     "Das Dreifache einer Zahl vermehrt um 8 ergibt 35. Welche Zahl?",
+     "Tom ist 3 Jahre älter als Anna. Zusammen sind sie 27. Wie alt ist jeder?",
+     "Drei aufeinanderfolgende Zahlen ergeben 72. Welche sind es?",
+     "Ein Handyvertrag kostet 8 € plus 0,09 € pro Minute. Die Rechnung beträgt 17 €. Wie viele Minuten?",
+     "In einem gleichschenkligen Dreieck ist die Basis 5 cm kürzer als ein Schenkel. Umfang 31 cm. Seitenlängen?"
+    ],
+    "test": [
+     "Welche Zahl ergibt verdoppelt und um 3 vermehrt 15?",
+     "Wie groß ist eine Zahl, deren Hälfte 9 ist?",
+     "Welche zwei aufeinanderfolgenden Zahlen haben die Summe 41?",
+     "Wie breit ist ein Quadrat mit 48 cm Umfang?",
+     "Welche Zahl vermindert um 12 ergibt −5?"
+    ],
+    "steps": [
+     "Lege fest, wofür die Variable x steht.",
+     "Drücke die anderen Größen mit x aus.",
+     "Stelle die Gleichung auf und löse sie.",
+     "Achtung: prüfe am Text und schreibe einen Antwortsatz."
+    ],
+    "answers": [
+     "Antwort: 6.",
+     "Antwort: 18.",
+     "20 und 21",
+     "Antwort: 12 cm.",
+     "Antwort: 7."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l14": {
+   "de": {
+    "title": "Formeln umstellen",
+    "theory": "Formeln sind Gleichungen mit mehreren Variablen, z. B. A = a · b oder u = 2a + 2b. Man stellt sie mit denselben Äquivalenzumformungen wie Gleichungen nach der gesuchten Variablen um. Dabei behandelt man die anderen Variablen wie Zahlen.",
+    "sample": "Stelle u = 2a + 2b nach b um (eigenes Beispiel).",
+    "worked": "| −2a: u − 2a = 2b. | :2: b = (u − 2a) : 2 = u/2 − a. Probe mit u = 20, a = 6: b = 10 − 6 = 4, und 2 · 6 + 2 · 4 = 20.",
+    "exercises": [
+     "Stelle A = g · h : 2 nach h um.",
+     "Stelle V = a · b · c nach c um.",
+     "Stelle s = v · t nach t um.",
+     "Stelle F = 1,8 · C + 32 nach C um (Temperaturumrechnung).",
+     "Stelle A = (a + c) : 2 · h nach a um."
+    ],
+    "test": [
+     "Wie lautet A = a · b nach b umgestellt?",
+     "Wie lautet u = 4a nach a umgestellt?",
+     "Wie lautet v = s : t nach s umgestellt?",
+     "Wie lautet y = mx + b nach b umgestellt?",
+     "Wie lautet P = U · I nach I umgestellt?"
+    ],
+    "steps": [
+     "Markiere die Variable, nach der umgestellt werden soll.",
+     "Bringe alle anderen Summanden auf die andere Seite.",
+     "Teile durch die Faktoren vor der gesuchten Variablen.",
+     "Achtung: prüfe die neue Formel mit Beispielzahlen."
+    ],
+    "answers": [
+     "b = A : a",
+     "a = u : 4",
+     "s = v · t",
+     "b = y − mx",
+     "I = P : U"
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l15": {
+   "de": {
+    "title": "Lineare Zu- und Abnahme",
+    "theory": "Bei einem linearen Prozess ändert sich eine Größe in gleichen Zeitabschnitten jeweils um denselben Betrag. Das Modell lautet B(t) = B₀ + k · t. Ein negatives k beschreibt eine gleichmäßige Abnahme.",
+    "sample": "Ein Behälter enthält 80 l und verliert jede Minute 6 l: B(t) = 80 − 6t. (eigenes Beispiel).",
+    "worked": "Nach fünf Minuten sind 6 · 5 = 30 Liter abgeflossen. Es bleiben 80 − 30 = 50 Liter. Das Modell gilt nur, solange der Behälter nicht leer ist; negative Füllmengen sind hier sinnlos.",
+    "exercises": [
+     "Stelle ein Modell für 60 l mit 4 l Zufluss pro Minute auf.",
+     "Zeichne eine Wertetabelle zu 30 − 2t.",
+     "Vergleiche gleichen Zuwachs und gleichen Wachstumsfaktor.",
+     "Bestimme sinnvolle Zeitwerte für einen leerlaufenden Tank.",
+     "Erfinde einen linearen Abnahmeprozess."
+    ],
+    "test": [
+     "Welcher Bestand entsteht aus B(t) = 20 + 3t bei t = 4?",
+     "Welche Änderung je Schritt hat B(t) = 90 − 5t?",
+     "Welcher Anfangswert gehört zu B(t) = 12t + 7?",
+     "Ist eine Verdopplung pro Stunde ein linearer Prozess?",
+     "Nach wie vielen Minuten ist 40 − 8t erstmals null?"
+    ],
+    "steps": [
+     "Bestimme Anfangswert und Änderung je Zeiteinheit.",
+     "Setze die Zeit mit ihrer passenden Einheit ein.",
+     "Achtung: Eine gleiche prozentuelle Änderung ist im Allgemeinen nicht linear."
+    ],
+    "answers": [
+     "Der Bestand beträgt 32.",
+     "Die Änderung beträgt −5 je Schritt.",
+     "Der Anfangswert ist 7.",
+     "Nein, das ist exponentielles Wachstum.",
+     "Nach genau 5 Minuten."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l16": {
+   "de": {
+    "title": "Grundwert, Prozentwert, Prozentsatz",
+    "theory": "In der Prozentrechnung gibt es drei Größen: Grundwert G (das Ganze, 100 %), Prozentwert W (der Anteil) und Prozentsatz p %. Es gilt W = G · p/100. Daraus folgt G = W : p/100 und p % = W : G.",
+    "sample": "Ein Fahrrad kostet 480 €. Es gibt 15 % Rabatt. Wie viel Euro spart man? (eigenes Beispiel).",
+    "worked": "Gesucht ist der Prozentwert: W = 480 € · 15/100 = 72 €. Man spart 72 € und zahlt 408 €.",
+    "exercises": [
+     "Berechne 35 % von 260 kg.",
+     "12 von 80 Schülern fahren mit dem Bus. Wie viel Prozent sind das?",
+     "18 % entsprechen 54 €. Wie groß ist der Grundwert?",
+     "Ein Handy kostet nach 20 % Rabatt 240 €. Was kostete es vorher?",
+     "Berechne 2,5 % von 1 200 €."
+    ],
+    "test": [
+     "Was sind 10 % von 450?",
+     "Wie viel Prozent sind 9 von 36?",
+     "Wie groß ist G, wenn 25 % genau 40 sind?",
+     "Was sind 150 % von 60?",
+     "Wie viel Prozent sind 3 von 4?"
+    ],
+    "steps": [
+     "Kläre, welche Größe gesucht ist: G, W oder p %.",
+     "Schreibe die bekannten Größen auf.",
+     "Nutze die Formel W = G · p/100 oder einen Dreisatz.",
+     "Achtung: prüfe, ob das Ergebnis sinnvoll ist."
+    ],
+    "answers": [
+     "Antwort: 45.",
+     "Antwort: 25 %.",
+     "Antwort: 160.",
+     "Antwort: 90.",
+     "Antwort: 75 %."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l17": {
+   "de": {
+    "title": "Prozentuale Veränderungen",
+    "theory": "Bei einer Erhöhung um p % ist der neue Wert (100 + p) % des alten: Wachstumsfaktor 1 + p/100. Bei einer Senkung um p % ist er (100 − p) %: Faktor 1 − p/100. Die Mehrwertsteuer (19 %) wird auf den Nettopreis aufgeschlagen.",
+    "sample": "Ein Pullover kostet 40 € und wird um 25 % reduziert (eigenes Beispiel).",
+    "worked": "Neuer Preis = 40 € · 0,75 = 30 €. Wird er danach wieder um 25 % erhöht, kostet er 30 € · 1,25 = 37,50 €, also nicht wieder 40 €, weil sich der Grundwert geändert hat.",
+    "exercises": [
+     "Ein Preis von 80 € steigt um 15 %. Neuer Preis?",
+     "Nettopreis 250 €. Wie hoch ist der Bruttopreis mit 19 % MwSt.?",
+     "Eine Stadt hatte 24 000 Einwohner, jetzt 25 200. Um wie viel Prozent ist sie gewachsen?",
+     "Ein Preis sinkt um 10 % und dann noch einmal um 10 %. Gesamtsenkung?",
+     "Bruttopreis 119 €. Wie hoch ist der Nettopreis?"
+    ],
+    "test": [
+     "Wie lautet der Faktor für eine Erhöhung um 8 %?",
+     "Wie lautet der Faktor für eine Senkung um 30 %?",
+     "Was kostet ein 50-€-Artikel nach 20 % Rabatt?",
+     "Wie viel kostet ein Netto-100-€-Artikel mit 19 % MwSt.?",
+     "Um wie viel Prozent ist ein Preis von 20 € auf 25 € gestiegen?"
+    ],
+    "steps": [
+     "Bestimme, ob erhöht oder gesenkt wird.",
+     "Bilde den Faktor 1 + p/100 oder 1 − p/100.",
+     "Multipliziere den alten Wert mit dem Faktor.",
+     "Achtung: bei mehreren Änderungen multipliziere die Faktoren nacheinander."
+    ],
+    "answers": [
+     "Antwort: 1,08.",
+     "Antwort: 0,7.",
+     "Antwort: 40 €.",
+     "Antwort: 119 €.",
+     "Antwort: 25 %."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l18": {
+   "de": {
+    "title": "Zinsrechnung",
+    "theory": "Zinsen sind der Preis für geliehenes Geld. Die Zinsrechnung ist Prozentrechnung mit anderen Namen: Kapital K (Grundwert), Zinsen Z (Prozentwert), Zinssatz p % (meist pro Jahr). Jahreszinsen: Z = K · p/100. Für Teile eines Jahres: Z = K · p/100 · t/360 (t Tage) oder · m/12 (m Monate).",
+    "sample": "Lea legt 1 500 € für 8 Monate zu 2,4 % an (eigenes Beispiel).",
+    "worked": "Jahreszinsen: 1 500 · 0,024 = 36 €. Für 8 Monate: 36 · 8/12 = 24 €. Lea erhält 24 € Zinsen.",
+    "exercises": [
+     "Berechne die Jahreszinsen für 4 000 € bei 3 %.",
+     "Wie viel Zinsen bringen 2 400 € bei 1,5 % in 5 Monaten?",
+     "Welcher Zinssatz ergibt bei 5 000 € Jahreszinsen von 175 €?",
+     "Welches Kapital bringt bei 2 % jährlich 90 € Zinsen?",
+     "Ein Kredit über 800 € kostet 12 % Zinsen. Wie viel muss man nach einem Jahr zurückzahlen?"
+    ],
+    "test": [
+     "Wie viel Zinsen bringen 1 000 € bei 4 % in einem Jahr?",
+     "Wie viel Zinsen bringen 600 € bei 5 % in 6 Monaten?",
+     "Welcher Zinssatz ergibt 20 € Zinsen bei 500 € in einem Jahr?",
+     "Wie heißt der Grundwert in der Zinsrechnung?",
+     "Wie viele Tage hat ein Bankjahr in dieser Rechnung?"
+    ],
+    "steps": [
+     "Ordne zu: Kapital = Grundwert, Zinsen = Prozentwert.",
+     "Berechne zuerst die Jahreszinsen.",
+     "Rechne bei kürzerer Zeit anteilig mit Monaten oder Tagen.",
+     "Achtung: schreibe einen Antwortsatz mit Euro."
+    ],
+    "answers": [
+     "Antwort: 40 €.",
+     "Antwort: 15 €.",
+     "Antwort: 4 %.",
+     "Antwort: Kapital.",
+     "Antwort: 360."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l19": {
+   "de": {
+    "title": "Relative Häufigkeit und Median",
+    "theory": "Die relative Häufigkeit ist der Anteil eines Ergebnisses an allen: absolute Häufigkeit : Gesamtzahl. Sie wird als Bruch, Dezimalbruch oder in Prozent angegeben. Der Median (Zentralwert) ist der mittlere Wert der geordneten Liste; bei gerader Anzahl der Mittelwert der beiden mittleren Werte.",
+    "sample": "Von 40 Würfen landet eine Münze 18-mal auf Kopf. Relative Häufigkeit: 18/40 = 0,45 = 45 % (eigenes Beispiel).",
+    "worked": "Wir teilen die absolute Häufigkeit 18 durch die Gesamtzahl 40. Je öfter man wirft, desto näher liegt der Wert meist bei 50 %.",
+    "exercises": [
+     "Würfle 50-mal und berechne die relative Häufigkeit der Sechs.",
+     "Bestimme den Median: 4, 9, 2, 7, 5.",
+     "Bestimme den Median: 12, 3, 8, 10.",
+     "In 25 Spielen gewinnt Team A 15-mal. Gib die relative Häufigkeit in Prozent an.",
+     "Wann ist der Median aussagekräftiger als der Mittelwert?"
+    ],
+    "test": [
+     "Was ist der Median von 3, 8, 5?",
+     "Was ist der Median von 2, 4, 6, 10?",
+     "Wie groß ist die relative Häufigkeit, wenn 6 von 30 Schülern Brillen tragen?",
+     "Wie viel Prozent sind 9 von 20?",
+     "Was ist der Median von 1, 1, 2, 9, 100?"
+    ],
+    "steps": [
+     "Für die relative Häufigkeit: absolute Häufigkeit durch Gesamtzahl teilen.",
+     "Gib das Ergebnis als Bruch, Dezimalzahl oder Prozent an.",
+     "Für den Median: Ordne die Werte der Größe nach.",
+     "Achtung: bestimme den mittleren Wert bzw. den Mittelwert der beiden mittleren."
+    ],
+    "answers": [
+     "Antwort: 5.",
+     "Antwort: 5.",
+     "1/5 = 20 %",
+     "Antwort: 45 %.",
+     "Antwort: 2."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l20": {
+   "de": {
+    "title": "Daten auswerten: Boxplot",
+    "theory": "Der Median teilt geordnete Daten in zwei Hälften. Das untere Quartil q₁ ist der Median der unteren Hälfte, das obere Quartil q₃ der Median der oberen Hälfte. Ein Boxplot zeigt Minimum, q₁, Median, q₃ und Maximum. Die Box enthält die mittleren 50 % der Daten.",
+    "sample": "Punkte in einem Test: 4, 6, 7, 8, 9, 11, 12, 14, 15 (eigenes Beispiel).",
+    "worked": "Median = 9 (5. von 9 Werten). Untere Hälfte 4, 6, 7, 8 → q₁ = 6,5. Obere Hälfte 11, 12, 14, 15 → q₃ = 13. Der Boxplot reicht von 4 bis 15, die Box von 6,5 bis 13.",
+    "exercises": [
+     "Bestimme Median und Quartile: 3, 5, 5, 8, 10, 12, 13.",
+     "Zeichne einen Boxplot zu den Daten der vorigen Aufgabe.",
+     "Vergleiche zwei Boxplots: Welche Klasse war besser?",
+     "Sammle die Schulweglängen deiner Klasse und werte sie aus.",
+     "Was sagt eine sehr breite Box über die Daten aus?"
+    ],
+    "test": [
+     "Wie viel Prozent der Daten liegen in der Box?",
+     "Was ist der Median von 2, 5, 9, 10, 20?",
+     "Wie heißt der Median der unteren Datenhälfte?",
+     "Wie groß ist die Spannweite von 4 bis 15?",
+     "Welche fünf Werte zeigt ein Boxplot?"
+    ],
+    "steps": [
+     "Ordne die Daten der Größe nach.",
+     "Bestimme den Median.",
+     "Bestimme die Quartile als Mediane der beiden Hälften.",
+     "Achtung: zeichne Box und Antennen an einer Skala."
+    ],
+    "answers": [
+     "Antwort: 50 %.",
+     "Antwort: 9.",
+     "unteres Quartil",
+     "Antwort: 11.",
+     "Minimum, q₁, Median, q₃, Maximum"
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l21": {
+   "de": {
+    "title": "Zufallsexperimente und Wahrscheinlichkeit",
+    "theory": "Bei einem Zufallsexperiment kennt man die möglichen Ergebnisse, aber nicht das Ergebnis im Einzelfall. Sind alle Ergebnisse gleich wahrscheinlich (Laplace-Experiment), gilt: P(E) = Anzahl günstiger Ergebnisse : Anzahl möglicher Ergebnisse. Bei vielen Wiederholungen nähert sich die relative Häufigkeit der Wahrscheinlichkeit.",
+    "sample": "Wie groß ist die Wahrscheinlichkeit, mit einem Würfel eine Zahl größer als 4 zu werfen? (eigenes Beispiel).",
+    "worked": "Günstige Ergebnisse: 5 und 6, also 2. Mögliche Ergebnisse: 6. P = 2/6 = 1/3 ≈ 33 %.",
+    "exercises": [
+     "Berechne P(gerade Zahl) beim Würfeln.",
+     "In einer Urne sind 3 rote und 5 blaue Kugeln. P(rot)?",
+     "Wirf eine Reißzwecke 50-mal. Ist das ein Laplace-Experiment?",
+     "P(Herz) bei einem Kartenspiel mit 32 Karten?",
+     "Würfle 60-mal und vergleiche die relative Häufigkeit der 6 mit 1/6."
+    ],
+    "test": [
+     "Wie groß ist P(6) beim Würfel?",
+     "Wie groß ist P(Kopf) bei einer Münze?",
+     "Wie groß ist die Wahrscheinlichkeit eines unmöglichen Ereignisses?",
+     "Wie groß ist P(blau) bei 2 blauen und 8 roten Kugeln?",
+     "Wie groß ist P(Zahl kleiner als 7) beim Würfel?"
+    ],
+    "steps": [
+     "Schreibe alle möglichen Ergebnisse auf.",
+     "Prüfe, ob sie gleich wahrscheinlich sind.",
+     "Zähle die günstigen Ergebnisse.",
+     "Achtung: teile günstige durch mögliche Ergebnisse."
+    ],
+    "answers": [
+     "Antwort: 1/6.",
+     "Antwort: 1/2.",
+     "Antwort: 0.",
+     "Antwort: 1/5.",
+     "Antwort: 1."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l22": {
+   "de": {
+    "title": "Flächeninhalt von Parallelogramm und Dreieck",
+    "theory": "Ein Parallelogramm lässt sich durch Abschneiden und Verschieben in ein Rechteck verwandeln: A = g · h (Grundseite mal zugehörige Höhe). Ein Dreieck ist ein halbes Parallelogramm: A = g · h : 2. Die Höhe steht immer senkrecht auf der Grundseite.",
+    "sample": "Ein Dreieck hat die Grundseite g = 8 cm und die Höhe h = 5 cm (eigenes Beispiel).",
+    "worked": "A = 8 cm · 5 cm : 2 = 20 cm². Das passende Parallelogramm hätte 40 cm², das Dreieck ist genau die Hälfte.",
+    "exercises": [
+     "Berechne A eines Parallelogramms mit g = 7 cm und h = 4,5 cm.",
+     "Berechne A eines Dreiecks mit g = 12 m und h = 9 m.",
+     "Ein Dreieck hat A = 30 cm² und g = 10 cm. Wie hoch ist es?",
+     "Zeichne ein stumpfwinkliges Dreieck und seine Höhe außerhalb.",
+     "Berechne A eines rechtwinkligen Dreiecks mit den Katheten 6 cm und 8 cm."
+    ],
+    "test": [
+     "Wie groß ist A bei einem Parallelogramm mit g = 5 cm und h = 3 cm?",
+     "Wie groß ist A bei einem Dreieck mit g = 6 cm und h = 4 cm?",
+     "Wie hoch ist ein Parallelogramm mit A = 24 cm² und g = 8 cm?",
+     "Welche Lage hat die Höhe zur Grundseite?",
+     "Wie groß ist A bei einem rechtwinkligen Dreieck mit Katheten 3 cm und 4 cm?"
+    ],
+    "steps": [
+     "Wähle eine Grundseite.",
+     "Zeichne oder bestimme die zugehörige Höhe (senkrecht).",
+     "Multipliziere g mit h; beim Dreieck halbiere das Ergebnis.",
+     "Achtung: gib das Ergebnis in Flächeneinheiten an."
+    ],
+    "answers": [
+     "Antwort: 15 cm².",
+     "Antwort: 12 cm².",
+     "Antwort: 3 cm.",
+     "senkrecht",
+     "Antwort: 6 cm²."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l23": {
+   "de": {
+    "title": "Flächeninhalt von Trapez und Vielecken",
+    "theory": "Ein Trapez hat zwei parallele Seiten a und c. Sein Flächeninhalt ist A = (a + c) : 2 · h. Vielecke zerlegt man in Dreiecke, Rechtecke und Trapeze oder ergänzt sie zu einer größeren Figur und zieht ab.",
+    "sample": "Ein Trapez mit a = 10 cm, c = 6 cm und h = 4 cm (eigenes Beispiel).",
+    "worked": "Mittelwert der parallelen Seiten: (10 + 6) : 2 = 8 cm. A = 8 cm · 4 cm = 32 cm².",
+    "exercises": [
+     "Berechne A eines Trapezes mit a = 12 m, c = 8 m, h = 5 m.",
+     "Berechne A eines Drachens mit den Diagonalen 6 cm und 10 cm.",
+     "Zerlege ein L-förmiges Grundstück und berechne seinen Flächeninhalt.",
+     "Ein Trapez hat A = 45 cm², a = 11 cm und c = 7 cm. Höhe?",
+     "Berechne A eines Vielecks im Koordinatensystem mit Ecken (0|0), (6|0), (6|4), (2|6), (0|4)."
+    ],
+    "test": [
+     "Wie groß ist A bei einem Trapez mit a = 8, c = 4 und h = 3 (cm)?",
+     "Welche Seiten sind beim Trapez parallel?",
+     "Wie groß ist A bei einer Raute mit Diagonalen 4 cm und 6 cm?",
+     "Wie groß ist der Mittelwert von 9 cm und 5 cm?",
+     "Ist ein Rechteck ein besonderes Trapez?"
+    ],
+    "steps": [
+     "Erkenne die parallelen Seiten a und c.",
+     "Bilde ihren Mittelwert (a + c) : 2.",
+     "Multipliziere mit der Höhe h.",
+     "Achtung: bei Vielecken: zerlegen, Teilflächen berechnen, addieren."
+    ],
+    "answers": [
+     "Antwort: 18 cm².",
+     "Antwort: a und c.",
+     "Antwort: 12 cm².",
+     "Antwort: 7 cm.",
+     "Antwort: Ja."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l24": {
+   "de": {
+    "title": "Zentrische Streckung",
+    "theory": "Bei einer zentrischen Streckung mit Zentrum Z und Faktor k wird jeder Punkt P auf einen Punkt P′ auf dem Strahl ZP abgebildet mit ZP′ = k · ZP. Strecken werden mit k vervielfacht, Flächen mit k². Winkel bleiben gleich. Für k > 1 wird vergrößert, für 0 < k < 1 verkleinert.",
+    "sample": "Ein Dreieck mit 6 cm² Fläche wird mit k = 3 gestreckt (eigenes Beispiel).",
+    "worked": "Jede Seite wird dreimal so lang. Die Fläche wird k² = 9-mal so groß: 54 cm². Die Winkel bleiben unverändert.",
+    "exercises": [
+     "Strecke ein Dreieck mit k = 2 von einem Zentrum Z außerhalb.",
+     "Strecke ein Viereck mit k = 0,5.",
+     "Eine Strecke von 4 cm wird zu 10 cm. Wie groß ist k?",
+     "Wie verändert sich der Flächeninhalt bei k = 0,5?",
+     "Erkläre, wie ein Diaprojektor eine zentrische Streckung erzeugt."
+    ],
+    "test": [
+     "Wie lang wird eine Strecke von 5 cm bei k = 3?",
+     "Um welchen Faktor wächst die Fläche bei k = 2?",
+     "Bleiben Winkel bei einer zentrischen Streckung gleich?",
+     "Wird bei k = 0,25 vergrößert oder verkleinert?",
+     "Wie groß ist k, wenn 8 cm zu 2 cm werden?"
+    ],
+    "steps": [
+     "Zeichne Strahlen vom Zentrum Z durch jeden Eckpunkt.",
+     "Miss die Abstände ZP.",
+     "Trage k · ZP auf dem Strahl ab.",
+     "Achtung: verbinde die Bildpunkte zur Bildfigur."
+    ],
+    "answers": [
+     "Antwort: 15 cm.",
+     "um den Faktor 4",
+     "Antwort: Ja.",
+     "verkleinert",
+     "Antwort: 0,25."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l25": {
+   "de": {
+    "title": "Ähnliche Figuren",
+    "theory": "Zwei Figuren sind ähnlich, wenn sie durch Strecken (und Kongruenzabbildungen) ineinander überführt werden können. Ähnliche Figuren haben gleiche Winkel und gleiche Längenverhältnisse. Zwei Dreiecke sind schon ähnlich, wenn sie in zwei Winkeln übereinstimmen.",
+    "sample": "Dreieck 1: 3 cm, 4 cm, 5 cm. Dreieck 2: 4,5 cm, 6 cm, 7,5 cm (eigenes Beispiel).",
+    "worked": "Verhältnisse: 4,5 : 3 = 1,5; 6 : 4 = 1,5; 7,5 : 5 = 1,5. Alle gleich, also sind die Dreiecke ähnlich mit k = 1,5.",
+    "exercises": [
+     "Sind ein Dreieck mit 2, 3, 4 cm und eines mit 6, 9, 12 cm ähnlich?",
+     "Sind alle Quadrate ähnlich? Sind alle Rechtecke ähnlich?",
+     "Ein Dreieck hat Winkel 40° und 75°, ein anderes 75° und 65°. Ähnlich?",
+     "Ein Modellauto ist im Maßstab 1 : 18. Das Original ist 4,5 m lang. Modelllänge?",
+     "Ein Foto 10 cm · 15 cm wird auf 20 cm Breite vergrößert. Länge?"
+    ],
+    "test": [
+     "Sind alle Kreise ähnlich?",
+     "Wie viele gleiche Winkel genügen für ähnliche Dreiecke?",
+     "Sind ähnliche Figuren immer kongruent?",
+     "Welcher Faktor gehört zu 3 cm → 12 cm?",
+     "Wie lang ist ein 2-cm-Modellteil im Original bei 1 : 50?"
+    ],
+    "steps": [
+     "Ordne einander entsprechende Seiten zu.",
+     "Berechne alle Seitenverhältnisse.",
+     "Sind sie gleich, sind die Figuren ähnlich.",
+     "Achtung: bei Dreiecken genügt auch der Vergleich zweier Winkel."
+    ],
+    "answers": [
+     "Antwort: Ja.",
+     "Antwort: zwei.",
+     "Antwort: Nein.",
+     "Antwort: 4.",
+     "Antwort: 1 m."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l26": {
+   "de": {
+    "title": "Prismen: Netz und Oberfläche",
+    "theory": "Ein Prisma hat zwei deckungsgleiche, parallele Grundflächen (Vielecke) und rechteckige Seitenflächen. Die Seitenflächen bilden zusammen den Mantel: M = u · h (Umfang der Grundfläche mal Höhe). Oberfläche: O = 2 · G + M.",
+    "sample": "Ein dreiseitiges Prisma hat ein rechtwinkliges Dreieck mit 3 cm, 4 cm, 5 cm als Grundfläche und die Höhe 10 cm (eigenes Beispiel).",
+    "worked": "G = 3 · 4 : 2 = 6 cm². u = 3 + 4 + 5 = 12 cm, M = 12 · 10 = 120 cm². O = 2 · 6 + 120 = 132 cm².",
+    "exercises": [
+     "Zeichne das Netz eines dreiseitigen Prismas.",
+     "Berechne O eines Prismas mit quadratischer Grundfläche (a = 5 cm) und h = 8 cm.",
+     "Berechne O eines sechsseitigen Prismas, wenn G = 41,6 cm², a = 4 cm und h = 10 cm.",
+     "Ist ein Quader ein Prisma? Begründe.",
+     "Ein Zelt hat die Form eines dreiseitigen Prismas. Wie viel Stoff braucht man ohne Boden?"
+    ],
+    "test": [
+     "Wie viele Grundflächen hat ein Prisma?",
+     "Welche Form haben die Seitenflächen eines geraden Prismas?",
+     "Wie berechnet man den Mantel eines Prismas?",
+     "Wie viele Flächen hat ein dreiseitiges Prisma?",
+     "Wie lautet die Formel für die Oberfläche eines Prismas?"
+    ],
+    "steps": [
+     "Bestimme Form und Flächeninhalt der Grundfläche G.",
+     "Berechne den Umfang u der Grundfläche.",
+     "Berechne den Mantel M = u · h.",
+     "Achtung: addiere: O = 2 · G + M."
+    ],
+    "answers": [
+     "Antwort: zwei.",
+     "Rechtecke",
+     "M = u · h",
+     "Antwort: fünf.",
+     "O = 2 · G + M"
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l27": {
+   "de": {
+    "title": "Volumen von Prismen",
+    "theory": "Das Volumen eines Prismas ist Grundfläche mal Höhe: V = G · h. Beim Quader ist das V = a · b · c. Volumen und Fassungsvermögen hängen zusammen: 1 dm³ = 1 l, 1 cm³ = 1 ml.",
+    "sample": "Ein Swimmingpool hat einen trapezförmigen Querschnitt (Tiefe 1 m bis 2 m, Länge 20 m) und ist 8 m breit (eigenes Beispiel).",
+    "worked": "G = (1 + 2) : 2 · 20 = 30 m². V = 30 m² · 8 m = 240 m³ = 240 000 l.",
+    "exercises": [
+     "Berechne V eines Prismas mit G = 18 cm² und h = 7 cm.",
+     "Berechne V eines dreiseitigen Prismas: Dreieck g = 6 cm, h_D = 4 cm, Prismenhöhe 15 cm.",
+     "Ein Prisma hat V = 360 cm³ und G = 45 cm². Höhe?",
+     "Wie viele Liter passen in einen Quader mit 50 cm · 30 cm · 40 cm?",
+     "Ein Dachboden hat einen dreieckigen Querschnitt (Breite 8 m, Höhe 3 m) und ist 12 m lang. Volumen?"
+    ],
+    "test": [
+     "Wie lautet die Volumenformel für ein Prisma?",
+     "Wie viele Liter sind 1 m³?",
+     "Wie groß ist V bei G = 10 cm² und h = 6 cm?",
+     "Wie viele ml sind 1 cm³?",
+     "Wie groß ist V eines Würfels mit a = 3 cm?"
+    ],
+    "steps": [
+     "Erkenne die Grundfläche (sie liegt parallel zweimal vor).",
+     "Berechne G mit der passenden Flächenformel.",
+     "Multipliziere mit der Höhe des Prismas.",
+     "Achtung: rechne bei Bedarf in Liter um."
+    ],
+    "answers": [
+     "V = G · h",
+     "Antwort: 1 000 l.",
+     "Antwort: 60 cm³.",
+     "Antwort: 1 ml.",
+     "Antwort: 27 cm³."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l28": {
+   "de": {
+    "title": "Pyramide",
+    "theory": "Eine Pyramide hat ein Vieleck als Grundfläche G und Dreiecke als Seitenflächen, die sich in der Spitze treffen. Volumen: V = 1/3 · G · h. Die Oberfläche ist O = G + M (Mantel aus den Dreiecken). Höhen von Seitendreiecken berechnet man oft mit Pythagoras.",
+    "sample": "Eine quadratische Pyramide hat a = 6 cm und Höhe h = 4 cm (eigenes Beispiel).",
+    "worked": "V = 1/3 · 36 · 4 = 48 cm³. Höhe eines Seitendreiecks: h_s = √(4² + 3²) = 5 cm. M = 4 · 6 · 5 : 2 = 60 cm². O = 36 + 60 = 96 cm².",
+    "exercises": [
+     "Berechne V einer Pyramide mit G = 25 cm² und h = 9 cm.",
+     "Berechne O einer quadratischen Pyramide mit a = 10 cm und h_s = 13 cm.",
+     "Die Cheops-Pyramide hatte a ≈ 230 m und h ≈ 146 m. Volumen?",
+     "Wie verhält sich das Volumen einer Pyramide zu einem Prisma mit gleicher Grundfläche und Höhe?",
+     "Zeichne das Netz einer quadratischen Pyramide."
+    ],
+    "test": [
+     "Wie lautet die Volumenformel der Pyramide?",
+     "Wie groß ist V bei G = 9 cm² und h = 10 cm?",
+     "Welche Form haben die Seitenflächen einer Pyramide?",
+     "Wie viele Flächen hat eine quadratische Pyramide?",
+     "Wie groß ist V bei G = 30 cm² und h = 4 cm?"
+    ],
+    "steps": [
+     "Bestimme die Grundfläche G.",
+     "Bestimme die Körperhöhe h, notfalls mit Pythagoras.",
+     "Volumen: ein Drittel von G mal h.",
+     "Achtung: für O: Grundfläche plus alle Seitendreiecke."
+    ],
+    "answers": [
+     "V = 1/3 · G · h",
+     "Antwort: 30 cm³.",
+     "Dreiecke",
+     "Antwort: fünf.",
+     "Antwort: 40 cm³."
+    ]
+   }
+  }
+ }
+}

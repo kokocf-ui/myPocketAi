@@ -1,0 +1,1156 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "AT",
+ "stage": "lower",
+ "grade": "8",
+ "version": "13282d153d6c6c389e8476b93c1f65039c769d9a63aebc2ad7f5090e82f090fc",
+ "source": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007850",
+ "sourceTitle": "Lehrplan der Mittelschulen und der AHS-Unterstufe (BGBl. II Nr. 185/2012 bzw. Nr. 88/1985, i. d. F. BGBl. II Nr. 1/2023), Pflichtgegenstand Digitale Grundbildung, 4. Klasse (8. Schulstufe): Kapitel 6 Internet (Funktion des Internets, E-Mail, Browser, Suchmaschinen, Datenschutz, Fake News, soziale Netzwerke, Selbstdarstellung, Netiquette, Cybermobbing, HTML, frei verwendbare Inhalte, Urheberrecht, Gefahren, Medienanalyse, Viren, Training und Extraseiten) und Kapitel 7 Programmieren (Scratch, Computational Thinking, Programmiersprachen, Objektbegriff, Schleifen, Bedingungen, Variablen, Training und Extraseite). Kapitelabfolge nach dem approbierten Schulbuch vernetzt – Digitale Grundbildung, Schulbuch mit E-Book (Walter Fikisz, Katharina Bucher, Heinz Joachim Ciprina, Marianne Meyer, Uschi Rottinger, Jochen Schmid; öbv, Wien 2023), Schulbuchnummer 211005, approbiert mit Bescheid des BMBWF vom 10. Juli 2023 (GZ 2022-0.325.894) für die 1. Klasse, empfohlen für die 1. bis 4. Klasse, Lehrplan 2023; eigene Materialien, kein Text aus dem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Österreich · Digitale Grundbildung · 4. Klasse Mittelschule/AHS (8. Schulstufe)",
+  "Wir lernen",
+  "Eigenes Beispiel",
+  "Erklärung",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach Lehrplan und Schulbuch-Abfolge, kein offizieller Test und kein Text aus dem Schulbuch.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Internet – verstehen und sicher nutzen",
+   "keys": [
+    "eu-year-at-lower-8-l01",
+    "eu-year-at-lower-8-l02",
+    "eu-year-at-lower-8-l03",
+    "eu-year-at-lower-8-l04",
+    "eu-year-at-lower-8-l05",
+    "eu-year-at-lower-8-l06",
+    "eu-year-at-lower-8-l07",
+    "eu-year-at-lower-8-l08"
+   ]
+  },
+  {
+   "title": "Internet – Haltung, Recht und Technik",
+   "keys": [
+    "eu-year-at-lower-8-l09",
+    "eu-year-at-lower-8-l10",
+    "eu-year-at-lower-8-l11",
+    "eu-year-at-lower-8-l12",
+    "eu-year-at-lower-8-l13",
+    "eu-year-at-lower-8-l14",
+    "eu-year-at-lower-8-l15",
+    "eu-year-at-lower-8-l16"
+   ]
+  },
+  {
+   "title": "Internet – Projekte und eigene Beiträge",
+   "keys": [
+    "eu-year-at-lower-8-l17",
+    "eu-year-at-lower-8-l18",
+    "eu-year-at-lower-8-l19",
+    "eu-year-at-lower-8-l20",
+    "eu-year-at-lower-8-l21"
+   ]
+  },
+  {
+   "title": "Programmieren – Scratch, Konzepte und Sprachen",
+   "keys": [
+    "eu-year-at-lower-8-l22",
+    "eu-year-at-lower-8-l23",
+    "eu-year-at-lower-8-l24",
+    "eu-year-at-lower-8-l25",
+    "eu-year-at-lower-8-l26",
+    "eu-year-at-lower-8-l27",
+    "eu-year-at-lower-8-l28",
+    "eu-year-at-lower-8-l29",
+    "eu-year-at-lower-8-l30"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-at-lower-8-l01": {
+   "de": {
+    "title": "Wie das Internet funktioniert",
+    "theory": "Das Internet ist ein weltweites Netz aus miteinander verbundenen Rechnern. Daten wandern in Paketen von Router zu Router, bis sie ihr Ziel erreichen. Webseiten werden über Adressen (URLs) abgerufen, die in Servern gespeichert sind. Ohne Strom, Netzwerkgeräte und Vereinbarungen (Protokolle) funktioniert keine Verbindung.",
+    "sample": "Die Adresse www.beispiel.at zeigt auf einen Server, dessen Seite der Browser lädt (eigenes Beispiel).",
+    "worked": "Die Kette lautet: Eingabe der Adresse – Auflösung des Namens – Weg der Pakete – Anzeige im Browser. Mehrere Geräte teilen sich die Leitung, deshalb reisen Pakete unterschiedlicher Inhalte gemeinsam. Ein defekter Router unterwegs leitet die Pakete um.",
+    "exercises": [
+     "Wie ist das weltweite Netz aufgebaut?",
+     "Was sind Datenpakete?",
+     "Wozu dient eine URL?",
+     "Welche Rolle spielen Protokolle?",
+     "Was passiert, wenn ein Router ausfällt?"
+    ],
+    "test": [
+     "Woraus besteht das Internet?",
+     "Was sind Datenpakete beim Transport?",
+     "Wozu führt eine URL im Browser?",
+     "Welche Rolle spielen Protokolle im Netz?",
+     "Was passiert, wenn ein Router unterwegs ausfällt?"
+    ],
+    "steps": [
+     "Trage eine beliebige Webadresse in den Browser ein.",
+     "Verfolge mit Netzwerkwerkzeugen den Weg der Anfrage.",
+     "Vergleiche zwei Adressen und ihre Bestandteile.",
+     "Untersuche, was ohne Router nicht funktionieren würde.",
+     "Achtung: Die Browserleiste zeigt nicht, wo die Daten liegen – sie zeigt nur den Namen; der tatsächliche Serverstandort ist meist woanders."
+    ],
+    "answers": [
+     "Milliarden verbundener Rechnern und Übertragungswege.",
+     "Kleine Dateneinheiten, die den Weg teilen.",
+     "Sie benennt die Seite und den Ort, von dem sie geladen wird.",
+     "Sie regeln, wie Geräte miteinander sprechen.",
+     "Die Pakete werden über Alternativwege umgeleitet."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l02": {
+   "de": {
+    "title": "Wie eine E-Mail verschickt wird",
+    "theory": "Eine E-Mail besteht aus Empfängeradresse, Betreff und Text. Der Mail-Server nimmt die Nachricht entgegen und liefert sie in das Postfach des Empfängers. Anhänge sind Dateien, die mit der Nachricht mitreisen. Regeln wie eine verständliche Betreffzeile und ein höflicher Gruß machen die Kommunikation professionell.",
+    "sample": "Eine Nachricht mit Betreffzeile, Anrede und Grußformel geht an drei Empfänger (eigenes Beispiel).",
+    "worked": "Der Versandweg lautet: absenden – Weiterleitung über Server – Zustellung im Postfach. Das Kopiefeld (CC) macht Mitwisser sichtbar, das Blindkopiefeld (BCC) hält sie verborgen. Die Betreffzeile entscheidet, ob die Nachricht überhaupt geöffnet wird.",
+    "exercises": [
+     "Welche drei Teile hat eine E-Mail?",
+     "Was bewirkt das BCC-Feld?",
+     "Wann setzt man CC sinnvoll ein?",
+     "Welche Zeile nennt den Inhalt schon vor dem Öffnen?",
+     "Wie wandert eine Nachricht zu ihrem Ziel?"
+    ],
+    "test": [
+     "Welche drei Hauptteile hat eine E-Mail?",
+     "Was bewirkt das Blindkopiefeld BCC?",
+     "Wann ist das Feld CC sinnvoll?",
+     "Wozu dient die Betreffzeile?",
+     "Wie wandert eine Nachricht vom Absender zum Ziel?"
+    ],
+    "steps": [
+     "Schreibe eine E-Mail mit Betreff, Anrede und Grußformel.",
+     "Setze eine Kollegin als CC und einen unsichtbaren Empfänger als BCC.",
+     "Prüfe die Betreffzeile auf Klarheit.",
+     "Versende eine Testnachricht an ein Klassenpostfach.",
+     "Achtung: BCC schützt Adressen nur beim Versand – Antworten aller Empfänger landen trotzdem in allen Postfächern, wenn alle antworten."
+    ],
+    "answers": [
+     "Empfängeradresse, Betreff und Text.",
+     "Empfängeradressen bleiben für die anderen unsichtbar.",
+     "Wenn alle Empfänger dieselbe Nachricht sehen sollen.",
+     "Sie nennt den Inhalt und erzeugt die Öffnung.",
+     "Der Mail-Server nimmt sie entgegen und liefert sie im Ziel-Postfach ab."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l03": {
+   "de": {
+    "title": "Einfach im Web mit dem Browser",
+    "theory": "Der Browser ist das Fenster ins Internet: Er lädt Seiten, zeigt Links, Formulare und Medien. Lesezeichen (Favoriten) speichern häufig besuchte Seiten, Tabs ermöglichen mehrere Seiten parallel. Verlauf und Download-Liste dokumentieren die Nutzung. Eine leere Adresse oder ein Zertifikatsfehler warnen vor problematischen Zielen.",
+    "sample": "Sechs Tabs mit Lernmaterial, Suche und einem Forum stehen nebeneinander (eigenes Beispiel).",
+    "worked": "Die Browserarbeit folgt dem Muster Adresse – Laden – Prüfen – Speichern. Favoriten ersetzen das Merken im Gedächtnis, Tabs trennen Themen. Der Ladevorgang zeigt mit dem Fortschrittsbalken, wie lange der Server braucht – hilfreich zur Einschätzung, ob die Verbindung stabil ist.",
+    "exercises": [
+     "Was zeigt die Adresszeile des Browsers?",
+     "Was spart die Favoritenfunktion des Browsers?",
+     "Wie arbeitet man mit mehreren Tabs?",
+     "Wann erscheint eine Zertifikatswarnung?",
+     "Wo findet man den Download-Verlauf?"
+    ],
+    "test": [
+     "Was zeigt die Adresszeile im Browser?",
+     "Wozu dienen Lesezeichen?",
+     "Wie arbeitet man mit mehreren Tabs gleichzeitig?",
+     "Wann erscheint eine Sicherheitswarnung?",
+     "Wo findet man die Liste heruntergeladener Dateien?"
+    ],
+    "steps": [
+     "Öffne drei Tabs mit verschiedenen Themen.",
+     "Speichere eine wichtige Seite als Lesezeichen.",
+     "Prüfe die Adresszeile auf das Schloss-Symbol.",
+     "Rufe den Verlauf auf und lösche einen Eintrag.",
+     "Achtung: Ein grünes Schloss sagt nur aus, dass die Verbindung verschlüsselt ist – nicht, ob die Seite selbst vertrauenswürdig ist."
+    ],
+    "answers": [
+     "Die aktuelle Webadresse inklusive Sicherheitsstatus.",
+     "Sie speichern häufig besuchte Seiten zum schnellen Öffnen.",
+     "Durch Klick auf das Plus-Symbol werden neue Tabs geöffnet.",
+     "Wenn die Verbindung als unsicher eingestuft wird.",
+     "Unter dem Menüpunkt Verlauf oder Downloads."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l04": {
+   "de": {
+    "title": "Suchen im Internet und Suchmaschinen",
+    "theory": "Suchmaschinen durchsuchen einen Index des Internets und sortieren Treffer nach Relevanz. Schlüsselwörter, Anführungszeichen für exakte Phrasen und Ausschlusszeichen (Minus) steuern die Suche. Bewertung der Treffer folgt den Kriterien Quelle, Datum, Autor und Absicht – die ersten Treffer sind nicht automatisch die besten.",
+    "sample": "Suche nach „Klimawandel Österreich\" mit Anführungszeichen liefert genau diese Wortgruppe (eigenes Beispiel).",
+    "worked": "Die Suche folgt der Kette Frage – Schlüsselwort – Trefferliste – Prüfung. Wer genau formuliert, filtert Rauschen heraus. Die Reihenfolge der Ergebnisse wird von Werbung und Algorithmus beeinflusst – deshalb lohnt ein Blick auf die Seite hinter dem ersten Treffer.",
+    "exercises": [
+     "Wie wählt eine Suchmaschine Treffer aus?",
+     "Wozu dienen Anführungszeichen?",
+     "Was bewirkt das Minuszeichen?",
+     "Welche vier Kriterien prüft man an einer Quelle?",
+     "Wie viele der ersten Treffer sollte man prüfen?"
+    ],
+    "test": [
+     "Wie wählt eine Suchmaschine die Treffer aus?",
+     "Wozu dienen Anführungszeichen in der Suche?",
+     "Was bewirkt das Minuszeichen vor einem Wort?",
+     "Welche vier Kriterien prüft man an einer Fundstelle?",
+     "Warum sind die ersten Treffer nicht automatisch die besten?"
+    ],
+    "steps": [
+     "Formuliere eine Suchfrage mit drei Schlüsselwörtern.",
+     "Schließe mit Anführungszeichen eine exakte Phrase ein.",
+     "Schließe ein Wort mit Minus aus.",
+     "Prüfe die Top-Treffer nach Quelle und Datum.",
+     "Achtung: Suchmaschinen zeigen personalisierte Ergebnisse – für eine neutrale Recherche einen privaten Fenstermodus oder eine zweite Suchmaschine verwenden."
+    ],
+    "answers": [
+     "Sie bewertet die Relevanz gespeicherter Seiten zur Frage.",
+     "Sie erzwingen das genaue Wortvorkommen.",
+     "Sie schließen Wörter von der Suche aus.",
+     "Quelle, Datum, Autor und Absicht.",
+     "Weil Werbung, Algorithmus und Nutzerprofil die Reihenfolge verändern."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l05": {
+   "de": {
+    "title": "Daten im Internet schützen",
+    "theory": "Persönliche Daten wie Name, Adresse oder Standort sind wertvoll. Schutz bedeutet: nur Nötiges preisgeben, starke Passwörter nutzen, zwei-Faktor-Authentifizierung aktivieren und Einstellungen bei Apps prüfen. Öffentliche WLAN-Netze und geteilte Geräte erhöhen die Risiken. Datenschutz betrifft jeden Tag, nicht nur bei der Registrierung.",
+    "sample": "Ein Passwort aus vier zufälligen Wörtern ist länger und leichter zu merken als „Sommer2024!\" (eigenes Beispiel).",
+    "worked": "Die Schutzkette lautet Daten reduzieren – Zugang sichern – Übertragung prüfen – Geräte absichern. Zwei Faktoren (etwas weiß man, etwas hat man) schützen auch bei gestohlenem Passwort. Öffentliche Netze sind Mitläser – über sie laufen oft auch die Zugangsdaten anderer.",
+    "exercises": [
+     "Was zählt als persönlicher Daten?",
+     "Wie baut man ein Passwort auf, das man merken kann?",
+     "Was bewirkt der zweite Faktor?",
+     "Welche Risiken haben öffentliche WLANs?",
+     "Was steht in der Datenschutzerklärung einer App?"
+    ],
+    "test": [
+     "Was zählt als persönlicher Datenbestand?",
+     "Woraus besteht ein starkes Passwort?",
+     "Was bewirkt die Zwei-Faktor-Authentifizierung?",
+     "Welche Risiken bergen öffentliche WLAN-Netze?",
+     "Wozu dient die Datenschutzerklärung einer App?"
+    ],
+    "steps": [
+     "Prüfe ein Klassenkonto auf 2FA und Passwortstärke.",
+     "Stelle bei einer App Standortzugriff auf nie.",
+     "Analysiere, welche Daten eine Registrierung verlangt.",
+     "Überlege, was in einem öffentlichen WLAN passieren kann.",
+     "Achtung: Gleiche Passwörter überall bedeuten: Ein einziger Datenleck macht alle Konten gleichzeitig angreifbar."
+    ],
+    "answers": [
+     "Name, Adresse, Standort, Geburtsdatum und Kontodaten.",
+     "Aus mehreren zufälligen Wörtern oder langen Zeichenketten.",
+     "Zusätzlich zum Passwort braucht man ein zweites Mittel wie ein Telefon.",
+     "Mitschniffer können den Datenverkehr mitlesen.",
+     "Sie erklärt, welche Daten gesammelt und wie lange sie gespeichert werden."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l06": {
+   "de": {
+    "title": "Fake News erkennen",
+    "theory": "Fake News sind falsche oder irreführende Meldungen, die absichtlich verbreitet werden. Erkennungsmerkmale: reißerische Überschriften, fehlende Quellen, emotionale Sprache, alte Bilder in neuem Kontext. Prüfverfahren: Wer meldet? Wann? Gibt es unabhängige Bestätigungen? Bilder rückwärts suchen. Erst teilen, dann prüfen, ist die umgekehrte – falsche – Reihenfolge.",
+    "sample": "Ein altes Hochwasserfoto wird als aktuelles Ereignis verbreitet (eigenes Beispiel).",
+    "worked": "Das Prüfraster folgt der Kette Quelle – Zeitpunkt – Beleg – Absicht. Mehrere unabhängige Bestätigungen erhöhen die Sicherheit stark; ein einziger Social-Media-Post nicht. Emotionale Aufregung ist ein Warnzeichen: Sie soll das Prüfen überspringen lassen.",
+    "exercises": [
+     "Woran macht sich eine Schlagzeile verdächtig?",
+     "Was ist ein Rückwärtssuche-Test?",
+     "Mit welchen vier Fragen startet die Prüfung?",
+     "Warum Bestätigungen unabhängig sein müssen?",
+     "Was ist die richtige Reihenfolge beim Weiterleiten?"
+    ],
+    "test": [
+     "Woran erkennt man eine reißerische Meldung?",
+     "Was macht ein Rückwärtssuch-Test mit Bildern?",
+     "Welche vier Punkte prüft man zuerst?",
+     "Warum müssen Bestätigungen unabhängig sein?",
+     "Was ist die richtige Reihenfolge vor dem Weiterleiten?"
+    ],
+    "steps": [
+     "Wähle eine fragwürdige Meldung und prüfe die Quelle.",
+     "Suche das verwendete Bild rückwärts im Netz.",
+     "Vergleiche die Meldung mit zwei unabhängigen Medien.",
+     "Halte das Prüfergebnis in einem Satz fest.",
+     "Achtung: Ein professionell gestalteter Auftritt ist kein Beleg – auch unseriöse Seiten sehen seriös aus; geprüft wird der Inhalt, nicht die Optik."
+    ],
+    "answers": [
+     "Emotionale Überschriften, fehlende Quellen und unklare Bilder.",
+     "Er prüft, wo und wann ein Bild zuerst auftauchte.",
+     "Quelle, Zeitpunkt, Beleg und Absicht.",
+     "Weil sie von unterschiedlichen Seiten unabhängig bestätigt werden.",
+     "Erst prüfen, dann teilen."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l07": {
+   "de": {
+    "title": "Soziale Netzwerke nutzen",
+    "theory": "Soziale Netzwerke verbinden Menschen über Profile, Beiträge und Kommentare. Sie reichen von Nachrichten­austausch bis Bilderalben. Einstellungen bestimmen, wer Beiträge sieht. Der Zeitstrahl wird algorithmisch sortiert – nicht chronologisch. Netiquette und Datenschutz gelten wie im echten Leben, nur schneller und dauerhafter.",
+    "sample": "Ein Profil mit Sperrliste und privatem Account für die Familie (eigenes Beispiel).",
+    "worked": "Die Nutzung folgt dem Muster Profil – Beitrag – Reaktion – Einstellung. Privatsphäre-Einstellungen entscheiden über die Sichtbarkeit, und Beiträge bleiben dauerhaft – auch in Screenshots. Die algorithmische Sortierung zeigt Inhalte, die Aufmerksamkeit erzeugen, nicht die wichtigsten.",
+    "exercises": [
+     "Was gehört zu einem Profil?",
+     "Wie steuert man die Sichtbarkeit?",
+     "Was bedeutet algorithmische Sortierung?",
+     "Warum bleiben Beiträge dauerhaft?",
+     "Wann nutzt man die Sperrfunktion?"
+    ],
+    "test": [
+     "Was gehört zu einem Profil in sozialen Netzwerken?",
+     "Wie steuert man die Sichtbarkeit seiner Beiträge?",
+     "Was bedeutet algorithmische Sortierung des Feeds?",
+     "Warum bleiben Beiträge dauerhaft erhalten?",
+     "Wann ist die Sperrfunktion sinnvoll?"
+    ],
+    "steps": [
+     "Prüfe die Privatsphäre-Einstellungen deines Accounts.",
+     "Stelle den Feed auf chronologische Anzeige um, falls möglich.",
+     "Überlege, welche Beiträge für wen sichtbar sein sollen.",
+     "Melde einen unangemessenen Kommentar.",
+     "Achtung: Ein privater Account ist kein sicherer Ort – Screenshots existieren, und Netze haben Lücken; nichts posten, das man der ganzen Klasse nicht zeigen würde."
+    ],
+    "answers": [
+     "Name, Bild, Interessen und Beiträge.",
+     "Über Privatsphäre-Einstellungen je Kreis.",
+     "Die Reihenfolge bestimmt die Software nach Aufmerksamkeit, nicht nach Zeit.",
+     "Weil sie gespeichert und weiterverbreitet werden können.",
+     "Bei Belästigung, Spam oder unerwünschtem Kontakt."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l08": {
+   "de": {
+    "title": "Sich im Internet darstellen",
+    "theory": "Digitale Selbstdarstellung heißt: Wie möchte ich wirken? Profilbild, Bio, Beiträge und Kommentare bilden ein Gesamtbild. Dauerhaftigkeit und Suchbarkeit machen jede Äußerung auffindbar. Berufliche Profile und private Accounts trennen hilft. Der eigene digitale Ruf entsteht aus vielen kleinen Spuren – und ist schwer zu löschen.",
+    "sample": "Ein Bewerbungsprofil mit Projekten und ein privater Account mit Freunden (eigenes Beispiel).",
+    "worked": "Die Selbstdarstellung folgt der Kette Selbstbild – Darstellung – Wirkung – Spur. Was heute witzig wirkt, kann morgen peinlich sein – deshalb die Frage vor jedem Beitrag: Zeige ich das in fünf Jahren noch? Ein konsistentes Profil überzeugt mehr als viele wechselnde Masken.",
+    "exercises": [
+     "Welche Bausteine ergeben das digitale Erscheinungsbild?",
+     "Woran hängt der eigene Ruf im Netz?",
+     "Wie trennt man beruflich und privat?",
+     "Woran denkt man vor dem Veröffentlichen?",
+     "Wie sucht man eigene Spuren?"
+    ],
+    "test": [
+     "Was bildet ein digitales Gesamtbild?",
+     "Warum ist der digitale Ruf dauerhaft?",
+     "Wie trennt man berufliche und private Auftritte?",
+     "Welche drei Fragen stellt man vor einem Beitrag?",
+     "Wie findet man eigene Spuren im Netz?"
+    ],
+    "steps": [
+     "Prüfe dein Profil aus der Sicht einer Lehrkraft.",
+     "Lösche einen älteren peinlichen Beitrag.",
+     "Trenne berufliche und private Kontakte.",
+     "Suche deinen Namen in einer Suchmaschine.",
+     "Achtung: Gelöschte Beiträge können in Archiven und Screenshots weiterleben – vollständiges Verschwinden gibt es praktisch nicht."
+    ],
+    "answers": [
+     "Profilbild, Beschreibung, Beiträge und Kommentare.",
+     "Weil er über Suchfamilien und Speicherung auffindbar bleibt.",
+     "Mit getrennten Accounts oder Profilen.",
+     "Was, für wen und ob in fünf Jahren noch?",
+     "Mit einer Namenssuche in Suchmaschinen und Netzwerken."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l09": {
+   "de": {
+    "title": "Netiquette im Netz",
+    "theory": "Netiquette sind Verhaltensregeln für die digitale Kommunikation: höflich bleiben, sachlich argumentieren, keine Großbuchstaben (Schreien), Emotionen bedenken. Diskussionen ohne Blickkontakt eskalieren schneller. Die goldene Regel lautet: Schreibe nur, was du der Person auch ins Gesicht sagen würdest. Schreibfehler sind menschlich, Tippfehler kein Grund zur Freude über andere.",
+    "sample": "Eine Antwort mit „Hallo zusammen, ich sehe es anders, und zwar aus folgendem Grund…\" statt einer Großbuchstaben-Ruferpost (eigenes Beispiel).",
+    "worked": "Die Netiquette folgt dem Prinzip Respekt über Effizienz. Emojis ersetzen fehlende Stimmlage, Auszeichnungen (fett, kursiv) ersetzen Betonung. Wer einen Konflikt erkennt, wechselt von öffentlich zu privat – Öffentlichkeit verstärkt Streit.",
+    "exercises": [
+     "Was regelt die Netiquette im Netz?",
+     "Warum sind Großbuchstaben problematisch?",
+     "Wie ersetzt man fehlende Stimmlage?",
+     "Wann wechselt man von öffentlich zu privat?",
+     "Was sagt die goldene Regel?"
+    ],
+    "test": [
+     "Wozu dient die Netiquette?",
+     "Warum sind Großbuchstaben in Nachrichten problematisch?",
+     "Wie ersetzt man die fehlende Stimmlage schriftlich?",
+     "Wann wechselt man von öffentlich in den privaten Chat?",
+     "Was besagt die goldene Regel der Netiquette?"
+    ],
+    "steps": [
+     "Prüfe einen Forumsbeitrag mit vier Regelverstößen.",
+     "Schreibe eine sachliche Antwort auf eine Meinungsverschiedenheit.",
+     "Setze Auszeichnungen statt Ausrufezeichen.",
+     "Überlege, wann ein Gespräch offline weitergeht.",
+     "Achtung: Ironie ist schriftlich oft unlesbar – was als Witz gemeint ist, wird als Angriff gelesen; im Zweifel klarer formulieren."
+    ],
+    "answers": [
+     "Sie sorgt für respektvolle digitale Kommunikation.",
+     "Sie wirkt wie Schreien und verstärkt Konflikte.",
+     "Mit Emojis, Auszeichnungen und klaren Sätzen.",
+     "Bei Konflikten oder vertraulichen Inhalten.",
+     "Schreibe nur, was du der Person auch persönlich sagen würdest."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l10": {
+   "de": {
+    "title": "Cybermobbing erkennen und handeln",
+    "theory": "Cybermobbing ist wiederholtes Beleidigen, Bloßstellen oder Ausschließen über digitale Kanäle. Es folgt dem Muster: öfter, öffentlich, unkontrollierbar – auch nach der Schule. Gegenmaßnahmen: nicht antworten, Beweise sichern, erwachsene Vertrauensperson informieren, blocken und melden. Zuschauen ist Mitspielen – Melden ist Handeln.",
+    "sample": "Screenshots von Beleidigungen werden als Beweis in einen Ordner gesichert (eigenes Beispiel).",
+    "worked": "Die Abfolge lautet Ruhe bewahren – Beweise sichern – Hilfe holen – Melden. Eine Antwort auf den Mobber eskaliert meistens; Blockieren und Melden beenden die Sichtbarkeit. Wer Zeuge ist, kann lautlos handeln, indem es meldet – ohne selbst in Konflikt zu geraten.",
+    "exercises": [
+     "Was unterscheidet Cybermobbing von einmaligem Streit?",
+     "Welche vier Schritte sind die richtige Reihenfolge?",
+     "Warum nicht antworten?",
+     "Wie legt man Beweise für einen Fall an?",
+     "Welche Möglichkeit haben Unbeteiligte, zu helfen?"
+    ],
+    "test": [
+     "Was unterscheidet Cybermobbing von einem einmaligen Streit?",
+     "Welche vier Schritte bilden die richtige Reihenfolge?",
+     "Warum antwortet man nicht auf den Mobber?",
+     "Wie sichert man Beweise?",
+     "Was können Zuschauende tun?"
+    ],
+    "steps": [
+     "Sichere einen konkreten Fall mit Screenshots.",
+     "Blockiere und melde den Account.",
+     "Informiere eine erwachsene Vertrauensperson.",
+     "Prüfe ein Zeugenschafts-Szenario: Was tust du?",
+     "Achtung: Nichts löschen, bevor die Beweise gesichert sind – später ist die Spur sonst weg und der Fall kaum noch zu belegen."
+    ],
+    "answers": [
+     "Wiederholung, Öffentlichkeit und permanente Erreichbarkeit.",
+     "Ruhe bewahren, Beweise sichern, Hilfe holen, melden.",
+     "Weil es den Mobber bestärkt und den Konflikt vergrößert.",
+     "Mit Screenshots, Datum und URL in einem eigenen Ordner.",
+     "Sie können melden und so die Öffentlichkeit des Falls beenden."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l11": {
+   "de": {
+    "title": "Wie Webseiten mit HTML beschrieben werden",
+    "theory": "HTML beschreibt den Aufbau einer Webseite mit Auszeichnungselementen: Überschriften (h1–h6), Absätze (p), Links (a), Bilder (img) und Listen (ul, ol). Tags kommen paarweise oder leer. Ein Browser rendert die Struktur als sichtbare Seite. CSS regelt das Aussehen, JavaScript das Verhalten – HTML ist das Skelett.",
+    "sample": "Eine Seite mit h1-Überschrift, zwei Absätzen und einem Link zu einer Quelle (eigenes Beispiel).",
+    "worked": "Der Aufbau folgt dem Muster Dokument – Struktur – Inhalt. Jeder Tag hat eine Bedeutung, die Suchmaschinen und Screenreader mitlesen – deshalb semantisch richtig verschachteln statt alles in divs zu packen. Das Leerzeichen-Trennzeichen zwischen Attributen und Werten ist Pflicht.",
+    "exercises": [
+     "Wofür steht die Abkürzung HTML?",
+     "Nenne fünf typische HTML-Tags.",
+     "Wozu dient das a-Tag?",
+     "Wer regelt das Aussehen einer Webseite?",
+     "Warum semantisch richtig verschachteln?"
+    ],
+    "test": [
+     "Was bedeutet das Kürzel HTML?",
+     "Welche fünf Tags lernt man zuerst?",
+     "Wozu dient das Anker-Tag a?",
+     "Was unterscheidet CSS von HTML?",
+     "Warum verschachtelt man semantisch richtig?"
+    ],
+    "steps": [
+     "Schreibe eine minimale HTML-Seite mit h1, p und a.",
+     "Ergänze eine geordnete Liste mit drei Punkten.",
+     "Prüfe die Seite im Browser.",
+     "Achte auf korrekte Paarung von öffnendem und schließendem Tag.",
+     "Achtung: Ein fehlendes schließendes Tag kann die ganze Seite verschlucken – Überschriften und Absätze wandern unkontrolliert ineinander."
+    ],
+    "answers": [
+     "HyperText Markup Language.",
+     "h1, h2, p, a, ul.",
+     "Es verweist auf eine andere Seite oder Ressource.",
+     "HTML beschreibt die Struktur, CSS das Aussehen.",
+     "Weil Suchmaschinen und Vorlesesysteme die Bedeutung der Elemente brauchen."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l12": {
+   "de": {
+    "title": "Frei verwendbare Inhalte finden",
+    "theory": "Viele Inhalte stehen unter Lizenzen wie Creative Commons (CC): Manche erlauben freie Nutzung, manche nur mit Namensnennung, manche verbieten Bearbeitung. Die Kürzel CC BY, CC BY-SA, CC BY-NC bedeuten konkret, was erlaubt ist. Auch freie Inhalte brauchen korrekte Quellenangabe. Public Domain bedeutet ohne Rechte – die Zeit ist abgelaufen oder verzichtet.",
+    "sample": "Ein Foto unter CC BY-SA darf mit Namensnennung und gleicher Weitergabe genutzt werden (eigenes Beispiel).",
+    "worked": "Die Lizenzfrage folgt der Kette Ist erlaubt? – Unter welchen Bedingungen? – Wie nenne ich die Quelle? Die NC-Bedingung schließt kommerzielle Nutzung aus, SA verlangt Weitergabe unter gleichen Bedingungen. Ein Klick auf die Lizenz zeigt die Bedingungen im Klartext.",
+    "exercises": [
+     "Was ist bei CC BY erlaubt?",
+     "Wofür steht NC in einer CC-Lizenz?",
+     "Was verlangt die SA-Bedingung?",
+     "Wann ist ein Inhalt Public Domain?",
+     "Warum brauchen freie Inhalte trotzdem Quellenangaben?"
+    ],
+    "test": [
+     "Was erlaubt die Lizenz CC BY?",
+     "Wofür steht NC in einer Creative-Commons-Lizenz?",
+     "Was verlangt die Weitergabe-Bedingung SA?",
+     "Wann ist ein Inhalt gemeinfrei (Public Domain)?",
+     "Warum brauchen freie Inhalte trotzdem eine Quellenangabe?"
+    ],
+    "steps": [
+     "Suche ein Bild unter CC-Lizenz.",
+     "Prüfe die Lizenzbedingungen im Klartext.",
+     "Setze die Namensnennung korrekt ans Werk.",
+     "Wähle bei einem Schulfoto die passende NC-Bedingung.",
+     "Achtung: Frei verfügbar heißt nicht frei nutzbar – ein Bild im Suchergebnis kann trotzdem geschützt sein; maßgeblich ist die Lizenz, nicht die Auffindbarkeit."
+    ],
+    "answers": [
+     "Es erlaubt Nutzung auch kommerziell mit Namensnennung.",
+     "Die nicht-kommerzielle Nutzung ist ausgeschlossen.",
+     "Weitergabe nur unter gleichen Bedingungen (ShareAlike).",
+     "Wenn die Rechte abgelaufen sind oder verzichtet wurde.",
+     "Weil die Namensnennung Teil der Lizenz ist und Vertrauen schafft."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l13": {
+   "de": {
+    "title": "Urheberrechte und Nutzung",
+    "theory": "Urheberrecht schützt eigene Werke – Texte, Bilder, Musik – automatisch ab der Schöpfung. Erlaubt ist Privatnutzung, Zitaten mit Quelle und faire Nutzung in der Schule nach den Schranken. Verbreiten, Verkaufen oder Umschreiben ohne Erlaubnis ist verboten. Die Quellenangabe mit Autor, Titel, Datum und Fundort ist Pflicht, nicht Höflichkeit.",
+    "sample": "Ein Zitat mit Anführungszeichen und Quellenangabe unter einem Referatstext (eigenes Beispiel).",
+    "worked": "Die Rechte-Abwägung folgt der Kette Eigennutz – Quelle – Umfang – Zweck. Zitate müssen kurz, bezogen und belegt sein. Die Schulliste erlaubt begrenzte Vervielfältigung für den Unterricht – mehr geht nicht. Wer unsicher ist, nutzt freie Lizenzen oder fragt nach.",
+    "exercises": [
+     "Ab welchem Moment ist ein Werk geschützt?",
+     "Was ist erlaubte Privatnutzung?",
+     "Welche vier Angaben braucht ein Zitat?",
+     "Was erlaubt die Schranke für Schulen?",
+     "Welche vier Angaben braucht die Quelle?"
+    ],
+    "test": [
+     "Wann entsteht Urheberrecht?",
+     "Was zählt zur erlaubten Privatnutzung?",
+     "Wie sieht ein korrektes Zitat aus?",
+     "Was erlaubt die Bildungsschranke für Schulen?",
+     "Welche vier Angaben braucht eine Quelle?"
+    ],
+    "steps": [
+     "Prüfe vier Beispiele auf Zulässigkeit.",
+     "Schreibe ein Zitat mit allen Pflichtangaben.",
+     "Erstelle eine Quellenliste für ein Referat.",
+     "Überlege, wann Nachfrage nötig ist.",
+     "Achtung: Das Kopieren mit Rechtsklick ist kein Recht – nur weil etwas technisch möglich ist, darf man es nicht verwenden."
+    ],
+    "answers": [
+     "Automatisch mit der Schöpfung des Werkes.",
+     "Nutzung für private Zwecke ohne Veröffentlichung.",
+     "In Anführungszeichen mit Quellenangabe und Bezug.",
+     "Begrenzte Vervielfältigung für den Unterrichtsgebrauch.",
+     "Autor, Titel, Erscheinungsdatum und Fundort."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l14": {
+   "de": {
+    "title": "Gefahren im Internet vermeiden",
+    "theory": "Zu den Gefahren zählen Betrug, Datenklau, Abo-Fallen, betrügerische Anrufe und Suchtgefahr. Warnzeichen: unklare Anbieter, Druck zur sofortigen Entscheidung, Gewinnspiele mit Vorkasse, unerwünschte Anhänge. Schutz: nachdenken vor dem Klick, Zahlungen nur über sichere Wege, Screenshots sichern, bei Verdacht Polizei oder Verbraucherzentrale. Auch exzessives Surfen und Gaming belasten.",
+    "sample": "Eine SMS mit Gewinn und Link zu einer bezahlten Seite (eigenes Beispiel).",
+    "worked": "Die Abwehr folgt der Kette Erkennen – Prüfen – Handeln – Melden. Druck und Eile sind die häufigsten Tricks – wer pausiert, entlarvt die Masche. Bei Geld geht es oft um Kartennummern über Tipp-Anrufe; seriöse Anbieter fragen nie nach dem vollständigen Code per Telefon.",
+    "exercises": [
+     "Nenne vier typische Warnsignale im Netz.",
+     "Woran merkt man, dass ein Angebot eine Abo-Falle ist?",
+     "Worauf muss man bei Gewinnspielen achten?",
+     "Was tun bei Datenklau?",
+     "Warum sind Druck und Eile gefährlich?"
+    ],
+    "test": [
+     "Welche vier Warnzeichen nennt das Beispiel?",
+     "Wie erkennt man eine Abo-Falle?",
+     "Worauf achten Sie bei Gewinnspielen mit Vorkasse?",
+     "Was tun bei Verdacht auf Datenklau?",
+     "Warum sind Druck und Eile in Nachrichten gefährlich?"
+    ],
+    "steps": [
+     "Prüfe fünf SMS-Beschreibungen auf Warnzeichen.",
+     "Recherchiere einen Anbieter vor einer Bestellung.",
+     "Halte Schadensfälle mit Screenshots fest.",
+     "Überlege eine Sucht-Prüffrage für die Woche.",
+     "Achtung: Nie den vollständigen Zahlungscode weitergeben – das ist der Schlüssel zum Konto; Banken fragen nie telefonisch danach."
+    ],
+    "answers": [
+     "Unklare Anbieter, Druck, Vorkasse und unerwünschte Anhänge.",
+     "Anbieter und Abo-Bedingungen vor der Zahlung prüfen.",
+     "Nur wenn keine Vorkasse verlangt wird.",
+     "Beweise sichern und bei der Polizei oder Verbraucherzentrale anzeigen.",
+     "Sie überspringen das Nachdenken – genau das ist der Trick."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l15": {
+   "de": {
+    "title": "Medienanalyse im Internet",
+    "theory": "Medienanalyse bedeutet, Nachrichten und Darstellungen systematisch zu befragen: Wer steckt dahinter? Welches Interesse? Welche Sprache und Bilder werden eingesetzt? Was fehlt? Wie wird die Gegenseite dargestellt? Analysewerkzeuge sind Framing-Begriffe, Bildausschnitt, Zahlenpräsentation und Quellenangaben. Das Ergebnis ist ein begründetes Urteil, keine bloße Meinung.",
+    "sample": "Zwei Zeitungen berichten über dasselbe Ereignis mit unterschiedlichen Überschriften (eigenes Beispiel).",
+    "worked": "Die Analyse folgt dem Raster Darsteller – Sprache – Bild – Zahlen – Interesse. Ein Zitat ohne Kontext und ein Ausschnitt ohne Bildunterschrift verändern die Aussage. Wer die Techniken benennen kann, erkennt sie auch in Werbung und Politik – ein Trainingsstück fürs Medienalter.",
+    "exercises": [
+     "Nenne fünf Analysefragen.",
+     "Wie wirkt Framing auf die Wahrnehmung?",
+     "Was passiert, wenn man ein Bild anders beschneidet?",
+     "Woran erkennt man Zahlenmanipulation?",
+     "Womit schließt eine Medienanalyse ab?"
+    ],
+    "test": [
+     "Nenne fünf Analysefragen zur Medienanalyse.",
+     "Was macht Framing aus?",
+     "Wie verändert ein Bildausschnitt die Aussage?",
+     "Woran erkennt man Zahlen als Mittel der Manipulation?",
+     "Was ist das Ergebnis einer Medienanalyse?"
+    ],
+    "steps": [
+     "Wähle zwei Berichte zu einem Thema.",
+     "Vergleiche Überschrift, Bild und Zahlen.",
+     "Benenne je drei Framing-Begriffe.",
+     "Formuliere ein begründetes Urteil in drei Sätzen.",
+     "Achtung: Auch Zahlen können täuschen – Achsen, Prozentwerte ohne Basis und ausgelassene Vergleichswerte verändern die Aussage ohne dass eine Zahl falsch wäre."
+    ],
+    "answers": [
+     "Darsteller, Sprache, Bild, Zahlen und Interesse.",
+     "Er bestimmt, welcher Aspekt betont wird.",
+     "Er verändert den Fokus und lässt weg, was stört.",
+     "Durch Achsen, fehlende Basiswerte und ausgewählte Vergleichspunkte.",
+     "Ein begründetes Urteil mit Belegen."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l16": {
+   "de": {
+    "title": "Viren und Schutzprogramme",
+    "theory": "Computerviren und Schadsoftware verbreiten sich über Anhänge, Downloads und infizierte Seiten. Schutzprogramme scannen Dateien, erkennen Muster und blockieren unbekannte Programme. Vorsorge: Updates einspielen, nur Quellen vertrauen, Backups machen, Passwörter schützen. Auch ein Handy braucht Schutz – App-Quellen und Berechtigungen sind die Schwachstellen.",
+    "sample": "Eine Schutzsoftware meldet einen Anhang aus unbekannter Quelle und sperrt ihn (eigenes Beispiel).",
+    "worked": "Die Schutzkette lautet Vorbeugen – Erkennen – Reagieren – Wiederherstellen. Updates schließen Sicherheitslücken, Backups machen Datenrettung möglich. Im Zweifel gilt: Anhang nicht öffnen, Absender über zweiten Kanal prüfen – Viren brauchen oft nur einen unbedachten Doppelklick.",
+    "exercises": [
+     "Auf welchen Wegen kommt Schadsoftware auf ein Gerät?",
+     "Warum sind regelmäßige Updates wichtig?",
+     "Welche drei Reaktionen hat Schutzsoftware?",
+     "Wann rettet ein Backup die Daten?",
+     "Welche drei Merkmale verraten einen bösen Anhang?"
+    ],
+    "test": [
+     "Wie verbreitet sich Schadsoftware?",
+     "Wozu dienen Updates?",
+     "Was tut ein Virenschutz beim Erkennen?",
+     "Warum sind Backups wichtig?",
+     "Wie prüft man einen verdächtigen Anhang?"
+    ],
+    "steps": [
+     "Prüfe den Update-Status deines Geräts.",
+     "Lege eine Sicherung wichtiger Dateien an.",
+     "Analysiere einen Testanhang (ohne Öffnen) anhand von Absender und Dateityp.",
+     "Erstelle einen Wiederherstellungsplan für einen Schadfall.",
+     "Achtung: Virenschutz ersetzt kein Nachdenken – die meisten Schäden entstehen durch das Öffnen von Dateien, nicht durch einen Fehler der Software."
+    ],
+    "answers": [
+     "Über Anhänge, Downloads und infizierte Websites.",
+     "Sie schließen bekannte Sicherheitslücken.",
+     "Er scannt, warnt und sperrt die Datei.",
+     "Ohne Backup sind Daten bei Schäden unwiederbringlich weg.",
+     "Absender, Dateityp und Kontext über einen zweiten Kanal prüfen."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l17": {
+   "de": {
+    "title": "Training: Internet",
+    "theory": "Dieses Training fasst Funktionsweise, E-Mail, Browser, Suchen, Datenschutz, Fake News, Netzwerke, Selbstdarstellung, Netiquette, Cybermobbing, HTML, Lizenzen, Urheberrecht, Gefahren, Medienanalyse und Virenschutz zusammen. Es wechselt zwischen Begriffen, Verfahren und Beurteilungen. Bearbeite alle Aufgaben zuerst ohne Lösungshilfe.",
+    "sample": "Ein Übungsblatt kombiniert eine Quellenprüfung, einen Lizenzfall und eine Fake-News-Analyse (eigenes Beispiel).",
+    "worked": "Die drei Aufgabentypen prüfen Wissen (Begriffe), Verfahren (Prüfschritte) und Urteil (Einordnung). Erst die vollständige Bearbeitung zeigt, welcher Bereich noch Wiederholung braucht – die Checkliste am Ende strukturiert die zweite Runde.",
+    "exercises": [
+     "Ordne vier Begriffen ihre Bedeutungen zu.",
+     "Wähle für drei Szenarien den richtigen Schritt.",
+     "Wie prüft man eine fragwürdige Meldung?",
+     "Was macht eine gelungene Quellenangabe aus?",
+     "Welchen Punkt möchtest du noch einmal üben?"
+    ],
+    "test": [
+     "Wie viele Themenbereiche fasst dieses Training zusammen?",
+     "Welche vier Schritte bilden die Beweis-Sicherung bei Cybermobbing?",
+     "Wie viele Kriterien hat das Quellenprüf-Raster?",
+     "Was gehört in eine vollständige Quellenangabe?",
+     "Wann ist eine zweite Wiederholungsrunde sinnvoll?"
+    ],
+    "steps": [
+     "Bearbeite die Begriffsordnung aus dem Gedächtnis.",
+     "Schreibe die Prüfschritte in der richtigen Reihenfolge auf.",
+     "Prüfe eine konkrete Meldung mit dem vollständigen Raster.",
+     "Notiere zwei offene Punkte für die Wiederholung.",
+     "Achtung: Erst alle Aufgaben bearbeiten, dann die Lösungen vergleichen – sonst übt man Ablesen statt Erinnern."
+    ],
+    "answers": [
+     "Funktion, Kommunikation, Suchen, Recht, Haltung und Schutz.",
+     "Ruhe bewahren, Beweise sichern, Hilfe holen, melden.",
+     "Fünf: Quelle, Zeitpunkt, Beleg, Absicht und unabhängige Bestätigung.",
+     "Autor, Titel, Datum und Fundort.",
+     "Wenn einzelne Aufgaben beim ersten Durchgang offen bleiben."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l18": {
+   "de": {
+    "title": "Unser Blog",
+    "theory": "Diese Extraseite führt einen Klassenblog: Redaktionsplan, Autorenschaft, Kommentarregeln und Veröffentlichungsrhythmus. Jeder Beitrag hat Titel, Einleitung, Hauptteil und Quellen. Kommentare werden moderiert, bevor sie erscheinen. Ein Impressum mit Kontakt und Verantwortlichem macht den Blog rechtssicher und ernsthaft.",
+    "sample": "Vier Beiträge im Monat mit wechselnden Autorinnen und Autoren (eigenes Beispiel).",
+    "worked": "Die Blog-Ablauf folgt Plan – Schreiben – Prüfen – Veröffentlichen – Moderieren. Einheitliche Titel und Bildgrößen schaffen Wiedererkennbarkeit, Kommentarregeln schützen die Diskussionskultur. Wer moderiert, prüft auf Sachlichkeit, nicht auf Meinung.",
+    "exercises": [
+     "Woraus besteht ein typischer Blogbeitrag?",
+     "Wer moderiert die Kommentare?",
+     "Welche Angaben braucht ein Impressum?",
+     "Wie oft veröffentlicht die Klasse?",
+     "Warum ein Redaktionsplan?"
+    ],
+    "test": [
+     "Welche vier Teile hat ein Blogbeitrag?",
+     "Wer moderiert die Kommentare vor der Veröffentlichung?",
+     "Was gehört ins Impressum?",
+     "Wie oft veröffentlicht die Klasse im Beispiel?",
+     "Warum braucht ein Blog einen Redaktionsplan?"
+    ],
+    "steps": [
+     "Erstelle einen Redaktionsplan für vier Beiträge.",
+     "Schreibe einen Beitrag mit Einleitung und Quellen.",
+     "Formuliere drei Kommentarregeln.",
+     "Prüfe die Seriositäts-Checkliste für die Startseite.",
+     "Achtung: Auch im Blog gilt das Urheberrecht – Bilder nur mit Lizenz und Namensnennung verwenden, sonst muss der Beitrag wieder runter."
+    ],
+    "answers": [
+     "Titel, Einleitung, Hauptteil und Quellen.",
+     "Die verantwortliche Redaktion der Klasse.",
+     "Kontakt, Verantwortliche und Nutzungsbedingungen.",
+     "Vier Beiträge pro Monat.",
+     "Damit Veröffentlichungen und Zuständigkeiten geplant bleiben."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l19": {
+   "de": {
+    "title": "Zehn Internet-Tipps",
+    "theory": "Diese Extraseite bündelt zehn Praxistipps: Passwortmanager nutzen, Updates einspielen, 2FA aktivieren, Links vor dem Klick prüfen, Backups machen, Einstellungen kontrollieren, Quellen vor dem Teilen prüfen, Bildschirmpausen einlegen, Ausdrucke von Wichtigem sichern und bei Problemen Hilfe holen. Die Liste ist eine Checkliste für den Alltag, kein Theorietext.",
+    "sample": "Ein Poster mit zehn Regeln für die Aula (eigenes Beispiel).",
+    "worked": "Die Tipps folgen der Logik Schutz – Ordnung – Gesundheit – Hilfe. Wer die Liste in feste Routinen übersetzt (Montag: Update, Sonntag: Backup), muss nicht über jeden Punkt nachdenken. Die stärksten Einzelmaßnahmen sind Updates und Zwei-Faktor-Anmeldung.",
+    "exercises": [
+     "Womit schützt man Passwörter im Alltag?",
+     "Wie oft sollte man Programme aktualisieren?",
+     "Was bringt die wöchentliche Sicherung?",
+     "Wie prüft man einen Link?",
+     "Wann ist eine Bildschirmpause fällig?"
+    ],
+    "test": [
+     "Nenne drei Tipps zum Passwortschutz.",
+     "Wann führt man Updates durch?",
+     "Wozu dient das wöchentliche Backup?",
+     "Wie prüft man einen Link vor dem Klick?",
+     "Was bedeutet die Bildschirmpause?"
+    ],
+    "steps": [
+     "Erstelle ein Poster mit fünf eigenen Tipps.",
+     "Plane einen festen Update- und Backup-Tag.",
+     "Prüfe drei Testlinks am Mauszeiger.",
+     "Definiere eine Bildschirmpause für den Stundenplan.",
+     "Achtung: Kein Tipp ersetzt den anderen – nur Updates ohne Backups retten Daten bei Schäden nicht, und Backups ohne Updates bleiben anfällig."
+    ],
+    "answers": [
+     "Lange Passwörter, Passwortmanager und 2FA.",
+     "Regelmäßig und sofort bei Sicherheitshinweisen.",
+     "Damit Daten bei Schäden wiederherstellbar sind.",
+     "Vor dem Klick auf den Mauszeiger in der Statusleiste.",
+     "Regelmäßige kurze Pausen ohne Bildschirm."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l20": {
+   "de": {
+    "title": "Der Datenfresser",
+    "theory": "Diese Extraseite behandelt Datenverbrauch und Datenspuren: Streaming, Cloud-Dienste und Hintergrund-Apps fressen Volumen und sammeln Informationen. Mess-Apps zeigen, was wirklich übertragen wird. Gegenmaßnahmen: WLAN nutzen, Autoplay abschalten, Berechtigungen prüfen, Datensparsamkeit als Gewohnheit. Die Übung verbindet Technik mit Bewusstsein.",
+    "sample": "Ein Monatsvergleich zeigt: Video-Streaming 80 Prozent des Volumens (eigenes Beispiel).",
+    "worked": "Die Analysekette lautet Messen – Einordnen – Reduzieren. Wer die eigene Nutzung in Zahlen sieht, ändert Verhalten leichter als bei pauschalen Warnungen. Datensparsamkeit beginnt bei den Berechtigungen, die man Apps beim ersten Start gibt.",
+    "exercises": [
+     "Welche drei Dienste verbrauchen besonders viel?",
+     "Was zeigt eine Mess-App über die Nutzung?",
+     "Durch welche drei Maßnahmen sinkt der Verbrauch?",
+     "Wo versteckt sich unnötiger Datenverbrauch?",
+     "Wie entstehen Datenspuren beim Surfen?"
+    ],
+    "test": [
+     "Welche drei Dienste verbrauchen besonders viel Daten?",
+     "Wozu dient eine Mess-App?",
+     "Wie reduziert man den Datenverbrauch?",
+     "Wann sind Autoplay-Einstellungen relevant?",
+     "Was sind Datenspuren?"
+    ],
+    "steps": [
+     "Miss deinen Datenverbrauch über eine Woche.",
+     "Vergleiche WLAN und Mobilfunk beim Streaming.",
+     "Schalte Autoplay und Hintergrund-Updates ab.",
+     "Prüfe drei App-Berechtigungen.",
+     "Achtung: Datensparsamkeit endet nicht beim Volumen – jede Berechtigung erzeugt Spuren; lieber nachfragen, wenn eine App Zugriff verlangt, den sie nicht braucht."
+    ],
+    "answers": [
+     "Streaming, Cloud-Dienste und Hintergrund-Aktivitäten.",
+     "Sie zeigt, welche Apps wie viel übertragen.",
+     "WLAN nutzen, Autoplay abschalten, Berechtigungen prüfen.",
+     "Wenn Videos ohne Klick automatisch starten.",
+     "Informationen, die beim Surfen über Geräte und Anbieter entstehen."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l21": {
+   "de": {
+    "title": "Mein Digitales Tagebuch",
+    "theory": "Diese Extraseite führt ein digitales Tagebuch: Tagesbericht, Medienzeit, Gedanken und Ziele in einer strukturierten Datei oder App. Verschlüsselung und Passwortschutz schützen die Privatsphäre. Wochenroutinen und Auswertungen machen Muster sichtbar – etwa die Bildschirmzeit am Wochenende. Das Tagebuch bleibt Eigentum: eigene Worte, eigene Verantwortung.",
+    "sample": "Wochenübersicht mit Minuten pro Tag und drei persönlichen Notizen (eigenes Beispiel).",
+    "worked": "Die Führungslogik lautet Struktur – Schutz – Auswertung. Ohne festes Schema verfällt das Tagebuch, ohne Schutz ist es kein privater Ort. Die wöchentliche Auswertung verbindet Techniknutzung mit Selbstreflexion – der eigentliche Zweck der Übung.",
+    "exercises": [
+     "Welche vier Rubriken hat das Tagebuch?",
+     "Wie schützt man die Datei?",
+     "Welche Zahlen sammelt die Wochenübersicht?",
+     "Warum hilft ein festes Eintragsschema?",
+     "Wem gehören die Einträge im Tagebuch?"
+    ],
+    "test": [
+     "Welche vier Rubriken hat das digitale Tagebuch?",
+     "Wie schützt man die Datei vor fremden Blicken?",
+     "Was zeigt die Wochenübersicht?",
+     "Wann ist ein festes Schema hilfreich?",
+     "Warum bleibt das Tagebuch privat?"
+    ],
+    "steps": [
+     "Lege eine Datei mit vier Rubriken an.",
+     "Verschlüssele den Zugang mit einem Passwort.",
+     "Trage sieben Tage Bildschirmzeit ein.",
+     "Formuliere drei Wochenziele.",
+     "Achtung: Auch verschlüsselte Tagebücher auf geteilten Geräten sind nicht sicher – Abmelden und eigener Benutzer sind Pflicht."
+    ],
+    "answers": [
+     "Bericht, Medienzeit, Gedanken und Ziele.",
+     "Mit Passwort, Verschlüsselung und eigenem Benutzerkonto.",
+     "Zeiten pro Tag und persönliche Notizen.",
+     "Wenn Einträge regelmäßig und vergleichbar bleiben sollen.",
+     "Es enthält persönliche Gedanken, die niemanden angehen."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l22": {
+   "de": {
+    "title": "Scratch: Der eigene Computer",
+    "theory": "Scratch ist eine visuelle Programmiersprache: Befehle sind Bausteine, die man ineinander steckt. Kostüme, Klänge und Bühne bilden die Welt der Figur. Ereignisblöcke starten das Programm, Steuerungsblöcke lenken den Ablauf. Wer Bausteine umsortiert, verändert das Verhalten sofort – Programmieren wird zum Ausprobieren und Verstehen.",
+    "sample": "Eine Figur läuft bei Klick auf die Bühne und sagt „Hallo\" (eigenes Beispiel).",
+    "worked": "Der Scratch-Ablauf lautet Objekt wählen – Ereignis definieren – Ablauf bauen – Testen – Verbessern. Die Farbfamilien ordnen die Blöcke (Bewegung, Klang, Ereignis, Kontrolle). Statt Syntaxfehlern gibt es sichtbare Baustellen: Was nicht zusammenpasst, lässt sich nicht einhängen.",
+    "exercises": [
+     "Welche Bestandteile hat ein Scratch-Projekt?",
+     "Mit welcher Farbfamilie beginnt man meist?",
+     "Wie testet man einen Ablauf?",
+     "Was sind Kostüme?",
+     "Warum sehen Syntaxfehler anders aus als in Textsprachen?"
+    ],
+    "test": [
+     "Woraus besteht ein Scratch-Projekt?",
+     "Welche Farbfamilie startet Programme?",
+     "Wie testet man einen Ablauf in Scratch?",
+     "Was sind Kostüme in Scratch?",
+     "Warum gibt es in Scratch kaum Syntaxfehler?"
+    ],
+    "steps": [
+     "Öffne ein neues Projekt und wähle eine Figur.",
+     "Setze einen Ereignisblock als Start.",
+     "Baue einen Zwei-Schritte-Ablauf mit Bewegung und Spruch.",
+     "Teste den Ablauf und ändere die Reihenfolge.",
+     "Achtung: Ein Skript ohne Startereignis läuft nie – wenn „nichts passiert\", zuerst prüfen, welcher Block das Programm startet."
+    ],
+    "answers": [
+     "Figuren, Bühne, Kostüme, Klänge und Skripte.",
+     "Die Familie Ereignis (wenn grün geklickt).",
+     "Indem man die Bühne startet und das Verhalten beobachtet.",
+     "Kleidung und Varianten einer Figur für Animationen.",
+     "Bausteine passen nur zusammen, wenn sie logisch gehören – falsches Stecken ist sofort sichtbar."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l23": {
+   "de": {
+    "title": "Computational Thinking",
+    "theory": "Computational Thinking ist die Denkweise des Informatikers: Problem zerlegen, Muster erkennen, Regeln verallgemeinern (Abstraktion), Lösungen als Schrittfolge beschreiben (Algorithmen) und Ergebnisse prüfen (Evaluierung). Diese fünf Werkzeuge lösen Probleme weit über den Computer hinaus – im Alltag, in der Mathematik und im Streit um Regeln.",
+    "sample": "Eine Zugreise wird in Tickets, Umsteigen und Ankunft zerlegt (eigenes Beispiel).",
+    "worked": "Die Werkzeuge greifen ineinander: Zerlegen macht überblickbar, Muster sparen Arbeit, Abstraktion trennt Wichtiges von Nebensächlichem, Algorithmen sichern Reproduzierbarkeit, Evaluierung findet Fehler. Wer ein Problem so zerlegt, kann es einem Menschen und einem Computer gleichermaßen erklären.",
+    "exercises": [
+     "Nenne die fünf Werkzeuge.",
+     "Wie zerlegt man ein großes Problem?",
+     "Was bringt das Erkennen von Mustern?",
+     "Wie beschreibt man einen Algorithmus?",
+     "Wann prüft man die Evaluierung?"
+    ],
+    "test": [
+     "Nenne die fünf Werkzeuge des Computational Thinking.",
+     "Was bedeutet Zerlegen in der Praxis?",
+     "Wozu dient das Mustererkennen?",
+     "Was ist ein Algorithmus?",
+     "Wann greift die Evaluierung?"
+    ],
+    "steps": [
+     "Zerlege eine Alltagsaufgabe in vier Teile.",
+     "Erkenne ein Muster in einer Zahlenreihe.",
+     "Formuliere eine Regel für eine Aufgabenfamilie.",
+     "Schreibe einen Algorithmus für den Morgenweg.",
+     "Achtung: Ein Algorithmus muss eindeutig sein – „etwas machen\" ist keine Anweisung; erst wenn jeder Schritt genau feststeht, ist er ausführbar."
+    ],
+    "answers": [
+     "Problemzerlegung, Muster, Abstraktion, Algorithmen und Evaluierung.",
+     "Man teilt ein großes Problem in handhabbare Teile.",
+     "Man erkennt Wiederholungen und spart Arbeit.",
+     "Eine eindeutige, endliche Schrittfolge zur Lösung.",
+     "Wenn man das Ergebnis gegen die Aufgabe prüft."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l24": {
+   "de": {
+    "title": "Programmiersprachen",
+    "theory": "Programmiersprachen übersetzen menschliche Anweisungen in Maschinencode. Hochsprachen wie Python, Java oder JavaScript lesen sich nah am Alltag, Übersetzer oder Interpreter führen sie aus. Jede Sprache hat Stärken: Python für Einstieg und Wissenschaft, JavaScript für Webseiten, C für nah an der Hardware. Die Logik dahinter ist immer gleich: Daten, Operationen, Kontrolle.",
+    "sample": "Ein Dreizeiler in Python gibt einen Text aus (eigenes Beispiel).",
+    "worked": "Die Kette lautet Quellcode – Übersetzung – Ausführung – Ergebnis. Syntaxfehler entstehen bei der Übersetzung, Laufzeitfehler erst beim Ausführen. Wer die Grundstruktur versteht, lernt neue Sprachen schneller – Unterschiede sind meist Wortlaut, nicht Denkweise.",
+    "exercises": [
+     "Was übersetzt einen Quellcode?",
+     "Für welche Aufgabe wählt man JavaScript?",
+     "Worin unterscheiden sich Sprachen meist?",
+     "Woran merkt man einen Syntaxfehler?",
+     "Wodurch stürzt ein laufendes Programm ab?"
+    ],
+    "test": [
+     "Was übersetzt einen Quellcode in ausführbaren Code?",
+     "Welche drei Sprachen nennt das Beispiel?",
+     "Worin unterscheiden sich Programmiersprachen meist?",
+     "Was ist ein Syntaxfehler?",
+     "Wann entsteht ein Laufzeitfehler?"
+    ],
+    "steps": [
+     "Schreibe einen Dreizeiler in einer Textsprache.",
+     "Löse einen absichtlichen Syntaxfehler.",
+     "Vergleiche die Grundstruktur zweier Sprachen.",
+     "Ordne drei Sprachen ihren Einsatzbereichen zu.",
+     "Achtung: Ein Syntaxfehler verhindert das Starten, ein Laufzeitfehler erst das Ergebnis – die Meldung verrät, welcher der beiden vorliegt."
+    ],
+    "answers": [
+     "Übersetzer oder Interpreter.",
+     "Python, Java und JavaScript.",
+     "Im Wortlaut und in den Bibliotheken, nicht in der Logik.",
+     "Ein Fehler in der Schreibweise, der das Programm nicht starten lässt.",
+     "Wenn das Programm läuft, aber abstürzt oder falsche Werte liefert."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l25": {
+   "de": {
+    "title": "Klasse, Objekt, Methode und Eigenschaft",
+    "theory": "Die objektorientierte Sicht beschreibt die Welt in Begriffen: Eine Klasse ist die Vorlage (zum Beispiel Tier), ein Objekt eine konkrete Instanz (mein Hund), eine Methode ein Verhalten (bellen), eine Eigenschaft ein Merkmal (Name, Alter). Kapselung hält Daten und Verhalten zusammen – so bleibt Code übersichtlich und wiederverwendbar.",
+    "sample": "Aus der Klasse Tier entstehen die Objekte Hund mit Methode bellen und Eigenschaft Name (eigenes Beispiel).",
+    "worked": "Die Zuordnung folgt dem Muster Vorlage – Instanz – Verhalten – Merkmal. Wer verwechselt, baut inkonsistente Programme: Jedes Objekt hat alle Methoden seiner Klasse, aber eigene Werte. Wiederverwendung entsteht, wenn neue Klassen auf bestehenden aufbauen.",
+    "exercises": [
+     "Worin unterscheiden sich Klasse und Objekt?",
+     "Wie viele Methoden hat ein Objekt?",
+     "Was ist eine Eigenschaft?",
+     "Was schützt die Kapselung im Code?",
+     "Wann erbt eine Klasse von einer anderen?"
+    ],
+    "test": [
+     "Was ist der Unterschied zwischen Klasse und Objekt?",
+     "Wie viele Methoden hat ein Objekt im Vergleich zur Klasse?",
+     "Was ist eine Eigenschaft eines Objekts?",
+     "Wozu dient die Kapselung?",
+     "Nenne ein Beispiel für Vererbung."
+    ],
+    "steps": [
+     "Lege eine Klasse mit zwei Eigenschaften und einer Methode an.",
+     "Erstelle drei Objekte derselben Klasse.",
+     "Rufe eine Methode mit unterschiedlichen Werten auf.",
+     "Bau eine Unterkasse mit eigener Methode.",
+     "Achtung: Eine Eigenschaft ist kein Wert der einzelnen Figur allein – sie gehört zur Klasse, jeder Instanz steht eine eigene Ausprägung zu."
+    ],
+    "answers": [
+     "Klasse ist die Vorlage, Objekt die konkrete Instanz.",
+     "Alle Methoden der Klasse stehen ihm zur Verfügung.",
+     "Ein Merkmal wie Name oder Alter.",
+     "Sie trennt Daten und Verhalten und schützt den Zustand.",
+     "Herd erbt von Kochgerät und ergänzt eine eigene Funktion."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l26": {
+   "de": {
+    "title": "Schleifen im Programm",
+    "theory": "Schleifen wiederholen Anweisungen: bis eine Bedingung nicht mehr stimmt (wiederhole bis), für eine feste Anzahl (wiederhole mal) oder solange etwas zutrifft (während). Schleifen ersetzen Copy-Paste und machen Programme kurz. Endlosschleifen ohne Abbruchbedingung hängen das Programm – jede Schleife braucht einen sicheren Ausgang.",
+    "sample": "Eine Figur läuft zehn Schritte, wiederholt bis sie eine Wand erreicht (eigenes Beispiel).",
+    "worked": "Die Schleifenwahl folgt der Aufgabe: feste Anzahl → wiederhole mal, Zielbedingung → wiederhole bis, Abbruchbedingung → während. In der Testphase hilft eine sichtbare Zählvariable, um den Durchlauf zu überprüfen. Erst logisch korrekt, dann schnell.",
+    "exercises": [
+     "Wann nimmt man welche Schleifenform?",
+     "Wann nimmt man „wiederhole mal\"?",
+     "Wie entsteht eine Endlosschleife?",
+     "Wozu dient eine Zählvariable im Test?",
+     "Warum sparen Schleifen Copy-Paste?"
+    ],
+    "test": [
+     "Nenne drei Schleifenarten.",
+     "Wann nimmt man die Schleife „wiederhole mal\"?",
+     "Was verursacht eine Endlosschleife?",
+     "Wozu dient eine Zählvariable beim Testen?",
+     "Warum sparen Schleifen das Kopieren von Blöcken?"
+    ],
+    "steps": [
+     "Baue eine Zehn-Mal-Schleife in Scratch.",
+     "Formuliere eine Abbruchbedingung für „wiederhole bis\".",
+     "Teste eine Schleife mit sichtbarer Zählvariable.",
+     "Analysiere eine absichtliche Endlosschleife.",
+     "Achtung: Die Abbruchbedingung muss sich im Körper verändern – bleibt sie konstant, wiederholt sich dasselbe unendlich."
+    ],
+    "answers": [
+     "Wiederhole mal, wiederhole bis und während.",
+     "Wenn die Anzahl der Durchläufe vorher feststeht.",
+     "Eine Abbruchbedingung, die im Schleifenkörper nie erreicht wird.",
+     "Sie macht jeden Durchlauf sichtbar und überprüfbar.",
+     "Weil die Wiederholung als Regel statt als Kopie entsteht."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l27": {
+   "de": {
+    "title": "Bedingungen im Programm",
+    "theory": "Bedingungen verzweigen den Ablauf: Wenn eine Prüfung wahr ist, passiert A, sonst B. Bedingungen bestehen aus Vergleich (>, <, =) und Verknüpfung (und, oder, nicht). Verschachtelte Bedingungen behandeln Sonderfälle. In Scratch trennt der „wenn … dann\"-Block den Ablauf, die „wenn … dann … sonst\"-Version kennt beide Zweige.",
+    "sample": "Wenn Punkte größer gleich 10 ist, siegreich, sonst weiter spielen (eigenes Beispiel).",
+    "worked": "Die Bedingungslogik folgt dem Muster Prüfung – Zweig – Zusammenführung. Falsche Vergleiche (statt = ein == oder umgekehrt) sind die häufigsten Fehler. Wer Sonderfälle einzeln testet, findet logische Lücken, bevor sie im Spiel auffallen.",
+    "exercises": [
+     "Wie baut man eine Prüfung im Programm?",
+     "Wann greift der zweite Zweig einer Verzweigung?",
+     "Mit welchen Zeichen vergleicht man Werte?",
+     "Wann prüft eine Bedingung eine weitere Bedingung?",
+     "Was passiert bei vertauschten Vergleichszeichen?"
+    ],
+    "test": [
+     "Aus welchen Teilen besteht eine Bedingung?",
+     "Was macht der sonst-Zweig?",
+     "Nenne drei Vergleichszeichen.",
+     "Wann braucht man verschachtelte Bedingungen?",
+     "Welcher Fehler tritt bei Verwechslung von = auf?"
+    ],
+    "steps": [
+     "Baue einen Sieg-Check mit zwei Verzweigungen.",
+     "Teste die Grenzfälle der Bedingung.",
+     "Verschachtele eine Sonderfall-Prüfung.",
+     "Prüfe eine Bedingung mit umgekehrtem Vorzeichen.",
+     "Achtung: Der Vergleich == prüft Gleichheit, während = zuweisen würde – die Vertauschung verändert das Programm oft still und grundlegend."
+    ],
+    "answers": [
+     "Aus einem Vergleich und einem Wahrheitswert.",
+     "Er führt den zweiten Fall aus, wenn die Prüfung falsch ist.",
+     "<, > und = (bzw. ==).",
+     "Wenn Sonderfälle eigene Regeln brauchen.",
+     "Das Programm weist einen Wert zu, statt zu prüfen."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l28": {
+   "de": {
+    "title": "Variablen im Programm",
+    "theory": "Variablen speichern Werte, die sich ändern: Punkte, Zeit, Zustände. In Scratch sind sie sichtbare Kästen mit Namen und Wert. Ohne Variablen müsste man jeden Wert fest einprogrammieren. Initialisierung setzt den Startwert, Aktualisierung den neuen. Namen wie punkte oder zeitFertig machen den Code lesbar – ein Wert pro Variable, klar benannt.",
+    "sample": "Die Variable punkte zählt bei jedem Treffer plus eins (eigenes Beispiel).",
+    "worked": "Der Variablen-Ablauf lautet anlegen – initialisieren – lesen – schreiben – ausgeben. Der Startwert verhindert undefinierte Zustände, die Namensregel verhindert Verwechslungen. Zwei Variablen mit gleicher Aufgabe im selben Skript sind ein Warnzeichen für unübersichtlichen Code.",
+    "exercises": [
+     "Welche Werte hält eine Variable im Ablauf?",
+     "Was passiert beim Anlegen einer Variable?",
+     "In welchen Situationen ändert sich der Wert?",
+     "Woran erkennt man einen guten Variablennamen?",
+     "Was ist ein Warnzeichen bei zwei gleichen Variablen?"
+    ],
+    "test": [
+     "Was speichert eine Variable?",
+     "Wozu dient die Initialisierung?",
+     "Wann wird eine Variable aktualisiert?",
+     "Wie benennt man Variablen lesbar?",
+     "Was ist ein Warnzeichen bei zwei gleich benannten Variablen?"
+    ],
+    "steps": [
+     "Lege zwei Variablen mit Startwert an.",
+     "Erhöhe eine Variable in einer Schleife.",
+     "Lese den Wert in einer Bedingung.",
+     "Prüfe eine alte Version ohne Variablen auf Aufwand.",
+     "Achtung: Ohne Initialisierung startet die Variable leer oder mit altem Wert – ein unklarer Startwert erzeugt seltsame Ergebnisse erst nach mehreren Durchläufen."
+    ],
+    "answers": [
+     "Werte, die sich im Programmverlauf ändern.",
+     "Er legt den sicheren Startwert fest.",
+     "Wenn das Programm einen neuen Zustand speichert.",
+     "Kurz, eindeutig und inhaltlich passend (z. B. punkte).",
+     "Dass unklar ist, welcher Wert gerade gilt – Code wird schwer nachvollziehbar."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l29": {
+   "de": {
+    "title": "Training: Programmieren",
+    "theory": "Dieses Training fasst Scratch, Computational Thinking, Programmiersprachen, Objektbegriff, Schleifen, Bedingungen und Variablen zusammen. Es wechselt zwischen Begriffen, Lesen und Schreiben von Code und Beurteilungen. Bearbeite alle Aufgaben zuerst ohne Lösungshilfe und markiere Stellen für die Wiederholung.",
+    "sample": "Ein Übungsblatt kombiniert eine Bausteinfolge, eine Schleifenfrage und einen Fehlerfall (eigenes Beispiel).",
+    "worked": "Die drei Aufgabentypen prüfen Wissen (Begriffe), Verfahren (Code lesen und schreiben) und Urteil (Fehler finden und begründen). Erst die vollständige Bearbeitung zeigt, welcher Bereich noch Wiederholung braucht.",
+    "exercises": [
+     "Ordne vier Begriffe ihren Definitionen zu.",
+     "Lies einen Scratch-Ablauf und beschreibe ihn.",
+     "Wo liegt der Fehler im gegebenen Skript?",
+     "Was macht ein lesbarer Code aus?",
+     "Was möchtest du wiederholen?"
+    ],
+    "test": [
+     "Wie viele Kapitelbereiche fasst dieses Training zusammen?",
+     "Welche vier Schleifenbegriffe kommen vor?",
+     "Wie viele Aufgabentypen prüft dieses Training?",
+     "Was macht einen Code lesbar?",
+     "Wann beginnt man die zweite Runde der Aufgaben?"
+    ],
+    "steps": [
+     "Bearbeite die Begriffsordnung aus dem Gedächtnis.",
+     "Verfolge den Code-Zeile für Zeile auf Papier.",
+     "Finde zwei Fehler im Testskript.",
+     "Notiere zwei offene Punkte für die Wiederholung.",
+     "Achtung: Erst alle Aufgaben bearbeiten, dann die Lösungen vergleichen – sonst übt man Ablesen statt Erinnern."
+    ],
+    "answers": [
+     "Scratch, Computational Thinking, Sprachen, Objekte, Schleifen, Bedingungen und Variablen.",
+     "Wiederhole mal, wiederhole bis, während und die Endlosschleife.",
+     "Drei: Wissen, Verfahren und Urteil.",
+     "Eindeutige Namen, kommentierte Blöcke und kurze Skripte.",
+     "Wenn einzelne Aufgaben beim ersten Durchgang offen bleiben."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l30": {
+   "de": {
+    "title": "Mein erstes Spielprogramm",
+    "theory": "Diese Extraseite führt vom Konzept zum fertigen Spiel: Spielidee, Regeln, Punkte, Sieg und Niederlage, Test mit Mitspielenden. Punkte speichert eine Variable, Bedingungen prüfen den Sieg, Schleifen steuern Wiederholungen. Ein Feedback-Text meldet das Ergebnis. Nach dem ersten Durchlauf folgt die Iteration: aus Feedback wird Version zwei.",
+    "sample": "Ein Fangspiel mit Punktevariable, Zeitlimit und Sieg-Meldung (eigenes Beispiel).",
+    "worked": "Die Spielentwicklung folgt der Kette Idee – Regel – Mechanik – Test – Iteration. Wer zuerst die Siegbedingung formuliert, baut das Spiel um einen klaren Kern. Mitspieler-Feedback ersetzt keine eigene Testrunde, sondern ergänzt sie – und zeigt meist die stärksten Verbesserungen.",
+    "exercises": [
+     "Woraus besteht die Idee eines Spiels?",
+     "Wo speichert man Punkte?",
+     "Welcher Block zeigt den Gewinn an?",
+     "Was ist Iteration?",
+     "Was bringt der Test mit anderen Spielern?"
+    ],
+    "test": [
+     "Welche vier Teile hat die Spielidee?",
+     "Wo speichert man die Punkte?",
+     "Wie meldet das Spiel den Sieg?",
+     "Was bedeutet Iteration in der Spielentwicklung?",
+     "Wozu dient das Testen mit Mitspielenden?"
+    ],
+    "steps": [
+     "Formuliere Spielregel und Siegbedingung in einem Satz.",
+     "Baue Punktevariable und Sieg-Check in Scratch.",
+     "Teste das Spiel mit einem Mitspieler.",
+     "Plane zwei Änderungen für Version zwei.",
+     "Achtung: Ohne festes Zeitlimit oder Siegbedingung läuft ein Spiel endlos – erst die Abbruchregel macht aus Bewegung ein Spiel."
+    ],
+    "answers": [
+     "Ziel, Regeln, Punkte und Siegbedingung.",
+     "In einer sichtbaren Scratch-Variable.",
+     "Mit einem Textblock nach erfüllter Bedingung.",
+     "Verbesserungen entstehen aus Testfeedback und werden umgesetzt.",
+     "Weil fremde Spielweise Schwachstellen sichtbar macht, die eigene übersehen."
+    ]
+   }
+  }
+ }
+}

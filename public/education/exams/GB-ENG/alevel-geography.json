@@ -216,7 +216,15 @@
      "Carbon stores and fluxes; human impacts and mitigation."
     ],
     "formulas": [],
-    "example": "Learn named case studies: a tropical rainforest and a river catchment."
+    "example": "Learn named case studies: a tropical rainforest and a river catchment.",
+    "advanced": {
+     "points": [
+      "Hydrology and flooding: the drainage basin system (inputs, stores, transfers, outputs), hydrograph drivers (geology, vegetation, urbanisation, storm characteristics).",
+      "Flood management at catchment scale: hard engineering (dams, channelisation) vs natural flood management (leaky dams, floodplain reconnection, afforestation); cost, ecology and sustainability evaluation.",
+      "Water scarcity: physical vs economic scarcity, virtual water trade, supply strategies (desalination, transfer schemes) and demand management (pricing, metering)."
+     ],
+     "example": "York’s Foss Barrier and upstream NFM schemes combine infrastructure with catchment storage — answering flood questions as integrated systems, not single defences."
+    }
    }
   },
   {
@@ -230,7 +238,15 @@
      "Hard and soft engineering; Shoreline Management Plans."
     ],
     "formulas": [],
-    "example": "Use a UK coast (e.g. Holderness) and a coast elsewhere."
+    "example": "Use a UK coast (e.g. Holderness) and a coast elsewhere.",
+    "advanced": {
+     "points": [
+      "Coastal systems: sediment cells (sources, sinks, budgets), wave refraction concentrating energy on headlands, and sea-level change (eustatic vs isostatic — post-glacial rebound in Scotland).",
+      "Geomorphology: erosion landforms (cliffs, caves, stacks), deposition (spits, bars, barrier beaches), and cliff profiles explained by geology and process.",
+      "Coastal management: sustainable approaches (hold the line, managed realignment, no active intervention) with economic valuation (property values vs defence cost) and stakeholder conflict."
+     ],
+     "example": "Managed realignment at Medmerry (Sussex): creating saltmarsh buffers storm surges while restoring habitat — the case study that answers both process and sustainability questions."
+    }
    }
   },
   {
@@ -246,7 +262,15 @@
     "formulas": [
      "risk = hazard × vulnerability ÷ capacity"
     ],
-    "example": "Compare contrasting events."
+    "example": "Compare contrasting events.",
+    "advanced": {
+     "points": [
+      "Tectonic hazards: plate theory (convergent/divergent/transform), earthquake/volcano distribution, and risk = hazard × exposure × vulnerability ÷ capacity.",
+      "Hazard management cycle: mitigation (land-use zoning), preparedness (drills, warning systems), response (rescue, aid), recovery (build back better); contrasting HIC/NEE responses is core.",
+      "Case study pairing: Haiti 2010 vs Christchurch 2011 or Japan 2011 (Tōhoku + Fukushima) — same hazard class, different outcomes explained by development."
+     ],
+     "example": "Tōhoku 2011: magnitude 9.0 with tsunami walls designed for smaller waves — evaluating „protection paradox\" (defences encouraging development in danger zones) reaches the highest evaluation band."
+    }
    }
   },
   {
@@ -260,7 +284,15 @@
      "Global governance; Antarctica and its treaty system."
     ],
     "formulas": [],
-    "example": "Learn one TNC and one commodity in detail."
+    "example": "Learn one TNC and one commodity in detail.",
+    "advanced": {
+     "points": [
+      "Globalisation: causes (containerisation, ICT, trade liberalisation), impacts on economies (GVCs — global value chains), cultures (homogenisation vs hybridisation) and environments.",
+      "Development theories: Rostow, core–periphery, dependency, and contemporary measures beyond GDP (HDI, GNH, Genuine Progress Indicator).",
+      "Migration and diaspora: remittances, brain drain/gain, superdiversity in cities — economic and cultural lenses together."
+     ],
+     "example": "Apple’s iPhone value chain (design in California, assembly in China, minerals from DRC) maps core–periphery relations in one product — the essay case study that works for globalisation AND development."
+    }
    }
   },
   {
@@ -274,7 +306,15 @@
      "Change over time: economic, demographic, cultural."
     ],
     "formulas": [],
-    "example": "Use detail from your own place studies."
+    "example": "Use detail from your own place studies.",
+    "advanced": {
+     "points": [
+      "Place-making: sense of place, placemaking theory, non-representational theory (emotions, practices), and how power/ideology shapes landscapes (monuments, gentrification).",
+      "Regeneration case: Olympic Park (London 2012), Bilbao (Guggenheim effect) — evaluating economic uplift against displacement and „starchitecture\".",
+      "Rural change: counter-urbanisation, amenity migration, farm diversification, second homes pricing out locals — social and economic processes on one map."
+     ],
+     "example": "Bilbao’s Guggenheim: tourist economy and image reversal from industrial decline — yet evaluating jobs quality and who benefits makes the answer critical, not celebratory."
+    }
    }
   },
   {
@@ -288,7 +328,15 @@
      "Social and economic issues; sustainable cities."
     ],
     "formulas": [],
-    "example": "Use contrasting cities."
+    "example": "Use contrasting cities.",
+    "advanced": {
+     "points": [
+      "Urban models revisited at A-level: concentric/sector/multiple nuclei plus gentrification (rent gap theory), suburbanisation, exurbanisation, and edge cities.",
+      "Urban sustainability: transport-oriented development, green belts, waste systems, eco-cities (Masdar, Hammarby Sjöstad) — technology and governance dimensions.",
+      "Urban issues in NEEs: informal settlements (favelas, slums), site and service schemes, microfinance, and the right to the city debates."
+     ],
+     "example": "Curitiba’s bus rapid transit (dedicated lanes, tube stations) cut car use at fraction of metro cost — a policy case marrying urban sustainability and development."
+    }
    }
   },
   {
@@ -304,7 +352,15 @@
     "formulas": [
      "rs = 1 − 6Σd² ÷ (n³ − n)"
     ],
-    "example": "Always state units and the hypothesis being tested."
+    "example": "Always state units and the hypothesis being tested.",
+    "advanced": {
+     "points": [
+      "Geographical skills: quantitative methods (Spearman’s rank, chi-squared, Mann–Whitney), GIS layers, qualitative methods (interviews, place checklists), and mixed-methods enquiry design.",
+      "Fieldwork: NEA/independent investigation demands hypothesis framing, sampling strategy justification, data presentation choice, statistical significance, and critical evaluation.",
+      "Data skills: interpreting satellite imagery, choropleth mapping, interpolation limits, and recognising bias in sources (provenance, scale, date)."
+     ],
+     "example": "A Spearman’s rank of 0.73 on 12 paired river measurements exceeds the critical value at 5% — significance stated with the test AND its assumptions (monotonic relationship, independent pairs)."
+    }
    }
   },
   {
@@ -318,7 +374,15 @@
      "Use case studies and data."
     ],
     "formulas": [],
-    "example": "The grade shown is an orientative estimate — real boundaries change every year."
+    "example": "The grade shown is an orientative estimate — real boundaries change every year.",
+    "advanced": {
+     "points": [
+      "Synoptic „evaluate\" questions combine physical and human geography across scales — revise as linked systems (e.g. climate risk → migration → urban pressure).",
+      "Case study portfolio: one each for coasts, rivers, tectonics, urban, development, globalisation — memorise location, key data, responses, and an evaluation.",
+      "Command words at A-level: analyse (decompose with evidence), assess (weigh evidence for/against), evaluate (judgement with criteria), discuss (balanced argument)."
+     ],
+     "example": "Practice writing a 20-mark essay in 25 minutes: 5-minute plan (thesis, 3 concepts, 2 cases, counterargument), then write with concept verbs („demonstrates\", „complicates\", „contrasts\")."
+    }
    }
   }
  ],
@@ -2220,5 +2284,5 @@
    "explanation": "A significance table checks whether it could be due to chance."
   }
  ],
- "version": "279e474453e586d1537c5a26d0d40ea8aec9bff45600fa2c4511cba92ab3540b"
+ "version": "fdb4faa33199c6e8c33b07ac598303267218bb8e4e357fdc3f32989c118a07e7"
 }

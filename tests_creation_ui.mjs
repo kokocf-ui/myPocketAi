@@ -3,7 +3,8 @@ import vm from 'node:vm';
 import {EXTRA_TOOLS_WORKSPACE_SCRIPT,EXTRA_TOOLS_WORKSPACE_STYLE} from './extra_tools_workspace.mjs';
 
 new vm.Script(EXTRA_TOOLS_WORKSPACE_SCRIPT,{filename:'extra-tools-workspace.js'});
-const exported=new Function(EXTRA_TOOLS_WORKSPACE_SCRIPT+';return {local:extraCreatorLocalHtml,escape:extraCreatorEscape,register:extraToolsRegisterCreatorCard};')();
+const browserWindow={};
+const exported=new Function('window','document',EXTRA_TOOLS_WORKSPACE_SCRIPT+';return {local:extraCreatorLocalHtml,escape:extraCreatorEscape,register:extraToolsRegisterCreatorCard};')(browserWindow,{});
 const a=exported.local('Casa Azzurra','Restaurant','Paste artizanale și cafea','Elegant, mediteranean','contact@example.test','ro');
 const b=exported.local('Piper Verde','Restaurant','Bucătărie urbană','Colorat, energic','contact@example.test','ro');
 assert.notEqual(a,b,'Distinct restaurants cannot get the same design markup');
@@ -16,8 +17,8 @@ assert.doesNotMatch(a,/<script|https?:\/\/|<img src="https?:/i,'No remote script
 const escaped=exported.local('<script>alert(1)</script>','Business','<img src=x onerror=alert(1)>','Custom','+44 123','en');
 assert.doesNotMatch(escaped,/<script>|<img src=x/i,'HTML user input must be escaped');
 assert.match(escaped,/&lt;script&gt;/);
-const cards=new Function('const EXTRA_TOOLS_CATEGORIES=[["documents","📄","Documents","Documents"],["images","🖼️","Images and design","Images and design"],["audio","🎙️","Audio","Audio"]];'+
- EXTRA_TOOLS_WORKSPACE_SCRIPT+';extraToolsRegisterCreatorCard();return EXTRA_TOOLS_CATEGORIES;')();
+const cards=new Function('window','document','const EXTRA_TOOLS_CATEGORIES=[["documents","📄","Documents","Documents"],["images","🖼️","Images and design","Images and design"],["audio","🎙️","Audio","Audio"]];'+
+ EXTRA_TOOLS_WORKSPACE_SCRIPT+';extraToolsRegisterCreatorCard();return EXTRA_TOOLS_CATEGORIES;')(browserWindow,{});
 assert.equal(cards.length,3,'No extra duplicate tool cards');
 assert.equal(cards[0][0],'documents');
 assert.equal(cards[1][0],'creator');

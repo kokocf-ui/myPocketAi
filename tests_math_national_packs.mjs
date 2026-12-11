@@ -18,7 +18,7 @@ const urls=[];
 const fetcher=async url=>{urls.push(url);const path=url.replace('/education/','./public/education/');return {ok:true,json:async()=>JSON.parse(await read(path))}};
 const {catalog:loaded}=await literatureLoadAuthoredCatalog({subject:'math',storage:null,fetcher});
 assert.equal(urls[0],'/education/math/authored/catalog.json');
-const allowedBy={RO:{beginner:['1','2','3','4'],lower:['5','6','7','8'],medium:['9','10','11','12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+const allowedBy={AT:{beginner:['1','2','3','4'],lower:['5','6','7','8'],medium:['9','10','11','12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},RO:{beginner:['1','2','3','4'],lower:['5','6','7','8'],medium:['9','10','11','12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
  // Germany (Hessen KC Primarstufe / Sek I Gymnasium G9 / KCGO), written in German.
  DE:{beginner:['1','2','3','4'],lower:['5','6','7','8','9','10'],medium:['11','12','13'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
  // France (BO cycles 2/3/4, lycée 2nde/1re spé/Terminale spé, Licence Sorbonne), written in French.

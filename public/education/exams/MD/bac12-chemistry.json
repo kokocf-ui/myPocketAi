@@ -181,7 +181,15 @@
     "formulas": [
      "Σ numerelor de oxidare dintr-o moleculă = 0"
     ],
-    "example": "Cu + 4HNO₃(conc.) → Cu(NO₃)₂ + 2NO₂ + 2H₂O."
+    "example": "Cu + 4HNO₃(conc.) → Cu(NO₃)₂ + 2NO₂ + 2H₂O.",
+    "advanced": {
+     "points": [
+      "Configurația electronică urmează principiile Aufbau, Pauli și Hund: electronii umplu orbitalii în ordinea crescătoare a energiei (1s → 2s → 2p → 3s...).",
+      "În tabelul periodic, de la stânga la dreapta raza atomică scade (câmp nuclear mai puternic), iar electronegativitatea crește; de sus în jos raza crește.",
+      "Legea conservării masei: masa reactanților = masa produselor; ecuația chimică se echilibrează prin egalarea atomilor de fiecare element."
+     ],
+     "example": "La reacția arderii metanului, CH₄ + 2O₂ → CO₂ + 2H₂O: 5 atomi de hidrogen? Nu — 4 în ambele părți și câte un carbon; verificarea atomilor confirmă echilibrarea."
+    }
    }
   },
   {
@@ -196,7 +204,15 @@
      "CO₃²⁻ + 2H⁺ → CO₂↑ + H₂O."
     ],
     "formulas": [],
-    "example": "Ecuație: 2p moleculară, 2p ionică completă, 1p ionică redusă."
+    "example": "Ecuație: 2p moleculară, 2p ionică completă, 1p ionică redusă.",
+    "advanced": {
+     "points": [
+      "pH = −log[H⁺]; pH < 7 acid, = 7 neutru, > 7 bazic. La diluarea unui acid de 1000 de ori, pH-ul crește cu maxim 3 unități (nu depășește 7).",
+      "În seria de activitate, metalele mai active (K, Na, Ca) îl deplasează pe cele mai puțin active din sărurile lor: Zn + CuSO₄ → ZnSO₄ + Cu.",
+      "Reacțiile de precipitare: AgNO₃ + NaCl → AgCl↓ + NaNO₃; precipitatul alb de AgCl confirmă ionul clorură — test de analiză calitativă."
+     ],
+     "example": "Pentru neutralizarea a 50 mL HCl 0,1 M sunt necesari 50 mL NaOH 0,1 M (raport mol 1:1): 0,005 mol acid × 1 = 0,005 mol bază; volumul se calculează din concentrație."
+    }
    }
   },
   {
@@ -211,7 +227,15 @@
      "Fermentația alcoolică: C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂."
     ],
     "formulas": [],
-    "example": "C₄H₁₀O: patru alcooli izomeri."
+    "example": "C₄H₁₀O: patru alcooli izomeri.",
+    "advanced": {
+     "points": [
+      "Izomerii (de exemplu butan și 2-metilpropan) au aceeași formulă moleculară C₄H₁₀ dar structuri diferite, deci proprietăți fizice diferite.",
+      "Polimerizarea prin adiție: n CH₂=CH₂ → (–CH₂–CH₂–)ₙ (polietilenă); polimerizarea prin condensare elimină o mică moleculă (apă), de exemplu la poliesteri.",
+      "Grupa funcțională decide proprietățile: –OH (alcooli, hidroxilare), –COOH (acizi, aciditate), –CHO (aldehide, reducere a soluției Fehling)."
+     ],
+     "example": "Etanolul (CH₃CH₂OH) se dehidratează cu acid sulfuric concentrat la 170°C la etenă: CH₃CH₂OH → CH₂=CH₂ + H₂O — o reacție de eliminare, inversă adiției."
+    }
    }
   },
   {
@@ -230,7 +254,15 @@
      "C = ν/V(soluție)",
      "M = d(H₂) · 2"
     ],
-    "example": "0,01 mol HCl în 10 L ⇒ [H⁺] = 10⁻³ ⇒ pH = 3."
+    "example": "0,01 mol HCl în 10 L ⇒ [H⁺] = 10⁻³ ⇒ pH = 3.",
+    "advanced": {
+     "points": [
+      "Reactantul limitant se stabilește comparând raportul molilor disponibili cu cel din ecuație; randamentul = (masa reală / masa teoretică) × 100%.",
+      "Diluarea: C₁V₁ = C₂V₂; la amestecarea unor soluții de aceeași substanță, concentrația finală = total mol / total volum.",
+      "În ecuațiile redox, numărul de oxidare se schimbă egal în oxidare și reducere: la MnO₄⁻ + Fe²⁺, manganul trece de la +7 la +2 (5 electroni), fierul de la +2 la +3 (1 electron), deci raportul este 1:5."
+     ],
+     "example": "Câte grame de NaOH (M = 40 g/mol) sunt necesare pentru 250 mL soluție 0,2 M? n = 0,2 × 0,25 = 0,05 mol; m = 0,05 × 40 = 2 g."
+    }
    }
   },
   {
@@ -244,7 +276,15 @@
      "O eroare de calcul se penalizează o singură dată."
     ],
     "formulas": [],
-    "example": "Notă estimată după un barem de convertire orientativ (100 de puncte)."
+    "example": "Notă estimată după un barem de convertire orientativ (100 de puncte).",
+    "advanced": {
+     "points": [
+      "Strategie BAC: se scrie întotdeauna ecuația chimică echilibrată înainte de calcule; unitățile (mol, L, g/mol) se aliniază pentru a evita erorile de ordin de mărime.",
+      "La grile, fiecare variantă se verifică separat; întrebările cu „numărul de electroni\" sau „numărul de oxidare\" cer atenție la semne.",
+      "Erori frecvente: confuzia masei molare cu masa atomică, uitarea coeficienților și diluarea fără conversie la litri."
+     ],
+     "example": "Exercițiu-simulare: se calculează masa de CaCO₃ necesară pentru a obține 5,6 L CO₂ la CTP (M = 100 g/mol, 1 mol gaz = 22,4 L): 5,6/22,4 = 0,25 mol ⇒ 25 g CaCO₃."
+    }
    }
   }
  ],
@@ -2053,5 +2093,5 @@
    "explanation": "V = ν · 22,4 = 0,5 · 22,4 = 11,2 L."
   }
  ],
- "version": "846e6d3ed3bfc4af0fe40dd3ca1378638d8496544f06949f8f0746aa9825e83c"
+ "version": "8ae8066d3582678ab2e5432dc82bfdc11c819970cce57fbb3ffe8fc75e985f23"
 }

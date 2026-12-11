@@ -27,7 +27,7 @@ const patterns=[
  {dir:'education/science/review',pattern:/^RO\.json$/,kind:'review'},
  {dir:'education/math/supplements',pattern:/^[A-Z-]+\.json$/,kind:'math'},
  {dir:'education/science/shared-v2',pattern:/^(physics|chemistry|biology|astronomy)\.json$/,kind:'science'},
- {dir:'education/exams',pattern:/^(?:catalog|[A-Z]{2}\/[a-z0-9]+-[a-z-]+)\.json$/,kind:'exam'}
+ {dir:'education/exams',pattern:/^(?:catalog|[A-Z]{2}(?:-[A-Z]{3})?\/[a-z0-9]+-[a-z-]+)\.json$/,kind:'exam'}
 ];
 const digest=value=>createHash('sha256').update(JSON.stringify(value)).digest('hex');
 const seen=new Set();let files=0,bytes=0;

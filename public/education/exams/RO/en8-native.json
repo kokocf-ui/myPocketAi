@@ -85,7 +85,15 @@
      "Véleménynél: állásfoglalás + legalább két szövegbeli információ."
     ],
     "formulas": [],
-    "example": "„…mert legfeljebb negyven gyereket tudunk fogadni.” → ok: korlátozott férőhely."
+    "example": "„…mert legfeljebb negyven gyereket tudunk fogadni.” → ok: korlátozott férőhely.",
+    "advanced": {
+     "points": [
+      "Nem irodalmi szövegben (hír, cikk, diagram) a lényeg kiemelése: mi történt, mikor, hol, miért — a részletek a bizonyítékot szolgáltatják.",
+      "Források összehasonlításakor az eltérő adatokat és szempontokat kell azonosítani: két cikk ugyanarról az eseményről más nézőpontot mutathat.",
+      "Diagram olvasásakor mindig a tengelyfeliratok és a mértékegység határozza meg az adat értelmét; a tendencia (nő/csökken) gyakran fontosabb, mint az egyes értékek."
+     ],
+     "example": "Két hírcikk ugyanarról a tanulmányi kirándulásról: az egyik a programot, a másik a költségeket hangsúlyozza. Az összehasonlításnál megállapítható, melyik forrás milyen célt szolgál."
+    }
    }
   },
   {
@@ -100,7 +108,15 @@
      "Toldalékok sorrendje: képző – jel – rag."
     ],
     "formulas": [],
-    "example": "„Siettem, de lekéstem a buszt.” → mellérendelő ellentétes összetett mondat."
+    "example": "„Siettem, de lekéstem a buszt.” → mellérendelő ellentétes összetett mondat.",
+    "advanced": {
+     "points": [
+      "Az összetett mondatoknál a kötőszó és az igeidő-egyeztetés szabályossága a fő vizsgaszempont; az alárendelő kapcsolat jelentése (ok, cél, feltétel) a kötőszóból olvasható ki.",
+      "Toldalékos és elválasztó írás: a toldalékok egybe-, az előtagok külön írása dönt; a rövidítések után toldalék kötőjellel jár.",
+      "Az egyeztetés fő szabályai: az alany és az állítmány számban és személyben egyezik; a vonatkozó névmás az előtte álló szóhoz igazodik."
+     ],
+     "example": "„A könyvek, amelyeket hoztál, az asztalon vannak.\" — az ige (vannak) az alannyal (könyvek) egyezik, a vonatkozó névmás (amelyeket) tárgyesete jelöli a vonatkozást."
+    }
    }
   },
   {
@@ -115,7 +131,15 @@
      "Közvetett jellemzés: tettekből, beszédből következtetünk."
     ],
     "formulas": [],
-    "example": "„Az órának van ideje. Neked is.” → türelemre biztatás, válasz az elkeseredésre."
+    "example": "„Az órának van ideje. Neked is.” → türelemre biztatás, válasz az elkeseredésre.",
+    "advanced": {
+     "points": [
+      "Szövegértelmezéskor a motívumok ismétlődése (pl. fény, út, csend) építi a jelentést; a szimbólum szerepét a szövegkörnyezet dönti el.",
+      "Két szöveg összevetésekor a közös témát és a különböző hangulatot, nézőpontot kell egymás mellé tenni — nem csak a tartalmat összefoglalni.",
+      "A vers ritmusa és rímképlete segíti a hangulatot: a szabályos forma nyugalmat, a törött ritmus feszültséget közvetíthet."
+     ],
+     "example": "Két vers az őszről: az egyik a színeket dicséri, a másik a mulandóságot hangsúlyozza. Az összevetésnél a hangulatbeli különbség a válasz kulcsa."
+    }
    }
   },
   {
@@ -130,7 +154,15 @@
      "A végén ellenőrizd a helyesírást és a párbeszédek jelölését."
     ],
     "formulas": [],
-    "example": "Nagyapa nézőpontjából: „Amikor odaadtam az unokámnak az órát, tudtam, hogy nehéz lesz neki…”"
+    "example": "Nagyapa nézőpontjából: „Amikor odaadtam az unokámnak az órát, tudtam, hogy nehéz lesz neki…”",
+    "advanced": {
+     "points": [
+      "Az érvelő fogalmazás váza: állítás → érvek (2–3) → példák → ellenérv és cáfolat → összegzés; minden bekezdés egy gondolatot visz.",
+      "A műfaji követelmények: levélben megszólítás és elköszönés, naplóban dátum és első személy, esszében bevezetés-fejlődés-befejezés.",
+      "A stílus egységét a választékos ige- és melléknévhasználat adja; az ismétlődések kerülése és a kötőszók használata folyamatossá teszi a szöveget."
+     ],
+     "example": "Érvelő szöveg a tanulók telefónhasználatáról: bevezetés (téma és álláspont), két érv példával, egy ellenérv cáfolattal, majd rövid összegzés — ez a szerkezet viszi a pontokat."
+    }
    }
   },
   {
@@ -144,7 +176,15 @@
      "A végén olvasd át a válaszaidat."
     ],
     "formulas": [],
-    "example": "Becsült jegy = (10 + elért pontszám) / 10."
+    "example": "Becsült jegy = (10 + elért pontszám) / 10.",
+    "advanced": {
+     "points": [
+      "Vizsgastratégia: az olvasott szöveghez először a kérdéseket kell átnézni, majd a szöveget — így célzottan keres a részleteket.",
+      "Időbeosztás: olvasásértelmezés 30 perc, nyelvtan 20 perc, fogalmazás 35 perc, ellenőrzés 5 perc.",
+      "A pontozás szerint a fogalmazásnál a tartalom, a szerkezet és a nyelvhelyesség külön-külön pontot ér — a hiányos befejezés mindháromból levon."
+     ],
+     "example": "Szimuláció: 90 perc alatt megoldható a teljes lap, ha a fogalmazásra legalább 30 perc marad; a vázlat előre megrajzolása 5 percben megspórolja az átírást."
+    }
    }
   }
  ],
@@ -1653,5 +1693,5 @@
    "explanation": "A jó leírás érzékletes (látvány, hang, illat), és tudatos sorrendet követ."
   }
  ],
- "version": "6ba1badc4a8b867901315fae644948309e90c60a6fb0939254f5699f239cd228"
+ "version": "0df393b22e97cad76dce6400fcf4a301b383a57150a5df302d04874a14f14ed6"
 }

@@ -18,8 +18,23 @@ on:
       - 'education_mobile_containment.mjs'
       - 'tests_education_compact_workspace_browser.mjs'
       - 'education_pack_service.mjs'
+      - 'education_germany_hessen.mjs'
+      - 'education_school_paths.mjs'
+      - 'education_teaching_years.mjs'
+      - 'tests_education_germany_hessen.mjs'
+      - 'tests_education_teaching_years.mjs'
+      - 'scripts/national_pack_authoring/au/de_*_meta.py'
+      - 'public/education/*/authored/DE/**'
+      - 'public/education/hg/school-plans-v1/hg-school-plans.json'
       - 'tests_exam_curriculum_europe.mjs'
       - 'exam*.mjs'
+      - 'university_admissions_verified.mjs'
+      - 'tests_exam_bibliography*.mjs'
+      - 'university_ro_scope.mjs'
+      - 'tests_university_ro_scope.mjs'
+      - 'tests_literature_ro_alignment*.mjs'
+      - 'scripts/build_ro_literature_alignment.mjs'
+      - 'public/education/literature/authored/RO/**'
       - 'public/education/exams/**'
       - 'scripts/exam_authoring/**'
       - 'science_review_supplements.mjs'
@@ -34,7 +49,8 @@ permissions:
   contents: read
 jobs:
   mobile-review:
-    runs-on: ubuntu-latest
+    # Playwright 1.56's bundled Chromium dependencies are verified on Ubuntu 24.04.
+    runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
@@ -49,10 +65,17 @@ jobs:
           node tests_education_exercise_tutor.mjs
           node tests_education_review_2026.mjs
           node tests_education_national_reader.mjs
+          npm run test:education-hessen
+          node scripts/build_lazy_data_json.mjs --check
           node tests_exam_curriculum_europe.mjs
           node scripts/build_exam_banks.mjs --check
           node tests_exam_engine.mjs
+          node tests_exam_ro_2027.mjs
+          node scripts/build_ro_literature_alignment.mjs
+          node tests_literature_ro_alignment.mjs
           node tests_university_admissions.mjs
+          node tests_university_ro_scope.mjs
+          node tests_exam_bibliography.mjs
           node tests_science_university_complete.mjs
           node tests_astronomy_complete.mjs
           node tests_astronomy_highschool_depth.mjs
@@ -67,6 +90,8 @@ jobs:
           npx wrangler deploy --config wrangler-frontend.toml --dry-run --outdir .bundle-check
           node scripts/check_bundled_browser_names.mjs .bundle-check/index.js
           export CHROMIUM_PATH="$(node --input-type=module -e "import {chromium} from 'playwright';console.log(chromium.executablePath())")"
+          POCKET_BUNDLE=./.bundle-check/index.check.mjs node tests_exam_bibliography_browser.mjs
+          POCKET_BUNDLE=./.bundle-check/index.check.mjs node tests_literature_ro_alignment_browser.mjs
           POCKET_BUNDLE=./.bundle-check/index.check.mjs node tests_education_workspace_browser.mjs
           POCKET_BUNDLE=./.bundle-check/index.check.mjs node tests_education_compact_workspace_browser.mjs
           POCKET_BUNDLE=./.bundle-check/index.check.mjs node tests_education_input_browser.mjs

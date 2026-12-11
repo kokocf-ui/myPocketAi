@@ -55,7 +55,8 @@ function examHubStyles(){
   '.exam-order-row button{min-width:44px;min-height:40px}',
   '.exam-feedback{margin:10px 0;padding:10px;border-radius:10px;background:rgba(255,255,255,.05);white-space:pre-line}',
   '.exam-ok{color:#8ff0b0}.exam-bad{color:#ffb3a7}',
-  '.exam-barem{margin:8px 0;padding:10px;border:1px dashed #6fb3c4;border-radius:10px}.exam-barem label{display:flex;gap:10px;align-items:flex-start;padding:7px 0}',
+  '.exam-barem{margin:8px 0;padding:10px;border:1px dashed #6fb3c4;border-radius:10px;min-width:0}.exam-barem label{display:flex;gap:10px;align-items:flex-start;padding:7px 0}',
+  '.exam-reference-code{white-space:pre-wrap;overflow-wrap:anywhere;overflow-x:auto;max-width:100%;box-sizing:border-box;padding:10px;border-radius:10px;background:#06192a;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.9rem;line-height:1.5;text-align:left}',
   '.exam-sheet{position:fixed;inset:auto 0 0 0;margin:0;width:100%;max-width:100%;max-height:72dvh;border:1px solid #3fabc2;border-radius:18px 18px 0 0;background:#0b2a3f;color:#eef7ff;overflow-y:auto;padding:14px 16px calc(24px + env(safe-area-inset-bottom));box-sizing:border-box}',
   '.exam-confirm-actions{display:flex;gap:10px;justify-content:flex-end}.exam-confirm-actions button{min-height:48px;flex:1 1 0}',
   '.exam-sheet::backdrop{background:#03111c99}.exam-passage-kind{display:inline-block;margin:2px 0 6px;padding:2px 8px;border-radius:999px;background:#ffe9a8;color:#3d2c00;font-size:.78rem;font-weight:600}.exam-sheet .exam-passage-note{font-size:.85rem;background:#173f5a;border-left:3px solid #ffd257;padding:6px 10px;border-radius:6px}.exam-official-links{font-size:.85rem}.exam-official-links a{text-decoration:underline}.exam-sheet .exam-official-links a{color:#7fd8ff}.exam-sheet p{white-space:pre-line;line-height:1.6}.exam-sheet pre.exam-code{white-space:pre-wrap;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.9rem;line-height:1.5;margin:0;padding:10px;border-radius:10px;background:#06192a;overflow-x:auto}',
@@ -95,9 +96,15 @@ function examHubStyles(){
  document.head.append(s);
 }
 function examHubKey(){return [examJourney.country,examJourney.exam||'advisory',examJourney.subject].join('|')}
+function examHubProgressKey(){
+ const key=examHubKey();
+ if(examJourney.country!=='RO'||examJourney.exam!=='bac'||examJourney.subject!=='romanian')return key;
+ const scope=examRoLiteratureContext(examJourney);
+ return key+'|'+String(examJourney.session||'')+'|'+(scope?.profile||'unmapped');
+}
 function examHubReadAll(){try{const v=JSON.parse(localStorage.getItem(EXAM_HUB_STORE)||'{}');return v&&typeof v==='object'?v:{}}catch{return {}}}
-function examHubEntry(){const e=examHubReadAll()[examHubKey()]||{};return {sessions:Array.isArray(e.sessions)?e.sessions:[],chapters:e.chapters||{},mistakes:e.mistakes||{},seen:Array.isArray(e.seen)?e.seen:[],diagnostic:e.diagnostic||null}}
-function examHubSave(entry){try{const all=examHubReadAll();entry.sessions=entry.sessions.slice(-60);entry.seen=entry.seen.slice(-300);all[examHubKey()]=entry;localStorage.setItem(EXAM_HUB_STORE,JSON.stringify(all))}catch{}}
+function examHubEntry(){const e=examHubReadAll()[examHubProgressKey()]||{};return {sessions:Array.isArray(e.sessions)?e.sessions:[],chapters:e.chapters||{},mistakes:e.mistakes||{},seen:Array.isArray(e.seen)?e.seen:[],diagnostic:e.diagnostic||null}}
+function examHubSave(entry){try{const all=examHubReadAll();entry.sessions=entry.sessions.slice(-60);entry.seen=entry.seen.slice(-300);all[examHubProgressKey()]=entry;localStorage.setItem(EXAM_HUB_STORE,JSON.stringify(all))}catch{}}
 function examHubMeta(){try{const m=JSON.parse(localStorage.getItem(EXAM_HUB_META)||'{}')||{};return {days:Array.isArray(m.days)?m.days:[],today:m.today||{day:'',items:0},goal:Number(m.goal)||EXAM_HUB_DAILY_GOAL}}catch{return {days:[],today:{day:'',items:0},goal:EXAM_HUB_DAILY_GOAL}}}
 function examHubTrack(items){
  const m=examHubMeta(),day=examEngineDayKey(Date.now());
@@ -141,7 +148,7 @@ function examHubPassage(ctx,item){if(item.passage&&ctx.bank?.passages?.[item.pas
 // Passage provenance: 'authentic' (verbatim source extracts), 'literary' (verbatim excerpt from a public-domain literary work), 'mixed' (extracts + practice notes) or 'training' (original text).
 function examHubPassageKind(passage){if(!passage)return '';if(passage.kind)return passage.kind;return /original|sinteză|sinteza|eredeti|összefoglal/i.test(passage.title||'')?'training':''}
 function examHubPassageTag(kind){return kind==='training'?examLabel('Text de antrenament','Practice text'):kind==='authentic'?examLabel('Izvor autentic','Authentic source'):kind==='literary'?examLabel('Fragment din operă','Excerpt from the work'):kind==='mixed'?examLabel('Izvoare autentice + note de antrenament','Authentic sources + practice notes'):''}
-function examHubPassageNote(kind){return kind==='training'?examLabel('Text de antrenament (original): nu este un text din programă și nici dintr-un test oficial.','Practice text (original): not a set text from the curriculum or from an official test.'):kind==='authentic'?examLabel('Fragmente autentice din izvoare, citate textual, cu proveniența indicată.','Authentic source extracts, quoted verbatim, with their origin given.'):kind==='literary'?examLabel('Fragment literar autentic, citat textual după o ediție în domeniul public; autorul și opera sunt indicate în titlu.','Authentic literary excerpt, quoted verbatim from a public-domain edition; author and work are given in the title.'):kind==='mixed'?examLabel('Fragmente autentice citate textual; notele de context și hărțile descrise sunt text de antrenament.','Authentic extracts quoted verbatim; context notes and described maps are practice text.'):''}
+function examHubPassageNote(kind){return kind==='training'?examLabel('Text de antrenament (original): nu este un text din programă și nici dintr-un test oficial.','Practice text (original): not a set text from the curriculum or from an official test.'):kind==='authentic'?examLabel('Fragmente autentice din izvoare, citate textual, cu proveniența indicată.','Authentic source extracts, quoted verbatim, with their origin given.'):kind==='literary'?examLabel('Fragment literar autentic, citat textual după o ediție în domeniul public; autorul și opera sunt indicate în titlu.','Authentic literary excerpt, quoted verbatim from a public-domain edition; author and work are given in the title.'):kind==='mixed'?examLabel('Fragmente autentice citate textual; textele explicative și notele de antrenament sunt marcate separat.','Mixed set: authentic extracts identify their author and source; explanatory practice texts and notes are labelled separately.'):''}
 // Links (never copies) to the official past tests and marking schemes.
 function examHubOfficialLinks(bank){
  const list=(Array.isArray(bank?.official)&&bank.official.length?bank.official:(bank?.source?[{url:bank.source,type:'page'}]:[])).filter(x=>x&&/^https:\/\//.test(String(x.url||'')));
@@ -239,11 +246,14 @@ function examHubRenderItem(ctx,item,index,saved,onChange){
 function examHubBarem(ctx,item,host,initial,onScore){
  const wrap=examEl('div','','exam-barem');wrap.append(examEl('h4',examLabel('Autoevaluare după barem','Self-assessment against the marking scheme')));
  wrap.append(examEl('p',examLabel('Bifează doar pașii pe care i-ai scris complet și corect.','Tick only the steps you wrote completely and correctly.')));
+ if(item.rubricGroups?.length)wrap.append(examEl('p','Criteriile cu trepte fixe folosesc numai punctajele indicate; o selecție intermediară este coborâtă la treapta permisă anterioară. De exemplu, pentru statutul personajului: 0, 1, 3 sau 6 puncte.'));
  const ticks=new Set(initial||[]);const total=examEl('p');total.setAttribute('role','status');
  const update=()=>{const g=examEngineGrade(item,[...ticks]);total.textContent=examLabel('Punctaj: ','Score: ')+g.score+' / '+g.max+examLabel(' puncte',' points');onScore?.([...ticks],g)};
  item.barem.forEach((b,i)=>{const label=examEl('label');const input=examEl('input');input.type='checkbox';input.checked=ticks.has(i);input.onchange=()=>{input.checked?ticks.add(i):ticks.delete(i);update()};label.append(input,document.createTextNode(b.text+' — '+b.points+' p'));wrap.append(label)});
  wrap.append(total);
- if(item.explanation)wrap.append(examEl('p',examLabel('Rezolvare de referință: ','Reference solution: ')+item.explanation));
+ if(item.explanation){const explanation=examEl('p',examLabel('Rezolvare de referință: ','Reference solution: ')+item.explanation);explanation.style.whiteSpace='pre-line';wrap.append(explanation)}
+ // Code is inert text, revealed only with the marking scheme (never during a mock).
+ if(item.referenceCode){const code=examEl('pre',item.referenceCode,'exam-reference-code');code.tabIndex=0;wrap.append(code)}
  const ai=examBtn(examLabel('🤖 Verificare AI (opțional)','🤖 AI check (optional)'),()=>examHubAiCheck(ctx,item,host,ai),'secondary-btn exam-ai-check');wrap.append(ai);
  host.append(wrap);update();return wrap;
 }
@@ -390,7 +400,12 @@ function examHubStartReview(ctx){
  if(!items.length){examStatus(examLabel('Nu ai greșeli de repetat azi.','No mistakes due today.'));return}
  return examHubSession(ctx,'review',items,{onClose:()=>examHubRefresh()});
 }
-function examHubRefresh(){if(examJourney.stage==='workspace'&&$('moduleContent')?.querySelector('.exam-hub-root'))examOpen('workspace')}
+function examHubRefresh(){
+ // A queued close event from the previous session must not remove a newly opened
+ // session (for example, the report's “Review mistakes” action).
+ if(document.querySelector('dialog.exam-session-dialog[open]'))return;
+ if(examJourney.stage==='workspace'&&$('moduleContent')?.querySelector('.exam-hub-root'))examOpen('workspace');
+}
 function examHubOpenView(view){examJourney.view=view;examOpen('workspace');requestAnimationFrame(()=>{document.querySelector('main.page')?.scrollTo(0,0);$('moduleContent')?.querySelector('.exam-hub-viewhead')?.scrollIntoView({block:'start'})})}
 function examHubCards(panel,ctx){
  examHubStyles();const entry=examHubEntry(),meta=examHubMeta(),day=examEngineDayKey(Date.now());
@@ -419,7 +434,43 @@ function examHubLesson(panel,ctx){
  const mathLike=['math','sciences','science','stem'].includes(ctx.subject.area)||/math|physics|chem/.test(ctx.subject.id);
  if(lesson.keyPoints?.length){const ul=examEl('ul');lesson.keyPoints.forEach(k=>ul.append(examEl('li',k)));box.append(ul)}
  if(lesson.formulas?.length){box.append(examEl('h5',mathLike?examLabel('Formular','Formula sheet'):examLabel('De reținut','Key rules')));const f=examEl('div','','exam-formula-list'+(mathLike?' exam-formula-math':''));lesson.formulas.forEach(x=>f.append(examEl('span',x)));box.append(f)}
- if(lesson.example){const ex=examEl('div','','exam-example');ex.append(examEl('h5',examLabel('Exemplu','Example')),examEl('p',lesson.example));box.append(ex)}panel.append(box);return true;
+ if(lesson.example){const ex=examEl('div','','exam-example');ex.append(examEl('h5',examLabel('Exemplu','Example')),examEl('p',lesson.example));box.append(ex)}
+ if(lesson.advanced){const ad=examEl('div','','exam-advanced');ad.append(examEl('h5',examLabel('Conținut avansat','Advanced content')));if(lesson.advanced.points&&lesson.advanced.points.length){const ul=examEl('ul');lesson.advanced.points.forEach(k=>ul.append(examEl('li',k)));ad.append(ul)}if(lesson.advanced.example)ad.append(examEl('p',lesson.advanced.example));box.append(ad)}
+ examHubLessonQuiz(box,ctx);panel.append(box);return true;
+}
+function examHubLessonQuiz(box,ctx){
+ const items=(ctx.bank&&ctx.bank.items||[]).filter(x=>x.chapter===examJourney.topic&&x.type==='single'&&Array.isArray(x.choices)&&x.choices.length===4&&Number.isInteger(x.correct));
+ if(items.length<2)return;
+ const wrap=examEl('div','','exam-lesson-quiz');
+ wrap.append(examEl('h5',examLabel('Test pe lecție','Lesson quiz')),examEl('p',examLabel('Alege varianta, apoi vezi corectul și explicația. Întrebările sunt din capitolul acestei lecții.','Choose an answer, then see the correct one and the explanation. Questions come from this lesson chapter.')));
+ items.slice(0,4).forEach((item,i)=>{
+  const q=examEl('div','','exam-lesson-quiz-item');
+  q.append(examEl('b',(i+1)+'. '+item.prompt));
+  const row=examEl('div','','exam-lesson-quiz-choices');row.style.cssText='display:flex;flex-direction:column;gap:6px;margin:6px 0;';
+  const feedback=examEl('p','','exam-lesson-quiz-feedback');feedback.setAttribute('role','status');feedback.style.cssText='margin:4px 0 10px;font-size:.92rem;line-height:1.5;';
+  const btns=[];
+  item.choices.forEach((choice,ci)=>{
+   const b=examBtn(choice,function(){btns.forEach(x=>{x.disabled=true});btns[item.correct].style.cssText='background:#123d22;border-color:#2fbb6f;color:#eaffea;';if(ci!==item.correct)b.style.cssText='background:#42121a;border-color:#d2556a;color:#ffe9ec;';feedback.textContent=(ci===item.correct?examLabel('Corect. ','Correct. '):examLabel('Greșit. Răspunsul corect: ','Wrong. Correct answer: ')+item.choices[item.correct]+'. ')+(item.explanation||'')},'exam-quiz-choice');
+   b.style.cssText='text-align:left;width:100%;min-height:44px;white-space:normal;';btns.push(b);row.append(b);
+  });
+  q.append(row,feedback);wrap.append(q);
+ });
+ const repeat=examBtn(examLabel('Reia testul','Retake quiz'),function(){wrap.remove();examHubLessonQuiz(box,ctx)},'exam-quiz-retake');
+ wrap.append(repeat);box.append(wrap);
+}
+function examHubAuthorGuides(host,ctx){
+ if(examJourney.country!=='RO'||examJourney.exam!=='bac'||ctx.subject.id!=='romanian'||(examJourney.topic&&!['text','literary','revision'].includes(examJourney.topic)))return;
+ const guides=ctx.bank?.authorGuides;if(!Array.isArray(guides)||!guides.length)return;
+ const section=examEl('details','','exam-hub-box exam-author-guides');
+ section.append(examEl('summary',examLabel('17 autori canonici — fișe de studiu și lecturi','17 canonical authors — study and reading guides')));
+ section.append(examEl('p','Comentarii originale și repere de lectură, nu fragmente atribuite autorilor. Titlurile sunt alegeri de studiu, nu o listă unică de opere obligatorii. Citește opera integrală într-o ediție legală.'));
+ for(const guide of guides){
+  const card=examEl('article','','exam-author-guide');card.dataset.author=guide.author;
+  card.append(examEl('h4',guide.title),examEl('p',guide.genre+' · '+guide.requirements));
+  const text='# '+guide.title+'\n\n'+guide.scope+'\n\n## Comentariu original\n'+guide.theory+'\n\n## Două repere pentru verificare în operă\n'+guide.evidence.join('\n')+'\n\n## Analiză explicată\n'+guide.worked+'\n\n## Metodă\n'+guide.steps.join('\n')+'\n\n## Exerciții originale\n'+guide.test.map((q,i)=>(i+1)+'. '+q).join('\n')+'\n\n## Repere pentru autoevaluare\n'+guide.answers.map((a,i)=>(i+1)+'. '+a).join('\n')+'\n\n## Lucrare de aprofundare\n'+guide.exercises.join('\n')+'\n\n## Greșeală de evitat\n'+guide.trap+'\n\n## Documente de referință\n'+guide.sources.map(x=>x.title+'\n'+x.url).join('\n');
+  card.append(examBtn(examLabel('📖 Citește fișa / export','📖 Read guide / export'),()=>educationOpenPagedLesson(guide.title,text,{sourceLanguage:'ro'}),'secondary-btn exam-author-open'));section.append(card);
+ }
+ host.append(section);
 }
 function examHubDiagnosticView(panel,ctx){
  const chapters=examHubChapters(ctx).map(x=>x[0]);const items=examEngineDiagnostic(examHubItems(ctx),chapters,2,Date.now()%9973);
@@ -430,7 +481,16 @@ function examHubDiagnosticView(panel,ctx){
   last.append(examBtn(examLabel('📚 Recapitulează: ','📚 Revise: ')+pr[0].title,()=>{examJourney.topic=pr[0].id;examHubOpenView('review')},'secondary-btn'));panel.append(last)}
 }
 function examHubSimulationView(panel,ctx){
- const sim=ctx.bank?.simulation;const box=examEl('section','','exam-hub-box');
+ let sim=ctx.bank?.simulation;const box=examEl('section','','exam-hub-box');
+ const literatureScope=examRoLiteratureContext(examJourney);
+ if(literatureScope?.exam==='bac'){
+  if(!literatureScope.profile||!sim?.profiles?.[literatureScope.profile]){
+   box.append(examEl('p','Alege un profil standard mapat (real/tehnologic sau umanist/pedagogic). Nu înlocuim o variantă necunoscută ori pentru secțiile maghiare cu alt profil.','exam-ro-simulation-gap'));
+   const links=examHubOfficialLinks(ctx.bank);if(links)box.append(links);panel.append(box);return;
+  }
+  sim=sim.profiles[literatureScope.profile];
+  box.append(examEl('p','Variantă de antrenament 2027 · '+sim.label+'. Eseul și baremul sunt specifice profilului; nu subiect oficial.','exam-ro-simulation-scope'));
+ }
  let items,minutes;
  const describe=(cfg,host)=>{host.append(examEl('p',examLabel('Structura probei · ','Exam structure · ')+cfg.minutes+examLabel(' de minute',' minutes')+(cfg.office?examLabel(' · '+cfg.office+' puncte din oficiu',' · '+cfg.office+' office points'):'')));const ul=examEl('ul');cfg.parts.forEach(p=>ul.append(examEl('li',p.label)));host.append(ul)};
  if(sim&&Array.isArray(sim.papers)&&sim.papers.length){
@@ -442,12 +502,13 @@ function examHubSimulationView(panel,ctx){
   if(ctx.bank?.notice)box.append(examEl('p',ctx.bank.notice));
   const official=examHubOfficialLinks(ctx.bank);if(official)box.append(official);panel.append(box);return;
  }
- if(sim){items=examEngineBuildSimulation(ctx.bank,Date.now()%100003);minutes=sim.minutes;
+ if(sim?.referenceSession&&Number(examJourney.session)!==sim.referenceSession)box.append(examEl('p',examLabel('Sesiunea selectată nu este cea a modelului de referință. Varianta de mai jos rămâne antrenament raportat la '+sim.referenceSession+'.','The selected sitting differs from the reference model. The paper below remains practice based on '+sim.referenceSession+'.'),'exam-ro-session-warning'));
+ if(sim){items=examEngineBuildSimulation(ctx.bank,Date.now()%100003,sim);minutes=sim.minutes;
   describe(sim,box);
   if(sim.formulaSheet===false)box.append(examEl('p',examLabel('Ca la examen: fără formular. Răspunsurile apar doar după predare.','As in the exam: no formula sheet. Answers appear only after submitting.')));
  }else{const pool=examHubItems(ctx).filter(x=>x.type!=='open');items=examEngineSelect(pool,{count:Math.min(20,pool.length),seed:Date.now()%100003});minutes=Math.max(10,Math.round(items.length*1.5));
   box.append(examEl('p',examLabel('Simulare mixtă din banca disponibilă: '+items.length+' itemi, '+minutes+' de minute. Structura oficială completă a acestei probe nu este încă modelată.','Mixed mock from the available bank: '+items.length+' items, '+minutes+' minutes. The full official structure of this exam is not modelled yet.')))}
- box.append(examBtn(examLabel('▶ Începe simularea','▶ Start mock exam'),()=>examHubSession(ctx,'simulation',items,{minutes,onClose:()=>examHubRefresh()}),'primary-btn exam-hub-start'));
+ box.append(examBtn(examLabel('▶ Începe simularea','▶ Start mock exam'),()=>examHubSession(ctx,'simulation',items,{minutes,paper:sim,onClose:()=>examHubRefresh()}),'primary-btn exam-hub-start'));
  if(ctx.bank?.notice)box.append(examEl('p',ctx.bank.notice));
  const official=ctx.bank?examHubOfficialLinks(ctx.bank):null;if(official)box.append(official);panel.append(box);
  const past=examHubEntry().sessions.filter(s=>s.mode==='simulation').slice(-5).reverse();
@@ -463,6 +524,6 @@ function examHubProgressView(panel,ctx){
  panel.append(dash);
  const pr=examEnginePriorities(entry.chapters,examHubChapters(ctx));const ch=examEl('section','','exam-hub-box');ch.append(examEl('h4',examLabel('Capitole puternice și slabe','Strong and weak chapters')));
  pr.forEach(p=>{const r=examEl('div','','exam-report-row');r.append(examEl('span',p.title),examEl('span',p.pct===null?examLabel('fără date','no data'):p.pct+'%'));const bar=examEl('div','','exam-bar');bar.dataset.level=p.level;const i=examEl('i');i.style.width=(p.pct||0)+'%';bar.append(i);ch.append(r,bar)});panel.append(ch);
- const reset=examBtn(examLabel('Șterge progresul acestei probe','Reset progress for this exam'),()=>examHubConfirm(examLabel('Ștergi progresul și greșelile salvate pentru această probă?','Delete saved progress for this exam?'),examLabel('Șterge','Delete'),()=>{try{const all=examHubReadAll();delete all[examHubKey()];localStorage.setItem(EXAM_HUB_STORE,JSON.stringify(all))}catch{}examOpen('workspace')}),'secondary-btn');panel.append(reset);
+ const reset=examBtn(examLabel('Șterge progresul acestei probe','Reset progress for this exam'),()=>examHubConfirm(examLabel('Ștergi progresul și greșelile salvate pentru această probă?','Delete saved progress for this exam?'),examLabel('Șterge','Delete'),()=>{try{const all=examHubReadAll();delete all[examHubProgressKey()];localStorage.setItem(EXAM_HUB_STORE,JSON.stringify(all))}catch{}examOpen('workspace')}),'secondary-btn');panel.append(reset);
 }
 `;

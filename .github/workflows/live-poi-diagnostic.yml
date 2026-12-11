@@ -1,13 +1,18 @@
 name: Live POI connectivity diagnosis
 on:
-  push:
-    paths:
-      - '.github/workflows/live-poi-diagnostic.yml'
   workflow_dispatch:
+    inputs:
+      approve_live_quota:
+        description: 'Explicit user approval for THIS run to consume shared AI/provider quota'
+        type: boolean
+        required: true
+        default: false
+
 permissions:
   contents: read
 jobs:
   live-poi:
+    if: ${{ github.event_name == 'workflow_dispatch' && inputs.approve_live_quota == true }}
     runs-on: ubuntu-latest
     timeout-minutes: 6
     steps:

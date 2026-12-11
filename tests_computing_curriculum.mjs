@@ -45,7 +45,7 @@ for(const token of [
  'function computingOpen(stage)','function computingWorkspace(panel)','function computingBack()',
  'function computingVoiceHandleAndroid(data)','function computingPhotoReview(raw)',
  'function computingStopRequest()','function computingChoices(panel,items,onSelect)',
- "if(key==='computing'){computingOpen('levels');return}",
+ "if(key==='computing'){computingLoadCurriculum().then(()=>computingOpen('levels')",
  "if(root.classList.contains('learning-active')&&root.classList.contains('learning-computing'))",
  "if(activeLearningSubject[0]==='computing'&&computingJourney.stage==='workspace')",
  "if(computingVoiceHandleAndroid(data))return;",

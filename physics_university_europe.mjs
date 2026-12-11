@@ -14,7 +14,12 @@ export const PHYSICS_UNIVERSITY_PROFILES=Object.freeze({
     "specialExamples": []
   },
   "AT": {
-    "verifiedExample": null,
+    "verifiedExample": {
+      "years":3,
+      "institutionRo":"Universitatea din Viena · BSc Fizică · curriculum 2026 · 180 ECTS",
+      "institutionEn":"University of Vienna · BSc Physics · curriculum 2026 · 180 ECTS",
+      "source":"https://senat.univie.ac.at/fileadmin/user_upload/senat/Curricularkommission/Bachelorstudien/BA_Physik_Version2026.pdf"
+    },
     "specialExamples": []
   },
   "BA": {
@@ -328,6 +333,9 @@ export function physicsUniversityRoutes(country){
    provenanceRo:'Exemplu documentat: '+ex.ro+'. Nu este o licență standard identică în toate universitățile.',
    provenanceEn:'Documented example: '+ex.en+'. Not a universally identical national Physics degree.'});
  }
+ // Selecting the documented Vienna degree must not offer an invented
+ // four-year Austrian version of that programme.
+ if(code==='AT')return routes;
  for(const years of [3,4]){
   if(!routes.some(r=>r.years===years))routes.push(general(years));
  }

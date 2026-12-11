@@ -1,0 +1,1087 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "AT",
+ "stage": "lower",
+ "grade": "6",
+ "version": "54c2ecb5ea12f36d3b16a15a691ac9ac72123b789bd237014faa70ad3533a851",
+ "source": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007850",
+ "sourceTitle": "Lehrplan der Mittelschule, Mathematik (BGBl. II Nr. 1/2023), 6. Schulstufe: Einstieg; Vielfache und Teiler; Brüche; Ganze Zahlen; Direkte und indirekte Proportionalität; Prozentrechnung; Gleichungen, Terme, Formeln; Arbeiten mit Daten; Kartesisches Koordinatensystem und Symmetrie; Dreiecke; Vierecke. Thematische Auswahl in der Kapitelreihenfolge nach Mathe 2 (hpt), ISBN 978-3-230-05479-1, Schulbuchnummer 215987; eigene ergänzende Materialien, kein Schulbuchtext; unabhängige fachliche Prüfung ausständig",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Österreich · Mathematik · 6. Schulstufe",
+  "Wir lernen",
+  "Eigenes Beispiel",
+  "Erklärung",
+  "Übungen",
+  "Teste dich",
+  "Eigene ergänzende Übungen, kein offizieller Test und kein Text aus dem Schulbuch.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Einstieg",
+   "keys": [
+    "eu-year-at-lower-6-l01"
+   ]
+  },
+  {
+   "title": "Vielfache und Teiler",
+   "keys": [
+    "eu-year-at-lower-6-l02",
+    "eu-year-at-lower-6-l03",
+    "eu-year-at-lower-6-l04"
+   ]
+  },
+  {
+   "title": "Brüche",
+   "keys": [
+    "eu-year-at-lower-6-l05",
+    "eu-year-at-lower-6-l06",
+    "eu-year-at-lower-6-l07",
+    "eu-year-at-lower-6-l08",
+    "eu-year-at-lower-6-l09",
+    "eu-year-at-lower-6-l10"
+   ]
+  },
+  {
+   "title": "Ganze Zahlen",
+   "keys": [
+    "eu-year-at-lower-6-l11"
+   ]
+  },
+  {
+   "title": "Direkte und indirekte Proportionalität",
+   "keys": [
+    "eu-year-at-lower-6-l12",
+    "eu-year-at-lower-6-l13",
+    "eu-year-at-lower-6-l14"
+   ]
+  },
+  {
+   "title": "Prozentrechnung",
+   "keys": [
+    "eu-year-at-lower-6-l15",
+    "eu-year-at-lower-6-l16"
+   ]
+  },
+  {
+   "title": "Gleichungen, Terme, Formeln",
+   "keys": [
+    "eu-year-at-lower-6-l17",
+    "eu-year-at-lower-6-l18",
+    "eu-year-at-lower-6-l19"
+   ]
+  },
+  {
+   "title": "Arbeiten mit Daten",
+   "keys": [
+    "eu-year-at-lower-6-l20",
+    "eu-year-at-lower-6-l21"
+   ]
+  },
+  {
+   "title": "Kartesisches Koordinatensystem und Symmetrie",
+   "keys": [
+    "eu-year-at-lower-6-l22",
+    "eu-year-at-lower-6-l23"
+   ]
+  },
+  {
+   "title": "Dreiecke",
+   "keys": [
+    "eu-year-at-lower-6-l24",
+    "eu-year-at-lower-6-l25",
+    "eu-year-at-lower-6-l26"
+   ]
+  },
+  {
+   "title": "Vierecke",
+   "keys": [
+    "eu-year-at-lower-6-l27",
+    "eu-year-at-lower-6-l28"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-at-lower-6-l01": {
+   "de": {
+    "title": "Rechengesetze und Rechenvorteile",
+    "theory": "Kommutativgesetz (Vertauschungsgesetz): a + b = b + a, a · b = b · a. Assoziativgesetz (Verbindungsgesetz): (a + b) + c = a + (b + c), ebenso bei ·. Distributivgesetz (Verteilungsgesetz): a · (b + c) = a · b + a · c. Für Minus und Geteilt gelten Kommutativ- und Assoziativgesetz nicht.",
+    "sample": "25 · 13 · 4 = 25 · 4 · 13 = 100 · 13 = 1 300. Und 7 · 98 = 7 · 100 − 7 · 2 = 686 (eigenes Beispiel).",
+    "worked": "Durch Vertauschen entsteht das bequeme Produkt 25 · 4 = 100. Beim zweiten Beispiel zerlegen wir 98 = 100 − 2 und nutzen das Distributivgesetz.",
+    "exercises": [
+     "Rechne vorteilhaft: 50 · 17 · 2.",
+     "Rechne vorteilhaft: 186 + 79 + 14 + 21.",
+     "Rechne mit dem Distributivgesetz: 12 · 105.",
+     "Rechne vorteilhaft: 8 · 37 + 8 · 63.",
+     "Zeige an einem Beispiel, dass 20 − 5 ≠ 5 − 20."
+    ],
+    "test": [
+     "Was ist 4 · 19 · 25?",
+     "Was ist 6 · 101?",
+     "Was ist 13 · 7 + 13 · 3?",
+     "Wie heißt das Gesetz a · b = b · a?",
+     "Was ist 99 · 15?"
+    ],
+    "steps": [
+     "Suche Zahlen, die zusammen glatte Zahlen ergeben (z. B. 25 · 4).",
+     "Vertausche oder verbinde passend.",
+     "Zerlege einen Faktor in eine Summe oder Differenz.",
+     "Achtung: rechne die bequemen Teilaufgaben."
+    ],
+    "answers": [
+     "Antwort: 1 900.",
+     "Antwort: 606.",
+     "Antwort: 130.",
+     "Kommutativgesetz",
+     "Antwort: 1 485."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l02": {
+   "de": {
+    "title": "Teiler, Vielfache und Teilbarkeitsregeln",
+    "theory": "a ist ein Teiler von b, wenn b : a ohne Rest aufgeht. Teilbarkeitsregeln: durch 2 (letzte Ziffer gerade), durch 5 (letzte Ziffer 0 oder 5), durch 10 (letzte Ziffer 0), durch 4 (letzte zwei Ziffern bilden eine durch 4 teilbare Zahl), durch 3 bzw. 9 (Quersumme durch 3 bzw. 9 teilbar).",
+    "sample": "Ist 2 736 durch 3, 4 und 9 teilbar? (eigenes Beispiel).",
+    "worked": "Quersumme 2 + 7 + 3 + 6 = 18: durch 3 und durch 9 teilbar. Die letzten zwei Ziffern 36 sind durch 4 teilbar, also ist 2 736 auch durch 4 teilbar.",
+    "exercises": [
+     "Bestimme die Teilermenge von 36.",
+     "Prüfe 4 518 auf Teilbarkeit durch 2, 3, 4, 5, 9.",
+     "Nenne die ersten fünf Vielfachen von 12.",
+     "Ergänze die fehlende Ziffer, sodass 52☐ durch 9 teilbar ist.",
+     "Warum ist jede durch 9 teilbare Zahl auch durch 3 teilbar?"
+    ],
+    "test": [
+     "Wie groß ist die Quersumme von 4 095?",
+     "Ist 7 312 durch 4 teilbar?",
+     "Ist 1 234 durch 3 teilbar?",
+     "Wie viele Teiler hat die Zahl 16?",
+     "Welches ist das kleinste gemeinsame Vielfache von 4 und 6?"
+    ],
+    "steps": [
+     "Bilde die Quersumme für die Regeln zu 3 und 9.",
+     "Schau auf die letzte Ziffer für 2, 5 und 10.",
+     "Schau auf die letzten zwei Ziffern für 4.",
+     "Achtung: bestätige im Zweifel durch Division."
+    ],
+    "answers": [
+     "Antwort: 18.",
+     "Antwort: Ja.",
+     "Antwort: Nein.",
+     "Antwort: 5.",
+     "Antwort: 12."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l03": {
+   "de": {
+    "title": "Primzahlen und Primfaktorzerlegung",
+    "theory": "Eine Primzahl hat genau zwei Teiler: 1 und sich selbst (2, 3, 5, 7, 11, 13, ...). 1 ist keine Primzahl. Jede natürliche Zahl größer als 1 lässt sich eindeutig als Produkt von Primzahlen schreiben (Primfaktorzerlegung): 60 = 2 · 2 · 3 · 5 = 2² · 3 · 5.",
+    "sample": "Primfaktorzerlegung von 84: 84 = 2 · 42 = 2 · 2 · 21 = 2 · 2 · 3 · 7 (eigenes Beispiel).",
+    "worked": "Wir teilen immer durch die kleinste mögliche Primzahl, bis nur noch Primzahlen übrig sind: 84 = 2² · 3 · 7.",
+    "exercises": [
+     "Nenne alle Primzahlen bis 50.",
+     "Zerlege 90 in Primfaktoren.",
+     "Zerlege 144 in Primfaktoren.",
+     "Ist 91 eine Primzahl? Begründe.",
+     "Welche Zahl hat die Primfaktorzerlegung 2³ · 5?"
+    ],
+    "test": [
+     "Ist 1 eine Primzahl?",
+     "Welche ist die einzige gerade Primzahl?",
+     "Wie lautet die Primfaktorzerlegung von 30?",
+     "Ist 51 eine Primzahl?",
+     "Welche Zahl ist 2² · 3²?"
+    ],
+    "steps": [
+     "Teile durch die kleinste Primzahl, die aufgeht.",
+     "Schreibe den Faktor auf und teile weiter.",
+     "Wiederhole, bis 1 übrig bleibt.",
+     "Achtung: fasse gleiche Faktoren als Potenz zusammen."
+    ],
+    "answers": [
+     "Antwort: Nein.",
+     "Antwort: 2.",
+     "2 · 3 · 5",
+     "Nein, 51 = 3 · 17",
+     "Antwort: 36."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l04": {
+   "de": {
+    "title": "ggT und kgV",
+    "theory": "Der größte gemeinsame Teiler (ggT) zweier Zahlen ist die größte Zahl, die beide teilt. Das kleinste gemeinsame Vielfache (kgV) ist die kleinste Zahl, die Vielfaches von beiden ist. Mit der Primfaktorzerlegung: ggT = gemeinsame Faktoren, kgV = alle Faktoren mit der höchsten Potenz.",
+    "sample": "ggT(24, 36) und kgV(24, 36): 24 = 2³ · 3, 36 = 2² · 3² (eigenes Beispiel).",
+    "worked": "ggT: gemeinsame Faktoren mit kleinstem Exponenten 2² · 3 = 12. kgV: alle Faktoren mit größtem Exponenten 2³ · 3² = 72.",
+    "exercises": [
+     "Bestimme ggT(18, 30).",
+     "Bestimme kgV(8, 12).",
+     "Zwei Busse fahren alle 12 bzw. 18 Minuten. Wann fahren sie wieder gleichzeitig ab?",
+     "48 Äpfel und 36 Birnen sollen gleichmäßig auf möglichst viele Körbe verteilt werden. Wie viele Körbe?",
+     "Bestimme ggT und kgV von 15 und 28."
+    ],
+    "test": [
+     "Was ist ggT(12, 16)?",
+     "Was ist kgV(6, 9)?",
+     "Was ist ggT(7, 13)?",
+     "Was ist kgV(4, 10)?",
+     "Was ist ggT(45, 60)?"
+    ],
+    "steps": [
+     "Zerlege beide Zahlen in Primfaktoren.",
+     "Für den ggT nimm die gemeinsamen Faktoren mit dem kleineren Exponenten.",
+     "Für das kgV nimm alle Faktoren mit dem größeren Exponenten.",
+     "Achtung: prüfe: ggT · kgV = Produkt der beiden Zahlen."
+    ],
+    "answers": [
+     "Antwort: 4.",
+     "Antwort: 18.",
+     "Antwort: 1.",
+     "Antwort: 20.",
+     "Antwort: 15."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l05": {
+   "de": {
+    "title": "Erweitern und Kürzen",
+    "theory": "Erweitern: Zähler und Nenner mit derselben Zahl multiplizieren. Kürzen: Zähler und Nenner durch dieselbe Zahl dividieren. Der Wert des Bruchs bleibt gleich: 2/3 = 4/6 = 8/12. Vollständig gekürzt ist ein Bruch, wenn Zähler und Nenner nur den gemeinsamen Teiler 1 haben (Kürzen mit dem ggT).",
+    "sample": "18/24 vollständig kürzen: ggT(18, 24) = 6, also 18/24 = 3/4 (eigenes Beispiel).",
+    "worked": "Zähler und Nenner werden durch 6 geteilt: 18 : 6 = 3, 24 : 6 = 4. Der Anteil ist derselbe, nur mit größeren Stücken beschrieben.",
+    "exercises": [
+     "Erweitere 3/5 auf den Nenner 20.",
+     "Kürze 36/48 vollständig.",
+     "Welche Brüche sind gleich: 2/6, 3/9, 4/10?",
+     "Erweitere 7/8 mit 125.",
+     "Kürze 45/60 schrittweise."
+    ],
+    "test": [
+     "Wie lautet 5/7 erweitert mit 3?",
+     "Wie lautet 12/16 vollständig gekürzt?",
+     "Mit welcher Zahl wurde 2/5 zu 8/20 erweitert?",
+     "Wie lautet 25/100 vollständig gekürzt?",
+     "Ist 9/14 vollständig gekürzt?"
+    ],
+    "steps": [
+     "Suche einen gemeinsamen Teiler von Zähler und Nenner.",
+     "Teile beide durch diesen Teiler (Kürzen) oder multipliziere beide (Erweitern).",
+     "Nutze den ggT, um in einem Schritt vollständig zu kürzen.",
+     "Achtung: prüfe am Bild, dass der Anteil gleich bleibt."
+    ],
+    "answers": [
+     "Antwort: 15/21.",
+     "Antwort: 3/4.",
+     "Antwort: 4.",
+     "Antwort: 1/4.",
+     "Antwort: Ja."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l06": {
+   "de": {
+    "title": "Gemischte Zahlen und unechte Brüche",
+    "theory": "Ein unechter Bruch hat einen Zähler, der größer als der Nenner ist (z. B. 7/4). Er ist größer als 1 und lässt sich als gemischte Zahl schreiben: 7/4 = 1 3/4 (eins und drei Viertel). Umgekehrt: 2 2/5 = 12/5.",
+    "sample": "11/3 als gemischte Zahl: 11 : 3 = 3 Rest 2, also 11/3 = 3 2/3 (eigenes Beispiel).",
+    "worked": "Die Anzahl der Ganzen ist das Divisionsergebnis 3, der Rest 2 bildet den neuen Zähler über dem Nenner 3.",
+    "exercises": [
+     "Schreibe 17/5 als gemischte Zahl.",
+     "Schreibe 4 3/8 als unechten Bruch.",
+     "Ordne: 9/4, 2 1/3, 2,2.",
+     "Wie viele Viertel sind 3 Ganze?",
+     "Markiere 1 1/2 und 7/3 auf dem Zahlenstrahl."
+    ],
+    "test": [
+     "Wie schreibt man 9/2 als gemischte Zahl?",
+     "Wie schreibt man 1 5/6 als unechten Bruch?",
+     "Wie viele Drittel sind 4 Ganze?",
+     "Ist 8/8 ein unechter Bruch oder gleich 1?",
+     "Wie schreibt man 23/7 als gemischte Zahl?"
+    ],
+    "steps": [
+     "Teile den Zähler durch den Nenner.",
+     "Das Ergebnis ist die Zahl der Ganzen.",
+     "Der Rest wird der Zähler, der Nenner bleibt.",
+     "Achtung: rückwärts: Ganze · Nenner + Zähler."
+    ],
+    "answers": [
+     "Antwort: 4 1/2.",
+     "Antwort: 11/6.",
+     "Antwort: 12.",
+     "gleich 1",
+     "Antwort: 3 2/7."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l07": {
+   "de": {
+    "title": "Brüche addieren und subtrahieren",
+    "theory": "Gleichnamige Brüche werden addiert bzw. subtrahiert, indem man die Zähler addiert bzw. subtrahiert und den Nenner beibehält: 2/7 + 3/7 = 5/7. Ungleichnamige Brüche bringt man zuerst auf den Hauptnenner. Am Ende wird gekürzt.",
+    "sample": "3/4 + 5/6 = 9/12 + 10/12 = 19/12 = 1 7/12 (eigenes Beispiel).",
+    "worked": "Der Hauptnenner von 4 und 6 ist 12. Nach dem Erweitern werden die Zähler addiert. Das Ergebnis ist ein unechter Bruch, den wir als gemischte Zahl schreiben.",
+    "exercises": [
+     "Berechne 2/9 + 5/9.",
+     "Berechne 5/6 − 1/4.",
+     "Berechne 2 1/3 + 1 3/4.",
+     "Berechne 1 − 3/8.",
+     "Ein Glas ist zu 2/5 voll, man gießt 1/3 dazu. Wie voll ist es?"
+    ],
+    "test": [
+     "Was ist 3/8 + 1/8?",
+     "Was ist 1/2 + 1/3?",
+     "Was ist 7/10 − 2/5?",
+     "Was ist 3/4 − 2/3?",
+     "Was ist 1 1/2 + 2/3?"
+    ],
+    "steps": [
+     "Prüfe, ob die Nenner gleich sind.",
+     "Sonst erweitere auf den Hauptnenner.",
+     "Addiere oder subtrahiere nur die Zähler.",
+     "Achtung: kürze das Ergebnis und schreibe unechte Brüche als gemischte Zahl."
+    ],
+    "answers": [
+     "Antwort: 1/2.",
+     "Antwort: 5/6.",
+     "Antwort: 3/10.",
+     "Antwort: 1/12.",
+     "Antwort: 2 1/6."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l08": {
+   "de": {
+    "title": "Brüche multiplizieren",
+    "theory": "Brüche werden multipliziert, indem man Zähler mal Zähler und Nenner mal Nenner rechnet: 2/3 · 4/5 = 8/15. Vor dem Ausmultiplizieren darf man über Kreuz kürzen. „Von“ bedeutet „mal“: 3/4 von 2/5 = 3/4 · 2/5.",
+    "sample": "3/4 · 8/9 = (3 · 8)/(4 · 9) = 24/36 = 2/3 (eigenes Beispiel).",
+    "worked": "Schneller mit Kürzen vorher: 3 und 9 durch 3, 8 und 4 durch 4. Es bleibt (1 · 2)/(1 · 3) = 2/3.",
+    "exercises": [
+     "Berechne 2/5 · 3/7.",
+     "Berechne 5/6 · 9/10.",
+     "Berechne 4 · 3/8.",
+     "Berechne 2 1/2 · 4/5.",
+     "Wie viel sind 2/3 von 3/4 Liter?"
+    ],
+    "test": [
+     "Was ist 1/2 · 1/3?",
+     "Was ist 3/5 · 10?",
+     "Was ist 4/9 · 3/8?",
+     "Was ist 3/4 von 1/2?",
+     "Was ist 1 1/3 · 3/4?"
+    ],
+    "steps": [
+     "Schreibe gemischte Zahlen als unechte Brüche.",
+     "Kürze über Kreuz, wenn möglich.",
+     "Multipliziere Zähler mit Zähler und Nenner mit Nenner.",
+     "Achtung: kürze das Ergebnis vollständig."
+    ],
+    "answers": [
+     "Antwort: 1/6.",
+     "Antwort: 6.",
+     "Antwort: 1/6.",
+     "Antwort: 3/8.",
+     "Antwort: 1."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l09": {
+   "de": {
+    "title": "Brüche dividieren",
+    "theory": "Durch einen Bruch wird dividiert, indem man mit seinem Kehrwert multipliziert. Der Kehrwert von 3/4 ist 4/3. Also: 2/5 : 3/4 = 2/5 · 4/3 = 8/15. Dividiert man durch einen Bruch kleiner als 1, wird das Ergebnis größer.",
+    "sample": "Wie viele 1/4-l-Gläser kann man aus 3 l Saft füllen? 3 : 1/4 = 3 · 4 = 12 (eigenes Beispiel).",
+    "worked": "Der Kehrwert von 1/4 ist 4. In jeden Liter passen 4 Gläser, in 3 Liter also 12 Gläser.",
+    "exercises": [
+     "Berechne 3/4 : 2/3.",
+     "Berechne 5 : 1/3.",
+     "Berechne 7/8 : 7.",
+     "Berechne 2 1/4 : 3/4.",
+     "Wie viele 3/8-Stücke passen in 3 Ganze?"
+    ],
+    "test": [
+     "Was ist der Kehrwert von 5/7?",
+     "Was ist 1/2 : 1/4?",
+     "Was ist 4/5 : 2?",
+     "Was ist 6 : 3/4?",
+     "Was ist 2/3 : 4/9?"
+    ],
+    "steps": [
+     "Bilde den Kehrwert des Divisors (Zähler und Nenner tauschen).",
+     "Ersetze das Geteiltzeichen durch ein Malzeichen.",
+     "Multipliziere wie gewohnt und kürze.",
+     "Achtung: prüfe mit einer Überschlagsüberlegung."
+    ],
+    "answers": [
+     "Antwort: 7/5.",
+     "Antwort: 2.",
+     "Antwort: 2/5.",
+     "Antwort: 8.",
+     "Antwort: 3/2."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l10": {
+   "de": {
+    "title": "Rechengesetze und Rechenreihenfolge mit Brüchen",
+    "theory": "Auch für Brüche gelten Kommutativgesetz, Assoziativgesetz und Distributivgesetz. Die Reihenfolge bleibt: Klammern zuerst, dann Punkt- vor Strichrechnung, sonst von links nach rechts. Geschicktes Zusammenfassen spart Rechenarbeit.",
+    "sample": "3/4 · 5/7 + 3/4 · 2/7 = 3/4 · (5/7 + 2/7) = 3/4 · 1 = 3/4 (eigenes Beispiel).",
+    "worked": "Mit dem Distributivgesetz wird der gemeinsame Faktor 3/4 ausgeklammert. In der Klammer ergibt sich 7/7 = 1, sodass kaum noch etwas zu rechnen ist.",
+    "exercises": [
+     "Berechne geschickt: 2/5 + 7/9 + 3/5.",
+     "Berechne: 1/2 + 1/2 · 1/3.",
+     "Berechne: (1/2 + 1/3) · 6.",
+     "Berechne geschickt: 5/8 · 4/9 · 8/5.",
+     "Berechne: 2 − 3/4 : 1/2."
+    ],
+    "test": [
+     "Was ist 1/4 + 1/4 · 2?",
+     "Was ist (1/4 + 1/4) · 2?",
+     "Was ist 2/3 · 7/11 · 3/2?",
+     "Was ist 5/6 · 3/5 + 5/6 · 2/5?",
+     "Was ist 1 − 1/2 · 1/2?"
+    ],
+    "steps": [
+     "Rechne zuerst die Klammern aus.",
+     "Dann Punktrechnung vor Strichrechnung.",
+     "Suche Paare, die sich leicht zusammenfassen lassen.",
+     "Achtung: nutze das Distributivgesetz zum Ausklammern."
+    ],
+    "answers": [
+     "Antwort: 3/4.",
+     "Antwort: 1.",
+     "Antwort: 7/11.",
+     "Antwort: 5/6.",
+     "Antwort: 3/4."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l11": {
+   "de": {
+    "title": "Ganze Zahlen im Alltag",
+    "theory": "Die ganzen Zahlen enthalten die natürlichen Zahlen, null und die negativen ganzen Zahlen. Auf der Zahlengeraden liegen negative Zahlen links von null. Die Gegenzahl besitzt denselben Abstand zu null auf der anderen Seite.",
+    "sample": "Ein Thermometer steigt von −4 °C um 7 °C auf +3 °C. (eigenes Beispiel).",
+    "worked": "Vier Schritte führen von −4 bis null. Die übrigen drei Schritte führen zu +3. Die Änderung ist positiv, obwohl die Anfangstemperatur negativ war. Temperatur und Temperaturänderung sind verschiedene Angaben.",
+    "exercises": [
+     "Zeichne die Zahlen von −6 bis +6 auf eine Gerade.",
+     "Beschreibe eine Temperaturänderung von −2 auf +5 Grad.",
+     "Ordne −7, 0, −1 und 4.",
+     "Erfinde eine Kontogeschichte mit einer negativen Zahl.",
+     "Vergleiche Betrag und Gegenzahl von −9."
+    ],
+    "test": [
+     "Welche ganze Zahl ist kleiner: −8 oder −3?",
+     "Welche Gegenzahl hat −6?",
+     "Wie viel ist −5 + 9?",
+     "Wie viel ist 2 − 7?",
+     "Welchen Abstand hat −12 von null?"
+    ],
+    "steps": [
+     "Markiere die Ausgangszahl auf der Zahlengeraden.",
+     "Gehe bei einer positiven Änderung nach rechts, bei einer negativen nach links.",
+     "Achtung: Unter negativen Zahlen hat die kleinere Zahl den größeren Abstand von null."
+    ],
+    "answers": [
+     "Die Zahl −8 ist kleiner.",
+     "Die Gegenzahl ist +6.",
+     "Das Ergebnis ist +4.",
+     "Das Ergebnis ist −5.",
+     "Der Abstand beträgt 12."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l12": {
+   "de": {
+    "title": "Proportionale Zuordnungen",
+    "theory": "Eine Zuordnung ist proportional, wenn zum Doppelten (Dreifachen, ...) der einen Größe das Doppelte (Dreifache, ...) der anderen gehört. Alle Wertepaare sind quotientengleich: y : x = k (Proportionalitätsfaktor). Der Graph ist eine Halbgerade durch den Ursprung.",
+    "sample": "3 kg Äpfel kosten 5,40 €. Der Preis pro kg ist 5,40 : 3 = 1,80 € (eigenes Beispiel).",
+    "worked": "Bei proportionalen Zuordnungen ist der Quotient Preis : Menge immer gleich. Für 5 kg zahlt man also 5 · 1,80 € = 9,00 €.",
+    "exercises": [
+     "Prüfe, ob die Tabelle proportional ist: 2 → 7, 4 → 14, 6 → 21.",
+     "4 Hefte kosten 3,20 €. Was kosten 10 Hefte?",
+     "Zeichne den Graphen zu y = 2,5 · x.",
+     "Nenne zwei Beispiele für proportionale Zuordnungen im Alltag.",
+     "Bestimme den Proportionalitätsfaktor: 5 l → 8,95 €."
+    ],
+    "test": [
+     "Wie viel kosten 6 Brötchen, wenn 2 Brötchen 0,80 € kosten?",
+     "Wodurch verläuft der Graph einer proportionalen Zuordnung immer?",
+     "Wie groß ist k bei 4 → 10?",
+     "Wie viel kostet 1 kg, wenn 5 kg 12 € kosten?",
+     "Ist Alter → Körpergröße eine proportionale Zuordnung?"
+    ],
+    "steps": [
+     "Prüfe, ob Verdoppeln auch das Doppelte ergibt.",
+     "Berechne für alle Wertepaare den Quotienten y : x.",
+     "Sind alle Quotienten gleich, ist die Zuordnung proportional.",
+     "Achtung: berechne neue Werte mit y = k · x."
+    ],
+    "answers": [
+     "Antwort: 2,40 €.",
+     "durch den Ursprung",
+     "Antwort: 2,5.",
+     "Antwort: 2,40 €.",
+     "Antwort: Nein."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l13": {
+   "de": {
+    "title": "Antiproportionale Zuordnungen",
+    "theory": "Eine Zuordnung ist antiproportional, wenn zum Doppelten der einen Größe die Hälfte der anderen gehört. Alle Wertepaare sind produktgleich: x · y = konstant. Der Graph ist eine Kurve (Hyperbelast), die sich den Achsen nähert.",
+    "sample": "4 Pumpen leeren ein Becken in 6 Stunden. Wie lange brauchen 3 Pumpen? (eigenes Beispiel).",
+    "worked": "Produkt: 4 · 6 = 24 Pumpenstunden. Mit 3 Pumpen: 24 : 3 = 8 Stunden. Weniger Pumpen brauchen länger.",
+    "exercises": [
+     "Prüfe auf Produktgleichheit: 2 → 30, 3 → 20, 5 → 12.",
+     "6 Maler brauchen 10 Tage. Wie lange brauchen 4 Maler?",
+     "Ein Vorrat reicht 20 Kühen 12 Tage. Wie lange reicht er 30 Kühen?",
+     "Lege eine Wertetabelle für x · y = 36 an und zeichne den Graphen.",
+     "Ist die Zuordnung Geschwindigkeit → Fahrzeit (feste Strecke) antiproportional?"
+    ],
+    "test": [
+     "Wie lange brauchen 2 Arbeiter, wenn 1 Arbeiter 8 h braucht?",
+     "Welches Produkt haben die Wertepaare 3 → 12 und 6 → 6?",
+     "Was gehört bei x · y = 48 zu x = 8?",
+     "Wie viele Tage reicht Futter für 10 Tiere, wenn es für 5 Tiere 12 Tage reicht?",
+     "Geht der Graph einer antiproportionalen Zuordnung durch den Ursprung?"
+    ],
+    "steps": [
+     "Prüfe, ob zum Doppelten die Hälfte gehört.",
+     "Berechne für alle Wertepaare das Produkt x · y.",
+     "Sind alle Produkte gleich, ist die Zuordnung antiproportional.",
+     "Achtung: neue Werte: Produkt durch den gegebenen Wert teilen."
+    ],
+    "answers": [
+     "Antwort: 4 h.",
+     "Antwort: 36.",
+     "Antwort: 6.",
+     "Antwort: 6 Tage.",
+     "Antwort: Nein."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l14": {
+   "de": {
+    "title": "Dreisatz",
+    "theory": "Mit dem Dreisatz löst man Aufgaben zu proportionalen und antiproportionalen Zuordnungen in drei Schritten: 1. gegebenes Wertepaar aufschreiben, 2. auf die Einheit (1) schließen, 3. auf den gesuchten Wert schließen. Bei antiproportionalen Zuordnungen wird beim Schließen auf die Einheit multipliziert statt dividiert.",
+    "sample": "7 m Stoff kosten 59,50 €. Was kosten 4 m? (eigenes Beispiel).",
+    "worked": "7 m → 59,50 €; 1 m → 59,50 : 7 = 8,50 €; 4 m → 4 · 8,50 = 34,00 €. Die Zuordnung ist proportional.",
+    "exercises": [
+     "5 kg Kartoffeln kosten 4,45 €. Was kosten 8 kg?",
+     "Ein Auto fährt mit 6 l Benzin 80 km. Wie weit kommt es mit 45 l?",
+     "12 Kinder teilen sich einen Gewinn, jedes bekommt 15 €. Wie viel bekommt jedes bei 9 Kindern?",
+     "Ein Zug braucht bei 120 km/h 3 h. Wie lange bei 90 km/h?",
+     "Erfinde eine eigene Dreisatzaufgabe und löse sie."
+    ],
+    "test": [
+     "3 Kugeln Eis kosten 4,50 €. Was kosten 5 Kugeln?",
+     "Wie lange brauchen 5 Bagger, wenn 2 Bagger 10 Tage brauchen?",
+     "Was kostet 1 Liter, wenn 4 l 6 € kosten?",
+     "8 Stifte kosten 6 €. Was kosten 2 Stifte?",
+     "Wie viele Tage reicht ein Vorrat für 6 Personen, wenn er für 3 Personen 10 Tage reicht?"
+    ],
+    "steps": [
+     "Entscheide zuerst: proportional oder antiproportional?",
+     "Schreibe das gegebene Wertepaar auf.",
+     "Schließe auf die Einheit (teilen oder multiplizieren).",
+     "Achtung: schließe auf den gesuchten Wert und schreibe einen Antwortsatz."
+    ],
+    "answers": [
+     "Antwort: 7,50 €.",
+     "Antwort: 4 Tage.",
+     "Antwort: 1,50 €.",
+     "Antwort: 1,50 €.",
+     "Antwort: 5 Tage."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l15": {
+   "de": {
+    "title": "Prozent als Anteil",
+    "theory": "Prozent bedeutet „von Hundert“: 1 % = 1/100 = 0,01. Prozentangaben machen Anteile vergleichbar: 50 % = 1/2, 25 % = 1/4, 10 % = 1/10, 20 % = 1/5, 75 % = 3/4.",
+    "sample": "In der 6a haben 12 von 25 Kindern ein Haustier, in der 6b 13 von 20 (eigenes Beispiel).",
+    "worked": "12/25 = 48/100 = 48 %; 13/20 = 65/100 = 65 %. In der 6b ist der Anteil größer, obwohl es fast gleich viele Kinder sind.",
+    "exercises": [
+     "Schreibe als Prozent: 3/4, 2/5, 7/20.",
+     "Schreibe als gekürzten Bruch: 30 %, 15 %, 80 %.",
+     "Berechne 25 % von 60 €.",
+     "Berechne 10 % von 340 km.",
+     "Wer hat den größeren Anteil: 9 von 15 oder 14 von 25?"
+    ],
+    "test": [
+     "Wie viel Prozent sind 1/4?",
+     "Wie viel Prozent sind 3/5?",
+     "Was sind 20 % von 45?",
+     "Wie lautet 40 % als gekürzter Bruch?",
+     "Wie viel Prozent sind 0,07?"
+    ],
+    "steps": [
+     "Schreibe den Anteil als Bruch.",
+     "Erweitere oder kürze auf den Nenner 100.",
+     "Der Zähler ist dann die Prozentzahl.",
+     "Achtung: für Prozent von einer Größe: Bruch mal Größe."
+    ],
+    "answers": [
+     "Antwort: 25 %.",
+     "Antwort: 60 %.",
+     "Antwort: 9.",
+     "Antwort: 2/5.",
+     "Antwort: 7 %."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l16": {
+   "de": {
+    "title": "Grundwert, Prozentwert, Prozentsatz",
+    "theory": "In der Prozentrechnung gibt es drei Größen: Grundwert G (das Ganze, 100 %), Prozentwert W (der Anteil) und Prozentsatz p %. Es gilt W = G · p/100. Daraus folgt G = W : p/100 und p % = W : G.",
+    "sample": "Ein Fahrrad kostet 480 €. Es gibt 15 % Rabatt. Wie viel Euro spart man? (eigenes Beispiel).",
+    "worked": "Gesucht ist der Prozentwert: W = 480 € · 15/100 = 72 €. Man spart 72 € und zahlt 408 €.",
+    "exercises": [
+     "Berechne 35 % von 260 kg.",
+     "12 von 80 Schülern fahren mit dem Bus. Wie viel Prozent sind das?",
+     "18 % entsprechen 54 €. Wie groß ist der Grundwert?",
+     "Ein Handy kostet nach 20 % Rabatt 240 €. Was kostete es vorher?",
+     "Berechne 2,5 % von 1 200 €."
+    ],
+    "test": [
+     "Was sind 10 % von 450?",
+     "Wie viel Prozent sind 9 von 36?",
+     "Wie groß ist G, wenn 25 % genau 40 sind?",
+     "Was sind 150 % von 60?",
+     "Wie viel Prozent sind 3 von 4?"
+    ],
+    "steps": [
+     "Kläre, welche Größe gesucht ist: G, W oder p %.",
+     "Schreibe die bekannten Größen auf.",
+     "Nutze die Formel W = G · p/100 oder einen Dreisatz.",
+     "Achtung: prüfe, ob das Ergebnis sinnvoll ist."
+    ],
+    "answers": [
+     "Antwort: 45.",
+     "Antwort: 25 %.",
+     "Antwort: 160.",
+     "Antwort: 90.",
+     "Antwort: 75 %."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l17": {
+   "de": {
+    "title": "Terme aufstellen und berechnen",
+    "theory": "Ein Term ist ein Rechenausdruck aus Zahlen, Variablen und Rechenzeichen, z. B. 3x + 5. Setzt man für die Variable eine Zahl ein, erhält man den Wert des Terms. Mit Termen kann man Sachverhalte allgemein beschreiben, z. B. den Umfang eines Rechtecks: u = 2a + 2b.",
+    "sample": "Ein Taxi kostet 3,50 € Grundgebühr und 2,20 € pro km: Preis = 3,50 + 2,20 · x (eigenes Beispiel).",
+    "worked": "Für x = 10 km ergibt sich 3,50 + 2,20 · 10 = 25,50 €. Die Variable x steht für die gefahrenen Kilometer.",
+    "exercises": [
+     "Stelle einen Term für den Umfang eines Quadrats mit Seite s auf.",
+     "Berechne 4x − 7 für x = 3, x = 0 und x = −2.",
+     "Ein Kino kostet 9 € pro Person plus 4 € für Popcorn. Term für n Personen?",
+     "Lege eine Tabelle für den Term x² − 1 mit x von −2 bis 3 an.",
+     "Beschreibe den Term 2 · (n + 1) in Worten."
+    ],
+    "test": [
+     "Welchen Wert hat 5x + 2 für x = 4?",
+     "Welchen Wert hat x² für x = −3?",
+     "Welcher Term beschreibt „das Dreifache einer Zahl vermindert um 1“?",
+     "Welchen Wert hat 10 − 2a für a = 7?",
+     "Welcher Term beschreibt den Umfang eines Rechtecks?"
+    ],
+    "steps": [
+     "Lies den Text und wähle eine Variable.",
+     "Übersetze Wörter in Rechenzeichen (Doppelte = 2 ·).",
+     "Setze für die Variable Zahlen ein.",
+     "Achtung: rechne nach den Regeln der Rechenreihenfolge."
+    ],
+    "answers": [
+     "Antwort: 22.",
+     "Antwort: 9.",
+     "Antwort: 3x − 1.",
+     "Antwort: −4.",
+     "Antwort: 2a + 2b."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l18": {
+   "de": {
+    "title": "Lineare Gleichungen lösen",
+    "theory": "Eine Gleichung löst man durch Äquivalenzumformungen: Auf beiden Seiten dasselbe addieren, subtrahieren, mit derselben Zahl (≠ 0) multiplizieren oder durch sie dividieren. Ziel ist, die Variable allein auf eine Seite zu bringen. Am Ende macht man die Probe.",
+    "sample": "Löse die Gleichung 5x − 7 = 2x + 8 (eigenes Beispiel).",
+    "worked": "| −2x: 3x − 7 = 8. | +7: 3x = 15. | :3: x = 5. Probe: 5 · 5 − 7 = 18 und 2 · 5 + 8 = 18. Beide Seiten sind gleich.",
+    "exercises": [
+     "Löse: 4x + 9 = 25.",
+     "Löse: 7 − 2x = 13.",
+     "Löse: 3 · (x − 4) = 2x + 1.",
+     "Löse: x/3 + 2 = 6.",
+     "Löse: 6x − 5 = 4x − 11."
+    ],
+    "test": [
+     "Welche Lösung hat x + 7 = 12?",
+     "Welche Lösung hat 3x = −18?",
+     "Welche Lösung hat 2x − 4 = 10?",
+     "Welche Lösung hat x/5 = 4?",
+     "Welche Lösung hat 9 − x = 2?"
+    ],
+    "steps": [
+     "Löse zuerst Klammern auf und fasse zusammen.",
+     "Bringe alle x-Terme auf eine Seite.",
+     "Bringe alle Zahlen auf die andere Seite.",
+     "Achtung: teile durch die Zahl vor x und mache die Probe."
+    ],
+    "answers": [
+     "Antwort: x = 5.",
+     "Antwort: x = −6.",
+     "Antwort: x = 7.",
+     "Antwort: x = 20.",
+     "Antwort: x = 7."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l19": {
+   "de": {
+    "title": "Formeln umstellen",
+    "theory": "Formeln sind Gleichungen mit mehreren Variablen, z. B. A = a · b oder u = 2a + 2b. Man stellt sie mit denselben Äquivalenzumformungen wie Gleichungen nach der gesuchten Variablen um. Dabei behandelt man die anderen Variablen wie Zahlen.",
+    "sample": "Stelle u = 2a + 2b nach b um (eigenes Beispiel).",
+    "worked": "| −2a: u − 2a = 2b. | :2: b = (u − 2a) : 2 = u/2 − a. Probe mit u = 20, a = 6: b = 10 − 6 = 4, und 2 · 6 + 2 · 4 = 20.",
+    "exercises": [
+     "Stelle A = g · h : 2 nach h um.",
+     "Stelle V = a · b · c nach c um.",
+     "Stelle s = v · t nach t um.",
+     "Stelle F = 1,8 · C + 32 nach C um (Temperaturumrechnung).",
+     "Stelle A = (a + c) : 2 · h nach a um."
+    ],
+    "test": [
+     "Wie lautet A = a · b nach b umgestellt?",
+     "Wie lautet u = 4a nach a umgestellt?",
+     "Wie lautet v = s : t nach s umgestellt?",
+     "Wie lautet y = mx + b nach b umgestellt?",
+     "Wie lautet P = U · I nach I umgestellt?"
+    ],
+    "steps": [
+     "Markiere die Variable, nach der umgestellt werden soll.",
+     "Bringe alle anderen Summanden auf die andere Seite.",
+     "Teile durch die Faktoren vor der gesuchten Variablen.",
+     "Achtung: prüfe die neue Formel mit Beispielzahlen."
+    ],
+    "answers": [
+     "b = A : a",
+     "a = u : 4",
+     "s = v · t",
+     "b = y − mx",
+     "I = P : U"
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l20": {
+   "de": {
+    "title": "Relative Häufigkeit und Median",
+    "theory": "Die relative Häufigkeit ist der Anteil eines Ergebnisses an allen: absolute Häufigkeit : Gesamtzahl. Sie wird als Bruch, Dezimalbruch oder in Prozent angegeben. Der Median (Zentralwert) ist der mittlere Wert der geordneten Liste; bei gerader Anzahl der Mittelwert der beiden mittleren Werte.",
+    "sample": "Von 40 Würfen landet eine Münze 18-mal auf Kopf. Relative Häufigkeit: 18/40 = 0,45 = 45 % (eigenes Beispiel).",
+    "worked": "Wir teilen die absolute Häufigkeit 18 durch die Gesamtzahl 40. Je öfter man wirft, desto näher liegt der Wert meist bei 50 %.",
+    "exercises": [
+     "Würfle 50-mal und berechne die relative Häufigkeit der Sechs.",
+     "Bestimme den Median: 4, 9, 2, 7, 5.",
+     "Bestimme den Median: 12, 3, 8, 10.",
+     "In 25 Spielen gewinnt Team A 15-mal. Gib die relative Häufigkeit in Prozent an.",
+     "Wann ist der Median aussagekräftiger als der Mittelwert?"
+    ],
+    "test": [
+     "Was ist der Median von 3, 8, 5?",
+     "Was ist der Median von 2, 4, 6, 10?",
+     "Wie groß ist die relative Häufigkeit, wenn 6 von 30 Schülern Brillen tragen?",
+     "Wie viel Prozent sind 9 von 20?",
+     "Was ist der Median von 1, 1, 2, 9, 100?"
+    ],
+    "steps": [
+     "Für die relative Häufigkeit: absolute Häufigkeit durch Gesamtzahl teilen.",
+     "Gib das Ergebnis als Bruch, Dezimalzahl oder Prozent an.",
+     "Für den Median: Ordne die Werte der Größe nach.",
+     "Achtung: bestimme den mittleren Wert bzw. den Mittelwert der beiden mittleren."
+    ],
+    "answers": [
+     "Antwort: 5.",
+     "Antwort: 5.",
+     "1/5 = 20 %",
+     "Antwort: 45 %.",
+     "Antwort: 2."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l21": {
+   "de": {
+    "title": "Daten erfassen: Strichlisten, Häufigkeiten, Diagramme",
+    "theory": "Bei einer Erhebung sammeln wir Daten, z. B. durch eine Umfrage. Mit einer Strichliste zählen wir aus, die Anzahl heißt absolute Häufigkeit. Säulen- und Balkendiagramme machen Unterschiede sichtbar; die Achsen brauchen eine Einteilung und eine Beschriftung.",
+    "sample": "Umfrage in der 5c (28 Kinder) zum Lieblingsfach: Mathe 9, Sport 11, Deutsch 4, Kunst 4 (eigenes Beispiel).",
+    "worked": "Die Summe der Häufigkeiten muss die Zahl der Befragten ergeben: 9 + 11 + 4 + 4 = 28. Im Säulendiagramm ist die Säule für Sport am höchsten.",
+    "exercises": [
+     "Erstelle eine Strichliste zu den Geburtsmonaten deiner Klasse.",
+     "Zeichne ein Säulendiagramm zu den Lieblingsfächern im Beispiel.",
+     "Wie viele Kinder mehr mögen Sport als Mathe?",
+     "Welche Einteilung der Achse wählst du für die Werte 150, 320, 480?",
+     "Warum kann ein Diagramm mit abgeschnittener Achse täuschen?"
+    ],
+    "test": [
+     "Wie heißt die Anzahl, wie oft ein Ergebnis vorkommt?",
+     "Wie viele Kinder wurden im Beispiel befragt?",
+     "Welches Fach ist im Beispiel am beliebtesten?",
+     "Wie viele Kinder nennen Deutsch oder Kunst?",
+     "Was muss die Summe aller Häufigkeiten ergeben?"
+    ],
+    "steps": [
+     "Lege fest, welche Frage du stellst und welche Antworten möglich sind.",
+     "Zähle die Antworten mit einer Strichliste aus.",
+     "Wähle eine passende Einteilung für die Hochachse.",
+     "Achtung: prüfe, ob die Summe der Häufigkeiten stimmt."
+    ],
+    "answers": [
+     "absolute Häufigkeit",
+     "Antwort: 28.",
+     "Antwort: Sport.",
+     "Antwort: 8.",
+     "die Anzahl der Befragten"
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l22": {
+   "de": {
+    "title": "Koordinatensystem mit negativen Zahlen",
+    "theory": "Mit negativen Zahlen wird das Koordinatensystem in alle Richtungen erweitert. Die Achsen teilen die Ebene in vier Quadranten. Ein Punkt P(x | y) hat zuerst die x-Koordinate (rechts/links), dann die y-Koordinate (oben/unten). Der Ursprung ist O(0 | 0).",
+    "sample": "Der Punkt A(−3 | 2) liegt 3 Einheiten links vom Ursprung und 2 Einheiten nach oben (eigenes Beispiel).",
+    "worked": "Negative x-Werte liegen links, negative y-Werte unten. A liegt also im zweiten Quadranten (oben links).",
+    "exercises": [
+     "Zeichne A(2 | 3), B(−4 | 1), C(−2 | −3), D(3 | −2).",
+     "Verbinde die Punkte zu einem Viereck. Welche Form entsteht?",
+     "Spiegle P(4 | 1) an der y-Achse.",
+     "In welchem Quadranten liegen alle Punkte mit x < 0 und y < 0?",
+     "Gib drei Punkte auf der x-Achse an."
+    ],
+    "test": [
+     "In welchem Quadranten liegt Q(5 | −2)?",
+     "Welche Koordinaten hat der Ursprung?",
+     "Welche y-Koordinate haben alle Punkte auf der x-Achse?",
+     "Welche Koordinaten hat P(3 | 4) nach Spiegelung an der x-Achse?",
+     "In welchem Quadranten liegt R(−1 | −6)?"
+    ],
+    "steps": [
+     "Starte im Ursprung O(0 | 0).",
+     "Gehe um den x-Wert nach rechts (positiv) oder links (negativ).",
+     "Gehe um den y-Wert nach oben (positiv) oder unten (negativ).",
+     "Achtung: markiere den Punkt und beschrifte ihn."
+    ],
+    "answers": [
+     "im vierten Quadranten",
+     "O(0 | 0)",
+     "Antwort: 0.",
+     "(3 | −4)",
+     "im dritten Quadranten"
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l23": {
+   "de": {
+    "title": "Punktsymmetrie und Drehsymmetrie",
+    "theory": "Eine Figur ist punktsymmetrisch, wenn sie bei einer Drehung um 180° um ein Zentrum Z auf sich selbst fällt. Zueinander gehörende Punkte liegen gleich weit von Z entfernt auf einer Geraden durch Z. Eine Figur ist drehsymmetrisch, wenn sie schon bei einer kleineren Drehung (z. B. 90° oder 120°) auf sich fällt.",
+    "sample": "Ein Quadrat ist drehsymmetrisch mit 90°, 180° und 270°; ein Parallelogramm ist punktsymmetrisch (eigenes Beispiel).",
+    "worked": "Dreht man das Quadrat um seinen Mittelpunkt um 90°, liegt es wieder genau an derselben Stelle. Beim Parallelogramm klappt das erst nach 180°, deshalb ist es punktsymmetrisch, aber nicht mit 90° drehsymmetrisch.",
+    "exercises": [
+     "Welche Großbuchstaben sind punktsymmetrisch: N, S, Z, H, A?",
+     "Ergänze eine Figur punktsymmetrisch zu Z.",
+     "Spiegle das Dreieck A(1 | 1), B(3 | 1), C(2 | 3) am Punkt Z(0 | 0).",
+     "Bei welchem Drehwinkel fällt ein gleichseitiges Dreieck auf sich?",
+     "Entwirf ein drehsymmetrisches Muster."
+    ],
+    "test": [
+     "Um wie viel Grad dreht man bei Punktsymmetrie?",
+     "Ist ein Rechteck punktsymmetrisch?",
+     "Ist der Buchstabe A punktsymmetrisch?",
+     "Welcher kleinste Drehwinkel gilt beim regelmäßigen Sechseck?",
+     "Wohin fällt P(2 | 5) bei Punktspiegelung am Ursprung?"
+    ],
+    "steps": [
+     "Wähle das Symmetriezentrum Z.",
+     "Verbinde einen Punkt mit Z und verlängere über Z hinaus.",
+     "Trage dieselbe Länge auf der anderen Seite ab.",
+     "Achtung: wiederhole für alle Eckpunkte und verbinde sie."
+    ],
+    "answers": [
+     "Antwort: 180°.",
+     "Antwort: Ja.",
+     "Antwort: Nein.",
+     "Antwort: 60°.",
+     "(−2 | −5)"
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l24": {
+   "de": {
+    "title": "Winkelsumme im Dreieck und Viereck",
+    "theory": "In jedem Dreieck beträgt die Summe der Innenwinkel 180°: α + β + γ = 180°. Das lässt sich mit einer Parallelen zu einer Seite und Wechselwinkeln begründen. Ein Viereck lässt sich in zwei Dreiecke zerlegen, deshalb ist seine Winkelsumme 360°.",
+    "sample": "In einem Dreieck sind α = 48° und β = 71° (eigenes Beispiel).",
+    "worked": "Die beiden bekannten Winkel ergeben zusammen 48° + 71° = 119°. Es fehlen bis 180° noch γ = 180° − 119° = 61°. Probe: 48° + 71° + 61° = 180°.",
+    "exercises": [
+     "Berechne γ für α = 90° und β = 35°.",
+     "In einem gleichschenkligen Dreieck ist der Winkel an der Spitze 40°. Wie groß sind die Basiswinkel?",
+     "Wie groß ist jeder Winkel im gleichseitigen Dreieck?",
+     "Ein Viereck hat die Winkel 80°, 95° und 110°. Wie groß ist der vierte?",
+     "Begründe, warum ein Dreieck nicht zwei rechte Winkel haben kann."
+    ],
+    "test": [
+     "Wie groß ist γ bei α = 60° und β = 60°?",
+     "Wie groß ist die Winkelsumme im Viereck?",
+     "Wie groß ist ein Basiswinkel bei einem Spitzenwinkel von 100°?",
+     "Wie groß ist γ bei α = 30° und β = 90°?",
+     "Wie viele stumpfe Winkel kann ein Dreieck höchstens haben?"
+    ],
+    "steps": [
+     "Schreibe die bekannten Winkel auf.",
+     "Addiere die bekannten Winkel.",
+     "Ziehe die Summe von 180° (Dreieck) oder 360° (Viereck) ab.",
+     "Achtung: prüfe, ob alle Winkel zusammen die Winkelsumme ergeben."
+    ],
+    "answers": [
+     "Antwort: 60°.",
+     "Antwort: 360°.",
+     "Antwort: 40°.",
+     "Antwort: 60°.",
+     "Antwort: einen."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l25": {
+   "de": {
+    "title": "Dreiecksarten und Dreiecke konstruieren",
+    "theory": "Dreiecke werden nach Seiten (unregelmäßig, gleichschenklig, gleichseitig) und nach Winkeln (spitzwinklig, rechtwinklig, stumpfwinklig) eingeteilt. Konstruiert wird mit Zirkel und Geodreieck. Dreiecksungleichung: Zwei Seiten zusammen müssen länger als die dritte sein.",
+    "sample": "Konstruiere ein Dreieck mit a = 5 cm, b = 4 cm und c = 6 cm (eigenes Beispiel).",
+    "worked": "Zeichne c = 6 cm von A nach B. Kreis um B mit Radius 5 cm (a), Kreis um A mit Radius 4 cm (b). Der Schnittpunkt ist C. Prüfung: 4 + 5 > 6, also ist das Dreieck konstruierbar.",
+    "exercises": [
+     "Konstruiere ein Dreieck mit a = 6 cm, b = 6 cm, c = 4 cm. Welche Art ist es?",
+     "Lässt sich ein Dreieck mit 3 cm, 4 cm und 8 cm zeichnen?",
+     "Konstruiere ein Dreieck mit c = 7 cm, α = 50°, β = 60°.",
+     "Zeichne ein rechtwinkliges, gleichschenkliges Dreieck.",
+     "Ordne zu: 30°, 60°, 90° – welche Dreiecksart nach Winkeln?"
+    ],
+    "test": [
+     "Wie heißt ein Dreieck mit drei gleich langen Seiten?",
+     "Wie heißt ein Dreieck mit einem Winkel von 120°?",
+     "Ist ein Dreieck mit 2 cm, 3 cm und 5 cm konstruierbar?",
+     "Wie viele gleich lange Seiten hat ein gleichschenkliges Dreieck mindestens?",
+     "Wie heißt ein Dreieck mit einem 90°-Winkel?"
+    ],
+    "steps": [
+     "Fertige zuerst eine Planfigur an und markiere gegebene Stücke.",
+     "Zeichne die gegebene Seite als Grundseite.",
+     "Trage Winkel mit dem Geodreieck oder Längen mit dem Zirkel ab.",
+     "Achtung: bestimme den dritten Eckpunkt als Schnittpunkt."
+    ],
+    "answers": [
+     "gleichseitig",
+     "stumpfwinklig",
+     "Nein, 2 + 3 ist nicht größer als 5",
+     "Antwort: zwei.",
+     "rechtwinklig"
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l26": {
+   "de": {
+    "title": "Besondere Linien im Dreieck",
+    "theory": "Die Mittelsenkrechten der Seiten schneiden sich im Umkreismittelpunkt (gleicher Abstand zu allen Ecken). Die Winkelhalbierenden schneiden sich im Inkreismittelpunkt (gleicher Abstand zu allen Seiten). Die Höhen stehen senkrecht auf einer Seite und gehen durch die gegenüberliegende Ecke.",
+    "sample": "Drei Dörfer A, B, C wollen einen Brunnen, der von allen gleich weit entfernt ist (eigenes Beispiel).",
+    "worked": "Gesucht ist der Punkt mit gleichem Abstand zu A, B und C: der Umkreismittelpunkt. Man konstruiert zwei Mittelsenkrechten; ihr Schnittpunkt ist der Ort des Brunnens.",
+    "exercises": [
+     "Konstruiere die Mittelsenkrechte einer Strecke von 6 cm.",
+     "Konstruiere den Umkreis eines Dreiecks mit a = 5, b = 6, c = 7 cm.",
+     "Konstruiere den Inkreis desselben Dreiecks.",
+     "Zeichne alle drei Höhen in einem spitzwinkligen Dreieck.",
+     "Wo liegt der Umkreismittelpunkt bei einem rechtwinkligen Dreieck?"
+    ],
+    "test": [
+     "Welche Linien schneiden sich im Umkreismittelpunkt?",
+     "Welche Linien schneiden sich im Inkreismittelpunkt?",
+     "Welchen Winkel bildet eine Höhe mit ihrer Seite?",
+     "Welcher Punkt hat gleichen Abstand zu allen drei Seiten?",
+     "Wie viele Mittelsenkrechte braucht man mindestens, um den Umkreismittelpunkt zu finden?"
+    ],
+    "steps": [
+     "Entscheide, ob gleicher Abstand zu Ecken oder zu Seiten gesucht ist.",
+     "Für Ecken konstruiere Mittelsenkrechten.",
+     "Für Seiten konstruiere Winkelhalbierende.",
+     "Achtung: der Schnittpunkt ist der Mittelpunkt des Kreises."
+    ],
+    "answers": [
+     "die Mittelsenkrechten",
+     "die Winkelhalbierenden",
+     "Antwort: 90°.",
+     "der Inkreismittelpunkt",
+     "Antwort: zwei."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l27": {
+   "de": {
+    "title": "Vierecke und ihre Eigenschaften",
+    "theory": "Besondere Vierecke: Quadrat (4 gleich lange Seiten, 4 rechte Winkel), Rechteck (gegenüberliegende Seiten gleich lang, 4 rechte Winkel), Raute (4 gleich lange Seiten), Parallelogramm (gegenüberliegende Seiten parallel), Trapez (mindestens ein Paar paralleler Seiten), Drachenviereck (zwei Paare gleich langer Nachbarseiten).",
+    "sample": "Jedes Quadrat ist ein Rechteck und eine Raute, aber nicht jedes Rechteck ist ein Quadrat (eigenes Beispiel).",
+    "worked": "Das Quadrat hat alle Eigenschaften des Rechtecks (rechte Winkel) und der Raute (gleich lange Seiten). Ein Rechteck kann aber verschieden lange Seiten haben.",
+    "exercises": [
+     "Zeichne ein Parallelogramm mit Seiten 5 cm und 3 cm.",
+     "Zeichne eine Raute und ihre Diagonalen.",
+     "Ordne die Vierecke in ein Haus der Vierecke ein.",
+     "Welche Vierecke haben senkrecht aufeinanderstehende Diagonalen?",
+     "Ist jedes Parallelogramm ein Trapez? Begründe."
+    ],
+    "test": [
+     "Wie viele rechte Winkel hat ein Rechteck?",
+     "Welches Viereck hat 4 gleich lange Seiten, aber nicht unbedingt rechte Winkel?",
+     "Ist jedes Quadrat ein Rechteck?",
+     "Wie viele Paare paralleler Seiten hat ein Parallelogramm?",
+     "Wie heißt ein Viereck mit genau einem Paar paralleler Seiten?"
+    ],
+    "steps": [
+     "Miss alle Seiten des Vierecks.",
+     "Prüfe mit dem Geodreieck auf rechte Winkel.",
+     "Prüfe, welche Seiten parallel sind.",
+     "Achtung: vergleiche mit den Eigenschaften der besonderen Vierecke."
+    ],
+    "answers": [
+     "Antwort: 4.",
+     "die Raute",
+     "Antwort: Ja.",
+     "Antwort: 2.",
+     "Antwort: Trapez."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l28": {
+   "de": {
+    "title": "Dreieck und Viereck berechnen",
+    "theory": "Der Flächeninhalt eines Dreiecks beträgt die Hälfte aus Grundseite mal zugehöriger Höhe: A = g · h / 2. Beim Parallelogramm gilt A = g · h. Die Höhe steht immer senkrecht zur gewählten Grundseite.",
+    "sample": "Ein Dreieck mit g = 8 cm und h = 5 cm hat A = 20 cm². (eigenes Beispiel).",
+    "worked": "Ein zweites gleiches Dreieck ergänzt das erste zu einem Parallelogramm mit 8 · 5 = 40 cm². Das einzelne Dreieck hat die Hälfte davon. Eine schräge Seitenlänge ersetzt die Höhe nicht.",
+    "exercises": [
+     "Zeichne ein Dreieck mit eingezeichneter Höhe.",
+     "Berechne die Fläche eines Parallelogramms mit 9 cm Grundseite und 4 cm Höhe.",
+     "Zerlege ein Viereck in zwei Dreiecke.",
+     "Untersuche bei gleicher Grundseite verschiedene Höhen.",
+     "Begründe die Halbierung in der Dreiecksformel mit einem Bild."
+    ],
+    "test": [
+     "Wie groß ist ein Dreieck mit g = 6 cm und h = 4 cm?",
+     "Wie groß ist ein Parallelogramm mit g = 7 cm und h = 3 cm?",
+     "Wie steht eine Höhe auf der Grundseite?",
+     "Welche Winkelsumme hat ein Dreieck?",
+     "Welche Winkelsumme hat ein Viereck?"
+    ],
+    "steps": [
+     "Wähle eine Grundseite und die zu ihr senkrechte Höhe.",
+     "Rechne beide Längen zuerst in dieselbe Einheit um.",
+     "Achtung: Bei der Dreiecksfläche wird das Produkt aus Grundseite und Höhe halbiert."
+    ],
+    "answers": [
+     "Sein Flächeninhalt ist 12 cm².",
+     "Sein Flächeninhalt ist 21 cm².",
+     "Sie steht senkrecht auf ihr.",
+     "Die Winkelsumme beträgt 180 Grad.",
+     "Die Winkelsumme beträgt 360 Grad."
+    ]
+   }
+  }
+ }
+}

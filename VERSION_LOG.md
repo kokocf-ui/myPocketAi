@@ -360,3 +360,87 @@ v146 / frontend 1.0.109 — new museum/park/zoo quick searches, combined bars/ca
 - For towns explicitly resolved to Great Britain, query the public FSA establishment directory by business name and town to obtain the named business address and recorded coordinates when the general geocoder omits it. No business/location names are hardcoded.
 - Do not expose ratings or other unrelated fields. Directory failures remain isolated and existing named-POI/web resolution continues. This directory covers UK food establishments; it is not worldwide coverage.
 - Add fixture coverage for a directory result and its coordinate/source mapping. Live validation pending deployment.
+
+## 2026-12-06 — UI 1.0.174 / APK 501995 / API v211 — transport, rezultat parțial
+- Bază APK 501994 (`ae4c9bfb`) inclusă; fără revenire la sursa main mai veche.
+- Reparat contractul etapelor pietonale/transferurilor GTFS și prioritatea îmbogățirii rail/road. Mesaje corecte pentru zboruri locale/neconectate; anulare portabilă Workers.
+- APK semnat din `9043a5ae432f4bca0fb98439530c8de14cd3032b`: https://github.com/kokocf-ui/myPocketAi/releases/download/education-test-47666658061/myPocketAI-signed-education-test.apk . Build și browser mobile trecute; recuperare release 47667206351 după 403 la crearea tagului în Actions.
+- API v211 din `fe9aa52116c014e3ddd11fa20a88d0ddeae08935`, verify-only 47667867248 success. Live: Oradea 4 complete; Cluj–Brașov 2 rail + 3 road complete.
+- Aerian/internațional încă parțial: 1 zbor candidat, 0 complete, limita Free 50 subrequests încă atinsă și MOTIS internațional neconectat. Fără abonament nou, fără promisiune de acoperire completă, fără test fizic. Detalii în VERSION_JOB_AUDIT.md / AGENTS.md.
+
+## 2026-12-07 — UI 1.0.183 / fără APK nou / API v212 neschimbat — a doua lucrare fixă BAC/EN + inventar universitar
+- Sincronizare: fast-forward pe ramura de lucru peste ultimele implementări (inclusiv livrarea APK 502003/UI 1.0.182). Lucrat pe versiunile corecte: backend v212, frontend sursă curentă; conținutul de date rămâne în JSON-urile lazy (Faza 2b), fără pachete noi în bundle.
+- BAC română: a doua pereche de lucrări fixe per profil („Vocea din cabinetul de radio” original / *Moara cu noroc* autentic; III: Bacovia real, comedie umanist), 150 → 159 itemi, `simulation.papers` cu două carduri per profil.
+- EN română: a doua lucrare fixă („Bubico” autentic / „Muzeul din sertar” original), 110 → 128 itemi, 38+32+20+10 / 120 min.
+- Inventar universitar RO: UBB Drept/Litere, UAIC Informatică, UPB ACS/CTI, UVT Informatică adăugate cu criterii confruntate (2026) și stări explicite; bibliografie 55 resurse, 12 mapări; „Stadiu inventar” în UI. UMF Cluj/Carol Davila candidați fără resurse.
+- Teste: test:exams (45 bănci / 3.988 itemi, mocks 100 p pe toate lucrările), literatură, pachete, boot, profil, traducere, universitate, bibliografie, snapshot Android + paritate APK gate — PASS local. Catalog UI 64.905 șiruri regenerat. Fără AI live/deploy/APK; browser suites pe CI. Detalii: EXAM_RO_2027_ALIGNMENT.md / UNIVERSITY_RO_INVENTORY_2026-12-07.md.
+
+## 2026-12-07 — UI 1.0.184 / fără APK nou / API v212 neschimbat — materiale de admitere (4 bănci)
+- Patru bănci de antrenament originale pentru probele scrise de admitere (`RO/university-philosophy|computing|math|physics`, 128 itemi): raționament logic UBB Drept, grile C/C++ UAIC/UVT, matematică UAIC/UPB P1/UVT, fizică UPB P2 — după structurile verificate din paginile/subiectele oficiale 2026 (legate în bănci), cu micro-lecții și modele cronometrate. Se încarcă automat în fluxul Admitere al hub-ului.
+- Inventar: 4 contexte la „material implementat/testat”; Școala profesională SCOASĂ din plan (decizie utilizator). 49 bănci / 4.116 itemi în test:exams; catalog UI 64.948 șiruri; snapshot + gate Android PASS; fără AI/deploy/APK. Detalii: EXAM_RO_2027_ALIGNMENT.md / UNIVERSITY_RO_INVENTORY_2026-12-07.md.
+
+## 2026-12-07 — UI 1.0.185 / fără APK nou / API v212 neschimbat — finalizare RO: băncile UMF (2 bănci noi)
+- Două bănci noi pentru probele de medicină (`RO/university-biology|chemistry`, 40+40 itemi ORIGINALI): biologie (celulă, genetică, anatomie, ecologie) și chimie organică (hidrocarburi, compuși cu oxigen/azot, polimeri) — repere UMF Iași 2026 (120/120, A–E), UMF Cluj (teză unică 2h bio+chimie organică, din presă), UMF Carol Davila (proba scrisă 26.07.2026, comunicat oficial umfcd.ro).
+- Bibliografie: 56 resurse / 14 mapări — `umfcd-medicina` (sursă identificată, comunicat oficial confruntat) + `umfcluj-medicina` (candidat, izolare față de bibliografia Iași verificată de teste întărite). Toate cele 6 domenii aprobate au material de probe sau criterii confruntate.
+- 51 bănci / 4.196 itemi în test:exams (6 suite PASS); catalog UI regenerat; snapshot + gate Android PASS (UI 1.0.185); admissions/literature/boot PASS. Fără AI/deploy/APK. Detalii: EXAM_RO_2027_ALIGNMENT.md / UNIVERSITY_RO_INVENTORY_2026-12-07.md.
+
+## 2026-12-07 — UI 1.0.186 / fără APK nou / API v212 neschimbat — două modele fixe per admitere + secțiile maghiare
+- Cele 6 bănci de admitere (`RO/university-*`) trec la 48 de itemi fiecare, cu `simulation.papers`: **Modelul 1 și Modelul 2** a câte 24 de itemi fixi (grilă, 60 min, 24p), echilibrat pe capitole; antrenamentul aleatoriu rămâne pe 24 de puncte.
+- Bancă nouă `RO/bac-romanian-hu` — BAC română pentru secțiile cu predare în limba maghiară: două lucrări fixe după modelul oficial CNCE (Edupedu, 180 min, 30+30+30+10p) și programa OM 6.177/2024 anexa 2 (cele șapte teme oficiale); 28 de itemi (16 eseuri + 12 grile recapitulare); pathway `RO:bac:romanian-hu`.
+- Bibliografie: 60 de resurse — `bac-hu-model-2027`, `bac-hu-programme` (OM 6.177/2024), `ubb-fmi-math-2026` (culegerea oficială de grile mate, PDF gratuit), `ubb-fmi-info-2026`. Varianta EN pentru secțiile maghiare rămâne nestructurată din sursă → nefăcută explicit.
+- 52 de bănci în test:exams (6 suite PASS); gate-uri build/lazy/ui-catalog/admissions/literature/boot/Android (UI 1.0.186) PASS. Fără AI/deploy/APK. Detalii: EXAM_RO_2027_ALIGNMENT.md.
+
+## 2026-12-07 — UI 1.0.186 (continuare) / API v212 neschimbat — UMFCD + Anexa XI UPB REZOLVATE, EN hu renunțat
+- **UMFCD rezolvat**: Regulamentul de admitere (Senat 22.01.2026) + Tematica oficială a Facultății de Medicină 2026 confruntate direct din umfcd.ro și integrate (Biologie obligatorie manual cl. XI Corint + Fizică SAU Chimie organică 60+40 grile; bibliografia de chimie exactă). Resurse `umfcd-tematica-2026`, `umfcd-regulament-2026`; `umfcd-medicina` → „cerințe confruntate”.
+- **Anexa XI UPB rezolvată**: Anexa XI-4 (Informatică) confruntată integral (11 capitole, Pascal sau C, grafuri; programa = bac OMECTS 4800/2010) — resursă `upb-anexa-xi-info`; cuprinsul Anexei XI confirmat în regulamentul 2026; notate în băncile computing/math/physics.
+- **Varianta EN pentru secțiile maghiare: renunțare definitivă la cererea utilizatorului (2026-12-07)** — nu se implementează, nu se mai raportează ca restanță.
+- Bibliografie **63 de resurse**; gate-uri re-verify complet (test:exams 6 suite, bibliography/admissions/literature/boot/lazy/Android PASS).
+
+## 2026-12-07 — UI 1.0.187 / API v213 — Asistentul Personal: research amplu, răspunsuri structurate, tabele, paginare
+- **Căutare amplificată (bounded)**: `researchDetailQueries` (maxim 2 interogări extra: specificații/date + prețuri/oferte/recenzii) pentru produse, comparații, comerț și prețuri; Tavily le rulează în paralel cu query-ul principal (merge+dedupe); Exa 6→10 rezultate când adâncimea e activă.
+- **Buget `research_report`** (2.300 tokens) în `answer_focus.mjs` pentru întrebări de produs/comparație/preț — răspunsul complet primește spațiu.
+- **Prompt „ANSWER DEPTH, TABLES AND HONESTY” (ro+en)**: structură completă (răspuns direct → secțiuni bolduite → concluzie), **tabel markdown `| ... |` + `|---|`** pentru date tabulare, celule necunoscute = „neconfirmat”, interdicție explicită de a inventa prețuri/ani/versiuni/dotări/specificații/surse, fără umplutură.
+- **Ferestre paginate**: modul nou `assistant_answer_pages_ui.mjs` — răspunsurile lungi (≥1.600 caractere) se împart în pagini pe blocuri (tabelul întreg nedespărțit), navigare „← Anterioara / Următoarea →” + „Pagina X din Y” + butoane de secțiuni în answer-reader; auto-scroll dezactivat la paginare.
+- Teste: `tests_assistant_answer_depth.mjs` (nou, 8 grupuri) + regresii complete: 20 de teste assistant, recipe pagination, response quality/intent, boot, window nav, UI polish, translation engine (reparat), exam engine, Android (UI 1.0.187) — PASS. Fără AI live/deploy/APK.
+
+## 2026-12-07 (2) — UI 1.0.188 / API v214 — Trigger-e de intenție din formulare naturale (fără dialog mecanic)
+- **Corecția regulii de testare (utilizator):** interzise sunt rulările automate/independente fără acceptul nostru (CI automat, cron, background) — testele locale în loturi sunt permise; niciun workflow automat închis nu se redeschide.
+- **`assistant_intent_triggers.mjs` (nou — „fișierul cu instrucțiuni”):** trigger-e din ORICE formulare naturală (RO/EN, diacritice/typo tolerant) — „tabel” (10 forme), „toate...”/lista completă (rădăcini flexibile cu articol: „toate modelele”), criterii preț max/min/interval (RON/EUR/USD/GBP, „până în 10.000 de lei”, „under 5k”) + an („din 2020”), comparație, surse.
+- **Efecte automate:** `planAnswerFocus` forțează `research_report` (2300/2600 tokens) la trigger-e; criteriile se duc în query-urile de căutare („pret sub 5000 EUR”); blocul „DIRECTIVELE UTILIZATORULUI” în system prompt — tabel obligatoriu, listă exhaustivă fără rânduri inventate, **„aruncă la o parte ORICE rezultat care nu corespunde criteriului”**, niciodată „reformulează”.
+- Teste: `tests_assistant_intent_triggers.mjs` (nou, 8 grupuri) + regresie completă: 22× tests_assistant_*, response quality/intent, recipe pagination, translation engine, boot; catalog regenerat; Android PASS UI 1.0.188. Fără rulări automate/deploy/APK.
+
+## 2026-12-07 (3) — UI 1.0.189 / API v215 — Fix-uri din capturile live: onestitatea listelor (fără fabricație)
+- **Capturi live de pe dispozitiv** (APK vechi 502003/UI 1.0.182 + backend vechi): listă de 20 de modele cu prețuri uniforme inventate (2.500£ pentru toate), „an necunoscut” masiv, descrieri netraduse, boilerplate, referință falsă la buton „Descarcă PDF”, final tăiat, fără tabel/paginare.
+- **v215 (prompt EN+RO + blocul de directive):** list honesty — „never pad a list”; element = listare verificată, nu nume de model gol; **prețuri identice repetate = semnal de fabricație → șterse**; criteriu verificat individual per rând; **fără referințe la butoane/descărcări/PDF UI**; boilerplate interzis explicit („prețurile pot varia”, „contactați vânzătorul”, „înainte de a prezenta lista”); limbă pură (fără fragmente netraduse); final cu propoziție întreagă; liste comparative = tabel markdown compact.
+- Teste extinse (intent_triggers + answer_depth: 8 verificări noi) + regresie completă 24 de teste + catalog + Android (UI 1.0.189) — PASS. Verificarea efectivă pe telefon necesită build APK + deploy backend (acceptul utilizatorului).
+
+## 2026-12-07 (4) — UI 1.0.190 / API v216 — Imobiliare reparate, listele indexate, icoană de salvare
+- **Regresia imobiliară (chirii + vânzări) — CAUZĂ GĂSITĂ ȘI REPARATĂ:** „între X și Y”, „2 camere”, „maxim 3 dormitoare” erau `unsupported` → refuz mecanic sau **listă goală**; fără `PROPERTY_APPROVED_HOSTS` → refuz „nu am sursă autorizată”. Acum: `listingPriceConstraint` suportă **range/min** („între 2500 și 3000 de lire”, „de la 300€”, „peste 2000 lei”, cu articolul „de” între număr și monedă); `propertyRequest` înțelege camere („2 camere”), „maxim N dormitoare”, intervale de camere, „caut chirie” fără tip de locuință; fără oferte verificate → **cadere pe ruta de research** (rezultate cu linkuri, prețuri neverificate), niciodată „nimic găsit” sau „precizează…”.
+- **Indexare:** vehiculele și listele comparative se ordonează **după preț crescător** (apoi an); fiecare element poartă **linkul sursei + detaliile cheie** (coloane property: Proprietate | Zonă | Suprafață | Camere | Preț | Sursă).
+- **Trunchiere reparată:** `compactDeep` nu mai strivește bugetul răspunsurilor de research (2300/2600 tokens) la 2100 — cauza directă a finalurilor tăiate („Vă rog să…”).
+- **Icoana de salvare 💾** în dreapta antetului ferestrei „Răspuns complet” (mereu vizibilă, inclusiv paginată) → salvează în **„Documentele mele”** (biblioteca PDF din aplicație) prin `eduOpenPrint('save')`.
+- **Fără dialog mecanic:** refuzurile „Nu pot interpreta sigur bugetul” / „precizează limita maximă” eliminate de pretutindeni (vehicule + comerț + property).
+- Teste: `tests_assistant_property_repair.mjs` (nou, 5 grupuri) + `tests_assistant_language_gate` actualizat la contractul nou + regresie completă 26 de teste + catalog + Android (UI 1.0.190) — PASS.
+
+## 2026-12-10 — UI 1.0.198 / API v224 / APK 502015
+- Livrare comună semnată: https://github.com/kokocf-ui/myPocketAi/releases/download/education-test-48620026871/myPocketAI-signed-education-test.apk (run48620026871 SUCCESS, db0cfa5; backend48619446125 SUCCESS, 2b6ebc4).
+- Evoluții ale zilei: geografie și informatică Austria; matematică15pachete/436lecții; fizică școlară7pachete/195lecții; astronomie numai universitate global; programele distincte Viena Astronomie2023/Fizică2026 documentate, fără a pretinde că lecțiile universitare sunt terminate. Meteo zilnic/carduri + orar separat și remedieri Asistent surse/etichete.
+- Corecție imobiliare vânzare/închiriere: interval2–3, case versus apartamente și zonă, URL individual legat de dovada rândului, stări retrase/expirate excluse; fără liste de linkuri neverificate. Tabele/carduri cu câmpuri etichetate. Teste simulate, verificarea pe telefon încă așteptată, disponibilitatea finală nu este garantată.
+- Jurnal detaliat: `VERSION_JOB_AUDIT.md`, intrarea2026-12-10. Restul Austriei mâine; eventualele regresii Asistent raportate după instalare se remediază astăzi.
+
+## 2026-12-10 — API v228, incident imobiliar după APK502015
+- Backend-only5809e82/run48627014395 SUCCESS. Adaptor PropertyHiveHTML, configurare și prioritizare surse citibile, diagnostic HTTP/localitate, plafon3citiri/host și cooldownRetry-After. FărăAPKnou.
+- **Nerezolvat integral:** probele live au trecut de la0 la11pagini citite, dar0rânduri conforme pentru cererile exacte; apoiHTTP429. Nu există validare live pozitivă cap-coadă. Detalii și continuare: `docs/PROPERTY_INCIDENT_2026-12-10.md`.
+- Corecție de statut: fizica+astronomia universitare Austria NU sunt finalizate. Utilizatorul a reproșat livrarea prematură; nu se raportează drept complete.
+
+## 2026-12-10 — APIv229, fărăAPKnou
+- Ingress comun JSON-LD/microdata/RDFa/OpenGraphprodus; separare property matched/uncertain/rejected, candidați etichetați și numărați separat. Bugul localitate+„sub” și echivalența bugetului săptămânal/lunar reparate.
+- Deploy48629796806 SUCCESS, a6de26d; teste noi multi-format/Worker și regresii PASS. Fără noi probe live; limitarea surselor și validarea reală WestThurrock NU sunt declarate rezolvate. Detalii în jurnal și docs/PROPERTY_INCIDENT_2026-12-10.md.
+
+
+## 2026-12-10 — Închidere zi: APK 1.0.199 publicat, backend v230
+- La cererea explicită a utilizatorului de a încheia azi cu un APK: publicat prerelease `education-test-48631125746`, sursă aplicație `604a3d36679a22bdc9059659980093ba43711ee7`. APK semnat permanent, 86.392.769 bytes: https://github.com/kokocf-ui/myPocketAi/releases/download/education-test-48631125746/myPocketAI-signed-education-test.apk . API GitHub confirmă draft=false și asset uploaded.
+- Build48631125746: validare/bundle, verificări mobile, semnare, certificat/identitate/versiune/snapshot și artifact upload reușite; publicarea inițială a eșuat 403. Recovery48632824647 SUCCESS a recuperat exact artifactul, fără rebuild, după verificarea ramurii, ancestralității, etapelor originale și draftului cu aceeași sursă; publicare finală prin gh owner. Fișier de proveniență `myPocketAI-build-info.txt` inclus în release.
+- Backend v230 deploy48631120329 SUCCESS: prioritizare lead-uri după localitate/tip/dormitoare; citiri serializate per host și oprire după publisher429; diagnostic distinge limita internă de citire de429 al publisherului. Testele de ranking/reader și regresiile țintite au trecut. Parser multi-format și separarea matched/uncertain/rejected din v229 păstrate.
+- Control live unic48631632298 SUCCESS tehnic: HTTP200/v230, 73raw/71unique, 2pagini citite, **0 potriviri**. Pagina Aveley fără oferte; apartament South Ockendon exclus corect pentru altă zonă. Alte citiri oprite de buget intern. Acceptanța funcțională imobiliară NU este îndeplinită; nu promitem reparare completă sau disponibilitate neverificată.
+- Fizica și astronomia universitare Austria rămân NEFINALIZATE; metadatele nu reprezintă lecții complete. APK livrat acum numai în baza autorizării explicite de final de zi. Nu se inventează manuale pentru anii lipsă; chimia rămâne amânată.
