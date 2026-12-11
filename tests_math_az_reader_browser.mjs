@@ -3,9 +3,10 @@ import assert from 'node:assert/strict';
 import frontend from './index.js';
 import {createServer} from 'node:http';
 import {spawn,spawnSync} from 'node:child_process';
-import {mkdtemp,rm,readFile} from 'node:fs/promises';
+import {mkdtemp,readFile} from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
+import {closeBrowserProfile} from './scripts/browser_profile_cleanup.mjs';
 
 const paths=['google-chrome','google-chrome-stable','chromium','chromium-browser'];
 let executable=process.env.CHROMIUM_EXECUTABLE_PATH||'';
@@ -138,5 +139,5 @@ try{
  assert.equal(result.title,'Bună ziua');assert.match(result.text,/O propoziție franceză pentru învățare/);assert.ok(result.targets.includes('ro'));
  console.log('PASS real Chromium Azerbaijani UI / Romanian curriculum and FR-to-RO reader: formula, failure, retry and language isolation (mock translator)');
 }finally{
- try{ws?.close()}catch{}child.kill('SIGKILL');server.close();await rm(dir,{recursive:true,force:true});
+ try{ws?.close()}catch{}server.close();await closeBrowserProfile(dir,child);
 }

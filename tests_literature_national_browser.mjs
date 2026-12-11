@@ -5,9 +5,10 @@ import assert from 'node:assert/strict';
 import frontend from './index.js';
 import {createServer} from 'node:http';
 import {spawn,spawnSync} from 'node:child_process';
-import {mkdtemp,rm,readFile} from 'node:fs/promises';
+import {mkdtemp,readFile} from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
+import {closeBrowserProfile} from './scripts/browser_profile_cleanup.mjs';
 
 const paths=['google-chrome','google-chrome-stable','chromium','chromium-browser'];
 let executable=process.env.CHROMIUM_EXECUTABLE_PATH||process.env.CHROMIUM_PATH||'';
@@ -233,10 +234,7 @@ try{
  console.log('PASS real Chromium mobile 390x844: BE year 1 language of instruction (nl/fr/de), national lesson flow, offline cache reuse, original-language fallback, uncached-language retry, no Vatican City in Education, TR year 1 national pack replaces the generic sequence');
 }finally{
  try{ws?.close()}catch{}
- // Wait for Chromium to exit before removing its profile (avoids ENOTEMPTY).
- const exited=child.exitCode!==null?Promise.resolve():new Promise(r=>child.once('exit',r));
- child.kill('SIGKILL');
- await Promise.race([exited,sleep(5000)]);
  server.close();
- await rm(dir,{recursive:true,force:true,maxRetries:5,retryDelay:200}).catch(()=>{});
+ // Wait for Chromium to exit before removing its profile (avoids ENOTEMPTY).
+ await closeBrowserProfile(dir,child);
 }
