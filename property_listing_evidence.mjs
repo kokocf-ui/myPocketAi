@@ -322,6 +322,55 @@ export function attachRetrievedTableSourceLinks(replyText,sources){
  }
  return out.join('\n');
 }
+// USER REPORT 2026-12-11: "la imobiliare, doar prezintă ce să caute, fără
+// rezultate". Automated reading is limited to operator-authorised hosts, so a
+// search in an area those hosts do not cover ends with an empty table. The
+// retrieved pages themselves are still real and useful: list them as pages to
+// open, never as price rows, never as proof that an offer exists.
+const PROPERTY_LINK_DENY=/(?:^|\.)(?:wikipedia\.org|facebook\.com|instagram\.com|youtube\.com|youtu\.be|twitter\.com|x\.com|reddit\.com|tiktok\.com|pinterest\.[a-z.]+|linkedin\.com|threads\.net)$/i;
+export function propertyDiscoveryLinks(message,sources,{limit=6,perHost=2}={}){
+ const q=propertyRequest(message);if(!q)return [];
+ const out=[],seen=new Set(),hostCount=new Map();
+ for(const source of sources||[]){
+  let u;try{u=new URL(String(source?.url||''));if(u.protocol!=='https:'||u.username||u.password)continue}catch{continue}
+  const host=u.hostname.toLowerCase().replace(/^www\./,'');
+  if(PROPERTY_LINK_DENY.test(host))continue;
+  // A page we tried and could not read (removed advert, 4xx/5xx, network
+  // failure) is not a page worth opening.
+  if(source.pageFetchStatus==='fetch_failed'||source.pageFetchStatus==='not_fetched'&&source.pageHttpStatus>=400)continue;
+  if(Number.isFinite(source.pageHttpStatus)&&source.pageHttpStatus>=400)continue;
+  const key=u.origin+u.pathname.replace(/\/$/,'');
+  if(seen.has(key))continue;
+  const text=fold([source.title,u.pathname.replace(/[/._-]+/g,' '),...(Array.isArray(source.snippets)?source.snippets:[])].filter(Boolean).join(' '));
+  if(!/\b(?:flat|flats|apartment|apartments|house|houses|home|homes|property|properties|lettings?|estate agents?|real estate|immobili\w*|maison|wohnung|apartamento|piso|vivienda|chirie|inchiriere|vanzare)\b/.test(text))continue;
+  const kind=classifyPropertyUrl(u.toString());
+  // The page must belong to the requested area — an individual advert in a
+  // different town is not a substitute result.
+  if(q.location&&!text.includes(q.location))continue;
+  const rentSignal=/\b(?:to rent|for rent|de inchiriat|inchiriere|chirie|pcm|per month)\b/.test(text);
+  const saleSignal=/\b(?:for sale|de vanzare|vanzare|to buy|asking price|offers over)\b/.test(text);
+  if(q.mode==='rent'&&saleSignal&&!rentSignal)continue;
+  if(q.mode==='sale'&&rentSignal&&!saleSignal)continue;
+  if((hostCount.get(host)||0)>=perHost)continue;
+  hostCount.set(host,(hostCount.get(host)||0)+1);
+  seen.add(key);
+  out.push({title:clean(source.title)||host,url:u.toString(),host,kind,relevance:q.location&&text.includes(q.location)?1:0});
+  if(out.length>=limit*3)break;
+ }
+ const rank=l=>l.kind==='detail'?0:l.kind==='unknown'?1:2;
+ return out.sort((a,b)=>rank(a)-rank(b)||b.relevance-a.relevance).slice(0,limit);
+}
+export function propertyDiscoveryReply(links,lang='ro'){
+ const list=Array.isArray(links)?links:[];if(!list.length)return '';
+ const ro=lang==='ro',ca=lang==='ca';
+ const title=ro?'**Pagini reale găsite** (adrese verificate; prețul și disponibilitatea se confirmă doar deschizând anunțul):'
+  :ca?'**Pàgines reals trobades** (adreces verificades; el preu i la disponibilitat només es confirmen obrint l’anunci):'
+  :'**Real pages found** (addresses verified; price and availability are confirmed only by opening the advert):';
+ const note=ro?'Citesc automat doar paginile pentru care am permisiune de acces; restul rămân linkuri pe care le deschizi tu.'
+  :ca?'Només llegeixo automàticament les pàgines per a les quals tinc permís; la resta són enllaços que obreix tu.'
+  :'I read automatically only the pages I have permission for; the rest stay links you open yourself.';
+ return '\n\n'+title+'\n\n'+list.map(l=>'- ['+String(l.title||l.host).replace(/[\[\]]/g,'')+']('+String(l.url).replace(/\(/g,'%28').replace(/\)/g,'%29')+')').join('\n')+'\n\n'+note;
+}
 export function extractPropertyDetailLinksFromHtml(rawHtml,sourceUrl){
  let base;try{base=new URL(String(sourceUrl||''));if(base.protocol!=='https:')return []}catch{return []}
  const html=String(rawHtml||'').slice(0,350000);
