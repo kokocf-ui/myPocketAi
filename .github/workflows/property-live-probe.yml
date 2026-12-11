@@ -1,0 +1,40 @@
+name: Live property probe
+
+# Why this exists (2026-12-11): the property rework can be proven only on the
+# real internet. The sandbox that builds it reaches GitHub/npm/PyPI only, and
+# the normal suite uses synthetic pages, so this probe measures the two things
+# that decide what the phone shows:
+#   1. what the DEPLOYED Worker answers for real Romanian requests (rows, the
+#      three display groups, which hosts it found) — no synthetic fixture;
+#   2. what real portals allow: robots.txt for PocketAIBot, HTTP status, and
+#      whether the page carries structured advert data at all. A page that is
+#      allowed but has no RealEstateListing/price microdata is the case a
+#      generic HTML advert extractor fixes; a disallowed page stays a link.
+# Read-only, bounded (one request per URL), no personal data, no bypass of
+# robots/captcha/login. Results are published as annotations because run logs
+# are not always retrievable.
+on:
+  workflow_dispatch:
+    inputs:
+      approve_live_quota:
+        description: 'Explicit user approval for THIS run to spend live search quota and read public portals'
+        type: boolean
+        required: true
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  property-live-probe:
+    if: ${{ github.event_name == 'workflow_dispatch' && inputs.approve_live_quota == true }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Robots parser self-test (offline)
+        run: python3 scripts/property_live_probe.py --selftest
+
+      - name: Probe the deployed Worker and real portals
+        run: python3 scripts/property_live_probe.py
