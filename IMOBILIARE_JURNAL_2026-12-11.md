@@ -12,10 +12,13 @@ Jurnal de continuare: ce s-a livrat azi, ce s-a dovedit pe internetul real, ce a
 | UI | 1.0.206 (neschimbată azi) |
 | API | **v239** (`backend.js`, `API_VERSION`) |
 | Deploy | 48855866434 SUCCESS |
-| APK | release **v1.0.1980**, versionCode 502028, 57.332.762 bytes, SHA-256 `2914ff28615ec1086a325ce3470993bc6cfe9764811d9df7709058e1cfe7a19c` |
+| APK | release **v1.0.1983** (latest), versionCode **502029**, 57.332.762 bytes, interfață 1.0.206 |
 | APK pe telefon | **NEinstalat / NETESTAT** — de aici începe ziua de mâine |
 
-Descărcare: https://github.com/kokocf-ui/myPocketAi/releases/download/v1.0.1980/myPocketAI-signed-release.apk
+Descărcare (nume unic, fără ciocnire în cache): https://github.com/kokocf-ui/myPocketAi/releases/download/v1.0.1983/myPocketAI-v1.0.1983.apk
+
+> **De ce s-a schimbat aici:** fiecare release folosea același nume de fișier (`myPocketAI-signed-release.apk`), deci telefonul putea redea fișierul vechi din Downloads — „nu am APK nou” însemna „am instalat tot fișierul vechi”. Din PR #633 fiecare release publică și o copie cu versiunea în nume, iar notele conțin ambele linkuri directe ca text. Numele stabil a fost păstrat, pentru că workflow-ul care calculează următorul versionCode îl descarcă din ultimul release.
+> Release-urile v1.0.1982 și v1.0.1983 au fost construite în paralel (push + dispatch manual) din același cod; folosește **v1.0.1983**.
 
 ## 2. Ce s-a livrat azi
 
@@ -26,6 +29,8 @@ Descărcare: https://github.com/kokocf-ui/myPocketAi/releases/download/v1.0.1980
 | #629 | `aab563e` | titlul anunțului doar confirmă zona (nu o respinge); afișarea titlului când nu există adresă; diagnostic per pagină în probă (v238) |
 | #630 | `32a3e68` | „N camere” ≠ N dormitoare; interogări cu unitatea cerută (v239) |
 | #631 | `03320f5` | documentație: `VERSION_LOG.md` + `VERSION_JOB_AUDIT.md` |
+| #632 | — | jurnalul de continuare (acest fișier) |
+| #633 | `3baf925` | APK cu nume de fișier versionat + linkuri directe în notele release-ului |
 
 ## 3. Ce a dovedit proba live (4 rulări, aceleași 3 cereri)
 
