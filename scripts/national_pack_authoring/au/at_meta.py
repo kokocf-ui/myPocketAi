@@ -397,3 +397,22 @@ def uni_astro_meta(n,semesters,modules):
       'Lehrveranstaltung und keine amtliche Jahresprüfung; Wahlfächer und Erweiterungscurricula sind nicht als Pflichtmodule '
       'dargestellt; eigene ergänzende Materialien, unabhängige fachliche Prüfung ausständig',
      labels=uni_astro_labels(n))
+
+UNI_CHEM_SRC='https://senat.univie.ac.at/fileadmin/user_upload/senat/Curricularkommission/Bachelorstudien/BA_Chemie_Version2024.pdf'
+
+def uni_chem_labels(n):
+    return ['Eigene Übungsaktivität · Österreich · Chemie · Universität Wien · Bachelor, '+str(n)+'. Studienjahr',
+     'Wir lernen','Eigenes Beispiel','Erklärung','Übungen','Teste dich',
+     'Eigene ergänzende Übungen nach dem Curriculum (Version 2024), keine offizielle Modulprüfung, kein Skriptum- oder Vorlesungstext.',
+     'Wenn Sie es nicht verstanden haben: Schritt für Schritt','Lösungen (erst nachschauen, wenn Sie fertig sind)']
+
+def uni_chem_meta(n,semesters,modules):
+    return dict(subject='chemistry',country='AT',lang='de',stage='advanced',grade='uni-ba-'+str(n),source=UNI_CHEM_SRC,
+     sourceTitle='Universität Wien, Bachelorstudium Chemie (Studienkennzahl UA 033 662), Curriculum Version 2024, '
+      'Stand Juli 2024, Mitteilungsblatt vom 28. März 2024, 14. Stück, Nr. 88, in Kraft ab 1. Oktober 2024; '
+      '180 ECTS, sechs Semester, Aufnahmeverfahren vor der Zulassung. '
+      +str(n)+'. Studienjahr ('+semesters+'): '+modules+
+      '. Didaktische Auswahl nach dem im Curriculum (Anhang) angegebenen empfohlenen Pfad; keine vollständige '
+      'Lehrveranstaltung und keine amtliche Jahresprüfung; Wahlbereich und Erweiterungscurricula sind nicht als '
+      'Pflichtmodule dargestellt; eigene ergänzende Materialien, unabhängige fachliche Prüfung ausständig',
+     labels=uni_chem_labels(n))

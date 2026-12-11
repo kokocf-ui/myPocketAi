@@ -1,0 +1,1398 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "AT",
+ "stage": "medium",
+ "grade": "11",
+ "version": "ed3c93fb6cd34afa59efe7aead90c5e5d38366805afd4ace2399963413987434",
+ "source": "https://www.oebv.at/produkte/el-mo-i-elemente-schulbuch",
+ "sourceTitle": "EL-MO I Elemente (öbv), Schulbuch mit E-Book, Produktnummer 320910739; AHS-Oberstufe 7. Klasse = 11. Schulstufe, Lehrplan 2018. Approbation: laut Verlag approbiert für AHS-Oberstufe, Chemie, 7. Klasse; Lehrwerk für den Lehrplan 2018 neu überarbeitet; Doppelband EL-MO Elemente und Moleküle, Produktnummer 320910738. Eigene ergänzende Erklärungen aus dem eigenen Bestand, nach österreichischer Themenfolge ausgewählt und gruppiert; keine Texte oder Aufgaben aus dem Schulbuch, keine vollständige Buchabdeckung, keine unabhängige Fachbegutachtung. Wirtschaftskundliches Realgymnasium und neunjährige Formen verteilen Chemie auf andere Schulstufen und können abweichen. Ob Chemie in einer konkreten Oberstufenklasse tatsächlich als Pflichtgegenstand geführt wird, ergibt sich aus der Stundentafel der jeweiligen Schulform und schulautonomen Regelungen; ein Anspruch auf Chemieunterricht in jeder Oberstufenklasse wird nicht behauptet.",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Österreich · Chemie · 11. Schulstufe",
+  "Wir lernen",
+  "Eigenes Beispiel",
+  "Erklärung",
+  "Übungen",
+  "Teste dich",
+  "Originale ergänzende Übungen zu Lehrbuchthemen; keine offiziellen Prüfungsaufgaben und kein Ersatz für das Schulbuch.",
+  "Wenn Sie es nicht verstanden haben: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn Sie fertig sind)"
+ ],
+ "units": [
+  {
+   "title": "Atombau und Periodensystem",
+   "keys": [
+    "eu-year-at-medium-11-l01",
+    "eu-year-at-medium-11-l02",
+    "eu-year-at-medium-11-l03"
+   ]
+  },
+  {
+   "title": "Bindung, Struktur und zwischenmolekulare Kräfte",
+   "keys": [
+    "eu-year-at-medium-11-l04",
+    "eu-year-at-medium-11-l05",
+    "eu-year-at-medium-11-l06",
+    "eu-year-at-medium-11-l07",
+    "eu-year-at-medium-11-l08",
+    "eu-year-at-medium-11-l09",
+    "eu-year-at-medium-11-l10"
+   ]
+  },
+  {
+   "title": "Formeln, Stoffmenge und Reaktionsgleichungen",
+   "keys": [
+    "eu-year-at-medium-11-l11",
+    "eu-year-at-medium-11-l12",
+    "eu-year-at-medium-11-l13",
+    "eu-year-at-medium-11-l14"
+   ]
+  },
+  {
+   "title": "Redoxreaktionen und Elektrochemie",
+   "keys": [
+    "eu-year-at-medium-11-l15",
+    "eu-year-at-medium-11-l16",
+    "eu-year-at-medium-11-l17"
+   ]
+  },
+  {
+   "title": "Säuren und Basen",
+   "keys": [
+    "eu-year-at-medium-11-l18",
+    "eu-year-at-medium-11-l19",
+    "eu-year-at-medium-11-l20",
+    "eu-year-at-medium-11-l21",
+    "eu-year-at-medium-11-l22",
+    "eu-year-at-medium-11-l23"
+   ]
+  },
+  {
+   "title": "Reaktionsgeschwindigkeit",
+   "keys": [
+    "eu-year-at-medium-11-l24",
+    "eu-year-at-medium-11-l25",
+    "eu-year-at-medium-11-l26",
+    "eu-year-at-medium-11-l27"
+   ]
+  },
+  {
+   "title": "Chemisches Gleichgewicht",
+   "keys": [
+    "eu-year-at-medium-11-l28",
+    "eu-year-at-medium-11-l29",
+    "eu-year-at-medium-11-l30",
+    "eu-year-at-medium-11-l31",
+    "eu-year-at-medium-11-l32"
+   ]
+  },
+  {
+   "title": "Energetik chemischer Reaktionen",
+   "keys": [
+    "eu-year-at-medium-11-l33",
+    "eu-year-at-medium-11-l34",
+    "eu-year-at-medium-11-l35",
+    "eu-year-at-medium-11-l36",
+    "eu-year-at-medium-11-l37"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-at-medium-11-l01": {
+   "de": {
+    "title": "Das Schalenmodell",
+    "theory": "Die Elektronen der Atomhülle befinden sich auf Energiestufen, die man als Schalen darstellt. Die erste Schale fasst höchstens 2 Elektronen, die zweite 8, die dritte im vereinfachten Modell zunächst 8. Die Elektronen der äußersten Schale heißen Valenzelektronen; sie bestimmen das chemische Verhalten. Im Elektronenschreibweise nach Lewis zeichnet man sie als Punkte um das Elementsymbol.",
+    "sample": "Natrium hat 11 Elektronen (eigenes Beispiel).",
+    "worked": "Sie verteilen sich als 2, 8 und 1. Natrium hat also ein Valenzelektron auf der dritten Schale.",
+    "exercises": [
+     "Zeichne das Schalenmodell von Magnesium.",
+     "Wie viele Valenzelektronen hat Chlor?",
+     "Schreibe die Lewis-Formel von Stickstoff.",
+     "Wie viele Schalen hat ein Kaliumatom?",
+     "Ordne Elementen mit 1, 2 und 7 Valenzelektronen Beispiele zu."
+    ],
+    "test": [
+     "Wie viele Elektronen fasst die erste Schale?",
+     "Wie viele Elektronen fasst die zweite Schale?",
+     "Was sind Valenzelektronen?",
+     "Wie verteilen sich die Elektronen von Natrium?",
+     "Wie stellt man Valenzelektronen in der Lewis-Schreibweise dar?"
+    ],
+    "steps": [
+     "Bestimme die Elektronenzahl.",
+     "Fülle die Schalen von innen nach außen.",
+     "Zähle die Valenzelektronen.",
+     "Zeichne die Lewis-Schreibweise."
+    ],
+    "answers": [
+     "2",
+     "8",
+     "die Elektronen der äußersten Schale",
+     "2, 8, 1",
+     "als Punkte um das Symbol"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l02": {
+   "de": {
+    "title": "Alkalimetalle",
+    "theory": "Die I. Hauptgruppe bilden die Alkalimetalle Lithium, Natrium, Kalium, Rubidium und Cäsium. Sie sind weich, haben eine geringe Dichte und reagieren heftig mit Wasser zu Wasserstoff und einer Lauge (Alkalimetallhydroxid). Ihre Reaktivität nimmt von oben nach unten zu, weil das eine Valenzelektron immer weiter vom Kern entfernt ist. Man bewahrt sie unter Paraffinöl auf.",
+    "sample": "Ein kleines Stück Natrium wird auf Wasser mit Phenolphthalein gegeben (eigenes Beispiel).",
+    "worked": "Es schmilzt zur Kugel, flitzt umher, und das Wasser färbt sich pink. Es entstehen Wasserstoff und Natronlauge.",
+    "exercises": [
+     "Vergleiche die Reaktion von Lithium, Natrium und Kalium mit Wasser.",
+     "Warum bewahrt man Alkalimetalle unter Öl auf?",
+     "Schreibe die Wortgleichung für Natrium und Wasser.",
+     "Welche Flammenfarben zeigen Lithium, Natrium und Kalium?",
+     "Warum nimmt die Reaktivität nach unten zu?"
+    ],
+    "test": [
+     "Wie viele Valenzelektronen haben Alkalimetalle?",
+     "Was entsteht bei der Reaktion mit Wasser?",
+     "Wie ändert sich die Reaktivität in der Gruppe?",
+     "Warum färbt sich Phenolphthalein pink?",
+     "Welches Alkalimetall ist am leichtesten?"
+    ],
+    "steps": [
+     "Bestimme die Stellung im Periodensystem.",
+     "Nenne gemeinsame Eigenschaften.",
+     "Formuliere die Reaktion mit Wasser.",
+     "Vergleiche die Reaktivität."
+    ],
+    "answers": [
+     "eines",
+     "Wasserstoff und eine Lauge",
+     "sie nimmt nach unten zu",
+     "es entsteht eine Lauge",
+     "Lithium"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l03": {
+   "de": {
+    "title": "Halogene und Edelgase",
+    "theory": "Die VII. Hauptgruppe bilden die Halogene Fluor, Chlor, Brom und Iod. Sie haben sieben Valenzelektronen, sind giftig und sehr reaktiv; mit Metallen bilden sie Salze, daher der Name Salzbildner. Ihre Reaktivität nimmt nach unten ab. Die VIII. Hauptgruppe sind die Edelgase Helium, Neon, Argon. Sie haben eine voll besetzte Außenschale (Edelgaskonfiguration) und reagieren fast nicht.",
+    "sample": "Natrium reagiert mit Chlorgas unter grellem Licht (eigenes Beispiel).",
+    "worked": "Es entsteht weißes Natriumchlorid, also Kochsalz. Aus zwei giftigen Stoffen wird ein Stoff, den wir essen.",
+    "exercises": [
+     "Vergleiche die Aggregatzustände der Halogene bei Raumtemperatur.",
+     "Warum sind Edelgase reaktionsträge?",
+     "Wofür nutzt man Helium und Argon?",
+     "Weise Chlorid-Ionen mit Silbernitrat nach.",
+     "Warum heißen Halogene Salzbildner?"
+    ],
+    "test": [
+     "Wie viele Valenzelektronen haben Halogene?",
+     "Was entsteht aus Natrium und Chlor?",
+     "Was ist die Edelgaskonfiguration?",
+     "Wie ändert sich die Reaktivität der Halogene nach unten?",
+     "Nenne ein Edelgas."
+    ],
+    "steps": [
+     "Bestimme die Gruppe.",
+     "Zähle die Valenzelektronen.",
+     "Leite die Reaktivität ab.",
+     "Nenne Verbindungen oder Anwendungen."
+    ],
+    "answers": [
+     "sieben",
+     "Natriumchlorid",
+     "eine voll besetzte Außenschale",
+     "sie nimmt ab",
+     "zum Beispiel Neon"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l04": {
+   "de": {
+    "title": "Ionenbindung und Ionengitter",
+    "theory": "Kationen und Anionen ziehen sich elektrostatisch an. Diese Ionenbindung wirkt in alle Richtungen, deshalb bilden Salze regelmäßige Ionengitter, zum Beispiel das würfelförmige Natriumchloridgitter. Die Verhältnisformel gibt das Zahlenverhältnis an, sodass die Ladungen ausgeglichen sind: NaCl, MgCl₂, Al₂O₃. Die Bildung eines Salzes aus Metall und Nichtmetall ist eine Elektronenübertragung.",
+    "sample": "Magnesium reagiert mit Chlor (eigenes Beispiel).",
+    "worked": "Ein Mg²⁺-Ion braucht zwei Cl⁻-Ionen zum Ladungsausgleich. Die Verhältnisformel lautet MgCl₂.",
+    "exercises": [
+     "Stelle die Verhältnisformeln von Calciumoxid und Aluminiumchlorid auf.",
+     "Baue ein Modell des Natriumchloridgitters.",
+     "Beschreibe die Bildung von Natriumchlorid als Elektronenübertragung.",
+     "Warum gibt es keine NaCl-Moleküle?",
+     "Erkläre die Würfelform von Salzkristallen."
+    ],
+    "test": [
+     "Was hält ein Ionengitter zusammen?",
+     "Was gibt die Verhältnisformel an?",
+     "Wie lautet die Formel von Magnesiumchlorid?",
+     "Welche Form hat das Natriumchloridgitter?",
+     "Was wird bei der Salzbildung übertragen?"
+    ],
+    "steps": [
+     "Bestimme die Ionen und ihre Ladungen.",
+     "Suche das kleinste gemeinsame Vielfache.",
+     "Gleiche die Ladungen aus.",
+     "Schreibe die Verhältnisformel."
+    ],
+    "answers": [
+     "die elektrostatische Anziehung",
+     "das Zahlenverhältnis der Ionen",
+     "MgCl₂",
+     "würfelförmig",
+     "Elektronen"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l05": {
+   "de": {
+    "title": "Eigenschaften von Salzen",
+    "theory": "Salze haben wegen der starken Ionenbindung hohe Schmelztemperaturen, Kochsalz etwa 801 °C. Sie sind hart, aber spröde: Verschiebt man eine Gitterschicht, stehen sich gleich geladene Ionen gegenüber und stoßen sich ab. Feste Salze leiten den Strom nicht, Salzschmelzen und Salzlösungen schon, weil die Ionen dann beweglich sind. Viele Salze lösen sich gut in Wasser.",
+    "sample": "Festes Kochsalz, Salzlösung und destilliertes Wasser werden auf Leitfähigkeit geprüft (eigenes Beispiel).",
+    "worked": "Nur die Salzlösung leitet. In ihr können sich die Ionen frei bewegen und Ladung transportieren.",
+    "exercises": [
+     "Erkläre die Sprödigkeit von Salzkristallen mit einer Skizze.",
+     "Prüfe die Leitfähigkeit von Zucker- und Salzlösung.",
+     "Warum hat Magnesiumoxid eine höhere Schmelztemperatur als Natriumchlorid?",
+     "Was passiert beim Lösen von Salz in Wasser auf Teilchenebene?",
+     "Nenne drei Salze aus dem Alltag."
+    ],
+    "test": [
+     "Warum haben Salze hohe Schmelztemperaturen?",
+     "Warum sind Salze spröde?",
+     "Leitet festes Kochsalz den Strom?",
+     "Warum leitet eine Salzlösung?",
+     "Wie hoch ist die Schmelztemperatur von Kochsalz?"
+    ],
+    "steps": [
+     "Beschreibe den Aufbau aus Ionen.",
+     "Leite die Eigenschaft daraus ab.",
+     "Prüfe die Beweglichkeit der Ionen.",
+     "Formuliere die Erklärung."
+    ],
+    "answers": [
+     "wegen der starken Ionenbindung",
+     "gleich geladene Ionen stoßen sich nach Verschiebung ab",
+     "nein",
+     "die Ionen sind beweglich",
+     "etwa 801 °C"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l06": {
+   "de": {
+    "title": "Räumlicher Bau von Molekülen",
+    "theory": "Elektronenpaare stoßen sich ab und ordnen sich möglichst weit voneinander an (Elektronenpaarabstoßungsmodell). Vier Elektronenpaare um ein Zentralatom ergeben einen Tetraeder. Methan ist tetraedrisch mit 109,5° Bindungswinkel, Ammoniak pyramidal und Wasser gewinkelt (etwa 105°), weil nicht bindende Paare mehr Platz brauchen. Kohlenstoffdioxid ist linear.",
+    "sample": "Wasser hat am Sauerstoff zwei bindende und zwei nicht bindende Elektronenpaare (eigenes Beispiel).",
+    "worked": "Alle vier zeigen in Richtung der Tetraederecken, sichtbar sind aber nur die zwei Wasserstoffatome. Das Molekül ist gewinkelt.",
+    "exercises": [
+     "Baue Modelle von Methan, Ammoniak und Wasser.",
+     "Bestimme die Molekülgestalt von Kohlenstoffdioxid.",
+     "Warum ist der Winkel im Wassermolekül kleiner als im Methan?",
+     "Welche Gestalt hat das Chlorwasserstoffmolekül?",
+     "Erkläre das Elektronenpaarabstoßungsmodell."
+    ],
+    "test": [
+     "Wie ordnen sich Elektronenpaare an?",
+     "Welche Gestalt hat Methan?",
+     "Welche Gestalt hat Wasser?",
+     "Wie groß ist der Tetraederwinkel?",
+     "Welche Gestalt hat Kohlenstoffdioxid?"
+    ],
+    "steps": [
+     "Zeichne die Lewis-Formel.",
+     "Zähle die Elektronenpaare am Zentralatom.",
+     "Ordne sie räumlich an.",
+     "Benenne die Gestalt."
+    ],
+    "answers": [
+     "möglichst weit voneinander entfernt",
+     "tetraedrisch",
+     "gewinkelt",
+     "109,5°",
+     "linear"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l07": {
+   "de": {
+    "title": "Elektronegativität und polare Bindung",
+    "theory": "Die Elektronegativität beschreibt, wie stark ein Atom die Elektronen einer Bindung anzieht. Fluor hat den höchsten Wert, Metalle niedrige. Ist der Unterschied zwischen zwei Atomen groß, wird das Elektronenpaar zum stärkeren Atom verschoben: Es entstehen Teilladungen δ+ und δ−, eine polare Bindung. Fallen die Ladungsschwerpunkte eines Moleküls nicht zusammen, ist es ein Dipol.",
+    "sample": "Im Chlorwasserstoff zieht Chlor die Bindungselektronen stärker an (eigenes Beispiel).",
+    "worked": "Chlor erhält eine negative, Wasserstoff eine positive Teilladung. HCl ist ein Dipolmolekül.",
+    "exercises": [
+     "Ordne die Bindungen H–H, H–Cl und Na–Cl nach Polarität.",
+     "Kennzeichne Teilladungen im Wassermolekül.",
+     "Warum ist CO₂ trotz polarer Bindungen kein Dipol?",
+     "Lenke einen Wasserstrahl mit einem geladenen Stab ab und erkläre.",
+     "Wo steht Fluor in der Elektronegativitätsskala?"
+    ],
+    "test": [
+     "Was beschreibt die Elektronegativität?",
+     "Welches Element hat die höchste Elektronegativität?",
+     "Was ist eine polare Bindung?",
+     "Welches Atom erhält in HCl eine negative Teilladung?",
+     "Wann ist ein Molekül ein Dipol?"
+    ],
+    "steps": [
+     "Lies die Elektronegativitätswerte ab.",
+     "Berechne die Differenz.",
+     "Ordne unpolar, polar oder ionisch zu.",
+     "Prüfe die Ladungsschwerpunkte des Moleküls."
+    ],
+    "answers": [
+     "wie stark ein Atom Bindungselektronen anzieht",
+     "Fluor",
+     "eine Bindung mit Teilladungen",
+     "Chlor",
+     "wenn die Ladungsschwerpunkte nicht zusammenfallen"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l08": {
+   "de": {
+    "title": "Zwischenmolekulare Kräfte und Wasserstoffbrücken",
+    "theory": "Zwischen Molekülen wirken Anziehungskräfte. Van-der-Waals-Kräfte sind schwach und wachsen mit der Molekülgröße. Dipol-Dipol-Kräfte wirken zwischen polaren Molekülen. Besonders stark sind Wasserstoffbrücken zwischen einem positiv polarisierten H-Atom und einem freien Elektronenpaar von O, N oder F. Sie erklären die hohe Siedetemperatur von Wasser und seine Oberflächenspannung.",
+    "sample": "Methan siedet bei −162 °C, Wasser bei 100 °C, obwohl beide ähnlich groß sind (eigenes Beispiel).",
+    "worked": "Zwischen Wassermolekülen bilden sich Wasserstoffbrücken, die viel Energie zum Trennen brauchen. Zwischen Methanmolekülen wirken nur schwache Van-der-Waals-Kräfte.",
+    "exercises": [
+     "Zeichne Wasserstoffbrücken zwischen drei Wassermolekülen.",
+     "Warum steigen die Siedetemperaturen der Alkane mit der Kettenlänge?",
+     "Erkläre, warum ein Wasserläufer auf Wasser laufen kann.",
+     "Ordne Kräfte nach ihrer Stärke.",
+     "Warum hat Eis eine geringere Dichte als Wasser?"
+    ],
+    "test": [
+     "Welche zwischenmolekularen Kräfte sind am schwächsten?",
+     "Zwischen welchen Atomen bilden sich Wasserstoffbrücken?",
+     "Warum siedet Wasser so hoch?",
+     "Wovon hängen Van-der-Waals-Kräfte ab?",
+     "Welche Kräfte wirken zwischen Methanmolekülen?"
+    ],
+    "steps": [
+     "Bestimme, ob das Molekül polar ist.",
+     "Prüfe auf H an O, N oder F.",
+     "Bestimme die stärkste Kraft.",
+     "Erkläre damit Siedetemperatur oder Löslichkeit."
+    ],
+    "answers": [
+     "Van-der-Waals-Kräfte",
+     "zwischen H und O, N oder F",
+     "wegen der Wasserstoffbrücken",
+     "von der Molekülgröße",
+     "Van-der-Waals-Kräfte"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l09": {
+   "de": {
+    "title": "Wasser als Lösungsmittel: Hydratation",
+    "theory": "Wasser ist ein Dipol und kann deshalb Salze lösen. Die Wassermoleküle lagern sich mit ihren negativen Teilladungen an Kationen und mit ihren positiven an Anionen an und lösen sie aus dem Gitter. Die Ionen werden von einer Hydrathülle umgeben. Polare Stoffe lösen sich gut in polaren Lösungsmitteln, unpolare in unpolaren: Ähnliches löst sich in Ähnlichem.",
+    "sample": "Öl und Wasser bilden zwei Schichten (eigenes Beispiel).",
+    "worked": "Die unpolaren Ölmoleküle können keine Wasserstoffbrücken mit Wasser bilden. Die Wassermoleküle halten zusammen und verdrängen das Öl.",
+    "exercises": [
+     "Zeichne ein hydratisiertes Natrium-Ion.",
+     "Warum löst sich Zucker in Wasser?",
+     "Prüfe die Löslichkeit von Iod in Wasser und in Benzin.",
+     "Erkläre die Regel Ähnliches löst sich in Ähnlichem.",
+     "Warum entfernt Wasser allein keine Fettflecken?"
+    ],
+    "test": [
+     "Warum kann Wasser Salze lösen?",
+     "Was ist eine Hydrathülle?",
+     "Wie richten sich Wassermoleküle an einem Kation aus?",
+     "Warum mischen sich Öl und Wasser nicht?",
+     "Welche Lösungsmittel lösen unpolare Stoffe?"
+    ],
+    "steps": [
+     "Bestimme die Polarität des Stoffes.",
+     "Bestimme die Polarität des Lösungsmittels.",
+     "Wende die Löslichkeitsregel an.",
+     "Erkläre auf Teilchenebene."
+    ],
+    "answers": [
+     "weil es ein Dipol ist",
+     "eine Hülle aus Wassermolekülen um ein Ion",
+     "mit der negativen Teilladung zum Kation",
+     "Öl ist unpolar",
+     "unpolare Lösungsmittel"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l10": {
+   "de": {
+    "title": "Bindungsarten im Überblick",
+    "theory": "Die Art der chemischen Bindung bestimmt die Eigenschaften eines Stoffes. Metall und Nichtmetall bilden Ionenbindungen und Salze mit hohen Schmelztemperaturen. Metallatome untereinander bilden die Metallbindung, Nichtmetallatome Elektronenpaarbindungen und Moleküle mit oft niedrigen Siedetemperaturen. Diamant ist ein Atomgitter aus Elektronenpaarbindungen und daher extrem hart.",
+    "sample": "Natriumchlorid, Kupfer und Zucker werden verglichen (eigenes Beispiel).",
+    "worked": "Kochsalz ist ein Salz (Ionenbindung), Kupfer ein Metall (Metallbindung), Zucker ein Molekülstoff (Elektronenpaarbindung). Daraus folgen Leitfähigkeit und Schmelzverhalten.",
+    "exercises": [
+     "Ordne Magnesiumoxid, Messing, Methan und Diamant einer Bindungsart zu.",
+     "Erstelle eine Tabelle Bindungsart – Eigenschaften.",
+     "Warum leitet Zuckerlösung den Strom nicht?",
+     "Erkläre die Härte von Diamant.",
+     "Wie unterscheidet man experimentell Salz und Zucker?"
+    ],
+    "test": [
+     "Welche Bindung liegt zwischen Metall und Nichtmetall vor?",
+     "Welche Bindung liegt in Kupfer vor?",
+     "Welche Bindung liegt in Zucker vor?",
+     "Warum ist Diamant so hart?",
+     "Welche Stoffe haben meist niedrige Siedetemperaturen?"
+    ],
+    "steps": [
+     "Bestimme die beteiligten Elemente.",
+     "Ordne die Bindungsart zu.",
+     "Leite die Teilchenart ab.",
+     "Folgere die Eigenschaften."
+    ],
+    "answers": [
+     "die Ionenbindung",
+     "die Metallbindung",
+     "Elektronenpaarbindungen",
+     "es ist ein Atomgitter",
+     "Molekülstoffe"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l11": {
+   "de": {
+    "title": "Chemische Formeln lesen und aufstellen",
+    "theory": "Eine Formel zeigt, aus welchen Atomen ein Stoff besteht und in welchem Verhältnis. Die tiefgestellte Zahl (Index) gilt für das Atom davor: H₂O enthält zwei Wasserstoff- und ein Sauerstoffatom. Für Molekülverbindungen gibt die Formel das Molekül an, für Salze das Zahlenverhältnis. Die Wertigkeit oder Ladung hilft beim Aufstellen von Formeln, etwa Al₂O₃.",
+    "sample": "Calcium bildet Ca²⁺, Phosphor in Phosphaten PO₄³⁻ (eigenes Beispiel).",
+    "worked": "Für den Ladungsausgleich braucht man drei Ca²⁺ und zwei PO₄³⁻. Die Formel lautet Ca₃(PO₄)₂.",
+    "exercises": [
+     "Wie viele Atome enthält ein Molekül C₆H₁₂O₆?",
+     "Stelle die Formeln von Kaliumoxid und Eisen(III)-chlorid auf.",
+     "Was bedeutet die Klammer in Ca(OH)₂?",
+     "Lies die Formel CO₂ in Worten.",
+     "Bestimme die Ladung des Eisen-Ions in FeCl₂."
+    ],
+    "test": [
+     "Was gibt der Index in einer Formel an?",
+     "Wie viele Wasserstoffatome enthält H₂O?",
+     "Welche Formel hat Calciumphosphat?",
+     "Was gibt die Formel bei Salzen an?",
+     "Wie lautet die Formel von Aluminiumoxid?"
+    ],
+    "steps": [
+     "Bestimme die beteiligten Elemente oder Ionen.",
+     "Bestimme Wertigkeiten oder Ladungen.",
+     "Danach: Gleiche aus.",
+     "Schreibe die Formel mit Indizes."
+    ],
+    "answers": [
+     "die Anzahl der Atome davor",
+     "zwei",
+     "Ca₃(PO₄)₂",
+     "das Zahlenverhältnis der Ionen",
+     "Al₂O₃"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l12": {
+   "de": {
+    "title": "Reaktionsgleichungen aufstellen",
+    "theory": "Eine Reaktionsgleichung beschreibt eine Reaktion mit Formeln. Auf beiden Seiten müssen gleich viele Atome jeder Sorte stehen, denn Atome gehen nicht verloren. Man gleicht mit Koeffizienten vor den Formeln aus, nie durch Ändern der Indizes. Beispiel: 2 H₂ + O₂ → 2 H₂O. Zustandsangaben (s), (l), (g), (aq) und der Energieumsatz können ergänzt werden.",
+    "sample": "Magnesium verbrennt zu Magnesiumoxid: Mg + O₂ → MgO (eigenes Beispiel).",
+    "worked": "Links stehen zwei O-Atome, rechts eines. Mit 2 Mg + O₂ → 2 MgO ist die Gleichung ausgeglichen.",
+    "exercises": [
+     "Gleiche aus: Na + Cl₂ → NaCl.",
+     "Gleiche aus: Al + O₂ → Al₂O₃.",
+     "Stelle die Gleichung für die Verbrennung von Kohlenstoff auf.",
+     "Warum darf man die Indizes nicht ändern?",
+     "Ergänze die Zustandsangaben bei der Wassersynthese."
+    ],
+    "test": [
+     "Warum muss eine Reaktionsgleichung ausgeglichen sein?",
+     "Womit gleicht man aus?",
+     "Wie lautet die ausgeglichene Gleichung der Magnesiumverbrennung?",
+     "Was bedeutet (aq)?",
+     "Was darf man beim Ausgleichen nie ändern?"
+    ],
+    "steps": [
+     "Schreibe die Wortgleichung.",
+     "Setze die richtigen Formeln ein.",
+     "Zähle die Atome jeder Sorte.",
+     "Gleiche mit Koeffizienten aus."
+    ],
+    "answers": [
+     "Atome gehen nicht verloren",
+     "mit Koeffizienten",
+     "2 Mg + O₂ → 2 MgO",
+     "in Wasser gelöst",
+     "die Indizes"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l13": {
+   "de": {
+    "title": "Atommasse und Stoffmenge",
+    "theory": "Atome sind sehr leicht; man gibt ihre Masse in der atomaren Masseneinheit u an. Ein Kohlenstoffatom hat 12 u. Um mit Teilchen im Labor zu rechnen, nutzt man die Stoffmenge n mit der Einheit Mol. Ein Mol enthält 6,022 · 10²³ Teilchen (Avogadro-Konstante). Die molare Masse M in g/mol entspricht dem Zahlenwert der Teilchenmasse in u. Es gilt n = m : M.",
+    "sample": "Wie viel Mol sind 36 g Wasser? (eigenes Beispiel).",
+    "worked": "Die molare Masse von Wasser ist 2 · 1 + 16 = 18 g/mol. Also n = 36 g : 18 g/mol = 2 mol.",
+    "exercises": [
+     "Berechne die molare Masse von Kohlenstoffdioxid.",
+     "Wie viele Teilchen sind in 0,5 mol Eisen?",
+     "Welche Masse haben 3 mol Natriumchlorid?",
+     "Berechne die Stoffmenge in 10 g Calcium.",
+     "Warum rechnet man in der Chemie mit Mol?"
+    ],
+    "test": [
+     "In welcher Einheit gibt man Atommassen an?",
+     "Wie viele Teilchen enthält ein Mol?",
+     "Wie lautet der Zusammenhang zwischen n, m und M?",
+     "Welche molare Masse hat Wasser?",
+     "Wie viel Mol sind 36 g Wasser?"
+    ],
+    "steps": [
+     "Bestimme die Formel.",
+     "Berechne die molare Masse aus dem Periodensystem.",
+     "Danach: Wende n = m : M an.",
+     "Gib das Ergebnis mit Einheit an."
+    ],
+    "answers": [
+     "in u",
+     "6,022 · 10²³",
+     "n = m : M",
+     "18 g/mol",
+     "2 mol"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l14": {
+   "de": {
+    "title": "Rechnen mit Reaktionsgleichungen",
+    "theory": "Die Koeffizienten einer Reaktionsgleichung geben das Stoffmengenverhältnis an. Aus 2 H₂ + O₂ → 2 H₂O folgt: 2 mol Wasserstoff reagieren mit 1 mol Sauerstoff zu 2 mol Wasser. So kann man berechnen, wie viel Produkt aus einer bestimmten Masse Edukt entsteht. Man rechnet über die Stoffmenge: Masse → Stoffmenge → Verhältnis → Stoffmenge → Masse.",
+    "sample": "Wie viel Magnesiumoxid entsteht aus 48 g Magnesium? (eigenes Beispiel).",
+    "worked": "n(Mg) = 48 g : 24 g/mol = 2 mol. Nach 2 Mg + O₂ → 2 MgO entstehen 2 mol MgO, also 2 · 40 g = 80 g.",
+    "exercises": [
+     "Wie viel Wasser entsteht aus 4 g Wasserstoff?",
+     "Wie viel Sauerstoff braucht man zum Verbrennen von 12 g Kohlenstoff?",
+     "Berechne die Masse Eisen aus 160 g Eisen(III)-oxid.",
+     "Welche Masse Kupfersulfid entsteht aus 127 g Kupfer?",
+     "Erkläre die vier Rechenschritte."
+    ],
+    "test": [
+     "Was geben die Koeffizienten an?",
+     "Wie viel Mol Sauerstoff reagieren mit 2 mol Wasserstoff?",
+     "Über welche Größe rechnet man zwischen den Stoffen?",
+     "Wie viel Magnesiumoxid entsteht aus 48 g Magnesium?",
+     "Welche molare Masse hat Magnesiumoxid?"
+    ],
+    "steps": [
+     "Stelle die ausgeglichene Gleichung auf.",
+     "Berechne die Stoffmenge des gegebenen Stoffes.",
+     "Nutze das Stoffmengenverhältnis.",
+     "Rechne in die gesuchte Masse um."
+    ],
+    "answers": [
+     "das Stoffmengenverhältnis",
+     "1 mol",
+     "über die Stoffmenge",
+     "80 g",
+     "40 g/mol"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l15": {
+   "de": {
+    "title": "Die Redoxreihe der Metalle",
+    "theory": "Taucht man ein Zinkblech in Kupfersulfatlösung, scheidet sich Kupfer ab, und Zink geht als Zn²⁺ in Lösung. Zink gibt also leichter Elektronen ab als Kupfer: Es ist unedler. Ordnet man Metalle nach dieser Neigung, erhält man die Redoxreihe: K, Na, Mg, Al, Zn, Fe, Pb, Cu, Ag, Au. Ein unedleres Metall reduziert die Ionen eines edleren, aber nicht umgekehrt.",
+    "sample": "Ein Eisennagel wird in Kupfersulfatlösung gestellt (eigenes Beispiel).",
+    "worked": "Er überzieht sich rötlich mit Kupfer, die blaue Lösung wird blasser. Eisen ist unedler als Kupfer.",
+    "exercises": [
+     "Reagiert Silber mit Kupfersulfatlösung? Begründe.",
+     "Ordne Magnesium, Silber und Eisen in die Redoxreihe ein.",
+     "Stelle Teilgleichungen für Eisen und Kupfer-Ionen auf.",
+     "Plane Versuche zur Einordnung von Zinn.",
+     "Warum ist Gold in der Natur gediegen zu finden?"
+    ],
+    "test": [
+     "Was scheidet sich auf Zink in Kupfersulfatlösung ab?",
+     "Was bedeutet unedel?",
+     "Kann Kupfer Zink-Ionen reduzieren?",
+     "Welches Metall steht ganz rechts in der Redoxreihe?",
+     "Was beobachtet man am Eisennagel?"
+    ],
+    "steps": [
+     "Nenne Metall und Ionenlösung.",
+     "Vergleiche ihre Stellung in der Redoxreihe.",
+     "Entscheide, ob eine Reaktion abläuft.",
+     "Formuliere die Teilgleichungen."
+    ],
+    "answers": [
+     "Kupfer",
+     "gibt leicht Elektronen ab",
+     "nein",
+     "Gold",
+     "rötliches Kupfer"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l16": {
+   "de": {
+    "title": "Batterien und galvanische Zellen",
+    "theory": "Trennt man Oxidation und Reduktion räumlich und verbindet sie über einen Draht, fließen die Elektronen durch den Draht: Es entsteht eine galvanische Zelle. Im Daniell-Element taucht Zink in Zinksulfat- und Kupfer in Kupfersulfatlösung, verbunden über eine Salzbrücke. Zink ist der Minuspol, Kupfer der Pluspol. Die Spannung ist umso größer, je weiter die Metalle in der Redoxreihe auseinanderstehen.",
+    "sample": "Ein Daniell-Element liefert etwa 1,1 V (eigenes Beispiel).",
+    "worked": "Zink gibt Elektronen ab, die durch den Draht zum Kupfer fließen. Dort werden Kupfer-Ionen zu Kupfer reduziert.",
+    "exercises": [
+     "Zeichne ein Daniell-Element und beschrifte Pole und Elektronenfluss.",
+     "Wozu dient die Salzbrücke?",
+     "Baue eine Zitronenbatterie und miss die Spannung.",
+     "Welche Metallkombination liefert eine größere Spannung als Zink/Kupfer?",
+     "Wie funktioniert ein Lithium-Ionen-Akku vereinfacht?"
+    ],
+    "test": [
+     "Was ist eine galvanische Zelle?",
+     "Welches Metall ist im Daniell-Element der Minuspol?",
+     "Welche Spannung liefert das Daniell-Element?",
+     "Wovon hängt die Spannung ab?",
+     "Wohin fließen die Elektronen im Draht?"
+    ],
+    "steps": [
+     "Bestimme das unedlere Metall.",
+     "Lege Minus- und Pluspol fest.",
+     "Formuliere die Vorgänge an beiden Elektroden.",
+     "Schätze die Spannung ab."
+    ],
+    "answers": [
+     "eine Zelle, die aus einer Redoxreaktion Strom liefert",
+     "Zink",
+     "etwa 1,1 V",
+     "vom Abstand der Metalle in der Redoxreihe",
+     "vom Zink zum Kupfer"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l17": {
+   "de": {
+    "title": "Korrosion und Korrosionsschutz",
+    "theory": "Korrosion ist die Zerstörung von Metallen durch Reaktion mit Stoffen aus der Umgebung. Eisen rostet, wenn Wasser und Sauerstoff gleichzeitig einwirken; Salz beschleunigt den Vorgang. Rost ist locker und schützt nicht. Schutzmaßnahmen sind Lackieren, Verzinken, Ölen und das Verbinden mit einem unedleren Opfermetall wie Magnesium, das statt des Eisens oxidiert wird.",
+    "sample": "Drei Eisennägel liegen in trockener Luft, in abgekochtem Wasser unter Öl und in Salzwasser (eigenes Beispiel).",
+    "worked": "Nur im Salzwasser rostet der Nagel stark. Es braucht Wasser und Sauerstoff, Salz beschleunigt das Rosten.",
+    "exercises": [
+     "Plane einen Versuch zu den Rostbedingungen.",
+     "Warum rosten Autos im Winter schneller?",
+     "Wie schützt eine Opferanode Schiffsrümpfe?",
+     "Warum schützt eine Zinkschicht Eisen auch bei Kratzern?",
+     "Nenne vier Maßnahmen zum Korrosionsschutz."
+    ],
+    "test": [
+     "Was ist Korrosion?",
+     "Welche Stoffe braucht Eisen zum Rosten?",
+     "Was beschleunigt das Rosten?",
+     "Wie wirkt ein Opfermetall?",
+     "Warum schützt Rost das Eisen nicht?"
+    ],
+    "steps": [
+     "Nenne das Metall und die Umgebung.",
+     "Prüfe die Rostbedingungen.",
+     "Wähle eine Schutzmaßnahme.",
+     "Begründe mit der Redoxreihe."
+    ],
+    "answers": [
+     "die Zerstörung von Metallen durch Reaktion mit der Umgebung",
+     "Wasser und Sauerstoff",
+     "Salz",
+     "es wird statt des Eisens oxidiert",
+     "er ist locker und porös"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l18": {
+   "de": {
+    "title": "Oxonium- und Hydroxid-Ionen",
+    "theory": "Saure Lösungen enthalten Oxonium-Ionen H₃O⁺. Sie entstehen, wenn Säuremoleküle ein Proton an Wassermoleküle abgeben, etwa HCl + H₂O → H₃O⁺ + Cl⁻. Alkalische Lösungen enthalten Hydroxid-Ionen OH⁻; sie entstehen beim Lösen von Metallhydroxiden oder wenn Stoffe wie Ammoniak ein Proton vom Wasser aufnehmen. Beide Lösungen leiten den Strom, weil sie Ionen enthalten.",
+    "sample": "Chlorwasserstoffgas wird in Wasser eingeleitet (eigenes Beispiel).",
+    "worked": "Die Lösung wird sauer und leitet den Strom. Es haben sich Oxonium-Ionen und Chlorid-Ionen gebildet: Salzsäure.",
+    "exercises": [
+     "Formuliere die Reaktion von Chlorwasserstoff mit Wasser.",
+     "Was entsteht, wenn Natriumhydroxid sich löst?",
+     "Formuliere die Reaktion von Ammoniak mit Wasser.",
+     "Warum leiten saure Lösungen den Strom?",
+     "Erkläre den Springbrunnenversuch mit Chlorwasserstoff."
+    ],
+    "test": [
+     "Welche Ionen machen eine Lösung sauer?",
+     "Welche Ionen machen eine Lösung alkalisch?",
+     "Was gibt ein Säuremolekül an Wasser ab?",
+     "Wie heißt die Lösung von Chlorwasserstoff in Wasser?",
+     "Warum leiten alkalische Lösungen den Strom?"
+    ],
+    "steps": [
+     "Nenne den Ausgangsstoff.",
+     "Bestimme, ob er Protonen abgibt oder aufnimmt.",
+     "Formuliere die Reaktion mit Wasser.",
+     "Benenne die entstehenden Ionen."
+    ],
+    "answers": [
+     "Oxonium-Ionen",
+     "Hydroxid-Ionen",
+     "ein Proton",
+     "Salzsäure",
+     "sie enthalten Ionen"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l19": {
+   "de": {
+    "title": "Wichtige Säuren und Laugen",
+    "theory": "Wichtige Säuren sind Salzsäure (HCl), Schwefelsäure (H₂SO₄), Salpetersäure (HNO₃), Phosphorsäure (H₃PO₄) und Kohlensäure (H₂CO₃). Ihre Säurerest-Ionen heißen Chlorid, Sulfat, Nitrat, Phosphat und Carbonat. Wichtige Laugen sind Natronlauge, Kalilauge, Kalkwasser und Ammoniaklösung. Beim Verdünnen konzentrierter Säuren gilt: Erst das Wasser, dann die Säure!",
+    "sample": "Konzentrierte Schwefelsäure soll verdünnt werden (eigenes Beispiel).",
+    "worked": "Man gießt die Säure langsam ins Wasser. Umgekehrt würde das Wasser durch die starke Wärmeentwicklung sieden und Säure verspritzen.",
+    "exercises": [
+     "Ordne jeder Säure ihr Säurerest-Ion zu.",
+     "Wofür wird Phosphorsäure in Getränken verwendet?",
+     "Wie stellt man Kalkwasser her?",
+     "Erkläre die Merkregel zum Verdünnen.",
+     "Wo kommt Kohlensäure im Alltag vor?"
+    ],
+    "test": [
+     "Welche Formel hat Schwefelsäure?",
+     "Wie heißt das Säurerest-Ion der Salpetersäure?",
+     "Wie verdünnt man konzentrierte Säuren?",
+     "Was ist Kalkwasser?",
+     "Welches Säurerest-Ion bildet die Phosphorsäure?"
+    ],
+    "steps": [
+     "Nenne die Säure oder Lauge.",
+     "Schreibe die Formel.",
+     "Bestimme die Ionen in Lösung.",
+     "Beachte die Sicherheitsregeln."
+    ],
+    "answers": [
+     "H₂SO₄",
+     "Nitrat",
+     "Säure ins Wasser gießen",
+     "eine Calciumhydroxidlösung",
+     "Phosphat"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l20": {
+   "de": {
+    "title": "Neutralisation und Titration",
+    "theory": "Gibt man eine saure zu einer alkalischen Lösung, reagieren Oxonium- und Hydroxid-Ionen zu Wasser: H₃O⁺ + OH⁻ → 2 H₂O. Diese Neutralisation ist exotherm. Zurück bleibt eine Salzlösung, etwa Natriumchloridlösung aus Salzsäure und Natronlauge. Bei der Titration bestimmt man die Konzentration einer Lösung, indem man bis zum Farbumschlag des Indikators eine Maßlösung zutropft.",
+    "sample": "10 mL Natronlauge werden mit Salzsäure der Konzentration 0,1 mol/L titriert; bis zum Umschlag braucht man 20 mL (eigenes Beispiel).",
+    "worked": "Es wurden 0,002 mol Oxonium-Ionen verbraucht, also enthielt die Lauge 0,002 mol OH⁻. Die Konzentration ist 0,002 mol : 0,01 L = 0,2 mol/L.",
+    "exercises": [
+     "Formuliere die Neutralisation von Salzsäure mit Natronlauge.",
+     "Wie wirkt ein Mittel gegen Sodbrennen?",
+     "Berechne die Konzentration einer Salzsäure aus Titrationsdaten.",
+     "Warum kalkt man saure Böden?",
+     "Welches Salz entsteht aus Schwefelsäure und Kalilauge?"
+    ],
+    "test": [
+     "Was entsteht bei der Neutralisation aus Oxonium- und Hydroxid-Ionen?",
+     "Ist die Neutralisation exotherm oder endotherm?",
+     "Was bleibt nach der Neutralisation zurück?",
+     "Wozu dient eine Titration?",
+     "Welche Konzentration hatte die Natronlauge im Beispiel?"
+    ],
+    "steps": [
+     "Lege die Probe mit Indikator vor.",
+     "Tropfe die Maßlösung zu.",
+     "Lies das Volumen am Umschlag ab.",
+     "Berechne die Konzentration."
+    ],
+    "answers": [
+     "Wasser",
+     "exotherm",
+     "eine Salzlösung",
+     "um eine Konzentration zu bestimmen",
+     "0,2 mol/L"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l21": {
+   "de": {
+    "title": "Säuren und Basen nach Brønsted",
+    "theory": "Nach Brønsted sind Säuren Protonendonatoren und Basen Protonenakzeptoren. Bei einer Säure-Base-Reaktion (Protolyse) wird ein Proton übertragen. Aus der Säure entsteht ihre korrespondierende Base, aus der Base ihre korrespondierende Säure; zusammen bilden sie Säure-Base-Paare. Ampholyte wie Wasser oder das Hydrogencarbonat-Ion können sowohl als Säure als auch als Base reagieren.",
+    "sample": "Ammoniak reagiert mit Wasser: NH₃ + H₂O ⇌ NH₄⁺ + OH⁻ (eigenes Beispiel).",
+    "worked": "Wasser gibt ein Proton ab und ist hier die Säure, Ammoniak nimmt es auf und ist die Base. Die Paare sind NH₄⁺/NH₃ und H₂O/OH⁻.",
+    "exercises": [
+     "Bestimme die Säure-Base-Paare bei HCl + H₂O.",
+     "Zeige, dass Wasser ein Ampholyt ist.",
+     "Formuliere die Protolyse von Essigsäure mit Wasser.",
+     "Ist das Carbonat-Ion eine Säure oder eine Base?",
+     "Vergleiche den Säurebegriff von Arrhenius und Brønsted."
+    ],
+    "test": [
+     "Was ist eine Säure nach Brønsted?",
+     "Was ist eine Base nach Brønsted?",
+     "Was ist ein Ampholyt?",
+     "Welche Rolle spielt Wasser bei der Reaktion mit Ammoniak?",
+     "Was entsteht aus einer Säure nach der Protonenabgabe?"
+    ],
+    "steps": [
+     "Suche das Teilchen, das ein Proton abgibt.",
+     "Suche das Teilchen, das es aufnimmt.",
+     "Formuliere die korrespondierenden Paare.",
+     "Prüfe auf Ampholyte."
+    ],
+    "answers": [
+     "ein Protonendonator",
+     "ein Protonenakzeptor",
+     "ein Teilchen, das Säure oder Base sein kann",
+     "die einer Säure",
+     "ihre korrespondierende Base"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l22": {
+   "de": {
+    "title": "Autoprotolyse des Wassers und pH-Wert",
+    "theory": "Wasser reagiert in geringem Maße mit sich selbst: 2 H₂O ⇌ H₃O⁺ + OH⁻. Das Ionenprodukt beträgt bei 25 °C Kw = c(H₃O⁺) · c(OH⁻) = 10⁻¹⁴ mol²/L². Der pH-Wert ist der negative dekadische Logarithmus der Oxonium-Ionen-Konzentration: pH = −lg c(H₃O⁺). Entsprechend gilt pOH = −lg c(OH⁻) und pH + pOH = 14.",
+    "sample": "Eine Lösung enthält c(OH⁻) = 10⁻³ mol/L (eigenes Beispiel).",
+    "worked": "pOH = 3, also pH = 14 − 3 = 11. Die Lösung ist alkalisch, c(H₃O⁺) = 10⁻¹¹ mol/L.",
+    "exercises": [
+     "Berechne den pH-Wert für c(H₃O⁺) = 2,5 · 10⁻⁴ mol/L.",
+     "Berechne c(OH⁻) bei pH 5.",
+     "Warum ist reines Wasser bei 25 °C neutral?",
+     "Wie ändert sich Kw mit der Temperatur?",
+     "Formuliere die Autoprotolyse mit Strukturformeln."
+    ],
+    "test": [
+     "Wie lautet das Ionenprodukt des Wassers bei 25 °C?",
+     "Wie ist der pH-Wert definiert?",
+     "Wie hängen pH und pOH zusammen?",
+     "Welchen pH-Wert hat die Lösung im Beispiel?",
+     "Welche Ionen entstehen bei der Autoprotolyse?"
+    ],
+    "steps": [
+     "Bestimme die gegebene Konzentration.",
+     "Berechne den negativen Logarithmus.",
+     "Nutze pH + pOH = 14.",
+     "Zum Schluss: Deute das Ergebnis."
+    ],
+    "answers": [
+     "10⁻¹⁴ mol²/L²",
+     "pH = −lg c(H₃O⁺)",
+     "pH + pOH = 14",
+     "11",
+     "H₃O⁺ und OH⁻"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l23": {
+   "de": {
+    "title": "Säurestärke: Ks und pKs",
+    "theory": "Starke Säuren wie Salzsäure protolysieren in Wasser vollständig, schwache wie Essigsäure nur teilweise. Das Gleichgewicht HA + H₂O ⇌ H₃O⁺ + A⁻ beschreibt die Säurekonstante Ks = c(H₃O⁺) · c(A⁻) : c(HA); pKs = −lg Ks. Analog gibt es Kb und pKb für Basen. Für ein korrespondierendes Paar gilt pKs + pKb = 14: Je stärker die Säure, desto schwächer ihre korrespondierende Base.",
+    "sample": "Essigsäure hat pKs = 4,76, Ammonium pKs = 9,25 (eigenes Beispiel).",
+    "worked": "Essigsäure ist die stärkere Säure. Das Acetat-Ion hat pKb = 9,24 und ist eine schwache Base, Ammoniak mit pKb = 4,75 eine stärkere.",
+    "exercises": [
+     "Ordne fünf Säuren nach ihrem pKs-Wert.",
+     "Berechne pKb des Acetat-Ions.",
+     "Stelle Ks für Flusssäure auf.",
+     "Warum ist das Chlorid-Ion praktisch keine Base?",
+     "Was bedeutet pKs < 0?"
+    ],
+    "test": [
+     "Was unterscheidet starke von schwachen Säuren?",
+     "Wie ist der pKs-Wert definiert?",
+     "Wie hängen pKs und pKb eines Paares zusammen?",
+     "Welche Säure ist im Beispiel stärker?",
+     "Welchen pKb-Wert hat Ammoniak?"
+    ],
+    "steps": [
+     "Formuliere das Protolysegleichgewicht.",
+     "Danach: Stelle Ks auf.",
+     "Danach: Berechne pKs.",
+     "Vergleiche Säure- und Basenstärke."
+    ],
+    "answers": [
+     "starke protolysieren vollständig",
+     "pKs = −lg Ks",
+     "pKs + pKb = 14",
+     "Essigsäure",
+     "4,75"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l24": {
+   "de": {
+    "title": "Reaktionsgeschwindigkeit messen",
+    "theory": "Die Reaktionsgeschwindigkeit gibt an, wie schnell sich die Konzentration eines Stoffes ändert: v = Δc : Δt, Einheit mol/(L·s). Man misst sie zum Beispiel über das Volumen eines entstehenden Gases, eine Massenabnahme, Farbänderungen oder die Leitfähigkeit. Die Geschwindigkeit ist am Anfang am größten und nimmt ab, weil die Edukte verbraucht werden.",
+    "sample": "Magnesium reagiert mit Salzsäure; nach 20 s sind 30 mL Wasserstoff entstanden, nach 40 s 50 mL (eigenes Beispiel).",
+    "worked": "In den ersten 20 s entstanden 1,5 mL/s, in den nächsten 20 s nur noch 1 mL/s. Die Reaktion wird langsamer.",
+    "exercises": [
+     "Zeichne ein Volumen-Zeit-Diagramm für die Magnesiumreaktion.",
+     "Bestimme die Momentangeschwindigkeit über eine Tangente.",
+     "Plane eine Messung über den Massenverlust.",
+     "Warum nimmt die Geschwindigkeit ab?",
+     "Berechne v, wenn c in 50 s von 0,8 auf 0,3 mol/L sinkt."
+    ],
+    "test": [
+     "Wie ist die Reaktionsgeschwindigkeit definiert?",
+     "Welche Einheit hat sie?",
+     "Wann ist die Geschwindigkeit am größten?",
+     "Nenne eine Messmethode.",
+     "Wie groß war die Durchschnittsgeschwindigkeit in den ersten 20 s?"
+    ],
+    "steps": [
+     "Wähle eine messbare Größe.",
+     "Miss sie in Zeitabständen.",
+     "Trage die Werte auf.",
+     "Zum Schluss: Berechne Δc : Δt."
+    ],
+    "answers": [
+     "Konzentrationsänderung pro Zeit",
+     "mol/(L·s)",
+     "am Anfang",
+     "zum Beispiel das Gasvolumen",
+     "1,5 mL/s"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l25": {
+   "de": {
+    "title": "Stoßtheorie, Konzentration und Zerteilungsgrad",
+    "theory": "Teilchen reagieren nur, wenn sie zusammenstoßen, und zwar mit ausreichender Energie und passender Orientierung (wirksame Stöße). Je höher die Konzentration, desto häufiger stoßen die Teilchen zusammen und desto schneller ist die Reaktion. Bei Feststoffen erhöht ein größerer Zerteilungsgrad die Oberfläche und damit die Zahl der möglichen Stöße.",
+    "sample": "Marmorstücke und Marmorpulver gleicher Masse reagieren mit Salzsäure (eigenes Beispiel).",
+    "worked": "Das Pulver reagiert viel schneller, weil die Säureteilchen an einer viel größeren Oberfläche angreifen können.",
+    "exercises": [
+     "Erkläre den Einfluss der Konzentration mit der Stoßtheorie.",
+     "Warum löst sich Würfelzucker langsamer als Puderzucker?",
+     "Plane einen Versuch zum Einfluss der Konzentration.",
+     "Was ist ein wirksamer Stoß?",
+     "Warum explodieren Staubwolken?"
+    ],
+    "test": [
+     "Wann führt ein Zusammenstoß zur Reaktion?",
+     "Wie wirkt eine höhere Konzentration?",
+     "Warum reagiert Marmorpulver schneller?",
+     "Was erhöht der Zerteilungsgrad?",
+     "Welche zwei Bedingungen muss ein wirksamer Stoß erfüllen?"
+    ],
+    "steps": [
+     "Nenne die veränderte Bedingung.",
+     "Beschreibe die Wirkung auf die Stoßzahl.",
+     "Beschreibe die Wirkung auf wirksame Stöße.",
+     "Folgere die Geschwindigkeitsänderung."
+    ],
+    "answers": [
+     "bei genügend Energie und passender Orientierung",
+     "die Teilchen stoßen häufiger zusammen",
+     "es hat eine größere Oberfläche",
+     "die Oberfläche",
+     "genug Energie und richtige Orientierung"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l26": {
+   "de": {
+    "title": "Temperatur und Aktivierungsenergie",
+    "theory": "Mit steigender Temperatur bewegen sich die Teilchen schneller, und ein größerer Anteil hat die nötige Aktivierungsenergie. Deshalb steigt die Reaktionsgeschwindigkeit stark: Nach der RGT-Regel verdoppelt bis vervierfacht sie sich bei 10 K Temperaturerhöhung. Die Boltzmann-Verteilung zeigt, wie sich die Energien der Teilchen verteilen und wie sich der Anteil über der Aktivierungsenergie verschiebt.",
+    "sample": "Eine Reaktion dauert bei 20 °C 80 s (eigenes Beispiel).",
+    "worked": "Nach der RGT-Regel (Faktor 2) dauert sie bei 30 °C etwa 40 s und bei 40 °C etwa 20 s.",
+    "exercises": [
+     "Skizziere die Energieverteilung bei zwei Temperaturen.",
+     "Warum verderben Lebensmittel im Kühlschrank langsamer?",
+     "Wende die RGT-Regel auf eine Temperaturerhöhung um 30 K an.",
+     "Erkläre den Begriff Aktivierungsenergie.",
+     "Plane einen Versuch zur Temperaturabhängigkeit mit Natriumthiosulfat."
+    ],
+    "test": [
+     "Was besagt die RGT-Regel?",
+     "Warum beschleunigt Wärme Reaktionen?",
+     "Was zeigt die Boltzmann-Verteilung?",
+     "Wie lange dauert die Reaktion aus dem Beispiel bei 30 °C?",
+     "Was ist die Aktivierungsenergie?"
+    ],
+    "steps": [
+     "Bestimme die Temperaturänderung.",
+     "Wende die RGT-Regel an.",
+     "Erkläre mit der Energieverteilung.",
+     "Berechne die neue Reaktionszeit."
+    ],
+    "answers": [
+     "Verdopplung bis Vervierfachung pro 10 K",
+     "mehr Teilchen haben die Aktivierungsenergie",
+     "die Verteilung der Teilchenenergien",
+     "etwa 40 s",
+     "die Mindestenergie für einen wirksamen Stoß"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l27": {
+   "de": {
+    "title": "Katalyse",
+    "theory": "Ein Katalysator erhöht die Reaktionsgeschwindigkeit, indem er einen Reaktionsweg mit niedrigerer Aktivierungsenergie ermöglicht. Er geht unverändert aus der Reaktion hervor und verschiebt nicht die Lage eines Gleichgewichts. Bei homogener Katalyse liegt er im gleichen Zustand vor wie die Edukte, bei heterogener an einer Oberfläche, etwa Platin im Autokatalysator. Enzyme sind Biokatalysatoren.",
+    "sample": "Wasserstoffperoxid zersetzt sich bei Zugabe von Braunstein heftig (eigenes Beispiel).",
+    "worked": "Braunstein senkt die Aktivierungsenergie der Zersetzung zu Wasser und Sauerstoff. Am Ende liegt er unverändert vor.",
+    "exercises": [
+     "Zeichne Energiediagramme mit und ohne Katalysator.",
+     "Wie funktioniert ein Abgaskatalysator?",
+     "Vergleiche homogene und heterogene Katalyse.",
+     "Weise nach, dass Braunstein nicht verbraucht wird.",
+     "Warum sind Katalysatoren in der Industrie wichtig?"
+    ],
+    "test": [
+     "Wie wirkt ein Katalysator?",
+     "Wird ein Katalysator verbraucht?",
+     "Was ist heterogene Katalyse?",
+     "Was zersetzt sich bei Zugabe von Braunstein?",
+     "Wie heißen Biokatalysatoren?"
+    ],
+    "steps": [
+     "Zuerst: Nenne die Reaktion.",
+     "Nenne den Katalysator.",
+     "Ordne homogen oder heterogen zu.",
+     "Erkläre die Wirkung im Energiediagramm."
+    ],
+    "answers": [
+     "er senkt die Aktivierungsenergie",
+     "nein",
+     "Katalyse an einer Oberfläche",
+     "Wasserstoffperoxid",
+     "Enzyme"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l28": {
+   "de": {
+    "title": "Umkehrbare Reaktionen und dynamisches Gleichgewicht",
+    "theory": "Viele Reaktionen sind umkehrbar: Hin- und Rückreaktion laufen gleichzeitig ab. In einem geschlossenen System stellt sich ein chemisches Gleichgewicht ein, wenn beide gleich schnell sind. Die Konzentrationen ändern sich dann nicht mehr, obwohl die Reaktionen weiterlaufen: Das Gleichgewicht ist dynamisch. Es kann von beiden Seiten aus erreicht werden.",
+    "sample": "Iod verteilt sich zwischen Wasser und Heptan, bis die Farben beider Schichten konstant bleiben (eigenes Beispiel).",
+    "worked": "Weiterhin wechseln Iodmoleküle ständig die Phase, aber in beide Richtungen gleich viele. Ein dynamisches Gleichgewicht liegt vor.",
+    "exercises": [
+     "Erkläre das Gleichgewicht mit einem Modellversuch (Stechheber).",
+     "Warum stellt sich im offenen Gefäß oft kein Gleichgewicht ein?",
+     "Zeichne Konzentrations-Zeit-Diagramme für Hin- und Rückreaktion.",
+     "Was bedeutet dynamisch?",
+     "Nenne eine umkehrbare Reaktion."
+    ],
+    "test": [
+     "Was ist eine umkehrbare Reaktion?",
+     "Wann ist das Gleichgewicht erreicht?",
+     "Warum heißt das Gleichgewicht dynamisch?",
+     "In welchem System stellt es sich ein?",
+     "Ändern sich die Konzentrationen im Gleichgewicht?"
+    ],
+    "steps": [
+     "Formuliere Hin- und Rückreaktion.",
+     "Prüfe, ob das System geschlossen ist.",
+     "Vergleiche die Geschwindigkeiten.",
+     "Beschreibe den Gleichgewichtszustand."
+    ],
+    "answers": [
+     "Hin- und Rückreaktion laufen ab",
+     "wenn beide Reaktionen gleich schnell sind",
+     "die Reaktionen laufen weiter",
+     "in einem geschlossenen System",
+     "nein"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l29": {
+   "de": {
+    "title": "Das Massenwirkungsgesetz",
+    "theory": "Für eine Gleichgewichtsreaktion a A + b B ⇌ c C + d D gilt im Gleichgewicht: K = c(C)ᶜ · c(D)ᵈ : (c(A)ᵃ · c(B)ᵇ). Die Gleichgewichtskonstante K hängt nur von der Temperatur ab. Ist K viel größer als 1, liegt das Gleichgewicht auf der Seite der Produkte, ist K viel kleiner als 1, auf der Seite der Edukte.",
+    "sample": "Für H₂ + I₂ ⇌ 2 HI gelten bei 450 °C: c(H₂) = c(I₂) = 0,1 mol/L, c(HI) = 0,7 mol/L (eigenes Beispiel).",
+    "worked": "K = 0,7² : (0,1 · 0,1) = 49. Das Gleichgewicht liegt auf der Seite des Iodwasserstoffs.",
+    "exercises": [
+     "Stelle das MWG für die Ammoniaksynthese auf.",
+     "Berechne K für die Esterbildung aus Gleichgewichtskonzentrationen.",
+     "Was bedeutet K = 0,001?",
+     "Berechne eine fehlende Gleichgewichtskonzentration.",
+     "Warum hat K für die Rückreaktion den Kehrwert?"
+    ],
+    "test": [
+     "Wovon hängt K ab?",
+     "Was bedeutet ein großes K?",
+     "Wie lautet K für H₂ + I₂ ⇌ 2 HI allgemein?",
+     "Welchen Wert hat K im Beispiel?",
+     "Wo stehen die Produkte im MWG?"
+    ],
+    "steps": [
+     "Stelle die Reaktionsgleichung auf.",
+     "Schreibe das MWG mit Exponenten.",
+     "Setze die Gleichgewichtskonzentrationen ein.",
+     "Deute den Wert von K."
+    ],
+    "answers": [
+     "nur von der Temperatur",
+     "das Gleichgewicht liegt bei den Produkten",
+     "K = c(HI)² : (c(H₂) · c(I₂))",
+     "49",
+     "im Zähler"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l30": {
+   "de": {
+    "title": "Prinzip von Le Chatelier: Konzentration",
+    "theory": "Übt man auf ein Gleichgewicht einen Zwang aus, verschiebt es sich so, dass der Zwang verringert wird (Prinzip von Le Chatelier). Erhöht man die Konzentration eines Edukts, wird mehr Produkt gebildet; entfernt man ein Produkt, ebenfalls. So steigert man Ausbeuten, etwa bei der Veresterung durch Überschuss an Alkohol oder Abdestillieren des Esters.",
+    "sample": "Zum Gleichgewicht Fe³⁺ + 3 SCN⁻ ⇌ Fe(SCN)₃ (blutrot) gibt man Eisen(III)-chlorid (eigenes Beispiel).",
+    "worked": "Die Lösung wird dunkler rot. Das Gleichgewicht verschiebt sich zum Produkt und baut den Überschuss an Fe³⁺ ab.",
+    "exercises": [
+     "Was passiert, wenn man zum Eisenthiocyanat-Gleichgewicht Kaliumthiocyanat gibt?",
+     "Wie erhöht man die Esterausbeute?",
+     "Begründe die Verschiebung mit dem MWG.",
+     "Warum ändert sich K dabei nicht?",
+     "Was passiert beim Entfernen eines Produkts?"
+    ],
+    "test": [
+     "Was besagt das Prinzip von Le Chatelier?",
+     "Was passiert bei Erhöhung einer Eduktkonzentration?",
+     "Warum wird die Lösung im Beispiel dunkler?",
+     "Wie wirkt das Entfernen eines Produkts?",
+     "Ändert eine Konzentrationsänderung den Wert von K?"
+    ],
+    "steps": [
+     "Zuerst: Nenne den Zwang.",
+     "Bestimme, welche Reaktion ihn verringert.",
+     "Gib die Verschiebungsrichtung an.",
+     "Beschreibe die Beobachtung."
+    ],
+    "answers": [
+     "das Gleichgewicht weicht dem Zwang aus",
+     "es entsteht mehr Produkt",
+     "es bildet sich mehr Fe(SCN)₃",
+     "es entsteht mehr Produkt",
+     "nein"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l31": {
+   "de": {
+    "title": "Druck und Temperatur im Gleichgewicht",
+    "theory": "Bei Gasreaktionen verschiebt eine Druckerhöhung das Gleichgewicht zur Seite mit der kleineren Teilchenzahl. Eine Temperaturerhöhung begünstigt die endotherme Richtung und ändert dabei auch den Wert von K; Abkühlen begünstigt die exotherme Richtung. Ein Katalysator beschleunigt nur die Einstellung des Gleichgewichts, verschiebt es aber nicht.",
+    "sample": "Stickstoffdioxid (braun) steht im Gleichgewicht mit farblosem Distickstofftetroxid: 2 NO₂ ⇌ N₂O₄, die Hinreaktion ist exotherm (eigenes Beispiel).",
+    "worked": "Im Eiswasser wird das Gas heller, im heißen Wasser dunkler. Wärme begünstigt die endotherme Rückreaktion zu NO₂.",
+    "exercises": [
+     "Wie wirkt eine Druckerhöhung auf 2 NO₂ ⇌ N₂O₄?",
+     "Warum ändert die Temperatur den Wert von K?",
+     "Wie wirkt Druck auf H₂ + I₂ ⇌ 2 HI?",
+     "Warum verschiebt ein Katalysator das Gleichgewicht nicht?",
+     "Fasse alle Einflüsse in einer Tabelle zusammen."
+    ],
+    "test": [
+     "Wohin verschiebt Druckerhöhung ein Gasgleichgewicht?",
+     "Welche Richtung begünstigt eine Temperaturerhöhung?",
+     "Warum wird NO₂ im Eiswasser heller?",
+     "Verschiebt ein Katalysator das Gleichgewicht?",
+     "Welche Größe ändert sich nur durch die Temperatur?"
+    ],
+    "steps": [
+     "Bestimme Teilchenzahlen beider Seiten.",
+     "Bestimme die exotherme Richtung.",
+     "Wende Le Chatelier an.",
+     "Gib die Verschiebung an."
+    ],
+    "answers": [
+     "zur Seite mit weniger Teilchen",
+     "die endotherme",
+     "die exotherme Bildung von N₂O₄ wird begünstigt",
+     "nein",
+     "die Gleichgewichtskonstante K"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l32": {
+   "de": {
+    "title": "Ammoniaksynthese nach Haber und Bosch",
+    "theory": "Ammoniak wird aus Stickstoff und Wasserstoff hergestellt: N₂ + 3 H₂ ⇌ 2 NH₃, die Reaktion ist exotherm. Hoher Druck (etwa 200 bar) verschiebt das Gleichgewicht zum Ammoniak. Niedrige Temperatur wäre für die Ausbeute günstig, aber zu langsam; man arbeitet bei etwa 450 °C mit einem Eisenkatalysator als Kompromiss und entfernt Ammoniak laufend. Ammoniak ist Grundstoff für Düngemittel.",
+    "sample": "Bei 450 °C und 200 bar enthält das Gleichgewichtsgemisch nur etwa 15 % Ammoniak (eigenes Beispiel).",
+    "worked": "Deshalb kühlt man das Gas ab, verflüssigt das Ammoniak und führt die nicht umgesetzten Gase im Kreislauf zurück.",
+    "exercises": [
+     "Begründe die gewählten Bedingungen mit Le Chatelier und Kinetik.",
+     "Warum braucht man einen Katalysator?",
+     "Welche Bedeutung hat Ammoniak für die Welternährung?",
+     "Warum führt man die Gase im Kreislauf?",
+     "Bewerte den Energiebedarf des Verfahrens."
+    ],
+    "test": [
+     "Wie lautet die Reaktionsgleichung der Ammoniaksynthese?",
+     "Warum arbeitet man bei hohem Druck?",
+     "Warum nicht bei niedriger Temperatur?",
+     "Welcher Katalysator wird verwendet?",
+     "Wofür nutzt man Ammoniak vor allem?"
+    ],
+    "steps": [
+     "Formuliere die Gleichgewichtsreaktion.",
+     "Prüfe Teilchenzahl und Energieumsatz.",
+     "Wäge Ausbeute und Geschwindigkeit ab.",
+     "Begründe die technischen Bedingungen."
+    ],
+    "answers": [
+     "N₂ + 3 H₂ ⇌ 2 NH₃",
+     "das Gleichgewicht verschiebt sich zum Ammoniak",
+     "die Reaktion wäre zu langsam",
+     "ein Eisenkatalysator",
+     "für Düngemittel"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l33": {
+   "de": {
+    "title": "Innere Energie und Reaktionsenthalpie",
+    "theory": "Jeder Stoff besitzt innere Energie. Bei konstantem Druck heißt die bei einer Reaktion ausgetauschte Wärme Reaktionsenthalpie ΔH. Bei exothermen Reaktionen ist ΔH negativ, das System gibt Energie ab; bei endothermen positiv. Die Enthalpie wird in kJ/mol angegeben und bezieht sich auf die Formelumsätze der Reaktionsgleichung.",
+    "sample": "Bei der Verbrennung von 1 mol Methan werden 890 kJ frei (eigenes Beispiel).",
+    "worked": "Die Reaktionsenthalpie beträgt ΔH = −890 kJ/mol. Das negative Vorzeichen zeigt die Abgabe von Energie.",
+    "exercises": [
+     "Zeichne ein Enthalpiediagramm für die Methanverbrennung.",
+     "Wie viel Energie wird bei 2 mol Methan frei?",
+     "Was bedeutet ein positives ΔH?",
+     "Nenne eine endotherme Reaktion mit ΔH > 0.",
+     "Unterscheide System und Umgebung."
+    ],
+    "test": [
+     "Was ist die Reaktionsenthalpie?",
+     "Welches Vorzeichen hat ΔH bei exothermen Reaktionen?",
+     "In welcher Einheit gibt man ΔH an?",
+     "Wie groß ist ΔH bei der Methanverbrennung?",
+     "Was bedeutet ein positives Vorzeichen?"
+    ],
+    "steps": [
+     "Formuliere die Reaktionsgleichung.",
+     "Bestimme die ausgetauschte Wärme.",
+     "Lege das Vorzeichen fest.",
+     "Gib ΔH in kJ/mol an."
+    ],
+    "answers": [
+     "die bei konstantem Druck ausgetauschte Wärme",
+     "negativ",
+     "in kJ/mol",
+     "−890 kJ/mol",
+     "das System nimmt Energie auf"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l34": {
+   "de": {
+    "title": "Kalorimetrie",
+    "theory": "Reaktionswärmen misst man im Kalorimeter. Die Wärme erwärmt eine bekannte Wassermenge: Q = m · c · ΔT mit c(Wasser) = 4,19 J/(g·K). Teilt man durch die umgesetzte Stoffmenge, erhält man die molare Reaktionsenthalpie. Wärmeverluste an die Umgebung verfälschen das Ergebnis; ein gut isoliertes Kalorimeter verringert diesen Fehler.",
+    "sample": "Beim Verbrennen von 0,01 mol Ethanol erwärmen sich 200 g Wasser um 15 K (eigenes Beispiel).",
+    "worked": "Q = 200 g · 4,19 J/(g·K) · 15 K ≈ 12,6 kJ. Pro Mol sind das etwa 1260 kJ; ΔH ≈ −1260 kJ/mol, wegen Verlusten weniger als der Tabellenwert.",
+    "exercises": [
+     "Berechne die Wärme, wenn 100 g Wasser sich um 8 K erwärmen.",
+     "Bestimme die Neutralisationsenthalpie aus Messwerten.",
+     "Warum ist der gemessene Wert oft zu klein?",
+     "Baue ein einfaches Kalorimeter aus einem Styroporbecher.",
+     "Was ist die Wärmekapazität des Kalorimeters?"
+    ],
+    "test": [
+     "Wie lautet die Formel für die Wärme im Kalorimeter?",
+     "Welche spezifische Wärmekapazität hat Wasser?",
+     "Wie erhält man die molare Enthalpie?",
+     "Welchen Wert ergab das Ethanolbeispiel ungefähr?",
+     "Was verfälscht kalorimetrische Messungen?"
+    ],
+    "steps": [
+     "Miss Masse und Temperaturänderung des Wassers.",
+     "Berechne Q = m · c · ΔT.",
+     "Teile durch die Stoffmenge.",
+     "Setze das Vorzeichen."
+    ],
+    "answers": [
+     "Q = m · c · ΔT",
+     "4,19 J/(g·K)",
+     "Wärme durch Stoffmenge teilen",
+     "etwa −1260 kJ/mol",
+     "Wärmeverluste"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l35": {
+   "de": {
+    "title": "Satz von Hess und Bildungsenthalpien",
+    "theory": "Die Reaktionsenthalpie hängt nur vom Anfangs- und Endzustand ab, nicht vom Weg (Satz von Hess). So berechnet man Enthalpien, die man nicht direkt messen kann. Mit Standardbildungsenthalpien gilt: ΔH = Σ ΔfH(Produkte) − Σ ΔfH(Edukte). Elemente im Standardzustand haben die Bildungsenthalpie null.",
+    "sample": "Gesucht ist ΔH der Verbrennung von Kohlenstoff zu CO, die man nicht sauber messen kann (eigenes Beispiel).",
+    "worked": "Man misst C → CO₂ (−393 kJ/mol) und CO → CO₂ (−283 kJ/mol). Nach Hess gilt ΔH = −393 − (−283) = −110 kJ/mol.",
+    "exercises": [
+     "Berechne ΔH der Methanverbrennung aus Bildungsenthalpien.",
+     "Erkläre den Satz von Hess mit einem Bergwanderungsvergleich.",
+     "Warum ist die Bildungsenthalpie von O₂ null?",
+     "Berechne ΔH für eine Reaktion aus zwei Teilschritten.",
+     "Zeichne einen Enthalpiekreis für die CO-Bildung."
+    ],
+    "test": [
+     "Was besagt der Satz von Hess?",
+     "Welche Bildungsenthalpie haben Elemente im Standardzustand?",
+     "Wie berechnet man ΔH aus Bildungsenthalpien?",
+     "Welchen Wert hat ΔH für C → CO?",
+     "Wozu nutzt man den Satz von Hess?"
+    ],
+    "steps": [
+     "Formuliere die Zielreaktion.",
+     "Kombiniere bekannte Teilreaktionen.",
+     "Addiere die Enthalpien mit Vorzeichen.",
+     "Prüfe, ob die Zielgleichung entsteht."
+    ],
+    "answers": [
+     "ΔH ist unabhängig vom Weg",
+     "null",
+     "Produkte minus Edukte",
+     "−110 kJ/mol",
+     "um nicht messbare Enthalpien zu berechnen"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l36": {
+   "de": {
+    "title": "Entropie und freiwilliger Ablauf",
+    "theory": "Nicht nur exotherme Reaktionen laufen freiwillig ab: Auch manche endotherme Vorgänge, etwa das Lösen von Ammoniumnitrat in Wasser, geschehen von selbst. Entscheidend ist zusätzlich die Entropie S, ein Maß für die Zahl der Verteilungsmöglichkeiten. Sie nimmt zu, wenn Gase entstehen, Stoffe sich lösen oder mischen. Die Gibbs-Helmholtz-Gleichung ΔG = ΔH − T · ΔS entscheidet: ΔG < 0 bedeutet freiwillig.",
+    "sample": "Ammoniumnitrat löst sich in Wasser, das sich dabei deutlich abkühlt (eigenes Beispiel).",
+    "worked": "Der Vorgang ist endotherm, läuft aber freiwillig ab, weil die Entropie stark zunimmt. T · ΔS überwiegt ΔH.",
+    "exercises": [
+     "Erkläre den Kältebeutel mit Ammoniumnitrat.",
+     "Wann nimmt die Entropie zu?",
+     "Berechne ΔG für ΔH = +20 kJ/mol, ΔS = +0,1 kJ/(mol·K), T = 298 K.",
+     "Warum schmilzt Eis oberhalb 0 °C freiwillig?",
+     "Was bedeutet ΔG > 0?"
+    ],
+    "test": [
+     "Was misst die Entropie?",
+     "Wann ist eine Reaktion freiwillig?",
+     "Wie lautet die Gibbs-Helmholtz-Gleichung?",
+     "Warum löst sich Ammoniumnitrat trotz Abkühlung?",
+     "Nimmt die Entropie beim Entstehen von Gasen zu?"
+    ],
+    "steps": [
+     "Zuerst: Bestimme ΔH.",
+     "Schätze das Vorzeichen von ΔS ab.",
+     "Danach: Berechne ΔG.",
+     "Entscheide über den freiwilligen Ablauf."
+    ],
+    "answers": [
+     "die Zahl der Verteilungsmöglichkeiten",
+     "wenn ΔG < 0",
+     "ΔG = ΔH − T · ΔS",
+     "die Entropie nimmt stark zu",
+     "ja"
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l37": {
+   "de": {
+    "title": "Energieträger im Vergleich",
+    "theory": "Brennstoffe vergleicht man über ihren Heizwert in kJ/g oder kJ/mol und über die freigesetzte Menge Kohlenstoffdioxid pro Kilojoule. Wasserstoff hat einen sehr hohen Heizwert pro Masse, aber einen niedrigen pro Volumen. Kohle setzt pro Energieeinheit am meisten CO₂ frei, Erdgas am wenigsten unter den fossilen Brennstoffen. Die Bewertung berücksichtigt auch Gewinnung, Transport und Speicherung.",
+    "sample": "Methan liefert etwa 55 kJ/g, Kohlenstoff etwa 33 kJ/g (eigenes Beispiel).",
+    "worked": "Pro Mol CO₂ liefert Methan 890 kJ, Kohlenstoff nur 393 kJ. Erdgas ist deshalb klimafreundlicher als Kohle, aber nicht klimaneutral.",
+    "exercises": [
+     "Berechne den Heizwert von Ethanol in kJ/g aus ΔH = −1367 kJ/mol.",
+     "Vergleiche CO₂ pro Kilojoule für Methan und Kohlenstoff.",
+     "Warum ist Wasserstoff schwer zu speichern?",
+     "Bewerte drei Energieträger für die Heizung.",
+     "Was ist der Unterschied zwischen Heizwert und Brennwert?"
+    ],
+    "test": [
+     "In welcher Einheit gibt man Heizwerte an?",
+     "Welcher Brennstoff hat den höchsten Heizwert pro Masse?",
+     "Welcher fossile Brennstoff setzt pro Energie am meisten CO₂ frei?",
+     "Wie viel kJ pro Mol CO₂ liefert Methan?",
+     "Was muss eine Bewertung außer dem Heizwert berücksichtigen?"
+    ],
+    "steps": [
+     "Bestimme die Verbrennungsenthalpie.",
+     "Danach: Rechne in kJ/g um.",
+     "Berechne CO₂ pro Kilojoule.",
+     "Bewerte ganzheitlich."
+    ],
+    "answers": [
+     "in kJ/g oder kJ/mol",
+     "Wasserstoff",
+     "Kohle",
+     "890 kJ",
+     "Gewinnung, Transport und Speicherung"
+    ]
+   }
+  }
+ }
+}

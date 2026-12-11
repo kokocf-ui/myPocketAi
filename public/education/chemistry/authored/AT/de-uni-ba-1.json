@@ -1,0 +1,337 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "AT",
+ "stage": "advanced",
+ "grade": "uni-ba-1",
+ "version": "7194200cae9e4bc7df1e71a79f97dc02e118618ddcbdbea996b0e0b69bcbdafe",
+ "source": "https://senat.univie.ac.at/fileadmin/user_upload/senat/Curricularkommission/Bachelorstudien/BA_Chemie_Version2024.pdf",
+ "sourceTitle": "Universität Wien, Bachelorstudium Chemie (Studienkennzahl UA 033 662), Curriculum Version 2024, Stand Juli 2024, Mitteilungsblatt vom 28. März 2024, 14. Stück, Nr. 88, in Kraft ab 1. Oktober 2024; 180 ECTS, sechs Semester, Aufnahmeverfahren vor der Zulassung. 1. Studienjahr (1.–2. Semester): CH BA StEOP 1–3 (Einführung in die Chemie, Chemisches Rechnen, Laborpraxis, Periodensystem), CH BA PHYS Physik für Chemiker*innen, CH BA MATHE Mathematik I und II, CH BA DIGI Digitalisierung und Statistik, CH BA PC 1 Physikalische Chemie I (Einführung und Thermodynamik), CH BA ANA 1 Analytische Chemie I, CH BA SYN 1a Synthesechemie Ia (Grundpraktikum), CH BA OC 1 Organische Chemie I (Grundlagen). Didaktische Auswahl nach dem im Curriculum (Anhang) angegebenen empfohlenen Pfad; keine vollständige Lehrveranstaltung und keine amtliche Jahresprüfung; Wahlbereich und Erweiterungscurricula sind nicht als Pflichtmodule dargestellt; eigene ergänzende Materialien, unabhängige fachliche Prüfung ausständig",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Österreich · Chemie · Universität Wien · Bachelor, 1. Studienjahr",
+  "Wir lernen",
+  "Eigenes Beispiel",
+  "Erklärung",
+  "Übungen",
+  "Teste dich",
+  "Eigene ergänzende Übungen nach dem Curriculum (Version 2024), keine offizielle Modulprüfung, kein Skriptum- oder Vorlesungstext.",
+  "Wenn Sie es nicht verstanden haben: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn Sie fertig sind)"
+ ],
+ "units": [
+  {
+   "title": "StEOP: Einführung in die Chemie",
+   "keys": [
+    "eu-year-at-advanced-uni-ba-1-l01",
+    "eu-year-at-advanced-uni-ba-1-l02"
+   ]
+  },
+  {
+   "title": "Grundlagen: Mathematik, Physik, Digitalisierung",
+   "keys": [
+    "eu-year-at-advanced-uni-ba-1-l03",
+    "eu-year-at-advanced-uni-ba-1-l04",
+    "eu-year-at-advanced-uni-ba-1-l05"
+   ]
+  },
+  {
+   "title": "Physikalische und Analytische Chemie I",
+   "keys": [
+    "eu-year-at-advanced-uni-ba-1-l06",
+    "eu-year-at-advanced-uni-ba-1-l07",
+    "eu-year-at-advanced-uni-ba-1-l08"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-at-advanced-uni-ba-1-l01": {
+   "de": {
+    "title": "Stoffe, Atome und das Periodensystem als Ordnungssystem",
+    "theory": "Die StEOP legt die gemeinsame Sprache des Studiums. Materie wird über Stoffbegriff, Aggregatzustand und Teilchenmodell beschrieben; Atome unterscheiden sich in Kernladungszahl und Isotopen, das Periodensystem ordnet sie nach Elektronenkonfiguration. Aus der Stellung im Periodensystem folgen typische Wertigkeiten, Radien und Reaktivitätstrends. Chemisches Rechnen verbindet all das mit Mengen: Mol, molare Masse und Konzentration sind die Größen, mit denen jede spätere Rechnung beginnt.",
+    "sample": "Ein Gemisch aus 5,0 g Natriumchlorid und 95,0 g Wasser wird hergestellt (eigenes Beispiel).",
+    "worked": "Die Stoffmenge des Salzes ist 5,0 g / 58,44 g/mol ≈ 0,0856 mol. Bei 100 g Lösung und einer Dichte nahe 1,0 g/mL entspricht das etwa 0,86 mol/L. Die Massenkonzentration dagegen beträgt 50 g/L; beide Angaben beschreiben dieselbe Lösung, aber nicht dieselbe Größe.",
+    "exercises": [
+     "Berechnen Sie die Stoffmenge von 10 g Glucose (M = 180,2 g/mol).",
+     "Bestimmen Sie die Massenkonzentration einer Lösung mit 2,5 g Salz in 250 mL.",
+     "Erklären Sie den Unterschied zwischen Atommasse und molarem Massenanteil.",
+     "Ordnen Sie Natrium, Magnesium und Aluminium nach steigender Elektronegativität.",
+     "Warum sind Isotope im Periodensystem nicht getrennt aufgeführt?"
+    ],
+    "test": [
+     "Welche Größe gibt die Teilchenzahl pro Stoffportion an?",
+     "Wie ist das Mol definiert?",
+     "Welche Zahl steht für die Kernladungszahl?",
+     "Was beschreibt die Periode im Periodensystem?",
+     "Welche Einheit hat die Stoffmengenkonzentration?"
+    ],
+    "steps": [
+     "Bestimmen Sie zunächst die molare Masse aus dem Periodensystem.",
+     "Rechnen Sie Massen in Stoffmengen um.",
+     "Prüfen Sie die Einheiten, bevor Sie dividieren.",
+     "Vergleichen Sie Ergebnis mit der Größenordnung der Einwaage.",
+     "Achtung: Masse und Stoffmenge sind keine Synonyme, auch wenn beide oft „Menge“ genannt werden."
+    ],
+    "answers": [
+     "0,0555 mol.",
+     "10 g/L.",
+     "Die Atommasse bezieht sich auf ein Atom, die molare Masse auf ein Mol.",
+     "Natrium < Magnesium < Aluminium.",
+     "Weil die chemischen Eigenschaften von der Elektronenkonfiguration bestimmt werden, nicht von der Neutronenzahl."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l02": {
+   "de": {
+    "title": "Chemisches Rechnen: Mol, Konzentration und Stöchiometrie",
+    "theory": "Stöchiometrische Rechnungen verbinden Reaktionsgleichung und Messgröße. Der Ablauf ist immer gleich: Gleichung ausgleichen, Stoffmengenverhältnis ablesen, gegebene Größe in Mol umrechnen, Zielgröße berechnen, Einheit prüfen. Bei Lösungen kommen Verdünnung, Mischen und Titration hinzu. Wer die Einheit nicht mitschreibt, verliert genau dort die Kontrolle, wo Volumen und Masse gemischt werden.",
+    "sample": "20,0 mL einer Salzsäure werden mit 0,100 mol/L Natronlauge titriert; der Verbrauch beträgt 18,4 mL (eigenes Beispiel).",
+    "worked": "Die Stoffmenge der Lauge ist 0,100 mol/L · 0,0184 L = 1,84·10⁻³ mol. Bei eins zu eins Umsatz enthält die Probe dieselbe Stoffmenge Säure, die Konzentration ist also 1,84·10⁻³ / 0,0200 L = 0,092 mol/L.",
+    "exercises": [
+     "Berechnen Sie die Masse an Wasser, die bei der Verbrennung von 1 mol Methan entsteht.",
+     "Bestimmen Sie die Konzentration nach Verdünnung von 10 mL einer 2 mol/L Lösung auf 250 mL.",
+     "Wie viel Gramm Natriumhydroxid braucht man für 500 mL einer 0,5 mol/L Lösung?",
+     "Erklären Sie, warum man bei Gasreaktionen oft Volumenverhältnisse direkt nutzen kann.",
+     "Berechnen Sie den Verbrauch an Lauge für 25 mL einer 0,05 mol/L Säure bei 0,1 mol/L Lauge."
+    ],
+    "test": [
+     "Was muss vor jeder stöchiometrischen Rechnung geschehen?",
+     "Welche Größe wird über die molare Masse umgerechnet?",
+     "Wie lautet die Verdünnungsbeziehung?",
+     "Was gilt für Gase gleichen Drucks und gleicher Temperatur?",
+     "Welche Einheit wird in der Titration üblicherweise verwendet?"
+    ],
+    "steps": [
+     "Gleichen Sie die Reaktionsgleichung aus.",
+     "Rechnen Sie die gegebene Größe in Mol um.",
+     "Nutzen Sie das Stoffmengenverhältnis.",
+     "Prüfen Sie die Einheit der Zielgröße.",
+     "Achtung: Bei der Titration zählt die Stoffmenge, nicht das Volumen allein."
+    ],
+    "answers": [
+     "18 g.",
+     "0,08 mol/L.",
+     "10 g.",
+     "Gleiche Volumina enthalten gleiche Teilchenzahlen.",
+     "12,5 mL."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l03": {
+   "de": {
+    "title": "Physik für Chemiker: Kräfte, Energie und Gase",
+    "theory": "Chemische Vorgänge gehorchen physikalischen Erhaltungssätzen. Energie wird zwischen kinetischer, potenzieller, thermischer und chemischer Form umgewandelt, aber nicht verbraucht. Das ideale Gasgesetz pV = nRT verbindet Druck, Volumen, Stoffmenge und Temperatur und ist die Grundlage für Gasberechnungen im Labor. Reibung, Viskosität und Oberflächenspannung erklären, warum reale Systeme vom Modell abweichen.",
+    "sample": "Ein Gasballon mit 2,0 L wird bei konstantem Druck von 293 K auf 323 K erwärmt (eigenes Beispiel).",
+    "worked": "Aus V₂ = V₁·T₂/T₁ folgt 2,0 L · 323/293 = 2,20 L. Die Volumenzunahme beträgt 10 Prozent. Bei geschlossenem Ballon würde stattdessen der Druck steigen; welche Größe konstant bleibt, entscheidet über die Rechnung.",
+    "exercises": [
+     "Berechnen Sie das Volumen von 1 mol Gas bei 273 K und 101,3 kPa.",
+     "Bestimmen Sie den Druck, wenn 0,5 mol Gas in 10 L bei 300 K eingeschlossen sind.",
+     "Erklären Sie, warum die ideale Gasgleichung bei hohen Drücken versagt.",
+     "Berechnen Sie die kinetische Energie eines Moleküls bei 300 K qualitativ.",
+     "Warum sinkt der Dampfdruck über einer gekrümmten Oberfläche?"
+    ],
+    "test": [
+     "Welches Gesetz verknüpft Druck, Volumen, Stoffmenge und Temperatur?",
+     "Welche Temperatur muss in Gasgleichungen eingesetzt werden?",
+     "Welche Energieform beschreibt die Molekülbewegung?",
+     "Welche Kraft hält Flüssigkeitstropfen zusammen?",
+     "Welche Größe beschreibt die Zähflüssigkeit?"
+    ],
+    "steps": [
+     "Notieren Sie die Zustandsgrößen.",
+     "Wandeln Sie Temperaturen in Kelvin um.",
+     "Lösen Sie die Gleichung nach der gesuchten Größe.",
+     "Prüfen Sie die Einheiten und das Vorzeichen.",
+     "Achtung: Bei konstantem Volumen gilt ein anderes Teilgesetz als bei konstantem Druck."
+    ],
+    "answers": [
+     "22,4 L.",
+     "125 kPa.",
+     "Weil Eigenvolumen und Anziehung der Moleküle dann nicht mehr vernachlässigbar sind.",
+     "Etwa 6·10⁻²¹ J.",
+     "Weil kleinere Tröpfchen eine stärkere Krümmung und damit höheren Dampfdruck haben."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l04": {
+   "de": {
+    "title": "Mathematik I: Funktionen, Ableitung und Integral in der Chemie",
+    "theory": "Chemische Zusammenhänge werden als Funktionen beschrieben: Konzentration gegen Zeit, Druck gegen Volumen, Signal gegen Wellenlänge. Die Ableitung liefert die momentane Änderungsrate, also die Reaktionsgeschwindigkeit. Das Integral summiert über einen Bereich, etwa die Fläche unter einem Chromatogramm. Exponential- und Logarithmusfunktionen sind zentral, weil Zerfalls- und Gleichgewichtsprozesse exponentiell verlaufen.",
+    "sample": "Die Konzentration eines Edukts fällt exponentiell von 0,10 mol/L auf 0,05 mol/L in 30 s (eigenes Beispiel).",
+    "worked": "Die Halbwertszeit beträgt 30 s, die Geschwindigkeitskonstante erster Ordnung also ln2/30 s ≈ 0,023 s⁻¹. Nach 90 s sind drei Halbwertszeiten vergangen und es bleiben 0,0125 mol/L. Die Steigung der Kurve ist anfangs am größten und nimmt stetig ab.",
+    "exercises": [
+     "Bestimmen Sie die Steigung der Funktion c(t) = c₀·e^(−kt) zum Zeitpunkt t = 0.",
+     "Berechnen Sie die Fläche unter einem Peak der Höhe 3 und Breite 2 (Dreieck).",
+     "Erklären Sie, warum der Logarithmus einer Exponentialfunktion eine Gerade ergibt.",
+     "Bestimmen Sie die Halbwertszeit aus k = 0,01 s⁻¹.",
+     "Warum arbeitet man mit log-Skalen bei Konzentrationen über viele Größenordnungen?"
+    ],
+    "test": [
+     "Welche Operation liefert die momentane Änderungsrate?",
+     "Welche Operation liefert die Fläche unter einer Kurve?",
+     "Welche Funktion beschreibt Wachstum mit konstanter Rate?",
+     "Wie lautet die Ableitung von ln(x)?",
+     "Welche Basis nutzt man für Halbwertszeiten?"
+    ],
+    "steps": [
+     "Bestimmen Sie die unabhängige Variable.",
+     "Bilden Sie die Ableitung oder das Integral.",
+     "Prüfen Sie das Ergebnis an einem Grenzfall.",
+     "Vergleichen Sie mit einer grafischen Abschätzung.",
+     "Achtung: Einheiten der Steigung sind Einheit der Zielgröße pro Einheit der Zeit."
+    ],
+    "answers": [
+     "−k·c₀.",
+     "3.",
+     "Weil der Logarithmus das Produkt in eine Summe und die Potenz in ein Produkt verwandelt.",
+     "69,3 s.",
+     "Weil lineare Achsen kleine Werte nicht mehr auflösen können."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l05": {
+   "de": {
+    "title": "Digitalisierung und Statistik: Messdaten auswerten",
+    "theory": "Messwerte sind nie exakt. Statistik beschreibt Streuung über Mittelwert, Standardabweichung und Vertrauensbereich; systematische Abweichungen werden getrennt von zufälligen behandelt. Ausgleichsrechnung passt ein Modell an Daten und liefert Parameter mit Unsicherheit. Digitale Werkzeuge beschleunigen das, ersetzen aber nicht die Prüfung: Ein Fit ohne Residualanalyse sagt nichts über die Modellgüte.",
+    "sample": "Drei Titrationen ergeben 18,4 mL, 18,6 mL und 18,5 mL (eigenes Beispiel).",
+    "worked": "Der Mittelwert ist 18,5 mL, die Standardabweichung der Einzelmessung etwa 0,1 mL. Der Standardfehler des Mittelwerts beträgt 0,1/√3 ≈ 0,06 mL. Das Ergebnis lautet 18,50 ± 0,06 mL; die Streuung ist kleiner als die Ablesegenauigkeit der Bürette, die separat angegeben werden muss.",
+    "exercises": [
+     "Berechnen Sie den Mittelwert von 2,1; 2,3; 2,2.",
+     "Bestimmen Sie die Standardabweichung dieser drei Werte.",
+     "Erklären Sie den Unterschied zwischen Standardabweichung und Standardfehler.",
+     "Warum muss die Ablesegenauigkeit getrennt berücksichtigt werden?",
+     "Was prüft man mit einer Residualanalyse?"
+    ],
+    "test": [
+     "Welche Größe beschreibt die Streuung der Einzelwerte?",
+     "Welche Größe beschreibt die Unsicherheit des Mittelwerts?",
+     "Welcher Fehler verschiebt alle Werte gleichsinnig?",
+     "Welche Methode passt ein Modell an Daten an?",
+     "Was bedeutet R² in einer Regression?"
+    ],
+    "steps": [
+     "Sammeln Sie alle Werte.",
+     "Berechnen Sie Mittelwert und Streuung.",
+     "Trennen Sie systematische von zufälligen Anteilen.",
+     "Geben Sie das Ergebnis mit Unsicherheit an.",
+     "Achtung: Mehr Nachkommastellen täuschen keine höhere Genauigkeit vor."
+    ],
+    "answers": [
+     "2,2.",
+     "Etwa 0,1.",
+     "Die Standardabweichung beschreibt die Streuung der Einzelwerte, der Standardfehler die des Mittelwerts.",
+     "Weil sie eine eigene, nicht statistische Fehlerquelle darstellt.",
+     "Ob das Modell systematische Abweichungen zeigt."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l06": {
+   "de": {
+    "title": "PC1: Hauptsätze der Thermodynamik",
+    "theory": "Die Thermodynamik beschreibt Energieumsätze ohne Annahmen über den molekularen Mechanismus. Der erste Hauptsatz sagt, dass Energie erhalten bleibt: ΔU = q + w. Der zweite Hauptsatz führt die Entropie ein und entscheidet über die Richtung freiwilliger Prozesse. Die freie Enthalpie ΔG = ΔH − TΔS verbindet beide Größen und bestimmt, ob eine Reaktion unter gegebenen Bedingungen abläuft.",
+    "sample": "Die Verbrennung von Methan setzt 890 kJ/mol frei (eigenes Beispiel).",
+    "worked": "Bei konstantem Druck entspricht die freiwerdende Wärme der Reaktionsenthalpie, also ΔH = −890 kJ/mol. Ob der Prozess freiwillig abläuft, entscheidet ΔG; bei einer stark exothermen Reaktion mit positiver Entropieänderung ist ΔG deutlich negativ. Die Wärme allein ist also nicht die Triebkraft.",
+    "exercises": [
+     "Berechnen Sie ΔU, wenn q = −50 kJ und w = +10 kJ sind.",
+     "Bestimmen Sie ΔG für ΔH = −40 kJ/mol und ΔS = −100 J/(mol·K) bei 298 K.",
+     "Erklären Sie, warum eine endotherme Reaktion freiwillig ablaufen kann.",
+     "Warum ist die Entropie eine Zustandsgröße und keine Prozessgröße?",
+     "Berechnen Sie die Wärmemenge zum Erwärmen von 100 g Wasser um 10 K."
+    ],
+    "test": [
+     "Wie lautet der erste Hauptsatz?",
+     "Welche Größe misst die Unordnung?",
+     "Welche Bedingung gilt für freiwilligen Ablauf bei konstanter Temperatur und konstantem Druck?",
+     "Welche Einheit hat die Entropie?",
+     "Was beschreibt die molare Wärmekapazität?"
+    ],
+    "steps": [
+     "Notieren Sie die Vorzeichenkonvention.",
+     "Rechnen Sie Einheiten einheitlich in kJ um.",
+     "Prüfen Sie die Temperaturabhängigkeit von ΔG.",
+     "Beurteilen Sie das Ergebnis qualitativ.",
+     "Achtung: Vorzeichenfehler bei q und w sind die häufigste Fehlerquelle."
+    ],
+    "answers": [
+     "−40 kJ.",
+     "ΔG = −40 kJ/mol + 29,8 kJ/mol = −10,2 kJ/mol, also freiwillig.",
+     "Weil die Entropiezunahme den Enthalpiebeitrag überkompensiert.",
+     "Weil sie nur vom Zustand abhängt, nicht vom Weg dorthin.",
+     "Etwa 4,18 kJ."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l07": {
+   "de": {
+    "title": "ANA1: Nasschemische Analytik und Trennverfahren",
+    "theory": "Die klassische Analytik beruht auf Fällung, Gravimetrie, Volumetrie und qualitativen Nachweisen. Jede Methode hat eine Nachweisgrenze und eine Selektivität, die man kennen muss, bevor man ein Ergebnis glaubt. Störionen werden durch Maskierung, pH-Wahl oder vorherige Trennung entfernt. Die Auswaage oder der Titrationsverbrauch wird über die Stöchiometrie in einen Gehalt umgerechnet.",
+    "sample": "Ein Niederschlag aus Bariumsulfat wird aus 100 mL Probelösung gefällt und wiegt 0,233 g (eigenes Beispiel).",
+    "worked": "Die Stoffmenge BaSO₄ ist 0,233 g / 233,4 g/mol = 1,00·10⁻³ mol, entsprechend 1,00·10⁻³ mol Barium, also 0,137 g Ba in 100 mL oder 1,37 g/L. Voraussetzung ist, dass der Niederschlag vollständig und rein ausfiel; beides muss geprüft werden.",
+    "exercises": [
+     "Berechnen Sie den Sulfatgehalt aus 0,1167 g BaSO₄.",
+     "Erklären Sie, warum man Sulfatfällungen in saurer Lösung durchführt.",
+     "Bestimmen Sie den Massenanteil aus einer Auswaage von 0,500 g bei 250 mg Probe.",
+     "Warum muss ein Niederschlag getrocknet oder geglüht werden?",
+     "Welche Fehler entstehen bei unvollständiger Fällung?"
+    ],
+    "test": [
+     "Auf welcher Größe beruht die Gravimetrie?",
+     "Welche Methode nutzt einen bekannten Verbrauch an Maßlösung?",
+     "Was bedeutet Maskierung?",
+     "Welche Größe beschreibt die kleinste nachweisbare Menge?",
+     "Warum wird der Niederschlag gewaschen?"
+    ],
+    "steps": [
+     "Schreiben Sie die Fällungsgleichung.",
+     "Berechnen Sie die molare Masse des Niederschlags.",
+     "Rechnen Sie auf den gesuchten Bestandteil um.",
+     "Prüfen Sie Vollständigkeit und Reinheit.",
+     "Achtung: Die Einwaage und die Auswaage betreffen verschiedene Stoffe."
+    ],
+    "answers": [
+     "48,0 mg Sulfat.",
+     "Weil Bariumcarbonat sonst mitfällt.",
+     "50 Prozent.",
+     "Weil anhaftendes Wasser und flüchtige Begleiter die Masse verfälschen.",
+     "Ein zu geringer Gehalt wird bestimmt, ohne dass es auffällt."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l08": {
+   "de": {
+    "title": "OC1: Grundlagen der organischen Chemie",
+    "theory": "Organische Chemie beginnt beim Kohlenstoff: vier Bindungen, Ketten und Ringe, unzählige Isomere. Funktionelle Gruppen bestimmen die Reaktivität, die Nomenklatur macht Strukturen eindeutig benennbar. Bindungsverhältnisse entscheiden über Polarität und damit über Löslichkeit, Siedepunkt und Reaktionsverhalten. Wer Struktur und Eigenschaft verknüpfen kann, kann Reaktionen vorhersagen statt auswendig zu lernen.",
+    "sample": "Zwei Verbindungen mit der Summenformel C₄H₁₀ werden verglichen (eigenes Beispiel).",
+    "worked": "Es handelt sich um n-Butan und Isobutan. Beide sind Alkane und unpolar, aber das verzweigte Isomer hat eine kleinere Kontaktfläche und damit einen niedrigeren Siedepunkt. Die Summenformel allein legt die Eigenschaften nicht fest, erst die Konstitution.",
+    "exercises": [
+     "Zeichnen Sie die Konstitutionsisomere von C₅H₁₂.",
+     "Benennen Sie CH₃–CH₂–OH nach IUPAC.",
+     "Erklären Sie, warum Ethanol wasserlöslich ist, Hexan aber nicht.",
+     "Bestimmen Sie die Oxidationsstufe des Kohlenstoffs in Methan.",
+     "Warum sind Alkane wenig reaktiv?"
+    ],
+    "test": [
+     "Wie viele Bindungen bildet Kohlenstoff?",
+     "Welche Gruppe kennzeichnet Alkohole?",
+     "Welche Gruppe kennzeichnet Carbonsäuren?",
+     "Was bedeutet Isomerie?",
+     "Welche Kraft wirkt zwischen unpolaren Molekülen?"
+    ],
+    "steps": [
+     "Bestimmen Sie die längste Kohlenstoffkette.",
+     "Nummerieren Sie vom Ende mit der höchsten Priorität.",
+     "Prüfen Sie die Valenzen.",
+     "Vergleichen Sie Polarität und Molekülgröße.",
+     "Achtung: Konstitutionsisomere haben gleiche Summenformel, aber verschiedene Verknüpfung."
+    ],
+    "answers": [
+     "Drei Isomere: n-Pentan, Isopentan, Neopentan.",
+     "Ethanol.",
+     "Weil die Hydroxygruppe Wasserstoffbrücken bildet.",
+     "−4.",
+     "Weil C–C- und C–H-Bindungen unpolare, schwer angreifbare Bindungen sind."
+    ]
+   }
+  }
+ }
+}

@@ -18,6 +18,9 @@ const allowedByCountry={
  // years (033 676, Version 2026) and the university-only Bachelor Astronomie
  // (033 661, Version 2023).
  AT:{physics:{lower:['6','7','8'],medium:['9','10','11','12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // Chemie: only 4. Klasse (8. Schulstufe) and AHS-Oberstufe 7./8. Klasse
+  // (11./12. Schulstufe); Universität Wien BA Chemie 033 662 (Version 2024).
+  chemistry:{lower:['8'],medium:['11','12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
   astronomy:{advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}},
  RO:{
   physics:{lower:['6','7','8'],medium:['9','10','11','12']},

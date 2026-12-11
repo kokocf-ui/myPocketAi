@@ -1,0 +1,1372 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "AT",
+ "stage": "lower",
+ "grade": "8",
+ "version": "c00d88b77fef5318287cd915fa2e3f4499e625cf35afb57c0d7c4250d40416d4",
+ "source": "https://www.oebv.at/produkte/chemie-verstehen-4-schulbuch-mit-e-book-2",
+ "sourceTitle": "Chemie verstehen 4 (öbv), Schulbuch mit E-Book, Produktnummer 320912322; Mittelschule und AHS-Unterstufe, 4. Klasse = 8. Schulstufe, Lehrplan 2023. Approbation: laut Verlag approbiert für Mittelschule und AHS-Unterstufe, Chemie, 4. Klasse (Lehrplan 2023); Arbeitsheft ISBN 978-3-209-12326-8, SBN 225537, Approbation 17. Dezember 2025, GZ 2025-0.258.945; ältere Schulbuchausgabe ISBN 978-3-209-10245-4, SBN 195245, Approbation 18. März 2019, BMBWF-5.018/0089-Präs/14/2018. Eigene ergänzende Erklärungen aus dem eigenen Bestand, nach österreichischer Themenfolge ausgewählt und gruppiert; keine Texte oder Aufgaben aus dem Schulbuch, keine vollständige Buchabdeckung, keine unabhängige Fachbegutachtung. Andere Schulformen und neuere Ausgaben können abweichen.",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Österreich · Chemie · 8. Schulstufe",
+  "Wir lernen",
+  "Eigenes Beispiel",
+  "Erklärung",
+  "Übungen",
+  "Teste dich",
+  "Originale ergänzende Übungen zu Lehrbuchthemen; keine offiziellen Prüfungsaufgaben und kein Ersatz für das Schulbuch.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn Sie fertig sind)"
+ ],
+ "units": [
+  {
+   "title": "Arbeiten im Labor und Eigenschaften von Stoffen",
+   "keys": [
+    "eu-year-at-lower-8-l01",
+    "eu-year-at-lower-8-l02",
+    "eu-year-at-lower-8-l03",
+    "eu-year-at-lower-8-l04"
+   ]
+  },
+  {
+   "title": "Reinstoffe, Gemische und Trennverfahren",
+   "keys": [
+    "eu-year-at-lower-8-l05",
+    "eu-year-at-lower-8-l06",
+    "eu-year-at-lower-8-l07",
+    "eu-year-at-lower-8-l08"
+   ]
+  },
+  {
+   "title": "Aufbau der Materie: Atome und Periodensystem",
+   "keys": [
+    "eu-year-at-lower-8-l09",
+    "eu-year-at-lower-8-l10",
+    "eu-year-at-lower-8-l11",
+    "eu-year-at-lower-8-l12"
+   ]
+  },
+  {
+   "title": "Atome verbinden sich: Bindungsmodelle",
+   "keys": [
+    "eu-year-at-lower-8-l13",
+    "eu-year-at-lower-8-l14"
+   ]
+  },
+  {
+   "title": "Chemische Reaktionen und Energie",
+   "keys": [
+    "eu-year-at-lower-8-l15",
+    "eu-year-at-lower-8-l16",
+    "eu-year-at-lower-8-l17",
+    "eu-year-at-lower-8-l18"
+   ]
+  },
+  {
+   "title": "Säuren, Basen und Salze",
+   "keys": [
+    "eu-year-at-lower-8-l19",
+    "eu-year-at-lower-8-l20",
+    "eu-year-at-lower-8-l21"
+   ]
+  },
+  {
+   "title": "Redox, Elektrolyse und Metalle",
+   "keys": [
+    "eu-year-at-lower-8-l22",
+    "eu-year-at-lower-8-l23",
+    "eu-year-at-lower-8-l24",
+    "eu-year-at-lower-8-l25",
+    "eu-year-at-lower-8-l26"
+   ]
+  },
+  {
+   "title": "Luft, Wasser und Klima",
+   "keys": [
+    "eu-year-at-lower-8-l27",
+    "eu-year-at-lower-8-l28",
+    "eu-year-at-lower-8-l29",
+    "eu-year-at-lower-8-l30",
+    "eu-year-at-lower-8-l31"
+   ]
+  },
+  {
+   "title": "Rohstoffe und Kunststoffe",
+   "keys": [
+    "eu-year-at-lower-8-l32",
+    "eu-year-at-lower-8-l33",
+    "eu-year-at-lower-8-l34"
+   ]
+  },
+  {
+   "title": "Ernährung und Biochemie",
+   "keys": [
+    "eu-year-at-lower-8-l35",
+    "eu-year-at-lower-8-l36"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-at-lower-8-l01": {
+   "de": {
+    "title": "Sicheres Arbeiten im Chemieraum",
+    "theory": "Im Chemieraum gelten feste Regeln: Schutzbrille tragen, lange Haare zusammenbinden, nichts essen oder trinken und nur nach Anweisung der Lehrkraft experimentieren. Gefahrstoffe sind mit Piktogrammen gekennzeichnet, zum Beispiel Flamme für entzündbar oder Totenkopf für giftig. Den Gasbrenner zündet man mit geschlossener Luftzufuhr und öffnet sie dann für die heiße, rauschende Flamme.",
+    "sample": "Ein Schüler will eine Flüssigkeit im Reagenzglas erhitzen (eigenes Beispiel).",
+    "worked": "Er hält das Glas schräg, die Öffnung zeigt von Personen weg, und er schüttelt leicht. So kann kein Siedeverzug Flüssigkeit herausschleudern.",
+    "exercises": [
+     "Nenne fünf Regeln für das Experimentieren im Chemieraum.",
+     "Zeichne die Piktogramme für entzündbar und ätzend.",
+     "Beschreibe das Zünden des Gasbrenners Schritt für Schritt.",
+     "Warum darf man im Chemieraum nicht essen?",
+     "Wo befinden sich Feuerlöscher und Augendusche in deinem Fachraum?"
+    ],
+    "test": [
+     "Was trägt man beim Experimentieren immer?",
+     "Was bedeutet das Flammen-Piktogramm?",
+     "Wohin zeigt die Öffnung beim Erhitzen im Reagenzglas?",
+     "Mit welcher Luftzufuhr zündet man den Brenner?",
+     "Warum schüttelt man beim Erhitzen leicht?"
+    ],
+    "steps": [
+     "Lies die Versuchsanleitung vollständig.",
+     "Prüfe die Gefahrstoffkennzeichnung.",
+     "Lege die Schutzausrüstung an.",
+     "Experimentiere nur nach Anweisung."
+    ],
+    "answers": [
+     "eine Schutzbrille",
+     "entzündbarer Stoff",
+     "von Personen weg",
+     "mit geschlossener Luftzufuhr",
+     "um einen Siedeverzug zu vermeiden"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l02": {
+   "de": {
+    "title": "Stoffe mit den Sinnen und mit Messungen untersuchen",
+    "theory": "Stoffe erkennt man an ihren Eigenschaften. Mit den Sinnen prüft man Farbe, Glanz, Geruch (nur fächeln!) und Verformbarkeit; geschmeckt wird im Chemieraum nie. Genauer sind messbare Eigenschaften: Schmelz- und Siedetemperatur, Dichte, elektrische Leitfähigkeit, Wärmeleitfähigkeit, Löslichkeit in Wasser und Härte. Erst die Kombination mehrerer Eigenschaften kennzeichnet einen Stoff eindeutig.",
+    "sample": "Zwei weiße Pulver sehen gleich aus: Zucker und Kochsalz (eigenes Beispiel).",
+    "worked": "Beim Erhitzen schmilzt Zucker schnell und wird braun, Kochsalz bleibt unverändert. Die Schmelztemperatur unterscheidet die Stoffe.",
+    "exercises": [
+     "Erstelle einen Steckbrief für Kupfer.",
+     "Unterscheide Zucker, Salz und Mehl durch Versuche.",
+     "Prüfe verschiedene Gegenstände auf elektrische Leitfähigkeit.",
+     "Wie fächelt man richtig, um einen Geruch zu prüfen?",
+     "Warum reicht die Farbe allein nicht zur Stofferkennung?"
+    ],
+    "test": [
+     "Welche Sinnesprobe ist im Chemieraum verboten?",
+     "Nenne zwei messbare Stoffeigenschaften.",
+     "Wodurch unterscheiden sich Zucker und Kochsalz beim Erhitzen?",
+     "Was kennzeichnet einen Stoff eindeutig?",
+     "Leiten Metalle den elektrischen Strom?"
+    ],
+    "steps": [
+     "Beobachte mit den erlaubten Sinnen.",
+     "Plane eine Messung einer Eigenschaft.",
+     "Führe den Versuch sicher durch.",
+     "Vergleiche die Ergebnisse mit Tabellenwerten."
+    ],
+    "answers": [
+     "die Geschmacksprobe",
+     "zum Beispiel Schmelztemperatur und Dichte",
+     "Zucker schmilzt und wird braun, Salz nicht",
+     "die Kombination mehrerer Eigenschaften",
+     "ja"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l03": {
+   "de": {
+    "title": "Aggregatzustände und Übergänge",
+    "theory": "Stoffe können fest, flüssig oder gasförmig sein. Beim Schmelzen wird ein Feststoff flüssig, beim Sieden und Verdampfen eine Flüssigkeit gasförmig; die umgekehrten Vorgänge heißen Erstarren und Kondensieren. Manche Stoffe wie Iod oder Trockeneis gehen direkt vom festen in den gasförmigen Zustand über (Sublimieren, umgekehrt Resublimieren). Bei der Schmelz- und Siedetemperatur bleibt die Temperatur konstant, solange der Übergang läuft.",
+    "sample": "Wasser wird gleichmäßig erhitzt und die Temperatur jede Minute gemessen (eigenes Beispiel).",
+    "worked": "Die Temperatur steigt bis 100 °C und bleibt dann gleich, obwohl weiter Wärme zugeführt wird. Die Energie wird für das Sieden verbraucht.",
+    "exercises": [
+     "Zeichne ein Schema aller Übergänge zwischen den Aggregatzuständen.",
+     "Zeichne eine Siedekurve von Wasser.",
+     "Erkläre, warum ein Spiegel im Bad beschlägt.",
+     "Wo kommt Sublimation im Alltag vor?",
+     "In welchem Zustand ist Ethanol bei 90 °C?"
+    ],
+    "test": [
+     "Wie heißt der Übergang von flüssig zu gasförmig?",
+     "Was passiert bei der Sublimation?",
+     "Wie verhält sich die Temperatur während des Siedens?",
+     "Wie heißt der Übergang von gasförmig zu flüssig?",
+     "Wofür wird die Energie beim Sieden verbraucht?"
+    ],
+    "steps": [
+     "Bestimme den Ausgangszustand.",
+     "Bestimme den Endzustand.",
+     "Benenne den Übergang.",
+     "Gib an, ob Energie zugeführt oder abgegeben wird."
+    ],
+    "answers": [
+     "Verdampfen beziehungsweise Sieden",
+     "ein Feststoff wird direkt gasförmig",
+     "sie bleibt konstant",
+     "Kondensieren",
+     "für den Übergang in den gasförmigen Zustand"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l04": {
+   "de": {
+    "title": "Dichte",
+    "theory": "Die Dichte gibt an, welche Masse ein Stoff in einem bestimmten Volumen hat: ρ = m : V, Einheit g/cm³. Sie ist eine Stoffeigenschaft: Ein kleiner und ein großer Eisenwürfel haben dieselbe Dichte. Stoffe mit kleinerer Dichte als Wasser (1 g/cm³) schwimmen, mit größerer gehen unter. Das Volumen unregelmäßiger Körper bestimmt man mit dem Überlaufgefäß oder Messzylinder.",
+    "sample": "Ein Metallstück hat die Masse 54 g und verdrängt 20 cm³ Wasser (eigenes Beispiel).",
+    "worked": "Die Dichte ist 54 g : 20 cm³ = 2,7 g/cm³. Das passt zu Aluminium.",
+    "exercises": [
+     "Berechne die Dichte eines Steins mit 75 g und 30 cm³.",
+     "Bestimme die Dichte eines Radiergummis experimentell.",
+     "Warum schwimmt Eis auf Wasser?",
+     "Wie groß ist die Masse von 2 L Wasser?",
+     "Ordne Holz, Eisen und Öl nach ihrer Dichte."
+    ],
+    "test": [
+     "Wie lautet die Formel für die Dichte?",
+     "Welche Dichte hat Wasser?",
+     "Welche Dichte hat das Metallstück aus dem Beispiel?",
+     "Schwimmt ein Stoff mit 0,8 g/cm³ auf Wasser?",
+     "Wie bestimmt man das Volumen eines unregelmäßigen Körpers?"
+    ],
+    "steps": [
+     "Bestimme die Masse mit der Waage.",
+     "Bestimme das Volumen.",
+     "Teile die Masse durch das Volumen.",
+     "Vergleiche mit einer Dichtetabelle."
+    ],
+    "answers": [
+     "ρ = m : V",
+     "1 g/cm³",
+     "2,7 g/cm³",
+     "ja, er schwimmt",
+     "mit Überlaufgefäß oder Messzylinder"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l05": {
+   "de": {
+    "title": "Reinstoffe und Gemische",
+    "theory": "Ein Reinstoff besteht aus nur einem Stoff und hat feste Eigenschaften, etwa destilliertes Wasser oder Kupfer. Ein Gemisch enthält mehrere Stoffe. In heterogenen Gemischen erkennt man die Bestandteile (Gemenge, Suspension, Emulsion, Rauch, Nebel, Schaum), in homogenen nicht (Lösung, Legierung, Gasgemisch). Gemische haben keine feste Siedetemperatur.",
+    "sample": "Milch sieht einheitlich aus, unter dem Mikroskop erkennt man aber Fetttröpfchen im Wasser (eigenes Beispiel).",
+    "worked": "Milch ist also eine Emulsion und damit ein heterogenes Gemisch, auch wenn man es mit bloßem Auge nicht sieht.",
+    "exercises": [
+     "Ordne Granit, Luft, Messing, Orangensaft und Nebel den Gemischarten zu.",
+     "Warum ist Mineralwasser kein Reinstoff?",
+     "Stelle eine Emulsion aus Öl und Wasser her.",
+     "Was ist der Unterschied zwischen Suspension und Lösung?",
+     "Nenne eine Legierung aus dem Alltag."
+    ],
+    "test": [
+     "Was ist ein Reinstoff?",
+     "Woran erkennt man ein heterogenes Gemisch?",
+     "Zu welcher Gemischart gehört Milch?",
+     "Ist Luft homogen oder heterogen?",
+     "Haben Gemische eine feste Siedetemperatur?"
+    ],
+    "steps": [
+     "Betrachte das Gemisch genau.",
+     "Prüfe, ob Bestandteile erkennbar sind.",
+     "Bestimme die Zustände der Bestandteile.",
+     "Ordne die Gemischart zu."
+    ],
+    "answers": [
+     "ein Stoff mit festen Eigenschaften",
+     "man erkennt die Bestandteile",
+     "zu den Emulsionen",
+     "homogen",
+     "nein"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l06": {
+   "de": {
+    "title": "Trennverfahren I: Sieben, Dekantieren, Filtrieren",
+    "theory": "Gemische trennt man, indem man unterschiedliche Eigenschaften der Bestandteile nutzt. Beim Sieben trennt man nach Teilchengröße, beim Sedimentieren und Dekantieren nach Dichte: Feststoff setzt sich ab und die Flüssigkeit wird abgegossen. Beim Filtrieren hält das Filterpapier den Feststoff zurück (Rückstand), die Flüssigkeit läuft durch (Filtrat). Mit einem Magneten trennt man Eisen ab.",
+    "sample": "Ein Gemisch aus Sand, Salz und Eisenspänen soll getrennt werden (eigenes Beispiel).",
+    "worked": "Zuerst zieht ein Magnet das Eisen heraus. Dann löst man das Salz in Wasser, filtriert den Sand ab und erhält das Salz durch Eindampfen.",
+    "exercises": [
+     "Trenne ein Gemisch aus Sand und Wasser.",
+     "Welche Eigenschaft nutzt man beim Sieben?",
+     "Plane die Trennung von Kies, Sand und Eisen.",
+     "Wie funktioniert eine Kaffeefiltermaschine?",
+     "Was ist ein Filtrat?"
+    ],
+    "test": [
+     "Nach welcher Eigenschaft trennt das Sieben?",
+     "Was bleibt beim Filtrieren im Filter?",
+     "Wie trennt man Eisenspäne ab?",
+     "Was macht man beim Dekantieren?",
+     "Wie erhält man das Salz aus der Lösung zurück?"
+    ],
+    "steps": [
+     "Nenne die Bestandteile.",
+     "Suche unterschiedliche Eigenschaften.",
+     "Wähle passende Trennverfahren.",
+     "Lege die Reihenfolge fest."
+    ],
+    "answers": [
+     "nach der Teilchengröße",
+     "der Rückstand",
+     "mit einem Magneten",
+     "die Flüssigkeit vom Bodensatz abgießen",
+     "durch Eindampfen"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l07": {
+   "de": {
+    "title": "Trennverfahren II: Eindampfen, Destillieren, Chromatografie",
+    "theory": "Gelöste Stoffe lassen sich nicht abfiltrieren. Beim Eindampfen verdampft das Lösungsmittel und der Feststoff bleibt zurück. Bei der Destillation wird das Gemisch erhitzt; der Stoff mit der niedrigeren Siedetemperatur verdampft zuerst, wird im Kühler kondensiert und als Destillat aufgefangen. Bei der Chromatografie wandern Farbstoffe unterschiedlich schnell mit einem Laufmittel über Papier.",
+    "sample": "Ein schwarzer Filzstiftpunkt wird auf Filterpapier gesetzt und das Papier in Wasser gestellt (eigenes Beispiel).",
+    "worked": "Das Wasser steigt auf und trennt die Farbe in blaue, gelbe und rote Bestandteile. Schwarz war ein Farbstoffgemisch.",
+    "exercises": [
+     "Zeichne eine Destillationsapparatur und beschrifte sie.",
+     "Wie gewinnt man Trinkwasser aus Meerwasser?",
+     "Führe eine Papierchromatografie mit Filzstiften durch.",
+     "Warum gelingt die Trennung von Wasser und Ethanol durch Destillation?",
+     "Wozu dient der Kühler bei der Destillation?"
+    ],
+    "test": [
+     "Was bleibt beim Eindampfen zurück?",
+     "Welcher Stoff verdampft bei der Destillation zuerst?",
+     "Wie heißt die aufgefangene Flüssigkeit?",
+     "Was zeigt die Chromatografie des schwarzen Filzstifts?",
+     "Welche Eigenschaft nutzt die Destillation?"
+    ],
+    "steps": [
+     "Prüfe, ob ein Stoff gelöst ist.",
+     "Vergleiche die Siedetemperaturen.",
+     "Wähle Eindampfen oder Destillation.",
+     "Fange das Destillat getrennt auf."
+    ],
+    "answers": [
+     "der gelöste Feststoff",
+     "der mit der niedrigeren Siedetemperatur",
+     "Destillat",
+     "Schwarz ist ein Gemisch mehrerer Farbstoffe",
+     "unterschiedliche Siedetemperaturen"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l08": {
+   "de": {
+    "title": "Löslichkeit und Lösungen",
+    "theory": "Löst sich ein Stoff in Wasser, entsteht eine Lösung, die klar ist, auch wenn sie gefärbt sein kann. Die Löslichkeit gibt an, wie viel Gramm eines Stoffes sich höchstens in 100 g Wasser lösen; dann ist die Lösung gesättigt. Bei den meisten Feststoffen steigt die Löslichkeit mit der Temperatur, bei Gasen sinkt sie. Wasser ist ein gutes Lösungsmittel für Salze und Zucker, Benzin für Fette.",
+    "sample": "In 100 g Wasser von 20 °C lösen sich etwa 36 g Kochsalz (eigenes Beispiel).",
+    "worked": "Gibt man 40 g hinzu, bleiben etwa 4 g ungelöst am Boden. Die Lösung darüber ist gesättigt.",
+    "exercises": [
+     "Untersuche, wie viel Zucker sich in 50 mL Wasser löst.",
+     "Warum perlt warme Limonade schneller aus?",
+     "Zeichne eine Löslichkeitskurve aus einer Wertetabelle.",
+     "Welche Lösungsmittel lösen Fettflecken?",
+     "Wie erkennt man eine gesättigte Lösung?"
+    ],
+    "test": [
+     "Wie sieht eine Lösung aus?",
+     "Was bedeutet gesättigt?",
+     "Wie viel Kochsalz löst sich in 100 g Wasser bei 20 °C?",
+     "Wie ändert sich die Löslichkeit von Gasen mit der Temperatur?",
+     "Welches Lösungsmittel eignet sich für Fette?"
+    ],
+    "steps": [
+     "Zuerst: Wiege den Stoff ab.",
+     "Gib ihn portionsweise ins Wasser.",
+     "Rühre und beobachte den Bodensatz.",
+     "Gib die Löslichkeit pro 100 g Wasser an."
+    ],
+    "answers": [
+     "klar, eventuell gefärbt",
+     "es löst sich nichts mehr",
+     "etwa 36 g",
+     "sie sinkt",
+     "zum Beispiel Benzin"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l09": {
+   "de": {
+    "title": "Elemente und Verbindungen",
+    "theory": "Reinstoffe teilt man in Elemente und Verbindungen ein. Elemente lassen sich chemisch nicht weiter zerlegen, zum Beispiel Eisen, Schwefel, Sauerstoff. Jedes Element hat ein Symbol, etwa Fe, S, O. Verbindungen entstehen aus Elementen und lassen sich wieder zerlegen. Die Bildung einer Verbindung heißt Synthese, ihre Zerlegung Analyse. Silberoxid zerfällt beim Erhitzen in Silber und Sauerstoff.",
+    "sample": "Silberoxid, ein schwarzes Pulver, wird erhitzt (eigenes Beispiel).",
+    "worked": "Es entsteht glänzendes Silber, und ein Gas lässt einen glimmenden Span aufflammen: Sauerstoff. Silberoxid ist also eine Verbindung.",
+    "exercises": [
+     "Nenne zehn Elemente mit Symbolen.",
+     "Ist Wasser ein Element oder eine Verbindung?",
+     "Beschreibe die Analyse von Silberoxid.",
+     "Was ist eine Synthese?",
+     "Ordne zu: Kupfer, Kochsalz, Schwefel, Kohlenstoffdioxid."
+    ],
+    "test": [
+     "Was ist ein Element?",
+     "Welches Symbol hat Eisen?",
+     "Wie heißt die Zerlegung einer Verbindung?",
+     "In welche Stoffe zerfällt Silberoxid?",
+     "Wie weist man Sauerstoff nach?"
+    ],
+    "steps": [
+     "Prüfe, ob der Stoff zerlegbar ist.",
+     "Ordne Element oder Verbindung zu.",
+     "Schreibe Symbole oder Namen.",
+     "Formuliere Synthese oder Analyse."
+    ],
+    "answers": [
+     "ein chemisch nicht zerlegbarer Reinstoff",
+     "Fe",
+     "Analyse",
+     "in Silber und Sauerstoff",
+     "mit der Glimmspanprobe"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l10": {
+   "de": {
+    "title": "Atome bei der chemischen Reaktion (Dalton)",
+    "theory": "John Dalton stellte um 1808 ein Atommodell auf: Elemente bestehen aus gleichen Atomen, Atome verschiedener Elemente unterscheiden sich in Masse und Größe. Bei chemischen Reaktionen werden Atome nicht zerstört oder neu gebildet, sondern umgruppiert. Verbindungen bestehen aus Atomen verschiedener Elemente in festem Zahlenverhältnis. Damit erklärt man die Massenerhaltung und konstante Zusammensetzung.",
+    "sample": "In Kupfersulfid kommen Kupfer- und Schwefelatome immer im gleichen Verhältnis vor (eigenes Beispiel).",
+    "worked": "Deshalb reagieren Kupfer und Schwefel stets im gleichen Massenverhältnis. Überschüssiger Stoff bleibt übrig.",
+    "exercises": [
+     "Fasse Daltons Atomhypothese in vier Sätzen zusammen.",
+     "Erkläre mit Atomen, warum bei einer Reaktion die Masse erhalten bleibt.",
+     "Warum bleibt bei falschem Mengenverhältnis Stoff übrig?",
+     "Zeichne die Bildung von Kupfersulfid mit Kugelmodellen.",
+     "Wodurch unterscheiden sich Atome verschiedener Elemente nach Dalton?"
+    ],
+    "test": [
+     "Wer stellte das Atommodell um 1808 auf?",
+     "Werden Atome bei Reaktionen zerstört?",
+     "Was ist eine Verbindung im Atommodell?",
+     "Was passiert mit den Atomen bei einer Reaktion?",
+     "Warum reagieren Kupfer und Schwefel im festen Verhältnis?"
+    ],
+    "steps": [
+     "Stelle die Edukte als Atome dar.",
+     "Gruppiere die Atome um.",
+     "Zähle die Atome auf beiden Seiten.",
+     "Prüfe die Erhaltung."
+    ],
+    "answers": [
+     "John Dalton",
+     "nein",
+     "Atome verschiedener Elemente in festem Verhältnis",
+     "sie werden umgruppiert",
+     "weil die Atome im festen Zahlenverhältnis vorkommen"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l11": {
+   "de": {
+    "title": "Elementarteilchen und Kern-Hülle-Modell",
+    "theory": "Rutherford schoss Alphateilchen auf eine dünne Goldfolie. Fast alle flogen hindurch, wenige wurden stark abgelenkt. Daraus folgerte er: Atome bestehen aus einem winzigen, positiv geladenen Kern und einer fast leeren Hülle, in der sich Elektronen bewegen. Der Kern enthält Protonen (positiv) und Neutronen (ungeladen). Ein Atom ist nach außen neutral, weil es gleich viele Protonen und Elektronen hat.",
+    "sample": "Ein Kohlenstoffatom hat 6 Protonen, 6 Neutronen und 6 Elektronen (eigenes Beispiel).",
+    "worked": "Die Ordnungszahl 6 gibt die Protonenzahl an. Die Massenzahl 12 ist die Summe aus Protonen und Neutronen.",
+    "exercises": [
+     "Beschreibe den Streuversuch von Rutherford und seine Deutung.",
+     "Gib Protonen-, Neutronen- und Elektronenzahl von Natrium-23 an.",
+     "Warum ist ein Atom elektrisch neutral?",
+     "Was sind Isotope? Nenne ein Beispiel.",
+     "Vergleiche die Größe von Atomkern und Atomhülle."
+    ],
+    "test": [
+     "Welche Ladung hat der Atomkern?",
+     "Welche Teilchen befinden sich im Kern?",
+     "Was gibt die Ordnungszahl an?",
+     "Wie berechnet man die Massenzahl?",
+     "Warum flogen die meisten Alphateilchen durch die Goldfolie?"
+    ],
+    "steps": [
+     "Lies die Ordnungszahl ab.",
+     "Setze Protonenzahl gleich Elektronenzahl.",
+     "Berechne die Neutronen aus der Massenzahl.",
+     "Notiere das Ergebnis übersichtlich."
+    ],
+    "answers": [
+     "positiv",
+     "Protonen und Neutronen",
+     "die Zahl der Protonen",
+     "Protonen plus Neutronen",
+     "das Atom ist fast leer"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l12": {
+   "de": {
+    "title": "Das Periodensystem der Elemente",
+    "theory": "Mendelejew und Meyer ordneten die Elemente nach steigender Atommasse und ähnlichen Eigenschaften. Heute ordnet man nach der Ordnungszahl. Die Perioden (Zeilen) entsprechen der Zahl der besetzten Schalen, die Hauptgruppen (Spalten) der Zahl der Valenzelektronen. Elemente einer Hauptgruppe haben ähnliche Eigenschaften. Links stehen Metalle, rechts Nichtmetalle, dazwischen Halbmetalle.",
+    "sample": "Schwefel steht in der 3. Periode und der VI. Hauptgruppe (eigenes Beispiel).",
+    "worked": "Ein Schwefelatom hat also drei besetzte Schalen und sechs Valenzelektronen. Es ähnelt Sauerstoff, der darüber steht.",
+    "exercises": [
+     "Bestimme Periode und Hauptgruppe von Calcium.",
+     "Welches Element hat 3 Schalen und 5 Valenzelektronen?",
+     "Warum stehen Lithium und Natrium in derselben Gruppe?",
+     "Wo stehen Metalle und Nichtmetalle im Periodensystem?",
+     "Wie ordnete Mendelejew die Elemente?"
+    ],
+    "test": [
+     "Wonach ordnet man die Elemente heute?",
+     "Was gibt die Periodennummer an?",
+     "Was gibt die Hauptgruppennummer an?",
+     "Wie viele Valenzelektronen hat Schwefel?",
+     "Wo stehen die Nichtmetalle?"
+    ],
+    "steps": [
+     "Suche das Element im Periodensystem.",
+     "Lies Periode und Gruppe ab.",
+     "Leite Schalenzahl und Valenzelektronen ab.",
+     "Folgere ähnliche Elemente."
+    ],
+    "answers": [
+     "nach der Ordnungszahl",
+     "die Zahl der besetzten Schalen",
+     "die Zahl der Valenzelektronen",
+     "sechs",
+     "rechts"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l13": {
+   "de": {
+    "title": "Ionenbildung",
+    "theory": "Atome erreichen eine stabile Edelgaskonfiguration, indem sie Elektronen abgeben oder aufnehmen. Metallatome geben Valenzelektronen ab und werden zu positiv geladenen Kationen, zum Beispiel Na⁺ oder Mg²⁺. Nichtmetallatome nehmen Elektronen auf und werden zu negativ geladenen Anionen, zum Beispiel Cl⁻ oder O²⁻. Die Ladungszahl ergibt sich aus der Zahl abgegebener oder aufgenommener Elektronen.",
+    "sample": "Ein Magnesiumatom gibt seine zwei Valenzelektronen ab (eigenes Beispiel).",
+    "worked": "Es entsteht das Magnesium-Ion Mg²⁺ mit der Elektronenanordnung von Neon. Es hat 12 Protonen, aber nur 10 Elektronen.",
+    "exercises": [
+     "Welche Ionen bilden Kalium, Calcium, Schwefel und Fluor?",
+     "Zeichne die Bildung von Na⁺ im Schalenmodell.",
+     "Warum bildet Aluminium Al³⁺-Ionen?",
+     "Welchem Edelgas entspricht das Chlorid-Ion?",
+     "Ordne Kationen und Anionen zu."
+    ],
+    "test": [
+     "Was sind Kationen?",
+     "Was sind Anionen?",
+     "Welches Ion bildet Magnesium?",
+     "Warum geben Metallatome Elektronen ab?",
+     "Wie viele Elektronen hat ein Mg²⁺-Ion?"
+    ],
+    "steps": [
+     "Bestimme die Valenzelektronen.",
+     "Entscheide über Abgabe oder Aufnahme.",
+     "Bestimme die Ladung.",
+     "Schreibe das Ionensymbol."
+    ],
+    "answers": [
+     "positiv geladene Ionen",
+     "negativ geladene Ionen",
+     "Mg²⁺",
+     "um die Edelgaskonfiguration zu erreichen",
+     "10"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l14": {
+   "de": {
+    "title": "Moleküle und Elektronenpaarbindung",
+    "theory": "Nichtmetallatome erreichen die Edelgaskonfiguration, indem sie Elektronenpaare gemeinsam nutzen. Diese Elektronenpaarbindung (Atombindung) verbindet Atome zu Molekülen, etwa H₂, Cl₂, H₂O. Ein bindendes Elektronenpaar zeichnet man als Strich zwischen den Symbolen, nicht bindende Paare als Striche am Atom. Es gibt Einfach-, Doppel- und Dreifachbindungen, etwa in O₂ und N₂.",
+    "sample": "Zwei Wasserstoffatome teilen ihre Elektronen (eigenes Beispiel).",
+    "worked": "Jedes Atom hat nun zwei Elektronen wie Helium. Es entsteht das Molekül H–H.",
+    "exercises": [
+     "Zeichne die Lewis-Formeln von Cl₂, H₂O und NH₃.",
+     "Warum hat das Stickstoffmolekül eine Dreifachbindung?",
+     "Wie viele Bindungen bildet Kohlenstoff?",
+     "Zeichne die Lewis-Formel von Kohlenstoffdioxid.",
+     "Vergleiche Ionenbindung und Elektronenpaarbindung."
+    ],
+    "test": [
+     "Was ist eine Elektronenpaarbindung?",
+     "Wie zeichnet man ein bindendes Elektronenpaar?",
+     "Welche Bindung liegt im Sauerstoffmolekül vor?",
+     "Wie viele Elektronen hat jedes Atom im H₂-Molekül?",
+     "Zwischen welchen Atomen bilden sich Elektronenpaarbindungen?"
+    ],
+    "steps": [
+     "Zähle die Valenzelektronen aller Atome.",
+     "Verbinde die Atome mit Bindungsstrichen.",
+     "Verteile die übrigen Elektronenpaare.",
+     "Prüfe die Edelgaskonfiguration."
+    ],
+    "answers": [
+     "gemeinsam genutzte Elektronenpaare",
+     "als Strich",
+     "eine Doppelbindung",
+     "zwei",
+     "zwischen Nichtmetallatomen"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l15": {
+   "de": {
+    "title": "Physikalischer Vorgang oder chemische Reaktion?",
+    "theory": "Bei einem physikalischen Vorgang ändert sich nur der Zustand oder die Form eines Stoffes, etwa beim Schmelzen von Eis. Bei einer chemischen Reaktion entstehen neue Stoffe mit neuen Eigenschaften. Kennzeichen sind Farbänderung, Gasentwicklung, Leuchterscheinungen und ein Energieumsatz. Die Ausgangsstoffe heißen Edukte, die neuen Stoffe Produkte; man schreibt: Edukte → Produkte.",
+    "sample": "Kupfer und Schwefel werden zusammen erhitzt (eigenes Beispiel).",
+    "worked": "Das Gemisch glüht auf, und es entsteht ein schwarzer, spröder Stoff: Kupfersulfid. Er hat ganz andere Eigenschaften als die Edukte.",
+    "exercises": [
+     "Ordne zu: Kerze brennt, Wasser verdampft, Eisen rostet, Zucker löst sich.",
+     "Beschreibe die Reaktion von Kupfer mit Schwefel.",
+     "Nenne drei Kennzeichen einer chemischen Reaktion.",
+     "Schreibe das Wortschema für die Bildung von Kupfersulfid.",
+     "Ist das Backen eines Kuchens eine chemische Reaktion?"
+    ],
+    "test": [
+     "Was entsteht bei einer chemischen Reaktion?",
+     "Wie nennt man die Ausgangsstoffe?",
+     "Ist das Schmelzen von Eis eine chemische Reaktion?",
+     "Welcher Stoff entsteht aus Kupfer und Schwefel?",
+     "Nenne ein Kennzeichen einer chemischen Reaktion."
+    ],
+    "steps": [
+     "Vergleiche die Eigenschaften vorher und nachher.",
+     "Prüfe, ob neue Stoffe entstanden sind.",
+     "Achte auf Energieumsatz.",
+     "Entscheide und begründe."
+    ],
+    "answers": [
+     "neue Stoffe",
+     "Edukte",
+     "nein, ein physikalischer Vorgang",
+     "Kupfersulfid",
+     "zum Beispiel eine Gasentwicklung"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l16": {
+   "de": {
+    "title": "Energie bei chemischen Reaktionen",
+    "theory": "Bei jeder chemischen Reaktion wird Energie umgesetzt. Wird Energie an die Umgebung abgegeben, etwa als Wärme oder Licht, ist die Reaktion exotherm. Muss dauernd Energie zugeführt werden, ist sie endotherm. Viele exotherme Reaktionen brauchen trotzdem zum Start eine Aktivierungsenergie, etwa das Streichholz an der Kerze. Ein Katalysator senkt die Aktivierungsenergie und wird nicht verbraucht.",
+    "sample": "Ein Streichholz muss angerissen werden, dann brennt es von selbst weiter (eigenes Beispiel).",
+    "worked": "Die Reibungswärme liefert die Aktivierungsenergie. Danach gibt die Verbrennung mehr Energie ab, als zum Start nötig war: Sie ist exotherm.",
+    "exercises": [
+     "Zeichne ein Energiediagramm einer exothermen Reaktion.",
+     "Nenne eine endotherme Reaktion.",
+     "Warum brennt Holz nicht von allein?",
+     "Was bewirkt ein Katalysator im Auto?",
+     "Untersuche, ob sich ein Taschenwärmer erwärmt."
+    ],
+    "test": [
+     "Was bedeutet exotherm?",
+     "Was bedeutet endotherm?",
+     "Wozu braucht man Aktivierungsenergie?",
+     "Was bewirkt ein Katalysator?",
+     "Welche Energie liefert das Anreißen des Streichholzes?"
+    ],
+    "steps": [
+     "Beobachte die Temperatur.",
+     "Prüfe, ob Energie dauernd zugeführt werden muss.",
+     "Ordne exotherm oder endotherm zu.",
+     "Zeichne das Energiediagramm."
+    ],
+    "answers": [
+     "Energie wird abgegeben",
+     "Energie muss zugeführt werden",
+     "um die Reaktion zu starten",
+     "er senkt die Aktivierungsenergie",
+     "die Aktivierungsenergie"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l17": {
+   "de": {
+    "title": "Gesetz von der Erhaltung der Masse",
+    "theory": "Bei einer chemischen Reaktion ist die Masse der Produkte gleich der Masse der Edukte, wenn nichts entweichen kann. Dieses Gesetz von der Erhaltung der Masse fand Antoine Lavoisier. Im Teilchenmodell erklärt man es so: Die Teilchen werden nur neu angeordnet, keines geht verloren oder kommt hinzu. Scheinbare Massenänderungen entstehen, wenn Gase entweichen oder aufgenommen werden.",
+    "sample": "Streichholzköpfe werden in einem verschlossenen Rundkolben mit Luftballon auf der Waage gezündet (eigenes Beispiel).",
+    "worked": "Die Waage zeigt vorher und nachher dieselbe Masse. Im offenen Gefäß würde die Masse abnehmen, weil Gase entweichen.",
+    "exercises": [
+     "Erkläre, warum Holzasche leichter ist als das Holz.",
+     "Warum wird Eisenwolle beim Verbrennen schwerer?",
+     "Plane einen Versuch zur Massenerhaltung.",
+     "Wer war Antoine Lavoisier?",
+     "Erkläre die Massenerhaltung mit dem Teilchenmodell."
+    ],
+    "test": [
+     "Was sagt das Gesetz von der Erhaltung der Masse?",
+     "Wer formulierte dieses Gesetz?",
+     "Warum bleibt die Masse im geschlossenen Kolben gleich?",
+     "Wie ändert sich die Masse im offenen Gefäß beim Verbrennen von Streichhölzern?",
+     "Was passiert mit den Teilchen bei einer Reaktion?"
+    ],
+    "steps": [
+     "Wiege das geschlossene System vorher.",
+     "Führe die Reaktion durch.",
+     "Danach: Wiege nachher.",
+     "Vergleiche und erkläre mit Teilchen."
+    ],
+    "answers": [
+     "Masse der Edukte gleich Masse der Produkte",
+     "Antoine Lavoisier",
+     "nichts kann entweichen",
+     "sie nimmt ab",
+     "sie werden neu angeordnet"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l18": {
+   "de": {
+    "title": "Zerteilungsgrad und Zündtemperatur",
+    "theory": "Wie leicht ein Stoff brennt, hängt vom Zerteilungsgrad ab. Je feiner ein Stoff verteilt ist, desto größer ist seine Oberfläche, und desto mehr Sauerstoff kann gleichzeitig angreifen. Deshalb brennt Eisenwolle, Holzspäne entzünden sich leichter als Holzscheite, und Mehlstaub oder Kohlestaub können explodieren. Jeder Stoff hat eine eigene Zündtemperatur, ab der er sich entzündet.",
+    "sample": "Ein Löffel Mehl brennt in der Flamme kaum, aufgewirbeltes Mehl verpufft mit einer Stichflamme (eigenes Beispiel).",
+    "worked": "Fein verteilt hat das Mehl eine riesige Oberfläche. Es reagiert schlagartig mit Sauerstoff: eine Staubexplosion.",
+    "exercises": [
+     "Warum zündet man ein Lagerfeuer mit dünnen Zweigen an?",
+     "Erkläre Staubexplosionen in Mühlen.",
+     "Vergleiche die Zündtemperaturen von Papier und Holz.",
+     "Warum brennt ein Eisennagel nicht, Eisenwolle aber schon?",
+     "Wie schützt man Getreidesilos vor Explosionen?"
+    ],
+    "test": [
+     "Was bedeutet Zerteilungsgrad?",
+     "Warum brennt fein verteilter Stoff besser?",
+     "Was passiert mit aufgewirbeltem Mehl in der Flamme?",
+     "Was ist die Zündtemperatur?",
+     "Warum entzünden sich Holzspäne leichter als Scheite?"
+    ],
+    "steps": [
+     "Bestimme die Oberfläche des Stoffes.",
+     "Vergleiche den Zerteilungsgrad.",
+     "Beurteile die Brennbarkeit.",
+     "Leite Schutzmaßnahmen ab."
+    ],
+    "answers": [
+     "wie fein ein Stoff verteilt ist",
+     "die Oberfläche ist größer",
+     "es verpufft explosionsartig",
+     "die Temperatur, ab der sich ein Stoff entzündet",
+     "sie haben eine größere Oberfläche"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l19": {
+   "de": {
+    "title": "Säuren im Alltag und Indikatoren",
+    "theory": "Saure Lösungen schmecken sauer, sind ätzend und reagieren mit unedlen Metallen. Beispiele sind Zitronensaft, Essig und Salzsäure. Alkalische Lösungen (Laugen) fühlen sich seifig an und sind ebenfalls ätzend, etwa Natronlauge oder Seifenlauge. Indikatoren zeigen durch ihre Farbe an, ob eine Lösung sauer, neutral oder alkalisch ist: Universalindikator färbt sich rot, grün oder blau, Rotkohlsaft rot, violett oder grün.",
+    "sample": "Rotkohlsaft wird zu Essig, Leitungswasser und Seifenlösung gegeben (eigenes Beispiel).",
+    "worked": "Im Essig wird er rot, im Wasser bleibt er violett, in der Seifenlösung wird er grün. So erkennt man saure und alkalische Lösungen.",
+    "exercises": [
+     "Stelle einen Rotkohlindikator her und teste Haushaltsstoffe.",
+     "Nenne fünf saure Lebensmittel.",
+     "Warum darf man Laugen nicht anfassen?",
+     "Welche Farbe zeigt Universalindikator in Natronlauge?",
+     "Ordne Abflussreiniger, Cola und Mineralwasser zu."
+    ],
+    "test": [
+     "Wie reagieren saure Lösungen mit unedlen Metallen?",
+     "Wie fühlen sich Laugen an?",
+     "Was zeigen Indikatoren an?",
+     "Welche Farbe zeigt Rotkohlsaft in Essig?",
+     "Welche Farbe zeigt Universalindikator in neutraler Lösung?"
+    ],
+    "steps": [
+     "Gib einige Tropfen Indikator zur Probe.",
+     "Beobachte die Farbe.",
+     "Vergleiche mit der Farbskala.",
+     "Ordne sauer, neutral oder alkalisch zu."
+    ],
+    "answers": [
+     "es entsteht Wasserstoff",
+     "seifig",
+     "ob eine Lösung sauer, neutral oder alkalisch ist",
+     "rot",
+     "grün"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l20": {
+   "de": {
+    "title": "Der pH-Wert",
+    "theory": "Der pH-Wert gibt an, wie sauer oder alkalisch eine Lösung ist. Die Skala reicht meist von 0 bis 14. Neutral ist pH 7, darunter sauer, darüber alkalisch. Je kleiner der pH-Wert, desto mehr Oxonium-Ionen enthält die Lösung; eine Stufe entspricht dem zehnfachen Unterschied. Man misst den pH-Wert mit Indikatorpapier oder genauer mit einem pH-Meter.",
+    "sample": "Eine Lösung mit pH 3 wird mit einer mit pH 5 verglichen (eigenes Beispiel).",
+    "worked": "Die Lösung mit pH 3 ist hundertmal saurer, denn zwei Stufen entsprechen dem Faktor 10 · 10 = 100.",
+    "exercises": [
+     "Miss den pH-Wert von Speichel, Cola und Seife.",
+     "Wie ändert sich der pH-Wert beim Verdünnen einer Säure?",
+     "Wie viel saurer ist pH 2 als pH 5?",
+     "Warum ist der pH-Wert der Haut leicht sauer?",
+     "Welchen pH-Wert hat Magensaft ungefähr?"
+    ],
+    "test": [
+     "Welcher pH-Wert ist neutral?",
+     "Ist eine Lösung mit pH 10 sauer oder alkalisch?",
+     "Was bedeutet ein kleiner pH-Wert?",
+     "Wie viel saurer ist pH 3 als pH 5?",
+     "Womit misst man den pH-Wert genau?"
+    ],
+    "steps": [
+     "Zuerst: Miss den pH-Wert.",
+     "Danach: Vergleiche mit 7.",
+     "Ordne sauer oder alkalisch zu.",
+     "Vergleiche Lösungen über den Faktor 10 pro Stufe."
+    ],
+    "answers": [
+     "pH 7",
+     "alkalisch",
+     "viele Oxonium-Ionen",
+     "hundertmal",
+     "mit einem pH-Meter"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l21": {
+   "de": {
+    "title": "Salze im Alltag und Nachweisreaktionen",
+    "theory": "Salze bestehen aus vielen verschiedenen Ionen. Wichtig sind Chloride (Cl⁻), Sulfate (SO₄²⁻), Carbonate (CO₃²⁻) und Nitrate (NO₃⁻). Chlorid weist man mit Silbernitratlösung nach (weißer Niederschlag), Sulfat mit Bariumchloridlösung, Carbonat durch Säurezugabe und Kalkwassertrübung. Metall-Ionen zeigen in der Flammenfärbung typische Farben, zum Beispiel Natrium gelb.",
+    "sample": "Mineralwasser wird mit Silbernitratlösung versetzt (eigenes Beispiel).",
+    "worked": "Es entsteht eine weiße Trübung von Silberchlorid. Das Wasser enthält Chlorid-Ionen.",
+    "exercises": [
+     "Prüfe Leitungswasser auf Chlorid-Ionen.",
+     "Ordne Natriumcarbonat, Calciumsulfat und Kaliumnitrat ihren Ionen zu.",
+     "Welche Flammenfarbe zeigt Kupfer?",
+     "Wie weist man Kalk in Eierschalen nach?",
+     "Wofür werden Salze in der Küche und im Winterdienst genutzt?"
+    ],
+    "test": [
+     "Womit weist man Chlorid-Ionen nach?",
+     "Welche Flammenfarbe zeigt Natrium?",
+     "Welche Formel hat das Sulfat-Ion?",
+     "Wie weist man Carbonat nach?",
+     "Was entsteht aus Silbernitrat und Chlorid?"
+    ],
+    "steps": [
+     "Wähle das gesuchte Ion.",
+     "Wähle das Nachweisreagenz.",
+     "Führe den Nachweis durch.",
+     "Deute die Beobachtung."
+    ],
+    "answers": [
+     "mit Silbernitratlösung",
+     "gelb",
+     "SO₄²⁻",
+     "mit Säure und Kalkwasser",
+     "Silberchlorid"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l22": {
+   "de": {
+    "title": "Redoxreaktionen: Sauerstoffübertragung",
+    "theory": "Manche Metalloxide geben ihren Sauerstoff an einen anderen Stoff ab. Kupferoxid reagiert mit Wasserstoff oder Kohlenstoff zu Kupfer. Die Abgabe von Sauerstoff heißt Reduktion, die Aufnahme Oxidation. Beide laufen gleichzeitig ab: Redoxreaktion. Der Stoff, der Sauerstoff aufnimmt, ist das Reduktionsmittel. Unedle Metalle wie Magnesium binden Sauerstoff stärker als edle wie Kupfer.",
+    "sample": "Schwarzes Kupferoxid wird mit Holzkohlepulver erhitzt (eigenes Beispiel).",
+    "worked": "Es glüht auf, und rotes Kupfer entsteht; das Gas trübt Kalkwasser. Kohlenstoff hat dem Kupferoxid den Sauerstoff entzogen.",
+    "exercises": [
+     "Schreibe die Wortgleichung für Kupferoxid und Kohlenstoff.",
+     "Kennzeichne Oxidation und Reduktion.",
+     "Welcher Stoff ist das Reduktionsmittel?",
+     "Beschreibe die Thermitreaktion von Aluminium mit Eisenoxid.",
+     "Ordne Kupfer, Eisen, Magnesium nach ihrer Neigung, Sauerstoff zu binden."
+    ],
+    "test": [
+     "Was ist eine Reduktion?",
+     "Was ist eine Oxidation?",
+     "Was entsteht aus Kupferoxid und Kohlenstoff?",
+     "Wie heißt der Stoff, der Sauerstoff aufnimmt?",
+     "Welche Metalle binden Sauerstoff stärker?"
+    ],
+    "steps": [
+     "Bestimme, wer Sauerstoff abgibt.",
+     "Bestimme, wer Sauerstoff aufnimmt.",
+     "Kennzeichne Oxidation und Reduktion.",
+     "Benenne das Reduktionsmittel."
+    ],
+    "answers": [
+     "die Abgabe von Sauerstoff",
+     "die Aufnahme von Sauerstoff",
+     "Kupfer und Kohlenstoffdioxid",
+     "Reduktionsmittel",
+     "unedle Metalle"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l23": {
+   "de": {
+    "title": "Redoxreaktionen als Elektronenübertragung",
+    "theory": "Bei der Bildung von Salzen werden Elektronen übertragen. Die Abgabe von Elektronen heißt Oxidation, die Aufnahme Reduktion. Beide laufen gleichzeitig ab: Redoxreaktion. Der Stoff, der Elektronen abgibt, ist das Reduktionsmittel; der Stoff, der sie aufnimmt, das Oxidationsmittel. Damit erweitert man den Redoxbegriff über die Sauerstoffübertragung hinaus.",
+    "sample": "Natrium reagiert mit Chlor zu Natriumchlorid (eigenes Beispiel).",
+    "worked": "Oxidation: Na → Na⁺ + e⁻. Reduktion: Cl₂ + 2 e⁻ → 2 Cl⁻. Natrium ist das Reduktionsmittel, Chlor das Oxidationsmittel.",
+    "exercises": [
+     "Stelle Teilgleichungen für die Reaktion von Magnesium mit Sauerstoff auf.",
+     "Bestimme Oxidations- und Reduktionsmittel bei Zink und Schwefel.",
+     "Erkläre den erweiterten Redoxbegriff.",
+     "Formuliere die Gesamtgleichung aus zwei Teilgleichungen.",
+     "Warum laufen Oxidation und Reduktion immer gemeinsam ab?"
+    ],
+    "test": [
+     "Was ist eine Oxidation im erweiterten Sinn?",
+     "Was ist eine Reduktion im erweiterten Sinn?",
+     "Welcher Stoff ist bei der Natriumchloridbildung das Oxidationsmittel?",
+     "Was gibt das Reduktionsmittel ab?",
+     "Wie heißt die Kombination beider Vorgänge?"
+    ],
+    "steps": [
+     "Bestimme die Ionen im Produkt.",
+     "Formuliere die Oxidation.",
+     "Formuliere die Reduktion.",
+     "Gleiche die Elektronen aus und addiere."
+    ],
+    "answers": [
+     "Abgabe von Elektronen",
+     "Aufnahme von Elektronen",
+     "Chlor",
+     "Elektronen",
+     "Redoxreaktion"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l24": {
+   "de": {
+    "title": "Elektrolyse",
+    "theory": "Bei der Elektrolyse erzwingt man eine Redoxreaktion mit elektrischem Strom. An der negativen Elektrode (Kathode) nehmen Kationen Elektronen auf und werden reduziert, an der positiven Elektrode (Anode) geben Anionen Elektronen ab und werden oxidiert. Bei der Elektrolyse von Zinkiodidlösung entstehen Zink und Iod. Technisch gewinnt man so Aluminium, Chlor und reines Kupfer.",
+    "sample": "Durch eine Zinkiodidlösung fließt Gleichstrom (eigenes Beispiel).",
+    "worked": "Am Minuspol wächst grauer Zinkbelag, am Pluspol färbt sich die Lösung braun durch Iod. Die Zelle speichert dabei Energie.",
+    "exercises": [
+     "Beschreibe die Elektrolyse von Kupferchloridlösung.",
+     "Stelle die Teilgleichungen der Zinkiodidelektrolyse auf.",
+     "Vergleiche Elektrolyse und galvanische Zelle.",
+     "Wie wird Aluminium gewonnen?",
+     "Was passiert beim Laden eines Akkus?"
+    ],
+    "test": [
+     "Was erzwingt man bei der Elektrolyse?",
+     "Was passiert an der Kathode?",
+     "Was passiert an der Anode?",
+     "Was entsteht bei der Zinkiodidelektrolyse?",
+     "Welches Metall wird technisch durch Elektrolyse gewonnen?"
+    ],
+    "steps": [
+     "Bestimme die Ionen in der Lösung.",
+     "Ordne Kationen der Kathode und Anionen der Anode zu.",
+     "Formuliere Reduktion und Oxidation.",
+     "Benenne die Produkte."
+    ],
+    "answers": [
+     "eine Redoxreaktion",
+     "Kationen werden reduziert",
+     "Anionen werden oxidiert",
+     "Zink und Iod",
+     "Aluminium"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l25": {
+   "de": {
+    "title": "Metallgewinnung im Hochofen",
+    "theory": "Die meisten Metalle kommen in der Natur als Oxide in Erzen vor. Eisen gewinnt man im Hochofen: Koks verbrennt zu Kohlenstoffmonooxid, das dem Eisenoxid den Sauerstoff entzieht. Es entsteht flüssiges Roheisen, die Gangart bildet Schlacke. Roheisen enthält viel Kohlenstoff und ist spröde; durch Frischen mit Sauerstoff wird daraus Stahl. Recycling von Schrott spart viel Energie.",
+    "sample": "Im Hochofen fließt unten flüssiges Roheisen ab, darauf schwimmt die Schlacke (eigenes Beispiel).",
+    "worked": "Die Schlacke hat eine geringere Dichte als Eisen und kann getrennt abgestochen werden. Sie wird im Straßenbau verwendet.",
+    "exercises": [
+     "Zeichne einen Hochofen und beschrifte die Zonen.",
+     "Welche Rolle spielt Kohlenstoffmonooxid?",
+     "Wie wird aus Roheisen Stahl?",
+     "Warum spart Recycling von Stahl Energie?",
+     "Was ist Schlacke und wofür wird sie genutzt?"
+    ],
+    "test": [
+     "In welcher Form kommen Metalle in Erzen vor?",
+     "Welcher Stoff entzieht im Hochofen dem Eisenoxid den Sauerstoff?",
+     "Warum ist Roheisen spröde?",
+     "Wie wird Roheisen zu Stahl?",
+     "Warum schwimmt die Schlacke auf dem Roheisen?"
+    ],
+    "steps": [
+     "Zuerst: Nenne das Erz.",
+     "Bestimme das Reduktionsmittel.",
+     "Beschreibe die Redoxreaktion.",
+     "Nenne Produkte und Nebenprodukte."
+    ],
+    "answers": [
+     "als Oxide",
+     "Kohlenstoffmonooxid",
+     "es enthält viel Kohlenstoff",
+     "durch Frischen mit Sauerstoff",
+     "sie hat eine geringere Dichte"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l26": {
+   "de": {
+    "title": "Metalle und Metallbindung",
+    "theory": "Metallatome geben ihre Valenzelektronen in ein gemeinsames Elektronengas ab. Die positiven Atomrümpfe bilden ein Gitter, zwischen dem sich die Elektronen frei bewegen. Diese Metallbindung erklärt die Eigenschaften: Leitfähigkeit für Strom und Wärme, metallischen Glanz und Verformbarkeit, weil sich die Schichten verschieben lassen, ohne dass die Bindung reißt. Legierungen sind Gemische aus Metallen.",
+    "sample": "Ein Kupferdraht lässt sich biegen, ein Kochsalzkristall zerspringt (eigenes Beispiel).",
+    "worked": "Im Metall hält das Elektronengas die Schichten auch nach dem Verschieben zusammen. Im Salz stoßen sich dann gleich geladene Ionen ab.",
+    "exercises": [
+     "Zeichne das Elektronengasmodell.",
+     "Erkläre, warum Metalle den Strom leiten.",
+     "Vergleiche Metallbindung und Ionenbindung.",
+     "Nenne drei Legierungen und ihre Bestandteile.",
+     "Warum glänzen Metalle?"
+    ],
+    "test": [
+     "Was bildet das Elektronengas?",
+     "Warum sind Metalle verformbar?",
+     "Warum leiten Metalle den Strom?",
+     "Was ist eine Legierung?",
+     "Woraus besteht das Gitter der Metalle?"
+    ],
+    "steps": [
+     "Beschreibe Atomrümpfe und Elektronengas.",
+     "Wähle die zu erklärende Eigenschaft.",
+     "Verknüpfe sie mit dem Modell.",
+     "Vergleiche mit anderen Bindungen."
+    ],
+    "answers": [
+     "die abgegebenen Valenzelektronen",
+     "die Schichten verschieben sich ohne Bindungsbruch",
+     "die Elektronen sind frei beweglich",
+     "ein Gemisch aus Metallen",
+     "aus positiven Atomrümpfen"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l27": {
+   "de": {
+    "title": "Die Zusammensetzung der Luft",
+    "theory": "Luft ist ein Gasgemisch. Sie besteht zu etwa 78 % aus Stickstoff, 21 % Sauerstoff, knapp 1 % Argon und weiteren Edelgasen sowie etwa 0,04 % Kohlenstoffdioxid. Sauerstoff unterhält die Verbrennung und weist man mit der Glimmspanprobe nach. Kohlenstoffdioxid trübt Kalkwasser. Stickstoff ist reaktionsträge und erstickt Flammen.",
+    "sample": "Eine Kerze brennt unter einem umgestülpten Glas über Wasser (eigenes Beispiel).",
+    "worked": "Nach kurzer Zeit erlischt sie, weil der Sauerstoff verbraucht ist. Das Wasser steigt ein Stück im Glas hoch.",
+    "exercises": [
+     "Zeichne ein Kreisdiagramm der Luftzusammensetzung.",
+     "Wie weist man Kohlenstoffdioxid nach?",
+     "Warum ist Stickstoff für Lebensmittelverpackungen geeignet?",
+     "Berechne das Sauerstoffvolumen in einem Klassenraum von 200 m³.",
+     "Warum erlischt die Kerze unter dem Glas?"
+    ],
+    "test": [
+     "Wie viel Prozent Stickstoff enthält die Luft?",
+     "Wie viel Prozent Sauerstoff enthält die Luft?",
+     "Womit weist man Sauerstoff nach?",
+     "Was zeigt getrübtes Kalkwasser an?",
+     "Welches Gas ist in der Luft reaktionsträge?"
+    ],
+    "steps": [
+     "Nenne das gesuchte Gas.",
+     "Wähle die Nachweisreaktion.",
+     "Führe den Nachweis durch.",
+     "Deute die Beobachtung."
+    ],
+    "answers": [
+     "etwa 78 %",
+     "etwa 21 %",
+     "mit der Glimmspanprobe",
+     "Kohlenstoffdioxid",
+     "Stickstoff"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l28": {
+   "de": {
+    "title": "Luftverschmutzung und Klimaschutz",
+    "theory": "Verbrennungen setzen Kohlenstoffdioxid frei. Der steigende Anteil in der Luft verstärkt den Treibhauseffekt und erwärmt das Klima. Bei der Verbrennung von Kohle und Öl entstehen auch Schwefeldioxid und Stickoxide, die sauren Regen und Smog verursachen. Feinstaub schadet der Lunge. Filter, Katalysatoren, erneuerbare Energien und Energiesparen verringern die Belastung.",
+    "sample": "Ein Auto verbrennt pro 100 km etwa 6 L Benzin (eigenes Beispiel).",
+    "worked": "Dabei entstehen ungefähr 14 kg Kohlenstoffdioxid. Kürzere Wege mit dem Fahrrad sparen dieses Gas vollständig ein.",
+    "exercises": [
+     "Erkläre den natürlichen und den verstärkten Treibhauseffekt.",
+     "Woher stammen Stickoxide in Städten?",
+     "Nenne fünf Maßnahmen zum Klimaschutz im Alltag.",
+     "Wie entsteht saurer Regen?",
+     "Was bewirkt ein Abgaskatalysator?"
+    ],
+    "test": [
+     "Welches Gas verstärkt den Treibhauseffekt?",
+     "Was verursachen Schwefeldioxid und Stickoxide?",
+     "Wie viel Kohlenstoffdioxid entsteht etwa bei 6 L Benzin?",
+     "Warum ist Feinstaub gefährlich?",
+     "Nenne eine Maßnahme gegen Luftverschmutzung."
+    ],
+    "steps": [
+     "Nenne den Schadstoff.",
+     "Bestimme seine Quelle.",
+     "Beschreibe die Wirkung.",
+     "Schlage Gegenmaßnahmen vor."
+    ],
+    "answers": [
+     "Kohlenstoffdioxid",
+     "sauren Regen und Smog",
+     "etwa 14 kg",
+     "er schadet der Lunge",
+     "zum Beispiel erneuerbare Energien"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l29": {
+   "de": {
+    "title": "Wasser – ein besonderer Stoff",
+    "theory": "Wasser kommt als Eis, flüssiges Wasser und Wasserdampf vor. Es siedet bei 100 °C und erstarrt bei 0 °C. Eine Besonderheit ist die Dichteanomalie: Wasser hat bei 4 °C die größte Dichte, Eis ist leichter als flüssiges Wasser. Deshalb frieren Seen von oben zu, und Fische überleben am Grund. Wasser ist ein hervorragendes Lösungsmittel und für alle Lebewesen unverzichtbar.",
+    "sample": "Eine volle, verschlossene Glasflasche Wasser wird ins Gefrierfach gelegt (eigenes Beispiel).",
+    "worked": "Beim Gefrieren dehnt sich das Wasser aus, und die Flasche platzt. Eis braucht mehr Platz als flüssiges Wasser.",
+    "exercises": [
+     "Warum frieren Seen von oben zu?",
+     "Erkläre Frostschäden an Straßen.",
+     "Weise Wasser mit weißem Kupfersulfat nach.",
+     "Wie viel Wasser trinkst du täglich?",
+     "Warum ist Wasser ein gutes Lösungsmittel für Salze?"
+    ],
+    "test": [
+     "Bei welcher Temperatur hat Wasser die größte Dichte?",
+     "Bei welcher Temperatur siedet Wasser?",
+     "Warum platzt die volle Flasche im Gefrierfach?",
+     "Womit weist man Wasser nach?",
+     "Ist Eis schwerer als Wasser?"
+    ],
+    "steps": [
+     "Nenne die Eigenschaft.",
+     "Beschreibe die Besonderheit.",
+     "Erkläre die Folge im Alltag.",
+     "Begründe mit der Dichte."
+    ],
+    "answers": [
+     "bei 4 °C",
+     "bei 100 °C",
+     "Wasser dehnt sich beim Gefrieren aus",
+     "mit weißem Kupfersulfat, das blau wird",
+     "nein, Eis ist leichter"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l30": {
+   "de": {
+    "title": "Wasser als Verbindung: Analyse und Synthese",
+    "theory": "Wasser ist eine Verbindung aus Wasserstoff und Sauerstoff. Mit elektrischem Strom kann man Wasser im Hofmann-Apparat zerlegen: Es entstehen Wasserstoff und Sauerstoff im Volumenverhältnis 2 : 1. Umgekehrt verbrennt Wasserstoff mit Sauerstoff wieder zu Wasser (Synthese). Ein Gemisch aus beiden Gasen heißt Knallgas und reagiert explosionsartig.",
+    "sample": "Im Hofmann-Apparat sammeln sich an einer Elektrode 20 mL Gas, an der anderen 10 mL (eigenes Beispiel).",
+    "worked": "Die größere Menge ist Wasserstoff, die kleinere Sauerstoff. Das Verhältnis 2 : 1 zeigt die Zusammensetzung des Wassers.",
+    "exercises": [
+     "Beschreibe die Elektrolyse von Wasser.",
+     "Schreibe die Wortgleichungen für Analyse und Synthese von Wasser.",
+     "Warum ist Knallgas gefährlich?",
+     "Wie weist man die beiden Gase im Hofmann-Apparat nach?",
+     "Wie viel Sauerstoff entsteht, wenn 30 mL Wasserstoff gebildet werden?"
+    ],
+    "test": [
+     "Aus welchen Elementen besteht Wasser?",
+     "In welchem Volumenverhältnis entstehen die Gase?",
+     "Was ist Knallgas?",
+     "Wie heißt das Gerät zur Wasserzerlegung?",
+     "Was entsteht bei der Verbrennung von Wasserstoff?"
+    ],
+    "steps": [
+     "Baue den Apparat auf.",
+     "Lege Gleichspannung an.",
+     "Miss die Gasvolumina.",
+     "Weise die Gase nach."
+    ],
+    "answers": [
+     "aus Wasserstoff und Sauerstoff",
+     "2 : 1",
+     "ein Gemisch aus Wasserstoff und Sauerstoff",
+     "Hofmann-Apparat",
+     "Wasser"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l31": {
+   "de": {
+    "title": "Wasserstoff – Eigenschaften und Nachweis",
+    "theory": "Wasserstoff ist das leichteste Gas, farb- und geruchlos und brennbar. Man weist ihn mit der Knallgasprobe nach: Ein mit dem Gas gefülltes Reagenzglas wird an die Flamme gehalten; ein pfeifendes Geräusch zeigt Wasserstoff an, ein leises Ploppen reinen Wasserstoff. Im Labor entsteht Wasserstoff aus Zink und Salzsäure. Er gilt als Energieträger der Zukunft, wenn er mit Ökostrom erzeugt wird.",
+    "sample": "Ein Reagenzglas mit gesammeltem Gas wird mit der Öffnung nach unten an die Flamme gehalten (eigenes Beispiel).",
+    "worked": "Es ertönt ein leises Ploppen. Das Gas ist reiner Wasserstoff; mit Luft gemischt hätte es laut gepfiffen.",
+    "exercises": [
+     "Warum hält man das Reagenzglas mit Wasserstoff mit der Öffnung nach unten?",
+     "Beschreibe die Knallgasprobe.",
+     "Wie stellt man im Labor Wasserstoff her?",
+     "Was ist grüner Wasserstoff?",
+     "Warum stiegen früher Zeppeline mit Wasserstoff auf?"
+    ],
+    "test": [
+     "Wie weist man Wasserstoff nach?",
+     "Was zeigt ein leises Ploppen an?",
+     "Ist Wasserstoff leichter als Luft?",
+     "Woraus entsteht im Labor Wasserstoff?",
+     "Wann ist Wasserstoff klimafreundlich?"
+    ],
+    "steps": [
+     "Sammle das Gas im Reagenzglas.",
+     "Halte die Öffnung nach unten.",
+     "Führe das Glas an die Flamme.",
+     "Zum Schluss: Deute das Geräusch."
+    ],
+    "answers": [
+     "mit der Knallgasprobe",
+     "reinen Wasserstoff",
+     "ja, er ist das leichteste Gas",
+     "aus Zink und Salzsäure",
+     "wenn er mit Ökostrom erzeugt wird"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l32": {
+   "de": {
+    "title": "Organische Chemie und Alkane",
+    "theory": "Die organische Chemie ist die Chemie der Kohlenstoffverbindungen. Kohlenstoffatome bilden vier Bindungen und lange Ketten. Alkane sind Kohlenwasserstoffe mit Einfachbindungen und der allgemeinen Formel CₙH₂ₙ₊₂: Methan, Ethan, Propan, Butan, Pentan, Hexan und so weiter. Sie bilden eine homologe Reihe, in der sich die Glieder um eine CH₂-Gruppe unterscheiden.",
+    "sample": "Propan hat drei Kohlenstoffatome (eigenes Beispiel).",
+    "worked": "Nach CₙH₂ₙ₊₂ hat es 2 · 3 + 2 = 8 Wasserstoffatome: C₃H₈. Es ist der Hauptbestandteil von Campinggas.",
+    "exercises": [
+     "Schreibe die Strukturformeln der ersten fünf Alkane.",
+     "Berechne die Formel von Decan.",
+     "Was ist eine homologe Reihe?",
+     "Wo kommen Methan und Butan im Alltag vor?",
+     "Zeichne die Halbstrukturformel von Hexan."
+    ],
+    "test": [
+     "Womit beschäftigt sich die organische Chemie?",
+     "Wie viele Bindungen bildet ein Kohlenstoffatom?",
+     "Wie lautet die allgemeine Formel der Alkane?",
+     "Welche Formel hat Propan?",
+     "Worin unterscheiden sich aufeinanderfolgende Alkane?"
+    ],
+    "steps": [
+     "Zähle die Kohlenstoffatome.",
+     "Danach: Wende CₙH₂ₙ₊₂ an.",
+     "Zeichne die Kette mit Einfachbindungen.",
+     "Zum Schluss: Benenne das Alkan."
+    ],
+    "answers": [
+     "mit Kohlenstoffverbindungen",
+     "vier",
+     "CₙH₂ₙ₊₂",
+     "C₃H₈",
+     "um eine CH₂-Gruppe"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l33": {
+   "de": {
+    "title": "Kunststoffe: Aufbau und Eigenschaften",
+    "theory": "Kunststoffe bestehen aus Makromolekülen, die aus vielen kleinen Monomeren aufgebaut sind. Thermoplaste bestehen aus unvernetzten Ketten und werden beim Erwärmen weich und formbar. Duroplaste sind engmaschig vernetzt, hart und zersetzen sich beim Erhitzen. Elastomere sind weitmaschig vernetzt und gummielastisch. Kunststoffe sind leicht, korrosionsfest und vielseitig.",
+    "sample": "Ein Joghurtbecher und ein Steckdosengehäuse werden erhitzt (eigenes Beispiel).",
+    "worked": "Der Becher wird weich und lässt sich verformen: ein Thermoplast. Das Gehäuse bleibt fest und verkohlt schließlich: ein Duroplast.",
+    "exercises": [
+     "Ordne PET-Flasche, Steckdose und Fahrradschlauch zu.",
+     "Zeichne die Struktur von Thermoplast, Duroplast und Elastomer.",
+     "Warum lassen sich nur Thermoplaste einschmelzen?",
+     "Nenne Vor- und Nachteile von Kunststoffen.",
+     "Was ist ein Monomer?"
+    ],
+    "test": [
+     "Woraus bestehen Kunststoffe?",
+     "Was passiert mit Thermoplasten beim Erwärmen?",
+     "Wie sind Duroplaste aufgebaut?",
+     "Welche Eigenschaft haben Elastomere?",
+     "Zu welcher Gruppe gehört der Joghurtbecher?"
+    ],
+    "steps": [
+     "Untersuche das Verhalten beim Erwärmen.",
+     "Prüfe die Elastizität.",
+     "Ordne die Kunststoffklasse zu.",
+     "Begründe mit der Vernetzung."
+    ],
+    "answers": [
+     "aus Makromolekülen",
+     "sie werden weich und formbar",
+     "engmaschig vernetzt",
+     "sie sind gummielastisch",
+     "zu den Thermoplasten"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l34": {
+   "de": {
+    "title": "Fossile Energieträger und Kohlenstoffkreislauf",
+    "theory": "Kohle, Erdöl und Erdgas speichern Sonnenenergie aus vergangenen Erdzeitaltern. Bei ihrer Verbrennung wird Kohlenstoff, der Millionen Jahre gebunden war, als Kohlenstoffdioxid frei. Im natürlichen Kohlenstoffkreislauf binden Pflanzen durch Fotosynthese CO₂, Lebewesen setzen es durch Atmung wieder frei. Der zusätzliche Eintrag aus fossilen Quellen erhöht die CO₂-Konzentration der Atmosphäre.",
+    "sample": "Seit 1850 stieg der CO₂-Anteil der Luft von etwa 280 ppm auf über 420 ppm (eigenes Beispiel).",
+    "worked": "Der Anstieg geht vor allem auf die Verbrennung fossiler Energieträger zurück. Er verstärkt den Treibhauseffekt.",
+    "exercises": [
+     "Zeichne den Kohlenstoffkreislauf mit Fotosynthese und Atmung.",
+     "Woher stammt die Energie in Kohle?",
+     "Erkläre den Anstieg der CO₂-Konzentration.",
+     "Vergleiche die CO₂-Bilanz von Holz und Kohle.",
+     "Nenne Senken für Kohlenstoffdioxid."
+    ],
+    "test": [
+     "Woher stammt die Energie fossiler Energieträger?",
+     "Welcher Vorgang bindet Kohlenstoffdioxid?",
+     "Wie hoch ist der CO₂-Anteil heute etwa?",
+     "Warum verändert fossiles CO₂ den Kreislauf?",
+     "Was setzt die Atmung frei?"
+    ],
+    "steps": [
+     "Nenne Quellen von Kohlenstoffdioxid.",
+     "Danach: Nenne Senken.",
+     "Bilanziere den Kreislauf.",
+     "Bewerte den menschlichen Einfluss."
+    ],
+    "answers": [
+     "aus Sonnenenergie vergangener Zeitalter",
+     "die Fotosynthese",
+     "über 420 ppm",
+     "er war lange gebunden und kommt zusätzlich hinzu",
+     "Kohlenstoffdioxid"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l35": {
+   "de": {
+    "title": "Monosaccharide",
+    "theory": "Kohlenhydrate haben meist die Formel Cₙ(H₂O)ₙ. Monosaccharide wie Glucose und Fructose sind Einfachzucker. Glucose ist eine Aldohexose, Fructose eine Ketohexose. In Lösung liegen sie überwiegend als Ringe vor (Haworth-Projektion); Glucose bildet α- und β-Form, die sich ineinander umwandeln (Mutarotation). Die Fischer-Projektion zeigt die offene Kette und die D-/L-Konfiguration.",
+    "sample": "Glucose zeigt eine positive Fehling-Probe (eigenes Beispiel).",
+    "worked": "In Lösung steht der Ring im Gleichgewicht mit der offenen Kettenform, die eine Aldehydgruppe hat. Diese reduziert die Kupfer(II)-Ionen.",
+    "exercises": [
+     "Zeichne Glucose in der Fischer-Projektion.",
+     "Zeichne α- und β-Glucose in der Haworth-Projektion.",
+     "Was ist Mutarotation?",
+     "Warum ist auch Fructose Fehling-positiv?",
+     "Was bedeutet D-Glucose?"
+    ],
+    "test": [
+     "Welche allgemeine Formel haben Kohlenhydrate?",
+     "Ist Glucose eine Aldose oder Ketose?",
+     "In welcher Form liegt Glucose in Lösung überwiegend vor?",
+     "Wie heißt die Umwandlung von α- und β-Form?",
+     "Warum ist Glucose Fehling-positiv?"
+    ],
+    "steps": [
+     "Zeichne die offene Kettenform.",
+     "Bestimme die funktionelle Gruppe.",
+     "Danach: Bilde den Ring.",
+     "Bestimme α- oder β-Stellung."
+    ],
+    "answers": [
+     "Cₙ(H₂O)ₙ",
+     "eine Aldose",
+     "als Ring",
+     "Mutarotation",
+     "die offene Form hat eine Aldehydgruppe"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l36": {
+   "de": {
+    "title": "Fette und Öle",
+    "theory": "Fette sind Ester aus Glycerin und drei Fettsäuren. Fette mit gesättigten Fettsäuren sind bei Raumtemperatur fest, Öle mit ungesättigten Fettsäuren flüssig, weil die Doppelbindungen die Ketten knicken. Fette sind wichtige Energiespeicher und liefern pro Gramm etwa doppelt so viel Energie wie Kohlenhydrate. Mehrfach ungesättigte Fettsäuren sind für den Menschen essenziell.",
+    "sample": "Olivenöl und Butter werden mit Bromwasser geschüttelt (eigenes Beispiel).",
+    "worked": "Das Öl entfärbt Bromwasser deutlich stärker. Es enthält mehr Doppelbindungen, also mehr ungesättigte Fettsäuren.",
+    "exercises": [
+     "Zeichne die Struktur eines Fettmoleküls schematisch.",
+     "Warum ist Öl flüssig und Butter fest?",
+     "Was bedeutet essenziell?",
+     "Weise Fett mit der Fettfleckprobe nach.",
+     "Wie viel Energie liefert ein Gramm Fett?"
+    ],
+    "test": [
+     "Woraus bestehen Fette?",
+     "Warum sind Öle flüssig?",
+     "Wie weist man ungesättigte Fettsäuren nach?",
+     "Welches Fett enthält im Beispiel mehr Doppelbindungen?",
+     "Wozu dienen Fette im Körper?"
+    ],
+    "steps": [
+     "Bestimme die Fettsäuren.",
+     "Prüfe auf Doppelbindungen.",
+     "Leite den Aggregatzustand ab.",
+     "Bewerte die Ernährung."
+    ],
+    "answers": [
+     "aus Glycerin und drei Fettsäuren",
+     "die Doppelbindungen knicken die Ketten",
+     "mit Bromwasser",
+     "das Olivenöl",
+     "als Energiespeicher"
+    ]
+   }
+  }
+ }
+}
