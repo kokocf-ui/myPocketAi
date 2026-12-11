@@ -8,7 +8,7 @@ Jurnal complet al zilei: ce s-a livrat, ce s-a dovedit pe internetul real, ce a 
 
 | lucru | valoare |
 |---|---|
-| `main` | **`5c9727e`** (PR #627–#634, toate merged) |
+| `main` | **`5c9727e` + acest PR** (PR #627–#635, toate merged) |
 | UI | **1.0.206** (neschimbată azi) |
 | API | **v239** (`API_VERSION` în `backend.js`) |
 | Deploy final | 48865154455 SUCCESS (doar documentație; codul v239 e din 48855866434) |
@@ -34,6 +34,7 @@ Cum se verifică instalarea: în app trebuie să scrie **UI 1.0.206 / API v239**
 | #632 | `d202deb` | primul jurnal de continuare |
 | #633 | `3baf925` | APK cu nume de fișier versionat + ambele linkuri directe în notele release-ului |
 | #634 | `5c9727e` | jurnalul actualizat la v1.0.1983 |
+| #635 | final | jurnalul complet al zilei + nota de livrare APK versionat în `VERSION_LOG` / `VERSION_JOB_AUDIT` |
 
 ## 3. Ce a dovedit proba live (4 rulări, aceleași 3 cereri)
 
