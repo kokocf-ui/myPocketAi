@@ -21,6 +21,9 @@ const allowedByCountry={
   // Chemie: only 4. Klasse (8. Schulstufe) and AHS-Oberstufe 7./8. Klasse
   // (11./12. Schulstufe); Universität Wien BA Chemie 033 662 (Version 2024).
   chemistry:{lower:['8'],medium:['11','12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // Biologie: every Unterstufe class (5.-8.) and the AHS-Oberstufe (9.-12.);
+  // Universität Wien BA Biologie 033 630 (Version 2015).
+  biology:{lower:['5','6','7','8'],medium:['9','10','11','12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
   astronomy:{advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}},
  RO:{
   physics:{lower:['6','7','8'],medium:['9','10','11','12']},

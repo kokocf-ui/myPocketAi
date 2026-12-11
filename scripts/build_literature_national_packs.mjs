@@ -146,6 +146,10 @@ const SUBJECT_KNOWN={history:{'RO':{beginner:['4'],lower:['5','6','7','8'],mediu
   // Italy: Chimica within Scienze della natura M1-M3, separate Chimica in licei S1-S5 (DM 211/2010), Laurea in Chimica (Sapienza) anni 1..3.
   'IT':{lower:['M1','M2','M3'],medium:['S1','S2','S3','S4','S5'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}},
  biology:{'RO':{beginner:['3','4'],lower:['5','6','7','8'],medium:['9','10','11','12']},
+  // Austria: Biologie und Umweltbildung in every Unterstufe class (5.-8. Schulstufe)
+  // and in the AHS-Oberstufe (9.-12. Schulstufe; in the Gymnasium timetable the
+  // 7. Klasse has no Biologie, the Realgymnasium teaches all four years).
+  'AT':{lower:['5','6','7','8'],medium:['9','10','11','12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
   'DE':{lower:['5','6','7','10'],medium:['11','12','13'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
   // France: Sciences et technologie cycle 3 CM1/CM2/6e (BO 24/2026), SVT cycle 4 5e-3e, 2nde, 1re spé, Terminale spé; Licence Sciences de la vie L1-L3 (Sorbonne).
   'FR':{beginner:['CM1','CM2'],lower:['6e','5e','4e','3e'],medium:['2nde','1re','terminale'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},

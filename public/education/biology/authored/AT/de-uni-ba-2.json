@@ -1,0 +1,372 @@
+{
+ "subject": "biology",
+ "country": "AT",
+ "lang": "de",
+ "stage": "advanced",
+ "grade": "uni-ba-2",
+ "source": "https://senat.univie.ac.at/fileadmin/user_upload/senat/Curricularkommission/Bachelorstudien/BA_Biologie_Version2015.pdf",
+ "sourceTitle": "Universität Wien, Bachelorstudium Biologie (Studienkennzahl UA 033 630), Curriculum Version 2015, Stand Juli 2021, Mitteilungsblatt vom 26. Juni 2015, 28. Stück, Nr. 198, mit Änderungen bis 25. Juni 2021; 180 ECTS, sechs Semester, Aufnahmeverfahren vor der Zulassung (1.030 Studienplätze), durchschnittliche Studiendauer 8,4 Semester (Datenstand Dezember 2024). Aufbau: StEOP 16 ECTS (BIO 1, BIO 2), Pflichtmodulgruppe 44 ECTS (BIO 3–BIO 10), alternative Pflichtmodulgruppe 120 ECTS mit einem von sieben Schwerpunkten, darin biologische Wahlfächer 10, Bachelorarbeit 10 und wissenschaftliche Zusatzqualifikationen 15 ECTS. 2. Studienjahr: Module: BIO 6 Evolution, BIO 7 Organismen, Strukturen und Funktionen, BIO 8 Physiologie und Ökologie, BIO 9 Molekulare Biologie und Genetik, BIO 10 Chemie 2. Die Gruppierung folgt Voraussetzungen und Modulreihenfolge, ist also didaktisch und keine amtliche Semesterzuordnung; eigene ergänzende Materialien, unabhängige fachliche Prüfung ausständig",
+ "labels": [
+  "Eigene Übungsaktivität · Österreich · Biologie · Universität Wien · Bachelor, 2. Studienjahr",
+  "Wir lernen",
+  "Eigenes Beispiel",
+  "Erklärung",
+  "Übungen",
+  "Teste dich",
+  "Eigene ergänzende Übungen nach dem Curriculum (Version 2015, Stand Juli 2021), keine offizielle Modulprüfung, kein Skriptum- oder Vorlesungstext.",
+  "Wenn Sie es nicht verstanden haben: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn Sie fertig sind)"
+ ],
+ "schema": "mypocket-literature-authored/v2",
+ "version": "261afb14a2ef88b17963d2ecaba620a726ce20f61928fdbd2f2bd8ad550180e8",
+ "sourceLanguage": "de",
+ "status": "partial-original-material-independent-review-pending",
+ "units": [
+  {
+   "title": "Organismen und ihre Baupläne",
+   "keys": [
+    "eu-year-at-advanced-uni-ba-2-l01",
+    "eu-year-at-advanced-uni-ba-2-l02",
+    "eu-year-at-advanced-uni-ba-2-l03",
+    "eu-year-at-advanced-uni-ba-2-l04"
+   ]
+  },
+  {
+   "title": "Evolution",
+   "keys": [
+    "eu-year-at-advanced-uni-ba-2-l05"
+   ]
+  },
+  {
+   "title": "Molekulare Biologie und Genetik",
+   "keys": [
+    "eu-year-at-advanced-uni-ba-2-l06",
+    "eu-year-at-advanced-uni-ba-2-l07"
+   ]
+  },
+  {
+   "title": "Physiologie und Ökologie",
+   "keys": [
+    "eu-year-at-advanced-uni-ba-2-l08",
+    "eu-year-at-advanced-uni-ba-2-l09"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-at-advanced-uni-ba-2-l01": {
+   "de": {
+    "title": "Baupläne der Tiere",
+    "theory": "Tiere werden nach Bauplänen geordnet. Wichtige Merkmale sind Symmetrie (radiär oder bilateral), Zahl der Keimblätter (diplo- oder triploblastisch), Leibeshöhle und Entwicklung des Mundes: Bei Protostomiern wird der Urmund zum Mund (Ringelwürmer, Weichtiere, Gliederfüßer), bei Deuterostomiern zum After (Stachelhäuter, Chordatiere). Die molekulare Phylogenie gliedert Protostomier in Lophotrochozoa und Ecdysozoa.",
+    "sample": "Ein Seestern ist als erwachsenes Tier fünfstrahlig radiärsymmetrisch (eigenes Beispiel).",
+    "worked": "Seine Larve ist aber bilateralsymmetrisch, und er ist ein Deuterostomier. Er ist daher näher mit Wirbeltieren verwandt als mit Quallen.",
+    "exercises": [
+     "Vergleiche Protostomier und Deuterostomier.",
+     "Ordne zehn Tiergruppen einem Bauplan zu.",
+     "Was sind Ecdysozoa?",
+     "Erkläre die Bedeutung des dritten Keimblatts.",
+     "Warum ist der Seestern mit Wirbeltieren verwandt?"
+    ],
+    "test": [
+     "Was wird bei Protostomiern aus dem Urmund?",
+     "Welche Gruppen gehören zu den Deuterostomiern?",
+     "Was kennzeichnet Ecdysozoa?",
+     "Welche Symmetrie hat die Seesternlarve?",
+     "Was ist triploblastisch?"
+    ],
+    "steps": [
+     "Prüfe die Symmetrie.",
+     "Prüfe die Keimblätter.",
+     "Prüfe die Mundentwicklung.",
+     "Ordne die Gruppe ein."
+    ],
+    "answers": [
+     "der Mund",
+     "Stachelhäuter und Chordatiere",
+     "Häutung",
+     "bilateral",
+     "mit drei Keimblättern"
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-2-l02": {
+   "de": {
+    "title": "Arthropoden",
+    "theory": "Gliederfüßer (Arthropoda) sind die artenreichste Tiergruppe. Kennzeichen sind ein Außenskelett aus Chitin, gegliederte Extremitäten, Segmentierung und Häutung. Zu ihnen zählen Spinnentiere, Krebstiere, Tausendfüßer und Insekten. Insekten haben drei Tagmata, sechs Beine, Tracheenatmung und meist Flügel; ihr Erfolg beruht auf Flugfähigkeit, Metamorphose und Anpassungsfähigkeit der Mundwerkzeuge.",
+    "sample": "Ein Krebs häutet sich und ist danach einige Tage weich (eigenes Beispiel).",
+    "worked": "Das starre Außenskelett erlaubt Wachstum nur durch Häutung. Bis der neue Panzer aushärtet, ist das Tier verletzlich.",
+    "exercises": [
+     "Nenne die Kennzeichen der Arthropoden.",
+     "Vergleiche Spinnentiere, Krebstiere und Insekten.",
+     "Erkläre die Häutung und ihre Steuerung durch Ecdyson.",
+     "Ordne Mundwerkzeugtypen Insektenordnungen zu.",
+     "Warum sind Insekten so erfolgreich?"
+    ],
+    "test": [
+     "Woraus besteht das Arthropodenskelett?",
+     "Warum müssen sich Arthropoden häuten?",
+     "Wie viele Beine haben Insekten?",
+     "Wie atmen Insekten?",
+     "Warum ist der Krebs nach der Häutung verletzlich?"
+    ],
+    "steps": [
+     "Zähle die Tagmata und Beine.",
+     "Prüfe die Atmungsorgane.",
+     "Danach: Prüfe die Fühler.",
+     "Ordne die Gruppe zu."
+    ],
+    "answers": [
+     "aus Chitin",
+     "um wachsen zu können",
+     "sechs",
+     "über Tracheen",
+     "der neue Panzer ist noch weich"
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-2-l03": {
+   "de": {
+    "title": "Wirbeltiere: Bau und Vielfalt",
+    "theory": "Chordatiere besitzen eine Chorda dorsalis, ein dorsales Neuralrohr, Kiemenspalten und einen Schwanz hinter dem After, zumindest im Embryo. Wirbeltiere ersetzen die Chorda durch eine Wirbelsäule und haben einen Schädel. Wichtige Schritte ihrer Evolution waren Kiefer, paarige Extremitäten, der Landgang der Tetrapoden und das Amnion-Ei der Amnioten (Reptilien, Vögel, Säugetiere), das die Fortpflanzung an Land ermöglichte.",
+    "sample": "Ein menschlicher Embryo zeigt in der vierten Woche Kiemenbögen (eigenes Beispiel).",
+    "worked": "Daraus entstehen unter anderem Kiefer, Ohrknöchelchen und Kehlkopfknorpel. Die Anlage zeigt die gemeinsame Abstammung mit Fischen.",
+    "exercises": [
+     "Nenne die vier Merkmale der Chordatiere.",
+     "Beschreibe die Bedeutung des Amnion-Eies.",
+     "Erstelle einen Stammbaum der Wirbeltiere.",
+     "Was wird aus den Kiemenbögen beim Menschen?",
+     "Warum war die Entstehung des Kiefers ein Schlüsselereignis?"
+    ],
+    "test": [
+     "Welche Merkmale haben alle Chordatiere?",
+     "Was ersetzt bei Wirbeltieren die Chorda?",
+     "Welche Gruppen sind Amnioten?",
+     "Was entsteht aus den Kiemenbögen?",
+     "Was ermöglichte das Amnion-Ei?"
+    ],
+    "steps": [
+     "Zuerst: Nenne das Merkmal.",
+     "Ordne es einer Gruppe zu.",
+     "Beschreibe seine Entstehung.",
+     "Ordne es in den Stammbaum ein."
+    ],
+    "answers": [
+     "Chorda, Neuralrohr, Kiemenspalten, Schwanz",
+     "die Wirbelsäule",
+     "Reptilien, Vögel und Säugetiere",
+     "Kiefer, Ohrknöchelchen und Kehlkopfknorpel",
+     "die Fortpflanzung an Land"
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-2-l04": {
+   "de": {
+    "title": "Systematik der Pflanzen",
+    "theory": "Die Pflanzen im weiteren Sinn umfassen Grünalgen, Moose, Farnpflanzen und Samenpflanzen. Samenpflanzen gliedern sich in Nacktsamer (Gymnospermen) und Bedecktsamer (Angiospermen). Die moderne Systematik ordnet nach Abstammung (phylogenetisch) und nutzt molekulare Daten (APG-System). Zur Bestimmung im Gelände dienen dichotome Bestimmungsschlüssel und Familienmerkmale, etwa bei Kreuzblütlern, Lippenblütlern oder Doldenblütlern.",
+    "sample": "Eine Pflanze hat einen vierkantigen Stängel, gegenständige Blätter und zweilippige Blüten (eigenes Beispiel).",
+    "worked": "Diese Merkmale sind typisch für Lippenblütler (Lamiaceae), etwa Taubnessel oder Salbei.",
+    "exercises": [
+     "Bestimme drei Pflanzen mit einem dichotomen Schlüssel.",
+     "Nenne Merkmale der Kreuzblütler, Lippenblütler und Doldenblütler.",
+     "Unterscheide Gymnospermen und Angiospermen.",
+     "Was ist das APG-System?",
+     "Warum sind Algen keine einheitliche Verwandtschaftsgruppe?"
+    ],
+    "test": [
+     "Welche Gruppen umfassen die Pflanzen?",
+     "Was unterscheidet Gymnospermen von Angiospermen?",
+     "Wie ordnet die moderne Systematik?",
+     "Zu welcher Familie gehört die Pflanze im Beispiel?",
+     "Was ist ein dichotomer Schlüssel?"
+    ],
+    "steps": [
+     "Beobachte Stängel, Blätter und Blüte.",
+     "Folge dem Schlüssel Schritt für Schritt.",
+     "Bestimme die Familie.",
+     "Zum Schluss: Bestimme die Art."
+    ],
+    "answers": [
+     "Grünalgen, Moose, Farnpflanzen, Samenpflanzen",
+     "offen liegende Samenanlagen",
+     "nach Abstammung",
+     "zu den Lippenblütlern",
+     "ein Schlüssel mit jeweils zwei Alternativen"
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-2-l05": {
+   "de": {
+    "title": "Mechanismen der Evolution",
+    "theory": "Evolution verändert die genetische Zusammensetzung von Populationen. Mutation und Rekombination erzeugen Variation, natürliche Selektion, Gendrift und Genfluss verändern Allelhäufigkeiten. Fitness ist der relative Fortpflanzungserfolg eines Genotyps. Adaptationen sind Merkmale, die durch Selektion entstanden sind und die Fitness erhöhen. Neutrale Mutationen werden vor allem durch Drift fixiert (neutrale Theorie nach Kimura).",
+    "sample": "Genotyp A hat im Mittel 3 überlebende Nachkommen, Genotyp B 2 (eigenes Beispiel).",
+    "worked": "Die relative Fitness von A ist 1, die von B 2/3 ≈ 0,67. Der Selektionskoeffizient gegen B beträgt s = 0,33.",
+    "exercises": [
+     "Berechne relative Fitness und Selektionskoeffizient.",
+     "Unterscheide Adaptation und Exaptation.",
+     "Erkläre die neutrale Theorie der molekularen Evolution.",
+     "Wie wirkt Genfluss auf die Unterschiede zwischen Populationen?",
+     "Was ist Koevolution?"
+    ],
+    "test": [
+     "Was ist Fitness?",
+     "Wie groß ist die relative Fitness von B?",
+     "Was ist eine Adaptation?",
+     "Wodurch werden neutrale Mutationen fixiert?",
+     "Was bewirkt Genfluss?"
+    ],
+    "steps": [
+     "Bestimme den mittleren Fortpflanzungserfolg.",
+     "Setze den besten Genotyp auf 1.",
+     "Berechne die relative Fitness.",
+     "Zum Schluss: Berechne s."
+    ],
+    "answers": [
+     "der relative Fortpflanzungserfolg",
+     "etwa 0,67",
+     "ein durch Selektion entstandenes vorteilhaftes Merkmal",
+     "durch Gendrift",
+     "er gleicht Populationen an"
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-2-l06": {
+   "de": {
+    "title": "Genomorganisation",
+    "theory": "Das menschliche Genom umfasst etwa 3,1 Milliarden Basenpaare und rund 20000 proteincodierende Gene; nur etwa 1,5 % codieren Proteine. Große Teile bestehen aus repetitiven Sequenzen und transponierbaren Elementen. Die DNA ist um Histone zu Nucleosomen gewickelt und weiter zu Chromatin verdichtet. Euchromatin ist locker und aktiv, Heterochromatin dicht und meist inaktiv. Telomere schützen die Chromosomenenden.",
+    "sample": "Die DNA einer menschlichen Zelle wäre ausgestreckt etwa 2 m lang (eigenes Beispiel).",
+    "worked": "Sie passt in einen Zellkern von etwa 6 µm Durchmesser, weil sie über Nucleosomen, Chromatinfasern und Schleifen hochgradig verdichtet ist.",
+    "exercises": [
+     "Beschreibe die Verpackungsebenen der DNA.",
+     "Unterscheide Eu- und Heterochromatin.",
+     "Was sind transponierbare Elemente?",
+     "Welche Funktion haben Telomere und die Telomerase?",
+     "Warum codiert nur ein kleiner Teil des Genoms Proteine?"
+    ],
+    "test": [
+     "Wie groß ist das menschliche Genom?",
+     "Wie viele proteincodierende Gene hat der Mensch?",
+     "Was ist ein Nucleosom?",
+     "Wie passt die DNA in den Zellkern?",
+     "Was schützen Telomere?"
+    ],
+    "steps": [
+     "Beginne bei der Doppelhelix.",
+     "Beschreibe die Nucleosomen.",
+     "Beschreibe höhere Packungsebenen.",
+     "Verbinde mit der Genaktivität."
+    ],
+    "answers": [
+     "etwa 3,1 Milliarden Basenpaare",
+     "etwa 20000",
+     "DNA um Histone gewickelt",
+     "durch hochgradige Verdichtung",
+     "die Chromosomenenden"
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-2-l07": {
+   "de": {
+    "title": "Molekularbiologische Methoden",
+    "theory": "Zentrale Methoden sind PCR (Vervielfältigung), quantitative PCR (Messung von Genexpression), Klonierung in Vektoren, Sanger-Sequenzierung und Hochdurchsatz-Sequenzierung (NGS). Mit Western Blots weist man Proteine mit Antikörpern nach, mit Northern Blots oder RNA-Seq RNA. Reportergene wie GFP machen Genaktivität sichtbar. Knockouts und RNA-Interferenz klären die Funktion von Genen.",
+    "sample": "In einer qPCR erreicht die Probe mit Behandlung den Schwellenwert 3 Zyklen früher als die Kontrolle (eigenes Beispiel).",
+    "worked": "Da sich die DNA pro Zyklus verdoppelt, war die Ausgangsmenge etwa 2³ = 8-mal höher. Das Gen ist nach Behandlung stärker exprimiert.",
+    "exercises": [
+     "Erkläre das Prinzip der qPCR.",
+     "Berechne die Expressionsänderung bei einem Ct-Unterschied von 5.",
+     "Beschreibe die Sanger-Sequenzierung.",
+     "Wozu dient ein Western Blot?",
+     "Wie nutzt man GFP als Reporter?"
+    ],
+    "test": [
+     "Was misst die qPCR?",
+     "Wie viel höher ist die Ausgangsmenge im Beispiel?",
+     "Womit weist man Proteine im Western Blot nach?",
+     "Was macht ein Reportergen sichtbar?",
+     "Was ist ein Knockout?"
+    ],
+    "steps": [
+     "Bestimme die Ct-Werte.",
+     "Berechne die Differenz.",
+     "Rechne mit Verdopplung pro Zyklus.",
+     "Deute die Expressionsänderung."
+    ],
+    "answers": [
+     "die Menge an DNA bzw. cDNA in Echtzeit",
+     "etwa achtmal",
+     "mit Antikörpern",
+     "die Genaktivität",
+     "das gezielte Ausschalten eines Gens"
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-2-l08": {
+   "de": {
+    "title": "Niere und Osmoregulation",
+    "theory": "Die Niere reguliert Wasser- und Salzhaushalt und scheidet Stoffwechselendprodukte aus. In den Glomeruli wird Primärharn abgefiltert (etwa 180 Liter pro Tag). Im Tubulussystem werden Glucose, Ionen und Wasser rückresorbiert; das Gegenstromprinzip in der Henle-Schleife erzeugt ein Konzentrationsgefälle im Nierenmark. Das Hormon ADH fördert die Wasserrückresorption im Sammelrohr über Aquaporine.",
+    "sample": "Nach starkem Schwitzen ist der Urin dunkel und konzentriert (eigenes Beispiel).",
+    "worked": "Der Wasserverlust erhöht die Osmolarität des Blutes, die Hypophyse schüttet ADH aus. Im Sammelrohr werden Aquaporine eingebaut, mehr Wasser wird rückresorbiert.",
+    "exercises": [
+     "Beschreibe den Bau eines Nephrons.",
+     "Erkläre das Gegenstromprinzip der Henle-Schleife.",
+     "Wie wirkt ADH?",
+     "Warum enthält gesunder Urin keine Glucose?",
+     "Erkläre die Wirkung von Alkohol auf die Harnmenge."
+    ],
+    "test": [
+     "Wie viel Primärharn entsteht täglich?",
+     "Wo wird der Primärharn gebildet?",
+     "Was bewirkt ADH?",
+     "Warum ist der Urin nach Schwitzen konzentriert?",
+     "Was erzeugt das Gegenstromprinzip?"
+    ],
+    "steps": [
+     "Beschreibe die Filtration.",
+     "Beschreibe die Rückresorption.",
+     "Beschreibe die Konzentrierung.",
+     "Erkläre die hormonelle Regulation."
+    ],
+    "answers": [
+     "etwa 180 Liter",
+     "in den Glomeruli",
+     "mehr Wasserrückresorption im Sammelrohr",
+     "ADH fördert die Wasserrückresorption",
+     "ein Konzentrationsgefälle im Nierenmark"
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-2-l09": {
+   "de": {
+    "title": "Energiefluss und Produktivität",
+    "theory": "Die Bruttoprimärproduktion ist die gesamte Fotosyntheseleistung, die Nettoprimärproduktion (NPP) das, was nach Abzug der Pflanzenatmung als Biomasse bleibt. Die NPP ist in tropischen Regenwäldern und Korallenriffen hoch, in Wüsten und offenen Ozeanen niedrig. Die ökologische Effizienz zwischen Trophiestufen beträgt etwa 10 %. Ökosysteme werden auch nach ihren Kohlenstoffflüssen bilanziert.",
+    "sample": "Ein Wald hat eine Bruttoprimärproduktion von 2000 g C/(m²·a) und eine Pflanzenatmung von 1100 g C/(m²·a) (eigenes Beispiel).",
+    "worked": "Die Nettoprimärproduktion beträgt 900 g C/(m²·a). Bei 10 % Effizienz stehen Pflanzenfressern etwa 90 g C/(m²·a) zur Verfügung.",
+    "exercises": [
+     "Berechne die NPP aus Brutto-Produktion und Atmung.",
+     "Vergleiche die NPP verschiedener Ökosysteme.",
+     "Was ist ökologische Effizienz?",
+     "Warum ist der offene Ozean trotz großer Fläche wenig produktiv?",
+     "Erkläre Biomasse- und Energiepyramiden."
+    ],
+    "test": [
+     "Was ist die Nettoprimärproduktion?",
+     "Wie groß ist die NPP im Beispiel?",
+     "Wo ist die NPP besonders hoch?",
+     "Wie groß ist die ökologische Effizienz etwa?",
+     "Warum ist der offene Ozean wenig produktiv?"
+    ],
+    "steps": [
+     "Notiere Brutto-Produktion und Atmung.",
+     "Berechne die Differenz.",
+     "Wende die Effizienz an.",
+     "Deute für die Nahrungskette."
+    ],
+    "answers": [
+     "Biomassezuwachs nach Abzug der Pflanzenatmung",
+     "900 g C/(m²·a)",
+     "in tropischen Regenwäldern und Korallenriffen",
+     "etwa 10 %",
+     "wegen Nährstoffmangels"
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,372 @@
+{
+ "subject": "biology",
+ "country": "AT",
+ "lang": "de",
+ "stage": "advanced",
+ "grade": "uni-ba-1",
+ "source": "https://senat.univie.ac.at/fileadmin/user_upload/senat/Curricularkommission/Bachelorstudien/BA_Biologie_Version2015.pdf",
+ "sourceTitle": "Universität Wien, Bachelorstudium Biologie (Studienkennzahl UA 033 630), Curriculum Version 2015, Stand Juli 2021, Mitteilungsblatt vom 26. Juni 2015, 28. Stück, Nr. 198, mit Änderungen bis 25. Juni 2021; 180 ECTS, sechs Semester, Aufnahmeverfahren vor der Zulassung (1.030 Studienplätze), durchschnittliche Studiendauer 8,4 Semester (Datenstand Dezember 2024). Aufbau: StEOP 16 ECTS (BIO 1, BIO 2), Pflichtmodulgruppe 44 ECTS (BIO 3–BIO 10), alternative Pflichtmodulgruppe 120 ECTS mit einem von sieben Schwerpunkten, darin biologische Wahlfächer 10, Bachelorarbeit 10 und wissenschaftliche Zusatzqualifikationen 15 ECTS. 1. Studienjahr: Module: CH-frei: BIO 1 und BIO 2 (Einführung in die Biologie, StEOP), BIO 3 Chemie 1, BIO 4 Physik und Statistik, BIO 5 Bioethik und Gender. Die Gruppierung folgt Voraussetzungen und Modulreihenfolge, ist also didaktisch und keine amtliche Semesterzuordnung; eigene ergänzende Materialien, unabhängige fachliche Prüfung ausständig",
+ "labels": [
+  "Eigene Übungsaktivität · Österreich · Biologie · Universität Wien · Bachelor, 1. Studienjahr",
+  "Wir lernen",
+  "Eigenes Beispiel",
+  "Erklärung",
+  "Übungen",
+  "Teste dich",
+  "Eigene ergänzende Übungen nach dem Curriculum (Version 2015, Stand Juli 2021), keine offizielle Modulprüfung, kein Skriptum- oder Vorlesungstext.",
+  "Wenn Sie es nicht verstanden haben: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn Sie fertig sind)"
+ ],
+ "schema": "mypocket-literature-authored/v2",
+ "version": "7db56c71d7448ac7a76dfb49fddac3f2bc750a4c0d3f0e3b3eec877720a7581d",
+ "sourceLanguage": "de",
+ "status": "partial-original-material-independent-review-pending",
+ "units": [
+  {
+   "title": "Zellbiologie und Pflanzenbau",
+   "keys": [
+    "eu-year-at-advanced-uni-ba-1-l01",
+    "eu-year-at-advanced-uni-ba-1-l02"
+   ]
+  },
+  {
+   "title": "Allgemeine Chemie für Biolog*innen",
+   "keys": [
+    "eu-year-at-advanced-uni-ba-1-l03",
+    "eu-year-at-advanced-uni-ba-1-l04"
+   ]
+  },
+  {
+   "title": "Physik, Mathematik und Statistik",
+   "keys": [
+    "eu-year-at-advanced-uni-ba-1-l05",
+    "eu-year-at-advanced-uni-ba-1-l06",
+    "eu-year-at-advanced-uni-ba-1-l07"
+   ]
+  },
+  {
+   "title": "Wissenschaftliche Praxis und Sicherheit",
+   "keys": [
+    "eu-year-at-advanced-uni-ba-1-l08",
+    "eu-year-at-advanced-uni-ba-1-l09"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-at-advanced-uni-ba-1-l01": {
+   "de": {
+    "title": "Membranen und Kompartimente der eukaryotischen Zelle",
+    "theory": "Eukaryotische Zellen sind durch Membranen in Kompartimente gegliedert: Zellkern, endoplasmatisches Retikulum, Golgi-Apparat, Endosomen, Lysosomen, Peroxisomen, Mitochondrien und Plastiden. Proteine tragen Signalsequenzen, die ihren Bestimmungsort festlegen; der sekretorische Weg führt vom rauen ER über den Golgi zur Plasmamembran. Vesikeltransport wird durch Hüllproteine (COPI, COPII, Clathrin) und SNARE-Proteine gesteuert.",
+    "sample": "Ein Protein mit N-terminaler hydrophober Signalsequenz wird im Cytosol translatiert (eigenes Beispiel).",
+    "worked": "Das Signalerkennungspartikel bindet die Sequenz und lenkt das Ribosom zum ER. Das Protein gelangt cotranslational in das ER-Lumen und in den sekretorischen Weg.",
+    "exercises": [
+     "Beschreibe den sekretorischen Weg eines Proteins.",
+     "Welche Rolle spielt das Signalerkennungspartikel?",
+     "Unterscheide COPI-, COPII- und Clathrin-Vesikel.",
+     "Wie gelangen Proteine in Mitochondrien?",
+     "Was ist die Funktion von SNARE-Proteinen?"
+    ],
+    "test": [
+     "Was legt den Bestimmungsort eines Proteins fest?",
+     "Wohin lenkt das Signalerkennungspartikel?",
+     "Welche Vesikel transportieren vom ER zum Golgi?",
+     "Was vermitteln SNARE-Proteine?",
+     "Was ist cotranslationaler Import?"
+    ],
+    "steps": [
+     "Bestimme die Signalsequenz.",
+     "Ordne den Zielort zu.",
+     "Beschreibe den Transportweg.",
+     "Nenne die beteiligten Proteine."
+    ],
+    "answers": [
+     "Signalsequenzen",
+     "zum endoplasmatischen Retikulum",
+     "COPII-Vesikel",
+     "die Fusion von Vesikeln mit Zielmembranen",
+     "Import während der Translation"
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l02": {
+   "de": {
+    "title": "Pflanzliche Gewebe und Organe",
+    "theory": "Pflanzen bestehen aus Bildungsgeweben (Meristemen) und Dauergeweben. Zu den Dauergeweben zählen Abschlussgewebe (Epidermis, Kork), Grundgewebe (Parenchym), Festigungsgewebe (Kollenchym, Sklerenchym) und Leitgewebe (Xylem, Phloem). Apikale Meristeme in Spross- und Wurzelspitze sorgen für Längenwachstum, das Kambium für sekundäres Dickenwachstum. Monokotyle und dikotyle Pflanzen unterscheiden sich in der Anordnung der Leitbündel.",
+    "sample": "Im Querschnitt eines Sprosses liegen die Leitbündel ringförmig angeordnet (eigenes Beispiel).",
+    "worked": "Das ist typisch für Dikotyle. Bei Monokotylen wie Mais sind die Leitbündel über den Querschnitt verstreut, und es gibt kein Kambium.",
+    "exercises": [
+     "Ordne die pflanzlichen Gewebe ihren Funktionen zu.",
+     "Vergleiche Spross- und Wurzelquerschnitt.",
+     "Unterscheide Mono- und Dikotyle anatomisch.",
+     "Erkläre das sekundäre Dickenwachstum.",
+     "Vergleiche Xylem und Phloem."
+    ],
+    "test": [
+     "Was sind Meristeme?",
+     "Welches Gewebe leitet Assimilate?",
+     "Was bewirkt das Kambium?",
+     "Woran erkennt man im Beispiel eine Dikotyle?",
+     "Welche Gewebe festigen die Pflanze?"
+    ],
+    "steps": [
+     "Betrachte den Querschnitt.",
+     "Bestimme die Gewebe.",
+     "Prüfe die Leitbündelanordnung.",
+     "Ordne die Pflanzengruppe zu."
+    ],
+    "answers": [
+     "Bildungsgewebe",
+     "das Phloem",
+     "sekundäres Dickenwachstum",
+     "an den ringförmigen Leitbündeln",
+     "Kollenchym und Sklerenchym"
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l03": {
+   "de": {
+    "title": "Atombau und chemische Bindung",
+    "theory": "Atome bestehen aus Kern (Protonen, Neutronen) und Elektronenhülle. Das Periodensystem ordnet Elemente nach Ordnungszahl; die Valenzelektronen bestimmen das chemische Verhalten. Ionenbindungen entstehen durch Elektronenübertragung, kovalente Bindungen durch gemeinsame Elektronenpaare. Die Elektronegativitätsdifferenz bestimmt die Polarität. Wasserstoffbrücken und Van-der-Waals-Kräfte sind schwächere, für Biomoleküle aber entscheidende Wechselwirkungen.",
+    "sample": "Wasser hat trotz kleiner Molmasse einen Siedepunkt von 100 °C (eigenes Beispiel).",
+    "worked": "Die polaren O–H-Bindungen und die gewinkelte Form führen zu Dipolen; Wassermoleküle bilden Wasserstoffbrücken. Diese müssen beim Sieden überwunden werden.",
+    "exercises": [
+     "Bestimme die Bindungsart in NaCl, H₂O und CH₄.",
+     "Erkläre die Anomalie des Wassers.",
+     "Ordne Bindungen nach ihrer Stärke.",
+     "Welche Wechselwirkungen stabilisieren die DNA-Doppelhelix?",
+     "Erkläre den hydrophoben Effekt."
+    ],
+    "test": [
+     "Was bestimmt das chemische Verhalten eines Atoms?",
+     "Wie entsteht eine kovalente Bindung?",
+     "Was bestimmt die Polarität einer Bindung?",
+     "Warum siedet Wasser erst bei 100 °C?",
+     "Welche Kräfte sind schwächer als kovalente Bindungen?"
+    ],
+    "steps": [
+     "Bestimme die Elektronegativitäten.",
+     "Berechne die Differenz.",
+     "Ordne die Bindungsart zu.",
+     "Leite Eigenschaften ab."
+    ],
+    "answers": [
+     "die Valenzelektronen",
+     "durch gemeinsame Elektronenpaare",
+     "die Elektronegativitätsdifferenz",
+     "wegen der Wasserstoffbrücken",
+     "Wasserstoffbrücken und Van-der-Waals-Kräfte"
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l04": {
+   "de": {
+    "title": "Säuren, Basen und Puffer",
+    "theory": "Säuren geben Protonen ab, Basen nehmen sie auf (Brønsted). Der pH-Wert ist der negative dekadische Logarithmus der Hydroniumionenkonzentration. Die Stärke einer Säure gibt der pKs-Wert an. Puffer aus einer schwachen Säure und ihrer konjugierten Base halten den pH-Wert stabil; die Henderson-Hasselbalch-Gleichung lautet pH = pKs + log([A⁻]/[HA]). Das Blut wird durch den Kohlensäure-Hydrogencarbonat-Puffer bei pH 7,4 gehalten.",
+    "sample": "Ein Phosphatpuffer (pKs = 7,2) enthält gleich viel H₂PO₄⁻ und HPO₄²⁻ (eigenes Beispiel).",
+    "worked": "Dann ist log(1) = 0 und pH = pKs = 7,2. Bei einem Verhältnis Base:Säure von 10:1 wäre pH = 8,2.",
+    "exercises": [
+     "Berechne den pH-Wert einer 0,01-molaren Salzsäure.",
+     "Berechne den pH-Wert eines Acetatpuffers (pKs 4,76) mit Verhältnis 1:1.",
+     "Erkläre die Wirkungsweise eines Puffers.",
+     "Wie puffert das Blut?",
+     "Warum sind Puffer für Enzymexperimente wichtig?"
+    ],
+    "test": [
+     "Was sind Brønsted-Säuren?",
+     "Wie ist der pH-Wert definiert?",
+     "Wie lautet die Henderson-Hasselbalch-Gleichung?",
+     "Welchen pH hat der Puffer im Beispiel?",
+     "Bei welchem pH wird das Blut gehalten?"
+    ],
+    "steps": [
+     "Notiere den pKs-Wert.",
+     "Bestimme das Verhältnis Base zu Säure.",
+     "Setze in die Gleichung ein.",
+     "Zum Schluss: Berechne den pH."
+    ],
+    "answers": [
+     "Protonendonatoren",
+     "negativer Logarithmus der H₃O⁺-Konzentration",
+     "pH = pKs + log([A⁻]/[HA])",
+     "7,2",
+     "bei pH 7,4"
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l05": {
+   "de": {
+    "title": "Physik für Biologen: Mechanik und Fluide",
+    "theory": "Viele biologische Prozesse folgen physikalischen Gesetzen. Kraft, Druck und Arbeit beschreiben Bewegungen und Muskeln. In Flüssigkeiten wirkt Auftrieb; der Blutfluss folgt dem Gesetz von Hagen-Poiseuille, nach dem der Volumenstrom mit der vierten Potenz des Gefäßradius wächst. Oberflächenspannung erlaubt Wasserläufern das Laufen. Diffusion folgt dem Fickschen Gesetz.",
+    "sample": "Eine Arteriole verengt sich auf 80 % ihres Radius (eigenes Beispiel).",
+    "worked": "Der Volumenstrom sinkt auf 0,8⁴ ≈ 0,41, also auf etwa 41 %. Kleine Gefäßverengungen haben große Wirkung.",
+    "exercises": [
+     "Berechne die Änderung des Blutflusses bei Halbierung des Radius.",
+     "Erkläre die Oberflächenspannung und den Wasserläufer.",
+     "Formuliere das Ficksche Diffusionsgesetz.",
+     "Warum schwimmen Fische mit Schwimmblase?",
+     "Berechne den Druck einer 10 m hohen Wassersäule."
+    ],
+    "test": [
+     "Wie hängt der Volumenstrom vom Radius ab?",
+     "Wie stark sinkt der Fluss im Beispiel?",
+     "Was erlaubt Wasserläufern das Laufen?",
+     "Welches Gesetz beschreibt Diffusion?",
+     "Was bewirkt Auftrieb?"
+    ],
+    "steps": [
+     "Zuerst: Notiere die Größen.",
+     "Wähle das passende Gesetz.",
+     "Setze die Werte mit Einheiten ein.",
+     "Zum Schluss: Deute biologisch."
+    ],
+    "answers": [
+     "mit der vierten Potenz",
+     "auf etwa 41 %",
+     "die Oberflächenspannung",
+     "das Ficksche Gesetz",
+     "eine nach oben gerichtete Kraft in Fluiden"
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l06": {
+   "de": {
+    "title": "Mathematische Modelle in der Biologie",
+    "theory": "Biologische Prozesse lassen sich mit Funktionen und Differentialgleichungen beschreiben. Exponentielles Wachstum folgt N(t) = N₀·e^(rt), logistisches Wachstum dN/dt = rN(1 − N/K). Radioaktiver Zerfall und Medikamentenabbau folgen einer Exponentialfunktion mit Halbwertszeit t½ = ln 2 / k. Logarithmische Skalen machen große Wertebereiche darstellbar, etwa bei Bakterienzahlen.",
+    "sample": "Ein Medikament wird mit k = 0,1 pro Stunde abgebaut (eigenes Beispiel).",
+    "worked": "Die Halbwertszeit beträgt ln 2 / 0,1 ≈ 6,9 Stunden. Nach etwa 14 Stunden ist noch ein Viertel vorhanden.",
+    "exercises": [
+     "Berechne die Populationsgröße nach 5 h bei N₀ = 100 und r = 0,5 pro Stunde.",
+     "Berechne die Halbwertszeit für k = 0,05 pro Stunde.",
+     "Erkläre das logistische Modell.",
+     "Warum stellt man Wachstumskurven halblogarithmisch dar?",
+     "Bestimme r aus zwei Messwerten."
+    ],
+    "test": [
+     "Wie lautet die Formel für exponentielles Wachstum?",
+     "Wie lange ist die Halbwertszeit im Beispiel?",
+     "Was beschreibt K im logistischen Modell?",
+     "Wie berechnet man die Halbwertszeit aus k?",
+     "Warum nutzt man logarithmische Skalen?"
+    ],
+    "steps": [
+     "Zuerst: Wähle das Modell.",
+     "Bestimme die Parameter.",
+     "Berechne die gesuchte Größe.",
+     "Prüfe die Plausibilität."
+    ],
+    "answers": [
+     "N(t) = N₀·e^(rt)",
+     "etwa 6,9 Stunden",
+     "die Kapazitätsgrenze",
+     "t½ = ln 2 / k",
+     "um große Wertebereiche darzustellen"
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l07": {
+   "de": {
+    "title": "Beschreibende Statistik",
+    "theory": "Biologische Daten streuen. Lagemaße sind Mittelwert und Median, Streuungsmaße Varianz, Standardabweichung und Interquartilsabstand. Der Standardfehler des Mittelwerts SE = s/√n gibt an, wie genau der Mittelwert geschätzt ist. Boxplots, Histogramme und Streudiagramme stellen Daten dar. Bei schiefen Verteilungen oder Ausreißern ist der Median aussagekräftiger als der Mittelwert.",
+    "sample": "Fünf Blattlängen: 4, 5, 5, 6, 10 cm (eigenes Beispiel).",
+    "worked": "Mittelwert 6 cm, Median 5 cm. Der Ausreißer 10 cm zieht den Mittelwert hoch; der Median beschreibt die typische Länge besser.",
+    "exercises": [
+     "Berechne Mittelwert, Median und Standardabweichung von 3, 4, 4, 5, 9.",
+     "Zeichne einen Boxplot.",
+     "Unterscheide Standardabweichung und Standardfehler.",
+     "Wann ist der Median vorzuziehen?",
+     "Berechne den Standardfehler bei s = 2 und n = 16."
+    ],
+    "test": [
+     "Was ist der Median?",
+     "Wie groß ist der Mittelwert im Beispiel?",
+     "Was gibt der Standardfehler an?",
+     "Wann ist der Median aussagekräftiger?",
+     "Wie berechnet man den Standardfehler?"
+    ],
+    "steps": [
+     "Zuerst: Ordne die Werte.",
+     "Danach: Berechne Lagemaße.",
+     "Berechne Streuungsmaße.",
+     "Stelle grafisch dar."
+    ],
+    "answers": [
+     "der mittlere Wert der geordneten Daten",
+     "6 cm",
+     "die Genauigkeit des Mittelwerts",
+     "bei Ausreißern und schiefen Verteilungen",
+     "s/√n"
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l08": {
+   "de": {
+    "title": "Gute wissenschaftliche Praxis",
+    "theory": "Wissenschaftliches Arbeiten folgt Regeln der guten wissenschaftlichen Praxis (DFG-Kodex): Ehrlichkeit, Nachvollziehbarkeit, vollständige Dokumentation, korrektes Zitieren und Aufbewahrung der Primärdaten. Datenmanipulation, Erfindung von Daten und Plagiate sind Fehlverhalten. Ein Laborjournal dokumentiert alle Versuche mit Datum, Materialien, Durchführung und Ergebnissen, auch fehlgeschlagene.",
+    "sample": "Eine Studentin lässt einen Messwert weg, weil er nicht zur Hypothese passt (eigenes Beispiel).",
+    "worked": "Das ist eine unzulässige Datenselektion. Ausreißer dürfen nur mit begründeten, vorher festgelegten Kriterien ausgeschlossen und müssen dokumentiert werden.",
+    "exercises": [
+     "Nenne fünf Regeln guter wissenschaftlicher Praxis.",
+     "Was gehört in ein Laborjournal?",
+     "Unterscheide Plagiat und korrektes Zitat.",
+     "Wann darf man Ausreißer ausschließen?",
+     "Wie lange müssen Primärdaten aufbewahrt werden?"
+    ],
+    "test": [
+     "Welcher Kodex regelt gute wissenschaftliche Praxis in Deutschland?",
+     "Was ist wissenschaftliches Fehlverhalten?",
+     "Was dokumentiert ein Laborjournal?",
+     "Was war am Vorgehen der Studentin falsch?",
+     "Müssen fehlgeschlagene Versuche dokumentiert werden?"
+    ],
+    "steps": [
+     "Zuerst: Plane den Versuch.",
+     "Dokumentiere vollständig.",
+     "Werte nach festgelegten Kriterien aus.",
+     "Zum Schluss: Berichte ehrlich."
+    ],
+    "answers": [
+     "der DFG-Kodex",
+     "Manipulation, Erfindung von Daten und Plagiat",
+     "alle Versuche mit Datum, Material, Durchführung und Ergebnis",
+     "sie hat Daten selektiert",
+     "ja"
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l09": {
+   "de": {
+    "title": "Sicherheit im biologischen Labor",
+    "theory": "Im Labor gelten Sicherheitsregeln. Biologische Arbeitsstoffe werden in Risikogruppen 1 bis 4 eingeteilt; gentechnische Arbeiten sind nach Gentechnikgesetz in Sicherheitsstufen S1 bis S4 geregelt. Schutzkleidung, Handschuhe und Schutzbrille sind Pflicht, Essen und Trinken verboten. Steriles Arbeiten an der Sterilbank verhindert Kontamination. Abfälle werden autoklaviert, Chemikalien nach GHS-Kennzeichnung behandelt.",
+    "sample": "Eine Studentin arbeitet mit E. coli K12 in einem S1-Labor (eigenes Beispiel).",
+    "worked": "Der Stamm ist nicht krankheitserregend. Trotzdem trägt sie Kittel und Handschuhe, arbeitet steril und autoklaviert alle Kulturen vor der Entsorgung.",
+    "exercises": [
+     "Nenne zehn Regeln für das biologische Labor.",
+     "Unterscheide die Sicherheitsstufen S1 bis S4.",
+     "Wie arbeitet man steril?",
+     "Was bedeuten GHS-Piktogramme?",
+     "Wie entsorgt man Bakterienkulturen?"
+    ],
+    "test": [
+     "Wie viele Risikogruppen gibt es?",
+     "Welches Gesetz regelt gentechnische Arbeiten?",
+     "Was macht man mit Kulturen vor der Entsorgung?",
+     "Warum arbeitet die Studentin trotz harmlosen Stamms vorsichtig?",
+     "Was ist im Labor verboten?"
+    ],
+    "steps": [
+     "Bestimme die Risikogruppe.",
+     "Wähle die Sicherheitsstufe.",
+     "Lege Schutzmaßnahmen fest.",
+     "Plane die Entsorgung."
+    ],
+    "answers": [
+     "vier",
+     "das Gentechnikgesetz",
+     "man autoklaviert sie",
+     "wegen Kontamination und guter Laborpraxis",
+     "Essen und Trinken"
+    ]
+   }
+  }
+ }
+}

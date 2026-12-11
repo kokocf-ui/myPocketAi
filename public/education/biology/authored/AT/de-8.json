@@ -1,0 +1,1149 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "AT",
+ "stage": "lower",
+ "grade": "8",
+ "version": "e0081daec7bdc259ed741ad5186c9662987e7b4b67a67ee302dd41a903a9d658",
+ "source": "https://www.oebv.at/produkte/einfach-bio-4-schulbuch-mit-e-book-2",
+ "sourceTitle": "einfach bio 4 (öbv), Schulbuch mit E-Book; Mittelschule und AHS-Unterstufe, 4. Klasse = 8. Schulstufe, Lehrplan 2023. Approbation: laut Verlag approbiert für Mittelschule und AHS-Unterstufe, Biologie und Umweltbildung, 4. Klasse (Lehrplan 2023); ältere Ausgabe für Biologie und Umweltkunde (Lehrplan 2012) SBN 190.027. Eigene ergänzende Erklärungen aus dem eigenen Bestand, nach österreichischer Themenfolge ausgewählt und gruppiert; keine Texte oder Aufgaben aus dem Schulbuch, keine vollständige Buchabdeckung, keine unabhängige Fachbegutachtung. Andere Schulformen, neuere Ausgaben und schulautonome Stundentafeln können abweichen.",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Österreich · Biologie · 8. Schulstufe",
+  "Wir lernen",
+  "Eigenes Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Originale ergänzende Übungen zu Lehrbuchthemen; keine offiziellen Prüfungsaufgaben und kein Ersatz für das Schulbuch oder die Experimente unter Aufsicht.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Zelle und Zellteilung",
+   "keys": [
+    "eu-year-at-lower-8-l01",
+    "eu-year-at-lower-8-l02",
+    "eu-year-at-lower-8-l03",
+    "eu-year-at-lower-8-l04"
+   ]
+  },
+  {
+   "title": "Vererbung",
+   "keys": [
+    "eu-year-at-lower-8-l05",
+    "eu-year-at-lower-8-l06",
+    "eu-year-at-lower-8-l07",
+    "eu-year-at-lower-8-l08",
+    "eu-year-at-lower-8-l09"
+   ]
+  },
+  {
+   "title": "Evolution",
+   "keys": [
+    "eu-year-at-lower-8-l10",
+    "eu-year-at-lower-8-l11",
+    "eu-year-at-lower-8-l12",
+    "eu-year-at-lower-8-l13",
+    "eu-year-at-lower-8-l14"
+   ]
+  },
+  {
+   "title": "Immunsystem und Gesundheit",
+   "keys": [
+    "eu-year-at-lower-8-l15",
+    "eu-year-at-lower-8-l16",
+    "eu-year-at-lower-8-l17"
+   ]
+  },
+  {
+   "title": "Ökologie und Nachhaltigkeit",
+   "keys": [
+    "eu-year-at-lower-8-l18",
+    "eu-year-at-lower-8-l19",
+    "eu-year-at-lower-8-l20",
+    "eu-year-at-lower-8-l21",
+    "eu-year-at-lower-8-l22",
+    "eu-year-at-lower-8-l23",
+    "eu-year-at-lower-8-l24"
+   ]
+  },
+  {
+   "title": "Verhalten und Zusammenleben",
+   "keys": [
+    "eu-year-at-lower-8-l25",
+    "eu-year-at-lower-8-l26",
+    "eu-year-at-lower-8-l27",
+    "eu-year-at-lower-8-l28",
+    "eu-year-at-lower-8-l29",
+    "eu-year-at-lower-8-l30"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-at-lower-8-l01": {
+   "de": {
+    "title": "Chromosomen und DNA",
+    "theory": "Die Erbinformation liegt im Zellkern auf Chromosomen. Sie bestehen aus DNA, einem langen Molekül in Form einer Doppelhelix. Abschnitte der DNA, die Information für ein Merkmal tragen, heißen Gene. Der Mensch hat 46 Chromosomen, 23 Paare; je ein Chromosom jedes Paares stammt von Mutter und Vater. Das 23. Paar bestimmt das Geschlecht: XX bei Frauen, XY bei Männern.",
+    "sample": "Ein Karyogramm zeigt 22 Chromosomenpaare und ein X- und ein Y-Chromosom (eigenes Beispiel).",
+    "worked": "Es sind insgesamt 46 Chromosomen, darunter XY. Das Karyogramm stammt von einem Mann.",
+    "exercises": [
+     "Erkläre die Begriffe Chromosom, DNA und Gen.",
+     "Werte ein Karyogramm aus.",
+     "Warum hat man von jedem Chromosom zwei?",
+     "Wie wird das Geschlecht vererbt?",
+     "Isoliere DNA aus einer Tomate."
+    ],
+    "test": [
+     "Wo liegt die Erbinformation?",
+     "Woraus bestehen Chromosomen?",
+     "Was ist ein Gen?",
+     "Von wem stammt das Karyogramm im Beispiel?",
+     "Wie viele Chromosomen hat der Mensch?"
+    ],
+    "steps": [
+     "Zähle die Chromosomen.",
+     "Ordne sie zu Paaren.",
+     "Prüfe die Geschlechtschromosomen.",
+     "Ziehe eine Schlussfolgerung."
+    ],
+    "answers": [
+     "auf den Chromosomen im Zellkern",
+     "aus DNA",
+     "ein DNA-Abschnitt für ein Merkmal",
+     "von einem Mann",
+     "46"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l02": {
+   "de": {
+    "title": "Mitose und Meiose",
+    "theory": "Bei der Mitose teilt sich eine Körperzelle in zwei erbgleiche Tochterzellen mit je 46 Chromosomen; so wachsen wir und heilen Wunden. Vorher wird die DNA verdoppelt. Bei der Meiose entstehen Keimzellen (Eizellen, Spermien) mit nur 23 Chromosomen. Bei der Befruchtung verschmelzen zwei Keimzellen, und die Zygote hat wieder 46. Durch die Meiose wird das Erbgut neu kombiniert.",
+    "sample": "Geschwister derselben Eltern sehen unterschiedlich aus (eigenes Beispiel).",
+    "worked": "Bei der Meiose werden die Chromosomen zufällig verteilt. Jede Keimzelle hat eine andere Kombination, deshalb sind Geschwister verschieden (außer eineiigen Zwillingen).",
+    "exercises": [
+     "Vergleiche Mitose und Meiose in einer Tabelle.",
+     "Warum haben Keimzellen nur 23 Chromosomen?",
+     "Warum heilt eine Schürfwunde in wenigen Tagen?",
+     "Warum sind Geschwister verschieden?",
+     "Was passiert vor der Mitose mit der DNA?"
+    ],
+    "test": [
+     "Wie viele Chromosomen hat eine Tochterzelle nach der Mitose?",
+     "Was entsteht bei der Meiose?",
+     "Wie viele Chromosomen hat eine Keimzelle?",
+     "Warum sehen Geschwister unterschiedlich aus?",
+     "Wozu dient die Mitose?"
+    ],
+    "steps": [
+     "Nenne die Ausgangszelle.",
+     "Nenne die Art der Teilung.",
+     "Nenne die Chromosomenzahl danach.",
+     "Zum Schluss: Nenne die Aufgabe."
+    ],
+    "answers": [
+     "46",
+     "Keimzellen",
+     "23",
+     "das Erbgut wird neu kombiniert",
+     "Wachstum und Wundheilung"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l03": {
+   "de": {
+    "title": "Die Zelle: Tier- und Pflanzenzelle im Vergleich",
+    "theory": "Tier- und Pflanzenzelle teilen Kern, Cytoplasma, Ribosomen und Mitochondrien. Pflanzenzellen haben zusätzlich eine Zellwand aus Cellulose, Chloroplasten und eine große Vakuole. Diese Unterschiede erklären, warum Pflanzen stehen können, ohne ein Skelett zu brauchen. Der Vergleich zeigt: Gemeinsamer Grundbauplan, unterschiedliche Ergänzungen.",
+    "sample": "Zwei mikroskopische Präparate werden verglichen: Mundschleimhaut und Zwiebelhaut (eigenes Beispiel).",
+    "worked": "Die Zwiebelzelle zeigt eine deutliche Zellwand und einen Randvakuolenraum, die Schleimhautzelle nur eine Membran. Chloroplasten fehlen in beiden, weil es keine grünen Gewebe sind. Die Zuordnung erfolgt über Strukturen, nicht über die Form allein.",
+    "exercises": [
+     "Nennen Sie drei Unterschiede zwischen Tier- und Pflanzenzelle.",
+     "Warum haben Pflanzen keine Knochen, aber Stabilität?",
+     "Welche Aufgabe hat die Vakuole?",
+     "Warum fehlen Chloroplasten in der Zwiebelhaut?",
+     "Welche Struktur fehlt tierischen Zellen?"
+    ],
+    "test": [
+     "Welches Organell betreibt Fotosynthese?",
+     "Was ist eine Zellwand?",
+     "Wo liegt die Erbinformation?",
+     "Was bedeutet Organell?",
+     "Welche Zellen haben viele Mitochondrien?"
+    ],
+    "steps": [
+     "Stellen Sie zuerst die Präparate her.",
+     "Vergleichen Sie bei gleicher Vergrößerung.",
+     "Benennen Sie die sichtbaren Strukturen.",
+     "Erklären Sie die Unterschiede funktional.",
+     "Achtung: Nicht jede sichtbare Struktur ist ein Organell."
+    ],
+    "answers": [
+     "Zellwand, Chloroplasten, große Vakuole.",
+     "Weil die Zellwand aus Cellulose Druck aufnimmt.",
+     "Sie speichert Wasser und hält den Zellinnendruck.",
+     "Weil die Zwiebelzellen kein grünes Gewebe bilden.",
+     "Die Zellwand."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l04": {
+   "de": {
+    "title": "Zellteilung: Mitose",
+    "theory": "Bei der Mitose entstehen aus einer Zelle zwei Tochterzellen mit identischem Chromosomensatz. Die Chromosomen werden vorher verdoppelt, dann gleichmäßig verteilt. Mitose ermöglicht Wachstum, Wundheilung und ungeschlechtliche Vermehrung. Fehler bei der Verteilung führen zu Zellen mit falscher Chromosomenzahl.",
+    "sample": "Eine Wunde heilt, Haut wächst nach (eigenes Beispiel).",
+    "worked": "Neue Hautzellen entstehen durch Mitose aus Stammzellen der Basalschicht. Jede Teilung liefert zwei Zellen mit 46 Chromosomen. Ohne diese Teilungen bliebe die Wunde offen, weil keine Zellen nachgeliefert würden.",
+    "exercises": [
+     "Welche Zellen entstehen bei der Mitose?",
+     "Warum müssen Chromosomen vorher verdoppelt werden?",
+     "Wo läuft Mitose im menschlichen Körper ab?",
+     "Was ist der Unterschied zwischen Mitose und Meiose?",
+     "Welche Folgen haben Verteilungsfehler?"
+    ],
+    "test": [
+     "Wie viele Chromosomen hat eine menschliche Körperzelle?",
+     "In welcher Phase werden Chromosomen getrennt?",
+     "Was ist eine Tochterzelle?",
+     "Wozu dient die Meiose?",
+     "Was ist eine Zellplatte?"
+    ],
+    "steps": [
+     "Bestimmen Sie Ausgangszelle und Chromosomenzahl.",
+     "Verfolgen Sie Verdopplung und Verteilung.",
+     "Prüfen Sie die Zahl der Tochterzellen.",
+     "Vergleichen Sie mit der Meiose.",
+     "Achtung: Mitose erzeugt keine genetische Vielfalt."
+    ],
+    "answers": [
+     "Zwei genetisch gleiche Zellen mit vollem Chromosomensatz.",
+     "Damit jede Tochterzelle einen vollständigen Satz erhält.",
+     "In Haut, Schleimhäuten, Knochenmark und Wurzelspitzen.",
+     "Mitose erhält den Satz, Meiose halbiert ihn.",
+     "Zellen mit abweichender Chromosomenzahl."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l05": {
+   "de": {
+    "title": "Die Mendelschen Regeln",
+    "theory": "Gregor Mendel kreuzte Erbsen und fand Regeln der Vererbung. Jedes Merkmal wird von zwei Erbanlagen (Allelen) bestimmt. Ein dominantes Allel setzt sich gegen ein rezessives durch. Kreuzt man reinerbige Eltern, sind alle Nachkommen der ersten Generation gleich (Uniformitätsregel). In der zweiten Generation spalten die Merkmale im Verhältnis 3:1 auf (Spaltungsregel). Ein Kreuzungsschema veranschaulicht das.",
+    "sample": "Rot blühende (RR) und weiß blühende (rr) Erbsen werden gekreuzt; Rot ist dominant (eigenes Beispiel).",
+    "worked": "Alle Nachkommen sind Rr und rot. Kreuzt man diese untereinander, entstehen RR, Rr, Rr, rr: drei rote und eine weiße Pflanze.",
+    "exercises": [
+     "Zeichne das Kreuzungsschema für die zweite Generation.",
+     "Was bedeutet dominant und rezessiv?",
+     "Was bedeutet reinerbig und mischerbig?",
+     "Wie viele weiße Pflanzen erwartest du unter 400 Nachkommen der zweiten Generation?",
+     "Formuliere die Uniformitätsregel."
+    ],
+    "test": [
+     "Wer entdeckte die Vererbungsregeln?",
+     "Was ist ein Allel?",
+     "Wie sehen die Nachkommen der ersten Generation aus?",
+     "In welchem Verhältnis spaltet die zweite Generation auf?",
+     "Welcher Genotyp ist weiß?"
+    ],
+    "steps": [
+     "Notiere die Genotypen der Eltern.",
+     "Bilde die Keimzellen.",
+     "Kombiniere im Kreuzungsschema.",
+     "Bestimme die Verhältnisse."
+    ],
+    "answers": [
+     "Gregor Mendel",
+     "eine Variante einer Erbanlage",
+     "alle gleich",
+     "3:1",
+     "rr"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l06": {
+   "de": {
+    "title": "Vererbung beim Menschen",
+    "theory": "Auch beim Menschen werden Merkmale nach Regeln vererbt, etwa die Blutgruppen oder die Fähigkeit, die Zunge zu rollen. Mit Stammbäumen untersucht man, wie ein Merkmal in Familien auftritt. Viele Merkmale wie Körpergröße hängen von mehreren Genen und von der Umwelt ab. Bei den Blutgruppen sind A und B dominant über 0 und untereinander gleichwertig (kodominant).",
+    "sample": "Eine Mutter hat Blutgruppe A (Genotyp A0), der Vater B (B0) (eigenes Beispiel).",
+    "worked": "Ihre Kinder können A0, B0, AB oder 00 sein. Alle vier Blutgruppen sind möglich.",
+    "exercises": [
+     "Zeichne einen Stammbaum deiner Familie für ein Merkmal.",
+     "Welche Blutgruppen können Kinder von 00 und AB haben?",
+     "Warum hängt Körpergröße auch von der Umwelt ab?",
+     "Erkläre Kodominanz bei den Blutgruppen.",
+     "Werte einen Stammbaum aus."
+    ],
+    "test": [
+     "Wozu dienen Stammbäume?",
+     "Welche Blutgruppen sind dominant über 0?",
+     "Welche Blutgruppen sind im Beispiel möglich?",
+     "Was bedeutet kodominant?",
+     "Wovon hängt Körpergröße ab?"
+    ],
+    "steps": [
+     "Notiere die Genotypen der Eltern.",
+     "Bilde die möglichen Keimzellen.",
+     "Kombiniere die Keimzellen in einem Schema.",
+     "Nenne die möglichen Blutgruppen."
+    ],
+    "answers": [
+     "um Vererbung in Familien zu untersuchen",
+     "A und B",
+     "A, B, AB und 0",
+     "beide Allele zeigen sich gleichzeitig",
+     "von Genen und Umwelt"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l07": {
+   "de": {
+    "title": "Mutationen und Erbkrankheiten",
+    "theory": "Eine Mutation ist eine Veränderung der Erbinformation. Sie kann einzelne Gene, ganze Chromosomen oder die Chromosomenzahl betreffen. Ursachen sind Fehler beim Kopieren oder UV-Strahlung und Chemikalien. Manche Mutationen verursachen Krankheiten, etwa Mukoviszidose (rezessiv vererbt) oder das Down-Syndrom (Trisomie 21: das Chromosom 21 liegt dreifach vor). Mutationen sind auch die Grundlage der Vielfalt.",
+    "sample": "Zwei gesunde Eltern bekommen ein Kind mit Mukoviszidose (eigenes Beispiel).",
+    "worked": "Beide sind mischerbig (Aa) und tragen das rezessive Allel. Das Kind hat aa; die Wahrscheinlichkeit dafür betrug 25 %.",
+    "exercises": [
+     "Unterscheide Gen-, Chromosomen- und Genommutation.",
+     "Erkläre die Vererbung der Mukoviszidose mit einem Kreuzungsschema.",
+     "Was ist Trisomie 21?",
+     "Nenne Ursachen für Mutationen.",
+     "Warum sind Mutationen auch nützlich?"
+    ],
+    "test": [
+     "Was ist eine Mutation?",
+     "Wie wird Mukoviszidose vererbt?",
+     "Welche Genotypen haben die Eltern im Beispiel?",
+     "Was liegt bei Trisomie 21 vor?",
+     "Nenne eine Ursache für Mutationen."
+    ],
+    "steps": [
+     "Bestimme die Genotypen der Eltern.",
+     "Bilde die Keimzellen.",
+     "Kombiniere im Schema.",
+     "Berechne die Wahrscheinlichkeit."
+    ],
+    "answers": [
+     "eine Veränderung der Erbinformation",
+     "rezessiv",
+     "beide Aa",
+     "Chromosom 21 dreifach",
+     "zum Beispiel UV-Strahlung"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l08": {
+   "de": {
+    "title": "Erbgänge lesen: dominant und rezessiv",
+    "theory": "Ein Erbgang beschreibt, wie Merkmale über Generationen weitergegeben werden. Bei dominanten Merkmalen genügt ein verändertes Allel, bei rezessiven braucht es zwei. Groß- und Kleinbuchstaben stehen für Allele. Aus den Genotypen der Eltern lassen sich die möglichen Genotypen der Kinder ableiten, aber keine sicheren Vorhersagen für ein einzelnes Kind.",
+    "sample": "Zwei heterozygote Eltern (Aa) werden gekreuzt (eigenes Beispiel).",
+    "worked": "Das Quadrat ergibt AA, Aa, Aa und aa im Verhältnis 1:2:1. Phänotypisch zeigen drei von vier Kindern das dominante Merkmal. Ein einzelnes Kind kann beide Varianten haben; das Verhältnis gilt nur für viele Nachkommen.",
+    "exercises": [
+     "Erklären Sie den Unterschied zwischen Genotyp und Phänotyp.",
+     "Warum reicht ein Allel für ein dominantes Merkmal?",
+     "Wann zeigt sich ein rezessives Merkmal?",
+     "Welches Verhältnis ergibt die Kreuzung Aa × Aa?",
+     "Warum sind Prognosen für ein einzelnes Kind unsicher?"
+    ],
+    "test": [
+     "Was ist ein Allel?",
+     "Was bedeutet homozygot?",
+     "Was bedeutet heterozygot?",
+     "Wie schreibt man einen dominanten Genotyp?",
+     "Was ist ein Kreuzungsschema?"
+    ],
+    "steps": [
+     "Bestimmen Sie die Genotypen der Eltern.",
+     "Tragen Sie die Allele im Schema ein.",
+     "Zählen Sie die Kombinationen.",
+     "Verknüpfen Sie Genotyp und Merkmal.",
+     "Achtung: Verhältnisse sind Wahrscheinlichkeiten, keine Einzelfallprognosen."
+    ],
+    "answers": [
+     "Genotyp ist die Allelkombination, Phänotyp das Erscheinungsbild.",
+     "Weil das dominante Allel die Ausprägung bestimmt.",
+     "Bei homozygot rezessiven Individuen (aa).",
+     "3:1 phänotypisch, 1:2:1 genotypisch.",
+     "Weil jede Befruchtung ein unabhängiges Ereignis ist."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l09": {
+   "de": {
+    "title": "Stammbaumanalyse",
+    "theory": "Ein Stammbaum zeigt Verwandtschaft und Merkmalsverteilung über Generationen. Quadrate stehen für Männer, Kreise für Frauen, gefüllte Symbole für Betroffene. Aus dem Muster lässt sich der Erbgang eingrenzen: dominant, rezessiv, autosomal oder X-chromosomal. Die Analyse liefert Wahrscheinlichkeiten, keine Diagnosen; genetische Beratung klärt die konkrete Situation.",
+    "sample": "In einem Stammbaum sind nur Männer betroffen, die über Frauen verwandt sind (eigenes Beispiel).",
+    "worked": "Das Muster spricht für einen X-chromosomal rezessiven Erbgang: Männer haben nur ein X-Chromosom, Frauen können Überträgerinnen sein. Andere Erbgänge sind aber nicht ausgeschlossen, solange die Stichprobe klein ist. Deshalb folgt die molekulare Abklärung.",
+    "exercises": [
+     "Welche Symbole verwendet ein Stammbaum?",
+     "Welches Muster spricht für einen X-chromosomal rezessiven Erbgang?",
+     "Warum sind Frauen bei X-chromosomalen Erbgängen häufiger Überträgerinnen?",
+     "Warum beweist ein Stammbaum keinen Erbgang?",
+     "Wer berät betroffene Familien?"
+    ],
+    "test": [
+     "Was bedeutet autosomal?",
+     "Was bedeutet rezessiv?",
+     "Was ist ein Überträger?",
+     "Warum sind Männer bei X-chromosomalen Merkmalen häufiger betroffen?",
+     "Was zeigt ein Stammbaum?"
+    ],
+    "steps": [
+     "Prüfen Sie die Geschlechterverteilung.",
+     "Prüfen Sie, ob Generationen übersprungen werden.",
+     "Schließen Sie Erbgänge aus.",
+     "Formulieren Sie die wahrscheinlichste Hypothese.",
+     "Achtung: Ein kleiner Stammbaum erlaubt keine sichere Zuordnung."
+    ],
+    "answers": [
+     "Quadrate für Männer, Kreise für Frauen, gefüllt für betroffen.",
+     "Nur Männer betroffen, Vererbung über Frauen.",
+     "Weil sie zwei X-Chromosomen haben und ein defektes kompensieren können.",
+     "Weil die Stichprobe klein ist und Zufall mitspielt.",
+     "Humangenetische Beratungsstellen."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l10": {
+   "de": {
+    "title": "Belege für die Evolution",
+    "theory": "Evolution ist die Entwicklung der Lebewesen über lange Zeiträume. Belege sind Fossilien, die zeigen, dass früher andere Arten lebten; homologe Organe, die trotz unterschiedlicher Funktion den gleichen Grundbauplan haben, etwa Arm, Flügel und Flosse; Rudimente wie das Steißbein; sowie Ähnlichkeiten in der DNA. Je ähnlicher die DNA zweier Arten, desto näher sind sie verwandt.",
+    "sample": "Der Urvogel Archaeopteryx hatte Federn, aber auch Zähne und eine Schwanzwirbelsäule (eigenes Beispiel).",
+    "worked": "Er vereint Merkmale von Reptilien und Vögeln. Er ist ein Brückentier und zeigt, dass Vögel von Reptilien abstammen.",
+    "exercises": [
+     "Nenne vier Belege für die Evolution.",
+     "Erkläre homologe Organe an einem Beispiel.",
+     "Was ist ein Rudiment?",
+     "Was zeigt der Archaeopteryx?",
+     "Wie entstehen Fossilien?"
+    ],
+    "test": [
+     "Was ist Evolution?",
+     "Was sind homologe Organe?",
+     "Nenne ein Rudiment beim Menschen.",
+     "Welche Merkmale hatte der Archaeopteryx?",
+     "Was zeigt eine große Ähnlichkeit der DNA?"
+    ],
+    "steps": [
+     "Zuerst: Nenne den Beleg.",
+     "Beschreibe ein Beispiel.",
+     "Erkläre, was es zeigt.",
+     "Ordne es in die Evolution ein."
+    ],
+    "answers": [
+     "die Entwicklung der Lebewesen über lange Zeit",
+     "Organe mit gleichem Grundbauplan",
+     "das Steißbein",
+     "Federn, Zähne und Schwanzwirbelsäule",
+     "eine nahe Verwandtschaft"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l11": {
+   "de": {
+    "title": "Darwins Evolutionstheorie",
+    "theory": "Charles Darwin erklärte 1859 die Evolution durch natürliche Selektion. Lebewesen erzeugen mehr Nachkommen als überleben können. Die Nachkommen unterscheiden sich (Variation), und diese Unterschiede sind teilweise erblich. Individuen, die besser an die Umwelt angepasst sind, überleben häufiger und haben mehr Nachkommen. So verändern sich Arten über viele Generationen.",
+    "sample": "In Industriegebieten Englands wurden helle Birkenspanner im 19. Jahrhundert selten, dunkle häufig (eigenes Beispiel).",
+    "worked": "Auf rußgeschwärzten Stämmen fielen helle Falter Vögeln eher auf. Dunkle überlebten häufiger und vermehrten sich.",
+    "exercises": [
+     "Erkläre die Evolution nach Darwin in vier Schritten.",
+     "Erkläre den Industriemelanismus beim Birkenspanner.",
+     "Warum ist Variation wichtig?",
+     "Wie entstehen antibiotikaresistente Bakterien?",
+     "Vergleiche Darwins Erklärung mit der Lamarcks."
+    ],
+    "test": [
+     "Wann veröffentlichte Darwin seine Theorie?",
+     "Was ist natürliche Selektion?",
+     "Was bedeutet Variation?",
+     "Warum wurden dunkle Birkenspanner häufiger?",
+     "Was müssen Unterschiede sein, damit Selektion wirkt?"
+    ],
+    "steps": [
+     "Beschreibe die Überproduktion.",
+     "Beschreibe die Variation.",
+     "Beschreibe die Selektion.",
+     "Beschreibe die Veränderung über Generationen."
+    ],
+    "answers": [
+     "1859",
+     "besser angepasste Individuen überleben häufiger",
+     "Unterschiede zwischen Individuen",
+     "sie waren auf Ruß getarnt",
+     "erblich"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l12": {
+   "de": {
+    "title": "Artbildung",
+    "theory": "Eine Art umfasst Lebewesen, die sich miteinander fortpflanzen und fruchtbare Nachkommen haben. Neue Arten entstehen oft, wenn Populationen räumlich getrennt werden, etwa durch Gebirge, Meere oder Flüsse. In jeder Teilpopulation verändern Mutationen und Selektion das Erbgut unterschiedlich. Nach langer Zeit können sich die Populationen nicht mehr fortpflanzen: Es sind zwei Arten entstanden.",
+    "sample": "Auf den Galapagos-Inseln leben verschiedene Finkenarten mit unterschiedlichen Schnäbeln (eigenes Beispiel).",
+    "worked": "Sie stammen von einer Vorfahrenart vom Festland ab. Auf den Inseln passten sie sich an verschiedene Nahrung an und bildeten neue Arten.",
+    "exercises": [
+     "Definiere den Begriff Art.",
+     "Erkläre die Entstehung neuer Arten durch räumliche Trennung.",
+     "Erkläre die Vielfalt der Darwinfinken.",
+     "Sind Pferd und Esel eine Art?",
+     "Was ist eine Population?"
+    ],
+    "test": [
+     "Was ist eine Art?",
+     "Wodurch entstehen neue Arten oft?",
+     "Woher stammen die Darwinfinken?",
+     "Woran sind ihre Schnäbel angepasst?",
+     "Warum sind Pferd und Esel verschiedene Arten?"
+    ],
+    "steps": [
+     "Beschreibe die Trennung.",
+     "Beschreibe unterschiedliche Veränderungen.",
+     "Beschreibe die Fortpflanzungsbarriere.",
+     "Formuliere das Ergebnis."
+    ],
+    "answers": [
+     "Lebewesen mit fruchtbaren gemeinsamen Nachkommen",
+     "durch räumliche Trennung",
+     "von einer Festlandart",
+     "an verschiedene Nahrung",
+     "ihre Nachkommen sind unfruchtbar"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l13": {
+   "de": {
+    "title": "Evolution des Menschen",
+    "theory": "Der Mensch und die heutigen Menschenaffen haben gemeinsame Vorfahren, die vor etwa 6 bis 7 Millionen Jahren in Afrika lebten. Wichtige Schritte waren der aufrechte Gang (Australopithecus), die Herstellung von Werkzeugen und die Vergrößerung des Gehirns (Homo erectus) und schließlich der moderne Mensch Homo sapiens vor etwa 300000 Jahren. Er breitete sich von Afrika über die Welt aus und traf auf den Neandertaler.",
+    "sample": "Das Skelett \"Lucy\" ist etwa 3,2 Millionen Jahre alt (eigenes Beispiel).",
+    "worked": "Ihr Becken zeigt den aufrechten Gang, ihr Gehirn war aber noch klein wie das eines Schimpansen. Der aufrechte Gang kam vor dem großen Gehirn.",
+    "exercises": [
+     "Erstelle eine Zeitleiste der Menschwerdung.",
+     "Vergleiche Skelett von Schimpanse und Mensch.",
+     "Was zeigt das Skelett Lucy?",
+     "Wo entstand der moderne Mensch?",
+     "Wer war der Neandertaler?"
+    ],
+    "test": [
+     "Wo lebten die gemeinsamen Vorfahren von Mensch und Menschenaffen?",
+     "Was zeigt Lucys Becken?",
+     "Wann entstand Homo sapiens?",
+     "Welche Art hatte schon Werkzeuge und ein größeres Gehirn?",
+     "Welche Menschenart traf Homo sapiens in Europa?"
+    ],
+    "steps": [
+     "Zuerst: Nenne die Art.",
+     "Danach: Nenne ihr Alter.",
+     "Nenne neue Merkmale.",
+     "Ordne sie in die Zeitleiste ein."
+    ],
+    "answers": [
+     "in Afrika",
+     "den aufrechten Gang",
+     "vor etwa 300000 Jahren",
+     "Homo erectus",
+     "den Neandertaler"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l14": {
+   "de": {
+    "title": "Evolution heute",
+    "theory": "Evolution findet auch heute statt und lässt sich beobachten. Bakterien werden gegen Antibiotika resistent, Insekten gegen Pestizide. Durch Züchtung hat der Mensch aus Wildformen Haustiere und Kulturpflanzen geformt (künstliche Selektion). Auch der Klimawandel wirkt als Selektionsfaktor. Die Evolutionstheorie ist eine gut belegte wissenschaftliche Theorie, die die Vielfalt des Lebens erklärt.",
+    "sample": "Ein Patient nimmt ein Antibiotikum nur drei statt sieben Tage (eigenes Beispiel).",
+    "worked": "Die empfindlichen Bakterien sterben, die widerstandsfähigsten überleben und vermehren sich. So können resistente Stämme entstehen.",
+    "exercises": [
+     "Erkläre die Entstehung von Antibiotikaresistenzen.",
+     "Vergleiche natürliche und künstliche Selektion.",
+     "Wie entstanden verschiedene Kohlsorten aus dem Wildkohl?",
+     "Warum soll man Antibiotika vollständig einnehmen?",
+     "Nenne ein Beispiel für Evolution in der Gegenwart."
+    ],
+    "test": [
+     "Wie entstehen resistente Bakterien?",
+     "Was ist künstliche Selektion?",
+     "Warum ist der kurze Antibiotikagebrauch gefährlich?",
+     "Welcher Umweltfaktor wirkt heute als Selektionsfaktor?",
+     "Ist die Evolutionstheorie gut belegt?"
+    ],
+    "steps": [
+     "Nenne die Ausgangspopulation.",
+     "Nenne den Selektionsfaktor.",
+     "Beschreibe, wer überlebt.",
+     "Beschreibe die Veränderung."
+    ],
+    "answers": [
+     "durch Selektion widerstandsfähiger Bakterien",
+     "Auswahl durch den Menschen bei der Zucht",
+     "die widerstandsfähigsten Bakterien überleben",
+     "der Klimawandel",
+     "ja"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l15": {
+   "de": {
+    "title": "Ökologischer Fußabdruck",
+    "theory": "Der ökologische Fußabdruck schätzt die Fläche, die für Ernährung, Wohnen, Mobilität und Konsum nötig ist. Er wird in globale Hektar pro Person ausgedrückt. Die Methode ist eine Näherung: Sie rechnet Ressourcenverbrauch in Fläche um und lässt manche Faktoren weg. Für Vergleiche und politische Diskussion ist sie nützlich, als exakte Messung nicht.",
+    "sample": "Ein Fußabdruck von 6 gha pro Person bei einer Biokapazität von 3 gha (eigenes Beispiel).",
+    "worked": "Die Differenz von 3 gha bedeutet Übernutzung: Es wird mehr verbraucht als sich regeneriert. Die Zahl ist ein Durchschnitt; einzelne Haushalte weichen stark ab. Für Maßnahmen zählt, welche Bereiche dominieren – meist Ernährung, Wohnen und Verkehr.",
+    "exercises": [
+     "Welche Bereiche bestimmen den Fußabdruck?",
+     "Was bedeutet Biokapazität?",
+     "Warum ist der Fußabdruck eine Näherung?",
+     "Wie kann man den eigenen Fußabdruck senken?",
+     "Warum ist der Vergleich zwischen Ländern schwierig?"
+    ],
+    "test": [
+     "In welcher Einheit wird der Fußabdruck angegeben?",
+     "Was bedeutet Overshoot?",
+     "Welche Rolle spielt Energie?",
+     "Was ist ein globaler Hektar?",
+     "Warum variiert der Fußabdruck mit dem Einkommen?"
+    ],
+    "steps": [
+     "Bestimmen Sie die Bezugsgröße.",
+     "Vergleichen Sie Verbrauch und Biokapazität.",
+     "Erklären Sie die Grenzen der Methode.",
+     "Leiten Sie konkrete Maßnahmen ab.",
+     "Achtung: Eine einzelne Kennzahl ersetzt keine Wirkungsbilanz."
+    ],
+    "answers": [
+     "Ernährung, Wohnen, Mobilität, Konsum.",
+     "Die Fläche, die sich nachhaltig regenerieren kann.",
+     "Weil Umrechnungsfaktoren und Annahmen nötig sind.",
+     "Weniger Fleisch, sanfte Mobilität, geringerer Energieverbrauch.",
+     "Weil Datenlage und Konsummuster stark abweichen."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l16": {
+   "de": {
+    "title": "Abfall und Kreislaufwirtschaft",
+    "theory": "Abfall ist ein Stoff, der seinen Zweck verloren hat – nicht zwingend ein Ende. Kreislaufwirtschaft versucht, Materialien wiederzuverwerten statt zu deponieren. Trennung, Sammlung und Verwertung brauchen Infrastruktur und klare Regeln. Kompostierung schließt Nährstoffkreisläufe, Recycling schließt Materialkreisläufe, Verbrennung liefert Energie, zerstört aber Material.",
+    "sample": "Eine Gemeinde führt die Biotonne ein (eigenes Beispiel).",
+    "worked": "Organische Abfälle getrennt gesammelt ergeben Kompost und Biogas. Der Restmüll sinkt, die Verbrennungsanlage wird entlastet. Voraussetzung ist, dass Störstoffe wie Plastik konsequent aussortiert werden; sonst entsteht kein verwertbarer Kompost.",
+    "exercises": [
+     "Was bedeutet Kreislaufwirtschaft?",
+     "Warum ist Abfalltrennung wichtig?",
+     "Was passiert bei der Kompostierung?",
+     "Welche Grenzen hat das Recycling?",
+     "Wie kann man Abfall in der Schule vermeiden?"
+    ],
+    "test": [
+     "Was ist Restmüll?",
+     "Was ist ein Störstoff?",
+     "Was bedeutet Verwertung?",
+     "Was ist Biogas?",
+     "Welche Rolle spielt die Produktgestaltung?"
+    ],
+    "steps": [
+     "Bestimmen Sie die Abfallart.",
+     "Prüfen Sie Verwertungswege.",
+     "Bewerten Sie Störstoffe und Verluste.",
+     "Leiten Sie Vermeidungsmaßnahmen ab.",
+     "Achtung: „Recycelbar“ heißt nicht „wird recycelt“."
+    ],
+    "answers": [
+     "Materialien möglichst lange im Kreislauf halten.",
+     "Weil gemischte Abfälle nicht verwertbar sind.",
+     "Mikroorganismen bauen organische Substanz zu Humus ab.",
+     "Sortenreinheit und Materialmischungen begrenzen es.",
+     "Mehrfachverwendung, Reparatur und bewusster Einkauf."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l17": {
+   "de": {
+    "title": "Artenschutz in Österreich",
+    "theory": "Artenschutz verbindet Biologie mit Recht und Planung. Österreich hat Naturschutzgesetze der Länder, Schutzgebiete und internationale Verpflichtungen. Gefährdungsursachen sind meist Lebensraumverlust, Zerschneidung und Intensivierung. Schutzmaßnahmen reichen von Flächenerhalt über Pflegemaßnahmen bis zu Wiederansiedlungen. Erfolgskontrolle ist Teil des Projekts.",
+    "sample": "Ein Feuchtgebiet wird trockengelegt und später renaturiert (eigenes Beispiel).",
+    "worked": "Nach der Trockenlegung verschwinden Feuchtgebietsarten, nach der Renaturierung kehren einige zurück. Nicht alle Arten kehren rasch wieder, weil Samenbank und Umgebung entscheidend sind. Erfolg wird über mehrjährige Erhebungen gemessen, nicht über eine Begehung.",
+    "exercises": [
+     "Nennen Sie drei Ursachen für Artenrückgang.",
+     "Welche Schutzmaßnahmen kennen Sie?",
+     "Warum reicht ein Schutzgebiet allein oft nicht?",
+     "Wie misst man den Erfolg einer Renaturierung?",
+     "Welche Rolle spielt die Landwirtschaft?"
+    ],
+    "test": [
+     "Was ist ein Naturschutzgebiet?",
+     "Was bedeutet Renaturierung?",
+     "Was ist eine Rote Liste?",
+     "Welche Rolle spielen Neobiota?",
+     "Was bedeutet Monitoring?"
+    ],
+    "steps": [
+     "Bestimmen Sie die Gefährdungsursache.",
+     "Ordnen Sie die Schutzmaßnahme zu.",
+     "Prüfen Sie die Erfolgskontrolle.",
+     "Bewerten Sie Grenzen der Maßnahme.",
+     "Achtung: Einzelmaßnahmen ohne Flächenkonzept wirken selten dauerhaft."
+    ],
+    "answers": [
+     "Lebensraumverlust, Zerschneidung, Intensivierung.",
+     "Schutzgebiete, Pflege, Vernetzung, Wiederansiedlung.",
+     "Weil Arten auch außerhalb Schutz brauchen und Flächen klein sind.",
+     "Über mehrjährige Erhebungen mit gleicher Methode.",
+     "Sie prägt Lebensräume und Nährstoffeinträge stark."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l18": {
+   "de": {
+    "title": "Sukzession",
+    "theory": "Sukzession ist die zeitliche Abfolge von Lebensgemeinschaften an einem Ort. Bei der Primärsukzession beginnt das Leben auf unbesiedeltem Boden, etwa auf Fels oder Vulkanasche: Flechten und Moose bilden Boden, dann folgen Gräser, Sträucher und Bäume. Die Sekundärsukzession verläuft auf schon vorhandenem Boden, etwa nach einem Waldbrand oder auf einer Brachfläche, schneller. Am Ende steht oft ein Klimaxstadium, in Mitteleuropa meist ein Buchenwald.",
+    "sample": "Ein Acker wird nicht mehr bewirtschaftet (eigenes Beispiel).",
+    "worked": "Zuerst wachsen Ackerkräuter, dann Gräser und Stauden, nach einigen Jahren Birken und Sträucher, nach Jahrzehnten ein Wald.",
+    "exercises": [
+     "Unterscheide Primär- und Sekundärsukzession.",
+     "Beschreibe die Sukzession auf einer Brache.",
+     "Welche Rolle spielen Flechten als Pionierarten?",
+     "Was ist ein Klimaxstadium?",
+     "Warum muss man Magerwiesen mähen, um sie zu erhalten?"
+    ],
+    "test": [
+     "Was ist Sukzession?",
+     "Wo beginnt eine Primärsukzession?",
+     "Welche Pflanzen besiedeln die Brache zuerst?",
+     "Was ist das Klimaxstadium in Mitteleuropa?",
+     "Warum verläuft die Sekundärsukzession schneller?"
+    ],
+    "steps": [
+     "Beschreibe den Ausgangszustand.",
+     "Nenne die Pionierarten.",
+     "Beschreibe die Folgestadien.",
+     "Nenne das Endstadium."
+    ],
+    "answers": [
+     "die zeitliche Abfolge von Lebensgemeinschaften",
+     "auf unbesiedeltem Boden",
+     "Ackerkräuter",
+     "meist ein Buchenwald",
+     "weil schon Boden vorhanden ist"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l19": {
+   "de": {
+    "title": "Biodiversität und Ökosystemleistungen",
+    "theory": "Ökosysteme erbringen Leistungen für den Menschen: Versorgung (Nahrung, Holz, Wasser), Regulierung (Bestäubung, Klimaregulation, Hochwasserschutz), kulturelle Leistungen (Erholung) und Basisleistungen (Bodenbildung, Fotosynthese). Biodiversität erhöht die Stabilität und Leistungsfähigkeit. Die Bestäubung durch Insekten hat weltweit einen Wert von mehreren hundert Milliarden Euro jährlich.",
+    "sample": "Ein Moor wird entwässert und als Weide genutzt (eigenes Beispiel).",
+    "worked": "Der Torf zersetzt sich und setzt große Mengen CO₂ frei. Mit der Wiedervernässung kann das Moor wieder Kohlenstoff speichern.",
+    "exercises": [
+     "Ordne zehn Beispiele den vier Kategorien von Ökosystemleistungen zu.",
+     "Warum sind Moore wichtig für den Klimaschutz?",
+     "Wie hängen Biodiversität und Stabilität zusammen?",
+     "Diskutiere, ob man Natur in Geld bewerten sollte.",
+     "Welche Leistungen erbringt ein Stadtpark?"
+    ],
+    "test": [
+     "Nenne eine Versorgungsleistung.",
+     "Was ist eine Regulierungsleistung?",
+     "Was passiert bei Entwässerung eines Moores?",
+     "Wie wirkt Biodiversität auf Stabilität?",
+     "Was hilft entwässerten Mooren?"
+    ],
+    "steps": [
+     "Zuerst: Nenne die Leistung.",
+     "Ordne die Kategorie zu.",
+     "Beschreibe den Nutzen.",
+     "Beschreibe Gefährdungen."
+    ],
+    "answers": [
+     "zum Beispiel Nahrung",
+     "zum Beispiel Bestäubung",
+     "es setzt CO₂ frei",
+     "sie erhöht sie",
+     "die Wiedervernässung"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l20": {
+   "de": {
+    "title": "Klimawandel und Ökosysteme",
+    "theory": "Der vom Menschen verursachte Anstieg von Treibhausgasen erwärmt die Erde. Folgen für Ökosysteme sind Arealverschiebungen, veränderte Phänologie, Korallenbleiche durch Meereserwärmung und Versauerung der Ozeane durch gelöstes CO₂. Rückkopplungen wie tauender Permafrost können die Erwärmung verstärken. Klimaschutz (Emissionsminderung) und Anpassung (etwa Waldumbau) sind notwendig.",
+    "sample": "Bei einer Meereserwärmung um 1 bis 2 °C über das Sommermittel bleichen Korallen aus (eigenes Beispiel).",
+    "worked": "Die Korallen stoßen ihre symbiotischen Algen ab und verlieren ihre Farbe. Hält die Hitze an, sterben sie.",
+    "exercises": [
+     "Erkläre den natürlichen und den menschengemachten Treibhauseffekt.",
+     "Erkläre die Korallenbleiche.",
+     "Was ist Ozeanversauerung?",
+     "Nenne eine positive Rückkopplung im Klimasystem.",
+     "Unterscheide Klimaschutz und Anpassung."
+    ],
+    "test": [
+     "Was verursacht den aktuellen Klimawandel?",
+     "Was ist Korallenbleiche?",
+     "Was bewirkt gelöstes CO₂ im Meer?",
+     "Warum ist tauender Permafrost gefährlich?",
+     "Was ist Anpassung an den Klimawandel?"
+    ],
+    "steps": [
+     "Nenne die Klimaveränderung.",
+     "Beschreibe die Wirkung auf das Ökosystem.",
+     "Nenne Rückkopplungen.",
+     "Zum Schluss: Leite Maßnahmen ab."
+    ],
+    "answers": [
+     "der Anstieg von Treibhausgasen durch den Menschen",
+     "das Abstoßen der Algen durch Korallen",
+     "Versauerung",
+     "er setzt Treibhausgase frei",
+     "Maßnahmen zum Umgang mit den Folgen"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l21": {
+   "de": {
+    "title": "Nachhaltige Nutzung",
+    "theory": "Nachhaltige Nutzung entnimmt nicht mehr, als nachwächst. In der Fischerei bedeutet das, den höchstmöglichen Dauerertrag nicht zu überschreiten; Überfischung hat viele Bestände zusammenbrechen lassen. In der Landwirtschaft verbinden Fruchtfolge, Ökolandbau und Blühstreifen Ertrag mit Artenvielfalt. Die planetaren Grenzen beschreiben Belastungsgrenzen der Erde, von denen mehrere überschritten sind.",
+    "sample": "Der Kabeljaubestand vor Neufundland brach 1992 nach Jahrzehnten intensiver Fischerei zusammen (eigenes Beispiel).",
+    "worked": "Trotz Fangverbot hat er sich jahrzehntelang kaum erholt. Die Entnahme lag dauerhaft über der Nachwachsrate.",
+    "exercises": [
+     "Erkläre das Prinzip der nachhaltigen Nutzung.",
+     "Was ist der höchstmögliche Dauerertrag?",
+     "Erkläre den Zusammenbruch des Kabeljaubestands.",
+     "Nenne Maßnahmen nachhaltiger Landwirtschaft.",
+     "Was sind planetare Grenzen?"
+    ],
+    "test": [
+     "Was bedeutet nachhaltige Nutzung?",
+     "Was passierte 1992 vor Neufundland?",
+     "Warum erholte sich der Bestand kaum?",
+     "Nenne eine Maßnahme nachhaltiger Landwirtschaft.",
+     "Was beschreiben planetare Grenzen?"
+    ],
+    "steps": [
+     "Bestimme die Nachwachsrate.",
+     "Vergleiche mit der Entnahme.",
+     "Bewerte die Nutzung.",
+     "Schlage Maßnahmen vor."
+    ],
+    "answers": [
+     "nicht mehr entnehmen als nachwächst",
+     "der Kabeljaubestand brach zusammen",
+     "die Entnahme lag über der Nachwachsrate",
+     "zum Beispiel Fruchtfolge",
+     "Belastungsgrenzen der Erde"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l22": {
+   "de": {
+    "title": "Biodiversität",
+    "theory": "Biodiversität bedeutet Vielfalt des Lebens. Sie umfasst die Vielfalt der Arten, die genetische Vielfalt innerhalb einer Art und die Vielfalt der Ökosysteme. Artenreiche Ökosysteme sind stabiler, weil Ausfälle einzelner Arten ausgeglichen werden. Weltweit sterben derzeit Arten viel schneller aus als natürlich; Hauptursachen sind Lebensraumverlust, Übernutzung, Verschmutzung, eingeschleppte Arten und der Klimawandel.",
+    "sample": "Auf einer artenreichen Wiese fällt eine Bienenart aus (eigenes Beispiel).",
+    "worked": "Andere Bestäuber wie Hummeln und Schwebfliegen übernehmen ihre Aufgabe. In einer Monokultur gäbe es diesen Ausgleich nicht.",
+    "exercises": [
+     "Nenne die drei Ebenen der Biodiversität.",
+     "Vergleiche die Stabilität einer Blumenwiese mit der eines Maisfelds.",
+     "Nenne fünf Ursachen des Artensterbens.",
+     "Zähle die Pflanzenarten auf einem Quadratmeter Rasen und Wiese.",
+     "Was ist die Rote Liste?"
+    ],
+    "test": [
+     "Was bedeutet Biodiversität?",
+     "Welche Ebenen umfasst sie?",
+     "Warum sind artenreiche Ökosysteme stabiler?",
+     "Wer übernimmt im Beispiel die Bestäubung?",
+     "Was ist eine Hauptursache des Artensterbens?"
+    ],
+    "steps": [
+     "Zuerst: Nenne die Ebene.",
+     "Danach: Gib ein Beispiel.",
+     "Beschreibe die Bedeutung.",
+     "Zum Schluss: Nenne Gefährdungen."
+    ],
+    "answers": [
+     "Vielfalt des Lebens",
+     "Arten, Gene und Ökosysteme",
+     "Ausfälle werden ausgeglichen",
+     "Hummeln und Schwebfliegen",
+     "der Verlust von Lebensräumen"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l23": {
+   "de": {
+    "title": "Eingeschleppte Arten",
+    "theory": "Neobiota sind Arten, die durch den Menschen in neue Gebiete gelangt sind. Viele sind harmlos, manche verdrängen einheimische Arten (invasive Arten). Beispiele in Hessen: das Drüsige Springkraut an Bachufern, der Waschbär, der Signalkrebs, der die Krebspest überträgt. Invasive Arten haben oft keine natürlichen Feinde. Man soll keine Tiere oder Gartenpflanzen in der Natur aussetzen.",
+    "sample": "Der Waschbär wurde 1934 am Edersee ausgesetzt (eigenes Beispiel).",
+    "worked": "Heute lebt er in großen Teilen Deutschlands. Er plündert Vogelnester und frisst Amphibien, weil ihn kaum Feinde begrenzen.",
+    "exercises": [
+     "Nenne drei invasive Arten in Deutschland.",
+     "Warum vermehren sich invasive Arten oft stark?",
+     "Wie verdrängt das Springkraut einheimische Pflanzen?",
+     "Warum darf man Aquarienfische nicht in Teiche setzen?",
+     "Bewerte Maßnahmen gegen den Waschbär."
+    ],
+    "test": [
+     "Was sind Neobiota?",
+     "Was macht eine Art invasiv?",
+     "Wo wurde der Waschbär ausgesetzt?",
+     "Warum breitet er sich so stark aus?",
+     "Welche Krankheit überträgt der Signalkrebs?"
+    ],
+    "steps": [
+     "Zuerst: Nenne die Art.",
+     "Beschreibe ihre Herkunft.",
+     "Beschreibe die Wirkung im Ökosystem.",
+     "Schlage Maßnahmen vor."
+    ],
+    "answers": [
+     "durch den Menschen eingeführte Arten",
+     "sie verdrängt einheimische Arten",
+     "am Edersee",
+     "er hat kaum natürliche Feinde",
+     "die Krebspest"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l24": {
+   "de": {
+    "title": "Schutzgebiete und Naturschutz",
+    "theory": "Um Arten und Lebensräume zu erhalten, gibt es Schutzgebiete: Naturschutzgebiete mit strengen Regeln, Nationalparks wie den Nationalpark Kellerwald-Edersee in Hessen, Biosphärenreservate wie die Rhön und das europäische Netz Natura 2000. Dazu kommen Artenschutzprogramme, etwa für den Feldhamster. Naturschutz bedeutet auch Rücksicht im Alltag: auf Wegen bleiben, Hunde anleinen, nichts pflücken.",
+    "sample": "Im Nationalpark Kellerwald-Edersee wird der alte Buchenwald nicht mehr bewirtschaftet (eigenes Beispiel).",
+    "worked": "Totholz bleibt liegen, und viele seltene Käfer, Pilze und Spechte finden Lebensraum. Der Wald ist UNESCO-Weltnaturerbe.",
+    "exercises": [
+     "Unterscheide Naturschutzgebiet, Nationalpark und Biosphärenreservat.",
+     "Informiere dich über ein Schutzgebiet in deiner Nähe.",
+     "Warum ist der Feldhamster bedroht?",
+     "Stelle Verhaltensregeln für ein Naturschutzgebiet auf.",
+     "Was ist Natura 2000?"
+    ],
+    "test": [
+     "Nenne einen Nationalpark in Hessen.",
+     "Was passiert im Nationalpark mit dem Wald?",
+     "Was ist die Rhön?",
+     "Wie verhält man sich im Naturschutzgebiet?",
+     "Welches Tier hat ein eigenes Schutzprogramm in Hessen?"
+    ],
+    "steps": [
+     "Nenne das Schutzgebiet.",
+     "Beschreibe sein Ziel.",
+     "Danach: Nenne die Regeln.",
+     "Zum Schluss: Bewerte den Nutzen."
+    ],
+    "answers": [
+     "Kellerwald-Edersee",
+     "er wird nicht bewirtschaftet",
+     "ein Biosphärenreservat",
+     "auf den Wegen bleiben und nichts pflücken",
+     "der Feldhamster"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l25": {
+   "de": {
+    "title": "Das Immunsystem: Antikörper und Gedächtnis",
+    "theory": "Das erworbene Immunsystem erkennt Erreger über Antigene. B-Zellen bilden Antikörper, T-Zellen koordinieren und töten infizierte Zellen. Nach einer Infektion bleiben Gedächtniszellen zurück, die bei erneutem Kontakt schneller reagieren. Deshalb verläuft eine zweite Infektion oft milder – und deshalb wirken Impfungen.",
+    "sample": "Eine Person erkrankt an derselben Erkältung seltener schwer (eigenes Beispiel).",
+    "worked": "Gedächtniszellen erkennen den Erreger schneller und bilden rascher Antikörper. Der Erreger wird oft eliminiert, bevor Symptome entstehen. Das gilt aber nur für denselben Erregerstamm; bei starker Veränderung (etwa Influenzaviren) hilft das Gedächtnis nur begrenzt.",
+    "exercises": [
+     "Was ist ein Antigen?",
+     "Welche Aufgabe haben B-Zellen?",
+     "Was leisten Gedächtniszellen?",
+     "Warum hilft das immunologische Gedächtnis nicht bei jedem Erreger?",
+     "Welche Rolle spielen T-Zellen?"
+    ],
+    "test": [
+     "Welche Zellen bilden Antikörper?",
+     "Was ist eine Immunantwort?",
+     "Wo reifen T-Zellen?",
+     "Was bedeutet erworben?",
+     "Was ist ein Erreger?"
+    ],
+    "steps": [
+     "Bestimmen Sie den Erreger.",
+     "Ordnen Sie die Immunantwort zu.",
+     "Erklären Sie den Unterschied zwischen erster und zweiter Infektion.",
+     "Prüfen Sie die Grenzen des Gedächtnisses.",
+     "Achtung: Das Gedächtnis ist stammspezifisch, nicht universell."
+    ],
+    "answers": [
+     "Eine Struktur, die vom Immunsystem erkannt wird.",
+     "Sie produzieren Antikörper.",
+     "Sie reagieren bei erneutem Kontakt schneller und stärker.",
+     "Weil Erreger ihre Antigene verändern können.",
+     "Sie koordinieren die Abwehr und töten infizierte Körperzellen."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l26": {
+   "de": {
+    "title": "Allergien und Autoimmunerkrankungen",
+    "theory": "Bei einer Allergie reagiert das Immunsystem auf harmlose Stoffe wie Pollen oder Nahrungsmittel. Es bildet IgE-Antikörper und setzt bei Kontakt Entzündungsstoffe frei. Bei Autoimmunerkrankungen richtet sich die Abwehr gegen körpereigene Strukturen. Beide zeigen, dass Immunreaktionen präzise gesteuert sein müssen – Fehlsteuerung macht krank.",
+    "sample": "Eine Pollenallergie verursacht Niesen und juckende Augen (eigenes Beispiel).",
+    "worked": "Pollen binden an IgE auf Mastzellen, die Histamin freisetzen. Histamin erweitert Gefäße und löst Juckreiz aus. Antihistaminika blockieren den Rezeptor, beheben aber nicht die Ursache. Bei schweren Verläufen hilft eine spezifische Immuntherapie.",
+    "exercises": [
+     "Was ist eine Allergie?",
+     "Welche Rolle spielt Histamin?",
+     "Was ist eine Autoimmunerkrankung?",
+     "Was ist eine Hyposensibilisierung?",
+     "Warum ist eine Anaphylaxie ein Notfall?"
+    ],
+    "test": [
+     "Was ist IgE?",
+     "Welche Zellen setzen Histamin frei?",
+     "Was bedeutet chronisch?",
+     "Wann spricht man von einer Unverträglichkeit?",
+     "Welche Rolle spielt die Genetik?"
+    ],
+    "steps": [
+     "Bestimmen Sie den Auslöser.",
+     "Ordnen Sie die Reaktion ein (Allergie oder Autoimmun).",
+     "Erklären Sie den Mechanismus.",
+     "Leiten Sie Maßnahmen ab.",
+     "Achtung: Allergie und Unverträglichkeit sind nicht dasselbe."
+    ],
+    "answers": [
+     "Eine überschießende Immunreaktion auf harmlose Stoffe.",
+     "Es erweitert Gefäße und löst Juckreiz und Schwellung aus.",
+     "Eine Reaktion gegen körpereigene Strukturen.",
+     "Eine schrittweise Gabe des Allergens zur Toleranzbildung.",
+     "Weil Atemwege zuschwellen und der Kreislauf zusammenbrechen kann."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l27": {
+   "de": {
+    "title": "Impfungen und öffentliche Gesundheit",
+    "theory": "Öffentliche Gesundheit betrachtet Krankheiten in der Bevölkerung, nicht nur beim Einzelfall. Impfquoten, Früherkennung und Hygienemaßnahmen senken die Krankheitslast. Zahlen wie Inzidenz beschreiben Neuerkrankungen pro Zeit. Maßnahmen werden nach Wirksamkeit, Nebenwirkungen und Kosten bewertet, nicht nach Gefühl.",
+    "sample": "Die Masernimpfquote einer Region liegt bei 88 Prozent (eigenes Beispiel).",
+    "worked": "Für die Eliminierung von Masern gelten etwa 95 Prozent als nötig. Bei 88 Prozent entstehen Immunitätslücken, in denen sich Ausbrüche ausbreiten können. Die Zahl beschreibt die Bevölkerung, nicht den Schutz des Einzelnen; beide Ebenen müssen getrennt betrachtet werden.",
+    "exercises": [
+     "Was bedeutet Inzidenz?",
+     "Warum braucht es hohe Impfquoten für die Eliminierung?",
+     "Was ist der Unterschied zwischen individuellem und populationsbezogenem Schutz?",
+     "Wie bewertet man eine öffentliche Gesundheitsmaßnahme?",
+     "Warum sind Ausbrüche in Schulen typisch?"
+    ],
+    "test": [
+     "Was ist eine Impfquote?",
+     "Was bedeutet Eliminierung?",
+     "Was ist eine Kohorte?",
+     "Was ist Prävention?",
+     "Welche Rolle spielt die Dokumentation?"
+    ],
+    "steps": [
+     "Bestimmen Sie die Kennzahl.",
+     "Vergleichen Sie mit dem Zielwert.",
+     "Trennen Sie Individual- und Bevölkerungsebene.",
+     "Leiten Sie Maßnahmen ab.",
+     "Achtung: Eine Quote allein sagt nichts über die Verteilung in der Bevölkerung."
+    ],
+    "answers": [
+     "Neuerkrankungen pro Zeit und Bevölkerung.",
+     "Weil sonst Übertragungsketten nicht abbrechen.",
+     "Individueller Schutz betrifft eine Person, populationsbezogener die Ausbreitung.",
+     "Nach Wirksamkeit, Nebenwirkungen, Kosten und Ethik.",
+     "Weil dort viele Menschen eng zusammenkommen."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l28": {
+   "de": {
+    "title": "Sexuell übertragbare Infektionen",
+    "theory": "Sexuell übertragbare Infektionen werden durch Viren, Bakterien oder Parasiten übertragen. Viele verlaufen zunächst ohne Symptome, können aber Folgen haben. Schutz durch Kondome, regelmäßige Tests und Impfungen senkt das Risiko. Ein offener Umgang mit Testung und Behandlung ist wirksamer als Scham, weil unbehandelte Infektionen weitergegeben werden.",
+    "sample": "Eine Infektion verläuft symptomlos, wird aber weitergegeben (eigenes Beispiel).",
+    "worked": "Fehlende Symptome bedeuten keine fehlende Ansteckungsfähigkeit. Deshalb empfehlen Gesundheitsstellen Tests bei Risikokontakt und nach Partnerwechsel. Behandlung unterbricht die Übertragungskette; Schweigen verlängert sie.",
+    "exercises": [
+     "Welche Schutzmöglichkeiten gibt es?",
+     "Warum verlaufen viele Infektionen symptomlos?",
+     "Warum ist Testung wichtig?",
+     "Gegen welche Erreger gibt es Impfungen?",
+     "Wie spricht man über Infektionen ohne Stigmatisierung?"
+    ],
+    "test": [
+     "Wie werden die Erreger übertragen?",
+     "Was ist eine symptomlose Infektion?",
+     "Wo kann man sich testen lassen?",
+     "Was bedeutet Stigmatisierung?",
+     "Warum ist Behandlung auch Schutz für andere?"
+    ],
+    "steps": [
+     "Bestimmen Sie den Übertragungsweg.",
+     "Prüfen Sie Schutz- und Testmöglichkeiten.",
+     "Bewerten Sie Risiken sachlich.",
+     "Formulieren Sie respektvoll.",
+     "Achtung: Moralische Bewertung ersetzt keine Information."
+    ],
+    "answers": [
+     "Kondome, Tests, Impfungen.",
+     "Weil die Erreger zunächst keine Beschwerden verursachen.",
+     "Weil nur erkannte Infektionen behandelt werden können.",
+     "Gegen HPV und Hepatitis B.",
+     "Sachlich, ohne Schuldzuweisung, mit Hinweis auf Hilfsangebote."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l29": {
+   "de": {
+    "title": "Empfängnisverhütung",
+    "theory": "Verhütungsmethoden greifen an verschiedenen Stellen in den Zyklus ein. Hormonelle Methoden unterdrücken den Eisprung, Barrieremethoden verhindern das Zusammentreffen von Spermien und Eizelle, Kupfer wirkt auf Spermien. Jede Methode hat einen Pearl-Index, also Versager pro 100 Frauenjahre bei typischer Anwendung. Die richtige Methode hängt von Gesundheit, Lebenssituation und Zuverlässigkeit ab.",
+    "sample": "Zwei Methoden mit Pearl-Index 0,3 und 18 werden verglichen (eigenes Beispiel).",
+    "worked": "Der Unterschied zeigt den Abstand zwischen optimaler und typischer Anwendung. Bei der zweiten Methode ist die Anwendung selbst die Fehlerquelle, nicht das Material. Aufklärung muss deshalb Anwendung und Versagerquote getrennt nennen.",
+    "exercises": [
+     "Was bedeutet der Pearl-Index?",
+     "Wie wirken hormonelle Methoden?",
+     "Welche Methoden schützen zusätzlich vor Infektionen?",
+     "Warum unterscheiden sich optimale und typische Anwendung?",
+     "Wo bekommt man verlässliche Beratung?"
+    ],
+    "test": [
+     "Was ist der Eisprung?",
+     "Welche Rolle spielt das Kondom?",
+     "Was ist eine Spirale?",
+     "Was bedeutet kontrazeptiv?",
+     "Warum ist Beratung wichtig?"
+    ],
+    "steps": [
+     "Bestimmen Sie den Wirkort.",
+     "Prüfen Sie Zuverlässigkeit und Nebenwirkungen.",
+     "Trennen Sie optimalen und typischen Gebrauch.",
+     "Beraten Sie ergebnisoffen.",
+     "Achtung: Eine hohe Zuverlässigkeit setzt korrekte Anwendung voraus."
+    ],
+    "answers": [
+     "Versager pro 100 Frauenjahre.",
+     "Sie verhindern den Eisprung.",
+     "Kondome.",
+     "Weil Anwendungsfehler die Wirksamkeit senken.",
+     "Bei Ärzt*innen, Familienplanungsstellen und Apotheken."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l30": {
+   "de": {
+    "title": "Verhalten: angeboren und erlernt",
+    "theory": "Verhalten entsteht aus Erbanlagen und Erfahrung. Angeborene Verhaltensweisen laufen ohne Vorbild ab, erlernte entstehen durch Übung und Beobachtung. Prägung ist ein frühes Lernen in einer sensiblen Phase. Die Grenze ist fließend: Fast jedes Verhalten hat beide Anteile. Verhaltensbiologie beschreibt und vergleicht, statt zu bewerten.",
+    "sample": "Junge Gänse folgen dem ersten bewegten Objekt (eigenes Beispiel).",
+    "worked": "Die Prägung erfolgt in einer kurzen sensiblen Phase und ist danach kaum umkehrbar. Das Verhalten ist angeboren angelegt, aber auf ein konkretes Objekt gerichtet, das gelernt wird. Beides zusammen erklärt das Folgen.",
+    "exercises": [
+     "Nennen Sie zwei angeborene Verhaltensweisen.",
+     "Was ist eine Prägung?",
+     "Warum ist die Grenze zwischen angeboren und erlernt fließend?",
+     "Wie untersucht man Verhalten systematisch?",
+     "Warum soll man tierisches Verhalten nicht vermenschlichen?"
+    ],
+    "test": [
+     "Was ist ein Schlüsselreiz?",
+     "Was bedeutet sensibel Phase?",
+     "Was ist Instinkt?",
+     "Was ist Beobachtungslernen?",
+     "Welche Rolle spielt das Nervensystem?"
+    ],
+    "steps": [
+     "Beschreiben Sie das Verhalten objektiv.",
+     "Prüfen Sie Vorerfahrung und Situation.",
+     "Trennen Sie Beobachtung und Deutung.",
+     "Vergleichen Sie mit Kontrollbedingungen.",
+     "Achtung: „Der Hund ist traurig“ ist eine Deutung, keine Beobachtung."
+    ],
+    "answers": [
+     "Saugreflex und Fluchtverhalten.",
+     "Ein Lernen in einer kurzen frühen Phase, meist unumkehrbar.",
+     "Weil fast jedes Verhalten Anlagen und Erfahrung verbindet.",
+     "Mit standardisierter Beobachtung und Protokoll.",
+     "Weil menschliche Begriffe tierliche Motivation nicht abbilden."
+    ]
+   }
+  }
+ }
+}
