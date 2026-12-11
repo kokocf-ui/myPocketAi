@@ -477,7 +477,9 @@ export function propertyAssessment(message,sources,{countryCodeForName=null,requ
   const observedCountry=countryCodeForName?.(r.country)||(/^[A-Z]{2}$/.test(r.country||'')?r.country:'');
   compare('country',requestedCountry||locationCountry,observedCountry);
   if(q.location&&!locationCountry){
-   const stated=[r.address,r.locality,...(r.adminAreas||[])].filter(Boolean).join(', ');
+   // The advert's own heading is evidence too: a page titled "Apartament 2 camere
+   // de vânzare Florești" names the town even when its address block is empty.
+   const stated=[r.address,r.locality,...(r.adminAreas||[]),r.title].filter(Boolean).join(', ');
    // A page that names another town contradicts the request; a page that names
    // no place at all only leaves the area to be confirmed. Punctuation and
    // diacritics never decide it ("Cluj-Napoca" == "Cluj Napoca").
@@ -568,6 +570,9 @@ function propertyNameCell(row,lang){
  if(row.area!=null)parts.push(`${groupDigits(row.area,lang)} m²`);
  const place=clean(row.locality)||clean(row.address);
  if(place)parts.push(place);
+ // No address on the page: its own headline still identifies the advert, so the
+ // row is never reduced to "imobil" with no place at all.
+ else if(clean(row.title))return clean(row.title).slice(0,90);
  return parts.filter(Boolean).join(' · ');
 }
 function propertyLinkCell(url){
