@@ -128,8 +128,10 @@ jobs:
             echo "::error::Cloudflare credentials not available to preview job"
             exit 1
           }
-      - name: Install pinned Wrangler
-        run: npm install --no-save --ignore-scripts --no-audit --no-fund wrangler@3.90.0
+      # Wrangler 3.90 cannot parse the `import ... with {type:'json'}` import
+      # attributes that keyless_transport_sources.mjs already uses (esbuild
+      # "Expected ";" but found "with""). Deploy the preview worker with the
+      # Wrangler version the repository declares, like the production deploy.
       - name: Deploy NEW preview worker (not production)
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
