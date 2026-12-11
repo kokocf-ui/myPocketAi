@@ -2,7 +2,7 @@
 // following the Mathematics reference architecture:
 // 1. 50 / 50 European country stage frameworks across all 4 Sciences
 // 2. Laws, constants & principles catalogs across all 4 Sciences (including Astronomy 24 laws/constants)
-// 3. 2,697 decoupled Science curriculum packs (`./public/packs/p-*.json`) + bibliographic correlation
+// 3. 2,695 decoupled Science curriculum packs (`./public/packs/p-*.json`) + bibliographic correlation
 // 4. End-to-end `/api/curriculum-pack` + `educationScienceTheoryReader` + 44-language localization
 
 import assert from 'node:assert/strict';
@@ -47,14 +47,20 @@ for (const law of ASTRONOMY_LAWS) {
 const readiness = scienceCurriculumReadiness();
 assert.equal(readiness.countries, 50);
 assert.equal(readiness.fullyApproved, 0, 'Must never claim state-certified annual textbook completion');
-assert.equal(SCIENCE_DECOUPLED_CURRICULUM_PACKS.length, 2697, 'Expected 2,697 Science decoupled packs');
+// 2,695 = 2,697 − 2: the University of Vienna Physics and Astronomy
+// bachelors are documented as six semesters / 180 ECTS, so the Austrian
+// university stage keeps three packs per subject instead of four.
+assert.equal(SCIENCE_DECOUPLED_CURRICULUM_PACKS.length, 2695, 'Expected 2,695 Science decoupled packs');
 
 for (const subj of ['physics', 'chemistry', 'biology', 'astronomy']) {
   const summary = readiness.bySubject[subj];
   assert.equal(summary.countries, 50, `${subj} must cover all 50 countries (school + university)`);
   assert.equal(summary.frameworkCountries, 50, `${subj} must reference all 50 European jurisdictions`);
   assert.equal(summary.correlatedSchoolPacks, summary.schoolPacks, `${subj} school packs must all carry bibliographic correlation`);
-  assert.ok(summary.universityPacks >= 200, `${subj} must cover all 50 countries across university years`);
+  // 199 is the floor: astronomy in Austria is the documented three-year
+  // Vienna BSc, so the astronomy university stage has one pack fewer than the
+  // other three subjects while still covering all 50 jurisdictions.
+  assert.ok(summary.universityPacks >= 199, `${subj} must cover all 50 countries across university years`);
 }
 
 // Spot-check hashed static pack files + Worker /api/curriculum-pack endpoint across all 4 Sciences

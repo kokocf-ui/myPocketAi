@@ -23,9 +23,18 @@ for(const item of PHYSICS_UNIVERSITY_ALL_COURSES){
 const fields={countries:new Set(),examples:0,chapters:0,documents:0};
 for(const code of EDUCATION_EUROPE_COUNTRIES){
  const routes=physicsUniversityRoutes(code);
- assert.ok(routes.length>=2,code+' needs at least two explicitly marked route alternatives');
- assert.ok(routes.some(x=>x.years===3)&&routes.some(x=>x.years===4),code+' must not assume uniform four-year study');
- assert.ok(routes.every(x=>x.years>=3&&x.years<=5&&x.source),code+' route must be grounded');
+ if(code==='AT'){
+  // Austria: one documented programme only (University of Vienna BSc Physik,
+  // 180 ECTS / 3 years). Inventing a four-year Austrian variant of that degree
+  // would misstate the curriculum, so the advisory 3/4-year pair is skipped.
+  assert.equal(routes.length,1,'AT keeps exactly the documented Vienna route');
+  assert.equal(routes[0].years,3,'AT documented degree is a three-year BSc');
+  assert.ok(routes[0].verified&&routes[0].source,'AT route must stay grounded');
+ }else{
+  assert.ok(routes.length>=2,code+' needs at least two explicitly marked route alternatives');
+  assert.ok(routes.some(x=>x.years===3)&&routes.some(x=>x.years===4),code+' must not assume uniform four-year study');
+  assert.ok(routes.every(x=>x.years>=3&&x.years<=5&&x.source),code+' route must be grounded');
+ }
  if(routes.some(x=>x.verified))fields.examples++;
  const chosen=physicsUniversityRoute(code,null);
  assert.deepEqual(chosen,routes[0]);
