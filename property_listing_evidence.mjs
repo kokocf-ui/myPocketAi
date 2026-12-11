@@ -25,15 +25,16 @@ function factsFromText(text){
   :/\b(?:land|plot|terrain|terreno|grundstuck|teren|terenuri|perceal\w*)\b/.test(t)?'land'
   :/\b(?:office|commercial|retail|birou|biro|spatiu comercial|spatii comerciale|magazin|local comercial)\b/.test(t)?'commercial':'';
  const bed=t.match(/\b(\d{1,2})\s*(?:camere?|rooms?|bedrooms?|beds?|zimmer|pieces?|habitaciones?|stanze|quartos?)\b/);
+ // Romanian and Italian adverts count rooms, not bedrooms: "apartament 2 camere"
+ // is a one-bedroom flat. Keeping the wording that was matched lets the answer
+ // compare like with like instead of rejecting a real match.
+ const bedWord=bed?/\b(?:camere?|rooms?|zimmer|pieces?|habitaciones?|stanze|quartos?)\b/.exec(t)?'rooms':'bedrooms':'';
  const area=t.match(/\b(\d{2,4})\s*(?:m2|m²|mp|sqm|metri patrati|kvadratmeter|sq ft)\b/);
  const period=/\b(?:per night|pe noapte|noapte|nightly|\/night|nacht|par nuit|por noche)\b/.test(t)?'night'
   :/\b(?:pcm|per month|pe luna|\/luna|lunar|monthly|monat|mois|par mois|mese|al mes|mensal)\b/.test(t)?'month'
   :/\b(?:per week|pe saptamana|weekly|pw|woche|par semaine|por semana|settimanale)\b/.test(t)?'week':'';
- return {kind,bedrooms:bed?Number(bed[1]):null,area:area?Number(area[1]):null,period};
+ return {kind,bedrooms:bedWord==='bedrooms'&&bed?Number(bed[1]):null,rooms:bedWord==='rooms'&&bed?Number(bed[1]):null,area:area?Number(area[1]):null,period};
 }
-// Nightly and weekly holiday lets are not a monthly rental: the difference is a
-// contradiction, not a missing fact.
-const PERIOD_RANK={night:0,week:1,month:2,total:3};
 const key=(x,base)=>{try{const u=new URL(x,base);if(u.protocol!=='https:'||u.username||u.password)return '';u.hash='';return u.origin+u.pathname.replace(/\/$/,'')+u.search}catch{return ''}};
 const nodes=(x,out=[])=>{if(Array.isArray(x)){for(const a of x)nodes(a,out)}else if(x&&typeof x==='object'){out.push(x);if(x['@graph'])nodes(x['@graph'],out);if(x.mainEntity)nodes(x.mainEntity,out)}return out};
 // Real-estate intent, rewritten 2026-12-11 after the phone report
@@ -97,6 +98,7 @@ export function propertyRequest(message){
  // vehicle rental/sale wording never enters this route.
  if((!mentionsHome&&(!rent||auto))||(!rent&&!sale)||(auto&&!mentionsHome))return null;
  const bedroom=q.match(/\b(\d{1,2})\s*(?:(?:sau|or)\s*(?:mai\s+multe|more)\s*)?(?:dormitoare?|bedrooms?|beds?|camere?|rooms?|zimmer|pi[eè]ces?|habitaciones?|stanze|quartos?)\b/);
+ const bedroomRooms=!!bedroom&&/\b(?:camere?|rooms?|zimmer|pi[eè]ces?|habitaciones?|stanze|quartos?)\b/.test(bedroom[0]);
  const minimum=bedroom&&/\b(?:minimum|minim|cel\s+putin|cel\s+pu[țt]in|at\s+least|mai\s+multe|or\s+more|mindestens)\b/.test(q);
  const bedroomMax=q.match(/\b(?:maxim|maximum|cel\s+mult|at\s+most|up\s+to|no\s+more\s+than|h[oö]chstens)\s+(\d{1,2})\s*(?:dormitoare?|bedrooms?|beds?|camere?|rooms?|zimmer)\b/);
  const bedroomRange=q.match(/\b(?:(?:intre|între|between|zwischen)\s+)?(\d{1,2})\s*(?:-|–|—|si|și|and|to|bis)\s*(\d{1,2})\s*(?:dormitoare?|bedrooms?|beds?|camere?|rooms?|zimmer)\b/);
@@ -116,7 +118,8 @@ export function propertyRequest(message){
  const studio=/garsonier\w*|studio/.test(q);
  const inferredRooms=studio?1:bedroomRange||bedroomMax?null:bedroom?Number(bedroom[1]):null;
  return {mode:rent&&!sale?'rent':sale?'sale':rent?'rent':'sale',kind,
-  bedrooms:inferredRooms,minimum:Boolean(minimum),
+  bedrooms:bedroomRooms&&!studio?(inferredRooms!=null?Math.max(1,inferredRooms-1):null):inferredRooms,
+  rooms:bedroomRooms&&!studio?inferredRooms:null,minimum:Boolean(minimum),
   bedroomsMax:bedroomMax?Number(bedroomMax[1]):bedroomRange?Number(bedroomRange[2]):null,
   bedroomsMin:bedroomRange?Number(bedroomRange[1]):null,
   bathrooms:bathroom?Number(bathroom[1]):null,
@@ -147,9 +150,13 @@ function marketWords(country,kind,mode){
  return mode==='rent'?words.rent:words.sale;
 }
 function roomsText(q,language='en'){
+ // A room count from the request keeps its own unit: Romanian and Italian count
+ // rooms, so "2 camere" must not be sent to a portal as "2 bedroom".
+ const roomCount=q.rooms!=null?`${q.rooms}${q.minimum?'+':''}`:'';
  const value=q.bedroomsMin!=null&&q.bedroomsMax!=null?`${q.bedroomsMin}-${q.bedroomsMax}`
   :q.bedroomsMax!=null?`up to ${q.bedroomsMax}`
-  :q.bedrooms!=null?`${q.bedrooms}${q.minimum?'+':''}`:'';
+  :q.bedrooms!=null?`${q.bedrooms}${q.minimum?'+':''}`:(roomCount?'':'' );
+ if(roomCount){if(language==='ro')return `${roomCount} camere`;if(language==='de')return `${roomCount} Zimmer`;if(language==='it')return `${roomCount} locali`;return `${roomCount} room`;}
  if(!value)return '';
  if(language==='ro')return `${value} camere`;
  if(language==='de')return `${value} Zimmer`;
@@ -163,7 +170,9 @@ export function propertySearchQueries(message,{country='',requestLanguage='ro'}=
  const kindEn=q.kind==='house'?'houses':q.kind==='land'?'land plots':q.kind==='commercial'?'commercial property':q.kind==='room'?'rooms':'flats apartments';
  const out=[];
  // 1. Market wording + place: the query a local portal would answer.
- if(local)out.push({id:'local',query:[local,q.bedrooms!=null?`${q.bedrooms}${q.minimum?'+':''}`:'',place].filter(Boolean).join(' ')});
+ const localRooms=q.rooms!=null?roomsText(q,country==='RO'?'ro':country==='IT'?'it':country==='DE'?'de':'en')
+  :q.bedrooms!=null?`${q.bedrooms}${q.minimum?'+':''}`:'';
+ if(local)out.push({id:'local',query:[local,localRooms,place].filter(Boolean).join(' ')});
  // 2. The request's own words with the requested facts, so a provider that only
  //    speaks the user's language still returns the right adverts.
  const requestWords=String(message||'').replace(/\s+/g,' ').trim().slice(0,220);
@@ -214,7 +223,9 @@ export function propertyDetailDiscoveryQuery(message){
  if(!q)return '';
  const place=q.location||clean(message);
  const mode=q.mode==='rent'?'to rent':'for sale';
- const bedTerm=q.bedrooms!==null?`${q.bedrooms} bedroom`:q.bedroomsMin!=null&&q.bedroomsMax!=null?`${q.bedroomsMin} ${q.bedroomsMax} bedroom`:'1 bedroom 2 bedroom 3 bedroom';
+ // "2 camere" is asked as "2 room" in English, never as "2 bedroom": the portal
+ // would otherwise return three-room flats or skip the real match.
+ const bedTerm=q.rooms!=null?`${q.rooms} room`:q.bedrooms!==null?`${q.bedrooms} bedroom`:q.bedroomsMin!=null&&q.bedroomsMax!=null?`${q.bedroomsMin} ${q.bedroomsMax} bedroom`:'1 bedroom 2 bedroom 3 bedroom';
  const kindTerm=q.kind==='flat'?'flat apartment':q.kind==='house'?'house':'property';
  return [bedTerm,kindTerm,mode,'in',place,'pcm Floorplan "property details"'].filter(Boolean).join(' ');
 }
@@ -376,7 +387,7 @@ export function extractVisiblePropertyAdvert(html,url){
   /(?:per night|pe noapte|noapte|nightly|nacht|nuit|noche)/.test(headerText)?'night':'');
  return [{evidenceFormat:'html-visible-advert',url,evidencePage:url,title:name,
   kind:facts.kind,mode:forRent?'rent':'sale',price:price.value,currency:price.currency,period,
-  address:'',country:'',locality:'',bedrooms:facts.bedrooms,bathrooms:null,area:facts.area,
+  address:'',country:'',locality:'',rooms:facts.rooms,bedrooms:facts.bedrooms,bathrooms:null,area:facts.area,
   seller:'',phone:'',email:'',derivedFacts:['price','mode']}];
 }
 
@@ -444,8 +455,9 @@ export function extractPropertyOffers(html,url){
     filedArea=Number.isFinite(floorArea)&&floorArea>0?floorArea:fromPage.area,
     filedPeriod=period||(mode==='rent'?fromPage.period:'');
    if(!kind&&fromPage.kind)derived.push('kind');if(!(Number.isInteger(beds)&&beds>=0&&beds<=30)&&fromPage.bedrooms!=null)derived.push('bedrooms');
+   if(!(Number.isInteger(beds)&&beds>=0&&beds<=30)&&fromPage.rooms!=null)derived.push('rooms');
    if(!Number.isFinite(floorArea)&&fromPage.area!=null)derived.push('area');if(!period&&filedPeriod)derived.push('period');
-   result.push({evidenceFormat:m[2]||'jsonld',url:advertUrl||url,evidencePage:url,...(advertUrl?{advertUrl}:{}),title,kind:filedKind,mode,price:value,currency,period:filedPeriod,address,country,locality:clean(addr?.addressLocality),bedrooms:filedBeds,bathrooms:Number.isInteger(baths)&&baths>=0&&baths<=30?baths:null,area:filedArea??null,seller:clean(seller?.name),phone:clean(seller?.telephone),email:clean(seller?.email),...(derived.length?{derivedFacts:derived}:{})});
+   result.push({evidenceFormat:m[2]||'jsonld',url:advertUrl||url,evidencePage:url,...(advertUrl?{advertUrl}:{}),title,kind:filedKind,mode,price:value,currency,period:filedPeriod,address,country,locality:clean(addr?.addressLocality),rooms:Number.isInteger(fromPage.rooms)?fromPage.rooms:null,bedrooms:filedBeds,bathrooms:Number.isInteger(baths)&&baths>=0&&baths<=30?baths:null,area:filedArea??null,seller:clean(seller?.name),phone:clean(seller?.telephone),email:clean(seller?.email),...(derived.length?{derivedFacts:derived}:{})});
   }
  }
  if(result.length)return consistentStructuredOffers(result);
@@ -479,13 +491,25 @@ export function propertyAssessment(message,sources,{countryCodeForName=null,requ
   if(q.location&&!locationCountry){
    // The advert's own heading is evidence too: a page titled "Apartament 2 camere
    // de vânzare Florești" names the town even when its address block is empty.
-   const stated=[r.address,r.locality,...(r.adminAreas||[]),r.title].filter(Boolean).join(', ');
+   // But a headline that does not name the town proves nothing — live, adverts
+   // titled "zona Eugen Ionesco" were rejected although they are in Cluj. So a
+   // headline can only confirm: without a structured address a miss leaves the
+   // area to be confirmed.
+   const structured=[r.address,r.locality,...(r.adminAreas||[])].filter(Boolean).join(', ');
+   const stated=structured||clean(r.title)||'';
    // A page that names another town contradicts the request; a page that names
    // no place at all only leaves the area to be confirmed. Punctuation and
    // diacritics never decide it ("Cluj-Napoca" == "Cluj Napoca").
-   if(!placeMatches(stated,q.location)){if(stated.trim())conflicts.push('location');else missing.push('location')}
+   if(!placeMatches(stated,q.location)){if(structured.trim())conflicts.push('location');else missing.push('location')}
   }
-  if(q.bedrooms!==null||q.bedroomsMax!=null||q.bedroomsMin!=null){
+  if(q.rooms!=null){
+   // "2 camere" counts the living room: a page that states rooms is compared
+   // as rooms, a page that only states bedrooms is compared as rooms-1.
+   const observed=Number.isInteger(r.rooms)?r.rooms:null;
+   if(observed!=null){if(observed!==q.rooms)conflicts.push('bedrooms')}
+   else if(r.bedrooms==null)missing.push('bedrooms');
+   else if(r.bedrooms!==Math.max(1,q.rooms-1))conflicts.push('bedrooms');
+  }else if(q.bedrooms!==null||q.bedroomsMax!=null||q.bedroomsMin!=null){
    if(r.bedrooms==null)missing.push('bedrooms');
    else if(q.bedrooms!==null&&(q.minimum?r.bedrooms<q.bedrooms:r.bedrooms!==q.bedrooms)||q.bedroomsMax!=null&&r.bedrooms>q.bedroomsMax||q.bedroomsMin!=null&&r.bedrooms<q.bedroomsMin)conflicts.push('bedrooms');
   }
@@ -566,6 +590,7 @@ function propertyNameCell(row,lang){
  const t=propertyText(lang);
  const parts=[t.type[row.kind]||t.type['']];
  if(row.bedrooms!=null)parts.push(t.rooms(row.bedrooms));
+ else if(Number.isInteger(row.rooms))parts.push(t.rooms(row.rooms));
  if(row.bathrooms!=null)parts.push(t.baths(row.bathrooms));
  if(row.area!=null)parts.push(`${groupDigits(row.area,lang)} m²`);
  const place=clean(row.locality)||clean(row.address);
@@ -630,7 +655,7 @@ export function propertyReply(rows,lang='ro',request=null){
   const title=ro?'Niciun anunț nu a putut fi confirmat pe toate criteriile în paginile citite. Nu înseamnă că nu există oferte.':ca?'Cap anunci no s’ha pogut confirmar. Això no vol dir que no n’hi hagi.':'No advert could be confirmed on every criterion. This does not mean no offers exist.';
   if(!q)return title;
   const line=a=>'| '+a.map(x=>String(x??'').replace(/[|\r\n]/g,' ').trim()||'—').join(' | ')+' |';
-  const rooms=q.bedroomsMin!=null?`${q.bedroomsMin}–${q.bedroomsMax}`:q.bedroomsMax!=null?'≤ '+q.bedroomsMax:q.bedrooms!=null?String(q.bedrooms)+(q.minimum?'+':''):'—';
+  const rooms=q.rooms!=null?String(q.rooms)+(q.minimum?'+':''):q.bedroomsMin!=null?`${q.bedroomsMin}–${q.bedroomsMax}`:q.bedroomsMax!=null?'≤ '+q.bedroomsMax:q.bedrooms!=null?String(q.bedrooms)+(q.minimum?'+':''):'—';
   return [title,'',line(ro?['Criteriu','Căutare aplicată']:['Filter','Applied search']),line(['---','---']),
    line([ro?'Operațiune':'Transaction',q.mode==='rent'?(ro?'Închiriere':'Rent'):(ro?'Vânzare':'Sale')]),
    line([ro?'Tip':'Type',propertyText(lang).type[q.kind]||'—']),
