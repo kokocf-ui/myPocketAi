@@ -129,6 +129,17 @@ export function propertyLeadRelevant(source){
  const s=fold([source?.title,source?.url,...(source?.snippets||[])].filter(Boolean).join(' '));
  return /\b(?:apartment|apartments|flat|flats|house|houses|property|properties|wohnung|wohnungen|haus|immobilien|appartement|appartements|maison|piso|pisos|vivienda|appartamento|immobili|apartamento|apartamentos|woning|huizen)\b/.test(s);
 }
+function pageCanonical(rawHtml,base){
+ const html=String(rawHtml||'').slice(0,350000);
+ const links=[...html.matchAll(/<link\b[^>]*\brel\s*=\s*["']canonical["'][^>]*>/gi)].map(m=>m[0])
+  .concat([...html.matchAll(/<meta\b[^>]*\bproperty\s*=\s*["']og:url["'][^>]*>/gi)].map(m=>m[0]));
+ for(const tag of links){
+  const href=(tag.match(/\b(?:href|content)\s*=\s*["']([^"']+)["']/i)||[])[1];
+  if(!href)continue;
+  try{const u=new URL(href.replace(/&amp;/g,'&'),base);if(u.protocol!=='https:')continue;u.hash='';return u.toString()}catch{}
+ }
+ return '';
+}
 export function extractPropertyOffers(html,url){
  const result=[];if(!key(url,url))return result;
  // Listing state in visible page content overrides stale embedded JSON-LD.
@@ -146,8 +157,24 @@ export function extractPropertyOffers(html,url){
 
    const validUntil=offer.validThrough||offer.availabilityEnds;
 
-   const source=clean(item.url)||clean(offer.url)||clean(item.mainEntityOfPage?.['@id']);
-   if(!source||key(source,url)!==key(url,url)||(offer.url&&key(offer.url,url)!==key(url,url)))continue;
+   // REPORTED 2026-12-11: "până ieri îmi găsea anunțuri... de ieri nu mai
+   // găsește nimic", and the link did not lead to the advert. Two rules caused
+   // it: a mismatching offer.url discarded the whole advert, and every offer of
+   // a page was forced to share the page URL. The structured data on a page we
+   // did read may point at the individual advert (or at the agent's contact
+   // page); accept it when it identifies an advert, and always keep the page we
+   // actually read as provenance.
+   const identity=clean(item.url)||clean(item.mainEntityOfPage?.['@id'])||clean(offer.url);
+   if(!identity)continue;
+   const samePage=key(identity,url)===key(url,url);
+   const canonical=pageCanonical(html,url);
+   const canonicalAdvert=!samePage&&canonical&&key(identity,canonical)===key(canonical,canonical)&&classifyPropertyUrl(identity)==='detail';
+   // Another advert's URL on a page that is not that advert is never inherited.
+   // A link to the agent/portal (not another advert) does not invalidate the
+   // advert we are reading: the page itself stays the advert.
+   const foreignAdvert=!samePage&&!canonicalAdvert&&classifyPropertyUrl(identity)==='detail';
+   if((!samePage&&!canonicalAdvert)||foreignAdvert)continue;
+   const advertUrl=samePage?'':identity;
    if(/outofstock|soldout|discontinued|reserved/i.test(String(offer.availability||''))||validUntil&&Number.isFinite(Date.parse(validUntil))&&Date.parse(validUntil)<Date.now()){result.push({url,evidenceUnavailable:true});continue;}
    const title=clean(item.name)||clean(object.name);if(!title||/\b(?:sold|reserved|let agreed|no longer|withdrawn|previously listed)\b/i.test(title+' '+clean(item.description)))continue;
    const spec=one(offer.priceSpecification)||{},value=Number(offer.price??spec.price),currency=clean(offer.priceCurrency||spec.priceCurrency).toUpperCase();
@@ -164,7 +191,7 @@ export function extractPropertyOffers(html,url){
    const seller=one(offer.seller)||one(item.seller)||one(item.provider)||null;
    const beds=object.numberOfBedrooms==null?null:Number(object.numberOfBedrooms),baths=object.numberOfBathroomsTotal==null?null:Number(object.numberOfBathroomsTotal);
    const country=clean(typeof addr?.addressCountry==='object'?addr.addressCountry?.name:addr?.addressCountry);
-   result.push({evidenceFormat:m[2]||'jsonld',url,title,kind,mode,price:value,currency,period,address,country,locality:clean(addr?.addressLocality),bedrooms:Number.isInteger(beds)&&beds>=0&&beds<=30?beds:null,bathrooms:Number.isInteger(baths)&&baths>=0&&baths<=30?baths:null,seller:clean(seller?.name),phone:clean(seller?.telephone),email:clean(seller?.email)});
+   result.push({evidenceFormat:m[2]||'jsonld',url:advertUrl||url,evidencePage:url,...(advertUrl?{advertUrl}:{}),title,kind,mode,price:value,currency,period,address,country,locality:clean(addr?.addressLocality),bedrooms:Number.isInteger(beds)&&beds>=0&&beds<=30?beds:null,bathrooms:Number.isInteger(baths)&&baths>=0&&baths<=30?baths:null,seller:clean(seller?.name),phone:clean(seller?.telephone),email:clean(seller?.email)});
   }
  }
  return result.length?consistentStructuredOffers(result):extractPropertyHiveOffer(html,url);
@@ -178,7 +205,8 @@ export function propertyAssessment(message,sources,{countryCodeForName=null,requ
  for(const source of sources||[])for(const r of source.propertyOffers||[]){
   const missing=[],conflicts=[];
   const k=key(r.url,r.url);if(!k||seen.has(k))continue;seen.add(k);
-  if(source.pageFetchStatus&&source.pageFetchStatus!=='fetched'||source.url&&k!==key(source.url,source.url)){result.rejected.push({row:r,reasons:['page_unverified_or_wrong_url']});continue}
+  const provenOn=r.evidencePage||r.url;
+  if(source.pageFetchStatus&&source.pageFetchStatus!=='fetched'||source.url&&key(provenOn,provenOn)!==key(source.url,source.url)){result.rejected.push({row:r,reasons:['page_unverified_or_wrong_url']});continue}
   const compare=(field,requested,observed)=>{if(!requested)return;if(observed==null||observed==='')missing.push(field);else if(requested!==observed)conflicts.push(field)};
   compare('mode',q.mode,r.mode);compare('kind',q.kind,r.kind);
   const observedCountry=countryCodeForName?.(r.country)||(/^[A-Z]{2}$/.test(r.country||'')?r.country:'');
@@ -235,12 +263,23 @@ export function propertyReply(rows,lang,request=null){
  let intro=ro?'Anunțuri individuale verificate în paginile accesibile. Disponibilitatea finală se confirmă la agent; lista nu acoperă întreaga piață.':ca?'Anuncis individuals comprovats; confirma la disponibilitat amb l’agent.':'Individual adverts checked on accessible pages. Confirm current availability with the agent; this is not the entire market.';
  if(q?.mode==='rent'&&q.budget?.periodInferred)intro+=ro?' Bugetul fără perioadă a fost tratat ca lunar.':' A budget without a period was interpreted as monthly.';
  if(rows.some(r=>r.comparisonPeriod))intro+=ro?' Pentru buget, săptămânal/lunar a fost comparat ca echivalent mediu anual (52 de săptămâni / 12 luni), nu ca patru săptămâni pe lună.':' Weekly/monthly budget comparisons use the annual-average equivalent (52 weeks / 12 months), not four weeks per month.';
+ // Reported on the phone: a bare "3 2" instead of "3 dormitoare, 2 băi".
+ const bedroomsLabel=(n,language)=>{
+  if(n==null)return language==='ro'?'dormitoare neconfirmate':'bedrooms not stated';
+  if(language==='ro')return n===1?'1 dormitor':n+' dormitoare';
+  return n===1?'1 bedroom':n+' bedrooms';
+ };
+ const bathroomsLabel=(n,language)=>{
+  if(n==null)return language==='ro'?'băi neconfirmate':'bathrooms not stated';
+  if(language==='ro')return n===1?'1 baie':n+' băi';
+  return n===1?'1 bathroom':n+' bathrooms';
+ };
  const headers=ro?['Proprietate','Detalii','Preț','Sursă']:ca?['Propietat','Detalls','Preu','Font']:['Property','Details','Price','Source'];
  const linkCell=u=>{try{const parsed=new URL(String(u));if(parsed.protocol!=='https:')return '—';return '['+parsed.hostname.replace(/^www\./,'')+']('+String(u).replace(/\(/g,'%28').replace(/\)/g,'%29')+')'}catch{return '—'}};
  const details=r=>[
   (ro?'Tip: ':'Type: ')+(r.kind==='house'?(ro?'casă':'house'):r.kind==='flat'?(ro?'apartament':'flat'):'—'),
   (ro?'Adresă: ':'Address: ')+clean(r.address),
-  (ro?'Dormitoare: ':'Bedrooms: ')+(r.bedrooms??'—')+' · '+(ro?'Băi: ':'Bathrooms: ')+(r.bathrooms??'—'),
+  bedroomsLabel(r.bedrooms,ro?'ro':'en')+' · '+bathroomsLabel(r.bathrooms,ro?'ro':'en'),
   (ro?'Agent: ':'Agent: ')+(clean(r.seller)||'—'),
   ...(r.phone?[(ro?'Telefon: ':'Phone: ')+clean(r.phone)]:[]),
   ...(r.email?['Email: '+clean(r.email)]:[])
@@ -440,11 +479,13 @@ export function propertySourceAuthorized(url,configured){
 export function propertyCandidateReply(candidates,lang='ro'){
  // Location, transaction and requested home type must already be established.
  // Only missing numerical/budget facts may appear in this separate section.
- const allowed=new Set(['bedrooms','price','currency','period']);
+ // Missing type/transaction is not a contradiction with the request: the page
+ // simply does not state it, so it stays visible with an explicit "to confirm".
+ const allowed=new Set(['bedrooms','price','currency','period','kind','mode']);
  const rows=(candidates||[]).filter(c=>c.reasons.length&&c.reasons.every(r=>allowed.has(r))).slice(0,5);
  if(!rows.length)return '';
  const ro=lang==='ro';
- const labels=ro?{bedrooms:'numărul de dormitoare',price:'prețul',currency:'moneda',period:'perioada chiriei'}:{bedrooms:'bedroom count',price:'price',currency:'currency',period:'rental period'};
+ const labels=ro?{bedrooms:'numărul de dormitoare',price:'prețul',currency:'moneda',period:'perioada chiriei',kind:'tipul locuinței',mode:'operațiunea'}:{bedrooms:'bedroom count',price:'price',currency:'currency',period:'rental period',kind:'property type',mode:'transaction'};
  const cell=x=>String(x??'').replace(/[|\r\n]/g,' ').trim();
  return '\n\n'+(ro?'Anunțuri citite — criterii de confirmat, NU potriviri confirmate:':'Read adverts — criteria still to confirm, NOT confirmed matches:')+'\n\n'+
   (ro?'| Proprietate | Adresă | De confirmat | Sursă |':'| Property | Address | To confirm | Source |')+'\n| --- | --- | --- | --- |\n'+rows.map(({row:r,reasons})=>'| '+[cell(r.title),cell(r.address),reasons.map(k=>labels[k]).join(', '),'['+new URL(r.url).hostname+']('+r.url.replace(/\(/g,'%28').replace(/\)/g,'%29')+')'].join(' | ')+' |').join('\n');

@@ -149,7 +149,7 @@ import {FOREIGN_TOPIC_EXAMPLES,FOREIGN_CLASSICAL_VARIANTS} from './foreign_langu
  */
 const APP = Object.freeze({
   name: "myPocket AI",
-    version: "1.0.201",
+    version: "1.0.202",
   apiUrl: "/api/chat",
   defaultLanguage: "ro",
   maxMessageLength: 4000,
@@ -8496,7 +8496,10 @@ function scienceYearGroups(){
   {level:'advanced',schoolStage:'advanced',ro:'Universitate și specializări',en:'University and specialisations'}
  ];
  // Primary integrated science must not appear as standalone Physics/Chemistry.
- return bands.filter(band=>scienceJourney.subject==='astronomy'?band.schoolStage==='advanced':!(band.schoolStage==='primary'&&['physics','chemistry'].includes(scienceJourney.subject))).map(band=>{
+ // Astronomy keeps its advisory school bands: the astronomy years are labelled
+ // as advisory routes, not as a certified national curriculum, and hiding them
+ // left the subject with no year to open (regression 2026-12-10).
+ return bands.filter(band=>!(band.schoolStage==='primary'&&['physics','chemistry'].includes(scienceJourney.subject))).map(band=>{
   let years=eduYearOptions(country,band.schoolStage==='upper'?'intermediate':band.schoolStage,'science').filter(entry=>entry&&entry.id);
   if(country==='RO'&&band.schoolStage==='lower')
    years=years.filter(entry=>Number.isInteger(Number(entry.id))&&Number(entry.id)>=minRo&&Number(entry.id)<=8);

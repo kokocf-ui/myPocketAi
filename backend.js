@@ -1392,7 +1392,7 @@ const ROUTE_REPLY_TEXT={
 
 async function handleBackendRequest(request, env, runtime={}) {
     if(request.signal?.aborted)return Response.json({status:"error",reason:"search_timeout",transit:[]},{status:408});
-    const API_VERSION = "v232";
+    const API_VERSION = "v233";
     // The previous FP8 model took 32–55 seconds on live mobile requests.
     // Keep the supported fast 8B default; allow only a deployed, active fast model as an override.
     const allowedTextModels=["@cf/meta/llama-3.1-8b-instruct-fast","@cf/meta/llama-3.3-70b-instruct-fp8-fast"];
@@ -9558,7 +9558,7 @@ async function handleBackendRequest(request, env, runtime={}) {
       const nothingAtAll=Boolean(propertySearch)&&!rows.length&&!assessedProperties.uncertain.length&&!assessedProperties.rejected.length;
       const discoveryLinks=propertySearch&&nothingAtAll?propertyDiscoveryLinks(originalMessage,webSources):[];
       const discoveryReply=discoveryLinks.length?propertyDiscoveryReply(discoveryLinks,lang):'';
-      const candidateRows=propertySearch&&candidateReply?assessedProperties.uncertain.filter(c=>c.reasons.length&&c.reasons.every(r=>['bedrooms','price','currency','period'].includes(r))).slice(0,5).map(c=>c.row):[];
+      const candidateRows=propertySearch&&candidateReply?assessedProperties.uncertain.filter(c=>c.reasons.length&&c.reasons.every(r=>['bedrooms','price','currency','period','kind','mode'].includes(r))).slice(0,5).map(c=>c.row):[];
       // USER RULE 2026-12-07: the structured listing route answers ONLY when it
       // has verified rows. Otherwise return clearly separated discovery links,
       // never a generated table with guessed prices or guessed per-row sources.

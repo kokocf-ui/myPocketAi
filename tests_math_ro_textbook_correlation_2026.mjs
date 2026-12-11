@@ -81,13 +81,17 @@ for (const country of ALL_SCHOOL_TEXTBOOK_COUNTRIES) {
     `${country} university stage must not return a school textbook`);
 }
 
-// 3. Verify all 797 Mathematics decoupled packs across 50/50 countries (602 school + 195 university)
+// 3. Verify all 796 Mathematics decoupled packs across 50/50 countries (602 school + 194 university)
 //    plus textbook & university invariants across ALL decoupled packs (Math + Sciences).
-assert.equal(MATH_DECOUPLED_CURRICULUM_PACKS.length, 797, 'Total Mathematics decoupled packs must equal 797 across all 50 countries');
+// 796 = 797 − 1: Austria's Bachelor Mathematik is a three-year degree
+// (six semesters, 180 ECTS), so the Austrian university stage has three packs
+// (univ-1..univ-3) instead of four. The university count below is 194 for the
+// same reason; school counts are unchanged.
+assert.equal(MATH_DECOUPLED_CURRICULUM_PACKS.length, 796, 'Total Mathematics decoupled packs must equal 796 across all 50 countries');
 const mathSchoolPacks = MATH_DECOUPLED_CURRICULUM_PACKS.filter(p => p.stage !== 'advanced');
 const mathUnivPacks = MATH_DECOUPLED_CURRICULUM_PACKS.filter(p => p.stage === 'advanced');
 assert.equal(mathSchoolPacks.length, 602, 'Expected 602 Mathematics school packs across the 49 school systems (RO + 48)');
-assert.equal(mathUnivPacks.length, 195, 'Expected 195 Mathematics university packs across all 50 European jurisdictions');
+assert.equal(mathUnivPacks.length, 194, 'Expected 194 Mathematics university packs across all 50 European jurisdictions');
 assert.equal(ALL_DECOUPLED_CURRICULUM_PACKS.length, MATH_DECOUPLED_CURRICULUM_PACKS.length + SCIENCE_DECOUPLED_CURRICULUM_PACKS.length);
 
 const schoolPacks = ALL_DECOUPLED_CURRICULUM_PACKS.filter(p => p.stage !== 'advanced');

@@ -16,6 +16,16 @@ const years=vm.createContext({educationCountrySelection:{code:'AT'},scienceJourn
  eduYearOptions:()=>[{id:'1',ro:'1',en:'1'}],scienceNationalUniYears:()=>[],astronomyUniversityYears:()=>[{id:'uni-ba-1',ro:'Universitate 1',en:'University 1'},{id:'uni-ba-2',ro:'Universitate 2',en:'University 2'},{id:'uni-ba-3',ro:'Universitate 3',en:'University 3'}]});
 vm.runInContext(source.slice(start,end).replace(/\\\\/g,'\\'),years);
 const groups=vm.runInContext('scienceYearGroups()',years);
-assert.equal(groups.length,1);assert.equal(groups[0].schoolStage,'advanced');assert.equal(groups[0].years.length,3);
+// Astronomy has no *certified* school years, but its school bands stay on
+// screen as explicitly advisory routes (see the years-stage note and
+// astronomySchoolTopicLessons); hiding them left the subject with nothing to
+// open (regression 2026-12-10 in scienceYearGroups).
+const university=groups.find(group=>group.schoolStage==='advanced');
+assert.ok(university,'university group remains');
+assert.deepEqual(Array.from(university.years,x=>String(x.id)),['uni-ba-1','uni-ba-2','uni-ba-3']);
+assert.ok(groups.every(group=>group.schoolStage==='advanced'||group.years.length),
+ 'advisory school bands, never empty');
+assert.match(source,/Astronomia poate fi integrată în alte discipline/,'advisory note names astronomy as integrated and advisory');
+assert.match(source,/Lecțiile suplimentare sunt explicativ-orientative/,'extra school lessons are labelled advisory');
 assert.equal(educationSubjectYearVisible('DE','physics','7'),true,'physics is not hidden by astronomy policy');
-console.log('PASS astronomy: no school years across countries, university group remains, physics unchanged');
+console.log('PASS astronomy: no certified school years across countries, advisory school bands and the university group remain, physics unchanged');
