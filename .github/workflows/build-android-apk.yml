@@ -200,6 +200,7 @@ jobs:
           run_checked node tests_property_html_offer.mjs
           run_checked node tests_property_device_20261210.mjs
           run_checked node tests_property_search_rework_20261211.mjs
+          run_checked node tests_property_visible_advert_20261211.mjs
           run_checked node tests_vehicle_crawl_policy.mjs
           run_checked node tests_device_captures_20261208_evening.mjs
           run_checked node tests_assistant_file_export.mjs

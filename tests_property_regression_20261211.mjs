@@ -80,7 +80,11 @@ const wrap=data=>`<html><head><title>${data.name}</title></head><body><h1>${data
  const assessment=propertyAssessment(message,sources);
  const candidate=propertyCandidateReply(assessment.uncertain,'ro');
  assert.match(candidate,/NU potriviri confirmate/,'the advert stays visible as a candidate to confirm');
- assert.match(candidate,/tipul locuinței/);
+ // 2026-12-11: the page slug says "house", so the home type is no longer the
+ // missing fact; what the page never states is the transaction, and that is
+ // exactly what "de confirmat" names.
+ assert.match(candidate,/tipul tranzacției/);
+ assert.match(candidate,/casă · 3 dormitoare · West Thurrock/,'type comes from the page slug, not from a guess');
 }
 
 console.log('PASS property regression: agent links and canonical addresses no longer delete adverts; "3 dormitoare, 2 băi" and the advert link reach the answer');
