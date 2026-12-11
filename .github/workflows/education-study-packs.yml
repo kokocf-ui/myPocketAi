@@ -37,6 +37,11 @@ on:
       - 'tests_education_study_*.mjs'
       - '.github/workflows/education-study-packs.yml'
   workflow_dispatch:
+    inputs:
+      only_test:
+        description: 'Run only this mobile reader test file (leave empty for all)'
+        required: false
+        default: ''
 permissions:
   contents: read
 jobs:
@@ -44,6 +49,8 @@ jobs:
     # Keep Playwright 1.56 on its supported Ubuntu image for browser installation.
     runs-on: ubuntu-24.04
     timeout-minutes: 15
+    env:
+      POCKET_ONLY_TEST: ${{ inputs.only_test }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4

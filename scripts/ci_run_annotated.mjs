@@ -12,6 +12,14 @@ if (!test) {
   process.exit(2);
 }
 const extra = process.argv.slice(3);
+// Debug helper for the education mobile reader suite: a manual run may filter
+// down to one test file so a single gate can be diagnosed without running the
+// whole batch.
+const only = process.env.POCKET_ONLY_TEST || '';
+if (only && only !== test.split('/').pop()) {
+  console.log(`skip ${test}: POCKET_ONLY_TEST=${only}`);
+  process.exit(0);
+}
 const child = spawn(process.execPath, [test, ...extra], {
   stdio: ['ignore', 'pipe', 'pipe'],
   env: process.env
@@ -35,9 +43,18 @@ child.on('close', code => {
   const lines = buffer.split(/\r?\n/).map(line => line.trim()).filter(Boolean);
   const informative = lines.filter(line =>
     /(?:AssertionError|Error:|::error::|FAIL|Timeout|timed out|expected)/i.test(line));
-  const detail = (informative.slice(-3).join(' | ') || lines.slice(-2).join(' | ') ||
-    `exit code ${code}`);
-  annotate(`${test}: ${detail}`);
+  // Node prints "AssertionError [...]:" and then the human message on the
+  // following lines ("The expression evaluated to a falsy value:" plus the
+  // expression), so keep that short block instead of only the class name.
+  let detail = '';
+  const at = lines.findIndex(line => /AssertionError|Error:/.test(line));
+  if (at >= 0) {
+    detail = lines.slice(at, at + 4).join(' | ');
+    const frame = lines.slice(at + 1).find(line => /^at .*\.mjs:/.test(line));
+    if (frame) detail += ` | ${frame}`;
+  }
+  if (!detail) detail = informative.slice(-3).join(' | ') || lines.slice(-2).join(' | ') ||
+    `exit code ${code}`;  annotate(`${test}: ${detail}`);
   process.exit(code || 1);
 });
 function annotate(message) {
