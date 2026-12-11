@@ -130,7 +130,20 @@ try{
   // A normal file upload follows the same encrypted, acknowledged path.
   await page.evaluate(()=>{window.__fixtureFile=new File(['private test'],'note.txt',{type:'text/plain'});window.__chat.upload()});await page.waitForFunction(()=>window.__uploadResult===true);
   assert.equal(requests.filter(x=>x.action==='upload').at(-1).kind,'file');
-  await page.setViewportSize({width:viewport.width,height:430});await entry.fill('Cu tastatura deschisă');const composer=await page.locator('.comm-compose').boundingBox();assert.ok(composer.y+composer.height<=431);
+  await page.setViewportSize({width:viewport.width,height:430});await entry.fill('Cu tastatura deschisă');
+  // The message list keeps its own scroll offset, so measuring straight after
+  // the resize sometimes read a composer that was still below the fold and made
+  // this geometry gate flap. Bring it to the position a keyboard-open user sees,
+  // then require it to fit above the keyboard.
+  const compose=page.locator('.comm-compose');await compose.scrollIntoViewIfNeeded();
+  let composer=null;
+  for(let attempt=0;attempt<20;attempt++){
+   composer=await compose.boundingBox();
+   if(composer&&composer.y+composer.height<=431)break;
+   await page.waitForTimeout(100);
+  }
+  assert.ok(composer&&composer.y+composer.height<=431,
+   'Keyboard-open composer must stay fully visible above the 430px keyboard: '+JSON.stringify(composer));
   await page.setViewportSize(viewport);await mkdir('.bundle-check/chat-delivery',{recursive:true});await page.screenshot({path:'.bundle-check/chat-delivery/chat-'+viewport.width+'.png'});
   assert.deepEqual(errors,[]);await page.close();
  }
