@@ -354,3 +354,46 @@ def uni_math_meta(n,focus):
        'Wir lernen','Eigenes Beispiel','Erklärung','Übungen','Teste dich',
        'Eigene ergänzende Übungen nach dem Curriculum, keine offizielle Universitätsprüfung.',
        'Wenn Sie es nicht verstanden haben: Schritt für Schritt','Lösungen (erst nachschauen, wenn Sie fertig sind)'])
+
+# ---------------------------------------------------------------------------
+# Universität Wien: Bachelor Physik (033 676, Version 2026) und Bachelor
+# Astronomie (033 661, Version 2023). Nur Metadaten aus den Curricula; die
+# Kapitel sind eigene ergänzende Materialien, keine Lehrveranstaltungstexte.
+# ---------------------------------------------------------------------------
+UNI_PHYS_SRC='https://senat.univie.ac.at/fileadmin/user_upload/senat/Curricularkommission/Bachelorstudien/BA_Physik_Version2026.pdf'
+
+def uni_phys_labels(n):
+    return ['Eigene Übungsaktivität · Österreich · Physik · Universität Wien · Bachelor, '+str(n)+'. Studienjahr',
+     'Wir lernen','Eigenes Beispiel','Erklärung','Übungen','Teste dich',
+     'Eigene ergänzende Übungen nach dem Curriculum (Version 2026), keine offizielle Modulprüfung, kein Skriptum- oder Vorlesungstext.',
+     'Wenn Sie es nicht verstanden haben: Schritt für Schritt','Lösungen (erst nachschauen, wenn Sie fertig sind)']
+
+def uni_phys_meta(n,semesters,modules):
+    return dict(subject='physics',country='AT',lang='de',stage='advanced',grade='uni-ba-'+str(n),source=UNI_PHYS_SRC,
+     sourceTitle='Universität Wien, Bachelorstudium Physik (Studienkennzahl UA 033 676), Curriculum Version 2026, '
+      'Stand Juni 2026, Mitteilungsblatt vom 7. April 2026 Nr. 149, in Kraft ab 1. Oktober 2026; 180 ECTS, sechs Semester. '
+      +str(n)+'. Studienjahr ('+semesters+'): '+modules+
+      '. Didaktische Auswahl: die Module sind dem Curriculum entnommen, die Zuordnung zu Studienjahren ist eine eigene '
+      'Gruppierung entlang der dortigen Modulreihenfolge (EP1-EP4, TP1-TP5, LA/ANA, PROG) und keine amtliche '
+      'Semesterempfehlung; die Semestertabelle des Curriculums (Seiten 31-34) war nicht abrufbar; keine vollständige '
+      'Lehrveranstaltung und keine amtliche Jahresprüfung; andere Hochschulen (TU Wien, Graz, Innsbruck, Linz) haben eigene '
+      'Curricula; eigene ergänzende Materialien, unabhängige fachliche Prüfung ausständig',
+     labels=uni_phys_labels(n))
+
+UNI_ASTRO_SRC='https://senat.univie.ac.at/fileadmin/user_upload/senat/Curricularkommission/Bachelorstudien/BA_Astronomie_Version2023.pdf'
+
+def uni_astro_labels(n):
+    return ['Eigene Übungsaktivität · Österreich · Astronomie · Universität Wien · Bachelor, '+str(n)+'. Studienjahr',
+     'Wir lernen','Eigenes Beispiel','Erklärung','Übungen','Teste dich',
+     'Eigene ergänzende Übungen nach dem Curriculum (Version 2023), keine offizielle Modulprüfung, kein Skriptum- oder Vorlesungstext.',
+     'Wenn Sie es nicht verstanden haben: Schritt für Schritt','Lösungen (erst nachschauen, wenn Sie fertig sind)']
+
+def uni_astro_meta(n,semesters,modules):
+    return dict(subject='astronomy',country='AT',lang='de',stage='advanced',grade='uni-ba-'+str(n),source=UNI_ASTRO_SRC,
+     sourceTitle='Universität Wien, Bachelorstudium Astronomie (Studienkennzahl UA 033 661), Curriculum Version 2023, '
+      'Stand Juni 2023, Mitteilungsblatt vom 4. Mai 2023 Nr. 107; 180 ECTS, sechs Semester. '
+      +str(n)+'. Studienjahr ('+semesters+'): '+modules+
+      '. Didaktische Auswahl nach dem im Curriculum angegebenen empfohlenen Studienverlauf; keine vollständige '
+      'Lehrveranstaltung und keine amtliche Jahresprüfung; Wahlfächer und Erweiterungscurricula sind nicht als Pflichtmodule '
+      'dargestellt; eigene ergänzende Materialien, unabhängige fachliche Prüfung ausständig',
+     labels=uni_astro_labels(n))

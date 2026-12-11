@@ -2,15 +2,22 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import vm from 'node:vm';
-import {EDUCATION_TEACHING_YEARS,EDUCATION_TEACHING_YEARS_SCRIPT,educationSubjectYearVisible} from './education_teaching_years.mjs';
+import {EDUCATION_TEACHING_YEARS,EDUCATION_TEACHING_YEARS_SCRIPT,EDUCATION_AUTHORED_UNI_YEARS,educationSubjectYearVisible} from './education_teaching_years.mjs';
 import {literatureLoadNationalYear} from './literature_authored_pack_loader.mjs';
 import {literatureNationalYearMaterial} from './literature_national_authored_material.mjs';
 const read=p=>JSON.parse(readFileSync(p,'utf8'));
 const catalog=read('public/education/physics/authored/catalog.json');
-const entries=catalog.years.filter(e=>e.country==='AT');
+const entries=catalog.years.filter(e=>e.country==='AT'&&e.stage!=='advanced');
+// University Wien Bachelor Physik (033 676, Version 2026): study years 1..3.
+const university=catalog.years.filter(e=>e.country==='AT'&&e.stage==='advanced');
 const school=['6','7','8','9','10','11','12'];
 assert.deepEqual(entries.map(e=>e.grade).sort((a,b)=>Number(a)-Number(b)),school);
+assert.deepEqual(university.map(e=>e.grade).sort(),['uni-ba-1','uni-ba-2','uni-ba-3']);
 assert.deepEqual([...EDUCATION_TEACHING_YEARS.AT.physics.school],school);
+assert.deepEqual([...EDUCATION_AUTHORED_UNI_YEARS.physics.AT],['uni-ba-1','uni-ba-2','uni-ba-3']);
+// The school-year list stays exactly the authorised school years: the
+// university years are offered by the science selector, not as school grades.
+assert.equal(educationSubjectYearVisible('AT','physics','uni-ba-1'),false);
 const browser=vm.createContext({});vm.runInContext(EDUCATION_TEACHING_YEARS_SCRIPT,browser);
 for(let grade=1;grade<=13;grade++){
  const expected=school.includes(String(grade));

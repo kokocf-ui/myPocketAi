@@ -1,0 +1,379 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "AT",
+ "stage": "advanced",
+ "grade": "uni-ba-3",
+ "version": "ee4be73073aceac4d40be174e8416d7f3e3e25c68dc07405093cb08ce53b6692",
+ "source": "https://senat.univie.ac.at/fileadmin/user_upload/senat/Curricularkommission/Bachelorstudien/BA_Astronomie_Version2023.pdf",
+ "sourceTitle": "Universität Wien, Bachelorstudium Astronomie (Studienkennzahl UA 033 661), Curriculum Version 2023, Stand Juni 2023, Mitteilungsblatt vom 4. Mai 2023 Nr. 107; 180 ECTS, sechs Semester. 3. Studienjahr (5.–6. Semester): Kosmologie, Hydrodynamik und Plasmaphysik, Numerische Methoden, Strahlungsprozesse, Extragalaktische Astronomie, Observatoriumspraktikum, Wissenschaft und Gesellschaft, Bachelorseminar mit Bachelorarbeit. Didaktische Auswahl nach dem im Curriculum angegebenen empfohlenen Studienverlauf; keine vollständige Lehrveranstaltung und keine amtliche Jahresprüfung; Wahlfächer und Erweiterungscurricula sind nicht als Pflichtmodule dargestellt; eigene ergänzende Materialien, unabhängige fachliche Prüfung ausständig",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Österreich · Astronomie · Universität Wien · Bachelor, 3. Studienjahr",
+  "Wir lernen",
+  "Eigenes Beispiel",
+  "Erklärung",
+  "Übungen",
+  "Teste dich",
+  "Eigene ergänzende Übungen nach dem Curriculum (Version 2023), keine offizielle Modulprüfung, kein Skriptum- oder Vorlesungstext.",
+  "Wenn Sie es nicht verstanden haben: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn Sie fertig sind)"
+ ],
+ "units": [
+  {
+   "title": "Kosmologie",
+   "keys": [
+    "eu-year-at-advanced-uni-ba-3-l01",
+    "eu-year-at-advanced-uni-ba-3-l02"
+   ]
+  },
+  {
+   "title": "Hydrodynamik und Numerik",
+   "keys": [
+    "eu-year-at-advanced-uni-ba-3-l03",
+    "eu-year-at-advanced-uni-ba-3-l04"
+   ]
+  },
+  {
+   "title": "Strahlung, Galaxien und Abschluss",
+   "keys": [
+    "eu-year-at-advanced-uni-ba-3-l05",
+    "eu-year-at-advanced-uni-ba-3-l06",
+    "eu-year-at-advanced-uni-ba-3-l07",
+    "eu-year-at-advanced-uni-ba-3-l08"
+   ]
+  },
+  {
+   "title": "Bachelorseminar",
+   "keys": [
+    "eu-year-at-advanced-uni-ba-3-l09"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-at-advanced-uni-ba-3-l01": {
+   "de": {
+    "title": "Kosmologie: Expansion, Rotverschiebung und Entfernungsmaße",
+    "theory": "Das Universum expandiert; Galaxien entfernen sich mit einer Geschwindigkeit, die proportional zur Entfernung wächst (Hubble-Gesetz). Die Rotverschiebung ist dabei keine Dopplerverschiebung im klassischen Sinn, sondern Folge der gedehnten Wellenlänge während der Ausbreitung. In der allgemeinen Relativitätstheorie beschreibt der Skalenfaktor a(t) die Expansion, und die Friedmann-Gleichungen verknüpfen Expansionsrate, Dichte und Krümmung. Entfernungen sind im expandierenden Raum nicht eindeutig, weshalb Leuchtkraft- und Winkelabstandsmaß unterschieden werden.",
+    "sample": "Eine Galaxie bei Rotverschiebung z = 0,05 wird beobachtet (eigenes Beispiel).",
+    "worked": "Für kleine z gilt näherungsweise v = c·z ≈ 15 000 km/s, daraus folgt mit H₀ = 70 km/s/Mpc eine Entfernung von rund 214 Mpc. Bei größeren Rotverschiebungen ist diese lineare Näherung falsch, weil das Expansionsmodell und die Entfernungsdefinition berücksichtigt werden müssen.",
+    "exercises": [
+     "Berechnen Sie die Entfernung für z = 0,02 bei H₀ = 70 km/s/Mpc.",
+     "Warum ist die kosmologische Rotverschiebung keine einfache Dopplerformel?",
+     "Was beschreibt der Skalenfaktor?",
+     "Vergleichen Sie Leuchtkraft- und Winkelabstand.",
+     "Welche Rolle spielt die Krümmung in den Friedmann-Gleichungen?"
+    ],
+    "test": [
+     "Wie lautet das Hubble-Gesetz?",
+     "Welche Größe beschreibt die Expansion?",
+     "Welcher Parameter misst die Massendichte relativ zur kritischen Dichte?",
+     "Welche Entfernung nutzt man für Helligkeiten?",
+     "Welche Entfernung nutzt man für Winkelgrößen?"
+    ],
+    "steps": [
+     "Bestimmen Sie die Rotverschiebung.",
+     "Rechnen Sie mit H₀ in die Entfernung um.",
+     "Prüfen Sie, ob die lineare Näherung zulässig ist.",
+     "Geben Sie das verwendete Weltmodell an.",
+     "Achtung: Bei z über etwa 0,1 sind Korrekturen nötig."
+    ],
+    "answers": [
+     "Etwa 86 Mpc.",
+     "Weil die Expansion des Raums die Wellenlänge dehnt, nicht nur eine Relativbewegung.",
+     "Die relative Größe des Universums zu einem Referenzzeitpunkt.",
+     "Beide unterscheiden sich im gekrümmten Raum; das Leuchtkraftmaß ist größer.",
+     "Sie bestimmt, ob das Universum offen, flach oder geschlossen ist."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-3-l02": {
+   "de": {
+    "title": "Kosmische Hintergrundstrahlung und Strukturbildung",
+    "theory": "Die kosmische Mikrowellenhintergrundstrahlung ist das abgekühlte Licht des frühen, heißen Universums. Ihr Spektrum entspricht fast exakt einem Schwarzkörper bei 2,725 K, ihre winzigen Temperaturschwankungen von 10⁻⁵ K tragen die Keime späterer Strukturen. Schallwellen im Plasma vor der Rekombination erzeugen akustische Peaks im Winkelleistungsspektrum. Deren Lage und Höhe bestimmen Krümmung, Baryonendichte und dunkle Materie.",
+    "sample": "Das Winkelleistungsspektrum zeigt einen ersten Peak bei etwa einem Grad (eigenes Beispiel).",
+    "worked": "Ein Peak bei einem Grad bedeutet, dass die Schallhorizontgröße zur Rekombination dieser Winkelgröße entspricht. Das passt zu einem räumlich flachen Universum. Höhe und Verhältnis der Peaks legen den Baryonenanteil und die Menge dunkler Materie fest.",
+    "exercises": [
+     "Erklären Sie, warum die Hintergrundstrahlung heute im Mikrowellenbereich liegt.",
+     "Warum ist die Strahlung so gleichmäßig?",
+     "Was sind akustische Peaks?",
+     "Welche kosmologischen Parameter bestimmt man daraus?",
+     "Was ist die Rekombination?"
+    ],
+    "test": [
+     "Welche Temperatur hat die Hintergrundstrahlung heute?",
+     "Welches Spektrum hat sie?",
+     "Wie groß sind die Temperaturschwankungen?",
+     "Was geschah bei der Rekombination?",
+     "Welche Größe beschreibt die Winkelskala der Peaks?"
+    ],
+    "steps": [
+     "Bestimmen Sie die heutige Temperatur.",
+     "Verknüpfen Sie mit der Expansionsgeschichte.",
+     "Prüfen Sie Konsistenz mit dem flachen Modell.",
+     "Vergleichen Sie Peak-Höhen mit Modellvorhersagen.",
+     "Achtung: Die Fluktuationen sind winzig, aber entscheidend für die Strukturbildung."
+    ],
+    "answers": [
+     "2,725 K.",
+     "Ein Schwarzkörperspektrum.",
+     "Etwa ein Teil in 100 000.",
+     "Elektronen und Protonen bildeten neutrale Wasserstoffatome, das Universum wurde durchsichtig.",
+     "Der Schallhorizont im Plasma."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-3-l03": {
+   "de": {
+    "title": "Hydrodynamik und Plasmaphysik in der Astrophysik",
+    "theory": "Gas in Sternen und Galaxien verhält sich wie ein kompressibles Fluid, beschrieben durch Kontinuitäts-, Impuls- und Energiegleichung. In Plasmen koppeln Magnetfeld und Strömung über die Lorentz-Kraft, was Wellen, Instabilitäten und magnetische Einschlüsse erzeugt. Stoßwellen entstehen, wenn Strömungen schneller als die Schallgeschwindigkeit sind, und heizen Gas auf. Turbulenz verteilt Energie über viele Skalen und bestimmt Sternentstehungsraten.",
+    "sample": "Eine Supernova-Remant erzeugt eine Stoßwelle in dichtem Medium (eigenes Beispiel).",
+    "worked": "Die Schallgeschwindigkeit im kalten Medium liegt bei etwa 10 km/s, die Stoßwelle bei 1000 km/s ist also stark überschall. Am Stoß steigen Dichte und Temperatur sprunghaft; die Rankine-Hugoniot-Bedingungen verknüpfen die Zustände vor und hinter der Front.",
+    "exercises": [
+     "Berechnen Sie die Schallgeschwindigkeit für 10⁴ K Wasserstoff.",
+     "Erklären Sie, was eine Stoßwelle auszeichnet.",
+     "Welche Kräfte wirken in einem magnetisierten Plasma?",
+     "Warum ist Turbulenz für die Sternentstehung wichtig?",
+     "Welche Erhaltungssätze gelten an einer Stoßfront?"
+    ],
+    "test": [
+     "Welche Gleichung beschreibt Massenerhaltung im Fluid?",
+     "Welche Geschwindigkeit vergleicht man mit der Strömung, um Überschall zu erkennen?",
+     "Welche Kraft wirkt auf Ladungen im Magnetfeld?",
+     "Welche Instabilität entsteht durch Geschwindigkeitsgradienten?",
+     "Welche Bedingungen gelten an Stoßfronten?"
+    ],
+    "steps": [
+     "Bestimmen Sie Zustandsgrößen vor dem Stoß.",
+     "Vergleichen Sie Strömungs- und Schallgeschwindigkeit.",
+     "Wenden Sie die Erhaltungssätze an.",
+     "Prüfen Sie die Sprungbedingungen.",
+     "Achtung: Die Schallgeschwindigkeit hängt von der Temperatur ab, nicht von der Dichte allein."
+    ],
+    "answers": [
+     "Etwa 12 km/s.",
+     "Sprunghafte Änderung von Dichte, Druck und Temperatur bei Überschallströmung.",
+     "Druckgradient, Gravitation, Lorentzkraft.",
+     "Sie erzeugt Dichteschwankungen, die zu Kollaps führen.",
+     "Masse, Impuls und Energie."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-3-l04": {
+   "de": {
+    "title": "Numerische Methoden: N-Körper-Simulationen und Strahlungstransport",
+    "theory": "Viele astrophysikalische Probleme sind analytisch unlösbar; Simulationen ersetzen die Rechnung. N-Körper-Verfahren berechnen Gravitationskräfte zwischen vielen Teilchen, wobei Baumverfahren die Rechenzeit von N² auf N log N senken. Hydrodynamische Codes lösen die Fluideleichungen auf Gittern oder mit Teilchenmethoden. Ergebnisse hängen von Auflösung und Subgrid-Modellen ab, weshalb Konvergenztests und Dokumentation Pflicht sind.",
+    "sample": "Eine Galaxienkollision soll mit 10⁶ Teilchen simuliert werden (eigenes Beispiel).",
+    "worked": "Direkte Kraftberechnung bräuchte 10¹² Wechselwirkungen pro Zeitschritt, ein Baumverfahren etwa 2·10⁷. Bei 1000 Schritten ist der Unterschied mehrere Größenordnungen. Die Auflösung muss so gewählt werden, dass die interessierende Struktur mindestens einige Dutzend Teilchen enthält.",
+    "exercises": [
+     "Vergleichen Sie Rechenaufwand für direkte und Baumverfahren.",
+     "Warum braucht eine Simulation Konvergenztests?",
+     "Was ist ein Subgrid-Modell?",
+     "Wie prüft man den Strahlungstransport numerisch?",
+     "Welche Anfangswerte braucht eine N-Körper-Simulation?"
+    ],
+    "test": [
+     "Welche Verfahren lösen die Gravitationswechselwirkung vieler Teilchen?",
+     "Wie skaliert der Aufwand beim Baumverfahren?",
+     "Welche Methode nutzt Teilchen für Fluide?",
+     "Welche Größe begrenzt die Auflösung?",
+     "Warum weichen Simulationen von der Realität ab?"
+    ],
+    "steps": [
+     "Bestimmen Sie die Teilchenzahl.",
+     "Schätzen Sie den Aufwand pro Zeitschritt.",
+     "Variieren Sie Auflösung und Zeitschritt.",
+     "Vergleichen Sie Ergebnisse verschiedener Codes.",
+     "Achtung: Ein schönes Bild ist kein Konvergenznachweis."
+    ],
+    "answers": [
+     "Direkte Summe und Baumverfahren.",
+     "N log N.",
+     "Die Smoothed-Particle-Hydrodynamics.",
+     "Teilchenzahl und Gitterweite.",
+     "Wegen Subgrid-Modellen und begrenzter Auflösung."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-3-l05": {
+   "de": {
+    "title": "Strahlungsprozesse und Quantenphysik des Lichts",
+    "theory": "Astrophysikalische Strahlung entsteht durch verschiedene Prozesse: thermische Emission, Synchrotronstrahlung beschleunigter Elektronen im Magnetfeld, inverse Compton-Streuung, freifreie Bremsstrahlung und Linienemission. Jeder Prozess hat ein charakteristisches Spektrum, weshalb man aus der Form auf den Mechanismus schließt. Quantenphysikalisch sind Übergänge zwischen Niveaus für Linien verantwortlich; Besetzungszahlen und optische Tiefe bestimmen, ob Linien in Emission oder Absorption erscheinen.",
+    "sample": "Eine Radioquelle zeigt ein Spektrum mit konstanter Steigung im log-log-Diagramm (eigenes Beispiel).",
+    "worked": "Ein Potenzgesetz-Spektrum mit Steigung −0,7 ist typisch für Synchrotronstrahlung eines Ensembles von Elektronen mit Potenzgesetz-Energieverteilung. Thermische Strahlung hätte dagegen ein Maximum nach Wien. Die Steigung liefert direkt den Exponenten der Elektronenverteilung.",
+    "exercises": [
+     "Unterscheiden Sie thermische und nichtthermische Strahlung.",
+     "Warum zeigt Synchrotronstrahlung Polarisation?",
+     "Was bedeutet optische Tiefe?",
+     "Wann erscheint eine Linie in Emission?",
+     "Welcher Prozess dominiert bei sehr heißen Plasmen?"
+    ],
+    "test": [
+     "Welcher Prozess erzeugt Strahlung im Magnetfeld?",
+     "Welcher Prozess verstärkt Photonen durch schnelle Elektronen?",
+     "Welches Spektrum hat thermische Strahlung?",
+     "Welche Größe beschreibt die Absorption entlang des Weges?",
+     "Wodurch entstehen Spektrallinien?"
+    ],
+    "steps": [
+     "Bestimmen Sie die Spektralform im log-log-Diagramm.",
+     "Ordnen Sie sie einem Prozess zu.",
+     "Prüfen Sie Polarisation und Variabilität.",
+     "Vergleichen Sie mit thermischen Erwartungen.",
+     "Achtung: Ein Potenzgesetz allein beweist keinen einzelnen Prozess."
+    ],
+    "answers": [
+     "Synchrotronstrahlung in Magnetfeldern.",
+     "Inverse Compton-Streuung.",
+     "Ein Planck-Spektrum mit einem Maximum.",
+     "Die optische Tiefe.",
+     "Durch Übergänge zwischen quantisierten Energieniveaus."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-3-l06": {
+   "de": {
+    "title": "Extragalaktische Astronomie und Galaxienentwicklung",
+    "theory": "Galaxien unterscheiden sich in Morphologie, Masse und Sternentstehungsrate. Elliptische Galaxien enthalten wenig kaltes Gas und alte Sterne, Spiralgalaxien haben Scheiben mit aktiver Sternentstehung. Beobachtungen bei hoher Rotverschiebung zeigen das Universum in früherer Zeit, wobei die Auflösung und die Flächenhelligkeit mit der Entfernung abnehmen. Galaxienentwicklung wird durch Verschmelzungen, Gaszufuhr und Rückkopplung von Supernovae und aktiven galaktischen Kernen bestimmt.",
+    "sample": "Bei z = 1 erscheint eine Galaxie mit 10 kpc Durchmesser (eigenes Beispiel).",
+    "worked": "Im flachen Universum beträgt der Winkelabstand etwa 8 Bogensekunden. Die Flächenhelligkeit sinkt mit (1+z)⁴, weshalb hochrotverschobene Galaxien trotz gleicher Leuchtkraft deutlich schwächer erscheinen. Beides erklärt, warum solche Beobachtungen große Teleskope und lange Belichtungen erfordern.",
+    "exercises": [
+     "Berechnen Sie den Winkelabstand für 20 kpc bei z = 0,5.",
+     "Warum sinkt die Flächenhelligkeit mit der Rotverschiebung?",
+     "Welche Prozesse treiben Galaxienentwicklung?",
+     "Was ist Rückkopplung durch aktive galaktische Kerne?",
+     "Wie unterscheidet man Morphologie Typen?"
+    ],
+    "test": [
+     "Welche Galaxientypen unterscheidet Hubble?",
+     "Welche Sterne dominieren elliptische Galaxien?",
+     "Welche Größe beschreibt die Sternentstehungsrate?",
+     "Was ist ein aktiver galaktischer Kern?",
+     "Wie hängt die Flächenhelligkeit von z ab?"
+    ],
+    "steps": [
+     "Bestimmen Sie das Winkelabstandsmaß aus dem Modell.",
+     "Rechnen Sie Radiant in Bogensekunden um.",
+     "Berücksichtigen Sie die kosmologische Helligkeitsdämpfung.",
+     "Vergleichen Sie mit der Teleskopempfindlichkeit.",
+     "Achtung: Größe und Helligkeit im expandierenden Raum folgen unterschiedlichen Maßen."
+    ],
+    "answers": [
+     "Etwa 15 Bogensekunden.",
+     "Wegen der kosmologischen Rotverschiebung und der Expansion, die Photonen verteilt.",
+     "Verschmelzungen, Gaszufuhr, Sternentstehung, Rückkopplung.",
+     "Jets und Strahlung heizen Gas und stoppen Sternentstehung.",
+     "Über Elliptizität, Spiralarme und Bulge-Anteil."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-3-l07": {
+   "de": {
+    "title": "Observatoriumspraktikum: Messstrategie, Kalibrierung und Antragsdenken",
+    "theory": "Beobachtungszeit an Großteleskopen ist knapp und wird beantragt. Ein Antrag muss wissenschaftliche Frage, Machbarkeit, benötigte Zeit und Kalibrierstrategie darstellen. Während der Beobachtung entscheidet die Wetterlage über den Ablauf; ein Plan B gehört dazu. Nach der Nacht werden Daten reduziert, kalibriert und archiviert, damit die Messung auch Jahre später nachvollziehbar bleibt.",
+    "sample": "Ein Antrag fordert 6 Nächte für ein Programm, das in 3 Nächten machbar ist (eigenes Beispiel).",
+    "worked": "Überzogene Zeitforderungen senken die Bewilligungschance, weil Gutachter die Machbarkeit prüfen. Eine realistische Kalkulation berücksichtigt Wetterausfall, Kalibrierzeit und Overhead. Better: 4 Nächte mit klarer Begründung als 6 ohne.",
+    "exercises": [
+     "Berechnen Sie die Netto-Beobachtungszeit aus 8 Stunden Nacht und 25 Prozent Overhead.",
+     "Welche Elemente braucht ein Beobachtungsantrag?",
+     "Warum ist ein Plan B nötig?",
+     "Welche Kalibrieraufnahmen sind bei Spektroskopie Pflicht?",
+     "Warum werden Rohdaten archiviert?"
+    ],
+    "test": [
+     "Welche Angaben fordert ein Antrag?",
+     "Welche Größe begrenzt die Beobachtungszeit?",
+     "Welcher Faktor reduziert die nutzbare Nachtzeit?",
+     "Welche Kalibrierung ist bei Spektren nötig?",
+     "Was sichert die Nachvollziehbarkeit?"
+    ],
+    "steps": [
+     "Bestimmen Sie die verfügbare Nachtzeit.",
+     "Ziehen Sie Overhead und Kalibrierung ab.",
+     "Planen Sie Alternativziele.",
+     "Dokumentieren Sie Abweichungen vom Plan.",
+     "Achtung: Kalibrierzeit gehört zur Beobachtungszeit."
+    ],
+    "answers": [
+     "Etwa 6 Stunden.",
+     "Wissenschaftliche Frage, Zeitbedarf, Machbarkeit, Kalibrierung.",
+     "Weil Wetter und Technik ausfallen können.",
+     "Wellenlängen- und Flusskalibrierung.",
+     "Weil nur so die Auswertung überprüfbar bleibt."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-3-l08": {
+   "de": {
+    "title": "Wissenschaft und Gesellschaft: Ethik, Lichtverschmutzung und Klima",
+    "theory": "Astronomie ist nicht folgenlos: Teleskope brauchen dunkle, ruhige Standorte, Satellitenkonstellationen verändern den Nachthimmel, und Großprojekte haben ökologische und soziale Kosten. Wissenschaftliche Redlichkeit verlangt, Unsicherheiten und Grenzen der Methode zu benennen. Öffentlichkeitsarbeit ist Teil der Verantwortung, weil astronomische Ergebnisse politische und kulturelle Wirkung haben.",
+    "sample": "Eine Satellitenkonstellation erhöht die Zahl sichtbarer Objekte am Nachthimmel deutlich (eigenes Beispiel).",
+    "worked": "Für die Profiastronomie sind helle Streifen in Aufnahmen ein Störfaktor, für die Amateurastronomie und für ökologische Rhythmen ebenfalls. Lösungen sind Bahnhöhe, Abdunkelung und Betriebsregeln; ohne Dokumentation der Effekte bleibt die Debatte spekulativ.",
+    "exercises": [
+     "Nennen Sie drei gesellschaftliche Wechselwirkungen der Astronomie.",
+     "Warum ist Lichtverschmutzung auch ein Gesundheitsproblem?",
+     "Wie sollte man Unsicherheiten kommunizieren?",
+     "Welche ethischen Fragen wirft Weltraumtourismus auf?",
+     "Welche Rolle spielt Offenheit der Daten?"
+    ],
+    "test": [
+     "Welche Umweltwirkung hat Bodenastronomie?",
+     "Welche Wirkung haben Satellitenkonstellationen?",
+     "Was bedeutet wissenschaftliche Redlichkeit?",
+     "Warum ist Datenoffenheit wichtig?",
+     "Wie beeinflusst Astronomie die Kultur?"
+    ],
+    "steps": [
+     "Bestimmen Sie das betroffene Interesse.",
+     "Trennen Sie belegte Effekte von Vermutungen.",
+     "Nennen Sie Unsicherheiten der Abschätzung.",
+     "Bewerten Sie Alternativen.",
+     "Achtung: Ohne Messdaten bleibt die Diskussion politisch, nicht wissenschaftlich."
+    ],
+    "answers": [
+     "Lichtverschmutzung, Flächenverbrauch, Reiseemissionen.",
+     "Weil künstliches Licht den Tag-Nacht-Rhythmus stört.",
+     "Mit Angabe der Unsicherheit und der Bedingungen.",
+     "Ressourcenverbrauch und Störung der Atmosphärenforschung.",
+     "Sie erlaubt unabhängige Prüfung der Ergebnisse."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-3-l09": {
+   "de": {
+    "title": "Bachelorseminar: Forschungsfrage, Methodik und Abschlussarbeit",
+    "theory": "Die Bachelorarbeit zeigt, dass eine Fragestellung selbstständig bearbeitet werden kann. Sie beginnt mit einer klaren Frage, begründet die Methode, dokumentiert Daten und Auswertung und diskutiert Grenzen. Zitieren ist keine Formalie, sondern macht den Anteil eigener Arbeit sichtbar. Ein Seminar begleitet den Prozess mit Zwischenpräsentationen, in denen offene Probleme früh sichtbar werden.",
+    "sample": "Eine Arbeit soll die Periode eines veränderlichen Sterns aus archivierten Daten bestimmen (eigenes Beispiel).",
+    "worked": "Die Frage muss eingegrenzt werden: nicht „Veränderliche Sterne“, sondern „Periodenbestimmung für Objekt X mit Methode Y und Unsicherheitsabschätzung“. Datenquelle, Auswahlkriterien und Ausschluss von Ausreißern werden transparent gemacht, damit das Ergebnis reproduzierbar bleibt.",
+    "exercises": [
+     "Formulieren Sie eine Forschungsfrage für ein Astronomiethema.",
+     "Beschreiben Sie die Gliederung einer Bachelorarbeit.",
+     "Warum müssen Ausschlusskriterien dokumentiert werden?",
+     "Welche Rolle spielt eine Zwischenpräsentation?",
+     "Wie diskutiert man Grenzen der Methode?"
+    ],
+    "test": [
+     "Was steht am Anfang einer wissenschaftlichen Arbeit?",
+     "Welche Abschnitte hat eine Abschlussarbeit?",
+     "Was macht Zitate prüfbar?",
+     "Warum werden Grenzen diskutiert?",
+     "Was zeigt eine Zwischenpräsentation?"
+    ],
+    "steps": [
+     "Klären Sie Frage und Datenlage.",
+     "Wählen Sie die Methode und begründen Sie sie.",
+     "Dokumentieren Sie Daten, Skripte und Ausschlüsse.",
+     "Diskutieren Sie Unsicherheit und Alternativen.",
+     "Achtung: Eine nachträglich geänderte Fragestellung muss offengelegt werden."
+    ],
+    "answers": [
+     "Eine präzise, bearbeitbare Frage.",
+     "Einleitung, Methoden, Ergebnisse, Diskussion, Literatur.",
+     "Vollständige Quellenangaben mit Version oder DOI.",
+     "Weil sie die Reichweite der Aussagen begrenzen.",
+     "Den aktuellen Stand und offene Probleme."
+    ]
+   }
+  }
+ }
+}

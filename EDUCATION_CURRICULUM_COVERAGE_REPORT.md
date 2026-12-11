@@ -4,17 +4,17 @@ Acest raport descrie registrele existente, nu certifică manuale complete, compe
 
 ## Imagine de ansamblu
 
-- Matematică: 797 pachete în 50 sisteme; auditul enumeră 815 trasee, 4 candidați anuali și 7 încadrări parțiale. Câmpul fullyApproved=0 este implicit în cod, nu un rezultat al verificării independente a fiecărui an și nu demonstrează că acoperirea generală lipsește.
-- Fizică, Chimie, Biologie, Astronomie: 2697 pachete în total. Indicatorul fullyApproved=0 este stabilit implicit în cod, nu o măsurătoare a lipsei conținutului sau un audit al tuturor anilor. Materialele și notele comune rămân parțial în HTML și Worker.
-- Matricea generală: 50 sisteme, 11 materii, 7572 selecții valide: 243 încadrări de tip cadru verificat, 664 cu conținut pe clasă neverificat și 6665 generale; 691 selecții fără unități. Clasificarea este cea a matricei, nu un audit complet al pachetelor sau al cititoarelor. Pentru Matematică și cele patru Științe, matricea atribuie eticheta generală prin construcție: aceste numere nu dovedesc lipsa acoperirii generale sau lipsa pachetelor.
+- Matematică: 796 pachete în 50 sisteme; auditul enumeră 814 trasee, 4 candidați anuali și 7 încadrări parțiale. Câmpul fullyApproved=0 este implicit în cod, nu un rezultat al verificării independente a fiecărui an și nu demonstrează că acoperirea generală lipsește.
+- Fizică, Chimie, Biologie, Astronomie: 2695 pachete în total. Indicatorul fullyApproved=0 este stabilit implicit în cod, nu o măsurătoare a lipsei conținutului sau un audit al tuturor anilor. Materialele și notele comune rămân parțial în HTML și Worker.
+- Matricea generală: 50 sisteme, 11 materii, 7594 selecții valide: 243 încadrări de tip cadru verificat, 666 cu conținut pe clasă neverificat și 6685 generale; 693 selecții fără unități. Clasificarea este cea a matricei, nu un audit complet al pachetelor sau al cititoarelor. Pentru Matematică și cele patru Științe, matricea atribuie eticheta generală prin construcție: aceste numere nu dovedesc lipsa acoperirii generale sau lipsa pachetelor.
 - Literatura: 624 rute școlare. Auditul marchează implicit toate țările reviewed=false; aceasta nu dovedește că ele nu au fost revizuite, ci că auditul nu conține evidența unei aprobări individuale. Eticheta de material exact este un rezultat tehnic de rutare, nu o aprobare curriculară.
 
 | Materie Științe | Sisteme cu pachet | Pachete școlare | Pachete universitare | Lecții în pachete | Flag implicit fullyApproved |
 |---|---:|---:|---:|---:|---:|
-| physics | 50 | 327 | 202 | 7412 | 0 |
+| physics | 50 | 327 | 201 | 7391 | 0 |
 | chemistry | 50 | 343 | 201 | 6614 | 0 |
 | biology | 50 | 612 | 200 | 6087 | 0 |
-| astronomy | 50 | 612 | 200 | 4623 | 0 |
+| astronomy | 50 | 612 | 199 | 4613 | 0 |
 
 ## 50 de sisteme: Istorie, Geografie, Informatică și Literatură
 
@@ -24,7 +24,7 @@ Istorie/Geografie/Informatică: `C/N/G` înseamnă număr de selecții în matri
 |---|---:|---:|---:|---:|---:|
 | AD | 0/0/13 | 0/0/13 | 0/0/13 | 12 | 0/0/120/0/0 |
 | AL | 0/0/13 | 0/0/13 | 0/0/13 | 12 | 0/0/120/0/0 |
-| AT | 0/0/14 | 0/0/14 | 0/0/14 | 13 | 0/0/10/192/0 |
+| AT | 0/0/16 | 0/0/16 | 0/0/16 | 13 | 0/0/10/192/0 |
 | BA | 0/0/14 | 0/0/14 | 0/0/14 | 13 | 0/0/130/0/0 |
 | BE | 0/0/13 | 0/0/13 | 0/0/13 | 12 | 0/0/120/0/0 |
 | BG | 0/0/13 | 0/0/13 | 0/0/13 | 12 | 0/0/120/0/0 |

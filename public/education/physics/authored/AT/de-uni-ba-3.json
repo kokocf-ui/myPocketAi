@@ -1,0 +1,458 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "AT",
+ "stage": "advanced",
+ "grade": "uni-ba-3",
+ "version": "c624ba0270ecfe1f9949e1a76aa875578b2b345204166ea161327e684b5da6ca",
+ "source": "https://senat.univie.ac.at/fileadmin/user_upload/senat/Curricularkommission/Bachelorstudien/BA_Physik_Version2026.pdf",
+ "sourceTitle": "Universität Wien, Bachelorstudium Physik (Studienkennzahl UA 033 676), Curriculum Version 2026, Stand Juni 2026, Mitteilungsblatt vom 7. April 2026 Nr. 149, in Kraft ab 1. Oktober 2026; 180 ECTS, sechs Semester. 3. Studienjahr (5.–6. Semester): EP3 Experimentalphysik 3 (Quanten-, Atom- und Kernphysik), EP4 Experimentalphysik 4 (Kondensierte Materie), TP3 Theoretische Physik 3 (Quantenmechanik 1), TP4 Thermodynamik und Statistische Mechanik, TP5 Quantenmechanik 2, Bachelorprojekt und Wahlfächer. Didaktische Auswahl: die Module sind dem Curriculum entnommen, die Zuordnung zu Studienjahren ist eine eigene Gruppierung entlang der dortigen Modulreihenfolge (EP1-EP4, TP1-TP5, LA/ANA, PROG) und keine amtliche Semesterempfehlung; die Semestertabelle des Curriculums (Seiten 31-34) war nicht abrufbar; keine vollständige Lehrveranstaltung und keine amtliche Jahresprüfung; andere Hochschulen (TU Wien, Graz, Innsbruck, Linz) haben eigene Curricula; eigene ergänzende Materialien, unabhängige fachliche Prüfung ausständig",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Österreich · Physik · Universität Wien · Bachelor, 3. Studienjahr",
+  "Wir lernen",
+  "Eigenes Beispiel",
+  "Erklärung",
+  "Übungen",
+  "Teste dich",
+  "Eigene ergänzende Übungen nach dem Curriculum (Version 2026), keine offizielle Modulprüfung, kein Skriptum- oder Vorlesungstext.",
+  "Wenn Sie es nicht verstanden haben: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn Sie fertig sind)"
+ ],
+ "units": [
+  {
+   "title": "EP3: Quanten-, Atom- und Kernphysik",
+   "keys": [
+    "eu-year-at-advanced-uni-ba-3-l01",
+    "eu-year-at-advanced-uni-ba-3-l02",
+    "eu-year-at-advanced-uni-ba-3-l03"
+   ]
+  },
+  {
+   "title": "EP4: Kondensierte Materie",
+   "keys": [
+    "eu-year-at-advanced-uni-ba-3-l04",
+    "eu-year-at-advanced-uni-ba-3-l05"
+   ]
+  },
+  {
+   "title": "TP3 und TP5: Quantenmechanik",
+   "keys": [
+    "eu-year-at-advanced-uni-ba-3-l06",
+    "eu-year-at-advanced-uni-ba-3-l07"
+   ]
+  },
+  {
+   "title": "TP4: Thermodynamik und Statistische Mechanik",
+   "keys": [
+    "eu-year-at-advanced-uni-ba-3-l08",
+    "eu-year-at-advanced-uni-ba-3-l09"
+   ]
+  },
+  {
+   "title": "Bachelorprojekt und wissenschaftliche Praxis",
+   "keys": [
+    "eu-year-at-advanced-uni-ba-3-l10",
+    "eu-year-at-advanced-uni-ba-3-l11"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-at-advanced-uni-ba-3-l01": {
+   "de": {
+    "title": "Welle-Teilchen-Dualismus und Schrödingergleichung",
+    "theory": "Licht zeigt Interferenz wie eine Welle und löst Photoelektronen wie ein Teilchen aus; Materie zeigt umgekehrt Beugung. De Broglie verknüpfte beide Bilder über λ = h/p. Die Schrödingergleichung beschreibt die zeitliche Entwicklung der Wellenfunktion; ihr Betragsquadrat gibt die Aufenthaltswahrscheinlichkeit. Stationäre Lösungen liefern diskrete Energieniveaus, und der Tunneleffekt erklärt Zerfälle und Rastertunnelmikroskopie.",
+    "sample": "Ein Elektron wird mit 100 V beschleunigt (eigenes Beispiel).",
+    "worked": "Die kinetische Energie ist 100 eV, der Impuls 5,4·10⁻²⁴ kg·m/s, die de-Broglie-Wellenlänge also 0,12 nm. Das entspricht etwa einem Atomdurchmesser, weshalb Elektronenbeugung an Kristallen sichtbare Muster erzeugt.",
+    "exercises": [
+     "Berechnen Sie die de-Broglie-Wellenlänge eines Protons mit 1 keV.",
+     "Bestimmen Sie die Energie der ersten drei Niveaus im unendlichen Potenzialtopf der Breite 1 nm.",
+     "Erklären Sie den Photoeffekt mit der Lichtquantenhypothese.",
+     "Wie groß ist die Aufenthaltswahrscheinlichkeit eines Teilchens außerhalb eines unendlich hohen Topfs?",
+     "Warum ist der Tunneleffekt für schwere Teilchen praktisch bedeutungslos?"
+    ],
+    "test": [
+     "Welche Beziehung verbindet Wellenlänge und Impuls?",
+     "Welche Gleichung beschreibt die Wellenfunktion zeitabhängig?",
+     "Welche Bedeutung hat das Betragsquadrat der Wellenfunktion?",
+     "Welche Randbedingung gilt im unendlich hohen Potenzialtopf?",
+     "Welche Konstante bestimmt die Energiequantisierung?"
+    ],
+    "steps": [
+     "Bestimmen Sie Energie und Impuls des Teilchens.",
+     "Setzen Sie in die de-Broglie-Beziehung ein.",
+     "Prüfen Sie die Größenordnung gegen Atomabstände.",
+     "Achten Sie auf Elektronenvolt und Joule.",
+     "Achtung: Relativistische Formeln sind ab etwa 100 keV Elektronenenergie nötig."
+    ],
+    "answers": [
+     "Etwa 2,9·10⁻¹³ m.",
+     "0,38 eV, 1,5 eV und 3,4 eV.",
+     "Licht besteht aus Quanten der Energie hf, die Elektronen einzeln herauslösen.",
+     "Null, weil die Wellenfunktion an den Wänden verschwindet.",
+     "Weil die Tunnelwahrscheinlichkeit exponentiell mit der Masse abnimmt."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-3-l02": {
+   "de": {
+    "title": "Wasserstoffatom, Spin und Spektren",
+    "theory": "Das Wasserstoffatom ist das einfachste quantenmechanische System: Energieniveaus Eₙ = −13,6 eV/n², Bahndrehimpulsquantenzahl l, magnetische Quantenzahl m. Das Elektron besitzt zusätzlich einen Spin mit zwei Einstellungen, was Fein- und Hyperfeinstruktur erklärt. Übergänge zwischen Niveaus erzeugen Linienspektren, aus denen sich Elemente, Temperaturen und Magnetfelder in Sternen und Laboren bestimmen lassen.",
+    "sample": "Die Balmer-Serie des Wasserstoffs zeigt eine Linie bei 656 nm (eigenes Beispiel).",
+    "worked": "Aus ΔE = hc/λ folgt 1,89 eV, was dem Übergang von n = 3 auf n = 2 entspricht (3,4 eV minus 1,51 eV). Die rote Hα-Linie ist das Kennzeichen ionisierter Wasserstoffwolken in der Astronomie.",
+    "exercises": [
+     "Berechnen Sie die Wellenlänge des Übergangs von n = 4 auf n = 2.",
+     "Bestimmen Sie die Ionisierungsenergie des Wasserstoffs aus der Rydberg-Formel.",
+     "Erklären Sie, warum Natrium eine gelbe Doppellinie zeigt.",
+     "Wie viele Zustände hat die Schale n = 3 unter Berücksichtigung des Spins?",
+     "Warum sind Spektrallinien im Magnetfeld aufgespalten?"
+    ],
+    "test": [
+     "Wie lautet die Energieformel des Wasserstoffatoms?",
+     "Welche Quantenzahl beschreibt den Bahndrehimpuls?",
+     "Wie viele Spinzustände hat ein Elektron?",
+     "Welche Serie liegt im sichtbaren Bereich?",
+     "Wie heißt die Aufspaltung von Linien im Magnetfeld?"
+    ],
+    "steps": [
+     "Bestimmen Sie die beiden Niveaus in eV.",
+     "Bilden Sie die Energiedifferenz.",
+     "Rechnen Sie mit E = hc/λ in die Wellenlänge um.",
+     "Ordnen Sie die Linie einer Serie zu.",
+     "Achtung: Übergänge mit Δl = 0 sind im elektrischen Dipol verboten."
+    ],
+    "answers": [
+     "486 nm.",
+     "13,6 eV.",
+     "Wegen der Spin-Bahn-Kopplung und der Feinstructur der zwei Natrium-D-Linien.",
+     "18 Zustände (2·3²).",
+     "Wegen des Zeeman-Effekts, der die magnetische Quantenzahl energetisch trennt."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-3-l03": {
+   "de": {
+    "title": "Kernphysik: Kernmodelle, Radioaktivität und Kernspaltung",
+    "theory": "Der Atomkern besteht aus Protonen und Neutronen, gebunden durch die starke Wechselwirkung. Die Bindungsenergie pro Nukleon zeigt ein Maximum bei Eisen, weshalb sowohl Fusion leichter als auch Spaltung schwerer Kerne Energie freisetzen. Radioaktiver Zerfall folgt dem Exponentialgesetz N = N₀exp(−λt) mit der Halbwertszeit T₁/₂ = ln2/λ. Bei der Kernspaltung entstehen Bruchstücke und Neutronen, was Kettenreaktionen ermöglicht.",
+    "sample": "Eine Probe mit 10⁶ radioaktiven Kernen hat eine Halbwertszeit von 8 Tagen (eigenes Beispiel).",
+    "worked": "Nach 24 Tagen sind drei Halbwertszeiten vergangen, es bleiben 10⁶/8 = 125 000 Kerne. Die Aktivität sinkt im gleichen Verhältnis. Die freigesetzte Energie bei vollständigem Zerfall hängt von der Zerfallsart ab und wird hier nicht behauptet.",
+    "exercises": [
+     "Berechnen Sie die Restmenge nach 5 Halbwertszeiten.",
+     "Bestimmen Sie die Zerfallskonstante für T₁/₂ = 5730 Jahre.",
+     "Erklären Sie, warum Bindungsenergie pro Nukleon ein Maximum hat.",
+     "Welche Bedingungen braucht eine kontrollierte Kettenreaktion?",
+     "Warum ist Alphastrahlung biologisch bei interner Aufnahme gefährlicher als äußere?"
+    ],
+    "test": [
+     "Welche Nukleonen bilden den Kern?",
+     "Welche Wechselwirkung hält den Kern zusammen?",
+     "Wie lautet das Zerfallsgesetz?",
+     "Wie viele Neutronen entstehen im Mittel bei der Spaltung von U-235?",
+     "Was beschreibt die Halbwertszeit?"
+    ],
+    "steps": [
+     "Bestimmen Sie die Anzahl der Halbwertszeiten.",
+     "Rechnen Sie mit dem Exponentialgesetz.",
+     "Prüfen Sie die Einheiten von λ und t.",
+     "Vergleichen Sie Aktivität und Kernzahl.",
+     "Achtung: Die Halbwertszeit ist keine Lebensdauer eines einzelnen Kerns."
+    ],
+    "answers": [
+     "1/32 der Ausgangsmenge.",
+     "Etwa 1,21·10⁻⁴ pro Jahr.",
+     "Weil mittelschwere Kerne am festesten gebunden sind.",
+     "Moderator, Steuerstäbe und eine kritische Masse.",
+     "Weil Alphateilchen im Körper auf kurzer Strecke viel Energie deponieren."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-3-l04": {
+   "de": {
+    "title": "Kristallstruktur, Bänder und Halbleiter",
+    "theory": "Festkörper ordnen sich in periodischen Gittern, beschrieben durch Bravaisgitter, Basis und Millersche Indizes. Die Periodizität führt auf Energiebänder: volle Bänder isolieren, halb gefüllte leiten, und eine kleine Lücke ergibt Halbleiter. Deren Leitfähigkeit steigt mit der Temperatur, weil Ladungsträger thermisch über die Lücke gelangen. Dotierung erzeugt n- oder p-Leitfähigkeit, und der pn-Übergang bildet die Grundlage von Dioden und Transistoren.",
+    "sample": "Silizium hat bei 300 K eine Bandlücke von 1,12 eV (eigenes Beispiel).",
+    "worked": "Die intrinsische Ladungsträgerdichte ist etwa 10¹⁰ cm⁻³, verschwindend klein gegenüber 5·10²² Atomen pro cm³. Dotierung mit 10¹⁶ Boratomen pro cm³ erhöht die Leitfähigkeit um viele Größenordnungen; die Ladungsträgerkonzentration folgt dann der Dotierung, nicht mehr der Temperatur.",
+    "exercises": [
+     "Berechnen Sie die Photonenenergie, die zur Anregung über eine 1,12 eV Lücke nötig ist.",
+     "Erklären Sie den Unterschied zwischen n- und p-Dotierung.",
+     "Bestimmen Sie die Gitterkonstante von Silizium aus der Dichte.",
+     "Warum leitet ein Metall auch bei tiefen Temperaturen?",
+     "Skizzieren Sie die Bandstruktur eines Isolators."
+    ],
+    "test": [
+     "Was beschreibt ein Bravaisgitter?",
+     "Welche Größe trennt besetzte von unbesetzten Zuständen?",
+     "Welche Ladungsträger dominieren in n-dotiertem Material?",
+     "Wie ändert sich die Leitfähigkeit eines Halbleiters mit der Temperatur?",
+     "Welches Bauelement nutzt den pn-Übergang?"
+    ],
+    "steps": [
+     "Bestimmen Sie die Gitterstruktur und die Basis.",
+     "Berechnen Sie reziproke Gittervektoren bei Bedarf.",
+     "Zeichnen Sie das Bänderschema.",
+     "Unterscheide intrinsische und extrinsische Leitung.",
+     "Achtung: Die Bandlücke wird in Elektronenvolt angegeben, nicht in Joule pro Mol."
+    ],
+    "answers": [
+     "Etwa 1110 nm.",
+     "Bei n-Dotierung liefern Donatoren Elektronen, bei p-Dotierung Akzeptoren Löcher.",
+     "Etwa 0,543 nm.",
+     "Weil das Leitungsband teilweise gefüllt ist und keine Lücke überwunden werden muss.",
+     "Ein volles Valenzband, eine große Lücke und ein leeres Leitungsband."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-3-l05": {
+   "de": {
+    "title": "Supraleitung, Magnetismus und weiche Materie",
+    "theory": "Unterhalb einer kritischen Temperatur leiten Supraleiter ohne Widerstand und verdrängen Magnetfelder (Meißner-Effekt). Die BCS-Theorie erklärt dies durch Cooper-Paare, die an Gitterschwingungen koppeln. Magnetische Ordnung entsteht durch Austauschwechselwirkung: Ferromagneten richten Spins parallel, Antiferromagneten antiparallel. Weiche Materie wie Flüssigkristalle und Polymere wird von thermischer Energie und schwachen Wechselwirkungen dominiert, weshalb kleine Änderungen große Struktureffekte auslösen.",
+    "sample": "Ein Supraleiter trägt einen persistierenden Strom in einer Ringspule (eigenes Beispiel).",
+    "worked": "Weil der Widerstand exakt null ist, bleibt der Strom ohne Antrieb erhalten; der magnetische Fluss durch den Ring ist quantisiert. Wird das kritische Feld überschritten, bricht die Supraleitung zusammen und der Strom fällt mit dem normalen Widerstand ab.",
+    "exercises": [
+     "Erklären Sie den Meißner-Effekt.",
+     "Unterscheiden Sie Typ-I- und Typ-II-Supraleiter.",
+     "Warum sind Ferromagneten nur unterhalb der Curie-Temperatur magnetisch?",
+     "Nennen Sie zwei Beispiele weicher Materie und ihre Ordnung.",
+     "Wie weist man Supraleitung experimentell nach?"
+    ],
+    "test": [
+     "Welche Temperatur begrenzt die Supraleitung?",
+     "Welche Teilchen bilden Cooper-Paare?",
+     "Was ordnet sich in einem Ferromagneten?",
+     "Welche Wechselwirkung erzeugt magnetische Ordnung?",
+     "Was ist eine Flüssigkristallphase?"
+    ],
+    "steps": [
+     "Bestimmen Sie Ordnungsparameter und kritische Größen.",
+     "Prüfen Sie, ob thermische Energie die Ordnung zerstört.",
+     "Vergleichen Sie Energie­skalen von Bindung und Temperatur.",
+     "Nutzen Sie ein einfaches Modell statt Details.",
+     "Achtung: Supraleitung ist kein perfekter Leiter, der Meißner-Effekt ist der entscheidende Unterschied."
+    ],
+    "answers": [
+     "Die kritische Temperatur T_c.",
+     "Elektronen mit entgegengesetztem Impuls und Spin.",
+     "Die magnetischen Momente der Atome.",
+     "Die Austauschwechselwirkung.",
+     "Eine Phase mit orientierungsabhängiger Ordnung bei flüssiger Beweglichkeit."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-3-l06": {
+   "de": {
+    "title": "Quantenmechanik: Zustände, Operatoren und Messung",
+    "theory": "In der Quantenmechanik beschreibt ein Zustandsvektor das System, Observablen sind hermitesche Operatoren mit reellen Eigenwerten. Messwerte sind Eigenwerte; die Wahrscheinlichkeit folgt aus dem Betragsquadrat der Projektion. Nach einer Messung kollabiert der Zustand auf den zugehörigen Eigenraum. Die Unschärferelation Δx·Δp ≥ ħ/2 ist keine Messfehleraussage, sondern eine Eigenschaft der Wellenfunktion.",
+    "sample": "Ein Spin-½-Teilchen wird im Zustand mit gleichen Anteilen von oben und unten gemessen (eigenes Beispiel).",
+    "worked": "Die Messwahrscheinlichkeit ist für beide Ergebnisse 50 Prozent. Nach der Messung liegt reiner Eigenzustand vor, eine erneute Messung derselben Observablen liefert dasselbe Ergebnis. Für eine um 90 Grad gedrehte Achse sind die Ergebnisse wieder gleichverteilt.",
+    "exercises": [
+     "Berechnen Sie die Unschärfe von p bei Δx = 10⁻¹⁰ m.",
+     "Zeigen Sie, dass der Impulsoperator hermitesch ist.",
+     "Warum sind Messwerte reell?",
+     "Erklären Sie den Unterschied zwischen Superposition und Gemisch.",
+     "Berechnen Sie Erwartungswerte für den harmonischen Oszillator im Grundzustand."
+    ],
+    "test": [
+     "Welche mathematische Objekte beschreiben Observablen?",
+     "Welche Eigenschaft müssen Observableoperatoren haben?",
+     "Wie lautet die Unschärferelation?",
+     "Was geschieht bei einer Messung mit dem Zustand?",
+     "Was besagt das Superpositionsprinzip?"
+    ],
+    "steps": [
+     "Schreiben Sie den Zustand als Linearkombination der Eigenzustände.",
+     "Projizieren Sie auf den Messzustand.",
+     "Bilden Sie das Betragsquadrat der Amplitude.",
+     "Prüfen Sie die Normierung der Wahrscheinlichkeiten.",
+     "Achtung: Die Unschärfe ist keine Unkenntnis über einen verborgenen Wert."
+    ],
+    "answers": [
+     "Δp ≥ 5,3·10⁻²⁵ kg·m/s.",
+     "Weil partielle Integration die Randterme verschwinden lässt.",
+     "Weil Messwerte Eigenwerte hermitescher Operatoren sind.",
+     "Superposition beschreibt einen Zustand, Gemisch eine statistische Mischung.",
+     "Beide sind null für x, für p ebenfalls null, aber Δx und Δp sind minimal."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-3-l07": {
+   "de": {
+    "title": "Störungstheorie, Streuung und Vielteilchenbild",
+    "theory": "Die stationäre Störungstheorie korrigiert bekannte Lösungen um kleine Zusatzterme, in erster Ordnung über Matrixelemente und in zweiter Ordnung über Zwischenzustände. Für zeitabhängige Störungen liefert die Fermische Goldene Regel Übergangsraten, die Streuexperimente beschreiben. Vielteilchensysteme behandelt man mit Besetzungszahlen statt individueller Teilchen; das Pauli-Prinzip erzwingt antisymmetrische Wellenfunktionen für Fermionen und führt zu Austausch- und Korrelationseffekten.",
+    "sample": "Ein Wasserstoffatom im elektrischen Feld erfährt eine Verschiebung seiner Niveaus (eigener Beispiel).",
+    "worked": "Der Stark-Effekt erster Ordnung verschwindet für den Grundzustand ohne Entartung; erst zweite Ordnung liefert eine Verschiebung proportional zu E². Für angeregte Zustände mit Entartung gibt es bereits lineare Aufspaltung, weil die Störung die Entartung aufhebt.",
+    "exercises": [
+     "Berechnen Sie die erste Korrektur für eine Störung V = εx im harmonischen Oszillator.",
+     "Formulieren Sie die Fermische Goldene Regel.",
+     "Warum verschwindet die erste Ordnung für den Wasserstoffgrundzustand im Feld?",
+     "Erklären Sie den Unterschied zwischen Bosonen und Fermionen.",
+     "Was bedeutet Entartung im Kontext der Störungstheorie?"
+    ],
+    "test": [
+     "Welche Ordnung der Störungstheorie nutzt Matrixelemente direkt?",
+     "Welche Regel beschreibt Übergangsraten?",
+     "Welche Symmetrie haben Fermionwellenfunktionen?",
+     "Welche Symmetrie haben Bosonenwellenfunktionen?",
+     "Was geschieht mit entarteten Niveaus unter einer Störung?"
+    ],
+    "steps": [
+     "Prüfen Sie, ob die Störung klein gegen die Niveauabstände ist.",
+     "Bestimmen Sie die Matrixelemente.",
+     "Berechnen Sie die Energiekorrektur ordnungsweise.",
+     "Achten Sie auf Entartung und Auswahlregeln.",
+     "Achtung: Störungstheorie versagt, wenn die Störung die Niveaus vergleichbar verschiebt."
+    ],
+    "answers": [
+     "Die erste Ordnung verschwindet wegen der Symmetrie des Grundzustands.",
+     "Γ = 2π/ħ · |M|² · ρ(E).",
+     "Weil das Dipolmatrixelement im Grundzustand null ist.",
+     "Fermionen sind antisymmetrisch und unterliegen dem Pauli-Prinzip, Bosonen symmetrisch.",
+     "Dass mehrere Zustände dieselbe Energie haben."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-3-l08": {
+   "de": {
+    "title": "Statistische Mechanik: Boltzmann, Fermi und Bose",
+    "theory": "Die statistische Mechanik leitet thermodynamische Größen aus mikroskopischen Zuständen ab. Die kanonische Verteilung gewichtet einen Zustand mit exp(−E/k_BT). Fermionen besetzen Zustände höchstens einfach, Bosonen beliebig oft; daraus folgen Fermi-Dirac- und Bose-Einstein-Verteilung. Im klassischen Grenzfall gehen beide in die Boltzmann-Verteilung über. Diese Statistik erklärt Wärmekapazitäten, Elektronengase und Bose-Einstein-Kondensate.",
+    "sample": "Ein zweiniveausystem mit Energiedifferenz 0,1 eV befindet sich bei 300 K (eigenes Beispiel).",
+    "worked": "k_BT ist 0,0259 eV, das Verhältnis der Besetzungen ist exp(−0,1/0,0259) ≈ 0,021. Nur rund zwei Prozent der Teilchen sitzen im oberen Niveau. Bei 2000 K steigt das Verhältnis auf 0,56, das System ist dann thermisch breit verteilt.",
+    "exercises": [
+     "Berechnen Sie das Besetzungsverhältnis für 0,05 eV bei 500 K.",
+     "Bestimmen Sie die Fermi-Energie eines Elektronengases mit 10²⁸ m⁻³.",
+     "Erklären Sie, warum die Wärmekapazität eines Metalls kleiner ist als die klassische Vorhersage.",
+     "Was ist ein Bose-Einstein-Kondensat?",
+     "Warum geht die Quantenstatistik bei hoher Temperatur in die klassische über?"
+    ],
+    "test": [
+     "Wie lautet der Boltzmann-Faktor?",
+     "Welche Statistik gilt für Elektronen?",
+     "Welche Statistik gilt für Photonen?",
+     "Welche Größe ist bei T = 0 die Grenzenergie des Elektronengases?",
+     "Welche Temperatur verbindet Energie und thermische Skala?"
+    ],
+    "steps": [
+     "Bestimmen Sie die Energiedifferenz in eV.",
+     "Berechnen Sie k_BT für die gegebene Temperatur.",
+     "Bilden Sie den Exponenten mit negativem Vorzeichen.",
+     "Prüfen Sie den Grenzfall hoher Temperatur.",
+     "Achtung: Bei tiefen Temperaturen entscheidet die Statistik, nicht mehr die klassische Verteilung."
+    ],
+    "answers": [
+     "Etwa 0,31.",
+     "Etwa 7,8 eV für ein typisches Metall.",
+     "Weil nur Elektronen nahe der Fermi-Kante thermisch angeregt werden.",
+     "Ein Zustand, in dem viele Bosonen den Grundzustand besetzen.",
+     "Weil die Besetzungswahrscheinlichkeiten dann klein werden und die Unterscheidbarkeit keine Rolle spielt."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-3-l09": {
+   "de": {
+    "title": "Phasenübergänge und Thermodynamik realer Systeme",
+    "theory": "Phasenübergänge werden durch Ordnungsparameter beschrieben: Beim Verdampfen verschwindet die Dichteordnung nicht sprunghaft, dielatente Wärme kennzeichnet einen Übergang erster Ordnung. Kritische Punkte gehören zu Übergängen zweiter Ordnung, an denen Fluktuationen über alle Längenskalen reichen. Das van-der-Waals-Gas modelliert reale Gase mit Eigenvolumen und Anziehung und liefert eine kritische Temperatur, oberhalb der keine Verflüssigung mehr möglich ist.",
+    "sample": "Kohlendioxid wird bei 20 Grad Celsius und 60 bar verflüssigt (eigenes Beispiel).",
+    "worked": "Die kritische Temperatur von CO₂ liegt bei 31 Grad Celsius, der kritische Druck bei 73,8 bar. Bei 60 bar gelingt die Verflüssigung also nur unterhalb der kritischen Temperatur; bei 35 Grad Celsius bliebe CO₂ überkritisch, unabhängig vom Druck.",
+    "exercises": [
+     "Bestimmen Sie die kritischen Parameter des van-der-Waals-Gases aus a und b.",
+     "Erklären Sie den Unterschied zwischen Verdampfungs- und Schmelzwärme.",
+     "Warum kann man oberhalb der kritischen Temperatur nicht verflüssigen?",
+     "Skizzieren Sie ein p-V-Diagramm mit Dampfdruckkurve.",
+     "Was beschreibt ein Ordnungsparameter beim Übergang flüssig-fest?"
+    ],
+    "test": [
+     "Welche Art von Übergang hat eine latente Wärme?",
+     "Was zeichnet einen kritischen Punkt aus?",
+     "Welche zwei Korrekturen enthält das van-der-Waals-Gas?",
+     "Was geschieht mit Fluktuationen am kritischen Punkt?",
+     "Welche Phase existiert oberhalb der kritischen Temperatur?"
+    ],
+    "steps": [
+     "Bestimmen Sie die beteiligten Phasen.",
+     "Ordnen Sie den Übergang erster oder zweiter Ordnung zu.",
+     "Vergleichen Sie die Temperatur mit der kritischen Temperatur.",
+     "Prüfen Sie Druck und Volumen im Diagramm.",
+     "Achtung: Der kritische Punkt ist kein Phasenübergang im Sinne einer latenten Wärme."
+    ],
+    "answers": [
+     "Erster Ordnung.",
+     "Dort verschwinden Dichteunterschiede und die Kompressibilität divergiert.",
+     "Eigenvolumen der Moleküle und anziehende Wechselwirkung.",
+     "Sie reichen über alle Längenskalen.",
+     "Die überkritische Phase, ein einheitliches Fluid."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-3-l10": {
+   "de": {
+    "title": "Bachelorprojekt: Forschungsfrage, Methodik und Auswertung",
+    "theory": "Ein Bachelorprojekt beginnt mit einer präzisen Frage, nicht mit einer Methode. Aus der Frage folgen Messgröße, erwartete Genauigkeit und Auswertestrategie. Die Methodik muss so dokumentiert sein, dass eine andere Person sie wiederholen kann: Aufbau, Kalibrierung, Rohdaten, Skripte. Ergebnisse werden mit Unsicherheit berichtet, negative Befunde gehören dazu. Der schriftliche Teil trennt Beobachtung, Interpretation und Vermutung sprachlich sauber.",
+    "sample": "Ein Projekt untersucht die Abklingzeit eines Pendels in Luft gegenüber Wasser (eigenes Beispiel).",
+    "worked": "Die Frage lautet nicht „wie schnell klingt es ab“, sondern „wie hängt die Dämpfungskonstante von der Viskosität ab“. Erst daraus folgen Messreihen mit variabler Viskosität, eine Fehlerabschätzung und ein Modellvergleich. Das Ergebnis wird als Konstante mit Unsicherheit angegeben, nicht als Behauptung über alle Pendel.",
+    "exercises": [
+     "Formulieren Sie eine prüfbare Forschungsfrage für ein Praktikumsthema.",
+     "Bestimmen Sie die nötige Messanzahl für eine Zielgenauigkeit von einem Prozent.",
+     "Erklären Sie, warum Rohdaten archiviert werden müssen.",
+     "Beschreiben Sie den Unterschied zwischen Fehler und Abweichung.",
+     "Skizzieren Sie die Gliederung eines Projektberichts."
+    ],
+    "test": [
+     "Was steht am Anfang eines Projekts?",
+     "Welche Angaben braucht eine wiederholbare Methodik?",
+     "Wie werden Ergebnisse berichtet?",
+     "Warum gehören negative Befunde in den Bericht?",
+     "Was trennt der Diskussionsteil?"
+    ],
+    "steps": [
+     "Klären Sie die Frage und die erwartete Genauigkeit.",
+     "Planen Sie Messreihen mit Kontrollen.",
+     "Dokumentieren Sie Aufbau, Kalibrierung und Skripte.",
+     "Bewerten Sie Systematik getrennt von Statistik.",
+     "Achtung: Eine nachträglich geänderte Auswertung muss begründet und dokumentiert werden."
+    ],
+    "answers": [
+     "Eine präzise, messbare Frage.",
+     "Aufbau, Kalibrierung, Rohdaten und Auswerteskripte.",
+     "Mit Unsicherheit und unter Angabe der Bedingungen.",
+     "Weil sonst Publikationsverzerrung entsteht.",
+     "Beobachtung und Interpretation."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-3-l11": {
+   "de": {
+    "title": "Wissenschaftskommunikation, Ethik und Datenmanagement",
+    "theory": "Wissenschaftliche Ergebnisse werden erst durch nachvollziehbare Kommunikation prüfbar. Dazu gehören zitierte Quellen, offengelegte Unsicherheiten und die Trennung von Daten, Modell und Interpretation. Gute Praxis heißt: keine ausgewählten Datenpunkte, keine nachträgliche Hypothesenbildung als Bestätigung, keine Bilder ohne Skalierung. Datenmanagement mit Versionierung, Metadaten und Zugriffsregeln schützt Ergebnisse und ermöglicht Nachnutzung.",
+    "sample": "Zwei Arbeitsgruppen messen dieselbe Materialkonstante und erhalten Werte, die sich außerhalb der angegebenen Unsicherheiten unterscheiden (eigenes Beispiel).",
+    "worked": "Statt einen Wert zu verwerfen, prüft man Kalibrierung, Probenherkunft und Auswertemethode. Weichen die Werte weiter ab, wird die Diskrepanz berichtet und als offener Punkt benannt. Das ist kein Versagen, sondern der normale Weg, systematische Fehler zu finden.",
+    "exercises": [
+     "Nennen Sie drei Regeln guter wissenschaftlicher Praxis.",
+     "Warum müssen Rohdaten und Skripte gemeinsam archiviert werden?",
+     "Beschreiben Sie den Unterschied zwischen Genauigkeit und Präzision.",
+     "Wie berichtet man widersprüchliche Messwerte?",
+     "Welche Rolle spielen Metadaten in einem Datensatz?"
+    ],
+    "test": [
+     "Welche Angaben braucht eine zitierfähige Quelle?",
+     "Was bedeutet Datenversionierung?",
+     "Warum ist selektive Datenauswahl problematisch?",
+     "Was beschreibt die Präzision einer Messung?",
+     "Wie geht man mit widersprüchlichen Literaturwerten um?"
+    ],
+    "steps": [
+     "Notieren Sie Datenquelle und Bearbeitungsschritte.",
+     "Trennen Sie Beobachtung und Deutung sprachlich.",
+     "Geben Sie Unsicherheiten und Bedingungen an.",
+     "Prüfen Sie Widersprüche statt sie zu glätten.",
+     "Achtung: Ein schöner Plot ohne Unsicherheit ist kein Ergebnis."
+    ],
+    "answers": [
+     "Transparenz, Nachvollziehbarkeit und Redlichkeit.",
+     "Weil Daten ohne Auswertung nicht interpretierbar sind.",
+     "Genauigkeit meint die Nähe zum wahren Wert, Präzision die Streuung.",
+     "Offen, mit Diskussion der möglichen Ursachen.",
+     "Sie beschreiben Herkunft, Einheiten und Bearbeitung."
+    ]
+   }
+  }
+ }
+}

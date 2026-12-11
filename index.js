@@ -149,7 +149,7 @@ import {FOREIGN_TOPIC_EXAMPLES,FOREIGN_CLASSICAL_VARIANTS} from './foreign_langu
  */
 const APP = Object.freeze({
   name: "myPocket AI",
-    version: "1.0.202",
+    version: "1.0.203",
   apiUrl: "/api/chat",
   defaultLanguage: "ro",
   maxMessageLength: 4000,
@@ -8380,7 +8380,7 @@ function scienceVoiceStop(){
 // those study years (no generic 3/4-year route picker, no specialties).
 function scienceNationalUniYears(country){
  const c=String(country||'').toUpperCase(),subject=scienceJourney.subject;
- if(c==='RO'||!['physics','chemistry','biology'].includes(subject)||typeof EDU_AUTHORED_UNI_YEARS!=='object')return [];
+ if(c==='RO'||!['physics','chemistry','biology','astronomy'].includes(subject)||typeof EDU_AUTHORED_UNI_YEARS!=='object')return [];
  return (EDU_AUTHORED_UNI_YEARS?.[subject]?.[c]||[]).map(id=>Number(String(id).replace('uni-ba-',''))).filter(n=>n>=1&&n<=4)
   .sort((a,b)=>a-b).map(n=>{
    // Keep the country's own wording (DE "Universität · Bachelor Jahr N"), as in History/Geography.
@@ -8392,7 +8392,7 @@ function scienceNationalUniYears(country){
 }
 function scienceUniAuthoredYear(){
  const subject=String(scienceJourney?.subject||''),raw=String(scienceJourney?.grade||'');
- if(!['physics','chemistry','biology'].includes(subject)||scienceJourney?.schoolStage!=='advanced'||!/^univ-[1-4]$/.test(raw))return false;
+ if(!['physics','chemistry','biology','astronomy'].includes(subject)||scienceJourney?.schoolStage!=='advanced'||!/^univ-[1-4]$/.test(raw))return false;
  const country=String(educationCountrySelection?.code||'').toUpperCase();
  return typeof EDU_AUTHORED_UNI_YEARS==='object'&&(EDU_AUTHORED_UNI_YEARS?.[subject]?.[country]||[]).includes('uni-ba-'+raw.slice(-1));
 }

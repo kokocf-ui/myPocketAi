@@ -14,7 +14,11 @@ const exists=p=>access(new URL(p,import.meta.url)).then(()=>true,()=>false);
 // Germany (Hessen G9 Stundentafel + KCGO; Bachelor years from Goethe-Universität
 // Frankfurt) — only the years in which the subject is taught.
 const allowedByCountry={
- AT:{physics:{lower:['6','7','8'],medium:['9','10','11','12']}},
+ // Austria: school Physics 6-12 plus Universität Wien Bachelor Physik study
+ // years (033 676, Version 2026) and the university-only Bachelor Astronomie
+ // (033 661, Version 2023).
+ AT:{physics:{lower:['6','7','8'],medium:['9','10','11','12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  astronomy:{advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}},
  RO:{
   physics:{lower:['6','7','8'],medium:['9','10','11','12']},
   chemistry:{lower:['7','8'],medium:['9','10','11','12']},
@@ -62,6 +66,9 @@ const allowedByCountry={
  },
 };
 const LANG={AT:'de',RO:'ro',MD:'ro','GB-ENG':'en',DE:'de',FR:'fr',IT:'it',ES:'es',PL:'pl'};
+// Astronomy exists only at university level (Universität Wien 033 661); the
+// other science subjects also cover school years, so they keep their school
+// assertions below.
 const allowed=allowedByCountry.RO;
 const summary=[];let lessons=0;
 for(const subject of Object.keys(allowed)){
@@ -78,7 +85,10 @@ for(const subject of Object.keys(allowed)){
   const pack=await literatureLoadNationalYear(entry,lang,{subject,storage:null,fetcher});
   assert.ok(urls.at(-1).startsWith('/education/'+subject+'/authored/'+cc+'/'));
   assert.equal(pack.language,lang);
-  assert.ok(pack.units.length>=2&&Object.keys(pack.chapters).length>=(cc==='RO'?30:24),'lessons per year: '+subject+' '+cc+' '+entry.grade);
+  // School packs follow one lesson per textbook unit (RO 30, others 24+);
+  // university years are module-based and hold 8-20 lessons per study year.
+  const minLessons=entry.stage==='advanced'?8:(cc==='RO'?30:24);
+  assert.ok(pack.units.length>=2&&Object.keys(pack.chapters).length>=minLessons,'lessons per year: '+subject+' '+cc+' '+entry.grade);
   if(subject==='biology'&&entry.stage==='beginner')assert.match(pack.labels[0],cc==='FR'?/Sciences et technologie/:cc==='IT'?/Scienze della natura/:cc==='ES'?/Ciencias naturales/:cc==='PL'?/Biologia/:cc==='MD'?/Biologie/:/Științe ale naturii/);
   for(const key of Object.keys(pack.chapters)){
    const row=pack.chapters[key][lang];lessons++;
@@ -92,6 +102,37 @@ for(const subject of Object.keys(allowed)){
  }
 }
 assert.ok(summary.includes('biology 3')&&summary.includes('biology 4'),'Științe ale naturii III–IV published');
+// Astronomy: university only. The pack must load through the same engine and
+// carry study-year labels ("Bachelor Astronomie, N. Studienjahr"), not grades.
+{
+ const urls=[];
+ const fetcher=async url=>{urls.push(url);return {ok:true,json:async()=>JSON.parse(await read('./public'+url))}};
+ const {catalog}=await literatureLoadAuthoredCatalog({subject:'astronomy',storage:null,fetcher});
+ assert.equal(urls[0],'/education/astronomy/authored/catalog.json');
+ assert.deepEqual(catalog.years.map(y=>y.country+':'+y.stage+':'+y.grade).sort(),
+  ['AT:advanced:uni-ba-1','AT:advanced:uni-ba-2','AT:advanced:uni-ba-3']);
+ let astroLessons=0;
+ for(const entry of catalog.years){
+  assert.equal(entry.country,'AT');
+  const pack=await literatureLoadNationalYear(entry,'de',{subject:'astronomy',storage:null,fetcher});
+  assert.match(pack.source,/BA_Astronomie_Version2023\.pdf$/,'cited curriculum document');
+  assert.match(pack.sourceTitle,/033 661/,'cited curriculum number');
+  assert.match(pack.sourceTitle,/empfohlenen Studienverlauf/,'study-year split follows the recommended plan');
+  assert.match(pack.labels[0],/Universität Wien · Bachelor, [123]\. Studienjahr/);
+  const keys=Object.keys(pack.chapters);
+  assert.ok(keys.length>=8&&keys.length<=20,'university year lesson range: '+keys.length);
+  assert.deepEqual(pack.units.flatMap(u=>u.keys),keys,'every lesson in exactly one unit');
+  for(const key of keys){
+   const row=pack.chapters[key].de;astroLessons++;
+   assert.equal(row.test.length,5);assert.equal(row.answers.length,5);assert.equal(row.exercises.length,5);
+   const lesson=literatureNationalYearMaterial({pack,country:'AT',stage:entry.stage,grade:entry.grade,topicKey:key,mode:'lesson'});
+   assert.ok(lesson.text.includes(row.steps[0]));
+  }
+  summary.push('astronomy AT '+entry.grade);
+ }
+ lessons+=astroLessons;
+ assert.equal(astroLessons,27,'27 authored astronomy university lessons');
+}
 const index=await read('./index.js');
 assert.match(index,/\$\{MATH_NATIONAL_PACKS_SCRIPT\}\n\$\{SCIENCE_NATIONAL_PACKS_SCRIPT\}\n/);
 assert.match(index,/\(stage==='topics'\|\|stage==='national-lesson'\)&&typeof scienceNationalRender==='function'&&scienceNationalRender\(stage,host\)/,'year opens the national pack first, generic chapters as fallback');

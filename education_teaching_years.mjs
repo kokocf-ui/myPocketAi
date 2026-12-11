@@ -22,6 +22,7 @@ import mathCatalog from './public/education/math/authored/catalog.json' with {ty
 import physicsCatalog from './public/education/physics/authored/catalog.json' with {type:'json'};
 import chemistryCatalog from './public/education/chemistry/authored/catalog.json' with {type:'json'};
 import biologyCatalog from './public/education/biology/authored/catalog.json' with {type:'json'};
+import astronomyCatalog from './public/education/astronomy/authored/catalog.json' with {type:'json'};
 import {DE_GRADE_LESSONS} from './education_grade_lessons_de.mjs';
 import {DE_HESSEN_G9_CURRICULUM_FRAMEWORKS,DE_HESSEN_G9_FRAMEWORK_GRADE_IDS} from './education_germany_hessen.mjs';
 import {ENGLAND_GRADE_LESSONS} from './education_grade_lessons_eng.mjs';
@@ -68,7 +69,7 @@ export const EDUCATION_OFFICIAL_YEARS=Object.freeze({
 });
 
 const catalogs={literature:literatureCatalog,history:historyCatalog,geography:geographyCatalog,computing:computingCatalog,
- math:mathCatalog,physics:physicsCatalog,chemistry:chemistryCatalog,biology:biologyCatalog};
+ math:mathCatalog,physics:physicsCatalog,chemistry:chemistryCatalog,biology:biologyCatalog,astronomy:astronomyCatalog};
 
 // Older authored literature years stored by grade outside the catalog
 // (public/education/literature/authored/<CC>/<grade>.json).
