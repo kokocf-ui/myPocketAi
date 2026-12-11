@@ -137,7 +137,7 @@ const chatRequest=(body,url='https://t.invalid/api/chat')=>new Request(url,{meth
     return new Response('{}',{status:200,headers:{'content-type':'application/json'}});
   };
   try{
-    const env={AI:{run:async()=>{throw new Error('AI must not be needed')}},PROPERTY_APPROVED_HOSTS:'colubrid.co.uk,www.colubrid.co.uk',TAVILY_API_KEY:'t',EXA_API_KEY:'e',BRAVE_API_KEY:'b',GEOAPIFY_API_KEY:'g'};
+    const env={AI:{run:async()=>{throw new Error('AI must not be needed')}},TAVILY_API_KEY:'t',EXA_API_KEY:'e',BRAVE_API_KEY:'b',GEOAPIFY_API_KEY:'g'};
     const location={latitude:51.479,longitude:0.29,accuracy:20,updatedAt:Date.now()};
     const cases=[
       {message:'Caută farmacii, drogherii și magazine naturiste în apropierea mea.',language:'ro',module:'travel',history:[],quick_place_search:true,place_category:'pharmacy',location_requested:true,location},

@@ -6,9 +6,8 @@ compatibility_date = "2026-10-28"
 # Supplement sparse food results worldwide without a paid Places API.
 # Uses bounded, area-cached public OSM queries. Disable for large-scale traffic.
 [vars]
-# Bounded reads of public agency facts reviewed 2026-12-10; not a licensed
-# feed or blanket scraping permission. robots remains mandatory per request.
-PROPERTY_APPROVED_HOSTS = "colubrid.co.uk,www.colubrid.co.uk"
+# 2026-12-11: no property host allow-list. Any public HTTPS portal may be read
+# when its robots.txt allows it, inside the per-host read budget and 429 cooldown.
 # Owner-approved transit fixes only. HERE stays OFF; no provider requests authorized here.
 HERE_TRANSIT_ENABLED = "false"
 # Owner approved commercial terms and FI/EE activation on 2026-11-26. Key stays a Worker Secret.

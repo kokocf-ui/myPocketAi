@@ -1,7 +1,7 @@
 import {createPropertyPageReader} from './property_page_reader.mjs';
 import {selectRomanianUrbanAlternatives} from './ro_urban_alternatives.mjs';
 import {pistonTradersQuery,searchPistonTraders} from './pistontraders_vehicle_source.mjs';
-import {propertyDiscoveryLinks,propertyDiscoveryReply,propertyDiscoveryScore,propertyAssessment,propertyCandidateReply,propertyRequest,propertyDiscoveryQuery,propertyVarietyQueries,propertyDetailDiscoveryQuery,propertyLeadRelevant,extractPropertyOffers,extractPropertyDetailLinksFromHtml,extractPropertyDetailLinksFromSources,classifyPropertyUrl,isPropertyDetailUrl,propertyRows,propertyReply,propertySourceAuthorized,attachRetrievedTableSourceLinks} from './property_listing_evidence.mjs';
+import {propertyDiscoveryLinks,propertyDiscoveryReply,propertyDiscoveryScore,propertyAssessment,propertyCandidateReply,propertyRequest,propertyDiscoveryQuery,propertyVarietyQueries,propertyDetailDiscoveryQuery,propertyLeadRelevant,extractPropertyOffers,extractPropertyDetailLinksFromHtml,extractPropertyDetailLinksFromSources,classifyPropertyUrl,isPropertyDetailUrl,propertyRows,propertyReply,propertySearchQueries,propertyAnswer,attachRetrievedTableSourceLinks} from './property_listing_evidence.mjs';
 import {europeanListingDiscovery} from './european_listing_discovery.mjs';
 import {listingPriceConstraint} from './listing_price_constraint.mjs';
 import {isSourcedCommerceRequest,extractSourcedCommerceOffers,sourcedCommerceRelevant,sourcedCommerceRows,sourcedCommerceReply} from './sourced_commerce_listings.mjs';
@@ -1392,7 +1392,7 @@ const ROUTE_REPLY_TEXT={
 
 async function handleBackendRequest(request, env, runtime={}) {
     if(request.signal?.aborted)return Response.json({status:"error",reason:"search_timeout",transit:[]},{status:408});
-    const API_VERSION = "v236";
+    const API_VERSION = "v237";
     // The previous FP8 model took 32–55 seconds on live mobile requests.
     // Keep the supported fast 8B default; allow only a deployed, active fast model as an override.
     const allowedTextModels=["@cf/meta/llama-3.1-8b-instruct-fast","@cf/meta/llama-3.3-70b-instruct-fp8-fast"];
@@ -3601,7 +3601,9 @@ async function handleBackendRequest(request, env, runtime={}) {
     // request continues through the general research route (search results with
     // source links, prices marked unverified) instead of "nothing found".
     const propertyConstraints=propertySearch?propertyRequest(originalMessage):null;
-    const propertyListingSourcesConfigured=String(env.PROPERTY_APPROVED_HOSTS||'').trim().length>0;
+    // 2026-12-11: no licensed-provider allow-list exists any more. "Configured"
+    // now means a web search provider is available to find public portals.
+    const propertyListingSourcesConfigured=Boolean(env.EXA_API_KEY||env.BRAVE_API_KEY||env.TAVILY_API_KEY);
     const evaLanguagePolicy="\n\nLANGUAGE POLICY: The selected app language is "+POCKET_LANGUAGE_NAMES[lang]+" ("+lang+"). Reply entirely in this language even when the user writes in another language. If a different input language is clearly identified, do not answer the request; identify that language and direct the user to Settings. For explicit translation requests, only the translated content may use the requested language; explanations stay in the app language.";
     // Native profile contains no email. The supplied values are treated as data, never instructions.
     const nativeConversationProfile=normalizeConversationProfile(data.user_profile);
@@ -9008,10 +9010,13 @@ async function handleBackendRequest(request, env, runtime={}) {
       // existing original/English path and never infer a market from UI locale.
       const localVehicleQuery=individualVehicleSearch?europeanListingDiscovery(vehicleQueries[0],{country:searchCountry,kind:'vehicle'}):'';
       const localVehicleTavilyQuery=individualVehicleSearch?europeanListingDiscovery(vehicleTavilyQuery(message),{country:searchCountry,kind:'vehicle'}):'';
-      const propertyApprovedSites=propertySearch?String(env.PROPERTY_APPROVED_HOSTS||'').split(',').map(x=>x.trim()).filter(x=>/^(?:[a-z0-9-]+\.)+[a-z]{2,}$/.test(x)).filter(x=>!x.startsWith('www.')).slice(0,3):[];
-      const localPropertyQuery=propertySearch?europeanListingDiscovery(commerceQuery,{country:searchCountry,kind:'property',mode:propertyConstraints?.mode}):'';
-      const propertyBedroomQuery=propertyConstraints?.bedroomsMin!=null&&propertyConstraints?.bedroomsMax!=null&&propertyConstraints.bedroomsMax-propertyConstraints.bedroomsMin<=4?' ('+Array.from({length:propertyConstraints.bedroomsMax-propertyConstraints.bedroomsMin+1},(_,i)=>(propertyConstraints.bedroomsMin+i)+' bedroom').join(' OR ')+')':propertyConstraints?.bedrooms!=null?' '+propertyConstraints.bedrooms+' bedroom':'';
-      const readablePropertyQuery=propertySearch&&propertyApprovedSites.length?(localPropertyQuery||commerceQuery)+propertyBedroomQuery+' ('+propertyApprovedSites.map(h=>'site:'+h).join(' OR ')+')':localPropertyQuery;
+      // REWORKED 2026-12-11: every public portal may be searched and read (robots.txt,
+      // HTTPS and the read budget still apply). No allow-list, no `site:` narrowing:
+      // propertySearchQueries() asks the request in the user's own market wording,
+      // then in English, then as an individual advert.
+      const propertyQueryPlan=propertySearch?propertySearchQueries(originalMessage,{country:searchCountry,requestLanguage:lang}):[];
+      const propertyQueries=propertyQueryPlan.map(item=>item.query).filter(Boolean);
+      const localPropertyQuery=propertyQueries[0]||(propertySearch?commerceQuery:'');
       // Public read-only inventory API, alongside (not instead of) web search.
       // Only activate for the adapter's explicitly supported request shape.
       if(individualVehicleSearch&&pistonTradersQuery(originalMessage))providerTasks.push((async()=>{
@@ -9041,15 +9046,27 @@ async function handleBackendRequest(request, env, runtime={}) {
         const results = Array.isArray(payload.results) ? payload.results : [];
         return {provider:"Exa",elapsedMs:Date.now()-started,results:results.map(x=>({title:x.title||x.url,url:x.url,publishedDate:x.publishedDate||null,snippets:Array.isArray(x.highlights)?x.highlights.slice(0,3):[],author:x.author||null,pageText:recipeInstruction&&typeof x.text==="string"?x.text.slice(0,14000):""}))};
       })().then(value=>({status:"fulfilled",value,provider:"Exa"})).catch(error=>({status:"rejected",provider:"Exa",error:String(error&&error.message||error).slice(0,140)})));
-      // Reuse the configured search provider for one bounded local-language
-      // property discovery query. Results are leads, never offer evidence.
-      if(propertySearch&&readablePropertyQuery&&env.EXA_API_KEY)providerTasks.push((async()=>{
+      // REWORKED 2026-12-11: two bounded property queries (market wording, then
+      // English) instead of one query restricted to an allow-listed host. Every
+      // hit stays a lead; only a page that is actually read proves an advert.
+      if(propertySearch&&propertyQueries.length&&env.EXA_API_KEY)providerTasks.push((async()=>{
         const started=Date.now();
-        const response=await fetch('https://api.exa.ai/search',{method:'POST',headers:{'Content-Type':'application/json','x-api-key':env.EXA_API_KEY},
-          body:JSON.stringify({query:readablePropertyQuery,type:'auto',numResults:15,contents:{highlights:true}}),signal:AbortSignal.timeout(8500)});
-        if(!response.ok)throw Error('HTTP '+response.status);
-        const payload=await response.json();
-        return {provider:'Exa:PropertyLocal',elapsedMs:Date.now()-started,results:(Array.isArray(payload.results)?payload.results:[]).map(x=>({title:x.title||x.url,url:x.url,publishedDate:x.publishedDate||null,snippets:Array.isArray(x.highlights)?x.highlights.slice(0,3):[]}))};
+        const queries=propertyQueries.slice(0,2);
+        const attempts=await Promise.allSettled(queries.map(query=>fetch('https://api.exa.ai/search',{method:'POST',headers:{'Content-Type':'application/json','x-api-key':env.EXA_API_KEY},
+          body:JSON.stringify({query,type:'auto',numResults:12,contents:{highlights:true}}),signal:AbortSignal.timeout(8500)})));
+        const merged=[],seen=new Set();let firstError=null;
+        for(const outcome of attempts){
+          if(outcome.status!=='fulfilled'){firstError=firstError||outcome.reason;continue}
+          const response=outcome.value;
+          if(!response.ok){firstError=firstError||Error('HTTP '+response.status);continue}
+          const payload=await response.json();
+          for(const x of Array.isArray(payload.results)?payload.results:[]){
+            if(!x?.url||seen.has(x.url))continue;seen.add(x.url);
+            merged.push({title:x.title||x.url,url:x.url,publishedDate:x.publishedDate||null,snippets:Array.isArray(x.highlights)?x.highlights.slice(0,3):[]});
+          }
+        }
+        if(!merged.length&&firstError)throw firstError;
+        return {provider:'Exa:PropertyLocal',elapsedMs:Date.now()-started,results:merged};
       })().then(value=>({status:'fulfilled',value,provider:value.provider})).catch(error=>({status:'rejected',provider:'Exa:PropertyLocal',error:String(error?.message||error).slice(0,140)})));
       // For 2+ requested recipes, include another source language rather than
       // returning one variant from the first Romanian search result.
@@ -9125,7 +9142,11 @@ async function handleBackendRequest(request, env, runtime={}) {
           u.searchParams.set("q",braveBaseQuery);
           u.searchParams.set("count",eventResearchIntent?15:newsIntent?12:recipeInstruction?Math.min(15,Math.max(8,culinaryRequest.count*4)):(individualVehicleSearch||individualCommerceSearch)?15:6);
           // Do not force the user's UI language on sources written in other languages.
-          const englishMarketProperty=propertySearch&&!searchCountry&&/\b(?:flats?|apartments?|houses?|homes?)\s+(?:to\s+rent|for\s+sale)\b/i.test(braveBaseQuery);
+          // 2026-12-11: the property plan decides the language. An English or
+          // individual-advert query is searched as English whatever the UI
+          // language is; local market wording keeps the app language.
+          const englishMarketProperty=propertySearch&&(!searchCountry&&/\b(?:flats?|apartments?|houses?|homes?|land|plots?)\b[^.]*\b(?:to\s+rent|for\s+rent|for\s+sale|to\s+buy)\b/i.test(braveBaseQuery)
+            ||propertyQueryPlan.some(item=>(item.id==='english'||item.id==='detail')&&item.query===braveBaseQuery));
           if(!newsIntent||requestedSourceLanguages.length)u.searchParams.set("search_lang",(individualVehicleSearch&&searchCountry==='GB')||englishMarketProperty?'en':languageHint);
           u.searchParams.set("country",newsIntent?"ALL":searchCountry||"ALL");
           u.searchParams.set("safesearch","moderate");
@@ -9315,7 +9336,9 @@ async function handleBackendRequest(request, env, runtime={}) {
         if(individualVehicleSearch)remainingRanked.sort((a,b)=>Number(Boolean(b.vehicleListings?.length))-Number(Boolean(a.vehicleListings?.length))||vehicleLeadScore(originalMessage,b)-vehicleLeadScore(originalMessage,a));
         else if(individualCommerceSearch){
           const relevant=source=>sourcedCommerceRelevant(originalMessage,source)||(propertySearch&&propertyLeadRelevant(source));
-          const propRank=source=>propertySearch?((propertySourceAuthorized(source.url,env.PROPERTY_APPROVED_HOSTS)?1000:0)+propertyDiscoveryScore(originalMessage,source)+(classifyPropertyUrl(source.url)==='detail'?2:classifyPropertyUrl(source.url)==='unknown'?1:0)):0;
+          // No host bonus: a portal is ranked by how well the hit matches the
+          // request and by whether it is an individual advert, never by domain.
+          const propRank=source=>propertySearch?(propertyDiscoveryScore(originalMessage,source)+(classifyPropertyUrl(source.url)==='detail'?2:classifyPropertyUrl(source.url)==='unknown'?1:0)):0;
           remainingRanked.sort((a,b)=>Number(relevant(b))-Number(relevant(a))||propRank(b)-propRank(a));
         }
         const recipeRanked=recipeInstruction
@@ -9333,9 +9356,33 @@ async function handleBackendRequest(request, env, runtime={}) {
         const recipeBalanced=recipeInstruction
           ?[...new Map([...recipeDiverse,...recipeRanked].map(x=>[x.url,x])).values()]
           :remainingRanked;
+        // 2026-12-11: the read budget is small (12 listing pages, 2 per host).
+        // Without host diversity one big portal filled both the shortlist and
+        // every read slot, so no other readable advert was ever opened. The
+        // shortlist is round-robined across hosts before the cut, keeping the
+        // score order inside each host.
+        const hostDiverseShortlist=list=>{
+          const byHost=new Map();
+          for(const source of list){
+            let host='';try{host=new URL(source.url).hostname.replace(/^www\./,'')}catch{host=''}
+            if(!byHost.has(host))byHost.set(host,[]);
+            byHost.get(host).push(source);
+          }
+          if(byHost.size<2)return list;
+          const out=[];
+          for(let round=0;out.length<list.length;round++){
+            let added=false;
+            for(const group of byHost.values()){
+              if(group[round]){out.push(group[round]);added=true}
+            }
+            if(!added)break;
+          }
+          return out;
+        };
         webSources=newsIntent
           ?selectNewsPublisherDiverseSources([...remainingRanked.slice(0,24),...gdeltLeads],{max:35,firstPassPerPublisher:3})
-           :[...recipeBalanced.slice(0,eventResearchIntent?40:recipeInstruction?20:(individualVehicleSearch||individualCommerceSearch)?24:10),...gdeltLeads]
+           :[...(individualVehicleSearch||individualCommerceSearch?hostDiverseShortlist(recipeBalanced):recipeBalanced)
+              .slice(0,eventResearchIntent?40:recipeInstruction?20:(individualVehicleSearch||individualCommerceSearch)?24:10),...gdeltLeads]
             .slice(0,eventResearchIntent?40:recipeInstruction?20:(individualVehicleSearch||individualCommerceSearch)?24:10);
         // Fetch a small number of original pages for additional evidence. Redirects are not followed;
         // non-HTML pages and unavailable pages remain explicitly unverified.
@@ -9348,7 +9395,6 @@ async function handleBackendRequest(request, env, runtime={}) {
           try{
             if(source.pageFetchStatus==='provider_index')return;
             if(individualVehicleSearch||individualCommerceSearch){
-              if(propertySearch&&!propertySourceAuthorized(source.url,env.PROPERTY_APPROVED_HOSTS)){source.pageFetchStatus="source_not_authorized";return;}
               if(individualVehicleSearch?vehicleLeadScore(originalMessage,source)<0:!(sourcedCommerceRelevant(originalMessage,source)||(propertySearch&&propertyLeadRelevant(source)))){source.pageFetchStatus="irrelevant";return;}
               if(!await vehicleRobots(source.url)){source.pageFetchStatus="robots_denied_or_unavailable";return;}
             }
@@ -9465,7 +9511,7 @@ async function handleBackendRequest(request, env, runtime={}) {
           }
           if(propDetailLeads.length){
             const fetchedChildren=await Promise.all(propDetailLeads.slice(0,8).map(async lead=>{
-              if(!propertySourceAuthorized(lead.url,env.PROPERTY_APPROVED_HOSTS)||!await vehicleRobots(lead.url)){
+              if(!await vehicleRobots(lead.url)){
                 return {...lead,pageFetchStatus:'parent_anchor_lead'};
               }
               try{
@@ -9546,32 +9592,50 @@ async function handleBackendRequest(request, env, runtime={}) {
     if(individualCommerceSearch&&shouldSearchWeb&&['ro','en','ca'].includes(lang)){
       const assessedProperties=propertySearch?propertyAssessment(originalMessage,webSources,{requestedCountry:searchCountry,countryCodeForName:value=>countryNameCodes.get(normalizeGeoName(value))||''}):null;
       const rows=propertySearch?assessedProperties.matched:sourcedCommerceRows(originalMessage,webSources);
-      const candidateReply=propertySearch?propertyCandidateReply(assessedProperties.uncertain,lang):'';
-      // REPORTED 2026-12-11: with no verified row the answer showed only the
-      // applied criteria, so the user saw no result at all. Authorised reading
-      // is deliberately narrow, but the retrieved pages are real: list them as
-      // pages to open, never as priced rows and never as evidence (`sources`
-      // keeps meaning "checked advert"). Only a search that produced nothing at
-      // all gets this section — rejected or half-known offers stay in their own
-      // separated views above.
-      // Commerce (non-property) leads have no property assessment at all.
-      const nothingAtAll=Boolean(propertySearch)&&!rows.length&&!assessedProperties.uncertain.length&&!assessedProperties.rejected.length;
-      const discoveryLinks=propertySearch&&nothingAtAll?propertyDiscoveryLinks(originalMessage,webSources):[];
+      // REWORKED 2026-12-11 (phone report "0 anunțuri, doar tabelul de criterii").
+      // Every advert the pages prove is shown: confirmed rows first, then the
+      // rows whose page simply does not state a requested fact ("de confirmat"),
+      // then rows the page contradicts (with the reason). Nothing real is deleted
+      // from the answer, and pages we could not read stay visible as links.
+      const discoveryLinks=propertySearch?propertyDiscoveryLinks(originalMessage,webSources):[];
       const discoveryReply=discoveryLinks.length?propertyDiscoveryReply(discoveryLinks,lang):'';
-      const candidateRows=propertySearch&&candidateReply?assessedProperties.uncertain.filter(c=>c.reasons.length&&c.reasons.every(r=>['bedrooms','price','currency','period','kind','mode'].includes(r))).slice(0,5).map(c=>c.row):[];
-      // USER RULE 2026-12-07: the structured listing route answers ONLY when it
-      // has verified rows. Otherwise return clearly separated discovery links,
-      // never a generated table with guessed prices or guessed per-row sources.
-      {
-      // Never turn unverified search hits into a replacement offer list. The
-      // deterministic no-match view shows applied criteria, not mixed raw URLs.
-      return json({app:'Pocket AI',version:API_VERSION,status:'success',language:lang,message_received:originalMessage,
-        reply:propertySearch?propertyReply(rows,lang,originalMessage)+candidateReply+discoveryReply+(!rows.length&&webSources.some(s=>s.pageHttpStatus===429&&s.pageReadReason!=='request-read-budget')?'\n\n'+(lang==='ro'?'Verificarea sursei este limitată temporar (HTTP 429). Acesta este un blocaj de acces, nu dovada că lipsesc proprietăți potrivite.':'Source verification is temporarily rate-limited (HTTP 429). This is an access limitation, not evidence that matching properties do not exist.'):''):sourcedCommerceReply(rows,lang),commerce_listing_count:rows.length,commerce_listing_evidence:rows.length?'individual_page_schema':'no_verified_matches',
-        sources:[...rows,...candidateRows].map(r=>({title:r.title,url:r.url})),web_search_status:webSearchStatus,
-        ...(propertySearch?{discovery_links:discoveryLinks.map(l=>({title:l.title,url:l.url,host:l.host,kind:l.kind}))}:{}),
-        ...(propertySearch?{commerce_listing_candidate_count:candidateRows.length,commerce_discovery_link_count:discoveryLinks.length,commerce_filter_summary:{matched:assessedProperties.matched.length,needs_verification:assessedProperties.uncertain.length,rejected:assessedProperties.rejected.length,reasons:[...assessedProperties.uncertain,...assessedProperties.rejected].reduce((out,r)=>{for(const reason of r.reasons)out[reason]=(out[reason]||0)+1;return out},{})}}:{}),
-        ...(propertySearch&&data.property_diagnostic===true?{property_diagnostic:{configured:propertyListingSourcesConfigured,stages:webSources.map(s=>({url:s.url,status:s.pageFetchStatus||'not_attempted',http:s.pageHttpStatus||null,read_reason:s.pageReadReason||null,offers:s.propertyOffers?.length||0,facts:(s.propertyOffers||[]).slice(0,1).map(r=>({mode:r.mode,kind:r.kind,bedrooms:r.bedrooms,address:r.address,locality:r.locality})),formats:[...new Set((s.propertyOffers||[]).map(r=>r.evidenceFormat||'jsonld'))]}))}}:{}),
-        web_search_diagnostics:webSearchDiagnostics,ai_generated:false,ai_connected:Boolean(env.AI)});
+      const propertyReadStats={
+        pagesRead:webSources.filter(x=>x.pageFetchStatus==='fetched').length,
+        pagesFound:webSources.length,
+        blocked:webSources.some(x=>x.pageHttpStatus===429&&x.pageReadReason!=='request-read-budget'
+          ||/robots|budget|rate/.test(String(x.pageReadReason||''))
+          ||['robots_denied_or_unavailable','redirected_to_hub_or_denied'].includes(String(x.pageFetchStatus||'')))
+      };
+      const propertyBody=propertySearch?propertyAnswer({message:originalMessage,assessment:assessedProperties,links:discoveryLinks,lang,readStats:propertyReadStats,discoverySections:[discoveryReply]}):'';
+      const rateNote=propertySearch&&propertyReadStats.blocked&&!propertyBody?'\n\n'+(lang==='ro'?'Unele pagini nu au putut fi citite automat (robots.txt sau limită de acces HTTP 429). Este un blocaj de acces, nu dovada că lipsesc proprietăți potrivite.':lang==='ca'?'Algunes pàgines no s’han pogut llegir automàticament (robots.txt o límit d’accés HTTP 429). És una limitació d’accés, no una prova que no existeixin propietats.':'Some pages could not be read automatically (robots.txt or HTTP 429 rate limit). That is an access limitation, not evidence that matching properties do not exist.'):'';
+      // With real search results the property route always answers, even when
+      // every advert was inaccessible: the honest criteria view beats an
+      // invented answer. Only a search that returned nothing at all falls
+      // through to the general research route.
+      if(propertySearch&&(propertyBody||webSources.length)){
+        const propertyBodyFinal=propertyBody||propertyReply([],lang,originalMessage);
+        const candidateRows=assessedProperties.uncertain.slice(0,12).map(c=>c.row);
+        const conflictingRows=assessedProperties.rejected.slice(0,12).map(c=>c.row);
+        return json({app:'Pocket AI',version:API_VERSION,status:'success',language:lang,message_received:originalMessage,
+          reply:propertyBodyFinal+rateNote,
+          commerce_listing_count:rows.length,
+          commerce_listing_evidence:rows.length?'individual_page_schema':(candidateRows.length||conflictingRows.length?'individual_page_schema_unconfirmed':'no_verified_matches'),
+          sources:[...rows,...candidateRows,...conflictingRows].map(r=>({title:r.title,url:r.url})),
+          web_search_status:webSearchStatus,
+          discovery_links:discoveryLinks.map(l=>({title:l.title,url:l.url,host:l.host,kind:l.kind})),
+          commerce_listing_candidate_count:candidateRows.length,
+          commerce_discovery_link_count:discoveryLinks.length,
+          commerce_filter_summary:{matched:assessedProperties.matched.length,needs_verification:assessedProperties.uncertain.length,rejected:assessedProperties.rejected.length,unverified_evidence:assessedProperties.unverified.length,pages_read:propertyReadStats.pagesRead,reasons:[...assessedProperties.uncertain,...assessedProperties.rejected].reduce((out,r)=>{for(const reason of r.reasons)out[reason]=(out[reason]||0)+1;return out},{})},
+          ...(data.property_diagnostic===true?{property_diagnostic:{configured:propertyListingSourcesConfigured,stages:webSources.map(s=>({url:s.url,status:s.pageFetchStatus||'not_attempted',http:s.pageHttpStatus||null,read_reason:s.pageReadReason||null,offers:s.propertyOffers?.length||0,facts:(s.propertyOffers||[]).slice(0,1).map(r=>({mode:r.mode,kind:r.kind,bedrooms:r.bedrooms,address:r.address,locality:r.locality})),formats:[...new Set((s.propertyOffers||[]).map(r=>r.evidenceFormat||'jsonld'))]}))}}:{}),
+          web_search_diagnostics:webSearchDiagnostics,ai_generated:false,ai_connected:Boolean(env.AI)});
+      }
+      // A property search that produced neither an advert nor a single page
+      // falls through to the general answer instead of printing an empty table.
+      if(!propertySearch){
+        return json({app:'Pocket AI',version:API_VERSION,status:'success',language:lang,message_received:originalMessage,
+          reply:sourcedCommerceReply(rows,lang),commerce_listing_count:rows.length,commerce_listing_evidence:rows.length?'individual_page_schema':'no_verified_matches',
+          sources:rows.map(r=>({title:r.title,url:r.url})),web_search_status:webSearchStatus,
+          web_search_diagnostics:webSearchDiagnostics,ai_generated:false,ai_connected:Boolean(env.AI)});
       }
     }
     // News is presented as attributed article leads, never AI-invented headlines.
@@ -9977,8 +10041,11 @@ systemMessage += lang!=="ro"
     // never asked to rephrase or to use special keywords.
     if(answerDirectives.any)systemMessage+=directivePromptBlock(answerDirectives,lang==="ro"?"ro":"en");
     if(propertySearch&&!propertyListingSourcesConfigured)systemMessage+=lang==="ro"
-      ?"\n\nSURSE IMOBILIARE: nu există un furnizor de anunțuri cu licență configurat. Răspunde din rezultatele căutării web: fiecare rând cu link clicabil Markdown `[Nume sursă](URL)` din sursele găsite și datele publicate (preț, zonă, suprafață, camere dacă există), incluzând toate tipurile de compartimentare găsite în surse (studio/garsonieră, 1 cameră, 2 camere, 3+ camere, dacă utilizatorul nu a cerut altfel), prețurile marcate scurt ca neverificate, și o singură frază scurtă de transparență că anunțurile nu sunt verificate individual în această sesiune (fără observații contradictorii că nu ar exista apartamente)."
-      :"\n\nPROPERTY SOURCES: no licensed listing provider is configured. Answer from web search results: each row with a clickable Markdown link `[Source name](URL)` from the retrieved sources and published data (price, zone, area, rooms when present), covering all bedroom counts found in the sources (studio, 1-bedroom, 2-bedroom, 3+ bedroom unless restricted by the user), prices marked briefly as unverified, and one short transparency line that listings are not individually verified in this session (never add contradictory notes claiming no apartments exist).";
+      ?"\n\nSURSE IMOBILIARE: nu există un furnizor de căutare web configurat în această sesiune. Spune asta o singură dată, scurt, și nu inventa anunțuri, prețuri sau linkuri."
+      :"\n\nPROPERTY SOURCES: no web search provider is configured in this session. Say so once, briefly, and never invent adverts, prices or links.";
+    if(propertySearch&&propertyListingSourcesConfigured)systemMessage+=lang==="ro"
+      ?"\n\nSURSE IMOBILIARE: caut anunțuri reale în orice portal public care permite citirea (robots.txt respectat). Tabelul determinist cu anunțurile citite are prioritate; dacă pagina individuală lipsește, păstrează rândul și marchează scurt ce trebuie confirmat. Fiecare rând are linkul anunțului. Nu inventa prețuri, camere sau adrese."
+      :"\n\nPROPERTY SOURCES: real adverts are searched across any public portal that allows reading (robots.txt respected). The deterministic table of read adverts takes precedence; when the individual page is missing, keep the row and mark briefly what still needs confirming. Every row keeps its advert link. Never invent prices, rooms or addresses.";
 
     function countSentences(text) {
       return (text.match(/[^.!?]+[.!?]+(?:[”’"')\]]*)|[^.!?]+$/g) || [])

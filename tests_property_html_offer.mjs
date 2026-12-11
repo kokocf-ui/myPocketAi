@@ -35,7 +35,7 @@ globalThis.fetch=async(input,opts)=>{
  throw Error('unreviewed page must not be read: '+u);
 };
 try{
- const response=await worker.fetch(new Request('https://app.example/api/chat',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({module:'assistant',language:'ro',message:'Case de vânzare cu 2-3 camere în zona West Thurrock',property_diagnostic:true})}),{EXA_API_KEY:'test',PROPERTY_APPROVED_HOSTS:'colubrid.co.uk',AI:{run:async()=>{throw Error('No generated listings')}}});
- const data=await response.json();assert.equal(data.commerce_listing_count,1,JSON.stringify(data));assert.equal(data.sources[0].url,url);assert.match(data.reply,/GBP 300000/);assert.equal(pageReads,1);assert.ok(data.property_diagnostic.stages.some(s=>s.url===url&&s.status==='fetched'&&s.formats.includes('propertyhive-html')));
+ const response=await worker.fetch(new Request('https://app.example/api/chat',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({module:'assistant',language:'ro',message:'Case de vânzare cu 2-3 camere în zona West Thurrock',property_diagnostic:true})}),{EXA_API_KEY:'test',AI:{run:async()=>{throw Error('No generated listings')}}});
+ const data=await response.json();assert.equal(data.commerce_listing_count,1,JSON.stringify(data));assert.equal(data.sources[0].url,url);assert.match(data.reply,/GBP 300\.000/,'the published price, grouped for reading');assert.equal(pageReads,1);assert.ok(data.property_diagnostic.stages.some(s=>s.url===url&&s.status==='fetched'&&s.formats.includes('propertyhive-html')));
 }finally{globalThis.fetch=previous}
 console.log('PASS Worker HTML pipeline: readable agency beats 30 portal hits, real fetch + deterministic HTML extraction + exact row URL');

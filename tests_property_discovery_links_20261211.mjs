@@ -53,16 +53,18 @@ const previous=globalThis.fetch;
 globalThis.fetch=async(input,opts)=>{
  const u=typeof input==='string'?input:input.url;
  if(u==='https://api.exa.ai/search'||u==='https://api.tavily.com/search')return Response.json({results:sources.slice(0,5).map(x=>({url:x.url,title:x.title,highlights:x.snippets}))});
- throw Error('no page may be read without an authorised host: '+u);
+ throw Error('no page is read in this fixture: '+u);
 };
 try{
- const response=await worker.fetch(new Request('https://app.example/api/chat',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({module:'assistant',language:'ro',message:'Case de vânzare în zona West Thurrock'})}),{EXA_API_KEY:'test',TAVILY_API_KEY:'test',PROPERTY_APPROVED_HOSTS:'colubrid.co.uk',AI:{run:async()=>{throw Error('No generated listings')}}});
+ const response=await worker.fetch(new Request('https://app.example/api/chat',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({module:'assistant',language:'ro',message:'Case de vânzare în zona West Thurrock'})}),{EXA_API_KEY:'test',TAVILY_API_KEY:'test',AI:{run:async()=>{throw Error('No generated listings')}}});
  const data=await response.json();
  assert.equal(data.status,'success');
  assert.equal(data.commerce_listing_count,0,'no verified rows in this fixture');
  assert.ok(data.commerce_discovery_link_count>0,'the answer must not be an empty dead end');
  assert.match(data.reply,/Pagini reale găsite/);
- assert.match(data.reply,/Nu am putut verifica anunțuri individuale/,'the honesty sentence is kept');
+ // 2026-12-11: the empty-dead-end sentence is gone; the count line states
+ // plainly that no page could be read, and the real pages stay listed.
+ assert.match(data.reply,/niciuna nu a putut fi citită automat/,'the access limitation is named');
  assert.deepEqual(data.sources,[],'sources keep meaning "checked advert" — no unverified page may enter it');
  assert.ok(Array.isArray(data.discovery_links)&&data.discovery_links.length>0,'pages to open travel in their own field');
  assert.doesNotMatch(data.reply,/GBP \d/,'no invented prices in the discovery answer');
