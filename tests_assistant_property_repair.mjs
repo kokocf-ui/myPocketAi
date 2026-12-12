@@ -35,7 +35,8 @@ console.log('2. property request understanding');
 {
   const rent=propertyRequest('caut chirie în Cluj cu 2 camere sub 500€');
   assert.equal(rent.mode,'rent','chirie without home type still property');
-  assert.equal(rent.bedrooms,2,'"2 camere" understood');
+  assert.equal(rent.rooms,2,'"2 camere" is compared as a two-room flat, not two bedrooms');
+  assert.equal(rent.bedrooms,1,'Romanian two-room flats conventionally have one bedroom plus a living room');
   assert.ok(!rent.unsupported,'no unsupported flag anymore');
   assert.ok(rent.budget&&near(rent.budget.value,500)&&rent.budget.currency==='EUR','budget max kept');
   assert.equal(rent.location,'cluj','location kept');
@@ -54,11 +55,11 @@ console.log('3. property rows filtering');
 {
   const msg='caut chirie cu 2 camere între 300 și 600 euro';
   const offers=[
-    {url:'https://a.example/1',title:'A',mode:'rent',kind:'flat',price:450,currency:'EUR',period:'month',bedrooms:2,address:'',country:''},
-    {url:'https://a.example/2',title:'B',mode:'rent',kind:'flat',price:750,currency:'EUR',period:'month',bedrooms:2,address:'',country:''},
-    {url:'https://a.example/3',title:'C',mode:'rent',kind:'flat',price:450,currency:'EUR',period:'month',bedrooms:3,address:'',country:''},
-    {url:'https://a.example/4',title:'D',mode:'rent',kind:'flat',price:250,currency:'EUR',period:'month',bedrooms:2,address:'',country:''},
-    {url:'https://a.example/5',title:'E',mode:'rent',kind:'flat',price:500,currency:'EUR',period:'month',bedrooms:2,address:'',country:''}
+    {url:'https://a.example/1',title:'A',mode:'rent',kind:'flat',price:450,currency:'EUR',period:'month',rooms:2,bedrooms:1,address:'',country:''},
+    {url:'https://a.example/2',title:'B',mode:'rent',kind:'flat',price:750,currency:'EUR',period:'month',rooms:2,bedrooms:1,address:'',country:''},
+    {url:'https://a.example/3',title:'C',mode:'rent',kind:'flat',price:450,currency:'EUR',period:'month',rooms:3,bedrooms:2,address:'',country:''},
+    {url:'https://a.example/4',title:'D',mode:'rent',kind:'flat',price:250,currency:'EUR',period:'month',rooms:2,bedrooms:1,address:'',country:''},
+    {url:'https://a.example/5',title:'E',mode:'rent',kind:'flat',price:500,currency:'EUR',period:'month',rooms:2,bedrooms:1,address:'',country:''}
   ];
   const rows=propertyRows(msg,[{propertyOffers:offers}]);
   assert.equal(rows.length,2,'only rows inside price range with 2 rooms survive');

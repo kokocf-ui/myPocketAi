@@ -13,6 +13,8 @@ const selftest=run(['--selftest']);
 assert.match(selftest,/PASS property live probe robots parser/);
 assert.match(selftest,/bot group beats wildcard/,'a group for PocketAIBot overrides the wildcard group');
 assert.match(selftest,/longest match wins/);
+assert.match(selftest,/stage selftest ok: rightmove\.co\.uk:fetched\/hub\/o0\/d7\/jsonld,html-visible-advert/,'stage annotation exposes URL kind, offers, and discovered detail links');
+assert.match(selftest,/unscanned stage selftest ok: rentals\.example:fetched\/detail\/o0\/d\?/,'unscanned pages are distinguished from pages with zero detail links');
 
 const script=readFileSync(new URL('scripts/property_live_probe.py',root),'utf8');
 assert.match(script,/"User-Agent": UA/,'the probe identifies itself as PocketAIBot');

@@ -201,6 +201,8 @@ jobs:
           run_checked node tests_property_device_20261210.mjs
           run_checked node tests_property_search_rework_20261211.mjs
           run_checked node tests_property_visible_advert_20261211.mjs
+          run_checked node tests_property_phone_regression_20261212.mjs
+          run_checked node tests_assistant_property_repair.mjs
           run_checked node tests_vehicle_crawl_policy.mjs
           run_checked node tests_device_captures_20261208_evening.mjs
           run_checked node tests_assistant_file_export.mjs
@@ -385,6 +387,7 @@ jobs:
             echo "Android versionCode: $POCKET_VERSION_CODE"
             echo "Build run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
             echo "APK SHA-256: $(sha256sum myPocketAI-signed-education-test.apk | cut -d' ' -f1)"
+            echo "Direct fresh download: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/releases/download/education-test-$GITHUB_RUN_ID/myPocketAI-education-test-$GITHUB_RUN_ID.apk"
             echo "Package and signing certificate were verified against the published stable APK."
             echo "The build does not deploy or independently verify the live backend."
             echo "Physical-device behavior and printer compatibility remain unverified."
@@ -402,13 +405,18 @@ jobs:
           # Upload only after verifying exact source and draft status. The
           # session publishes it after all artifact/signature gates pass.
           TAG="education-test-${GITHUB_RUN_ID}"
+          VERSIONED_APK="myPocketAI-${TAG}.apk"
+          cp myPocketAI-signed-education-test.apk "$VERSIONED_APK"
+          UI_VERSION=$(sed -n 's/.*version: "\([0-9][0-9.]*\)".*/\1/p' index.js | head -1)
+          test -n "$UI_VERSION"
+          NOTES=$(printf 'Signed branch-test APK from %s; versionCode %s; interface %s. Includes the reviewed branch UI snapshot and Education assets. The online API remains the currently deployed service; this workflow does not deploy the backend and does not confirm live translation or device behavior. Test prerelease, not the latest production release.\n\nDirect fresh download (unique filename):\nhttps://github.com/%s/releases/download/%s/%s\n\nSame APK under the stable filename:\nhttps://github.com/%s/releases/download/%s/myPocketAI-signed-education-test.apk\n' "$GITHUB_SHA" "$POCKET_VERSION_CODE" "$UI_VERSION" "$GITHUB_REPOSITORY" "$TAG" "$VERSIONED_APK" "$GITHUB_REPOSITORY" "$TAG")
           if gh release view "$TAG" --json isDraft,targetCommitish > "$RUNNER_TEMP/release-draft.json" 2>/dev/null; then
             node --input-type=module -e 'import fs from "node:fs";const r=JSON.parse(fs.readFileSync(process.env.RUNNER_TEMP+"/release-draft.json"));if(!r.isDraft||r.targetCommitish!==process.env.GITHUB_SHA)process.exit(1)'
-            gh release upload "$TAG" myPocketAI-signed-education-test.apk myPocketAI-build-info.txt
-          elif gh release create "education-test-${GITHUB_RUN_ID}" myPocketAI-signed-education-test.apk myPocketAI-build-info.txt \
+            gh release upload "$TAG" myPocketAI-signed-education-test.apk "$VERSIONED_APK" myPocketAI-build-info.txt
+          elif gh release create "$TAG" myPocketAI-signed-education-test.apk "$VERSIONED_APK" myPocketAI-build-info.txt \
             --target "$GITHUB_SHA" --prerelease --latest=false \
             --title "myPocketAI — test interfață (${GITHUB_RUN_ID})" \
-            --notes "Signed branch-test APK from ${GITHUB_SHA}; versionCode ${POCKET_VERSION_CODE}. Includes the reviewed branch UI snapshot and Education assets. The online API remains the currently deployed service; this workflow does not deploy the backend and does not confirm live translation or device behavior. Test prerelease, not the latest production release." > "$RUNNER_TEMP/release-publish.log" 2>&1; then
+            --notes "$NOTES" > "$RUNNER_TEMP/release-publish.log" 2>&1; then
             cat "$RUNNER_TEMP/release-publish.log"
           else
             tail -10 "$RUNNER_TEMP/release-publish.log" | sed 's/^/::error::/'

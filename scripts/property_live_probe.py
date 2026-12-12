@@ -132,7 +132,31 @@ def selftest() -> int:
         if got != expected:
             failures += 1
         print(f"robots selftest {status}: {name} -> allowed={got} expected={expected}")
-    print("PASS property live probe robots parser" if not failures else f"FAIL {failures} robots cases")
+    diagnostic = {
+        "url": "https://www.rightmove.co.uk/property-to-rent/Thurrock.html",
+        "status": "fetched",
+        "url_kind": "hub",
+        "offers": 0,
+        "detail_links_found": 7,
+        "formats": ["jsonld", "html-visible-advert"],
+    }
+    expected_stage = "rightmove.co.uk:fetched/hub/o0/d7/jsonld,html-visible-advert"
+    got_stage = stage_summary(diagnostic)
+    if got_stage != expected_stage:
+        failures += 1
+    print(f"stage selftest {'ok' if got_stage == expected_stage else 'FAIL'}: {got_stage}")
+    unscanned_stage = stage_summary({
+        "url": "https://rentals.example/property/2-bedroom-flat-grays-rm17",
+        "status": "fetched",
+        "url_kind": "detail",
+        "offers": 0,
+        "detail_links_found": None,
+    })
+    expected_unscanned = "rentals.example:fetched/detail/o0/d?"
+    if unscanned_stage != expected_unscanned:
+        failures += 1
+    print(f"unscanned stage selftest {'ok' if unscanned_stage == expected_unscanned else 'FAIL'}: {unscanned_stage}")
+    print("PASS property live probe robots parser and stage summary" if not failures else f"FAIL {failures} probe cases")
     return 1 if failures else 0
 
 
@@ -141,6 +165,25 @@ def announce(level: str, title: str, text: str) -> None:
     channel when run logs cannot be downloaded."""
     safe = " ".join(str(text).split())
     print(f"::{level} title={title}::{safe[:6000]}", flush=True)
+
+
+def stage_summary(stage: dict) -> str:
+    """Compactly distinguish fetched hubs from detail pages and show discovered links."""
+    try:
+        host = urllib.parse.urlsplit(stage.get("url") or "").netloc.replace("www.", "")
+    except Exception:  # noqa: BLE001
+        host = ""
+    status = stage.get("status") or "not_attempted"
+    kind = stage.get("url_kind") or "?"
+    try:
+        offers = int(stage.get("offers") or 0)
+    except (TypeError, ValueError):
+        offers = 0
+    detail_links = stage.get("detail_links_found")
+    detail_label = f"d{detail_links}" if isinstance(detail_links, int) and detail_links >= 0 else "d?"
+    formats = stage.get("formats") or []
+    format_label = f"/{','.join(str(value) for value in formats)}" if formats else ""
+    return f"{host}:{status}/{kind}/o{offers}/{detail_label}{format_label}"
 
 
 def probe_api(api: str) -> None:
@@ -162,21 +205,11 @@ def probe_api(api: str) -> None:
             announce("error", f"PROP-API {label}", f"request failed: {exc}")
             continue
         summary = payload.get("commerce_filter_summary") or {}
-        # Per-page diagnosis: which URL was read, and how many offers the reader
-        # got out of it. Without this the answer "0 rows" cannot be attributed to
-        # robots, a WAF page, or structured data that simply is not there.
+        # Per-page diagnosis: whether the URL is a hub/detail page, how many
+        # offers were read, and (when scanned) how many individual advert links
+        # were found. This distinguishes discovery gaps from extractor gaps.
         stages = ((payload.get("property_diagnostic") or {}).get("stages")) or []
-        stage_lines = []
-        for stage in stages[:16]:
-            host = ""
-            try:
-                host = urllib.parse.urlsplit(stage.get("url") or "").netloc.replace("www.", "")
-            except Exception:  # noqa: BLE001
-                host = ""
-            stage_lines.append(
-                f"{host}:{stage.get('status')}/o{stage.get('offers')}"
-                + (f"/{','.join(stage.get('formats') or [])}" if stage.get("formats") else "")
-            )
+        stage_lines = [stage_summary(stage) for stage in stages[:16]]
         offers_total = sum(int(stage.get("offers") or 0) for stage in stages)
         hosts = sorted({(link.get("host") or "") for link in payload.get("discovery_links") or [] if link.get("host")})
         reply = " | ".join(str(payload.get("reply") or "").splitlines())

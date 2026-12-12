@@ -156,7 +156,7 @@ console.log('PASS property rework: natural interpretation, market queries withou
   const data=await response.json();
   assert.equal(reads,0,'robots.txt still forbids the read');
   assert.equal(data.commerce_listing_count,0,JSON.stringify(data).slice(0,400));
-  assert.match(data.reply,/Pagini reale găsite/,'the real page stays available as a link');
+  assert.match(data.reply,/Pagini găsite/,'the real page stays available as a link');
  }finally{globalThis.fetch=previous}
 }
 console.log('PASS robots.txt still gates every host, with the page kept as a link');
@@ -171,3 +171,36 @@ console.log('PASS robots.txt still gates every host, with the page kept as a lin
  assert.doesNotMatch(text,/=500|maxim 500/,'the unqualified number is never turned into a price cap');
 }
 console.log('PASS a budget without currency stays visible instead of filtering');
+
+// 7. The live-probe diagnostic distinguishes a fetched results hub from an
+// individual detail page and reports how many child detail links were found.
+{
+ const previous=globalThis.fetch;
+ const hubUrl='https://rentals.example/property-to-rent/grays.html';
+ const detailUrl='https://rentals.example/property/2-bedroom-flat-grays-rm17';
+ const hubHtml='<html><body><a href="/property/2-bedroom-flat-grays-rm17">2 bedroom flat to rent in Grays, £1,200 pcm</a></body></html>';
+ const detailHtml='<html><body><h1>2 bedroom flat to rent in Grays</h1><p>Details to be confirmed with the agent.</p></body></html>';
+ globalThis.fetch=async(input,opts)=>{
+  const u=typeof input==='string'?input:input.url;
+  if(u==='https://api.exa.ai/search')return Response.json({results:[{url:hubUrl,title:'2 bedroom flat to rent in Grays',highlights:['2 bedroom flat to rent in Grays']} ]});
+  if(u==='https://rentals.example/robots.txt')return new Response('User-agent: *\nAllow: /');
+  if(u===hubUrl)return new Response(hubHtml,{headers:{'content-type':'text/html'}});
+  if(u===detailUrl)return new Response(detailHtml,{headers:{'content-type':'text/html'}});
+  throw Error('unexpected '+u);
+ };
+ try{
+  const response=await worker.fetch(new Request('https://app.example/api/chat',{method:'POST',headers:{'content-type':'application/json'},
+   body:JSON.stringify({module:'assistant',language:'ro',message:'Apartament de închiriat în zona Grays, cu 2 dormitoare',property_diagnostic:true})}),
+   {EXA_API_KEY:'test',AI:{run:async()=>{throw Error('no generated listings')}}});
+  const data=await response.json();
+  const stages=new Map((data.property_diagnostic?.stages||[]).map(stage=>[stage.url,stage]));
+  assert.equal(stages.get(hubUrl)?.url_kind,'hub',JSON.stringify(data.property_diagnostic));
+  assert.equal(stages.get(hubUrl)?.status,'fetched');
+  assert.equal(stages.get(hubUrl)?.offers,0);
+  assert.equal(stages.get(hubUrl)?.detail_links_found,1,'the hub page exposes one individual advert link');
+  assert.equal(stages.get(detailUrl)?.url_kind,'detail');
+  assert.equal(stages.get(detailUrl)?.status,'fetched');
+  assert.equal(stages.get(detailUrl)?.detail_links_found,null,'child detail pages are not recursively scanned for further links');
+ }finally{globalThis.fetch=previous}
+}
+console.log('PASS property probe diagnostics distinguish hubs/details and count discovered detail links');
