@@ -102,6 +102,7 @@ try{
  assert.equal(await dialog.locator('a').count(),0,'No invented bibliography for an unknown school');
  await page.evaluate(()=>window.__examTest.italy('esame-primo','italian','M3'));
  await page.locator('.exam-bibliography-open').click();await dialog.waitFor();
+ await dialog.locator('[data-resource-id="it-pack-citation"]').waitFor();
  assert.equal(await dialog.locator('[data-resource-id="it-pack-citation"]').count(),1,'Italian first-cycle exam shows its linked curriculum source');
  assert.ok((await dialog.locator('.exam-bibliography-group').count())>0,'Italian M3 authored study units are shown');
  assert.ok((await dialog.innerText()).includes('Esame di Stato'));
