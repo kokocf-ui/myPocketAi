@@ -23933,11 +23933,21 @@ state.moduleSearchResults=Array.isArray(data.places)?data.places:[];if(Array.isA
  const missingOrigin=detail==='mixed_origin_unavailable';
  const mixedInterrupted=detail==='mixed_search_interrupted';
  const limitSeconds=choice.mixedJourney===true?65:(choice.kind==='places'?35:25);
- moduleStatus(mixedInterrupted?dialogText('Căutarea a fost întreruptă înainte de finalizare. Nu afișăm variante parțiale; încearcă din nou.','The search was interrupted before completion. Partial options are not shown; please try again.'):missingOrigin?dialogText('Nu pot confirma punctul de plecare GPS. Verifică permisiunea de localizare sau alege o plecare explicită.','Could not confirm the GPS departure. Check location access or choose an explicit origin.'):expired?
-  dialogText('Căutarea nu a primit răspuns în timpul disponibil ('+limitSeconds+' s).','Search did not receive a response in time ('+limitSeconds+' s).'):
-  temporary?dialogText('Conexiunea cu serviciul de căutare nu este disponibilă.','The search connection is unavailable.'):
-  dialogText('Căutarea nu s-a putut finaliza.','The search could not be completed.')+(error?.code?' · '+String(error.code).slice(0,48):'')+(error?.diagnosticId?' · ref '+String(error.diagnosticId).slice(0,24):''));
- console.error('myPocket AI module search failed:',{category:choice.placeCategory||'',errorName:error?.name||'Error',detail});
+ const retryable=error?.retryable===true||temporary||expired||mixedInterrupted||['backend_non_json_response','internal_error','AI_CALL_FAILED','SERVER_RESPONSE_UNREADABLE'].includes(String(error?.code||''));
+ const userMessage=mixedInterrupted?dialogText('Căutarea a fost întreruptă înainte de finalizare. Nu afișăm variante parțiale.','The search was interrupted before completion. Partial options are not shown.'):
+  missingOrigin?dialogText('Nu pot confirma punctul de plecare GPS. Verifică permisiunea de localizare sau alege o plecare explicită.','Could not confirm the GPS departure. Check location access or choose an explicit origin.'):
+  expired?dialogText('Căutarea nu a primit răspuns în timpul disponibil ('+limitSeconds+' s). Încearcă din nou.','Search did not receive a response in time ('+limitSeconds+' s). Please try again.'):
+  retryable?dialogText('Serviciul de căutare este temporar indisponibil. Încearcă din nou.','The search service is temporarily unavailable. Please try again.'):
+  dialogText('Căutarea nu a putut fi finalizată. Verifică datele și încearcă din nou.','The search could not be completed. Check the details and try again.');
+ moduleStatus(userMessage);
+ if(retryable){
+  const retry=document.createElement('button');retry.type='button';retry.className='module-search-retry';
+  retry.textContent=dialogText('Încearcă din nou','Try again');
+  retry.style.cssText='display:block;margin:16px auto;min-height:46px;padding:10px 22px;border:1px solid #74b7cf;border-radius:14px;background:linear-gradient(#1c5674,#0d3a55);color:#fff;font-weight:750';
+  retry.addEventListener('click',()=>runModuleSearch(choice),{once:true});
+  $('moduleLayerBody').append(retry);
+ }
+ console.error('myPocket AI module search failed:',{category:choice.placeCategory||'',errorName:error?.name||'Error',code:String(error?.code||'').slice(0,80),diagnosticId:String(error?.diagnosticId||'').slice(0,80),detail});
 }}finally{if(searchGeneration===state.moduleSearchGeneration)state.moduleSearchBusy=false}}
 function returnToModuleLanding(){
  // A route requested from a hotel briefly uses Maps' shared engine.
