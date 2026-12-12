@@ -3,7 +3,7 @@ import vm from 'node:vm';
 import {readFileSync} from 'node:fs';
 
 const ui=readFileSync('index.js','utf8');
-assert.match(ui,/message:choice\.kind==='places'\?localizedQuickPlaceSearchPrompt\(\):localizedQuickPrompt\(choice\),language:state\.language/,
+assert.match(ui,/message:choice\.kind==='places'\?localizedQuickPlaceSearchPrompt\(\):choice\.prompt,language:state\.language/,
  'Quick searches send the app-selected language and matching localized prompt');
 const promptStart=ui.indexOf('const QUICK_PLACE_SEARCH_PROMPTS=');
 const start=ui.indexOf('async function fetchQuickPlaceResponse(');
