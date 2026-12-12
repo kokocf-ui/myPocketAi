@@ -96,7 +96,7 @@ assert.match(ui,/if\(retryable&&choice\.kind==='places'\)\{/,'Explicit retry act
 assert.match(ui,/retry\.textContent=dialogText\('Încearcă din nou','Try again'\)/);
 assert.match(ui,/diagnosticId:String\(error\?\.diagnosticId\|\|''\)\.slice\(0,80\)/);
 assert.match(ui,/function appendQuickSearchDiagnostic\(report\)/,'Each local search exposes a user-triggered diagnostic summary');
-assert.match(ui,/search_diagnostic_id:searchDiagnosticId/,'Client diagnostic ID is sent to backend');
+assert.match(ui,/search_diagnostic_id:choice\.kind==='places'\?searchDiagnosticId:undefined/,'Only local-place searches send the client diagnostic ID to backend');
 assert.match(ui,/data\.search_ok!==true/,'Generic replies without a verified local-search outcome are rejected');
 assert.match(ui,/PLACE_SEARCH_UNVERIFIED/);
 assert.match(ui,/Copiază diagnosticul/);
