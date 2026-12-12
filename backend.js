@@ -1,7 +1,7 @@
 import {createPropertyPageReader} from './property_page_reader.mjs';
 import {selectRomanianUrbanAlternatives} from './ro_urban_alternatives.mjs';
 import {pistonTradersQuery,searchPistonTraders} from './pistontraders_vehicle_source.mjs';
-import {propertyDiscoveryLinks,propertyDiscoveryReply,propertyDiscoveryScore,propertyAssessment,propertyCandidateReply,propertyRequest,propertyDiscoveryQuery,propertyVarietyQueries,propertyDetailDiscoveryQuery,propertyLeadRelevant,extractPropertyOffers,extractPropertyDetailLinksFromHtml,extractPropertyDetailLinksFromSources,classifyPropertyUrl,isPropertyDetailUrl,propertyRows,propertyReply,propertySearchQueries,propertyAnswer,attachRetrievedTableSourceLinks} from './property_listing_evidence.mjs';
+import {propertyDiscoveryLinks,propertyDiscoveryReply,propertyDiscoveryScore,propertyAssessment,propertyCandidateReply,propertyRequest,propertyDiscoveryQuery,propertyVarietyQueries,propertyDetailDiscoveryQuery,propertyLeadRelevant,extractPropertyOffers,extractPropertyDetailLinksFromHtml,extractPropertyDetailLinksFromSources,classifyPropertyUrl,isPropertyDetailUrl,propertyRows,propertyReply,propertySearchQueries,propertyAnswer,propertyStructuredList,attachRetrievedTableSourceLinks} from './property_listing_evidence.mjs';
 import {europeanListingDiscovery} from './european_listing_discovery.mjs';
 import {listingPriceConstraint} from './listing_price_constraint.mjs';
 import {isSourcedCommerceRequest,extractSourcedCommerceOffers,sourcedCommerceRelevant,sourcedCommerceRows,sourcedCommerceReply} from './sourced_commerce_listings.mjs';
@@ -1392,7 +1392,7 @@ const ROUTE_REPLY_TEXT={
 
 async function handleBackendRequest(request, env, runtime={}) {
     if(request.signal?.aborted)return Response.json({status:"error",reason:"search_timeout",transit:[]},{status:408});
-    const API_VERSION = "v239";
+    const API_VERSION = "v240";
     // The previous FP8 model took 32–55 seconds on live mobile requests.
     // Keep the supported fast 8B default; allow only a deployed, active fast model as an override.
     const allowedTextModels=["@cf/meta/llama-3.1-8b-instruct-fast","@cf/meta/llama-3.3-70b-instruct-fp8-fast"];
@@ -9598,7 +9598,13 @@ async function handleBackendRequest(request, env, runtime={}) {
       // then rows the page contradicts (with the reason). Nothing real is deleted
       // from the answer, and pages we could not read stay visible as links.
       const discoveryLinks=propertySearch?propertyDiscoveryLinks(originalMessage,webSources):[];
-      const discoveryReply=discoveryLinks.length?propertyDiscoveryReply(discoveryLinks,lang):'';
+      // Once an individual advert has been read, its row carries the useful
+      // source link. Do not append a second unranked portal/snippet dump to the
+      // same answer; keep discovery pages as a fallback when no offer row was
+      // verified on an individual page.
+      const showDiscoveryLinks=propertySearch&&!assessedProperties.matched.length&&!assessedProperties.uncertain.length&&!assessedProperties.rejected.length;
+      const displayedDiscoveryLinks=showDiscoveryLinks?discoveryLinks:[];
+      const discoveryReply=displayedDiscoveryLinks.length?propertyDiscoveryReply(displayedDiscoveryLinks,lang):'';
       const propertyReadStats={
         pagesRead:webSources.filter(x=>x.pageFetchStatus==='fetched').length,
         pagesFound:webSources.length,
@@ -9606,7 +9612,7 @@ async function handleBackendRequest(request, env, runtime={}) {
           ||/robots|budget|rate/.test(String(x.pageReadReason||''))
           ||['robots_denied_or_unavailable','redirected_to_hub_or_denied'].includes(String(x.pageFetchStatus||'')))
       };
-      const propertyBody=propertySearch?propertyAnswer({message:originalMessage,assessment:assessedProperties,links:discoveryLinks,lang,readStats:propertyReadStats,discoverySections:[discoveryReply]}):'';
+      const propertyBody=propertySearch?propertyAnswer({message:originalMessage,assessment:assessedProperties,links:displayedDiscoveryLinks,lang,readStats:propertyReadStats,discoverySections:[discoveryReply]}):'';
       const rateNote=propertySearch&&propertyReadStats.blocked&&!propertyBody?'\n\n'+(lang==='ro'?'Unele pagini nu au putut fi citite automat (robots.txt sau limită de acces HTTP 429). Este un blocaj de acces, nu dovada că lipsesc proprietăți potrivite.':lang==='ca'?'Algunes pàgines no s’han pogut llegir automàticament (robots.txt o límit d’accés HTTP 429). És una limitació d’accés, no una prova que no existeixin propietats.':'Some pages could not be read automatically (robots.txt or HTTP 429 rate limit). That is an access limitation, not evidence that matching properties do not exist.'):'';
       // With real search results the property route always answers, even when
       // every advert was inaccessible: the honest criteria view beats an
@@ -9618,15 +9624,16 @@ async function handleBackendRequest(request, env, runtime={}) {
         const conflictingRows=assessedProperties.rejected.slice(0,12).map(c=>c.row);
         return json({app:'Pocket AI',version:API_VERSION,status:'success',language:lang,message_received:originalMessage,
           reply:propertyBodyFinal+rateNote,
+          structured_list:propertyStructuredList(assessedProperties,lang),
           commerce_listing_count:rows.length,
           commerce_listing_evidence:rows.length?'individual_page_schema':(candidateRows.length||conflictingRows.length?'individual_page_schema_unconfirmed':'no_verified_matches'),
           sources:[...rows,...candidateRows,...conflictingRows].map(r=>({title:r.title,url:r.url})),
           web_search_status:webSearchStatus,
-          discovery_links:discoveryLinks.map(l=>({title:l.title,url:l.url,host:l.host,kind:l.kind})),
+          discovery_links:displayedDiscoveryLinks.map(l=>({title:l.title,url:l.url,host:l.host,kind:l.kind})),
           commerce_listing_candidate_count:candidateRows.length,
-          commerce_discovery_link_count:discoveryLinks.length,
+          commerce_discovery_link_count:displayedDiscoveryLinks.length,
           commerce_filter_summary:{matched:assessedProperties.matched.length,needs_verification:assessedProperties.uncertain.length,rejected:assessedProperties.rejected.length,unverified_evidence:assessedProperties.unverified.length,pages_read:propertyReadStats.pagesRead,reasons:[...assessedProperties.uncertain,...assessedProperties.rejected].reduce((out,r)=>{for(const reason of r.reasons)out[reason]=(out[reason]||0)+1;return out},{})},
-          ...(data.property_diagnostic===true?{property_diagnostic:{configured:propertyListingSourcesConfigured,stages:webSources.map(s=>({url:s.url,status:s.pageFetchStatus||'not_attempted',http:s.pageHttpStatus||null,read_reason:s.pageReadReason||null,offers:s.propertyOffers?.length||0,facts:(s.propertyOffers||[]).slice(0,1).map(r=>({mode:r.mode,kind:r.kind,bedrooms:r.bedrooms,address:r.address,locality:r.locality})),formats:[...new Set((s.propertyOffers||[]).map(r=>r.evidenceFormat||'jsonld'))]}))}}:{}),
+          ...(data.property_diagnostic===true?{property_diagnostic:{configured:propertyListingSourcesConfigured,stages:webSources.map(s=>({url:s.url,url_kind:classifyPropertyUrl(s.url),status:s.pageFetchStatus||'not_attempted',http:s.pageHttpStatus||null,read_reason:s.pageReadReason||null,offers:s.propertyOffers?.length||0,detail_links_found:Array.isArray(s.propertyDetailCandidates)?s.propertyDetailCandidates.length:null,facts:(s.propertyOffers||[]).slice(0,1).map(r=>({mode:r.mode,kind:r.kind,bedrooms:r.bedrooms,address:r.address,locality:r.locality})),formats:[...new Set((s.propertyOffers||[]).map(r=>r.evidenceFormat||'jsonld'))]}))}}:{}),
           web_search_diagnostics:webSearchDiagnostics,ai_generated:false,ai_connected:Boolean(env.AI)});
       }
       // A property search that produced neither an advert nor a single page

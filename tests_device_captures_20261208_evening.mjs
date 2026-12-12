@@ -193,7 +193,7 @@ console.log('PASS vehicle screenshot fix: UK BMW 2012-2015 returns verified rows
     assert.equal(body.commerce_listing_evidence,'no_verified_matches');
     // 2026-12-11: real portal pages that could not be read are listed as pages
     // to open instead of the bare criteria table.
-    assert.match(body.reply,/Pagini reale găsite/);
+    assert.match(body.reply,/Pagini găsite/);
     assert.ok(body.discovery_links.length>0,'the real portals are not an empty dead end');
     assert.equal(body.commerce_listing_count,0,'no generated offers without verified rows');
     assert.doesNotMatch(body.reply,/34 m²|39 m²|64 m²|82 m²/,'invented row values are not emitted');

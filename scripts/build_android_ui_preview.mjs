@@ -5,6 +5,7 @@ import {writeFileSync,mkdirSync,cpSync,rmSync,readdirSync,readFileSync} from 'no
 import {resolve,join} from 'node:path';
 import app from '../index.js';
 import {practicalValidatePack} from '../practical_course_pack_loader.mjs';
+import {ALL_DECOUPLED_CURRICULUM_PACKS} from '../curriculum_pack_catalog.mjs';
 import {createHash} from 'node:crypto';
 
 const response=await app.fetch(new Request('https://lifewise-ai-v2.kokocf.workers.dev/'));
@@ -28,9 +29,9 @@ writeFileSync(join(root,'tools-ui-preview.html'),html,'utf8');
 // The hash-based annual pack names and source paths are unchanged.
 for(const folder of ['education','packs'])cpSync(resolve('public',folder),join(root,'preview',folder),{recursive:true,errorOnExist:true});
 const packs=readdirSync(join(root,'preview/packs')).filter(x=>/^p-[0-9a-f]{24}\.json$/.test(x));
-// The annual pack count tracks the curriculum (3494 after IT univ-4 was added
-// and the 2026/27 manifest sync); keep the floor aligned with the built pack set.
-assert.ok(packs.length>=3494,'Missing annual education packs');
+// Derive the required count from the curriculum source, not a stale copied
+// number, so the signed preview fails if any annual pack is missing or extra.
+assert.equal(packs.length,ALL_DECOUPLED_CURRICULUM_PACKS.length,'Annual education packs do not match the curriculum catalog');
 for(const file of ['FR/CP','HU/1','HU/2','HU/3','HU/4']){
  const data=JSON.parse(readFileSync(join(root,'preview/education/literature/authored',file+'.json'),'utf8'));
  assert.equal(data.schema,'mypocket-literature-authored/v2','Unexpected authored pack schema '+file);

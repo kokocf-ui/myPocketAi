@@ -36,11 +36,11 @@ assert.ok(!rent.some(l=>/for-sale|property-for-sale/.test(l.url)),'sale pages ex
 
 // 3. Reply text stays honest and localized.
 const ro=propertyDiscoveryReply(sale,'ro');
-assert.match(ro,/Pagini reale găsite/);
-assert.match(ro,/prețul și disponibilitatea se confirmă doar deschizând anunțul/);
+assert.match(ro,/Pagini găsite/);
+assert.match(ro,/deschide fiecare pagină pentru a verifica/);
 assert.match(ro,/\[3 bed house for sale in West Thurrock\]\(https:\/\/www\.rightmove\.co\.uk\/properties\/154000111\)/);
-assert.match(propertyDiscoveryReply(sale,'en'),/Real pages found/);
-assert.match(propertyDiscoveryReply(sale,'ca'),/Pàgines reals trobades/);
+assert.match(propertyDiscoveryReply(sale,'en'),/Pages found/);
+assert.match(propertyDiscoveryReply(sale,'ca'),/Pàgines trobades/);
 assert.equal(propertyDiscoveryReply([],'ro'),'','no links, no section');
 
 // 4. A location-less query may list general property pages.
@@ -61,7 +61,7 @@ try{
  assert.equal(data.status,'success');
  assert.equal(data.commerce_listing_count,0,'no verified rows in this fixture');
  assert.ok(data.commerce_discovery_link_count>0,'the answer must not be an empty dead end');
- assert.match(data.reply,/Pagini reale găsite/);
+ assert.match(data.reply,/Pagini găsite/);
  // 2026-12-11: the empty-dead-end sentence is gone; the count line states
  // plainly that no page could be read, and the real pages stay listed.
  assert.match(data.reply,/niciuna nu a putut fi citită automat/,'the access limitation is named');

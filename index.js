@@ -149,7 +149,7 @@ import {FOREIGN_TOPIC_EXAMPLES,FOREIGN_CLASSICAL_VARIANTS} from './foreign_langu
  */
 const APP = Object.freeze({
   name: "myPocket AI",
-    version: "1.0.206",
+    version: "1.0.207",
   apiUrl: "/api/chat",
   defaultLanguage: "ro",
   maxMessageLength: 4000,
@@ -3898,7 +3898,7 @@ ${ORACLE_COMMUNICATION_SCRIPT}
 // 01 — State and DOM references
 const nativeEntranceCompleted=new URLSearchParams(location.search).get('nativeLaunch')==='1';
 if(nativeEntranceCompleted)document.documentElement.classList.remove('pocket-boot');
-const CLIENT_CONFIG = Object.freeze({apiUrl:'/api/chat',maxMessageLength:4000,historyLimit:20,version:'1.0.173'});
+const CLIENT_CONFIG = Object.freeze({apiUrl:'/api/chat',maxMessageLength:4000,historyLimit:20,version:'1.0.207'});
 const POCKET_BCP47_LOCALES=Object.freeze({ro:'ro-RO',en:'en-GB',fr:'fr-FR',de:'de-DE',it:'it-IT',es:'es-ES',pt:'pt-PT',nl:'nl-NL',ru:'ru-RU',pl:'pl-PL',hr:'hr-HR',sr:'sr-RS',hu:'hu-HU',tr:'tr-TR',cs:'cs-CZ',sk:'sk-SK',sl:'sl-SI',bg:'bg-BG',el:'el-GR',fi:'fi-FI',sv:'sv-SE',no:'nb-NO',da:'da-DK',is:'is-IS',et:'et-EE',lv:'lv-LV',lt:'lt-LT',uk:'uk-UA',bs:'bs-BA',mk:'mk-MK',sq:'sq-AL',be:'be-BY',ca:'ca-ES',ga:'ga-IE',cy:'cy-GB',mt:'mt-MT',eu:'eu-ES',gl:'gl-ES',lb:'lb-LU',fo:'fo-FO',hy:'hy-AM',ka:'ka-GE',az:'az-AZ',rm:'rm-CH'});
 function pocketSpeechLocale(lang){const c=String(lang||state?.language||'ro').trim().toLowerCase();return POCKET_BCP47_LOCALES[c]||c||'ro-RO'}
 const POCKET_LANGUAGES=${JSON.stringify(POCKET_LANGUAGES)};
@@ -24970,6 +24970,30 @@ function appendAssistantListingCards(host,list){
  }
  return true;
 }
+function appendStructuredPropertyCards(host,record){
+ const rows=record?.list?.type==='property'&&Array.isArray(record.list.rows)?record.list.rows:[];
+ const verified=rows.map(row=>{
+  try{const url=new URL(String(row?.url||''));if(url.protocol!=='https:'||url.username||url.password)return null;return {...row,url:url.href}}
+  catch{return null}
+ }).filter(Boolean);
+ if(!verified.length)return false;
+ host.style.whiteSpace='normal';
+ for(const item of verified){
+  const card=document.createElement('article');card.className='assistant-listing-card assistant-property-card';
+  card.style.cssText='display:block;margin:9px 0;padding:12px 14px;border:1px solid #38788c;border-radius:13px;background:#0e2c3e;box-sizing:border-box;overflow-wrap:anywhere';
+  const badge=document.createElement('div');badge.className='assistant-property-status';
+  badge.textContent=String(item.status_label||'');
+  const statusColor=item.status==='matched'?'#67d59b':item.status==='rejected'?'#ffadad':'#f3d27a';
+  badge.style.cssText='font-size:12px;font-weight:750;color:'+statusColor+';margin-bottom:6px';card.append(badge);
+  const title=document.createElement('h3');title.textContent=String(item.title||'Property advert');title.style.cssText='margin:0 0 6px;font-size:16px;line-height:1.35';card.append(title);
+  if(item.price_text){const price=document.createElement('div');price.className='assistant-listing-field';price.textContent=String(item.price_text);price.style.cssText='font-weight:750;line-height:1.5';card.append(price)}
+  if(item.details_text){const details=document.createElement('div');details.className='assistant-listing-field';details.textContent=String(item.details_text);details.style.cssText='margin-top:3px;line-height:1.5;opacity:.9';card.append(details)}
+  if(item.reason_text){const reason=document.createElement('div');reason.className='assistant-property-reasons';const rejected=item.status==='rejected';const prefix=state.language==='ro'?(rejected?'Motiv: ':'De verificat: '):state.language==='ca'?(rejected?'Motiu: ':'A verificar: '):(rejected?'Reason: ':'To verify: ');reason.textContent=prefix+String(item.reason_text);reason.style.cssText='margin-top:5px;font-size:13px;line-height:1.45;opacity:.88';card.append(reason)}
+  const link=document.createElement('a');link.className='assistant-listing-link';link.href=item.url;link.target='_blank';link.rel='noopener noreferrer';link.textContent=dialogText('Deschide anunțul ↗','Open advert ↗');link.style.cssText='display:inline-block;margin-top:8px';card.append(link);
+  host.append(card);
+ }
+ return true;
+}
 function answerExceedsFourLines(content){
  const style=getComputedStyle(content);const height=content.getBoundingClientRect().height;
  const lineHeight=parseFloat(style.lineHeight)||parseFloat(style.fontSize)*1.45;
@@ -24992,9 +25016,11 @@ function openAnswerReader(text,origin,fileRequest){
  const layer=document.createElement('section');layer.className='answer-reader';layer.setAttribute('role','dialog');layer.setAttribute('aria-modal','true');layer.setAttribute('aria-labelledby','answerReaderTitle');
  const header=document.createElement('div');header.className='answer-reader-header';
  const title=document.createElement('h2');title.id='answerReaderTitle';
- const displayingNews=Boolean((state.lastPresentationResponse?.reply===String(text).trim()&&state.lastPresentationResponse.plan?.source_type==='news')||(state.lastStructuredResponse?.reply===String(text).trim()&&state.lastStructuredResponse.list?.type==='news'));
+ const structuredRecord=state.lastStructuredResponse?.reply===String(text).trim()?state.lastStructuredResponse:null;
+ const structuredPropertyRecord=structuredRecord?.list?.type==='property'?structuredRecord:null;
+ const displayingNews=Boolean((state.lastPresentationResponse?.reply===String(text).trim()&&state.lastPresentationResponse.plan?.source_type==='news')||(structuredRecord?.list?.type==='news'));
  const listingData=assistantListingData(text);
- const readerTitle=listingData?dialogText('Lista de rezultate','Results list'):displayingNews?({ro:"Știri și detalii",en:"News and details",fr:"Actualités et détails",de:"Nachrichten und Details",it:"Notizie e dettagli",es:"Noticias y detalles",pt:"Notícias e detalhes",nl:"Nieuws en details",ru:"Новости и подробности",pl:"Wiadomości i szczegóły"}[state.language]||"News and details"):t.title;
+ const readerTitle=(listingData||structuredPropertyRecord)?dialogText('Lista de rezultate','Results list'):displayingNews?({ro:"Știri și detalii",en:"News and details",fr:"Actualités et détails",de:"Nachrichten und Details",it:"Notizie e dettagli",es:"Noticias y detalles",pt:"Notícias e detalhes",nl:"Nieuws en details",ru:"Новости и подробности",pl:"Wiadomości i szczegóły"}[state.language]||"News and details"):t.title;
  title.textContent=readerTitle;
  const saveBtn=document.createElement('button');saveBtn.type='button';saveBtn.className='answer-reader-save-btn';saveBtn.textContent='💾';const saveLabel=dialogText('Salvează în Documentele mele','Save to My documents');saveBtn.setAttribute('aria-label',saveLabel);saveBtn.title=saveLabel;saveBtn.onclick=()=>eduOpenPrint('save',{title:readerTitle,text:String(text)});
  const close=document.createElement('button');close.type='button';close.className='answer-reader-close';close.textContent=dialogText("Revenire","Return");close.setAttribute('aria-label',close.textContent);close.onclick=()=>closeAnswerReader();header.append(title,saveBtn,close);
@@ -25004,7 +25030,7 @@ function openAnswerReader(text,origin,fileRequest){
  const speedLabel=document.createElement('label');speedLabel.textContent=t.speed+' ';
  const speed=document.createElement('select');speed.setAttribute('aria-label',t.speed);
  for(const value of [.5,1,1.5]){const option=document.createElement('option');option.value=String(value);option.textContent=String(value)+'×';speed.append(option)}speed.value='1';speedLabel.append(speed);controls.append(pause,restart,speedLabel);
- const body=document.createElement('div');body.className='answer-reader-body';body.tabIndex=0;body.setAttribute('aria-label',readerTitle);layer.append(header,controls);const fileActions=assistantFileExportRow(String(text),fileRequest);if(fileActions){fileActions.style.padding='0 14px 10px';layer.append(fileActions)}layer.append(body);if(listingData)controls.style.display='none';let recipePaged=false,answerPaged=false;if(!appendAssistantListingCards(body,listingData)&&!(state.lastPresentationResponse?.reply===String(text).trim()&&appendAdaptivePresentation(body,state.lastPresentationResponse))&&!(state.lastStructuredResponse?.reply===String(text).trim()&&appendStructuredCollectionTable(body,state.lastStructuredResponse))&&!(typeof appendTravelModeOverview==='function'&&appendTravelModeOverview(body,String(text)))&&!(typeof appendTransitOverview==='function'&&appendTransitOverview(body,String(text)))){if(typeof appendRouteReaderActions==='function')appendRouteReaderActions(body,String(text));recipePaged=typeof renderRecipePages==='function'&&renderRecipePages(layer,body,String(text),appendRecipeReaderText,appendAnswerText);if(!recipePaged){const renderPagedBlock=(host,pageText)=>{if(!appendRecipeReaderText(host,pageText)&&!appendAnswerCodeBlocks(host,pageText))appendAnswerText(host,pageText);compactTablesForNarrowScreens(host);};answerPaged=typeof renderAnswerPages==='function'&&renderAnswerPages(layer,body,String(text),renderPagedBlock);}if(!recipePaged&&!answerPaged&&!appendRecipeReaderText(body,String(text))&&!appendAnswerCodeBlocks(body,String(text)))appendAnswerText(body,String(text));compactTablesForNarrowScreens(body);}
+ const body=document.createElement('div');body.className='answer-reader-body';body.tabIndex=0;body.setAttribute('aria-label',readerTitle);layer.append(header,controls);const fileActions=assistantFileExportRow(String(text),fileRequest);if(fileActions){fileActions.style.padding='0 14px 10px';layer.append(fileActions)}layer.append(body);if(listingData||structuredPropertyRecord)controls.style.display='none';let recipePaged=false,answerPaged=false;if(!appendStructuredPropertyCards(body,structuredPropertyRecord)&&!appendAssistantListingCards(body,listingData)&&!(state.lastPresentationResponse?.reply===String(text).trim()&&appendAdaptivePresentation(body,state.lastPresentationResponse))&&!(structuredRecord&&appendStructuredCollectionTable(body,structuredRecord))&&!(typeof appendTravelModeOverview==='function'&&appendTravelModeOverview(body,String(text)))&&!(typeof appendTransitOverview==='function'&&appendTransitOverview(body,String(text)))){if(typeof appendRouteReaderActions==='function')appendRouteReaderActions(body,String(text));recipePaged=typeof renderRecipePages==='function'&&renderRecipePages(layer,body,String(text),appendRecipeReaderText,appendAnswerText);if(!recipePaged){const renderPagedBlock=(host,pageText)=>{if(!appendRecipeReaderText(host,pageText)&&!appendAnswerCodeBlocks(host,pageText))appendAnswerText(host,pageText);compactTablesForNarrowScreens(host);};answerPaged=typeof renderAnswerPages==='function'&&renderAnswerPages(layer,body,String(text),renderPagedBlock);}if(!recipePaged&&!answerPaged&&!appendRecipeReaderText(body,String(text))&&!appendAnswerCodeBlocks(body,String(text)))appendAnswerText(body,String(text));compactTablesForNarrowScreens(body);}
  const geoRecord=state.lastLocationAnswer?.reply===String(text).trim()?state.lastLocationAnswer:null;
  if(geoRecord){
   // A location result is an address and a map, not a scrolling article.
@@ -25022,7 +25048,7 @@ function openAnswerReader(text,origin,fileRequest){
  const geoCleanup=geoRecord?appendCurrentLocationMap(body,geoRecord):null;
  document.body.append(layer);
  const reader={layer,origin,frame:0,cleanup:()=>{geoCleanup?.()}};activeAnswerReader=reader;
- let running=!listingData&&!geoRecord&&!recipePaged&&!answerPaged&&!(state.lastPresentationResponse?.reply===String(text).trim()&&state.lastPresentationResponse.plan?.blocks?.[0]?.kind==='interactive_article_table')&&!(state.lastStructuredResponse?.reply===String(text).trim()&&state.lastStructuredResponse.list?.type==='news'),lastTime=null,startAt=performance.now()+800,position=0;
+ let running=!listingData&&!structuredPropertyRecord&&!geoRecord&&!recipePaged&&!answerPaged&&!(state.lastPresentationResponse?.reply===String(text).trim()&&state.lastPresentationResponse.plan?.blocks?.[0]?.kind==='interactive_article_table')&&!(state.lastStructuredResponse?.reply===String(text).trim()&&state.lastStructuredResponse.list?.type==='news'),lastTime=null,startAt=performance.now()+800,position=0;
  const update=()=>{pause.textContent=running?t.pause:t.play;pause.setAttribute('aria-pressed',String(running))};
  const stop=()=>{running=false;update()};
  const play=()=>{if(body.scrollTop>=body.scrollHeight-body.clientHeight-1)body.scrollTop=0;position=body.scrollTop;running=true;lastTime=null;startAt=performance.now()+900;update()};
