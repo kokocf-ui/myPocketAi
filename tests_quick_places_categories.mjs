@@ -31,6 +31,8 @@ assert.deepEqual(Array.from(menu.maps,x=>x.title),[
 assert.deepEqual(Array.from(menu.maps.slice(-5),x=>x.placeCategory),[
  'hospital_only','atm','bank','currency_exchange','medical_dental'
 ]);
+assert.ok([...menu.maps,...menu.travel].filter(x=>x.kind==='places').every(x=>typeof x.placeCategory==='string'&&x.placeCategory.length>0),'Every place-search card must send an explicit category');
+assert.deepEqual(Array.from(menu.maps.slice(3,9),x=>x.placeCategory),['fuel','car_wash','parking','museum','park','zoo']);
 for(const choice of menu.maps.slice(-5)){
  assert.equal(choice.kind,'places');
  assert.ok(choice.prompt.includes('în apropierea mea'));
@@ -125,15 +127,26 @@ globalThis.fetch=async input=>{
  throw Error('Unexpected host '+u.hostname);
 };
 try {
+ const unknownResponse=await worker.fetch(new Request('https://test.local/api/chat',{
+  method:'POST',headers:{'content-type':'application/json'},
+  body:JSON.stringify({message:'Find nearby locations.',quick_place_search:true,place_category:'',
+   search_diagnostic_id:'test-search-unknown',module:'maps',language:'en',location:{latitude:51.4775,longitude:0.3007}})
+ }),{AI:{run:async()=>{throw Error('Quick search should never fall through to generative AI')}}});
+ const unknown=await unknownResponse.json();
+ assert.equal(unknown.search_error_code,'PLACE_CATEGORY_UNRECOGNIZED');
+ assert.equal(unknown.search_diagnostic_id,'test-search-unknown');
+ assert.equal(unknown.search_stage,'category_resolution');
  const quick=async(category,message)=> {
   const response=await worker.fetch(new Request('https://test.local/api/chat',{
    method:'POST',headers:{'content-type':'application/json'},
    body:JSON.stringify({message,quick_place_search:true,place_category:category,
-    module:category==='car_dealers'?'maps':'travel',language:'ro',history:[],location:{latitude:51.4775,longitude:0.3007,accuracy:20}})
+    module:category==='car_dealers'?'maps':'travel',language:'ro',history:[],search_diagnostic_id:'test-search-'+category,location:{latitude:51.4775,longitude:0.3007,accuracy:20}})
   }),{GEOAPIFY_API_KEY:'test',AI:{run:async()=>{throw Error('No LLM')}}});
   assert.equal(response.status,200);
   const data=await response.json();
   assert.equal(data.search_ok,true,data.reply);
+  assert.equal(data.search_diagnostic_id,'test-search-'+category,'Diagnostic ID must round-trip');
+  assert.equal(data.search_stage,'completed_with_results');
   if(['shopping_fashion','beauty_services','home_goods','appliances','furniture','diy_garden','car_dealers'].includes(category)){
    for(const place of data.places)assert.equal(place.type,category,'Wrong category identity for '+place.name);
   }

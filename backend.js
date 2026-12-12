@@ -1965,6 +1965,8 @@ async function handleBackendRequest(request, env, runtime={}) {
     } catch {
       return json({ app: "Pocket AI", version: API_VERSION, error: "JSON invalid" }, 400);
     }
+    const requestSearchDiagnosticId=data?.quick_place_search===true
+      ?String(data.search_diagnostic_id||crypto.randomUUID()).slice(0,80):null;
 
     // Opt-in wire protocol. The existing frontend proxy forwards this body
     // unchanged, so bundled test APKs do not need a production frontend deploy.
@@ -4501,6 +4503,7 @@ async function handleBackendRequest(request, env, runtime={}) {
     const locationDiagnosticId = crypto.randomUUID();
     console.info("Pocket AI v96 location diagnostic", JSON.stringify({
       diagnosticId: locationDiagnosticId,
+      searchDiagnosticId:requestSearchDiagnosticId,
       stage: "location_payload_received",
       module: typeof data.module === "string" ? data.module : "unspecified",
       locationRequested: data.location_requested === true,
@@ -7033,7 +7036,7 @@ async function handleBackendRequest(request, env, runtime={}) {
         const reply = lang === "en"
           ? `I did not receive usable GPS coordinates from your browser, so I cannot identify your current area. Check that location is enabled for this site in your browser settings, then try again.${detail}`
           : `Nu am primit coordonate GPS utilizabile de la browser, deci nu pot identifica zona în care te afli. Verifică dacă permisiunea de locație este activă pentru acest site în setările browserului, apoi încearcă din nou.${detail}`;
-        return json({ app: "Pocket AI", version: API_VERSION, status: "success", language: lang, message_received: message, reply, location_received: false, location_error: data.location_error || null, ai_connected: Boolean(env.AI) });
+        return json({ app: "Pocket AI", version: API_VERSION, status: "success", language: lang, message_received: message, reply, location_received: false, location_error: data.location_error || null, ...(data.quick_place_search===true?{places:[],search_ok:false,search_error_code:"LOCATION_UNAVAILABLE",search_diagnostic_id:requestSearchDiagnosticId,search_stage:"location_validation",results_count:0}:{}), ai_connected: Boolean(env.AI) });
       }
       try {
         // v39: zoom 10 commonly returns only a county (for example, Essex).
@@ -7268,8 +7271,14 @@ async function handleBackendRequest(request, env, runtime={}) {
     }));
     // v89: allow nearby POI searches from Maps & Transport to use the shared local-search backend.
     const requestedPlaceCategory = matchedPlaceCategory; // v84: never default an unrecognized request to fuel stations.
+    if(data.quick_place_search===true&&!requestedPlaceCategory){
+      const diagnosticId=requestSearchDiagnosticId||crypto.randomUUID();
+      console.warn("Pocket AI quick-place search rejected",JSON.stringify({diagnosticId,stage:"category_resolution",result:"unrecognized_category",module:String(data.module||"").slice(0,40)}));
+      return json({app:"Pocket AI",version:API_VERSION,status:"success",language:lang,message_received:message,reply:lang==="en"?"I could not identify which nearby place category to search. Please choose the category again.":"Nu am putut identifica categoria de locații din apropiere. Alege din nou categoria.",places:[],search_ok:false,search_error_code:"PLACE_CATEGORY_UNRECOGNIZED",search_diagnostic_id:diagnosticId,search_stage:"category_resolution",results_count:0,ai_connected:Boolean(env.AI)});
+    }
     const ratingIntent = /(?:^| )(?:bine cotat\w*|cele mai bine cotat\w*|cele mai bune|cel mai bun|rating\w*|recenzi\w*|review\w*|rated|top rated|highest rated|best rated)(?: |$)/.test(intentText);
     console.info("Pocket AI v96 local-search diagnostic", JSON.stringify({
+      diagnosticId:requestSearchDiagnosticId,
       stage: "local_intent_checked",
       foodSearchIntent,
       ratingIntent,
@@ -7871,6 +7880,7 @@ async function handleBackendRequest(request, env, runtime={}) {
     }
     if (hasValidLocation && foodSearchIntent) {
       const searchStartedAt = Date.now();
+      const clientSearchDiagnosticId=requestSearchDiagnosticId||crypto.randomUUID();
       let activeProvider = "none";
       let activeProviders = [];
       let lastSearchError = null;
@@ -8141,14 +8151,14 @@ async function handleBackendRequest(request, env, runtime={}) {
             }).filter(item => Number.isFinite(item.lat) && Number.isFinite(item.lon) && item._distanceMeters <= radius && item.tags.name);
             if (geoapifyElements.length) {
               activeProviders.push("Geoapify");
-              console.info("Pocket AI v96 Geoapify Places succeeded", JSON.stringify({stage:"local_search_provider_ok",provider:"api.geoapify.com",httpStatus:200,candidateCount:geoapifyData.features.length,resultsCount:geoapifyElements.length,elapsedMs:Date.now()-geoapifyStartedAt}));
+              console.info("Pocket AI v96 Geoapify Places succeeded", JSON.stringify({diagnosticId:clientSearchDiagnosticId,stage:"local_search_provider_ok",provider:"api.geoapify.com",httpStatus:200,candidateCount:geoapifyData.features.length,resultsCount:geoapifyElements.length,elapsedMs:Date.now()-geoapifyStartedAt}));
             } else {
-              console.warn("Pocket AI v96 Geoapify Places returned no named in-radius results", JSON.stringify({stage:"local_search_provider_empty",provider:"api.geoapify.com",candidateCount:geoapifyData.features.length,elapsedMs:Date.now()-geoapifyStartedAt}));
+              console.warn("Pocket AI v96 Geoapify Places returned no named in-radius results", JSON.stringify({diagnosticId:clientSearchDiagnosticId,stage:"local_search_provider_empty",provider:"api.geoapify.com",candidateCount:geoapifyData.features.length,elapsedMs:Date.now()-geoapifyStartedAt}));
             }
           } catch (geoapifyError) {
             const failure = {provider:"api.geoapify.com",errorName:geoapifyError && geoapifyError.name ? String(geoapifyError.name).slice(0,80) : "UnknownError",errorMessage:geoapifyError && geoapifyError.message ? String(geoapifyError.message).slice(0,180) : String(geoapifyError).slice(0,180),httpStatus:Number.isFinite(geoapifyError && geoapifyError.httpStatus)?geoapifyError.httpStatus:null,retryAfter:geoapifyError && geoapifyError.retryAfter ? String(geoapifyError.retryAfter).slice(0,80):null,providerBody:geoapifyError && geoapifyError.providerBody ? String(geoapifyError.providerBody).slice(0,400):null,elapsedMs:Date.now()-geoapifyStartedAt};
             providerFailures.push(failure);
-            console.warn("Pocket AI v96 Geoapify Places failed", JSON.stringify({stage:"local_search_provider_error",...failure}));
+            console.warn("Pocket AI v96 Geoapify Places failed", JSON.stringify({diagnosticId:clientSearchDiagnosticId,stage:"local_search_provider_error",...failure}));
           }
         } else {
           console.warn("Pocket AI v96 Geoapify key missing", JSON.stringify({stage:"local_search_provider_skipped",provider:"api.geoapify.com",reason:"GEOAPIFY_API_KEY_missing"}));
@@ -8465,7 +8475,7 @@ async function handleBackendRequest(request, env, runtime={}) {
         const starsNote=requestedStars?(lang==="en"?` Only hotels mapped as ${requestedStars}-star are included; missing classifications are excluded. This is map metadata, not a current classification audit.`:`Sunt incluse numai hotelurile marcate cu ${requestedStars} stele în datele hărții; cele fără clasificare sunt excluse. Este o clasificare din datele hărții, nu o certificare verificată în timp real.`):"";
         if(requestedStars && !displayedPlaces.length){
           const reply=lang==="en"?`${scope}${centerNote} I could not confirm any ${requestedStars}-star hotels from the available map data. Hotels with unknown or different classifications have not been substituted.`:`${scope}${centerNote} Nu am putut confirma hoteluri de ${requestedStars} stele din datele de hartă disponibile. Nu am inclus hoteluri fără clasificare sau cu alt număr de stele.`;
-          return json({app:"Pocket AI",version:API_VERSION,status:"success",language:lang,message_received:message,reply,places:[],search_ok:true,results_count:0,location_source:locationSource,search_query:explicitPlaceQuery||null,context_inherited:Boolean(activePlaceRequest?.inherited),search_center:{latitude,longitude,label:locationLabel},search_radius_meters:resultRadius,requested_stars:requestedStars,star_filter_applied:true,ai_connected:Boolean(env.AI)});
+          return json({app:"Pocket AI",version:API_VERSION,status:"success",language:lang,message_received:message,reply,places:[],search_ok:true,search_diagnostic_id:clientSearchDiagnosticId,search_stage:"completed_empty",search_provider_status:{providers:activeProviders,failed:searchProviderFailures.map(f=>({provider:f.provider,errorName:f.errorName,httpStatus:f.httpStatus}))},search_elapsed_ms:Date.now()-searchStartedAt,results_count:0,location_source:locationSource,search_query:explicitPlaceQuery||null,context_inherited:Boolean(activePlaceRequest?.inherited),search_center:{latitude,longitude,label:locationLabel},search_radius_meters:resultRadius,requested_stars:requestedStars,star_filter_applied:true,ai_connected:Boolean(env.AI)});
         }
         if (displayedPlaces.length) {
           const lines = displayedPlaces.map((p, i) => {
@@ -8489,13 +8499,13 @@ async function handleBackendRequest(request, env, runtime={}) {
           const registryNote=activeProviders.some(p=>p.startsWith("UK Food Standards Agency"))?(lang==="en"?"Some food businesses are from the UK FSA register. Registration does not confirm current hours or menu.":"Unele localuri provin din registrul oficial FSA din UK; înregistrarea nu confirmă programul sau meniul actual."):"";
           const notes=[radiusNote,centerNote.trim(),starsNote.trim(),incompleteNote,ratingNote.trim(),registryNote,lang==="en"?"Distances are approximate, in a straight line from the search reference point.":"Distanțele sunt aproximative, în linie dreaptă față de punctul de referință al căutării."].filter(Boolean).join("\n");
           const reply=heading+countNote+"\n\n"+lines.join("\n\n")+"\n\n"+notes;
-          return json({ app: "Pocket AI", version: API_VERSION, status: "success", language: lang, message_received: message, reply, places: displayedPlaces.map(p => ({ name: p.name, type: requestedStars?"hotel":p.type, stars:p.stars||null, wikidata:p.wikidata||"", brand_wikidata:p.brandWikidata||"", latitude: p.lat, longitude: p.lon, distance_meters: Math.round(p.distanceMeters), address: p.address || "", street: p.street || "", house_number: p.houseNumber || "", city: p.city || "", postcode: p.postcode || "", website: p.website || "", phone: p.phone || "", cuisine: p.cuisine || "", map_url: `https://www.openstreetmap.org/?mlat=${p.lat}&mlon=${p.lon}#map=17/${p.lat}/${p.lon}` })), source: activeProviders.length ? activeProviders.join(" + ") : "Geoapify + Photon (no named results returned)", location_source: locationSource, search_query:explicitPlaceQuery||null, context_inherited:Boolean(activePlaceRequest?.inherited), search_center:{latitude,longitude,label:locationLabel}, search_radius_meters:resultRadius, requested_stars:requestedStars, unclassified_count:unclassifiedCount, star_filter_applied:Boolean(requestedStars), results_count: displayedPlaces.length, total_unique_results: totalUniqueResults, results_limited: totalUniqueResults > displayedPlaces.length, search_ok: true, ai_connected: Boolean(env.AI) });
+          return json({ app: "Pocket AI", version: API_VERSION, status: "success", language: lang, message_received: message, reply, places: displayedPlaces.map(p => ({ name: p.name, type: requestedStars?"hotel":p.type, stars:p.stars||null, wikidata:p.wikidata||"", brand_wikidata:p.brandWikidata||"", latitude: p.lat, longitude: p.lon, distance_meters: Math.round(p.distanceMeters), address: p.address || "", street: p.street || "", house_number: p.houseNumber || "", city: p.city || "", postcode: p.postcode || "", website: p.website || "", phone: p.phone || "", cuisine: p.cuisine || "", map_url: `https://www.openstreetmap.org/?mlat=${p.lat}&mlon=${p.lon}#map=17/${p.lat}/${p.lon}` })), source: activeProviders.length ? activeProviders.join(" + ") : "Geoapify + Photon (no named results returned)", search_diagnostic_id:clientSearchDiagnosticId, search_stage:"completed_with_results", search_provider_status:{providers:activeProviders,failed:searchProviderFailures.map(f=>({provider:f.provider,errorName:f.errorName,httpStatus:f.httpStatus}))}, search_elapsed_ms:Date.now()-searchStartedAt, location_source:locationSource, search_query:explicitPlaceQuery||null, context_inherited:Boolean(activePlaceRequest?.inherited), search_center:{latitude,longitude,label:locationLabel}, search_radius_meters:resultRadius, requested_stars:requestedStars, unclassified_count:unclassifiedCount, star_filter_applied:Boolean(requestedStars), results_count: displayedPlaces.length, total_unique_results: totalUniqueResults, results_limited: totalUniqueResults > displayedPlaces.length, search_ok: true, ai_connected: Boolean(env.AI) });
         }
       } catch (searchError) {
         const errorName = searchError && searchError.name ? String(searchError.name).slice(0, 80) : "UnknownError";
         const errorMessage = searchError && searchError.message ? String(searchError.message).slice(0, 220) : String(searchError).slice(0, 220);
         const httpStatus = searchError && Number.isFinite(searchError.httpStatus) ? searchError.httpStatus : null;
-        const diagnosticId = crypto.randomUUID();
+        const diagnosticId = clientSearchDiagnosticId;
         console.error("Pocket AI v96 local search failed", JSON.stringify({
           diagnosticId,
           stage: "local_search_error",
@@ -8519,12 +8529,12 @@ async function handleBackendRequest(request, env, runtime={}) {
           : (rateLimited
             ? `Am primit locația, dar serviciile publice de hărți limitează temporar căutările. Nu am putut verifica locuri din apropiere. Te rog să aștepți aproximativ ${retrySeconds} de secunde înainte de a încerca din nou.`
             : "Am primit locația, dar serviciile de căutare a locurilor sunt temporar indisponibile. Nu am putut verifica locuri din apropiere. Te rog să încerci din nou mai târziu.");
-        return json({ app: "Pocket AI", version: API_VERSION, status: "success", language: lang, message_received: message, reply, location_received: true, location_source: locationSource, search_ok: false, search_error_code: "LOCAL_SEARCH_FAILED", search_diagnostic_id: diagnosticId, search_error_name: errorName, search_error_detail: errorMessage, search_http_status: httpStatus, search_elapsed_ms: Date.now() - searchStartedAt, search_provider_failures:searchProviderFailures.map(f=>({provider:f.provider,errorName:f.errorName,httpStatus:f.httpStatus,elapsedMs:f.elapsedMs})), sparse_recovery_status:sparseRecoveryTrace.status||null, ai_connected: Boolean(env.AI) });
+        return json({ app: "Pocket AI", version: API_VERSION, status: "success", language: lang, message_received: message, reply, location_received: true, location_source: locationSource, search_ok: false, search_error_code: "LOCAL_SEARCH_FAILED", search_diagnostic_id: diagnosticId, search_stage:"provider_search", search_provider_status:{providers:activeProviders,failed:searchProviderFailures.map(f=>({provider:f.provider,errorName:f.errorName,httpStatus:f.httpStatus}))}, search_error_name: errorName, search_error_detail: errorMessage, search_http_status: httpStatus, search_elapsed_ms: Date.now() - searchStartedAt, search_provider_failures:searchProviderFailures.map(f=>({provider:f.provider,errorName:f.errorName,httpStatus:f.httpStatus,elapsedMs:f.elapsedMs})), sparse_recovery_status:sparseRecoveryTrace.status||null, ai_connected: Boolean(env.AI) });
       }
       const reply = lang === "en"
         ? `The map data returned no named places for ${explicitPlaceQuery||"your GPS area"}. Try a more precise destination.`
         : `Datele hărții nu au returnat locuri cu nume pentru ${explicitPlaceQuery||"zona poziției tale GPS"}. Încearcă o destinație mai precisă.`
-      return json({ app: "Pocket AI", version: API_VERSION, status: "success", language: lang, message_received: message, reply, location_received: true, location_source: locationSource, search_ok: false, results_count: 0, ai_connected: Boolean(env.AI) });
+      return json({ app: "Pocket AI", version: API_VERSION, status: "success", language: lang, message_received: message, reply, places:[], location_received: true, location_source: locationSource, search_ok: false, search_diagnostic_id:clientSearchDiagnosticId, search_stage:"completed_empty", search_provider_status:{providers:activeProviders,failed:searchProviderFailures.map(f=>({provider:f.provider,errorName:f.errorName,httpStatus:f.httpStatus}))}, search_elapsed_ms:Date.now()-searchStartedAt, results_count: 0, ai_connected: Boolean(env.AI) });
     }
 
     // v37: limităm istoricul transmis modelului și păstrăm o rezervă pentru răspuns.

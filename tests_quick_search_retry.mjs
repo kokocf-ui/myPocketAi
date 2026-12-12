@@ -42,7 +42,7 @@ vm.runInContext(ui.slice(start,end)+';globalThis.fetchQuickPlaceResponse=fetchQu
 
 const errorPayload={status:'error',error_code:'backend_non_json_response',retryable:true,diagnostic_id:'diag-test-123',backend_http_status:500};
 const successPayload={status:'success',places:[{name:'Corner shop'}],search_ok:true};
-const request={message:'Găsește băcănii în apropierea mea.',language:'ro',module:'travel',quick_place_search:true};
+const request={message:'Găsește băcănii în apropierea mea.',language:'ro',module:'travel',quick_place_search:true,search_diagnostic_id:'qs-test-123'};
 
 // First response is the proxy's normalized non-JSON upstream error. The same
 // idempotent quick-search request is retried, so transient failures recover
@@ -54,6 +54,7 @@ assert.equal(recovered.status,'success');
 assert.equal(calls.length,2);
 assert.deepEqual(calls.map(call=>call.body.language),['ro','ro']);
 assert.deepEqual(calls.map(call=>call.body.place_category),[undefined,undefined]);
+assert.deepEqual(calls.map(call=>call.body.search_diagnostic_id),['qs-test-123','qs-test-123']);
 
 // The transport helper forwards the selected UI locale rather than replacing
 // it with Romanian for a French quick search.
@@ -72,7 +73,8 @@ replies=[{body:errorPayload,status:502},{body:errorPayload,status:502}];
 await assert.rejects(context.fetchQuickPlaceResponse(request,{message:request.message},null,true),error=>{
  assert.equal(error.code,'backend_non_json_response');
  assert.equal(error.retryable,true);
- assert.equal(error.diagnosticId,'diag-test-123');
+ assert.equal(error.diagnosticId,'qs-test-123');
+ assert.equal(error.upstreamDiagnosticId,'diag-test-123');
  assert.equal(error.backendHttpStatus,500);
  return true;
 });
@@ -93,6 +95,11 @@ assert.match(ui,/const retryable=error\?\.retryable===true\|\|temporary\|\|expir
 assert.match(ui,/if\(retryable&&choice\.kind==='places'\)\{/,'Explicit retry action is scoped to POI searches');
 assert.match(ui,/retry\.textContent=dialogText\('Încearcă din nou','Try again'\)/);
 assert.match(ui,/diagnosticId:String\(error\?\.diagnosticId\|\|''\)\.slice\(0,80\)/);
+assert.match(ui,/function appendQuickSearchDiagnostic\(report\)/,'Each local search exposes a user-triggered diagnostic summary');
+assert.match(ui,/search_diagnostic_id:searchDiagnosticId/,'Client diagnostic ID is sent to backend');
+assert.match(ui,/data\.search_ok!==true/,'Generic replies without a verified local-search outcome are rejected');
+assert.match(ui,/PLACE_SEARCH_UNVERIFIED/);
+assert.match(ui,/Copiază diagnosticul/);
 assert.doesNotMatch(ui,/\+\(error\?\.code\?' · '\+String\(error\.code\)/,
  'backend error codes and request IDs are not rendered in the mobile UI');
 console.log('Quick-search retry regression tests passed.');

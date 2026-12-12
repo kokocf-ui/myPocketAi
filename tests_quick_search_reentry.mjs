@@ -11,7 +11,7 @@ assert.ok(start>0&&end>start,'Actual generated quick-search runner is present');
 
 const state={language:'ro',currentModule:'maps',moduleSearchGeneration:0,moduleSearchBusy:false,
  moduleSearchResults:[],moduleSearchReply:'',moduleSearchCategory:null,mixedSearchAbort:null};
-const requests=[],rendered=[],statuses=[],retryButtons=[];
+const requests=[],rendered=[],statuses=[],retryButtons=[],diagnostics=[];
 const responses=[
  {status:'success',places:[{id:'map-1',name:'Maps result'}],search_ok:true},
  {status:'success',places:[{id:'hotel-1',name:'Hotel result'}],search_ok:true},
@@ -20,6 +20,8 @@ const responses=[
 ];
 const sandbox={
  state,AbortController,Promise,console:{error(){}},
+ newQuickSearchDiagnosticId:()=>`qs-test-${state.moduleSearchGeneration+1}`,
+ appendQuickSearchDiagnostic:report=>diagnostics.push(report),
  setTimeout:()=>({}),clearTimeout:()=>{},
  cancelTransitAccess(){},setModuleLayerMode(){},localizedQuickChoiceTitle:choice=>choice.title,
  moduleSearching(){},needsLocation:()=>false,getCurrentCoordinates:async()=>({latitude:51.5,longitude:-0.1}),
@@ -41,6 +43,8 @@ const hotelChoice={kind:'places',title:'Hoteluri',prompt:'Găsește hoteluri în
 await run(mapsChoice);
 assert.equal(state.moduleSearchBusy,false,'First successful search releases the busy lock');
 assert.deepEqual(rendered.at(-1),['map-1']);
+assert.equal(diagnostics.length,1,'Successful local search exposes a diagnostic record');
+assert.equal(diagnostics[0].category,'museum');
 
 state.currentModule='travel';
 await run(hotelChoice);
@@ -57,6 +61,14 @@ assert.equal(state.moduleSearchBusy,false,'Retry also releases the busy lock');
 assert.deepEqual(rendered.at(-1),['hotel-2']);
 assert.equal(requests.length,4,'A retry starts a fresh request after the previous failure');
 
+// A successful HTTP response containing only a generic AI reply is not a POI result.
+responses.unshift({status:'success',places:[],search_ok:false,reply:'Try generic map websites',search_error_code:'PLACE_CATEGORY_UNRECOGNIZED',search_diagnostic_id:'qs-unverified'});
+await run(mapsChoice);
+assert.equal(state.moduleSearchBusy,false);
+assert.match(statuses.at(-1),/Răspunsul general a fost ignorat/);
+assert.deepEqual(rendered.at(-1),['hotel-2'],'An unverified generic answer is never rendered as a location result');
+assert.equal(diagnostics.at(-1).id,'qs-unverified');
+
 // The same cancellation helper used when leaving the quick-search layer must
 // abort the active provider request and release the lock so another search can start.
 const cancelStart=html.indexOf('function cancelModuleSearch(){');
@@ -69,7 +81,7 @@ sandbox.cancelModuleSearch();
 assert.equal(controller.signal.aborted,true,'Leaving a pending search aborts its network request');
 assert.equal(state.moduleSearchAbort,null);
 assert.equal(state.moduleSearchBusy,false,'Cancellation cannot leave Maps or Hotels stuck as busy');
-assert.equal(state.moduleSearchGeneration,5,'Cancellation invalidates any late result from the prior request');
+assert.equal(state.moduleSearchGeneration,6,'Cancellation invalidates any late result from the prior request');
 
 let activeSignal;
 sandbox.fetchQuickPlaceResponse=(_body,_query,signal)=>{
@@ -88,5 +100,5 @@ await run(hotelChoice);
 await staleSearch;
 assert.equal(state.moduleSearchBusy,false,'A new Hotels search works after cancelling the old Maps request');
 assert.deepEqual(rendered.at(-1),['hotel-after-cancel']);
-assert.equal(state.moduleSearchGeneration,8,'Late cancellation cannot supersede the fresh search');
+assert.equal(state.moduleSearchGeneration,9,'Late cancellation cannot supersede the fresh search');
 console.log('PASS consecutive Maps/Hotels quick searches, retry recovery, and re-entry after aborting a stale request');
