@@ -93,7 +93,8 @@ const chatRequest=(body,url='https://t.invalid/api/chat')=>new Request(url,{meth
   assert.ok(frontendSource.includes("unreadable.code='SERVER_RESPONSE_UNREADABLE'"),'unreadable bodies carry a machine code');
   assert.ok(frontendSource.includes("const retryable=transportError||error?.retryable===true||['SERVER_RESPONSE_UNREADABLE','internal_error','backend_non_json_response','AI_CALL_FAILED']"),'server errors are retryable');
   assert.ok(frontendSource.includes('if(retryable){\n   const retry=document.createElement(\'button\')'),'the retry button is shown for server errors');
-  assert.ok(frontendSource.includes("(error?.code?' · '+String(error.code).slice(0,48):'')"),'module searches keep the diagnostic code visible');
+  assert.ok(frontendSource.includes("diagnosticId:String(error?.diagnosticId||'').slice(0,80)"),'diagnostics remain available in developer logs');
+  assert.ok(!frontendSource.includes("(error?.code?' · '+String(error.code).slice(0,48):'')"),'internal codes are not shown to users');
 }
 
 // 4. Structured data ingress: cheap, bounded and unable to throw.

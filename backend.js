@@ -7017,7 +7017,7 @@ async function handleBackendRequest(request, env, runtime={}) {
       placeSearchIntent:Boolean(earlyFoodSearchIntent), routeModule:Boolean(data.module === "maps"),
       locationPayloadPresent:Boolean(hasValidLocation), timestamp:new Date().toISOString()
     }));
-    if ((locationIntent || streetIntent) && !earlyFoodSearchIntent && !culinaryRequest.isRecipe && !nonPlaceFeedback) {
+    if ((locationIntent || streetIntent) && data.quick_place_search!==true && !earlyFoodSearchIntent && !culinaryRequest.isRecipe && !nonPlaceFeedback) {
       // Current-location questions must not use a stale GPS fix from another street.
       if(!Number.isFinite(gpsTimestamp)||gpsTimestamp<=0||gpsAge>60000)hasValidLocation=false;
       if (!hasValidLocation) {

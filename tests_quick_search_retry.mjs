@@ -87,4 +87,11 @@ await assert.rejects(context.fetchQuickPlaceResponse(request,{message:request.me
 });
 assert.equal(calls.length,1);
 
+// Internal diagnostics stay in the developer console, not the customer-facing
+// screen; persistent transient errors offer an explicit retry action.
+assert.match(ui,/const retryable=error\?\.retryable===true\|\|temporary\|\|expired\|\|mixedInterrupted/);
+assert.match(ui,/retry\.textContent=dialogText\('Încearcă din nou','Try again'\)/);
+assert.match(ui,/diagnosticId:String\(error\?\.diagnosticId\|\|''\)\.slice\(0,80\)/);
+assert.doesNotMatch(ui,/\+\(error\?\.code\?' · '\+String\(error\.code\)/,
+ 'backend error codes and request IDs are not rendered in the mobile UI');
 console.log('Quick-search retry regression tests passed.');
