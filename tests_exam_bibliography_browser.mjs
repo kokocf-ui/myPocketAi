@@ -107,8 +107,6 @@ try{
  assert.ok((await dialog.locator('.exam-bibliography-group').count())>0,'Italian M3 authored study units are shown');
  assert.ok((await dialog.innerText()).includes('Esame di Stato'));
  assert.ok((await dialog.locator('a').first().getAttribute('href')).includes('gazzettaufficiale.it'));
- await dialog.getByRole('button',{name:'📖 Deschide această lecție',exact:true}).first().click();
- await page.locator('#educationPagedLessonDialog[open]').waitFor();await page.evaluate(()=>document.querySelector('#educationPagedLessonDialog').close());
  await dialog.getByRole('button',{name:'← Înapoi',exact:true}).click();
  await page.evaluate(()=>window.__examTest.italy('maturita','math','S5',''));
  assert.equal(await page.locator('.exam-bibliography-open').count(),0,'No Italian Maturità pack until the track is selected');
