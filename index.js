@@ -20371,7 +20371,10 @@ const dict=dictionaries[state.language]||extra[state.language]||dictionaries.en;
 const translatePart=(part)=>{const normalized=canonicalize(part);const canonical=aliasLookup[normalized]||normalized.replace(/ /g,'_');return dict[canonical]||dict[normalized]||dictionaries.en[canonical]||null;};
 const parts=raw.split(/\\s*[/|]\\s*/).filter(Boolean);
 if(parts.length>1){const translated=parts.map(translatePart);if(translated.every(Boolean))return translated.join(' / ');}
-return translatePart(raw)||raw;
+const translated=translatePart(raw);if(translated)return translated;
+// Provider taxonomies contain many long-tail OSM values and occasionally
+// non-English tags. Never leak an untranslated provider label into the UI.
+return ({ro:'loc',en:'place',fr:'lieu',de:'Ort',it:'luogo',es:'lugar',pt:'local',nl:'locatie',ru:'место',pl:'miejsce'})[state.language]||'place';
 }
 function quickPlaceDisplayName(place,allPlaces){
  const raw=String(place.name||'');
@@ -28574,16 +28577,22 @@ export default {
    const backendRequest=()=>new Request(backendUrl,{method:'POST',headers:{'Content-Type':'application/json'},body});
    let lastError=null;
    if(env?.POCKET_API){
-    for(let attempt=0;attempt<2;attempt++){
-     try{
-      const response=await env.POCKET_API.fetch(backendRequest());
-      if(![502,503,504].includes(response.status))return await normalizeUpstreamJson(response,{path:url.pathname,source:'binding',language:requestedLanguage(body)});
-      lastError=new Error('binding_http_'+response.status);
-     }catch(error){lastError=error}
-     if(attempt===0)await new Promise(resolve=>setTimeout(resolve,250));
-    }
+   for(let attempt=0;attempt<2;attempt++){
+    try{
+     const response=await env.POCKET_API.fetch(backendRequest());
+     const contentType=String(response.headers.get('content-type')||'').toLowerCase();
+     if(![502,503,504].includes(response.status)&&contentType.includes('json'))return response;
+     if(![502,503,504].includes(response.status)){
+      lastError=new Error('binding_non_json_http_'+response.status);
+      console.warn('Pocket API binding returned non-JSON; trying public backend fallback',response.status,contentType||'no content-type');
+      break;
+     }
+     lastError=new Error('binding_http_'+response.status);
+    }catch(error){lastError=error}
+    if(attempt===0)await new Promise(resolve=>setTimeout(resolve,250));
    }
-   try{return await normalizeUpstreamJson(await fetch(backendRequest()),{path:url.pathname,source:'public',language:requestedLanguage(body)})}
+  }
+  try{return await normalizeUpstreamJson(await fetch(backendRequest()),{path:url.pathname,source:'public',language:requestedLanguage(body)})}
    catch(error){
     console.error('Pocket backend connection failed:',String(lastError?.name||'binding_unavailable'),String(error?.name||'public_unavailable'));
     return Response.json({status:'error',error:'internal_api_unavailable'},{status:502});
