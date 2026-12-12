@@ -1140,10 +1140,10 @@ export const EXAM_SPECS=[
   "notice": "CAO gestionează multe candidaturi; selecția poate depinde de Leaving Certificate, cerințe ale programului și probe suplimentare."
 }
 ];
-// Austria has no single national end-of-year exam for every school class. Offer
-// grade-matched advisory school-assessment practice from the authored Austrian
-// study packs, and a separate AHS Matura path at 12th Schulstufe. This is not an
-// official past-paper catalogue; school-specific subject choices still govern.
+// Austria has no single national end-of-year exam for ordinary school years.
+// Therefore, do not expose generic school-assessment packs as exam preparation.
+// Keep only explicitly identified exam contexts: AHS Matura and named authored
+// university-course revisions. The Matura pack remains advisory, not official.
 const AT_EXAM_SUBJECTS=[
  ['math','math'],['literature','german'],['history','history'],['geography','geography'],
  ['computing','computing'],['physics','physics'],['chemistry','chemistry'],['biology','biology'],['astronomy','astronomy']
@@ -1159,15 +1159,6 @@ function atExamSubjectsForSchoolYear(grade){
 }
 function atExamSubjectsForUniversityYear(grade){
  return AT_EXAM_SUBJECTS.filter(([eduSubject])=>EDUCATION_AUTHORED_UNI_YEARS[eduSubject]?.AT?.includes(String(grade))).map(([,examSubject])=>examSubject);
-}
-for(const grade of Object.keys(EXAM_AT_GRADE_LABELS)){
- const subjects=atExamSubjectsForSchoolYear(grade);
- if(!subjects.length)continue;
- EXAM_SPECS.push({
-  country:'AT',id:'school-assessment-'+grade,ro:'Schularbeit / Lernzielkontrolle · orientativ',en:'School assessment revision · advisory',
-  grades:[grade],subjects,source:AT_AHS_CURRICULUM,advisory:true,
-  notice:'Austria nu are un examen național unic de final de an pentru această clasă. Selecția folosește pachetele de studiu austriece disponibile pentru an și materie, ca pregătire orientativă pentru lucrări și evaluări. Școala stabilește conținutul, forma și notarea; acestea nu sunt subiecte oficiale.'
- });
 }
 const atMaturaSubjects=atExamSubjectsForSchoolYear('12');
 EXAM_SPECS.push({

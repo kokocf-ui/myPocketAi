@@ -37,8 +37,12 @@ const base={country:'RO',exam:'bac',subject:'romanian',session:2027,track:'umani
 const atMatura={country:'AT',exam:'matura',grade:'12',subject:'german',session:2027};
 assert.deepEqual(select(atMatura),{exam:'matura',mode:'austria',grade:'12',subject:'german',session:2027,note:'Materiale AT legate direct de pachetul de studiu al clasei și materiei alese.'});
 assert.equal(examAustriaPackPath(atMatura),'/education/literature/authored/AT/de-12.json');
+assert.equal(select({country:'AT',exam:'school-assessment-5',grade:'5',subject:'math'}),null,'No subject pack without an identified school exam');
+assert.equal(examAustriaPackPath({country:'AT',exam:'school-assessment-5',grade:'5',subject:'math'}),'','Ordinary school assessments are not exam-catalogue entries');
 assert.equal(examAustriaPackPath({country:'AT',exam:'university-course-1',grade:'uni-ba-1',subject:'astronomy'}),'/education/astronomy/authored/AT/de-uni-ba-1.json');
-assert.equal(examAustriaPackPath({country:'AT',grade:'13',subject:'math'}),'','Do not invent BHS year 13 material');
+assert.equal(examAustriaPackPath({country:'AT',exam:'matura',grade:'11',subject:'math'}),'','Matura materials are limited to its identified AHS graduation year');
+assert.equal(examAustriaPackPath({country:'AT',exam:'university-course-1',grade:'uni-ba-2',subject:'astronomy'}),'','Course exam id and year must match');
+assert.equal(examAustriaPackPath({country:'AT',exam:'matura',grade:'13',subject:'math'}),'','Do not invent BHS year 13 material');
 assert.equal(examAustriaPackPath({...atMatura,country:'DE'}),'','Country-specific packs cannot leak to other countries');
 const unitText=examAustriaUnitText({sourceLanguage:'de',chapters:{a:{de:{title:'Funktionen',theory:'Eine Funktion ordnet jedem x genau einen y-Wert zu.',sample:'f(2)=5',worked:'Setze x=2 ein.',steps:['x einsetzen','Ergebnis prüfen'],exercises:['Berechne f(3).'],test:['Was ist der Definitionsbereich?'],answers:['Alle zulässigen x-Werte.']}}}},{keys:['a']});
 for(const phrase of ['Funktionen','Erklärung','Eigenes Beispiel','Schrittweise Lösung','Vorgehen','Übungen','Selbsttest','Antworten'])assert.ok(unitText.includes(phrase),'Austrian study unit contains '+phrase);
@@ -56,7 +60,7 @@ for(const path of atPackPaths){
  const pack=JSON.parse(await readFile('public'+path,'utf8'));
  assert.equal(pack.country,'AT');assert.ok(pack.sourceTitle&&pack.source.startsWith('https://'));assert.ok(pack.units.length>0&&Object.keys(pack.chapters).length>0,path);
 }
-assert.ok(atPackPaths.size>=89,'Every AT school subject/year and Austrian university subject/year has a matching material pack');
+assert.ok(atPackPaths.size>=10,'Identified Austrian Matura and university course exams resolve their matching authored materials');
 assert.equal(select({...base,country:'MD'}),null);
 assert.equal(select({...base,exam:'university-course'}),null,'Admission bibliography is not course-exam bibliography');
 const human=select(base);assert.ok(human.resources.some(r=>r.id==='bac-human'));assert.ok(!human.resources.some(r=>r.id==='bac-real'));assert.equal(human.hasSessionMismatch,false);

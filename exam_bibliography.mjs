@@ -2,8 +2,10 @@ import {EXAM_BIBLIOGRAPHY} from './exam_bibliography_data.mjs';
 const EXAM_AT_EDUCATION_SUBJECTS=Object.freeze({german:'literature',math:'math',history:'history',geography:'geography',computing:'computing',physics:'physics',chemistry:'chemistry',biology:'biology',astronomy:'astronomy'});
 export function examAustriaPackPath(j){
  if(j?.country!=='AT'||!EXAM_AT_EDUCATION_SUBJECTS[j.subject])return '';
- const grade=String(j.grade||'');
- if(!/^(?:[1-9]|1[0-2]|uni-ba-[1-3])$/.test(grade))return '';
+ const grade=String(j.grade||''),exam=String(j.exam||'');
+ const matura=exam==='matura'&&grade==='12';
+ const course=/^university-course-[1-3]$/.test(exam)&&grade==='uni-ba-'+exam.slice(-1);
+ if(!matura&&!course)return '';
  return '/education/'+EXAM_AT_EDUCATION_SUBJECTS[j.subject]+'/authored/AT/de-'+grade+'.json';
 }
 export function examAustriaUnitText(pack,unit){

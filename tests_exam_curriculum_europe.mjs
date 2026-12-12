@@ -36,19 +36,17 @@ const countries=EXAM_COUNTRY_CODES.filter(code=>examByCountry(code).length);
 assert.equal(countries.length,15);
 const atExams=examByCountry('AT');
 assert.ok(atExams.some(x=>x.id==='matura'&&x.grades.includes('12')&&x.advisory),'AHS Matura is explicit but advisory, not misrepresented as an official paper bank');
-assert.deepEqual(examByGrade('AT','12').map(x=>x.id),['school-assessment-12','matura']);
-assert.deepEqual(examByGrade('AT','1').map(x=>x.id),['school-assessment-1']);
+assert.deepEqual(examByGrade('AT','12').map(x=>x.id),['matura']);
+assert.deepEqual(examByGrade('AT','1'),[],'Ordinary school years without an identified final exam must not expose exam subjects');
+assert.deepEqual(examByGrade('AT','5'),[]);
 assert.deepEqual(examByGrade('AT','uni-ba-1').map(x=>x.id),['university-course-1']);
+assert.ok(!atExams.some(x=>x.id.startsWith('school-assessment-')),'No generic Schularbeit/Lernzielkontrolle pathway in exam preparation');
 assert.match(EXAM_AT_GRADE_LABELS['5'],/Mittelschule\/AHS-Unterstufe.*1\. Klasse/);
 assert.match(EXAM_AT_GRADE_LABELS['12'],/AHS-Oberstufe.*8\. Klasse/);
 const atMap={math:'math',literature:'german',history:'history',geography:'geography',computing:'computing',physics:'physics',chemistry:'chemistry',biology:'biology',astronomy:'astronomy'};
-for(const grade of Array.from({length:12},(_,i)=>String(i+1))){
- const spec=atExams.find(x=>x.id==='school-assessment-'+grade);assert.ok(spec,'Austria school year '+grade+' has an exam-preparation path');
- const expected=Object.entries(atMap).filter(([subject])=>EDUCATION_TEACHING_YEARS.AT[subject]?.school.includes(grade)).map(([,id])=>id);
- assert.deepEqual(spec.subjects,expected,'Austria grade '+grade+' exposes only subjects with an authored pack');
- assert.ok(spec.source.includes('ris.bka.gv.at'),'AT school-year route cites the Austrian official curriculum');
- assert.ok(spec.notice.includes('orientativ'),'AT assessment is not advertised as a national exam');
-}
+const matura=atExams.find(x=>x.id==='matura');
+const maturaSubjects=Object.entries(atMap).filter(([subject])=>EDUCATION_TEACHING_YEARS.AT[subject]?.school.includes('12')).map(([,id])=>id);
+assert.deepEqual(matura.subjects,maturaSubjects,'AHS Matura shows only available grade-12 authored revision materials');
 for(const [subject,years] of Object.entries(EDUCATION_AUTHORED_UNI_YEARS))for(const grade of years.AT||[]){
  const spec=atExams.find(x=>x.id==='university-course-'+grade.slice(-1));assert.ok(spec?.subjects.includes(atMap[subject]),'AT university subject/year: '+subject+' '+grade);
 }
@@ -149,7 +147,7 @@ assert.match(EXAM_UI_SCRIPT,/exam-choice-grid/,'Exam choices have compact card g
 assert.match(EXAM_UI_SCRIPT,/function examGradeLabel\(grade\)/,'Austria shows real school-stage names rather than an empty free-text grade');
 assert.match(EXAM_UI_SCRIPT,/function examAustriaBibliographyOpen\(j\)/,'Austria exam preparation exposes its curriculum-linked materials');
 assert.match(EXAM_UI_SCRIPT,/fetch\(path,\{cache:'no-cache'\}\)/,'Austrian exam materials load via the same-origin Education asset service');
-assert.ok(boot.includes('school-assessment-1')&&boot.includes('school-assessment-12')&&boot.includes('matura'),'Austria school years and AHS Matura are embedded into Android boot');
+assert.ok(!boot.includes('school-assessment-')&&boot.includes('matura'),'Only identified Austrian exam paths are embedded into Android boot');
 assert.match(EXAM_UI_SCRIPT,/grid-template-columns:repeat\(2,minmax\(0,1fr\)\)/,'Exam cards are shown in two columns');
 assert.match(EXAM_UI_SCRIPT,/const pageSize=options\.length>24\?12:options\.length/,'Normal class and subject menus show all cards');
 assert.match(EXAM_UI_SCRIPT,/\.slice\(offset,offset\+pageSize\)/,'Large catalogs retain optional pagination');
