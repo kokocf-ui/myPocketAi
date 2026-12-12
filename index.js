@@ -23940,7 +23940,7 @@ state.moduleSearchResults=Array.isArray(data.places)?data.places:[];if(Array.isA
   retryable?dialogText('Serviciul de căutare este temporar indisponibil. Încearcă din nou.','The search service is temporarily unavailable. Please try again.'):
   dialogText('Căutarea nu a putut fi finalizată. Verifică datele și încearcă din nou.','The search could not be completed. Check the details and try again.');
  moduleStatus(userMessage);
- if(retryable){
+ if(retryable&&choice.kind==='places'){
   const retry=document.createElement('button');retry.type='button';retry.className='module-search-retry';
   retry.textContent=dialogText('Încearcă din nou','Try again');
   retry.style.cssText='display:block;margin:16px auto;min-height:46px;padding:10px 22px;border:1px solid #74b7cf;border-radius:14px;background:linear-gradient(#1c5674,#0d3a55);color:#fff;font-weight:750';

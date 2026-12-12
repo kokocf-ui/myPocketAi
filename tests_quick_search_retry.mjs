@@ -90,6 +90,7 @@ assert.equal(calls.length,1);
 // Internal diagnostics stay in the developer console, not the customer-facing
 // screen; persistent transient errors offer an explicit retry action.
 assert.match(ui,/const retryable=error\?\.retryable===true\|\|temporary\|\|expired\|\|mixedInterrupted/);
+assert.match(ui,/if\(retryable&&choice\.kind==='places'\)\{/,'Explicit retry action is scoped to POI searches');
 assert.match(ui,/retry\.textContent=dialogText\('Încearcă din nou','Try again'\)/);
 assert.match(ui,/diagnosticId:String\(error\?\.diagnosticId\|\|''\)\.slice\(0,80\)/);
 assert.doesNotMatch(ui,/\+\(error\?\.code\?' · '\+String\(error\.code\)/,
