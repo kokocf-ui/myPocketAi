@@ -20216,6 +20216,53 @@ function localizedQuickChoiceTitle(choice){const translated=window.__pocketEurop
 'pl':{'Fast-food și mâncare la pachet':'Fast food i jedzenie na wynos','Băcănii și magazine mici':'Sklepy spożywcze i osiedlowe','Baruri, ceainării și cafenele':'Bary, herbaciarnie i kawiarnie','Muzee':'Muzea','Parcuri':'Parki','Grădini zoologice':'Ogrody zoologiczne',"Traseu pietonal":"Trasa piesza","Transport public":"Transport publiczny","Benzinării":"Stacje paliw","Spălătorii auto":"Myjnie samochodowe","Parcări":"Parkingi","Restaurante și pub-uri cu mâncare":"Restauracje i puby z jedzeniem","Cofetării":"Cukiernie i piekarnie","Hoteluri":"Hotele","Alte puncte de interes":"Inne ciekawe miejsca"},
 'nl':{'Fast-food și mâncare la pachet':'Fastfood en afhaalmaaltijden','Băcănii și magazine mici':'Buurtwinkels en kleine supermarkten','Baruri, ceainării și cafenele':'Bars, theehuizen en cafés','Muzee':'Musea','Parcuri':'Parken','Grădini zoologice':'Dierentuinen','Traseu pietonal':'Wandelroute','Transport public':'Openbaar vervoer','Benzinării':'Tankstations','Spălătorii auto':'Autowasstraten','Parcări':'Parkeren','Restaurante și localuri cu mâncare':'Restaurants en pubs','Cofetării':'Cafés en bakkerijen','Hoteluri':'Hotels','Alte puncte de interes':'Andere bezienswaardigheden'}};return maps[state.language]?.[choice.title]||choice.title}
 function localizedQuickPrompt(choice){if(state.language==='ro')return choice.prompt;const prompts={en:{walking:'I want a walking-only route. Ask for the start and destination if missing. Use GPS as the start only if I have granted permission. Do not include buses, trains, underground, cars, taxis or bicycles. Only show routes and steps supplied by a real routing service; do not invent distances, durations or alternatives.',transit:'Help me find public transport options starting from my location. Ask for the destination if it is missing.'},fr:{walking:'Je veux un itinéraire uniquement à pied. Demandez le départ et la destination s’ils manquent. N’incluez aucun autre moyen de transport.',transit:'Aidez-moi à trouver des transports publics depuis ma position. Demandez la destination si elle manque.'},de:{walking:'Ich möchte eine reine Fußwegroute. Frage nach Start und Ziel, falls sie fehlen. Keine anderen Verkehrsmittel einbeziehen.',transit:'Finde öffentliche Verkehrsmittel ab meinem Standort. Frage nach dem Ziel, falls es fehlt.'},it:{walking:'Voglio un percorso esclusivamente a piedi. Chiedi partenza e destinazione se mancanti. Non includere altri mezzi.',transit:'Aiutami a trovare i mezzi pubblici dalla mia posizione. Chiedi la destinazione se manca.'},es:{walking:'Quiero una ruta solo a pie. Pregunta el origen y destino si faltan. No incluyas otros medios de transporte.',transit:'Ayúdame a encontrar transporte público desde mi ubicación. Pregunta el destino si falta.'},pt:{walking:'Quero um percurso exclusivamente a pé. Pergunta a origem e o destino se faltarem. Não incluas outros transportes.',transit:'Ajuda-me a encontrar transportes públicos a partir da minha localização. Pergunta o destino se faltar.'},nl:{walking:'Ik wil alleen een wandelroute. Vraag om vertrekpunt en bestemming als die ontbreken. Neem geen ander vervoer op.',transit:'Help me openbaar vervoer te vinden vanaf mijn locatie. Vraag naar de bestemming als die ontbreekt.'}};return prompts[state.language]?.[choice.kind]||choice.prompt}
+const QUICK_PLACE_SEARCH_PROMPTS={
+ ro:'Caută locuri din categoria selectată în apropierea mea.',
+ en:'Find places in the selected category near me.',
+ fr:'Recherchez les lieux de la catégorie sélectionnée près de moi.',
+ de:'Finde Orte aus der ausgewählten Kategorie in meiner Nähe.',
+ it:'Trova luoghi della categoria selezionata vicino a me.',
+ es:'Busca lugares de la categoría seleccionada cerca de mí.',
+ pt:'Encontra locais da categoria selecionada perto de mim.',
+ nl:'Zoek plaatsen uit de geselecteerde categorie bij mij in de buurt.',
+ ru:'Найдите места выбранной категории рядом со мной.',
+ pl:'Znajdź miejsca z wybranej kategorii w pobliżu.',
+ hr:'Pronađi mjesta iz odabrane kategorije u mojoj blizini.',
+ sr:'Pronađi mesta iz izabrane kategorije u mojoj blizini.',
+ hu:'Keress a kiválasztott kategóriába tartozó helyeket a közelemben.',
+ tr:'Seçilen kategorideki yerleri yakınımda bul.',
+ cs:'Najdi místa z vybrané kategorie v mém okolí.',
+ sk:'Nájdi miesta z vybranej kategórie v mojom okolí.',
+ sl:'Poišči kraje izbrane kategorije v moji bližini.',
+ bg:'Намери места от избраната категория близо до мен.',
+ el:'Βρες μέρη από την επιλεγμένη κατηγορία κοντά μου.',
+ fi:'Etsi valitun luokan paikkoja läheltäni.',
+ sv:'Hitta platser i den valda kategorin nära mig.',
+ no:'Finn steder i den valgte kategorien i nærheten av meg.',
+ da:'Find steder i den valgte kategori i nærheden af mig.',
+ is:'Finndu staði í völdum flokki nálægt mér.',
+ et:'Leia minu lähedalt valitud kategooriasse kuuluvaid kohti.',
+ lv:'Atrodi man tuvumā vietas izvēlētajā kategorijā.',
+ lt:'Rask netoliese mano pasirinktos kategorijos vietų.',
+ uk:'Знайди поруч місця з вибраної категорії.',
+ bs:'Pronađi mjesta iz odabrane kategorije u mojoj blizini.',
+ mk:'Најди места од избраната категорија во моја близина.',
+ sq:'Gjej vende të kategorisë së zgjedhur pranë meje.',
+ be:'Знайдзі побач месцы з абранай катэгорыі.',
+ ca:'Troba llocs de la categoria seleccionada a prop meu.',
+ ga:'Aimsigh áiteanna sa chatagóir roghnaithe gar dom.',
+ cy:'Dewch o hyd i leoedd yn y categori a ddewiswyd gerllaw.',
+ mt:'Sib postijiet fil-kategorija magħżula qrib tiegħi.',
+ eu:'Bilatu hautatutako kategoriako lekuak nire inguruan.',
+ gl:'Busca lugares da categoría seleccionada preto de min.',
+ lb:'Fannt Plazen aus der gewielter Kategorie a menger Géigend.',
+ fo:'Finn støð í valda bólkinum nærhendis mær.',
+ hy:'Գտիր ընտրված կատեգորիայի վայրեր իմ մոտակայքում։',
+ ka:'იპოვე არჩეული კატეგორიის ადგილები ჩემს ახლოს.',
+ az:'Seçilmiş kateqoriyaya aid yerləri yaxınlıqda tap.',
+ rm:'Chattia lieus da la categoria tschernida en mia vischinanza.'
+};
+function localizedQuickPlaceSearchPrompt(){return QUICK_PLACE_SEARCH_PROMPTS[state.language]||QUICK_PLACE_SEARCH_PROMPTS.en}
 
 function setModuleLayerMode(title){document.querySelector('.module-quick-sheet')?.classList.remove('mixed-search-waiting');clearTransitOptionsViewport();$('moduleLayerTitle').textContent=title;$('moduleLayerBody').classList.remove('transit-results-content');$('moduleLayerBody').innerHTML=''}
 // Official sources for UK-wide journeys when no licensed national itinerary is confirmed.
@@ -23772,19 +23819,26 @@ async function fetchQuickPlaceResponse(body,query,signal,retryTemporary=false,on
     const failure=new Error(result.error||result.message||'HTTP '+response.status);
     if(result.error_code)failure.code=String(result.error_code);
     failure.httpStatus=response.status;failure.retryable=result.retryable===true;
+    if(typeof result.diagnostic_id==='string')failure.diagnosticId=result.diagnostic_id.slice(0,80);
+    if(Number.isFinite(Number(result.backend_http_status)))failure.backendHttpStatus=Number(result.backend_http_status);
     throw failure;
    }
    return result;
   }catch(error){
    const temporary=/failed to fetch|networkerror|network request failed|load failed/i.test(String(error?.message||error));
-   if(!retryTemporary||attempt===attempts-1||signal?.aborted||!temporary)throw error;
+   // The frontend proxy converts an HTML/other non-JSON upstream failure into
+   // backend_non_json_response. Treat its explicit retryable contract like a
+   // transient network failure; otherwise a quick search stays broken until
+   // the user restarts the app, even when the next request would succeed.
+   const retryableUpstream=error?.retryable===true||error?.code==='backend_non_json_response';
+   if(!retryTemporary||attempt===attempts-1||signal?.aborted||(!temporary&&!retryableUpstream))throw error;
    await new Promise(resolve=>setTimeout(resolve,300));
   }
  }
  throw new Error(dialogText('Conexiunea cu serverul nu este disponibilă.','Cannot connect to the server.'));
 }
 async function runModuleSearch(choice){if(state.moduleSearchBusy)return;state.moduleSearchScrollTop=0;state.moduleSearchBodyScrollTop=0;if(choice.kind==='transit'){cancelTransitAccess(true);state.lastTransitChoice=choice}if(choice.kind==='transit'&&!choice.transitDirect&&!choice.prompt.includes('până la ')){showTransitDestination(choice);return}if(choice.kind==='walking'){rememberNavigationSource();enterModuleRouteConversation();state.pendingRouteStart=true;inputEl.value=routeActionsText().walking;await submitMessage();return;}state.moduleSearchCategory=choice;state.moduleSearchBusy=true;const searchGeneration=++state.moduleSearchGeneration;state.mixedProgressDetail=false;// Keep the searching state until the final event, not interim cards.
-const onMixedProgress=()=>{};setModuleLayerMode(localizedQuickChoiceTitle(choice));moduleSearching(choice);try{let coords=null;let locationError=null;try{coords=choice.journeyOrigin||await Promise.race([getCurrentCoordinates(false),new Promise((_,reject)=>setTimeout(()=>reject(new Error('GPS timeout (8s)')),8000))])}catch(error){locationError=String(error&&error.message||(dialogText('Nu am putut obține locația telefonului.','Could not access the phone location.')))}if(choice.mixedJourney===true&&(!coords||!Number.isFinite(coords.latitude)||!Number.isFinite(coords.longitude)))throw new Error('mixed_origin_unavailable');if(choice.kind==='transit'&&coords&&Number.isFinite(coords.latitude)&&Number.isFinite(coords.longitude)){state.lastTransitChoice={...state.lastTransitChoice,journeyOrigin:coords};if(choice.mixedJourney===true)state.moduleSearchCategory={...choice,journeyOrigin:coords};}const locationIntent=needsLocation(choice.prompt)||choice.kind==='places'||choice.kind==='transit';const body={message:choice.prompt,language:choice.kind==='places'?'ro':state.language,history:[],module:state.currentModule,location_requested:locationIntent,location:coords,coordinates:coords,location_error:locationError||undefined,quick_place_search:choice.kind==='places',place_category:choice.kind==='places'?(choice.placeCategory||undefined):undefined,journey_origin:choice.journeyOrigin||undefined,transit_destination:choice.transitDestination||undefined,mixed_journey:choice.mixedJourney||undefined,mixed_composition:choice.mixedComposition||undefined,transit_query:choice.transitQuery||undefined,national_public_transport:choice.nationalPublicTransport===true,transit_preference:choice.transitPreference||'all',transit_departure_offset:choice.transitDepartureOffset||0,transit_departure_at:choice.transitDepartureAt||null};const searchAbort=new AbortController();state.mixedSearchAbort=choice.mixedJourney?searchAbort:null;const searchTimeout=setTimeout(()=>searchAbort.abort(),choice.mixedJourney===true?65000:(choice.kind==='places'?35000:25000));let data;try{const queries=choice.title==='Marketuri și brutării'?[{message:'Găsește supermarketuri în apropierea mea.',place_category:'supermarket'},{message:'Găsește brutării și patiserii în apropierea mea.',place_category:'confectionery'}]:[{message:body.message,place_category:body.place_category}];const responses=await Promise.all(queries.map(query=>fetchQuickPlaceResponse(body,query,searchAbort.signal,choice.kind==='places',choice.mixedJourney?onMixedProgress:null)));data=responses[0];if(responses.length>1){const merged=responses.flatMap(item=>Array.isArray(item.places)?item.places:[]);const seen=new Set();data={...data,places:merged.filter(place=>{const key=String(place.id||place.osm_id||[place.name,place.address].join('|')).toLowerCase();if(seen.has(key))return false;seen.add(key);return true}),search_ok:responses.some(item=>item.search_ok)};}if(!Array.isArray(data.places)&&!(typeof data.reply==='string'&&data.reply.trim()))throw new Error('Serverul nu a returnat un răspuns utilizabil.')}finally{clearTimeout(searchTimeout);if(state.mixedSearchAbort===searchAbort)state.mixedSearchAbort=null};if(searchGeneration!==state.moduleSearchGeneration)return;if(choice.mixedJourney===true&&data.mixed_search_incomplete===true)throw new Error('mixed_search_interrupted');state.placeSearchContext=data.place_context||null;state.distanceSearchContext=data.distance_context||null;state.routeSearchContext=data.route_context||null;state.weatherSearchContext=data.weather_context||null;state.moduleSearchReply=String(data.reply||'').trim();
+const onMixedProgress=()=>{};setModuleLayerMode(localizedQuickChoiceTitle(choice));moduleSearching(choice);try{let coords=null;let locationError=null;try{coords=choice.journeyOrigin||await Promise.race([getCurrentCoordinates(false),new Promise((_,reject)=>setTimeout(()=>reject(new Error('GPS timeout (8s)')),8000))])}catch(error){locationError=String(error&&error.message||(dialogText('Nu am putut obține locația telefonului.','Could not access the phone location.')))}if(choice.mixedJourney===true&&(!coords||!Number.isFinite(coords.latitude)||!Number.isFinite(coords.longitude)))throw new Error('mixed_origin_unavailable');if(choice.kind==='transit'&&coords&&Number.isFinite(coords.latitude)&&Number.isFinite(coords.longitude)){state.lastTransitChoice={...state.lastTransitChoice,journeyOrigin:coords};if(choice.mixedJourney===true)state.moduleSearchCategory={...choice,journeyOrigin:coords};}const locationIntent=needsLocation(choice.prompt)||choice.kind==='places'||choice.kind==='transit';const body={message:choice.kind==='places'?localizedQuickPlaceSearchPrompt():localizedQuickPrompt(choice),language:state.language,history:[],module:state.currentModule,location_requested:locationIntent,location:coords,coordinates:coords,location_error:locationError||undefined,quick_place_search:choice.kind==='places',place_category:choice.kind==='places'?(choice.placeCategory||undefined):undefined,journey_origin:choice.journeyOrigin||undefined,transit_destination:choice.transitDestination||undefined,mixed_journey:choice.mixedJourney||undefined,mixed_composition:choice.mixedComposition||undefined,transit_query:choice.transitQuery||undefined,national_public_transport:choice.nationalPublicTransport===true,transit_preference:choice.transitPreference||'all',transit_departure_offset:choice.transitDepartureOffset||0,transit_departure_at:choice.transitDepartureAt||null};const searchAbort=new AbortController();state.mixedSearchAbort=choice.mixedJourney?searchAbort:null;const searchTimeout=setTimeout(()=>searchAbort.abort(),choice.mixedJourney===true?65000:(choice.kind==='places'?35000:25000));let data;try{const queries=choice.title==='Marketuri și brutării'?[{message:localizedQuickPlaceSearchPrompt(),place_category:'supermarket'},{message:localizedQuickPlaceSearchPrompt(),place_category:'confectionery'}]:[{message:body.message,place_category:body.place_category}];const responses=await Promise.all(queries.map(query=>fetchQuickPlaceResponse(body,query,searchAbort.signal,choice.kind==='places',choice.mixedJourney?onMixedProgress:null)));data=responses[0];if(responses.length>1){const merged=responses.flatMap(item=>Array.isArray(item.places)?item.places:[]);const seen=new Set();data={...data,places:merged.filter(place=>{const key=String(place.id||place.osm_id||[place.name,place.address].join('|')).toLowerCase();if(seen.has(key))return false;seen.add(key);return true}),search_ok:responses.some(item=>item.search_ok)};}if(!Array.isArray(data.places)&&!(typeof data.reply==='string'&&data.reply.trim()))throw new Error('Serverul nu a returnat un răspuns utilizabil.')}finally{clearTimeout(searchTimeout);if(state.mixedSearchAbort===searchAbort)state.mixedSearchAbort=null};if(searchGeneration!==state.moduleSearchGeneration)return;if(choice.mixedJourney===true&&data.mixed_search_incomplete===true)throw new Error('mixed_search_interrupted');state.placeSearchContext=data.place_context||null;state.distanceSearchContext=data.distance_context||null;state.routeSearchContext=data.route_context||null;state.weatherSearchContext=data.weather_context||null;state.moduleSearchReply=String(data.reply||'').trim();
 if(choice.mixedJourney===true&&data.international_journey===true&&data.transit_available!==true&&!(Array.isArray(data.flight_candidates)&&data.flight_candidates.length)&&!(data.scheduled_surface_options||[]).some(o=>o.completeDoorToDoor===true)){
  const unavailable=String(data.provider_status?.motis||data.reason||'');
  state.moduleSearchReply=data.flight_search_status&&data.flight_search_status!=='disabled'?
@@ -23813,7 +23867,7 @@ state.moduleSearchResults=Array.isArray(data.places)?data.places:[];if(Array.isA
  moduleStatus(mixedInterrupted?dialogText('Căutarea a fost întreruptă înainte de finalizare. Nu afișăm variante parțiale; încearcă din nou.','The search was interrupted before completion. Partial options are not shown; please try again.'):missingOrigin?dialogText('Nu pot confirma punctul de plecare GPS. Verifică permisiunea de localizare sau alege o plecare explicită.','Could not confirm the GPS departure. Check location access or choose an explicit origin.'):expired?
   dialogText('Căutarea nu a primit răspuns în timpul disponibil ('+limitSeconds+' s).','Search did not receive a response in time ('+limitSeconds+' s).'):
   temporary?dialogText('Conexiunea cu serviciul de căutare nu este disponibilă.','The search connection is unavailable.'):
-  dialogText('Căutarea nu s-a putut finaliza.','The search could not be completed.')+(error?.code?' · '+String(error.code).slice(0,48):''));
+  dialogText('Căutarea nu s-a putut finaliza.','The search could not be completed.')+(error?.code?' · '+String(error.code).slice(0,48):'')+(error?.diagnosticId?' · ref '+String(error.diagnosticId).slice(0,24):''));
  console.error('myPocket AI module search failed:',{category:choice.placeCategory||'',errorName:error?.name||'Error',detail});
 }}finally{if(searchGeneration===state.moduleSearchGeneration)state.moduleSearchBusy=false}}
 function returnToModuleLanding(){

@@ -17,7 +17,7 @@
     "test:culinary": "node tests_culinary_multi_request.mjs && node tests_recipe_source_completeness.mjs",
     "test:conversation": "node tests_communication_anchored_menus.mjs && node tests_communication_final_compact_ui.mjs && node tests_inline_voice_player.mjs && node tests_conversation_intent.mjs && node tests_eva_history_recall.mjs && node tests_eva_context_clarification.mjs && node tests_eva_backend_recall.mjs && node tests_eva_dialogue.mjs && node tests_response_quality.mjs && node tests_communication_ui.mjs && node tests_avatar_brand_pronunciation.mjs",
     "test:recipe-reader": "node tests_recipe_pagination_relevance.mjs && node tests_recipe_history_recall.mjs && node tests_recipe_source_completeness.mjs",
-    "test:quick-route": "node tests_assistant_quick_route.mjs",
+    "test:quick-route": "node tests_assistant_quick_route.mjs && node tests_quick_search_retry.mjs",
     "test:foreign-resources": "node scripts/check_foreign_language_resources.mjs && node tests_foreign_language_resources.mjs && node tests_foreign_languages.mjs && node tests_foreign_language_practice.mjs",
     "test:foreign-resources:browser": "node tests_foreign_language_resources_browser.mjs",
     "test:practical-workshops": "node tests_practical_workshops.mjs && node tests_practical_courses.mjs",
