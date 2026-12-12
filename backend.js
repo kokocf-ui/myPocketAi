@@ -7954,20 +7954,37 @@ async function handleBackendRequest(request, env, runtime={}) {
             category:requestedPlaceCategory.key,query:requestedPlaceCategory.labelEn});
           const photonHeaders={"Accept":"application/geo+json, application/json",
             "User-Agent":"PocketAI/86 (nearby places)"};
-          let response=await fetch(photonUrl.toString(),{
-            headers:photonHeaders,signal:AbortSignal.timeout(6000)
+          const requestPhoton=async(target,timeoutMs)=>fetch(target.toString(),{
+            headers:photonHeaders,signal:AbortSignal.timeout(timeoutMs)
           });
+          let response,photonAttemptCount=0;
+          for(let attempt=0;attempt<2;attempt++){
+            photonAttemptCount++;
+            try{
+              response=await requestPhoton(photonUrl,6000);
+            }catch(error){
+              if(attempt===0&&['AbortError','TimeoutError','TypeError'].includes(String(error?.name||''))){
+                await new Promise(resolve=>setTimeout(resolve,250));
+                continue;
+              }
+              throw error;
+            }
+            if(attempt===0&&[502,503,504,521].includes(response.status)){
+              console.warn('Pocket AI Photon transient upstream failure; retrying once',JSON.stringify({provider:'photon.komoot.io',httpStatus:response.status}));
+              await new Promise(resolve=>setTimeout(resolve,250));
+              continue;
+            }
+            break;
+          }
           // Preserve legacy text lookup for older Photon servers which do
           // not support category-only geofenced searches.
           if([400,422].includes(response.status)&&photonUrl.searchParams.has('include')){
             const fallback=photonNearbyUrl({latitude,longitude,radius,
               category:requestedPlaceCategory.key,query:requestedPlaceCategory.labelEn,
               useCategories:false});
-            response=await fetch(fallback.toString(),{
-              headers:photonHeaders,signal:AbortSignal.timeout(3500)
-            });
+            response=await requestPhoton(fallback,3500);
           }
-          if (!response.ok) throw Object.assign(new Error("Photon places provider HTTP " + response.status), { name: "PlacesHttpError", httpStatus: response.status, retryAfter: response.headers.get("Retry-After"), contentType: response.headers.get("Content-Type") });
+          if (!response.ok) throw Object.assign(new Error("Photon places provider HTTP " + response.status), { name: "PlacesHttpError", httpStatus: response.status, retryAfter: response.headers.get("Retry-After"), contentType: response.headers.get("Content-Type"),attempts:photonAttemptCount });
           const data = await response.json();
           if (!data || !Array.isArray(data.features)) throw Object.assign(new Error("Photon provider returned invalid GeoJSON structure"), { name: "PlacesResponseError" });
           photonSucceeded = true;

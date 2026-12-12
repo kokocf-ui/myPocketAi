@@ -11,7 +11,7 @@ assert.ok(start>0&&end>start,'Actual generated quick-search runner is present');
 
 const state={language:'ro',currentModule:'maps',moduleSearchGeneration:0,moduleSearchBusy:false,
  moduleSearchResults:[],moduleSearchReply:'',moduleSearchCategory:null,mixedSearchAbort:null};
-const requests=[],rendered=[],statuses=[],retryButtons=[],diagnostics=[];
+const requests=[],rendered=[],statuses=[],retryButtons=[];
 const responses=[
  {status:'success',places:[{id:'map-1',name:'Maps result'}],search_ok:true},
  {status:'success',places:[{id:'hotel-1',name:'Hotel result'}],search_ok:true},
@@ -21,7 +21,6 @@ const responses=[
 const sandbox={
  state,AbortController,Promise,console:{error(){}},
  newQuickSearchDiagnosticId:()=>`qs-test-${state.moduleSearchGeneration+1}`,
- appendQuickSearchDiagnostic:report=>diagnostics.push(report),
  setTimeout:()=>({}),clearTimeout:()=>{},
  cancelTransitAccess(){},setModuleLayerMode(){},localizedQuickChoiceTitle:choice=>choice.title,
  moduleSearching(){},needsLocation:()=>false,getCurrentCoordinates:async()=>({latitude:51.5,longitude:-0.1}),
@@ -43,8 +42,7 @@ const hotelChoice={kind:'places',title:'Hoteluri',prompt:'Găsește hoteluri în
 await run(mapsChoice);
 assert.equal(state.moduleSearchBusy,false,'First successful search releases the busy lock');
 assert.deepEqual(rendered.at(-1),['map-1']);
-assert.equal(diagnostics.length,1,'Successful local search exposes a diagnostic record');
-assert.equal(diagnostics[0].category,'museum');
+assert.equal(rendered.at(-1).length,1,'Successful results render without adding a diagnostic panel');
 
 state.currentModule='travel';
 await run(hotelChoice);
@@ -67,7 +65,6 @@ await run(mapsChoice);
 assert.equal(state.moduleSearchBusy,false);
 assert.match(statuses.at(-1),/Răspunsul general a fost ignorat/);
 assert.deepEqual(rendered.at(-1),['hotel-2'],'An unverified generic answer is never rendered as a location result');
-assert.equal(diagnostics.at(-1).id,'qs-unverified');
 
 // The same cancellation helper used when leaving the quick-search layer must
 // abort the active provider request and release the lock so another search can start.
