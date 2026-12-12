@@ -1,8 +1,10 @@
 // Curated-source schema and contextual selection. Offline: never calls a URL or AI.
 import assert from 'node:assert/strict';
 import vm from 'node:vm';
+import {readFile} from 'node:fs/promises';
+import {EXAM_SPECS} from './exam_curriculum_europe.mjs';
 import {EXAM_BIBLIOGRAPHY as data,RO_BIBLIOGRAPHY_INSTITUTIONS as institutions} from './exam_bibliography_data.mjs';
-import {examBibliographyContext as select,examBibliographyText,EXAM_BIBLIOGRAPHY_SCRIPT} from './exam_bibliography.mjs';
+import {examBibliographyContext as select,examBibliographyText,examAustriaPackPath,examAustriaUnitText,EXAM_BIBLIOGRAPHY_SCRIPT} from './exam_bibliography.mjs';
 import {UNIVERSITY_ADMISSION_ENTRIES as entries} from './university_admissions_verified.mjs';
 import {EXAM_UI_SCRIPT} from './exam_ui.mjs';
 assert.equal(data.schema,'mypocket-exam-bibliography/v1');
@@ -32,6 +34,29 @@ for(const id of ['ubb-drept','ubb-litere','uaic-informatica','upb-cti','uvt-info
  assert.ok(row.resourceIds.length>=1,id+' ships reviewed sources');
 }
 const base={country:'RO',exam:'bac',subject:'romanian',session:2027,track:'umanist'};
+const atMatura={country:'AT',exam:'matura',grade:'12',subject:'german',session:2027};
+assert.deepEqual(select(atMatura),{exam:'matura',mode:'austria',grade:'12',subject:'german',session:2027,note:'Materiale AT legate direct de pachetul de studiu al clasei și materiei alese.'});
+assert.equal(examAustriaPackPath(atMatura),'/education/literature/authored/AT/de-12.json');
+assert.equal(examAustriaPackPath({country:'AT',exam:'university-course-1',grade:'uni-ba-1',subject:'astronomy'}),'/education/astronomy/authored/AT/de-uni-ba-1.json');
+assert.equal(examAustriaPackPath({country:'AT',grade:'13',subject:'math'}),'','Do not invent BHS year 13 material');
+assert.equal(examAustriaPackPath({...atMatura,country:'DE'}),'','Country-specific packs cannot leak to other countries');
+const unitText=examAustriaUnitText({sourceLanguage:'de',chapters:{a:{de:{title:'Funktionen',theory:'Eine Funktion ordnet jedem x genau einen y-Wert zu.',sample:'f(2)=5',worked:'Setze x=2 ein.',steps:['x einsetzen','Ergebnis prüfen'],exercises:['Berechne f(3).'],test:['Was ist der Definitionsbereich?'],answers:['Alle zulässigen x-Werte.']}}}},{keys:['a']});
+for(const phrase of ['Funktionen','Erklärung','Eigenes Beispiel','Schrittweise Lösung','Vorgehen','Übungen','Selbsttest','Antworten'])assert.ok(unitText.includes(phrase),'Austrian study unit contains '+phrase);
+const bibliographyBrowser={fetch};
+vm.createContext(bibliographyBrowser);vm.runInContext(EXAM_BIBLIOGRAPHY_SCRIPT,bibliographyBrowser);
+assert.equal(bibliographyBrowser.examAustriaPackPath(atMatura),examAustriaPackPath(atMatura));
+assert.match(EXAM_BIBLIOGRAPHY_SCRIPT,/examAustriaBibliographyOpen/);
+assert.match(EXAM_BIBLIOGRAPHY_SCRIPT,/Materia și bibliografia Austriei/);
+const atPackPaths=new Set();
+for(const exam of EXAM_SPECS.filter(x=>x.country==='AT'&&!x.universityAdmission))for(const grade of exam.grades)for(const subject of exam.subjects){
+ const path=examAustriaPackPath({country:'AT',exam:exam.id,grade,subject});assert.ok(path,'AT exam should resolve a source pack: '+exam.id+'/'+grade+'/'+subject);
+ atPackPaths.add(path);
+}
+for(const path of atPackPaths){
+ const pack=JSON.parse(await readFile('public'+path,'utf8'));
+ assert.equal(pack.country,'AT');assert.ok(pack.sourceTitle&&pack.source.startsWith('https://'));assert.ok(pack.units.length>0&&Object.keys(pack.chapters).length>0,path);
+}
+assert.ok(atPackPaths.size>=89,'Every AT school subject/year and Austrian university subject/year has a matching material pack');
 assert.equal(select({...base,country:'MD'}),null);
 assert.equal(select({...base,exam:'university-course'}),null,'Admission bibliography is not course-exam bibliography');
 const human=select(base);assert.ok(human.resources.some(r=>r.id==='bac-human'));assert.ok(!human.resources.some(r=>r.id==='bac-real'));assert.equal(human.hasSessionMismatch,false);

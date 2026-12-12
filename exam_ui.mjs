@@ -17,6 +17,16 @@ const EXAM_STUDY_ACTION_LABELS={
 function examStudyMaterialLabel(){return '📖 '+(EXAM_STUDY_ACTION_LABELS[state.language]||EXAM_STUDY_ACTION_LABELS.en)}
 
 function examCountry(){return LIT_COUNTRIES.find(x=>x[0]===examJourney.country)||[examJourney.country,educationCountrySelection.label||examJourney.country,educationCountrySelection.label||examJourney.country]}
+function examGradeLabel(grade){
+ const n=Number(grade);
+ if(examJourney.country==='AT'&&Number.isInteger(n)&&n>=1&&n<=12){
+  if(n<=4)return {ro:'Volksschule · '+n+'. Schulstufe',en:'Primary school · year '+n};
+  if(n<=8)return {ro:'Mittelschule/AHS-Unterstufe · '+(n-4)+'. Klasse ('+n+'. Schulstufe)',en:'Lower secondary · grade '+(n-4)+' (school year '+n+')'};
+  return {ro:'AHS-Oberstufe · '+(n-4)+'. Klasse ('+n+'. Schulstufe)',en:'AHS upper secondary · grade '+(n-4)+' (school year '+n+')'};
+ }
+ if(/^uni-ba-[1-3]$/.test(String(grade)))return {ro:'Universitate · licență, anul '+['I','II','III'][Number(String(grade).slice(-1))-1],en:'University · Bachelor year '+String(grade).slice(-1)};
+ return {ro:String(grade),en:String(grade)};
+}
 function examCatalog(){return EXAM_SPECS_DATA.filter(x=>x.country===examJourney.country)}
 function examSelected(){return examCatalog().find(x=>x.id===examJourney.exam)||null}
 function examSelectedSubject(){return EXAM_SUBJECTS_DATA.find(x=>x.id===examJourney.subject)||null}
@@ -208,7 +218,7 @@ function examOpen(stage){
   }
   const gradeCards=[
    ...(hasUniversity?[{id:'__university',ro:'Admitere la universitate',en:'University admission',icon:'🎓'}]:[]),
-   ...list.map(x=>({id:x,ro:/^uni-ba-[1-3]$/.test(x)?'Examene universitare · Licență anul '+['I','II','III'][Number(x.slice(-1))-1]:x==='12'&&examJourney.country==='RO'?'Bacalaureat · XII / XIII (seral)':x==='8'&&examJourney.country==='RO'?'Evaluare Națională · clasa a VIII-a':x,en:/^uni-ba-[1-3]$/.test(x)?'University exams · Bachelor year '+x.slice(-1):x==='12'&&examJourney.country==='RO'?'Baccalaureate · grades 12 / 13 (evening)':x==='8'&&examJourney.country==='RO'?'National Assessment · grade 8':x,icon:/^uni-/.test(x)?'🎓':'🏫'}))
+   ...list.map(x=>{const at=examGradeLabel(x);return {id:x,ro:examJourney.country==='AT'?at.ro:/^uni-ba-[1-3]$/.test(x)?'Examene universitare · Licență anul '+['I','II','III'][Number(x.slice(-1))-1]:x==='12'&&examJourney.country==='RO'?'Bacalaureat · XII / XIII (seral)':x==='8'&&examJourney.country==='RO'?'Evaluare Națională · clasa a VIII-a':x,en:examJourney.country==='AT'?at.en:/^uni-ba-[1-3]$/.test(x)?'University exams · Bachelor year '+x.slice(-1):x==='12'&&examJourney.country==='RO'?'Baccalaureate · grades 12 / 13 (evening)':x==='8'&&examJourney.country==='RO'?'National Assessment · grade 8':x,icon:/^uni-/.test(x)?'🎓':'🏫'}})
   ];
   examList(panel,gradeCards,c=>{
    if(c.id==='__university'){examJourney.grade='Universitate';examJourney.exam='university';examJourney.subject=null;examJourney.domain=null;examOpen('universityDomains');return}
@@ -263,6 +273,7 @@ function examOpen(stage){
   const exam=examSelected();
   if(!exam&&examJourney.exam!=='advisory'){examOpen(examJourney.exam==='university'?'universityInstitutions':'exams');return}
   panel.append(examEl('p',exam?examLabel(exam.ro,exam.en):examLabel('Pregătire generală orientativă (examen neconfirmat)','Advisory practice (unverified examination)')));
+  if(examJourney.country==='AT'&&exam?.notice)panel.append(examEl('p',exam.notice,'exam-scope-notice'));
   const university=exam?.universityAdmission?UNIVERSITY_DOMAINS_DATA.find(d=>d.id===examJourney.domain):null;
   if(exam?.universityAdmission&&!university){examOpen('universityDomains');return}
   if(university){

@@ -1,5 +1,62 @@
 import {EXAM_BIBLIOGRAPHY} from './exam_bibliography_data.mjs';
+const EXAM_AT_EDUCATION_SUBJECTS=Object.freeze({german:'literature',math:'math',history:'history',geography:'geography',computing:'computing',physics:'physics',chemistry:'chemistry',biology:'biology',astronomy:'astronomy'});
+export function examAustriaPackPath(j){
+ if(j?.country!=='AT'||!EXAM_AT_EDUCATION_SUBJECTS[j.subject])return '';
+ const grade=String(j.grade||'');
+ if(!/^(?:[1-9]|1[0-2]|uni-ba-[1-3])$/.test(grade))return '';
+ return '/education/'+EXAM_AT_EDUCATION_SUBJECTS[j.subject]+'/authored/AT/de-'+grade+'.json';
+}
+export function examAustriaUnitText(pack,unit){
+ const lang=String(pack?.sourceLanguage||'de'),lines=[];
+ for(const key of unit?.keys||[]){
+  const row=pack?.chapters?.[key]?.[lang]||pack?.chapters?.[key]?.de;
+  if(!row)continue;
+  lines.push('# '+String(row.title||'Lerneinheit'));
+  if(row.theory)lines.push('## Erklärung\n'+row.theory);
+  if(row.sample)lines.push('## Eigenes Beispiel\n'+row.sample);
+  if(row.worked)lines.push('## Schrittweise Lösung\n'+row.worked);
+  if(row.steps?.length)lines.push('## Vorgehen\n'+row.steps.map((x,i)=>(i+1)+'. '+x).join('\n'));
+  if(row.exercises?.length)lines.push('## Übungen\n'+row.exercises.map(x=>'• '+x).join('\n'));
+  if(row.test?.length)lines.push('## Selbsttest\n'+row.test.map((x,i)=>(i+1)+'. '+x).join('\n'));
+  if(row.answers?.length)lines.push('## Antworten\n'+row.answers.map((x,i)=>(i+1)+'. '+x).join('\n'));
+ }
+ return lines.join('\n\n');
+}
+export function examAustriaBibliographyOpen(j){
+ const path=examAustriaPackPath(j);if(!path)return;
+ document.querySelectorAll('dialog.exam-bibliography-dialog').forEach(d=>{d.close();d.remove()});
+ const dialog=examEl('dialog','','education-theory-dialog exam-bibliography-dialog');
+ dialog.style.cssText='width:min(720px,calc(100vw - 20px));max-width:calc(100vw - 20px);max-height:90dvh;box-sizing:border-box;overflow:auto;overflow-wrap:anywhere;';
+ const header=examEl('header','','education-theory-head');header.append(examEl('h2',examLabel('Materia și bibliografia Austriei','Austrian study material and bibliography')),examBtn(examLabel('← Înapoi','← Back'),()=>dialog.close()));dialog.append(header);
+ const body=examEl('section','','exam-bibliography-body');body.style.cssText='padding:12px;min-width:0;';
+ const gradeInfo=typeof examGradeLabel==='function'?examGradeLabel(j.grade):{ro:String(j.grade),en:String(j.grade)};
+ body.append(examEl('p',examLabel('Austria · ','Austria · ')+examLabel(gradeInfo.ro,gradeInfo.en)+' · '+String(j.session||'')));
+ body.append(examEl('p',examLabel('Pachetele de mai jos sunt materiale originale de studiu, organizate după clasa și materia selectate. Nu sunt textul manualului și nu reprezintă subiecte oficiale. Pentru Matura, verifică separat materiile și forma probei stabilite de școala ta.','The following are original learning supplements organised for the selected year and subject. They are not textbook text or official exam papers. For Matura, verify the subjects and paper format set by your school.')));
+ const loading=examEl('p',examLabel('Se încarcă materialul bibliografic…','Loading the study material and citation…'));body.append(loading);
+ dialog.append(body);dialog.addEventListener('close',()=>dialog.remove());document.body.append(dialog);dialog.showModal();
+ fetch(path,{cache:'no-cache'}).then(async response=>{
+  if(!response.ok)throw Error('pack unavailable');const pack=await response.json();
+  if(pack?.schema!=='mypocket-literature-authored/v2'||pack.country!=='AT'||String(pack.grade)!==String(j.grade)||!pack.sourceTitle||!Array.isArray(pack.units)||!pack.chapters)throw Error('invalid Austrian pack');
+  loading.remove();
+  const citation=examEl('section','','exam-bibliography-item');citation.dataset.resourceId='at-pack-citation';
+  citation.append(examEl('h3',examLabel('Curriculum și bibliografie utilizate de pachet','Curriculum and bibliography cited by this pack')));
+  citation.append(examEl('p',pack.sourceTitle));
+  if(/^https:\/\//.test(String(pack.source||''))){const a=examEl('a',examLabel('Deschide sursa citată','Open cited source'));a.href=pack.source;a.target='_blank';a.rel='noopener noreferrer';citation.append(a)}
+  body.append(citation);
+  body.append(examEl('p',examLabel('Materia disponibilă: ','Available study material: ')+pack.units.length+examLabel(' unități; lecțiile includ explicații și aplicații proprii.',' units; lessons include original explanations and practice.')));
+  for(const unit of pack.units){
+   const section=examEl('section','','exam-bibliography-group');section.append(examEl('h3',unit.title));
+   section.append(examEl('p',(unit.keys||[]).map(key=>pack.chapters?.[key]?.[pack.sourceLanguage]?.title||pack.chapters?.[key]?.de?.title||'').filter(Boolean).join(' · ')));
+   const button=examBtn(examLabel('📖 Deschide materialul acestei unități','📖 Open this study unit'),()=>{
+    const text=examAustriaUnitText(pack,unit);if(text)educationOpenPagedLesson(unit.title,text,{sourceLanguage:pack.sourceLanguage||'de'});
+   },'secondary-btn exam-more-open');section.append(button);body.append(section);
+  }
+ }).catch(()=>{
+  loading.textContent=examLabel('Nu s-a putut încărca pachetul austriac. Conectează-te la internet și încearcă din nou; nu afișăm o bibliografie înlocuitoare neverificată.','The Austrian study pack could not be loaded. Connect to the internet and try again; no unverified replacement bibliography is shown.');
+ });
+}
 export function examBibliographyContext(j){
+ if(j?.country==='AT'&&examAustriaPackPath(j))return {exam:j.exam,mode:'austria',grade:String(j.grade),subject:j.subject,session:Number(j.session)||2027,note:'Materiale AT legate direct de pachetul de studiu al clasei și materiei alese.'};
  if(j.country!=='RO'||!['bac','en8','university'].includes(j.exam))return null;
  let ids=[],institution=null,note='';
  if(j.exam==='university'){
@@ -33,6 +90,7 @@ export function examBibliographyText(ctx){
 }
 export function examBibliographyOpen(j){
  const ctx=examBibliographyContext(j);if(!ctx)return;
+ if(ctx.mode==='austria'){examAustriaBibliographyOpen(j);return}
  document.querySelectorAll('dialog.exam-bibliography-dialog').forEach(d=>{d.close();d.remove()});
  const dialog=examEl('dialog','','education-theory-dialog exam-bibliography-dialog');
  dialog.style.cssText='width:min(720px,calc(100vw - 20px));max-width:calc(100vw - 20px);max-height:90dvh;box-sizing:border-box;overflow:auto;overflow-wrap:anywhere;';
@@ -66,6 +124,6 @@ export function examBibliographyButton(host,j){
  const snapshot={...j,admissionRecord:j.admissionRecord?{...j.admissionRecord}:null};
  const button=examBtn(examLabel('📚 Bibliografie și aprofundare','📚 Bibliography and further study'),()=>examBibliographyOpen(snapshot),'secondary-btn exam-bibliography-open');host.append(button);return button;
 }
-export const EXAM_BIBLIOGRAPHY_SCRIPT='var EXAM_BIBLIOGRAPHY='+JSON.stringify(EXAM_BIBLIOGRAPHY)+';\n'+[
- ['examBibliographyContext',examBibliographyContext],['examBibliographyText',examBibliographyText],['examBibliographyOpen',examBibliographyOpen],['examBibliographyButton',examBibliographyButton]
+export const EXAM_BIBLIOGRAPHY_SCRIPT='var EXAM_BIBLIOGRAPHY='+JSON.stringify(EXAM_BIBLIOGRAPHY)+';\nvar EXAM_AT_EDUCATION_SUBJECTS='+JSON.stringify(EXAM_AT_EDUCATION_SUBJECTS)+';\n'+[
+ ['examAustriaPackPath',examAustriaPackPath],['examAustriaUnitText',examAustriaUnitText],['examAustriaBibliographyOpen',examAustriaBibliographyOpen],['examBibliographyContext',examBibliographyContext],['examBibliographyText',examBibliographyText],['examBibliographyOpen',examBibliographyOpen],['examBibliographyButton',examBibliographyButton]
 ].map(([name,fn])=>'var '+name+'='+fn.toString()+';').join('\n')+'\n';

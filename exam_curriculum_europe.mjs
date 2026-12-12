@@ -1,5 +1,6 @@
 // School examinations by jurisdiction; official-framework links and explicit limitations.
 // Exam examples are ORIGINAL practice materials, never official past papers or certified grading.
+import {EDUCATION_TEACHING_YEARS,EDUCATION_AUTHORED_UNI_YEARS} from './education_teaching_years.mjs';
 export const EXAM_SUBJECTS=[
   {id:"astronomy",ro:"Astronomie / astrofizică",en:"Astronomy / astrophysics",area:"science"},
   {
@@ -1139,11 +1140,54 @@ export const EXAM_SPECS=[
   "notice": "CAO gestionează multe candidaturi; selecția poate depinde de Leaving Certificate, cerințe ale programului și probe suplimentare."
 }
 ];
+// Austria has no single national end-of-year exam for every school class. Offer
+// grade-matched advisory school-assessment practice from the authored Austrian
+// study packs, and a separate AHS Matura path at 12th Schulstufe. This is not an
+// official past-paper catalogue; school-specific subject choices still govern.
+const AT_EXAM_SUBJECTS=[
+ ['math','math'],['literature','german'],['history','history'],['geography','geography'],
+ ['computing','computing'],['physics','physics'],['chemistry','chemistry'],['biology','biology'],['astronomy','astronomy']
+];
+const AT_AHS_CURRICULUM='https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008568';
+export const EXAM_AT_GRADE_LABELS=Object.freeze(Object.fromEntries(Array.from({length:12},(_,i)=>{
+ const grade=String(i+1),n=i+1;
+ const label=n<=4?`Volksschule · ${n}. Schulstufe`:n<=8?`Mittelschule/AHS-Unterstufe · ${n-4}. Klasse (${n}. Schulstufe)`:`AHS-Oberstufe · ${n-4}. Klasse (${n}. Schulstufe)`;
+ return [grade,label];
+})));
+function atExamSubjectsForSchoolYear(grade){
+ return AT_EXAM_SUBJECTS.filter(([eduSubject])=>EDUCATION_TEACHING_YEARS.AT?.[eduSubject]?.school?.includes(String(grade))).map(([,examSubject])=>examSubject);
+}
+function atExamSubjectsForUniversityYear(grade){
+ return AT_EXAM_SUBJECTS.filter(([eduSubject])=>EDUCATION_AUTHORED_UNI_YEARS[eduSubject]?.AT?.includes(String(grade))).map(([,examSubject])=>examSubject);
+}
+for(const grade of Object.keys(EXAM_AT_GRADE_LABELS)){
+ const subjects=atExamSubjectsForSchoolYear(grade);
+ if(!subjects.length)continue;
+ EXAM_SPECS.push({
+  country:'AT',id:'school-assessment-'+grade,ro:'Schularbeit / Lernzielkontrolle · orientativ',en:'School assessment revision · advisory',
+  grades:[grade],subjects,source:AT_AHS_CURRICULUM,advisory:true,
+  notice:'Austria nu are un examen național unic de final de an pentru această clasă. Selecția folosește pachetele de studiu austriece disponibile pentru an și materie, ca pregătire orientativă pentru lucrări și evaluări. Școala stabilește conținutul, forma și notarea; acestea nu sunt subiecte oficiale.'
+ });
+}
+const atMaturaSubjects=atExamSubjectsForSchoolYear('12');
+EXAM_SPECS.push({
+ country:'AT',id:'matura',ro:'AHS-Matura / Reifeprüfung · 8. Klasse (12. Schulstufe)',en:'AHS Matura / Reifeprüfung · grade 8 (school year 12)',
+ grades:['12'],subjects:atMaturaSubjects,source:AT_AHS_CURRICULUM,advisory:true,
+ notice:'Pregătire orientativă pe materialele austriece disponibile pentru clasa a VIII-a AHS-Oberstufe. Materiile, probele scrise/orale și deciziile școlii depind de tipul școlii și de regulamentul în vigoare. Sursa trimite la programa AHS, nu la o bancă oficială de subiecte și nu confirmă programa Matura 2027. Examenele BHS din Schulstufe 13 nu sunt incluse.'
+});
+for(const grade of ['uni-ba-1','uni-ba-2','uni-ba-3']){
+ const subjects=atExamSubjectsForUniversityYear(grade);
+ EXAM_SPECS.push({
+  country:'AT',id:'university-course-'+grade.slice(-1),ro:'Universitate · recapitulare pentru examene · anul '+grade.slice(-1),en:'University course exam revision · year '+grade.slice(-1),
+  grades:[grade],subjects,source:'https://www.univie.ac.at/',advisory:true,
+  notice:'Recapitulare orientativă pe pachetul de studiu aferent domeniului și anului, documentat pentru Universität Wien. Austria nu are o programă universitară națională unică; cerințele depind de universitate, curriculum și descrierea disciplinei din anul respectiv. Material didactic original, nu subiect oficial și nu notare oficială.'
+ });
+}
 // One Bac route: differences are by subject/profile, not a second exam for seral.
 // University course revision is not university admission and has no common
 // national examination syllabus or official automatic grading.
 EXAM_SPECS.push({country:'RO',id:'university-course',ro:'Examene universitare · recapitulare orientativă',en:'University course exams · advisory revision',grades:['uni-ba-1','uni-ba-2','uni-ba-3'],subjects:['romanian','math','physics','chemistry','biology','astronomy','history','geography','computing'],source:'https://www.aracis.ro/standarde-specifice-evaluare-pe-domenii-de-licenta/',advisory:true,notice:'Recapitulare pentru examenele disciplinelor de licență, nu admitere. Nu există o programă națională unică; tematica și evaluarea depind de facultate și de fișa disciplinei. Aplicații originale, acoperire parțială, nu barem oficial.'});
-export const EXAM_COUNTRY_CODES=["RO","MD","GB-ENG","GB-SCT","GB-WLS","GB-NIR","FR","PL","PT","DE","ES","IT","NL","IE"];
+export const EXAM_COUNTRY_CODES=["RO","MD","GB-ENG","GB-SCT","GB-WLS","GB-NIR","FR","PL","PT","DE","ES","IT","NL","IE","AT"];
 export const EXAM_SESSION_YEARS=[2026,2027,2028];
 export function examByCountry(country){return EXAM_SPECS.filter(e=>e.country===country)}
 export function examByGrade(country,grade){return examByCountry(country).filter(e=>e.grades.includes(country==='RO'&&String(grade)==='13 seral'?'12':String(grade)))}

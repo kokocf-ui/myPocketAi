@@ -1,7 +1,8 @@
 import assert from 'node:assert/strict';
 import vm from 'node:vm';
 import app from './index.js';
-import {EXAM_SPECS,EXAM_SUBJECTS,EXAM_SESSION_YEARS,EXAM_COUNTRY_CODES,examByCountry,examByGrade,examSubjects,examProfile,examSourceStatus} from './exam_curriculum_europe.mjs';
+import {EXAM_SPECS,EXAM_SUBJECTS,EXAM_SESSION_YEARS,EXAM_COUNTRY_CODES,EXAM_AT_GRADE_LABELS,examByCountry,examByGrade,examSubjects,examProfile,examSourceStatus} from './exam_curriculum_europe.mjs';
+import {EDUCATION_TEACHING_YEARS,EDUCATION_AUTHORED_UNI_YEARS} from './education_teaching_years.mjs';
 import {EXAM_ORDERED_PATHWAYS,EXAM_GENERAL_PATHWAYS,examOrderedTopics} from './exam_ordered_pathways.mjs';
 import {EXAM_LOCAL_BANK,examTrainingItems,examTrainingScore} from './exam_practice_bank.mjs';
 import {EXAM_UI_SCRIPT} from './exam_ui.mjs';
@@ -32,14 +33,34 @@ for(const e of EXAM_SPECS){
 assert.ok(examByCountry('RO').some(x=>x.id==='en8'&&x.grades.includes('8')));
 assert.ok(examByCountry('RO').some(x=>x.id==='bac'));
 const countries=EXAM_COUNTRY_CODES.filter(code=>examByCountry(code).length);
-assert.equal(countries.length,14);
+assert.equal(countries.length,15);
+const atExams=examByCountry('AT');
+assert.ok(atExams.some(x=>x.id==='matura'&&x.grades.includes('12')&&x.advisory),'AHS Matura is explicit but advisory, not misrepresented as an official paper bank');
+assert.deepEqual(examByGrade('AT','12').map(x=>x.id),['school-assessment-12','matura']);
+assert.deepEqual(examByGrade('AT','1').map(x=>x.id),['school-assessment-1']);
+assert.deepEqual(examByGrade('AT','uni-ba-1').map(x=>x.id),['university-course-1']);
+assert.match(EXAM_AT_GRADE_LABELS['5'],/Mittelschule\/AHS-Unterstufe.*1\. Klasse/);
+assert.match(EXAM_AT_GRADE_LABELS['12'],/AHS-Oberstufe.*8\. Klasse/);
+const atMap={math:'math',literature:'german',history:'history',geography:'geography',computing:'computing',physics:'physics',chemistry:'chemistry',biology:'biology',astronomy:'astronomy'};
+for(const grade of Array.from({length:12},(_,i)=>String(i+1))){
+ const spec=atExams.find(x=>x.id==='school-assessment-'+grade);assert.ok(spec,'Austria school year '+grade+' has an exam-preparation path');
+ const expected=Object.entries(atMap).filter(([subject])=>EDUCATION_TEACHING_YEARS.AT[subject]?.school.includes(grade)).map(([,id])=>id);
+ assert.deepEqual(spec.subjects,expected,'Austria grade '+grade+' exposes only subjects with an authored pack');
+ assert.ok(spec.source.includes('ris.bka.gv.at'),'AT school-year route cites the Austrian official curriculum');
+ assert.ok(spec.notice.includes('orientativ'),'AT assessment is not advertised as a national exam');
+}
+for(const [subject,years] of Object.entries(EDUCATION_AUTHORED_UNI_YEARS))for(const grade of years.AT||[]){
+ const spec=atExams.find(x=>x.id==='university-course-'+grade.slice(-1));assert.ok(spec?.subjects.includes(atMap[subject]),'AT university subject/year: '+subject+' '+grade);
+}
+assert.equal(examSourceStatus(atExams.find(x=>x.id==='matura'),2027),'orientative');
 const mdExams=examByCountry('MD');
 assert.ok(mdExams.some(x=>x.id==='en9'&&x.grades.includes('9')),'MD national graduation exam, Grade 9');
 assert.ok(mdExams.some(x=>x.id==='bac12'&&x.grades.includes('12')),'MD baccalaureate, Grade 12');
 assert.ok(mdExams.some(x=>x.id==='university'),'MD university admission entry');
 assert.ok(mdExams.filter(x=>x.id!=='university').every(x=>x.source.includes('ance.gov.md')),
  'MD school exam programmes cite ANEE');
-for(const code of countries){const admission=examByCountry(code).find(x=>x.id==='university');assert.ok(admission&&admission.universityAdmission&&admission.advisory&&!admission.requiresInstitution&&!admission.requiresProgramme,'University field flow must not require institution and faculty: '+code);assert.ok(admission.grades.includes('Universitate'))}
+assert.ok(!atExams.some(x=>x.universityAdmission),'Do not invent Austrian university admission requirements without an institution/program source');
+for(const code of countries.filter(code=>code!=='AT')){const admission=examByCountry(code).find(x=>x.id==='university');assert.ok(admission&&admission.universityAdmission&&admission.advisory&&!admission.requiresInstitution&&!admission.requiresProgramme,'University field flow must not require institution and faculty: '+code);assert.ok(admission.grades.includes('Universitate'))}
 assert.ok(examByCountry('RO').find(x=>x.id==='university').source.includes('edu.ro'));
 assert.ok(UNIVERSITY_DOMAINS.length>=10);
 assert.equal(universityDomain('medicine').ro,'Medicină');
@@ -125,6 +146,10 @@ for(const fragment of [
 ])assert.ok(boot.includes(fragment),'Exam UI missing: '+fragment);
 assert.match(html,/#view-module\.learning-exams #moduleChatHost\{display:none!important\}/,'Hide duplicate chat');
 assert.match(EXAM_UI_SCRIPT,/exam-choice-grid/,'Exam choices have compact card grid');
+assert.match(EXAM_UI_SCRIPT,/function examGradeLabel\(grade\)/,'Austria shows real school-stage names rather than an empty free-text grade');
+assert.match(EXAM_UI_SCRIPT,/function examAustriaBibliographyOpen\(j\)/,'Austria exam preparation exposes its curriculum-linked materials');
+assert.match(EXAM_UI_SCRIPT,/fetch\(path,\{cache:'no-cache'\}\)/,'Austrian exam materials load via the same-origin Education asset service');
+assert.ok(boot.includes('school-assessment-1')&&boot.includes('school-assessment-12')&&boot.includes('matura'),'Austria school years and AHS Matura are embedded into Android boot');
 assert.match(EXAM_UI_SCRIPT,/grid-template-columns:repeat\(2,minmax\(0,1fr\)\)/,'Exam cards are shown in two columns');
 assert.match(EXAM_UI_SCRIPT,/const pageSize=options\.length>24\?12:options\.length/,'Normal class and subject menus show all cards');
 assert.match(EXAM_UI_SCRIPT,/\.slice\(offset,offset\+pageSize\)/,'Large catalogs retain optional pagination');
@@ -197,4 +222,4 @@ assert.match(EXAM_UI_SCRIPT,/if\(item\.type==='single'\)\{const ok=Number\(answe
 assert.match(EXAM_UI_SCRIPT,/items=await examHubLocalize\(ctx,rawItems\);if\(!dialog\.isConnected\)return;/,'Exam items are shown only after translation loads');
 assert.match(EXAM_UI_SCRIPT,/if\(aiOnly\|\|state\.language===source/,'AI-generated questions are not incorrectly retranslated; bank language is the source');
 
-console.log('PASS European exam pathways, 26 exam records, original local questions, session warnings, PDF, camera, Android voice and script boot');
+console.log('PASS European exam pathways, '+EXAM_SPECS.length+' exam records incl. AT school-year/Matura/university-course routes, original local questions, session warnings, PDF, camera, Android voice and script boot');
