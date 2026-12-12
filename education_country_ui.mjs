@@ -379,6 +379,23 @@ pl:[' rozdziały. Prace samooceniane: ','Treningowy projekt końcowy','✓ Przec
 }
 
 
+// Shared exam overlays include this static title outside the Education source
+// catalog; keep its core European translations synchronous on first render.
+for(const [lang,value] of Object.entries({
+ en:'Exam preparation materials and bibliography — Italy',
+ fr:'Matériel de préparation aux examens et bibliographie — Italie',
+ de:'Prüfungsvorbereitung und Bibliografie — Italien',
+ it:'Materiali di preparazione agli esami e bibliografia — Italia',
+ es:'Material de preparación para exámenes y bibliografía — Italia',
+ pt:'Material de preparação para exames e bibliografia — Itália',
+ nl:'Examenvoorbereiding en bibliografie — Italië',
+ ru:'Материалы для подготовки к экзаменам и библиография — Италия',
+ pl:'Materiały do przygotowania do egzaminów i bibliografia — Włochy'
+})){
+ const catalog=EDUCATION_UI_TRANSLATIONS[lang]||(EDUCATION_UI_TRANSLATIONS[lang]={});
+ catalog['Material de examen și bibliografie — Italia']=value;
+}
+
 function eduUiLabel(ro,en){
  const lang=state.language||'ro';
  if(lang==='ro')return ro;

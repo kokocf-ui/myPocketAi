@@ -1,8 +1,10 @@
 // Curated-source schema and contextual selection. Offline: never calls a URL or AI.
 import assert from 'node:assert/strict';
 import vm from 'node:vm';
+import {readFile} from 'node:fs/promises';
+import {EXAM_SPECS} from './exam_curriculum_europe.mjs';
 import {EXAM_BIBLIOGRAPHY as data,RO_BIBLIOGRAPHY_INSTITUTIONS as institutions} from './exam_bibliography_data.mjs';
-import {examBibliographyContext as select,examBibliographyText,EXAM_BIBLIOGRAPHY_SCRIPT} from './exam_bibliography.mjs';
+import {examBibliographyContext as select,examBibliographyText,examAustriaPackPath,examAustriaUnitText,examItalyPackPath,examItalyUnitText,EXAM_BIBLIOGRAPHY_SCRIPT} from './exam_bibliography.mjs';
 import {UNIVERSITY_ADMISSION_ENTRIES as entries} from './university_admissions_verified.mjs';
 import {EXAM_UI_SCRIPT} from './exam_ui.mjs';
 assert.equal(data.schema,'mypocket-exam-bibliography/v1');
@@ -32,6 +34,61 @@ for(const id of ['ubb-drept','ubb-litere','uaic-informatica','upb-cti','uvt-info
  assert.ok(row.resourceIds.length>=1,id+' ships reviewed sources');
 }
 const base={country:'RO',exam:'bac',subject:'romanian',session:2027,track:'umanist'};
+const atMatura={country:'AT',exam:'matura',grade:'12',subject:'german',session:2027};
+assert.deepEqual(select(atMatura),{exam:'matura',mode:'austria',grade:'12',subject:'german',session:2027,note:'Materiale AT legate direct de pachetul de studiu al clasei și materiei alese.'});
+assert.equal(examAustriaPackPath(atMatura),'/education/literature/authored/AT/de-12.json');
+assert.equal(select({country:'AT',exam:'school-assessment-5',grade:'5',subject:'math'}),null,'No subject pack without an identified school exam');
+assert.equal(examAustriaPackPath({country:'AT',exam:'school-assessment-5',grade:'5',subject:'math'}),'','Ordinary school assessments are not exam-catalogue entries');
+assert.equal(examAustriaPackPath({country:'AT',exam:'university-course-1',grade:'uni-ba-1',subject:'astronomy'}),'/education/astronomy/authored/AT/de-uni-ba-1.json');
+assert.equal(examAustriaPackPath({country:'AT',exam:'matura',grade:'11',subject:'math'}),'','Matura materials are limited to its identified AHS graduation year');
+assert.equal(examAustriaPackPath({country:'AT',exam:'university-course-1',grade:'uni-ba-2',subject:'astronomy'}),'','Course exam id and year must match');
+assert.equal(examAustriaPackPath({country:'AT',exam:'matura',grade:'13',subject:'math'}),'','Do not invent BHS year 13 material');
+assert.equal(examAustriaPackPath({...atMatura,country:'DE'}),'','Country-specific packs cannot leak to other countries');
+const unitText=examAustriaUnitText({sourceLanguage:'de',chapters:{a:{de:{title:'Funktionen',theory:'Eine Funktion ordnet jedem x genau einen y-Wert zu.',sample:'f(2)=5',worked:'Setze x=2 ein.',steps:['x einsetzen','Ergebnis prüfen'],exercises:['Berechne f(3).'],test:['Was ist der Definitionsbereich?'],answers:['Alle zulässigen x-Werte.']}}}},{keys:['a']});
+for(const phrase of ['Funktionen','Erklärung','Eigenes Beispiel','Schrittweise Lösung','Vorgehen','Übungen','Selbsttest','Antworten'])assert.ok(unitText.includes(phrase),'Austrian study unit contains '+phrase);
+const bibliographyBrowser={fetch};
+vm.createContext(bibliographyBrowser);vm.runInContext(EXAM_BIBLIOGRAPHY_SCRIPT,bibliographyBrowser);
+assert.equal(bibliographyBrowser.examAustriaPackPath(atMatura),examAustriaPackPath(atMatura));
+assert.match(EXAM_BIBLIOGRAPHY_SCRIPT,/examAustriaBibliographyOpen/);
+assert.match(EXAM_BIBLIOGRAPHY_SCRIPT,/Materia și bibliografia Austriei/);
+const atPackPaths=new Set();
+for(const exam of EXAM_SPECS.filter(x=>x.country==='AT'&&!x.universityAdmission))for(const grade of exam.grades)for(const subject of exam.subjects){
+ const path=examAustriaPackPath({country:'AT',exam:exam.id,grade,subject});assert.ok(path,'AT exam should resolve a source pack: '+exam.id+'/'+grade+'/'+subject);
+ atPackPaths.add(path);
+}
+for(const path of atPackPaths){
+ const pack=JSON.parse(await readFile('public'+path,'utf8'));
+ assert.equal(pack.country,'AT');assert.ok(pack.sourceTitle&&pack.source.startsWith('https://'));assert.ok(pack.units.length>0&&Object.keys(pack.chapters).length>0,path);
+}
+assert.ok(atPackPaths.size>=10,'Identified Austrian Matura and university course exams resolve their matching authored materials');
+const itLower={country:'IT',exam:'esame-primo',grade:'M3',subject:'italian',session:2027};
+const itMaturita={country:'IT',exam:'maturita',grade:'S5',subject:'math',track:'Liceo scientifico',session:2027};
+assert.equal(examItalyPackPath(itLower),'/education/literature/authored/IT/it-m3.json');
+assert.equal(examItalyPackPath({...itLower,subject:'math'}),'/education/math/authored/IT/it-m3.json');
+assert.equal(examItalyPackPath(itMaturita),'/education/math/authored/IT/it-s5.json');
+assert.equal(examItalyPackPath({...itMaturita,subject:'biology'}),'/education/biology/authored/IT/it-s5.json');
+assert.equal(examItalyPackPath({...itMaturita,track:''}),'','Maturità material appears only after a school track is selected');
+assert.equal(examItalyPackPath({...itLower,exam:'advisory'}),'','No generic Italian class/year materials outside an identified exam');
+assert.equal(examItalyPackPath({...itLower,grade:'M2'}),'','Only the final first-cycle exam year is mapped');
+assert.equal(examItalyPackPath({...itMaturita,subject:'foreign'}),'','Unsupported subjects do not receive a substitute pack');
+assert.deepEqual(select(itMaturita),{exam:'maturita',mode:'italy',grade:'S5',subject:'math',session:2027,note:'Materiale IT legate direct de examenul selectat și de pachetul de studiu al clasei și materiei.'});
+assert.equal(select({...itMaturita,track:''}),null,'No Maturità bibliography button without track context');
+const itPackPaths=new Set();
+for(const exam of EXAM_SPECS.filter(x=>x.country==='IT'&&!x.universityAdmission))for(const grade of exam.grades)for(const subject of exam.subjects){
+ const j={country:'IT',exam:exam.id,grade,subject,track:exam.id==='maturita'?'Liceo scientifico':''};
+ const path=examItalyPackPath(j);if(path)itPackPaths.add(path);
+}
+for(const path of itPackPaths){
+ const pack=JSON.parse(await readFile('public'+path,'utf8'));
+ assert.equal(pack.country,'IT');assert.ok(pack.sourceTitle&&pack.source.startsWith('https://'));assert.ok(pack.units.length>0&&Object.keys(pack.chapters).length>0,path);
+}
+assert.ok(itPackPaths.size>=8,'Only actual Italian exam subjects with matching authored M3/S5 packs are exposed');
+const itText=examItalyUnitText({sourceLanguage:'it',chapters:{a:{it:{title:'Funzioni',theory:'Una funzione associa a ogni input un output.',sample:'f(2)=5',worked:'Sostituisci x=2.',steps:['Sostituisci x','Calcola il risultato'],exercises:['Calcola f(3).'],test:['Che cos’è il dominio?'],answers:['L’insieme degli input ammessi.']}}}},{keys:['a']});
+for(const phrase of ['Funzioni','Spiegazione','Esempio originale','Soluzione svolta','Procedura','Esercizi','Autoverifica','Risposte'])assert.ok(itText.includes(phrase),'Italian study unit contains '+phrase);
+const bibliographyBrowserItaly={fetch};vm.createContext(bibliographyBrowserItaly);vm.runInContext(EXAM_BIBLIOGRAPHY_SCRIPT,bibliographyBrowserItaly);
+assert.equal(bibliographyBrowserItaly.examItalyPackPath(itMaturita),examItalyPackPath(itMaturita));
+assert.match(EXAM_BIBLIOGRAPHY_SCRIPT,/examItalyBibliographyOpen/);
+assert.match(EXAM_BIBLIOGRAPHY_SCRIPT,/Material de examen și bibliografie — Italia/);
 assert.equal(select({...base,country:'MD'}),null);
 assert.equal(select({...base,exam:'university-course'}),null,'Admission bibliography is not course-exam bibliography');
 const human=select(base);assert.ok(human.resources.some(r=>r.id==='bac-human'));assert.ok(!human.resources.some(r=>r.id==='bac-real'));assert.equal(human.hasSessionMismatch,false);

@@ -36,6 +36,10 @@ try{
  assert.equal((await result.json()).places[0].name,'Server fallback');
  assert.equal(failed,2);
  assert.equal(direct,1);
+ direct=0;
+ const nonJsonRecovered=await frontend.fetch(req(),{POCKET_API:{fetch:async()=>new Response('<html>temporary gateway error</html>',{status:200,headers:{'Content-Type':'text/html'}})}});
+ assert.equal((await nonJsonRecovered.json()).places[0].name,'Server fallback');
+ assert.equal(direct,1,'A non-JSON binding response falls back to the public backend');
 }finally{globalThis.fetch=originalFetch}
 globalThis.fetch=async()=>{throw new Error('Connection not available')};
 try{

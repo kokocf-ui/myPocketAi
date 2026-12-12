@@ -1,10 +1,12 @@
 import assert from 'node:assert/strict';
 import vm from 'node:vm';
+import {readFileSync} from 'node:fs';
 import {EDUCATION_COUNTRY_UI_SCRIPT} from './education_country_ui.mjs';
 import {EDUCATION_SELECTS_UI_SCRIPT} from './education_selects_ui.mjs';
 import {COMPUTING_UI_SCRIPT} from './computing_ui.mjs';
 import {EXAM_UI_SCRIPT} from './exam_ui.mjs';
 import {PRACTICAL_UI_SCRIPT} from './practical_ui.mjs';
+import {TRANSLATION_ENGINE_SCRIPT} from './translation_engine_ui.mjs';
 
 for(const [name,script] of [
  ['country',EDUCATION_COUNTRY_UI_SCRIPT],['selector',EDUCATION_SELECTS_UI_SCRIPT],
@@ -72,6 +74,8 @@ assert.match(COMPUTING_UI_SCRIPT,/localized\.choices\.forEach/,'Keep answer orde
 const sharedCatalog=new Function('state','learningLabel',
  EDUCATION_COUNTRY_UI_SCRIPT+';return EDUCATION_UI_TRANSLATIONS;')({language:'ro'},fallback);
 const computingCatalog=new Function('state',COMPUTING_UI_SCRIPT+';return COMPUTING_UI_LOCALES;')({language:'ro'});
+const appUiLabels=new Set(JSON.parse(readFileSync(new URL('./public/education/ui-label-catalog-v1.json',import.meta.url),'utf8')).labels);
+const enginePlan=new Function(TRANSLATION_ENGINE_SCRIPT+';POCKET_ENGINE_MEMORY.labels=arguments[0];return pocketEnginePlan')(appUiLabels);
 const uiStrings=[
  ['country','eduUiLabel',EDUCATION_COUNTRY_UI_SCRIPT],
  ['selectors','eduUiLabel',EDUCATION_SELECTS_UI_SCRIPT],
@@ -85,8 +89,10 @@ for(const [scope,helper,script] of uiStrings){
  for(const key of strings){
   for(const lang of ['en','fr','de','it','es','pt','nl','ru','pl']){
    const value=sharedCatalog[lang]?.[key]||((scope==='computing')?computingCatalog[lang]?.[key]:null);
-   assert.ok(typeof value==='string'&&value.trim().length>0,
-    'Untranslated static '+scope+' UI key in '+lang+': '+key);
+   const staticTranslation=typeof value==='string'&&value.trim().length>0;
+   const engineTranslation=Boolean(enginePlan(key.trim())?.some(part=>part.key&&appUiLabels.has(part.key)));
+   assert.ok(staticTranslation||engineTranslation,
+    'UI key has neither a locale dictionary entry nor a generated app-engine translation in '+lang+': '+key);
   }
  }
 }

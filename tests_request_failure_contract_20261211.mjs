@@ -56,7 +56,17 @@ const chatRequest=(body,url='https://t.invalid/api/chat')=>new Request(url,{meth
   const payload={message:'Case de închiriat în zona West Thurrock',language:'ro',module:'assistant',history:[]};
   const request=()=>chatRequest(payload,'https://lifewise-ai-v2.kokocf.workers.dev/api/chat');
   const htmlPage='<!DOCTYPE html><html><head><title>Error 1102</title></head><body>Worker exceeded resource limits</body></html>';
-  const crashed=await frontend.fetch(request(),{POCKET_API:{fetch:async()=>new Response(htmlPage,{status:500,headers:{'content-type':'text/html; charset=utf-8'}})}});
+  // The binding deliberately falls through to the public backend on HTML. Stub
+  // that second hop too, so this contract test never depends on sandbox egress.
+  const originalFetch=globalThis.fetch;
+  let crashed,okHtml;
+  try{
+    globalThis.fetch=async()=>new Response(htmlPage,{status:500,headers:{'content-type':'text/html; charset=utf-8'}});
+    crashed=await frontend.fetch(request(),{POCKET_API:{fetch:async()=>new Response(htmlPage,{status:500,headers:{'content-type':'text/html; charset=utf-8'}})}});
+    globalThis.fetch=async()=>new Response('<html>proxy page</html>',{status:200,headers:{'content-type':'text/html'}});
+    // A 200 with a non-JSON body is equally unusable: report 502 instead of success.
+    okHtml=await frontend.fetch(request(),{POCKET_API:{fetch:async()=>new Response('<html>proxy page</html>',{status:200,headers:{'content-type':'text/html'}})}});
+  }finally{globalThis.fetch=originalFetch}
   assert.equal(crashed.status,500,'the real upstream status is preserved');
   assert.match(String(crashed.headers.get('content-type')),/application\/json/,'Android always receives JSON');
   const crashedBody=await crashed.json();
@@ -65,9 +75,6 @@ const chatRequest=(body,url='https://t.invalid/api/chat')=>new Request(url,{meth
   assert.equal(crashedBody.retryable,true);
   assert.ok(crashedBody.diagnostic_id,'the proxy reports its own diagnostic id');
   assert.doesNotMatch(JSON.stringify(crashedBody),/DOCTYPE|<html/i,'no HTML leaks into the client payload');
-
-  // A 200 with a non-JSON body is equally unusable: report 502 instead of success.
-  const okHtml=await frontend.fetch(request(),{POCKET_API:{fetch:async()=>new Response('<html>proxy page</html>',{status:200,headers:{'content-type':'text/html'}})}});
   assert.equal(okHtml.status,502);
   assert.equal((await okHtml.json()).error_code,'backend_non_json_response');
 

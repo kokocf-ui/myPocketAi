@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import frontend from './index.js';
+import {POCKET_LANGUAGES} from './language_first_install.mjs';
 
 const src=readFileSync(new URL('./index.js',import.meta.url),'utf8');
 assert.ok(src.includes("const u=new URL('/api/place-media',location.origin)"),'Place media must resolve against Android WebView origin');
@@ -24,6 +25,22 @@ assert.equal(info.details.opening_hours,'Mon-Fri');
 assert.equal(new URL(mediaUrl).origin,'https://lifewise-ai-v2.kokocf.workers.dev');
 assert.equal(new URL(mediaUrl).pathname,'/api/place-media');
 assert.equal(new URL(mediaUrl).searchParams.get('name'),'Test cafe');
+
+// Unknown provider taxonomies must never be rendered verbatim in the selected UI language.
+const categoryStart=src.indexOf('function localizedPlaceCategory(value){');
+const categoryEnd=src.indexOf('function quickPlaceDisplayName(',categoryStart);
+assert.ok(categoryStart>0&&categoryEnd>categoryStart,'Localized POI category formatter is present');
+const categoryState={language:'fr'};
+const categoryFormatter=new Function('state','quickUiText',src.slice(categoryStart,categoryEnd)+'\nreturn localizedPlaceCategory;')(
+ categoryState,()=>({found:'lieux'}));
+assert.equal(categoryFormatter('bačanie'),'lieu','Unknown non-French provider categories use a localized generic label');
+assert.equal(categoryFormatter('parking'),'parking','Known POI categories retain their precise translation');
+for(const language of POCKET_LANGUAGES){
+ categoryState.language=language;
+ const unknown=categoryFormatter('bačanie');
+ assert.notEqual(unknown,'bačanie',`Unknown provider type is not leaked in ${language}`);
+ if(language!=='en')assert.notEqual(unknown,'place',`Unknown provider type has a selected-language fallback in ${language}`);
+}
 
 // Test GET /api/place-media forwarding to the existing backend service.
 let upstreamPath='';

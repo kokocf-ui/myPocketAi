@@ -4123,7 +4123,7 @@ function addChoiceDialogOpener(panel,host){
  opener.setAttribute('aria-haspopup','dialog');
  opener.setAttribute('aria-controls','longChoiceDialog');
  const heading=panel.querySelector?.('caption, h3, strong')?.textContent?.trim();
- opener.textContent=(heading||(state.language==='ro'?'Vezi variantele și detaliile':'View options and details'))+' ▾';
+ opener.textContent=(heading||learningLabel('Vezi variantele și detaliile','View options and details'))+' ▾';
  opener.addEventListener('click',event=>{event.preventDefault();openLongChoice(panel,opener)});
  host.append(opener);
 }
@@ -4343,7 +4343,7 @@ function offerPlaceTravelModes(place){
  if(!Number.isFinite(lat)||!Number.isFinite(lon))return;
  const point={latitude:lat,longitude:lon,label:[place.name,place.address].filter(Boolean).join(', ').slice(0,240)};
  const body=$('moduleLayerBody');body.style.cssText='';body.replaceChildren();document.querySelector('.module-quick-sheet')?.classList.remove('results-mode');
- $('moduleLayerTitle').textContent=state.language==='ro'?'Cum dorești să ajungi?':'How would you like to travel?';
+ $('moduleLayerTitle').textContent=learningLabel('Cum dorești să ajungi?','How would you like to travel?');
  const title=document.createElement('div');title.className='mode-destination';const pin=document.createElement('span');pin.className='mode-destination-pin';pin.textContent='📍';pin.setAttribute('aria-hidden','true');const address=document.createElement('p');address.textContent=point.label;title.append(pin,address);body.append(title);
  const t=TRAVEL_MODE_TEXT[state.language]||TRAVEL_MODE_TEXT.en;
  const distance=distanceToDestinationKm(point);
@@ -6443,16 +6443,18 @@ function renderDocuments(){
   const form=make('form','documents-form');
   const type=typeSelect(item?.type||'other');
   const title=make('input','budget-input');title.required=false;title.maxLength=100;
-  title.value=item?.title||'';title.placeholder=learningLabel('Numele documentului','Document name');
+  title.value=item?.title||'';
+  const selectedTypeName=()=>type.selectedOptions?.[0]?.textContent?.trim()||type.options?.[type.selectedIndex]?.textContent?.trim()||'';
+  title.placeholder=learningLabel('Numele documentului','Document name');
   title.setAttribute('aria-label',learningLabel('Denumirea documentului','Document name'));
   const date=expiryField(item?.expires);
   const field=(label,el)=>{const container=make('label','documents-field');container.append(make('small','',label),el);return container};
   form.append(field(learningLabel('Tip de document','Document type'),type),
    field(learningLabel('Denumire','Name'),title),
    field(learningLabel('Data expirării — dacă există','Expiry date — if applicable'),date));
-  type.onchange=()=>{if(!title.value.trim()||!item)title.value=types.find(x=>x[0]===type.value)?.[state.language==='ro'?1:2]||''};
+  type.onchange=()=>{if(!title.value.trim()||!item)title.value=selectedTypeName()};
   const save=budgetButton(item?learningLabel('Salvează modificările','Save changes'):learningLabel('+ Adaugă document','+ Add document'),()=>{
-   const description=title.value.trim()||types.find(x=>x[0]===type.value)?.[state.language==='ro'?1:2]||'';
+   const description=title.value.trim()||selectedTypeName();
    documentsSave(description,date.value,item?.id||null,type.value);
   },'primary-btn');
   form.append(save);form.onsubmit=e=>{e.preventDefault();save.click()};
@@ -7306,7 +7308,9 @@ function shopQuantityUnitLabel(quantity,unit){
   pachet:['pack','packs'],cutie:['box','boxes'],sticlă:['bottle','bottles'],
   bax:['case','cases'],cartuș:['carton','cartons'],legătură:['bunch','bunches']};
  const forms=state.language==='ro'?ro:state.language==='en'?en:null;
- return forms?.[unit]?.[many?1:0]||unit;
+ if(forms?.[unit])return forms[unit][many?1:0];
+ const romanian=ro[unit]?.[many?1:0]||unit,english=en[unit]?.[many?1:0]||unit;
+ return learningLabel(romanian,english)||english;
 }
 function shopButton(ro,en,css='secondary-btn'){
  const button=document.createElement('button');button.type='button';
@@ -8042,19 +8046,69 @@ let pocketExitDecisionTimer=null;
 function pocketClearExitTimer(){
  if(pocketExitDecisionTimer!==null){clearTimeout(pocketExitDecisionTimer);pocketExitDecisionTimer=null}
 }
+const POCKET_EXIT_ANSWERS={
+ ro:{close:['da','inchide','inchid','inchide aplicatia','ies','iesire','sigur','confirma'],stay:['nu','raman','ramai','stai','anuleaza','continua','nu inchide','nu ies']},
+ en:{close:['yes','yeah','yep','close','close app','quit','exit','confirm','sure','okay','ok'],stay:['no','nope','stay','cancel','keep open','dont close','dont quit']},
+ fr:{close:['oui','ferme','fermer','fermez','ferme l application','fermer l application','quitte','quitter','d accord','confirme'],stay:['non','reste','rester','restez','annule','annuler','continue','ne ferme pas','ne quitte pas']},
+ de:{close:['ja','schliess','schliessen','schliesse','schliess die app','beenden','schliess die app','bestatigen','sicher'],stay:['nein','bleib','bleiben','abbrechen','nicht schliessen','nicht beenden']},
+ it:{close:['si','chiudi','chiudere','chiudi l app','chiudere l app','esci','uscire','confermo','certo'],stay:['no','resto','rimani','rimanere','annulla','annullare','continua','non chiudere','non uscire']},
+ es:{close:['si','cierra','cerrar','cierra la aplicacion','cerrar la aplicacion','salir','confirma','claro'],stay:['no','queda','quedate','quedarse','permanecer','cancela','cancelar','no cierres','no salir']},
+ pt:{close:['sim','fecha','fechar','fecha a aplicacao','fechar a aplicacao','sair','encerrar','confirmo','claro'],stay:['nao','fica','ficar','permanece','cancelar','cancela','nao feche','nao encerre']},
+ nl:{close:['ja','sluit','sluiten','sluit de app','afsluiten','afsluit','bevestig'],stay:['nee','blijf','blijven','annuleer','annuleren','niet sluiten','open houden']},
+ ru:{close:['да','закрой','закрыть','закрой приложение','выйти','выход','подтверждаю'],stay:['нет','останься','остаться','отмена','отмени','не закрывай','не выходить']},
+ pl:{close:['tak','zamknij','zamknac','zamknij aplikacje','zamknac aplikacje','wyjdz','wyjsc','potwierdzam'],stay:['nie','zostan','zostac','anuluj','anulowac','nie zamykaj','zostaw otwarte']},
+ hr:{close:['da','zatvori','zatvoriti','zatvori aplikaciju','izlazim','potvrdi','sigurno'],stay:['ne','ostajem','ostani','ostati','odustani','ponisti','nemoj zatvoriti']},
+ sr:{close:['да','затвори','затворити','затвори апликацију','излаз','потврди','сигурно'],stay:['не','остајем','остани','остати','откажи','немој затворити']},
+ hu:{close:['igen','zarj be','zarja be','bezar','bezaras','kilepes','zard be','megerositem'],stay:['nem','maradok','maradj','maradni','megse','megsem','ne zarj be']},
+ tr:{close:['evet','kapat','kapatin','uygulamayi kapat','cikis','onayla','tamam'],stay:['hayir','kal','kaliyorum','kalmak','iptal','acik kalsin','kapatma']},
+ cs:{close:['ano','zavri','zavrit','zavrete','zavrit aplikaci','zavri aplikaci','ukoncit','potvrdit'],stay:['ne','zustan','zustat','zrusit','zrus','neukoncovat','nezavirej']},
+ sk:{close:['ano','zavri','zatvor','zatvorit','zavriet','zatvor aplikaciu','ukoncit','potvrd'],stay:['nie','zostan','zostat','zrusit','zrus','nezatvaraj','neukoncovat']},
+ sl:{close:['da','zapri','zapreti','zapri aplikacijo','zapreti aplikacijo','koncaj','potrdi'],stay:['ne','ostani','ostati','preklici','ne zapri','ne koncaj']},
+ bg:{close:['да','затвори','затворя','затвори приложението','изход','потвърди'],stay:['не','остани','оставам','отмени','не затваряй','не излизай']},
+ el:{close:['ναι','κλείσε','κλεισε','κλείσιμο','κλεισιμο','κλείσε την εφαρμογή','επιβεβαιώνω'],stay:['όχι','οχι','μείνε','μεινε','παραμένω','ακύρωση','ακυρωση','μην κλείσεις']},
+ fi:{close:['kylla','sulje','sulkea','sulje sovellus','lopeta','vahvista'],stay:['ei','jaa','jaan','peruuta','peruuttaa','ala sulje','ala lopeta']},
+ sv:{close:['ja','stang','stang appen','stanga','avsluta','bekrafta'],stay:['nej','stanna','stanna kvar','avbryt','avbryta','stang inte']},
+ no:{close:['ja','lukk','lukk appen','lukke','avslutt','bekreft'],stay:['nei','bli','bli her','avbryt','avbryte','ikke lukk','ikke avslutt']},
+ da:{close:['ja','luk','luk appen','lukke','afslut','bekraeft'],stay:['nej','bliv','bliv her','annuller','annullere','luk ikke','afslut ikke']},
+ is:{close:['ja','loka','lokadu','loka appinu','haetta','staedfesta'],stay:['nei','vertu','vertu her','haettu vid','ekki loka','ekki haetta']},
+ et:{close:['jah','sulge','sulge rakendus','sulgemine','lopeta','kinnita'],stay:['ei','jaan','jaa','jää','tuhista','ara sulge','ära sulge']},
+ lv:{close:['ja','aizver','aizvert','aizver lietotni','iziet','apstiprinu'],stay:['ne','paliec','palikt','atcelt','neizver','neaizver']},
+ lt:{close:['taip','uzdaryk','uzdaryti','uzdaryk programa','iseiti','patvirtinu'],stay:['ne','lik','pasilik','atsaukti','neuzdaryk','neuždaryk']},
+ uk:{close:['так','закрий','закрити','закрий застосунок','вийти','підтверджую'],stay:['ні','залишся','залишитися','скасувати','не закривай','не виходь']},
+ bs:{close:['da','zatvori','zatvoriti','zatvori aplikaciju','izlaz','potvrdi'],stay:['ne','ostajem','ostani','ostati','ponisti','nemoj zatvoriti']},
+ mk:{close:['да','затвори','затвори апликација','излези','потврди'],stay:['не','остани','останувам','откажи','не затворај','не излегувај']},
+ sq:{close:['po','mbylle','mbyll','mbyll aplikacionin','dil','konfirmo'],stay:['jo','rri','qendro','anulo','mos e mbyll','mos dil']},
+ be:{close:['так','зачыні','закрыць','зачыні праграму','выйсці','пацвердзі'],stay:['не','застанься','застацца','адмяні','не зачыняй','не выходзь']},
+ ca:{close:['si','tanca','tancar','tanca laplicacio','tancar laplicacio','surt','confirma'],stay:['no','queda','quedat','quedar','cancella','cancel·la','no tanquis','no surtis']},
+ ga:{close:['sea','dun','dun an aip','dun an aiplicae','scoir','deimhnigh'],stay:['nil','fan','fan anseo','cealaigh','na dun','na fag']},
+ cy:{close:['ie','cau','cau yr ap','gadael','cadarnhau'],stay:['na','aros','aros yma','canslo','peidio a chau','paid a chau']},
+ mt:{close:['iva','aghlaq','aghlaq l app','aghlaq l applikazzjoni','ohrog','ikkonferma'],stay:['le','oqghod','ibqa','hall','tikkan cella','tibqax']},
+ eu:{close:['bai','itxi','itxi aplikazioa','irten','berretsi'],stay:['ez','geratu','geratu hemen','utzi','ez itxi','ez irten']},
+ gl:{close:['si','pecha','pechar','pecha a aplicacion','sair','confirma'],stay:['non','queda','quedar','cancela','non peches','non saias']},
+ lb:{close:['jo','maach zou','zumaachen','app zoumaachen','maach zou','bestaetegen'],stay:['nee','bleif','bleiwen','ofbriechen','net zoumaachen','op loossen']},
+ fo:{close:['ja','lat aftur','lat appina aftur','lukka','stadfest'],stay:['nei','ver','ver her','avlys','lat vera at lata aftur']},
+ hy:{close:['այո','փակիր','փակել','փակիր հավելվածը','հաստատում եմ'],stay:['ոչ','մնա','մնալ','չեղարկել','մի փակիր']},
+ ka:{close:['კი','დახურე','დახურვა','დახურე აპლიკაცია','გასვლა','ვადასტურებ'],stay:['არა','დარჩი','დარჩენა','გაუქმება','არ დახურო']},
+ az:{close:['beli','bəli','bagla','bağla','tetbiqi bagla','tesdiqle'],stay:['xeyr','yox','qal','qaliram','legv et','ləğv et','baglama','bağlama']},
+ rm:{close:['gea','serra','serrar','serra l app','sortir','conferma'],stay:['na','resta','restar','annulla','na serra','restar qua']}
+};
 function pocketExitChoice(value){
- const response=String(value||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
- const simplified=response.split(' ').filter(Boolean).join(' ').replaceAll('.','').replaceAll(',','').replaceAll('!','').replaceAll('?','');
- // Interpret only short explicit exit answers, not arbitrary dictated phrases.
- if(['da','da inchide','da ies','inchide','inchide aplicatia','ies','iesire','exit','close','yes','yes close','quit','confirm'].includes(simplified))return 'close';
- if(['nu','nu inchide','nu ies','raman','ramai','nu multumesc','no','no stay','stay','cancel','continua'].includes(simplified))return 'stay';
+ const normalize=text=>String(text||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()
+  .replace(/[’']/g,'').replace(/[^\p{L}\p{N}\s]/gu,' ').split(/\s+/).filter(Boolean).join(' ');
+ const simplified=normalize(value);
+ const answer=POCKET_EXIT_ANSWERS[state.language]||POCKET_EXIT_ANSWERS.en;
+ const startsWithAnswer=phrases=>phrases.some(phrase=>{const normalized=normalize(phrase);return simplified===normalized||simplified.startsWith(normalized+' ')});
+ if(startsWithAnswer(answer.stay)||startsWithAnswer(POCKET_EXIT_ANSWERS.ro.stay)||startsWithAnswer(POCKET_EXIT_ANSWERS.en.stay))return 'stay';
+ if(startsWithAnswer(answer.close)||startsWithAnswer(POCKET_EXIT_ANSWERS.ro.close)||startsWithAnswer(POCKET_EXIT_ANSWERS.en.close))return 'close';
  return null;
 }
-
 function pocketExitLanguage(){return pocketSpeechLocale(state.language)}
 function pocketExitQuestion(){
- const questions={ro:'Închizi?',en:'Close the app?',fr:'Fermer l’application ?',de:'App schließen?',it:'Chiudi l’app?',es:'¿Cerrar la aplicación?',pt:'Fechar a aplicação?',nl:'App sluiten?',ru:'Закрыть приложение?',pl:'Zamknąć aplikację?'};
- return questions[state.language]||questions.ro;
+ const questions={
+  ro:'Închizi aplicația?',en:'Close the app?',fr:'Fermer l’application ?',de:'App schließen?',it:'Chiudi l’app?',es:'¿Cierro la aplicación?',pt:'Fecho a aplicação?',nl:'App sluiten?',ru:'Закрыть приложение?',pl:'Zamknąć aplikację?',
+  hr:'Zatvoriti aplikaciju?',sr:'Затворити апликацију?',hu:'Bezárjam az alkalmazást?',tr:'Uygulamayı kapatayım mı?',cs:'Zavřít aplikaci?',sk:'Zavrieť aplikáciu?',sl:'Zaprem aplikacijo?',bg:'Да затворя ли приложението?',el:'Να κλείσω την εφαρμογή;',fi:'Suljetaanko sovellus?',sv:'Ska jag stänga appen?',no:'Skal jeg lukke appen?',da:'Skal jeg lukke appen?',is:'Á ég að loka forritinu?',et:'Kas sulgen rakenduse?',lv:'Vai aizvērt lietotni?',lt:'Ar uždaryti programą?',uk:'Закрити застосунок?',bs:'Zatvoriti aplikaciju?',mk:'Да ја затворам апликацијата?',sq:'Ta mbyll aplikacionin?',be:'Закрыць праграму?',ca:'Tanco l’aplicació?',ga:'An ndúnfaidh mé an aip?',cy:'Cau’r ap?',mt:'Nagħlaq l-app?',eu:'Itxi aplikazioa?',gl:'Pecho a aplicación?',lb:'App zoumaachen?',fo:'Skal eg lata appina aftur?',hy:'Փակե՞մ հավելվածը?',ka:'დავხურო აპლიკაცია?',az:'Tətbiqi bağlayım?',rm:'Serar l’app?'
+ };
+ return questions[state.language]||questions.en;
 }
 function pocketExitSay(text){
  try{if(window.PocketAndroidVoice?.postMessage)window.PocketAndroidVoice.postMessage(JSON.stringify({action:'speak',language:pocketExitLanguage(),text}));else if('speechSynthesis' in window){speechSynthesis.cancel();const utterance=new SpeechSynthesisUtterance(text);utterance.lang=pocketExitLanguage();speechSynthesis.speak(utterance)}}catch{}
@@ -17077,7 +17131,7 @@ function mathGraphFigure(question,focusX=null){
  }
  figure.append(svg);
  const caption=document.createElement('figcaption');
- caption.textContent=(state.language==='ro'?'Grafic calculat local: f(x) = ':'Locally calculated graph: f(x) = ')+model.expression;
+ caption.textContent=learningLabel('Grafic calculat local','Locally calculated graph')+': f(x) = '+model.expression;
  figure.append(caption);return figure;
 }
 function mathGeometryFigure(question){
@@ -20150,8 +20204,7 @@ function renderModuleLandingChoices(){
   const emoji=document.createElement('span');emoji.className='module-landing-icon';emoji.textContent=choice.icon;
   const title=document.createElement('strong');title.textContent=localizedQuickChoiceTitle(choice);
   const note=document.createElement('small');
-  note.textContent=choice.mixedJourney?(ONE_FIELD_JOURNEY_TEXT[state.language]||ONE_FIELD_JOURNEY_TEXT.en).drive:locale?.quickChoiceDetails?.[choice.title]||
-   (state.language==='ro'?choice.description||'':state.language==='en'?(choice.kind==='transit'?quickUiText().descTransit:choice.kind==='walking'?quickUiText().descWalking:quickUiText().descPlaces):'');
+  note.textContent=choice.mixedJourney?(ONE_FIELD_JOURNEY_TEXT[state.language]||ONE_FIELD_JOURNEY_TEXT.en).drive:localizedQuickChoiceDescription(choice);
   card.append(emoji,title);if(note.textContent)card.append(note);
   card.addEventListener('click',()=>{
    openModuleLandingAction(choice);
@@ -20215,7 +20268,66 @@ function localizedQuickChoiceTitle(choice){const translated=window.__pocketEurop
 'ru':{'Fast-food și mâncare la pachet':'Фастфуд и еда навынос','Băcănii și magazine mici':'Продуктовые и небольшие магазины','Baruri, ceainării și cafenele':'Бары, чайные и кафе','Muzee':'Музеи','Parcuri':'Парки','Grădini zoologice':'Зоопарки',"Traseu pietonal":"Пеший маршрут","Transport public":"Общественный транспорт","Benzinării":"Заправки","Spălătorii auto":"Автомойки","Parcări":"Парковки","Restaurante și pub-uri cu mâncare":"Рестораны и пабы с едой","Cofetării":"Кондитерские и пекарни","Hoteluri":"Отели","Alte puncte de interes":"Другие интересные места"},
 'pl':{'Fast-food și mâncare la pachet':'Fast food i jedzenie na wynos','Băcănii și magazine mici':'Sklepy spożywcze i osiedlowe','Baruri, ceainării și cafenele':'Bary, herbaciarnie i kawiarnie','Muzee':'Muzea','Parcuri':'Parki','Grădini zoologice':'Ogrody zoologiczne',"Traseu pietonal":"Trasa piesza","Transport public":"Transport publiczny","Benzinării":"Stacje paliw","Spălătorii auto":"Myjnie samochodowe","Parcări":"Parkingi","Restaurante și pub-uri cu mâncare":"Restauracje i puby z jedzeniem","Cofetării":"Cukiernie i piekarnie","Hoteluri":"Hotele","Alte puncte de interes":"Inne ciekawe miejsca"},
 'nl':{'Fast-food și mâncare la pachet':'Fastfood en afhaalmaaltijden','Băcănii și magazine mici':'Buurtwinkels en kleine supermarkten','Baruri, ceainării și cafenele':'Bars, theehuizen en cafés','Muzee':'Musea','Parcuri':'Parken','Grădini zoologice':'Dierentuinen','Traseu pietonal':'Wandelroute','Transport public':'Openbaar vervoer','Benzinării':'Tankstations','Spălătorii auto':'Autowasstraten','Parcări':'Parkeren','Restaurante și localuri cu mâncare':'Restaurants en pubs','Cofetării':'Cafés en bakkerijen','Hoteluri':'Hotels','Alte puncte de interes':'Andere bezienswaardigheden'}};return maps[state.language]?.[choice.title]||choice.title}
+function localizedQuickChoiceDescription(choice){
+ const direct=window.__pocketEuropeanUiText?.[state.language]?.quickChoiceDetails?.[choice.title];
+ if(direct)return direct;
+ const source=String(choice.description||'').trim();
+ if(source)return learningLabel(source,source);
+ const generic={
+  transit:['Transport public: mers pe jos, autobuz, tren sau metrou, în funcție de datele disponibile.','Public transport: walking, bus, train or underground, depending on available data.'],
+  walking:['Numai mers pe jos; fără mașină, taxi, bicicletă sau transport public.','Walking only; no car, taxi, bicycle or public transport.'],
+  places:['Caută în apropiere și afișează numele și distanța.','Find nearby places and show their names and distances.']
+ }[choice.kind];
+ return generic?learningLabel(generic[0],generic[1]):'';
+}
 function localizedQuickPrompt(choice){if(state.language==='ro')return choice.prompt;const prompts={en:{walking:'I want a walking-only route. Ask for the start and destination if missing. Use GPS as the start only if I have granted permission. Do not include buses, trains, underground, cars, taxis or bicycles. Only show routes and steps supplied by a real routing service; do not invent distances, durations or alternatives.',transit:'Help me find public transport options starting from my location. Ask for the destination if it is missing.'},fr:{walking:'Je veux un itinéraire uniquement à pied. Demandez le départ et la destination s’ils manquent. N’incluez aucun autre moyen de transport.',transit:'Aidez-moi à trouver des transports publics depuis ma position. Demandez la destination si elle manque.'},de:{walking:'Ich möchte eine reine Fußwegroute. Frage nach Start und Ziel, falls sie fehlen. Keine anderen Verkehrsmittel einbeziehen.',transit:'Finde öffentliche Verkehrsmittel ab meinem Standort. Frage nach dem Ziel, falls es fehlt.'},it:{walking:'Voglio un percorso esclusivamente a piedi. Chiedi partenza e destinazione se mancanti. Non includere altri mezzi.',transit:'Aiutami a trovare i mezzi pubblici dalla mia posizione. Chiedi la destinazione se manca.'},es:{walking:'Quiero una ruta solo a pie. Pregunta el origen y destino si faltan. No incluyas otros medios de transporte.',transit:'Ayúdame a encontrar transporte público desde mi ubicación. Pregunta el destino si falta.'},pt:{walking:'Quero um percurso exclusivamente a pé. Pergunta a origem e o destino se faltarem. Não incluas outros transportes.',transit:'Ajuda-me a encontrar transportes públicos a partir da minha localização. Pergunta o destino se faltar.'},nl:{walking:'Ik wil alleen een wandelroute. Vraag om vertrekpunt en bestemming als die ontbreken. Neem geen ander vervoer op.',transit:'Help me openbaar vervoer te vinden vanaf mijn locatie. Vraag naar de bestemming als die ontbreekt.'}};return prompts[state.language]?.[choice.kind]||choice.prompt}
+const QUICK_PLACE_SEARCH_PROMPTS={
+ ro:'Caută locuri din categoria selectată în apropierea mea.',
+ en:'Find places in the selected category near me.',
+ fr:'Recherchez les lieux de la catégorie sélectionnée près de moi.',
+ de:'Finde Orte aus der ausgewählten Kategorie in meiner Nähe.',
+ it:'Trova luoghi della categoria selezionata vicino a me.',
+ es:'Busca lugares de la categoría seleccionada cerca de mí.',
+ pt:'Encontra locais da categoria selecionada perto de mim.',
+ nl:'Zoek plaatsen uit de geselecteerde categorie bij mij in de buurt.',
+ ru:'Найдите места выбранной категории рядом со мной.',
+ pl:'Znajdź miejsca z wybranej kategorii w pobliżu.',
+ hr:'Pronađi mjesta iz odabrane kategorije u mojoj blizini.',
+ sr:'Pronađi mesta iz izabrane kategorije u mojoj blizini.',
+ hu:'Keress a kiválasztott kategóriába tartozó helyeket a közelemben.',
+ tr:'Seçilen kategorideki yerleri yakınımda bul.',
+ cs:'Najdi místa z vybrané kategorie v mém okolí.',
+ sk:'Nájdi miesta z vybranej kategórie v mojom okolí.',
+ sl:'Poišči kraje izbrane kategorije v moji bližini.',
+ bg:'Намери места от избраната категория близо до мен.',
+ el:'Βρες μέρη από την επιλεγμένη κατηγορία κοντά μου.',
+ fi:'Etsi valitun luokan paikkoja läheltäni.',
+ sv:'Hitta platser i den valda kategorin nära mig.',
+ no:'Finn steder i den valgte kategorien i nærheten av meg.',
+ da:'Find steder i den valgte kategori i nærheden af mig.',
+ is:'Finndu staði í völdum flokki nálægt mér.',
+ et:'Leia minu lähedalt valitud kategooriasse kuuluvaid kohti.',
+ lv:'Atrodi man tuvumā vietas izvēlētajā kategorijā.',
+ lt:'Rask netoliese mano pasirinktos kategorijos vietų.',
+ uk:'Знайди поруч місця з вибраної категорії.',
+ bs:'Pronađi mjesta iz odabrane kategorije u mojoj blizini.',
+ mk:'Најди места од избраната категорија во моја близина.',
+ sq:'Gjej vende të kategorisë së zgjedhur pranë meje.',
+ be:'Знайдзі побач месцы з абранай катэгорыі.',
+ ca:'Troba llocs de la categoria seleccionada a prop meu.',
+ ga:'Aimsigh áiteanna sa chatagóir roghnaithe gar dom.',
+ cy:'Dewch o hyd i leoedd yn y categori a ddewiswyd gerllaw.',
+ mt:'Sib postijiet fil-kategorija magħżula qrib tiegħi.',
+ eu:'Bilatu hautatutako kategoriako lekuak nire inguruan.',
+ gl:'Busca lugares da categoría seleccionada preto de min.',
+ lb:'Fannt Plazen aus der gewielter Kategorie a menger Géigend.',
+ fo:'Finn støð í valda bólkinum nærhendis mær.',
+ hy:'Գտիր ընտրված կատեգորիայի վայրեր իմ մոտակայքում։',
+ ka:'იპოვე არჩეული კატეგორიის ადგილები ჩემს ახლოს.',
+ az:'Seçilmiş kateqoriyaya aid yerləri yaxınlıqda tap.',
+ rm:'Chattia lieus da la categoria tschernida en mia vischinanza.'
+};
+function localizedQuickPlaceSearchPrompt(){return QUICK_PLACE_SEARCH_PROMPTS[state.language]||QUICK_PLACE_SEARCH_PROMPTS.en}
 
 function setModuleLayerMode(title){document.querySelector('.module-quick-sheet')?.classList.remove('mixed-search-waiting');clearTransitOptionsViewport();$('moduleLayerTitle').textContent=title;$('moduleLayerBody').classList.remove('transit-results-content');$('moduleLayerBody').innerHTML=''}
 // Official sources for UK-wide journeys when no licensed national itinerary is confirmed.
@@ -20274,7 +20386,11 @@ const dict=dictionaries[state.language]||extra[state.language]||dictionaries.en;
 const translatePart=(part)=>{const normalized=canonicalize(part);const canonical=aliasLookup[normalized]||normalized.replace(/ /g,'_');return dict[canonical]||dict[normalized]||dictionaries.en[canonical]||null;};
 const parts=raw.split(/\\s*[/|]\\s*/).filter(Boolean);
 if(parts.length>1){const translated=parts.map(translatePart);if(translated.every(Boolean))return translated.join(' / ');}
-return translatePart(raw)||raw;
+const translated=translatePart(raw);if(translated)return translated;
+// Provider taxonomies contain many long-tail OSM values and occasionally
+// non-English tags. Never leak an untranslated provider label into the UI.
+const genericPlace={ro:'loc',en:'place',fr:'lieu',de:'Ort',it:'luogo',es:'lugar',pt:'local',nl:'locatie',ru:'место',pl:'miejsce',hr:'mjesto',sr:'место',hu:'hely',tr:'yer',cs:'místo',sk:'miesto',sl:'kraj',bg:'място',el:'μέρος',fi:'paikka',sv:'plats',no:'sted',da:'sted',is:'staður',et:'koht',lv:'vieta',lt:'vieta',uk:'місце',bs:'mjesto',mk:'место',sq:'vend',be:'месца',ca:'lloc',ga:'áit',cy:'lle',mt:'post',eu:'leku',gl:'lugar',lb:'Plaz',fo:'staður',hy:'վայր',ka:'ადგილი',az:'yer',rm:'lieu'};
+return genericPlace[state.language]||genericPlace.en;
 }
 function quickPlaceDisplayName(place,allPlaces){
  const raw=String(place.name||'');
@@ -21380,7 +21496,7 @@ function showWalkingQuickDestination(choice){
  field.onkeydown=e=>{if(e.key==='Enter')go.click()};
  body.append(label,field,go);
 }
-function showTransitDestination(choice){state.moduleSearchCategory=choice;setModuleLayerMode(choice.mixedJourney?localizedQuickChoiceTitle(choice):'Transport public · A → B');const body=$('moduleLayerBody');const label=document.createElement('label');label.textContent=choice.mixedJourney&&state.language!=='ro'?'Destination (B)':'Destinație (B)';label.style.cssText='display:block;font-weight:700;margin:12px 0';const field=document.createElement('input');field.type='text';field.placeholder=choice.mixedJourney?(state.language==='ro'?'Localitate, adresă sau cod poștal, țară':'City, address or postcode, country'):'Stație, adresă sau cod poștal';field.style.cssText='width:100%;padding:13px;border-radius:12px;background:#102d40;color:white;border:1px solid #5ecbd9';const filters=choice.mixedJourney?transitSearchSelectors():null;const go=document.createElement('button');go.type='button';go.textContent=choice.mixedJourney&&state.language!=='ro'?'Search journeys':'Caută variante de transport';go.style.cssText='display:block;width:100%;margin-top:14px;padding:15px;border-radius:24px;background:#b92d42;color:white;font-weight:800';go.onclick=()=>{const destination=field.value.trim();if(!destination){return}const resolvedDestination=destination;const submitTransit=place=>runModuleSearch({...choice,transitQuery:place,transitPreference:filters?.preference()||'all',transitDepartureOffset:filters?.departureOffset()||0,transitDepartureAt:filters?.departureAt()||null,prompt:'Vreau variante de transport public de la locația mea până la '+place+'. Arată toate alternativele și orele de plecare.'});if(choice.journeyMode==='drive'){if(state.busy)return;state.pendingTravelMode='drive';state.pendingRouteDestination=null;state.routeSearchContext={destination_query:destination,destination:null,pending:'profile',profile:null,origin_query:''};rememberNavigationSource();enterModuleRouteConversation();inputEl.value=(TRAVEL_MODE_TEXT[state.language]||TRAVEL_MODE_TEXT.en)[3];submitMessage();return}if(choice.mixedJourney){submitTransit(resolvedDestination);return}const station=/\\b(station|underground|railway|tube|gara|statie|stația)\\b/i.test(destination);const hasCity=/[,]|\\b(london|londra|grays|thurrock|essex|paris|berlin|rome|madrid|manchester|birmingham|liverpool|united kingdom|uk|england|france|germany|italy|spain)\\b/i.test(destination);if(station&&!hasCity){body.innerHTML='';const heading=document.createElement('h3');heading.textContent=dialogText('În ce oraș se află ','Which city is ')+destination+'?';const note=document.createElement('p');note.textContent=dialogText('Confirmă localitatea pentru a evita un traseu către o stație greșită.','Confirm the town to avoid directions to the wrong station.');const city=document.createElement('input');city.placeholder=dialogText('Oraș sau localitate','City or town');city.style.cssText='width:100%;padding:13px;border-radius:12px;background:#102d40;color:white;border:1px solid #5ecbd9';const confirm=document.createElement('button');confirm.textContent=dialogText('Continuă căutarea','Continue search');confirm.style.cssText='display:block;width:100%;margin-top:14px;padding:15px;border-radius:24px;background:#b92d42;color:white;font-weight:800';confirm.onclick=()=>{const place=city.value.trim();if(!place){return;}submitTransit((/^londra$/i.test(place)?'London':place)+' '+destination)};city.onkeydown=e=>{if(e.key==='Enter')confirm.click()};body.append(heading,note,city,confirm);return;}submitTransit(resolvedDestination)};field.onkeydown=e=>{if(e.key==='Enter')go.click()};body.append(label,field);if(filters)body.append(filters.row);body.append(go)}
+function showTransitDestination(choice){state.moduleSearchCategory=choice;setModuleLayerMode(choice.mixedJourney?localizedQuickChoiceTitle(choice):'Transport public · A → B');const body=$('moduleLayerBody');const label=document.createElement('label');label.textContent=learningLabel('Destinație (B)','Destination (B)');label.style.cssText='display:block;font-weight:700;margin:12px 0';const field=document.createElement('input');field.type='text';field.placeholder=choice.mixedJourney?learningLabel('Localitate, adresă sau cod poștal, țară','City, address or postcode, country'):learningLabel('Stație, adresă sau cod poștal','Station, address or postcode');field.style.cssText='width:100%;padding:13px;border-radius:12px;background:#102d40;color:white;border:1px solid #5ecbd9';const filters=choice.mixedJourney?transitSearchSelectors():null;const go=document.createElement('button');go.type='button';go.textContent=learningLabel('Caută variante de transport','Search journeys');go.style.cssText='display:block;width:100%;margin-top:14px;padding:15px;border-radius:24px;background:#b92d42;color:white;font-weight:800';go.onclick=()=>{const destination=field.value.trim();if(!destination){return}const resolvedDestination=destination;const submitTransit=place=>runModuleSearch({...choice,transitQuery:place,transitPreference:filters?.preference()||'all',transitDepartureOffset:filters?.departureOffset()||0,transitDepartureAt:filters?.departureAt()||null,prompt:'Vreau variante de transport public de la locația mea până la '+place+'. Arată toate alternativele și orele de plecare.'});if(choice.journeyMode==='drive'){if(state.busy)return;state.pendingTravelMode='drive';state.pendingRouteDestination=null;state.routeSearchContext={destination_query:destination,destination:null,pending:'profile',profile:null,origin_query:''};rememberNavigationSource();enterModuleRouteConversation();inputEl.value=(TRAVEL_MODE_TEXT[state.language]||TRAVEL_MODE_TEXT.en)[3];submitMessage();return}if(choice.mixedJourney){submitTransit(resolvedDestination);return}const station=/\\b(station|underground|railway|tube|gara|statie|stația)\\b/i.test(destination);const hasCity=/[,]|\\b(london|londra|grays|thurrock|essex|paris|berlin|rome|madrid|manchester|birmingham|liverpool|united kingdom|uk|england|france|germany|italy|spain)\\b/i.test(destination);if(station&&!hasCity){body.innerHTML='';const heading=document.createElement('h3');heading.textContent=dialogText('În ce oraș se află ','Which city is ')+destination+'?';const note=document.createElement('p');note.textContent=dialogText('Confirmă localitatea pentru a evita un traseu către o stație greșită.','Confirm the town to avoid directions to the wrong station.');const city=document.createElement('input');city.placeholder=dialogText('Oraș sau localitate','City or town');city.style.cssText='width:100%;padding:13px;border-radius:12px;background:#102d40;color:white;border:1px solid #5ecbd9';const confirm=document.createElement('button');confirm.textContent=dialogText('Continuă căutarea','Continue search');confirm.style.cssText='display:block;width:100%;margin-top:14px;padding:15px;border-radius:24px;background:#b92d42;color:white;font-weight:800';confirm.onclick=()=>{const place=city.value.trim();if(!place){return;}submitTransit((/^londra$/i.test(place)?'London':place)+' '+destination)};city.onkeydown=e=>{if(e.key==='Enter')confirm.click()};body.append(heading,note,city,confirm);return;}submitTransit(resolvedDestination)};field.onkeydown=e=>{if(e.key==='Enter')go.click()};body.append(label,field);if(filters)body.append(filters.row);body.append(go)}
 const TRANSIT_ACCESS_TEXT={"ro":["Variante de transport public","Transport ales","Înapoi","Alege varianta și stația de îmbarcare","Plecare","Sosire","Linia","Îmbarcare","Coborâre","Vezi traseul pietonal și navigarea","Se calculează mersul pe jos până la stație…","Stația exactă nu are coordonate verificate. Nu am înlocuit-o cu strada sau cu altă stație.","Permite accesul la GPS pentru traseul până la stație.","Traseul pietonal nu a putut fi verificat. Reîncearcă.","Nu mai este suficient timp pentru această plecare. Actualizează variantele.","Actualizează plecările","Mers pe jos","Sursa","Itinerarul ales","Așteaptă răspunsul curent.","Reîncearcă traseul pietonal","Ora de plecare sau durata mersului pe jos nu este confirmată. Verifică plecarea.","Pe jos","Autobuz","Metrou","Tren","Tramvai","Vapor","Transport"],"en":["Public transport options","Selected journey","Back","Choose a journey and boarding stop","Departure","Arrival","Line","Board here","Alight","View walking route and navigation","Calculating the walk to the stop…","The exact stop has no verified coordinates. No street or other stop was substituted.","Allow GPS access for the walk to the stop.","The walking route could not be verified. Retry.","There is no longer enough time for this departure. Refresh the options.","Refresh departures","Walking","Source","Selected itinerary","Wait for the current reply.","Retry walking route","Departure time or walking duration is unconfirmed. Check the departure.","Walk","Bus","Underground","Train","Tram","Ferry","Transport"],"fr":["Trajets en transports publics","Trajet choisi","Retour","Choisir un trajet et un arrêt","Départ","Arrivée","Ligne","Embarquement","Descente","Voir le trajet à pied et la navigation","Calcul du trajet à pied…","L’arrêt exact n’a pas de coordonnées vérifiées. Aucun autre lieu ne le remplace.","Autorisez le GPS pour rejoindre l’arrêt.","Trajet à pied non vérifié. Réessayez.","Temps insuffisant pour ce départ. Actualisez les trajets.","Actualiser les départs","Marche","Source","Itinéraire choisi","Attendez la réponse.","Réessayer le trajet à pied","Heure de départ ou durée à pied non confirmée. Vérifiez le départ.","À pied","Bus","Métro","Train","Tramway","Ferry","Transport"],"de":["Öffentliche Verkehrsverbindungen","Gewählte Verbindung","Zurück","Verbindung und Haltestelle wählen","Abfahrt","Ankunft","Linie","Einstieg","Ausstieg","Fußweg und Navigation anzeigen","Fußweg zur Haltestelle wird berechnet…","Keine bestätigten Koordinaten der genauen Haltestelle. Kein anderer Ort wurde eingesetzt.","GPS für den Fußweg erlauben.","Fußweg nicht verifiziert. Erneut versuchen.","Nicht mehr genug Zeit für diese Abfahrt. Verbindungen aktualisieren.","Abfahrten aktualisieren","Fußweg","Quelle","Gewählte Reise","Bitte Antwort abwarten.","Fußweg erneut versuchen","Abfahrtszeit oder Gehzeit unbestätigt. Abfahrt prüfen.","Zu Fuß","Bus","U-Bahn","Zug","Straßenbahn","Fähre","Verkehrsmittel"],"it":["Opzioni di trasporto pubblico","Viaggio scelto","Indietro","Scegli viaggio e fermata","Partenza","Arrivo","Linea","Salita","Discesa","Vedi percorso a piedi e navigazione","Calcolo del percorso alla fermata…","La fermata esatta non ha coordinate verificate. Non è stata sostituita.","Consenti il GPS per raggiungere la fermata.","Percorso a piedi non verificato. Riprova.","Tempo insufficiente per questa partenza. Aggiorna le opzioni.","Aggiorna partenze","A piedi","Fonte","Itinerario scelto","Attendi la risposta.","Riprova percorso a piedi","Orario o durata a piedi non confermati. Verifica la partenza.","A piedi","Autobus","Metropolitana","Treno","Tram","Traghetto","Trasporto"],"es":["Opciones de transporte público","Trayecto elegido","Volver","Elige trayecto y parada","Salida","Llegada","Línea","Subida","Bajada","Ver ruta a pie y navegación","Calculando el camino a la parada…","La parada exacta no tiene coordenadas verificadas. No se sustituyó por otro lugar.","Permite el GPS para llegar a la parada.","Ruta a pie no verificada. Reintenta.","Ya no hay tiempo para esta salida. Actualiza las opciones.","Actualizar salidas","A pie","Fuente","Itinerario elegido","Espera la respuesta.","Reintentar ruta a pie","Horario o duración a pie sin confirmar. Comprueba la salida.","A pie","Autobús","Metro","Tren","Tranvía","Ferri","Transporte"],"pt":["Opções de transporte público","Viagem escolhida","Voltar","Escolher viagem e paragem","Partida","Chegada","Linha","Embarque","Desembarque","Ver percurso a pé e navegação","A calcular o caminho para a paragem…","A paragem exata não tem coordenadas verificadas. Não foi substituída.","Permita o GPS para chegar à paragem.","Percurso a pé não verificado. Tente novamente.","Já não há tempo para esta partida. Atualize as opções.","Atualizar partidas","A pé","Fonte","Itinerário escolhido","Aguarde a resposta.","Tentar percurso a pé novamente","Horário ou duração a pé não confirmados. Verifique a partida.","A pé","Autocarro","Metro","Comboio","Elétrico","Barco","Transporte"],"nl":["Opties openbaar vervoer","Gekozen reis","Terug","Kies reis en instaphalte","Vertrek","Aankomst","Lijn","Instappen","Uitstappen","Bekijk wandelroute en navigatie","Wandelroute naar halte berekenen…","De exacte halte heeft geen bevestigde coördinaten. Geen andere plek is ingevuld.","Sta GPS toe voor de wandeling naar de halte.","Wandelroute niet geverifieerd. Probeer opnieuw.","Onvoldoende tijd voor dit vertrek. Vernieuw de opties.","Vertrekken vernieuwen","Lopen","Bron","Gekozen reisplan","Wacht op het antwoord.","Wandelroute opnieuw proberen","Vertrek of wandeltijd niet bevestigd. Controleer het vertrek.","Lopen","Bus","Metro","Trein","Tram","Veerboot","Vervoer"],"ru":["Варианты общественного транспорта","Выбранная поездка","Назад","Выберите поездку и остановку","Отправление","Прибытие","Линия","Посадка","Высадка","Пеший маршрут и навигация","Расчёт пути до остановки…","У точной остановки нет подтверждённых координат. Другое место не подставлено.","Разрешите GPS для пути к остановке.","Пеший маршрут не подтверждён. Повторите.","Времени до отправления недостаточно. Обновите варианты.","Обновить отправления","Пешком","Источник","Выбранный маршрут","Дождитесь ответа.","Повторить пеший маршрут","Время отправления или пешего пути не подтверждено. Проверьте отправление.","Пешком","Автобус","Метро","Поезд","Трамвай","Паром","Транспорт"],"pl":["Opcje transportu publicznego","Wybrana podróż","Wróć","Wybierz podróż i przystanek","Odjazd","Przyjazd","Linia","Wsiadanie","Wysiadanie","Pokaż trasę pieszą i nawigację","Obliczanie drogi do przystanku…","Dokładny przystanek nie ma potwierdzonych współrzędnych. Nie zastąpiono go innym miejscem.","Zezwól na GPS, aby dojść do przystanku.","Trasa piesza niezweryfikowana. Spróbuj ponownie.","Za mało czasu do tego odjazdu. Odśwież opcje.","Odśwież odjazdy","Pieszo","Źródło","Wybrana trasa","Poczekaj na odpowiedź.","Ponów trasę pieszą","Odjazd lub czas dojścia niepotwierdzony. Sprawdź odjazd.","Pieszo","Autobus","Metro","Pociąg","Tramwaj","Prom","Transport"]};
 function transitAccessText(){return TRANSIT_ACCESS_TEXT[state.language]||TRANSIT_ACCESS_TEXT.en}
 function transitModeName(mode){const t=transitAccessText(),key=String(mode||'').toLowerCase();return /^(walking|walk|foot|pedestrian)$/.test(key)?t[22]:key==='bus'?t[23]:key==='tube'?t[24]:/rail|train/.test(key)?t[25]:key==='tram'?t[26]:/river|ferry/.test(key)?t[27]:mode||t[28]}
@@ -21808,7 +21924,7 @@ function appendConversationChoices(data,host){
     closeAnswerReader(false);
     const explicitJourney=/\\b(?:vreau sa ajung|cum ajung|traseu|ruta|navig|directions|route|how to get|go to)\\b/i.test(String(data.message_received||''));
     const selected={...data,route_context:state.routeSearchContext,needs_travel_mode:explicitJourney,needs_travel_confirmation:!explicitJourney};state.pendingTravelConfirmationData=explicitJourney?null:selected;
-    const prompt=explicitJourney?(state.language==='ro'?'Cum dorești să ajungi la '+option.label+'?':'How would you like to get to '+option.label+'?'):(state.language==='ro'?'Am identificat '+option.label+'. Dorești să îți arăt traseul?':'I found '+option.label+'. Would you like directions?');
+    const prompt=explicitJourney?(learningLabel('Cum dorești să ajungi la','How would you like to get to')+' '+option.label+'?'):(learningLabel('Am identificat','I found')+' '+option.label+'. '+learningLabel('Dorești să îți arăt traseul?','Would you like directions?'));
     const choiceHost=document.createElement('div');choiceHost.dataset.directChoices='true';
     if(explicitJourney)appendTravelModeChoices(selected,choiceHost);else appendTravelConfirmation(selected,choiceHost);
     openStandaloneChoicePanel(choiceHost,prompt);
@@ -23772,19 +23888,26 @@ async function fetchQuickPlaceResponse(body,query,signal,retryTemporary=false,on
     const failure=new Error(result.error||result.message||'HTTP '+response.status);
     if(result.error_code)failure.code=String(result.error_code);
     failure.httpStatus=response.status;failure.retryable=result.retryable===true;
+    if(typeof result.diagnostic_id==='string')failure.diagnosticId=result.diagnostic_id.slice(0,80);
+    if(Number.isFinite(Number(result.backend_http_status)))failure.backendHttpStatus=Number(result.backend_http_status);
     throw failure;
    }
    return result;
   }catch(error){
    const temporary=/failed to fetch|networkerror|network request failed|load failed/i.test(String(error?.message||error));
-   if(!retryTemporary||attempt===attempts-1||signal?.aborted||!temporary)throw error;
+   // The frontend proxy converts an HTML/other non-JSON upstream failure into
+   // backend_non_json_response. Treat its explicit retryable contract like a
+   // transient network failure; otherwise a quick search stays broken until
+   // the user restarts the app, even when the next request would succeed.
+   const retryableUpstream=error?.retryable===true||error?.code==='backend_non_json_response';
+   if(!retryTemporary||attempt===attempts-1||signal?.aborted||(!temporary&&!retryableUpstream))throw error;
    await new Promise(resolve=>setTimeout(resolve,300));
   }
  }
  throw new Error(dialogText('Conexiunea cu serverul nu este disponibilă.','Cannot connect to the server.'));
 }
 async function runModuleSearch(choice){if(state.moduleSearchBusy)return;state.moduleSearchScrollTop=0;state.moduleSearchBodyScrollTop=0;if(choice.kind==='transit'){cancelTransitAccess(true);state.lastTransitChoice=choice}if(choice.kind==='transit'&&!choice.transitDirect&&!choice.prompt.includes('până la ')){showTransitDestination(choice);return}if(choice.kind==='walking'){rememberNavigationSource();enterModuleRouteConversation();state.pendingRouteStart=true;inputEl.value=routeActionsText().walking;await submitMessage();return;}state.moduleSearchCategory=choice;state.moduleSearchBusy=true;const searchGeneration=++state.moduleSearchGeneration;state.mixedProgressDetail=false;// Keep the searching state until the final event, not interim cards.
-const onMixedProgress=()=>{};setModuleLayerMode(localizedQuickChoiceTitle(choice));moduleSearching(choice);try{let coords=null;let locationError=null;try{coords=choice.journeyOrigin||await Promise.race([getCurrentCoordinates(false),new Promise((_,reject)=>setTimeout(()=>reject(new Error('GPS timeout (8s)')),8000))])}catch(error){locationError=String(error&&error.message||(dialogText('Nu am putut obține locația telefonului.','Could not access the phone location.')))}if(choice.mixedJourney===true&&(!coords||!Number.isFinite(coords.latitude)||!Number.isFinite(coords.longitude)))throw new Error('mixed_origin_unavailable');if(choice.kind==='transit'&&coords&&Number.isFinite(coords.latitude)&&Number.isFinite(coords.longitude)){state.lastTransitChoice={...state.lastTransitChoice,journeyOrigin:coords};if(choice.mixedJourney===true)state.moduleSearchCategory={...choice,journeyOrigin:coords};}const locationIntent=needsLocation(choice.prompt)||choice.kind==='places'||choice.kind==='transit';const body={message:choice.prompt,language:choice.kind==='places'?'ro':state.language,history:[],module:state.currentModule,location_requested:locationIntent,location:coords,coordinates:coords,location_error:locationError||undefined,quick_place_search:choice.kind==='places',place_category:choice.kind==='places'?(choice.placeCategory||undefined):undefined,journey_origin:choice.journeyOrigin||undefined,transit_destination:choice.transitDestination||undefined,mixed_journey:choice.mixedJourney||undefined,mixed_composition:choice.mixedComposition||undefined,transit_query:choice.transitQuery||undefined,national_public_transport:choice.nationalPublicTransport===true,transit_preference:choice.transitPreference||'all',transit_departure_offset:choice.transitDepartureOffset||0,transit_departure_at:choice.transitDepartureAt||null};const searchAbort=new AbortController();state.mixedSearchAbort=choice.mixedJourney?searchAbort:null;const searchTimeout=setTimeout(()=>searchAbort.abort(),choice.mixedJourney===true?65000:(choice.kind==='places'?35000:25000));let data;try{const queries=choice.title==='Marketuri și brutării'?[{message:'Găsește supermarketuri în apropierea mea.',place_category:'supermarket'},{message:'Găsește brutării și patiserii în apropierea mea.',place_category:'confectionery'}]:[{message:body.message,place_category:body.place_category}];const responses=await Promise.all(queries.map(query=>fetchQuickPlaceResponse(body,query,searchAbort.signal,choice.kind==='places',choice.mixedJourney?onMixedProgress:null)));data=responses[0];if(responses.length>1){const merged=responses.flatMap(item=>Array.isArray(item.places)?item.places:[]);const seen=new Set();data={...data,places:merged.filter(place=>{const key=String(place.id||place.osm_id||[place.name,place.address].join('|')).toLowerCase();if(seen.has(key))return false;seen.add(key);return true}),search_ok:responses.some(item=>item.search_ok)};}if(!Array.isArray(data.places)&&!(typeof data.reply==='string'&&data.reply.trim()))throw new Error('Serverul nu a returnat un răspuns utilizabil.')}finally{clearTimeout(searchTimeout);if(state.mixedSearchAbort===searchAbort)state.mixedSearchAbort=null};if(searchGeneration!==state.moduleSearchGeneration)return;if(choice.mixedJourney===true&&data.mixed_search_incomplete===true)throw new Error('mixed_search_interrupted');state.placeSearchContext=data.place_context||null;state.distanceSearchContext=data.distance_context||null;state.routeSearchContext=data.route_context||null;state.weatherSearchContext=data.weather_context||null;state.moduleSearchReply=String(data.reply||'').trim();
+const onMixedProgress=()=>{};setModuleLayerMode(localizedQuickChoiceTitle(choice));moduleSearching(choice);try{let coords=null;let locationError=null;try{coords=choice.journeyOrigin||await Promise.race([getCurrentCoordinates(false),new Promise((_,reject)=>setTimeout(()=>reject(new Error('GPS timeout (8s)')),8000))])}catch(error){locationError=String(error&&error.message||(dialogText('Nu am putut obține locația telefonului.','Could not access the phone location.')))}if(choice.mixedJourney===true&&(!coords||!Number.isFinite(coords.latitude)||!Number.isFinite(coords.longitude)))throw new Error('mixed_origin_unavailable');if(choice.kind==='transit'&&coords&&Number.isFinite(coords.latitude)&&Number.isFinite(coords.longitude)){state.lastTransitChoice={...state.lastTransitChoice,journeyOrigin:coords};if(choice.mixedJourney===true)state.moduleSearchCategory={...choice,journeyOrigin:coords};}const locationIntent=needsLocation(choice.prompt)||choice.kind==='places'||choice.kind==='transit';const body={message:choice.kind==='places'?localizedQuickPlaceSearchPrompt():choice.prompt,language:state.language,history:[],module:state.currentModule,location_requested:locationIntent,location:coords,coordinates:coords,location_error:locationError||undefined,quick_place_search:choice.kind==='places',place_category:choice.kind==='places'?(choice.placeCategory||undefined):undefined,journey_origin:choice.journeyOrigin||undefined,transit_destination:choice.transitDestination||undefined,mixed_journey:choice.mixedJourney||undefined,mixed_composition:choice.mixedComposition||undefined,transit_query:choice.transitQuery||undefined,national_public_transport:choice.nationalPublicTransport===true,transit_preference:choice.transitPreference||'all',transit_departure_offset:choice.transitDepartureOffset||0,transit_departure_at:choice.transitDepartureAt||null};const searchAbort=new AbortController();state.mixedSearchAbort=choice.mixedJourney?searchAbort:null;const searchTimeout=setTimeout(()=>searchAbort.abort(),choice.mixedJourney===true?65000:(choice.kind==='places'?35000:25000));let data;try{const queries=choice.title==='Marketuri și brutării'?[{message:localizedQuickPlaceSearchPrompt(),place_category:'supermarket'},{message:localizedQuickPlaceSearchPrompt(),place_category:'confectionery'}]:[{message:body.message,place_category:body.place_category}];const responses=await Promise.all(queries.map(query=>fetchQuickPlaceResponse(body,query,searchAbort.signal,choice.kind==='places',choice.mixedJourney?onMixedProgress:null)));data=responses[0];if(responses.length>1){const merged=responses.flatMap(item=>Array.isArray(item.places)?item.places:[]);const seen=new Set();data={...data,places:merged.filter(place=>{const key=String(place.id||place.osm_id||[place.name,place.address].join('|')).toLowerCase();if(seen.has(key))return false;seen.add(key);return true}),search_ok:responses.some(item=>item.search_ok)};}if(!Array.isArray(data.places)&&!(typeof data.reply==='string'&&data.reply.trim()))throw new Error('Serverul nu a returnat un răspuns utilizabil.')}finally{clearTimeout(searchTimeout);if(state.mixedSearchAbort===searchAbort)state.mixedSearchAbort=null};if(searchGeneration!==state.moduleSearchGeneration)return;if(choice.mixedJourney===true&&data.mixed_search_incomplete===true)throw new Error('mixed_search_interrupted');state.placeSearchContext=data.place_context||null;state.distanceSearchContext=data.distance_context||null;state.routeSearchContext=data.route_context||null;state.weatherSearchContext=data.weather_context||null;state.moduleSearchReply=String(data.reply||'').trim();
 if(choice.mixedJourney===true&&data.international_journey===true&&data.transit_available!==true&&!(Array.isArray(data.flight_candidates)&&data.flight_candidates.length)&&!(data.scheduled_surface_options||[]).some(o=>o.completeDoorToDoor===true)){
  const unavailable=String(data.provider_status?.motis||data.reason||'');
  state.moduleSearchReply=data.flight_search_status&&data.flight_search_status!=='disabled'?
@@ -23813,7 +23936,7 @@ state.moduleSearchResults=Array.isArray(data.places)?data.places:[];if(Array.isA
  moduleStatus(mixedInterrupted?dialogText('Căutarea a fost întreruptă înainte de finalizare. Nu afișăm variante parțiale; încearcă din nou.','The search was interrupted before completion. Partial options are not shown; please try again.'):missingOrigin?dialogText('Nu pot confirma punctul de plecare GPS. Verifică permisiunea de localizare sau alege o plecare explicită.','Could not confirm the GPS departure. Check location access or choose an explicit origin.'):expired?
   dialogText('Căutarea nu a primit răspuns în timpul disponibil ('+limitSeconds+' s).','Search did not receive a response in time ('+limitSeconds+' s).'):
   temporary?dialogText('Conexiunea cu serviciul de căutare nu este disponibilă.','The search connection is unavailable.'):
-  dialogText('Căutarea nu s-a putut finaliza.','The search could not be completed.')+(error?.code?' · '+String(error.code).slice(0,48):''));
+  dialogText('Căutarea nu s-a putut finaliza.','The search could not be completed.')+(error?.code?' · '+String(error.code).slice(0,48):'')+(error?.diagnosticId?' · ref '+String(error.diagnosticId).slice(0,24):''));
  console.error('myPocket AI module search failed:',{category:choice.placeCategory||'',errorName:error?.name||'Error',detail});
 }}finally{if(searchGeneration===state.moduleSearchGeneration)state.moduleSearchBusy=false}}
 function returnToModuleLanding(){
@@ -24988,7 +25111,7 @@ function appendStructuredPropertyCards(host,record){
   const title=document.createElement('h3');title.textContent=String(item.title||'Property advert');title.style.cssText='margin:0 0 6px;font-size:16px;line-height:1.35';card.append(title);
   if(item.price_text){const price=document.createElement('div');price.className='assistant-listing-field';price.textContent=String(item.price_text);price.style.cssText='font-weight:750;line-height:1.5';card.append(price)}
   if(item.details_text){const details=document.createElement('div');details.className='assistant-listing-field';details.textContent=String(item.details_text);details.style.cssText='margin-top:3px;line-height:1.5;opacity:.9';card.append(details)}
-  if(item.reason_text){const reason=document.createElement('div');reason.className='assistant-property-reasons';const rejected=item.status==='rejected';const prefix=state.language==='ro'?(rejected?'Motiv: ':'De verificat: '):state.language==='ca'?(rejected?'Motiu: ':'A verificar: '):(rejected?'Reason: ':'To verify: ');reason.textContent=prefix+String(item.reason_text);reason.style.cssText='margin-top:5px;font-size:13px;line-height:1.45;opacity:.88';card.append(reason)}
+  if(item.reason_text){const reason=document.createElement('div');reason.className='assistant-property-reasons';const rejected=item.status==='rejected';const propertyUiLabel=(ro,en)=>typeof learningLabel==='function'?learningLabel(ro,en):dialogText(ro,en);const prefix=rejected?propertyUiLabel('Motiv: ','Reason: '):propertyUiLabel('De verificat: ','To verify: ');reason.textContent=prefix+String(item.reason_text);reason.style.cssText='margin-top:5px;font-size:13px;line-height:1.45;opacity:.88';card.append(reason)}
   const link=document.createElement('a');link.className='assistant-listing-link';link.href=item.url;link.target='_blank';link.rel='noopener noreferrer';link.textContent=dialogText('Deschide anunțul ↗','Open advert ↗');link.style.cssText='display:inline-block;margin-top:8px';card.append(link);
   host.append(card);
  }
@@ -28470,16 +28593,22 @@ export default {
    const backendRequest=()=>new Request(backendUrl,{method:'POST',headers:{'Content-Type':'application/json'},body});
    let lastError=null;
    if(env?.POCKET_API){
-    for(let attempt=0;attempt<2;attempt++){
-     try{
-      const response=await env.POCKET_API.fetch(backendRequest());
-      if(![502,503,504].includes(response.status))return await normalizeUpstreamJson(response,{path:url.pathname,source:'binding',language:requestedLanguage(body)});
-      lastError=new Error('binding_http_'+response.status);
-     }catch(error){lastError=error}
-     if(attempt===0)await new Promise(resolve=>setTimeout(resolve,250));
-    }
+   for(let attempt=0;attempt<2;attempt++){
+    try{
+     const response=await env.POCKET_API.fetch(backendRequest());
+     const contentType=String(response.headers.get('content-type')||'').toLowerCase();
+     if(![502,503,504].includes(response.status)&&contentType.includes('json'))return response;
+     if(![502,503,504].includes(response.status)){
+      lastError=new Error('binding_non_json_http_'+response.status);
+      console.warn('Pocket API binding returned non-JSON; trying public backend fallback',response.status,contentType||'no content-type');
+      break;
+     }
+     lastError=new Error('binding_http_'+response.status);
+    }catch(error){lastError=error}
+    if(attempt===0)await new Promise(resolve=>setTimeout(resolve,250));
    }
-   try{return await normalizeUpstreamJson(await fetch(backendRequest()),{path:url.pathname,source:'public',language:requestedLanguage(body)})}
+  }
+  try{return await normalizeUpstreamJson(await fetch(backendRequest()),{path:url.pathname,source:'public',language:requestedLanguage(body)})}
    catch(error){
     console.error('Pocket backend connection failed:',String(lastError?.name||'binding_unavailable'),String(error?.name||'public_unavailable'));
     return Response.json({status:'error',error:'internal_api_unavailable'},{status:502});

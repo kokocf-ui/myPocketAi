@@ -16,7 +16,7 @@ assert.equal(ids.length,6,'Six useful practical learning disciplines');
 assert.equal(new Set(ids).size,6);
 assert.deepEqual(PRACTICAL_LEVELS.map(x=>x.id),['beginner','intermediate','advanced']);
 assert.equal(PRACTICAL_COUNTRIES.length,14,'Country-dependent official references');
-assert.deepEqual(new Set(PRACTICAL_COUNTRIES.map(x=>x[0])),new Set(EXAM_COUNTRY_CODES));
+assert.deepEqual(new Set(PRACTICAL_COUNTRIES.map(x=>x[0])),new Set(EXAM_COUNTRY_CODES.filter(code=>code!=='AT')),'Austria exam preparation does not imply unreviewed country-specific practical-course sources');
 assert.ok(PRACTICAL_STATEMENT.includes('certificare')&&PRACTICAL_STATEMENT.includes('juridică'));
 assert.ok(PRACTICAL_COUNTRIES.every(x=>x.length===3),'Country selection must not have an unrelated generic source URL');
 const allChapters=PRACTICAL_COURSES.flatMap(c=>c.chapters);

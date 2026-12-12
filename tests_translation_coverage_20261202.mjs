@@ -20,20 +20,22 @@ assert.ok(catalogue.size<150000,'engine accepts at most 150000 labels');
 
 // 2. Composed visible texts: only catalogued parts are sent, decorations and values stay.
 const make=(text,options={})=>({nodeValue:text,isConnected:true,parentElement:{isConnected:true,getClientRects:()=>[1],closest:()=>options.private?{}:null}});
+const option=make('Pack size');option.parentElement={tagName:'OPTION',isConnected:true,getClientRects:()=>[],
+ parentElement:{tagName:'SELECT',isConnected:true,getClientRects:()=>[1]},closest:()=>null};
 const nodes=[make('Thought of the day:'),make('A2 · Elementary'),make('✨ Choose level'),make('Completed goals: 0 / 0'),
- make('2. Choose variant'),make('John Smith, 12 Oxford Street'),make('Choose level',{private:true})];
+ make('2. Choose variant'),make('John Smith, 12 Oxford Street'),make('Choose level',{private:true}),option,make('2 packs'),make('Grafic calculat local: f(x) = x²')];
 const sent=[];
 const context={window:{},state:{language:'el'},console,NodeFilter:{SHOW_TEXT:4},
  document:{body:{},visibilityState:'visible',getElementById:()=>null,querySelectorAll:()=>[],createTreeWalker:()=>{let i=-1;return {nextNode(){return ++i<nodes.length},get currentNode(){return nodes[i]}}}},
  MutationObserver:class{observe(){}disconnect(){}},setTimeout:()=>1,clearTimeout(){},setInterval:()=>1,clearInterval(){},
- fetch:async()=>({ok:true,json:async()=>({version:1,labels:['Thought of the day','A2','Elementary','Choose level','Completed goals','Choose variant']})}),
+ fetch:async()=>({ok:true,json:async()=>({version:1,labels:['Thought of the day','A2','Elementary','Choose level','Completed goals','Choose variant','Pack size','packs','Grafic calculat local']})}),
  learningLabel:(ro,en)=>en,eduGetCachedString:()=>'',
  eduTranslateMaterial:async payload=>{sent.push(...Object.values(payload));return Object.fromEntries(Object.entries(payload).map(([k,v])=>[k,'EL<'+v+'>']))}};
 const engine=vm.runInNewContext(TRANSLATION_ENGINE_SCRIPT+';({scan:pocketEngineTranslateRoot})',context);
 await engine.scan();
 assert.deepEqual(nodes.map(n=>n.nodeValue),['EL<Thought of the day>:','EL<A2> · EL<Elementary>','✨ EL<Choose level>',
- 'EL<Completed goals>: 0 / 0','2. EL<Choose variant>','John Smith, 12 Oxford Street','Choose level']);
-assert.ok(sent.every(s=>['Thought of the day','A2','Elementary','Choose level','Completed goals','Choose variant'].includes(s)),'only catalogued labels are sent: '+sent);
+ 'EL<Completed goals>: 0 / 0','2. EL<Choose variant>','John Smith, 12 Oxford Street','Choose level','EL<Pack size>','2 EL<packs>','EL<Grafic calculat local>: f(x) = x²']);
+assert.ok(sent.every(s=>['Thought of the day','A2','Elementary','Choose level','Completed goals','Choose variant','Pack size','packs','Grafic calculat local'].includes(s)),'only catalogued labels are sent: '+sent);
 assert.ok(!sent.some(s=>/John|Oxford|0 \/ 0/.test(s)));
 
 // 3. The engine status line is itself translated; the user content areas stay excluded.

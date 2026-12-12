@@ -1,5 +1,12 @@
 # AGENTS.md — Evidența Proiectului & Continuitate între Sesiuni (`kokocf-ui/myPocketAi`)
 
+## Stare curentă — 12 decembrie 2026 (suprascrie notele istorice Austria de mai jos)
+
+- Cererea din sesiunea curentă: verificarea/finalizarea acoperirii educaționale Austria și livrarea unui APK nou. Linkul furnizat duce la PR #637, deja merged; baza curentă este commitul `0e4ce9e62cce0749068267e68f81654f4a461af4`.
+- Auditul registrului AT confirmă acoperire școlară la anii oficiali disponibili și trei ani BA la fiecare domeniu documentat: Deutsch, GPB, GWB, Digitale Grundbildung/Informatik, Mathematik, Physik, Chemie, Biologie; Astronomie numai universitară (corect: fără ani școlari ca materie obligatorie separată). Ani școlari verificați: math 1–12, literature 1–12, history 6–12, geography 5–12, computing 5–9, physics 6–12, chemistry 8/11/12, biology 5–12; toate au anii universitari 1–3, exceptând astronomia școlară care nu se afișează.
+- Verificări 12 dec.: `tests_austria_education`, `tests_austria_math`, `tests_austria_physics`, `tests_austria_university_routes`, `tests_austria_university_packs`, `tests_austria_chemistry`, `tests_austria_biology`, validatorii Python pentru sursele AT și `build_curriculum_packs.mjs --verify` (3491), `build_science_shared_packs.mjs --verify` (4) — toate PASS.
+- APK de test semnat cu certificatul stabil: run **48977806115**, sursă `0e4ce9e62cce0749068267e68f81654f4a461af4`, UI **1.0.207**, versionCode **502032**, 86.664.452 bytes; prerelease `education-test-48977806115`, link direct unic: https://github.com/kokocf-ui/myPocketAi/releases/download/education-test-48977806115/myPocketAI-education-test-48977806115.apk . Este APK de test pe ramură, nu release-ul de producție; workflow-ul nu a făcut deploy backend și nu confirmă comportamentul fizic pe telefon.
+- Acest rezultat confirmă disponibilitatea și wiring-ul pachetelor pentru anii AT declarați, nu echivalența cu un curs universitar complet sau o aprobare curriculară. Evaluarea independentă și verificarea pe dispozitiv rămân distincte. Notițele vechi despre pachetele universitare fizică/astronomie „nefinalizate” și interdicția temporară de APK sunt istorice; au fost scrise înaintea pachetelor noi din 11 decembrie și înaintea cererii explicite curente de build.
 
 
 
