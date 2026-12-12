@@ -31,8 +31,16 @@ function pocketEngineStatus(){
 }
 function pocketEngineSafeNode(node){
  const el=node.parentElement;
- if(!el||!el.isConnected||!el.getClientRects().length)return false;
- return !el.closest('script,style,noscript,template,code,pre,kbd,input,textarea,select,[contenteditable],[data-ptr-skip],[translate="no"],.notranslate,#messages,#notice,#avatarOverlay');
+ if(!el||!el.isConnected)return false;
+ const option=el.tagName==='OPTION'&&el.parentElement?.tagName==='SELECT';
+ const visibleHost=option?el.parentElement:el;
+ if(!visibleHost.getClientRects().length)return false;
+ // Native select options have no layout rect of their own. Treat only static,
+ // catalogued option labels as visible through their rendered select control.
+ const excluded=option
+  ?'script,style,noscript,template,code,pre,kbd,input,textarea,[contenteditable],[data-ptr-skip],[translate="no"],.notranslate,#messages,#notice,#avatarOverlay'
+  :'script,style,noscript,template,code,pre,kbd,input,textarea,select,[contenteditable],[data-ptr-skip],[translate="no"],.notranslate,#messages,#notice,#avatarOverlay';
+ return !el.closest(excluded);
 }
 function pocketEngineSafeAttribute(el){
  if(!el||!el.isConnected||!el.getClientRects().length)return false;
@@ -70,7 +78,7 @@ const POCKET_ENGINE_SEPARATORS=/(\s+[·•|—–\/]\s+|:\s+|\s+→\s+)/;
 function pocketEngineCore(part){
  const labels=POCKET_ENGINE_MEMORY.labels;
  if(labels.has(part))return {pre:'',key:part,post:''};
- const m=part.match(/^([^\p{L}\p{N}]*(?:\d{1,3}[.)]\s+)?)([\s\S]*?)([\s:;,.!?…→←›»)\]]*)$/u);
+ const m=part.match(/^([^\p{L}\p{N}]*(?:\d{1,6}(?:[.)])?\s+)?)([\s\S]*?)([\s:;,.!?…→←›»)\]]*)$/u);
  if(!m||!m[2])return null;
  if(labels.has(m[2]))return {pre:m[1],key:m[2],post:m[3]};
  return null;
@@ -160,7 +168,11 @@ function pocketEngineSchedule(){
  if(POCKET_ENGINE_MEMORY.scheduled)return;POCKET_ENGINE_MEMORY.scheduled=true;
  setTimeout(()=>{POCKET_ENGINE_MEMORY.scheduled=false;void pocketEngineTranslateRoot().catch(e=>console.warn('Translation scan failed',e))},320);
 }
-function pocketEngineAfterLanguageChange(){pocketEngineRestore();pocketEngineStatus();pocketEngineSchedule()}
+function pocketEngineAfterLanguageChange(){
+ pocketEngineRestore();pocketEngineStatus();
+ // The selected language is authoritative; do not wait for the mutation debounce.
+ void pocketEngineTranslateRoot().catch(e=>console.warn('Language-change translation scan failed',e));
+}
 function pocketEngineBoot(){
  if(POCKET_ENGINE_MEMORY.booted)return true;
  try{
@@ -172,7 +184,11 @@ function pocketEngineBoot(){
   window.pocketEngineAfterLanguageChange=pocketEngineAfterLanguageChange;
   POCKET_ENGINE_MEMORY.timer=setInterval(()=>{if(document.visibilityState!=='hidden')pocketEngineSchedule()},15000);
   POCKET_ENGINE_MEMORY.booted=true;
-  pocketEngineStatus();pocketEngineSchedule();return true;
+  pocketEngineStatus();
+  // Begin translating the selected-language screen as soon as startup finishes
+  // its first static render. Keep the debounce only for later DOM mutations.
+  void pocketEngineTranslateRoot().catch(e=>console.warn('Initial translation scan failed',e));
+  return true;
  }catch(e){POCKET_ENGINE_MEMORY.observer?.disconnect();POCKET_ENGINE_MEMORY.observer=null;if(POCKET_ENGINE_MEMORY.timer)clearInterval(POCKET_ENGINE_MEMORY.timer);POCKET_ENGINE_MEMORY.timer=null;POCKET_ENGINE_MEMORY.booted=false;console.warn('Translation engine boot failed',e);return false}
 }
 function pocketEngineStart(){

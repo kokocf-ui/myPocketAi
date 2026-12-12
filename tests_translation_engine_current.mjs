@@ -30,6 +30,9 @@ const context={window:{},state:{language:'ca'},console,NodeFilter:{SHOW_TEXT:4},
  eduTranslateMaterial:async(payload,identity,source,opts)=>{requestCount++;requests.push({payload,identity,source,opts});return await new Promise(r=>{resolveTranslation=r})}};
 const engine=vm.runInNewContext(TRANSLATION_ENGINE_SCRIPT+';({boot:pocketEngineBoot,scan:pocketEngineTranslateRoot,changed:pocketEngineAfterLanguageChange,memory:POCKET_ENGINE_MEMORY})',context);
 assert.equal(engine.boot(),true);assert.equal(status.textContent,'Motor de traducció actiu');assert.equal(typeof interval,'function');assert.equal(typeof observerCallback,'function');assert.equal(engine.boot(),true);
+await new Promise(r=>setImmediate(r));
+assert.equal(catalogRequests,1,'the initial selected-language scan starts during engine boot');
+assert.equal(requestCount,1,'visible app labels begin translation before a later mutation or heartbeat');
 let pending=engine.scan();await new Promise(r=>setImmediate(r));assert.equal(catalogRequests,1);assert.equal(requestCount,1);assert.deepEqual(Object.values(requests[0].payload),['Choose level']);assert.equal(requests[0].opts.targetLanguage,'ca');
 resolveTranslation({s0:'Tria el nivell'});await pending;assert.equal(label.nodeValue,'Tria el nivell');assert.equal(privateText.nodeValue,'Choose level');assert.equal(personal.nodeValue,'John Smith, 12 Oxford Street');assert.equal(hidden.nodeValue,'Place details');
 context.state.language='de';engine.changed();assert.equal(label.nodeValue,'Choose level','language change restores original before retranslation');

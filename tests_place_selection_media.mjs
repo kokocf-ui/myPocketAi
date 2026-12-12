@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import frontend from './index.js';
+import {POCKET_LANGUAGES} from './language_first_install.mjs';
 
 const src=readFileSync(new URL('./index.js',import.meta.url),'utf8');
 assert.ok(src.includes("const u=new URL('/api/place-media',location.origin)"),'Place media must resolve against Android WebView origin');
@@ -34,9 +35,11 @@ const categoryFormatter=new Function('state','quickUiText',src.slice(categorySta
  categoryState,()=>({found:'lieux'}));
 assert.equal(categoryFormatter('bačanie'),'lieu','Unknown non-French provider categories use a localized generic label');
 assert.equal(categoryFormatter('parking'),'parking','Known POI categories retain their precise translation');
-for(const language of ['ro','en','fr','de','it','es','pt','nl','ru','pl']){
+for(const language of POCKET_LANGUAGES){
  categoryState.language=language;
- assert.notEqual(categoryFormatter('bačanie'),'bačanie',`Unknown provider type is localized for ${language}`);
+ const unknown=categoryFormatter('bačanie');
+ assert.notEqual(unknown,'bačanie',`Unknown provider type is not leaked in ${language}`);
+ if(language!=='en')assert.notEqual(unknown,'place',`Unknown provider type has a selected-language fallback in ${language}`);
 }
 
 // Test GET /api/place-media forwarding to the existing backend service.
