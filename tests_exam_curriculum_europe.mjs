@@ -6,6 +6,7 @@ import {EDUCATION_TEACHING_YEARS,EDUCATION_AUTHORED_UNI_YEARS} from './education
 import {EXAM_ORDERED_PATHWAYS,EXAM_GENERAL_PATHWAYS,examOrderedTopics} from './exam_ordered_pathways.mjs';
 import {EXAM_LOCAL_BANK,examTrainingItems,examTrainingScore} from './exam_practice_bank.mjs';
 import {EXAM_UI_SCRIPT} from './exam_ui.mjs';
+import {EXAM_BIBLIOGRAPHY_SCRIPT} from './exam_bibliography.mjs';
 import {UNIVERSITY_DOMAINS,universityDomain,universityDomainSubjects} from './university_domains.mjs';
 
 assert.ok(EXAM_SPECS.length>=26,'Exam records should be populated');
@@ -34,6 +35,9 @@ assert.ok(examByCountry('RO').some(x=>x.id==='en8'&&x.grades.includes('8')));
 assert.ok(examByCountry('RO').some(x=>x.id==='bac'));
 const countries=EXAM_COUNTRY_CODES.filter(code=>examByCountry(code).length);
 assert.equal(countries.length,15);
+const itExams=examByCountry('IT');
+assert.deepEqual(itExams.filter(x=>!x.universityAdmission).map(x=>[x.id,x.grades]),[['esame-primo',['M3']],['maturita',['S5']]]);
+assert.ok(itExams.find(x=>x.id==='maturita')?.requiresTrack,'Italian Maturità stays track-dependent');
 const atExams=examByCountry('AT');
 assert.ok(atExams.some(x=>x.id==='matura'&&x.grades.includes('12')&&x.advisory),'AHS Matura is explicit but advisory, not misrepresented as an official paper bank');
 assert.deepEqual(examByGrade('AT','12').map(x=>x.id),['matura']);
@@ -148,6 +152,10 @@ assert.match(EXAM_UI_SCRIPT,/function examGradeLabel\(grade\)/,'Austria shows re
 assert.match(EXAM_UI_SCRIPT,/function examAustriaBibliographyOpen\(j\)/,'Austria exam preparation exposes its curriculum-linked materials');
 assert.match(EXAM_UI_SCRIPT,/fetch\(path,\{cache:'no-cache'\}\)/,'Austrian exam materials load via the same-origin Education asset service');
 assert.ok(!boot.includes('school-assessment-')&&boot.includes('matura'),'Only identified Austrian exam paths are embedded into Android boot');
+assert.ok(boot.includes('esame-primo')&&boot.includes('maturita')&&boot.includes('examItalyBibliographyOpen'),'Italian exam materials are attached only to the two identified Italian exam routes');
+assert.match(EXAM_BIBLIOGRAPHY_SCRIPT,/function examItalyPackPath\(j\)/);
+assert.match(EXAM_BIBLIOGRAPHY_SCRIPT,/function examItalyBibliographyOpen\(j\)/);
+assert.match(EXAM_BIBLIOGRAPHY_SCRIPT,/fetch\(path,\{cache:'no-cache'\}\)/,'Italian exam materials use the same-origin Education asset service');
 assert.match(EXAM_UI_SCRIPT,/grid-template-columns:repeat\(2,minmax\(0,1fr\)\)/,'Exam cards are shown in two columns');
 assert.match(EXAM_UI_SCRIPT,/const pageSize=options\.length>24\?12:options\.length/,'Normal class and subject menus show all cards');
 assert.match(EXAM_UI_SCRIPT,/\.slice\(offset,offset\+pageSize\)/,'Large catalogs retain optional pagination');
@@ -220,4 +228,4 @@ assert.match(EXAM_UI_SCRIPT,/if\(item\.type==='single'\)\{const ok=Number\(answe
 assert.match(EXAM_UI_SCRIPT,/items=await examHubLocalize\(ctx,rawItems\);if\(!dialog\.isConnected\)return;/,'Exam items are shown only after translation loads');
 assert.match(EXAM_UI_SCRIPT,/if\(aiOnly\|\|state\.language===source/,'AI-generated questions are not incorrectly retranslated; bank language is the source');
 
-console.log('PASS European exam pathways, '+EXAM_SPECS.length+' exam records incl. AT school-year/Matura/university-course routes, original local questions, session warnings, PDF, camera, Android voice and script boot');
+console.log('PASS European exam pathways, '+EXAM_SPECS.length+' exam records incl. Austria exam-only and Italy M3/Maturità material paths, original local questions, session warnings, PDF, camera, Android voice and script boot');

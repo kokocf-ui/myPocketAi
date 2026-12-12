@@ -17,6 +17,7 @@ window.__examTest={
   Object.assign(examJourney,{session,track:'umanist',programme:record?.program||'',institution:record?.name||'',admissionRecord:record,domain:record?UNIVERSITY_PROGRAM_OPTIONS_DATA.find(p=>p.id===record.program)?.domain:null});examOpen('workspace');
  },
  institutionPicker(){this.open('university','romanian','Universitate');Object.assign(examJourney,{domain:'law',programme:'law',session:2027});examOpen('universityInstitutions')},
+ italy(exam,subject,grade,track=''){this.open(exam,subject,grade,'IT','Italia','ro');Object.assign(examJourney,{track,session:2027});examOpen('workspace')},
  literature(exam='bac',track='real',session=2027,topic='text',view='review'){
   this.open(exam,'romanian',exam==='en8'?'8':'12');
   Object.assign(examJourney,{track,session,topic});examHubOpenView(view);
@@ -99,6 +100,21 @@ try{
  await page.locator('.exam-bibliography-open').click();await dialog.waitFor();
  assert.equal(await dialog.locator('.exam-bibliography-gap').count(),1);
  assert.equal(await dialog.locator('a').count(),0,'No invented bibliography for an unknown school');
+ await page.evaluate(()=>window.__examTest.italy('esame-primo','italian','M3'));
+ await page.locator('.exam-bibliography-open').click();await dialog.waitFor();
+ assert.equal(await dialog.locator('[data-resource-id="it-pack-citation"]').count(),1,'Italian first-cycle exam shows its linked curriculum source');
+ assert.ok((await dialog.locator('.exam-bibliography-group').count())>0,'Italian M3 authored study units are shown');
+ assert.ok((await dialog.innerText()).includes('Esame di Stato'));
+ assert.ok((await dialog.locator('a').first().getAttribute('href')).includes('gazzettaufficiale.it'));
+ await dialog.getByRole('button',{name:'📖 Deschide această lecție',exact:true}).click();
+ await page.locator('#educationPagedLessonDialog[open]').waitFor();await page.evaluate(()=>document.querySelector('#educationPagedLessonDialog').close());
+ await dialog.getByRole('button',{name:'← Înapoi',exact:true}).click();
+ await page.evaluate(()=>window.__examTest.italy('maturita','math','S5',''));
+ assert.equal(await page.locator('.exam-bibliography-open').count(),0,'No Italian Maturità pack until the track is selected');
+ await page.evaluate(()=>window.__examTest.italy('maturita','math','S5','Liceo'));
+ await page.locator('.exam-bibliography-open').click();await dialog.waitFor();
+ assert.ok((await dialog.innerText()).includes('Filiera selectată: Liceo'));
+ await dialog.getByRole('button',{name:'← Înapoi',exact:true}).click();
  assert.equal(apiCalls.length,0,'Bibliography reading/export does not call AI');
  assert.deepEqual(errors,[],'No runtime errors');
  console.log('PASS bibliography mobile 360/390/430px: selected school/programme, profile, year warnings, book-access labels, safe links, paged export and explicit gaps; zero AI calls');

@@ -1,5 +1,7 @@
 import {EXAM_BIBLIOGRAPHY} from './exam_bibliography_data.mjs';
 const EXAM_AT_EDUCATION_SUBJECTS=Object.freeze({german:'literature',math:'math',history:'history',geography:'geography',computing:'computing',physics:'physics',chemistry:'chemistry',biology:'biology',astronomy:'astronomy'});
+const EXAM_IT_EDUCATION_SUBJECTS=Object.freeze({italian:'literature',math:'math',history:'history',biology:'biology',chemistry:'chemistry',physics:'physics'});
+const EXAM_IT_SITTINGS=Object.freeze({'esame-primo':{grade:'M3',pack:'m3',subjects:['italian','math']},maturita:{grade:'S5',pack:'s5',subjects:['italian','math','history','biology','chemistry','physics']}});
 export function examAustriaPackPath(j){
  if(j?.country!=='AT'||!EXAM_AT_EDUCATION_SUBJECTS[j.subject])return '';
  const grade=String(j.grade||''),exam=String(j.exam||'');
@@ -7,6 +9,62 @@ export function examAustriaPackPath(j){
  const course=/^university-course-[1-3]$/.test(exam)&&grade==='uni-ba-'+exam.slice(-1);
  if(!matura&&!course)return '';
  return '/education/'+EXAM_AT_EDUCATION_SUBJECTS[j.subject]+'/authored/AT/de-'+grade+'.json';
+}
+export function examItalyPackPath(j){
+ if(j?.country!=='IT'||!EXAM_IT_EDUCATION_SUBJECTS[j.subject])return '';
+ const sitting=EXAM_IT_SITTINGS[String(j.exam||'')];
+ if(!sitting||String(j.grade||'')!==sitting.grade||!sitting.subjects.includes(j.subject)||(j.exam==='maturita'&&!String(j.track||'').trim()))return '';
+ return '/education/'+EXAM_IT_EDUCATION_SUBJECTS[j.subject]+'/authored/IT/it-'+sitting.pack+'.json';
+}
+export function examItalyUnitText(pack,unit){
+ const lang=String(pack?.sourceLanguage||'it'),lines=[];
+ for(const key of unit?.keys||[]){
+  const row=pack?.chapters?.[key]?.[lang]||pack?.chapters?.[key]?.it;
+  if(!row)continue;
+  lines.push('# '+String(row.title||'Unità di studio'));
+  if(row.theory)lines.push('## Spiegazione\n'+row.theory);
+  if(row.sample)lines.push('## Esempio originale\n'+row.sample);
+  if(row.worked)lines.push('## Soluzione svolta\n'+row.worked);
+  if(row.steps?.length)lines.push('## Procedura\n'+row.steps.map((x,i)=>(i+1)+'. '+x).join('\n'));
+  if(row.exercises?.length)lines.push('## Esercizi\n'+row.exercises.map(x=>'• '+x).join('\n'));
+  if(row.test?.length)lines.push('## Autoverifica\n'+row.test.map((x,i)=>(i+1)+'. '+x).join('\n'));
+  if(row.answers?.length)lines.push('## Risposte\n'+row.answers.map((x,i)=>(i+1)+'. '+x).join('\n'));
+ }
+ return lines.join('\n\n');
+}
+export function examItalyBibliographyOpen(j){
+ const path=examItalyPackPath(j);if(!path)return;
+ document.querySelectorAll('dialog.exam-bibliography-dialog').forEach(d=>{d.close();d.remove()});
+ const dialog=examEl('dialog','','education-theory-dialog exam-bibliography-dialog');
+ dialog.style.cssText='width:min(720px,calc(100vw - 20px));max-width:calc(100vw - 20px);max-height:90dvh;box-sizing:border-box;overflow:auto;overflow-wrap:anywhere;';
+ const header=examEl('header','','education-theory-head');header.append(examEl('h2',examLabel('Material de examen și bibliografie — Italia','Italian exam study material and bibliography')),examBtn(examLabel('← Înapoi','← Back'),()=>dialog.close()));dialog.append(header);
+ const body=examEl('section','','exam-bibliography-body');body.style.cssText='padding:12px;min-width:0;';
+ const examName=EXAM_IT_SITTINGS[String(j.exam)]?j.exam==='maturita'?'Esame di maturità':'Esame di Stato – fine primo ciclo':String(j.exam||'');
+ body.append(examEl('p',examLabel('Italia · ','Italy · ')+examLabel(examName,examName)+' · '+String(j.grade)+' · '+String(j.session||'')));
+ body.append(examEl('p',examLabel('Pachetele conțin materiale originale de studiu, organizate pentru clasa și materia selectate; nu sunt subiecte oficiale. La Maturità, proba a doua depinde de filieră și sesiune: verifică materiile și anunțurile anuale ale MIM.','These are original study materials linked to the selected year and subject, not official exam papers. For the Maturità, the second paper depends on the school track and sitting; check the MIM’s annual subjects and notices.')));
+ if(j.exam==='maturita'&&j.track)body.append(examEl('p',examLabel('Filiera selectată: ','Selected track: ')+String(j.track)));
+ const loading=examEl('p',examLabel('Se încarcă materialul și sursa…','Loading study material and citation…'));body.append(loading);
+ dialog.append(body);dialog.addEventListener('close',()=>dialog.remove());document.body.append(dialog);dialog.showModal();
+ fetch(path,{cache:'no-cache'}).then(async response=>{
+  if(!response.ok)throw Error('pack unavailable');const pack=await response.json();
+  if(pack?.schema!=='mypocket-literature-authored/v2'||pack.country!=='IT'||String(pack.grade)!==String(j.grade)||!pack.sourceTitle||!Array.isArray(pack.units)||!pack.chapters)throw Error('invalid Italian pack');
+  loading.remove();
+  const citation=examEl('section','','exam-bibliography-item');citation.dataset.resourceId='it-pack-citation';
+  citation.append(examEl('h3',examLabel('Programa citată de pachet','Curriculum cited by this pack')));
+  citation.append(examEl('p',pack.sourceTitle));
+  if(/^https:\/\//.test(String(pack.source||''))){const a=examEl('a',examLabel('Deschide sursa citată','Open cited source'));a.href=pack.source;a.target='_blank';a.rel='noopener noreferrer';citation.append(a)}
+  body.append(citation);
+  body.append(examEl('p',examLabel('Material disponibil: ','Available study material: ')+pack.units.length+examLabel(' unități; lecțiile includ explicații și activități originale.',' units; lessons include original explanations and activities.')));
+  for(const unit of pack.units){
+   const section=examEl('section','','exam-bibliography-group');section.append(examEl('h3',unit.title));
+   section.append(examEl('p',(unit.keys||[]).map(key=>pack.chapters?.[key]?.[pack.sourceLanguage]?.title||pack.chapters?.[key]?.it?.title||'').filter(Boolean).join(' · ')));
+   const button=examBtn(examLabel('📖 Deschide această lecție','📖 Open this study unit'),()=>{
+    const text=examItalyUnitText(pack,unit);if(text)educationOpenPagedLesson(unit.title,text,{sourceLanguage:pack.sourceLanguage||'it'});
+   },'secondary-btn exam-more-open');section.append(button);body.append(section);
+  }
+ }).catch(()=>{
+  loading.textContent=examLabel('Nu s-a putut încărca pachetul italian. Încearcă din nou cu o conexiune la internet; nu afișăm o bibliografie înlocuitoare neverificată.','The Italian study pack could not be loaded. Try again with an internet connection; no unverified replacement bibliography is shown.');
+ });
 }
 export function examAustriaUnitText(pack,unit){
  const lang=String(pack?.sourceLanguage||'de'),lines=[];
@@ -59,6 +117,7 @@ export function examAustriaBibliographyOpen(j){
 }
 export function examBibliographyContext(j){
  if(j?.country==='AT'&&examAustriaPackPath(j))return {exam:j.exam,mode:'austria',grade:String(j.grade),subject:j.subject,session:Number(j.session)||2027,note:'Materiale AT legate direct de pachetul de studiu al clasei și materiei alese.'};
+ if(j?.country==='IT'&&examItalyPackPath(j))return {exam:j.exam,mode:'italy',grade:String(j.grade),subject:j.subject,session:Number(j.session)||2027,note:'Materiale IT legate direct de examenul selectat și de pachetul de studiu al clasei și materiei.'};
  if(j.country!=='RO'||!['bac','en8','university'].includes(j.exam))return null;
  let ids=[],institution=null,note='';
  if(j.exam==='university'){
@@ -93,6 +152,7 @@ export function examBibliographyText(ctx){
 export function examBibliographyOpen(j){
  const ctx=examBibliographyContext(j);if(!ctx)return;
  if(ctx.mode==='austria'){examAustriaBibliographyOpen(j);return}
+ if(ctx.mode==='italy'){examItalyBibliographyOpen(j);return}
  document.querySelectorAll('dialog.exam-bibliography-dialog').forEach(d=>{d.close();d.remove()});
  const dialog=examEl('dialog','','education-theory-dialog exam-bibliography-dialog');
  dialog.style.cssText='width:min(720px,calc(100vw - 20px));max-width:calc(100vw - 20px);max-height:90dvh;box-sizing:border-box;overflow:auto;overflow-wrap:anywhere;';
@@ -126,6 +186,6 @@ export function examBibliographyButton(host,j){
  const snapshot={...j,admissionRecord:j.admissionRecord?{...j.admissionRecord}:null};
  const button=examBtn(examLabel('📚 Bibliografie și aprofundare','📚 Bibliography and further study'),()=>examBibliographyOpen(snapshot),'secondary-btn exam-bibliography-open');host.append(button);return button;
 }
-export const EXAM_BIBLIOGRAPHY_SCRIPT='var EXAM_BIBLIOGRAPHY='+JSON.stringify(EXAM_BIBLIOGRAPHY)+';\nvar EXAM_AT_EDUCATION_SUBJECTS='+JSON.stringify(EXAM_AT_EDUCATION_SUBJECTS)+';\n'+[
- ['examAustriaPackPath',examAustriaPackPath],['examAustriaUnitText',examAustriaUnitText],['examAustriaBibliographyOpen',examAustriaBibliographyOpen],['examBibliographyContext',examBibliographyContext],['examBibliographyText',examBibliographyText],['examBibliographyOpen',examBibliographyOpen],['examBibliographyButton',examBibliographyButton]
+export const EXAM_BIBLIOGRAPHY_SCRIPT='var EXAM_BIBLIOGRAPHY='+JSON.stringify(EXAM_BIBLIOGRAPHY)+';\nvar EXAM_AT_EDUCATION_SUBJECTS='+JSON.stringify(EXAM_AT_EDUCATION_SUBJECTS)+';\nvar EXAM_IT_EDUCATION_SUBJECTS='+JSON.stringify(EXAM_IT_EDUCATION_SUBJECTS)+';\nvar EXAM_IT_SITTINGS='+JSON.stringify(EXAM_IT_SITTINGS)+';\n'+[
+ ['examItalyPackPath',examItalyPackPath],['examItalyUnitText',examItalyUnitText],['examItalyBibliographyOpen',examItalyBibliographyOpen],['examAustriaPackPath',examAustriaPackPath],['examAustriaUnitText',examAustriaUnitText],['examAustriaBibliographyOpen',examAustriaBibliographyOpen],['examBibliographyContext',examBibliographyContext],['examBibliographyText',examBibliographyText],['examBibliographyOpen',examBibliographyOpen],['examBibliographyButton',examBibliographyButton]
 ].map(([name,fn])=>'var '+name+'='+fn.toString()+';').join('\n')+'\n';
