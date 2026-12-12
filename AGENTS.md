@@ -1,5 +1,15 @@
 # AGENTS.md — Evidența Proiectului & Continuitate între Sesiuni (`kokocf-ui/myPocketAi`)
 
+## STARE ACTUALĂ — 12 decembrie 2026 — imobiliare publicate, UI 1.0.207 / API v240 / APK v1.0.1985
+
+- PR #637 din `arena/2accdd94-mypocketai` a fost integrat în `main` (`0e4ce9e62cce0749068267e68f81654f4a461af4`). Deploy Cloudflare run **48968074113 SUCCESS**: frontendul și backendul au fost publicate; sursa backend este **v240**. Fără probe suplimentare de cotă la deploy.
+- APK production semnat cu cheia permanentă: release **v1.0.1985**, UI **1.0.207**, Android `versionCode` **502031**, build **48968074112 SUCCESS**, SHA-256 `712011c7fd94bccb3bf040a7496af0016836d1fc244efe96f16c6b45353d15fa`. Folosiți numele de fișier unic pentru descărcare proaspătă: `https://github.com/kokocf-ui/myPocketAi/releases/download/v1.0.1985/myPocketAI-v1.0.1985.apk` (numele stabil poate fi deja în Downloads). Certificatul este verificat în workflow; instalarea/afișarea pe telefon nu este încă confirmată.
+- Asistentul imobiliar distinge camere românești/dormitoare, filtrează criteriile, păstrează tabelul și cardurile coerente și leagă anunțurile individuale prin HTTPS; fallback-urile de descoperire sunt etichetate ca neverificate, nu rezultate confirmate. `APP.version` controlează eticheta vizibilă „About”; versiunea `1.0.206` din captură nu identifica tagul APK sau `versionCode`.
+- Probă live autorizată `48966043488` s-a conectat la serviciul deployat **v239**, nu codul v240 din acea ramură: rezultate mixte (UK numai linkuri de descoperire; Florești 3 potriviri, 1 incert; chirii Cluj 2 incertitudini din lipsă de dovadă locație/perioadă; pagini blocate/erori). Nu declarați v240 verificat live și nu presupuneți inventar complet. O nouă probă live cere aprobare explicită separată.
+- Testele locale, phone regression, CI PR, semnarea și deploy-urile au trecut. Jurnal detaliat: prima intrare din `VERSION_JOB_AUDIT.md`. Urmează instalarea/confirmarea pe telefon; nu e test fizic încă.
+
+
+
 
 
 
