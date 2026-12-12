@@ -8042,19 +8042,69 @@ let pocketExitDecisionTimer=null;
 function pocketClearExitTimer(){
  if(pocketExitDecisionTimer!==null){clearTimeout(pocketExitDecisionTimer);pocketExitDecisionTimer=null}
 }
+const POCKET_EXIT_ANSWERS={
+ ro:{close:['da','inchide','inchid','inchide aplicatia','ies','iesire','sigur','confirma'],stay:['nu','raman','ramai','stai','anuleaza','continua','nu inchide','nu ies']},
+ en:{close:['yes','yeah','yep','close','close app','quit','exit','confirm','sure','okay','ok'],stay:['no','nope','stay','cancel','keep open','dont close','dont quit']},
+ fr:{close:['oui','ferme','fermer','fermez','ferme l application','fermer l application','quitte','quitter','d accord','confirme'],stay:['non','reste','rester','restez','annule','annuler','continue','ne ferme pas','ne quitte pas']},
+ de:{close:['ja','schliess','schliessen','schliesse','schliess die app','beenden','schliess die app','bestatigen','sicher'],stay:['nein','bleib','bleiben','abbrechen','nicht schliessen','nicht beenden']},
+ it:{close:['si','chiudi','chiudere','chiudi l app','chiudere l app','esci','uscire','confermo','certo'],stay:['no','resto','rimani','rimanere','annulla','annullare','continua','non chiudere','non uscire']},
+ es:{close:['si','cierra','cerrar','cierra la aplicacion','cerrar la aplicacion','salir','confirma','claro'],stay:['no','queda','quedate','quedarse','permanecer','cancela','cancelar','no cierres','no salir']},
+ pt:{close:['sim','fecha','fechar','fecha a aplicacao','fechar a aplicacao','sair','encerrar','confirmo','claro'],stay:['nao','fica','ficar','permanece','cancelar','cancela','nao feche','nao encerre']},
+ nl:{close:['ja','sluit','sluiten','sluit de app','afsluiten','afsluit','bevestig'],stay:['nee','blijf','blijven','annuleer','annuleren','niet sluiten','open houden']},
+ ru:{close:['да','закрой','закрыть','закрой приложение','выйти','выход','подтверждаю'],stay:['нет','останься','остаться','отмена','отмени','не закрывай','не выходить']},
+ pl:{close:['tak','zamknij','zamknac','zamknij aplikacje','zamknac aplikacje','wyjdz','wyjsc','potwierdzam'],stay:['nie','zostan','zostac','anuluj','anulowac','nie zamykaj','zostaw otwarte']},
+ hr:{close:['da','zatvori','zatvoriti','zatvori aplikaciju','izlazim','potvrdi','sigurno'],stay:['ne','ostajem','ostani','ostati','odustani','ponisti','nemoj zatvoriti']},
+ sr:{close:['да','затвори','затворити','затвори апликацију','излаз','потврди','сигурно'],stay:['не','остајем','остани','остати','откажи','немој затворити']},
+ hu:{close:['igen','zarj be','zarja be','bezar','bezaras','kilepes','zard be','megerositem'],stay:['nem','maradok','maradj','maradni','megse','megsem','ne zarj be']},
+ tr:{close:['evet','kapat','kapatin','uygulamayi kapat','cikis','onayla','tamam'],stay:['hayir','kal','kaliyorum','kalmak','iptal','acik kalsin','kapatma']},
+ cs:{close:['ano','zavri','zavrit','zavrete','zavrit aplikaci','zavri aplikaci','ukoncit','potvrdit'],stay:['ne','zustan','zustat','zrusit','zrus','neukoncovat','nezavirej']},
+ sk:{close:['ano','zavri','zatvor','zatvorit','zavriet','zatvor aplikaciu','ukoncit','potvrd'],stay:['nie','zostan','zostat','zrusit','zrus','nezatvaraj','neukoncovat']},
+ sl:{close:['da','zapri','zapreti','zapri aplikacijo','zapreti aplikacijo','koncaj','potrdi'],stay:['ne','ostani','ostati','preklici','ne zapri','ne koncaj']},
+ bg:{close:['да','затвори','затворя','затвори приложението','изход','потвърди'],stay:['не','остани','оставам','отмени','не затваряй','не излизай']},
+ el:{close:['ναι','κλείσε','κλεισε','κλείσιμο','κλεισιμο','κλείσε την εφαρμογή','επιβεβαιώνω'],stay:['όχι','οχι','μείνε','μεινε','παραμένω','ακύρωση','ακυρωση','μην κλείσεις']},
+ fi:{close:['kylla','sulje','sulkea','sulje sovellus','lopeta','vahvista'],stay:['ei','jaa','jaan','peruuta','peruuttaa','ala sulje','ala lopeta']},
+ sv:{close:['ja','stang','stang appen','stanga','avsluta','bekrafta'],stay:['nej','stanna','stanna kvar','avbryt','avbryta','stang inte']},
+ no:{close:['ja','lukk','lukk appen','lukke','avslutt','bekreft'],stay:['nei','bli','bli her','avbryt','avbryte','ikke lukk','ikke avslutt']},
+ da:{close:['ja','luk','luk appen','lukke','afslut','bekraeft'],stay:['nej','bliv','bliv her','annuller','annullere','luk ikke','afslut ikke']},
+ is:{close:['ja','loka','lokadu','loka appinu','haetta','staedfesta'],stay:['nei','vertu','vertu her','haettu vid','ekki loka','ekki haetta']},
+ et:{close:['jah','sulge','sulge rakendus','sulgemine','lopeta','kinnita'],stay:['ei','jaan','jaa','jää','tuhista','ara sulge','ära sulge']},
+ lv:{close:['ja','aizver','aizvert','aizver lietotni','iziet','apstiprinu'],stay:['ne','paliec','palikt','atcelt','neizver','neaizver']},
+ lt:{close:['taip','uzdaryk','uzdaryti','uzdaryk programa','iseiti','patvirtinu'],stay:['ne','lik','pasilik','atsaukti','neuzdaryk','neuždaryk']},
+ uk:{close:['так','закрий','закрити','закрий застосунок','вийти','підтверджую'],stay:['ні','залишся','залишитися','скасувати','не закривай','не виходь']},
+ bs:{close:['da','zatvori','zatvoriti','zatvori aplikaciju','izlaz','potvrdi'],stay:['ne','ostajem','ostani','ostati','ponisti','nemoj zatvoriti']},
+ mk:{close:['да','затвори','затвори апликација','излези','потврди'],stay:['не','остани','останувам','откажи','не затворај','не излегувај']},
+ sq:{close:['po','mbylle','mbyll','mbyll aplikacionin','dil','konfirmo'],stay:['jo','rri','qendro','anulo','mos e mbyll','mos dil']},
+ be:{close:['так','зачыні','закрыць','зачыні праграму','выйсці','пацвердзі'],stay:['не','застанься','застацца','адмяні','не зачыняй','не выходзь']},
+ ca:{close:['si','tanca','tancar','tanca laplicacio','tancar laplicacio','surt','confirma'],stay:['no','queda','quedat','quedar','cancella','cancel·la','no tanquis','no surtis']},
+ ga:{close:['sea','dun','dun an aip','dun an aiplicae','scoir','deimhnigh'],stay:['nil','fan','fan anseo','cealaigh','na dun','na fag']},
+ cy:{close:['ie','cau','cau yr ap','gadael','cadarnhau'],stay:['na','aros','aros yma','canslo','peidio a chau','paid a chau']},
+ mt:{close:['iva','aghlaq','aghlaq l app','aghlaq l applikazzjoni','ohrog','ikkonferma'],stay:['le','oqghod','ibqa','hall','tikkan cella','tibqax']},
+ eu:{close:['bai','itxi','itxi aplikazioa','irten','berretsi'],stay:['ez','geratu','geratu hemen','utzi','ez itxi','ez irten']},
+ gl:{close:['si','pecha','pechar','pecha a aplicacion','sair','confirma'],stay:['non','queda','quedar','cancela','non peches','non saias']},
+ lb:{close:['jo','maach zou','zumaachen','app zoumaachen','maach zou','bestaetegen'],stay:['nee','bleif','bleiwen','ofbriechen','net zoumaachen','op loossen']},
+ fo:{close:['ja','lat aftur','lat appina aftur','lukka','stadfest'],stay:['nei','ver','ver her','avlys','lat vera at lata aftur']},
+ hy:{close:['այո','փակիր','փակել','փակիր հավելվածը','հաստատում եմ'],stay:['ոչ','մնա','մնալ','չեղարկել','մի փակիր']},
+ ka:{close:['კი','დახურე','დახურვა','დახურე აპლიკაცია','გასვლა','ვადასტურებ'],stay:['არა','დარჩი','დარჩენა','გაუქმება','არ დახურო']},
+ az:{close:['beli','bəli','bagla','bağla','tetbiqi bagla','tesdiqle'],stay:['xeyr','yox','qal','qaliram','legv et','ləğv et','baglama','bağlama']},
+ rm:{close:['gea','serra','serrar','serra l app','sortir','conferma'],stay:['na','resta','restar','annulla','na serra','restar qua']}
+};
 function pocketExitChoice(value){
- const response=String(value||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
- const simplified=response.split(' ').filter(Boolean).join(' ').replaceAll('.','').replaceAll(',','').replaceAll('!','').replaceAll('?','');
- // Interpret only short explicit exit answers, not arbitrary dictated phrases.
- if(['da','da inchide','da ies','inchide','inchide aplicatia','ies','iesire','exit','close','yes','yes close','quit','confirm'].includes(simplified))return 'close';
- if(['nu','nu inchide','nu ies','raman','ramai','nu multumesc','no','no stay','stay','cancel','continua'].includes(simplified))return 'stay';
+ const normalize=text=>String(text||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()
+  .replace(/[’']/g,'').replace(/[^\p{L}\p{N}\s]/gu,' ').split(/\s+/).filter(Boolean).join(' ');
+ const simplified=normalize(value);
+ const answer=POCKET_EXIT_ANSWERS[state.language]||POCKET_EXIT_ANSWERS.en;
+ const startsWithAnswer=phrases=>phrases.some(phrase=>{const normalized=normalize(phrase);return simplified===normalized||simplified.startsWith(normalized+' ')});
+ if(startsWithAnswer(answer.stay)||startsWithAnswer(POCKET_EXIT_ANSWERS.ro.stay)||startsWithAnswer(POCKET_EXIT_ANSWERS.en.stay))return 'stay';
+ if(startsWithAnswer(answer.close)||startsWithAnswer(POCKET_EXIT_ANSWERS.ro.close)||startsWithAnswer(POCKET_EXIT_ANSWERS.en.close))return 'close';
  return null;
 }
-
 function pocketExitLanguage(){return pocketSpeechLocale(state.language)}
 function pocketExitQuestion(){
- const questions={ro:'Închizi?',en:'Close the app?',fr:'Fermer l’application ?',de:'App schließen?',it:'Chiudi l’app?',es:'¿Cerrar la aplicación?',pt:'Fechar a aplicação?',nl:'App sluiten?',ru:'Закрыть приложение?',pl:'Zamknąć aplikację?'};
- return questions[state.language]||questions.ro;
+ const questions={
+  ro:'Închizi aplicația?',en:'Close the app?',fr:'Fermer l’application ?',de:'App schließen?',it:'Chiudi l’app?',es:'¿Cierro la aplicación?',pt:'Fecho a aplicação?',nl:'App sluiten?',ru:'Закрыть приложение?',pl:'Zamknąć aplikację?',
+  hr:'Zatvoriti aplikaciju?',sr:'Затворити апликацију?',hu:'Bezárjam az alkalmazást?',tr:'Uygulamayı kapatayım mı?',cs:'Zavřít aplikaci?',sk:'Zavrieť aplikáciu?',sl:'Zaprem aplikacijo?',bg:'Да затворя ли приложението?',el:'Να κλείσω την εφαρμογή;',fi:'Suljetaanko sovellus?',sv:'Ska jag stänga appen?',no:'Skal jeg lukke appen?',da:'Skal jeg lukke appen?',is:'Á ég að loka forritinu?',et:'Kas sulgen rakenduse?',lv:'Vai aizvērt lietotni?',lt:'Ar uždaryti programą?',uk:'Закрити застосунок?',bs:'Zatvoriti aplikaciju?',mk:'Да ја затворам апликацијата?',sq:'Ta mbyll aplikacionin?',be:'Закрыць праграму?',ca:'Tanco l’aplicació?',ga:'An ndúnfaidh mé an aip?',cy:'Cau’r ap?',mt:'Nagħlaq l-app?',eu:'Itxi aplikazioa?',gl:'Pecho a aplicación?',lb:'App zoumaachen?',fo:'Skal eg lata appina aftur?',hy:'Փակե՞մ հավելվածը?',ka:'დავხურო აპლიკაცია?',az:'Tətbiqi bağlayım?',rm:'Serar l’app?'
+ };
+ return questions[state.language]||questions.en;
 }
 function pocketExitSay(text){
  try{if(window.PocketAndroidVoice?.postMessage)window.PocketAndroidVoice.postMessage(JSON.stringify({action:'speak',language:pocketExitLanguage(),text}));else if('speechSynthesis' in window){speechSynthesis.cancel();const utterance=new SpeechSynthesisUtterance(text);utterance.lang=pocketExitLanguage();speechSynthesis.speak(utterance)}}catch{}
