@@ -10,6 +10,9 @@ import { mathCountryStudyYears, mathCountryGradeAreas } from './math_country_gra
 import { mathCountryPhasePlan } from './math_country_year_alignment_2026.mjs';
 import { mathCountryCourseEntries, mathInDepthMaterial, mathEarlyYearEntries } from './math_depth_courses.mjs';
 import { BATCH4_MATH_COUNTRIES, BATCH4_MATH_PLAN, BATCH4_NATIVE_YEARS, BATCH4_COUNTRY_NAMES, batch4MathAllLessons } from './math_batch4_western_isles_2026.mjs';
+import { NETHERLANDS_VMBO_2027_SOURCE,netherlandsVmboMathLessons,NETHERLANDS_VMBO_2027_TOPICS } from './math_netherlands_vmbo_2027.mjs';
+import {NETHERLANDS_MATH_SOURCES_2027,netherlandsMathUpperYears,netherlandsMathUpperLessons} from './math_netherlands_tracks_2027.mjs';
+import {netherlandsMathUniversityLessons} from './math_netherlands_university_2027.mjs';
 
 const rootDir = path.dirname(fileURLToPath(import.meta.url));
 const CLIENT = { beginner: 'primary', lower: 'lower', medium: 'intermediate', advanced: 'advanced' };
@@ -76,6 +79,22 @@ for (const country of BATCH4_MATH_COUNTRIES) {
       const profile = mathCountryGradeAreas({ country, stage, grade, years });
       const al = mathCountryPhasePlan({ country, stage, grade, years });
       for (const unit of profile.units) {
+        if(country==='NL'&&stage==='medium'&&netherlandsMathUpperYears().some(x=>x.id===grade)){
+          const own=netherlandsMathUpperLessons(grade,unit.id);
+          assert.equal(own.length,3,`${grade} ${unit.id} needs three matched original lessons`);
+          assert.ok(own.every(e=>e.grade===grade&&e.country==='NL'&&e.curriculumCompletion==='partial-source-review'));
+          assert.equal(new Set(own.map(e=>e.id)).size,3);
+          slots++;
+          continue;
+        }
+        if(country==='NL'&&stage==='advanced'){
+          const own=netherlandsMathUniversityLessons(grade,unit.id);
+          assert.equal(own.length,7,`${grade} ${unit.id} needs seven original advisory lessons`);
+          assert.ok(own.every(e=>e.grade===`univ-${grade}`&&e.country==='NL'&&e.track==='WO'&&e.curriculumCompletion==='partial-source-review'));
+          assert.equal(new Set(own.map(e=>e.id)).size,7);
+          slots++;
+          continue;
+        }
         const entries = mathCountryCourseEntries({ country, stage: CLIENT[stage], grade, phase: al.phase, phases: al.phases, topic: unit.id });
         const own = entries.filter(e => e.country === country);
         assert.ok(own.length >= 3, `${country} ${stage} ${grade} ${unit.id}: ${own.length} country lessons`);
@@ -124,11 +143,16 @@ for (const [c, g] of [['NL', 'G1'], ['NL', 'G2'], ['IE', 'JI'], ['IE', 'SI']]) {
 
 // 5. Curriculum-appropriate content spot checks.
 const titlesOf = (country, stage, grade, topic, phase, phases) =>
-  mathCountryCourseEntries({ country, stage, grade, topic, phase, phases }).filter(e => e.country === country).map(e => e.title).join(' | ');
+  mathCountryCourseEntries({ country, stage, grade, topic, phase, phases }).filter(e => e.country === country || country==='NL'&&e.sourceStatus==='general-learning').map(e => e.title).join(' | ');
 assert.match(titlesOf('AT', 'primary', '2', 'arithmetic', 2), /până la 100/);
 assert.match(titlesOf('GB-WLS', 'primary', 'Y5', 'measurement', 5), /imperiale/);
 assert.match(titlesOf('AT', 'intermediate', '13', 'analysis', 4), /integral/i);
-assert.match(titlesOf('NL', 'intermediate', 'V6', 'statistics', 4), /normal/i);
+assert.match(netherlandsMathUpperLessons('VWO6-A','statistics').map(x=>x.title).join(' '), /normal/i);
+for(const topic of NETHERLANDS_VMBO_2027_TOPICS){
+ const rows=netherlandsVmboMathLessons(topic);
+ assert.equal(rows.length,3);
+ assert.ok(rows.every(x=>x.grade==='VMBO4'&&x.source===NETHERLANDS_VMBO_2027_SOURCE&&x.sourceStatus==='syllabus-topic-reference-not-validated'));
+}
 assert.match(titlesOf('IE', 'advanced', '4', 'discrete', 4), /RSA/);
 
 // 6. Worker serves the packs (stage-aware grade ids, no primary/university collision).
@@ -160,6 +184,15 @@ assert.ok(wlsY10.textbooks[0].url.includes('wjec'));
 const nlG1 = await (await worker.fetch(new Request('https://lifewise-ai-v2.kokocf.workers.dev/api/curriculum-pack?subject=mathematics&country=NL&grade=G1',
   { headers: { 'X-Pocket-Client': '1' } }), { ASSETS: mockAssets })).json();
 assert.deepEqual(nlG1.lessonsByTopic, {}, 'NL groep 1 keeps its native inline lessons (no pack)');
+for(const grade of ['VMBO4-BB','HAVO4-A','VWO6-B']){
+ const nlTrack=await pack('NL',grade);
+ assert.equal(nlTrack.displayGrade,grade);
+ assert.ok(Object.values(nlTrack.lessonsByTopic).length>=3);
+ assert.ok(Object.values(nlTrack.lessonsByTopic).every(rows=>rows.length===3&&rows.every(x=>x.grade===grade&&x.curriculumCompletion==='partial-source-review')));
+ assert.ok(nlTrack.textbooks.some(x=>x.url===NETHERLANDS_MATH_SOURCES_2027.textbookIndex));
+}
+assert.equal((await pack('NL','VMBO4')).lessonsByTopic?.['number-relations'],undefined,
+ 'Do not serve the old combined VMBO/HAVO/VWO grade as though it were a distinct track');
 
 // 7. Lesson prose lives in packs, not in the Worker HTML/JS.
 const html = await (await worker.fetch(new Request('https://batch4.test/'))).text();

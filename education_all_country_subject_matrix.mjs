@@ -146,6 +146,7 @@ export function educationSubjectSchoolPlan({country,stage,grade,subject,track=''
  const valid=allowedCountries.has(code)&&allowedSubjects.has(key)&&
   (school.years.some(x=>x.id===g)||mathsYears.some(x=>x.id===g))&&
   !(key==='mathematics'&&code==='PL'&&st==='beginner'&&g==='IV')&&
+  !(key==='mathematics'&&code==='NL'&&st==='medium'&&['V4','V5','V6'].includes(g))&&
   // ES Mathematics choices for ESO 4/Bachillerato must specify A/B or
   // the correct Bachillerato modality. Other subjects retain the original
   // national school-year IDs without any changes to their existing picker.
@@ -187,7 +188,7 @@ export function educationCoverageTotals(){
  for(const code of EDUCATION_EUROPE_COUNTRIES)for(const stage of EDUCATION_SCHOOL_STAGES){
   const years=educationCountrySchoolYears(code,stage);
   if(years.status==='grade-unmapped')totals.unmappedStages++;
-  const separateMathYears=['ES','MT','VA','RO'].includes(code);
+  const separateMathYears=['ES','MT','VA','RO','NL'].includes(code);
   const mathYears=separateMathYears?
    mathCountryStudyYears({country:code,stage,years:years.years}):[];
   const canonicalIds=new Set(years.years.map(x=>String(x.id)));
@@ -195,10 +196,10 @@ export function educationCoverageTotals(){
   for(const year of years.years){
    totals.grades++;
    for(const plan of educationAllSubjectsForClass(code,stage,year.id)){
-    // In Spain the shared school year 4º ESO and the two generic Bach years
-    // do not designate a unique mathematics course. Count the specific
-    // Mathematics A/B and Bach modalities instead, never count placeholders
-    // as incomplete lesson sets.
+    // Some mathematics pathways require a course-specific identifier: Spain's
+    // ESO/Bach modalities and the Netherlands' distinct upper-secondary track
+    // and Wiskunde A/B/C/D selections. Do not count ambiguous shared years as
+    // completed mathematics routes; count each explicit course below instead.
     if(separateMathYears&&plan.subject==='mathematics'&&!mathIds.has(String(year.id)))continue;
     recordPlan(plan);
    }

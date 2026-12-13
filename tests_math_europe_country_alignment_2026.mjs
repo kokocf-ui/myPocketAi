@@ -7,6 +7,7 @@ import {mathCountryStudyYears,mathCountryGradeAreas} from './math_country_grade_
 import {mathCountryPhasePlan,mathCountryEvidence,MATH_EUROPE_SOURCE_REGISTRY}
  from './math_country_year_alignment_2026.mjs';
 import {mathCountryCourseEntries,mathInDepthMaterial} from './math_depth_courses.mjs';
+import {netherlandsMathUpperLessons} from './math_netherlands_tracks_2027.mjs';
 
 const yrs=(country,stage)=>mathCountryStudyYears({
  country,stage,years:educationCountrySchoolYears(country,stage).years
@@ -91,7 +92,11 @@ for(const country of ['FR','IT','PL','HU','ES','PT','DE','NL','IE']){
  const school=educationCountrySchoolYears(country,'lower');
  const sample=mathCountryGradeAreas({country,stage:'lower',grade:yrs(country,'lower')[0].id,years:yrs(country,'lower')});
  assert.equal(sample.status,'general-learning');
- if(country==='PT'){
+ if(country==='NL'){
+  assert.match(sample.note,/SLO.*no fixed nationwide year-by-year syllabus/i);
+  assert.equal(sample.source,MATH_EUROPE_SOURCE_REGISTRY.NL.lowerSecondary);
+  assert.ok(sample.units.every(x=>x.curriculumCompletion==='unverified-advisory'));
+ }else if(country==='PT'){
   assert.match(sample.note,/Portugalia:/);
   assert.match(sample.note,/iulie 2018/);
   assert.ok(sample.source.includes('5_matematica_18julho_rev.pdf'));
@@ -140,7 +145,9 @@ for(const country of EDUCATION_EUROPE_COUNTRIES){
    assert.ok(plan.units.length>=3,country+' '+stage+' '+year.id+' no maths branches');
    for(const unit of plan.units){
     const p=phase(country,stage,year.id);
-    const entries=mathCountryCourseEntries({
+    const entries=country==='NL'&&stage==='medium'
+     ?netherlandsMathUpperLessons(year.id,unit.id)
+     :mathCountryCourseEntries({
       country,stage:stage==='beginner'?'primary':stage==='medium'?'intermediate':stage,
       grade:year.id,topic:unit.id,phase:p.phase,phases:p.phases
     });

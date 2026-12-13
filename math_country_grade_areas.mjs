@@ -16,6 +16,8 @@ import {secondBatchMathStudyYears,secondBatchMathGradeProfile} from './math_euro
 import {finalMathStudyYears,finalMathGradeProfile} from './math_europe_final_systems_2026.mjs';
 import {RO9_SCIENCE_2026_PATHS,RO9_SCIENCE_2026_SOURCES,RO9_SCIENCE_2026_UNITS} from './math_ro9_science_2026.mjs';
 import {portugalMath2026Lessons,PORTUGAL_MATH_2026_SOURCE} from './math_portugal_2026.mjs';
+import {NETHERLANDS_MATH_SOURCES_2027,netherlandsMathUpperYears,netherlandsMathUpperProfile,netherlandsMathUpperLessons} from './math_netherlands_tracks_2027.mjs';
+import {netherlandsMathUniversityYears,netherlandsMathUniversityProfile} from './math_netherlands_university_2027.mjs';
 // Mathematics learning paths for every European country in the Education picker.
 // A progression is *advisory* unless an official country/grade source is attached.
 // Stage years are supplied by the shared school-year mapping, never inferred from
@@ -55,6 +57,8 @@ const PATHS=Object.freeze({
 export function mathCountryStudyYears({country,stage,years=[]}={}){
  const code=String(country||'').toUpperCase(),st=String(stage||'');
  if(code==='HU')return hungaryMathStudyYears({stage:st,years});
+ if(code==='NL'&&st==='medium')return netherlandsMathUpperYears();
+ if(code==='NL'&&st==='advanced')return netherlandsMathUniversityYears();
  if(code==='IT'&&ITALY_MATH_YEARS[st])return ITALY_MATH_YEARS[st].map(x=>({...x}));
  if(code==='ES'&&SPAIN_MATH_YEARS[st])return SPAIN_MATH_YEARS[st].map(x=>({...x}));
  if(code==='RO'&&st==='medium'){
@@ -106,9 +110,35 @@ export function mathCountryStudyYears({country,stage,years=[]}={}){
  }));
 }
 export function mathCountryGradeAreas({country,stage,grade,years}={}){
+ const code=String(country||'').toUpperCase();
  const st=stage==='primary'?'beginner':stage==='intermediate'?'medium':String(stage||'');
  const yearList=Array.isArray(years)?years:[];
  const index=yearList.findIndex(x=>String(x.id)===String(grade));
+ if(code==='NL'&&st==='medium'){
+  const upper=netherlandsMathUpperProfile(grade);
+  if(upper)return {...upper,units:upper.units.map(unit=>({...unit,
+   lessonCount:netherlandsMathUpperLessons(grade,unit.id).length}))};
+ }
+ if(code==='NL'&&st==='advanced'){
+  const university=netherlandsMathUniversityProfile(grade);
+  if(university)return university;
+ }
+ if(code==='NL'&&st==='medium'&&String(grade)==='VMBO4')return {
+  status:'general-learning',country:code,stage:st,grade:String(grade),
+  source:'https://www.examenblad.nl/2027/vmbo-gl/documenten/syllabus-wiskunde-vmbo-2027',
+  note:'Traseu distinct VMBO, anul 4. Exemplele sunt orientate de domeniile WI/K/3–8 din syllabus-ul CvTE 2027; BB, KB și GT diferă ca nivel, deci pachetul nu este o pregătire completă și echivalentă pentru fiecare traseu.',
+  track:'VMBO',curriculumVerified:false,gradeSpecific:false,
+  units:[
+   ['number-relations','Numere, fracții și rapoarte','Numbers, fractions and ratios','Getallen, breuken en verhoudingen'],
+   ['measurement','Calcul, măsurare și estimare','Calculating, measuring and estimating','Rekenen, meten en schatten'],
+   ['geometry','Geometrie și măsurători','Geometry and measurement','Meetkunde'],
+   ['algebra','Relații algebrice','Algebraic relationships','Algebraïsche verbanden'],
+   ['functions','Tabele și grafice','Tables and graphs','Tabellen en grafieken'],
+   ['statistics','Date și statistică','Data and statistics','Informatieverwerking en statistiek'],
+   ['integrated-contexts','Probleme integrate','Integrated mathematical activities','Geïntegreerde wiskundige activiteiten']
+  ].map(([id,ro,en,native])=>({id,ro,en,native,nativeLang:'nl',focus:'',countrySpecific:true,countryFrameworkSpecific:true,
+   curriculumCompletion:'partial-source-review',curriculumSource:'https://www.examenblad.nl/2027/vmbo-gl/documenten/syllabus-wiskunde-vmbo-2027',lessonCount:3}))
+ };
  if(!PATHS[st]||index<0)return {status:'invalid-selection',country,stage:st,grade,units:[]};
  if(country==='HU'){
   const p=hungaryMathGradeProfile({stage:st,grade,
@@ -309,6 +339,23 @@ export function mathCountryGradeAreas({country,stage,grade,years}={}){
     lessonCount:mathCountryCourseEntries({country,stage:'intermediate',grade:selected,
      phase:phase+1,topic:id}).length,countrySpecific:false,
     curriculumCompletion:'partial-source-review'}))};
+ }
+ if(country==='NL'&&['beginner','lower'].includes(st)){
+  const evidence=mathCountryEvidence({country,stage:st,grade});
+  return {status:'general-learning',country,stage:st,grade,
+   source:evidence.source,manualExample:null,note:evidence.note+' Parcursul pe clasă este orientativ; SLO nu prescrie aici o ordine națională anuală.',
+   units:row.map(([id,ro])=>({id,ro,en:({
+    arithmetic:'Arithmetic',geometry:'Geometry and shapes',measurement:'Measurement',
+    algebra:'Algebra',statistics:'Statistics and probability',functions:'Functions and graphs'
+   })[id]||ro,focus:'',
+    lessonCount:mathCountryCourseEntries({country,stage:clientStage,grade,
+     phase:alignment.phase,phases:alignment.phases,topic:id}).length,
+    native:({arithmetic:'Getallen en bewerkingen',geometry:'Meetkunde',measurement:'Meten en meetkunde',
+     algebra:'Verbanden en algebra',statistics:'Data en kans',functions:'Verbanden en functies'})[id]||ro,
+    nativeLang:'nl',countrySpecific:false,countryFrameworkSpecific:true,
+    curriculumCompletion:'unverified-advisory',
+    curriculumSource:evidence.source,manualExample:null,
+    sourceStatus:'SLO-framework-reference-not-year-validated'}))};
  }
  if(country==='GB-ENG'&&st==='beginner'&&String(grade)==='Y6'){
   const topics=[...row,['algebra','Introducere în algebră'],['measurement','Măsurători și volume']];

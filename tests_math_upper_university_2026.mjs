@@ -56,6 +56,12 @@ for(const country of EDUCATION_EUROPE_COUNTRIES){
     assert.ok(plan.units.every(x=>x.countrySpecific===true),
      'Romanian IX 2026 science-track must route its 35 original, source-unit-mapped chapters');
     assert.equal(plan.units.reduce((n,x)=>n+x.lessonCount,0),35);
+   }else if(country==='NL'&&stage==='advanced'){
+    assert.ok(plan.units.every(x=>x.countrySpecific===true&&x.curriculumCompletion==='partial-source-review'),
+     'Dutch WO examples must reference the UU study plan without claiming official or full-year alignment');
+   }else if(country==='NL'&&stage==='medium'&&String(year.id).match(/^(VMBO4-|HAVO[45]-|VWO[456]-)/)){
+    assert.ok(plan.units.every(x=>x.countrySpecific===true&&x.curriculumCompletion==='partial-source-review'),
+     'Dutch upper-secondary lessons must stay tied to their distinct track/course source with honest partial coverage');
    }else assert.ok(plan.units.every(x=>x.countrySpecific!==true),
     'The shared multi-country bank must not pretend to be a country-specific textbook');
    actualCountryYears++;
