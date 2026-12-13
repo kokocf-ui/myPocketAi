@@ -16,7 +16,9 @@ for(const country of EDUCATION_EUROPE_COUNTRIES){
  packs[country]=pack;
 }
 assert.deepEqual(combined,source,'All three legacy teaching banks must round-trip exactly');
-assert.deepEqual(Object.fromEntries(Object.entries(combined).map(([k,v])=>[k,Object.keys(v).length])),{bulk:30,second:69,final:30});
+assert.deepEqual(Object.fromEntries(Object.entries(combined).map(([k,v])=>[k,Object.keys(v).length])),{bulk:29,second:69,final:30});
+assert.ok(!Object.keys(combined.bulk).some(key=>/^NL\|intermediate\|V[456]\|/.test(key)),
+ 'Dutch upper secondary is now routed by VMBO/HAVO/VWO course, not the old shared year identifiers');
 const map=new Map();const storage={setItem:(k,v)=>map.set(k,v),getItem:k=>map.get(k)||null};
 const online=async(url,opts)=>{assert.equal(url,'/education/math/supplements/NO.json');assert.equal(opts.cache,'no-store');return {ok:true,json:async()=>packs.NO}};
 const offline=async()=>{throw Error('offline')};
@@ -36,4 +38,4 @@ const html=await(await frontend.fetch(new Request('https://math-supplements.test
 for(const key of ['MATH_BULK_FIRST_LESSONS','MATH_SECOND_BATCH_FIRST_LESSONS','MATH_FINAL_FIRST_LESSONS']){
  assert.ok(html.includes('const '+key+'=Object.create(null)'),'No national starter bank in HTML: '+key);
 }
-console.log('PASS 50 Maths country supplements: 129 original entries, exact parity, updates and offline cache');
+console.log('PASS 50 Maths country supplements: 128 original entries, exact parity, updates, offline cache and no collapsed NL upper years');

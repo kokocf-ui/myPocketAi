@@ -994,7 +994,12 @@ function educationCountryGate(moduleKey,proceed){
  else if(typeof budgetDetectedCountry==='string'&&budgetDetectedCountry)suggest(eduCountryFromCode(budgetDetectedCountry,null),'detected');
 }
 function eduCountryCurriculumNote(country){
- if(String(country||'').toUpperCase()!=='DE')return '';
+ const code=String(country||'').toUpperCase();
+ if(code==='NL'){
+  const note=worldwideSchoolNotice('NL');
+  return eduUiLabel(note.note||'',note.noteEn||note.note||'');
+ }
+ if(code!=='DE')return '';
  const note=EDU_DE_HESSEN_PROFILE_NOTE||{};
  return state.language==='de'&&note.de?note.de:eduUiLabel(note.ro||'Hessen · Gymnasium G9',note.en||'Hesse · Gymnasium G9');
 }

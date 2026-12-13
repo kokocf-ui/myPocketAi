@@ -2,9 +2,9 @@
 // 1. Romania Grades I–XII (math_ro_textbook_correlation_2026.mjs)
 // 2. All 48 other school-pack jurisdictions across Batches 1–8 (math_textbook_correlation_all_2026.mjs)
 // 3. Decoupled curriculum packs across all 50 / 50 European countries:
-//    602/602 school packs carry manualExample + textbooks[];
-//    195/195 university packs (including VA univ-1..univ-4) stay manualExample === null;
-//    total = 797 decoupled packs (DE and FR university now have 3 Bachelor/Licence years, not 4).
+//    620/620 school packs carry manualExample + textbooks[] (including 18 Dutch course/year routes);
+//    194/194 university packs (including VA univ-1..univ-4) stay manualExample === null;
+//    total = 814 decoupled packs.
 // 4. Zero copied textbook prose & honest readiness (fullyApproved === 0).
 
 import assert from 'node:assert/strict';
@@ -81,16 +81,12 @@ for (const country of ALL_SCHOOL_TEXTBOOK_COUNTRIES) {
     `${country} university stage must not return a school textbook`);
 }
 
-// 3. Verify all 796 Mathematics decoupled packs across 50/50 countries (602 school + 194 university)
+// 3. Verify all 814 Mathematics decoupled packs across 50/50 countries (620 school + 194 university)
 //    plus textbook & university invariants across ALL decoupled packs (Math + Sciences).
-// 796 = 797 − 1: Austria's Bachelor Mathematik is a three-year degree
-// (six semesters, 180 ECTS), so the Austrian university stage has three packs
-// (univ-1..univ-3) instead of four. The university count below is 194 for the
-// same reason; school counts are unchanged.
-assert.equal(MATH_DECOUPLED_CURRICULUM_PACKS.length, 796, 'Total Mathematics decoupled packs must equal 796 across all 50 countries');
+assert.equal(MATH_DECOUPLED_CURRICULUM_PACKS.length, 814, 'Total Mathematics decoupled packs must equal 814 across all 50 countries');
 const mathSchoolPacks = MATH_DECOUPLED_CURRICULUM_PACKS.filter(p => p.stage !== 'advanced');
 const mathUnivPacks = MATH_DECOUPLED_CURRICULUM_PACKS.filter(p => p.stage === 'advanced');
-assert.equal(mathSchoolPacks.length, 602, 'Expected 602 Mathematics school packs across the 49 school systems (RO + 48)');
+assert.equal(mathSchoolPacks.length, 620, 'Expected 620 Mathematics school packs across the 49 school systems (including Dutch track/course routes)');
 assert.equal(mathUnivPacks.length, 194, 'Expected 194 Mathematics university packs across all 50 European jurisdictions');
 assert.equal(ALL_DECOUPLED_CURRICULUM_PACKS.length, MATH_DECOUPLED_CURRICULUM_PACKS.length + SCIENCE_DECOUPLED_CURRICULUM_PACKS.length);
 

@@ -24,6 +24,10 @@ const lv=(c,d,ro,en)=>seq(c,d,'',ro,en);
 // Imported after the object literal below: the finished countries get
 // per-year Bologna university ladders instead of the single generic entry.
 import {UNIVERSITY_HG_YEARS} from './education_university_hg_europe.mjs';
+import {
+ NETHERLANDS_SCHOOL_YEARS,NETHERLANDS_EDUCATION_SOURCES,
+ NETHERLANDS_STRUCTURE_NOTE_RO,NETHERLANDS_STRUCTURE_NOTE_EN
+} from './education_netherlands_path.mjs';
 export const EDUCATION_WORLDWIDE_SCHEMES={
  // Grade names are national; these entries are not claims that all school
  // streams or national lesson plans have been legally verified.
@@ -89,7 +93,10 @@ export const EDUCATION_WORLDWIDE_SCHEMES={
   'Austria: AHS se încheie după 12. Schulstufe (8. Klasse, Matura); doar BHS (HTL, HAK, HLW …) are al 13-lea an. Clasele de gimnaziu se numesc 1.–4. Klasse în Mittelschule/AHS.',
   'https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009265'),
  PL:scheme(names([['I','Klasa I','Grade I'],['II','Klasa II','Grade II'],['III','Klasa III','Grade III'],['IV','Klasa IV','Grade IV']]),names([['V','Klasa V','Grade V'],['VI','Klasa VI','Grade VI'],['VII','Klasa VII','Grade VII'],['VIII','Klasa VIII','Grade VIII']]),seq(1,4,'L','Liceu · anul','Upper secondary · year'),'Clasele 1–8 pot aparține aceleiași școli; separarea în aplicație este didactică.'),
- NL:scheme(seq(1,8,'G','Groep','Group'),seq(1,3,'V','Voortgezet · anul','Secondary · year'),seq(4,6,'V','Voortgezet · anul','Secondary · year'),'Traseele VMBO/HAVO/VWO au durate și programe diferite; anii nu reprezintă un program unic.'),
+ NL:{...scheme(NETHERLANDS_SCHOOL_YEARS.beginner,NETHERLANDS_SCHOOL_YEARS.lower,
+  NETHERLANDS_SCHOOL_YEARS.medium,NETHERLANDS_STRUCTURE_NOTE_RO,NETHERLANDS_EDUCATION_SOURCES.structure),
+  advanced:NETHERLANDS_SCHOOL_YEARS.advanced,noteEn:NETHERLANDS_STRUCTURE_NOTE_EN,
+  curriculumSources:NETHERLANDS_EDUCATION_SOURCES},
  BE:scheme(grades(1,6,'Primar · anul','Primary · year'),seq(1,3,'S','Secundar · anul','Secondary · year'),seq(4,6,'S','Secundar · anul','Secondary · year'),'Învățământul este organizat de comunități lingvistice; trebuie aleasă comunitatea pentru programă exactă.'),
  GR:scheme(grades(1,6,'Dimotiko · clasa','Primary · grade'),seq(1,3,'G','Gymnasio · anul','Lower secondary · year'),seq(1,3,'L','Lykeio · anul','Upper secondary · year'),'Traseele și opționalele trebuie confirmate cu școala.'),
  TR:scheme(grades(1,4,'Sınıf','Grade'),grades(5,8,'Sınıf','Grade'),grades(9,12,'Sınıf','Grade'),'Conținutul exact diferă după anul școlar și programul școlii.'),
@@ -131,7 +138,8 @@ export function worldwideSchoolYears(country,level,subject=''){
 }
 export function worldwideSchoolNotice(country){
  const map=EDUCATION_WORLDWIDE_SCHEMES[String(country||'').toUpperCase()]||fallback;
- return {verifiedCurriculum:false,note:map.note,source:map.source,schemeMapped:map!==fallback};
+ return {verifiedCurriculum:false,note:map.note,noteEn:map.noteEn||'',source:map.source,schemeMapped:map!==fallback,
+  curriculumSources:map.curriculumSources||null};
 }
 export function worldwideStudyChapters(country,subject,level,grade,countryRo,countryEn,generalPaths){
  const lv=level==='intermediate'?'medium':level;

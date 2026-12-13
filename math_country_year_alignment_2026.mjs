@@ -2,6 +2,8 @@ import {MATH_BULK_SOURCE_REGISTRY,MATH_BULK_STAGE_LABELS,bulkMathPhase} from './
 import {MATH_SECOND_BATCH_SOURCE_REGISTRY,MATH_SECOND_BATCH_STAGE_LABELS,secondBatchMathPhase} from './math_europe_second_batch_2026.mjs';
 import {MATH_FINAL_SOURCES,MATH_FINAL_STAGE_LABELS,finalMathPhase} from './math_europe_final_systems_2026.mjs';
 import {hungaryMathPhase} from './math_hungary_full_track_2026.mjs';
+import {NETHERLANDS_MATH_SOURCES_2027,netherlandsMathUpperYears} from './math_netherlands_tracks_2027.mjs';
+import {netherlandsMathUniversityYears} from './math_netherlands_university_2027.mjs';
 // Mathematics-only adaptation layer for the 2026/27 European school year.
 // This file does NOT change the shared country picker or any other subject.
 // Curriculum frameworks != textbook table of contents != approved annual course.
@@ -43,8 +45,10 @@ export const MATH_EUROPE_SOURCE_REGISTRY=Object.freeze({
   note:'Anglia: programele primare au obiective pe ani; KS3/KS4 nu prescriu aceeași ordine de lecții la toate școlile.'
  },
  NL:{
-  curriculum:'https://www.slo.nl/kerndoelen/',
-  note:'Țările de Jos: în Groep 1–2 Matematica este exploratorie (numărare, forme, măsurări), nu algebră formală. Obiectivele SLO 2025 nu sunt un cuprins pe fiecare clasă; în VMBO/HAVO/VWO diferențele sunt esențiale.'
+  curriculum:NETHERLANDS_MATH_SOURCES_2027.primary,
+  lowerSecondary:NETHERLANDS_MATH_SOURCES_2027.lowerSecondary,
+  exams:NETHERLANDS_MATH_SOURCES_2027.examIndex,
+  note:'Țările de Jos: kerndoelen SLO 2026 pentru Groep 1–8 și onderbouw; acestea nu impun un manual sau o ordine anuală unică. Pentru upper-secondary, oferim rute distincte VMBO4 BB/KB/GLTL, HAVO4–5 A/B/D și VWO4–6 A/B/C/D, corelate cu syllabus-ul 2027 și cuprinsul Getal & Ruimte 13e. Wiskunde D este schoolexamen. Pentru universitate, anii 1–3 sunt orientați de bachelor-ul WO Wiskunde al Utrecht University; faza 4 este consultativă, nu anul 4 al bachelor-ului și nu un program HBO.'
  },
  IE:{
   curriculum:'https://curriculumonline.ie/repository/primary-subjects/mathematics/',
@@ -54,7 +58,12 @@ export const MATH_EUROPE_SOURCE_REGISTRY=Object.freeze({
   curriculum:'https://www.edu.ro/Ordin_ministru_3393_2017',
   note:'România: păstrează fără intervenții lecțiile deja lucrate pe clase și regulile de cohortă.'
  }
- ,...MATH_BULK_SOURCE_REGISTRY,...MATH_SECOND_BATCH_SOURCE_REGISTRY,...MATH_FINAL_SOURCES});
+ ,...MATH_BULK_SOURCE_REGISTRY,...MATH_SECOND_BATCH_SOURCE_REGISTRY,...MATH_FINAL_SOURCES,
+ NL:{curriculum:NETHERLANDS_MATH_SOURCES_2027.primary,
+  lowerSecondary:NETHERLANDS_MATH_SOURCES_2027.lowerSecondary,
+  exams:NETHERLANDS_MATH_SOURCES_2027.examIndex,
+  note:'Țările de Jos: kerndoelen SLO 2026 pentru Groep 1–8 și onderbouw; nu stabilesc o ordine anuală sau un manual unic. Rutele superioare sunt distincte pentru VMBO4-BB/KB/GLTL, HAVO4–5 A/B/D și VWO4–6 A/B/C/D; sunt legate de syllabiile 2027 și de indexul cuprinsurilor Getal & Ruimte 13e, fără validare completă pe capitol. Wiskunde D este schoolexamen. Universitatea: anii 1–3 fac referire la bachelor-ul WO Wiskunde UU; faza 4 rămâne consultativă, nu an de bachelor și nu program HBO.'}
+});
 // Mathematics-only stage labels; academic stage grouping is NOT a claim that
 // a country has a separate institution called \"gimnaziu\".
 export const MATH_COUNTRY_STAGE_LABELS=Object.freeze({"PL":{"primary":["Clasele I–III · educație integrată","Grades I–III · integrated education"],"lower":["Școala primară, clasele IV–VIII","Primary school, grades IV–VIII"],"intermediate":["Liceum · anii I–IV","Liceum · years I–IV"]},"FR":{"primary":["École élémentaire · CP–CM2","Primary · CP–CM2"],"lower":["Collège · 6e–3e","Collège · 6e–3e"],"intermediate":["Lycée · Seconde–Terminale","Lycée · Seconde–Terminale"]},"IT":{"primary":["Scuola primaria · 5 ani","Scuola primaria · 5 years"],"lower":["Scuola secondaria di I grado · 3 ani","Scuola secondaria di I grado · 3 years"],"intermediate":["Scuola secondaria di II grado · 5 ani","Upper secondary · primo biennio, secondo biennio, quinto anno"]},"HU":{"primary":["Általános iskola · clasele 1–4","Primary · grades 1–4"],"lower":["Școala generală/gimnázium · 5–8","General school/gymnasium · grades 5–8"],"intermediate":["Gimnázium/technikum · clasele 9–13","Gymnasium/technikum · grades 9–13"]},"ES":{"primary":["Educación Primaria · 3 cicluri, 6 ani","Educación Primaria · 3 cycles, 6 years"],"lower":["ESO · 4 ani, Matematică A/B în anul 4","ESO · 4 years, Mathematics A/B in year 4"],"intermediate":["Bachillerato · 2 ani, filieră specifică","Bachillerato · 2 years, modality-specific mathematics"]},"PT":{"primary":["Ensino Básico · 1.º ciclo","Basic education · cycle 1"],"lower":["Ensino Básico · 2.º și 3.º ciclos","Basic education · cycles 2 and 3"],"intermediate":["Ensino Secundário · anii 10–12","Upper secondary · years 10–12"]},"NL":{"primary":["Basisschool · Groep 1–8","Primary · Group 1–8"],"lower":["Voortgezet · V1–V3","Secondary · V1–V3"],"intermediate":["VMBO/HAVO/VWO · ani superiori","VMBO/HAVO/VWO · upper years"]},"IE":{"primary":["Primary · Junior Infants–Sixth Class","Primary · Junior Infants–Sixth Class"],"lower":["Junior Cycle · J1–J3","Junior Cycle · J1–J3"],"intermediate":["Senior Cycle · TY/5Y/6Y","Senior Cycle · TY/5Y/6Y"]},"DE":{"primary":["Grundschule · clasele 1–4, după land","Primary · grades 1–4, depending on Land"],"lower":["Sekundarstufe I · clasele 5–10","Secondary I · grades 5–10"],"intermediate":["Sekundarstufe II · clasele 11–13","Secondary II · grades 11–13"]},"AT":{"primary":["Volksschule · clasele 1–4","Volksschule · grades 1–4"],"lower":["Mittelschule/AHS · clasele 5–8","Lower school · grades 5–8"],"intermediate":["AHS/BHS · clasele 9–13","AHS/BHS · grades 9–13"]},...MATH_BULK_STAGE_LABELS,...MATH_SECOND_BATCH_STAGE_LABELS,...MATH_FINAL_STAGE_LABELS});
@@ -76,6 +85,16 @@ export function mathCountryPhasePlan({country,stage,grade,years=[]}={}){
  const count={beginner:6,lower:4,medium:4,advanced:4}[level]||0;
  const index=years.findIndex(year=>String(year.id)===String(grade));
  if(index<0||!count||!years.length)return {phase:0,phases:[],yearIndex:index};
+ if(code==='NL'&&level==='medium'){
+  const id=String(grade||'');
+  const match=id.match(/^(?:HAVO|VWO)([456])-[ABCD]$/);
+  const phase=match?(match[1]==='4'?1:match[1]==='5'?3:4):4;
+  return {phase,phases:[phase],yearIndex:index};
+ }
+ if(code==='NL'&&level==='advanced'){
+  const phase=Math.max(1,Math.min(4,Number(grade)||1));
+  return {phase,phases:[phase],yearIndex:index};
+ }
  if(code==='HU'){
   const p=hungaryMathPhase({stage:level,grade});
   if(p)return {...p,yearIndex:index};
@@ -164,6 +183,24 @@ export function mathCountryPhasePlan({country,stage,grade,years=[]}={}){
 }
 export function mathCountryEvidence({country,stage,grade}={}){
  const code=String(country||'').toUpperCase(),g=String(grade||'');
+ if(code==='NL'&&stage==='medium'){
+  const route=netherlandsMathUpperYears().find(x=>x.id===g);
+  if(route)return {source:route.source,manualExample:null,
+   textbookContents:NETHERLANDS_MATH_SOURCES_2027.textbookIndex,
+   note:`${route.id}: syllabus/course reference and publisher contents index only; no individual lesson or complete annual sequence is verified.`,
+   status:'route-source-and-contents-referenced-not-fully-verified'};
+ }
+ if(code==='NL'&&stage==='advanced'){
+  const route=netherlandsMathUniversityYears().find(x=>x.id===g);
+  if(route)return {source:route.source||null,manualExample:null,
+   note:route.focus,status:route.source?'university-study-plan-referenced-not-fully-verified':'advisory-university-content-unverified'};
+ }
+ if(code==='NL'&&stage==='lower')return {source:NETHERLANDS_MATH_SOURCES_2027.lowerSecondary,
+  manualExample:null,note:'SLO onderbouw kerndoelen; no fixed nationwide year-by-year syllabus or textbook sequence is claimed.',
+  status:'framework-referenced-not-year-verified'};
+ if(code==='NL'&&stage==='beginner')return {source:NETHERLANDS_MATH_SOURCES_2027.primary,
+  manualExample:null,note:'SLO primary kerndoelen; no fixed nationwide year-by-year syllabus or textbook sequence is claimed.',
+  status:'framework-referenced-not-year-verified'};
  const base=MATH_EUROPE_SOURCE_REGISTRY[code];
  if(!base)return {source:null,manualExample:null,note:'Parcurs matematic orientativ. Programa națională și manualul clasei trebuie confruntate înainte de validare.',status:'unverified-advisory'};
  const manualApplicable=(code==='FR'&&g==='5e')||(code==='HU'&&g==='5')||(code==='PL'&&g==='IV');

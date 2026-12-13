@@ -17,6 +17,7 @@ import { B2_UPPER_BANK } from './math_batch2_bank_upper_2026.mjs';
 import { B2_UNIVERSITY_BANK } from './math_batch2_bank_university_2026.mjs';
 import { B3_EXTRA_BANK } from './math_batch3_bank_2026.mjs';
 import { BATCH4_MATH_PLAN } from './math_batch4_plan_2026.mjs';
+import { NETHERLANDS_VMBO_2027_SOURCE } from './math_netherlands_vmbo_2027.mjs';
 
 export { BATCH4_MATH_PLAN };
 export const BATCH4_MATH_COUNTRIES = Object.freeze(['AT', 'CH', 'BE', 'NL', 'LU', 'IE', 'GB-SCT', 'GB-WLS', 'GB-NIR']);
@@ -129,6 +130,7 @@ function gradeLabel(country, stage, grade) {
   if (country === 'NL') {
     if (stage === 'beginner') return 'groep ' + g.slice(1);
     if (stage === 'lower') return 'havo/vwo klas ' + g.slice(1) + ' (onderbouw)';
+    if (g === 'VMBO4') return 'VMBO leerjaar 4 (BB/KB/GL/TL)';
     return 'vwo klas ' + g.slice(1) + ' (bovenbouw)';
   }
   if (country === 'LU') {
@@ -273,6 +275,10 @@ const TEXTBOOK_REF = Object.freeze({
 });
 
 export function batch4PackTextbooks(country, stage, grade) {
+  if (country === 'NL' && stage === 'medium' && String(grade) === 'VMBO4') return [{
+    id: 'nl-vmbo4-cvte-2027',labelRo:'CvTE · Wiskunde VMBO, syllabus central examen 2027',
+    labelEn:'CvTE · VMBO Mathematics, central exam syllabus 2027',url:NETHERLANDS_VMBO_2027_SOURCE
+  }];
   if (!BATCH4_MATH_PLAN[country]?.[stage]?.[String(grade)]) return [];
   const label = TEXTBOOK_REF[country] + ' · ' + gradeLabel(country, stage, grade);
   return [{ id: 'b4-' + country.toLowerCase() + '-' + stage + '-' + String(grade).toLowerCase(), labelRo: label, labelEn: label, url: sourceFor(country, stage, String(grade)) }];
