@@ -1,3 +1,10 @@
+## 2026-12-13 — Release de producție Matematică NL — v1.0.2004 / versionCode 502047
+
+- PR #645 merged în `main` la `cbf979bc7e808d44c70ec3cf29cd77926071abff`; rutele Matematică NL sunt incluse în aplicație: G1–G8, V1–V3, 21 rute distincte VMBO/HAVO/VWO și WO UU 1–3 + fază 4 consultativă.
+- Sursă completă pentru implementare, teste și limite curriculare: `VERSION_JOB_AUDIT.md` (intrarea 2026-12-13). SLO nu stabilește pacing anual uniform; nu se afirmă acoperire anuală integrală sau aprobare oficială.
+- Release semnat non-prerelease: run 49099843329 SUCCESS; APK versionat 57.332.762 bytes: https://github.com/kokocf-ui/myPocketAi/releases/download/v1.0.2004/myPocketAI-v1.0.2004.apk . Versiunea interfeței 1.0.207. Prerelease-ul 49098022510 este intermediar, nu livrarea finală.
+- Regula utilizatorului: verifică jurnalul GitHub/PR-urile/istoricul și starea `main` înainte de lucru; nu relua țări închise. Pentru livrări de produs, nu te opri la branch sau test prerelease: merge + APK signed production verificat.
+
 ## 2026-12-11 — Imobiliare: probă live pe internetul real, extractor generic de anunț, camere românești — UI 1.0.206 / API v239 / APK v1.0.1980
 - **CERINȚĂ:** după reparația #625, dovada că merge pe portaluri reale și un extractor generic pentru paginile fără schema.org („ambele, în ordine: probă live, apoi extractor”).
 - **PROBĂ LIVE (workflow nou `property-live-probe.yml` + `scripts/property_live_probe.py`, PR #627):** citește robots.txt, respectă HTTPS, bugetul de citiri și cooldown-ul 429, cere consimțământ explicit per rulare (`approve_live_quota: true`) și publică rezultatul doar ca adnotări pe job. Rulările: **48848516390** (înainte), **48851139932** (#628), **48853585490** (#629), **48857382342** (#630).
