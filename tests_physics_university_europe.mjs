@@ -8,12 +8,13 @@ import {SCIENCE_UNIVERSITY_TRACK_GUIDES} from './science_university_track_guides
 import {THEORY_ENTRIES} from './education_theory.mjs';
 import {PHYSICS_TOPICS,PHYSICS_SPECIALIZATIONS} from './physics_curriculum.mjs';
 import {scienceGradeTopicPlan} from './science_grade_progression.mjs';
+import {dutchPhysicsYearGroups,dutchPhysicsCourse,dutchPhysicsTopics,dutchPhysicsLesson} from './physics_nl_textbook_courses.mjs';
 import {scienceSchoolTopicLessons,scienceRoAnnualCoverage} from './science_ro_course_plan.mjs';
 
 assert.equal(EDUCATION_EUROPE_COUNTRIES.length,50);
 assert.deepEqual(Object.keys(PHYSICS_UNIVERSITY_PROFILES).sort(),[...EDUCATION_EUROPE_COUNTRIES].sort());
-assert.equal(PHYSICS_UNIVERSITY_ALL_COURSES.length,70);
-assert.equal(new Set(PHYSICS_UNIVERSITY_ALL_COURSES.map(x=>x.id)).size,70);
+assert.equal(PHYSICS_UNIVERSITY_ALL_COURSES.length,90);
+assert.equal(new Set(PHYSICS_UNIVERSITY_ALL_COURSES.map(x=>x.id)).size,90);
 const knownTopicIds=new Set(PHYSICS_TOPICS.map(x=>x.id));
 for(const item of PHYSICS_UNIVERSITY_ALL_COURSES){
  assert.ok(knownTopicIds.has(item.topic),item.id+' source chapter missing');
@@ -23,13 +24,13 @@ for(const item of PHYSICS_UNIVERSITY_ALL_COURSES){
 const fields={countries:new Set(),examples:0,chapters:0,documents:0};
 for(const code of EDUCATION_EUROPE_COUNTRIES){
  const routes=physicsUniversityRoutes(code);
- if(code==='AT'){
-  // Austria: one documented programme only (University of Vienna BSc Physik,
-  // 180 ECTS / 3 years). Inventing a four-year Austrian variant of that degree
-  // would misstate the curriculum, so the advisory 3/4-year pair is skipped.
-  assert.equal(routes.length,1,'AT keeps exactly the documented Vienna route');
-  assert.equal(routes[0].years,3,'AT documented degree is a three-year BSc');
-  assert.ok(routes[0].verified&&routes[0].source,'AT route must stay grounded');
+ if(code==='AT'||code==='NL'){
+  // These jurisdictions currently have one institutionally documented route
+  // (Vienna BSc / UvA–VU joint BSc respectively). Do not invent a generic
+  // national duration beside either specific three-year programme.
+  assert.equal(routes.length,1,code+' keeps only its documented institutional route');
+  assert.equal(routes[0].years,3,code+' documented degree is a three-year BSc');
+  assert.ok(routes[0].verified&&routes[0].source,code+' route must stay grounded');
  }else{
   assert.ok(routes.length>=2,code+' needs at least two explicitly marked route alternatives');
   assert.ok(routes.some(x=>x.years===3)&&routes.some(x=>x.years===4),code+' must not assume uniform four-year study');
@@ -129,6 +130,7 @@ const sandbox={
  PHYSICS_TOPIC_DATA:PHYSICS_TOPICS,PHYSICS_SPECIALTY_DATA:PHYSICS_SPECIALIZATIONS,
  SCIENCE_GRADE_TOPIC_PLAN:scienceGradeTopicPlan,scienceSchoolTopicLessons,scienceRoAnnualCoverage,
  PHYSICS_UNIVERSITY_ALL_COURSES,physicsUniversityRoutes,physicsUniversityRoute,physicsUniversityYears,physicsUniversityCourseChoices,
+ dutchPhysicsYearGroups,dutchPhysicsCourse,dutchPhysicsTopics,dutchPhysicsLesson,
  SCIENCE_PRIMARY_LESSON_BANK:{},EDUCATION_THEORY_DATA:THEORY_ENTRIES,
  learningLabel:(ro,en)=>ro,
  eduAttachPrintAction(){},scienceVoiceStop(){},scienceStopRequest(){},scienceOpenWorkspace(){},scienceFitViewport(){},
@@ -160,4 +162,21 @@ assert.equal(rows.length,7,'Fourth-year Physics has five core and two specialist
 assert.ok(rows.every(x=>x.children[0].textContent.length>4));
 api.back();assert.equal(api.journey.stage,'specialties');
 api.back();assert.equal(api.journey.stage,'years');
-console.log('PASS 50 European Physics university jurisdictions, '+fields.examples+' sourced institutional examples, '+PHYSICS_UNIVERSITY_ALL_COURSES.length+' original course topics, '+fields.documents+' populated route-year-specialty lesson checks, full browser navigation');
+// Dutch route: only the sourced UvA–VU three-year programme is selectable,
+// and its chosen year opens the route-specific study modules directly.
+sandbox.educationCountrySelection={code:'NL',label:'Nederland'};
+api.journey.subject='physics';api.journey.universityRoute=null;api.open('years');
+const nlBands=()=>host.children[1].children[2].children;
+const nlUni=()=>nlBands().find(x=>x.children[0].textContent==='Universiteit · natuurkunde');
+assert.ok(nlUni(),'Dutch university band is present');
+assert.equal(nlUni().children[1].children.length,3,'only UvA–VU year tiles appear');
+assert.equal(nlUni().children[1].children[0].textContent,'Anul universitar 1');
+nlUni().children[1].children[0].onclick();
+assert.equal(api.journey.universityRoute,'example-3');
+assert.equal(api.journey.stage,'topics','documented Dutch route bypasses unrelated generic specialization picker');
+const renderedElements=el=>[el,...el.children.flatMap(renderedElements)];
+assert.ok(renderedElements(host).some(el=>el.textContent?.includes('180 EC')),'university course list shows the documented degree scope');
+const nlCourses=host.children[1].children[2].children;
+assert.equal(nlCourses.length,7,'year one shows its six periods and academic-skills thread');
+assert.ok(nlCourses[0].children[0].textContent.includes('periode 1'));
+console.log('PASS 50 European Physics jurisdictions, '+fields.examples+' sourced institutional examples, '+PHYSICS_UNIVERSITY_ALL_COURSES.length+' course topics; NL UvA–VU route navigation verified');

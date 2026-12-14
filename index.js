@@ -69,6 +69,7 @@ import {COMPUTING_UI_SCRIPT} from './computing_ui.mjs';
 import {COMPUTING_NATIONAL_PACKS_SCRIPT} from './computing_national_packs.mjs';
 import {MATH_NATIONAL_PACKS_SCRIPT} from './math_national_packs.mjs';
 import {SCIENCE_NATIONAL_PACKS_SCRIPT} from './science_national_packs.mjs';
+import {NL_PHYSICS_COURSE_SCRIPT} from './physics_nl_textbook_courses.mjs';
 import {LIT_EU_COMMON} from './literature_common_program.mjs';
 import {literatureTracksForGrade,hungaryAdmissionTopicsForGrade,HUNGARY_ADMISSION_REFERENCES} from './literature_school_streams.mjs';
 import {LIT_OFFLINE_THEORY} from './literature_offline_theory.mjs';
@@ -8354,10 +8355,14 @@ function scienceTopicAllowedGrade(topic){
 }
 function scienceTopicChoices(){
  const subject=scienceJourney.subject;
+ if(subject==='physics'&&educationCountrySelection.code==='NL'&&scienceJourney.nlPhysicsTrack){
+  return dutchPhysicsTopics({grade:scienceJourney.grade,track:scienceJourney.nlPhysicsTrack});
+ }
  if(subject==='chemistry'&&typeof chemistryUniversityCourseChoices==='function'&&scienceJourney.schoolStage==='advanced'&&/^univ-[1-5]$/.test(String(scienceJourney.grade||'')))
   return chemistryUniversityCourseChoices({year:Number(String(scienceJourney.grade).slice(-1)),specialty:scienceJourney.specialty});
  if(subject==='physics'&&scienceJourney.schoolStage==='advanced'&&/^univ-[1-5]$/.test(String(scienceJourney.grade||'')))
-  return physicsUniversityCourseChoices({year:Number(String(scienceJourney.grade).slice(-1)),specialty:scienceJourney.specialty});
+  return physicsUniversityCourseChoices({year:Number(String(scienceJourney.grade).slice(-1)),specialty:scienceJourney.specialty,
+   country:educationCountrySelection.code,routeId:scienceJourney.universityRoute});
  if(subject==='astronomy'&&scienceJourney.schoolStage==='advanced'&&/^univ-[1-4]$/.test(String(scienceJourney.grade||''))&&scienceJourney.specialty){
   const route=astronomyUniversityRoute(educationCountrySelection.code,scienceJourney.universityRoute);
   return astronomyUniversityCourseChoices({
@@ -8541,6 +8546,12 @@ window.visualViewport?.addEventListener('resize',scienceFitViewport,{passive:tru
 // in this project's subject curriculum, not imposed internationally.
 function scienceYearGroups(){
  const country=educationCountrySelection.code;
+ if(country==='NL'&&scienceJourney.subject==='physics'){
+  const groups=dutchPhysicsYearGroups();
+  const universityYears=physicsUniversityYears(country,scienceJourney.universityRoute);
+  if(universityYears?.length)groups.push({level:'advanced',schoolStage:'advanced',ro:'Universiteit · natuurkunde',en:'University · Physics',years:universityYears});
+  return groups;
+ }
  const minRo={physics:6,chemistry:7,biology:5,astronomy:5}[scienceJourney.subject]||5;
  const seen=new Set();
  const bands=[
@@ -8863,6 +8874,16 @@ function scienceJourneyShowChoices(stage){
     learningLabel('Parcurs orientativ din surse educaționale, nu programă națională verificată.',
      'Advisory study sequence, not a verified national annual syllabus.'));
  }
+ if(scienceJourney.subject==='physics'&&educationCountrySelection.code==='NL'&&scienceJourney.nlPhysicsTrack&&stage==='topics'){
+  const route=dutchPhysicsCourse({grade:scienceJourney.grade,track:scienceJourney.nlPhysicsTrack});
+  note.textContent=learningLabel('Traseu didactic asociat structurii editoriale indicate: ','Study route associated with the stated editorial structure: ')+
+   (route?.label||'')+' · '+learningLabel('Nu este programa națională obligatorie; școlile pot folosi alte metode și planificări. Lecțiile sunt originale; dacă manualul este listat doar pentru intervalul comun 1–2, aplicația păstrează intervalul comun și nu pretinde o împărțire pe ani fără sursă.','This is not a mandatory national syllabus; schools may use other methods and sequences. Lessons are original; when a book is listed only for the combined years 1–2 range, the app keeps that combined range and does not claim a per-year split without a source.')+
+   ' '+(route?.source||'');
+ }
+ if(scienceJourney.subject==='physics'&&educationCountrySelection.code==='NL'&&scienceJourney.schoolStage==='advanced'&&scienceJourney.universityRoute==='example-3'&&stage==='topics'){
+  const route=physicsUniversityRoute('NL','example-3');
+  note.textContent=learningLabel('Curriculum documentat pentru un program universitar concret: licența comună UvA–VU Natuur- en Sterrenkunde, 3 ani / 180 EC, anul academic 2026–2027. Nu reprezintă programa națională pentru toate universitățile neerlandeze. Opționalele depind de ofertă și cohortă.','Published curriculum for one specific university programme: the UvA–VU joint Physics and Astronomy Bachelor, 3 years / 180 ECTS, academic year 2026–2027. This is not a national curriculum for all Dutch universities. Electives depend on offerings and cohort.')+' '+(route?.source||'');
+ }
  const list=document.createElement('div');
  list.className='math-choice-list science-choice-list';
  if(stage==='physics-laws'||stage==='chemistry-laws'||stage==='biology-reference'||stage==='astronomy-laws'){
@@ -8913,6 +8934,7 @@ function scienceJourneyShowChoices(stage){
   stage==='years'?[]:
   stage==='specialties'?(scienceJourney.subject==='physics'?PHYSICS_SPECIALTY_DATA:scienceJourney.subject==='biology'?BIOLOGY_SPECIALTY_DATA:scienceJourney.subject==='astronomy'?ASTRONOMY_SPECIALTY_DATA:CHEMISTRY_SPECIALTY_DATA):
   scienceTopicChoices().filter(topic=>{
+   if(scienceJourney.subject==='physics'&&educationCountrySelection.code==='NL'&&scienceJourney.nlPhysicsTrack)return true;
    // Biology chapters have already been selected by the actual country/year
    // curriculum. A legacy generic theory bank must not hide these chapters.
    if(scienceJourney.subject==='biology'&&['primary','lower','upper'].includes(scienceJourney.schoolStage))return true;
@@ -8972,9 +8994,11 @@ function scienceJourneyShowChoices(stage){
     }
      tile.onclick=()=>{
       scienceJourney.level=group.level;scienceJourney.schoolStage=group.schoolStage;scienceJourney.grade=year.id;scienceJourney.gradePosition=position;
+      scienceJourney.nlPhysicsTrack=group.track||null;
       scienceJourney.topic=null;scienceJourney.specialty=null;
       // An authored national Bachelor year (e.g. DE Physik uni-ba-1) opens its lessons directly.
-      const nextStage=group.level==='advanced'&&!scienceUniAuthoredYear()?'specialties':'topics';
+      const nlJointDegree=educationCountrySelection.code==='NL'&&scienceJourney.subject==='physics'&&scienceJourney.universityRoute==='example-3';
+      const nextStage=group.level==='advanced'&&!scienceUniAuthoredYear()&&!nlJointDegree?'specialties':'topics';
       if(typeof eduRunWithCurriculumPack==='function'){
        eduRunWithCurriculumPack(scienceJourney.subject,educationCountrySelection.code,year.id,()=>scienceJourneyShowChoices(nextStage),group.level);
       }else scienceJourneyShowChoices(nextStage);
@@ -12747,6 +12771,34 @@ function educationScienceTheoryReader(subjectId,topicId,level){
   section.append(button);return section;
  }
 
+ if(educationCountrySelection.code==='NL'&&subjectId==='physics'&&scienceJourney.nlPhysicsTrack){
+  const entry=dutchPhysicsLesson({grade:scienceJourney.grade,track:scienceJourney.nlPhysicsTrack,topic:topicId});
+  head.textContent=learningLabel('📖 Lecții Natuurkunde · traseu editorial','📖 Physics lessons · textbook-aligned route')+' ('+(entry?1:0)+')';
+  if(!entry){const notice=document.createElement('p');notice.textContent=learningLabel('Nu există lecție pentru anul și traseul selectate.','No lesson is available for this selected year and pathway.');section.append(notice);return section;}
+  const note=document.createElement('p');note.className='science-source-note';
+  const grade3HavoVwo=String(entry.grade)==='3'&&['havo','vwo'].includes(entry.route);
+  note.textContent=(grade3HavoVwo
+   ?learningLabel('Klas 3 HAVO/VWO înseamnă al treilea an de învățământ secundar (onderbouw), nu clasa a III-a primară. Organizarea materiei poate varia între școli; lecția urmează cuprinsul manualului citat, nu o programă națională unică. Sursa: ','HAVO/VWO klas 3 means the third year of secondary school (onderbouw), not primary grade 3. Subject organization may vary by school; this lesson follows the cited textbook contents, not a single nationwide syllabus. Contents source: ')
+   :learningLabel('Material original de studiu; structura este asociată metodei/editorului, nu unei programe naționale obligatorii. Sursa de cuprins: ','Original study material; the structure is associated with a textbook/editor, not a mandatory national syllabus. Contents source: '))+entry.source;
+  section.append(note);
+  const button=document.createElement('button');button.type='button';button.className='secondary-btn science-inline-theory-item';
+  button.style.cssText='white-space:normal;text-align:left;min-height:55px;';
+  button.textContent=entry.title;
+  button.onclick=()=>{
+   const material=[
+    learningLabel('Traseu: ','Pathway: ')+entry.route+' · '+learningLabel('clasa ','grade ')+entry.grade,
+    learningLabel('Kernidee / leerdoel','Core idea / learning goal')+String.fromCharCode(10)+entry.focus,
+    entry.sections?.length?learningLabel('Subcapitole confirmate în cuprinsul manualului','Subsections confirmed by the textbook contents')+String.fromCharCode(10)+entry.sections.map((section,index)=>(index+1)+'. '+section).join(String.fromCharCode(10)):'',
+    learningLabel('Uitleg','Explanation')+String.fromCharCode(10)+entry.lesson,
+    learningLabel('Formule of relatie','Formula or relationship')+String.fromCharCode(10)+entry.formula,
+    learningLabel('Uitgewerkt voorbeeld','Worked example')+String.fromCharCode(10)+entry.example,
+    learningLabel('Probeer zelf','Try it yourself')+String.fromCharCode(10)+entry.practice,
+    learningLabel('Bronvermelding en status','Source and status')+String.fromCharCode(10)+entry.source+String.fromCharCode(10)+learningLabel('Deze originele uitleg volgt een herkenbare boekstructuur als studieroute. Când manualul acoperă clasele 1–2 ca interval comun, îl afișăm ca traseu combinat, fără împărțire pe ani neconfirmată. Dit bevestigt niet dat een school deze methode gebruikt of dat de volgorde landelijk verplicht is.','This original explanation follows a recognizable book structure as a study route. When a textbook covers years 1–2 as one combined range, this route keeps them combined and does not assert an unsupported year-by-year split. This does not establish that a school uses this method or that the sequence is nationally mandatory.')
+   ].join(String.fromCharCode(10)+String.fromCharCode(10));
+   educationOpenPagedLesson(entry.title,material);
+  };
+  section.append(button);return section;
+ }
  // The annual year is NOT a single chapter card. Each named sublesson below
  // has its own scientific statement and, when authored, worked illustration
  // and assessment task. Do not re-open the same generic lesson N times.
@@ -16432,6 +16484,7 @@ ${EDUCATION_INPUT_TOOLS_SCRIPT}
 ${EDUCATION_NATIONAL_SUBJECT_PACKS_SCRIPT}
 ${MATH_NATIONAL_PACKS_SCRIPT}
 ${SCIENCE_NATIONAL_PACKS_SCRIPT}
+${NL_PHYSICS_COURSE_SCRIPT}
 ${SCIENCE_REVIEW_SUPPLEMENTS_SCRIPT}
 ${COMPUTING_NATIONAL_PACKS_SCRIPT}
 ${COMPUTING_UI_SCRIPT}

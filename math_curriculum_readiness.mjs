@@ -12,6 +12,8 @@ import {PL_IV_2026_LESSONS,PL_CLASS4_2026_SOURCES} from './math_poland_class4_20
 import {ENGLISH_KS4_REFERENCE,englandKS4CardRows} from './math_england_ks4_curriculum.mjs';
 import {MATH_EUROPE_SOURCE_REGISTRY,mathCountryEvidence} from './math_country_year_alignment_2026.mjs';
 import {RO9_SCIENCE_2026_LESSONS,RO9_SCIENCE_2026_SOURCES} from './math_ro9_science_2026.mjs';
+import {NETHERLANDS_MATH_SOURCES_2027,netherlandsMathUpperYears} from './math_netherlands_tracks_2027.mjs';
+import {netherlandsMathUniversityYears} from './math_netherlands_university_2027.mjs';
 
 export const MATH_CURRICULUM_SOURCE_REGISTRY=Object.freeze({
  ...Object.fromEntries(Object.entries(MATH_EUROPE_SOURCE_REGISTRY)
@@ -40,6 +42,22 @@ export function mathCurriculumReadiness(){
     const englandY34=country==='GB-ENG'&&stage==='beginner'&&['Y3','Y4'].includes(grade);
     const englandY6=country==='GB-ENG'&&stage==='beginner'&&grade==='Y6';
     const englandKS4=country==='GB-ENG'&&stage==='medium'&&['Y10','Y11'].includes(grade);
+    const netherlandsPrimary=country==='NL'&&stage==='beginner';
+    const netherlandsLower=country==='NL'&&stage==='lower';
+    const netherlandsUpper=country==='NL'&&stage==='medium';
+    const netherlandsUniversity=country==='NL'&&stage==='advanced';
+    const netherlandsUpperRoute=netherlandsUpper&&netherlandsMathUpperYears().find(x=>x.id===grade);
+    const netherlandsUniversityRoute=netherlandsUniversity&&netherlandsMathUniversityYears().find(x=>x.id===grade);
+    const netherlandsUniversityYearLinked=Boolean(netherlandsUniversityRoute)&&grade!=='4';
+    const netherlandsSourceMapped=netherlandsPrimary||netherlandsLower||Boolean(netherlandsUpperRoute)||netherlandsUniversityYearLinked;
+    const netherlandsSourceLinkedRoute=Boolean(netherlandsUpperRoute)||netherlandsUniversityYearLinked;
+    const netherlandsScope=netherlandsPrimary?'Dutch primary attainment targets identified; annual pacing is not specified':
+      netherlandsLower?'Dutch lower-secondary framework identified; school-year pacing is not specified':
+      netherlandsUpperRoute?`${netherlandsUpperRoute.track} ${netherlandsUpperRoute.course} source-linked route; syllabus/textbook mapping is partial`:
+      netherlandsUniversityYearLinked?'UU WO Mathematics bachelor years 1–3 have institutional study-plan references; route is advisory and not a full course crosswalk':null;
+    const netherlandsEvidenceSource=netherlandsUpperRoute?.source||netherlandsUniversityRoute?.source||
+      (netherlandsPrimary?NETHERLANDS_MATH_SOURCES_2027.primary:
+       netherlandsLower?NETHERLANDS_MATH_SOURCES_2027.lowerSecondary:null);
     const actual=plan.units.reduce((n,x)=>n+Number(x.lessonCount||0),0);
     const sourceRows=national?(grade==='5'?RO5_MATH_LESSONS:RO678_MATH_LESSONS[grade]):[];
     // Source-reviewed outlines are candidates for independent checking, not
@@ -68,24 +86,37 @@ export function mathCurriculumReadiness(){
      country,stage,grade:String(year.id),
      scope:national?'national-crosswalk-review':
       romania9?'source-unit-reviewed-track-specific':
+      netherlandsSourceMapped?'partial-source-review':
       partialCandidate?'partial-year-source-review':'unverified-advisory',
      lessonCount:actual,units:plan.units.length,
      countryYearSpecific:candidate,
-     partialSourceReview:partialCandidate,
+     partialSourceReview:partialCandidate||netherlandsSourceMapped,
      officialYearSourceMapped:romania9||authoredY34||authoredPolandIV,
+     sourceLinkedRoute:netherlandsSourceLinkedRoute,
+     countryFrameworkIdentified:netherlandsPrimary||netherlandsLower,
      independentCourseSequence:authoredPolandIV?PL_CLASS4_2026_SOURCES.independentScheme:
-       authoredY34?(grade==='Y3'?ENGLAND_Y34_REFERENCE.oak3:ENGLAND_Y34_REFERENCE.oak4):null,
+       authoredY34?(grade==='Y3'?ENGLAND_Y34_REFERENCE.oak3:ENGLAND_Y34_REFERENCE.oak4):
+       netherlandsSourceMapped?netherlandsScope:null,
      evidenceStatus:evidence.status,
      manualExample:romania9?RO9_SCIENCE_2026_SOURCES.manual:
-      authoredPolandIV?PL_CLASS4_2026_SOURCES.approvedManual:evidence.manualExample,
+      authoredPolandIV?PL_CLASS4_2026_SOURCES.approvedManual:
+      netherlandsUpperRoute?.textbookUrl||
+      (netherlandsUniversityRoute?(netherlandsUniversityYearLinked?netherlandsUniversityRoute.source:null):
+       netherlandsPrimary||netherlandsLower?null:evidence.manualExample),
      source:romania9?RO9_SCIENCE_2026_SOURCES.syllabus:
       authoredPolandIV?PL_CLASS4_2026_SOURCES.law:
-      country==='RO'&&stage==='lower'?MATH_CURRICULUM_SOURCE_REGISTRY.RO.grades5to8:
+      netherlandsEvidenceSource||
+      (country==='RO'&&stage==='lower'?MATH_CURRICULUM_SOURCE_REGISTRY.RO.grades5to8:
        country==='GB-ENG'?(stage==='beginner'?MATH_CURRICULUM_SOURCE_REGISTRY['GB-ENG'].primary:
         stage==='lower'?MATH_CURRICULUM_SOURCE_REGISTRY['GB-ENG'].secondary:
-        stage==='medium'?MATH_CURRICULUM_SOURCE_REGISTRY['GB-ENG'].ks4:null):evidence.source,
+        stage==='medium'?MATH_CURRICULUM_SOURCE_REGISTRY['GB-ENG'].ks4:null):evidence.source),
      complete:false,
-     blockers:romania9?
+     blockers:netherlandsSourceMapped?
+      [netherlandsScope,
+       'Annual pacing, full statutory/objective coverage, and exact textbook-to-lesson equivalence are not independently verified',
+       netherlandsUniversityRoute?'University route is limited to the named UU WO Wiskunde degree years; no claim is made for HBO or other institutions':'Review year-specific lesson coverage and classroom sequence before annual approval',
+       'Independent pedagogical review and Android device acceptance']:
+      romania9?
       ['Only Științe ale naturii (TC+CS) mapped; other Romanian lycée profiles need separate programmes',
        'All seven 2026 textbook units represented but statutory competencies and assessments not independently crosschecked',
        'Review exact edition, lesson coverage and Android device acceptance']:

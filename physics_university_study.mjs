@@ -3,14 +3,19 @@
 import {PHYSICS_UNIVERSITY_CORE} from './physics_university_core.mjs';
 import {PHYSICS_UNIVERSITY_SPECIALIST} from './physics_university_specialist.mjs';
 import {physicsUniversityRoute} from './physics_university_europe.mjs';
-export const PHYSICS_UNIVERSITY_ALL_COURSES=Object.freeze([...PHYSICS_UNIVERSITY_CORE,...PHYSICS_UNIVERSITY_SPECIALIST]);
-export function physicsUniversityCourseChoices({year,specialty}={}){
+import {PHYSICS_NL_UVA_VU_COURSES} from './physics_university_nl.mjs';
+export const PHYSICS_UNIVERSITY_ALL_COURSES=Object.freeze([...PHYSICS_UNIVERSITY_CORE,...PHYSICS_UNIVERSITY_SPECIALIST,...PHYSICS_NL_UVA_VU_COURSES]);
+export function physicsUniversityCourseChoices({year,specialty,country='',routeId=''}={}){
  const y=Number(year),spec=String(specialty||'');
  if(!Number.isInteger(y)||y<1||y>5)return [];
+ if(String(country).toUpperCase()==='NL'&&routeId==='example-3')return PHYSICS_UNIVERSITY_ALL_COURSES.filter(c=>c.track==='NL-UVA-VU'&&c.year===y).map(c=>({
+  id:'university-'+c.id,courseId:c.id,topic:c.topic,ro:c.titleRo,en:c.titleEn,
+  minLevel:'advanced',year:c.year,specialty:null,source:c.source,period:c.period,track:c.track
+ }));
  // An authored country Bachelor year opens its common core without forcing a
  // generic track selector. Specialist courses appear only after a track is
  // explicitly chosen in advisory (non-authored) routes.
- return PHYSICS_UNIVERSITY_ALL_COURSES.filter(c=>c.year===y&&(!c.specialty||Boolean(spec&&c.specialty===spec)))
+ return PHYSICS_UNIVERSITY_ALL_COURSES.filter(c=>c.track!=='NL-UVA-VU'&&c.year===y&&(!c.specialty||Boolean(spec&&c.specialty===spec)))
   .map(c=>({id:'university-'+c.id,courseId:c.id,topic:c.topic,ro:c.ro,en:c.en,
    minLevel:'advanced',year:c.year,specialty:c.specialty||null}));
 }
@@ -26,6 +31,34 @@ export function physicsUniversityStudyDocument({
  const ro=language==='ro',loc=(a,b)=>ro?a:b;
  const n=String.fromCharCode(10),gap=n+n;
  const title=loc(course.ro,course.en);
+ if(course.track==='NL-UVA-VU'&&String(country).toUpperCase()==='NL'&&route.id==='example-3'){
+  const courseRows=course.components.map(item=>
+   '• '+loc(item.nameRo,item.nameEn)+' — '+item.ects+' EC · '+loc(item.status==='elective'?'keuzevak':'vermeld vak',item.status==='elective'?'elective':'listed course')).join(n);
+  const body=[
+   '# '+title,
+   loc('Universiteit van Amsterdam + Vrije Universiteit Amsterdam · gezamenlijke bachelor Natuur- en Sterrenkunde · jaar '+y+' / periode '+course.period,
+    'University of Amsterdam + Vrije Universiteit Amsterdam · joint Bachelor Physics and Astronomy · year '+y+' / period '+course.period),
+   loc('Studiejaar van bron: 2026–2027. Dit is één specifiek joint-degree voorbeeld (180 EC, drie jaar), geen nationale Nederlandse bachelorstructuur. De keuzevakken zijn opties; aanbod, toelatingseisen en overgangsregelingen kunnen per cohort wijzigen.',
+    'Source academic year: 2026–2027. This is one specific joint-degree example (180 ECTS, three years), not a national Dutch Bachelor structure. Electives are options; availability, prerequisites and transition rules may vary by cohort.'),
+   '# '+loc('Vakken in dit onderdeel','Courses in this unit'),courseRows,
+   '# '+loc('Doel en kernidee','Purpose and central idea'),loc(course.focusRo,course.focusEn),
+   '# '+loc('Relatie of model','Relation or model'),course.formula,
+   loc('Controleer symbolen, dimensies en aannames. Pas een model niet toe buiten het regime waarin het is afgeleid.',
+    'Check symbols, dimensions and assumptions. Do not apply a model outside its domain of validity.'),
+   '# '+loc('Uitgewerkt voorbeeld','Worked example'),loc(course.exampleRo,course.exampleEn),
+   '# '+loc('Oefening','Exercise'),loc(course.exerciseRo,course.exerciseEn),
+   '# '+loc('Aanpak en zelfcontrole','Method and self-check'),
+   loc('Maak eerst een systeemkeuze en lijst met bekende grootheden. Leg daarna de redenering uit, controleer eenheden en vergelijk de conclusie met de schaal en beperkingen van het model.',
+    'First define the system and list known quantities. Then explain the reasoning, check units and compare the conclusion with the scale and limits of the model.'),
+   '# '+loc('Bronnen en curriculumstatus','Sources and curriculum status'),
+   loc('Officieel studieprogramma UvA 2026–2027: ','Official UvA programme 2026–2027: ')+course.source,
+   loc('VU-programmainformatie: ','VU programme information: ')+'https://vu.nl/nl/onderwijs/bachelor/natuur-en-sterrenkunde/inhoud',
+   loc('UvA digitale studiegids 2026–2027: ','UvA course catalogue 2026–2027: ')+'https://studiegids.uva.nl/nl/opleidingen/2026/1/5996/41202',
+   loc('De inhoud hierboven is originele studiestof die bij de genoemde cursuscluster hoort; raadpleeg de universiteiten voor officiële leerdoelen, toetsing, credits en actuele keuzevakken.',
+    'The study explanation above is original material associated with the named course cluster; consult the universities for official learning outcomes, assessment, credits and current electives.')
+  ];
+  return body.join(gap);
+ }
  const lines=[
   '# '+title,
   loc('Fizică universitară · anul '+y+' din traseul de '+route.years+' ani',

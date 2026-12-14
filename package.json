@@ -10,6 +10,7 @@
     "test:education-hessen": "node tests_education_germany_hessen.mjs && node tests_education_teaching_years.mjs",
     "test:education-study": "node scripts/check_education_study_packs.mjs && node tests_education_study_packs.mjs",
     "test:science-source": "node scripts/build_science_shared_packs.mjs --verify && node tests_science_shared_packs.mjs && node tests_education_pack_service.mjs",
+    "test:physics-nl": "node tests_nl_physics_textbook_courses.mjs && node tests_nl_physics_pathways.mjs && node tests_physics_university_europe.mjs",
     "test:education-workspace:browser": "node tests_education_compact_workspace_browser.mjs && node tests_education_workspace_browser.mjs && node tests_exam_hub_browser.mjs",
     "test:exams": "node scripts/build_exam_banks.mjs --check && node tests_exam_engine.mjs && node tests_exam_lesson_quiz.mjs && node tests_exam_ro_computing.mjs && node tests_exam_ro_2027.mjs && node tests_exam_curriculum_europe.mjs && node tests_university_ro_scope.mjs && node tests_exam_bibliography.mjs",
     "test:education-input": "node tests_education_input_tools.mjs && node tests_education_exercise_tutor.mjs",

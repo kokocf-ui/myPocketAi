@@ -21,6 +21,11 @@ on:
       - 'tests_national_transit_back_browser.mjs'
       - 'android/**'
       - 'index.js'
+      - 'physics_*.mjs'
+      - 'physics_nl_textbook_courses.mjs'
+      - 'tests_physics*.mjs'
+      - 'tests_nl_physics*.mjs'
+      - 'public/education/science/physics-v1/**'
       - 'route_navigation_ui.mjs'
       - 'tests_route_navigation*.mjs'
       - 'backend.js'
@@ -187,6 +192,17 @@ jobs:
           run_checked node tests_live_quota_consent.mjs
           run_checked node tests_fun_generator_2026.mjs
           run_checked node tests_extra_fun_2026.mjs
+          run_checked npm run test:physics-nl
+          run_checked node tests_physics_complete.mjs
+          run_checked node tests_physics_primary_years.mjs
+          run_checked node tests_physics_country_year_entry_2026.mjs
+          run_checked node tests_physics_all_europe_year_depth.mjs
+          run_checked node tests_physics_country_practicals.mjs
+          run_checked node tests_physics_europe_coverage.mjs
+          run_checked node tests_physics_university_real_lessons.mjs
+          run_checked node tests_physics_university_independent_labs.mjs
+          run_checked node tests_physics_university_formula_sequence.mjs
+          run_checked node tests_physics_university_studies.mjs
           run_checked node tests_vehicle_listing_evidence.mjs
           run_checked node tests_pistontraders_vehicle_source.mjs
           run_checked node tests_vehicle_country_scope.mjs
@@ -358,6 +374,7 @@ jobs:
           grep -F 'assets/tools-ui-preview.html' "$RUNNER_TEMP/preview-files.txt"
           grep -F 'assets/preview/education/literature/authored/FR/CP.json' "$RUNNER_TEMP/preview-files.txt"
           grep -F 'assets/preview/education/literature/authored/HU/1.json' "$RUNNER_TEMP/preview-files.txt"
+          grep -F 'assets/preview/education/science/physics-v1/physics-pack.json' "$RUNNER_TEMP/preview-files.txt"
           for COURSE in finance trades business digital career daily; do
             grep -F "assets/preview/education/practical/course-v1/$COURSE.json" "$RUNNER_TEMP/preview-files.txt"
           done

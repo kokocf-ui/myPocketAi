@@ -1,8 +1,9 @@
 // European university Physics route index, 21 November 2026.
 // A first-cycle model is NOT a national syllabus and university examples do not
 // establish a uniform curriculum for all institutions within a country.
-// Every country in the application's Education selector has an explicitly
-// advisory 3/4-year route until a concrete degree programme is chosen.
+// Countries without a documented degree example expose clearly advisory
+// comparison routes; documented institution-level examples are shown only as
+// those specific programmes and are never generalized into national curricula.
 export const PHYSICS_UNIVERSITY_EHEA_SOURCE='https://education.ec.europa.eu/node/2412';
 export const PHYSICS_UNIVERSITY_PROFILES=Object.freeze({
   "AD": {
@@ -182,9 +183,9 @@ export const PHYSICS_UNIVERSITY_PROFILES=Object.freeze({
   "NL": {
     "verifiedExample": {
       "years": 3,
-      "institutionRo": "Universiteit van Amsterdam, Fizică și Astronomie",
-      "institutionEn": "University of Amsterdam, Physics and Astronomy",
-      "source": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/physics-and-astronomy"
+      "institutionRo": "Joint degree UvA–VU, Natuur- en Sterrenkunde (Physics and Astronomy)",
+      "institutionEn": "UvA–VU joint degree, Physics and Astronomy",
+      "source": "https://www.uva.nl/programmas/bachelors/natuur--en-sterrenkunde/studieprogramma/studieprogramma.html"
     },
     "specialExamples": []
   },
@@ -333,9 +334,11 @@ export function physicsUniversityRoutes(country){
    provenanceRo:'Exemplu documentat: '+ex.ro+'. Nu este o licență standard identică în toate universitățile.',
    provenanceEn:'Documented example: '+ex.en+'. Not a universally identical national Physics degree.'});
  }
- // Selecting the documented Vienna degree must not offer an invented
- // four-year Austrian version of that programme.
- if(code==='AT')return routes;
+ // Selecting a documented institutional route must not create a generic
+ // national variant beside it. Austria has one documented Vienna example;
+ // for NL the UvA–VU joint degree is a specific three-year route, not a
+ // proxy for every Dutch university.
+ if(code==='AT'||code==='NL')return routes;
  for(const years of [3,4]){
   if(!routes.some(r=>r.years===years))routes.push(general(years));
  }

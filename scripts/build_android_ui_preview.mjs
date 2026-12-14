@@ -1,11 +1,12 @@
 // Build-only, isolated Android preview of this branch. Never bundle secrets or
 // use this snapshot for a production release. Online API calls remain remote.
 import assert from 'node:assert/strict';
-import {writeFileSync,mkdirSync,cpSync,rmSync,readdirSync,readFileSync} from 'node:fs';
+import {writeFileSync,mkdirSync,cpSync,rmSync,readdirSync,readFileSync,copyFileSync} from 'node:fs';
 import {resolve,join} from 'node:path';
 import app from '../index.js';
 import {practicalValidatePack} from '../practical_course_pack_loader.mjs';
 import {ALL_DECOUPLED_CURRICULUM_PACKS} from '../curriculum_pack_catalog.mjs';
+import {curriculumPackAssetName} from '../curriculum_pack_protocol.mjs';
 import {createHash} from 'node:crypto';
 
 const response=await app.fetch(new Request('https://lifewise-ai-v2.kokocf.workers.dev/'));
@@ -27,11 +28,16 @@ rmSync(root,{recursive:true,force:true});mkdirSync(root,{recursive:true});
 writeFileSync(join(root,'tools-ui-preview.html'),html,'utf8');
 // Bundle only known Education assets, never local environment files or secrets.
 // The hash-based annual pack names and source paths are unchanged.
-for(const folder of ['education','packs'])cpSync(resolve('public',folder),join(root,'preview',folder),{recursive:true,errorOnExist:true});
-const packs=readdirSync(join(root,'preview/packs')).filter(x=>/^p-[0-9a-f]{24}\.json$/.test(x));
-// Derive the required count from the curriculum source, not a stale copied
-// number, so the signed preview fails if any annual pack is missing or extra.
-assert.equal(packs.length,ALL_DECOUPLED_CURRICULUM_PACKS.length,'Annual education packs do not match the curriculum catalog');
+cpSync(resolve('public','education'),join(root,'preview','education'),{recursive:true,errorOnExist:true});
+const packsDir=join(root,'preview','packs');mkdirSync(packsDir,{recursive:true});
+const expectedPackFiles=await Promise.all(ALL_DECOUPLED_CURRICULUM_PACKS.map(pack=>
+ curriculumPackAssetName(pack.subject,pack.country,pack.grade)));
+assert.ok(expectedPackFiles.every(Boolean),'Curriculum catalog contains an invalid pack tuple');
+for(const file of expectedPackFiles)copyFileSync(resolve('public','packs',file),join(packsDir,file));
+const packs=readdirSync(packsDir).filter(x=>/^p-[0-9a-f]{24}\.json$/.test(x));
+// Bundle only registry-addressable packs. A tracked obsolete asset left behind
+// after a route is removed must not break or leak into the signed preview.
+assert.equal(packs.length,ALL_DECOUPLED_CURRICULUM_PACKS.length,'Bundled annual packs do not match the curriculum catalog');
 for(const file of ['FR/CP','HU/1','HU/2','HU/3','HU/4']){
  const data=JSON.parse(readFileSync(join(root,'preview/education/literature/authored',file+'.json'),'utf8'));
  assert.equal(data.schema,'mypocket-literature-authored/v2','Unexpected authored pack schema '+file);
