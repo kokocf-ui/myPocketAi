@@ -2,8 +2,8 @@
 // These are editorially aligned study aids, never a national syllabus.
 export const NL_PHYSICS_TEXTBOOK_SOURCES = Object.freeze({
   overalNask: 'Overal NaSk 5.2 FLEX deel A+B; third-party chapter listings for years 1–2: VMBO-T/HAVO https://www.toets-mij.nl/lesboeken/75581-overal-nask-52-flex-deel-ab-vmbo-t-havo-klas-1-2 and HAVO/VWO https://www.toets-mij.nl/lesboeken/75582-overal-nask-52-flex-deel-ab-havo-vwo-klas-1-2. Noordhoff product examples: VMBO-KGT https://www.noordhoff.nl/webshop/product/overal-nask-ed-5.2-vmbo-kgt-1-2-flex-boek-+-online-9789001021788 and VMBO-BK https://www.noordhoff.nl/webshop/product/overal-nask-ed-5.2-vmbo-bk-1-2-flex-boek-+-online-9789001021771',
-  overalNaskBk: 'Overal NaSk 1–2 vmbo-basis/kader, leerwerkboek A, 5e editie (Noordhoff publisher preview: integrated NaSk and stated topic areas; no year-by-year split): https://view.publitas.com/noordhoff-uitgevers-vo/overal-nask-5e-editie-onderbouw-1-2-vmbo-bk-h1/page/4-5',
-  overalNaskTh: 'Overal NaSk 5e editie vmbo-t/havo, klas 1–2; published chapter list (third-party listing): https://www.toets-mij.nl/lesboeken/17293-overal-nask-5e-ed-vmbo-t-havo-klas-1-2; Noordhoff 5.2 FLEX product: https://www.noordhoff.nl/webshop/product/overal-nask-ed-5.2-vmbo-thavo-1-2-flex-boek-+-online-9789001021795',
+  overalNaskBk: 'Overal NaSk 1–2 vmbo-basis/kader, Leerwerkboek A, 5e editie. Noordhoff publisher preview exposes contents from opening chapters 1 and 2, and its introduction identifies light, materials, motion, energy, electricity, forces, and sound as subject areas; it does not establish a year-by-year split or the full contents of chapters 2–8. The app uses these as an editorial study route, not a transcription of a complete table of contents: https://view.publitas.com/noordhoff-uitgevers-vo/overal-nask-5e-editie-onderbouw-1-2-vmbo-bk-h1/page/4-5',
+  overalNaskTh: 'Overal NaSk 5e editie vmbo-t/havo, klas 1–2; published chapter list (third-party listing): https://www.toets-mij.nl/lesboeken/17293-overal-nask-5e-ed-vmbo-t-havo-klas-1-2. Section-level examples from matching Overal 1/2 vmbo-t/havo chapter listings/summaries: Natuur- en scheikunde doen https://studygo.com/nl/learn/chapters/320/natuur--en-scheikunde-doen/summary; Licht https://studygo.com/nl/learn/chapters/16282/licht/summary; Stoffen https://studygo.com/nl/learn/chapters/16602/stoffen/summary; Beweging https://studygo.com/nl/learn/chapters/16746/beweging/summary; Krachten https://studygo.com/nl/learn/chapters/16838/krachten/summary. Electricity topic listing: https://studygo.com/nl/learn/chapters/16837/elektriciteit. Heat chapter reference: https://www.toets-mij.nl/lesboeken/toets/17296-toets-overal-nask-5e-ed-vmbo-t-havo-klas-1-2-hoofdstuk-5. Sound chapter reference: https://www.toets-mij.nl/lesboeken/toets/29148-toets-overal-nask-5e-ed-vmbo-t-havo-klas-1-2-hoofdstuk-8. Noordhoff 5.2 FLEX product: https://www.noordhoff.nl/webshop/product/overal-nask-ed-5.2-vmbo-thavo-1-2-flex-boek-+-online-9789001021795',
   overalNaskHv: 'Overal NaSk 1–2 havo/vwo, 5e editie; chapter listing (third-party): https://leren.jojoschool.nl/course/nask/books/overal-nask/leerboek-1-2-havovwo-5; alternative FLEX 5.2 chapter listing: https://leren.jojoschool.nl/course/nask/books/overal-nask/leerwerkboek-a-flex-1-2-havovwo-52',
   overalNaskVg: 'Overal NaSk 1–2 vwo/gymnasium, 5e editie; chapter listing (third-party): https://leren.jojoschool.nl/course/nask/books/overal-nask/leerboek-1-2-vwogymnasium-5',
   overalNask1KGT: 'Overal NaSk1 5e ed/FLEX VMBO-KGT: year 3 contents list https://www.toets-mij.nl/lesboeken/75145-overal-nask1-5e-ed-flex-vmbo-kgt-klas-3 and chapter-level contents for the 3 vmbo-kgt book https://leren.jojoschool.nl/course/nask-1/books/overal-nask/leerboek-3-vmbo-kgt-5; year 4 contents list https://www.toets-mij.nl/lesboeken/75183-overal-nask1-5e-ed-flex-vmbo-kgt-klas-4 and detailed chapter listing https://leren.jojoschool.nl/course/nask-1/books/overal-nask/leerboek-4-vmbo-kgt-5',
@@ -90,7 +90,7 @@ const vwo6 = [
 ];
 
 const routes = {
-  'vmbo-bk-nask': {label:'VMBO-BK · NaSk geïntegreerd · Overal 1–2 (handboekreferentie, geen landelijk curriculum)', sourceKey:'overalNaskBk', years:{'1-2':['Licht','Beweging','Warmte','Elektriciteit','Krachten','Geluid']}},
+  'vmbo-bk-nask': {label:'VMBO-BK · NaSk geïntegreerd · Overal 1–2 (handboekreferentie, geen landelijk curriculum)', sourceKey:'overalNaskBk', years:{'1-2':['Natuur- en scheikunde doen','Licht','Stoffen','Beweging','Warmte','Elektriciteit','Krachten','Geluid']}},
   'vmbo-th-nask': {label:'VMBO-T/HAVO · NaSk geïntegreerd · Overal 1–2 (handboekreferentie, geen landelijk curriculum)', sourceKey:'overalNaskTh', years:{'1-2':['Natuur- en scheikunde doen','Licht','Stoffen','Beweging','Warmte','Elektriciteit','Krachten','Geluid']}},
   'havo-vwo-nask': {label:'HAVO/VWO · NaSk geïntegreerd · Overal 1–2 (handboekreferentie, geen landelijk curriculum)', sourceKey:'overalNaskHv', years:{'1-2':['Natuur- en scheikunde doen','Licht','Stoffen','Beweging','Warmte','Elektriciteit','Krachten','Geluid']}},
   'vwo-gym-nask': {label:'VWO/Gymnasium · NaSk geïntegreerd · Overal 1–2 (handboekreferentie, geen landelijk curriculum)', sourceKey:'overalNaskVg', years:{'1-2':['Natuur- en scheikunde doen','Licht: vlakke en gebogen spiegels','Stoffen: moleculen en macro/micro','Beweging: snelheid op een tijdstip','Warmte op aarde en in de aarde','Elektriciteit in het lichaam','Krachten onder hoeken','Geluid en toonhoogte in de muziek']}},
@@ -102,6 +102,20 @@ const routes = {
 // attached to each authored lesson so a chapter card opens real, book-aligned
 // teaching material rather than serving as navigation alone.
 const textbookSections = {
+ 'vmbo-bk-nask|1-2': {
+  'Natuur- en scheikunde doen':['Natuur- en scheikunde','Het practicumlokaal','Grootheden en eenheden','Meetinstrumenten','Diagrammen'],
+  'Licht':['Licht en schaduw','Spiegels','Lichtbundels','Licht en kleuren','Gekleurde voorwerpen zien']
+ },
+ 'vmbo-th-nask|1-2': {
+  'Natuur- en scheikunde doen':['NaSk is overal','Het practicumlokaal','Grootheden, eenheden en meetinstrumenten','Onderzoeken','Ontwerpen'],
+  'Licht':['Licht en schaduw','Spiegels','Lichtbundels','Gekleurd licht','Gekleurde voorwerpen'],
+  'Stoffen':['Stoffen en eigenschappen','Veiligheid en milieu','Faseovergangen','Mengen en scheiden','Moleculen'],
+  'Beweging':['Snelheid','Rekenen met snelheid','Snelheid-tijddiagrammen','Afstand-tijddiagrammen','Van snelheid naar afstand'],
+  'Warmte':['Energie en omzettingen','Verbranding','Warmtetransport','Milieu','Isoleren','Warmtetechniek'],
+  'Elektriciteit':['Spanningsbronnen','Stroomkringen','Serie en parallel','Elektriciteit in huis','Elektrische energie'],
+  'Krachten':['Krachten herkennen','Kracht meten en tekenen','Zwaartekracht','Veerkracht','Kracht en beweging'],
+  'Geluid':['Geluid als trilling','Hoog en laag','Hard en zacht','Trilling in beeld','Geluidssnelheid','Gehoorschade meten']
+ },
  'havo-vwo-nask|1-2': {
   'Natuur- en scheikunde doen':['NaSk is overal','Het practicumlokaal','Meten','Onderzoeken','Ontwerpen'],
   'Licht':['Licht en zicht','Spiegels','Lichtbundels','Kleuren maken','Kleuren zien','Zien via spiegels'],

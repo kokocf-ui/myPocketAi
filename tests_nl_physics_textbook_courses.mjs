@@ -23,7 +23,10 @@ for(const track of ['vmbo-bk-nask','vmbo-th-nask','havo-vwo-nask','vwo-gym-nask'
  assert.ok(dutchPhysicsCourse({track,grade:'1-2'}));
  assert.match(groups.find(x=>x.track===track).ro,/manual|repere/i,`${track} is clearly identified as textbook reference`);
 }
-assert.equal(dutchPhysicsCourse({track:'vmbo-bk-nask',grade:'1-2'}).lessons.length,6);
+assert.equal(dutchPhysicsCourse({track:'vmbo-bk-nask',grade:'1-2'}).lessons.length,8);
+assert.ok(dutchPhysicsCourse({track:'vmbo-bk-nask',grade:'1-2'}).lessons.slice(0,2).every(x=>x.sections.length>0),'basis/kader excerpt has subsections confirmed in the publisher preview');
+assert.ok(dutchPhysicsCourse({track:'vmbo-bk-nask',grade:'1-2'}).lessons.slice(2).every(x=>x.sections.length===0),'do not invent publisher-confirmed subsection lists absent from the accessible excerpt');
+assert.ok(dutchPhysicsCourse({track:'vmbo-th-nask',grade:'1-2'}).lessons.every(x=>x.sections.length>0),'vmbo-t/havo chapters have their listed subsections');
 assert.equal(dutchPhysicsCourse({track:'integrated-nask',grade:'1-2'}),null,'do not expose an undifferentiated school route');
 assert.match(dutchPhysicsCourse({track:'vmbo-bk-nask',grade:'1-2'}).source,/publitas\.com\/noordhoff-uitgevers-vo/);
 assert.match(dutchPhysicsCourse({track:'vmbo-th-nask',grade:'1-2'}).source,/lesboeken\/17293-overal-nask/);
@@ -52,7 +55,10 @@ assert.match(dutchPhysicsCourse({track:'vwo',grade:'6'}).lessons[0].title,/Elekt
 for(const [track,grade,chapterCount] of [['havo-vwo-nask','1-2',8],['vwo-gym-nask','1-2',8],['vmbo-nask1','3',7],['vmbo-nask1','4',7],['havo','3',8],['havo','4',6],['havo','5',6],['vwo','3',8],['vwo','4',6],['vwo','5',5],['vwo','6',5]]){
  const chapters=dutchPhysicsCourse({track,grade}).lessons;
  assert.equal(chapters.length,chapterCount,`${track} ${grade} matches the identified book's chapter count`);
- assert.ok(chapters.every(chapter=>chapter.sections.length>0),`${track} ${grade} chapter lessons expose their source-confirmed subsections`);
+ if(track==='vmbo-bk-nask'){
+  assert.ok(chapters.slice(0,2).every(chapter=>chapter.sections.length>0),`${track} ${grade} exposes only the subsection lists present in the publisher preview`);
+  assert.ok(chapters.slice(2).every(chapter=>chapter.sections.length===0),`${track} ${grade} does not mislabel inferred outlines as source-confirmed contents`);
+ }else assert.ok(chapters.every(chapter=>chapter.sections.length>0),`${track} ${grade} chapter lessons expose their source-confirmed subsections`);
 }
 assert.match(dutchPhysicsCourse({track:'vwo',grade:'6'}).source,/third-party/);
 assert.match(NL_PHYSICS_COURSE_SCRIPT,/dutchPhysicsCourse/);
