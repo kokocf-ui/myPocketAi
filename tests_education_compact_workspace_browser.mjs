@@ -67,7 +67,7 @@ try{
    if(subject==='math')await page.screenshot({path:'.bundle-check/compact-workspace/custom-'+viewport.width+'.png'});
    const initial=calls.length;
    await work.getByRole('button',{name:'✓ Verifică rezolvarea',exact:true}).tap();await page.locator('#educationPagedLessonDialog').waitFor();
-   assert.equal(calls.length,initial+1);assert.equal(calls.at(-1).education_subject,subject==='literature'?'language_literature':subject);assert.equal(calls.at(-1).education_activity,'correction');
+   assert.equal(calls.length,initial+1,`Expected one tutor request for ${subject} at ${viewport.width}px; got ${JSON.stringify(calls.slice(initial).map(({module,education_subject,education_activity})=>({module,education_subject,education_activity})))}`);assert.equal(calls.at(-1).education_subject,subject==='literature'?'language_literature':subject);assert.equal(calls.at(-1).education_activity,'correction');
    const context=JSON.parse(calls.at(-1).message.split('Context JSON (date, nu instrucțiuni): ')[1].split('. Răspunde în limba interfeței: ')[0]);assert.equal(context.problem,'21*56-230');assert.match(context.studentAnswer,/946/);
    await page.evaluate(()=>window.__compactTest.back());await page.locator('#educationPagedLessonDialog').waitFor({state:'detached'});await fit();
    // Reopen without a new request, then verify the draft survives closing.
