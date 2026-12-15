@@ -63,7 +63,7 @@ const sandbox={
  LEARNING_SUBJECTS:[['science','⚛️','Științe','Sciences']],
  educationOpenPagedLesson:(name,body)=>opened.push({name,body}),
  scienceVoiceStop:()=>{},scienceStopRequest:()=>{},
- scienceOpenWorkspace:()=>{},scienceFitViewport:()=>{},
+ scienceOpenWorkspace:()=>{},scienceFitViewport:()=>{},scienceChemistryRouteContext:()=>'',
  pocketNativeVoiceAvailable:()=>false,
  eduAttachPrintAction:()=>{},renderLearningSubjects:()=>{},
 };

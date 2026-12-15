@@ -8,7 +8,7 @@ import {chromium} from 'playwright';
 fs.mkdirSync('chemistry-browser-audit',{recursive:true});
 const server=http.createServer(async(req,res)=>{
  try{
-  if(req.url==='/education/theory/entries-v1/theory-entries.json'||req.url==='/education/science/physics-v1/physics-pack.json'||/^\/education\/study-v1\/(math|physics|chemistry|biology)\.json$/.test(req.url)){res.writeHead(200,{'Content-Type':'application/json'});res.end(fs.readFileSync(new URL('./public'+req.url,import.meta.url)));return}
+  if(req.url==='/education/theory/entries-v1/theory-entries.json'||req.url==='/education/science/physics-v1/physics-pack.json'||req.url==='/education/worldwide/schemes-v1/worldwide-schemes.json'||/^\/education\/study-v1\/(math|physics|chemistry|biology)\.json$/.test(req.url)){res.writeHead(200,{'Content-Type':'application/json'});res.end(fs.readFileSync(new URL('./public'+req.url,import.meta.url)));return}
   const asset=req.url.match(/^\/education\/science\/shared-v2\/(physics|chemistry|biology|astronomy)\.json$/);
   if(asset){res.writeHead(200,{'Content-Type':'application/json'});res.end(fs.readFileSync(new URL('./public/education/science/shared-v2/'+asset[1]+'.json',import.meta.url)));return}
 
@@ -178,11 +178,83 @@ try{
     (await p.locator('#view-module').innerText().catch(()=>'')).slice(0,450));
   }finally{await p.close()}
  }
+ // Validate Dutch upper-secondary Chemistry as three distinct, navigable
+ // routes, not the old shared V4/V5/V6 list. The lessons stay advisory and link
+ // back to the stage/examination references.
+ const nlPaths=[
+  {id:'VMBO',heading:/VMBO · NaSk 2/,grades:['V4'],yearIndex:0},
+  {id:'HAVO',heading:/HAVO · Scheikunde/,grades:['V4','V5'],yearIndex:1},
+  {id:'VWO',heading:/VWO · Scheikunde/,grades:['V4','V5','V6'],yearIndex:2}
+ ];
+ for(const route of nlPaths){
+  const p=await browser.newPage({viewport:{width:390,height:844},deviceScaleFactor:1,
+   isMobile:true,hasTouch:true,locale:'ro-RO'});
+  try{
+   await navigate(p,'NL');
+   const band=p.locator('#view-module .science-year-band').filter({hasText:route.heading});
+   await band.waitFor({state:'attached',timeout:12000});
+   assert.equal(await band.count(),1,'NL '+route.id+' Chemistry route should be a distinct visible group');
+   const years=band.locator('.science-year-tile');
+   assert.equal(await years.count(),route.grades.length,'NL '+route.id+' has the right structural years');
+   const yearLabels=await years.allTextContents();
+   assert.deepEqual(yearLabels.map(label=>label.match(/\bV[4-6]\b/)?.[0]||''),route.grades,
+    'NL '+route.id+' labels each structural year without losing its V4–V6 identifier');
+   if(route.id==='VMBO'){
+    const lower=p.locator('#view-module .science-year-band').filter({hasText:/VO · onderbouw · Scheikunde \/ NaSk/});
+    await lower.waitFor({state:'attached',timeout:12000});
+    const lowerLabels=await lower.locator('.science-year-tile').allTextContents();
+    assert.deepEqual(lowerLabels.map(label=>label.match(/\bV[1-3]\b/)?.[0]||''),['V1','V2','V3'],
+     'NL Chemistry underbouw tiles must visibly use the structural V1–V3 labels');
+   }
+   const selectedGrade=route.grades[route.yearIndex];
+   await open(years.nth(route.yearIndex));
+   const chapters=p.locator('#view-module .science-choice-list > .science-choice-row');
+   await chapters.first().waitFor({state:'attached',timeout:15000});
+   assert.ok(await chapters.count()>=8,'NL '+route.id+' study map should have substantive chapters');
+   const note=await p.locator('#view-module .science-choice-panel > p').first().innerText();
+   assert.ok(note.includes('An selectat: '+selectedGrade),'NL '+route.id+' selected year must remain visible on the chapter screen');
+   assert.ok(note.includes('Filieră selectată: '+route.id),'NL '+route.id+' selected track must remain visible on the chapter screen');
+   assert.ok(/nu |not /i.test(note),'NL '+route.id+' study map must state its non-official boundary');
+   const links=p.locator('#view-module .science-choice-panel .science-year-sources a');
+   assert.ok(await links.count()>=2,'NL '+route.id+' should link to SLO/Examenblad reference points');
+   assert.ok((await links.allTextContents()).some(x=>/Examenblad/i.test(x)),
+    'Dutch Chemistry tracks should retain the Examenblad reference point');
+   if(route.id==='VMBO'){
+    await open(chapters.first());
+    const menuNote=p.locator('#view-module .chemistry-section-panel > p').first();
+    await menuNote.waitFor({state:'attached',timeout:5000});
+    assert.match(await menuNote.innerText(),/Filiera selectată: VMBO · an structural V4/,
+     'The selected track/year should remain visible after opening a chapter');
+    await open(p.locator('#view-module .chemistry-section-tile').filter({hasText:/Teme de studiu|Study lessons/}).first());
+    const lessons=p.locator('#view-module .science-inline-theory-item');
+    await lessons.first().waitFor({state:'attached',timeout:12000});
+    assert.ok(await lessons.count()>=4,'Dutch VMBO route should expose authored lessons and route-specific study documents');
+    await open(lessons.first());
+    const nlDialog=p.locator('#educationPagedLessonDialog');
+    await nlDialog.waitFor({state:'visible',timeout:9000});
+    const authoredBody=await nlDialog.locator('.education-paged-text').innerText();
+    assert.match(authoredBody,/Filiera selectată: VMBO · an structural V4|Selected track: VMBO · structural year V4/,
+     'An authored lesson should retain the selected Dutch route and year');
+    await open(nlDialog.locator('.education-theory-head button').first());
+    await nlDialog.waitFor({state:'hidden',timeout:5000});
+    await open(lessons.last());
+    await nlDialog.waitFor({state:'visible',timeout:9000});
+    const documentBody=await nlDialog.locator('.education-paged-text').innerText();
+    assert.match(documentBody,/Rută: VMBO|Track: VMBO/i,
+     'A Chemistry course document should retain the selected Dutch route');
+    assert.match(documentBody,/V4/,'The Chemistry course document should retain the selected structural year');
+   }
+  }catch(e){
+   await p.screenshot({path:'chemistry-browser-audit/failure-NL-'+route.id+'.png',fullPage:true}).catch(()=>{});
+   throw Error('Chemistry real mobile Netherlands '+route.id+': '+String(e)+' | screen: '+
+    (await p.locator('#view-module').innerText().catch(()=>'')).slice(0,450));
+  }finally{await p.close()}
+ }
  assert.equal(checked,49); // 50 European systems minus Vatican City (not offered in Education)
  assert.equal(roLessons,4);
  assert.equal(roEnquiries,4);
  assert.deepEqual(exceptions,[],'Uncaught real Chromium errors in Chemistry');
- console.log('PASS Chemistry mobile: 49 country-to-chapter paths, four Romanian school grade lessons and practical investigations, fully paged reader and stable navigation.');
+ console.log('PASS Chemistry mobile: 49 country paths, four Romanian lessons/investigations, Dutch V1–V3 labels, distinct VMBO/HAVO/VWO routes and route-preserving study documents.');
 }catch(e){
  console.error('::error::Chemistry browser: '+String(e).replace(/\r?\n/g,' '));
  await page.screenshot({path:'chemistry-browser-audit/failure.png',fullPage:true}).catch(()=>{});

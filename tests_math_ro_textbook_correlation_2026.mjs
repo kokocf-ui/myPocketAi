@@ -6,7 +6,7 @@
 //    194/194 university packs (including VA univ-1..univ-4) stay manualExample === null;
 //    total = 814 Mathematics packs.
 // 4. Across Math + Sciences, framework citations remain distinct from literal manual examples;
-//    NL Physics school packs have source entries but no claimed textbook/manual example.
+//    NL Physics and Chemistry school packs have sources but no claimed textbook/manual example.
 // 5. Zero copied textbook prose & honest readiness (fullyApproved === 0).
 
 import assert from 'node:assert/strict';
@@ -97,12 +97,18 @@ const univPacks = ALL_DECOUPLED_CURRICULUM_PACKS.filter(p => p.stage === 'advanc
 
 let schoolPacksWithManualExample=0;
 for (const pack of schoolPacks) {
-  const isDutchPhysicsReference=pack.subject==='physics'&&pack.country==='NL';
-  if(isDutchPhysicsReference){
+  const isDutchFrameworkReference=pack.country==='NL'&&
+    ['physics','chemistry'].includes(pack.subject);
+  if(isDutchFrameworkReference){
     assert.equal(pack.manualExample,null,
-      `Dutch Physics ${pack.stage}:${pack.grade} has a framework entry, not a claimed manual example`);
-    assert.ok(['integrated-and-vmbo-mixed-goals-not-year-sequenced',
-      'track-dependent-exam-entry-point-not-year-specific'].includes(pack.textbooks?.[0]?.sourceStatus));
+      `Dutch ${pack.subject} ${pack.stage}:${pack.grade} has a framework entry, not a claimed manual example`);
+    const allowedStatuses=pack.subject==='physics'?
+      ['integrated-and-vmbo-mixed-goals-not-year-sequenced',
+       'track-dependent-exam-entry-point-not-year-specific']:
+      ['slo-stage-goals-and-advisory-underbouw-map',
+       'track-structure-and-exam-portal-not-annual-syllabus'];
+    assert.ok(allowedStatuses.includes(pack.textbooks?.[0]?.sourceStatus),
+      `Dutch ${pack.subject} ${pack.stage}:${pack.grade} must keep its qualified framework source`);
   }else{
     assert.ok(
       typeof pack.manualExample === 'string' && pack.manualExample.startsWith('https://'),
@@ -123,8 +129,10 @@ for (const pack of schoolPacks) {
   }
 }
 assert.equal(schoolPacks.filter(pack=>pack.subject==='physics'&&pack.country==='NL').length,6,
-  'Only the six school-stage NL Physics packs use framework-only citations');
-assert.equal(schoolPacksWithManualExample,schoolPacks.length-6,
+  'The six school-stage NL Physics packs use framework-only citations');
+assert.equal(schoolPacks.filter(pack=>pack.subject==='chemistry'&&pack.country==='NL').length,6,
+  'The six school-stage NL Chemistry packs use framework-only citations');
+assert.equal(schoolPacksWithManualExample,schoolPacks.length-12,
   'All other school packs still keep their specific manualExample evidence');
 
 for (const pack of univPacks) {

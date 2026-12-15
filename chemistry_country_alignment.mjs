@@ -84,6 +84,9 @@ export const CHEMISTRY_YEAR_TOPIC_SUGGESTIONS=Object.freeze({
  'GB-ENG':{'Y7':['fundamentals','atomic','solutions','periodic'],
            'Y8':['bonding','reactions','inorganic','acids'],
            'Y9':['atomic','bonding','reactions','acids','solutions']},
+ NL:{'V1':['fundamentals','solutions','atomic','periodic','bonding'],
+     'V2':['atomic','periodic','bonding','reactions','inorganic','fundamentals'],
+     'V3':['reactions','inorganic','solutions','acids','bonding','periodic']},
  FR:{'6e':['fundamentals','solutions','reactions'],
      '5e':['fundamentals','solutions','atomic','reactions','periodic'],
      '4e':['atomic','bonding','reactions','solutions','acids','inorganic'],
@@ -162,7 +165,9 @@ export function chemistryCountryGradePlan({country='',stage='lower',grade='',yea
   sourceScope:reference?.scope||'European school structure, not a local chemistry syllabus',
   topics:[...topics],subjectYearIndex:indexAmong,
   subjectYearCount:offered.length,verifiedAnnual:false,
-  note:reference?
-   'Documentul susține cadrul și denumirea materiei, nu ordinea obligatorie a lecțiilor în acest an. Secvența propusă este originală și orientativă.':
-   'Programă chimică anuală neverificată pentru această țară. Materia este un parcurs original orientativ, nu o transcriere de manual.'};
+  note:code==='NL'?
+   'SLO publică obiective generale pentru etapa onderbouw, nu o secvență oficială unică pe V1/V2/V3. Temele de aici sunt o hartă originală de recapitulare și consolidare; NaSk poate integra disciplinele, deci nu se afirmă că fiecare an are Chimie separată.':
+   reference?
+    'Documentul susține cadrul și denumirea materiei, nu ordinea obligatorie a lecțiilor în acest an. Secvența propusă este originală și orientativă.':
+    'Programă chimică anuală neverificată pentru această țară. Materia este un parcurs original orientativ, nu o transcriere de manual.'};
 }

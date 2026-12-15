@@ -2,6 +2,12 @@
 // claim framework alignment. Other country grades retain a labelled advisory plan.
 import {scienceGradeTopicPlan} from './science_grade_progression.mjs';
 import {chemistryCountryGradePlan} from './chemistry_country_alignment.mjs';
+import {
+ NETHERLANDS_CHEMISTRY_STAGE_GUIDANCE_2026,
+ NETHERLANDS_CHEMISTRY_UPPER_TRACKS_2026,
+ NETHERLANDS_CHEMISTRY_UPPER_TOPIC_SEQUENCES_2026,
+ NETHERLANDS_CHEMISTRY_GENERAL_UPPER_TOPIC_SEQUENCE_2026
+} from './chemistry_netherlands_tracks_2026.mjs';
 export const CHEMISTRY_GRADE_FRAMEWORKS=Object.freeze({
  RO:{source:'https://www.edu.ro/Ordin_ministru_3393_2017',
    lower:{
@@ -20,7 +26,7 @@ export const CHEMISTRY_UPPER_STUDY_SEQUENCE=Object.freeze([
  ['organic','physical','electrochem','analytical','biochemistry','solutions','acids','reactions']
 ].map(list=>Object.freeze(list)));
 export const CHEMISTRY_ENGLAND_KS3='https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study';
-export function chemistryGradeTopicPlan({country='',stage='lower',grade='',years=[],topics=[]}={},fallbackPlan=scienceGradeTopicPlan){
+export function chemistryGradeTopicPlan({country='',stage='lower',grade='',years=[],topics=[],track=''}={},fallbackPlan=scienceGradeTopicPlan){
  const id=String(grade),known=CHEMISTRY_GRADE_FRAMEWORKS[country]?.[stage]?.[id];
  if(stage==='lower'){
   const schoolYears=years.length?years:country==='RO'?
@@ -40,6 +46,29 @@ export function chemistryGradeTopicPlan({country='',stage='lower',grade='',years
    years.findIndex(y=>String(y?.id)===id);
   if(index<0)return {country,stage,grade,status:'invalid-selection',topics:[],note:'Unknown year'};
   const registry=new Map(topics.filter(x=>!x.specialty&&x.minLevel!=='advanced').map(x=>[x.id,x]));
+  if(country==='NL'){
+   const routeId=String(track||'');
+   const route=NETHERLANDS_CHEMISTRY_UPPER_TRACKS_2026.find(x=>x.id===routeId)||null;
+   if(routeId&&!route||route&&!route.grades.includes(id))
+    return {country,stage,grade,status:'invalid-selection',track:routeId||null,topics:[],note:'Invalid Netherlands Chemistry route/year'};
+   const sequence=route?
+    NETHERLANDS_CHEMISTRY_UPPER_TOPIC_SEQUENCES_2026[route.id]?.[id]:
+    NETHERLANDS_CHEMISTRY_GENERAL_UPPER_TOPIC_SEQUENCE_2026[id];
+   if(!sequence)return {country,stage,grade,status:'invalid-selection',track:routeId||null,topics:[],note:'No Netherlands Chemistry study map for this year'};
+   const guidance=NETHERLANDS_CHEMISTRY_STAGE_GUIDANCE_2026.upper;
+   const source=(route?.sources?.[0]||guidance.sources[0])?.url||'';
+   const routeName=route?.ro||'Țările de Jos · rută de studiu fără filieră selectată';
+   const routeNameEn=route?.en||'Netherlands · study route with no track selected';
+   const routeNoteRo=route?.noteRo||guidance.noteRo;
+   const routeNoteEn=route?.noteEn||guidance.noteEn;
+   return {country,stage,grade,status:'general-learning',track:route?.id||null,
+    trackSpecific:Boolean(route),source,sourceScope:guidance.scope,
+    subjectYearIndex:index,subjectYearCount:route?.grades.length||years.length,
+    verifiedAnnual:false,verifiedTrackSequence:false,trackContentVerified:false,
+    topics:sequence.map(key=>registry.get(key)).filter(Boolean),
+    note:routeName+' · '+routeNoteRo+' Harta tematică originală ajută la organizarea recapitulării; nu certifică programa ori ordinea anuală.',
+    noteEn:routeNameEn+' · '+routeNoteEn+' This original topic map helps organise revision; it does not certify the syllabus or annual order.'};
+  }
   const ids=CHEMISTRY_UPPER_STUDY_SEQUENCE[Math.min(3,Math.floor(index*4/Math.max(4,years.length)))];
   // RO grades 9–12 correspond to actual year positions; other countries keep their own year labels.
   const sequence=country==='RO'?CHEMISTRY_UPPER_STUDY_SEQUENCE[Math.min(3,index)]:ids;

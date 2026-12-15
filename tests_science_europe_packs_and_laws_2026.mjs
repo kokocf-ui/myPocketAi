@@ -76,6 +76,18 @@ assert.ok(nlPhysicsSchoolPacks.every(pack=>pack.source===PHYSICS_EUROPE_REFERENC
 assert.ok(nlPhysicsSchoolPacks.every(pack=>Object.values(pack.lessonsByTopic).flat().every(lesson=>
  /Sursa nu verifică distribuția anuală|not a verified annual sequence/i.test(lesson.body)&&
  /originală și orientativă|general and advisory/i.test(lesson.body))));
+const nlChemistryLowerCitation=scienceTextbookCorrelationEntry('chemistry','NL','lower','V1');
+const nlChemistryUpperCitation=scienceTextbookCorrelationEntry('chemistry','NL','medium','V4');
+assert.equal(nlChemistryLowerCitation.manualExample,null,
+ 'The Dutch Chemistry framework portal is not evidence for a specific textbook example');
+assert.equal(nlChemistryUpperCitation.manualExample,null);
+assert.equal(nlChemistryLowerCitation.sourceStatus,'slo-stage-goals-and-advisory-underbouw-map');
+assert.equal(nlChemistryUpperCitation.sourceStatus,'track-structure-and-exam-portal-not-annual-syllabus');
+assert.equal(nlChemistryLowerCitation.url,'https://www.slo.nl/kerndoelen/');
+assert.equal(nlChemistryUpperCitation.url,'https://www.examenblad.nl/');
+assert.match(nlChemistryUpperCitation.title,/annual track allocation unverified/i);
+assert.match(nlChemistryUpperCitation.syllabus,/VMBO NaSk 2 \/ HAVO-VWO Scheikunde/,
+ 'The shared upper citation names the alternative route families without selecting a pupil track');
 const nlLowerCitation=scienceTextbookCorrelationEntry('physics','NL','lower','V1');
 const nlUpperCitation=scienceTextbookCorrelationEntry('physics','NL','medium','V4');
 assert.equal(nlLowerCitation.url,PHYSICS_EUROPE_REFERENCES.NL.stageGuidance.lower.sources[0].url);
