@@ -5,13 +5,20 @@ import {EDUCATION_COUNTRY_UI_SCRIPT} from './education_country_ui.mjs';
 import {EDUCATION_SCHOOL_YEARS} from './education_school_paths.mjs';
 import {physicsUniversityYears} from './physics_university_europe.mjs';
 import {astronomyUniversityYears} from './astronomy_university_courses.mjs';
+import {biologyUniversityYears} from './biology_university_years.mjs';
 import {scienceGradeTopicPlan} from './science_grade_progression.mjs';
 import {PHYSICS_TOPICS} from './physics_curriculum.mjs';
+import {BIOLOGY_TOPICS} from './biology_curriculum.mjs';
+import {NETHERLANDS_CHEMISTRY_STAGE_GUIDANCE_2026,NETHERLANDS_CHEMISTRY_UPPER_TRACKS_2026} from './chemistry_netherlands_tracks_2026.mjs';
 import {physicsCountryGradePlan,PHYSICS_NOT_OFFERED_LOWER_YEARS} from './physics_europe_frameworks.mjs';
 import {
  NETHERLANDS_PHYSICS_STAGE_GUIDANCE_2026,
  NETHERLANDS_PHYSICS_UPPER_TRACKS_2026
 } from './physics_netherlands_tracks_2026.mjs';
+import {
+ NETHERLANDS_BIOLOGY_STAGE_GUIDANCE_2027,
+ NETHERLANDS_BIOLOGY_UPPER_TRACKS_2027
+} from './netherlands_biology_progression_2027.mjs';
 import {worldwideSchoolYears} from './education_worldwide_paths.mjs';
 import {EDUCATION_TEACHING_YEARS_SCRIPT} from './education_teaching_years.mjs';
 
@@ -31,9 +38,12 @@ const environment={
  EDUCATION_SCHOOL_YEARS_DATA:EDUCATION_SCHOOL_YEARS,
  worldwideSchoolYears:()=>[],
  scienceJourney:{subject:'physics',universityRoute:null},
- physicsUniversityYears,astronomyUniversityYears,
+ physicsUniversityYears,astronomyUniversityYears,biologyUniversityYears,
  SCIENCE_GRADE_TOPIC_PLAN:scienceGradeTopicPlan,PHYSICS_TOPIC_DATA:PHYSICS_TOPICS,
  NETHERLANDS_PHYSICS_STAGE_GUIDANCE_2026,NETHERLANDS_PHYSICS_UPPER_TRACKS_2026,
+ NETHERLANDS_CHEMISTRY_STAGE_GUIDANCE_2026,NETHERLANDS_CHEMISTRY_UPPER_TRACKS_2026,
+ NETHERLANDS_BIOLOGY_STAGE_GUIDANCE_2027,NETHERLANDS_BIOLOGY_UPPER_TRACKS_2027,
+ BIOLOGY_TOPIC_DATA:BIOLOGY_TOPICS,
  educationCountrySelection:{code:'RO'}
 };
 const fn=vm.runInNewContext(EDUCATION_COUNTRY_UI_SCRIPT.slice(first,last)+
@@ -100,12 +110,63 @@ assert.deepEqual(nlGroups.filter(g=>g.stage==='lower').map(g=>g.ids),[['V1','V2'
 assert.ok(nlGroups.filter(g=>g.track).every(g=>/general|advisory|not a verified annual sequence/i.test(g.note)));
 assert.ok(nlGroups.filter(g=>g.track).every(g=>g.sources.length>=2));
 const nlPrimaryInfo=nlGroups.find(g=>g.stage==='primary');
-assert.equal(nlPrimaryInfo.noteOnly,true,'Dutch integrated primary science is informational, not a standalone Physics year');
+assert.equal(nlPrimaryInfo.noteOnly,true,'Dutch integrated primary science is informational, not standalone Physics');
 assert.deepEqual(nlPrimaryInfo.ids,[]);
 assert.match(nlPrimaryInfo.note,/Groep 1–8/);
 assert.ok(nlPrimaryInfo.sources.length>=2);
 assert.equal(nlGroups.filter(g=>g.stage==='primary'&&!g.noteOnly).length,0,
  'Dutch primary concepts must not be presented as standalone Physics classes');
+assert.deepEqual(nlGroups.filter(g=>g.stage==='lower').map(g=>g.ids),[['V1','V2','V3']],
+ 'Netherlands underbouw Physics years remain available as advisory study choices');
+
+vm.runInContext("scienceJourney.subject='chemistry'",nlContext);
+const nlChemistryGroups=JSON.parse(vm.runInContext(
+ "JSON.stringify(scienceYearGroups().map(g=>({stage:g.schoolStage,track:g.track||null,noteOnly:Boolean(g.noteOnly),ids:g.years.map(y=>String(y.id))})))",
+ nlContext));
+assert.ok(nlChemistryGroups.filter(g=>g.stage==='primary').every(g=>g.noteOnly&&g.ids.length===0),
+ 'NL Chemistry primary is an integrated-information note, not a separate year route');
+assert.deepEqual(nlChemistryGroups.find(g=>g.stage==='lower')?.ids,['V1','V2','V3'],
+ 'NL Chemistry keeps underbouw structural years for advisory NaSk / Scheikunde study');
+assert.deepEqual(nlChemistryGroups.filter(g=>g.stage==='upper').map(g=>[g.track,g.ids]),[
+ ['VMBO',['V4']],['HAVO',['V4','V5']],['VWO',['V4','V5','V6']]
+]);
+
+vm.runInContext("scienceJourney.subject='biology'",nlContext);
+const nlBiologyGroups=JSON.parse(vm.runInContext(
+ "JSON.stringify(scienceYearGroups().map(g=>({stage:g.schoolStage,track:g.track||null,ro:g.ro,en:g.en,ids:g.years.map(y=>String(y.id)),labels:g.years.map(y=>({ro:y.ro,en:y.en,native:y.native||''})),noteRo:g.noteRo||'',noteEn:g.noteEn||'',routeStatus:g.routeStatus||null,verifiedAnnual:g.verifiedAnnual,verifiedTrackSequence:g.verifiedTrackSequence,sourceIds:(g.routeSources||[]).map(s=>s.id),sourceUrls:(g.routeSources||[]).map(s=>s.url)})))",
+ nlContext));
+assert.deepEqual(nlBiologyGroups.find(g=>g.stage==='primary')?.ids,['G1','G2','G3','G4','G5','G6','G7','G8'],
+ 'Netherlands Biology has integrated, advisory primary group choices');
+assert.deepEqual(nlBiologyGroups.find(g=>g.stage==='lower')?.ids,['V1','V2','V3'],
+ 'Netherlands Biology has underbouw advisory study choices');
+assert.deepEqual(nlBiologyGroups.filter(g=>g.stage==='upper').map(g=>[g.track,g.ids]),[
+ ['VMBO',['V4']],['HAVO',['V4','V5']],['VWO',['V4','V5','V6']]
+], 'Upper Biology year cards preserve separate VMBO, HAVO and VWO pathways');
+assert.ok(nlBiologyGroups.filter(g=>['primary','lower','upper'].includes(g.stage)).every(g=>g.verifiedAnnual===false),
+ 'Dutch Biology year and track cards must never claim a verified annual sequence');
+assert.ok(nlBiologyGroups.filter(g=>g.stage==='upper').every(g=>g.verifiedTrackSequence===false),
+ 'Upper route labels do not claim a verified track-specific topic sequence');
+assert.ok(nlBiologyGroups.filter(g=>['primary','lower'].includes(g.stage)).every(g=>
+ g.noteEn.includes('not yet law')&&/not an annual order|year-by-year order/.test(g.noteEn)),
+ 'SLO Mens en Natuur draft goals are presented as broad, non-statutory and non-annual');
+assert.ok(nlBiologyGroups.filter(g=>g.stage==='upper').every(g=>
+ /advisory|not a verified annual sequence|not an official allocation/i.test(g.noteEn)&&
+ g.sourceUrls.includes('https://www.examenblad.nl/2027/vakken/exacte-vakken/biologie')),
+ 'Upper route cards cite Examenblad while describing the topic route as advisory');
+assert.ok(nlBiologyGroups.filter(g=>g.stage==='upper').every(g=>
+ g.ro.includes('depinde')&&!/afhankelijk|controleer/.test(g.ro+' '+g.noteRo)),
+ 'Romanian UI labels are not accidentally displayed in Dutch');
+assert.ok(nlBiologyGroups.filter(g=>g.stage==='upper').every(g=>
+ g.labels.every(label=>label.ro.includes('Biologie')&&label.native.includes('Biologie'))));
+assert.ok(nlBiologyGroups.filter(g=>['primary','lower','upper'].includes(g.stage)).every(g=>g.sourceUrls.length>=2));
+
+vm.runInContext("scienceJourney.subject='astronomy'",nlContext);
+const nlAstronomyGroups=JSON.parse(vm.runInContext(
+ "JSON.stringify(scienceYearGroups().map(g=>({stage:g.schoolStage,ids:g.years.map(y=>String(y.id))})))",nlContext));
+assert.ok(nlAstronomyGroups.some(g=>g.stage==='primary')&&nlAstronomyGroups.some(g=>g.stage==='lower'),
+ 'NL school astronomy remains available as integrated/advisory science');
+assert.ok(nlAstronomyGroups.every(g=>g.stage!=='advanced'),
+ 'Hide only the unverified generic NL university Astronomy route');
 
 // Austria: the year cards come from the worldwide Schulstufen scheme filtered by
 // the verified teaching years, so this case uses the real path, not the stub.

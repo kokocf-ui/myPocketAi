@@ -9,6 +9,7 @@ import {literatureUniversityPlan} from './literature_university_years.mjs';
 // publications. A verified framework is NOT an exhaustive list of mandatory works.
 // The generic path is explicitly advisory when a country, grade or track is not checked.
 import {LIT_EU_COMMON} from './literature_common_program.mjs';
+import {NETHERLANDS_EDUCATION_SOURCES,NETHERLANDS_SCHOOL_YEARS} from './education_netherlands_path.mjs';
 export {LIT_EU_COMMON} from './literature_common_program.mjs';
 export const LIT_EU_PROGRAMS={
  RO:{source:'https://edu.ro/press_rel_11_2026',sourceTitle:'Ministerul Educației: programe Limba și literatura română, clasa a IX-a (2026)',note:'Pentru clasa a IX-a există trasee diferențiate TC, TC+CS Științe sociale și TC+CS Filologie. Profesorul alege operele dintre recomandări; nu impune automat o listă.',regions:false,
@@ -70,9 +71,47 @@ export const LIT_EU_PROGRAMS={
  PL:{source:'https://www.gov.pl/web/edukacja/nowe-podstawy-programowe-wychowania-przedszkolnego-i-ksztalcenia-ogolnego-dla-szkoly-podstawowej-wraz-ze-zmianami-w-ramowych-planach-nauczania-dla-publicznych-szkol-podstawowych--rozporzadzenia-podpisane?sfnsn=wa',sourceTitle:'Ministerstwo Edukacji Narodowej: reforma 2026',note:'Noua programă pentru primar este introdusă gradual, din septembrie 2026 pentru clasele I și IV. Pentru alte clase se aplică documentele în vigoare anterior.',
  grades:{beginner:['I','II','III','IV'],medium:['V','VI','VII','VIII','Liceum I','Liceum II','Liceum III','Liceum IV']},
  verified:{beginner:['I','IV']},byLevel:{beginner:[['read','Czytanie i literatura','Lecturi, înțelegere și cultură.','genres'],['language','Kształcenie językowe','Comunicare, gramatică și vocabular.','grammar'],['create','Tworzenie wypowiedzi','Formulare și redactare.','composition']]}},
- NL:{source:'https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-kerndoelen/definitieve-conceptkerndoelen-nederlands/',sourceTitle:'SLO: Kerndoelen Nederlands 2026',note:'Noile obiective au intrat în vigoare în august 2026, cu tranziție până în 2031; programarea pe ani este responsabilitatea instituției.',
- grades:{beginner:['Groep 3','Groep 4','Groep 5','Groep 6','Groep 7','Groep 8'],medium:['VO jaar 1','VO jaar 2','VO jaar 3','VO jaar 4','VO jaar 5','VO jaar 6']},
- byLevel:{beginner:[['read','Lezen en begrijpen','Citire și înțelegere.','genres'],['talk','Mondeling taalgebruik','Comunicare și dialog.','communication'],['write','Schrijven en taal','Scriere și funcționarea limbii.','grammar']],medium:[['lit','Literatuur en lezen','Interpretare și expresie literară.','authors'],['language','Taalvaardigheid','Structură, comunicare, analiză.','grammar'],['writing','Schrijven en reflecteren','Scriere argumentativă și reflecție.','essay']]}},
+ NL:{source:NETHERLANDS_EDUCATION_SOURCES.dutchLanguageGoals,
+  sourceTitle:'SLO — Kerndoelen Nederlands (herzien 2026): primair onderwijs en onderbouw voortgezet onderwijs',
+  note:'SLO confirmă că noile kerndoelen Nederlands se aplică din 1 august 2026. Școlile pot introduce schimbările etapizat, dar trebuie să ofere, cel târziu în august 2031, educație bazată pe ele. Pentru învățământul primar și secundar inferior, obiectivele 8–9 formulează scopuri generale privind experiența și înțelegerea literară; nu prescriu o secvență fixă de conținut pentru fiecare an școlar. Pachetele originale de mai jos sunt materiale orientative, nu programe anuale oficiale sau liste obligatorii de lecturi. În învățământul secundar superior, programele de examen VMBO/HAVO/VWO diferă după filieră; anii școlari 2026–27 până la 2028–29 sunt ani de pregătire, iar programele noi sunt planificate pentru septembrie 2029. Verifică programa aplicabilă cohortei curente la Examenblad.',
+  noteEn:'SLO confirms that the revised Dutch core goals have applied since 1 August 2026. Schools may phase in the changes, but must offer education based on them by August 2031. For primary and lower secondary education, core goals 8–9 set broad aims for literary experience and insight; they do not prescribe a fixed syllabus for each school year. The original practice packs below are advisory materials, not official annual programmes or a compulsory reading list. Upper-secondary examination programmes differ across VMBO, HAVO and VWO tracks; the 2026–27 to 2028–29 school years are preparation years, and updated programmes are planned from September 2029. Check the current cohort’s examination syllabi at Examenblad.',
+  noteNl:'SLO bevestigt dat de herziene kerndoelen Nederlands sinds 1 augustus 2026 gelden. Scholen mogen de invoering faseren, maar moeten uiterlijk in augustus 2031 onderwijs aanbieden dat op de nieuwe doelen is gebaseerd. Voor het primair onderwijs en de onderbouw van het voortgezet onderwijs formuleren kerndoelen 8–9 brede doelen voor literaire ervaring en inzicht; zij schrijven geen vaste leerstofvolgorde per schooljaar voor. De originele oefenpakketten hieronder zijn adviesmateriaal, geen officiële jaarprogramma’s of verplichte leeslijst. In de bovenbouw verschillen de examenprogramma’s voor VMBO, HAVO en VWO per leerweg; de schooljaren 2026–27 tot en met 2028–29 zijn voorbereidingsjaren en de vernieuwde programma’s zijn gepland vanaf september 2029. Controleer voor het huidige cohort de examensyllabi bij Examenblad.',
+  tracks:[
+   ['VMBO-BB','VMBO — filiera de bază (basisberoepsgerichte leerweg)','VMBO — basic vocational pathway','VMBO basisberoepsgerichte leerweg'],
+   ['VMBO-KB','VMBO — filiera intermediară (kaderberoepsgerichte leerweg)','VMBO — middle vocational pathway','VMBO kaderberoepsgerichte leerweg'],
+   ['VMBO-GLTL','VMBO — filiera mixtă / teoretică (gl/tl)','VMBO — mixed / theoretical pathway','VMBO gemengde / theoretische leerweg'],
+   ['HAVO','HAVO — traseu spre învățământ superior aplicat','HAVO — general higher education pathway','HAVO'],
+   ['VWO','VWO — traseu pregătitor pentru universitate','VWO — pre-university pathway','VWO']
+  ],
+  grades:{
+   beginner:NETHERLANDS_SCHOOL_YEARS.beginner.map(x=>x.id),
+   lower:NETHERLANDS_SCHOOL_YEARS.lower.map(x=>x.id),
+   medium:NETHERLANDS_SCHOOL_YEARS.medium.map(x=>x.id)
+  },
+  curriculumSources:[
+   {source:NETHERLANDS_EDUCATION_SOURCES.dutchPrimaryGoals,sourceTitle:'SLO — Kerndoelen Nederlands: primair onderwijs'},
+   {source:NETHERLANDS_EDUCATION_SOURCES.dutchLowerSecondaryGoals,sourceTitle:'SLO — Kerndoelen Nederlands: voortgezet onderwijs (onderbouw)'},
+   {source:NETHERLANDS_EDUCATION_SOURCES.dutchExamPrograms,sourceTitle:'SLO — Examenprogramma’s Nederlandse taal en literatuur per leerweg (invoering 2029)'},
+   {source:NETHERLANDS_EDUCATION_SOURCES.dutchExamblad2027,sourceTitle:'Examenblad 2027 — Nederlands: vmbo bb, vmbo kb, vmbo gl/tl, havo en vwo'}
+  ],
+  byLevel:{
+   beginner:[
+    ['communication','Luisteren, lezen, spreken en schrijven','Oefen betekenisvol taalgebruik: begrijp en maak gesproken en geschreven teksten, bespreek ideeën en reflecteer op hoe je leert.','communication'],
+    ['language','Taal als systeem en taal in gebruik','Verken woorden, zinnen, spelling, formulering en interpunctie in context; onderzoek ook hoe taalkeuzes bij publiek en situatie passen.','grammar'],
+    ['literature','Leeservaring, verhalen en literaire genres','Lees en beluister verschillende literaire teksten, bespreek wat ze betekenen en onderbouw interpretaties met aanwijzingen uit de tekst.','genres']
+   ],
+   lower:[
+    ['communication','Teksten begrijpen, maken en bespreken','Vergelijk zakelijke en literaire teksten, beoordeel bronnen, formuleer ideeën en voer gesprekken met aandacht voor doel, publiek en context.','communication'],
+    ['language','Taal, variatie en taalverzorging','Redeneer over vorm en betekenis, spelling en formulering; onderzoek taalvariatie en pas taalkeuzes bewust toe.','grammar'],
+    ['literature','Leesvoorkeur, verhalen en genres','Verken uiteenlopende literaire genres en verteltechnieken, ontwikkel een eigen leesvoorkeur en verbind interpretaties met tekstbewijs.','authors']
+   ],
+   medium:[
+    ['communication','Receptieve en productieve taalvaardigheid','Analyseer complexe teksten, werk met bronnen en schrijf of spreek doelgericht voor een publiek; pas dit aan de gekozen leerweg aan.','communication'],
+    ['language','Taal als systeem, variatie en overtuigingskracht','Onderzoek stijl, taalverandering en retorische keuzes; gebruik grammaticale en taalkundige kennis functioneel in teksten.','grammar'],
+    ['literature','Literaire analyse, genres en context','Lees uiteenlopende literatuur, vergelijk interpretaties en onderbouw analyses met controleerbare tekstgegevens; geen vaste titels worden voorgeschreven.','authors']
+   ]
+  }
+ },
  IE:{source:'https://www.curriculumonline.ie/junior-cycle/junior-cycle-subjects/english/',sourceTitle:'NCCA: Junior Cycle English',note:'Junior Cycle English are trei arii integrate: oral language, reading, writing. Senior Cycle are specificații separate.',
  grades:{beginner:['Primary 1','Primary 2','Primary 3','Primary 4','Primary 5','Primary 6'],medium:['Junior 1','Junior 2','Junior 3','Senior 5','Senior 6']},
  verified:{medium:['Junior 1','Junior 2','Junior 3']},

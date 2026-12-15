@@ -13,6 +13,7 @@ import {SCIENCE_GUIDES_EN} from './science_english_reference_guides.mjs';
 import {SCIENCE_GUIDES,scienceExtendedTheory} from './science_extended_theory.mjs';
 import {EDUCATION_COUNTRY_UI_SCRIPT} from './education_country_ui.mjs';
 import {EDUCATION_SCHOOL_YEARS} from './education_school_paths.mjs';
+import {worldwideSchoolYears} from './education_worldwide_paths.mjs';
 import {SCIENCE_RO_LOWER_TOPICS,scienceSchoolTopicLessons,scienceRoAnnualCoverage} from './science_ro_course_plan.mjs';
 import {physicsCountryGradePlan} from './physics_europe_frameworks.mjs';
 import {chemistryCountryGradePlan} from './chemistry_country_alignment.mjs';
@@ -42,10 +43,19 @@ for(const country of EDUCATION_EUROPE_COUNTRIES){
     assert.ok(plan.topics.length>0||notOffered,
      country+'/'+schoolStage+'/'+year.id+'/'+subject+' needs lessons unless standalone subject is not offered');
     if(notOffered)assert.equal(plan.topics.length,0,'Do not invent a standalone Physics or Chemistry class');
-    assert.equal(plan.source.length,SCIENCE_PROGRESSION_SOURCES.length);
+    if(country==='NL'&&['physics','chemistry','biology'].includes(subject)){
+     assert.ok(plan.source.length>=1&&plan.source.every(url=>String(url).startsWith('https://')),
+      'Dutch Science routes use their stage-specific SLO / Examenblad references rather than the generic European list');
+     if(subject==='biology')assert.ok(plan.source.length>=2,
+      'Dutch Biology includes stage-specific SLO or Examenblad evidence');
+    }else assert.equal(plan.source.length,SCIENCE_PROGRESSION_SOURCES.length);
     assert.deepEqual(registry.units.map(x=>x.id),plan.topics.map(x=>x.id),
      'The 50-country registry and Android must follow one science path');
     assert.ok(plan.topics.every(x=>!x.specialty),'Do not show university modules to a pupil');
+    if(country==='NL'&&['physics','chemistry','biology'].includes(subject)){
+     signatures.add(plan.topics.map(x=>x.id).join('/'));checked++;
+     continue; // NL has authored native-language packs with stage/track-specific disclosures.
+    }
     if(schoolStage==='lower')for(const topic of plan.topics){
      const facts=scienceLowerTopicContent(subject,topic.id,'ro');
      const english=scienceLowerTopicContent(subject,topic.id,'en');
@@ -132,7 +142,7 @@ const last=EDUCATION_COUNTRY_UI_SCRIPT.indexOf('function eduActiveSubjectCode(',
 assert.ok(first>=0&&last>first);
 const appYears=vm.runInNewContext(EDUCATION_COUNTRY_UI_SCRIPT.slice(first,last)+';eduYearOptions',{
  EDUCATION_SCHOOL_YEARS_DATA:EDUCATION_SCHOOL_YEARS,
- worldwideSchoolYears:()=>[],
+ worldwideSchoolYears,
  scienceJourney:{subject:'physics'}
 });
 let frontendRoutes=0,advisoryStages=0;

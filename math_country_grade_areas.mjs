@@ -18,6 +18,7 @@ import {RO9_SCIENCE_2026_PATHS,RO9_SCIENCE_2026_SOURCES,RO9_SCIENCE_2026_UNITS} 
 import {portugalMath2026Lessons,PORTUGAL_MATH_2026_SOURCE} from './math_portugal_2026.mjs';
 import {NETHERLANDS_MATH_SOURCES_2027,netherlandsMathUpperYears,netherlandsMathUpperProfile,netherlandsMathUpperLessons} from './math_netherlands_tracks_2027.mjs';
 import {netherlandsMathUniversityYears,netherlandsMathUniversityProfile} from './math_netherlands_university_2027.mjs';
+import {netherlandsMathGradePlan} from './netherlands_dutch_curriculum_2027.mjs';
 // Mathematics learning paths for every European country in the Education picker.
 // A progression is *advisory* unless an official country/grade source is attached.
 // Stage years are supplied by the shared school-year mapping, never inferred from
@@ -114,6 +115,10 @@ export function mathCountryGradeAreas({country,stage,grade,years}={}){
  const st=stage==='primary'?'beginner':stage==='intermediate'?'medium':String(stage||'');
  const yearList=Array.isArray(years)?years:[];
  const index=yearList.findIndex(x=>String(x.id)===String(grade));
+ if(code==='NL'&&['beginner','lower'].includes(st)){
+  const dutch=netherlandsMathGradePlan({stage:st,grade});
+  if(dutch)return dutch;
+ }
  if(code==='NL'&&st==='medium'){
   const upper=netherlandsMathUpperProfile(grade);
   if(upper)return {...upper,units:upper.units.map(unit=>({...unit,

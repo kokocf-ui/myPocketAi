@@ -1,0 +1,374 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "NL",
+ "stage": "beginner",
+ "grade": "G7",
+ "version": "d9bf433df24986ff25787f71bafb150b76e7899257ba393ea9668047c9bcfb7a",
+ "source": "https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-kerndoelen/nederlands/@25212/kerndoelen-primair-onderwijs/",
+ "sourceTitle": "SLO (2026), kerndoelen Nederlands — primair onderwijs, Groep 7. Eigen oriënterende oefenstof; geen officieel jaarprogramma, goedgekeurd leerboek of verplichte leeslijst. Onafhankelijke pedagogische en taalkundige beoordeling staat nog open.",
+ "status": "original-material-review-pending",
+ "sourceLanguage": "nl",
+ "labels": [
+  "Eigen oefenset · onafhankelijke beoordeling in afwachting · Groep 7",
+  "Leerdoel",
+  "Origineel voorbeeld",
+  "Uitwerking",
+  "Oefeningen",
+  "Test jezelf",
+  "Eigen oefenmateriaal; geen officiële toets, jaarprogramma of verplichte leeslijst.",
+  "Stap voor stap",
+  "Antwoorden en aandachtspunten"
+ ],
+ "chapters": {
+  "eu-year-nl-beginner-g7-parcurs": {
+   "nl": {
+    "title": "Leesdoel, taal en verhaal",
+    "theory": "Een lezer gebruikt luisteren, lezen, spreken en schrijven samen: je kiest een doel, merkt iets op en bespreekt of noteert wat je wilt begrijpen. Vergelijk details en tekstsoorten. Geef bij een conclusie ten minste één aanwijzing uit de tekst. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Perspectief, argumenten en taalvariatie verkennen met steun uit de tekst. Dit is geen vastgestelde leerstofvolgorde voor Groep 7.",
+    "sample": "Lotte leest een verhaal met twee vertellers in de leesclub in het buurthuis. Daarna kiest Lotte één zin die opvalt en bespreekt die met Ravi. Ten slotte schrijven ze samen op wat ze nog willen weten.",
+    "worked": "Lotte leest een verhaal, kiest een opvallende zin, bespreekt die met Ravi en schrijft een vraag op. Zo combineert dit voorbeeld lezen, spreken en schrijven; de precieze leesvoorkeur blijft persoonlijk.",
+    "exercises": [
+     "Lees het voorbeeld nog een keer en wijs de belangrijkste aanwijzing aan.",
+     "Vertel in je eigen woorden wat er gebeurt of wordt bedoeld.",
+     "Kies één woord dat je wilt uitleggen en gebruik de context.",
+     "Schrijf een vervolgvraag die met het voorbeeld te beantwoorden is.",
+     "Controleer of je antwoord past bij de tekst en de opdracht."
+    ],
+    "test": [
+     "Wat leest Lotte?",
+     "Welke zin kiest Lotte?",
+     "Met wie bespreekt Lotte de zin?",
+     "Wat schrijven ze ten slotte op?",
+     "Welk deel van de leeservaring kan voor iedere lezer anders zijn?"
+    ],
+    "steps": [
+     "Lees de opdracht en bepaal eerst welk doel of welk begrip centraal staat.",
+     "Markeer concrete woorden, tekstgegevens of taalkeuzes die je antwoord kunnen steunen.",
+     "Formuleer een antwoord en maak zichtbaar welk bewijs daarbij hoort.",
+     "Controleer of je conclusie niet stelliger is dan het beschikbare bewijs."
+    ],
+    "answers": [
+     "een verhaal met twee vertellers",
+     "Eén zin die opvalt.",
+     "Ravi",
+     "Wat ze nog willen weten.",
+     "De persoonlijke voorkeur of welke zin iemand het meest aanspreekt."
+    ]
+   }
+  },
+  "eu-year-nl-beginner-g7-intelegere": {
+   "nl": {
+    "title": "Tekstbegrip: feiten, volgorde en vragen",
+    "theory": "Haal informatie uit de tekst, zet gebeurtenissen in volgorde en onderscheid wat er staat van wat je alleen vermoedt. Vergelijk details en tekstsoorten. Geef bij een conclusie ten minste één aanwijzing uit de tekst. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Perspectief, argumenten en taalvariatie verkennen met steun uit de tekst. Dit is geen vastgestelde leerstofvolgorde voor Groep 7.",
+    "sample": "Lotte vindt een bladzijde vol kanttekeningen in de leesclub in het buurthuis. Eerst leest Lotte de aanwijzing die erbij ligt. Daarna legt Lotte een bladzijde vol kanttekeningen op de tafel voor Ravi. Samen tekenen ze een kaart van de plek.",
+    "worked": "De tekst zegt letterlijk dat Lotte een bladzijde vol kanttekeningen in de leesclub in het buurthuis vindt, eerst de aanwijzing leest en het voor Ravi neerlegt. Daarna tekenen ze samen een kaart. De reden waarom ze die kaart maken wordt niet uitgelegd.",
+    "exercises": [
+     "Lees het voorbeeld nog een keer en wijs de belangrijkste aanwijzing aan.",
+     "Vertel in je eigen woorden wat er gebeurt of wordt bedoeld.",
+     "Kies één woord dat je wilt uitleggen en gebruik de context.",
+     "Schrijf een vervolgvraag die met het voorbeeld te beantwoorden is.",
+     "Controleer of je antwoord past bij de tekst en de opdracht."
+    ],
+    "test": [
+     "Waar vindt Lotte een bladzijde vol kanttekeningen?",
+     "Wat doet Lotte eerst?",
+     "Voor wie legt Lotte het voorwerp neer?",
+     "Wat tekenen ze samen?",
+     "Waarom tekenen ze de kaart?"
+    ],
+    "steps": [
+     "Lees de opdracht en bepaal eerst welk doel of welk begrip centraal staat.",
+     "Markeer concrete woorden, tekstgegevens of taalkeuzes die je antwoord kunnen steunen.",
+     "Formuleer een antwoord en maak zichtbaar welk bewijs daarbij hoort.",
+     "Controleer of je conclusie niet stelliger is dan het beschikbare bewijs."
+    ],
+    "answers": [
+     "In de leesclub in het buurthuis.",
+     "De aanwijzing lezen die erbij ligt.",
+     "Ravi",
+     "Een kaart van de plek.",
+     "Dat staat niet in het fragment; de tekst geeft geen reden."
+    ]
+   }
+  },
+  "eu-year-nl-beginner-g7-narativ": {
+   "nl": {
+    "title": "Verhaal: personage, probleem en verandering",
+    "theory": "Volg wie iets wil, welke hindernis ontstaat en wat er verandert. Onderbouw je uitleg met een concrete aanwijzing uit het verhaal. Vergelijk details en tekstsoorten. Geef bij een conclusie ten minste één aanwijzing uit de tekst. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Perspectief, argumenten en taalvariatie verkennen met steun uit de tekst. Dit is geen vastgestelde leerstofvolgorde voor Groep 7.",
+    "sample": "Lotte wil uitleggen waarom twee vertellers anders over een gebeurtenis denken. Onderweg merkt Lotte dat beide vertellers noemen andere details. Lotte vraagt Ravi om hulp. Samen markeren ze wat ieder wel en niet heeft gezien. Aan het einde controleren ze of hun plan heeft gewerkt.",
+    "worked": "Het verhaal begint met een doel: Lotte wil uitleggen waarom twee vertellers anders over een gebeurtenis denken. De hindernis is beide vertellers noemen andere details; daarna vraagt Lotte Ravi om hulp. De afloop is dat ze samen markeren ze wat ieder wel en niet heeft gezien.",
+    "exercises": [
+     "Lees het voorbeeld nog een keer en wijs de belangrijkste aanwijzing aan.",
+     "Vertel in je eigen woorden wat er gebeurt of wordt bedoeld.",
+     "Kies één woord dat je wilt uitleggen en gebruik de context.",
+     "Schrijf een vervolgvraag die met het voorbeeld te beantwoorden is.",
+     "Controleer of je antwoord past bij de tekst en de opdracht."
+    ],
+    "test": [
+     "Wat wil Lotte bereiken?",
+     "Welke hindernis ontstaat?",
+     "Aan wie vraagt Lotte hulp?",
+     "Wat doen ze samen?",
+     "Welke gebeurtenis laat zien dat het plan gewerkt heeft?"
+    ],
+    "steps": [
+     "Lees de opdracht en bepaal eerst welk doel of welk begrip centraal staat.",
+     "Markeer concrete woorden, tekstgegevens of taalkeuzes die je antwoord kunnen steunen.",
+     "Formuleer een antwoord en maak zichtbaar welk bewijs daarbij hoort.",
+     "Controleer of je conclusie niet stelliger is dan het beschikbare bewijs."
+    ],
+    "answers": [
+     "uitleggen waarom twee vertellers anders over een gebeurtenis denken",
+     "beide vertellers noemen andere details",
+     "Ravi",
+     "markeren ze wat ieder wel en niet heeft gezien",
+     "Aan het einde controleren ze of hun plan heeft gewerkt."
+    ]
+   }
+  },
+  "eu-year-nl-beginner-g7-poezie": {
+   "nl": {
+    "title": "Poëzie: klank, beeld en betekenis",
+    "theory": "Lees de versregels aandachtig. Let op klank, herhaling en beeldspraak; leg uit welk effect je leest, zonder één interpretatie als de enige juiste te presenteren. Vergelijk details en tekstsoorten. Geef bij een conclusie ten minste één aanwijzing uit de tekst. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Perspectief, argumenten en taalvariatie verkennen met steun uit de tekst. Dit is geen vastgestelde leerstofvolgorde voor Groep 7.",
+    "sample": "Twee ramen zien de straat,\nmaar geen van beide heel.\nDe ene toont de regen,\nde andere een tafereel.",
+    "worked": "Het gedicht bestaat uit 4 versregels. Een concreet beeld is twee ramen die elk een deel van de straat tonen. De regels kunnen een sfeer oproepen, maar een persoonlijke interpretatie moet aansluiten op woorden die werkelijk in het gedicht staan.",
+    "exercises": [
+     "Lees het voorbeeld nog een keer en wijs de belangrijkste aanwijzing aan.",
+     "Vertel in je eigen woorden wat er gebeurt of wordt bedoeld.",
+     "Kies één woord dat je wilt uitleggen en gebruik de context.",
+     "Schrijf een vervolgvraag die met het voorbeeld te beantwoorden is.",
+     "Controleer of je antwoord past bij de tekst en de opdracht."
+    ],
+    "test": [
+     "Hoeveel versregels heeft het voorbeeld?",
+     "Welk concreet beeld wordt genoemd?",
+     "Welke woorden helpen jou de sfeer te beschrijven?",
+     "Welke mogelijke betekenis lees jij in het gedicht?",
+     "Welk woord of beeld ondersteunt jouw uitleg?"
+    ],
+    "steps": [
+     "Lees de opdracht en bepaal eerst welk doel of welk begrip centraal staat.",
+     "Markeer concrete woorden, tekstgegevens of taalkeuzes die je antwoord kunnen steunen.",
+     "Formuleer een antwoord en maak zichtbaar welk bewijs daarbij hoort.",
+     "Controleer of je conclusie niet stelliger is dan het beschikbare bewijs."
+    ],
+    "answers": [
+     "4 versregels.",
+     "twee ramen die elk een deel van de straat tonen",
+     "Een eigen antwoord met ten minste één passend woord of beeld uit het gedicht.",
+     "Een eigen, mogelijke interpretatie; meer dan één uitleg kan verdedigbaar zijn.",
+     "Een letterlijk woord of beeld uit het gedicht dat bij de interpretatie past."
+    ]
+   }
+  },
+  "eu-year-nl-beginner-g7-dialog": {
+   "nl": {
+    "title": "Gesprek: luisteren, reageren en doorvragen",
+    "theory": "Een goed gesprek sluit aan op de ander. Luister naar de vraag, reageer duidelijk en stel een vervolgvraag als informatie ontbreekt. Vergelijk details en tekstsoorten. Geef bij een conclusie ten minste één aanwijzing uit de tekst. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Perspectief, argumenten en taalvariatie verkennen met steun uit de tekst. Dit is geen vastgestelde leerstofvolgorde voor Groep 7.",
+    "sample": "Lotte: “Welke verteller heeft volgens jou gelijk?”\nRavi: “Dat weten we nog niet; allebei vertellen ze maar een deel.”\nLotte: “Laten we hun aanwijzingen naast elkaar leggen.”\nRavi: “Goed. Daarna schrijven we op wat we hebben ontdekt.”",
+    "worked": "Lotte stelt een vraag over een verhaal met twee vertellers; Ravi reageert en noemt wat eerst besproken moet worden. Daarna doet Lotte een vervolgstap voor. De sprekers luisteren op elkaar en bouwen het gesprek op.",
+    "exercises": [
+     "Lees het voorbeeld nog een keer en wijs de belangrijkste aanwijzing aan.",
+     "Vertel in je eigen woorden wat er gebeurt of wordt bedoeld.",
+     "Kies één woord dat je wilt uitleggen en gebruik de context.",
+     "Schrijf een vervolgvraag die met het voorbeeld te beantwoorden is.",
+     "Controleer of je antwoord past bij de tekst en de opdracht."
+    ],
+    "test": [
+     "Wie stelt de eerste vraag?",
+     "Waarover gaat de vraag?",
+     "Wat wil Ravi eerst doen?",
+     "Wat stelt Lotte daarna voor?",
+     "Noem een passende vervolgvraag."
+    ],
+    "steps": [
+     "Lees de opdracht en bepaal eerst welk doel of welk begrip centraal staat.",
+     "Markeer concrete woorden, tekstgegevens of taalkeuzes die je antwoord kunnen steunen.",
+     "Formuleer een antwoord en maak zichtbaar welk bewijs daarbij hoort.",
+     "Controleer of je conclusie niet stelliger is dan het beschikbare bewijs."
+    ],
+    "answers": [
+     "Lotte",
+     "een verhaal met twee vertellers",
+     "Dat weten we nog niet; allebei vertellen ze maar een deel.",
+     "Laten we hun aanwijzingen naast elkaar leggen.",
+     "Een open vraag die helpt om de tekst of het voorstel beter te begrijpen."
+    ]
+   }
+  },
+  "eu-year-nl-beginner-g7-vocabular": {
+   "nl": {
+    "title": "Woordenschat: betekenis in context",
+    "theory": "Leid de betekenis van een woord af uit de zinnen eromheen. Controleer je vermoeden met een woordenboek of een andere betrouwbare bron. Vergelijk details en tekstsoorten. Geef bij een conclusie ten minste één aanwijzing uit de tekst. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Perspectief, argumenten en taalvariatie verkennen met steun uit de tekst. Dit is geen vastgestelde leerstofvolgorde voor Groep 7.",
+    "sample": "Het woord “nuanceren” staat in deze uitleg. Een contextaanwijzing is: Ravi schrijft niet “de verteller liegt”, maar “de verteller kent maar een deel van het verhaal”. Gebruik die aanwijzing om de betekenis te onderzoeken.",
+    "worked": "Het voorbeeld geeft bij het woord “nuanceren” een aanwijzing: Ravi schrijft niet “de verteller liegt”, maar “de verteller kent maar een deel van het verhaal”. Daarmee kun je de betekenis een uitspraak preciezer maken door verschillen of beperkingen te benoemen afleiden. Controleer daarna of die uitleg in de hele zin past.",
+    "exercises": [
+     "Lees het voorbeeld nog een keer en wijs de belangrijkste aanwijzing aan.",
+     "Vertel in je eigen woorden wat er gebeurt of wordt bedoeld.",
+     "Kies één woord dat je wilt uitleggen en gebruik de context.",
+     "Schrijf een vervolgvraag die met het voorbeeld te beantwoorden is.",
+     "Controleer of je antwoord past bij de tekst en de opdracht."
+    ],
+    "test": [
+     "Welk woord wordt uitgelegd?",
+     "Welke contextaanwijzing staat erbij?",
+     "Wat betekent “nuanceren” hier?",
+     "Welk hulpmiddel kan de betekenis verder controleren?",
+     "Schrijf zelf een zin met “nuanceren”."
+    ],
+    "steps": [
+     "Lees de opdracht en bepaal eerst welk doel of welk begrip centraal staat.",
+     "Markeer concrete woorden, tekstgegevens of taalkeuzes die je antwoord kunnen steunen.",
+     "Formuleer een antwoord en maak zichtbaar welk bewijs daarbij hoort.",
+     "Controleer of je conclusie niet stelliger is dan het beschikbare bewijs."
+    ],
+    "answers": [
+     "nuanceren",
+     "Ravi schrijft niet “de verteller liegt”, maar “de verteller kent maar een deel van het verhaal”",
+     "een uitspraak preciezer maken door verschillen of beperkingen te benoemen.",
+     "Een woordenboek of een tweede betrouwbare bron.",
+     "Een eigen zin waarin de betekenis van het woord duidelijk past."
+    ]
+   }
+  },
+  "eu-year-nl-beginner-g7-exprimare": {
+   "nl": {
+    "title": "Taalbeschouwing: formuleren en taalverzorging: werkwoordsvorm in een zin met een enkelvoudig onderwerp",
+    "theory": "Bekijk hoe woordkeuze, zinsbouw, spelling en leestekens de betekenis beïnvloeden. Verbeter een zin en leg uit welke aanwijzing je gebruikte. Vergelijk details en tekstsoorten. Geef bij een conclusie ten minste één aanwijzing uit de tekst. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Perspectief, argumenten en taalvariatie verkennen met steun uit de tekst. Dit is geen vastgestelde leerstofvolgorde voor Groep 7.",
+    "sample": "Onjuiste versie: “De verteller en de lezer vergelijkt de twee versies”\nVerbeterde versie: “De verteller en de lezer vergelijken de twee versies.”",
+    "worked": "De juiste versie is “De verteller en de lezer vergelijken de twee versies.” omdat een onderwerp met twee zelfstandige naamwoorden die met “en” zijn verbonden, vraagt doorgaans om een meervoudige persoonsvorm. In deze oefening verandert vergelijkt wordt vergelijken, omdat het onderwerp uit twee delen bestaat. Lees na het verbeteren de hele zin om te controleren of de betekenis behouden blijft.",
+    "exercises": [
+     "Verbeter de eerste versie met de regel: werkwoordsvorm in een zin met een enkelvoudig onderwerp.",
+     "Leg uit waarom de verbeterde versie past.",
+     "Maak zelf een tweede voorbeeld van werkwoordsvorm in een zin met een enkelvoudig onderwerp.",
+     "Lees beide zinnen hardop en luister naar het verschil.",
+     "Controleer hoofdletters, spelling en leestekens in je eigen voorbeeld."
+    ],
+    "test": [
+     "Welke versie is correct?",
+     "Wat verandert er tussen de twee versies?",
+     "Welke regel helpt bij deze verbetering?",
+     "Schrijf een nieuwe zin waarin je dezelfde regel toepast.",
+     "Waarom lees je de volledige zin na het verbeteren?"
+    ],
+    "steps": [
+     "Lees de opdracht en bepaal eerst welk doel of welk begrip centraal staat.",
+     "Markeer concrete woorden, tekstgegevens of taalkeuzes die je antwoord kunnen steunen.",
+     "Formuleer een antwoord en maak zichtbaar welk bewijs daarbij hoort.",
+     "Controleer of je conclusie niet stelliger is dan het beschikbare bewijs."
+    ],
+    "answers": [
+     "De verteller en de lezer vergelijken de twee versies.",
+     "vergelijkt wordt vergelijken, omdat het onderwerp uit twee delen bestaat",
+     "Een onderwerp met twee zelfstandige naamwoorden die met “en” zijn verbonden, vraagt doorgaans om een meervoudige persoonsvorm.",
+     "Een eigen correcte zin waarin dezelfde regel zichtbaar is.",
+     "Om te controleren of de formulering klopt en de bedoelde betekenis behouden blijft."
+    ]
+   }
+  },
+  "eu-year-nl-beginner-g7-redactare": {
+   "nl": {
+    "title": "Schrijven: doel, publiek en herziening",
+    "theory": "Bepaal voor wie je schrijft en waarom. Orden je ideeën, geef passende details en lees je tekst terug op begrijpelijkheid en taalverzorging. Vergelijk details en tekstsoorten. Geef bij een conclusie ten minste één aanwijzing uit de tekst. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Perspectief, argumenten en taalvariatie verkennen met steun uit de tekst. Dit is geen vastgestelde leerstofvolgorde voor Groep 7.",
+    "sample": "Bericht aan Ravi: “Ik koos een verhaal met twee vertellers voor onze leesgroep. Een idee om te bespreken is: de twee vertellers geven verschillende maar gedeeltelijke informatie. Ik raad het boek aan aan lezers die graag uitleggen hoe aanwijzingen uit de tekst een interpretatie ondersteunen.”",
+    "worked": "Het bericht is aan Ravi gericht en noemt een verhaal met twee vertellers. De schrijver noemt als bespreekpunt: de twee vertellers geven verschillende maar gedeeltelijke informatie. Zo herkent de lezer zowel de doelgroep als een eigen leesreactie.",
+    "exercises": [
+     "Markeer in het voorbeeld het doel en de beoogde lezer.",
+     "Onderstreep de reden die de schrijver geeft.",
+     "Schrijf een eigen aanbeveling van drie samenhangende zinnen.",
+     "Vervang één vaag woord door een preciezer woord.",
+     "Lees je tekst na alsof je de beoogde lezer bent."
+    ],
+    "test": [
+     "Aan wie is het bericht gericht?",
+     "Voor welk doel is het geschreven?",
+     "Welk boek koos Lotte?",
+     "Welk idee wil de schrijver bespreken?",
+     "Welke wijziging kan het bericht nog duidelijker maken?"
+    ],
+    "steps": [
+     "Lees de opdracht en bepaal eerst welk doel of welk begrip centraal staat.",
+     "Markeer concrete woorden, tekstgegevens of taalkeuzes die je antwoord kunnen steunen.",
+     "Formuleer een antwoord en maak zichtbaar welk bewijs daarbij hoort.",
+     "Controleer of je conclusie niet stelliger is dan het beschikbare bewijs."
+    ],
+    "answers": [
+     "Ravi",
+     "Om de keuze voor een leesgroep toe te lichten en het boek aan te bevelen.",
+     "een verhaal met twee vertellers",
+     "de twee vertellers geven verschillende maar gedeeltelijke informatie",
+     "Een eigen voorstel, bijvoorbeeld de aanbeveling aanvullen met een concreet tekstbewijs."
+    ]
+   }
+  },
+  "eu-year-nl-beginner-g7-interpretare": {
+   "nl": {
+    "title": "Literatuur: leeservaring, perspectief en bewijs",
+    "theory": "Beschrijf eerst wat je werkelijk in een literaire tekst waarneemt. Formuleer daarna een mogelijke betekenis en steun die met tekstbewijs. Vergelijk details en tekstsoorten. Geef bij een conclusie ten minste één aanwijzing uit de tekst. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Perspectief, argumenten en taalvariatie verkennen met steun uit de tekst. Dit is geen vastgestelde leerstofvolgorde voor Groep 7.",
+    "sample": "In de leesclub in het buurthuis legt Lotte een bladzijde vol kanttekeningen op de lege stoel naast zich. Wanneer Ravi binnenkomt, schuift Lotte de stoel iets naar voren. Geen van beiden legt uit waarom.",
+    "worked": "Zeker is dat Lotte een bladzijde vol kanttekeningen op de lege stoel legt en de stoel naar voren schuift wanneer Ravi binnenkomt. Waarom Lotte dat doet, staat er niet bij. Een interpretatie is dus mogelijk, maar moet als mogelijkheid worden geformuleerd.",
+    "exercises": [
+     "Markeer eerst alleen handelingen die letterlijk worden verteld.",
+     "Bedenk twee verschillende verklaringen voor de handeling.",
+     "Kies voor elke verklaring één tekstaanwijzing.",
+     "Bespreek welke informatie ontbreekt.",
+     "Formuleer een voorzichtige interpretatie met “mogelijk” of “misschien”."
+    ],
+    "test": [
+     "Wat legt Lotte op de stoel?",
+     "Wat gebeurt er als Ravi binnenkomt?",
+     "Welke feiten zijn zeker?",
+     "Waarom legt Lotte het voorwerp daar?",
+     "Welk extra detail zou jouw interpretatie helpen toetsen?"
+    ],
+    "steps": [
+     "Lees de opdracht en bepaal eerst welk doel of welk begrip centraal staat.",
+     "Markeer concrete woorden, tekstgegevens of taalkeuzes die je antwoord kunnen steunen.",
+     "Formuleer een antwoord en maak zichtbaar welk bewijs daarbij hoort.",
+     "Controleer of je conclusie niet stelliger is dan het beschikbare bewijs."
+    ],
+    "answers": [
+     "een bladzijde vol kanttekeningen",
+     "Lotte schuift de stoel iets naar voren.",
+     "Dat Lotte het voorwerp neerlegt, Ravi binnenkomt en de stoel wordt verschoven.",
+     "Dat wordt niet verteld; er zijn meerdere mogelijke verklaringen.",
+     "Een eigen antwoord, bijvoorbeeld wat de personages zeggen of wat eerder in het verhaal gebeurde."
+    ]
+   }
+  },
+  "eu-year-nl-beginner-g7-verificare": {
+   "nl": {
+    "title": "Toepassen: bronnen, lezen en reflecteren",
+    "theory": "Controleer wie informatie maakte, waar en wanneer die verscheen en wat de tekst wel of niet zegt. Maak zichtbaar waar een antwoord op gebaseerd is. Vergelijk details en tekstsoorten. Geef bij een conclusie ten minste één aanwijzing uit de tekst. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Perspectief, argumenten en taalvariatie verkennen met steun uit de tekst. Dit is geen vastgestelde leerstofvolgorde voor Groep 7.",
+    "sample": "Leesclubbericht: “een verhaal met twee vertellers ligt klaar in de leesclub in het buurthuis. Na het lezen noteert iedere deelnemer één feit uit de tekst en één vraag. De aankondiging noemt geen auteur en geen publicatiedatum.”",
+    "worked": "De aankondiging zegt dat een verhaal met twee vertellers in de leesclub in het buurthuis klaarligt en dat deelnemers één feit en één vraag noteren. Auteur en publicatiedatum ontbreken. De aankondiging bewijst dus niet wie de tekst schreef of wanneer die verscheen.",
+    "exercises": [
+     "Omcirkel informatie die letterlijk in de aankondiging staat.",
+     "Zet een ster bij gegevens die ontbreken.",
+     "Bedenk welke primaire bron je zou raadplegen.",
+     "Schrijf één feit en één open vraag op.",
+     "Leg uit waarom ontbrekende gegevens niet zelf mogen worden ingevuld."
+    ],
+    "test": [
+     "Waar ligt het boek klaar?",
+     "Wat noteert iedere deelnemer na het lezen?",
+     "Welke twee brongegevens ontbreken?",
+     "Hoe kun je de auteur of datum controleren?",
+     "Noem één feit en één vraag die je uit de aankondiging kunt halen."
+    ],
+    "steps": [
+     "Lees de opdracht en bepaal eerst welk doel of welk begrip centraal staat.",
+     "Markeer concrete woorden, tekstgegevens of taalkeuzes die je antwoord kunnen steunen.",
+     "Formuleer een antwoord en maak zichtbaar welk bewijs daarbij hoort.",
+     "Controleer of je conclusie niet stelliger is dan het beschikbare bewijs."
+    ],
+    "answers": [
+     "In de leesclub in het buurthuis.",
+     "Eén feit uit de tekst en één vraag.",
+     "De auteur en de publicatiedatum.",
+     "Controleer het boek, de oorspronkelijke publicatie of een betrouwbare catalogus.",
+     "Een feit: het boek ligt klaar op de genoemde plek. Een vraag: wie schreef het of wanneer verscheen het?"
+    ]
+   }
+  }
+ }
+}

@@ -7,6 +7,17 @@ const report=auditEducationCurriculumCoverage();
 assert.equal(report.countries.length,50);
 assert.deepEqual(report.countries.map(x=>x.country),EDUCATION_EUROPE_COUNTRIES);
 assert.deepEqual(report.totals,educationCoverageTotals());
+const nlBiology=report.netherlands.subjects.find(row=>row.subject==='biology');
+assert.equal(nlBiology.packs,18);assert.equal(nlBiology.schoolPacks,14);
+assert.equal(nlBiology.universityPacks,4);assert.equal(nlBiology.packLessons,130);
+assert.equal(report.netherlands.biology.annualSequenceVerified,false);
+assert.equal(report.netherlands.biology.trackSequenceVerified,false);
+assert.deepEqual(report.netherlands.biology.upperTracks.map(route=>[route.id,route.grades]),[
+ ['VMBO',['V4']],['HAVO',['V4','V5']],['VWO',['V4','V5','V6']]
+]);
+assert.ok(report.netherlands.biology.sourceIndex.primaryGoals.includes('slo.nl'));
+assert.ok(report.netherlands.biology.sourceIndex.lowerSecondaryGoals.includes('slo.nl'));
+assert.ok(report.netherlands.biology.sourceIndex.examBoard2027.includes('examenblad.nl'));
 assert.equal(report.literature.schoolRoutes,624);assert.equal(report.literature.ready,false);
 assert.equal(report.mathematics.countries,50);assert.equal(report.mathematics.fullyApproved,0);
 for(const data of Object.values(report.science.bySubject)){assert.equal(data.countries,50);assert.equal(data.fullyApproved,0)}

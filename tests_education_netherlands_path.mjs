@@ -71,7 +71,7 @@ for(const year of mediumMathYears){
  assert.ok(plan.units.length>=3);
  assert.ok(plan.units.every(unit=>unit.lessonCount===3&&netherlandsMathUpperLessons(year.id,unit.id).length===3));
  assert.ok(plan.units.every(unit=>unit.curriculumCompletion==='partial-source-review'));
- assert.ok(plan.units.every(unit=>netherlandsMathUpperLessons(year.id,unit.id).every(x=>x.sourceStatus==='source-topic-reference-not-validated')));
+ assert.ok(plan.units.every(unit=>netherlandsMathUpperLessons(year.id,unit.id).every(x=>x.sourceStatus==='dutch-original-general-curriculum')));
  const selection=educationSubjectSchoolPlan({country:'NL',stage:'medium',grade:year.id,subject:'mathematics'});
  assert.notEqual(selection.status,'invalid-selection');
 }
@@ -85,7 +85,7 @@ assert.equal(mathCountryEvidence({country:'NL',stage:'lower',grade:'V2'}).source
 for(const [stage,grade,source] of [['beginner','G5',NETHERLANDS_MATH_SOURCES_2027.primary],['lower','V2',NETHERLANDS_MATH_SOURCES_2027.lowerSecondary]]){
  const path=mathCountryGradeAreas({country:'NL',stage,grade,years:educationCountrySchoolYears('NL',stage).years});
  assert.equal(path.source,source);
- assert.ok(path.units.every(unit=>unit.curriculumCompletion==='unverified-advisory'&&unit.curriculumSource===source&&unit.sourceStatus==='SLO-framework-reference-not-year-validated'));
+ assert.ok(path.units.every(unit=>unit.curriculumCompletion==='dutch-general-learning-goals'&&unit.curriculumSource===source&&unit.nativeLang==='nl'));
 }
 assert.match(netherlandsMathUpperProfile('VWO6-B').textbookTitle,/vwo Wiskunde B.*delen 3–4 \(klas 6\)/);
 assert.match(netherlandsMathUpperProfile('HAVO4-A').textbookTitle,/havo Wiskunde A.*delen 1–2 \(klas 4\)/);
@@ -123,16 +123,16 @@ for (const [stage, ids] of Object.entries(expected)) {
 }
 
 const mathPacks = ALL_DECOUPLED_CURRICULUM_PACKS.filter(p => p.country === 'NL' && p.subject === 'mathematics');
-assert.equal(mathPacks.length,34,'NL Mathematics has native/primary packs, separate upper-secondary courses and four advisory university phases');
-assert.deepEqual(mathPacks.filter(p => p.stage === 'beginner').map(p => p.grade), ['G3','G4','G5','G6','G7','G8']);
+assert.equal(mathPacks.length,36,'NL Mathematics has integrated-primary packs, separate upper-secondary courses and four advisory university phases');
+assert.deepEqual(mathPacks.filter(p => p.stage === 'beginner').map(p => p.grade), ['G1','G2','G3','G4','G5','G6','G7','G8']);
 assert.deepEqual(mathPacks.filter(p => p.stage === 'lower').map(p => p.grade), ['V1','V2','V3']);
 for(const pack of mathPacks.filter(p=>p.stage==='beginner')){
  assert.equal(pack.source,NETHERLANDS_MATH_SOURCES_2027.primary);
- assert.ok(Object.values(pack.lessonsByTopic).flat().every(x=>x.curriculumSource===NETHERLANDS_MATH_SOURCES_2027.primary&&x.sourceStatus==='SLO-framework-reference-not-year-validated'&&x.curriculumCompletion==='unverified-advisory'));
+ assert.ok(Object.values(pack.lessonsByTopic).flat().every(x=>x.curriculumSource===NETHERLANDS_MATH_SOURCES_2027.primary&&x.sourceStatus==='dutch-original-general-curriculum'&&x.curriculumCompletion==='general-learning-goals'&&x.sourceLanguage==='nl'));
 }
 for(const pack of mathPacks.filter(p=>p.stage==='lower')){
  assert.equal(pack.source,NETHERLANDS_MATH_SOURCES_2027.lowerSecondary);
- assert.ok(Object.values(pack.lessonsByTopic).flat().every(x=>x.curriculumSource===NETHERLANDS_MATH_SOURCES_2027.lowerSecondary&&x.sourceStatus==='SLO-framework-reference-not-year-validated'&&x.curriculumCompletion==='unverified-advisory'));
+ assert.ok(Object.values(pack.lessonsByTopic).flat().every(x=>x.curriculumSource===NETHERLANDS_MATH_SOURCES_2027.lowerSecondary&&x.sourceStatus==='dutch-original-general-curriculum'&&x.curriculumCompletion==='general-learning-goals'&&x.sourceLanguage==='nl'));
 }
 assert.deepEqual(mathPacks.filter(p => p.stage === 'medium').map(p => p.grade), mediumMathYears.map(x=>x.id));
 for(const year of mediumMathYears){
@@ -141,7 +141,8 @@ for(const year of mediumMathYears){
  assert.ok(pack.textbooks.some(x=>x.url===NETHERLANDS_MATH_SOURCES_2027.textbookIndex));
  assert.equal(Object.values(pack.lessonsByTopic).flat().length,netherlandsMathUpperProfile(year.id).units.length*3);
  assert.ok(pack.lessonsByTopic&&Object.values(pack.lessonsByTopic).flat().every(x=>
-  x.grade===year.id&&x.track===year.track&&x.course===year.course&&x.curriculumCompletion==='partial-source-review'));
+  x.grade===year.id&&x.track===year.track&&x.course===year.course&&x.sourceLanguage==='nl'&&
+  x.sourceStatus==='dutch-original-general-curriculum'&&x.curriculumCompletion==='general-learning-goals'));
 }
 const nlUniversityPacks=mathPacks.filter(p=>p.stage==='advanced');
 assert.deepEqual(nlUniversityPacks.map(p=>p.grade), ['univ-1','univ-2','univ-3','univ-4']);
@@ -161,13 +162,14 @@ for(const [index,pack] of nlUniversityPacks.entries()){
 
 const nlAudit=auditEducationCurriculumCoverage().netherlands.subjects;
 assert.deepEqual(nlAudit.map(x=>[x.subject,x.selections,x.emptySelections,x.packs,x.packLessons]),[
- ['mathematics',36,0,34,466],['physics',18,0,10,141],['chemistry',18,0,10,125],
+ ['mathematics',36,0,36,404],['physics',18,0,18,114],['chemistry',18,0,18,111],
  ['biology',18,0,18,130],['astronomy',18,0,18,96],['history',18,0,0,0],
  ['geography',18,0,0,0],['computing',18,0,0,0],['literature',18,0,0,0],
  ['foreign_languages',18,0,0,0],['exams',18,18,0,0]
 ]);
 assert.ok(nlAudit.filter(x=>['history','geography','computing','literature','foreign_languages'].includes(x.subject))
  .every(x=>x.inventoryUnits>0),'Non-decoupled NL subject routes are inventories, not proof of pack coverage');
-assert.deepEqual(nlAudit.find(x=>x.subject==='mathematics').packedGrades.slice(9,12),['VMBO4-BB','VMBO4-KB','VMBO4-GLTL']);
+assert.deepEqual(nlAudit.find(x=>x.subject==='mathematics').packedGrades.filter(x=>x.startsWith('VMBO4-')),
+ ['VMBO4-BB','VMBO4-KB','VMBO4-GLTL']);
 
 console.log('PASS Netherlands Education pathway and per-subject inventory: groups 1–8, distinct VMBO4 plus VWO years, UU WO mathematics bachelor years 1–3 plus one advisory phase, 11 subjects audited.');

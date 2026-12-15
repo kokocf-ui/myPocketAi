@@ -1,8 +1,11 @@
 import assert from 'node:assert/strict';
 import vm from 'node:vm';
+import {readFile} from 'node:fs/promises';
 import {LIT_QUICK_DICTIONARY,LIT_QUICK_GRAMMAR,literatureQuickSuggestions,
  literatureQuickDefinition,literatureQuickGrammarSearch} from './literature_quick_reference.mjs';
 import {LITERATURE_TASK_UI_SCRIPT} from './literature_task_ui.mjs';
+import {LIT_AUTHORED_DICTIONARY_LANGUAGES,LIT_WIKTIONARY_LANGUAGE_CODES,
+ literatureDictionaryCoverage,literatureWiktionaryCode,literatureWiktionaryMeanings} from './literature_dictionary_support.mjs';
 
 assert.ok(LIT_QUICK_DICTIONARY.ro.length>=90,'Romanian dictionary must not be a tiny sample');
 assert.ok(LIT_QUICK_DICTIONARY.en.length>=50,'English offline coverage');
@@ -25,6 +28,42 @@ for(const part of ['Timpul prezent','Timpul trecut','Timpul viitor','Perfectul c
 }
 assert.equal(literatureQuickDefinition('carte','ro')?.source,'local');
 assert.equal(literatureQuickDefinition('nonexistentword','ro'),null);
+assert.equal(literatureQuickDefinition('house','fr'),null,'Do not mislabel an English entry as French offline coverage');
+assert.deepEqual(literatureQuickSuggestions('a','fr'),[],'Non-authored languages must not receive English offline suggestions');
+assert.deepEqual(literatureQuickGrammarSearch('','fr'),[],'Non-authored languages must not receive English grammar entries');
+
+const indexSource=await readFile(new URL('./index.js',import.meta.url),'utf8');
+const choicesLiteral=indexSource.match(/const LIT_LANGUAGES=(\[[^\n]+\]);/);
+assert.ok(choicesLiteral,'Could not audit the Literature language picker');
+const pickerCodes=Array.from(vm.runInNewContext(choicesLiteral[1]),row=>String(row[0]));
+assert.deepEqual([...LIT_WIKTIONARY_LANGUAGE_CODES].sort(),pickerCodes.slice().sort(),
+ 'Every selectable Literature language must have a correctly routed Wiktionary fallback');
+const countryLiteral=indexSource.match(/const LIT_COUNTRIES=(\[[\s\S]*?\n\]);/);
+assert.ok(countryLiteral,'Could not audit the Literature country defaults');
+const countryRows=Array.from(vm.runInNewContext(countryLiteral[1]));
+for(const country of countryRows){
+ const defaultLanguage=String(country[3]||'');
+ if(defaultLanguage)assert.ok(LIT_WIKTIONARY_LANGUAGE_CODES.includes(defaultLanguage),
+  'Country default has no dictionary route: '+country[0]+'/'+defaultLanguage);
+}
+assert.deepEqual([...LIT_AUTHORED_DICTIONARY_LANGUAGES].sort(),Object.keys(LIT_QUICK_DICTIONARY).sort(),
+ 'Keep the offline coverage audit in sync with the authored dictionary tables');
+for(const code of pickerCodes){
+ const coverage=literatureDictionaryCoverage(code);
+ assert.equal(coverage.wiktionary,true,'Missing online dictionary route for '+code);
+ assert.equal(coverage.authoredOffline,Object.hasOwn(LIT_QUICK_DICTIONARY,code),
+  'Offline status must match authored dictionary data for '+code);
+}
+assert.equal(literatureDictionaryCoverage('la').mode,'online-only');
+assert.equal(literatureWiktionaryCode('nb'),'no','Norwegian Bokmål alias');
+assert.equal(literatureWiktionaryCode('unsupported'),null);
+const languageScopedMeanings=literatureWiktionaryMeanings({
+ French:[{definitions:[{definition:'<p>sens&nbsp;premier &amp; clair</p>'},{definition:'Deuxième sens.'}]}],
+ English:[{definitions:[{definition:'wrong language definition'}]}]
+},'fr');
+assert.deepEqual(languageScopedMeanings,['sens premier & clair','Deuxième sens.'],
+ 'Online definitions must be filtered to the selected study language and rendered as plain text');
+assert.deepEqual(literatureWiktionaryMeanings({English:[{definitions:[{definition:'wrong'}]}]},'fr'),[]);
 
 class Element {
  constructor(tag='div'){
@@ -60,6 +99,7 @@ const doc={
 };
 const journey={country:'RO',grade:'5',level:'lower',language:'ro',branch:'program',stage:'grades'};
 let originalBackCount=0;
+const requestedUrls=[];
 const ctx={
  document:doc,
  litJourney:journey,litProgram:()=>({units:[]}),litOpen:stage=>stage,
@@ -70,9 +110,14 @@ const ctx={
  state:{language:'ro'},
  setTimeout:()=>99,clearTimeout:()=>{},AbortController,
  URLSearchParams,
- fetch:async()=>{throw Error('simulated network outage')}
+ fetch:async url=>{requestedUrls.push(String(url));throw Error('simulated network outage')}
 };
 vm.runInNewContext(LITERATURE_TASK_UI_SCRIPT,ctx,{filename:'lit-quick-reference-browser'});
+assert.equal(typeof ctx.literatureWiktionaryCode,'function','Bundled UI must include online language routing');
+assert.equal(ctx.literatureWiktionaryCode('sq'),'sq','Bundled UI must route recently omitted language codes');
+assert.deepEqual(Array.from(ctx.literatureWiktionaryMeanings({
+ Latin:[{definitions:[{definition:'<b>love</b>'}]}],English:[{definitions:[{definition:'not Latin'}]}]
+},'la')),['love'],'Bundled definitions must be language-filtered');
 ctx.litOpen('levels');
 let toolbar=walk(panel).find(x=>x.attrs['data-lit-quick-entry']==='true');
 assert.ok(toolbar,'Quick buttons must appear in the first window AFTER language selection, BEFORE cycles');
@@ -113,4 +158,49 @@ assert.match(text(overlay),/Parte de vorbire/,'Grammar term opens definition imm
 ctx.litBack();
 assert.equal(doc.querySelector('[data-lit-quick-overlay]'),null);
 ctx.litBack();assert.equal(originalBackCount,1,'Normal literature Back works after closing reference');
-console.log('PASS: first-character autocomplete, selected definitions, grammar quick reference, pre-cycle buttons, Android-style Back and offline fallback');
+
+const latinPanel=new Element('section');
+const latinToolbar=ctx.literatureQuickReferenceAttach(latinPanel,{studyLanguage:'la',interfaceLanguage:'en'});
+assert.ok(latinToolbar,'Dictionary must remain available for a non-Romanian/non-English study language');
+const latinAction=walk(latinToolbar).find(x=>x.tagName==='BUTTON');
+latinAction.onclick();
+const latinOverlay=doc.querySelector('[data-lit-quick-overlay]');
+const latinInfo=walk(latinOverlay).find(x=>x.className==='lit-quick-foot');
+assert.match(latinInfo.textContent,/No offline entries are authored/,
+ 'Be explicit that a language without local entries requires online lookup');
+const latinInput=walk(latinOverlay).find(x=>x.tagName==='INPUT');
+latinInput.value='amor';latinInput.listeners.input();
+const latinLookup=walk(latinOverlay).find(x=>x.className==='lit-quick-lookup');
+assert.ok(latinLookup,'Online-only languages need a direct lookup even without local suggestions');
+latinLookup.onclick();
+await new Promise(resolve=>setImmediate(resolve));
+assert.ok(requestedUrls.some(url=>url.startsWith('https://en.wiktionary.org/api/rest_v1/page/definition/amor')),
+ 'Structured central Wiktionary definitions should be tried first');
+assert.ok(requestedUrls.some(url=>url.startsWith('https://la.wiktionary.org/api/rest_v1/page/definition/amor')),
+ 'Latin fallback must query the selected language subdomain rather than English');
+assert.ok(walk(latinOverlay).some(x=>x.tagName==='A'&&x.href==='https://la.wiktionary.org/wiki/amor'),
+ 'The online definition must retain a direct source link in the selected language');
+latinOverlay.litQuickClose();
+
+ctx.fetch=async url=>{
+ requestedUrls.push(String(url));
+ return {ok:true,json:async()=>({
+  French:[{definitions:[{definition:'<b>sens français</b> · premier sens'}]}],
+  English:[{definitions:[{definition:'wrong English meaning'}]}]
+ })};
+};
+const frenchPanel=new Element('section');
+const frenchToolbar=ctx.literatureQuickReferenceAttach(frenchPanel,{studyLanguage:'fr',interfaceLanguage:'en'});
+walk(frenchToolbar).find(x=>x.tagName==='BUTTON').onclick();
+const frenchOverlay=doc.querySelector('[data-lit-quick-overlay]');
+const frenchInput=walk(frenchOverlay).find(x=>x.tagName==='INPUT');
+frenchInput.value='bonjour';frenchInput.listeners.input();
+walk(frenchOverlay).find(x=>x.className==='lit-quick-lookup').onclick();
+await new Promise(resolve=>setImmediate(resolve));
+assert.match(text(frenchOverlay),/sens français/,'The selected-language Wiktionary definition should render');
+assert.doesNotMatch(text(frenchOverlay),/wrong English meaning/,'Never leak another language\'s gloss into the result');
+assert.ok(walk(frenchOverlay).some(x=>x.className==='lit-quick-source-note'),
+ 'Online definitions need visible Wiktionary source attribution');
+assert.ok(walk(frenchOverlay).some(x=>x.tagName==='A'&&x.href==='https://fr.wiktionary.org/wiki/bonjour'));
+frenchOverlay.litQuickClose();
+console.log('PASS: Romanian/English offline coverage, all 37 language routes, source-language definitions, online-only disclosure, autocomplete and Back navigation');

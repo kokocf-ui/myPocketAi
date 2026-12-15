@@ -456,6 +456,13 @@ const hybridLocalizedBody = labelBox.educationLocalizeLessonStructure(
 assert.ok(hybridLocalizedBody.includes('## 1. Definizione e spiegazione'));
 assert.ok(hybridLocalizedBody.includes('# Contesto di studio'));
 assert.equal(labelBox.eduDetectProseLang(hybridLocalizedBody), 'ro', 'Hybrid Italian-heading + Romanian-body must still detect Romanian prose so body translates');
+const dutchMathLesson={title:'Nieuwe getallen en rekenvolgorde',definition:'Voorbeeld: bereken de verhouding tussen twee getallen.'};
+assert.equal(labelBox.eduDetectLessonSourceLang(dutchMathLesson),'nl','Dutch Math lesson titles need their actual source language');
+assert.equal(labelBox.eduDetectLessonSourceLang({title:'Materialen vergelijken',sourceLanguage:'nl-NL'}),'nl',
+ 'Declared source-language metadata takes precedence and accepts a BCP-47 region tag');
+assert.equal(labelBox.eduDetectProseLang(dutchMathLesson.definition),'nl','Dutch Math prose should not be treated as Romanian fallback');
+assert.equal(labelBox.eduDetectProseLang(dutchMathLesson.definition+' Calculăm suma și verificăm rezultatul.'),'ro',
+ 'Romanian diacritics still take precedence in a mixed Dutch/Romanian lesson');
 
 // 12. Verify Laws & Theorems (math_theorems_ui.mjs) + Paged Lesson Reader (educationOpenPagedLesson) in NL & IT
 {
@@ -546,6 +553,7 @@ assert.equal(labelBox.eduDetectProseLang(hybridLocalizedBody), 'ro', 'Hybrid Ita
 
   let fetchCalls = 0;
   let pendingFetchResolvers = [];
+  const translationRequests=[];
   const domBox = {
     state: {language: 'nl', speaking: false},
     CLIENT_CONFIG: {apiUrl: 'https://api.mypocketai.test/api/chat'},
@@ -581,10 +589,11 @@ assert.equal(labelBox.eduDetectProseLang(hybridLocalizedBody), 'ro', 'Hybrid Ita
     fetch: async (_url, init) => {
       fetchCalls++;
       const reqBody = JSON.parse(init.body);
+      translationRequests.push({language:reqBody.language,message:reqBody.message});
       const marker = 'Input JSON: ';
       const idx = reqBody.message.indexOf(marker);
       const inputObj = JSON.parse(reqBody.message.slice(idx + marker.length));
-      const langPrefix = reqBody.language === 'it' ? 'IT' : 'NL';
+      const langPrefix = reqBody.language === 'it' ? 'IT' : reqBody.language === 'ro' ? 'RO' : 'NL';
       const out = {};
       for (const [k, v] of Object.entries(inputObj)) {
         if (Array.isArray(v)) out[k] = v.map((s) => `${langPrefix}: ${s}`);
@@ -657,6 +666,41 @@ assert.equal(labelBox.eduDetectProseLang(hybridLocalizedBody), 'ro', 'Hybrid Ita
   assert.ok(contentEl.textContent.includes('IT: Un tabel arată frecvențele din șirul 2,3,2,4.'), 'Romanian prose line translated into Italian');
   assert.ok(contentEl.textContent.includes('a + b = c'), 'Mathematical formula preserved untouched');
   assert.ok(!contentEl.textContent.includes('Traduzione della lezione…'), 'Reader never stays stuck on Traduzione della lezione…');
+
+  // A native Dutch source in the Dutch UI must stay untouched and must not
+  // trigger an unnecessary nl -> nl API translation.
+  domBox.state.language = 'nl';
+  const beforeNativeDutch = fetchCalls;
+  const nativeDutch = domBox.educationOpenPagedLesson(
+    'Stoffen vergelijken',
+    '# Stoffen vergelijken\n\n# Uitleg\nDe schoolmethode kan verschillen; dit is een originele leerroute.',
+    {sourceLanguage:'nl'}
+  );
+  assert.equal(fetchCalls, beforeNativeDutch, 'Matching Dutch source and UI locales should not request translation');
+  assert.equal(nativeDutch.children[1].textContent, 'Stoffen vergelijken');
+  assert.ok(nativeDutch.children[2].textContent.includes('De schoolmethode kan verschillen;'));
+
+  // The same declared Dutch source must be translated when the UI is Romanian.
+  domBox.state.language = 'ro';
+  const beforeDutchToRomanian = fetchCalls;
+  const dutchToRomanian = domBox.educationOpenPagedLesson(
+    'Stoffen vergelijken',
+    '# Stoffen vergelijken\n\n# Uitleg\nDe schoolmethode kan verschillen; dit is een originele leerroute.',
+    {sourceLanguage:'nl'}
+  );
+  assert.equal(dutchToRomanian.children[2].textContent, 'Se traduce lecția…');
+  await new Promise((resolve) => setImmediate(resolve));
+  assert.equal(fetchCalls, beforeDutchToRomanian+1, 'Dutch source should request translation for the Romanian UI');
+  const request=translationRequests.at(-1);
+  assert.equal(request.language,'ro');
+  assert.match(request.message,/from Dutch into natural, fluent Romanian/);
+  while (pendingFetchResolvers.length) {
+    const batch = pendingFetchResolvers.splice(0);
+    batch.forEach((resolve) => resolve());
+    await new Promise((resolve) => setImmediate(resolve));
+  }
+  await new Promise((resolve) => setImmediate(resolve));
+  assert.ok(dutchToRomanian.children[2].textContent.includes('RO: De schoolmethode kan verschillen;'));
 }
 
 console.log(`PASS 44-language localization suite: all ${allCodes.length} languages verified across UI, Settings, Account, Theorems, Paged Reader & Backend (HTML=${html.length} chars)`);

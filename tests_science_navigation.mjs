@@ -35,6 +35,31 @@ assert.match(html,/grid-template-columns:minmax\(72px,.85fr\) minmax\(0,2fr\) mi
  'Mathematics Theory action is on the same row');
 assert.match(html,/height:clamp\(125px,23dvh,235px\)!important;max-height:30dvh!important/,
  'long Mathematics prompt has expanded visible area');
+const directStart=script.indexOf('function scienceShouldOpenLessonsDirectly(){');
+const directEnd=script.indexOf('\nfunction scienceCountryStudyNote(',directStart);
+assert.ok(directStart>=0&&directEnd>directStart,'Dutch direct-lesson predicate exists');
+function directLessonsFor(country,subject,schoolStage){
+ return vm.runInNewContext(script.slice(directStart,directEnd)+'\nscienceShouldOpenLessonsDirectly()',{
+  educationCountrySelection:{code:country},scienceJourney:{subject,schoolStage}
+ });
+}
+for(const subject of ['physics','chemistry','biology'])for(const schoolStage of ['primary','lower','upper'])
+ assert.equal(directLessonsFor('NL',subject,schoolStage),true,
+  'Dutch school '+subject+' '+schoolStage+' chapters open their native study lesson lists directly');
+assert.equal(directLessonsFor('NL','astronomy','lower'),false,
+ 'integrated Dutch Astronomy keeps its regular study navigation');
+assert.equal(directLessonsFor('NL','physics','advanced'),false,
+ 'direct school lessons do not leak into university routes');
+assert.equal(directLessonsFor('GB-ENG','physics','lower'),false,
+ 'direct lesson navigation remains scoped to Dutch study paths');
+assert.match(script,/scienceJourney\.directLessonFromTopics=stage==='topics'&&scienceShouldOpenLessonsDirectly\(\)/,
+ 'chapter selection records the Dutch direct-lesson path');
+assert.match(script,/scienceJourneyShowChoices\(scienceJourney\.directLessonFromTopics\?'chemistry-lessons':'chemistry-menu'\)/,
+ 'Dutch Physics/Chemistry/Biology chapters bypass the extra activity chooser');
+assert.match(script,/if\(scienceJourney\.directLessonFromTopics\)\{scienceJourney\.directLessonFromTopics=false;scienceJourney\.stage='topics'\}/,
+ 'Back from direct lessons returns to the selected chapter list');
+assert.match(script,/more\.onclick=\(\)=>\{scienceJourney\.directLessonFromTopics=false;scienceJourneyShowChoices\('chemistry-menu'\)\}/,
+ 'direct lessons retain an explicit route to other activities');
 
 const start=script.indexOf('const SCIENCE_SUBJECTS=');
 const end=script.indexOf('const MATH_LEVELS=[',start);

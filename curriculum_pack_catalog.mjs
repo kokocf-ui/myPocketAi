@@ -17,7 +17,8 @@ import { BATCH2_MATH_COUNTRIES, batch2MathLessons } from './math_batch2_md_uk_fr
 import { batch3MathLessons } from './math_batch3_es_it_pt_pl_2026.mjs';
 import { BATCH4_MATH_COUNTRIES, batch4MathLessons, batch4PackTextbooks } from './math_batch4_western_isles_2026.mjs';
 import { netherlandsVmboMathLessons } from './math_netherlands_vmbo_2027.mjs';
-import {NETHERLANDS_MATH_SOURCES_2027,netherlandsMathUpperYears,netherlandsMathUpperLessons,netherlandsMathUpperTextbook} from './math_netherlands_tracks_2027.mjs';
+import {netherlandsMathUpperYears,netherlandsMathUpperLessons,netherlandsMathUpperTextbook} from './math_netherlands_tracks_2027.mjs';
+import {netherlandsMathSchoolCourseEntries} from './netherlands_dutch_curriculum_2027.mjs';
 import {netherlandsMathUniversityLessons,netherlandsMathUniversityReference} from './math_netherlands_university_2027.mjs';
 import { BATCH5_MATH_COUNTRIES, batch5MathLessons } from './math_batch5_nordic_baltic_2026.mjs';
 import { BATCH6_MATH_COUNTRIES, batch6MathLessons } from './math_batch6_central_med_2026.mjs';
@@ -81,15 +82,9 @@ function buildCountryStagePacks(
 }
 
 function netherlandsSloMathLessons(stage,grade,topic){
-  if(stage==='beginner'&&!/^G[3-8]$/.test(String(grade)))return [];
+  if(stage==='beginner'&&!/^G[1-8]$/.test(String(grade)))return [];
   if(stage==='lower'&&!/^V[1-3]$/.test(String(grade)))return [];
-  const source=stage==='beginner'?NETHERLANDS_MATH_SOURCES_2027.primary:NETHERLANDS_MATH_SOURCES_2027.lowerSecondary;
-  return batch4MathLessons({country:'NL',stage,grade,topic}).map(lesson=>({...lesson,
-    source,curriculumSource:source,
-    sourceStatus:'SLO-framework-reference-not-year-validated',
-    curriculumCompletion:'unverified-advisory',
-    curriculumFrame:`Țările de Jos · ${grade}. Material original, general, cu referință la cadrul SLO. Obiectivele SLO nu impun o ordine uniformă a capitolelor pentru fiecare an; lecțiile nu sunt validate independent pe clasă, metodă școlară sau capitol de manual.`
-  }));
+  return netherlandsMathSchoolCourseEntries({stage,grade,topic});
 }
 
 function buildMathCountryPacks() {

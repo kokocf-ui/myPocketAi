@@ -2,7 +2,7 @@
 // following the Mathematics reference architecture:
 // 1. 50 / 50 European country stage frameworks across all 4 Sciences
 // 2. Laws, constants & principles catalogs across all 4 Sciences (including Astronomy 24 laws/constants)
-// 3. 2,695 decoupled Science curriculum packs (`./public/packs/p-*.json`) + bibliographic correlation
+// 3. 2,711 decoupled Science curriculum packs (`./public/packs/p-*.json`) + bibliographic correlation
 // 4. End-to-end `/api/curriculum-pack` + `educationScienceTheoryReader` + 44-language localization
 
 import assert from 'node:assert/strict';
@@ -12,6 +12,7 @@ import worker from './index.js';
 import { EDUCATION_EUROPE_COUNTRIES, educationCountrySchoolYears } from './education_all_country_subject_matrix.mjs';
 import { PHYSICS_EUROPE_REFERENCES } from './physics_europe_frameworks.mjs';
 import { CHEMISTRY_EUROPE_REFERENCES } from './chemistry_country_alignment.mjs';
+import { NETHERLANDS_EDUCATION_SOURCES } from './education_netherlands_path.mjs';
 import { BIOLOGY_COUNTRY_REFERENCES } from './biology_country_alignment.mjs';
 import { ASTRONOMY_COUNTRY_EVIDENCE } from './astronomy_country_alignment.mjs';
 import { PHYSICS_LAWS } from './physics_laws_reference.mjs';
@@ -19,6 +20,8 @@ import { CHEMISTRY_LAWS } from './chemistry_laws_reference.mjs';
 import { BIOLOGY_REFERENCE } from './biology_reference.mjs';
 import { ASTRONOMY_LAWS, ASTRONOMY_LAWS_GROUPS } from './astronomy_laws_reference.mjs';
 import { SCIENCE_DECOUPLED_CURRICULUM_PACKS } from './science_europe_packs_2026.mjs';
+import { netherlandsChemistryStageSources } from './netherlands_chemistry_progression_2027.mjs';
+import { NETHERLANDS_CHEMISTRY_STAGE_GUIDANCE_2026 } from './chemistry_netherlands_tracks_2026.mjs';
 import { scienceCurriculumReadiness } from './science_curriculum_readiness.mjs';
 import { scienceTextbookCorrelationEntry,scienceSchoolManualExample } from './science_textbook_correlation_2026.mjs';
 import { curriculumPackAssetName } from './curriculum_pack_protocol.mjs';
@@ -48,10 +51,10 @@ for (const law of ASTRONOMY_LAWS) {
 const readiness = scienceCurriculumReadiness();
 assert.equal(readiness.countries, 50);
 assert.equal(readiness.fullyApproved, 0, 'Must never claim state-certified annual textbook completion');
-// 2,695 = 2,697 − 2: the University of Vienna Physics and Astronomy
-// bachelors are documented as six semesters / 180 ECTS, so the Austrian
-// university stage keeps three packs per subject instead of four.
-assert.equal(SCIENCE_DECOUPLED_CURRICULUM_PACKS.length, 2695, 'Expected 2,695 Science decoupled packs');
+// 2,711 = the prior 2,695-pack catalogue, minus the two documented Austrian
+// Physics/Astronomy university packs, plus eight additional primary/lower/upper
+// school-year packs each for NL Physics and Chemistry.
+assert.equal(SCIENCE_DECOUPLED_CURRICULUM_PACKS.length, 2711, 'Expected 2,711 Science decoupled packs');
 
 for (const subj of ['physics', 'chemistry', 'biology', 'astronomy']) {
   const summary = readiness.bySubject[subj];
@@ -68,26 +71,76 @@ for (const subj of ['physics', 'chemistry', 'biology', 'astronomy']) {
 
 const nlPhysicsSchoolPacks=SCIENCE_DECOUPLED_CURRICULUM_PACKS.filter(p=>
  p.subject==='physics'&&p.country==='NL'&&p.stage!=='advanced');
-assert.equal(nlPhysicsSchoolPacks.length,6,'NL Physics retains the three shared lower and three upper structural packs');
+assert.equal(nlPhysicsSchoolPacks.length,14,'NL Physics has eight integrated-primary, three lower-secondary and three upper-secondary study packs');
 assert.ok(nlPhysicsSchoolPacks.every(pack=>pack.manualExample===null),
  'A broad Dutch framework/exam portal is not a specific textbook/manual example');
 assert.ok(nlPhysicsSchoolPacks.every(pack=>pack.source===PHYSICS_EUROPE_REFERENCES.NL.stageGuidance[
- pack.stage==='lower'?'lower':'upper'].sources[0].url));
+ pack.stage==='beginner'?'primary':pack.stage==='medium'?'upper':'lower'].sources[0].url));
 assert.ok(nlPhysicsSchoolPacks.every(pack=>Object.values(pack.lessonsByTopic).flat().every(lesson=>
- /Sursa nu verifică distribuția anuală|not a verified annual sequence/i.test(lesson.body)&&
- /originală și orientativă|general and advisory/i.test(lesson.body))));
+ lesson.language==='nl'&&lesson.sourceLanguage==='nl'&&
+ /schoolmethode en precieze jaarplanning kunnen verschillen|schoolmethode bepalen de precieze volgorde|geïntegreerde leergebied Natuur/i.test(lesson.body))));
+for(const sourcePack of nlPhysicsSchoolPacks){
+ const file=await curriculumPackAssetName(sourcePack.subject,sourcePack.country,sourcePack.grade);
+ const staticPack=JSON.parse(fs.readFileSync(`./public/packs/${file}`,'utf8'));
+ assert.deepEqual(staticPack.lessonsByTopic,sourcePack.lessonsByTopic,
+  `static ${sourcePack.grade} Physics pack mirrors its source catalogue`);
+ assert.equal(staticPack.manualExample,null);
+ assert.ok(Object.values(staticPack.lessonsByTopic).flat().every(lesson=>
+  /schoolmethode en precieze jaarplanning kunnen verschillen|schoolmethode bepalen de precieze volgorde|geïntegreerde leergebied Natuur/i.test(lesson.body)),
+  `all static NL Physics ${sourcePack.grade} lessons retain the native-language disclaimer`);
+}
+assert.equal(CHEMISTRY_EUROPE_REFERENCES.NL.source,NETHERLANDS_EDUCATION_SOURCES.nationalGoals,
+ 'NL Chemistry uses the shared SLO national-goals entry point');
+const nlChemistrySchoolPacks=SCIENCE_DECOUPLED_CURRICULUM_PACKS.filter(p=>
+ p.subject==='chemistry'&&p.country==='NL'&&p.stage!=='advanced');
+assert.equal(nlChemistrySchoolPacks.length,14,'NL Chemistry has integrated-primary, lower-secondary and upper-secondary year packs');
+assert.ok(nlChemistrySchoolPacks.every(pack=>pack.manualExample===null),
+ 'SLO Kerndoelen is a goal framework entry point, not a checked Dutch textbook example');
+assert.ok(nlChemistrySchoolPacks.every(pack=>{
+ const stage=pack.stage==='beginner'?'primary':pack.stage==='medium'?'upper':'lower';
+ return pack.textbooks[0]?.sourceStatus===NETHERLANDS_CHEMISTRY_STAGE_GUIDANCE_2026[stage].scope;
+}));
+assert.ok(nlChemistrySchoolPacks.every(pack=>pack.source===netherlandsChemistryStageSources(pack.stage)[0]));
+assert.ok(nlChemistrySchoolPacks.every(pack=>Object.values(pack.lessonsByTopic).flat().every(lesson=>
+ lesson.language==='nl'&&lesson.sourceLanguage==='nl'&&lesson.learningProgression?.routeId==='nl-chemistry-spiral-2027'&&
+ /adviesroute|geen volledig examenprogramma|geen apart landelijk vak scheikunde/i.test(lesson.body))));
+for(const sourcePack of nlChemistrySchoolPacks){
+ const file=await curriculumPackAssetName(sourcePack.subject,sourcePack.country,sourcePack.grade);
+ const staticPack=JSON.parse(fs.readFileSync(`./public/packs/${file}`,'utf8'));
+ assert.deepEqual(staticPack.lessonsByTopic,sourcePack.lessonsByTopic,
+  `static ${sourcePack.grade} Chemistry pack mirrors its source catalogue`);
+ assert.equal(staticPack.manualExample,null);
+ const stage=sourcePack.stage==='beginner'?'primary':sourcePack.stage==='medium'?'upper':'lower';
+ assert.equal(staticPack.textbooks[0]?.sourceStatus,NETHERLANDS_CHEMISTRY_STAGE_GUIDANCE_2026[stage].scope);
+ assert.equal(staticPack.source,netherlandsChemistryStageSources(sourcePack.stage)[0]);
+ assert.ok(Object.values(staticPack.lessonsByTopic).flat().every(lesson=>
+  lesson.language==='nl'&&lesson.sourceLanguage==='nl'&&lesson.learningProgression?.routeId==='nl-chemistry-spiral-2027'&&
+  /adviesroute|geen volledig examenprogramma|geen apart landelijk vak scheikunde/i.test(lesson.body)),
+  `all static NL Chemistry ${sourcePack.grade} lessons retain native language and advisory alignment`);
+}
 const nlChemistryLowerCitation=scienceTextbookCorrelationEntry('chemistry','NL','lower','V1');
 const nlChemistryUpperCitation=scienceTextbookCorrelationEntry('chemistry','NL','medium','V4');
 assert.equal(nlChemistryLowerCitation.manualExample,null,
  'The Dutch Chemistry framework portal is not evidence for a specific textbook example');
 assert.equal(nlChemistryUpperCitation.manualExample,null);
-assert.equal(nlChemistryLowerCitation.sourceStatus,'slo-stage-goals-and-advisory-underbouw-map');
-assert.equal(nlChemistryUpperCitation.sourceStatus,'track-structure-and-exam-portal-not-annual-syllabus');
-assert.equal(nlChemistryLowerCitation.url,'https://www.slo.nl/kerndoelen/');
-assert.equal(nlChemistryUpperCitation.url,'https://www.examenblad.nl/');
+assert.equal(nlChemistryLowerCitation.sourceStatus,NETHERLANDS_CHEMISTRY_STAGE_GUIDANCE_2026.lower.scope);
+assert.equal(nlChemistryUpperCitation.sourceStatus,NETHERLANDS_CHEMISTRY_STAGE_GUIDANCE_2026.upper.scope);
+assert.equal(nlChemistryLowerCitation.url,NETHERLANDS_CHEMISTRY_STAGE_GUIDANCE_2026.lower.sources[0].url);
+assert.equal(nlChemistryUpperCitation.url,NETHERLANDS_CHEMISTRY_STAGE_GUIDANCE_2026.upper.sources[0].url);
 assert.match(nlChemistryUpperCitation.title,/annual track allocation unverified/i);
 assert.match(nlChemistryUpperCitation.syllabus,/VMBO NaSk 2 \/ HAVO-VWO Scheikunde/,
  'The shared upper citation names the alternative route families without selecting a pupil track');
+assert.equal(scienceSchoolManualExample('chemistry','NL','lower','V1'),null);
+const nlChemistryCitation=nlChemistryLowerCitation;
+assert.equal(nlChemistryCitation.url,CHEMISTRY_EUROPE_REFERENCES.NL.source);
+assert.equal(nlChemistryCitation.sourceStatus,NETHERLANDS_CHEMISTRY_STAGE_GUIDANCE_2026.lower.scope);
+assert.match(nlChemistryCitation.title,/annual track allocation unverified/i);
+const nlAstronomySchoolPacks=SCIENCE_DECOUPLED_CURRICULUM_PACKS.filter(p=>
+ p.subject==='astronomy'&&p.country==='NL'&&p.stage!=='advanced');
+assert.ok(nlAstronomySchoolPacks.length>0);
+assert.ok(nlAstronomySchoolPacks.every(pack=>Object.values(pack.lessonsByTopic).flat().every(lesson=>
+ !/SLO Kerndoelen oferă obiective generale, nu o succesiune anuală de Chimie/i.test(lesson.body))),
+ 'the NL Physics/Chemistry disclaimer is not misapplied to integrated school Astronomy');
 const nlLowerCitation=scienceTextbookCorrelationEntry('physics','NL','lower','V1');
 const nlUpperCitation=scienceTextbookCorrelationEntry('physics','NL','medium','V4');
 assert.equal(nlLowerCitation.url,PHYSICS_EUROPE_REFERENCES.NL.stageGuidance.lower.sources[0].url);
@@ -152,7 +205,9 @@ for (const sample of [
     assert.ok(fetched.textbooks.every(entry=>!Object.hasOwn(entry,'manualExample')),
       'Framework citation remains distinct from a literal textbook example');
     assert.ok(Object.values(fetched.lessonsByTopic).flat().every(lesson=>
-      /Sursa nu verifică distribuția anuală/.test(lesson.body)&&/originală și orientativă/.test(lesson.body)));
+      lesson.language==='nl'&&lesson.sourceLanguage==='nl'&&
+      /schoolmethode en precieze jaarplanning kunnen verschillen|schoolmethode bepalen de precieze volgorde|geïntegreerde leergebied Natuur/i.test(lesson.body)),
+      'Dutch Physics pack lessons retain their native-language advisory scope');
   }
 }
 

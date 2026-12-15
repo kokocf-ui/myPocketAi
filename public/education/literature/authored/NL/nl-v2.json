@@ -1,0 +1,374 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "NL",
+ "stage": "lower",
+ "grade": "V2",
+ "version": "4fe337dee97011244bb5e056b7977039ac346b74e3ab914d56252ff89fbb5bb0",
+ "source": "https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-kerndoelen/nederlands/@25214/kerndoelen-voortgezet-onderwijs/",
+ "sourceTitle": "SLO (2026), kerndoelen Nederlands — onderbouw voortgezet onderwijs, VO · onderbouw · jaar 2. Scholen vertalen brede doelen naar hun eigen leerjaren; deze originele oefenstof is geen officieel jaarprogramma. Onafhankelijke pedagogische en taalkundige beoordeling staat nog open.",
+ "status": "original-material-review-pending",
+ "sourceLanguage": "nl",
+ "labels": [
+  "Eigen oefenset · onafhankelijke beoordeling in afwachting · VO · onderbouw · jaar 2",
+  "Leerdoel",
+  "Origineel voorbeeld",
+  "Uitwerking",
+  "Oefeningen",
+  "Test jezelf",
+  "Eigen oefenmateriaal; geen officiële toets, jaarprogramma of verplichte leeslijst.",
+  "Stap voor stap",
+  "Antwoorden en aandachtspunten"
+ ],
+ "chapters": {
+  "eu-year-nl-lower-v2-parcurs": {
+   "nl": {
+    "title": "Leesdoel, taal en verhaal",
+    "theory": "Een lezer gebruikt luisteren, lezen, spreken en schrijven samen: je kiest een doel, merkt iets op en bespreekt of noteert wat je wilt begrijpen. Maak onderscheid tussen letterlijk gegeven informatie, interpretatie en eigen oordeel; verwijs waar mogelijk naar tekstbewijs. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Bronnen vergelijken, taalvariatie onderzoeken en literaire keuzes interpreteren. Dit is geen vastgestelde leerstofvolgorde voor VO · onderbouw · jaar 2.",
+    "sample": "Nika leest een verhaal dat afwisselt tussen heden en herinnering in de leeszaal van de openbare bibliotheek. Daarna kiest Nika één zin die opvalt en bespreekt die met Omar. Ten slotte schrijven ze samen op wat ze nog willen weten.",
+    "worked": "Nika leest een verhaal, kiest een opvallende zin, bespreekt die met Omar en schrijft een vraag op. Zo combineert dit voorbeeld lezen, spreken en schrijven; de precieze leesvoorkeur blijft persoonlijk.",
+    "exercises": [
+     "Lees het voorbeeld nog een keer en wijs de belangrijkste aanwijzing aan.",
+     "Vertel in je eigen woorden wat er gebeurt of wordt bedoeld.",
+     "Kies één woord dat je wilt uitleggen en gebruik de context.",
+     "Schrijf een vervolgvraag die met het voorbeeld te beantwoorden is.",
+     "Controleer of je antwoord past bij de tekst en de opdracht."
+    ],
+    "test": [
+     "Wat leest Nika?",
+     "Welke zin kiest Nika?",
+     "Met wie bespreekt Nika de zin?",
+     "Wat schrijven ze ten slotte op?",
+     "Welk deel van de leeservaring kan voor iedere lezer anders zijn?"
+    ],
+    "steps": [
+     "Lees de opdracht en bepaal eerst welk doel of welk begrip centraal staat.",
+     "Markeer concrete woorden, tekstgegevens of taalkeuzes die je antwoord kunnen steunen.",
+     "Formuleer een antwoord en maak zichtbaar welk bewijs daarbij hoort.",
+     "Controleer of je conclusie niet stelliger is dan het beschikbare bewijs."
+    ],
+    "answers": [
+     "een verhaal dat afwisselt tussen heden en herinnering",
+     "Eén zin die opvalt.",
+     "Omar",
+     "Wat ze nog willen weten.",
+     "De persoonlijke voorkeur of welke zin iemand het meest aanspreekt."
+    ]
+   }
+  },
+  "eu-year-nl-lower-v2-intelegere": {
+   "nl": {
+    "title": "Tekstbegrip: feiten, volgorde en vragen",
+    "theory": "Haal informatie uit de tekst, zet gebeurtenissen in volgorde en onderscheid wat er staat van wat je alleen vermoedt. Maak onderscheid tussen letterlijk gegeven informatie, interpretatie en eigen oordeel; verwijs waar mogelijk naar tekstbewijs. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Bronnen vergelijken, taalvariatie onderzoeken en literaire keuzes interpreteren. Dit is geen vastgestelde leerstofvolgorde voor VO · onderbouw · jaar 2.",
+    "sample": "Nika vindt twee versies van een online bericht in de leeszaal van de openbare bibliotheek. Eerst leest Nika de aanwijzing die erbij ligt. Daarna legt Nika twee versies van een online bericht op de tafel voor Omar. Samen tekenen ze een kaart van de plek.",
+    "worked": "De tekst zegt letterlijk dat Nika twee versies van een online bericht in de leeszaal van de openbare bibliotheek vindt, eerst de aanwijzing leest en het voor Omar neerlegt. Daarna tekenen ze samen een kaart. De reden waarom ze die kaart maken wordt niet uitgelegd.",
+    "exercises": [
+     "Lees het voorbeeld nog een keer en wijs de belangrijkste aanwijzing aan.",
+     "Vertel in je eigen woorden wat er gebeurt of wordt bedoeld.",
+     "Kies één woord dat je wilt uitleggen en gebruik de context.",
+     "Schrijf een vervolgvraag die met het voorbeeld te beantwoorden is.",
+     "Controleer of je antwoord past bij de tekst en de opdracht."
+    ],
+    "test": [
+     "Waar vindt Nika twee versies van een online bericht?",
+     "Wat doet Nika eerst?",
+     "Voor wie legt Nika het voorwerp neer?",
+     "Wat tekenen ze samen?",
+     "Waarom tekenen ze de kaart?"
+    ],
+    "steps": [
+     "Lees de opdracht en bepaal eerst welk doel of welk begrip centraal staat.",
+     "Markeer concrete woorden, tekstgegevens of taalkeuzes die je antwoord kunnen steunen.",
+     "Formuleer een antwoord en maak zichtbaar welk bewijs daarbij hoort.",
+     "Controleer of je conclusie niet stelliger is dan het beschikbare bewijs."
+    ],
+    "answers": [
+     "In de leeszaal van de openbare bibliotheek.",
+     "De aanwijzing lezen die erbij ligt.",
+     "Omar",
+     "Een kaart van de plek.",
+     "Dat staat niet in het fragment; de tekst geeft geen reden."
+    ]
+   }
+  },
+  "eu-year-nl-lower-v2-narativ": {
+   "nl": {
+    "title": "Verhaal: personage, probleem en verandering",
+    "theory": "Volg wie iets wil, welke hindernis ontstaat en wat er verandert. Onderbouw je uitleg met een concrete aanwijzing uit het verhaal. Maak onderscheid tussen letterlijk gegeven informatie, interpretatie en eigen oordeel; verwijs waar mogelijk naar tekstbewijs. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Bronnen vergelijken, taalvariatie onderzoeken en literaire keuzes interpreteren. Dit is geen vastgestelde leerstofvolgorde voor VO · onderbouw · jaar 2.",
+    "sample": "Nika wil de betrouwbaarheid en toon van beide berichten vergelijken. Onderweg merkt Nika dat één bericht noemt geen maker of publicatiedatum. Nika vraagt Omar om hulp. Samen zoeken ze naar een tweede bron en noteren ze welke informatie bevestigd is. Aan het einde controleren ze of hun plan heeft gewerkt.",
+    "worked": "Het verhaal begint met een doel: Nika wil de betrouwbaarheid en toon van beide berichten vergelijken. De hindernis is één bericht noemt geen maker of publicatiedatum; daarna vraagt Nika Omar om hulp. De afloop is dat ze samen zoeken ze naar een tweede bron en noteren ze welke informatie bevestigd is.",
+    "exercises": [
+     "Lees het voorbeeld nog een keer en wijs de belangrijkste aanwijzing aan.",
+     "Vertel in je eigen woorden wat er gebeurt of wordt bedoeld.",
+     "Kies één woord dat je wilt uitleggen en gebruik de context.",
+     "Schrijf een vervolgvraag die met het voorbeeld te beantwoorden is.",
+     "Controleer of je antwoord past bij de tekst en de opdracht."
+    ],
+    "test": [
+     "Wat wil Nika bereiken?",
+     "Welke hindernis ontstaat?",
+     "Aan wie vraagt Nika hulp?",
+     "Wat doen ze samen?",
+     "Welke gebeurtenis laat zien dat het plan gewerkt heeft?"
+    ],
+    "steps": [
+     "Lees de opdracht en bepaal eerst welk doel of welk begrip centraal staat.",
+     "Markeer concrete woorden, tekstgegevens of taalkeuzes die je antwoord kunnen steunen.",
+     "Formuleer een antwoord en maak zichtbaar welk bewijs daarbij hoort.",
+     "Controleer of je conclusie niet stelliger is dan het beschikbare bewijs."
+    ],
+    "answers": [
+     "de betrouwbaarheid en toon van beide berichten vergelijken",
+     "één bericht noemt geen maker of publicatiedatum",
+     "Omar",
+     "zoeken ze naar een tweede bron en noteren ze welke informatie bevestigd is",
+     "Aan het einde controleren ze of hun plan heeft gewerkt."
+    ]
+   }
+  },
+  "eu-year-nl-lower-v2-poezie": {
+   "nl": {
+    "title": "Poëzie: klank, beeld en betekenis",
+    "theory": "Lees de versregels aandachtig. Let op klank, herhaling en beeldspraak; leg uit welk effect je leest, zonder één interpretatie als de enige juiste te presenteren. Maak onderscheid tussen letterlijk gegeven informatie, interpretatie en eigen oordeel; verwijs waar mogelijk naar tekstbewijs. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Bronnen vergelijken, taalvariatie onderzoeken en literaire keuzes interpreteren. Dit is geen vastgestelde leerstofvolgorde voor VO · onderbouw · jaar 2.",
+    "sample": "Een melding noemt een feit,\nde datum blijft onzichtbaar.\nDe tweede stem bevestigt iets,\nmaar maakt nog niets verklaarbaar.",
+    "worked": "Het gedicht bestaat uit 4 versregels. Een concreet beeld is een melding zonder zichtbare datum en een tweede stem. De regels kunnen een sfeer oproepen, maar een persoonlijke interpretatie moet aansluiten op woorden die werkelijk in het gedicht staan.",
+    "exercises": [
+     "Lees het voorbeeld nog een keer en wijs de belangrijkste aanwijzing aan.",
+     "Vertel in je eigen woorden wat er gebeurt of wordt bedoeld.",
+     "Kies één woord dat je wilt uitleggen en gebruik de context.",
+     "Schrijf een vervolgvraag die met het voorbeeld te beantwoorden is.",
+     "Controleer of je antwoord past bij de tekst en de opdracht."
+    ],
+    "test": [
+     "Hoeveel versregels heeft het voorbeeld?",
+     "Welk concreet beeld wordt genoemd?",
+     "Welke woorden helpen jou de sfeer te beschrijven?",
+     "Welke mogelijke betekenis lees jij in het gedicht?",
+     "Welk woord of beeld ondersteunt jouw uitleg?"
+    ],
+    "steps": [
+     "Lees de opdracht en bepaal eerst welk doel of welk begrip centraal staat.",
+     "Markeer concrete woorden, tekstgegevens of taalkeuzes die je antwoord kunnen steunen.",
+     "Formuleer een antwoord en maak zichtbaar welk bewijs daarbij hoort.",
+     "Controleer of je conclusie niet stelliger is dan het beschikbare bewijs."
+    ],
+    "answers": [
+     "4 versregels.",
+     "een melding zonder zichtbare datum en een tweede stem",
+     "Een eigen antwoord met ten minste één passend woord of beeld uit het gedicht.",
+     "Een eigen, mogelijke interpretatie; meer dan één uitleg kan verdedigbaar zijn.",
+     "Een letterlijk woord of beeld uit het gedicht dat bij de interpretatie past."
+    ]
+   }
+  },
+  "eu-year-nl-lower-v2-dialog": {
+   "nl": {
+    "title": "Gesprek: luisteren, reageren en doorvragen",
+    "theory": "Een goed gesprek sluit aan op de ander. Luister naar de vraag, reageer duidelijk en stel een vervolgvraag als informatie ontbreekt. Maak onderscheid tussen letterlijk gegeven informatie, interpretatie en eigen oordeel; verwijs waar mogelijk naar tekstbewijs. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Bronnen vergelijken, taalvariatie onderzoeken en literaire keuzes interpreteren. Dit is geen vastgestelde leerstofvolgorde voor VO · onderbouw · jaar 2.",
+    "sample": "Nika: “Welke bron kunnen we het best gebruiken?”\nOmar: “Dat hangt af van wat de maker en datum laten zien.”\nNika: “Laten we controleren of een onafhankelijke bron het bericht bevestigt.”\nOmar: “Goed. Daarna schrijven we op wat we hebben ontdekt.”",
+    "worked": "Nika stelt een vraag over een verhaal dat afwisselt tussen heden en herinnering; Omar reageert en noemt wat eerst besproken moet worden. Daarna doet Nika een vervolgstap voor. De sprekers luisteren op elkaar en bouwen het gesprek op.",
+    "exercises": [
+     "Lees het voorbeeld nog een keer en wijs de belangrijkste aanwijzing aan.",
+     "Vertel in je eigen woorden wat er gebeurt of wordt bedoeld.",
+     "Kies één woord dat je wilt uitleggen en gebruik de context.",
+     "Schrijf een vervolgvraag die met het voorbeeld te beantwoorden is.",
+     "Controleer of je antwoord past bij de tekst en de opdracht."
+    ],
+    "test": [
+     "Wie stelt de eerste vraag?",
+     "Waarover gaat de vraag?",
+     "Wat wil Omar eerst doen?",
+     "Wat stelt Nika daarna voor?",
+     "Noem een passende vervolgvraag."
+    ],
+    "steps": [
+     "Lees de opdracht en bepaal eerst welk doel of welk begrip centraal staat.",
+     "Markeer concrete woorden, tekstgegevens of taalkeuzes die je antwoord kunnen steunen.",
+     "Formuleer een antwoord en maak zichtbaar welk bewijs daarbij hoort.",
+     "Controleer of je conclusie niet stelliger is dan het beschikbare bewijs."
+    ],
+    "answers": [
+     "Nika",
+     "een verhaal dat afwisselt tussen heden en herinnering",
+     "Dat hangt af van wat de maker en datum laten zien.",
+     "Laten we controleren of een onafhankelijke bron het bericht bevestigt.",
+     "Een open vraag die helpt om de tekst of het voorstel beter te begrijpen."
+    ]
+   }
+  },
+  "eu-year-nl-lower-v2-vocabular": {
+   "nl": {
+    "title": "Woordenschat: betekenis in context",
+    "theory": "Leid de betekenis van een woord af uit de zinnen eromheen. Controleer je vermoeden met een woordenboek of een andere betrouwbare bron. Maak onderscheid tussen letterlijk gegeven informatie, interpretatie en eigen oordeel; verwijs waar mogelijk naar tekstbewijs. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Bronnen vergelijken, taalvariatie onderzoeken en literaire keuzes interpreteren. Dit is geen vastgestelde leerstofvolgorde voor VO · onderbouw · jaar 2.",
+    "sample": "Het woord “suggestie” staat in deze uitleg. Een contextaanwijzing is: De auteur zegt niet dat het personage bang is, maar beschrijft hoe het personage steeds omkijkt. Gebruik die aanwijzing om de betekenis te onderzoeken.",
+    "worked": "Het voorbeeld geeft bij het woord “suggestie” een aanwijzing: De auteur zegt niet dat het personage bang is, maar beschrijft hoe het personage steeds omkijkt. Daarmee kun je de betekenis een betekenis of gedachte die wordt opgeroepen zonder rechtstreeks te worden uitgesproken afleiden. Controleer daarna of die uitleg in de hele zin past.",
+    "exercises": [
+     "Lees het voorbeeld nog een keer en wijs de belangrijkste aanwijzing aan.",
+     "Vertel in je eigen woorden wat er gebeurt of wordt bedoeld.",
+     "Kies één woord dat je wilt uitleggen en gebruik de context.",
+     "Schrijf een vervolgvraag die met het voorbeeld te beantwoorden is.",
+     "Controleer of je antwoord past bij de tekst en de opdracht."
+    ],
+    "test": [
+     "Welk woord wordt uitgelegd?",
+     "Welke contextaanwijzing staat erbij?",
+     "Wat betekent “suggestie” hier?",
+     "Welk hulpmiddel kan de betekenis verder controleren?",
+     "Schrijf zelf een zin met “suggestie”."
+    ],
+    "steps": [
+     "Lees de opdracht en bepaal eerst welk doel of welk begrip centraal staat.",
+     "Markeer concrete woorden, tekstgegevens of taalkeuzes die je antwoord kunnen steunen.",
+     "Formuleer een antwoord en maak zichtbaar welk bewijs daarbij hoort.",
+     "Controleer of je conclusie niet stelliger is dan het beschikbare bewijs."
+    ],
+    "answers": [
+     "suggestie",
+     "De auteur zegt niet dat het personage bang is, maar beschrijft hoe het personage steeds omkijkt",
+     "een betekenis of gedachte die wordt opgeroepen zonder rechtstreeks te worden uitgesproken.",
+     "Een woordenboek of een tweede betrouwbare bron.",
+     "Een eigen zin waarin de betekenis van het woord duidelijk past."
+    ]
+   }
+  },
+  "eu-year-nl-lower-v2-exprimare": {
+   "nl": {
+    "title": "Taalbeschouwing: formuleren en taalverzorging: woordvolgorde in een bijzin",
+    "theory": "Bekijk hoe woordkeuze, zinsbouw, spelling en leestekens de betekenis beïnvloeden. Verbeter een zin en leg uit welke aanwijzing je gebruikte. Maak onderscheid tussen letterlijk gegeven informatie, interpretatie en eigen oordeel; verwijs waar mogelijk naar tekstbewijs. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Bronnen vergelijken, taalvariatie onderzoeken en literaire keuzes interpreteren. Dit is geen vastgestelde leerstofvolgorde voor VO · onderbouw · jaar 2.",
+    "sample": "Onjuiste versie: “Omar vraagt zich af waarom kijkt de verteller om”\nVerbeterde versie: “Omar vraagt zich af waarom de verteller omkijkt.”",
+    "worked": "De juiste versie is “Omar vraagt zich af waarom de verteller omkijkt.” omdat een indirecte vraag is een bijzin; controleer de woordvolgorde en zet de persoonsvorm op de passende plaats. In deze oefening verandert in de bijzin na “waarom” staan onderwerp en werkwoord bij elkaar en staat de persoonsvorm achteraan. Lees na het verbeteren de hele zin om te controleren of de betekenis behouden blijft.",
+    "exercises": [
+     "Verbeter de eerste versie met de regel: woordvolgorde in een bijzin.",
+     "Leg uit waarom de verbeterde versie past.",
+     "Maak zelf een tweede voorbeeld van woordvolgorde in een bijzin.",
+     "Lees beide zinnen hardop en luister naar het verschil.",
+     "Controleer hoofdletters, spelling en leestekens in je eigen voorbeeld."
+    ],
+    "test": [
+     "Welke versie is correct?",
+     "Wat verandert er tussen de twee versies?",
+     "Welke regel helpt bij deze verbetering?",
+     "Schrijf een nieuwe zin waarin je dezelfde regel toepast.",
+     "Waarom lees je de volledige zin na het verbeteren?"
+    ],
+    "steps": [
+     "Lees de opdracht en bepaal eerst welk doel of welk begrip centraal staat.",
+     "Markeer concrete woorden, tekstgegevens of taalkeuzes die je antwoord kunnen steunen.",
+     "Formuleer een antwoord en maak zichtbaar welk bewijs daarbij hoort.",
+     "Controleer of je conclusie niet stelliger is dan het beschikbare bewijs."
+    ],
+    "answers": [
+     "Omar vraagt zich af waarom de verteller omkijkt.",
+     "in de bijzin na “waarom” staan onderwerp en werkwoord bij elkaar en staat de persoonsvorm achteraan",
+     "Een indirecte vraag is een bijzin; controleer de woordvolgorde en zet de persoonsvorm op de passende plaats.",
+     "Een eigen correcte zin waarin dezelfde regel zichtbaar is.",
+     "Om te controleren of de formulering klopt en de bedoelde betekenis behouden blijft."
+    ]
+   }
+  },
+  "eu-year-nl-lower-v2-redactare": {
+   "nl": {
+    "title": "Schrijven: doel, publiek en herziening",
+    "theory": "Bepaal voor wie je schrijft en waarom. Orden je ideeën, geef passende details en lees je tekst terug op begrijpelijkheid en taalverzorging. Maak onderscheid tussen letterlijk gegeven informatie, interpretatie en eigen oordeel; verwijs waar mogelijk naar tekstbewijs. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Bronnen vergelijken, taalvariatie onderzoeken en literaire keuzes interpreteren. Dit is geen vastgestelde leerstofvolgorde voor VO · onderbouw · jaar 2.",
+    "sample": "Bericht aan Omar: “Ik koos een verhaal dat afwisselt tussen heden en herinnering voor onze leesgroep. Een idee om te bespreken is: de bron mist maker en datum, dus de informatie moet worden gecontroleerd. Ik raad het boek aan aan lezers die graag uitleggen hoe aanwijzingen uit de tekst een interpretatie ondersteunen.”",
+    "worked": "Het bericht is aan Omar gericht en noemt een verhaal dat afwisselt tussen heden en herinnering. De schrijver noemt als bespreekpunt: de bron mist maker en datum, dus de informatie moet worden gecontroleerd. Zo herkent de lezer zowel de doelgroep als een eigen leesreactie.",
+    "exercises": [
+     "Markeer in het voorbeeld het doel en de beoogde lezer.",
+     "Onderstreep de reden die de schrijver geeft.",
+     "Schrijf een eigen aanbeveling van drie samenhangende zinnen.",
+     "Vervang één vaag woord door een preciezer woord.",
+     "Lees je tekst na alsof je de beoogde lezer bent."
+    ],
+    "test": [
+     "Aan wie is het bericht gericht?",
+     "Voor welk doel is het geschreven?",
+     "Welk boek koos Nika?",
+     "Welk idee wil de schrijver bespreken?",
+     "Welke wijziging kan het bericht nog duidelijker maken?"
+    ],
+    "steps": [
+     "Lees de opdracht en bepaal eerst welk doel of welk begrip centraal staat.",
+     "Markeer concrete woorden, tekstgegevens of taalkeuzes die je antwoord kunnen steunen.",
+     "Formuleer een antwoord en maak zichtbaar welk bewijs daarbij hoort.",
+     "Controleer of je conclusie niet stelliger is dan het beschikbare bewijs."
+    ],
+    "answers": [
+     "Omar",
+     "Om de keuze voor een leesgroep toe te lichten en het boek aan te bevelen.",
+     "een verhaal dat afwisselt tussen heden en herinnering",
+     "de bron mist maker en datum, dus de informatie moet worden gecontroleerd",
+     "Een eigen voorstel, bijvoorbeeld de aanbeveling aanvullen met een concreet tekstbewijs."
+    ]
+   }
+  },
+  "eu-year-nl-lower-v2-interpretare": {
+   "nl": {
+    "title": "Literatuur: leeservaring, perspectief en bewijs",
+    "theory": "Beschrijf eerst wat je werkelijk in een literaire tekst waarneemt. Formuleer daarna een mogelijke betekenis en steun die met tekstbewijs. Maak onderscheid tussen letterlijk gegeven informatie, interpretatie en eigen oordeel; verwijs waar mogelijk naar tekstbewijs. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Bronnen vergelijken, taalvariatie onderzoeken en literaire keuzes interpreteren. Dit is geen vastgestelde leerstofvolgorde voor VO · onderbouw · jaar 2.",
+    "sample": "In de leeszaal van de openbare bibliotheek legt Nika twee versies van een online bericht op de lege stoel naast zich. Wanneer Omar binnenkomt, schuift Nika de stoel iets naar voren. Geen van beiden legt uit waarom.",
+    "worked": "Zeker is dat Nika twee versies van een online bericht op de lege stoel legt en de stoel naar voren schuift wanneer Omar binnenkomt. Waarom Nika dat doet, staat er niet bij. Een interpretatie is dus mogelijk, maar moet als mogelijkheid worden geformuleerd.",
+    "exercises": [
+     "Markeer eerst alleen handelingen die letterlijk worden verteld.",
+     "Bedenk twee verschillende verklaringen voor de handeling.",
+     "Kies voor elke verklaring één tekstaanwijzing.",
+     "Bespreek welke informatie ontbreekt.",
+     "Formuleer een voorzichtige interpretatie met “mogelijk” of “misschien”."
+    ],
+    "test": [
+     "Wat legt Nika op de stoel?",
+     "Wat gebeurt er als Omar binnenkomt?",
+     "Welke feiten zijn zeker?",
+     "Waarom legt Nika het voorwerp daar?",
+     "Welk extra detail zou jouw interpretatie helpen toetsen?"
+    ],
+    "steps": [
+     "Lees de opdracht en bepaal eerst welk doel of welk begrip centraal staat.",
+     "Markeer concrete woorden, tekstgegevens of taalkeuzes die je antwoord kunnen steunen.",
+     "Formuleer een antwoord en maak zichtbaar welk bewijs daarbij hoort.",
+     "Controleer of je conclusie niet stelliger is dan het beschikbare bewijs."
+    ],
+    "answers": [
+     "twee versies van een online bericht",
+     "Nika schuift de stoel iets naar voren.",
+     "Dat Nika het voorwerp neerlegt, Omar binnenkomt en de stoel wordt verschoven.",
+     "Dat wordt niet verteld; er zijn meerdere mogelijke verklaringen.",
+     "Een eigen antwoord, bijvoorbeeld wat de personages zeggen of wat eerder in het verhaal gebeurde."
+    ]
+   }
+  },
+  "eu-year-nl-lower-v2-verificare": {
+   "nl": {
+    "title": "Toepassen: bronnen, lezen en reflecteren",
+    "theory": "Controleer wie informatie maakte, waar en wanneer die verscheen en wat de tekst wel of niet zegt. Maak zichtbaar waar een antwoord op gebaseerd is. Maak onderscheid tussen letterlijk gegeven informatie, interpretatie en eigen oordeel; verwijs waar mogelijk naar tekstbewijs. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Bronnen vergelijken, taalvariatie onderzoeken en literaire keuzes interpreteren. Dit is geen vastgestelde leerstofvolgorde voor VO · onderbouw · jaar 2.",
+    "sample": "Leesclubbericht: “een verhaal dat afwisselt tussen heden en herinnering ligt klaar in de leeszaal van de openbare bibliotheek. Na het lezen noteert iedere deelnemer één feit uit de tekst en één vraag. De aankondiging noemt geen auteur en geen publicatiedatum.”",
+    "worked": "De aankondiging zegt dat een verhaal dat afwisselt tussen heden en herinnering in de leeszaal van de openbare bibliotheek klaarligt en dat deelnemers één feit en één vraag noteren. Auteur en publicatiedatum ontbreken. De aankondiging bewijst dus niet wie de tekst schreef of wanneer die verscheen.",
+    "exercises": [
+     "Omcirkel informatie die letterlijk in de aankondiging staat.",
+     "Zet een ster bij gegevens die ontbreken.",
+     "Bedenk welke primaire bron je zou raadplegen.",
+     "Schrijf één feit en één open vraag op.",
+     "Leg uit waarom ontbrekende gegevens niet zelf mogen worden ingevuld."
+    ],
+    "test": [
+     "Waar ligt het boek klaar?",
+     "Wat noteert iedere deelnemer na het lezen?",
+     "Welke twee brongegevens ontbreken?",
+     "Hoe kun je de auteur of datum controleren?",
+     "Noem één feit en één vraag die je uit de aankondiging kunt halen."
+    ],
+    "steps": [
+     "Lees de opdracht en bepaal eerst welk doel of welk begrip centraal staat.",
+     "Markeer concrete woorden, tekstgegevens of taalkeuzes die je antwoord kunnen steunen.",
+     "Formuleer een antwoord en maak zichtbaar welk bewijs daarbij hoort.",
+     "Controleer of je conclusie niet stelliger is dan het beschikbare bewijs."
+    ],
+    "answers": [
+     "In de leeszaal van de openbare bibliotheek.",
+     "Eén feit uit de tekst en één vraag.",
+     "De auteur en de publicatiedatum.",
+     "Controleer het boek, de oorspronkelijke publicatie of een betrouwbare catalogus.",
+     "Een feit: het boek ligt klaar op de genoemde plek. Een vraag: wie schreef het of wanneer verscheen het?"
+    ]
+   }
+  }
+ }
+}

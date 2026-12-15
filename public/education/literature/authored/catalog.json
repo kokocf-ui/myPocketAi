@@ -1,6 +1,6 @@
 {
  "schema": "mypocket-literature-authored-catalog/v1",
- "version": "093d60c6d7d77a7641a6b3735dbc460097f7d7701a466c2ed6c03c685e095ca3",
+ "version": "485174a7c8d0f66339c91e67559e7962192929ff1dba4b93f9ffc18ad36fbf7d",
  "years": [
   {
    "country": "AD",
@@ -1356,6 +1356,175 @@
      "name": "Nederlands",
      "file": "nl-g1",
      "version": "30901c953f1d97bce3c0df34a2ff4e37dddb917d2ba0c99a96e9594b8a981788"
+    }
+   ]
+  },
+  {
+   "country": "NL",
+   "stage": "beginner",
+   "grade": "G2",
+   "languages": [
+    {
+     "lang": "nl",
+     "name": "Nederlands",
+     "file": "nl-g2",
+     "version": "142c04988954282788723b6f1856a3d74b5fad9d02024528a3f3f4f438c5809b"
+    }
+   ]
+  },
+  {
+   "country": "NL",
+   "stage": "beginner",
+   "grade": "G3",
+   "languages": [
+    {
+     "lang": "nl",
+     "name": "Nederlands",
+     "file": "nl-g3",
+     "version": "f4ea1300e20d9307d729a4700a4dbf6bcd878dd81476a7baaa2d006941a1d876"
+    }
+   ]
+  },
+  {
+   "country": "NL",
+   "stage": "beginner",
+   "grade": "G4",
+   "languages": [
+    {
+     "lang": "nl",
+     "name": "Nederlands",
+     "file": "nl-g4",
+     "version": "ca3f324d9c9b06401e07b9ea8703c7305816e17e10a7db752694e903f89ae317"
+    }
+   ]
+  },
+  {
+   "country": "NL",
+   "stage": "beginner",
+   "grade": "G5",
+   "languages": [
+    {
+     "lang": "nl",
+     "name": "Nederlands",
+     "file": "nl-g5",
+     "version": "aaeccc25df7deb2b30ac2dbe14dff452991bffd9a502fd9e32f9e40f78a16867"
+    }
+   ]
+  },
+  {
+   "country": "NL",
+   "stage": "beginner",
+   "grade": "G6",
+   "languages": [
+    {
+     "lang": "nl",
+     "name": "Nederlands",
+     "file": "nl-g6",
+     "version": "0e6d58b23217a07a8064d0fc10193ee4526daa6f578a797b8d8871541100425d"
+    }
+   ]
+  },
+  {
+   "country": "NL",
+   "stage": "beginner",
+   "grade": "G7",
+   "languages": [
+    {
+     "lang": "nl",
+     "name": "Nederlands",
+     "file": "nl-g7",
+     "version": "d9bf433df24986ff25787f71bafb150b76e7899257ba393ea9668047c9bcfb7a"
+    }
+   ]
+  },
+  {
+   "country": "NL",
+   "stage": "beginner",
+   "grade": "G8",
+   "languages": [
+    {
+     "lang": "nl",
+     "name": "Nederlands",
+     "file": "nl-g8",
+     "version": "9e68b1c7edcc81202aab215c75b713d0a83270de31b6aeb640817a636d469809"
+    }
+   ]
+  },
+  {
+   "country": "NL",
+   "stage": "lower",
+   "grade": "V1",
+   "languages": [
+    {
+     "lang": "nl",
+     "name": "Nederlands",
+     "file": "nl-v1",
+     "version": "2d78c2ea749f3fb95222d15e240c770f776674751aba0ae36e9a1884130fef45"
+    }
+   ]
+  },
+  {
+   "country": "NL",
+   "stage": "lower",
+   "grade": "V2",
+   "languages": [
+    {
+     "lang": "nl",
+     "name": "Nederlands",
+     "file": "nl-v2",
+     "version": "4fe337dee97011244bb5e056b7977039ac346b74e3ab914d56252ff89fbb5bb0"
+    }
+   ]
+  },
+  {
+   "country": "NL",
+   "stage": "lower",
+   "grade": "V3",
+   "languages": [
+    {
+     "lang": "nl",
+     "name": "Nederlands",
+     "file": "nl-v3",
+     "version": "f226c8a0ddc5b8076cce109e24cd94563c5961630de524246e9a8a67836fd0a7"
+    }
+   ]
+  },
+  {
+   "country": "NL",
+   "stage": "medium",
+   "grade": "V4",
+   "languages": [
+    {
+     "lang": "nl",
+     "name": "Nederlands",
+     "file": "nl-v4",
+     "version": "24d237d241806a1c80ffefff9c21e659aae680c23e121f1c7244f086a6f0fab5"
+    }
+   ]
+  },
+  {
+   "country": "NL",
+   "stage": "medium",
+   "grade": "V5",
+   "languages": [
+    {
+     "lang": "nl",
+     "name": "Nederlands",
+     "file": "nl-v5",
+     "version": "1a4f2324f7038f7a7145e41f5e4d9b0b0f8bf743fbb4dc7918ed4f3b80740d70"
+    }
+   ]
+  },
+  {
+   "country": "NL",
+   "stage": "medium",
+   "grade": "V6",
+   "languages": [
+    {
+     "lang": "nl",
+     "name": "Nederlands",
+     "file": "nl-v6",
+     "version": "ec68eced1167786eb95b40fe849a7824e10a2384292ffc8318438d50dc2365d2"
     }
    ]
   },
