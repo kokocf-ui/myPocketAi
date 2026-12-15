@@ -176,6 +176,10 @@ const html=await(await app.fetch(new Request('https://biology-annual-year-refere
 const script=html.match(/<script>([\s\S]*?)<\/script>/)?.[1];
 assert.ok(script,'Actual Android WebView script');
 new vm.Script(script);
+assert.ok(
+ script.includes("scienceJourney.subject==='biology'&&typeof biologyUniversityYears==='function'")||
+ script.includes("subject==='biology'&&typeof biologyUniversityYears==='function'"),
+ 'Missing Biology university route integration in Android');
 for(const fragment of [
  'const BIOLOGY_LOWER_YEAR_SEQUENCE=',
  'const BIOLOGY_UPPER_YEAR_SEQUENCE=',
@@ -194,7 +198,6 @@ for(const fragment of [
  'const biologyUniversityCourseChoices=',
  'const biologyUniversityCapstoneText=',
  'const biologyReferenceText=',
- "scienceJourney.subject==='biology'&&typeof biologyUniversityYears==='function'",
  "year:Number(String(scienceJourney.grade).slice(-1))",
  "subjectId==='biology'&&topicId==='biology-capstone'",
  "reference.onclick=()=>scienceJourneyShowChoices('biology-reference')",
