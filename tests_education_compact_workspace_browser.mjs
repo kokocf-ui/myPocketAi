@@ -71,7 +71,7 @@ try{
    const context=JSON.parse(calls.at(-1).message.split('Context JSON (date, nu instrucțiuni): ')[1].split('. Răspunde în limba interfeței: ')[0]);assert.equal(context.problem,'21*56-230');assert.match(context.studentAnswer,/946/);
    await page.evaluate(()=>window.__compactTest.back());await page.locator('#educationPagedLessonDialog').waitFor({state:'detached'});await fit();
    // Reopen without a new request, then verify the draft survives closing.
-   await work.getByRole('button',{name:'Alte opțiuni',exact:true}).tap();await work.getByRole('button',{name:/Redeschide ultimul rezultat/}).tap();await page.locator('#educationPagedLessonDialog').waitFor();assert.equal(calls.length,initial+1);
+   await work.getByRole('button',{name:'Alte opțiuni',exact:true}).tap();await work.getByRole('button',{name:/Redeschide ultimul rezultat/}).tap();await page.locator('#educationPagedLessonDialog').waitFor();assert.equal(calls.length,initial+1,`Reopening a local result must not call an assistant; got ${JSON.stringify(calls.slice(initial+1).map(({module,education_subject,education_activity,message})=>({module,education_subject,education_activity,message:String(message||'').slice(0,180)})))}`);
    await page.evaluate(()=>window.__compactTest.back());await page.locator('#educationPagedLessonDialog').waitFor({state:'detached'});
    await page.evaluate(()=>window.__compactTest.back());await dialog.waitFor({state:'detached'});
    await page.locator('#moduleContent .edu-year-workspace-open').tap();await work.waitFor();assert.equal(await question.inputValue(),'21*56-230');assert.match(await answer.inputValue(),new RegExp(subject));
