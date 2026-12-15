@@ -3,6 +3,11 @@
 // assertion that a stage-level learning outcome is compulsory in every grade.
 // A year-specific plan is labelled advisory unless a published specification
 // prescribes that year. Regions/exam boards may override the common framework.
+import {
+  NETHERLANDS_PHYSICS_STAGE_GUIDANCE_2026,
+  NETHERLANDS_PHYSICS_UPPER_TRACKS_2026
+} from './physics_netherlands_tracks_2026.mjs';
+
 export const PHYSICS_EUROPE_REFERENCE='https://op.europa.eu/en/publication-detail/-/publication/b82d1d07-abf4-11f1-b9e5-01aa75ed71a1/language-en';
 const refs=Object.freeze({
  RO:{source:'https://www.edu.ro/Ordin_ministru_3393_2017',scope:'national-stage',name:'Fizică · învățământ gimnazial',lowerEntry:'6',noLower:['5'],note:'Clasele VI–VIII; la liceu distribuția depinde de profil și de programa clasei.'},
@@ -48,7 +53,7 @@ const refs=Object.freeze({
  LT:{source:'https://emokykla.lt/bendrosios-programos/vidurinis-ugdymas/12',scope:'national-stage',name:'Fizika · 7–10 klasės',noLower:['5','6'],lowerEntry:'7',mixed:['lower'],optionalUpper:['11','12'],note:'Conform programei naționale, în clasele 5–6 fizica este integrată în Gamtos mokslai; în 7–8 școlile aleg între curs integrat și discipline separate, în 9–10 Fizica este distinctă; în ultimii doi ani liceali poate fi opțională.'},
  LU:{source:'https://men.public.lu/fr/systeme-educatif/secondaire/apprentissages-evaluation/apprentissages.html',scope:'national-stage',name:'Sciences intégrées / physique-chimie',integrated:['primary','lower'],note:'În 7e și 6e, în special pe filiera clasică, conținutul fizicii intră în Științe naturale integrate; la 5e pot exista cursuri autonome fizică-chimie. Diferă după ESC/ESG și liceu.'},
  MT:{source:'https://curriculum.gov.mt/syllabi-years-9-10-11-new/',scope:'national-stage',name:'Physics · Years 9–11',integrated:['primary'],note:'Curriculumul maltez publică discipline de Physics și Science pentru Years 9–11; disponibilitatea separată depinde de ruta de studii și de clasă.'},
- NL:{source:'https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/voortgezet-onderwijs/hoe-zit-het-vmbo-in-elkaar',scope:'national-stage',name:'Natuur- en scheikunde · onderbouw / natuurkunde',integrated:['primary'],mixed:['lower'],note:'În onderbouw vmbo, natuur- en scheikunde este combinată; Fizica distinctă depinde de nivelul și profilul de învățământ (vmbo, havo, vwo) și de ani.'},
+ NL:{source:'https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/voortgezet-onderwijs/hoe-zit-het-vmbo-in-elkaar',scope:'national-stage',name:'Natuurkunde / natuurwetenschappelijke vakken · structură dependentă de etapă și filieră',integrated:['primary'],mixed:['lower'],stageGuidance:NETHERLANDS_PHYSICS_STAGE_GUIDANCE_2026,upperTracks:NETHERLANDS_PHYSICS_UPPER_TRACKS_2026,note:'Conținutul fizicii diferă între științe integrate, NaSk în VMBO și rutele de Natuurkunde din HAVO/VWO. Sursele de etapă sunt puncte de intrare; anii și ordinea nu au fost validate.'},
  DK:{source:'https://eng.uvm.dk/primary-and-lower-secondary-education/the-folkeskole/subjects-and-curriculum',scope:'national-stage',name:'Fysik/kemi · Folkeskolen',noLower:[],mixed:['lower'],note:'Fysik/kemi este o disciplină combinată predată în clasele 7–9. Acestea sunt competențe de etapă, nu un cuprins fix în fiecare an; reforma Fagfornyelsen cere verificarea cohortei.'},
  FI:{source:'https://www.oph.fi/en/education-and-qualifications/national-core-curriculum-primary-and-lower-secondary-basic-education',scope:'national-stage',name:'Fysiikka · perusopetus',integrated:['primary'],note:'Clasele 1–6 studiază Environmental Studies; Fizica și Chimia sunt discipline distincte în 7–9, cu alocarea obiectivelor adaptată curriculumului local.'},
  NO:{source:'https://www.udir.no/lk20/nat01-05/gyldighet-og-innfoering?lang=eng',scope:'national-stage',name:'Naturfag · curriculum integrat',integrated:['primary','lower'],note:'Norvegia predă Naturfag integrat inclusiv în 8–10; nu există curs național separat de Fizică pentru fiecare an. Revizuirea 2026 necesită potrivirea clasei cu cohorta.'},
@@ -265,10 +270,11 @@ export function physicsCountryGradePlan({country='',stage='lower',grade='',years
  const frUpperNote='Programa oficială de fizică-chimie pentru '+yr+' (BO spécial n°8 du 25 juillet 2019) este organizată pe cele patru teme oficiale; pentru fizică se rețin «Mouvement et interactions», «L\u2019énergie : conversions et transferts» și «Ondes et signaux». Ordinea lecțiilor în cadrul temelor rămâne a profesorului, deci marcajul anual onest se păstrează.';
  const roNew=roUpper&&yr==='9';
  const roOlder=roUpper&&['10','11','12'].includes(yr);
+ const stageGuidance=ref?.stageGuidance?.[phase]||null;
  const selectedSource=frUpper?frUpperSource:
   roNew?'https://www.edu.ro/press_rel_02_2026':
   roOlder?'https://sbisj.ro/curriculum-si-inspectie-scolara/fizica/documente-actuale/':
-  ref?.source||PHYSICS_EUROPE_REFERENCE;
+  stageGuidance?.sources?.[0]?.url||ref?.source||PHYSICS_EUROPE_REFERENCE;
  const transition=frUpper?frUpperNote:
   roNew?'Clasa a IX-a urmează noua programă introdusă în anul școlar 2026–2027 (OME 6930/2025); diferențierea TC/CS și profilul liceal sunt obligatorii pentru potrivirea exactă.':
   roOlder?'Clasele X–XII urmează programe de tranziție/cotortă diferite de clasa IX 2026/27; confirmă profilul și programa aplicabilă.':null;
@@ -281,16 +287,20 @@ export function physicsCountryGradePlan({country='',stage='lower',grade='',years
   // but they must not be offered as standalone Physics school years.
   topics:blocked?[]:[...new Set(yearly)].filter(x=>x!=='solar'),
   source:selectedSource,
-  sourceScope:frUpper?'official-lycee-themes-bo-2019':roUpper?'national-cohort-framework':ref?.scope||'cross-national-comparative',
+  sources:stageGuidance?.sources||[],
+  sourceScope:frUpper?'official-lycee-themes-bo-2019':roUpper?'national-cohort-framework':stageGuidance?.scope||ref?.scope||'cross-national-comparative',
   curriculumVersion:roNew?'2026-grade-9':roOlder?'transitional-pre-2026-cohort':null,
-  programmeName:ref?.name||'Advisory Physics strand',
+  programmeName:stageGuidance?.programmeName||ref?.name||'Advisory Physics strand',
   verifiedAnnual:false,
+  verifiedTrackSequence:false,
+  trackOptions:phase==='upper'&&code==='NL'?ref?.upperTracks||[]:[],
+  trackDependent:phase==='upper'&&code==='NL',
   nationalGradeLabels:Boolean(ref),
-  note:blocked?'În acest an nu este programată o disciplină Fizică separată; noțiunile de fizică pot fi studiate în Științe integrate.':transition||ref?.note||'Local Physics syllabus/grade timetable not independently verified. This is an original advisory science progression grounded in Eurydice/ISCED school structures, not a national year-by-year curriculum.',
-  separatePhysicsOffered:!blocked&&!schoolScience,
+  note:blocked?'În acest an nu este programată o disciplină Fizică separată; noțiunile de fizică pot fi studiate în Științe integrate.':transition||stageGuidance?.noteRo||ref?.note||'Local Physics syllabus/grade timetable not independently verified. This is an original advisory science progression grounded in Eurydice/ISCED school structures, not a national year-by-year curriculum.',
+  separatePhysicsOffered:code==='NL'&&phase==='upper'?null:!blocked&&!schoolScience,
   integratedScience:schoolScience,
   optionalByTrack:Boolean(upperOptional),
   regionOrExamBoardRequired:['DE','AT','CH','BE','ES','GB-ENG','GB-SCT','GB-WLS','GB-NIR','NL'].includes(code),
-  sourceStatus:ref?.scope||'cross-national-advisory'
+  sourceStatus:stageGuidance?.scope||ref?.scope||'cross-national-advisory'
  };
 }

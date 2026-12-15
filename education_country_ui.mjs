@@ -1005,7 +1005,15 @@ function eduCountryCurriculumNote(country){
 }
 // Preserve every other subject, filtering only standalone Physics picker.
 function eduYearOptions(code,level,moduleKey){
- const rows=eduTaughtYearsOnly(code,level,moduleKey,eduYearOptionsUnfiltered(code,level,moduleKey));
+ const nlPhysicsRoute=String(code||'').toUpperCase()==='NL'&&moduleKey==='science'&&
+  typeof scienceJourney!=='undefined'&&scienceJourney.subject==='physics';
+ // The Netherlands Physics picker uses national stage labels only to navigate
+ // general advisory packs. Its annual Physics teaching map is not verified,
+ // so the verified-teaching filter would incorrectly erase the structural
+ // underbouw and VMBO/HAVO/VWO route choices.
+ const rows=nlPhysicsRoute?
+  eduYearOptionsUnfiltered(code,level,moduleKey):
+  eduTaughtYearsOnly(code,level,moduleKey,eduYearOptionsUnfiltered(code,level,moduleKey));
  if(moduleKey!=='science'||typeof scienceJourney==='undefined')return rows;
  const subject=String(scienceJourney.subject||'');
  const absent=subject==='physics'&&typeof EDU_PHYSICS_ABSENT_YEAR_KEYS!=='undefined'?EDU_PHYSICS_ABSENT_YEAR_KEYS:

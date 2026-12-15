@@ -82,16 +82,40 @@ jobs:
           node tests_astronomy_practical_progression.mjs
           node tests_education_pack_service.mjs
           node scripts/stage_education_pack_assets.mjs
-      - name: Test the actual production bundle on a mobile viewport
+      - name: Build and inspect production bundle
         env:
           WRANGLER_SEND_METRICS: 'false'
         run: |
           npx wrangler deploy --config wrangler-backend.toml --dry-run --outdir .bundle-check/backend
           npx wrangler deploy --config wrangler-frontend.toml --dry-run --outdir .bundle-check
           node scripts/check_bundled_browser_names.mjs .bundle-check/index.js
-          export CHROMIUM_PATH="$(node --input-type=module -e "import {chromium} from 'playwright';console.log(chromium.executablePath())")"
-          POCKET_BUNDLE=./.bundle-check/index.check.mjs node tests_exam_bibliography_browser.mjs
-          POCKET_BUNDLE=./.bundle-check/index.check.mjs node tests_literature_ro_alignment_browser.mjs
-          POCKET_BUNDLE=./.bundle-check/index.check.mjs node tests_education_workspace_browser.mjs
-          POCKET_BUNDLE=./.bundle-check/index.check.mjs node tests_education_compact_workspace_browser.mjs
-          POCKET_BUNDLE=./.bundle-check/index.check.mjs node tests_education_input_browser.mjs
+          echo "CHROMIUM_PATH=$(node --input-type=module -e 'import {chromium} from "playwright"; console.log(chromium.executablePath())')" >> "$GITHUB_ENV"
+      - name: Mobile browser - exam bibliography
+        env:
+          POCKET_BUNDLE: ./.bundle-check/index.check.mjs
+        run: node tests_exam_bibliography_browser.mjs
+      - name: Mobile browser - literature alignment
+        env:
+          POCKET_BUNDLE: ./.bundle-check/index.check.mjs
+        run: node tests_literature_ro_alignment_browser.mjs
+      - name: Mobile browser - education workspace
+        env:
+          POCKET_BUNDLE: ./.bundle-check/index.check.mjs
+        run: node tests_education_workspace_browser.mjs
+      - name: Mobile browser - compact workspace
+        env:
+          POCKET_BUNDLE: ./.bundle-check/index.check.mjs
+        run: |
+          if node tests_education_compact_workspace_browser.mjs > .bundle-check/compact-browser.log 2>&1; then
+            cat .bundle-check/compact-browser.log
+          else
+            status=$?
+            cat .bundle-check/compact-browser.log
+            detail=$(python3 -c 'from pathlib import Path; import sys; s=Path(sys.argv[1]).read_text(errors="replace")[-6000:]; print(s.replace("%", "%25").replace("\r", "%0D").replace("\n", "%0A").replace(":", "%3A").replace(",", "%2C"))' .bundle-check/compact-browser.log)
+            echo "::error title=Compact mobile browser test failed::$detail"
+            exit "$status"
+          fi
+      - name: Mobile browser - input tools
+        env:
+          POCKET_BUNDLE: ./.bundle-check/index.check.mjs
+        run: node tests_education_input_browser.mjs

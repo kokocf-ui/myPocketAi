@@ -20,6 +20,7 @@ import { BIOLOGY_REFERENCE } from './biology_reference.mjs';
 import { ASTRONOMY_LAWS, ASTRONOMY_LAWS_GROUPS } from './astronomy_laws_reference.mjs';
 import { SCIENCE_DECOUPLED_CURRICULUM_PACKS } from './science_europe_packs_2026.mjs';
 import { scienceCurriculumReadiness } from './science_curriculum_readiness.mjs';
+import { scienceTextbookCorrelationEntry,scienceSchoolManualExample } from './science_textbook_correlation_2026.mjs';
 import { curriculumPackAssetName } from './curriculum_pack_protocol.mjs';
 
 // 1. 50 / 50 European country framework coverage across all 4 Sciences
@@ -57,11 +58,38 @@ for (const subj of ['physics', 'chemistry', 'biology', 'astronomy']) {
   assert.equal(summary.countries, 50, `${subj} must cover all 50 countries (school + university)`);
   assert.equal(summary.frameworkCountries, 50, `${subj} must reference all 50 European jurisdictions`);
   assert.equal(summary.correlatedSchoolPacks, summary.schoolPacks, `${subj} school packs must all carry bibliographic correlation`);
+  assert.ok(summary.schoolPacksWithManualExample <= summary.correlatedSchoolPacks,
+    `${subj} manual examples are a narrower claim than framework references`);
   // 199 is the floor: astronomy in Austria is the documented three-year
   // Vienna BSc, so the astronomy university stage has one pack fewer than the
   // other three subjects while still covering all 50 jurisdictions.
   assert.ok(summary.universityPacks >= 199, `${subj} must cover all 50 countries across university years`);
 }
+
+const nlPhysicsSchoolPacks=SCIENCE_DECOUPLED_CURRICULUM_PACKS.filter(p=>
+ p.subject==='physics'&&p.country==='NL'&&p.stage!=='advanced');
+assert.equal(nlPhysicsSchoolPacks.length,6,'NL Physics retains the three shared lower and three upper structural packs');
+assert.ok(nlPhysicsSchoolPacks.every(pack=>pack.manualExample===null),
+ 'A broad Dutch framework/exam portal is not a specific textbook/manual example');
+assert.ok(nlPhysicsSchoolPacks.every(pack=>pack.source===PHYSICS_EUROPE_REFERENCES.NL.stageGuidance[
+ pack.stage==='lower'?'lower':'upper'].sources[0].url));
+assert.ok(nlPhysicsSchoolPacks.every(pack=>Object.values(pack.lessonsByTopic).flat().every(lesson=>
+ /Sursa nu verifică distribuția anuală|not a verified annual sequence/i.test(lesson.body)&&
+ /originală și orientativă|general and advisory/i.test(lesson.body))));
+const nlLowerCitation=scienceTextbookCorrelationEntry('physics','NL','lower','V1');
+const nlUpperCitation=scienceTextbookCorrelationEntry('physics','NL','medium','V4');
+assert.equal(nlLowerCitation.url,PHYSICS_EUROPE_REFERENCES.NL.stageGuidance.lower.sources[0].url);
+assert.equal(nlUpperCitation.url,PHYSICS_EUROPE_REFERENCES.NL.stageGuidance.upper.sources[0].url);
+assert.equal(nlLowerCitation.manualExample,null);
+assert.equal(nlUpperCitation.manualExample,null);
+assert.equal(nlLowerCitation.sourceStatus,'integrated-and-vmbo-mixed-goals-not-year-sequenced');
+assert.equal(nlUpperCitation.sourceStatus,'track-dependent-exam-entry-point-not-year-specific');
+assert.match(nlUpperCitation.syllabus,/Natuurkunde \/ NaSk/);
+assert.doesNotMatch(nlUpperCitation.syllabus,/VMBO/,
+ 'A shared upper pack must not present its general reference as VMBO-specific');
+assert.equal(scienceSchoolManualExample('physics','NL','medium','V4'),null);
+assert.ok(readiness.bySubject.physics.schoolPacksWithManualExample<readiness.bySubject.physics.schoolPacks,
+ 'Readiness distinguishes framework references from literal manual examples');
 
 // Spot-check hashed static pack files + Worker /api/curriculum-pack endpoint across all 4 Sciences
 for (const sample of [
@@ -69,7 +97,9 @@ for (const sample of [
   ['chemistry', 'RO', '7'],
   ['biology', 'DE', '5'],
   ['astronomy', 'FR', 'univ-1'],
-  ['physics', 'VA', 'univ-1']
+  ['physics', 'VA', 'univ-1'],
+  ['physics', 'NL', 'V1'],
+  ['physics', 'NL', 'V4']
 ]) {
   const [subject, country, grade] = sample;
   const assetName = await curriculumPackAssetName(subject, country, grade);
@@ -101,6 +131,17 @@ for (const sample of [
   assert.equal(fetched.subject, subject);
   assert.equal(fetched.country, country);
   assert.deepEqual(Object.keys(fetched.lessonsByTopic), Object.keys(rawPack.lessonsByTopic));
+  if(subject==='physics'&&country==='NL'){
+    const stage=grade==='V1'?'lower':'upper';
+    const source=PHYSICS_EUROPE_REFERENCES.NL.stageGuidance[stage].sources[0].url;
+    assert.equal(fetched.source,source);
+    assert.equal(fetched.manualExample,null);
+    assert.equal(fetched.textbooks[0].sourceStatus,PHYSICS_EUROPE_REFERENCES.NL.stageGuidance[stage].scope);
+    assert.ok(fetched.textbooks.every(entry=>!Object.hasOwn(entry,'manualExample')),
+      'Framework citation remains distinct from a literal textbook example');
+    assert.ok(Object.values(fetched.lessonsByTopic).flat().every(lesson=>
+      /Sursa nu verifică distribuția anuală/.test(lesson.body)&&/originală și orientativă/.test(lesson.body)));
+  }
 }
 
 // 4. Execute inline Worker script in VM to verify Astronomy laws UI, decoupled pack reader & 44-lang localization
