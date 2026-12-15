@@ -105,7 +105,16 @@ jobs:
       - name: Mobile browser - compact workspace
         env:
           POCKET_BUNDLE: ./.bundle-check/index.check.mjs
-        run: node tests_education_compact_workspace_browser.mjs
+        run: |
+          if node tests_education_compact_workspace_browser.mjs > .bundle-check/compact-browser.log 2>&1; then
+            cat .bundle-check/compact-browser.log
+          else
+            status=$?
+            cat .bundle-check/compact-browser.log
+            detail=$(python3 -c 'from pathlib import Path; import sys; s=Path(sys.argv[1]).read_text(errors="replace")[-6000:]; print(s.replace("%", "%25").replace("\r", "%0D").replace("\n", "%0A").replace(":", "%3A").replace(",", "%2C"))' .bundle-check/compact-browser.log)
+            echo "::error title=Compact mobile browser test failed::$detail"
+            exit "$status"
+          fi
       - name: Mobile browser - input tools
         env:
           POCKET_BUNDLE: ./.bundle-check/index.check.mjs
