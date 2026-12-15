@@ -37,7 +37,9 @@ const calls=[];
 try{
  for(const viewport of [{width:360,height:640},{width:393,height:817},{width:430,height:932}]){
   calls.length=0;
-  const page=await browser.newPage({viewport,isMobile:true,hasTouch:true});const errors=[];page.on('pageerror',e=>errors.push(e.message));
+  const page=await browser.newPage({viewport,isMobile:true,hasTouch:true});
+  await page.addInitScript(()=>{localStorage.setItem('mypocketai.language','ro');localStorage.setItem('mypocketai.language.source','manual')});
+  const errors=[];page.on('pageerror',e=>errors.push(e.message));
   let hold=false,release,fail=false;
   await page.route('**/*',async route=>{
    if(route.request().method()==='POST'){
