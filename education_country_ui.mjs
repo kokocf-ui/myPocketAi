@@ -1003,15 +1003,19 @@ function eduCountryCurriculumNote(country){
  const note=EDU_DE_HESSEN_PROFILE_NOTE||{};
  return state.language==='de'&&note.de?note.de:eduUiLabel(note.ro||'Hessen · Gymnasium G9',note.en||'Hesse · Gymnasium G9');
 }
-// Preserve every other subject, filtering only standalone Physics picker.
+// Preserve all other subjects; only the Netherlands Physics/Chemistry
+// structural routes bypass the authored-year gate, with explicit advisory labels.
 function eduYearOptions(code,level,moduleKey){
- const nlPhysicsRoute=String(code||'').toUpperCase()==='NL'&&moduleKey==='science'&&
-  typeof scienceJourney!=='undefined'&&scienceJourney.subject==='physics';
- // The Netherlands Physics picker uses national stage labels only to navigate
- // general advisory packs. Its annual Physics teaching map is not verified,
- // so the verified-teaching filter would incorrectly erase the structural
- // underbouw and VMBO/HAVO/VWO route choices.
- const rows=nlPhysicsRoute?
+ const nlScienceStageRoute=String(code||'').toUpperCase()==='NL'&&moduleKey==='science'&&
+  typeof scienceJourney!=='undefined'&&['physics','chemistry'].includes(scienceJourney.subject);
+ // The Netherlands Physics/Chemistry picker uses nationally attested school
+ // stages to navigate general advisory packs. For Chemistry, SLO's broad
+ // kerndoelen and the VMBO/HAVO/VWO structure do not verify separate annual
+ // Chemistry teaching. Keep the actual year labels available, but the subject
+ // UI must label the route as integrated/track-dependent, never as a syllabus.
+ // The verified-teaching filter would otherwise erase every Dutch school year
+ // because there is no authored NL Chemistry textbook pack in this registry.
+ const rows=nlScienceStageRoute?
   eduYearOptionsUnfiltered(code,level,moduleKey):
   eduTaughtYearsOnly(code,level,moduleKey,eduYearOptionsUnfiltered(code,level,moduleKey));
  if(moduleKey!=='science'||typeof scienceJourney==='undefined')return rows;

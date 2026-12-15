@@ -254,7 +254,7 @@ export const CHEMISTRY_STUDY_CONCEPTS=Object.freeze({
     "investigationEn": "Analyse modelled Gibbs energy versus reaction extent without presenting invented experimental measurements."
   }
 });
-export function chemistrySchoolCourseDocuments({topic='',country='',grade='',stage='lower',
+export function chemistrySchoolCourseDocuments({topic='',country='',grade='',stage='lower',track='',
  yearPosition=null,yearCount=1,language='ro',lessons=[]}={}){
  const item=CHEMISTRY_STUDY_CONCEPTS[topic];if(!item)return [];
  const ro=language==='ro';
@@ -262,10 +262,17 @@ export function chemistrySchoolCourseDocuments({topic='',country='',grade='',sta
  const suffix=String(grade||'');
  const zone=stage==='primary'?'integrated':stage==='upper'?'intermediate':stage==='lower'?'foundation':'advanced';
  const start=label('Chimie · ','Chemistry · ')+label(item.ro,item.en);
- const year=label('Țară: ','Country: ')+String(country||'')+' · '+label('An/clasă: ','Year/grade: ')+suffix;
+ const year=label('Țară: ','Country: ')+String(country||'')+' · '+label('An/clasă: ','Year/grade: ')+suffix+
+  (country==='NL'&&stage==='upper'&&track?label(' · Rută: ',' · Track: ')+String(track):'');
  const origin=country==='RO'&&stage==='lower'&&['7','8'].includes(suffix)?
   label('Concordanță: OMEN 3393/2017, Chimie clasele VII–VIII. Ordinea activităților este un parcurs didactic în cadrul temelor programei.',
   'Framework: Romania OMEN 3393/2017, Chemistry grades 7–8. Specific activities follow an educational teaching sequence.'):
+  country==='NL'&&stage==='lower'?
+   label('Referință de etapă: obiectivele SLO pentru onderbouw nu fixează ordinea V1/V2/V3, iar NaSk poate integra disciplinele. Fișa este material original pentru înțelegere și recapitulare, nu o programă anuală oficială.',
+    'Stage reference: SLO underbouw goals do not prescribe a V1/V2/V3 order, and NaSk may integrate subjects. This is original material for understanding and revision, not an official annual syllabus.'):
+  country==='NL'&&stage==='upper'?
+   label('Rută neerlandeză '+String(track||'')+' · verifică programa de examen și alegerea elevului în sursele Examenblad/școlii. Fișa originală organizează concepte, formule, exemple și investigații sigure; nu certifică acoperirea examenului sau ordinea anuală.',
+    'Netherlands '+String(track||'')+' route · check the pupil’s examination syllabus and course choice against Examenblad and the school. This original lesson organises concepts, equations, examples and safe enquiries; it does not certify exam coverage or annual order.'):
   label('Parcurs de învățare orientativ: nu reprezintă o programă națională verificată pentru fiecare an sau școală.',
   'Advisory learning sequence, not an official grade-by-grade syllabus in every school.');
  const levelNote=zone==='integrated'?
@@ -473,7 +480,7 @@ export function chemistrySchoolCourseDocuments({topic='',country='',grade='',sta
     label('Întrebare de verificare','Check your understanding'),label(item.questionRo,item.questionEn),
     label('Explicație','Explanation')+': '+label(item.answerRo,item.answerEn))},
   {id:topic+'-formula',ro:'2. Formule, simboluri și calcule',en:'2. Formulas, symbols and calculations',
-   text:paragraphs(start,year,levelNote,
+   text:paragraphs(start,year,origin,levelNote,
     '1. '+label('Relație chimică și notații','Chemical relation and symbols'),item.formula,
     label(item.symbolsRo,item.symbolsEn),
     '2. '+label('Exemplu rezolvat','Worked example'),label(item.exampleRo,item.exampleEn),
@@ -484,7 +491,7 @@ export function chemistrySchoolCourseDocuments({topic='',country='',grade='',sta
     label('Formula nu se aplică automat oricărei situații asemănătoare: starea de agregare, temperatura, diluția, condițiile de echilibru ori modelul ideal pot schimba rezultatul.',
           'Do not apply a formula to every superficially similar case: phase, temperature, dilution, equilibrium and idealisation may change the answer.'))},
   {id:topic+'-apply',ro:'3. Aplicare și verificarea rezultatului',en:'3. Practice and checking the result',
-   text:paragraphs(start,year,
+   text:paragraphs(start,year,origin,
     '1. '+label('Exercițiu','Practice question'),label(item.questionRo,item.questionEn),
     '2. '+label('Răspuns explicat','Explained answer'),label(item.answerRo,item.answerEn),
     '3. '+label('Comparație cu exemplul','Compare with the example'),label(item.exampleRo,item.exampleEn),
@@ -495,7 +502,7 @@ export function chemistrySchoolCourseDocuments({topic='',country='',grade='',sta
     label('Atenție la formulele substanțelor, la coeficienții de reacție, la conversiile de masă și volum și la diferența dintre ipotezele modelului și condițiile reale.',
           'Check species formulas, reaction coefficients, mass and volume conversions, and the difference between model assumptions and actual conditions.'))},
   {id:topic+'-enquiry',ro:'4. Investigație și interpretare',en:'4. Investigation and interpretation',
-   text:paragraphs(start,year,
+   text:paragraphs(start,year,origin,
     '1. '+label('Problemă de cercetat','Question to investigate'),label(item.investigationRo,item.investigationEn),
     '2. '+label('Ce documentăm?','Evidence to record'),
     label('Formulează o ipoteză. Alege variabila pe care o schimbi și variabilele pe care le menții constante. Într-un tabel notează sursa datelor, unitățile, observațiile și incertitudinile; folosește un grafic numai dacă mărimile măsurate justifică unul.',

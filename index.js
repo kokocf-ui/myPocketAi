@@ -81,6 +81,13 @@ import {CHEMISTRY_STUDY_CONCEPTS,chemistrySchoolCourseDocuments} from './chemist
 import {chemistryContextVisualBuild} from './chemistry_context_visuals.mjs';
 import {CHEMISTRY_GRADE_FRAMEWORKS,CHEMISTRY_UPPER_STUDY_SEQUENCE,CHEMISTRY_ENGLAND_KS3,chemistryGradeTopicPlan,chemistryVisualizationFor} from './chemistry_school_years.mjs';
 import {CHEMISTRY_EUROPE_REFERENCES,CHEMISTRY_NOT_OFFERED_LOWER_YEARS,CHEMISTRY_ADVISORY_LOWER_STEPS,CHEMISTRY_YEAR_TOPIC_SUGGESTIONS,CHEMISTRY_COUNTRY_GENERIC_SOURCE,chemistryCountryGradePlan} from './chemistry_country_alignment.mjs';
+import {
+ NETHERLANDS_CHEMISTRY_SOURCES_2026,
+ NETHERLANDS_CHEMISTRY_STAGE_GUIDANCE_2026,
+ NETHERLANDS_CHEMISTRY_UPPER_TRACKS_2026,
+ NETHERLANDS_CHEMISTRY_UPPER_TOPIC_SEQUENCES_2026,
+ NETHERLANDS_CHEMISTRY_GENERAL_UPPER_TOPIC_SEQUENCE_2026
+} from './chemistry_netherlands_tracks_2026.mjs';
 import {CHEMISTRY_UNIVERSITY_PROFILES,CHEMISTRY_EHEA_REFERENCE,chemistryUniversityRoutes,chemistryUniversityYears,chemistryUniversityRoute} from './chemistry_university_europe.mjs';
 import {CHEMISTRY_UNIVERSITY_CORE} from './chemistry_university_core.mjs';
 import {CHEMISTRY_UNIVERSITY_SPECIALTY_YEARS,chemistryUniversityCourseChoices,chemistryUniversityStudyDocument} from './chemistry_university_study.mjs';
@@ -8351,7 +8358,8 @@ function scienceTopicAllowedGrade(topic){
  const topics=scienceJourney.subject==='physics'?PHYSICS_TOPIC_DATA:
   scienceJourney.subject==='chemistry'?CHEMISTRY_TOPIC_DATA:
   scienceJourney.subject==='biology'?BIOLOGY_TOPIC_DATA:ASTRONOMY_TOPIC_DATA;
- const params={country,subject:scienceJourney.subject,stage,grade:scienceJourney.grade,years,topics};
+ const params={country,subject:scienceJourney.subject,stage,grade:scienceJourney.grade,years,topics,
+  track:scienceJourney.track};
  const plan=scienceJourney.subject==='chemistry'&&typeof chemistryGradeTopicPlan==='function'?
   chemistryGradeTopicPlan(params,SCIENCE_GRADE_TOPIC_PLAN):SCIENCE_GRADE_TOPIC_PLAN(params);
  return plan.topics.some(x=>x.id===topic.id);
@@ -8382,7 +8390,7 @@ function scienceTopicChoices(){
   const years=eduYearOptions(educationCountrySelection.code,'intermediate','science');
   const plan=chemistryGradeTopicPlan({
    country:educationCountrySelection.code,stage:'upper',grade:scienceJourney.grade,
-   years,topics:CHEMISTRY_TOPIC_DATA
+   years,topics:CHEMISTRY_TOPIC_DATA,track:scienceJourney.track
   },SCIENCE_GRADE_TOPIC_PLAN);
   return plan.topics||[];
  }
@@ -8555,9 +8563,10 @@ function scienceYearGroups(){
   {level:'advanced',schoolStage:'advanced',ro:'Universitate și specializări',en:'University and specialisations'}
  ];
  // Primary integrated science must not appear as standalone Physics/Chemistry.
- // Dutch Physics upper-secondary cards split structural years by VMBO/HAVO/VWO;
- // the lesson packs behind them remain explicitly general until the track
- // examination documents and school-year allocations are reviewed.
+ // Dutch upper-secondary Physics/Chemistry cards split structural years by
+ // VMBO/HAVO/VWO. Chemistry also gets its own NaSk2/HAVO/VWO study routes;
+ // these improve navigation and revision but do not certify school choices,
+ // exam content or annual lesson allocations.
  const groups=bands.filter(band=>!(band.schoolStage==='primary'&&['physics','chemistry'].includes(subject))).flatMap(band=>{
   let years=eduYearOptions(country,band.schoolStage==='upper'?'intermediate':band.schoolStage,'science').filter(entry=>entry&&entry.id);
   if(country==='RO'&&band.schoolStage==='lower')
@@ -8589,6 +8598,39 @@ function scienceYearGroups(){
   });
   if(nationalUni.length)return [{...band,ro:'Universitate · licență',en:'University · Bachelor',years}];
 
+  if(country==='NL'&&subject==='chemistry'&&band.schoolStage==='lower'){
+   const guidance=NETHERLANDS_CHEMISTRY_STAGE_GUIDANCE_2026.lower;
+   const structuralYears=years.map((year,index)=>{
+    const id=String(year.id);
+    const label=/^V[1-3]$/.test(id)?id:'V'+(index+1);
+    const number=Number(label.slice(1));
+    return {...year,
+     ro:label+' · VO · onderbouw · etapa de studiu '+number,
+     en:label+' · VO · onderbouw · study stage '+number,
+     native:label+' · VO · onderbouw · jaar '+number,nativeLang:'nl'};
+   });
+   return [{...band,
+    ro:'VO · onderbouw · Scheikunde / NaSk',
+    en:'VO · lower secondary · Chemistry / NaSk',
+    native:'VO · onderbouw · Scheikunde / NaSk',nativeLang:'nl',
+    noteRo:guidance.noteRo,noteEn:guidance.noteEn,routeSources:guidance.sources,years:structuralYears,
+    routeStatus:'advisory-stage-route',verifiedAnnual:false}];
+  }
+  if(country==='NL'&&subject==='chemistry'&&band.schoolStage==='upper'){
+   const allYears=[...years];
+   return NETHERLANDS_CHEMISTRY_UPPER_TRACKS_2026.map(route=>{
+    const routeYears=route.grades.map(grade=>{
+     const canonicalPosition=allYears.findIndex(year=>String(year.id)===String(grade));
+     const base=canonicalPosition<0?null:allYears[canonicalPosition];
+     const label=route.yearLabels?.[grade];
+     return base?{...base,...(label||{}),id:String(grade),canonicalPosition,routeTrack:route.id}:null;
+    }).filter(Boolean);
+    return {...band,ro:route.ro,en:route.en,track:route.id,years:routeYears,
+     allYears,noteRo:route.noteRo,noteEn:route.noteEn,routeSources:route.sources,
+     routeStatus:route.routeStatus,verifiedAnnual:route.verifiedAnnual,
+     verifiedTrackSequence:route.verifiedTrackSequence};
+   }).filter(group=>group.years.length);
+  }
   if(country==='NL'&&subject==='physics'&&band.schoolStage==='lower'){
    const guidance=NETHERLANDS_PHYSICS_STAGE_GUIDANCE_2026.lower;
    return [{...band,
@@ -8618,6 +8660,15 @@ function scienceYearGroups(){
    ro:'Primar · științe integrate',en:'Primary · integrated science',
    noteRo:guidance.noteRo,noteEn:guidance.noteEn,routeSources:guidance.sources,
    years:[],noteOnly:true});
+ }
+ if(country==='NL'&&subject==='chemistry'){
+  const guidance=NETHERLANDS_CHEMISTRY_STAGE_GUIDANCE_2026.primary;
+  groups.unshift({level:'beginner',schoolStage:'primary',
+   ro:'Basisschool · natuur en techniek (noțiuni integrate)',
+   en:'Basisschool · integrated science and technology',
+   native:'Basisschool · Natuur en techniek',nativeLang:'nl',
+   noteRo:guidance.noteRo,noteEn:guidance.noteEn,routeSources:guidance.sources,
+   years:[],noteOnly:true,routeStatus:'integrated-not-standalone-chemistry'});
  }
  return groups.filter(group=>group.years.length||group.noteOnly);
 }
@@ -8844,13 +8895,17 @@ function scienceJourneyShowChoices(stage){
   stage==='specialties'?learningLabel('Alege specializarea universitară','Choose university specialization'):
   learningLabel('Alege capitolul','Choose chapter');
  const note=document.createElement('p');
+ let curriculumSources=[];
  note.textContent=stage==='subjects'?
   learningLabel('Selectează una dintre cele patru materii.','Choose one of the four subjects.'):
   (stage==='physics-laws'||stage==='chemistry-laws'||stage==='biology-reference'||stage==='astronomy-laws')?learningLabel('Referință generală fără alegerea clasei. Fiecare explicație conține un exemplu și condițiile de aplicare.','General reference without grade selection; each entry explains an example and its limitations.'):
   stage==='years'?
   educationCountrySelection.label+' · '+
    learningLabel('Selectează clasa sau anul pentru materia aleasă.','Choose the grade or school year for the selected subject.')+
-   (typeof eduCountryCurriculumNote==='function'?' '+eduCountryCurriculumNote(educationCountrySelection.code):'')+
+   (typeof eduCountryCurriculumNote==='function'?' '+
+    (educationCountrySelection.code==='NL'&&scienceJourney.subject==='chemistry'?
+     learningLabel('În Țările de Jos, Chimie se parcurge prin obiective de etapă și rute școlare diferite; verifică sursele din secțiunea potrivită.','In the Netherlands, Chemistry follows stage goals and different school tracks; use the references in the relevant route section.'):
+     eduCountryCurriculumNote(educationCountrySelection.code)):'')+
    (scienceJourney.subject==='astronomy'?
     ' '+learningLabel('Astronomia poate fi integrată în alte discipline; o programă mai veche nu încetează automat să fie valabilă.','Astronomy can be taught within other subjects; older programmes do not automatically expire.'):'')+
    (educationCountrySelection.code!=='RO'?
@@ -8859,7 +8914,20 @@ function scienceJourneyShowChoices(stage){
   learningLabel('Țara: ','Country: ')+educationCountrySelection.label+' · '+learningLabel('Clasa: ','Grade: ')+(['physics','chemistry'].includes(scienceJourney.subject)&&scienceJourney.schoolStage==='advanced'?
     learningLabel('Anul universitar ','University year ')+String(scienceJourney.grade||'').replace('univ-',''):(scienceJourney.grade||''))+'. '+learningLabel('Program general de studiu, organizat pe clase; nu înlocuiește programa școlii.','General grade-by-grade learning route, not an official school syllabus.')+
    (scienceJourney.schoolStage==='primary'?' '+learningLabel('La primar, disciplinele sunt explorate integrat, fără a le declara obligatorii separat.','In primary school these sciences are explored together, not declared separate compulsory subjects.'):'');
- if(scienceJourney.subject==='chemistry'&&scienceJourney.schoolStage==='upper'&&stage==='topics'){
+ if(scienceJourney.subject==='chemistry'&&stage==='topics'&&educationCountrySelection.code==='NL'&&
+  ['lower','upper'].includes(scienceJourney.schoolStage)){
+  const upper=scienceJourney.schoolStage==='upper';
+  const route=upper?NETHERLANDS_CHEMISTRY_UPPER_TRACKS_2026.find(x=>x.id===scienceJourney.track):null;
+  const guidance=NETHERLANDS_CHEMISTRY_STAGE_GUIDANCE_2026[upper?'upper':'lower'];
+  const selectedYear=learningLabel('An selectat: '+String(scienceJourney.grade||''),
+   'Selected year: '+String(scienceJourney.grade||''));
+  const selectedTrack=upper&&scienceJourney.track?
+   learningLabel('Filieră selectată: '+scienceJourney.track,'Selected track: '+scienceJourney.track):'';
+  note.textContent=educationCountrySelection.label+' · '+selectedYear+
+   (selectedTrack?' · '+selectedTrack:'')+' · '+
+   learningLabel(route?.noteRo||guidance.noteRo,route?.noteEn||guidance.noteEn);
+  curriculumSources=route?.sources||guidance.sources||[];
+ }else if(scienceJourney.subject==='chemistry'&&scienceJourney.schoolStage==='upper'&&stage==='topics'){
   note.textContent=educationCountrySelection.label+' · '+learningLabel(
    'Parcurs liceal cu mai multe capitole și lecții. Ordinea și obligativitatea diferă după profil, țară și generația școlară; nu este o programă unică certificată.',
    'Extended upper-secondary study topics. Required topics and order vary by country, school profile and cohort; this is not a single certified national programme.');
@@ -9165,9 +9233,23 @@ function scienceJourneyShowChoices(stage){
   };
   list.append(btn);
  }
+ let sourceRow=null;
+ if(curriculumSources.length){
+  sourceRow=document.createElement('p');sourceRow.className='science-year-sources';
+  sourceRow.style.cssText='font-size:12px;line-height:1.4;margin:0 0 10px;display:flex;flex-wrap:wrap;gap:4px 10px;';
+  sourceRow.append(document.createTextNode(learningLabel('Surse de orientare:','Reference links:')+' '));
+  for(const source of curriculumSources){
+   if(!source?.url||!String(source.url).startsWith('https://'))continue;
+   const link=document.createElement('a');link.href=source.url;link.target='_blank';link.rel='noopener noreferrer';
+   link.textContent=learningLabel(source.labelRo||source.id||'Referință',source.labelEn||source.id||'Reference');
+   sourceRow.append(link);
+  }
+  if(sourceRow.children.length<=1)sourceRow=null;
+ }
  const packBanner=stage==='topics'?scienceBuildPackCorrelationBanner(scienceJourney.subject):null;
- if(packBanner)panel.append(title,note,packBanner,list);
- else panel.append(title,note,list);
+ const sourceContent=sourceRow?[sourceRow]:[];
+ if(packBanner)panel.append(title,note,...sourceContent,packBanner,list);
+ else panel.append(title,note,...sourceContent,list);
  host.append(panel);
  if(stage==='topics'&&typeof scienceReviewSupplements==='function')scienceReviewSupplements(panel);
  scienceLocalizeContainer(panel);
@@ -10084,6 +10166,11 @@ const chemistrySchoolCourseDocuments=${chemistrySchoolCourseDocuments.toString()
 const CHEMISTRY_GRADE_FRAMEWORKS=${JSON.stringify(CHEMISTRY_GRADE_FRAMEWORKS)};
 const CHEMISTRY_UPPER_STUDY_SEQUENCE=${JSON.stringify(CHEMISTRY_UPPER_STUDY_SEQUENCE)};
 const CHEMISTRY_ENGLAND_KS3=${JSON.stringify(CHEMISTRY_ENGLAND_KS3)};
+const NETHERLANDS_CHEMISTRY_SOURCES_2026=${JSON.stringify(NETHERLANDS_CHEMISTRY_SOURCES_2026)};
+const NETHERLANDS_CHEMISTRY_STAGE_GUIDANCE_2026=${JSON.stringify(NETHERLANDS_CHEMISTRY_STAGE_GUIDANCE_2026)};
+const NETHERLANDS_CHEMISTRY_UPPER_TRACKS_2026=${JSON.stringify(NETHERLANDS_CHEMISTRY_UPPER_TRACKS_2026)};
+const NETHERLANDS_CHEMISTRY_UPPER_TOPIC_SEQUENCES_2026=${JSON.stringify(NETHERLANDS_CHEMISTRY_UPPER_TOPIC_SEQUENCES_2026)};
+const NETHERLANDS_CHEMISTRY_GENERAL_UPPER_TOPIC_SEQUENCE_2026=${JSON.stringify(NETHERLANDS_CHEMISTRY_GENERAL_UPPER_TOPIC_SEQUENCE_2026)};
 const chemistryGradeTopicPlan=${chemistryGradeTopicPlan.toString()};
 const chemistryVisualizationFor=${chemistryVisualizationFor.toString()};
 const CHEMISTRY_UNIVERSITY_PROFILES=${JSON.stringify(CHEMISTRY_UNIVERSITY_PROFILES)};
@@ -12507,6 +12594,17 @@ function scienceChemistryUpperLessonEntries(topicId){
  });
 }
 
+function scienceChemistryRouteContext(){
+ if(educationCountrySelection?.code!=='NL'||scienceJourney?.subject!=='chemistry'||
+    scienceJourney?.schoolStage!=='upper'||!scienceJourney?.track)return '';
+ const route=NETHERLANDS_CHEMISTRY_UPPER_TRACKS_2026.find(x=>x.id===scienceJourney.track);
+ if(!route)return '';
+ return learningLabel(
+  'Filiera selectată: '+route.id+' · an structural '+String(scienceJourney.grade||'')+
+   '. Parcurs orientativ; verifică oferta școlii și programa de examen.',
+  'Selected track: '+route.id+' · structural year '+String(scienceJourney.grade||'')+
+   '. Advisory route; confirm Chemistry provision and exam requirements with the school.');
+}
 function educationScienceTheoryReader(subjectId,topicId,level){
  function educationScienceTheoryReaderCore(subjectId,topicId,level){
  const rank={beginner:0,medium:1,intermediate:1,advanced:2};
@@ -12665,7 +12763,7 @@ function educationScienceTheoryReader(subjectId,topicId,level){
   const country=educationCountrySelection.code,schoolStage=scienceJourney.schoolStage;
   const entries=chemistrySchoolCourseDocuments({
    topic:chapter?.id,country,grade:scienceJourney.grade,
-   stage:schoolStage,yearPosition:scienceJourney.gradePosition,
+   stage:schoolStage,track:scienceJourney.track,yearPosition:scienceJourney.gradePosition,
    language:state.language,lessons:EDUCATION_THEORY_DATA
   });
   // Four summaries do not replace the numerous individually authored lessons.
@@ -12704,11 +12802,13 @@ function educationScienceTheoryReader(subjectId,topicId,level){
       chapterLesson:scienceLowerTopicContent('chemistry',chapter?.id,state.language),
       detailed
      });
+     const routeContext=scienceChemistryRouteContext();
+     const lessonText=[routeContext,material||entry.statement].filter(Boolean).join(String.fromCharCode(10,10));
      const assessment=scienceSchoolLessonAssessment({
       entry,subject:'chemistry',topic:chapter?.id,language:state.language,chapterGuide
      });
      sciencePendingAssessmentSpec=assessment;
-     try{educationOpenPagedLesson(entry.title,material||entry.statement)}
+     try{educationOpenPagedLesson(entry.title,lessonText)}
      finally{sciencePendingAssessmentSpec=null}
     };
     grid.append(button);
@@ -13029,6 +13129,7 @@ function scienceOpenChemistrySection(stage){
  const title=document.createElement('h2'),note=document.createElement('p');
  const list=document.createElement('div');list.className='science-choice-list chemistry-section-list';
  const chapter=learningLabel(topic?.ro||'',topic?.en||'');
+ const routeContext=scienceChemistryRouteContext();
  function tile(icon,ro,en,shortRo,shortEn,action){
   const button=document.createElement('button');button.type='button';button.className='secondary-btn math-choice-row science-choice-row chemistry-section-tile';
   const mark=document.createElement('span');mark.className='chemistry-section-icon';mark.textContent=icon;mark.setAttribute('aria-hidden','true');
@@ -13038,7 +13139,8 @@ function scienceOpenChemistrySection(stage){
   detail.append(strong,small);button.append(mark,detail);button.onclick=action;list.append(button);
  }
  if(stage==='chemistry-menu'){
-  title.textContent=chapter;note.textContent=learningLabel('Alege activitatea dorită.','Choose an activity.');
+  title.textContent=chapter;note.textContent=learningLabel('Alege activitatea dorită.','Choose an activity.')+
+   (routeContext?' '+routeContext:'');
   tile('📚','Teme de studiu','Study lessons','Definiții, formule, explicații și exemple','Definitions, formulae, explanations and examples',()=>scienceJourneyShowChoices('chemistry-lessons'));
   tile('⚗️','Exerciții și probleme','Exercises and problems','Scriere, dictare, fotografiere și rezolvare','Type, dictate, photograph and solve',()=>scienceJourneyShowChoices('workspace'));
   const introPhysics=scienceJourney.subject==='physics'&&educationCountrySelection.code==='RO'&&
@@ -13052,7 +13154,8 @@ function scienceOpenChemistrySection(stage){
    ()=>scienceJourneyShowChoices('chemistry-lab'));
  }else if(stage==='chemistry-lessons'){
   title.textContent=learningLabel('Teme de studiu','Study lessons');
-  note.textContent=chapter+' · '+learningLabel('Atinge o lecție pentru materialul complet.','Select a lesson for the full material.');
+  note.textContent=chapter+' · '+learningLabel('Atinge o lecție pentru materialul complet.','Select a lesson for the full material.')+
+   (routeContext?' · '+routeContext:'');
   const reader=educationScienceTheoryReader(scienceJourney.subject,topic?.id,scienceJourney.level);
   reader.classList.add('chemistry-lesson-list');list.append(reader);
  }else{
@@ -13065,7 +13168,8 @@ function scienceOpenChemistrySection(stage){
   note.textContent=chapter+' · '+(introPhysics?
    learningLabel('Experimente sigure, legate de tema aleasă.','Safe topic-specific investigations.'):
    astronomy?learningLabel('Reprezentări relevante, fără desene repetate la capitole diferite.','Relevant scientific diagrams, not unrelated repeated illustrations.'):
-   learningLabel('Alege o reprezentare interactivă.','Choose an interactive visual model.'));
+   learningLabel('Alege o reprezentare interactivă.','Choose an interactive visual model.'))+
+   (routeContext?' '+routeContext:'');
   if(scienceJourney.subject==='chemistry'){
    const topicKey=topic?.originalTopic||topic?.id;
    const diagram=chemistryVisualizationFor({
@@ -13090,7 +13194,7 @@ function scienceOpenChemistrySection(stage){
    }else{
     const docs=chemistrySchoolCourseDocuments({
      topic:topicKey,country:educationCountrySelection.code,grade:scienceJourney.grade,
-     stage:scienceJourney.schoolStage,yearPosition:scienceJourney.gradePosition,
+     stage:scienceJourney.schoolStage,track:scienceJourney.track,yearPosition:scienceJourney.gradePosition,
      language:state.language,lessons:EDUCATION_THEORY_DATA
     });
     const study=docs.find(x=>x.id===topicKey+'-enquiry');
