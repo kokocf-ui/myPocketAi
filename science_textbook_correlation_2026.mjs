@@ -112,16 +112,24 @@ const SUBJECT_LABELS = Object.freeze({
   astronomy: { ro: 'Astronomie și științe spațiale', en: 'Astronomy & Space Science', huCode: 'OH-TER' }
 });
 
-function resolveSubjectFrameworkUrl(subject, country, fallbackPortal) {
-  if (subject === 'physics') return PHYSICS_EUROPE_REFERENCES[country]?.source || fallbackPortal;
+function resolveSubjectFrameworkUrl(subject, country, fallbackPortal, stage) {
+  if (subject === 'physics') {
+    const ref = PHYSICS_EUROPE_REFERENCES[country];
+    const stageKey = stage === 'beginner' ? 'primary' : stage === 'medium' ? 'upper' : stage;
+    return ref?.stageGuidance?.[stageKey]?.sources?.[0]?.url || ref?.source || fallbackPortal;
+  }
   if (subject === 'chemistry') return CHEMISTRY_EUROPE_REFERENCES[country]?.source || fallbackPortal;
   if (subject === 'biology') return BIOLOGY_COUNTRY_REFERENCES[country]?.source || fallbackPortal;
   if (subject === 'astronomy') return ASTRONOMY_COUNTRY_EVIDENCE[country]?.source || fallbackPortal;
   return fallbackPortal;
 }
 
-function resolveSubjectProgrammeName(subject, country) {
-  if (subject === 'physics') return PHYSICS_EUROPE_REFERENCES[country]?.name || 'Physics / Integrated Science';
+function resolveSubjectProgrammeName(subject, country, stage) {
+  if (subject === 'physics') {
+    const ref = PHYSICS_EUROPE_REFERENCES[country];
+    const stageKey = stage === 'beginner' ? 'primary' : stage === 'medium' ? 'upper' : stage;
+    return ref?.stageGuidance?.[stageKey]?.programmeName || ref?.name || 'Physics / Integrated Science';
+  }
   if (subject === 'chemistry') return CHEMISTRY_EUROPE_REFERENCES[country]?.name || 'Chemistry / Integrated Science';
   if (subject === 'biology') return BIOLOGY_COUNTRY_REFERENCES[country]?.name || 'Biology / Life Science';
   if (subject === 'astronomy') return 'Astronomy / Earth & Space strand (advisory or integrated)';
@@ -159,21 +167,28 @@ export function scienceTextbookCorrelationEntry(subject, country, stage, grade) 
   const auth = COUNTRY_AUTHORITIES[code];
   if (!auth) return null;
   const subj = SUBJECT_LABELS[s];
-  const prog = resolveSubjectProgrammeName(s, code);
-  const url = resolveSubjectFrameworkUrl(s, code, auth.portal);
-  const manualUrl = code === 'HU' || code === 'MD' || code === 'AT' ? auth.portal : url;
+  const prog = resolveSubjectProgrammeName(s, code, st);
+  const url = resolveSubjectFrameworkUrl(s, code, auth.portal, st);
+  const manualUrl = code === 'NL' && s === 'physics' ? null :
+    code === 'HU' || code === 'MD' || code === 'AT' ? auth.portal : url;
+  const referenceTitle = code === 'NL' && s === 'physics'
+    ? 'Official source entry point · annual track allocation unverified'
+    : 'Official Framework & School Reference';
+  const stageKey = st === 'beginner' ? 'primary' : st === 'medium' ? 'upper' : st;
+  const sourceStatus = s === 'physics' ? PHYSICS_EUROPE_REFERENCES[code]?.stageGuidance?.[stageKey]?.scope : null;
   return {
     id: `${code.toLowerCase()}-tb-${s}-${g.toLowerCase().replace(/[^a-z0-9_-]/g, '')}`,
     country: code,
     subject: s,
     stage: st,
     grade: g,
-    title: `${prog} (${g}) — ${subj.en} Official Framework & School Reference`.slice(0, 220),
+    title: `${prog} (${g}) — ${subj.en} ${referenceTitle}`.slice(0, 220),
     authors: auth.authors.slice(0, 220),
     publisher: auth.publisher.slice(0, 220),
     approvalOrder: auth.order.slice(0, 220),
     syllabus: `${prog} · ${code} (${st})`.slice(0, 220),
     url,
+    ...(code === 'NL' && s === 'physics' ? { sourceStatus } : {}),
     manualExample: manualUrl
   };
 }

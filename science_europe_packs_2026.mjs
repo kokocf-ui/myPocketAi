@@ -135,7 +135,11 @@ function resolvePackSource(subject, country, stage) {
     if (subject === 'biology') return BIOLOGY_UNIVERSITY_CYCLE_REFERENCE;
     return 'https://ehea.info/page-three-cycle-system';
   }
-  if (subject === 'physics') return PHYSICS_EUROPE_REFERENCES[country]?.source || PHYSICS_EUROPE_REFERENCE;
+  if (subject === 'physics') {
+    const stageKey = stage === 'beginner' ? 'primary' : stage === 'medium' ? 'upper' : stage;
+    return PHYSICS_EUROPE_REFERENCES[country]?.stageGuidance?.[stageKey]?.sources?.[0]?.url ||
+      PHYSICS_EUROPE_REFERENCES[country]?.source || PHYSICS_EUROPE_REFERENCE;
+  }
   if (subject === 'chemistry') return CHEMISTRY_EUROPE_REFERENCES[country]?.source || PHYSICS_EUROPE_REFERENCE;
   if (subject === 'biology') return BIOLOGY_COUNTRY_REFERENCES[country]?.source || BIOLOGY_EUROPE_FALLBACK_SOURCE;
   return ASTRONOMY_COUNTRY_EVIDENCE[country]?.source || PHYSICS_EUROPE_REFERENCE;
@@ -157,9 +161,11 @@ function stagePedagogicalCalibration(stage, grade) {
 function buildPackTopicLesson({ subject, country, stage, displayGrade, topicKey, programmeName, textbookTitle }) {
   const spec = resolveTopicSpec(subject, topicKey);
   const calibration = stagePedagogicalCalibration(stage, displayGrade);
-  const bibLine = textbookTitle
-    ? `Reper bibliografic și curricular (${country} · ${displayGrade}): ${textbookTitle}. Materialul de mai jos este redactat integral original și urmărește competențele generale ale temei, fără a reproduce text din manuale comerciale.`
-    : `Reper academic general (${country} · ${displayGrade}, ${programmeName}): sinteză universitară originală pentru trunchiul comun de științe, independentă de un curs comercial unic.`;
+  const bibLine = subject === 'physics' && country === 'NL' && stage !== 'advanced'
+    ? `Punct oficial de intrare (${country} · ${displayGrade}): ${textbookTitle}. Sursa nu verifică distribuția anuală, filiera exactă sau un manual; această fișă este originală și orientativă, nu o programă națională.`
+    : textbookTitle
+      ? `Reper bibliografic și curricular (${country} · ${displayGrade}): ${textbookTitle}. Materialul de mai jos este redactat integral original și urmărește competențele generale ale temei, fără a reproduce text din manuale comerciale.`
+      : `Reper academic general (${country} · ${displayGrade}, ${programmeName}): sinteză universitară originală pentru trunchiul comun de științe, independentă de un curs comercial unic.`;
 
   const title = `${spec.ro} · Sinteză și aplicații (${country} ${displayGrade})`;
   const summary = `Fișă completă pentru ${spec.ro.toLowerCase()} (${country}, ${displayGrade}): formulă și unități SI, exemplu rezolvat și investigație.`;

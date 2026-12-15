@@ -48,7 +48,10 @@ export function scienceCurriculumReadiness() {
       totalPacks: subjectPacks.length,
       schoolPacks: schoolPacks.length,
       universityPacks: universityPacks.length,
-      correlatedSchoolPacks: schoolPacks.filter(p => Array.isArray(p.textbooks) && p.textbooks.length >= 1 && p.manualExample).length,
+      // A bibliographic framework reference is not the same as a verified
+      // school textbook/manual example. Keep those measures separate.
+      correlatedSchoolPacks: schoolPacks.filter(p => Array.isArray(p.textbooks) && p.textbooks.length >= 1).length,
+      schoolPacksWithManualExample: schoolPacks.filter(p => Array.isArray(p.textbooks) && p.textbooks.length >= 1 && p.manualExample).length,
       packLessons: lessonCount,
       lawsAndPrinciples: lawsCount,
       fullyApproved: 0
@@ -64,6 +67,7 @@ export function scienceCurriculumReadiness() {
     status: p.status,
     source: p.source,
     hasTextbookCorrelation: Array.isArray(p.textbooks) && p.textbooks.length >= 1,
+    hasManualExample: Boolean(p.manualExample),
     topicCount: Object.keys(p.lessonsByTopic || {}).length,
     pedagogicalStatus: 'general-coverage-original-pack'
   }));

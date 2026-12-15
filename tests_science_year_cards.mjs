@@ -7,7 +7,11 @@ import {physicsUniversityYears} from './physics_university_europe.mjs';
 import {astronomyUniversityYears} from './astronomy_university_courses.mjs';
 import {scienceGradeTopicPlan} from './science_grade_progression.mjs';
 import {PHYSICS_TOPICS} from './physics_curriculum.mjs';
-import {PHYSICS_NOT_OFFERED_LOWER_YEARS} from './physics_europe_frameworks.mjs';
+import {physicsCountryGradePlan,PHYSICS_NOT_OFFERED_LOWER_YEARS} from './physics_europe_frameworks.mjs';
+import {
+ NETHERLANDS_PHYSICS_STAGE_GUIDANCE_2026,
+ NETHERLANDS_PHYSICS_UPPER_TRACKS_2026
+} from './physics_netherlands_tracks_2026.mjs';
 import {worldwideSchoolYears} from './education_worldwide_paths.mjs';
 import {EDUCATION_TEACHING_YEARS_SCRIPT} from './education_teaching_years.mjs';
 
@@ -29,6 +33,7 @@ const environment={
  scienceJourney:{subject:'physics',universityRoute:null},
  physicsUniversityYears,astronomyUniversityYears,
  SCIENCE_GRADE_TOPIC_PLAN:scienceGradeTopicPlan,PHYSICS_TOPIC_DATA:PHYSICS_TOPICS,
+ NETHERLANDS_PHYSICS_STAGE_GUIDANCE_2026,NETHERLANDS_PHYSICS_UPPER_TRACKS_2026,
  educationCountrySelection:{code:'RO'}
 };
 const fn=vm.runInNewContext(EDUCATION_COUNTRY_UI_SCRIPT.slice(first,last)+
@@ -54,6 +59,54 @@ assert.ok(uk[0].ids.includes('Y7'),'England lower secondary uses country-specifi
 assert.ok(uk[1].ids.includes('Y10'),'England upper-secondary years are not Romanian grade numbers');
 assert.deepEqual(uk[2].ids,['univ-1','univ-2','univ-3'],'England example BSc has three actual academic years');
 assert.equal(new Set(uk.flatMap(x=>x.ids)).size,uk.flatMap(x=>x.ids).length,'no duplicate years');
+
+// Netherlands: integrated/mixed underbouw stays distinct from the track-split
+// upper years. V4–V6 labels follow national school structure, while every
+// route explicitly keeps annual curriculum and track sequencing unverified.
+const nlPrimary=physicsCountryGradePlan({country:'NL',stage:'primary',grade:'G1',years:worldwideSchoolYears('NL','beginner')});
+assert.equal(nlPrimary.status,'integrated-science');
+assert.equal(nlPrimary.verifiedAnnual,false);
+assert.equal(nlPrimary.source,NETHERLANDS_PHYSICS_STAGE_GUIDANCE_2026.primary.sources[0].url);
+assert.match(nlPrimary.note,/Groep 1–8/);
+assert.doesNotMatch(nlPrimary.note,/onderbouw vmbo/,'Primary note must not reuse the VMBO-only explanation');
+const nlLower=physicsCountryGradePlan({country:'NL',stage:'lower',grade:'V1',years:worldwideSchoolYears('NL','lower')});
+assert.equal(nlLower.status,'mixed-physics-chemistry');
+assert.equal(nlLower.verifiedAnnual,false);
+assert.match(nlLower.note,/bandă comună orientativă/);
+const nlLowerTopics=scienceGradeTopicPlan({country:'NL',subject:'physics',stage:'lower',grade:'V1',
+ years:worldwideSchoolYears('NL','lower'),topics:PHYSICS_TOPICS});
+assert.equal(nlLowerTopics.physicsTeachingKind,'mixed');
+assert.ok(nlLowerTopics.topics.length>0,'NL lower shared band keeps general Physics components available');
+const nlUpper=physicsCountryGradePlan({country:'NL',stage:'upper',grade:'V4',years:worldwideSchoolYears('NL','medium')});
+assert.equal(nlUpper.status,'framework-advisory');
+assert.equal(nlUpper.kind,'subject-or-track-dependent');
+assert.equal(nlUpper.trackDependent,true);
+assert.equal(nlUpper.verifiedAnnual,false);
+assert.equal(nlUpper.verifiedTrackSequence,false);
+assert.deepEqual(nlUpper.trackOptions.map(route=>route.id),['VMBO','HAVO','VWO']);
+assert.equal(nlUpper.source,NETHERLANDS_PHYSICS_STAGE_GUIDANCE_2026.upper.sources[0].url);
+assert.equal(nlUpper.sourceScope,'track-dependent-exam-entry-point-not-year-specific');
+const nlContext=vm.createContext({...environment,worldwideSchoolYears,educationCountrySelection:{code:'NL'}});
+vm.runInContext(EDUCATION_TEACHING_YEARS_SCRIPT,nlContext);
+vm.runInContext(EDUCATION_COUNTRY_UI_SCRIPT.slice(first,last),nlContext);
+vm.runInContext(script.slice(start,end),nlContext);
+const nlGroups=JSON.parse(vm.runInContext(
+ "JSON.stringify(scienceYearGroups().map(g=>({stage:g.schoolStage,track:g.track||null,noteOnly:Boolean(g.noteOnly),ids:g.years.map(y=>String(y.id)),labels:g.years.map(y=>y.native||''),note:g.noteEn||'',sources:(g.routeSources||[]).map(s=>s.url)})))",
+ nlContext));
+assert.deepEqual(nlGroups.filter(g=>g.track).map(g=>[g.track,g.ids]),[
+ ['VMBO',['V4']],['HAVO',['V4','V5']],['VWO',['V4','V5','V6']]
+]);
+assert.deepEqual(nlGroups.filter(g=>g.stage==='lower').map(g=>g.ids),[['V1','V2','V3']]);
+assert.ok(nlGroups.filter(g=>g.track).every(g=>/general|advisory|not a verified annual sequence/i.test(g.note)));
+assert.ok(nlGroups.filter(g=>g.track).every(g=>g.sources.length>=2));
+const nlPrimaryInfo=nlGroups.find(g=>g.stage==='primary');
+assert.equal(nlPrimaryInfo.noteOnly,true,'Dutch integrated primary science is informational, not a standalone Physics year');
+assert.deepEqual(nlPrimaryInfo.ids,[]);
+assert.match(nlPrimaryInfo.note,/Groep 1–8/);
+assert.ok(nlPrimaryInfo.sources.length>=2);
+assert.equal(nlGroups.filter(g=>g.stage==='primary'&&!g.noteOnly).length,0,
+ 'Dutch primary concepts must not be presented as standalone Physics classes');
+
 // Austria: the year cards come from the worldwide Schulstufen scheme filtered by
 // the verified teaching years, so this case uses the real path, not the stub.
 const austrian=vm.createContext({EDUCATION_SCHOOL_YEARS_DATA:EDUCATION_SCHOOL_YEARS,

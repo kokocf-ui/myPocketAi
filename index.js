@@ -102,6 +102,10 @@ import {physicsGrade6Laboratories} from './physics_grade6_labs.mjs';
 import {physicsLaboratoryYearInvestigations} from './physics_europe_practicals.mjs';
 import {physicsUniversityIndependentInvestigation} from './physics_university_independent_investigations.mjs';
 import {physicsCountryGradePlan} from './physics_europe_frameworks.mjs';
+import {
+ NETHERLANDS_PHYSICS_STAGE_GUIDANCE_2026,
+ NETHERLANDS_PHYSICS_UPPER_TRACKS_2026
+} from './physics_netherlands_tracks_2026.mjs';
 import {physicsAdvisoryTopicLessons} from './physics_europe_lesson_bank.mjs';
 import {PHYSICS_LOWER_ENGLISH_LESSONS} from './physics_lower_english_lessons.mjs';
 import {physicsPrimaryYearLessons} from './physics_primary_lessons.mjs';
@@ -8336,7 +8340,7 @@ const SCIENCE_OTHER_TOPICS={
   {id:'astrophysics',ro:'Astrofizică',en:'Astrophysics'}
  ]
 };
-let scienceJourney={stage:'subjects',subject:null,level:null,schoolStage:null,grade:null,gradePosition:0,specialty:null,topic:null,universityRoute:null};
+let scienceJourney={stage:'subjects',subject:null,level:null,schoolStage:null,grade:null,gradePosition:0,track:null,specialty:null,topic:null,universityRoute:null};
 let scienceVoiceActive=false,scienceLastReply='',scienceRequestController=null;
 function scienceSubjectInfo(){return SCIENCE_SUBJECTS.find(s=>s.id===scienceJourney.subject)||null}
 function scienceTopicAllowedGrade(topic){
@@ -8541,7 +8545,8 @@ window.visualViewport?.addEventListener('resize',scienceFitViewport,{passive:tru
 // in this project's subject curriculum, not imposed internationally.
 function scienceYearGroups(){
  const country=educationCountrySelection.code;
- const minRo={physics:6,chemistry:7,biology:5,astronomy:5}[scienceJourney.subject]||5;
+ const subject=scienceJourney.subject;
+ const minRo={physics:6,chemistry:7,biology:5,astronomy:5}[subject]||5;
  const seen=new Set();
  const bands=[
   {level:'beginner',schoolStage:'primary',ro:'Primar · științe integrate',en:'Primary · integrated science'},
@@ -8550,18 +8555,18 @@ function scienceYearGroups(){
   {level:'advanced',schoolStage:'advanced',ro:'Universitate și specializări',en:'University and specialisations'}
  ];
  // Primary integrated science must not appear as standalone Physics/Chemistry.
- // Astronomy keeps its advisory school bands: the astronomy years are labelled
- // as advisory routes, not as a certified national curriculum, and hiding them
- // left the subject with no year to open (regression 2026-12-10).
- return bands.filter(band=>!(band.schoolStage==='primary'&&['physics','chemistry'].includes(scienceJourney.subject))).map(band=>{
+ // Dutch Physics upper-secondary cards split structural years by VMBO/HAVO/VWO;
+ // the lesson packs behind them remain explicitly general until the track
+ // examination documents and school-year allocations are reviewed.
+ const groups=bands.filter(band=>!(band.schoolStage==='primary'&&['physics','chemistry'].includes(subject))).flatMap(band=>{
   let years=eduYearOptions(country,band.schoolStage==='upper'?'intermediate':band.schoolStage,'science').filter(entry=>entry&&entry.id);
   if(country==='RO'&&band.schoolStage==='lower')
    years=years.filter(entry=>Number.isInteger(Number(entry.id))&&Number(entry.id)>=minRo&&Number(entry.id)<=8);
   // Romania: grades I–II science is Matematică și explorarea mediului (Math
   // packs); Biology primary = Științe ale naturii, grades III–IV only.
-  if(country==='RO'&&band.schoolStage==='primary'&&scienceJourney.subject==='biology')
+  if(country==='RO'&&band.schoolStage==='primary'&&subject==='biology')
    years=years.filter(entry=>['3','4'].includes(String(entry.id)));
-  if(scienceJourney.subject==='physics'&&band.schoolStage==='lower'){
+  if(subject==='physics'&&band.schoolStage==='lower'){
    const all=[...years];
    years=years.filter(entry=>SCIENCE_GRADE_TOPIC_PLAN({
     country,subject:'physics',stage:'lower',grade:entry.id,years:all,topics:PHYSICS_TOPIC_DATA
@@ -8571,20 +8576,50 @@ function scienceYearGroups(){
    years=years.filter(entry=>Number.isInteger(Number(entry.id))&&Number(entry.id)>=9&&Number(entry.id)<=12);
   const nationalUni=band.schoolStage==='advanced'&&typeof scienceNationalUniYears==='function'?scienceNationalUniYears(country):[];
   if(nationalUni.length)years=nationalUni;
-  else if(band.schoolStage==='advanced')years=scienceJourney.subject==='physics'?
+  else if(band.schoolStage==='advanced')years=subject==='physics'?
    physicsUniversityYears(country,scienceJourney.universityRoute):
-   scienceJourney.subject==='chemistry'&&typeof chemistryUniversityYears==='function'?chemistryUniversityYears(country,scienceJourney.universityRoute):
-   scienceJourney.subject==='biology'&&typeof biologyUniversityYears==='function'?biologyUniversityYears(country,scienceJourney.universityRoute):
-   scienceJourney.subject==='astronomy'?astronomyUniversityYears(country,scienceJourney.universityRoute):
+   subject==='chemistry'&&typeof chemistryUniversityYears==='function'?chemistryUniversityYears(country,scienceJourney.universityRoute):
+   subject==='biology'&&typeof biologyUniversityYears==='function'?biologyUniversityYears(country,scienceJourney.universityRoute):
+   subject==='astronomy'?astronomyUniversityYears(country,scienceJourney.universityRoute):
    years.slice(0,1);
   years=years.filter(entry=>{
    const key=band.schoolStage+':'+String(entry.id);
    if(seen.has(key))return false;
    seen.add(key);return true;
   });
-  if(nationalUni.length)return {...band,ro:'Universitate · licență',en:'University · Bachelor',years};
-  return {...band,years};
- }).filter(group=>group.years.length);
+  if(nationalUni.length)return [{...band,ro:'Universitate · licență',en:'University · Bachelor',years}];
+
+  if(country==='NL'&&subject==='physics'&&band.schoolStage==='lower'){
+   const guidance=NETHERLANDS_PHYSICS_STAGE_GUIDANCE_2026.lower;
+   return [{...band,
+    ro:'VO · onderbouw · NaSk / științe integrate',
+    en:'VO · underbouw · NaSk / integrated science',
+    noteRo:guidance.noteRo,noteEn:guidance.noteEn,routeSources:guidance.sources,years}];
+  }
+  if(country==='NL'&&subject==='physics'&&band.schoolStage==='upper'){
+   const allYears=[...years];
+   return NETHERLANDS_PHYSICS_UPPER_TRACKS_2026.map(route=>{
+    const routeYears=route.grades.map(grade=>{
+     const canonicalPosition=allYears.findIndex(year=>String(year.id)===String(grade));
+     const base=canonicalPosition<0?null:allYears[canonicalPosition];
+     const label=route.yearLabels?.[grade];
+     return base?{...base,...(label||{}),id:String(grade),canonicalPosition,routeTrack:route.id}:null;
+    }).filter(Boolean);
+    return {...band,ro:route.ro,en:route.en,track:route.id,years:routeYears,
+     allYears,noteRo:route.noteRo,noteEn:route.noteEn,routeSources:route.sources,
+     routeStatus:'advisory-track-route',verifiedAnnual:false,verifiedTrackSequence:false};
+   }).filter(group=>group.years.length);
+  }
+  return [{...band,years}];
+ });
+ if(country==='NL'&&subject==='physics'){
+  const guidance=NETHERLANDS_PHYSICS_STAGE_GUIDANCE_2026.primary;
+  groups.unshift({level:'beginner',schoolStage:'primary',
+   ro:'Primar · științe integrate',en:'Primary · integrated science',
+   noteRo:guidance.noteRo,noteEn:guidance.noteEn,routeSources:guidance.sources,
+   years:[],noteOnly:true});
+ }
+ return groups.filter(group=>group.years.length||group.noteOnly);
 }
 
 function sciencePhysicsLawText(law,subject='physics'){
@@ -8862,6 +8897,11 @@ function scienceJourneyShowChoices(stage){
      'Stage-level framework verified; annual teaching order is advisory.'):
     learningLabel('Parcurs orientativ din surse educaționale, nu programă națională verificată.',
      'Advisory study sequence, not a verified national annual syllabus.'));
+   if(educationCountrySelection.code==='NL'&&scienceJourney.track){
+    note.textContent+=' '+learningLabel(
+     'Filiera selectată: '+scienceJourney.track+'. Pachetul afișat rămâne general și nu reprezintă o succesiune anuală oficială.',
+     'Selected route: '+scienceJourney.track+'. The displayed pack remains general and is not an official annual sequence.');
+   }
  }
  const list=document.createElement('div');
  list.className='math-choice-list science-choice-list';
@@ -8942,6 +8982,26 @@ function scienceJourneyShowChoices(stage){
   for(const group of scienceGroups){
    const section=document.createElement('section');section.className='science-year-band';
    const heading=document.createElement('h3');heading.textContent=learningLabel(group.ro,group.en);
+   section.append(heading);
+   if(group.noteRo){
+    const routeNote=document.createElement('p');routeNote.className='science-year-note';
+    routeNote.style.cssText='font-size:12px;line-height:1.4;margin:6px 0 8px;max-width:100%;overflow-wrap:anywhere;';
+    routeNote.textContent=learningLabel(group.noteRo,group.noteEn||group.noteRo);
+    section.append(routeNote);
+   }
+   if(Array.isArray(group.routeSources)&&group.routeSources.length){
+    const sourceRow=document.createElement('p');sourceRow.className='science-year-sources';
+    sourceRow.style.cssText='font-size:12px;line-height:1.4;margin:0 0 10px;display:flex;flex-wrap:wrap;gap:4px 10px;';
+    sourceRow.append(document.createTextNode(learningLabel('Surse:','Sources:')+' '));
+    for(const source of group.routeSources){
+     if(!source?.url||!String(source.url).startsWith('https://'))continue;
+     const link=document.createElement('a');link.href=source.url;link.target='_blank';link.rel='noopener noreferrer';
+     link.textContent=learningLabel(source.labelRo||source.id||'Referință',source.labelEn||source.id||'Reference');
+     sourceRow.append(link);
+    }
+    section.append(sourceRow);
+   }
+   if(group.noteOnly){list.append(section);continue;}
    const tiles=document.createElement('div');tiles.className='science-year-tiles';
    const renderYearTiles=years=>{
     tiles.replaceChildren();
@@ -8971,7 +9031,9 @@ function scienceJourneyShowChoices(stage){
        learningLabel(' lecții',' lessons');
     }
      tile.onclick=()=>{
-      scienceJourney.level=group.level;scienceJourney.schoolStage=group.schoolStage;scienceJourney.grade=year.id;scienceJourney.gradePosition=position;
+      scienceJourney.level=group.level;scienceJourney.schoolStage=group.schoolStage;scienceJourney.grade=year.id;
+      scienceJourney.gradePosition=Number.isInteger(year.canonicalPosition)?year.canonicalPosition:position;
+      scienceJourney.track=group.track||null;
       scienceJourney.topic=null;scienceJourney.specialty=null;
       // An authored national Bachelor year (e.g. DE Physik uni-ba-1) opens its lessons directly.
       const nextStage=group.level==='advanced'&&!scienceUniAuthoredYear()?'specialties':'topics';
@@ -9029,8 +9091,8 @@ function scienceJourneyShowChoices(stage){
      renderYearTiles(getYears(educationCountrySelection.code,picker.value));
      describe();scienceFitViewport();
     };
-    heading.append(picker);describe();section.append(heading,tiles,description);
-   }else section.append(heading,tiles);
+    heading.append(picker);describe();section.append(tiles,description);
+   }else section.append(tiles);
    list.append(section);
   }
  }
@@ -9899,6 +9961,8 @@ let PHYSICS_EUROPE_REFERENCE;
 let PHYSICS_EUROPE_REFERENCES;
 let PHYSICS_ADVISORY_TOPIC_SEQUENCES;
 let PHYSICS_COUNTRY_YEAR_SEQUENCES;
+const NETHERLANDS_PHYSICS_STAGE_GUIDANCE_2026=${JSON.stringify(NETHERLANDS_PHYSICS_STAGE_GUIDANCE_2026)};
+const NETHERLANDS_PHYSICS_UPPER_TRACKS_2026=${JSON.stringify(NETHERLANDS_PHYSICS_UPPER_TRACKS_2026)};
 const physicsCountryGradePlan=${physicsCountryGradePlan.toString()};
 const CHEMISTRY_EUROPE_REFERENCES=${JSON.stringify(CHEMISTRY_EUROPE_REFERENCES)};
 const CHEMISTRY_NOT_OFFERED_LOWER_YEARS=${JSON.stringify(CHEMISTRY_NOT_OFFERED_LOWER_YEARS)};
