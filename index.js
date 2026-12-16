@@ -8109,8 +8109,10 @@ const POCKET_EXIT_ANSWERS={
 };
 function pocketExitChoice(value){
  const normalize=text=>String(text||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()
-  .replace(/[’']/g,'').replace(/[^\p{L}\p{N}\s]/gu,' ').split(/\s+/).filter(Boolean).join(' ');
+  .replace(/ß/g,'s'.repeat(2)).replace(/[’']/g,'').replace(/[^\p{L}\p{N}\s]/gu,' ').split(/\s+/).filter(Boolean).join(' ');
  const simplified=normalize(value);
+ if(state.language==='de'&&/^(?:app|anwendung) nicht (?:schliess(?:e|en|t)?|beend(?:e|en))$/.test(simplified))return 'stay';
+ if(state.language==='de'&&/^(?:app|anwendung) (?:schliess(?:e|en|t)?|beend(?:e|en))$/.test(simplified))return 'close';
  const answer=POCKET_EXIT_ANSWERS[state.language]||POCKET_EXIT_ANSWERS.en;
  const startsWithAnswer=phrases=>phrases.some(phrase=>{const normalized=normalize(phrase);return simplified===normalized||simplified.startsWith(normalized+' ')});
  if(startsWithAnswer(answer.stay)||startsWithAnswer(POCKET_EXIT_ANSWERS.ro.stay)||startsWithAnswer(POCKET_EXIT_ANSWERS.en.stay))return 'stay';
@@ -8127,7 +8129,7 @@ function pocketExitQuestion(){
 }
 function pocketExitStatus(kind,text=''){
  let message=learningLabel('Te ascult…','Listening…');
- if((kind===1||kind===2)&&text)message=String(text);
+ if((kind===1||kind===2||kind===5)&&text)message=String(text);
  if(kind===3)message=dialogText('Microfonul Android nu este disponibil.','Android microphone is unavailable.');
  if(kind===4)message=dialogText('Microfonul Android nu este disponibil.','Microphone interrupted. Please try again.');
  if(avatarStatus)avatarStatus.textContent=message;
@@ -8157,8 +8159,14 @@ function pocketExitClose(){
  avatar3dSend('stop');hideAvatar();
 }
 function pocketExitConfirm(){
+ const failure=dialogText('Comanda a fost recunoscută, dar nu am putut închide aplicația. Folosește butonul Android și raportează acest mesaj.','The command was recognized, but Android could not close the app. Use the Android system button and report this message.');
+ try{
+  const bridge=window.PocketAndroidNavigation;
+  if(typeof bridge?.postMessage!=='function'){pocketExitStatus(5,failure);return false;}
+  bridge.postMessage('exit');
+ }catch{pocketExitStatus(5,failure);return false;}
  pocketExitClose();
- try{window.PocketAndroidNavigation?.postMessage?.('exit')}catch{}
+ return true;
 }
 function pocketSyncExitDock(){
  const nav=document.querySelector('.bottom-nav');
@@ -26277,9 +26285,10 @@ function evaClientNormalize(value){
   .toLowerCase().replace(/[^a-z0-9 ]+/g,' ').replace(/\\s+/g,' ').trim();
 }
 function isEvaExitCommandClient(value){
- const t=evaClientNormalize(value).replace(/^(?:(?:buna|salut|hei|hey|hello|hi) )?(?:eva|evo) /,'');
+ const t=evaClientNormalize(String(value||'').replace(/[ßẞ]/g,'s'.repeat(2))).replace(/^(?:(?:buna|salut|hei|hey|hello|hi) )?(?:eva|evo) /,'');
  return /^(?:(?:vreau|as vrea|doresc|mi ar placea) sa (?:inchid|ies din|parasesc|opresc)|(?:te rog sa )?(?:inchide|inchid|opreste|paraseste|iesi din)|(?:i want to|please|can you) (?:close|exit|quit)|(?:close|exit|quit)) (?:acum )?(?:aplicatia(?: asta)?|aplicatie|app|the app|the application|application|mypocket ai|my pocket ai|pocket ai)(?: te rog)?$/.test(t)
-  ||/^(?:(?:je veux|je voudrais|je souhaite) (?:fermer|quitter|sortir de)|(?:ferme|fermer|fermez|quitte|quitter|quittez)) (?:l |de l )?(?:application|app|appli|mypocket ai|my pocket ai|pocket ai)(?: (?:s il vous plait|maintenant|tout de suite))?$/.test(t);
+  ||/^(?:(?:je veux|je voudrais|je souhaite) (?:fermer|quitter|sortir de)|(?:ferme|fermer|fermez|quitte|quitter|quittez)) (?:l |de l )?(?:application|app|appli|mypocket ai|my pocket ai|pocket ai)(?: (?:s il vous plait|maintenant|tout de suite))?$/.test(t)
+  ||/^(?:(?:ich (?:mochte|will)|bitte|kannst du(?: bitte)?|konnen sie(?: bitte)?) )?(?:(?:die )?(?:app|anwendung|applikation|mypocket ai) (?:bitte )?(?:schliess(?:e|en|t)?(?: sie)?|beend(?:e|en)(?: sie)?|verlass(?:e|en)(?: sie)?)|(?:schliess(?:e|en|t)?|beend(?:e|en)|verlass(?:e|en)) (?:bitte )?(?:sie )?(?:die )?(?:app|anwendung|applikation|mypocket ai))$/.test(t);
 }
 ${evaFarewellIntent.toString()}
 ${evaFarewellFallback.toString()}
