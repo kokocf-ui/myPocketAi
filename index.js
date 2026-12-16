@@ -8126,19 +8126,10 @@ function pocketExitQuestion(){
  return questions[state.language]||questions.en;
 }
 function pocketExitStatus(kind,text=''){
- const messages={
-  ro:{waiting:'Pregătesc ascultarea…',listening:'Ascult… Spune „Da” sau „Nu”.',heard:'Am auzit: ',noSpeech:'Nu am auzit răspunsul. Ascult din nou…',unrecognized:'Nu am recunoscut: ',unrecognizedEnd:'. Spune „Da” sau „Nu”.',instructions:'Spune „Da” sau „Nu” sau folosește butoanele.',error:'Microfonul a fost întrerupt. Folosește butoanele de mai jos.',unavailable:'Microfonul Android nu este disponibil.'},
-  en:{waiting:'Preparing to listen…',listening:'Listening… Say “Yes” or “No”.',heard:'Heard: ',noSpeech:'I did not hear an answer. Listening again…',unrecognized:'I did not recognize: ',unrecognizedEnd:'. Say “Yes” or “No”.',instructions:'Say “Yes” or “No”, or use the buttons.',error:'The microphone was interrupted. Use the buttons below.',unavailable:'Android microphone is unavailable.'},
-  fr:{waiting:'Préparation de l’écoute…',listening:'Je vous écoute… Dites « Oui » ou « Non ».',heard:'J’ai entendu : ',noSpeech:'Je n’ai pas entendu de réponse. Je réécoute…',unrecognized:'Je n’ai pas reconnu : ',unrecognizedEnd:'. Dites « Oui » ou « Non ».',instructions:'Dites « Oui » ou « Non », ou utilisez les boutons.',error:'Le microphone a été interrompu. Utilisez les boutons ci-dessous.',unavailable:'Le microphone Android est indisponible.'}
- };
- const known=messages[state.language],copy=known||messages.en;
- const translate=value=>{
-  if(known||state.language==='en'||typeof window.pocketEngineString!=='function')return value;
-  try{return window.pocketEngineString(value,state.language)||value}catch{return value}
- };
- let message=translate(copy[kind]||copy.listening);
- if(kind==='heard')message=translate(copy.heard)+String(text||'');
- if(kind==='unrecognized')message=translate(copy.unrecognized)+String(text||'')+translate(copy.unrecognizedEnd);
+ let message=learningLabel('Te ascult…','Listening…');
+ if((kind===1||kind===2)&&text)message=String(text);
+ if(kind===3)message=dialogText('Microfonul Android nu este disponibil.','Android microphone is unavailable.');
+ if(kind===4)message=dialogText('Microfonul Android nu este disponibil.','Microphone interrupted. Please try again.');
  if(avatarStatus)avatarStatus.textContent=message;
 }
 function pocketExitSay(text){
@@ -8147,11 +8138,11 @@ function pocketExitSay(text){
 function pocketExitListen(){
  if(!pocketExitOpen)return;
  if(!pocketNativeVoiceAvailable()){
-  pocketExitListening=false;pocketExitStatus('unavailable');return;
+  pocketExitListening=false;pocketExitStatus(3);return;
  }
- pocketExitStatus('waiting');pocketExitListening=true;
+ pocketExitStatus(0);pocketExitListening=true;
  if(!pocketNativeVoiceSend({action:'listen',mode:'exit',language:pocketExitLanguage()})){
-  pocketExitListening=false;pocketExitStatus('unavailable');
+  pocketExitListening=false;pocketExitStatus(3);
  }
 }
 function pocketExitClose(){
@@ -8192,7 +8183,7 @@ function pocketExitPrompt(){
  document.querySelector('main.page')?.setAttribute('inert','');
  clearTimeout(state.avatarTimer);
  const question=pocketExitQuestion();
- showAvatar({message:question,status:learningLabel('Pregătesc ascultarea…','Getting ready to listen…'),speaking:true});pocketExitStatus('waiting');
+ showAvatar({message:question,status:learningLabel('Te ascult…','Listening…'),speaking:true});pocketExitStatus(0);
  avatarOverlay.classList.add('exit-mode');
  let buttons=avatarOverlay.querySelector('.exit-buttons');
  if(!buttons){
@@ -8227,11 +8218,11 @@ function pocketExitVoiceResult(data){
  }
  if(data?.mode!=='exit')return true;
  if(data.status==='listening'){
-  pocketExitListening=true;pocketExitStatus('listening');return true;
+  pocketExitListening=true;pocketExitStatus(0);return true;
  }
  if(data.status==='partial'&&pocketExitListening){
   const transcript=String(data.text||'').trim();
-  if(transcript)pocketExitStatus('heard',transcript);
+  if(transcript)pocketExitStatus(1,transcript);
   pocketClearExitTimer();
   const choice=pocketExitChoice(transcript);
   if(choice){
@@ -8253,16 +8244,16 @@ function pocketExitVoiceResult(data){
   else if(choice==='stay')pocketExitClose();
   else{
    pocketExitRetryCount++;
-   pocketExitStatus(transcript?'unrecognized':'noSpeech',transcript);
+   pocketExitStatus(2,transcript);
    if(pocketExitRetryCount<=2){
     pocketExitRetryTimer=setTimeout(()=>{
      pocketExitRetryTimer=null;
      if(pocketExitOpen)pocketExitListen();
     },650);
-   }else pocketExitStatus('instructions');
+   }else pocketExitStatus(2);
   }
  }else if(data.status==='error'){
-  pocketClearExitTimer();pocketExitListening=false;pocketExitStatus('error');
+  pocketClearExitTimer();pocketExitListening=false;pocketExitStatus(4);
  }
  return true;
 }
@@ -26286,24 +26277,9 @@ function evaClientNormalize(value){
   .toLowerCase().replace(/[^a-z0-9 ]+/g,' ').replace(/\\s+/g,' ').trim();
 }
 function isEvaExitCommandClient(value){
- let t=evaClientNormalize(value);
- const prefixes=['buna eva ','salut eva ','hei eva ','hey eva ','hello eva ','hi eva ','eva ','evo '];
- for(const prefix of prefixes){if(t.startsWith(prefix)){t=t.slice(prefix.length);break}}
- const commands=new Set([
-  'inchide aplicatia','inchide aplicatia acum','inchide aplicatia te rog','te rog inchide aplicatia',
-  'inchide aplicatia asta','inchid aplicatia','vreau sa inchid aplicatia','as vrea sa inchid aplicatia',
-  'doresc sa inchid aplicatia','vreau sa ies din aplicatie','ies din aplicatie','iesi din aplicatie','opreste aplicatia',
-  'close app','close the app','close application','close the application','exit app','exit the app',
-  'quit app','quit the app','i want to close the app','i want to close app','i want to exit the app',
-  'please close the app','please close app','please exit the app','can you close the app','can you close app',
-  'ferme l application','fermer l application','fermez l application','quitte l application','quitter l application','quittez l application',
-  'ferme l app','fermer l app','fermez l app','quitte l app','quitter l app','quittez l app',
-  'je veux fermer l application','je veux quitter l application','je voudrais fermer l application',
-  'je voudrais quitter l application','je souhaite fermer l application','je souhaite quitter l application',
-  'je veux fermer l app','je veux quitter l app','fermer application','quitter application'
- ]);
- if(commands.has(t))return true;
- return [' please',' te rog',' s il vous plait'].some(suffix=>t.endsWith(suffix)&&commands.has(t.slice(0,-suffix.length)));
+ const t=evaClientNormalize(value).replace(/^(?:(?:buna|salut|hei|hey|hello|hi) )?(?:eva|evo) /,'');
+ return /^(?:(?:vreau|as vrea|doresc|mi ar placea) sa (?:inchid|ies din|parasesc|opresc)|(?:te rog sa )?(?:inchide|inchid|opreste|paraseste|iesi din)|(?:i want to|please|can you) (?:close|exit|quit)|(?:close|exit|quit)) (?:acum )?(?:aplicatia(?: asta)?|aplicatie|app|the app|the application|application|mypocket ai|my pocket ai|pocket ai)(?: te rog)?$/.test(t)
+  ||/^(?:(?:je veux|je voudrais|je souhaite) (?:fermer|quitter|sortir de)|(?:ferme|fermer|fermez|quitte|quitter|quittez)) (?:l |de l )?(?:application|app|appli|mypocket ai|my pocket ai|pocket ai)(?: (?:s il vous plait|maintenant|tout de suite))?$/.test(t);
 }
 ${evaFarewellIntent.toString()}
 ${evaFarewellFallback.toString()}

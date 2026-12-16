@@ -51,7 +51,7 @@ const flowContext={
  pocketSpeechLocale:lang=>({fr:'fr-FR',ro:'ro-RO'}[lang]||lang),
  window:{addEventListener(){},PocketAndroidVoice:{postMessage(message){exitBridgeMessages.push(JSON.parse(message))}}},
  document:{},avatarStatus:{textContent:''},avatarOverlay:{classList:{remove(){}}},voiceWave:{hidden:false},
- avatar3dSend(){},hideAvatar(){},pocketNativeVoiceAvailable:()=>true,
+ avatar3dSend(){},hideAvatar(){},learningLabel:(ro,en)=>en,dialogText:(ro,en)=>en,pocketNativeVoiceAvailable:()=>true,
  pocketNativeVoiceSend(payload){exitBridgeMessages.push(payload);return true},
  setTimeout(callback,ms){const id=++nextExitTimer;pendingExitTimers.set(id,{callback,ms});return id},
  clearTimeout(id){pendingExitTimers.delete(id)}
