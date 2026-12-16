@@ -136,7 +136,7 @@ function fireTimer(ms){
 
 beginListening('fr');
 deliver({mode:'exit',status:'recognized',text:'oui'});
-assert.equal(navigationMessages.at(-1),'exit','French spoken confirmation reaches Android Activity.finish() bridge');
+assert.equal(navigationMessages.at(-1),'exit','French spoken confirmation reaches the Android task-removal bridge');
 assert.equal(flowContext.exitFlowIsOpen(),false,'Successful confirmation closes the prompt');
 assert.equal(voiceBridgeMessages.at(-1).action,'stop','Closing the prompt stops native listening');
 
@@ -247,8 +247,8 @@ assert.ok(nativeMain.includes('window.pocketAndroidBack && window.pocketAndroidB
  'The Android system Back button delegates into the JavaScript navigation flow');
 assert.ok(nativeMain.includes('if("exit".equals(message.getData())){')&&
  nativeMain.includes('window.pocketAndroidNativeExitAcknowledged && window.pocketAndroidNativeExitAcknowledged();')&&
- nativeMain.includes('result->runOnUiThread(finishActivity)')&&nativeMain.includes('Finishing MainActivity after exit confirmation')&&
- nativeMain.includes('finish();'),
- 'All confirmed routes receive native acknowledgement and converge on Activity.finish()');
+ nativeMain.includes('result->runOnUiThread(removeAppTask)')&&nativeMain.includes('Removing app task after exit confirmation')&&
+ nativeMain.includes('finishAndRemoveTask();'),
+ 'All affirmative routes receive native acknowledgement and remove the complete Android app task');
 
 console.log('Exit voice tests passed: localized prompt reuse, voice lifecycle, Android callback dispatch, retry lifecycle and native close bridge.');

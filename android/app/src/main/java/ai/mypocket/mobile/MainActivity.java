@@ -1147,6 +1147,7 @@ public final class MainActivity extends ComponentActivity {
                 if(!"https".equals(Uri.parse(url).getScheme())||!APP_HOST.equals(Uri.parse(url).getHost()))return;
                 // Show the exact version of this installed signed APK in Settings.
                 view.evaluateJavascript("window.__pocketNativeAppVersion="+JSONObject.quote(BuildConfig.VERSION_NAME)
+                    +";window.__pocketNativePreviewBuild="+BuildConfig.TOOLS_UI_PREVIEW
                     +";window.dispatchEvent(new Event('pocket-native-version'));",null);
                 dispatchCommunicationInvite();
                 dispatchCommunicationNotification();
@@ -1525,26 +1526,28 @@ public final class MainActivity extends ComponentActivity {
             WebViewCompat.addWebMessageListener(web,"PocketAndroidNavigation",
                 Collections.singleton("https://"+APP_HOST),
                 (view,message,origin,isMainFrame,replyProxy)->{
-                    if(!isMainFrame||!APP_HOST.equals(origin.getHost()))return;
+                    if(!isMainFrame||origin==null||!"https".equalsIgnoreCase(origin.getScheme())
+                        ||!APP_HOST.equalsIgnoreCase(origin.getHost()))return;
                     if("exit".equals(message.getData())){
                         android.util.Log.i("PocketNavigation","Received confirmed app-exit request");
                         runOnUiThread(()->{
-                            Runnable finishActivity=()->{
-                                if(!isFinishing()){
-                                    android.util.Log.i("PocketNavigation","Finishing MainActivity after exit confirmation");
-                                    finish();
+                            Runnable removeAppTask=()->{
+                                if(!isFinishing()&&!isDestroyed()){
+                                    android.util.Log.i("PocketNavigation","Removing app task after exit confirmation; taskId="
+                                        +getTaskId()+", isTaskRoot="+isTaskRoot());
+                                    finishAndRemoveTask();
                                 }
                             };
                             try{
                                 view.evaluateJavascript(
                                     "window.pocketAndroidNativeExitAcknowledged && window.pocketAndroidNativeExitAcknowledged();",
-                                    result->runOnUiThread(finishActivity));
-                                // Do not leave an app stuck open if WebView cannot return the
-                                // acknowledgement callback; native finish remains authoritative.
-                                voiceEndpointHandler.postDelayed(finishActivity,1500L);
+                                    result->runOnUiThread(removeAppTask));
+                                // Leaving the app is authoritative even if WebView cannot return
+                                // its acknowledgement callback or the JS prompt remains visible.
+                                voiceEndpointHandler.postDelayed(removeAppTask,1500L);
                             }catch(Exception error){
-                                android.util.Log.w("PocketNavigation","Exit acknowledgement failed; finishing natively",error);
-                                finishActivity.run();
+                                android.util.Log.w("PocketNavigation","Exit acknowledgement failed; removing app task natively",error);
+                                removeAppTask.run();
                             }
                         });
                     }

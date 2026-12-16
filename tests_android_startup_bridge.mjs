@@ -16,8 +16,14 @@ assert.ok(page.includes("bridge.postMessage('exit')"),'Voice and buttons send th
 assert.ok(main.includes('if("exit".equals(message.getData())){'),'Native app-close message reaches the finalization handler');
 assert.ok(main.includes('window.pocketAndroidNativeExitAcknowledged && window.pocketAndroidNativeExitAcknowledged();'),
  'Native lifecycle acknowledgement is returned to the WebView before the prompt hides');
-assert.ok(main.includes('result->runOnUiThread(finishActivity)')&&main.includes('voiceEndpointHandler.postDelayed(finishActivity,1500L)')&&main.includes('Finishing MainActivity after exit confirmation'),
- 'MainActivity.finish() is authoritative, with a native fallback if WebView cannot acknowledge');
+assert.ok(main.includes('result->runOnUiThread(removeAppTask)')&&main.includes('voiceEndpointHandler.postDelayed(removeAppTask,1500L)')&&
+ main.includes('finishAndRemoveTask();')&&main.includes('Removing app task after exit confirmation'),
+ 'Android removes the entire app task after acknowledging, with a native fallback if WebView cannot respond');
+assert.ok(main.includes('getTaskId()+", isTaskRoot="+isTaskRoot()'),
+ 'Exit diagnostics identify the task being removed');
+assert.ok(page.includes("window.__pocketNativePreviewBuild===true?'TEST APK':'APK'")&&
+ page.includes("label.textContent='Android '+channel+' package version · '+version;"),
+ 'The in-app Settings label distinguishes the test APK package version from the UI version');
 const begin=page.indexOf('async function openTransitJourneyMap(selected,resume=null){');
 const end=page.indexOf('async function selectTransitJourney(options,index){',begin);
 assert.ok(begin>=0&&end>begin);
