@@ -6,6 +6,7 @@ import {assistantUnderstandRequest} from './assistant_understanding.mjs';
 import {parseCulinaryRequest,recipeDishKeywords,recipeSpeciesCompatible,culinarySearchQuery,humanizeRecipeDuration,humanizeRecipeServings} from './culinary_intent.mjs';
 import {classifyAssistantFeedback,resolveRecipeFollowupComplaint,resolveRecipeRequestRecall,formatRecipeRequestRecall} from './social_feedback.mjs';
 import {assembleSourcedRecipeVariants,recipeIngredientSignature,recipeQualityGate} from './culinary_multi.mjs';
+import {isPocketExitCommand} from './pocket_exit_intent.mjs';
 
 for(const [message,quantity,expectedIntent] of [
  ['Dă-mi 3 rețete de guacamole',3,true],
@@ -94,7 +95,7 @@ const casualEnd=index.indexOf('function requestUsesLocation(text){',uiEnd);
 const locationEnd=index.indexOf('async function coordinatesForRequest(text){',casualEnd);
 const needsStart=index.indexOf('function needsLocation(text){',locationEnd);
 assert.ok(uiStart>=0&&uiEnd>uiStart&&casualEnd>uiEnd&&locationEnd>casualEnd);
-const uiContext=vm.createContext({needsLocation:()=>false,state:{currentView:'assistant'},assistantUnderstandRequest,evaFarewellIntent,evaFarewellFallback,evaFarewellReply});
+const uiContext=vm.createContext({needsLocation:()=>false,state:{currentView:'assistant'},assistantUnderstandRequest,evaFarewellIntent,evaFarewellFallback,evaFarewellReply,isPocketExitCommand});
 // Shared functions are injected above: do not evaluate Worker template markers as JS.
 const uiFixture=index.slice(uiStart,locationEnd).replace(/\$\{evaFarewell(?:Intent|Fallback|Reply)\.toString\(\)\}/g,'');
 vm.runInContext(uiFixture,uiContext);

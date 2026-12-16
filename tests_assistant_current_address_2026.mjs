@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import vm from 'node:vm';
+import {isPocketExitCommand} from './pocket_exit_intent.mjs';
 import worker from './backend.js';
 import frontend from './index.js';
 import {assistantSelfLocationQuery} from './assistant_self_location.mjs';
@@ -101,7 +102,7 @@ const start=script.indexOf('function isRecipeQuestion(text){');
 const end=script.indexOf('function requestedTransitCountInMessage(value){',start);
 assert.ok(start>0&&end>start);
 const ctx=vm.createContext({state:{currentView:'assistant',pendingTravelMode:null},assistantSelfLocationQuery,
- assistantBareDestinationQuery:()=>null,cachedCoordinates:()=>null,getCurrentCoordinates:async()=>null,setTimeout,clearTimeout});
+ assistantBareDestinationQuery:()=>null,isPocketExitCommand,cachedCoordinates:()=>null,getCurrentCoordinates:async()=>null,setTimeout,clearTimeout});
 vm.runInContext(script.slice(start,end),ctx);
 for(const q of questions)assert.equal(ctx.requestUsesLocation(q),true,'Frontend must request fresh GPS: '+q);
 for(const q of ['Ce înseamnă adresa IP?', 'Cum funcționează GPS?', 'La ce temperatură fierbe apa?'])

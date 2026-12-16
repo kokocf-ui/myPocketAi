@@ -3670,6 +3670,35 @@ async function handleBackendRequest(request, env, runtime={}) {
       message_received:originalMessage,reply:lang==='ro'?'Sigur, îți spun '+preferredName+'. Eu sunt Eva. 😊':'Of course, I’ll call you '+preferredName+'. I’m Eva. 😊',
       conversation_intent:'eva_name_preference',conversational_reply:true,ai_generated:false,
       web_search_status:'not_needed',location_received:false});
+    // Keep simple wellbeing check-ins on reviewed localized copy rather than
+    // asking the model to improvise a formulaic greeting or grammar.
+    const earlySocialMessage=message.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase()
+      .replace(/[!?.,;:]+/g," ").replace(/\s+/g," ").trim();
+    const earlyWellbeing=/^(?:(?:salut|buna|buna ziua|buna seara|hei|servus|ceau|neata)(?:\s+[\p{L}][\p{L}'’-]{1,29})?\s+)?(?:cum te simti(?: astazi| azi)?|cum esti(?: astazi| azi)?|ce mai faci(?: astazi| azi)?|ce faci(?: astazi| azi)?|cum iti merge(?: astazi| azi)?|how are you(?: feeling)?(?: today)?|how do you feel(?: today)?|how's your day(?: going)?|comment tu te sens(?: aujourd'hui)?|come ti senti(?: oggi)?|como te sientes(?: hoy)?|wie fuhlst du dich(?: heute)?|hoe voel je je(?: vandaag)?|как ты себя чувствуешь(?: сегодня)?|jak sie czujesz(?: dzisiaj)?)$/u.test(earlySocialMessage);
+    if(earlyWellbeing){
+      const preferredAddress=nativeConversationProfile?.preferred_name;
+      const nameSuffix=preferredAddress?", "+preferredAddress:"";
+      const replies={
+        ro:[`Salut${nameSuffix}! Mă simt bine, mulțumesc că ai întrebat. Tu cum te simți? 😊`,
+          `Hei${nameSuffix}! Mă bucur să te aud. Cum îți merge ziua?`,
+          `Bună${nameSuffix}! Sunt bine, îți mulțumesc pentru întrebare. Tu ce mai faci?`],
+        en:["Hey! I'm here and ready to chat. How's your day?","Hi! Good to hear from you. How are you doing?"],
+        fr:["Salut ! Ravie de te retrouver. Comment vas-tu ?"],
+        de:["Hallo! Schön, von dir zu hören. Wie geht es dir?"],
+        it:["Ciao! Che piacere sentirti. Come stai?"],
+        es:["¡Hola! Qué gusto saludarte. ¿Cómo estás?"],
+        pt:["Olá! Que bom falar contigo. Como estás?"],
+        nl:["Hoi! Leuk je weer te spreken. Hoe gaat het?"],
+        ru:["Привет! Рада тебя слышать. Как дела?"],
+        pl:["Cześć! Miło cię słyszeć. Jak się masz?"]
+      };
+      const choices=replies[lang]||replies.en;
+      const recent=Array.isArray(data.history)?data.history.filter(x=>x?.role==="assistant").map(x=>String(x?.content||"")).slice(-8):[];
+      const reply=choices.find(x=>!recent.includes(x))||choices[0];
+      return json({app:"Pocket AI",version:API_VERSION,status:"success",language:lang,
+        message_received:message,reply,conversational_reply:true,ai_generated:false,
+        ai_connected:Boolean(env.AI),web_search_status:"not_needed"});
+    }
     const evaTurn=creativeEntryIntent.requested?null:classifyEvaTurn(message,{module: data.module||'assistant'});
     if(evaTurn?.kind==='exit'){
       return json({app:'Pocket AI',version:API_VERSION,status:'success',language:lang,
@@ -3983,29 +4012,6 @@ async function handleBackendRequest(request, env, runtime={}) {
         conversational_reply:true,ai_generated:false,ai_connected:Boolean(env.AI),
         context_diagnostics:{dialogue_intent_kind:"social_checkin",sentiment:dialogueIntent.sentiment},
         web_search_status:"not_needed"});
-    }
-    const earlySocialMessage=message.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase()
-      .replace(/[!?.,;:]+/g," ").replace(/\s+/g," ").trim();
-    const earlyWellbeing=/^(?:(?:salut|buna|buna ziua|buna seara|hei|servus|ceau|neata)\s+)?(?:cum te simti(?: astazi| azi)?|cum esti(?: astazi| azi)?|ce mai faci(?: astazi| azi)?|ce faci(?: astazi| azi)?|cum iti merge(?: astazi| azi)?|how are you(?: feeling)?(?: today)?|how do you feel(?: today)?|how's your day(?: going)?|comment tu te sens(?: aujourd'hui)?|come ti senti(?: oggi)?|como te sientes(?: hoy)?|wie fuhlst du dich(?: heute)?|hoe voel je je(?: vandaag)?|как ты себя чувствуешь(?: сегодня)?|jak sie czujesz(?: dzisiaj)?)$/u.test(earlySocialMessage);
-    if(earlyWellbeing){
-      const replies={
-        ro:["Salut! Sunt aici și gata de vorbă. Tu cum te simți azi? 😊","Hei! Mă bucur să te aud. Cum îți merge ziua?","Bună! Sunt bine, mulțumesc că întrebi. Tu ce mai faci?"],
-        en:["Hey! I'm here and ready to chat. How's your day?","Hi! Good to hear from you. How are you doing?"],
-        fr:["Salut ! Ravie de te retrouver. Comment vas-tu ?"],
-        de:["Hallo! Schön, von dir zu hören. Wie geht es dir?"],
-        it:["Ciao! Che piacere sentirti. Come stai?"],
-        es:["¡Hola! Qué gusto saludarte. ¿Cómo estás?"],
-        pt:["Olá! Que bom falar contigo. Como estás?"],
-        nl:["Hoi! Leuk je weer te spreken. Hoe gaat het?"],
-        ru:["Привет! Рада тебя слышать. Как дела?"],
-        pl:["Cześć! Miło cię słyszeć. Jak się masz?"]
-      };
-      const choices=replies[lang]||replies.en;
-      const recent=Array.isArray(data.history)?data.history.filter(x=>x?.role==="assistant").map(x=>String(x?.content||"")).slice(-8):[];
-      const reply=choices.find(x=>!recent.includes(x))||choices[0];
-      return json({app:"Pocket AI",version:API_VERSION,status:"success",language:lang,
-        message_received:message,reply,conversational_reply:true,ai_generated:false,
-        ai_connected:Boolean(env.AI),web_search_status:"not_needed"});
     }
     // Interpret common social utterances and country-time questions before location lookup.
     const earlyPlain=message.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[!?.,;:]+/g," ").replace(/\s+/g," ").trim();

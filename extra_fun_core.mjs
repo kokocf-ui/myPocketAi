@@ -51,16 +51,26 @@ function funBirthReading(sun,asc){
  ['imaginație și empatie','dificultatea de a spune nu','ajută pe cineva fără să renunți la odihna și limitele tale']
  ];
  const a=profiles[sun],name=funSignLabel(sun);
- const out=[['Cum citești această hartă','Este un joc de reflecție bazat pe tradiția astrologică, nu un test de personalitate și nu o predicție. Păstrează doar ideile care îți sunt utile.'],
- ['☀ Soarele în '+name,'În limbajul astrologic, Soarele simbolizează ceea ce vrei să exprimi și să construiești. Pentru '+name+', temele sunt '+a[0]+'. Nu înseamnă că aceste trăsături te definesc obligatoriu.'],
- ['Resursă și capcană','Resursă simbolică: '+a[0]+'. De observat, dacă te regăsești: '+a[1]+'. Exemplu practic: '+a[2]+'.']];
+ const out=[
+  ['Cum citești această hartă','Aceasta este o lectură simbolică inspirată din tradiția astrologică, nu un test de personalitate, diagnostic sau predicție. Folosește ideile ca întrebări de reflecție, nu ca verdict despre tine. Experiențele și alegerile tale sunt mai importante decât o etichetă zodiacală.'],
+  ['☀ Soarele în '+name,'În astrologia tropicală, semnul solar este asociat simbolic cu motivația și felul în care îți exprimi voința. Pentru '+name+', tema centrală este '+a[0]+'. Aceasta nu descrie toate laturile personalității și nu prezice evenimente; păstrează doar ceea ce se potrivește experienței tale.'],
+  ['Resursa solară','Poți privi '+a[0]+' ca pe o resursă de exersat, nu ca pe un dar garantat. În viața de zi cu zi, '+a[2]+'. Observă rezultatul într-o situație concretă: te-a ajutat să avansezi, să colaborezi sau să ai grijă de tine?'],
+  ['Provocare și echilibru','Când tema se intensifică, poate apărea '+a[1]+'. Aceasta este doar o posibilă capcană simbolică, nu o trăsătură pe care zodia o impune. Ajută să încetinești, să verifici faptele și să alegi un răspuns care păstrează și inițiativa, și limitele tale.'],
+  ['Întrebare de reflecție','În ce situație recentă ai folosit '+a[0]+' într-un mod care ți-a prins bine? Ce ai putea ajusta data viitoare ca să eviți '+a[1]+'?']
+ ];
  if(FUN_SIGNS[asc]){
-  const b=profiles[asc],same=sun===asc,element=FUN_SIGNS[sun][2]===FUN_SIGNS[asc][2];
-  out.push(['↗ Ascendentul în '+funSignLabel(asc),'Ascendentul este punctul zodiacal care răsărea la est la momentul și locul introduse. Simbolic descrie felul în care intri într-o situație nouă: aici, prin '+b[0]+'. Depinde mult de ora și fusul orar corecte.']);
-  out.push(['Cum se leagă cele două',same?'Soarele și ascendentul sunt în aceeași zodie. În această lectură, intenția și prima impresie pun accent pe aceleași teme. Ai grijă ca '+a[0]+' să nu se transforme în '+a[1]+'.':
-   'Soarele în '+name+' reprezintă intenția, iar ascendentul în '+funSignLabel(asc)+' stilul de început. '+(element?'Ambele sunt din același element: temele se pot întări reciproc. ':'Elementele diferite sunt o invitație simbolică la echilibru, nu un conflict inevitabil. ')+'Încearcă să combini cele două: '+a[2]+', iar la început '+b[2]+'.']);
- }else out.push(['Ce lipsește','Fără ascendent calculabil nu inventăm stilul de început sau relația lui cu Soarele. Verifică orașul, ora și UTC la naștere.']);
- out.push(['Ce înseamnă desenul și gradele','Roata împarte cercul în 12 sectoare de câte 30°. Marcajul ☀ arată Soarele, iar ASC ascendentul. Gradele indică poziții pe cerc, nu procente de compatibilitate sau noroc. Nu sunt calculate Luna, celelalte planete, casele ori aspectele dintre ele.']);
+  const b=profiles[asc],rising=funSignLabel(asc),same=sun===asc,element=FUN_SIGNS[sun][2]===FUN_SIGNS[asc][2];
+  out.push(['↗ Ascendentul în '+rising,'Ascendentul este semnul care se afla la orizontul estic la ora și în locul nașterii, calculat aici din ora locală, diferența UTC și coordonatele orașului. În simbolistica astrologică, descrie felul în care abordezi situații noi și impresia inițială, nu întreaga personalitate. Pentru '+rising+', accentul simbolic cade pe '+b[0]+'. O diferență de oră sau de fus istoric poate schimba rezultatul.']);
+  out.push(['Ascendentul în practică','Într-un context nou, tema de reflecție este '+b[0]+'. O variantă concretă de încercat: '+b[2]+'. Apoi observă dacă această abordare chiar te reprezintă sau dacă a fost potrivită doar pentru situația respectivă; astrograma nu poate decide asta în locul tău.']);
+  out.push(['Cum se completează Soarele și ascendentul',same?
+   'Soarele și ascendentul sunt în aceeași zodie. În această lectură simbolică, motivația și modul inițial de abordare pun accent pe teme asemănătoare: '+a[0]+'. Asta poate părea coerent, dar merită să observi când se transformă în '+a[1]+' și să faci loc și altor perspective.':
+   'Soarele în '+name+' este folosit ca simbol al motivației ('+a[0]+'), iar ascendentul în '+rising+' ca simbol al modului inițial de abordare ('+b[0]+'). '+(element?'Fiind din același element, aceste teme se pot susține reciproc. ':'Elementele diferite pot oferi un contrast interesant, fără să însemne un conflict inevitabil. ')+'Încearcă să le combini: '+a[2]+', apoi '+b[2]+'.']);
+  out.push(['Un exercițiu de integrare','Alege un obiectiv mic pentru următoarele zile. Folosește '+a[2]+' pentru a-ți clarifica motivația, apoi '+b[2]+' ca mod de a începe. La final, evaluează ce a funcționat în realitate, nu cât de bine se potrivește cu descrierea zodiacală.']);
+ }else{
+  out.push(['Ascendentul nu este disponibil','Fără coordonate de oraș confirmate și o diferență UTC corectă nu calculăm ascendentul. Nu completăm golul prin presupuneri: interpretarea de mai sus rămâne despre semnul solar.']);
+  out.push(['Ce poți verifica','Dacă vrei să adaugi ascendentul, verifică ora locală consemnată la naștere, orașul și fusul orar valabil atunci, inclusiv ora de vară. O oră aproximativă poate produce un alt rezultat.']);
+ }
+ out.push(['Ce arată desenul și limitele calculului','Roata împarte cercul în 12 sectoare de câte 30°. Marcajul ☀ arată longitudinea Soarelui, iar ASC ascendentul calculat. Gradele sunt poziții pe cerc, nu procente de compatibilitate sau noroc. Această versiune simplificată nu calculează Luna, celelalte planete, casele ori aspectele și nu poate oferi o hartă natală completă.']);
  return out;
 }
 `;

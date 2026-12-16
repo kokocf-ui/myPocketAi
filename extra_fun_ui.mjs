@@ -33,6 +33,7 @@ function extraFunAstrology(){
  'Alegi doar zodia și perioada. Nicio coordonată nu este necesară. Interpretări simbolice, pentru divertisment.',
  'Just select a zodiac sign and period. No coordinates needed. Symbolic entertainment readings.')));
  const sign=extraFunSelect(panel,extraFunText('Zodia ta','Your zodiac sign'),FUN_SIGNS.map((s,i)=>[String(i),extraFunText(s[0],s[1])]));
+ sign.dataset.pocketPickerMode='scroll';
  const period=extraFunSelect(panel,extraFunText('Perioada','Period'),[
  ['day',extraFunText('Astăzi','Today')],['week',extraFunText('Săptămâna aceasta','This week')],['month',extraFunText('Luna aceasta','This month')]]);
  const actions=extraFunNode('div','extra-fun-buttons');panel.append(actions);
@@ -46,7 +47,14 @@ function extraFunAstrology(){
   pop.content.append(extraFunNode('p','extra-fun-note',lead+' · '+key+' · '+extraFunText(
    'Previziune simbolică, nu informație științifică despre viitor.','A symbolic reading, not a scientific prediction.')));
   const sun=funSolarLongitude(now),aspect=funSolarAspect(idx*30+15,sun);
-  extraFunPopupLine(pop.content,'☀️ Context astronomic','Longitudinea tropicală aproximativă a Soarelui astăzi: '+sun.toFixed(1)+'°. Distanța unghiulară față de mijlocul zodiei selectate: '+aspect.separation.toFixed(1)+'°. Sunt valori astronomice; interpretarea de mai jos rămâne simbolică.');
+  const astronomyText='Longitudinea tropicală aproximativă a Soarelui astăzi: '+sun.toFixed(1)+'°. Distanța unghiulară față de mijlocul zodiei selectate: '+aspect.separation.toFixed(1)+'°. Sunt valori astronomice; interpretarea de mai jos rămâne simbolică.';
+  if(period.value==='day')extraFunPopupLine(pop.content,'☀️ Context astronomic',astronomyText);
+  else{
+   const context=extraFunNode('details','extra-fun-astro-context');
+   context.append(extraFunNode('summary','',extraFunText('☀️ Context astronomic','☀️ Astronomical context')),
+    extraFunNode('p','',astronomyText));
+   pop.content.append(context);
+  }
   if(period.value==='day'){
    for(const line of funHoroscope(idx,key,humor,'day')){
     const split=line.indexOf(' — ');
@@ -56,42 +64,68 @@ function extraFunAstrology(){
    const first=new Date(key+'T12:00:00'),days=period.value==='week'?7:
     new Date(first.getFullYear(),first.getMonth()+1,0).getDate();
    const weekday=new Intl.DateTimeFormat('ro-RO',{weekday:'long',day:'numeric',month:'long'});
+   pop.content.classList.add('extra-fun-paged-content');
    pop.content.append(extraFunNode('p','extra-fun-note',
     period.value==='week'?'Horoscopul săptămânal are câte o pagină pentru fiecare dintre cele 7 zile. Alege ziua din bandă sau folosește săgețile.':
     'Horoscopul lunar are câte o pagină pentru fiecare zi a lunii. Alege ziua din bandă sau folosește săgețile.'));
    const short=new Intl.DateTimeFormat('ro-RO',{weekday:'short',day:'numeric'});
    const strip=extraFunNode('div','extra-fun-day-strip'),pager=extraFunNode('div','extra-fun-day-pager');
+   const pageViewport=extraFunNode('div','extra-fun-forecast-viewport');
    strip.setAttribute('role','tablist');strip.setAttribute('aria-label','Zilele perioadei');
+   pageViewport.setAttribute('role','region');
+   pageViewport.setAttribute('aria-label',extraFunText('Previziunea zilei selectate','Forecast for the selected day'));
+   pageViewport.setAttribute('aria-live','polite');
    const prev=extraFunNode('button','extra-fun-day-nav','‹ Ziua anterioară'),next=extraFunNode('button','extra-fun-day-nav','Ziua următoare ›');
    prev.type=next.type='button';
    const counter=extraFunNode('span','extra-fun-day-counter','');
+   counter.setAttribute('role','status');
    pager.append(prev,counter,next);
-   pop.content.append(strip,pager);
+   pop.content.append(strip,pager,pageViewport);
    const blocks=[],chips=[];
    let current=0;
    const show=i=>{
     current=Math.max(0,Math.min(days-1,i));
-    blocks.forEach((block,k)=>{block.hidden=k!==current});
-    chips.forEach((chip,k)=>{chip.setAttribute('aria-selected',String(k===current));chip.classList.toggle('active',k===current)});
+    blocks.forEach((block,k)=>{
+     const active=k===current;
+     block.hidden=!active;block.setAttribute('aria-hidden',String(!active));
+    });
+    chips.forEach((chip,k)=>{
+     const active=k===current;
+     chip.setAttribute('aria-selected',String(active));chip.tabIndex=active?0:-1;
+     chip.classList.toggle('active',active);
+    });
     prev.disabled=current===0;next.disabled=current===days-1;
     counter.textContent='Ziua '+(current+1)+' din '+days;
-    chips[current]?.scrollIntoView?.({block:'nearest',inline:'center'});
+    pageViewport.scrollTop=0;
+    const activeChip=chips[current];
+    if(activeChip){
+     const stripRect=strip.getBoundingClientRect(),chipRect=activeChip.getBoundingClientRect();
+     strip.scrollLeft+=chipRect.left+chipRect.width/2-(stripRect.left+stripRect.width/2);
+    }
    };
    for(let d=0;d<days;d++){
     const day=new Date(first.getFullYear(),first.getMonth(),first.getDate()+d,12);
     const dateKey=funLocalDateKey(day),dayBlock=extraFunNode('section','extra-fun-forecast-day');
-    dayBlock.setAttribute('role','tabpanel');
+    const chip=extraFunNode('button','extra-fun-day-chip',short.format(day));
+    dayBlock.id='extra-fun-forecast-'+dateKey;dayBlock.setAttribute('role','tabpanel');
+    chip.id='extra-fun-tab-'+dateKey;chip.type='button';chip.setAttribute('role','tab');
+    chip.setAttribute('aria-controls',dayBlock.id);dayBlock.setAttribute('aria-labelledby',chip.id);
+    chip.tabIndex=-1;
     dayBlock.append(extraFunNode('h3','',weekday.format(day)+(dateKey===today?' · azi':'')));
     for(const part of funDailyForecast(idx,dateKey,humor)){
      const split=part.indexOf(' — ');
      extraFunPopupLine(dayBlock,part.slice(0,split),part.slice(split+3));
     }
-    const chip=extraFunNode('button','extra-fun-day-chip',short.format(day));
-    chip.type='button';chip.setAttribute('role','tab');
     if(dateKey===today){chip.classList.add('today');current=d}
     chip.addEventListener('click',()=>show(d));
+    chip.addEventListener('keydown',event=>{
+     if(event.key==='ArrowRight'||event.key==='ArrowLeft'||event.key==='Home'||event.key==='End'){
+      event.preventDefault();show(event.key==='Home'?0:event.key==='End'?days-1:current+(event.key==='ArrowRight'?1:-1));
+      chips[current]?.focus({preventScroll:true});
+     }
+    });
     strip.append(chip);chips.push(chip);blocks.push(dayBlock);
-    pop.content.append(dayBlock);
+    pageViewport.append(dayBlock);
    }
    prev.addEventListener('click',()=>show(current-1));
    next.addEventListener('click',()=>show(current+1));
@@ -105,29 +139,35 @@ function extraFunAstrology(){
  extraFunButton(actions,extraFunText('Horoscop umoristic','Humorous horoscope'),()=>reading(true));
  const partner=extraFunSelect(panel,extraFunText('Zodia partenerului (opțional)','Partner sign (optional)'),
  FUN_SIGNS.map((s,i)=>[String(i),extraFunText(s[0],s[1])]));
+ partner.dataset.pocketPickerMode='scroll';
  extraFunButton(panel,extraFunText('Compatibilitate în dragoste','Love compatibility'),()=>{
   const pop=extraFunPopup('❤️ '+funSignLabel(Number(sign.value))+' + '+funSignLabel(Number(partner.value)));
   extraFunPopupLine(pop.content,'Compatibilitate',funCompatibility(Number(sign.value),Number(partner.value)));
   pop.content.append(extraFunNode('p','extra-fun-note','Doar pentru divertisment: compatibilitatea reală ține de oameni, nu de zodii.'));
  });
- const advanced=extraFunNode('details','extra-fun-advanced');
- const summary=extraFunNode('summary','',extraFunText('Astrogramă simplificată / ascendent (opțional)','Simplified birth chart / ascendant (optional)'));
- advanced.append(summary);
- advanced.append(extraFunNode('p','extra-fun-note',extraFunText(
-  'Pentru ascendent: data și ora nașterii, orașul nașterii și diferența UTC din acea zi. Coordonatele sunt căutate automat după oraș; nu trebuie să le cunoști.',
-  'For rising sign: date and time, birth town and UTC offset on that date. Coordinates are looked up automatically.')));
- const date=extraFunControl(advanced,extraFunText('Data nașterii','Birth date'),'date','');
+ const chartButton=extraFunButton(panel,
+  extraFunText('Astrogramă simplificată / ascendent (opțional)','Simplified birth chart / rising sign (optional)'),
+  ()=>extraFunBirthChart(chartButton));
+ chartButton.classList.add('extra-fun-chart-launch');
+ chartButton.setAttribute('aria-haspopup','dialog');
+}
+function extraFunBirthChart(trigger){
+ const form=extraFunPopup(extraFunText('Date pentru astrogramă','Birth-chart details'));
+ form.windowBox.classList.add('extra-fun-birth-form-dialog');
+ form.content.append(extraFunNode('p','extra-fun-note',extraFunText(
+  'Introdu data, ora locală și diferența UTC valabilă la naștere. Pentru ascendent, introdu și orașul; coordonatele sunt căutate automat. Dacă nu știi fusul orar, verifică-l înainte de calcul.',
+  'Enter the birth date, local time and UTC offset for that date. Add the birth town for a rising sign; coordinates are looked up automatically. Verify the historical time zone before calculating.')));
+ const date=extraFunControl(form.content,extraFunText('Data nașterii','Birth date'),'date','');
  date.min='1900-01-01';date.max='2100-12-31';
- const time=extraFunControl(advanced,extraFunText('Ora nașterii','Birth time'),'time','12:00');
- const city=extraFunControl(advanced,extraFunText('Orașul și țara nașterii','Birth city and country'),'text','','ex. Oradea, România');
- const offset=extraFunControl(advanced,extraFunText('UTC la naștere, inclusiv ora de vară','UTC offset at birth, including DST'),'number','');
+ const time=extraFunControl(form.content,extraFunText('Ora nașterii','Birth time'),'time','12:00');
+ const city=extraFunControl(form.content,extraFunText('Orașul și țara nașterii','Birth city and country'),'text','','ex. Oradea, România');
+ const offset=extraFunControl(form.content,extraFunText('UTC la naștere, inclusiv ora de vară','UTC offset at birth, including DST'),'number','');
  offset.step='0.5';offset.min='-12';offset.max='14';
- const note=extraFunNode('p','extra-fun-note',extraFunText(
-  'Ora oficială istorică depinde de loc și dată. Dacă nu știi fusul orar, calculează doar zodia sau verifică-l înainte de ascendent.',
-  'Historical local time varies by place and date. Verify the UTC offset before relying on the rising sign.'));
- advanced.append(note);
- const status=extraFunOutput(advanced);
- const compute=extraFunButton(advanced,extraFunText('Calculează astrograma simplificată','Calculate simplified birth chart'),async()=>{
+ form.content.append(extraFunNode('p','extra-fun-note',extraFunText(
+  'Ora oficială istorică depinde de loc și dată. Ascendentul poate fi diferit dacă ora sau UTC sunt inexacte.',
+  'Historical local time depends on place and date. The rising sign can change if the time or UTC offset is inaccurate.')));
+ const status=extraFunOutput(form.content);
+ const compute=extraFunButton(form.content,extraFunText('Calculează astrograma simplificată','Calculate simplified birth chart'),async()=>{
   if(compute.disabled)return;
   status.textContent='';const utc=funParseBirth(date.value,time.value,offset.value);
   if(!date.value||!offset.value.trim()||!utc){status.textContent=extraFunText('Completează data, ora și UTC corect.','Enter valid date, time and UTC offset.');return}
@@ -141,25 +181,35 @@ function extraFunAstrology(){
     if(!res.ok)throw Error('geocoding_http_'+res.status);
     const data=await res.json(),f=data.features?.[0],xy=f?.geometry?.coordinates;
     if(Array.isArray(xy)&&xy.length===2){
-     longitude=Number(xy[0]);latitude=Number(xy[1]);
-     place=[f.properties?.name,f.properties?.city,f.properties?.country].filter(Boolean).join(', ');
+     const candidateLongitude=Number(xy[0]),candidateLatitude=Number(xy[1]);
+     if(Number.isFinite(candidateLongitude)&&Number.isFinite(candidateLatitude)&&Math.abs(candidateLongitude)<=180&&Math.abs(candidateLatitude)<=90){
+      longitude=candidateLongitude;latitude=candidateLatitude;
+      place=[f.properties?.name,f.properties?.city,f.properties?.country].filter(Boolean).join(', ');
+     }
     }
    }catch{status.textContent=extraFunText('Căutarea orașului nu este disponibilă. Zodia solară rămâne calculabilă.','City lookup unavailable; sun sign can still be calculated.')}
   }
-  if(!root.isConnected||!compute.isConnected)return;
+  if(!trigger.isConnected||!form.curtain.isConnected||!compute.isConnected)return;
   const asc=latitude===null?NaN:funAscendantLongitude(utc,latitude,longitude);
-  const pop=extraFunPopup(extraFunText('Astrogramă simplificată','Simplified birth chart'));
+  form.close();
+  if(!trigger.isConnected)return;
+  const pop=extraFunPopup(extraFunText('Interpretarea astrogramei','Birth-chart interpretation'));
+  pop.windowBox.classList.add('extra-fun-birth-result-dialog');
+  const utcLabel=Number(offset.value)>=0?'UTC+':'UTC';
+  extraFunPopupLine(pop.content,'🗓 Date folosite',date.value+' · '+time.value+' · '+utcLabel+Number(offset.value));
   extraFunPopupLine(pop.content,'☀️ Zodia solară',funSignLabel(Math.floor(sun/30))+' · '+sun.toFixed(2)+'°');
   if(chinese)extraFunPopupLine(pop.content,'🐉 Zodiac chinezesc',chinese.animal+' ('+chinese.year+')');
   if(place)extraFunPopupLine(pop.content,'📍 Loc identificat',place);
+  else if(city.value.trim())extraFunPopupLine(pop.content,'📍 Locul nașterii','Nu am putut confirma orașul introdus; ascendentul nu este calculat.');
   if(Number.isFinite(asc))extraFunPopupLine(pop.content,'↗ Ascendent',funSignLabel(Math.floor(asc/30))+' · '+asc.toFixed(2)+'°');
   else extraFunPopupLine(pop.content,'↗ Ascendent','Pentru acesta sunt necesare un oraș identificat corect, ora și UTC exacte; în regiuni polare formula nu se aplică.');
   for(const [heading,text]of funBirthReading(Math.floor(sun/30),Number.isFinite(asc)?Math.floor(asc/30):null))extraFunPopupLine(pop.content,heading,text);
   pop.content.append(extraFunZodiacWheel(sun,asc));
-  pop.content.append(extraFunNode('p','extra-fun-note','Reprezentare parțială: Soarele și ascendentul, fără pozițiile Lunii, ale celorlalte planete sau casele astrologice. Calcul aproximativ.'));
+  pop.content.append(extraFunNode('p','extra-fun-note',extraFunText(
+   'Astrogramă simplificată: sunt interpretate doar Soarele și ascendentul calculabil. Luna, celelalte planete, casele și aspectele nu sunt incluse; rezultatul este simbolic, nu științific.',
+   'Simplified chart: only the Sun and any calculated rising sign are interpreted. The Moon, other planets, houses and aspects are not included; this is symbolic, not scientific.')));
   status.textContent='';compute.disabled=false;
  });
- root.append(panel,advanced);
 }
 
 function extraFunQuoteAttribution(parent,entry){
@@ -619,4 +669,16 @@ export const EXTRA_FUN_UI_STYLE=String.raw`#view-module.extra-tools-v2 .extra-fu
 #view-module.extra-tools-v2 .extra-fun-generated-grid.extra-fun-arrow-layout .extra-fun-cross-cell.extra-fun-crossword-legend{color:#d7fff7!important;background:#145344!important;font-size:14px!important}
 
 #view-module.extra-tools-v2 .extra-fun-arrow-layout .extra-fun-index{z-index:2!important;font-size:clamp(6px,1.7vw,9px)!important;line-height:1!important;top:1px!important;left:1px!important;max-width:100%;color:#164d61!important;pointer-events:none}
+.extra-fun-dialog-content.extra-fun-paged-content{display:flex!important;flex-direction:column!important;gap:4px!important;min-height:0!important;overflow:hidden!important;box-sizing:border-box!important}
+.extra-fun-paged-content>*{flex:0 0 auto!important;min-width:0!important}
+.extra-fun-paged-content>.extra-fun-forecast-viewport{flex:1 1 auto!important;min-height:72px!important;overflow-x:hidden!important;overflow-y:auto!important;overscroll-behavior:contain!important;border:1px solid #4a8997!important;border-radius:12px!important;padding:4px 12px!important;box-sizing:border-box!important}
+.extra-fun-paged-content>.extra-fun-day-strip{padding:3px 0 5px!important}
+.extra-fun-astro-context{flex:0 0 auto!important;border:1px solid #335e70!important;border-radius:10px!important;padding:7px 10px!important;color:#bfe0e8!important;font-size:12px!important}
+.extra-fun-astro-context summary{cursor:pointer;font-weight:650!important;color:#9be2ec!important}
+.extra-fun-astro-context p{margin:6px 0 0!important;line-height:1.4!important}
+#view-module.extra-tools-v2 .extra-fun-chart-launch{width:100%!important;align-self:stretch!important;justify-content:center!important}
+.extra-fun-modal .extra-fun-birth-form-dialog>.extra-fun-dialog-content{display:flex!important;flex-direction:column!important;gap:10px!important;min-height:0!important;overflow-y:auto!important;overscroll-behavior:contain!important}
+.extra-fun-modal .extra-fun-birth-form-dialog .extra-fun-label{flex:0 0 auto!important}
+.extra-fun-modal .extra-fun-birth-form-dialog .extra-fun-action{width:100%!important;align-self:stretch!important}
+.extra-fun-modal .extra-fun-birth-result-dialog>.extra-fun-dialog-content{overflow-y:auto!important;overscroll-behavior:contain!important}
 `;

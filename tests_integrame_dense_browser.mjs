@@ -4,6 +4,7 @@ import {createServer} from 'node:http';
 import {chromium} from 'playwright-core';
 import {pathToFileURL} from 'node:url';
 import {resolve} from 'node:path';
+import {FUN_MAGAZINE_LAYOUTS} from './extra_fun_crossword_magazine.mjs';
 const {default:app}=await import(process.env.POCKET_BUNDLE?pathToFileURL(resolve(process.env.POCKET_BUNDLE)).href:'./index.js');
 let html=await(await app.fetch(new Request('https://test/'))).text();
 html=html.replace('function extraFunGames(){',String.raw`
@@ -23,8 +24,12 @@ try{
   page.on('pageerror',e=>errors.push(e.message));
   await page.route('**/*',r=>r.request().url().startsWith('http://127.0.0.1:')?r.continue():r.abort());
   await page.goto('http://127.0.0.1:'+server.address().port+'/?nativeLaunch=1');
-  for(const language of ['ro','en'])for(const seed of [2,3,11,17]){
+  for(const language of ['ro','en'])for(const seed of (language==='ro'?[2,3,11,17,1820]:[2,3,11,17])){
    const puzzle=await page.evaluate(({seed,language})=>window.__denseArrow.open(seed,language),{seed,language});
+   if(language==='ro'&&seed===1820){
+    assert.equal(puzzle.layout?.mask,FUN_MAGAZINE_LAYOUTS.ro.at(-1).mask,'The targeted phone case must use the added one-cell Romanian layout');
+    assert.equal(puzzle.entries.length,30,'The new Romanian variant keeps its complete 30-word fill');
+   }
    const applyLabel=language==='ro'?'Aplică în careu':'Apply to grid',newLabel=language==='ro'?'Generează alt careu':'New grid';
    const root=page.locator('#dense-arrow-test'),grid=root.locator('.extra-fun-generated-grid');
    assert.equal(await root.locator('[data-crossword-language]').getAttribute('translate'),'no','Never machine-translate a filled vocabulary grid');

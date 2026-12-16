@@ -10,7 +10,7 @@ for(const [name,script] of [['astro',FUN_ASTRO_CORE_SCRIPT],['fun ui',EXTRA_FUN_
  ['navigation',EXTRA_TOOLS_SIX_NAV_SCRIPT],['tools bundle',EXTRA_TOOLS_WORKSPACE_SCRIPT]]){
  assert.doesNotThrow(()=>new vm.Script(script,{filename:name+'.js'}),name+' must parse as JS');
 }
-const f=new Function(FUN_ASTRO_CORE_SCRIPT+';return {funParseBirth,funSunSign,funSolarLongitude,funAscendantLongitude,funChineseZodiac,funSolarAspect,funSudokuGenerate,funSudokuUnique,funDailyPick,funHoroscope,FUN_MAXIMS,FUN_JOKES};')();
+const f=new Function(FUN_ASTRO_CORE_SCRIPT+';return {funParseBirth,funSunSign,funSolarLongitude,funAscendantLongitude,funChineseZodiac,funSolarAspect,funSudokuGenerate,funSudokuUnique,funDailyPick,funHoroscope,funBirthReading,FUN_MAXIMS,FUN_JOKES};')();
 assert.equal(f.funParseBirth('2026-02-30','12:00',0),null,'Invalid leap date must not normalize');
 assert.equal(f.funParseBirth('2024-02-29','12:00',2).toISOString(),'2024-02-29T10:00:00.000Z');
 assert.equal(f.funParseBirth('1899-01-01','12:00',0),null);
@@ -28,6 +28,15 @@ assert.equal(f.funChineseZodiac(new Date('2026-01-15T12:00:00Z')).animal,'Șarpe
 assert.equal(f.funChineseZodiac(new Date('2026-03-15T12:00:00Z')).animal,'Cal');
 assert.equal(f.funSolarAspect(0,120).name,'trigon');
 assert.equal(f.funSolarAspect(0,180).name,'opoziție');
+const chartReading=f.funBirthReading(11,3);
+assert.equal(chartReading.length,10,'A calculated Sun + rising-sign chart has a multi-part reading');
+const chartReadingText=chartReading.map(([heading,text])=>heading+' '+text).join(' ');
+assert.ok(chartReadingText.length>=1700,'Birth-chart interpretation must be detailed, not a few short labels');
+assert.match(chartReadingText,/Soarele în Pești/);
+assert.match(chartReadingText,/Ascendentul în Rac/);
+assert.match(chartReadingText,/Întrebare de reflecție/);
+assert.match(chartReadingText,/Un exercițiu de integrare/);
+assert.match(chartReadingText,/nu ca verdict/);
 assert.ok(Number.isNaN(f.funAscendantLongitude(utc,90,-0.13)),
  'Unsupported polar coordinates must not invent a rising sign');
 assert.ok(Number.isNaN(f.funAscendantLongitude(utc,51,250)),
@@ -87,7 +96,15 @@ assert.match(EXTRA_FUN_UI_SCRIPT,/extraFunAstrology/);
 assert.match(EXTRA_FUN_UI_SCRIPT,/extraFunPopup/,'Horoscope must open separate modal');
 assert.match(EXTRA_FUN_UI_SCRIPT,/extraFunPopupLine/,'Detailed modal sections required');
 assert.match(EXTRA_FUN_UI_SCRIPT,/extra-fun-day-strip/,'Weekly/monthly horoscope is paged per day');
-assert.match(EXTRA_FUN_UI_SCRIPT,/block\.hidden=k!==current/,'Only one day page is shown at a time');
+assert.match(EXTRA_FUN_UI_SCRIPT,/block\.hidden=!active/,'Only one day page is shown at a time');
+assert.match(EXTRA_FUN_UI_SCRIPT,/extra-fun-forecast-viewport/,'Each forecast page scrolls inside the bounded result window');
+assert.match(EXTRA_FUN_UI_SCRIPT,/pageViewport\.scrollTop=0/,'Changing the page starts at the top of that day');
+assert.match(EXTRA_FUN_UI_SCRIPT,/sign\.dataset\.pocketPickerMode='scroll'/,'The zodiac list uses a real scroll picker instead of requiring search');
+assert.match(EXTRA_FUN_UI_SCRIPT,/partner\.dataset\.pocketPickerMode='scroll'/,'Partner zodiac choices are also browsable by scrolling');
+assert.match(EXTRA_FUN_UI_SCRIPT,/function extraFunBirthChart/,'Birth-chart details open in a dedicated window');
+assert.match(EXTRA_FUN_UI_STYLE,/extra-fun-paged-content/);
+assert.match(EXTRA_FUN_UI_STYLE,/extra-fun-birth-form-dialog/);
+assert.match(EXTRA_FUN_UI_STYLE,/extra-fun-birth-result-dialog/);
 assert.match(EXTRA_FUN_UI_SCRIPT,/Ziua anterioară/);
 assert.doesNotMatch(EXTRA_FUN_UI_SCRIPT,/extraFunCrossword|extraFunButton\(tabs,'Rebus'/,'Rebus removed at user request');
 assert.match(EXTRA_FUN_UI_SCRIPT,/extraFunIntegrame/,'Separate arrowword grid required');

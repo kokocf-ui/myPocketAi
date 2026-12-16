@@ -11,6 +11,12 @@ for(const id of ['pocketAccountOpen','pocketAccountDialog','pocketAccountEmail',
 const interfaceVersion=readFileSync('index.js','utf8').match(/version: "(1\.0\.\d+)"/)[1];
 assert.ok(html.includes('Versiunea interfeței '+interfaceVersion),'Settings shows the current interface revision ('+interfaceVersion+')');
 assert.ok(html.includes('id="pocketNativeVersion"'),'Settings reserves a separate row for the installed APK version');
+assert.ok(html.includes('Android APK package version · waiting for Android…'),
+ 'Android users always see an APK-version row, even while native metadata is still loading');
+const uiSource=readFileSync('index.js','utf8');
+assert.ok(uiSource.includes("nativeLaunchParams.get('nativeApkVersion')")&&
+ uiSource.includes('window.__pocketNativeAppVersion=apkVersion'),
+ 'The package version is loaded from the native launch URL before any WebView event can be missed');
 assert.ok(html.includes('Cont</button>'),'Account entry is visibly labeled');
 assert.ok(!html.includes('id="pocketAccountAge"'),'Age must not be shown in the account');
 assert.ok(!html.includes('Vârstă (calculată automat)'),'Account must not show an age label');
@@ -26,6 +32,10 @@ assert.match(ACCOUNT_SCRIPT,/value\.birthday_greeting_enabled!==false/,'Existing
 assert.doesNotMatch(ACCOUNT_HTML,/pocketAccountAge/,'Account HTML never includes displayed age');
 
 const native=readFileSync('android/app/src/main/java/ai/mypocket/mobile/MainActivity.java','utf8');
+assert.ok(native.includes('window.__pocketNativePreviewBuild=')&&native.includes('BuildConfig.TOOLS_UI_PREVIEW'),
+ 'Android exposes whether the installed APK is the signed test preview');
+assert.match(readFileSync('index.js','utf8'),/window\.__pocketNativePreviewBuild===true\?'TEST APK':'APK'/,
+ 'Settings marks the signed branch APK as TEST APK and shows its package version separately');
 const intro=readFileSync('android/app/src/main/java/ai/mypocket/mobile/AvatarLaunchActivity.java','utf8');
 const dates=readFileSync('android/app/src/main/java/ai/mypocket/mobile/UserProfileDates.java','utf8');
 const birthday=readFileSync('android/app/src/main/java/ai/mypocket/mobile/ProfileBirthdayScheduler.java','utf8');

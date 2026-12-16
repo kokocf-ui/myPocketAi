@@ -497,9 +497,10 @@ public final class MainActivity extends ComponentActivity {
     private void releaseRecognizer(){if(speechRecognizer!=null){speechRecognizer.destroy();speechRecognizer=null;}}
     private void stopEmbeddedListening(){cancelVoiceEndpoint();lastVoicePartial="";nativeListening=false;if(speechRecognizer!=null){speechRecognizer.cancel();releaseRecognizer();}}
     private void nativeVoice(String message) {
+        String action="";
         try {
             JSONObject data=new JSONObject(message);
-            String action=data.optString("action","");
+            action=data.optString("action","");
             if("stop".equals(action)) { activeTtsUtteranceId=null;if(tts!=null) tts.stop();stopEmbeddedListening(); return; }
             if("stopListen".equals(action)){stopEmbeddedListening();return;}
             if("startMathAudio".equals(action)){
@@ -536,10 +537,17 @@ public final class MainActivity extends ComponentActivity {
             }else if("listen".equals(action)) {
                 speechMode=data.optString("mode","dictation");
                 pendingSpeechLocale=data.optString("language","ro-RO");
+                if("exit".equals(speechMode)||"voice".equals(speechMode))
+                    android.util.Log.d("PocketExitVoice","listen requested mode="+speechMode+" locale="+pendingSpeechLocale);
                 if(ContextCompat.checkSelfPermission(this,Manifest.permission.RECORD_AUDIO)==PackageManager.PERMISSION_GRANTED)beginEmbeddedListening();
                 else {microphoneRequestedForListening=true;micPermission.launch(Manifest.permission.RECORD_AUDIO);}
             }
-        }catch(Exception ex){notifyVoice("error","Speech service unavailable","tts");}
+        }catch(Exception ex){
+            String failedMode="listen".equals(action)?speechMode:"tts";
+            if("exit".equals(failedMode)||"voice".equals(failedMode))
+                android.util.Log.w("PocketExitVoice","Native voice request failed mode="+failedMode,ex);
+            notifyVoice("error","Speech service unavailable",failedMode);
+        }
     }
 
 
@@ -991,6 +999,9 @@ public final class MainActivity extends ComponentActivity {
         notifyVoice(status,value,mode,null);
     }
     private void notifyVoice(String status,String value,String mode,ArrayList<String> alternatives) {
+        if("exit".equals(mode)||"voice".equals(mode)||
+            ("tts".equals(mode)&&("start".equals(status)||"done".equals(status)||"error".equals(status))))
+            android.util.Log.d("PocketExitVoice","callback status="+status+" mode="+mode);
         try {
             JSONObject data=new JSONObject();
             data.put("status",status);
@@ -1136,6 +1147,7 @@ public final class MainActivity extends ComponentActivity {
                 if(!"https".equals(Uri.parse(url).getScheme())||!APP_HOST.equals(Uri.parse(url).getHost()))return;
                 // Show the exact version of this installed signed APK in Settings.
                 view.evaluateJavascript("window.__pocketNativeAppVersion="+JSONObject.quote(BuildConfig.VERSION_NAME)
+                    +";window.__pocketNativePreviewBuild="+BuildConfig.TOOLS_UI_PREVIEW
                     +";window.dispatchEvent(new Event('pocket-native-version'));",null);
                 dispatchCommunicationInvite();
                 dispatchCommunicationNotification();
@@ -1514,8 +1526,27 @@ public final class MainActivity extends ComponentActivity {
             WebViewCompat.addWebMessageListener(web,"PocketAndroidNavigation",
                 Collections.singleton("https://"+APP_HOST),
                 (view,message,origin,isMainFrame,replyProxy)->{
-                    if(!isMainFrame||!APP_HOST.equals(origin.getHost()))return;
-                    if("exit".equals(message.getData()))runOnUiThread(()->finish());
+                    if(!isMainFrame||origin==null||!"https".equalsIgnoreCase(origin.getScheme())
+                        ||!APP_HOST.equalsIgnoreCase(origin.getHost()))return;
+                    if("exit".equals(message.getData())){
+                        android.util.Log.i("PocketNavigation","Received confirmed app-exit request");
+                        runOnUiThread(()->{
+                            try{
+                                // Acknowledge in the page for its own state cleanup, but do not
+                                // wait for a WebView callback before leaving the Android task.
+                                view.evaluateJavascript(
+                                    "window.pocketAndroidNativeExitAcknowledged && window.pocketAndroidNativeExitAcknowledged();",
+                                    null);
+                            }catch(Exception error){
+                                android.util.Log.w("PocketNavigation","Exit acknowledgement failed; removing app task natively",error);
+                            }
+                            if(!isFinishing()&&!isDestroyed()){
+                                android.util.Log.i("PocketNavigation","Removing app task after exit confirmation; taskId="
+                                    +getTaskId()+", isTaskRoot="+isTaskRoot());
+                                finishAndRemoveTask();
+                            }
+                        });
+                    }
                 });
         }
         // The launcher is a separate WebView. Persist explicit language changes
@@ -1536,7 +1567,9 @@ public final class MainActivity extends ComponentActivity {
         String setupLanguage=getIntent().getStringExtra("first_setup_language");
         String langParam=setupLanguage!=null && setupLanguage.matches("ro|en|fr|de|it|es|pt|nl|ru|pl|hr|sr|hu|tr|cs|sk|sl|bg|el|fi|sv|no|da|is|et|lv|lt|uk|bs|mk|sq|be|ca|ga|cy|mt|eu|gl|lb|fo|rm")
             ?"&first_setup_language="+Uri.encode(setupLanguage):"";
-        web.loadUrl(APP_URL + "?nativeLaunch=1&uiFresh=" + System.currentTimeMillis()+langParam);
+        String nativeVersionParams="&nativeApkVersion="+Uri.encode(BuildConfig.VERSION_NAME)
+            +"&nativeTestBuild="+BuildConfig.TOOLS_UI_PREVIEW;
+        web.loadUrl(APP_URL + "?nativeLaunch=1&uiFresh=" + System.currentTimeMillis()+langParam+nativeVersionParams);
         // Permissions were requested after the first-launch information screen.
         // Microphone is requested during first-install setup; voice features may request it again only after a previous denial.
         boolean granted=ContextCompat.checkSelfPermission(this,Manifest.permission.ACCESS_FINE_LOCATION)==PackageManager.PERMISSION_GRANTED ||
