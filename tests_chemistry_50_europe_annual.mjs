@@ -44,9 +44,11 @@ for(const country of countries){
   visibleYears++;
   if(info.kind==='integrated'||info.kind==='combined'||info.kind==='mixed')integrated++;
   // Moldova VII is a verified thin year: the MECC 906/2019 curriculum allocates
-  // only 34 hours (1/week) and its axis (mediu-materie-substanţe-amestecuri-apă-aer)
-  // maps to exactly two vocabulary topics; chemistry reactions start in VIII.
-  const minChemTopics=(country==='MD'&&grade.id==='7')?2:3;
+  // only 34 hours (1/week) and its axis maps to two vocabulary topics. Dutch V1
+  // is also deliberately a short, advisory bridge: NaSk may integrate Chemistry,
+  // and two substantive topics avoid implying that every school teaches a
+  // separate Chemistry syllabus in its first underbouw year.
+  const minChemTopics=(country==='MD'&&grade.id==='7'||country==='NL'&&grade.id==='V1')?2:3;
   assert.ok(generic.topics.length>=minChemTopics,country+'/'+grade.id+' lesson path is an empty or token chapter list');
   assert.equal(new Set(ids(course.topics)).size,course.topics.length);
   assert.ok(info.subjectYearIndex>=0&&info.subjectYearIndex<info.subjectYearCount);

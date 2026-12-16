@@ -11,7 +11,7 @@ Acest raport descrie registrele existente, nu certifică manuale complete, compe
 
 | Materie Științe | Sisteme cu pachet | Pachete școlare | Pachete universitare | Lecții în pachete | Flag implicit fullyApproved |
 |---|---:|---:|---:|---:|---:|
-| physics | 50 | 335 | 201 | 7364 | 0 |
+| physics | 50 | 335 | 201 | 7383 | 0 |
 | chemistry | 50 | 351 | 201 | 6600 | 0 |
 | biology | 50 | 612 | 200 | 6087 | 0 |
 | astronomy | 50 | 612 | 199 | 4613 | 0 |
@@ -22,8 +22,8 @@ Inventarul de mai jos numără selecții, unități de plan și înregistrări d
 
 | Materie | Selecții | Selecții fără unități | Unități listate | Pachete / lecții în catalog | Statutul matricei |
 |---|---:|---:|---:|---:|---|
-| mathematics | 36 | 0 | 148 | 36 / 404 | general-learning 36 |
-| physics | 18 | 0 | 86 | 18 / 114 | general-learning 18 |
+| mathematics | 36 | 0 | 149 | 36 / 417 | general-learning 36 |
+| physics | 18 | 0 | 105 | 18 / 133 | general-learning 18 |
 | chemistry | 18 | 0 | 90 | 18 / 111 | general-learning 18 |
 | biology | 18 | 0 | 92 | 18 / 130 | general-learning 18 |
 | astronomy | 18 | 0 | 87 | 18 / 96 | general-learning 18 |

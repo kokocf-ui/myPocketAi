@@ -68,7 +68,8 @@ assert.match(frameOf('AT', 'intermediate', '13'), /BHS/);
 assert.match(frameOf('GB-NIR', 'advanced', '3'), /3 ani/);
 assert.match(frameOf('GB-SCT', 'advanced', '4'), /4 ani/);
 
-// 2. Every school year, every topic branch: >=3 country lessons leading the branch.
+// 2. Every school year and topic branch: country-specific lesson depth. NL's
+// primary/underbouw packs are authored native lesson cards, one per unit.
 let slots = 0;
 for (const country of BATCH4_MATH_COUNTRIES) {
   for (const stage of ['beginner', 'lower', 'medium', 'advanced']) {
@@ -82,7 +83,8 @@ for (const country of BATCH4_MATH_COUNTRIES) {
         if(country==='NL'&&stage==='medium'&&netherlandsMathUpperYears().some(x=>x.id===grade)){
           const own=netherlandsMathUpperLessons(grade,unit.id);
           assert.equal(own.length,3,`${grade} ${unit.id} needs three matched original lessons`);
-          assert.ok(own.every(e=>e.grade===grade&&e.country==='NL'&&e.curriculumCompletion==='partial-source-review'));
+          assert.ok(own.every(e=>e.grade===grade&&e.country==='NL'&&e.sourceLanguage==='nl'&&
+            e.sourceStatus==='dutch-original-general-curriculum'&&e.curriculumCompletion==='general-learning-goals'));
           assert.equal(new Set(own.map(e=>e.id)).size,3);
           slots++;
           continue;
@@ -97,9 +99,11 @@ for (const country of BATCH4_MATH_COUNTRIES) {
         }
         const entries = mathCountryCourseEntries({ country, stage: CLIENT[stage], grade, phase: al.phase, phases: al.phases, topic: unit.id });
         const own = entries.filter(e => e.country === country);
-        assert.ok(own.length >= 3, `${country} ${stage} ${grade} ${unit.id}: ${own.length} country lessons`);
+        const nativeNlSchool=country==='NL'&&['beginner','lower'].includes(stage);
+        assert.ok(own.length >= (nativeNlSchool?1:3), `${country} ${stage} ${grade} ${unit.id}: ${own.length} country lessons`);
+        if(nativeNlSchool)assert.ok(own.every(e=>e.sourceLanguage==='nl'&&e.sourceStatus==='dutch-original-general-curriculum'));
         assert.equal(entries[0].country, country, `${country} ${stage} ${grade} ${unit.id} must lead with country lesson`);
-        if (!NATIVE.has(`${country}:${stage}:${grade}`)) {
+        if (!NATIVE.has(`${country}:${stage}:${grade}`)&&!nativeNlSchool) {
           assert.ok(BATCH4_MATH_PLAN[country]?.[stage]?.[grade]?.[unit.id]?.length >= 3, `${country} ${stage} ${grade} ${unit.id} missing from plan`);
           assert.ok(entries[0].id.startsWith('math-b4-'), `${country} ${stage} ${grade} ${unit.id} must lead with a Batch 4 pack lesson`);
         }
@@ -134,9 +138,12 @@ assert.match(yearOf('IE', 'u3an-antiderivative-integral'), /medium:6Y/);
 // 4. Native early years preserved (NL groep 1–2, IE Junior/Senior Infants).
 for (const [c, g] of [['NL', 'G1'], ['NL', 'G2'], ['IE', 'JI'], ['IE', 'SI']]) {
   for (const topic of ['arithmetic', 'geometry', 'measurement']) {
-    assert.deepEqual(
-      mathCountryCourseEntries({ country: c, stage: 'primary', grade: g, phase: 1, topic }).map(e => e.id),
-      mathEarlyYearEntries({ country: c, grade: g, topic }).map(e => e.id), `${c} ${g} ${topic} must stay native`);
+    const entries=mathCountryCourseEntries({country:c,stage:'primary',grade:g,phase:1,topic});
+    if(c==='NL'){
+      assert.equal(entries.length,3,`${c} ${g} ${topic} needs three authored Dutch early-years tasks`);
+      assert.ok(entries.every(e=>e.sourceLanguage==='nl'&&e.sourceStatus==='dutch-original-general-curriculum'));
+    }else assert.deepEqual(entries.map(e=>e.id),
+      mathEarlyYearEntries({country:c,grade:g,topic}).map(e=>e.id),`${c} ${g} ${topic} must stay native`);
   }
   assert.ok(!BATCH4_MATH_PLAN[c].beginner[g]);
 }
@@ -181,14 +188,22 @@ assert.equal(sctS5.stage, 'medium');
 assert.ok(sctS5.textbooks[0].url.includes('sqa.org.uk'));
 const wlsY10 = await pack('GB-WLS', 'Y10');
 assert.ok(wlsY10.textbooks[0].url.includes('wjec'));
-const nlG1 = await (await worker.fetch(new Request('https://lifewise-ai-v2.kokocf.workers.dev/api/curriculum-pack?subject=mathematics&country=NL&grade=G1',
-  { headers: { 'X-Pocket-Client': '1' } }), { ASSETS: mockAssets })).json();
-assert.deepEqual(nlG1.lessonsByTopic, {}, 'NL groep 1 keeps its native inline lessons (no pack)');
+for(const grade of ['G1','G2']){
+ const nlEarly=await pack('NL',grade);
+ assert.equal(nlEarly.stage,'beginner');
+ assert.deepEqual(Object.keys(nlEarly.lessonsByTopic).sort(),['arithmetic','geometry','measurement']);
+ assert.ok(Object.values(nlEarly.lessonsByTopic).every(rows=>rows.length===3&&rows.every(x=>
+  x.grade===grade&&x.sourceLanguage==='nl'&&x.sourceStatus==='dutch-original-general-curriculum'&&
+  x.curriculumCompletion==='general-learning-goals')),
+  `NL ${grade} pack keeps its authored Dutch early-years lessons`);
+}
 for(const grade of ['VMBO4-BB','HAVO4-A','VWO6-B']){
  const nlTrack=await pack('NL',grade);
  assert.equal(nlTrack.displayGrade,grade);
  assert.ok(Object.values(nlTrack.lessonsByTopic).length>=3);
- assert.ok(Object.values(nlTrack.lessonsByTopic).every(rows=>rows.length===3&&rows.every(x=>x.grade===grade&&x.curriculumCompletion==='partial-source-review')));
+ assert.ok(Object.values(nlTrack.lessonsByTopic).every(rows=>rows.length===3&&rows.every(x=>x.grade===grade&&
+  x.sourceLanguage==='nl'&&x.sourceStatus==='dutch-original-general-curriculum'&&
+  x.curriculumCompletion==='general-learning-goals')));
  assert.ok(nlTrack.textbooks.some(x=>x.url===NETHERLANDS_MATH_SOURCES_2027.textbookIndex));
 }
 assert.equal((await pack('NL','VMBO4')).lessonsByTopic?.['number-relations'],undefined,

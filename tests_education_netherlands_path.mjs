@@ -162,7 +162,7 @@ for(const [index,pack] of nlUniversityPacks.entries()){
 
 const nlAudit=auditEducationCurriculumCoverage().netherlands.subjects;
 assert.deepEqual(nlAudit.map(x=>[x.subject,x.selections,x.emptySelections,x.packs,x.packLessons]),[
- ['mathematics',36,0,36,404],['physics',18,0,18,114],['chemistry',18,0,18,111],
+ ['mathematics',36,0,36,417],['physics',18,0,18,133],['chemistry',18,0,18,111],
  ['biology',18,0,18,130],['astronomy',18,0,18,96],['history',18,0,0,0],
  ['geography',18,0,0,0],['computing',18,0,0,0],['literature',18,0,0,0],
  ['foreign_languages',18,0,0,0],['exams',18,18,0,0]

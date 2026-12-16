@@ -48,14 +48,38 @@ const lesson = (title, statement, formula, worked, practice, answers, extra = {}
 // official framework and a school's chosen method remain the final reference.
 export const NETHERLANDS_MATH_YEAR_LESSONS = Object.freeze({
   G1: {
-    arithmetic: [lesson('Tellen en hoeveelheden vergelijken', 'Tel voorwerpen één voor één en wijs elk voorwerp precies één keer aan. Het laatste telwoord vertelt hoeveel voorwerpen er samen zijn.', '1, 2, 3, 4, 5', 'Leg vier blokken neer. Wijs ze om de beurt aan: één, twee, drie, vier. Er liggen vier blokken.', 'Leg drie potloden neer en tel ze hardop.', 'Er liggen drie potloden.')],
-    geometry: [lesson('Vormen herkennen', 'Een cirkel heeft geen hoekpunten. Een driehoek heeft drie zijden en drie hoekpunten. Een vierkant heeft vier even lange zijden.', 'driehoek: 3 zijden · vierkant: 4 gelijke zijden', 'Een bord kan rond zijn en een tegel kan vierkant zijn. Kijk naar de rand en tel de hoekpunten.', 'Zoek in de klas iets ronds en iets met vier hoekpunten.', 'Bijvoorbeeld een klok en een boek.')],
-    measurement: [lesson('Lang en kort vergelijken', 'Leg twee voorwerpen met één uiteinde naast elkaar. Het voorwerp dat verder doorloopt, is langer.', 'lengte vergelijken: beginpunten gelijk leggen', 'Leg twee potloden met de punten op één lijn. Het potlood dat verder uitsteekt, is het langst.', 'Welke van twee stroken papier is korter? Leg de uiteinden gelijk.', 'De strook die eerder eindigt, is korter.')]
+    arithmetic: [
+      lesson('Tellen tot en met 5 en hoeveelheden vergelijken', 'Tel voorwerpen één voor één en wijs elk voorwerp precies één keer aan. Het laatste telwoord vertelt hoeveel voorwerpen er samen zijn.', '1, 2, 3, 4, 5', 'Leg vier blokken neer. Wijs ze om de beurt aan: één, twee, drie, vier. Er liggen vier blokken.', 'Leg vijf potloden neer en tel ze hardop.', 'Er liggen vijf potloden.'),
+      lesson('Getallen één voor één aanwijzen', 'Een telrij heeft een vaste volgorde. Als je bij ieder voorwerp precies één telwoord gebruikt, sla je niets over en tel je niets dubbel.', 'één → twee → drie → vier → vijf', 'Leg drie knopen op tafel. Raak eerst de linker, dan de middelste en daarna de rechter knoop aan terwijl je telt: één, twee, drie.', 'Leg vier blokjes neer. Wijs ieder blokje één keer aan en tel ze.', 'Eén, twee, drie, vier: er zijn vier blokjes.'),
+      lesson('Een kleine hoeveelheid verdelen', 'Je kunt een hoeveelheid op verschillende manieren in twee groepjes verdelen. Tel daarna beide groepjes en controleer of je samen nog hetzelfde totaal hebt.', '5 = 2 + 3', 'Leg vijf fiches neer. Schuif er twee naar links en drie naar rechts. Er liggen nog steeds vijf fiches: twee plus drie.', 'Verdeel vijf knopen in twee groepjes en vertel hoeveel er in elk groepje liggen.', 'Bijvoorbeeld twee en drie, of één en vier; samen blijven het vijf knopen.')
+    ],
+    geometry: [
+      lesson('Vormen herkennen', 'Een cirkel heeft geen hoekpunten. Een driehoek heeft drie zijden en drie hoekpunten. Een vierkant heeft vier even lange zijden.', 'driehoek: 3 zijden · vierkant: 4 gelijke zijden', 'Een bord kan rond zijn en een tegel kan vierkant zijn. Kijk naar de rand en tel de hoekpunten.', 'Zoek in de klas iets ronds en iets met vier hoekpunten.', 'Bijvoorbeeld een klok en een boek.'),
+      lesson('Ronde en rechte randen vergelijken', 'Een ronde lijn buigt geleidelijk en heeft geen hoekpunt. Rechte zijden ontmoeten elkaar bij hoekpunten; die kun je tellen.', 'cirkel: geen hoekpunten · driehoek: 3 hoekpunten', 'Volg met je vinger eerst de ronde rand van een bord en daarna de rechte randen van een driehoek.', 'Wijs een voorwerp met een ronde rand en een voorwerp met rechte randen aan.', 'Bijvoorbeeld een beker en een boek.'),
+      lesson('Vormen samenstellen en beschrijven', 'Vormen kun je naast elkaar leggen om een groter patroon te maken. Beschrijf welke vorm je gebruikt en waar je die neerlegt.', 'cirkel + driehoek + cirkel', 'Leg een driehoek tussen twee cirkels. Het patroon bestaat uit drie vormen en begint en eindigt met een cirkel.', 'Maak een rij met twee verschillende vormen en vertel welke vorm in het midden ligt.', 'Een mogelijk antwoord is: cirkel, vierkant, driehoek; het vierkant ligt in het midden.')
+    ],
+    measurement: [
+      lesson('Lang en kort vergelijken', 'Leg twee voorwerpen met één uiteinde naast elkaar. Het voorwerp dat verder doorloopt, is langer.', 'lengte vergelijken: beginpunten gelijk leggen', 'Leg twee potloden met de punten op één lijn. Het potlood dat verder uitsteekt, is het langst.', 'Welke van twee stroken papier is korter? Leg de uiteinden gelijk.', 'De strook die eerder eindigt, is korter.'),
+      lesson('Voorwerpen op lengte ordenen', 'Je kunt meerdere voorwerpen eerlijk ordenen als je ze vanaf hetzelfde beginpunt legt. Vergelijk steeds twee lengtes en controleer de volgorde.', 'kort → middellang → lang', 'Leg drie linten met de linkeruiteinden op één lijn. Het kortste eindigt het eerst; het langste het laatst.', 'Leg drie potloden vanaf dezelfde rand en zet ze van kort naar lang.', 'De volgorde hangt van de potloden af; de beginpunten moeten gelijk liggen.'),
+      lesson('Zwaar en licht vergelijken', 'Massa kun je vergelijken door twee voorwerpen op een balans te zetten. De kant die omlaag gaat heeft de grootste massa; grootte alleen bewijst dat niet.', 'balans: zwaardere kant gaat omlaag', 'Een klein metalen voorwerp kan meer massa hebben dan een groter leeg doosje. Een balans vergelijkt ze zonder alleen naar hun grootte te kijken.', 'Vergelijk met een balans twee veilige voorwerpen uit de klas.', 'Noteer welk voorwerp de balans omlaag trekt en beschrijf dat als grotere massa.')
+    ]
   },
   G2: {
-    arithmetic: [lesson('Getallen tot en met 20', 'Een tiental bestaat uit tien eenheden. Je kunt getallen tot twintig voorstellen met één tiental en losse eenheden.', '14 = 10 + 4', 'Leg tien fiches in een volle rij en nog vier ernaast. Samen zijn dat veertien fiches.', 'Laat 17 zien met een tiental en losse fiches.', '17 = 10 + 7.')],
-    geometry: [lesson('Patronen en plaats bepalen', 'Een patroon herhaalt een vaste regel. Gebruik woorden als links, rechts, boven, onder en tussen om een plaats precies te beschrijven.', 'rood, blauw, rood, blauw, …', 'In het patroon rood-blauw-rood-blauw is de volgende kleur rood, omdat de twee kleuren steeds afwisselen.', 'Maak een herhalend patroon met twee vormen en beschrijf wat daarna komt.', 'Bijvoorbeeld cirkel-vierkant-cirkel-vierkant; daarna komt een cirkel.')],
-    measurement: [lesson('Tijd en inhoud vergelijken', 'Een klok helpt om tijd te meten. Een liter is een maat voor inhoud. Vergelijk eerst met een bekend voorbeeld voordat je schat.', '1 uur = 60 minuten', 'Een activiteit duurt een half uur. Een half uur is 30 minuten.', 'Hoeveel minuten zitten er in een kwartier?', '15 minuten.')]
+    arithmetic: [
+      lesson('Getallen tot en met 20', 'Een tiental bestaat uit tien eenheden. Je kunt getallen tot twintig voorstellen met één tiental en losse eenheden.', '14 = 10 + 4', 'Leg tien fiches in een volle rij en nog vier ernaast. Samen zijn dat veertien fiches.', 'Laat 17 zien met een tiental en losse fiches.', '17 = 10 + 7.'),
+      lesson('Optellen en aftrekken tot 20', 'Je kunt optellen door verder te tellen en aftrekken door terug te tellen. Een tekening of fiches helpen om elke stap zichtbaar te maken.', '12 + 5 = 17 · 17 − 5 = 12', 'Begin met twaalf fiches en voeg er vijf toe. Tel daarna verder: dertien, veertien, vijftien, zestien, zeventien.', 'Er liggen veertien appels en er worden er drie opgegeten. Hoeveel blijven er over?', '14 − 3 = 11 appels.'),
+      lesson('Een getal splitsen in tientallen en eenheden', 'Een getal tussen tien en twintig bestaat uit één tiental en een aantal losse eenheden. Door het te splitsen kun je het makkelijker vergelijken.', '18 = 10 + 8', 'Bij achttien liggen tien fiches in een volle groep en acht fiches los. Acht is meer dan vijf, dus achttien is groter dan vijftien.', 'Splits 16 in één tiental en losse eenheden.', '16 = 10 + 6.')
+    ],
+    geometry: [
+      lesson('Patronen en plaats bepalen', 'Een patroon herhaalt een vaste regel. Gebruik woorden als links, rechts, boven, onder en tussen om een plaats precies te beschrijven.', 'rood, blauw, rood, blauw, …', 'In het patroon rood-blauw-rood-blauw is de volgende kleur rood, omdat de twee kleuren steeds afwisselen.', 'Maak een herhalend patroon met twee vormen en beschrijf wat daarna komt.', 'Bijvoorbeeld cirkel-vierkant-cirkel-vierkant; daarna komt een cirkel.'),
+      lesson('Zijden en hoekpunten tellen', 'Rechte lijnen vormen zijden en ontmoeten elkaar in hoekpunten. Tel langs de hele rand om een vorm te herkennen.', 'driehoek: 3 · rechthoek: 4 zijden', 'Een driehoek heeft drie zijden en drie hoekpunten. Een rechthoek heeft vier zijden en vier hoekpunten.', 'Teken een vierhoek en tel de zijden en hoekpunten.', 'Een vierhoek heeft vier zijden en vier hoekpunten.'),
+      lesson('Een route op een eenvoudig rooster', 'Een rooster bestaat uit rijen en kolommen. Beschrijf een route met richtingwoorden en volg elke stap vanaf het startvak.', 'start → één vak rechts → één vak omhoog', 'Begin linksonder. Ga één vak naar rechts en daarna één vak omhoog; je staat nu diagonaal van het startvak.', 'Kies een startvak en beschrijf een route van twee stappen naar een ander vak.', 'Een antwoord is goed als elke stap en de richting duidelijk zijn.')
+    ],
+    measurement: [
+      lesson('Tijd en inhoud vergelijken', 'Een klok helpt om tijd te meten. Een liter is een maat voor inhoud. Vergelijk eerst met een bekend voorbeeld voordat je schat.', '1 uur = 60 minuten', 'Een activiteit duurt een half uur. Een half uur is 30 minuten.', 'Hoeveel minuten zitten er in een kwartier?', '15 minuten.'),
+      lesson('Lengte meten in centimeters', 'Een liniaal begint bij nul. Zet het begin van het voorwerp bij de nulstreep en lees af waar het andere uiteinde staat.', '1 cm = 10 mm', 'Een potlood begint bij 0 cm en eindigt bij 12 cm. De lengte is 12 cm, niet 13 cm omdat je de streepjes telt.', 'Meet een voorwerp dat korter is dan 20 cm en noteer de lengte.', 'Het antwoord hangt van het gemeten voorwerp af; begin bij 0 cm en noteer cm.'),
+      lesson('Geldbedragen samenstellen', 'Eurobedragen kun je maken met verschillende munten. Tel de waarden op en controleer of de som precies het gevraagde bedrag is.', '1 euro = 100 cent', 'Twee munten van 50 cent vormen samen één euro. Vier munten van 20 cent vormen 80 cent.', 'Noem twee manieren om 1 euro te maken met munten.', 'Bijvoorbeeld twee munten van 50 cent, of vijf munten van 20 cent.')
+    ]
   },
   G3: {
     arithmetic: [lesson('Plaatswaarde tot duizend', 'De plaats van een cijfer bepaalt zijn waarde: eenheden, tientallen en honderdtallen. Splits een getal om het overzichtelijk te maken.', '583 = 500 + 80 + 3', 'In 583 zijn er vijf honderdtallen, acht tientallen en drie eenheden.', 'Splits 426 in honderdtallen, tientallen en eenheden.', '426 = 400 + 20 + 6.')],
@@ -238,9 +262,24 @@ export function netherlandsMathSchoolCourseEntries({stage='',grade='',topic=''}=
 
 export const NETHERLANDS_SCIENCE_YEAR_TOPIC_PLANS = Object.freeze({
   physics: {
-    primary: {G1:['units'],G2:['energy'],G3:['waves'],G4:['heat'],G5:['kinematics'],G6:['energy','dynamics'],G7:['electric','waves'],G8:['optics','circuits']},
-    lower: {V1:['units','kinematics','energy'],V2:['dynamics','heat','electric'],V3:['waves','optics','circuits']},
-    upper: {V4:['kinematics','dynamics','energy'],V5:['heat','waves','optics'],V6:['electric','circuits','electromagnetism','modern']}
+    // Integrated-school routes stay exploratory; each year has several
+    // supported strands so the route never advertises an empty chapter.
+    primary: {
+      G1:['units','energy','heat'],G2:['units','kinematics','energy'],
+      G3:['units','waves','fluids'],G4:['heat','energy','fluids'],
+      G5:['kinematics','waves','units'],G6:['energy','dynamics','heat'],
+      G7:['electric','waves','optics'],G8:['optics','circuits','electric']
+    },
+    lower: {
+      V1:['units','kinematics','heat','energy'],
+      V2:['dynamics','heat','electric','fluids'],
+      V3:['waves','optics','circuits','heat']
+    },
+    upper: {
+      V4:['kinematics','dynamics','energy','heat'],
+      V5:['heat','waves','optics','energy'],
+      V6:['electric','circuits','electromagnetism','modern','waves']
+    }
   },
   chemistry: {
     primary: {G1:['fundamentals'],G2:['solutions'],G3:['fundamentals','reactions'],G4:['solutions','reactions'],G5:['atomic','periodic'],G6:['bonding','reactions'],G7:['inorganic','acids'],G8:['solutions','organic']},
