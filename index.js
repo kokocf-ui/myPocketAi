@@ -7,6 +7,7 @@ import {TRANSIT_VIEWPORT_SCRIPT,TRANSIT_VIEWPORT_STYLE} from './transit_viewport
 import {MIXED_PROGRESS_CLIENT_SCRIPT} from './mixed_progress_stream.mjs';
 import {transportTicketUrl,transportOperatorTicketSite,transportTicketLink} from './transport_ticket_links.mjs';
 import {evaFarewellIntent,evaFarewellReply,evaFarewellFallback} from './eva_farewell.mjs';
+import {POCKET_EXIT_COMMANDS,isPocketExitCommand,normalizePocketExitCommand} from './pocket_exit_intent.mjs';
 import {transitStopCount} from './transit_stop_counts.mjs';
 import {assistantUnderstandRequest} from './assistant_understanding.mjs';
 import {EDUCATION_MOBILE_CONTAINMENT_STYLE} from './education_mobile_containment.mjs';
@@ -161,7 +162,7 @@ import {FOREIGN_TOPIC_EXAMPLES,FOREIGN_CLASSICAL_VARIANTS} from './foreign_langu
  */
 const APP = Object.freeze({
   name: "myPocket AI",
-    version: "1.0.209",
+    version: "1.0.210",
   apiUrl: "/api/chat",
   defaultLanguage: "ro",
   maxMessageLength: 4000,
@@ -3928,9 +3929,13 @@ if(nativeEntranceCompleted){
  if(/^0\.2\.\d+$/.test(apkVersion))window.__pocketNativeAppVersion=apkVersion;
  window.__pocketNativePreviewBuild=nativeLaunchParams.get('nativeTestBuild')==='true';
 }
-const CLIENT_CONFIG = Object.freeze({apiUrl:'/api/chat',maxMessageLength:4000,historyLimit:20,version:'1.0.209'});
+const CLIENT_CONFIG = Object.freeze({apiUrl:'/api/chat',maxMessageLength:4000,historyLimit:20,version:'1.0.210'});
 const POCKET_BCP47_LOCALES=Object.freeze({ro:'ro-RO',en:'en-GB',fr:'fr-FR',de:'de-DE',it:'it-IT',es:'es-ES',pt:'pt-PT',nl:'nl-NL',ru:'ru-RU',pl:'pl-PL',hr:'hr-HR',sr:'sr-RS',hu:'hu-HU',tr:'tr-TR',cs:'cs-CZ',sk:'sk-SK',sl:'sl-SI',bg:'bg-BG',el:'el-GR',fi:'fi-FI',sv:'sv-SE',no:'nb-NO',da:'da-DK',is:'is-IS',et:'et-EE',lv:'lv-LV',lt:'lt-LT',uk:'uk-UA',bs:'bs-BA',mk:'mk-MK',sq:'sq-AL',be:'be-BY',ca:'ca-ES',ga:'ga-IE',cy:'cy-GB',mt:'mt-MT',eu:'eu-ES',gl:'gl-ES',lb:'lb-LU',fo:'fo-FO',hy:'hy-AM',ka:'ka-GE',az:'az-AZ',rm:'rm-CH'});
 function pocketSpeechLocale(lang){const c=String(lang||state?.language||'ro').trim().toLowerCase();return POCKET_BCP47_LOCALES[c]||c||'ro-RO'}
+const POCKET_EXIT_COMMANDS=${JSON.stringify(POCKET_EXIT_COMMANDS)};
+const normalizePocketExitCommand=${normalizePocketExitCommand.toString()};
+const POCKET_EXIT_COMMAND_MATCHES=new Set(Object.values(POCKET_EXIT_COMMANDS).flat().map(normalizePocketExitCommand));
+const isPocketExitCommand=${isPocketExitCommand.toString()};
 const POCKET_LANGUAGES=${JSON.stringify(POCKET_LANGUAGES)};
 const POCKET_COUNTRY_LANGUAGES=${JSON.stringify(POCKET_COUNTRY_LANGUAGES)};
 const pocketLanguageFromLocale=${pocketLanguageFromLocale.toString()};
@@ -8136,13 +8141,11 @@ const POCKET_EXIT_ANSWERS={
  rm:{close:['gea','serra','serrar','serra l app','sortir','conferma'],stay:['na','resta','restar','annulla','na serra','restar qua']}
 };
 function pocketExitChoice(value){
- const normalize=text=>String(text||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()
-  .replace(/ß/g,'s'.repeat(2)).replace(/[’']/g,'').replace(/[^\p{L}\p{N}\s]/gu,' ').split(/\s+/).filter(Boolean).join(' ');
- const simplified=normalize(value);
+ const simplified=normalizePocketExitCommand(value);
  if(state.language==='de'&&/^(?:app|anwendung) nicht (?:schliess(?:e|en|t)?|beend(?:e|en))$/.test(simplified))return 'stay';
  if(state.language==='de'&&/^(?:app|anwendung) (?:schliess(?:e|en|t)?|beend(?:e|en))$/.test(simplified))return 'close';
  const answer=POCKET_EXIT_ANSWERS[state.language]||POCKET_EXIT_ANSWERS.en;
- const startsWithAnswer=phrases=>phrases.some(phrase=>{const normalized=normalize(phrase);return simplified===normalized||simplified.startsWith(normalized+' ')});
+ const startsWithAnswer=phrases=>phrases.some(phrase=>{const normalized=normalizePocketExitCommand(phrase);return simplified===normalized||simplified.startsWith(normalized+' ')});
  if(startsWithAnswer(answer.stay)||startsWithAnswer(POCKET_EXIT_ANSWERS.ro.stay)||startsWithAnswer(POCKET_EXIT_ANSWERS.en.stay))return 'stay';
  if(startsWithAnswer(answer.close)||startsWithAnswer(POCKET_EXIT_ANSWERS.ro.close)||startsWithAnswer(POCKET_EXIT_ANSWERS.en.close))return 'close';
  return null;
@@ -8154,6 +8157,10 @@ function pocketExitQuestion(){
   hr:'Zatvoriti aplikaciju?',sr:'Затворити апликацију?',hu:'Bezárjam az alkalmazást?',tr:'Uygulamayı kapatayım mı?',cs:'Zavřít aplikaci?',sk:'Zavrieť aplikáciu?',sl:'Zaprem aplikacijo?',bg:'Да затворя ли приложението?',el:'Να κλείσω την εφαρμογή;',fi:'Suljetaanko sovellus?',sv:'Ska jag stänga appen?',no:'Skal jeg lukke appen?',da:'Skal jeg lukke appen?',is:'Á ég að loka forritinu?',et:'Kas sulgen rakenduse?',lv:'Vai aizvērt lietotni?',lt:'Ar uždaryti programą?',uk:'Закрити застосунок?',bs:'Zatvoriti aplikaciju?',mk:'Да ја затворам апликацијата?',sq:'Ta mbyll aplikacionin?',be:'Закрыць праграму?',ca:'Tanco l’aplicació?',ga:'An ndúnfaidh mé an aip?',cy:'Cau’r ap?',mt:'Nagħlaq l-app?',eu:'Itxi aplikazioa?',gl:'Pecho a aplicación?',lb:'App zoumaachen?',fo:'Skal eg lata appina aftur?',hy:'Փակե՞մ հավելվածը?',ka:'დავხურო აპლიკაცია?',az:'Tətbiqi bağlayım?',rm:'Serar l’app?'
  };
  return questions[state.language]||questions.en;
+}
+function pocketExitButtonText(choice){
+ const responses=POCKET_EXIT_ANSWERS[state.language]||POCKET_EXIT_ANSWERS.en;
+ return responses[choice]?.[0]||'';
 }
 function pocketExitStatus(kind,text=''){
  let message=learningLabel('Te ascult…','Listening…');
@@ -8273,9 +8280,9 @@ function pocketExitPrompt(){
  if(!buttons){
   buttons=document.createElement('div');buttons.className='exit-buttons';
   const stay=document.createElement('button');stay.type='button';stay.className='secondary-btn';
-  stay.textContent=learningLabel('Rămân','Stay');stay.onclick=pocketExitClose;
+  stay.textContent=pocketExitButtonText('stay');stay.onclick=pocketExitClose;
   const exit=document.createElement('button');exit.type='button';exit.className='primary-btn';
-  exit.textContent=learningLabel('Închide','Close');exit.onclick=pocketExitConfirm;
+  exit.textContent=pocketExitButtonText('close');exit.onclick=pocketExitConfirm;
   for(const button of [stay,exit]){
    button.addEventListener('pointerdown',event=>event.stopPropagation());
    button.addEventListener('click',event=>event.stopPropagation());
@@ -8286,8 +8293,8 @@ function pocketExitPrompt(){
  // Refresh the reused controls on every open instead of freezing their first labels.
  const stayButton=buttons.querySelector('.secondary-btn');
  const exitButton=buttons.querySelector('.primary-btn');
- if(stayButton)stayButton.textContent=learningLabel('Rămân','Stay');
- if(exitButton)exitButton.textContent=learningLabel('Închide','Close');
+ if(stayButton)stayButton.textContent=pocketExitButtonText('stay');
+ if(exitButton)exitButton.textContent=pocketExitButtonText('close');
  try{avatar3dSend('start',{text:question})}catch(error){console.warn('Exit avatar animation unavailable',error)}
  pocketExitSay(question);
  return true;
@@ -26808,12 +26815,7 @@ function evaClientNormalize(value){
  return String(value||'').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'')
   .toLowerCase().replace(/[^a-z0-9 ]+/g,' ').replace(/\\s+/g,' ').trim();
 }
-function isEvaExitCommandClient(value){
- const t=evaClientNormalize(String(value||'').replace(/[ßẞ]/g,'s'.repeat(2))).replace(/^(?:(?:buna|salut|hei|hey|hello|hi) )?(?:eva|evo) /,'');
- return /^(?:(?:vreau|as vrea|doresc|mi ar placea) sa (?:inchid|ies din|parasesc|opresc)|(?:te rog sa )?(?:inchide|inchid|opreste|paraseste|iesi din)|(?:i want to|please|can you) (?:close|exit|quit)|(?:close|exit|quit)) (?:acum )?(?:aplicatia(?: asta)?|aplicatie|app|the app|the application|application|mypocket ai|my pocket ai|pocket ai)(?: te rog)?$/.test(t)
-  ||/^(?:(?:je veux|je voudrais|je souhaite) (?:fermer|quitter|sortir de)|(?:ferme|fermer|fermez|quitte|quitter|quittez)) (?:l |de l )?(?:application|app|appli|mypocket ai|my pocket ai|pocket ai)(?: (?:s il vous plait|maintenant|tout de suite))?$/.test(t)
-  ||/^(?:(?:ich (?:mochte|will)|bitte|kannst du(?: bitte)?|konnen sie(?: bitte)?) )?(?:(?:die )?(?:app|anwendung|applikation|mypocket ai) (?:bitte )?(?:schliess(?:e|en|t)?(?: sie)?|beend(?:e|en)(?: sie)?|verlass(?:e|en)(?: sie)?)|(?:schliess(?:e|en|t)?|beend(?:e|en)|verlass(?:e|en)) (?:bitte )?(?:sie )?(?:die )?(?:app|anwendung|applikation|mypocket ai))$/.test(t);
-}
+function isEvaExitCommandClient(value){return isPocketExitCommand(value);}
 ${evaFarewellIntent.toString()}
 ${evaFarewellFallback.toString()}
 ${evaFarewellReply.toString()}
@@ -26994,7 +26996,7 @@ const newsFollowupText=String(message).normalize('NFD').replace(/[\\u0300-\\u036
 const newsContextRequested=Boolean(state.newsConversationContext)&&/(?:surs\\w*|source\\w*|link\\w*|confirmat\\w*|neclar\\w*|verificat\\w*|confirmed|unclear|unverified|original)/i.test(newsFollowupText);
 const browserNow=new Date();
 const clientLocalDay=[browserNow.getFullYear(),String(browserNow.getMonth()+1).padStart(2,'0'),String(browserNow.getDate()).padStart(2,'0')].join('-');
-const backendRequestStartedAt=performance.now();let backendResponseHeadersAt=0;const response=await fetch(CLIENT_CONFIG.apiUrl,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message,language:state.language,user_profile:window.__pocketNativeProfile||undefined,selected_entity_kind:selectedEntityKind,selected_geographic_entity:selectedGeographicEntity,history,news_context:newsContextRequested?state.newsConversationContext:null,client_local_day:clientLocalDay,module:state.currentView==='module'?state.currentModule:'assistant',route_context:assistantGeoAllowed?(state.routeSearchContext||null):null,travel_mode:travelMode,corner_shop_walk:cornerShopWalk,transit_count:state.requestedTransitCount||undefined,route_destination:routeDestination,transit_destination:travelMode==='transit'?routeDestination:undefined,transit_query:travelMode==='transit'?(state.routeSearchContext?.destination?.label||state.routeSearchContext?.destination_query||undefined):undefined,route_profile:routeStart?'walk':travelMode==='transit'?undefined:travelMode|| (routeDestination?(/driving|rutier|masina/i.test(message)?'drive':'walk'):undefined),route_start:routeStart,route_via_query:assistantGeoAllowed?routeViaQuery:undefined,route_compare:assistantGeoAllowed&&routeCompare,weather_context:assistantGeoAllowed?(state.weatherSearchContext||null):null,place_context:assistantGeoAllowed?(state.placeSearchContext||null):null,distance_context:assistantGeoAllowed?(state.distanceSearchContext||null):null,location_requested:locationIntent,location:coordinates,coordinates,location_error:locationIntent&&!coordinates?(locationErrorText||'Nu s-au obținut coordonate GPS valide.'):undefined})});backendResponseHeadersAt=performance.now();let data;try{data=await response.json()}catch{const unreadable=new Error(dialogText('Serverul a trimis un răspuns care nu poate fi citit.','The server returned an unreadable response.'));unreadable.code='SERVER_RESPONSE_UNREADABLE';throw unreadable}state.lastRequestTimings={total_ms:Math.round(performance.now()-clientRequestStartedAt),gps_ms:gpsElapsedMs,backend_round_trip_ms:Math.round(performance.now()-backendRequestStartedAt),time_to_headers_ms:Math.round(backendResponseHeadersAt-backendRequestStartedAt),response_read_ms:Math.round(performance.now()-backendResponseHeadersAt),server_total_ms:data.server_total_ms??null,backend_version:String(data.version||''),backend_latency:data.latency_breakdown||null};console.info('Pocket AI request timing',state.lastRequestTimings);if(data.error_code==='AI_QUOTA_EXCEEDED'){const quotaError=new Error(data.error||'Daily AI quota exceeded.');quotaError.code='AI_QUOTA_EXCEEDED';throw quotaError;}if(!response.ok||data.status!=='success'||typeof data.reply!=='string'||!data.reply.trim()){const failure=new Error(data.error||data.message||('Serverul nu a returnat un răspuns utilizabil (HTTP '+response.status+').'));if(data.error_code)failure.code=String(data.error_code);failure.httpStatus=response.status;failure.retryable=data.retryable===true;throw failure}if(data.place_lookup)console.info('Pocket AI destination lookup',JSON.stringify(data.place_lookup));if(farewellTurn)data.reply=evaFarewellReply(data.reply,state.language);const reply=String(data.reply).trim();
+const backendRequestStartedAt=performance.now();let backendResponseHeadersAt=0;const response=await fetch(CLIENT_CONFIG.apiUrl,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message,language:state.language,user_profile:window.__pocketNativeProfile||undefined,selected_entity_kind:selectedEntityKind,selected_geographic_entity:selectedGeographicEntity,history,news_context:newsContextRequested?state.newsConversationContext:null,client_local_day:clientLocalDay,module:state.currentView==='module'?state.currentModule:'assistant',route_context:assistantGeoAllowed?(state.routeSearchContext||null):null,travel_mode:travelMode,corner_shop_walk:cornerShopWalk,transit_count:state.requestedTransitCount||undefined,route_destination:routeDestination,transit_destination:travelMode==='transit'?routeDestination:undefined,transit_query:travelMode==='transit'?(state.routeSearchContext?.destination?.label||state.routeSearchContext?.destination_query||undefined):undefined,route_profile:routeStart?'walk':travelMode==='transit'?undefined:travelMode|| (routeDestination?(/driving|rutier|masina/i.test(message)?'drive':'walk'):undefined),route_start:routeStart,route_via_query:assistantGeoAllowed?routeViaQuery:undefined,route_compare:assistantGeoAllowed&&routeCompare,weather_context:assistantGeoAllowed?(state.weatherSearchContext||null):null,place_context:assistantGeoAllowed?(state.placeSearchContext||null):null,distance_context:assistantGeoAllowed?(state.distanceSearchContext||null):null,location_requested:locationIntent,location:coordinates,coordinates,location_error:locationIntent&&!coordinates?(locationErrorText||'Nu s-au obținut coordonate GPS valide.'):undefined})});backendResponseHeadersAt=performance.now();let data;try{data=await response.json()}catch{const unreadable=new Error(dialogText('Serverul a trimis un răspuns care nu poate fi citit.','The server returned an unreadable response.'));unreadable.code='SERVER_RESPONSE_UNREADABLE';throw unreadable}state.lastRequestTimings={total_ms:Math.round(performance.now()-clientRequestStartedAt),gps_ms:gpsElapsedMs,backend_round_trip_ms:Math.round(performance.now()-backendRequestStartedAt),time_to_headers_ms:Math.round(backendResponseHeadersAt-backendRequestStartedAt),response_read_ms:Math.round(performance.now()-backendResponseHeadersAt),server_total_ms:data.server_total_ms??null,backend_version:String(data.version||''),backend_latency:data.latency_breakdown||null};console.info('Pocket AI request timing',state.lastRequestTimings);if(data.error_code==='AI_QUOTA_EXCEEDED'){const quotaError=new Error(data.error||'Daily AI quota exceeded.');quotaError.code='AI_QUOTA_EXCEEDED';throw quotaError;}if(!response.ok||data.status!=='success'||typeof data.reply!=='string'||!data.reply.trim()){const failure=new Error(data.error||data.message||('Serverul nu a returnat un răspuns utilizabil (HTTP '+response.status+').'));if(data.error_code)failure.code=String(data.error_code);failure.httpStatus=response.status;failure.retryable=data.retryable===true;throw failure}if(data.requires_exit_confirmation===true){loading.remove();if(generation===state.conversationGeneration&&state.currentView==='assistant'){state.messages=state.messages.slice(-40);saveActiveHistory();setStatus(dialogText('Confirmă închiderea aplicației.','Confirm closing the app.'));pocketExitPrompt()}return}if(data.place_lookup)console.info('Pocket AI destination lookup',JSON.stringify(data.place_lookup));if(farewellTurn)data.reply=evaFarewellReply(data.reply,state.language);const reply=String(data.reply).trim();
  state.lastLocationAnswer=data.current_location===true&&data.location_received===true&&coordinates&&Number.isFinite(Number(coordinates.latitude))&&Number.isFinite(Number(coordinates.longitude))?{reply,coordinates:{latitude:Number(coordinates.latitude),longitude:Number(coordinates.longitude),accuracy:coordinates.accuracy,updatedAt:coordinates.updatedAt},postcode:data.postcode||null,street:data.street||null}:null;
  state.lastResponseSources=Array.isArray(data.sources)?data.sources:[];
  state.lastStructuredResponse=data.structured_list?{reply,list:data.structured_list,sources:data.sources||[]}:null;

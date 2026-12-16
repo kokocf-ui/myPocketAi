@@ -1,4 +1,5 @@
 import {evaFarewellIntent} from './eva_farewell.mjs';
+import {isPocketExitCommand} from './pocket_exit_intent.mjs';
 import {assistantIdentityInstruction} from './assistant_personal_identity.mjs';
 import {assistantUnderstandingInstruction} from './assistant_understanding.mjs';
 // Eva's conversation gate. Separate speech acts from location, research,
@@ -21,12 +22,7 @@ function withoutGreetingAndAddress(t){
   .replace(/^(?:buna dimineata|good morning|salut|buna|hei|hey|hello|hi)\s+(?=(?:vreau|cum ajung|unde|ce este|care este|poti|cauta|gaseste|arata|explica|tradu|verifica)\b)/,'').trim();
 }
 export function isEvaExitRequest(value){
- const t=normalizeEvaUtterance(value).replace(/ß/g,'ss').replace(/^(?:(?:buna|salut|hey|hello)\s+)?(?:eva|evo)\s+/, '');
- return /^(?:(?:eu )?(?:vreau|doresc|as vrea|mi ar placea) sa (?:inchid|ies din|parasesc|opresc)|(?:te rog sa )?(?:inchide|opreste|paraseste)|(?:i want to|please|can you) (?:close|exit|quit)|(?:close|exit|quit)) (?:acum )?(?:aplicatia|aplicatia asta|app|the app|application|mypocket ai|my pocket ai)(?: te rog)?$/.test(t)
-   ||/^(?:je veux|je voudrais|je souhaite) (?:fermer|quitter) l (?:application|app|appli)(?: s il vous plait)?$/.test(t)
-   ||/^(?:ferme|fermer|fermez|quitte|quitter|quittez) l (?:application|app|appli)(?: s il vous plait)?$/.test(t)
-   ||/^(?:(?:ich (?:mochte|will)|bitte|kannst du(?: bitte)?|konnen sie(?: bitte)?) )?(?:(?:die )?(?:app|anwendung|applikation|mypocket ai) (?:bitte )?(?:schliess(?:e|en|t)?(?: sie)?|beend(?:e|en)(?: sie)?|verlass(?:e|en)(?: sie)?)|(?:schliess(?:e|en|t)?|beend(?:e|en)|verlass(?:e|en)) (?:bitte )?(?:sie )?(?:die )?(?:app|anwendung|applikation|mypocket ai))$/.test(t)
-   ||/^(?:inchide aplicatia|ies din aplicatie|close the app|exit the app|fermer l application)$/.test(t);
+ return isPocketExitCommand(value);
 }
 
 // Return null on actual user tasks. A name is not a command to geocode it:

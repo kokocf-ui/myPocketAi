@@ -3,6 +3,7 @@ import vm from 'node:vm';
 import {readFileSync} from 'node:fs';
 import app from './index.js';
 import {classifyEvaTurn,isEvaExitRequest,evaConversationHistory,evaDialogueSystem,cleanEvaReply} from './eva_dialogue.mjs';
+import {POCKET_EXIT_COMMANDS} from './pocket_exit_intent.mjs';
 
 const conversation=[
  ['Bună, frumoaso! Cum te cheamă și ce fel de asistentă ești?','identity'],
@@ -62,6 +63,15 @@ assert.equal(isEvaExitRequest('Fermer la conversation'),false);
 for(const phrase of ['App schließen','Schließe die App','Bitte beende die Anwendung','Ich möchte die App schließen'])
  assert.equal(isEvaExitRequest(phrase),true,'German app-exit command: '+phrase);
 assert.equal(isEvaExitRequest('Schließ das Fenster'),false);
+for(const [language,phrases] of Object.entries(POCKET_EXIT_COMMANDS)){
+ for(const phrase of phrases){
+  assert.equal(isEvaExitRequest(phrase),true,language+' backend exit intent: '+phrase);
+  assert.deepEqual(classifyEvaTurn(phrase,{module:'assistant'}),{kind:'exit',speech_act:'device_control'},
+   language+' backend classifies a local exit command');
+ }
+}
+for(const phrase of ['Close the chat','Fermer la conversation','Schließ das Fenster','Tell me how to close an app','Da','Oui'])
+ assert.equal(isEvaExitRequest(phrase),false,'Do not mistake unrelated text for an app exit: '+phrase);
 assert.deepEqual(classifyEvaTurn('Fermer l’application',{module:'assistant'}),{kind:'exit',speech_act:'device_control'});
 assert.deepEqual(classifyEvaTurn('Schließe die App',{module:'assistant'}),{kind:'exit',speech_act:'device_control'});
 assert.match(evaDialogueSystem('ro','boundary'),/ironie isteață/);
@@ -99,11 +109,13 @@ assert.match(html,/id="pocketUnifiedTitle">myPocket AI<\/strong>/,'The applicati
 const script=html.match(/<script>([\s\S]*?)<\/script>/)?.[1];
 assert.ok(script,'Frontend must render the inline script');
 new vm.Script(script,{filename:'eva-frontend-boot.js'});
+const exitIntentStart=script.indexOf('const POCKET_EXIT_COMMANDS=');
+const exitIntentEnd=script.indexOf('const POCKET_LANGUAGES=',exitIntentStart);
 const first=script.indexOf('function evaClientNormalize(value){');
 const last=script.indexOf('function isCasualConversationReply(value){',first);
-assert.ok(first>=0&&last>first);
+assert.ok(exitIntentStart>=0&&exitIntentEnd>exitIntentStart&&first>=0&&last>first);
 const ctx=vm.createContext({});
-vm.runInContext(script.slice(first,last),ctx);
+vm.runInContext(script.slice(exitIntentStart,exitIntentEnd)+script.slice(first,last),ctx);
 for(const text of [
  'Bună, frumoaso! Cum te cheamă și ce fel de asistentă ești?',
  'Eva, cred că ești cam obraznică.',
@@ -137,10 +149,14 @@ for(const phrase of [
  'App schließen','Schließe die App','Bitte beende die Anwendung','Ich möchte die App schließen'
 ])assert.equal(vm.runInContext('isEvaExitCommandClient('+JSON.stringify(phrase)+')',ctx),true,
  'Recognize a spoken app-exit command: '+phrase);
+for(const [language,phrases] of Object.entries(POCKET_EXIT_COMMANDS))
+ for(const phrase of phrases)
+  assert.equal(vm.runInContext('isEvaExitCommandClient('+JSON.stringify(phrase)+')',ctx),true,
+   language+' rendered browser recognizes '+phrase);
 for(const phrase of ['Close the chat','Fermer la conversation','Schließ das Fenster','App öffnen','Da','Oui','Tell me how to close an app'])
  assert.equal(vm.runInContext('isEvaExitCommandClient('+JSON.stringify(phrase)+')',ctx),false,
   'Do not interpret unrelated speech as an app-exit command: '+phrase);
-assert.ok(script.indexOf("if(state.currentView==='assistant'&&isEvaExitCommandClient(message))")<script.indexOf('language_check_only:true'),
+assert.ok(script.indexOf('if(pocketRouteExitCommand(message))return;')<script.indexOf('language_check_only:true'),
  'Handle explicit local exit commands before remote language validation');
 // Only an explicit recall request reads a short excerpt from archived chat.
 const recallFrom=script.indexOf('function pocketHistoryNormalize(s){');
@@ -254,8 +270,8 @@ assert.match(script,/function showView\(name\)\{document\.getElementById\('pocke
  'Navigating Home or Settings closes standalone weather choices');
 assert.match(script,/state\.assistantStructuredDestination=false;closeLongChoice\(\);cancelTransitAccess/,
  'Navigation also clears stale modal routing state');
-assert.match(script,/if\(state\.currentView==='assistant'&&isEvaExitCommandClient\(message\)\)/,
- 'Assistant can invoke the real avatar exit confirmation');
-assert.match(script,/if\(!\['home','assistant'\]\.includes\(state\.currentView\)\|\|pocketExitOpen\)return;/,
+assert.match(script,/if\(pocketRouteExitCommand\(message\)\)return;/,
+ 'Assistant routes typed and voice exit requests through the local confirmation flow');
+assert.match(script,/if\(!\['home','assistant'\]\.includes\(state\.currentView\)\)return false;/,
  'Exit panel must open from the Assistant screen too');
 console.log('PASS Eva E1 dialogue routing, no GPS for banter, anti-repeat, and native exit from chat');
