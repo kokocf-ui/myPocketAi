@@ -20,6 +20,6 @@ assert.doesNotMatch(native,/ACTION_INSTALL_PACKAGE|REQUEST_INSTALL_PACKAGES|setD
 assert.ok(readFileSync('android/app/src/main/java/ai/mypocket/mobile/MainActivity.java','utf8').includes('new PocketAttachmentExport(this,web,APP_HOST)'));
 const astro=new Function(FUN_ASTRO_CORE_SCRIPT+';return {funBirthReading};')();
 for(let sun=0;sun<12;sun++)for(const asc of [null,...Array.from({length:12},(_,i)=>i)]){
- const sections=astro.funBirthReading(sun,asc);assert.ok(sections.length>=5);assert.ok(sections.some(x=>x[1].includes('nu un test de personalitate')));assert.ok(sections.some(x=>x[0]==='Ce înseamnă desenul și gradele'));if(asc!==null)assert.ok(sections.some(x=>x[0]==='Cum se leagă cele două'));
+ const sections=astro.funBirthReading(sun,asc);assert.ok(sections.length>=5);assert.ok(sections.some(x=>x[1].includes('nu un test de personalitate')));assert.ok(sections.some(x=>x[0]==='Ce arată desenul și limitele calculului'));if(asc!==null)assert.ok(sections.some(x=>x[0]==='Cum se completează Soarele și ascendentul'));
 }
 console.log('PASS delivery proof batches/dedup/retry/no own receipt/no zero-ack success, bounded trusted-origin Android SAF export contracts, all 156 partial birth-chart combinations. Native contracts are not a physical-device save test.');
