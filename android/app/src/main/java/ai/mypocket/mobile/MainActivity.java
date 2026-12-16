@@ -497,9 +497,10 @@ public final class MainActivity extends ComponentActivity {
     private void releaseRecognizer(){if(speechRecognizer!=null){speechRecognizer.destroy();speechRecognizer=null;}}
     private void stopEmbeddedListening(){cancelVoiceEndpoint();lastVoicePartial="";nativeListening=false;if(speechRecognizer!=null){speechRecognizer.cancel();releaseRecognizer();}}
     private void nativeVoice(String message) {
+        String action="";
         try {
             JSONObject data=new JSONObject(message);
-            String action=data.optString("action","");
+            action=data.optString("action","");
             if("stop".equals(action)) { activeTtsUtteranceId=null;if(tts!=null) tts.stop();stopEmbeddedListening(); return; }
             if("stopListen".equals(action)){stopEmbeddedListening();return;}
             if("startMathAudio".equals(action)){
@@ -536,10 +537,17 @@ public final class MainActivity extends ComponentActivity {
             }else if("listen".equals(action)) {
                 speechMode=data.optString("mode","dictation");
                 pendingSpeechLocale=data.optString("language","ro-RO");
+                if("exit".equals(speechMode)||"voice".equals(speechMode))
+                    android.util.Log.d("PocketExitVoice","listen requested mode="+speechMode+" locale="+pendingSpeechLocale);
                 if(ContextCompat.checkSelfPermission(this,Manifest.permission.RECORD_AUDIO)==PackageManager.PERMISSION_GRANTED)beginEmbeddedListening();
                 else {microphoneRequestedForListening=true;micPermission.launch(Manifest.permission.RECORD_AUDIO);}
             }
-        }catch(Exception ex){notifyVoice("error","Speech service unavailable","tts");}
+        }catch(Exception ex){
+            String failedMode="listen".equals(action)?speechMode:"tts";
+            if("exit".equals(failedMode)||"voice".equals(failedMode))
+                android.util.Log.w("PocketExitVoice","Native voice request failed mode="+failedMode,ex);
+            notifyVoice("error","Speech service unavailable",failedMode);
+        }
     }
 
 
@@ -991,6 +999,9 @@ public final class MainActivity extends ComponentActivity {
         notifyVoice(status,value,mode,null);
     }
     private void notifyVoice(String status,String value,String mode,ArrayList<String> alternatives) {
+        if("exit".equals(mode)||"voice".equals(mode)||
+            ("tts".equals(mode)&&("start".equals(status)||"done".equals(status)||"error".equals(status))))
+            android.util.Log.d("PocketExitVoice","callback status="+status+" mode="+mode);
         try {
             JSONObject data=new JSONObject();
             data.put("status",status);
@@ -1515,7 +1526,28 @@ public final class MainActivity extends ComponentActivity {
                 Collections.singleton("https://"+APP_HOST),
                 (view,message,origin,isMainFrame,replyProxy)->{
                     if(!isMainFrame||!APP_HOST.equals(origin.getHost()))return;
-                    if("exit".equals(message.getData()))runOnUiThread(()->finish());
+                    if("exit".equals(message.getData())){
+                        android.util.Log.i("PocketNavigation","Received confirmed app-exit request");
+                        runOnUiThread(()->{
+                            Runnable finishActivity=()->{
+                                if(!isFinishing()){
+                                    android.util.Log.i("PocketNavigation","Finishing MainActivity after exit confirmation");
+                                    finish();
+                                }
+                            };
+                            try{
+                                view.evaluateJavascript(
+                                    "window.pocketAndroidNativeExitAcknowledged && window.pocketAndroidNativeExitAcknowledged();",
+                                    result->runOnUiThread(finishActivity));
+                                // Do not leave an app stuck open if WebView cannot return the
+                                // acknowledgement callback; native finish remains authoritative.
+                                voiceEndpointHandler.postDelayed(finishActivity,1500L);
+                            }catch(Exception error){
+                                android.util.Log.w("PocketNavigation","Exit acknowledgement failed; finishing natively",error);
+                                finishActivity.run();
+                            }
+                        });
+                    }
                 });
         }
         // The launcher is a separate WebView. Persist explicit language changes

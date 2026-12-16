@@ -13,7 +13,11 @@ assert.ok(names.includes('PocketAndroidNavigation'),'Existing exit interface rem
 assert.ok(names.includes('PocketAndroidRouteGuidance'),'GPS navigation uses its own native interface');
 assert.ok(page.includes('const bridge=window.PocketAndroidNavigation;'),'App exit checks that the Android navigation bridge exists');
 assert.ok(page.includes("bridge.postMessage('exit')"),'Voice and buttons send the app-close request through the native bridge');
-assert.ok(main.includes('if("exit".equals(message.getData()))runOnUiThread(()->finish());'),'Native app-close message finishes the Android Activity');
+assert.ok(main.includes('if("exit".equals(message.getData())){'),'Native app-close message reaches the finalization handler');
+assert.ok(main.includes('window.pocketAndroidNativeExitAcknowledged && window.pocketAndroidNativeExitAcknowledged();'),
+ 'Native lifecycle acknowledgement is returned to the WebView before the prompt hides');
+assert.ok(main.includes('result->runOnUiThread(finishActivity)')&&main.includes('voiceEndpointHandler.postDelayed(finishActivity,1500L)')&&main.includes('Finishing MainActivity after exit confirmation'),
+ 'MainActivity.finish() is authoritative, with a native fallback if WebView cannot acknowledge');
 const begin=page.indexOf('async function openTransitJourneyMap(selected,resume=null){');
 const end=page.indexOf('async function selectTransitJourney(options,index){',begin);
 assert.ok(begin>=0&&end>begin);

@@ -8068,10 +8068,14 @@ let pocketExitOpen=false;
 let pocketExitListening=false;
 let pocketExitDecisionTimer=null;
 let pocketExitRetryTimer=null;
+let pocketExitFinishTimer=null;
+let pocketExitAwaitingNativeFinish=false;
 let pocketExitRetryCount=0;
 function pocketClearExitTimer(){
  if(pocketExitDecisionTimer!==null){clearTimeout(pocketExitDecisionTimer);pocketExitDecisionTimer=null}
  if(pocketExitRetryTimer!==null){clearTimeout(pocketExitRetryTimer);pocketExitRetryTimer=null}
+ if(pocketExitFinishTimer!==null){clearTimeout(pocketExitFinishTimer);pocketExitFinishTimer=null}
+ pocketExitAwaitingNativeFinish=false;
 }
 const POCKET_EXIT_ANSWERS={
  ro:{close:['da','inchide','inchid','inchide aplicatia','ies','iesire','sigur','confirma'],stay:['nu','raman','ramai','stai','anuleaza','continua','nu inchide','nu ies']},
@@ -8160,6 +8164,9 @@ function pocketExitListen(){
  }
 }
 function pocketExitClose(){
+ // Once Android has accepted a finish request, do not let a second Back/Stay
+ // action make the UI claim that the pending native close was cancelled.
+ if(pocketExitAwaitingNativeFinish)return;
  pocketClearExitTimer();
  pocketExitOpen=false;pocketExitListening=false;pocketExitRetryCount=0;
  document.documentElement.classList.remove('pocket-exit-open');
@@ -8170,14 +8177,35 @@ function pocketExitClose(){
  try{window.speechSynthesis?.cancel()}catch{}
  avatar3dSend('stop');hideAvatar();
 }
-function pocketExitConfirm(){
- const failure=dialogText('Comanda a fost recunoscută, dar nu am putut închide aplicația. Folosește butonul Android și raportează acest mesaj.','The command was recognized, but Android could not close the app. Use the Android system button and report this message.');
- try{
-  const bridge=window.PocketAndroidNavigation;
-  if(typeof bridge?.postMessage!=='function'){pocketExitStatus(5,failure);return false;}
-  bridge.postMessage('exit');
- }catch{pocketExitStatus(5,failure);return false;}
+window.pocketAndroidNativeExitAcknowledged=function(){
+ if(!pocketExitOpen||!pocketExitAwaitingNativeFinish)return false;
+ pocketExitAwaitingNativeFinish=false;
+ if(pocketExitFinishTimer!==null){clearTimeout(pocketExitFinishTimer);pocketExitFinishTimer=null}
  pocketExitClose();
+ return true;
+};
+function pocketExitConfirm(){
+ if(pocketExitAwaitingNativeFinish)return false;
+ const failure=learningLabel('Comanda a fost recunoscută, dar Android nu a confirmat închiderea. Încearcă din nou sau folosește butonul Android.','Android did not confirm the close. Try again or use the Android system button.');
+ const bridge=window.PocketAndroidNavigation;
+ if(typeof bridge?.postMessage!=='function'){pocketExitStatus(5,failure);return false;}
+ pocketExitAwaitingNativeFinish=true;
+ pocketExitStatus(5,learningLabel('Închidere în curs…','Closing app…'));
+ pocketExitFinishTimer=setTimeout(()=>{
+  pocketExitFinishTimer=null;
+  if(!pocketExitAwaitingNativeFinish)return;
+  pocketExitAwaitingNativeFinish=false;
+  pocketExitStatus(5,failure);
+ },1800);
+ try{
+  bridge.postMessage('exit');
+ }catch{
+  if(pocketExitFinishTimer!==null){clearTimeout(pocketExitFinishTimer);pocketExitFinishTimer=null}
+  pocketExitAwaitingNativeFinish=false;
+  pocketExitStatus(5,failure);return false;
+ }
+ // Keep the prompt visible until MainActivity acknowledges that it received
+ // the native finish request. A missing callback now fails visibly, not silently.
  return true;
 }
 function pocketSyncExitDock(){
@@ -8195,6 +8223,11 @@ window.addEventListener('resize',()=>{if(pocketExitOpen)pocketSyncExitDock()});
 if(window.visualViewport)window.visualViewport.addEventListener('resize',()=>{if(pocketExitOpen)pocketSyncExitDock()});
 function pocketExitPrompt(){
  if(!['home','assistant'].includes(state.currentView)||pocketExitOpen)return;
+ // The exit flow owns the recognizer. Cancel the Assistant's continuous voice
+ // session first so its late callbacks cannot compete with the exit listener.
+ state.voiceMode=false;state.dictationMode=false;
+ setPressed($('voiceBtn'),false);setPressed($('dictationBtn'),false);
+ stopSpeech();
  // Reuse the same 3D avatar stage and its animation as on startup and voice replies.
  pocketClearExitTimer();pocketExitRetryCount=0;pocketExitOpen=true;avatarWelcomeQueued=false;
  pocketSyncExitDock();
@@ -8218,11 +8251,18 @@ function pocketExitPrompt(){
   }
   buttons.append(stay,exit);avatarOverlay.append(buttons);
  }
+ // The overlay survives between prompts, but the app language can change.
+ // Refresh the reused controls on every open instead of freezing their first labels.
+ const stayButton=buttons.querySelector('.secondary-btn');
+ const exitButton=buttons.querySelector('.primary-btn');
+ if(stayButton)stayButton.textContent=learningLabel('Rămân','Stay');
+ if(exitButton)exitButton.textContent=learningLabel('Închide','Close');
  avatar3dSend('start',{text:question});
  pocketExitSay(question);
 }
 function pocketExitVoiceResult(data){
  if(!pocketExitOpen)return false;
+ if(pocketExitAwaitingNativeFinish)return true;
  if(data?.mode==='tts'){
   if(data.status==='boundary')avatar3dSend('boundary',{charIndex:Number(data.text)||0});
   if(data.status==='start')avatar3dSend('start',{text:pocketExitQuestion()});

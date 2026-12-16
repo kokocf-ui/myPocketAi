@@ -6,7 +6,7 @@ const source=readFileSync('index.js','utf8');
 const parserStart=source.indexOf('const POCKET_EXIT_ANSWERS=');
 const parserEnd=source.indexOf('\nfunction pocketExitSay(',parserStart);
 assert.ok(parserStart>=0&&parserEnd>parserStart,'Exit voice language tables and parser exist');
-const parserContext={state:{language:'fr'},pocketSpeechLocale:lang=>({fr:'fr-FR',ro:'ro-RO',de:'de-DE'}[lang]||lang)};
+const parserContext={state:{language:'fr'},pocketSpeechLocale:lang=>({fr:'fr-FR',ro:'ro-RO',en:'en-GB',de:'de-DE'}[lang]||lang)};
 vm.createContext(parserContext);
 vm.runInContext(source.slice(parserStart,parserEnd)+
  ';globalThis.exitAnswers=POCKET_EXIT_ANSWERS;globalThis.exitChoice=pocketExitChoice;globalThis.exitQuestion=pocketExitQuestion;globalThis.exitLanguage=pocketExitLanguage;',parserContext);
@@ -45,19 +45,46 @@ const dispatchStart=source.indexOf('window.pocketAndroidVoiceResult=function(dat
 const dispatchEnd=source.indexOf('\nfunction speakText(',dispatchStart);
 assert.ok(flowStart>=0&&flowEnd>flowStart,'Exit callback lifecycle exists');
 assert.ok(dispatchStart>=0&&dispatchEnd>dispatchStart,'Android voice callback dispatcher exists');
-const pendingExitTimers=new Map(),voiceBridgeMessages=[],navigationMessages=[];let nextExitTimer=0;
+const pendingExitTimers=new Map(),voiceBridgeMessages=[],navigationMessages=[];let nextExitTimer=0,autoAckNativeExit=true;
+function mockNode(){return {
+ children:[],className:'',textContent:'',attributes:{},
+ classList:{add(){},remove(){}},
+ append(...nodes){this.children.push(...nodes)},
+ addEventListener(){},
+ setAttribute(name,value){this.attributes[name]=value},
+ removeAttribute(name){delete this.attributes[name]},
+ querySelector(selector){const className=selector.startsWith('.')?selector.slice(1):'';return this.children.find(node=>node.className.split(' ').includes(className))||null}
+}}
+const overlay=mockNode();
+const voiceButtons={voiceBtn:mockNode(),dictationBtn:mockNode()};
+let exitPromptSpeechStops=0;
 const flowContext={
- state:{language:'fr'},
- pocketSpeechLocale:lang=>({fr:'fr-FR',ro:'ro-RO',de:'de-DE'}[lang]||lang),
+ state:{language:'fr',currentView:'assistant',voiceMode:true,dictationMode:true},
+ pocketSpeechLocale:lang=>({fr:'fr-FR',ro:'ro-RO',en:'en-GB',de:'de-DE'}[lang]||lang),
  window:{
   addEventListener(){},
   PocketAndroidVoice:{postMessage(message){voiceBridgeMessages.push(JSON.parse(message))}},
-  PocketAndroidNavigation:{postMessage(message){navigationMessages.push(String(message))}},
+  PocketAndroidNavigation:{postMessage(message){
+   navigationMessages.push(String(message));
+   if(message==='exit'&&autoAckNativeExit)flowContext.window.pocketAndroidNativeExitAcknowledged?.();
+  }},
   speechSynthesis:{cancel(){}}
  },
- document:{documentElement:{classList:{remove(){}}},querySelector(){return null}},
- avatarStatus:{textContent:''},avatarOverlay:{classList:{remove(){}}},voiceWave:{hidden:false},
- avatar3dSend(){},hideAvatar(){},learningLabel:(ro,en)=>en,dialogText:(ro,en)=>en,
+ document:{
+  documentElement:{classList:{add(){},remove(){}}},
+  querySelector(){return null},
+  createElement(){return mockNode()}
+ },
+ avatarStatus:{textContent:''},avatarOverlay:overlay,voiceWave:{hidden:false},
+ avatar3dSend(){},hideAvatar(){},showAvatar(){},
+ $(id){return voiceButtons[id]||null},
+ setPressed(button,value){button.setAttribute('aria-pressed',String(Boolean(value)))},
+ stopSpeech(){exitPromptSpeechStops++},
+ learningLabel:(ro,en)=>{
+  const localized={ro:{Stay:'Rămân',Close:'Închide'},fr:{Stay:'Rester',Close:'Fermer'},
+   en:{Stay:'Stay',Close:'Close'},de:{Stay:'Bleiben',Close:'Schließen'}};
+  return localized[flowContext.state.language]?.[en]||flowContext.state.language+':'+en;
+ },dialogText:(ro,en)=>en,
  pocketNativeVoiceAvailable:()=>true,
  pocketNativeVoiceSend(payload){voiceBridgeMessages.push(payload);return true},
  setTimeout(callback,ms){const id=++nextExitTimer;pendingExitTimers.set(id,{callback,ms});return id},
@@ -76,7 +103,20 @@ vm.runInContext(source.slice(flowStart,flowEnd)+source.slice(dispatchStart,dispa
  globalThis.exitFlowIsOpen=()=>pocketExitOpen;
  globalThis.exitFlowIsListening=()=>pocketExitListening;
  globalThis.exitFlowHasDecision=()=>pocketExitDecisionTimer!==null;
+ globalThis.exitFlowAwaitingNativeFinish=()=>pocketExitAwaitingNativeFinish;
+ globalThis.openExitPrompt=pocketExitPrompt;
+ globalThis.closeExitPrompt=pocketExitClose;
+ globalThis.confirmExitFlow=pocketExitConfirm;
+ globalThis.getExitButtons=()=>avatarOverlay.querySelector('.exit-buttons');
+ globalThis.getExitButtonLabels=()=>{
+  const buttons=getExitButtons();
+  return [buttons?.querySelector('.secondary-btn')?.textContent||'',buttons?.querySelector('.primary-btn')?.textContent||''];
+ };
 `,flowContext);
+const assistantVoiceSubmissions=[];
+flowContext.inputEl={value:''};
+flowContext.setStatus=()=>{};
+flowContext.submitMessage=options=>assistantVoiceSubmissions.push({text:flowContext.inputEl.value,fromVoice:options?.fromVoice===true});
 const deliver=data=>flowContext.window.pocketAndroidVoiceResult(data);
 function beginListening(language){
  flowContext.state.language=language;
@@ -86,7 +126,7 @@ function beginListening(language){
  const listen=voiceBridgeMessages.findLast(message=>message.action==='listen');
  assert.ok(listen,'TTS completion starts Android recognition');
  assert.equal(listen.mode,'exit');
- assert.equal(listen.language,language==='fr'?'fr-FR':language==='de'?'de-DE':'ro-RO');
+ assert.equal(listen.language,language==='fr'?'fr-FR':language==='de'?'de-DE':language==='en'?'en-GB':'ro-RO');
 }
 function fireTimer(ms){
  const entry=[...pendingExitTimers.entries()].find(([,timer])=>timer.ms===ms);
@@ -99,6 +139,27 @@ deliver({mode:'exit',status:'recognized',text:'oui'});
 assert.equal(navigationMessages.at(-1),'exit','French spoken confirmation reaches Android Activity.finish() bridge');
 assert.equal(flowContext.exitFlowIsOpen(),false,'Successful confirmation closes the prompt');
 assert.equal(voiceBridgeMessages.at(-1).action,'stop','Closing the prompt stops native listening');
+
+autoAckNativeExit=false;
+beginListening('en');
+deliver({mode:'exit',status:'recognized',text:'yes'});
+assert.equal(navigationMessages.at(-1),'exit','English answer reaches the native navigation bridge');
+assert.equal(flowContext.exitFlowIsOpen(),true,'Do not hide the prompt before native Android acknowledges finish');
+assert.equal(flowContext.exitFlowAwaitingNativeFinish(),true,'Wait for an explicit native lifecycle acknowledgement');
+assert.equal(flowContext.avatarStatus.textContent,'en:Closing app…','Show a pending-close status until the Activity acknowledges');
+fireTimer(1800);
+assert.equal(flowContext.exitFlowIsOpen(),true,'A missing native callback leaves the prompt visible');
+assert.equal(flowContext.avatarStatus.textContent,'en:Android did not confirm the close. Try again or use the Android system button.',
+ 'Report the failed native handoff instead of silently hiding the Assistant');
+assert.equal(flowContext.exitFlowAwaitingNativeFinish(),false,'Timeout allows an explicit retry');
+autoAckNativeExit=true;
+assert.equal(flowContext.confirmExitFlow(),true,'A subsequent close attempt is accepted');
+assert.equal(flowContext.exitFlowIsOpen(),false,'Only a native acknowledgement hides the prompt');
+autoAckNativeExit=true;
+beginListening('ro');
+deliver({mode:'exit',status:'recognized',text:'da'});
+assert.equal(navigationMessages.at(-1),'exit','Romanian spoken confirmation reaches the native exit bridge');
+assert.equal(flowContext.exitFlowIsOpen(),false,'Romanian confirmation closes only after native acknowledgement');
 
 const exitsBeforeNo=navigationMessages.length;
 beginListening('fr');
@@ -125,7 +186,7 @@ flowContext.window.PocketAndroidNavigation=null;
 deliver({mode:'exit',status:'recognized',text:'oui'});
 assert.equal(navigationMessages.length,exitsBeforeNo+2,'Missing native bridge never pretends to have closed the app');
 assert.equal(flowContext.exitFlowIsOpen(),true,'Keep the exit prompt visible if the native bridge is unavailable');
-assert.match(flowContext.avatarStatus.textContent,/Android could not close the app/i,'Show the native handoff failure instead of silently hiding the assistant');
+assert.match(flowContext.avatarStatus.textContent,/Android did not confirm the close/i,'Show the native handoff failure instead of silently hiding the assistant');
 flowContext.window.PocketAndroidNavigation=navigationBridge;
 
 beginListening('fr');
@@ -138,4 +199,56 @@ deliver({mode:'exit',status:'recognized',text:'peut-être'});
 assert.equal([...pendingExitTimers.values()].some(timer=>timer.ms===650),false,'Unmatched speech retries only twice');
 assert.equal(flowContext.exitFlowIsOpen(),true,'No-match leaves the explicit exit controls visible');
 
-console.log('Exit voice tests passed: locales, Android callback dispatch, retry lifecycle and native close bridge.');
+flowContext.closeExitPrompt();
+flowContext.state.currentView='assistant';flowContext.state.language='fr';flowContext.state.voiceMode=true;
+deliver({mode:'voice',status:'recognized',text:'Fermer l’application'});
+assert.equal(assistantVoiceSubmissions.at(-1)?.text,'Fermer l’application',
+ 'A direct spoken close command reaches the Assistant submit handler');
+assert.equal(assistantVoiceSubmissions.at(-1)?.fromVoice,true,
+ 'The Assistant receives Android-recognized speech with its voice-route flag');
+
+// Exercise repeated prompt openings with the same DOM buttons after language
+// changes. This catches the stale-label bug visible in the supplied screenshots.
+flowContext.closeExitPrompt();
+let reusedButtons=null;
+for(const [language,stayLabel,closeLabel] of [
+ ['ro','Rămân','Închide'],['fr','Rester','Fermer'],['en','Stay','Close'],['de','Bleiben','Schließen']
+]){
+ flowContext.state.language=language;
+ flowContext.state.voiceMode=true;flowContext.state.dictationMode=true;
+ const speechStopsBefore=exitPromptSpeechStops;
+ flowContext.openExitPrompt();
+ const buttons=flowContext.getExitButtons();
+ assert.ok(buttons,'Exit controls are created for '+language);
+ if(reusedButtons)assert.strictEqual(buttons,reusedButtons,'Exit buttons are reused between locale changes');
+ reusedButtons=buttons;
+ assert.equal(flowContext.getExitButtonLabels()[0],stayLabel,language+' refreshes the Stay control label');
+ assert.equal(flowContext.getExitButtonLabels()[1],closeLabel,language+' refreshes the Close control label');
+ assert.equal(flowContext.state.voiceMode,false,'Exit prompt takes ownership from Assistant voice mode');
+ assert.equal(flowContext.state.dictationMode,false,'Exit prompt takes ownership from dictation mode');
+ assert.ok(exitPromptSpeechStops>speechStopsBefore,'Existing speech is stopped before exit recognition starts');
+ flowContext.closeExitPrompt();
+}
+
+// The native Back route and the direct Assistant close command both open the
+// same confirmation prompt; confirmation itself uses the same native exit path.
+assert.ok(source.includes("if(state.currentView==='assistant'&&isEvaExitCommandClient(message)){addBubble(message,'user');state.messages.push({role:'user',text:message});state.messages=state.messages.slice(-40);saveActiveHistory();inputEl.value='';setStatus(dialogText('Confirmă închiderea aplicației.','Confirm closing the app.'));pocketExitPrompt();return;}"),
+ 'Assistant close commands enter the shared exit prompt');
+const backStart=source.indexOf('window.pocketAndroidBack=function(){');
+const backEnd=source.indexOf('\nconst LEARNING_SUBJECTS=',backStart);
+assert.ok(backStart>=0&&backEnd>backStart,'Android Back handler exists');
+const backHandler=source.slice(backStart,backEnd);
+assert.match(backHandler,/if\(state\.currentView!=='home'\)\{showView\('home'\);return\}/,
+ 'Android Back navigates home before presenting the exit prompt');
+assert.ok(backHandler.trimEnd().endsWith("pocketExitPrompt();\n};"),
+ 'Android Back at home enters the shared exit prompt');
+const nativeMain=readFileSync('android/app/src/main/java/ai/mypocket/mobile/MainActivity.java','utf8');
+assert.ok(nativeMain.includes('window.pocketAndroidBack && window.pocketAndroidBack();'),
+ 'The Android system Back button delegates into the JavaScript navigation flow');
+assert.ok(nativeMain.includes('if("exit".equals(message.getData())){')&&
+ nativeMain.includes('window.pocketAndroidNativeExitAcknowledged && window.pocketAndroidNativeExitAcknowledged();')&&
+ nativeMain.includes('result->runOnUiThread(finishActivity)')&&nativeMain.includes('Finishing MainActivity after exit confirmation')&&
+ nativeMain.includes('finish();'),
+ 'All confirmed routes receive native acknowledgement and converge on Activity.finish()');
+
+console.log('Exit voice tests passed: localized prompt reuse, voice lifecycle, Android callback dispatch, retry lifecycle and native close bridge.');
