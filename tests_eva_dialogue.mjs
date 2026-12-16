@@ -59,7 +59,11 @@ assert.equal(isEvaExitRequest('Eva, vreau să închid ușa.'),false);
 assert.equal(isEvaExitRequest('Fermer l’application'),true);
 assert.equal(isEvaExitRequest('Je veux quitter l’app'),true);
 assert.equal(isEvaExitRequest('Fermer la conversation'),false);
+for(const phrase of ['App schließen','Schließe die App','Bitte beende die Anwendung','Ich möchte die App schließen'])
+ assert.equal(isEvaExitRequest(phrase),true,'German app-exit command: '+phrase);
+assert.equal(isEvaExitRequest('Schließ das Fenster'),false);
 assert.deepEqual(classifyEvaTurn('Fermer l’application',{module:'assistant'}),{kind:'exit',speech_act:'device_control'});
+assert.deepEqual(classifyEvaTurn('Schließe die App',{module:'assistant'}),{kind:'exit',speech_act:'device_control'});
 assert.match(evaDialogueSystem('ro','boundary'),/ironie isteață/);
 assert.match(evaDialogueSystem('ro','feedback'),/în loc să explici teoria/);
 
@@ -129,10 +133,11 @@ for(const text of ['Aldi','Eva, vreau să merg la Victoria Underground',
 for(const phrase of [
  'Închide aplicația','Vreau să închid aplicația','Eva, vreau să închid aplicația.',
  'Close app','Close the app','I want to close the app','Quit the app',
- 'Fermer l’application','Ferme l’application','Je veux fermer l’application','Je voudrais quitter l’application'
+ 'Fermer l’application','Ferme l’application','Je veux fermer l’application','Je voudrais quitter l’application',
+ 'App schließen','Schließe die App','Bitte beende die Anwendung','Ich möchte die App schließen'
 ])assert.equal(vm.runInContext('isEvaExitCommandClient('+JSON.stringify(phrase)+')',ctx),true,
  'Recognize a spoken app-exit command: '+phrase);
-for(const phrase of ['Close the chat','Fermer la conversation','Da','Oui','Tell me how to close an app'])
+for(const phrase of ['Close the chat','Fermer la conversation','Schließ das Fenster','App öffnen','Da','Oui','Tell me how to close an app'])
  assert.equal(vm.runInContext('isEvaExitCommandClient('+JSON.stringify(phrase)+')',ctx),false,
   'Do not interpret unrelated speech as an app-exit command: '+phrase);
 assert.ok(script.indexOf("if(state.currentView==='assistant'&&isEvaExitCommandClient(message))")<script.indexOf('language_check_only:true'),

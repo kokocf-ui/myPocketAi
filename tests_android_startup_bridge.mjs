@@ -11,7 +11,9 @@ assert.equal(new Set(names).size,names.length,
  'Duplicate native WebView JavaScript bridge names crash the MainActivity immediately after Eva greeting');
 assert.ok(names.includes('PocketAndroidNavigation'),'Existing exit interface remains registered');
 assert.ok(names.includes('PocketAndroidRouteGuidance'),'GPS navigation uses its own native interface');
-assert.match(page,/window\.PocketAndroidNavigation\?\.postMessage\?\.\('exit'\)/,'App exit still uses original bridge');
+assert.ok(page.includes('const bridge=window.PocketAndroidNavigation;'),'App exit checks that the Android navigation bridge exists');
+assert.ok(page.includes("bridge.postMessage('exit')"),'Voice and buttons send the app-close request through the native bridge');
+assert.ok(main.includes('if("exit".equals(message.getData()))runOnUiThread(()->finish());'),'Native app-close message finishes the Android Activity');
 const begin=page.indexOf('async function openTransitJourneyMap(selected,resume=null){');
 const end=page.indexOf('async function selectTransitJourney(options,index){',begin);
 assert.ok(begin>=0&&end>begin);

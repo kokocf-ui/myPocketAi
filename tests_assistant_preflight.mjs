@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import vm from 'node:vm';
 import frontend from './index.js';
 const html=await(await frontend.fetch(new Request('https://example.test/'))).text();
-const start=html.indexOf('// Check before every client-side assistant shortcut');
+const start=html.indexOf('// Validate conversational requests before client-side content shortcuts.');
 const end=html.indexOf("if(state.currentView==='assistant'){const route=assistantJourneyHandoff(message);",start);
 assert.ok(start>0&&end>start);
 const source=html.slice(start,end);
