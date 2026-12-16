@@ -4,6 +4,7 @@ import frontend from './index.js';
 import worker from './backend.js';
 import { assistantJourneyHandoff } from './assistant_bare_destination.mjs';
 import { romanianNationalQuery } from './ro_national_transit.mjs';
+import { isPocketExitCommand } from './pocket_exit_intent.mjs';
 
 const originalFetch = globalThis.fetch;
 
@@ -257,6 +258,7 @@ assert.ok(fnStart > 0 && fnEnd > fnStart, 'Expected frontend location intent hel
 const ctx = vm.createContext({
   state: { currentView: 'assistant', pendingTravelMode: null },
   assistantBareDestinationQuery: () => null,
+  isPocketExitCommand,
   cachedCoordinates: () => null,
   getCurrentCoordinates: async () => null,
   setTimeout,
