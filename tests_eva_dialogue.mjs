@@ -56,6 +56,10 @@ assert.equal(classifyEvaTurn('Eva, ești obraznică!',{module:'travel'}),null,
  'Do not intercept dedicated travel modules');
 assert.equal(isEvaExitRequest('Eva, vreau să închid aplicația.'),true);
 assert.equal(isEvaExitRequest('Eva, vreau să închid ușa.'),false);
+assert.equal(isEvaExitRequest('Fermer l’application'),true);
+assert.equal(isEvaExitRequest('Je veux quitter l’app'),true);
+assert.equal(isEvaExitRequest('Fermer la conversation'),false);
+assert.deepEqual(classifyEvaTurn('Fermer l’application',{module:'assistant'}),{kind:'exit',speech_act:'device_control'});
 assert.match(evaDialogueSystem('ro','boundary'),/ironie isteață/);
 assert.match(evaDialogueSystem('ro','feedback'),/în loc să explici teoria/);
 
@@ -122,7 +126,17 @@ for(const text of ['Aldi','Eva, vreau să merg la Victoria Underground',
  'Salut Eva, cum ajung la Victoria?','Eva, caută restaurante în Grays',
  'Eva, poți să-mi arăți restaurante în jurul meu?', 'Salut, unde este Aldi?', 'Cum ajung la Victoria Underground?', 'Ce este RAM?', 'Vreau să merg la Londra cu mașina.', 'Caută restaurante în apropiere.'])
  assert.equal(vm.runInContext('isEvaConversationClient('+JSON.stringify(text)+')',ctx),false,text);
-assert.equal(vm.runInContext('isEvaExitCommandClient("Eva, vreau să închid aplicația.")',ctx),true);
+for(const phrase of [
+ 'Închide aplicația','Vreau să închid aplicația','Eva, vreau să închid aplicația.',
+ 'Close app','Close the app','I want to close the app','Quit the app',
+ 'Fermer l’application','Ferme l’application','Je veux fermer l’application','Je voudrais quitter l’application'
+])assert.equal(vm.runInContext('isEvaExitCommandClient('+JSON.stringify(phrase)+')',ctx),true,
+ 'Recognize a spoken app-exit command: '+phrase);
+for(const phrase of ['Close the chat','Fermer la conversation','Da','Oui','Tell me how to close an app'])
+ assert.equal(vm.runInContext('isEvaExitCommandClient('+JSON.stringify(phrase)+')',ctx),false,
+  'Do not interpret unrelated speech as an app-exit command: '+phrase);
+assert.ok(script.indexOf("if(state.currentView==='assistant'&&isEvaExitCommandClient(message))")<script.indexOf('language_check_only:true'),
+ 'Handle explicit local exit commands before remote language validation');
 // Only an explicit recall request reads a short excerpt from archived chat.
 const recallFrom=script.indexOf('function pocketHistoryNormalize(s){');
 const recallTo=script.indexOf('function archiveCurrentConversation(){',recallFrom);

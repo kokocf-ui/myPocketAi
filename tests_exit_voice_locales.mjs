@@ -40,4 +40,52 @@ assert.equal(context.exitChoice('No, do not close the app'),'stay');
 assert.equal(context.exitChoice('Nu, nu închide aplicația'),'stay');
 assert.equal(context.exitChoice('peut-être'),null);
 
-console.log('Exit voice locale regression tests passed for all Settings languages.');
+// Exercise the Android exit-mode callback lifecycle too; the locale/parser test
+// alone would not catch a result being silently dropped after Android responds.
+const flowStart=source.indexOf('let pocketExitOpen=false;');
+const flowEnd=source.indexOf('\nfunction pocketBackInsideModule',flowStart);
+assert.ok(flowStart>=0&&flowEnd>flowStart,'Exit callback lifecycle exists');
+const pendingExitTimers=new Map(),exitBridgeMessages=[];let nextExitTimer=0;
+const flowContext={
+ state:{language:'fr'},
+ pocketSpeechLocale:lang=>({fr:'fr-FR',ro:'ro-RO'}[lang]||lang),
+ window:{addEventListener(){},PocketAndroidVoice:{postMessage(message){exitBridgeMessages.push(JSON.parse(message))}}},
+ document:{},avatarStatus:{textContent:''},avatarOverlay:{classList:{remove(){}}},voiceWave:{hidden:false},
+ avatar3dSend(){},hideAvatar(){},learningLabel:(ro,en)=>en,dialogText:(ro,en)=>en,pocketNativeVoiceAvailable:()=>true,
+ pocketNativeVoiceSend(payload){exitBridgeMessages.push(payload);return true},
+ setTimeout(callback,ms){const id=++nextExitTimer;pendingExitTimers.set(id,{callback,ms});return id},
+ clearTimeout(id){pendingExitTimers.delete(id)}
+};
+vm.createContext(flowContext);
+vm.runInContext(source.slice(flowStart,flowEnd)+`\n
+ globalThis.exitConfirmCount=0;globalThis.exitStayCount=0;
+ pocketExitConfirm=()=>{globalThis.exitConfirmCount++};
+ pocketExitClose=()=>{globalThis.exitStayCount++};
+ globalThis.openExitFlow=()=>{pocketExitOpen=true;pocketExitListening=true;pocketExitRetryCount=0};
+ globalThis.exitFlowResult=pocketExitVoiceResult;
+ globalThis.exitFlowIsListening=()=>pocketExitListening;
+ globalThis.exitFlowHasDecision=()=>pocketExitDecisionTimer!==null;
+`,flowContext);
+flowContext.openExitFlow();
+flowContext.exitFlowResult({mode:'exit',status:'recognized',text:'oui'});
+assert.equal(flowContext.exitConfirmCount,1,'French final affirmative reaches the native close action');
+flowContext.openExitFlow();
+flowContext.exitFlowResult({mode:'exit',status:'recognized',text:'non'});
+assert.equal(flowContext.exitStayCount,1,'French final negative cancels closing');
+flowContext.openExitFlow();
+flowContext.exitFlowResult({mode:'exit',status:'partial',text:'oui'});
+assert.equal(flowContext.exitFlowHasDecision(),true,'A clear affirmative partial schedules the fast path');
+flowContext.exitFlowResult({mode:'exit',status:'recognized',text:''});
+assert.equal(flowContext.exitFlowHasDecision(),true,'An empty final result does not cancel a valid partial decision');
+assert.equal(flowContext.exitFlowIsListening(),true,'Keep the partial decision armed until its timer resolves');
+const decision=[...pendingExitTimers.entries()].find(([,timer])=>timer.ms===360);
+assert.ok(decision,'Fast-path decision timer is pending');pendingExitTimers.delete(decision[0]);decision[1].callback();
+assert.equal(flowContext.exitConfirmCount,2,'The partial affirmative still closes after an empty final callback');
+flowContext.openExitFlow();
+flowContext.exitFlowResult({mode:'exit',status:'recognized',text:'peut-être'});
+assert.match(flowContext.avatarStatus.textContent,/peut-être/,'Unmatched transcripts are shown instead of silently ignored');
+const retry=[...pendingExitTimers.entries()].find(([,timer])=>timer.ms===650);
+assert.ok(retry,'Unmatched/no-speech responses schedule a bounded retry');pendingExitTimers.delete(retry[0]);retry[1].callback();
+assert.equal(exitBridgeMessages.at(-1).mode,'exit','Retry starts the native recognizer in exit mode');
+
+console.log('Exit voice locale and Android callback lifecycle tests passed.');

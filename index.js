@@ -2621,6 +2621,18 @@ html.pocket-boot #avatarImage {visibility:hidden!important}
 #avatarOverlay.exit-mode{z-index:100000!important}
 #avatarOverlay.exit-mode .avatar-stage{padding-bottom:80px;box-sizing:border-box}
 #avatarOverlay.exit-mode .avatar-message{max-width:92%;font-size:clamp(18px,4.6vw,24px)}
+#avatarOverlay.exit-mode .avatar-message{
+ display:block!important;position:fixed!important;top:calc(18px + env(safe-area-inset-top))!important;
+ left:5vw!important;width:90vw!important;max-width:90vw!important;box-sizing:border-box!important;
+ padding:10px 14px!important;border:1px solid #4e93a9!important;border-radius:16px!important;
+ background:rgba(5,22,35,.94)!important;z-index:2147483002!important;
+}
+#avatarOverlay.exit-mode .avatar-status{
+ display:block!important;position:fixed!important;top:calc(78px + env(safe-area-inset-top))!important;
+ left:5vw!important;width:90vw!important;box-sizing:border-box!important;padding:5px 8px!important;
+ color:#d7f4fa!important;text-align:center!important;font-size:clamp(13px,3.8vw,17px)!important;
+ z-index:2147483002!important;
+}
 #avatarOverlay .exit-buttons{display:none}
 #avatarOverlay.exit-mode .exit-buttons{position:absolute;bottom:clamp(12px,3dvh,30px);left:3%;width:94%;display:flex;gap:12px;z-index:5}
 #avatarOverlay.exit-mode .exit-buttons button{flex:1;min-height:52px}
@@ -8055,8 +8067,11 @@ function renderShoppingList(){
 let pocketExitOpen=false;
 let pocketExitListening=false;
 let pocketExitDecisionTimer=null;
+let pocketExitRetryTimer=null;
+let pocketExitRetryCount=0;
 function pocketClearExitTimer(){
  if(pocketExitDecisionTimer!==null){clearTimeout(pocketExitDecisionTimer);pocketExitDecisionTimer=null}
+ if(pocketExitRetryTimer!==null){clearTimeout(pocketExitRetryTimer);pocketExitRetryTimer=null}
 }
 const POCKET_EXIT_ANSWERS={
  ro:{close:['da','inchide','inchid','inchide aplicatia','ies','iesire','sigur','confirma'],stay:['nu','raman','ramai','stai','anuleaza','continua','nu inchide','nu ies']},
@@ -8122,16 +8137,29 @@ function pocketExitQuestion(){
  };
  return questions[state.language]||questions.en;
 }
+function pocketExitStatus(kind,text=''){
+ let message=learningLabel('Te ascult…','Listening…');
+ if((kind===1||kind===2)&&text)message=String(text);
+ if(kind===3)message=dialogText('Microfonul Android nu este disponibil.','Android microphone is unavailable.');
+ if(kind===4)message=dialogText('Microfonul Android nu este disponibil.','Microphone interrupted. Please try again.');
+ if(avatarStatus)avatarStatus.textContent=message;
+}
 function pocketExitSay(text){
  try{if(window.PocketAndroidVoice?.postMessage)window.PocketAndroidVoice.postMessage(JSON.stringify({action:'speak',language:pocketExitLanguage(),text}));else if('speechSynthesis' in window){speechSynthesis.cancel();const utterance=new SpeechSynthesisUtterance(text);utterance.lang=pocketExitLanguage();speechSynthesis.speak(utterance)}}catch{}
 }
 function pocketExitListen(){
  if(!pocketExitOpen)return;
- try{if(window.PocketAndroidVoice?.postMessage){pocketExitListening=true;window.PocketAndroidVoice.postMessage(JSON.stringify({action:'listen',mode:'exit',language:pocketExitLanguage()}))}}catch{}
+ if(!pocketNativeVoiceAvailable()){
+  pocketExitListening=false;pocketExitStatus(3);return;
+ }
+ pocketExitStatus(0);pocketExitListening=true;
+ if(!pocketNativeVoiceSend({action:'listen',mode:'exit',language:pocketExitLanguage()})){
+  pocketExitListening=false;pocketExitStatus(3);
+ }
 }
 function pocketExitClose(){
  pocketClearExitTimer();
- pocketExitOpen=false;pocketExitListening=false;
+ pocketExitOpen=false;pocketExitListening=false;pocketExitRetryCount=0;
  document.documentElement.classList.remove('pocket-exit-open');
  document.querySelector('.bottom-nav')?.removeAttribute('inert');
  document.querySelector('main.page')?.removeAttribute('inert');
@@ -8160,14 +8188,14 @@ if(window.visualViewport)window.visualViewport.addEventListener('resize',()=>{if
 function pocketExitPrompt(){
  if(!['home','assistant'].includes(state.currentView)||pocketExitOpen)return;
  // Reuse the same 3D avatar stage and its animation as on startup and voice replies.
- pocketClearExitTimer();pocketExitOpen=true;avatarWelcomeQueued=false;
+ pocketClearExitTimer();pocketExitRetryCount=0;pocketExitOpen=true;avatarWelcomeQueued=false;
  pocketSyncExitDock();
  document.documentElement.classList.add('pocket-exit-open');
  document.querySelector('.bottom-nav')?.setAttribute('inert','');
  document.querySelector('main.page')?.setAttribute('inert','');
  clearTimeout(state.avatarTimer);
  const question=pocketExitQuestion();
- showAvatar({message:question,status:learningLabel('Te ascult…','Listening…'),speaking:true});
+ showAvatar({message:question,status:learningLabel('Te ascult…','Listening…'),speaking:true});pocketExitStatus(0);
  avatarOverlay.classList.add('exit-mode');
  let buttons=avatarOverlay.querySelector('.exit-buttons');
  if(!buttons){
@@ -8201,11 +8229,14 @@ function pocketExitVoiceResult(data){
   return true;
  }
  if(data?.mode!=='exit')return true;
+ if(data.status==='listening'){
+  pocketExitListening=true;pocketExitStatus(0);return true;
+ }
  if(data.status==='partial'&&pocketExitListening){
-  // Fast path for a single clear word. Avoid waiting ~3 seconds for the speech
-  // engine to end a capture after the user has already said "Da" / "Închide".
+  const transcript=String(data.text||'').trim();
+  if(transcript)pocketExitStatus(1,transcript);
   pocketClearExitTimer();
-  const choice=pocketExitChoice(data.text);
+  const choice=pocketExitChoice(transcript);
   if(choice){
    pocketExitDecisionTimer=setTimeout(()=>{
     pocketExitDecisionTimer=null;
@@ -8215,12 +8246,26 @@ function pocketExitVoiceResult(data){
    },360);
   }
  }else if(data.status==='recognized'){
+  const transcript=String(data.text||'').trim();
+  const choice=pocketExitChoice(transcript);
+  // A blank final callback must not erase a positive/negative partial that is
+  // already taking the fast path to a decision.
+  if(!transcript&&pocketExitDecisionTimer!==null)return true;
   pocketClearExitTimer();pocketExitListening=false;
-  const choice=pocketExitChoice(data.text);
   if(choice==='close')pocketExitConfirm();
   else if(choice==='stay')pocketExitClose();
+  else{
+   pocketExitRetryCount++;
+   pocketExitStatus(2,transcript);
+   if(pocketExitRetryCount<=2){
+    pocketExitRetryTimer=setTimeout(()=>{
+     pocketExitRetryTimer=null;
+     if(pocketExitOpen)pocketExitListen();
+    },650);
+   }else pocketExitStatus(2);
+  }
  }else if(data.status==='error'){
-  pocketClearExitTimer();pocketExitListening=false;
+  pocketClearExitTimer();pocketExitListening=false;pocketExitStatus(4);
  }
  return true;
 }
@@ -26684,8 +26729,9 @@ function evaClientNormalize(value){
   .toLowerCase().replace(/[^a-z0-9 ]+/g,' ').replace(/\\s+/g,' ').trim();
 }
 function isEvaExitCommandClient(value){
- const t=evaClientNormalize(value).replace(/^(?:(?:buna|salut|hey|hello)\\s+)?(?:eva|evo)\\s+/,'');
- return /^(?:(?:vreau|as vrea|doresc)\\s+sa\\s+(?:inchid|ies din|parasesc|opresc)|(?:te rog sa\\s+)?(?:inchide|opreste)|(?:i want to|please)\\s+(?:close|exit)|(?:close|exit))\\s+(?:acum\\s+)?(?:aplicatia|app|the app|application|mypocket ai|my pocket ai)(?:\\s+te rog)?$/.test(t);
+ const t=evaClientNormalize(value).replace(/^(?:(?:buna|salut|hei|hey|hello|hi) )?(?:eva|evo) /,'');
+ return /^(?:(?:vreau|as vrea|doresc|mi ar placea) sa (?:inchid|ies din|parasesc|opresc)|(?:te rog sa )?(?:inchide|inchid|opreste|paraseste|iesi din)|(?:i want to|please|can you) (?:close|exit|quit)|(?:close|exit|quit)) (?:acum )?(?:aplicatia(?: asta)?|aplicatie|app|the app|the application|application|mypocket ai|my pocket ai|pocket ai)(?: te rog)?$/.test(t)
+  ||/^(?:(?:je veux|je voudrais|je souhaite) (?:fermer|quitter|sortir de)|(?:ferme|fermer|fermez|quitte|quitter|quittez)) (?:l |de l )?(?:application|app|appli|mypocket ai|my pocket ai|pocket ai)(?: (?:s il vous plait|maintenant|tout de suite))?$/.test(t);
 }
 ${evaFarewellIntent.toString()}
 ${evaFarewellFallback.toString()}
@@ -26771,8 +26817,8 @@ function requestedTransitCountInMessage(value){
  return Number(found[1])||words[found[1]]||null;
 }
 async function submitMessage({fromVoice=false}={}){if(state.busy)return;let message=inputEl.value.trim();if(!message)return;
-// Check before every client-side assistant shortcut (history, routes and exit).
-// Do not silently fall through if the policy service is unavailable.
+if(state.currentView==='assistant'&&isEvaExitCommandClient(message)){addBubble(message,'user');state.messages.push({role:'user',text:message});state.messages=state.messages.slice(-40);saveActiveHistory();inputEl.value='';setStatus(dialogText('Confirmă închiderea aplicației.','Confirm closing the app.'));pocketExitPrompt();return;}
+// Validate conversational requests before client-side content shortcuts. Explicit local exit commands were handled above, without depending on this network check.
 if(state.currentView==='assistant'){
  state.busy=true;sendBtn.disabled=true;inputEl.disabled=true;
  try{
@@ -26791,7 +26837,7 @@ if(state.currentView==='assistant'){
  finally{state.busy=false;sendBtn.disabled=false;inputEl.disabled=false;}
 }
 if(state.currentView==='assistant'){const route=assistantJourneyHandoff(message);if(route&&twoFieldJourneyHandoffFromAssistant(route))return;}
-if(state.currentView==='module'&&state.currentModule==='learning'&&activeLearningSubject){const topic=learningLabel(activeLearningSubject[2],activeLearningSubject[3]);message=(state.language==='ro'?'Materia: ':'Subject: ')+topic+'. '+message;}if(state.currentView==='assistant'&&isEvaExitCommandClient(message)){addBubble(message,'user');state.messages.push({role:'user',text:message});state.messages=state.messages.slice(-40);saveActiveHistory();inputEl.value='';setStatus(dialogText('Confirmă închiderea aplicației.','Confirm closing the app.'));pocketExitPrompt();return;}if(isEvaConversationClient(message)){state.pendingEncyclopediaDestination=null;state.pendingTravelMode=null;state.pendingTravelConfirmationData=null;state.pendingRouteDestination=null;state.routeSearchContext=null;state.requestedTransitCount=null;}if(isRecipeQuestion(message)){state.pendingEncyclopediaDestination=null;state.pendingTravelMode=null;state.pendingTravelConfirmationData=null;state.pendingRouteDestination=null;state.routeSearchContext=null;state.requestedTransitCount=null;}if(isCasualConversationReply(message)){state.pendingEncyclopediaDestination=null;state.pendingTravelMode=null;state.pendingTravelConfirmationData=null;state.pendingRouteDestination=null;state.routeSearchContext=null;}if(state.pendingEncyclopediaDestination){const country=state.pendingEncyclopediaDestination;state.pendingEncyclopediaDestination=null;const chosenRegion=state.lastEncyclopediaArticle?.is_region===true&&state.lastEncyclopediaArticle.title===country;const searchArea=chosenRegion?country+', '+(state.lastEncyclopediaArticle.parent_country||''):country;state.tripCountryOnChoice=searchArea;message=(dialogText("Vreau să ajung la ","I want to get to "))+message+', '+searchArea;state.travelAccommodationIntent=false;state.lastEncyclopediaTripQuery=message;}if(message.length>CLIENT_CONFIG.maxMessageLength){notify('Mesajul este prea lung.');return}
+if(state.currentView==='module'&&state.currentModule==='learning'&&activeLearningSubject){const topic=learningLabel(activeLearningSubject[2],activeLearningSubject[3]);message=(state.language==='ro'?'Materia: ':'Subject: ')+topic+'. '+message;}if(isEvaConversationClient(message)){state.pendingEncyclopediaDestination=null;state.pendingTravelMode=null;state.pendingTravelConfirmationData=null;state.pendingRouteDestination=null;state.routeSearchContext=null;state.requestedTransitCount=null;}if(isRecipeQuestion(message)){state.pendingEncyclopediaDestination=null;state.pendingTravelMode=null;state.pendingTravelConfirmationData=null;state.pendingRouteDestination=null;state.routeSearchContext=null;state.requestedTransitCount=null;}if(isCasualConversationReply(message)){state.pendingEncyclopediaDestination=null;state.pendingTravelMode=null;state.pendingTravelConfirmationData=null;state.pendingRouteDestination=null;state.routeSearchContext=null;}if(state.pendingEncyclopediaDestination){const country=state.pendingEncyclopediaDestination;state.pendingEncyclopediaDestination=null;const chosenRegion=state.lastEncyclopediaArticle?.is_region===true&&state.lastEncyclopediaArticle.title===country;const searchArea=chosenRegion?country+', '+(state.lastEncyclopediaArticle.parent_country||''):country;state.tripCountryOnChoice=searchArea;message=(dialogText("Vreau să ajung la ","I want to get to "))+message+', '+searchArea;state.travelAccommodationIntent=false;state.lastEncyclopediaTripQuery=message;}if(message.length>CLIENT_CONFIG.maxMessageLength){notify('Mesajul este prea lung.');return}
 // Search actual saved conversations locally before the general AI/geography
 // pipeline. Only a direct, explicit history request can read this archive.
 if(state.currentView==='assistant'){
