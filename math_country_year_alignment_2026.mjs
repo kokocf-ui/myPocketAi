@@ -44,12 +44,6 @@ export const MATH_EUROPE_SOURCE_REGISTRY=Object.freeze({
   curriculum:'https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study',
   note:'Anglia: programele primare au obiective pe ani; KS3/KS4 nu prescriu aceeași ordine de lecții la toate școlile.'
  },
- NL:{
-  curriculum:NETHERLANDS_MATH_SOURCES_2027.primary,
-  lowerSecondary:NETHERLANDS_MATH_SOURCES_2027.lowerSecondary,
-  exams:NETHERLANDS_MATH_SOURCES_2027.examIndex,
-  note:'Țările de Jos: kerndoelen SLO 2026 pentru Groep 1–8 și onderbouw; acestea nu impun un manual sau o ordine anuală unică. Pentru upper-secondary, oferim rute distincte VMBO4 BB/KB/GLTL, HAVO4–5 A/B/D și VWO4–6 A/B/C/D, corelate cu syllabus-ul 2027 și cuprinsul Getal & Ruimte 13e. Wiskunde D este schoolexamen. Pentru universitate, anii 1–3 sunt orientați de bachelor-ul WO Wiskunde al Utrecht University; faza 4 este consultativă, nu anul 4 al bachelor-ului și nu un program HBO.'
- },
  IE:{
   curriculum:'https://curriculumonline.ie/repository/primary-subjects/mathematics/',
   note:'Irlanda: Junior și Senior Infants învață numere, forme și măsurare prin activități potrivite vârstei. Junior Cycle are trei ani; Leaving Certificate diferă după nivel și calificare.'

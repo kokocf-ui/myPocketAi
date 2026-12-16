@@ -1,0 +1,374 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "NL",
+ "stage": "beginner",
+ "grade": "G4",
+ "version": "ca3f324d9c9b06401e07b9ea8703c7305816e17e10a7db752694e903f89ae317",
+ "source": "https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-kerndoelen/nederlands/@25212/kerndoelen-primair-onderwijs/",
+ "sourceTitle": "SLO (2026), kerndoelen Nederlands — primair onderwijs, Groep 4. Eigen oriënterende oefenstof; geen officieel jaarprogramma, goedgekeurd leerboek of verplichte leeslijst. Onafhankelijke pedagogische en taalkundige beoordeling staat nog open.",
+ "status": "original-material-review-pending",
+ "sourceLanguage": "nl",
+ "labels": [
+  "Eigen oefenset · onafhankelijke beoordeling in afwachting · Groep 4",
+  "Leerdoel",
+  "Origineel voorbeeld",
+  "Uitwerking",
+  "Oefeningen",
+  "Test jezelf",
+  "Eigen oefenmateriaal; geen officiële toets, jaarprogramma of verplichte leeslijst.",
+  "Stap voor stap",
+  "Antwoorden en aandachtspunten"
+ ],
+ "chapters": {
+  "eu-year-nl-beginner-g4-parcurs": {
+   "nl": {
+    "title": "Leesdoel, taal en verhaal",
+    "theory": "Een lezer gebruikt luisteren, lezen, spreken en schrijven samen: je kiest een doel, merkt iets op en bespreekt of noteert wat je wilt begrijpen. Werk met korte, concrete voorbeelden. Lees rustig, wijs woorden aan en formuleer antwoorden in eigen woorden. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Verhalen en informatieve teksten vergelijken en taalkeuzes uitleggen. Dit is geen vastgestelde leerstofvolgorde voor Groep 4.",
+    "sample": "Noor leest een verhaal over een oude vuurtoren in het plein naast de school. Daarna kiest Noor één zin die opvalt en bespreekt die met Jens. Ten slotte schrijven ze samen op wat ze nog willen weten.",
+    "worked": "Noor leest een verhaal, kiest een opvallende zin, bespreekt die met Jens en schrijft een vraag op. Zo combineert dit voorbeeld lezen, spreken en schrijven; de precieze leesvoorkeur blijft persoonlijk.",
+    "exercises": [
+     "Lees het voorbeeld nog een keer en wijs de belangrijkste aanwijzing aan.",
+     "Vertel in je eigen woorden wat er gebeurt of wordt bedoeld.",
+     "Kies één woord dat je wilt uitleggen en gebruik de context.",
+     "Schrijf een vervolgvraag die met het voorbeeld te beantwoorden is.",
+     "Controleer of je antwoord past bij de tekst en de opdracht."
+    ],
+    "test": [
+     "Wat leest Noor?",
+     "Welke zin kiest Noor?",
+     "Met wie bespreekt Noor de zin?",
+     "Wat schrijven ze ten slotte op?",
+     "Welk deel van de leeservaring kan voor iedere lezer anders zijn?"
+    ],
+    "steps": [
+     "Lees of beluister het hele voorbeeld rustig voordat je antwoord geeft.",
+     "Zoek een woord of zin die bij de vraag past en wijs die aan.",
+     "Vertel je antwoord in eigen woorden en controleer het nog een keer.",
+     "Vul geen informatie in die niet in het voorbeeld staat."
+    ],
+    "answers": [
+     "een verhaal over een oude vuurtoren",
+     "Eén zin die opvalt.",
+     "Jens",
+     "Wat ze nog willen weten.",
+     "De persoonlijke voorkeur of welke zin iemand het meest aanspreekt."
+    ]
+   }
+  },
+  "eu-year-nl-beginner-g4-intelegere": {
+   "nl": {
+    "title": "Tekstbegrip: feiten, volgorde en vragen",
+    "theory": "Haal informatie uit de tekst, zet gebeurtenissen in volgorde en onderscheid wat er staat van wat je alleen vermoedt. Werk met korte, concrete voorbeelden. Lees rustig, wijs woorden aan en formuleer antwoorden in eigen woorden. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Verhalen en informatieve teksten vergelijken en taalkeuzes uitleggen. Dit is geen vastgestelde leerstofvolgorde voor Groep 4.",
+    "sample": "Noor vindt een foto van de kust in het plein naast de school. Eerst leest Noor de aanwijzing die erbij ligt. Daarna legt Noor een foto van de kust op de tafel voor Jens. Samen tekenen ze een kaart van de plek.",
+    "worked": "De tekst zegt letterlijk dat Noor een foto van de kust in het plein naast de school vindt, eerst de aanwijzing leest en het voor Jens neerlegt. Daarna tekenen ze samen een kaart. De reden waarom ze die kaart maken wordt niet uitgelegd.",
+    "exercises": [
+     "Lees het voorbeeld nog een keer en wijs de belangrijkste aanwijzing aan.",
+     "Vertel in je eigen woorden wat er gebeurt of wordt bedoeld.",
+     "Kies één woord dat je wilt uitleggen en gebruik de context.",
+     "Schrijf een vervolgvraag die met het voorbeeld te beantwoorden is.",
+     "Controleer of je antwoord past bij de tekst en de opdracht."
+    ],
+    "test": [
+     "Waar vindt Noor een foto van de kust?",
+     "Wat doet Noor eerst?",
+     "Voor wie legt Noor het voorwerp neer?",
+     "Wat tekenen ze samen?",
+     "Waarom tekenen ze de kaart?"
+    ],
+    "steps": [
+     "Lees of beluister het hele voorbeeld rustig voordat je antwoord geeft.",
+     "Zoek een woord of zin die bij de vraag past en wijs die aan.",
+     "Vertel je antwoord in eigen woorden en controleer het nog een keer.",
+     "Vul geen informatie in die niet in het voorbeeld staat."
+    ],
+    "answers": [
+     "In het plein naast de school.",
+     "De aanwijzing lezen die erbij ligt.",
+     "Jens",
+     "Een kaart van de plek.",
+     "Dat staat niet in het fragment; de tekst geeft geen reden."
+    ]
+   }
+  },
+  "eu-year-nl-beginner-g4-narativ": {
+   "nl": {
+    "title": "Verhaal: personage, probleem en verandering",
+    "theory": "Volg wie iets wil, welke hindernis ontstaat en wat er verandert. Onderbouw je uitleg met een concrete aanwijzing uit het verhaal. Werk met korte, concrete voorbeelden. Lees rustig, wijs woorden aan en formuleer antwoorden in eigen woorden. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Verhalen en informatieve teksten vergelijken en taalkeuzes uitleggen. Dit is geen vastgestelde leerstofvolgorde voor Groep 4.",
+    "sample": "Noor wil een passende titel voor een verhaal kiezen. Onderweg merkt Noor dat de eerste titel vertelt al hoe het verhaal eindigt. Noor vraagt Jens om hulp. Samen bedenken ze een titel die nieuwsgierig maakt zonder de afloop weg te geven. Aan het einde controleren ze of hun plan heeft gewerkt.",
+    "worked": "Het verhaal begint met een doel: Noor wil een passende titel voor een verhaal kiezen. De hindernis is de eerste titel vertelt al hoe het verhaal eindigt; daarna vraagt Noor Jens om hulp. De afloop is dat ze samen bedenken ze een titel die nieuwsgierig maakt zonder de afloop weg te geven.",
+    "exercises": [
+     "Lees het voorbeeld nog een keer en wijs de belangrijkste aanwijzing aan.",
+     "Vertel in je eigen woorden wat er gebeurt of wordt bedoeld.",
+     "Kies één woord dat je wilt uitleggen en gebruik de context.",
+     "Schrijf een vervolgvraag die met het voorbeeld te beantwoorden is.",
+     "Controleer of je antwoord past bij de tekst en de opdracht."
+    ],
+    "test": [
+     "Wat wil Noor bereiken?",
+     "Welke hindernis ontstaat?",
+     "Aan wie vraagt Noor hulp?",
+     "Wat doen ze samen?",
+     "Welke gebeurtenis laat zien dat het plan gewerkt heeft?"
+    ],
+    "steps": [
+     "Lees of beluister het hele voorbeeld rustig voordat je antwoord geeft.",
+     "Zoek een woord of zin die bij de vraag past en wijs die aan.",
+     "Vertel je antwoord in eigen woorden en controleer het nog een keer.",
+     "Vul geen informatie in die niet in het voorbeeld staat."
+    ],
+    "answers": [
+     "een passende titel voor een verhaal kiezen",
+     "de eerste titel vertelt al hoe het verhaal eindigt",
+     "Jens",
+     "bedenken ze een titel die nieuwsgierig maakt zonder de afloop weg te geven",
+     "Aan het einde controleren ze of hun plan heeft gewerkt."
+    ]
+   }
+  },
+  "eu-year-nl-beginner-g4-poezie": {
+   "nl": {
+    "title": "Poëzie: klank, beeld en betekenis",
+    "theory": "Lees de versregels aandachtig. Let op klank, herhaling en beeldspraak; leg uit welk effect je leest, zonder één interpretatie als de enige juiste te presenteren. Werk met korte, concrete voorbeelden. Lees rustig, wijs woorden aan en formuleer antwoorden in eigen woorden. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Verhalen en informatieve teksten vergelijken en taalkeuzes uitleggen. Dit is geen vastgestelde leerstofvolgorde voor Groep 4.",
+    "sample": "De vuurtoren houdt de wacht,\nde kust is stil en groot.\nEen golf schrijft op het zand,\nen wist haar eigen woord.",
+    "worked": "Het gedicht bestaat uit 4 versregels. Een concreet beeld is de vuurtoren die bij de kust de wacht houdt. De regels kunnen een sfeer oproepen, maar een persoonlijke interpretatie moet aansluiten op woorden die werkelijk in het gedicht staan.",
+    "exercises": [
+     "Lees het voorbeeld nog een keer en wijs de belangrijkste aanwijzing aan.",
+     "Vertel in je eigen woorden wat er gebeurt of wordt bedoeld.",
+     "Kies één woord dat je wilt uitleggen en gebruik de context.",
+     "Schrijf een vervolgvraag die met het voorbeeld te beantwoorden is.",
+     "Controleer of je antwoord past bij de tekst en de opdracht."
+    ],
+    "test": [
+     "Hoeveel versregels heeft het voorbeeld?",
+     "Welk concreet beeld wordt genoemd?",
+     "Welke woorden helpen jou de sfeer te beschrijven?",
+     "Welke mogelijke betekenis lees jij in het gedicht?",
+     "Welk woord of beeld ondersteunt jouw uitleg?"
+    ],
+    "steps": [
+     "Lees of beluister het hele voorbeeld rustig voordat je antwoord geeft.",
+     "Zoek een woord of zin die bij de vraag past en wijs die aan.",
+     "Vertel je antwoord in eigen woorden en controleer het nog een keer.",
+     "Vul geen informatie in die niet in het voorbeeld staat."
+    ],
+    "answers": [
+     "4 versregels.",
+     "de vuurtoren die bij de kust de wacht houdt",
+     "Een eigen antwoord met ten minste één passend woord of beeld uit het gedicht.",
+     "Een eigen, mogelijke interpretatie; meer dan één uitleg kan verdedigbaar zijn.",
+     "Een letterlijk woord of beeld uit het gedicht dat bij de interpretatie past."
+    ]
+   }
+  },
+  "eu-year-nl-beginner-g4-dialog": {
+   "nl": {
+    "title": "Gesprek: luisteren, reageren en doorvragen",
+    "theory": "Een goed gesprek sluit aan op de ander. Luister naar de vraag, reageer duidelijk en stel een vervolgvraag als informatie ontbreekt. Werk met korte, concrete voorbeelden. Lees rustig, wijs woorden aan en formuleer antwoorden in eigen woorden. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Verhalen en informatieve teksten vergelijken en taalkeuzes uitleggen. Dit is geen vastgestelde leerstofvolgorde voor Groep 4.",
+    "sample": "Noor: “Welke titel past bij het verhaal over de vuurtoren?”\nJens: “Ik kies nog niet; de eerste titel verklapt het einde.”\nNoor: “Laten we eerst zoeken naar een detail uit het begin.”\nJens: “Goed. Daarna schrijven we op wat we hebben ontdekt.”",
+    "worked": "Noor stelt een vraag over een verhaal over een oude vuurtoren; Jens reageert en noemt wat eerst besproken moet worden. Daarna doet Noor een vervolgstap voor. De sprekers luisteren op elkaar en bouwen het gesprek op.",
+    "exercises": [
+     "Lees het voorbeeld nog een keer en wijs de belangrijkste aanwijzing aan.",
+     "Vertel in je eigen woorden wat er gebeurt of wordt bedoeld.",
+     "Kies één woord dat je wilt uitleggen en gebruik de context.",
+     "Schrijf een vervolgvraag die met het voorbeeld te beantwoorden is.",
+     "Controleer of je antwoord past bij de tekst en de opdracht."
+    ],
+    "test": [
+     "Wie stelt de eerste vraag?",
+     "Waarover gaat de vraag?",
+     "Wat wil Jens eerst doen?",
+     "Wat stelt Noor daarna voor?",
+     "Noem een passende vervolgvraag."
+    ],
+    "steps": [
+     "Lees of beluister het hele voorbeeld rustig voordat je antwoord geeft.",
+     "Zoek een woord of zin die bij de vraag past en wijs die aan.",
+     "Vertel je antwoord in eigen woorden en controleer het nog een keer.",
+     "Vul geen informatie in die niet in het voorbeeld staat."
+    ],
+    "answers": [
+     "Noor",
+     "een verhaal over een oude vuurtoren",
+     "Ik kies nog niet; de eerste titel verklapt het einde.",
+     "Laten we eerst zoeken naar een detail uit het begin.",
+     "Een open vraag die helpt om de tekst of het voorstel beter te begrijpen."
+    ]
+   }
+  },
+  "eu-year-nl-beginner-g4-vocabular": {
+   "nl": {
+    "title": "Woordenschat: betekenis in context",
+    "theory": "Leid de betekenis van een woord af uit de zinnen eromheen. Controleer je vermoeden met een woordenboek of een andere betrouwbare bron. Werk met korte, concrete voorbeelden. Lees rustig, wijs woorden aan en formuleer antwoorden in eigen woorden. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Verhalen en informatieve teksten vergelijken en taalkeuzes uitleggen. Dit is geen vastgestelde leerstofvolgorde voor Groep 4.",
+    "sample": "Het woord “tegenstelling” staat in deze uitleg. Een contextaanwijzing is: Op de foto is de zee rustig, maar in het verhaal woedt een storm. Gebruik die aanwijzing om de betekenis te onderzoeken.",
+    "worked": "Het voorbeeld geeft bij het woord “tegenstelling” een aanwijzing: Op de foto is de zee rustig, maar in het verhaal woedt een storm. Daarmee kun je de betekenis een verschil tussen twee dingen of ideeën afleiden. Controleer daarna of die uitleg in de hele zin past.",
+    "exercises": [
+     "Lees het voorbeeld nog een keer en wijs de belangrijkste aanwijzing aan.",
+     "Vertel in je eigen woorden wat er gebeurt of wordt bedoeld.",
+     "Kies één woord dat je wilt uitleggen en gebruik de context.",
+     "Schrijf een vervolgvraag die met het voorbeeld te beantwoorden is.",
+     "Controleer of je antwoord past bij de tekst en de opdracht."
+    ],
+    "test": [
+     "Welk woord wordt uitgelegd?",
+     "Welke contextaanwijzing staat erbij?",
+     "Wat betekent “tegenstelling” hier?",
+     "Welk hulpmiddel kan de betekenis verder controleren?",
+     "Schrijf zelf een zin met “tegenstelling”."
+    ],
+    "steps": [
+     "Lees of beluister het hele voorbeeld rustig voordat je antwoord geeft.",
+     "Zoek een woord of zin die bij de vraag past en wijs die aan.",
+     "Vertel je antwoord in eigen woorden en controleer het nog een keer.",
+     "Vul geen informatie in die niet in het voorbeeld staat."
+    ],
+    "answers": [
+     "tegenstelling",
+     "Op de foto is de zee rustig, maar in het verhaal woedt een storm",
+     "een verschil tussen twee dingen of ideeën.",
+     "Een woordenboek of een tweede betrouwbare bron.",
+     "Een eigen zin waarin de betekenis van het woord duidelijk past."
+    ]
+   }
+  },
+  "eu-year-nl-beginner-g4-exprimare": {
+   "nl": {
+    "title": "Taalbeschouwing: formuleren en taalverzorging: werkwoord in de verleden tijd",
+    "theory": "Bekijk hoe woordkeuze, zinsbouw, spelling en leestekens de betekenis beïnvloeden. Verbeter een zin en leg uit welke aanwijzing je gebruikte. Werk met korte, concrete voorbeelden. Lees rustig, wijs woorden aan en formuleer antwoorden in eigen woorden. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Verhalen en informatieve teksten vergelijken en taalkeuzes uitleggen. Dit is geen vastgestelde leerstofvolgorde voor Groep 4.",
+    "sample": "Onjuiste versie: “Gisteren fietst Noor naar het plein”\nVerbeterde versie: “Gisteren fietste Noor naar het plein.”",
+    "worked": "De juiste versie is “Gisteren fietste Noor naar het plein.” omdat kies de werkwoordsvorm die past bij de tijd waarin de gebeurtenis plaatsvond. In deze oefening verandert fietst wordt fietste, omdat “gisteren” naar een gebeurtenis in het verleden verwijst. Lees na het verbeteren de hele zin om te controleren of de betekenis behouden blijft.",
+    "exercises": [
+     "Verbeter de eerste versie met de regel: werkwoord in de verleden tijd.",
+     "Leg uit waarom de verbeterde versie past.",
+     "Maak zelf een tweede voorbeeld van werkwoord in de verleden tijd.",
+     "Lees beide zinnen hardop en luister naar het verschil.",
+     "Controleer hoofdletters, spelling en leestekens in je eigen voorbeeld."
+    ],
+    "test": [
+     "Welke versie is correct?",
+     "Wat verandert er tussen de twee versies?",
+     "Welke regel helpt bij deze verbetering?",
+     "Schrijf een nieuwe zin waarin je dezelfde regel toepast.",
+     "Waarom lees je de volledige zin na het verbeteren?"
+    ],
+    "steps": [
+     "Lees of beluister het hele voorbeeld rustig voordat je antwoord geeft.",
+     "Zoek een woord of zin die bij de vraag past en wijs die aan.",
+     "Vertel je antwoord in eigen woorden en controleer het nog een keer.",
+     "Vul geen informatie in die niet in het voorbeeld staat."
+    ],
+    "answers": [
+     "Gisteren fietste Noor naar het plein.",
+     "fietst wordt fietste, omdat “gisteren” naar een gebeurtenis in het verleden verwijst",
+     "Kies de werkwoordsvorm die past bij de tijd waarin de gebeurtenis plaatsvond.",
+     "Een eigen correcte zin waarin dezelfde regel zichtbaar is.",
+     "Om te controleren of de formulering klopt en de bedoelde betekenis behouden blijft."
+    ]
+   }
+  },
+  "eu-year-nl-beginner-g4-redactare": {
+   "nl": {
+    "title": "Schrijven: doel, publiek en herziening",
+    "theory": "Bepaal voor wie je schrijft en waarom. Orden je ideeën, geef passende details en lees je tekst terug op begrijpelijkheid en taalverzorging. Werk met korte, concrete voorbeelden. Lees rustig, wijs woorden aan en formuleer antwoorden in eigen woorden. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Verhalen en informatieve teksten vergelijken en taalkeuzes uitleggen. Dit is geen vastgestelde leerstofvolgorde voor Groep 4.",
+    "sample": "Bericht aan Jens: “Ik koos een verhaal over een oude vuurtoren voor onze leesgroep. Een idee om te bespreken is: de vuurtoren blijft ook bij storm een herkenningspunt. Ik raad het boek aan aan lezers die graag uitleggen hoe aanwijzingen uit de tekst een interpretatie ondersteunen.”",
+    "worked": "Het bericht is aan Jens gericht en noemt een verhaal over een oude vuurtoren. De schrijver noemt als bespreekpunt: de vuurtoren blijft ook bij storm een herkenningspunt. Zo herkent de lezer zowel de doelgroep als een eigen leesreactie.",
+    "exercises": [
+     "Markeer in het voorbeeld het doel en de beoogde lezer.",
+     "Onderstreep de reden die de schrijver geeft.",
+     "Schrijf een eigen aanbeveling van drie samenhangende zinnen.",
+     "Vervang één vaag woord door een preciezer woord.",
+     "Lees je tekst na alsof je de beoogde lezer bent."
+    ],
+    "test": [
+     "Aan wie is het bericht gericht?",
+     "Voor welk doel is het geschreven?",
+     "Welk boek koos Noor?",
+     "Welk idee wil de schrijver bespreken?",
+     "Welke wijziging kan het bericht nog duidelijker maken?"
+    ],
+    "steps": [
+     "Lees of beluister het hele voorbeeld rustig voordat je antwoord geeft.",
+     "Zoek een woord of zin die bij de vraag past en wijs die aan.",
+     "Vertel je antwoord in eigen woorden en controleer het nog een keer.",
+     "Vul geen informatie in die niet in het voorbeeld staat."
+    ],
+    "answers": [
+     "Jens",
+     "Om de keuze voor een leesgroep toe te lichten en het boek aan te bevelen.",
+     "een verhaal over een oude vuurtoren",
+     "de vuurtoren blijft ook bij storm een herkenningspunt",
+     "Een eigen voorstel, bijvoorbeeld de aanbeveling aanvullen met een concreet tekstbewijs."
+    ]
+   }
+  },
+  "eu-year-nl-beginner-g4-interpretare": {
+   "nl": {
+    "title": "Literatuur: leeservaring, perspectief en bewijs",
+    "theory": "Beschrijf eerst wat je werkelijk in een literaire tekst waarneemt. Formuleer daarna een mogelijke betekenis en steun die met tekstbewijs. Werk met korte, concrete voorbeelden. Lees rustig, wijs woorden aan en formuleer antwoorden in eigen woorden. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Verhalen en informatieve teksten vergelijken en taalkeuzes uitleggen. Dit is geen vastgestelde leerstofvolgorde voor Groep 4.",
+    "sample": "In het plein naast de school legt Noor een foto van de kust op de lege stoel naast zich. Wanneer Jens binnenkomt, schuift Noor de stoel iets naar voren. Geen van beiden legt uit waarom.",
+    "worked": "Zeker is dat Noor een foto van de kust op de lege stoel legt en de stoel naar voren schuift wanneer Jens binnenkomt. Waarom Noor dat doet, staat er niet bij. Een interpretatie is dus mogelijk, maar moet als mogelijkheid worden geformuleerd.",
+    "exercises": [
+     "Markeer eerst alleen handelingen die letterlijk worden verteld.",
+     "Bedenk twee verschillende verklaringen voor de handeling.",
+     "Kies voor elke verklaring één tekstaanwijzing.",
+     "Bespreek welke informatie ontbreekt.",
+     "Formuleer een voorzichtige interpretatie met “mogelijk” of “misschien”."
+    ],
+    "test": [
+     "Wat legt Noor op de stoel?",
+     "Wat gebeurt er als Jens binnenkomt?",
+     "Welke feiten zijn zeker?",
+     "Waarom legt Noor het voorwerp daar?",
+     "Welk extra detail zou jouw interpretatie helpen toetsen?"
+    ],
+    "steps": [
+     "Lees of beluister het hele voorbeeld rustig voordat je antwoord geeft.",
+     "Zoek een woord of zin die bij de vraag past en wijs die aan.",
+     "Vertel je antwoord in eigen woorden en controleer het nog een keer.",
+     "Vul geen informatie in die niet in het voorbeeld staat."
+    ],
+    "answers": [
+     "een foto van de kust",
+     "Noor schuift de stoel iets naar voren.",
+     "Dat Noor het voorwerp neerlegt, Jens binnenkomt en de stoel wordt verschoven.",
+     "Dat wordt niet verteld; er zijn meerdere mogelijke verklaringen.",
+     "Een eigen antwoord, bijvoorbeeld wat de personages zeggen of wat eerder in het verhaal gebeurde."
+    ]
+   }
+  },
+  "eu-year-nl-beginner-g4-verificare": {
+   "nl": {
+    "title": "Toepassen: bronnen, lezen en reflecteren",
+    "theory": "Controleer wie informatie maakte, waar en wanneer die verscheen en wat de tekst wel of niet zegt. Maak zichtbaar waar een antwoord op gebaseerd is. Werk met korte, concrete voorbeelden. Lees rustig, wijs woorden aan en formuleer antwoorden in eigen woorden. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Verhalen en informatieve teksten vergelijken en taalkeuzes uitleggen. Dit is geen vastgestelde leerstofvolgorde voor Groep 4.",
+    "sample": "Leesclubbericht: “een verhaal over een oude vuurtoren ligt klaar in het plein naast de school. Na het lezen noteert iedere deelnemer één feit uit de tekst en één vraag. De aankondiging noemt geen auteur en geen publicatiedatum.”",
+    "worked": "De aankondiging zegt dat een verhaal over een oude vuurtoren in het plein naast de school klaarligt en dat deelnemers één feit en één vraag noteren. Auteur en publicatiedatum ontbreken. De aankondiging bewijst dus niet wie de tekst schreef of wanneer die verscheen.",
+    "exercises": [
+     "Omcirkel informatie die letterlijk in de aankondiging staat.",
+     "Zet een ster bij gegevens die ontbreken.",
+     "Bedenk welke primaire bron je zou raadplegen.",
+     "Schrijf één feit en één open vraag op.",
+     "Leg uit waarom ontbrekende gegevens niet zelf mogen worden ingevuld."
+    ],
+    "test": [
+     "Waar ligt het boek klaar?",
+     "Wat noteert iedere deelnemer na het lezen?",
+     "Welke twee brongegevens ontbreken?",
+     "Hoe kun je de auteur of datum controleren?",
+     "Noem één feit en één vraag die je uit de aankondiging kunt halen."
+    ],
+    "steps": [
+     "Lees of beluister het hele voorbeeld rustig voordat je antwoord geeft.",
+     "Zoek een woord of zin die bij de vraag past en wijs die aan.",
+     "Vertel je antwoord in eigen woorden en controleer het nog een keer.",
+     "Vul geen informatie in die niet in het voorbeeld staat."
+    ],
+    "answers": [
+     "In het plein naast de school.",
+     "Eén feit uit de tekst en één vraag.",
+     "De auteur en de publicatiedatum.",
+     "Controleer het boek, de oorspronkelijke publicatie of een betrouwbare catalogus.",
+     "Een feit: het boek ligt klaar op de genoemde plek. Een vraag: wie schreef het of wanneer verscheen het?"
+    ]
+   }
+  }
+ }
+}

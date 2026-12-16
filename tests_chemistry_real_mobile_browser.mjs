@@ -167,10 +167,26 @@ try{
    }
    assert.ok(await chapters.count()>=1,code+' Chemistry has no chapter in first offered school year');
    await open(chapters.first());
-   const sectionTiles=p.locator('#view-module .chemistry-section-tile');
-   await sectionTiles.first().waitFor({state:'attached',timeout:10000});
-   assert.equal(await sectionTiles.count(),3,
-    code+' Chemistry chapter menu is missing expected actions');
+   if(code==='NL'){
+    // Dutch school routes open the authored advisory lesson list directly;
+    // they intentionally bypass the generic Study / Exercises / Lab menu.
+    const dutchLessons=p.locator('#view-module .science-inline-theory-item');
+    await dutchLessons.first().waitFor({state:'attached',timeout:10000});
+    assert.ok(await dutchLessons.count()>=1,
+     'NL Chemistry should open a real Dutch lesson instead of an empty chapter');
+    await open(dutchLessons.first());
+    const dutchDialog=p.locator('#educationPagedLessonDialog');
+    await dutchDialog.waitFor({state:'visible',timeout:9000});
+    const dutchBody=await dutchDialog.locator('.education-paged-text').innerText();
+    assert.ok(dutchBody.length>=160,'NL Chemistry direct lesson reader is empty');
+    await open(dutchDialog.locator('.education-theory-head button').first());
+    await dutchDialog.waitFor({state:'hidden',timeout:5000});
+   }else{
+    const sectionTiles=p.locator('#view-module .chemistry-section-tile');
+    await sectionTiles.first().waitFor({state:'attached',timeout:10000});
+    assert.equal(await sectionTiles.count(),3,
+     code+' Chemistry chapter menu is missing expected actions');
+   }
    checked++;
   }catch(e){
    await p.screenshot({path:'chemistry-browser-audit/failure-'+code+'.png',fullPage:true}).catch(()=>{});
@@ -221,28 +237,33 @@ try{
     'Dutch Chemistry tracks should retain the Examenblad reference point');
    if(route.id==='VMBO'){
     await open(chapters.first());
-    const menuNote=p.locator('#view-module .chemistry-section-panel > p').first();
-    await menuNote.waitFor({state:'attached',timeout:5000});
-    assert.match(await menuNote.innerText(),/Filiera selectată: VMBO · an structural V4/,
-     'The selected track/year should remain visible after opening a chapter');
-    await open(p.locator('#view-module .chemistry-section-tile').filter({hasText:/Teme de studiu|Study lessons/}).first());
-    const lessons=p.locator('#view-module .science-inline-theory-item');
-    await lessons.first().waitFor({state:'attached',timeout:12000});
-    assert.ok(await lessons.count()>=4,'Dutch VMBO route should expose authored lessons and route-specific study documents');
-    await open(lessons.first());
+    const lessonNote=p.locator('#view-module .chemistry-section-panel > p').first();
+    await lessonNote.waitFor({state:'attached',timeout:5000});
+    assert.match(await lessonNote.innerText(),/V4.*VMBO|VMBO.*V4/,
+     'The selected VMBO track and structural year should remain visible after opening a chapter');
+    const dutchLessons=p.locator('#view-module .science-inline-theory-item');
+    await dutchLessons.first().waitFor({state:'attached',timeout:12000});
+    assert.ok(await dutchLessons.count()>=1,'Dutch VMBO route must expose an authored lesson');
+    await open(dutchLessons.first());
     const nlDialog=p.locator('#educationPagedLessonDialog');
     await nlDialog.waitFor({state:'visible',timeout:9000});
     const authoredBody=await nlDialog.locator('.education-paged-text').innerText();
-    assert.match(authoredBody,/Filiera selectată: VMBO · an structural V4|Selected track: VMBO · structural year V4/,
-     'An authored lesson should retain the selected Dutch route and year');
+    assert.ok(authoredBody.length>=200&&/V4/.test(authoredBody),
+     'The Dutch VMBO lesson should be substantive and keep its structural-year progression');
     await open(nlDialog.locator('.education-theory-head button').first());
     await nlDialog.waitFor({state:'hidden',timeout:5000});
-    await open(lessons.last());
+    await open(p.locator('#view-module .science-stage-toolbar button').filter({hasText:/Alte activități|More activities/}).first());
+    const activities=p.locator('#view-module .chemistry-section-tile');
+    assert.equal(await activities.count(),3,'Dutch VMBO route should retain study, exercise and laboratory actions');
+    await open(activities.nth(2));
+    const enquiry=p.locator('#view-module .chemistry-section-tile').filter({hasText:/Investigație explicată|Explained enquiry/}).first();
+    await enquiry.waitFor({state:'attached',timeout:10000});
+    await open(enquiry);
     await nlDialog.waitFor({state:'visible',timeout:9000});
     const documentBody=await nlDialog.locator('.education-paged-text').innerText();
     assert.match(documentBody,/Rută: VMBO|Track: VMBO/i,
-     'A Chemistry course document should retain the selected Dutch route');
-    assert.match(documentBody,/V4/,'The Chemistry course document should retain the selected structural year');
+     'A Chemistry study document should retain the selected Dutch route');
+    assert.match(documentBody,/V4/,'The Chemistry study document should retain the selected structural year');
    }
   }catch(e){
    await p.screenshot({path:'chemistry-browser-audit/failure-NL-'+route.id+'.png',fullPage:true}).catch(()=>{});

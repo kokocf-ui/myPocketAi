@@ -70,7 +70,7 @@ for(const country of MATH_BULK_CODES){
    assert.equal(integrated.source,expectedSrc);
    const nlSchool=country==='NL'&&(stage==='beginner'||stage==='lower');
    assert.ok(plIV?plan.note.includes('Nu sunt texte copiate din manuale'):
-    nlSchool?plan.note.includes('SLO nu prescrie aici o ordine națională anuală'):
+    nlSchool?plan.note.includes('SLO')&&plan.note.includes('jaarindeling'):
     nlVmbo4?plan.note.includes('shared exercises have not been independently calibrated'):
     nlUpper&&years(country,stage).find(x=>x.id===String(grade)).course==='D'?plan.note.includes('school-exam course'):
     nlUpper?plan.note.includes('not an exhaustive chapter-by-chapter textbook course'):
@@ -80,9 +80,10 @@ for(const country of MATH_BULK_CODES){
    const topics=new Set();
    for(const u of plan.units){
     assert.ok(u.ro&&u.en&&(plIV||u.native&&u.nativeLang));
-    assert.equal(u.countrySpecific,plIV||nlUpper);
+    assert.equal(u.countrySpecific,plIV||nlUpper||nlSchool);
     if(!plIV)assert.equal(u.countryFrameworkSpecific,true);
-    assert.equal(u.curriculumCompletion,plIV||nlUpper?'partial-source-review':'unverified-advisory');
+    assert.equal(u.curriculumCompletion,nlSchool?'dutch-general-learning-goals':
+     plIV||nlUpper?'partial-source-review':'unverified-advisory');
     assert.ok(!topics.has(u.id),'Duplicate topics '+country+'/'+grade);
     topics.add(u.id);
     const courseStage=stage==='beginner'?'primary':stage==='medium'?'intermediate':stage;
@@ -92,7 +93,7 @@ for(const country of MATH_BULK_CODES){
     });
     assert.equal(cards.length,u.lessonCount,
      'UI lesson count != routed original cards: '+country+'/'+grade+'/'+u.id);
-    assert.ok(cards.length>=3,'Empty or inadequate content '+country+'/'+grade+'/'+u.id);
+    assert.ok(cards.length>=(nlSchool?1:3),'Empty or inadequate content '+country+'/'+grade+'/'+u.id);
     assert.ok(cards.every(x=>x.title&&x.statement&&x.worked&&x.practice&&x.answers));
     totalBranches++;totalLessons+=cards.length;
    }

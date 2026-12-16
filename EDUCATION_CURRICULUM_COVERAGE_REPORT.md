@@ -4,27 +4,27 @@ Acest raport descrie registrele existente, nu certifică manuale complete, compe
 
 ## Imagine de ansamblu
 
-- Matematică: 814 pachete în 50 sisteme; auditul enumeră 832 trasee, 4 candidați anuali și 7 încadrări parțiale. Câmpul fullyApproved=0 este implicit în cod, nu un rezultat al verificării independente a fiecărui an și nu demonstrează că acoperirea generală lipsește.
-- Fizică, Chimie, Biologie, Astronomie: 2695 pachete în total. Indicatorul fullyApproved=0 este stabilit implicit în cod, nu o măsurătoare a lipsei conținutului sau un audit al tuturor anilor. Materialele și notele comune rămân parțial în HTML și Worker.
+- Matematică: 816 pachete în 50 sisteme; auditul enumeră 832 trasee, 4 candidați anuali și 7 încadrări parțiale. Câmpul fullyApproved=0 este implicit în cod, nu un rezultat al verificării independente a fiecărui an și nu demonstrează că acoperirea generală lipsește.
+- Fizică, Chimie, Biologie, Astronomie: 2711 pachete în total. Indicatorul fullyApproved=0 este stabilit implicit în cod, nu o măsurătoare a lipsei conținutului sau un audit al tuturor anilor. Materialele și notele comune rămân parțial în HTML și Worker.
 - Matricea generală: 50 sisteme, 11 materii, 7645 selecții valide: 243 încadrări de tip cadru verificat, 670 cu conținut pe clasă neverificat și 6732 generale; 695 selecții fără unități. Clasificarea este cea a matricei, nu un audit complet al pachetelor sau al cititoarelor. Pentru Matematică și cele patru Științe, matricea atribuie eticheta generală prin construcție: aceste numere nu dovedesc lipsa acoperirii generale sau lipsa pachetelor.
 - Literatura: 624 rute școlare. Auditul marchează implicit toate țările reviewed=false; aceasta nu dovedește că ele nu au fost revizuite, ci că auditul nu conține evidența unei aprobări individuale. Eticheta de material exact este un rezultat tehnic de rutare, nu o aprobare curriculară.
 
 | Materie Științe | Sisteme cu pachet | Pachete școlare | Pachete universitare | Lecții în pachete | Flag implicit fullyApproved |
 |---|---:|---:|---:|---:|---:|
-| physics | 50 | 327 | 201 | 7391 | 0 |
-| chemistry | 50 | 343 | 201 | 6614 | 0 |
+| physics | 50 | 335 | 201 | 7383 | 0 |
+| chemistry | 50 | 351 | 201 | 6600 | 0 |
 | biology | 50 | 612 | 200 | 6087 | 0 |
 | astronomy | 50 | 612 | 199 | 4613 | 0 |
 
 ## NL: inventarul pe materii și limitele rutelor
 
-Inventarul de mai jos numără selecții, unități de plan și înregistrări de pachete din registrele aplicației pentru Groep 1–8, secundar și cele patru faze HBO/WO orientative; Matematica include și selecția separată VMBO4. O selecție sau o unitate nu dovedește un curriculum național complet. „Pachete/lecții” numără materialul din catalogul decuplat, care poate fi general și nu este automat specific NL. Pentru Istorie, Geografie, Informatică, Literatură, Limbi străine și Examene pot exista trasee inline fără pachete decuplate.
+Inventarul de mai jos numără selecții, unități de plan și înregistrări de pachete din registrele aplicației pentru Groep 1–8, secundar și cele patru faze HBO/WO orientative; Matematica include și selecția separată VMBO4. O selecție sau o unitate nu dovedește un curriculum național complet. „Pachete/lecții” numără materialul din catalogul decuplat: unele lecții sunt originale în neerlandeză pe an/etapă, altele sunt generale; niciuna nu certifică singură o secvență oficială anuală. Pentru Istorie, Geografie, Informatică, Literatură, Limbi străine și Examene pot exista trasee inline fără pachete decuplate.
 
 | Materie | Selecții | Selecții fără unități | Unități listate | Pachete / lecții în catalog | Statutul matricei |
 |---|---:|---:|---:|---:|---|
-| mathematics | 36 | 0 | 137 | 34 / 466 | general-learning 36 |
-| physics | 18 | 0 | 116 | 10 / 141 | general-learning 18 |
-| chemistry | 18 | 0 | 101 | 10 / 125 | general-learning 18 |
+| mathematics | 36 | 0 | 149 | 36 / 417 | general-learning 36 |
+| physics | 18 | 0 | 105 | 18 / 133 | general-learning 18 |
+| chemistry | 18 | 0 | 90 | 18 / 111 | general-learning 18 |
 | biology | 18 | 0 | 92 | 18 / 130 | general-learning 18 |
 | astronomy | 18 | 0 | 87 | 18 / 96 | general-learning 18 |
 | history | 18 | 0 | 214 | 0 / 0 | general-learning 18 |
@@ -35,8 +35,12 @@ Inventarul de mai jos numără selecții, unități de plan și înregistrări d
 | exams | 18 | 18 | 0 | 0 / 0 | general-learning 18 |
 
 - Matematica: există rute separate VMBO4-BB/KB/GLTL, HAVO4–5 Wiskunde A/B/D și VWO4–6 Wiskunde A/B/C/D. Pentru VMBO, HAVO A/B și VWO A/B/C se atașează paginile CvTE 2027; pentru fiecare rută se leagă titlul părților Getal & Ruimte 13e corespunzătoare anului, prin cuprinsul editorului. Lecțiile sunt originale și parțiale; Wiskunde D este școlar, fără syllabus CE separat.
-- Fizică, Chimie, Biologie și Astronomie au pachete/lecții în catalog, dar statutul general nu demonstrează alinierea lor la programa NL.
-- Istorie și Geografie expun unități de plan, nu pachete de lecții naționale verificate. Informatică, Literatură și Limbi străine expun trasee generale sau cu conținut pe clasă neverificat, fără pachete NL în catalogul decuplat.
+- Fizică și Chimie au lecții originale în neerlandeză și repere tematice pentru anii/grupele afișate; ordinea rămâne o rută orientativă, nu o succesiune anuală oficială verificată.
+- Biologie: 14 pachete școlare + 4 pachete universitare (18 total) și 130 lecții în catalog; material original în neerlandeză pentru Groep 1–8, V1–V3 și V4–V6. La primar/onderbouw, ruta este integrată sau organizată de școală; în bovenbouw, VMBO, HAVO și VWO au carduri de ani distincte, dar lecțiile comune rămân consultative. Secvența anuală și distribuția specifică filierei nu sunt verificate.
+  - SLO: [kerndoelen primar](https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-kerndoelen/mens-natuur/@25212/kerndoelen-primair-onderwijs/) · [kerndoelen VO](https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-kerndoelen/mens-natuur/@25214/kerndoelen-voortgezet-onderwijs/) · [Mens en Natuur](https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-kerndoelen/mens-natuur/). Acestea oferă obiective largi, nu o ordine anuală de Biologie; proiectul actualizat pentru Mens en Natuur nu este încă lege.
+  - Trasee superioare: VMBO (V4), HAVO (V4, V5), VWO (V4, V5, V6); [Examenblad 2027 · Biologie](https://www.examenblad.nl/2027/vakken/exacte-vakken/biologie) este punctul de intrare către cerințele pe rută/cohortă, nu o distribuire comună a temelor pe ani.
+- Astronomia rămâne un traseu școlar general; pachetele ei nu sunt prezentate ca aliniere la un syllabus național NL.
+- Istorie și Geografie expun unități de plan, nu pachete de lecții naționale verificate. Informatică și Limbi străine au conținut general/orientativ. Literatura include acum materiale originale în neerlandeză pentru Groep 1–8 și VO jaar 1–6; acestea sunt orientative, în așteptarea revizuirii independente, nu programe anuale oficiale sau liste obligatorii de lecturi.
 - Examene are zero unități în inventarul NL pentru toate selecțiile curente; selectorul disponibil nu trebuie confundat cu o bancă de examene NL.
 - Pentru Matematică, selecțiile avansate păstrează anii 1–3 ai bachelor-ului WO Wiskunde UU ca rută distinctă; faza 4 este suplimentară și consultativă, fără să fie prezentată drept an de bachelor sau drept program HBO. Catalogul celorlalte materii continuă să folosească fazele educaționale generale.
 
@@ -100,6 +104,6 @@ Istorie/Geografie/Informatică: `C/N/G` înseamnă număr de selecții în matri
 ## Limitări și următorii pași
 
 - Nu considera domeniile închise doar pentru că există un selector, un cadru sau un pachet; sunt necesare verificări pe surse oficiale, an/cohortă, limbă, capitol, exerciții și cititor.
-- Literatura: materiale naționale exacte există pentru capitole selectate HU I–IV și FR CP; acestea rămân parțiale și necesită revizuire pedagogică și lingvistică independentă.
+- Literatura: materiale originale naționale există pentru HU I–IV, FR CP și NL Groep 1–8 / VO jaar 1–6. Pachetele NL sunt orientative, nu o secvență oficială anuală sau pregătire specifică VMBO/HAVO/VWO; toate aceste materiale necesită revizuire pedagogică și lingvistică independentă.
 - Istorie, Geografie și Informatică necesită conținut național/anual și integrarea cititorului. Limbi străine, examene și cursuri practice rămân și ele în scopul Educației.
 - Pachetele coexistă cu conținut încorporat; publicarea independentă este un pilot local, nu funcționalitate activată în producție. Cache-ul nu demonstrează pornirea complet offline.

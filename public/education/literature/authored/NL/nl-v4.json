@@ -1,0 +1,374 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "NL",
+ "stage": "medium",
+ "grade": "V4",
+ "version": "24d237d241806a1c80ffefff9c21e659aae680c23e121f1c7244f086a6f0fab5",
+ "source": "https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-examenprogramma/examenprogramma-nederlands/",
+ "sourceTitle": "SLO (2026), definitieve concept-examenprogramma’s Nederlandse taal en literatuur, VMBO 4 / HAVO 4 / VWO 4; beoogde invoering september 2029. Deze gedeelde, originele oefenset is geen leerweg-specifieke examentraining; actuele examensyllabi staan bij Examenblad. Onafhankelijke pedagogische en taalkundige beoordeling staat nog open.",
+ "status": "original-material-review-pending",
+ "sourceLanguage": "nl",
+ "labels": [
+  "Eigen oefenset · onafhankelijke beoordeling in afwachting · VMBO 4 / HAVO 4 / VWO 4",
+  "Leerdoel",
+  "Origineel voorbeeld",
+  "Uitwerking",
+  "Oefeningen",
+  "Test jezelf",
+  "Eigen oefenmateriaal; geen officiële toets, jaarprogramma of verplichte leeslijst.",
+  "Stap voor stap",
+  "Antwoorden en aandachtspunten"
+ ],
+ "chapters": {
+  "eu-year-nl-medium-v4-parcurs": {
+   "nl": {
+    "title": "Leesdoel, taal en verhaal",
+    "theory": "Een lezer gebruikt luisteren, lezen, spreken en schrijven samen: je kiest een doel, merkt iets op en bespreekt of noteert wat je wilt begrijpen. Onderbouw interpretaties met controleerbare tekstgegevens en maak expliciet welke conclusie zeker is en welke voorlopig blijft. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Doelgericht lezen, argumenten wegen en literaire interpretaties met bewijs opbouwen. Dit is geen vastgestelde leerstofvolgorde voor VMBO 4 / HAVO 4 / VWO 4.",
+    "sample": "Lena leest een verhaal over een brief die nooit wordt verstuurd in het archief van de schoolbibliotheek. Daarna kiest Lena één zin die opvalt en bespreekt die met Mats. Ten slotte schrijven ze samen op wat ze nog willen weten.",
+    "worked": "Lena leest een verhaal, kiest een opvallende zin, bespreekt die met Mats en schrijft een vraag op. Zo combineert dit voorbeeld lezen, spreken en schrijven; de precieze leesvoorkeur blijft persoonlijk.",
+    "exercises": [
+     "Lees het voorbeeld nog een keer en wijs de belangrijkste aanwijzing aan.",
+     "Vertel in je eigen woorden wat er gebeurt of wordt bedoeld.",
+     "Kies één woord dat je wilt uitleggen en gebruik de context.",
+     "Schrijf een vervolgvraag die met het voorbeeld te beantwoorden is.",
+     "Controleer of je antwoord past bij de tekst en de opdracht."
+    ],
+    "test": [
+     "Wat leest Lena?",
+     "Welke zin kiest Lena?",
+     "Met wie bespreekt Lena de zin?",
+     "Wat schrijven ze ten slotte op?",
+     "Welk deel van de leeservaring kan voor iedere lezer anders zijn?"
+    ],
+    "steps": [
+     "Lees de opdracht en bepaal eerst welk doel of welk begrip centraal staat.",
+     "Markeer concrete woorden, tekstgegevens of taalkeuzes die je antwoord kunnen steunen.",
+     "Formuleer een antwoord en maak zichtbaar welk bewijs daarbij hoort.",
+     "Controleer of je conclusie niet stelliger is dan het beschikbare bewijs."
+    ],
+    "answers": [
+     "een verhaal over een brief die nooit wordt verstuurd",
+     "Eén zin die opvalt.",
+     "Mats",
+     "Wat ze nog willen weten.",
+     "De persoonlijke voorkeur of welke zin iemand het meest aanspreekt."
+    ]
+   }
+  },
+  "eu-year-nl-medium-v4-intelegere": {
+   "nl": {
+    "title": "Tekstbegrip: feiten, volgorde en vragen",
+    "theory": "Haal informatie uit de tekst, zet gebeurtenissen in volgorde en onderscheid wat er staat van wat je alleen vermoedt. Onderbouw interpretaties met controleerbare tekstgegevens en maak expliciet welke conclusie zeker is en welke voorlopig blijft. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Doelgericht lezen, argumenten wegen en literaire interpretaties met bewijs opbouwen. Dit is geen vastgestelde leerstofvolgorde voor VMBO 4 / HAVO 4 / VWO 4.",
+    "sample": "Lena vindt een aantekening in de kantlijn in het archief van de schoolbibliotheek. Eerst leest Lena de aanwijzing die erbij ligt. Daarna legt Lena een aantekening in de kantlijn op de tafel voor Mats. Samen tekenen ze een kaart van de plek.",
+    "worked": "De tekst zegt letterlijk dat Lena een aantekening in de kantlijn in het archief van de schoolbibliotheek vindt, eerst de aanwijzing leest en het voor Mats neerlegt. Daarna tekenen ze samen een kaart. De reden waarom ze die kaart maken wordt niet uitgelegd.",
+    "exercises": [
+     "Lees het voorbeeld nog een keer en wijs de belangrijkste aanwijzing aan.",
+     "Vertel in je eigen woorden wat er gebeurt of wordt bedoeld.",
+     "Kies één woord dat je wilt uitleggen en gebruik de context.",
+     "Schrijf een vervolgvraag die met het voorbeeld te beantwoorden is.",
+     "Controleer of je antwoord past bij de tekst en de opdracht."
+    ],
+    "test": [
+     "Waar vindt Lena een aantekening in de kantlijn?",
+     "Wat doet Lena eerst?",
+     "Voor wie legt Lena het voorwerp neer?",
+     "Wat tekenen ze samen?",
+     "Waarom tekenen ze de kaart?"
+    ],
+    "steps": [
+     "Lees de opdracht en bepaal eerst welk doel of welk begrip centraal staat.",
+     "Markeer concrete woorden, tekstgegevens of taalkeuzes die je antwoord kunnen steunen.",
+     "Formuleer een antwoord en maak zichtbaar welk bewijs daarbij hoort.",
+     "Controleer of je conclusie niet stelliger is dan het beschikbare bewijs."
+    ],
+    "answers": [
+     "In het archief van de schoolbibliotheek.",
+     "De aanwijzing lezen die erbij ligt.",
+     "Mats",
+     "Een kaart van de plek.",
+     "Dat staat niet in het fragment; de tekst geeft geen reden."
+    ]
+   }
+  },
+  "eu-year-nl-medium-v4-narativ": {
+   "nl": {
+    "title": "Verhaal: personage, probleem en verandering",
+    "theory": "Volg wie iets wil, welke hindernis ontstaat en wat er verandert. Onderbouw je uitleg met een concrete aanwijzing uit het verhaal. Onderbouw interpretaties met controleerbare tekstgegevens en maak expliciet welke conclusie zeker is en welke voorlopig blijft. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Doelgericht lezen, argumenten wegen en literaire interpretaties met bewijs opbouwen. Dit is geen vastgestelde leerstofvolgorde voor VMBO 4 / HAVO 4 / VWO 4.",
+    "sample": "Lena wil een literaire interpretatie presenteren met passende tekstgegevens. Onderweg merkt Lena dat de aantekening laat twee mogelijke lezingen toe. Lena vraagt Mats om hulp. Samen zetten ze beide lezingen naast de passage en benoemen ze de onzekerheid. Aan het einde controleren ze of hun plan heeft gewerkt.",
+    "worked": "Het verhaal begint met een doel: Lena wil een literaire interpretatie presenteren met passende tekstgegevens. De hindernis is de aantekening laat twee mogelijke lezingen toe; daarna vraagt Lena Mats om hulp. De afloop is dat ze samen zetten ze beide lezingen naast de passage en benoemen ze de onzekerheid.",
+    "exercises": [
+     "Lees het voorbeeld nog een keer en wijs de belangrijkste aanwijzing aan.",
+     "Vertel in je eigen woorden wat er gebeurt of wordt bedoeld.",
+     "Kies één woord dat je wilt uitleggen en gebruik de context.",
+     "Schrijf een vervolgvraag die met het voorbeeld te beantwoorden is.",
+     "Controleer of je antwoord past bij de tekst en de opdracht."
+    ],
+    "test": [
+     "Wat wil Lena bereiken?",
+     "Welke hindernis ontstaat?",
+     "Aan wie vraagt Lena hulp?",
+     "Wat doen ze samen?",
+     "Welke gebeurtenis laat zien dat het plan gewerkt heeft?"
+    ],
+    "steps": [
+     "Lees de opdracht en bepaal eerst welk doel of welk begrip centraal staat.",
+     "Markeer concrete woorden, tekstgegevens of taalkeuzes die je antwoord kunnen steunen.",
+     "Formuleer een antwoord en maak zichtbaar welk bewijs daarbij hoort.",
+     "Controleer of je conclusie niet stelliger is dan het beschikbare bewijs."
+    ],
+    "answers": [
+     "een literaire interpretatie presenteren met passende tekstgegevens",
+     "de aantekening laat twee mogelijke lezingen toe",
+     "Mats",
+     "zetten ze beide lezingen naast de passage en benoemen ze de onzekerheid",
+     "Aan het einde controleren ze of hun plan heeft gewerkt."
+    ]
+   }
+  },
+  "eu-year-nl-medium-v4-poezie": {
+   "nl": {
+    "title": "Poëzie: klank, beeld en betekenis",
+    "theory": "Lees de versregels aandachtig. Let op klank, herhaling en beeldspraak; leg uit welk effect je leest, zonder één interpretatie als de enige juiste te presenteren. Onderbouw interpretaties met controleerbare tekstgegevens en maak expliciet welke conclusie zeker is en welke voorlopig blijft. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Doelgericht lezen, argumenten wegen en literaire interpretaties met bewijs opbouwen. Dit is geen vastgestelde leerstofvolgorde voor VMBO 4 / HAVO 4 / VWO 4.",
+    "sample": "In de kantlijn staat een vraag,\nde brief blijft ongeopend.\nWat niet wordt uitgesproken,\nis nog niet vastgesteld.",
+    "worked": "Het gedicht bestaat uit 4 versregels. Een concreet beeld is de vraag in de kantlijn en de ongeopende brief. De regels kunnen een sfeer oproepen, maar een persoonlijke interpretatie moet aansluiten op woorden die werkelijk in het gedicht staan.",
+    "exercises": [
+     "Lees het voorbeeld nog een keer en wijs de belangrijkste aanwijzing aan.",
+     "Vertel in je eigen woorden wat er gebeurt of wordt bedoeld.",
+     "Kies één woord dat je wilt uitleggen en gebruik de context.",
+     "Schrijf een vervolgvraag die met het voorbeeld te beantwoorden is.",
+     "Controleer of je antwoord past bij de tekst en de opdracht."
+    ],
+    "test": [
+     "Hoeveel versregels heeft het voorbeeld?",
+     "Welk concreet beeld wordt genoemd?",
+     "Welke woorden helpen jou de sfeer te beschrijven?",
+     "Welke mogelijke betekenis lees jij in het gedicht?",
+     "Welk woord of beeld ondersteunt jouw uitleg?"
+    ],
+    "steps": [
+     "Lees de opdracht en bepaal eerst welk doel of welk begrip centraal staat.",
+     "Markeer concrete woorden, tekstgegevens of taalkeuzes die je antwoord kunnen steunen.",
+     "Formuleer een antwoord en maak zichtbaar welk bewijs daarbij hoort.",
+     "Controleer of je conclusie niet stelliger is dan het beschikbare bewijs."
+    ],
+    "answers": [
+     "4 versregels.",
+     "de vraag in de kantlijn en de ongeopende brief",
+     "Een eigen antwoord met ten minste één passend woord of beeld uit het gedicht.",
+     "Een eigen, mogelijke interpretatie; meer dan één uitleg kan verdedigbaar zijn.",
+     "Een letterlijk woord of beeld uit het gedicht dat bij de interpretatie past."
+    ]
+   }
+  },
+  "eu-year-nl-medium-v4-dialog": {
+   "nl": {
+    "title": "Gesprek: luisteren, reageren en doorvragen",
+    "theory": "Een goed gesprek sluit aan op de ander. Luister naar de vraag, reageer duidelijk en stel een vervolgvraag als informatie ontbreekt. Onderbouw interpretaties met controleerbare tekstgegevens en maak expliciet welke conclusie zeker is en welke voorlopig blijft. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Doelgericht lezen, argumenten wegen en literaire interpretaties met bewijs opbouwen. Dit is geen vastgestelde leerstofvolgorde voor VMBO 4 / HAVO 4 / VWO 4.",
+    "sample": "Lena: “Welke lezing verklaart de kantlijn het best?”\nMats: “Beide kunnen passen; de passage beslist niet alles.”\nLena: “Laten we per lezing het sterkste tekstbewijs benoemen.”\nMats: “Goed. Daarna schrijven we op wat we hebben ontdekt.”",
+    "worked": "Lena stelt een vraag over een verhaal over een brief die nooit wordt verstuurd; Mats reageert en noemt wat eerst besproken moet worden. Daarna doet Lena een vervolgstap voor. De sprekers luisteren op elkaar en bouwen het gesprek op.",
+    "exercises": [
+     "Lees het voorbeeld nog een keer en wijs de belangrijkste aanwijzing aan.",
+     "Vertel in je eigen woorden wat er gebeurt of wordt bedoeld.",
+     "Kies één woord dat je wilt uitleggen en gebruik de context.",
+     "Schrijf een vervolgvraag die met het voorbeeld te beantwoorden is.",
+     "Controleer of je antwoord past bij de tekst en de opdracht."
+    ],
+    "test": [
+     "Wie stelt de eerste vraag?",
+     "Waarover gaat de vraag?",
+     "Wat wil Mats eerst doen?",
+     "Wat stelt Lena daarna voor?",
+     "Noem een passende vervolgvraag."
+    ],
+    "steps": [
+     "Lees de opdracht en bepaal eerst welk doel of welk begrip centraal staat.",
+     "Markeer concrete woorden, tekstgegevens of taalkeuzes die je antwoord kunnen steunen.",
+     "Formuleer een antwoord en maak zichtbaar welk bewijs daarbij hoort.",
+     "Controleer of je conclusie niet stelliger is dan het beschikbare bewijs."
+    ],
+    "answers": [
+     "Lena",
+     "een verhaal over een brief die nooit wordt verstuurd",
+     "Beide kunnen passen; de passage beslist niet alles.",
+     "Laten we per lezing het sterkste tekstbewijs benoemen.",
+     "Een open vraag die helpt om de tekst of het voorstel beter te begrijpen."
+    ]
+   }
+  },
+  "eu-year-nl-medium-v4-vocabular": {
+   "nl": {
+    "title": "Woordenschat: betekenis in context",
+    "theory": "Leid de betekenis van een woord af uit de zinnen eromheen. Controleer je vermoeden met een woordenboek of een andere betrouwbare bron. Onderbouw interpretaties met controleerbare tekstgegevens en maak expliciet welke conclusie zeker is en welke voorlopig blijft. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Doelgericht lezen, argumenten wegen en literaire interpretaties met bewijs opbouwen. Dit is geen vastgestelde leerstofvolgorde voor VMBO 4 / HAVO 4 / VWO 4.",
+    "sample": "Het woord “retorisch” staat in deze uitleg. Een contextaanwijzing is: De schrijver kiest een vraag als opening om de lezer bij het betoog te betrekken. Gebruik die aanwijzing om de betekenis te onderzoeken.",
+    "worked": "Het voorbeeld geeft bij het woord “retorisch” een aanwijzing: De schrijver kiest een vraag als opening om de lezer bij het betoog te betrekken. Daarmee kun je de betekenis gericht op het overtuigend vormgeven van taal voor een bepaald publiek of doel afleiden. Controleer daarna of die uitleg in de hele zin past.",
+    "exercises": [
+     "Lees het voorbeeld nog een keer en wijs de belangrijkste aanwijzing aan.",
+     "Vertel in je eigen woorden wat er gebeurt of wordt bedoeld.",
+     "Kies één woord dat je wilt uitleggen en gebruik de context.",
+     "Schrijf een vervolgvraag die met het voorbeeld te beantwoorden is.",
+     "Controleer of je antwoord past bij de tekst en de opdracht."
+    ],
+    "test": [
+     "Welk woord wordt uitgelegd?",
+     "Welke contextaanwijzing staat erbij?",
+     "Wat betekent “retorisch” hier?",
+     "Welk hulpmiddel kan de betekenis verder controleren?",
+     "Schrijf zelf een zin met “retorisch”."
+    ],
+    "steps": [
+     "Lees de opdracht en bepaal eerst welk doel of welk begrip centraal staat.",
+     "Markeer concrete woorden, tekstgegevens of taalkeuzes die je antwoord kunnen steunen.",
+     "Formuleer een antwoord en maak zichtbaar welk bewijs daarbij hoort.",
+     "Controleer of je conclusie niet stelliger is dan het beschikbare bewijs."
+    ],
+    "answers": [
+     "retorisch",
+     "De schrijver kiest een vraag als opening om de lezer bij het betoog te betrekken",
+     "gericht op het overtuigend vormgeven van taal voor een bepaald publiek of doel.",
+     "Een woordenboek of een tweede betrouwbare bron.",
+     "Een eigen zin waarin de betekenis van het woord duidelijk past."
+    ]
+   }
+  },
+  "eu-year-nl-medium-v4-exprimare": {
+   "nl": {
+    "title": "Taalbeschouwing: formuleren en taalverzorging: zinsverband en voegwoord",
+    "theory": "Bekijk hoe woordkeuze, zinsbouw, spelling en leestekens de betekenis beïnvloeden. Verbeter een zin en leg uit welke aanwijzing je gebruikte. Onderbouw interpretaties met controleerbare tekstgegevens en maak expliciet welke conclusie zeker is en welke voorlopig blijft. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Doelgericht lezen, argumenten wegen en literaire interpretaties met bewijs opbouwen. Dit is geen vastgestelde leerstofvolgorde voor VMBO 4 / HAVO 4 / VWO 4.",
+    "sample": "Onjuiste versie: “Lena vergelijkt de twee lezingen, omdat Mats noteert ook het verschil”\nVerbeterde versie: “Lena vergelijkt de twee lezingen, omdat Mats ook het verschil noteert.”",
+    "worked": "De juiste versie is “Lena vergelijkt de twee lezingen, omdat Mats ook het verschil noteert.” omdat in een bijzin staat de persoonsvorm doorgaans achteraan; controleer ook of het voegwoord het verband uitdrukt dat je bedoelt. In deze oefening verandert in de bijzin na “omdat” staat de persoonsvorm aan het einde. Lees na het verbeteren de hele zin om te controleren of de betekenis behouden blijft.",
+    "exercises": [
+     "Verbeter de eerste versie met de regel: zinsverband en voegwoord.",
+     "Leg uit waarom de verbeterde versie past.",
+     "Maak zelf een tweede voorbeeld van zinsverband en voegwoord.",
+     "Lees beide zinnen hardop en luister naar het verschil.",
+     "Controleer hoofdletters, spelling en leestekens in je eigen voorbeeld."
+    ],
+    "test": [
+     "Welke versie is correct?",
+     "Wat verandert er tussen de twee versies?",
+     "Welke regel helpt bij deze verbetering?",
+     "Schrijf een nieuwe zin waarin je dezelfde regel toepast.",
+     "Waarom lees je de volledige zin na het verbeteren?"
+    ],
+    "steps": [
+     "Lees de opdracht en bepaal eerst welk doel of welk begrip centraal staat.",
+     "Markeer concrete woorden, tekstgegevens of taalkeuzes die je antwoord kunnen steunen.",
+     "Formuleer een antwoord en maak zichtbaar welk bewijs daarbij hoort.",
+     "Controleer of je conclusie niet stelliger is dan het beschikbare bewijs."
+    ],
+    "answers": [
+     "Lena vergelijkt de twee lezingen, omdat Mats ook het verschil noteert.",
+     "in de bijzin na “omdat” staat de persoonsvorm aan het einde",
+     "In een bijzin staat de persoonsvorm doorgaans achteraan; controleer ook of het voegwoord het verband uitdrukt dat je bedoelt.",
+     "Een eigen correcte zin waarin dezelfde regel zichtbaar is.",
+     "Om te controleren of de formulering klopt en de bedoelde betekenis behouden blijft."
+    ]
+   }
+  },
+  "eu-year-nl-medium-v4-redactare": {
+   "nl": {
+    "title": "Schrijven: doel, publiek en herziening",
+    "theory": "Bepaal voor wie je schrijft en waarom. Orden je ideeën, geef passende details en lees je tekst terug op begrijpelijkheid en taalverzorging. Onderbouw interpretaties met controleerbare tekstgegevens en maak expliciet welke conclusie zeker is en welke voorlopig blijft. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Doelgericht lezen, argumenten wegen en literaire interpretaties met bewijs opbouwen. Dit is geen vastgestelde leerstofvolgorde voor VMBO 4 / HAVO 4 / VWO 4.",
+    "sample": "Bericht aan Mats: “Ik koos een verhaal over een brief die nooit wordt verstuurd voor onze leesgroep. Een idee om te bespreken is: de aantekening ondersteunt twee lezingen maar beslist niet tussen beide. Ik raad het boek aan aan lezers die graag uitleggen hoe aanwijzingen uit de tekst een interpretatie ondersteunen.”",
+    "worked": "Het bericht is aan Mats gericht en noemt een verhaal over een brief die nooit wordt verstuurd. De schrijver noemt als bespreekpunt: de aantekening ondersteunt twee lezingen maar beslist niet tussen beide. Zo herkent de lezer zowel de doelgroep als een eigen leesreactie.",
+    "exercises": [
+     "Markeer in het voorbeeld het doel en de beoogde lezer.",
+     "Onderstreep de reden die de schrijver geeft.",
+     "Schrijf een eigen aanbeveling van drie samenhangende zinnen.",
+     "Vervang één vaag woord door een preciezer woord.",
+     "Lees je tekst na alsof je de beoogde lezer bent."
+    ],
+    "test": [
+     "Aan wie is het bericht gericht?",
+     "Voor welk doel is het geschreven?",
+     "Welk boek koos Lena?",
+     "Welk idee wil de schrijver bespreken?",
+     "Welke wijziging kan het bericht nog duidelijker maken?"
+    ],
+    "steps": [
+     "Lees de opdracht en bepaal eerst welk doel of welk begrip centraal staat.",
+     "Markeer concrete woorden, tekstgegevens of taalkeuzes die je antwoord kunnen steunen.",
+     "Formuleer een antwoord en maak zichtbaar welk bewijs daarbij hoort.",
+     "Controleer of je conclusie niet stelliger is dan het beschikbare bewijs."
+    ],
+    "answers": [
+     "Mats",
+     "Om de keuze voor een leesgroep toe te lichten en het boek aan te bevelen.",
+     "een verhaal over een brief die nooit wordt verstuurd",
+     "de aantekening ondersteunt twee lezingen maar beslist niet tussen beide",
+     "Een eigen voorstel, bijvoorbeeld de aanbeveling aanvullen met een concreet tekstbewijs."
+    ]
+   }
+  },
+  "eu-year-nl-medium-v4-interpretare": {
+   "nl": {
+    "title": "Literatuur: leeservaring, perspectief en bewijs",
+    "theory": "Beschrijf eerst wat je werkelijk in een literaire tekst waarneemt. Formuleer daarna een mogelijke betekenis en steun die met tekstbewijs. Onderbouw interpretaties met controleerbare tekstgegevens en maak expliciet welke conclusie zeker is en welke voorlopig blijft. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Doelgericht lezen, argumenten wegen en literaire interpretaties met bewijs opbouwen. Dit is geen vastgestelde leerstofvolgorde voor VMBO 4 / HAVO 4 / VWO 4.",
+    "sample": "In het archief van de schoolbibliotheek legt Lena een aantekening in de kantlijn op de lege stoel naast zich. Wanneer Mats binnenkomt, schuift Lena de stoel iets naar voren. Geen van beiden legt uit waarom.",
+    "worked": "Zeker is dat Lena een aantekening in de kantlijn op de lege stoel legt en de stoel naar voren schuift wanneer Mats binnenkomt. Waarom Lena dat doet, staat er niet bij. Een interpretatie is dus mogelijk, maar moet als mogelijkheid worden geformuleerd.",
+    "exercises": [
+     "Markeer eerst alleen handelingen die letterlijk worden verteld.",
+     "Bedenk twee verschillende verklaringen voor de handeling.",
+     "Kies voor elke verklaring één tekstaanwijzing.",
+     "Bespreek welke informatie ontbreekt.",
+     "Formuleer een voorzichtige interpretatie met “mogelijk” of “misschien”."
+    ],
+    "test": [
+     "Wat legt Lena op de stoel?",
+     "Wat gebeurt er als Mats binnenkomt?",
+     "Welke feiten zijn zeker?",
+     "Waarom legt Lena het voorwerp daar?",
+     "Welk extra detail zou jouw interpretatie helpen toetsen?"
+    ],
+    "steps": [
+     "Lees de opdracht en bepaal eerst welk doel of welk begrip centraal staat.",
+     "Markeer concrete woorden, tekstgegevens of taalkeuzes die je antwoord kunnen steunen.",
+     "Formuleer een antwoord en maak zichtbaar welk bewijs daarbij hoort.",
+     "Controleer of je conclusie niet stelliger is dan het beschikbare bewijs."
+    ],
+    "answers": [
+     "een aantekening in de kantlijn",
+     "Lena schuift de stoel iets naar voren.",
+     "Dat Lena het voorwerp neerlegt, Mats binnenkomt en de stoel wordt verschoven.",
+     "Dat wordt niet verteld; er zijn meerdere mogelijke verklaringen.",
+     "Een eigen antwoord, bijvoorbeeld wat de personages zeggen of wat eerder in het verhaal gebeurde."
+    ]
+   }
+  },
+  "eu-year-nl-medium-v4-verificare": {
+   "nl": {
+    "title": "Toepassen: bronnen, lezen en reflecteren",
+    "theory": "Controleer wie informatie maakte, waar en wanneer die verscheen en wat de tekst wel of niet zegt. Maak zichtbaar waar een antwoord op gebaseerd is. Onderbouw interpretaties met controleerbare tekstgegevens en maak expliciet welke conclusie zeker is en welke voorlopig blijft. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Doelgericht lezen, argumenten wegen en literaire interpretaties met bewijs opbouwen. Dit is geen vastgestelde leerstofvolgorde voor VMBO 4 / HAVO 4 / VWO 4.",
+    "sample": "Leesclubbericht: “een verhaal over een brief die nooit wordt verstuurd ligt klaar in het archief van de schoolbibliotheek. Na het lezen noteert iedere deelnemer één feit uit de tekst en één vraag. De aankondiging noemt geen auteur en geen publicatiedatum.”",
+    "worked": "De aankondiging zegt dat een verhaal over een brief die nooit wordt verstuurd in het archief van de schoolbibliotheek klaarligt en dat deelnemers één feit en één vraag noteren. Auteur en publicatiedatum ontbreken. De aankondiging bewijst dus niet wie de tekst schreef of wanneer die verscheen.",
+    "exercises": [
+     "Omcirkel informatie die letterlijk in de aankondiging staat.",
+     "Zet een ster bij gegevens die ontbreken.",
+     "Bedenk welke primaire bron je zou raadplegen.",
+     "Schrijf één feit en één open vraag op.",
+     "Leg uit waarom ontbrekende gegevens niet zelf mogen worden ingevuld."
+    ],
+    "test": [
+     "Waar ligt het boek klaar?",
+     "Wat noteert iedere deelnemer na het lezen?",
+     "Welke twee brongegevens ontbreken?",
+     "Hoe kun je de auteur of datum controleren?",
+     "Noem één feit en één vraag die je uit de aankondiging kunt halen."
+    ],
+    "steps": [
+     "Lees de opdracht en bepaal eerst welk doel of welk begrip centraal staat.",
+     "Markeer concrete woorden, tekstgegevens of taalkeuzes die je antwoord kunnen steunen.",
+     "Formuleer een antwoord en maak zichtbaar welk bewijs daarbij hoort.",
+     "Controleer of je conclusie niet stelliger is dan het beschikbare bewijs."
+    ],
+    "answers": [
+     "In het archief van de schoolbibliotheek.",
+     "Eén feit uit de tekst en één vraag.",
+     "De auteur en de publicatiedatum.",
+     "Controleer het boek, de oorspronkelijke publicatie of een betrouwbare catalogus.",
+     "Een feit: het boek ligt klaar op de genoemde plek. Een vraag: wie schreef het of wanneer verscheen het?"
+    ]
+   }
+  }
+ }
+}

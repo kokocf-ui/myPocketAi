@@ -1,6 +1,7 @@
 // WebView-safe fast references, with visible offline results and no AI calls.
 // A single overlay for both functions, loaded only on a user click.
 // Deliberately uses DOM textContent: never inserts remote HTML.
+import {literatureWiktionaryCode,literatureWiktionaryMeanings} from './literature_dictionary_support.mjs';
 export function literatureQuickReferenceAttach(panel,options={}){
  if(!panel||typeof document==='undefined'||!document.createElement)return null;
  const existing=panel.querySelector?.('[data-lit-quick-entry]');
@@ -41,6 +42,7 @@ export function literatureQuickReferenceAttach(panel,options={}){
  function open(mode){
   close();
   const ro=ui==='ro',wordMode=mode==='dictionary';
+  const localDictionaryAvailable=Array.isArray(dict[language])&&dict[language].length>0;
   const overlay=el('div','lit-quick-overlay');
   overlay.setAttribute('data-lit-quick-overlay',mode);
   overlay.setAttribute('role','dialog');
@@ -79,8 +81,11 @@ export function literatureQuickReferenceAttach(panel,options={}){
   results.setAttribute('role','listbox');
   results.style.cssText='display:flex!important;flex-direction:column!important;gap:8px!important;flex:1 1 120px!important;min-height:100px!important;overflow-y:auto!important;overscroll-behavior:contain!important;padding:9px!important;background:#fff!important;border:1px solid #ccd8de!important;border-radius:10px!important;color:#172333!important';
   const info=el('p','lit-quick-foot',wordMode?
-    tr('Cuvintele locale se explică offline. Pentru alte intrări poate fi necesar Wikționarul online.',
-       'Local words work offline. Other entries may require online Wiktionary.'):
+    (localDictionaryAvailable
+     ?tr('Există definiții selectate disponibile offline. Pentru alte cuvinte, verifică Wikționarul online.',
+         'Selected entries are available offline. Check Wiktionary online for other words.')
+     :tr('Nu există încă definiții offline pentru această limbă. Sugestiile și definițiile necesită internet și folosesc Wikționarul, dacă este disponibil.',
+         'No offline entries are authored for this language yet. Suggestions and definitions need internet and use Wiktionary when available.')):
     tr('Ghid de consultare, nu lista exhaustivă a tuturor regulilor sau unităților.',
        'A practical reference, not an exhaustive catalogue of every rule or unit.'));
   info.style.cssText='font-size:12px!important;color:#556471!important;line-height:1.5!important;margin:0!important;flex:0 0 auto';
@@ -132,7 +137,7 @@ export function literatureQuickReferenceAttach(panel,options={}){
    a.style.cssText='display:inline-block!important;margin:4px 12px 4px 0!important;padding:9px 12px!important;border:1px solid #a2b6c0!important;border-radius:9px!important;color:#703149!important;background:#fff!important;text-decoration:none!important;font-size:14px!important;line-height:1.5!important';
    return a;
   };
-  const showDetail=(word,definition,example='',url='')=>{
+  const showDetail=(word,definition,example='',url='',source='')=>{
    clear(detail);
    const backToList=button(tr('← Înapoi la listă','← Back to the list'),()=>switchReading(false),'detail-back');
    backToList.style.cssText+=';width:auto!important;min-height:43px!important;margin:0 0 17px!important;background:#e8f0f3!important;color:#17334a!important;font-size:15px!important;border:1px solid #9bb7c4!important';
@@ -151,6 +156,13 @@ export function literatureQuickReferenceAttach(panel,options={}){
     const ex=el('p','lit-quick-example-text',example);
     ex.style.cssText='font-size:16px!important;line-height:1.75!important;color:#30485c!important;margin:0 0 20px!important;font-style:italic!important';
     detail.append(divider,exampleLabel,ex);
+   }
+   if(source==='wiktionary'){
+    const sourceNote=el('p','lit-quick-source-note',tr(
+     'Sursa: Wikționar (CC BY-SA). Sensurile pot depinde de context; verifică intrarea originală.',
+     'Source: Wiktionary (CC BY-SA). Meanings may depend on context; check the original entry.'));
+    sourceNote.style.cssText='font-size:12px!important;line-height:1.55!important;color:#526575!important;margin:8px 0 12px!important';
+    detail.append(sourceNote);
    }
    if(wordMode&&language==='ro'){
     const note=el('p','lit-quick-source-note',tr('Pentru mai multe sensuri, pronunție și forme, consultă sursele lexicografice.','For additional senses, pronunciation and forms, consult lexical sources.'));
@@ -231,39 +243,32 @@ export function literatureQuickReferenceAttach(panel,options={}){
     tabs.append(b);
    }
   };
-  const wiktionaryHost=(()=>{
-   const allowed='ro en fr de it es pt pl hu hr sr tr nl ru sv no da fi cs sk sl bg el uk lt lv et is ga cy mt'.split(' ');
-   return 'https://'+(allowed.includes(language)?language:'en')+'.wiktionary.org';
-  })();
-  const wikiLink=word=>wiktionaryHost+'/wiki/'+encodeURIComponent(word.replace(/ /g,'_'));
-  const cleanWikitext=text=>String(text||'')
-   .replace(/\{\{[^{}]*\}\}/g,'').replace(/\[\[([^|\]]+)\|([^\]]+)\]\]/g,'$2')
-   .replace(/\[\[([^\]]+)\]\]/g,'$1').replace(/'{2,}/g,'')
-   .replace(/<[^>]*>/g,'').replace(/\[[^\]]{1,80}\]/g,'').trim().slice(0,900);
+  const wiktionaryCode=literatureWiktionaryCode(language);
+  const wiktionaryHost='https://'+(wiktionaryCode||'en')+'.wiktionary.org';
+  const wikiLink=word=>wiktionaryHost+'/wiki/'+encodeURIComponent(String(word||'').trim().replace(/\s+/g,'_'));
   async function remoteDefinition(word,version){
    const controller=new AbortController();
    aborter=controller;
    const link=wikiLink(word);
-   try{
-    const query=new URLSearchParams({action:'parse',page:word,prop:'wikitext',format:'json',origin:'*'});
-    const r=await fetch(wiktionaryHost+'/w/api.php?'+query,{signal:controller.signal});
-    if(!r.ok)throw Error('http '+r.status);
-    const json=await r.json();
+   const title=encodeURIComponent(String(word||'').trim().replace(/\s+/g,'_'));
+   const bases=[...new Set(['https://en.wiktionary.org',wiktionaryHost])];
+   for(const base of bases){
     if(version!==requestSerial||!active)return;
-    const wikitext=String(json.parse?.wikitext?.['*']||'');
-    const rawDefinitions=wikitext.split('\n')
-     .filter(line=>/^#(?![#*:])\s*\S/.test(line))
-     .map(line=>cleanWikitext(line.replace(/^#\s*/,'')))
-     .filter(text=>text.length>=8&&text.length<=650);
-    const uniqueMeanings=[...new Set(rawDefinitions)].slice(0,3);
-    if(uniqueMeanings.length){
-     showDetail(word,uniqueMeanings.map((meaning,i)=>(i+1)+'. '+meaning).join('\n\n'),'',link);
-     return
-    }
-   }catch(error){if(controller.signal.aborted)return}
+    try{
+     const r=await fetch(base+'/api/rest_v1/page/definition/'+title,{signal:controller.signal});
+     if(!r.ok)continue;
+     const json=await r.json();
+     if(version!==requestSerial||!active)return;
+     const meanings=literatureWiktionaryMeanings(json,language);
+     if(meanings.length){
+      showDetail(word,meanings.map((meaning,i)=>(i+1)+'. '+meaning).join('\n\n'),'',link,'wiktionary');
+      return;
+     }
+    }catch(error){if(controller.signal.aborted)return}
+   }
    if(version===requestSerial&&active)
-    showDetail(word,tr('Nu am găsit o definiție verificabilă în sursa online. Poți consulta intrarea Wikționarului.',
-      'No verified online definition returned. Open the Wiktionary entry.'),'',link);
+    showDetail(word,tr('Nu există o definiție verificată disponibilă pentru limba selectată. Poți deschide intrarea Wikționarului pentru verificare.',
+      'No verified definition is available for the selected language. Open the Wiktionary entry to check.'),'',link);
   }
   const selectWord=word=>{
    requestSerial++;
@@ -303,7 +308,10 @@ export function literatureQuickReferenceAttach(panel,options={}){
    const lookup=button(tr('Verifică mai multe sensuri: ','Check more meanings: ')+q,()=>selectWord(q),'lookup');
    lookup.style.cssText+=';width:100%!important;border-color:#8d4e61!important;margin-top:4px!important';
    results.append(lookup);
-   if(!sorted.length){const item=el('p','',tr('Nu există sugestii locale; poți căuta online cuvântul.', 'No offline suggestions; try online lookup.'));item.style.cssText='margin:4px;color:#394b59!important;font-size:12px';results.prepend(item)}
+   if(!sorted.length){const item=el('p','',localDictionaryAvailable?
+    tr('Nu există sugestii locale; poți verifica online.', 'No offline suggestions; try an online lookup.'):
+    tr('Nu există sugestii offline pentru această limbă; caută online când ai internet.', 'No offline suggestions for this language; search online when connected.'));
+    item.style.cssText='margin:4px;color:#394b59!important;font-size:12px';results.prepend(item)}
   }
   const remoteSuggestions=async(q,version)=>{
    const controller=new AbortController();aborter=controller;

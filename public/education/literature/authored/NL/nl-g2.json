@@ -1,0 +1,374 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "NL",
+ "stage": "beginner",
+ "grade": "G2",
+ "version": "142c04988954282788723b6f1856a3d74b5fad9d02024528a3f3f4f438c5809b",
+ "source": "https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-kerndoelen/nederlands/@25212/kerndoelen-primair-onderwijs/",
+ "sourceTitle": "SLO (2026), kerndoelen Nederlands — primair onderwijs, Groep 2. Eigen oriënterende oefenstof; geen officieel jaarprogramma, goedgekeurd leerboek of verplichte leeslijst. Onafhankelijke pedagogische en taalkundige beoordeling staat nog open.",
+ "status": "original-material-review-pending",
+ "sourceLanguage": "nl",
+ "labels": [
+  "Eigen oefenset · onafhankelijke beoordeling in afwachting · Groep 2",
+  "Leerdoel",
+  "Origineel voorbeeld",
+  "Uitwerking",
+  "Oefeningen",
+  "Test jezelf",
+  "Eigen oefenmateriaal; geen officiële toets, jaarprogramma of verplichte leeslijst.",
+  "Stap voor stap",
+  "Antwoorden en aandachtspunten"
+ ],
+ "chapters": {
+  "eu-year-nl-beginner-g2-parcurs": {
+   "nl": {
+    "title": "Leesdoel, taal en verhaal",
+    "theory": "Een lezer gebruikt luisteren, lezen, spreken en schrijven samen: je kiest een doel, merkt iets op en bespreekt of noteert wat je wilt begrijpen. Werk met korte, concrete voorbeelden. Lees rustig, wijs woorden aan en formuleer antwoorden in eigen woorden. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Verhalen navertellen, naar elkaar luisteren en woorden, klanken en zinnen verkennen. Dit is geen vastgestelde leerstofvolgorde voor Groep 2.",
+    "sample": "Mila leest een verhaal over de maan in de schooltuin. Daarna kiest Mila één zin die opvalt en bespreekt die met Pim. Ten slotte schrijven ze samen op wat ze nog willen weten.",
+    "worked": "Mila leest een verhaal, kiest een opvallende zin, bespreekt die met Pim en schrijft een vraag op. Zo combineert dit voorbeeld lezen, spreken en schrijven; de precieze leesvoorkeur blijft persoonlijk.",
+    "exercises": [
+     "Lees het voorbeeld nog een keer en wijs de belangrijkste aanwijzing aan.",
+     "Vertel in je eigen woorden wat er gebeurt of wordt bedoeld.",
+     "Kies één woord dat je wilt uitleggen en gebruik de context.",
+     "Schrijf een vervolgvraag die met het voorbeeld te beantwoorden is.",
+     "Controleer of je antwoord past bij de tekst en de opdracht."
+    ],
+    "test": [
+     "Wat leest Mila?",
+     "Welke zin kiest Mila?",
+     "Met wie bespreekt Mila de zin?",
+     "Wat schrijven ze ten slotte op?",
+     "Welk deel van de leeservaring kan voor iedere lezer anders zijn?"
+    ],
+    "steps": [
+     "Lees of beluister het hele voorbeeld rustig voordat je antwoord geeft.",
+     "Zoek een woord of zin die bij de vraag past en wijs die aan.",
+     "Vertel je antwoord in eigen woorden en controleer het nog een keer.",
+     "Vul geen informatie in die niet in het voorbeeld staat."
+    ],
+    "answers": [
+     "een verhaal over de maan",
+     "Eén zin die opvalt.",
+     "Pim",
+     "Wat ze nog willen weten.",
+     "De persoonlijke voorkeur of welke zin iemand het meest aanspreekt."
+    ]
+   }
+  },
+  "eu-year-nl-beginner-g2-intelegere": {
+   "nl": {
+    "title": "Tekstbegrip: feiten, volgorde en vragen",
+    "theory": "Haal informatie uit de tekst, zet gebeurtenissen in volgorde en onderscheid wat er staat van wat je alleen vermoedt. Werk met korte, concrete voorbeelden. Lees rustig, wijs woorden aan en formuleer antwoorden in eigen woorden. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Verhalen navertellen, naar elkaar luisteren en woorden, klanken en zinnen verkennen. Dit is geen vastgestelde leerstofvolgorde voor Groep 2.",
+    "sample": "Mila vindt een blauwe veer in de schooltuin. Eerst leest Mila de aanwijzing die erbij ligt. Daarna legt Mila een blauwe veer op de tafel voor Pim. Samen tekenen ze een kaart van de plek.",
+    "worked": "De tekst zegt letterlijk dat Mila een blauwe veer in de schooltuin vindt, eerst de aanwijzing leest en het voor Pim neerlegt. Daarna tekenen ze samen een kaart. De reden waarom ze die kaart maken wordt niet uitgelegd.",
+    "exercises": [
+     "Lees het voorbeeld nog een keer en wijs de belangrijkste aanwijzing aan.",
+     "Vertel in je eigen woorden wat er gebeurt of wordt bedoeld.",
+     "Kies één woord dat je wilt uitleggen en gebruik de context.",
+     "Schrijf een vervolgvraag die met het voorbeeld te beantwoorden is.",
+     "Controleer of je antwoord past bij de tekst en de opdracht."
+    ],
+    "test": [
+     "Waar vindt Mila een blauwe veer?",
+     "Wat doet Mila eerst?",
+     "Voor wie legt Mila het voorwerp neer?",
+     "Wat tekenen ze samen?",
+     "Waarom tekenen ze de kaart?"
+    ],
+    "steps": [
+     "Lees of beluister het hele voorbeeld rustig voordat je antwoord geeft.",
+     "Zoek een woord of zin die bij de vraag past en wijs die aan.",
+     "Vertel je antwoord in eigen woorden en controleer het nog een keer.",
+     "Vul geen informatie in die niet in het voorbeeld staat."
+    ],
+    "answers": [
+     "In de schooltuin.",
+     "De aanwijzing lezen die erbij ligt.",
+     "Pim",
+     "Een kaart van de plek.",
+     "Dat staat niet in het fragment; de tekst geeft geen reden."
+    ]
+   }
+  },
+  "eu-year-nl-beginner-g2-narativ": {
+   "nl": {
+    "title": "Verhaal: personage, probleem en verandering",
+    "theory": "Volg wie iets wil, welke hindernis ontstaat en wat er verandert. Onderbouw je uitleg met een concrete aanwijzing uit het verhaal. Werk met korte, concrete voorbeelden. Lees rustig, wijs woorden aan en formuleer antwoorden in eigen woorden. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Verhalen navertellen, naar elkaar luisteren en woorden, klanken en zinnen verkennen. Dit is geen vastgestelde leerstofvolgorde voor Groep 2.",
+    "sample": "Mila wil een prentenboek aan Pim laten zien. Onderweg merkt Mila dat de wind blaast de bladwijzer uit het boek. Mila vraagt Pim om hulp. Samen zoeken ze de bladwijzer terug. Aan het einde controleren ze of hun plan heeft gewerkt.",
+    "worked": "Het verhaal begint met een doel: Mila wil een prentenboek aan Pim laten zien. De hindernis is de wind blaast de bladwijzer uit het boek; daarna vraagt Mila Pim om hulp. De afloop is dat ze samen zoeken ze de bladwijzer terug.",
+    "exercises": [
+     "Lees het voorbeeld nog een keer en wijs de belangrijkste aanwijzing aan.",
+     "Vertel in je eigen woorden wat er gebeurt of wordt bedoeld.",
+     "Kies één woord dat je wilt uitleggen en gebruik de context.",
+     "Schrijf een vervolgvraag die met het voorbeeld te beantwoorden is.",
+     "Controleer of je antwoord past bij de tekst en de opdracht."
+    ],
+    "test": [
+     "Wat wil Mila bereiken?",
+     "Welke hindernis ontstaat?",
+     "Aan wie vraagt Mila hulp?",
+     "Wat doen ze samen?",
+     "Welke gebeurtenis laat zien dat het plan gewerkt heeft?"
+    ],
+    "steps": [
+     "Lees of beluister het hele voorbeeld rustig voordat je antwoord geeft.",
+     "Zoek een woord of zin die bij de vraag past en wijs die aan.",
+     "Vertel je antwoord in eigen woorden en controleer het nog een keer.",
+     "Vul geen informatie in die niet in het voorbeeld staat."
+    ],
+    "answers": [
+     "een prentenboek aan Pim laten zien",
+     "de wind blaast de bladwijzer uit het boek",
+     "Pim",
+     "zoeken ze de bladwijzer terug",
+     "Aan het einde controleren ze of hun plan heeft gewerkt."
+    ]
+   }
+  },
+  "eu-year-nl-beginner-g2-poezie": {
+   "nl": {
+    "title": "Poëzie: klank, beeld en betekenis",
+    "theory": "Lees de versregels aandachtig. Let op klank, herhaling en beeldspraak; leg uit welk effect je leest, zonder één interpretatie als de enige juiste te presenteren. Werk met korte, concrete voorbeelden. Lees rustig, wijs woorden aan en formuleer antwoorden in eigen woorden. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Verhalen navertellen, naar elkaar luisteren en woorden, klanken en zinnen verkennen. Dit is geen vastgestelde leerstofvolgorde voor Groep 2.",
+    "sample": "De maan kijkt naar de tuin,\neen veer danst in de wind.\nPim leest een kleine zin,\nen Mila lacht: “Ik vind…”",
+    "worked": "Het gedicht bestaat uit 4 versregels. Een concreet beeld is de maan en een veer in de wind. De regels kunnen een sfeer oproepen, maar een persoonlijke interpretatie moet aansluiten op woorden die werkelijk in het gedicht staan.",
+    "exercises": [
+     "Lees het voorbeeld nog een keer en wijs de belangrijkste aanwijzing aan.",
+     "Vertel in je eigen woorden wat er gebeurt of wordt bedoeld.",
+     "Kies één woord dat je wilt uitleggen en gebruik de context.",
+     "Schrijf een vervolgvraag die met het voorbeeld te beantwoorden is.",
+     "Controleer of je antwoord past bij de tekst en de opdracht."
+    ],
+    "test": [
+     "Hoeveel versregels heeft het voorbeeld?",
+     "Welk concreet beeld wordt genoemd?",
+     "Welke woorden helpen jou de sfeer te beschrijven?",
+     "Welke mogelijke betekenis lees jij in het gedicht?",
+     "Welk woord of beeld ondersteunt jouw uitleg?"
+    ],
+    "steps": [
+     "Lees of beluister het hele voorbeeld rustig voordat je antwoord geeft.",
+     "Zoek een woord of zin die bij de vraag past en wijs die aan.",
+     "Vertel je antwoord in eigen woorden en controleer het nog een keer.",
+     "Vul geen informatie in die niet in het voorbeeld staat."
+    ],
+    "answers": [
+     "4 versregels.",
+     "de maan en een veer in de wind",
+     "Een eigen antwoord met ten minste één passend woord of beeld uit het gedicht.",
+     "Een eigen, mogelijke interpretatie; meer dan één uitleg kan verdedigbaar zijn.",
+     "Een letterlijk woord of beeld uit het gedicht dat bij de interpretatie past."
+    ]
+   }
+  },
+  "eu-year-nl-beginner-g2-dialog": {
+   "nl": {
+    "title": "Gesprek: luisteren, reageren en doorvragen",
+    "theory": "Een goed gesprek sluit aan op de ander. Luister naar de vraag, reageer duidelijk en stel een vervolgvraag als informatie ontbreekt. Werk met korte, concrete voorbeelden. Lees rustig, wijs woorden aan en formuleer antwoorden in eigen woorden. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Verhalen navertellen, naar elkaar luisteren en woorden, klanken en zinnen verkennen. Dit is geen vastgestelde leerstofvolgorde voor Groep 2.",
+    "sample": "Mila: “Zullen we het verhaal over de maan samen lezen?”\nPim: “Ja. Ik wil eerst weten waar de maan naartoe reist.”\nMila: “Dan zoeken we die plek in het boek.”\nPim: “Goed. Daarna schrijven we op wat we hebben ontdekt.”",
+    "worked": "Mila stelt een vraag over een verhaal over de maan; Pim reageert en noemt wat eerst besproken moet worden. Daarna doet Mila een vervolgstap voor. De sprekers luisteren op elkaar en bouwen het gesprek op.",
+    "exercises": [
+     "Lees het voorbeeld nog een keer en wijs de belangrijkste aanwijzing aan.",
+     "Vertel in je eigen woorden wat er gebeurt of wordt bedoeld.",
+     "Kies één woord dat je wilt uitleggen en gebruik de context.",
+     "Schrijf een vervolgvraag die met het voorbeeld te beantwoorden is.",
+     "Controleer of je antwoord past bij de tekst en de opdracht."
+    ],
+    "test": [
+     "Wie stelt de eerste vraag?",
+     "Waarover gaat de vraag?",
+     "Wat wil Pim eerst doen?",
+     "Wat stelt Mila daarna voor?",
+     "Noem een passende vervolgvraag."
+    ],
+    "steps": [
+     "Lees of beluister het hele voorbeeld rustig voordat je antwoord geeft.",
+     "Zoek een woord of zin die bij de vraag past en wijs die aan.",
+     "Vertel je antwoord in eigen woorden en controleer het nog een keer.",
+     "Vul geen informatie in die niet in het voorbeeld staat."
+    ],
+    "answers": [
+     "Mila",
+     "een verhaal over de maan",
+     "Ik wil eerst weten waar de maan naartoe reist.",
+     "Dan zoeken we die plek in het boek.",
+     "Een open vraag die helpt om de tekst of het voorstel beter te begrijpen."
+    ]
+   }
+  },
+  "eu-year-nl-beginner-g2-vocabular": {
+   "nl": {
+    "title": "Woordenschat: betekenis in context",
+    "theory": "Leid de betekenis van een woord af uit de zinnen eromheen. Controleer je vermoeden met een woordenboek of een andere betrouwbare bron. Werk met korte, concrete voorbeelden. Lees rustig, wijs woorden aan en formuleer antwoorden in eigen woorden. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Verhalen navertellen, naar elkaar luisteren en woorden, klanken en zinnen verkennen. Dit is geen vastgestelde leerstofvolgorde voor Groep 2.",
+    "sample": "Het woord “aandachtig” staat in deze uitleg. Een contextaanwijzing is: Mila stopt na elke zin even en kijkt goed naar het plaatje. Gebruik die aanwijzing om de betekenis te onderzoeken.",
+    "worked": "Het voorbeeld geeft bij het woord “aandachtig” een aanwijzing: Mila stopt na elke zin even en kijkt goed naar het plaatje. Daarmee kun je de betekenis met je aandacht bij wat je leest of hoort afleiden. Controleer daarna of die uitleg in de hele zin past.",
+    "exercises": [
+     "Lees het voorbeeld nog een keer en wijs de belangrijkste aanwijzing aan.",
+     "Vertel in je eigen woorden wat er gebeurt of wordt bedoeld.",
+     "Kies één woord dat je wilt uitleggen en gebruik de context.",
+     "Schrijf een vervolgvraag die met het voorbeeld te beantwoorden is.",
+     "Controleer of je antwoord past bij de tekst en de opdracht."
+    ],
+    "test": [
+     "Welk woord wordt uitgelegd?",
+     "Welke contextaanwijzing staat erbij?",
+     "Wat betekent “aandachtig” hier?",
+     "Welk hulpmiddel kan de betekenis verder controleren?",
+     "Schrijf zelf een zin met “aandachtig”."
+    ],
+    "steps": [
+     "Lees of beluister het hele voorbeeld rustig voordat je antwoord geeft.",
+     "Zoek een woord of zin die bij de vraag past en wijs die aan.",
+     "Vertel je antwoord in eigen woorden en controleer het nog een keer.",
+     "Vul geen informatie in die niet in het voorbeeld staat."
+    ],
+    "answers": [
+     "aandachtig",
+     "Mila stopt na elke zin even en kijkt goed naar het plaatje",
+     "met je aandacht bij wat je leest of hoort.",
+     "Een woordenboek of een tweede betrouwbare bron.",
+     "Een eigen zin waarin de betekenis van het woord duidelijk past."
+    ]
+   }
+  },
+  "eu-year-nl-beginner-g2-exprimare": {
+   "nl": {
+    "title": "Taalbeschouwing: formuleren en taalverzorging: hoofdletter en punt",
+    "theory": "Bekijk hoe woordkeuze, zinsbouw, spelling en leestekens de betekenis beïnvloeden. Verbeter een zin en leg uit welke aanwijzing je gebruikte. Werk met korte, concrete voorbeelden. Lees rustig, wijs woorden aan en formuleer antwoorden in eigen woorden. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Verhalen navertellen, naar elkaar luisteren en woorden, klanken en zinnen verkennen. Dit is geen vastgestelde leerstofvolgorde voor Groep 2.",
+    "sample": "Onjuiste versie: “mila leest het verhaal”\nVerbeterde versie: “Mila leest het verhaal.”",
+    "worked": "De juiste versie is “Mila leest het verhaal.” omdat een geschreven zin begint met een hoofdletter en eindigt met een passend leesteken. In deze oefening verandert de hoofdletter aan het begin en de punt aan het einde. Lees na het verbeteren de hele zin om te controleren of de betekenis behouden blijft.",
+    "exercises": [
+     "Verbeter de eerste versie met de regel: hoofdletter en punt.",
+     "Leg uit waarom de verbeterde versie past.",
+     "Maak zelf een tweede voorbeeld van hoofdletter en punt.",
+     "Lees beide zinnen hardop en luister naar het verschil.",
+     "Controleer hoofdletters, spelling en leestekens in je eigen voorbeeld."
+    ],
+    "test": [
+     "Welke versie is correct?",
+     "Wat verandert er tussen de twee versies?",
+     "Welke regel helpt bij deze verbetering?",
+     "Schrijf een nieuwe zin waarin je dezelfde regel toepast.",
+     "Waarom lees je de volledige zin na het verbeteren?"
+    ],
+    "steps": [
+     "Lees of beluister het hele voorbeeld rustig voordat je antwoord geeft.",
+     "Zoek een woord of zin die bij de vraag past en wijs die aan.",
+     "Vertel je antwoord in eigen woorden en controleer het nog een keer.",
+     "Vul geen informatie in die niet in het voorbeeld staat."
+    ],
+    "answers": [
+     "Mila leest het verhaal.",
+     "de hoofdletter aan het begin en de punt aan het einde",
+     "Een geschreven zin begint met een hoofdletter en eindigt met een passend leesteken.",
+     "Een eigen correcte zin waarin dezelfde regel zichtbaar is.",
+     "Om te controleren of de formulering klopt en de bedoelde betekenis behouden blijft."
+    ]
+   }
+  },
+  "eu-year-nl-beginner-g2-redactare": {
+   "nl": {
+    "title": "Schrijven: doel, publiek en herziening",
+    "theory": "Bepaal voor wie je schrijft en waarom. Orden je ideeën, geef passende details en lees je tekst terug op begrijpelijkheid en taalverzorging. Werk met korte, concrete voorbeelden. Lees rustig, wijs woorden aan en formuleer antwoorden in eigen woorden. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Verhalen navertellen, naar elkaar luisteren en woorden, klanken en zinnen verkennen. Dit is geen vastgestelde leerstofvolgorde voor Groep 2.",
+    "sample": "Bericht aan Pim: “Ik koos een verhaal over de maan voor onze leesgroep. Een idee om te bespreken is: de maan reist in het verhaal verder dan verwacht. Ik raad het boek aan aan lezers die graag uitleggen hoe aanwijzingen uit de tekst een interpretatie ondersteunen.”",
+    "worked": "Het bericht is aan Pim gericht en noemt een verhaal over de maan. De schrijver noemt als bespreekpunt: de maan reist in het verhaal verder dan verwacht. Zo herkent de lezer zowel de doelgroep als een eigen leesreactie.",
+    "exercises": [
+     "Markeer in het voorbeeld het doel en de beoogde lezer.",
+     "Onderstreep de reden die de schrijver geeft.",
+     "Schrijf een eigen aanbeveling van drie samenhangende zinnen.",
+     "Vervang één vaag woord door een preciezer woord.",
+     "Lees je tekst na alsof je de beoogde lezer bent."
+    ],
+    "test": [
+     "Aan wie is het bericht gericht?",
+     "Voor welk doel is het geschreven?",
+     "Welk boek koos Mila?",
+     "Welk idee wil de schrijver bespreken?",
+     "Welke wijziging kan het bericht nog duidelijker maken?"
+    ],
+    "steps": [
+     "Lees of beluister het hele voorbeeld rustig voordat je antwoord geeft.",
+     "Zoek een woord of zin die bij de vraag past en wijs die aan.",
+     "Vertel je antwoord in eigen woorden en controleer het nog een keer.",
+     "Vul geen informatie in die niet in het voorbeeld staat."
+    ],
+    "answers": [
+     "Pim",
+     "Om de keuze voor een leesgroep toe te lichten en het boek aan te bevelen.",
+     "een verhaal over de maan",
+     "de maan reist in het verhaal verder dan verwacht",
+     "Een eigen voorstel, bijvoorbeeld de aanbeveling aanvullen met een concreet tekstbewijs."
+    ]
+   }
+  },
+  "eu-year-nl-beginner-g2-interpretare": {
+   "nl": {
+    "title": "Literatuur: leeservaring, perspectief en bewijs",
+    "theory": "Beschrijf eerst wat je werkelijk in een literaire tekst waarneemt. Formuleer daarna een mogelijke betekenis en steun die met tekstbewijs. Werk met korte, concrete voorbeelden. Lees rustig, wijs woorden aan en formuleer antwoorden in eigen woorden. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Verhalen navertellen, naar elkaar luisteren en woorden, klanken en zinnen verkennen. Dit is geen vastgestelde leerstofvolgorde voor Groep 2.",
+    "sample": "In de schooltuin legt Mila een blauwe veer op de lege stoel naast zich. Wanneer Pim binnenkomt, schuift Mila de stoel iets naar voren. Geen van beiden legt uit waarom.",
+    "worked": "Zeker is dat Mila een blauwe veer op de lege stoel legt en de stoel naar voren schuift wanneer Pim binnenkomt. Waarom Mila dat doet, staat er niet bij. Een interpretatie is dus mogelijk, maar moet als mogelijkheid worden geformuleerd.",
+    "exercises": [
+     "Markeer eerst alleen handelingen die letterlijk worden verteld.",
+     "Bedenk twee verschillende verklaringen voor de handeling.",
+     "Kies voor elke verklaring één tekstaanwijzing.",
+     "Bespreek welke informatie ontbreekt.",
+     "Formuleer een voorzichtige interpretatie met “mogelijk” of “misschien”."
+    ],
+    "test": [
+     "Wat legt Mila op de stoel?",
+     "Wat gebeurt er als Pim binnenkomt?",
+     "Welke feiten zijn zeker?",
+     "Waarom legt Mila het voorwerp daar?",
+     "Welk extra detail zou jouw interpretatie helpen toetsen?"
+    ],
+    "steps": [
+     "Lees of beluister het hele voorbeeld rustig voordat je antwoord geeft.",
+     "Zoek een woord of zin die bij de vraag past en wijs die aan.",
+     "Vertel je antwoord in eigen woorden en controleer het nog een keer.",
+     "Vul geen informatie in die niet in het voorbeeld staat."
+    ],
+    "answers": [
+     "een blauwe veer",
+     "Mila schuift de stoel iets naar voren.",
+     "Dat Mila het voorwerp neerlegt, Pim binnenkomt en de stoel wordt verschoven.",
+     "Dat wordt niet verteld; er zijn meerdere mogelijke verklaringen.",
+     "Een eigen antwoord, bijvoorbeeld wat de personages zeggen of wat eerder in het verhaal gebeurde."
+    ]
+   }
+  },
+  "eu-year-nl-beginner-g2-verificare": {
+   "nl": {
+    "title": "Toepassen: bronnen, lezen en reflecteren",
+    "theory": "Controleer wie informatie maakte, waar en wanneer die verscheen en wat de tekst wel of niet zegt. Maak zichtbaar waar een antwoord op gebaseerd is. Werk met korte, concrete voorbeelden. Lees rustig, wijs woorden aan en formuleer antwoorden in eigen woorden. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Verhalen navertellen, naar elkaar luisteren en woorden, klanken en zinnen verkennen. Dit is geen vastgestelde leerstofvolgorde voor Groep 2.",
+    "sample": "Leesclubbericht: “een verhaal over de maan ligt klaar in de schooltuin. Na het lezen noteert iedere deelnemer één feit uit de tekst en één vraag. De aankondiging noemt geen auteur en geen publicatiedatum.”",
+    "worked": "De aankondiging zegt dat een verhaal over de maan in de schooltuin klaarligt en dat deelnemers één feit en één vraag noteren. Auteur en publicatiedatum ontbreken. De aankondiging bewijst dus niet wie de tekst schreef of wanneer die verscheen.",
+    "exercises": [
+     "Omcirkel informatie die letterlijk in de aankondiging staat.",
+     "Zet een ster bij gegevens die ontbreken.",
+     "Bedenk welke primaire bron je zou raadplegen.",
+     "Schrijf één feit en één open vraag op.",
+     "Leg uit waarom ontbrekende gegevens niet zelf mogen worden ingevuld."
+    ],
+    "test": [
+     "Waar ligt het boek klaar?",
+     "Wat noteert iedere deelnemer na het lezen?",
+     "Welke twee brongegevens ontbreken?",
+     "Hoe kun je de auteur of datum controleren?",
+     "Noem één feit en één vraag die je uit de aankondiging kunt halen."
+    ],
+    "steps": [
+     "Lees of beluister het hele voorbeeld rustig voordat je antwoord geeft.",
+     "Zoek een woord of zin die bij de vraag past en wijs die aan.",
+     "Vertel je antwoord in eigen woorden en controleer het nog een keer.",
+     "Vul geen informatie in die niet in het voorbeeld staat."
+    ],
+    "answers": [
+     "In de schooltuin.",
+     "Eén feit uit de tekst en één vraag.",
+     "De auteur en de publicatiedatum.",
+     "Controleer het boek, de oorspronkelijke publicatie of een betrouwbare catalogus.",
+     "Een feit: het boek ligt klaar op de genoemde plek. Een vraag: wie schreef het of wanneer verscheen het?"
+    ]
+   }
+  }
+ }
+}

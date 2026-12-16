@@ -54,8 +54,21 @@ assert.ok(script.includes("if(false&&availableTopics.length>1)"),
  'exercise view does not duplicate the chapter list');
 assert.ok(script.includes("if(false&&topic)"),
  'exercise view does not duplicate lessons');
-assert.ok(script.includes("scienceJourney.topic=item.id;physicsUniversitySelectedLessonIndex=0;scienceJourneyShowChoices('chemistry-menu')"),
- 'All Sciences open the simplified chapter menu without duplicated inline lessons');
+assert.ok(script.includes("scienceJourney.directLessonFromTopics=stage==='topics'&&scienceShouldOpenLessonsDirectly()"),
+ 'Year-specific Netherlands Science routes remember the direct lesson path');
+assert.ok(script.includes("scienceJourneyShowChoices(scienceJourney.directLessonFromTopics?'chemistry-lessons':'chemistry-menu')"),
+ 'Netherlands selects open authored lessons directly while other routes retain the activity menu');
+const directStart=script.indexOf('function scienceShouldOpenLessonsDirectly(){');
+const directEnd=script.indexOf('function scienceCountryStudyNote(',directStart);
+assert.ok(directStart>=0&&directEnd>directStart,'country-specific direct lesson rule remains extractable');
+const directContext={educationCountrySelection:{code:'NL'},scienceJourney:{subject:'physics',schoolStage:'primary'}};
+const shouldOpen=vm.runInNewContext(script.slice(directStart,directEnd)+';scienceShouldOpenLessonsDirectly',directContext);
+for(const subject of ['physics','chemistry','biology'])for(const schoolStage of ['primary','lower','upper']){
+ directContext.scienceJourney.subject=subject;directContext.scienceJourney.schoolStage=schoolStage;
+ assert.equal(shouldOpen(),true,'Netherlands '+subject+' '+schoolStage+' opens its native annual lessons');
+}
+directContext.educationCountrySelection.code='RO';assert.equal(shouldOpen(),false,
+ 'Romanian Science routes keep the existing activity menu');
 assert.ok(html.includes('.science-compact-panel .chemistry-section-list{'),
  'lessons scroll with clearance above persistent navigation');
 assert.ok(html.includes('.science-compact-actions>.science-primary-solve{'),

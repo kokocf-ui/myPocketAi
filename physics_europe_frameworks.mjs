@@ -7,6 +7,7 @@ import {
   NETHERLANDS_PHYSICS_STAGE_GUIDANCE_2026,
   NETHERLANDS_PHYSICS_UPPER_TRACKS_2026
 } from './physics_netherlands_tracks_2026.mjs';
+import {NETHERLANDS_SCIENCE_YEAR_TOPIC_PLANS} from './netherlands_dutch_curriculum_2027.mjs';
 
 export const PHYSICS_EUROPE_REFERENCE='https://op.europa.eu/en/publication-detail/-/publication/b82d1d07-abf4-11f1-b9e5-01aa75ed71a1/language-en';
 const refs=Object.freeze({
@@ -184,6 +185,9 @@ const specialPlans={
   '8':['waves','optics','energy','heat','measurement'],
   '9':['kinematics','dynamics','electric','circuits','energy']
  }},
+ // Match the Netherlands year picker to the separately authored advisory
+ // route; do not let the generic European sequence silently erase its topics.
+ NL:NETHERLANDS_SCIENCE_YEAR_TOPIC_PLANS.physics,
  RO:{lower:{
   '6':['units','kinematics','dynamics','energy','heat','electric','electromagnetism','optics'],
   '7':['units','dynamics','kinematics','fluids','energy'],

@@ -437,6 +437,8 @@ function eduFormatCountryStageLabel(countryCode,stageId,fallbackRo,fallbackEn){
 }
 function eduDetectLessonSourceLang(lesson){
  if(!lesson||typeof lesson!=='object')return 'ro';
+ const declared=String(lesson.sourceLanguage||lesson.sourceLang||'').trim().toLowerCase().split('-')[0];
+ if(/^[a-z]{2,3}$/.test(declared))return declared;
  const id=String(lesson.id||'');
  if(id.startsWith('math-es-lomloe-'))return 'es';
  if(id.startsWith('math-england-')||id.startsWith('eng-'))return 'en';
@@ -444,6 +446,7 @@ function eduDetectLessonSourceLang(lesson){
  if(/[ăâîșțĂÂÎȘȚ]/.test(t)||/\b(și|pentru|dintr|unui|unei|întregului|ecuații|fracții|numere|mărimi)\b/i.test(t))return 'ro';
  if(/[¿¡ñÑ]|\b(porcentaje|presupuesto|ecuaci[oó]n|fracci[oó]n|tri[aá]ngulo|funci[oó]n|n[uú]meros|c[aá]lculo)\b/i.test(t))return 'es';
  if(/\b(numeri|operazioni|raccogliamo|leggiamo|segmenti|angoli|frazioni|equazioni|triangoli|dati)\b/i.test(t))return 'it';
+ if(/\b(definitie|uitleg|voorbeeld|bereken|getal(?:len)?|rekenvolgorde|functie|functies|grafiek(?:en)?|meetkunde|verhouding(?:en)?|breuken|statistiek|kansrekening|wiskunde|onderbouw|leerjaar|procent)\b/i.test(t))return 'nl';
  if(lesson.enTitle&&t===lesson.enTitle)return 'en';
  return 'ro';
 }
@@ -452,7 +455,7 @@ function eduDetectProseLang(text){
  if(/[ăâîșțĂÂÎȘȚ]/.test(s)||/\b(sunt|pentru|dacă|atunci|obținem|calculăm|rezultă|adică|astfel|fiindcă|deoarece|împărțire|scădere|adunare)\b/i.test(s))return 'ro';
  if(/[¿¡ñÑ]|\b(definici[oó]n|ejemplo|resuelto|descuento|porcentaje|ecuaci[oó]n|calculamos|entonces|porque|comprueba|seg[uú]n|concepto|operaci[oó]n)\b/i.test(s))return 'es';
  if(/\b(definizione|spiegazione|esempio|svolto|frazione|calcoliamo|allora|quindi|numeri|operazioni|raccogliamo|leggiamo)\b/i.test(s))return 'it';
- if(/\b(definitie|uitleg|voorbeeld|bereken|getal|breuk|vergelijking|procent)\b/i.test(s))return 'nl';
+ if(/\b(definitie|uitleg|voorbeeld|bereken|getal(?:len)?|rekenvolgorde|functie|functies|grafiek(?:en)?|meetkunde|verhouding(?:en)?|breuken|statistiek|kansrekening|wiskunde|onderbouw|leerjaar|procent)\b/i.test(s))return 'nl';
  if(/\b(the|and|with|calculate|therefore|example|check|answer|because|value)\b/i.test(s))return 'en';
  return 'ro';
 }
@@ -1006,20 +1009,20 @@ function eduCountryCurriculumNote(country){
 // Preserve all other subjects; only the Netherlands Physics/Chemistry
 // structural routes bypass the authored-year gate, with explicit advisory labels.
 function eduYearOptions(code,level,moduleKey){
- const nlScienceStageRoute=String(code||'').toUpperCase()==='NL'&&moduleKey==='science'&&
-  typeof scienceJourney!=='undefined'&&['physics','chemistry'].includes(scienceJourney.subject);
- // The Netherlands Physics/Chemistry picker uses nationally attested school
- // stages to navigate general advisory packs. For Chemistry, SLO's broad
- // kerndoelen and the VMBO/HAVO/VWO structure do not verify separate annual
- // Chemistry teaching. Keep the actual year labels available, but the subject
- // UI must label the route as integrated/track-dependent, never as a syllabus.
- // The verified-teaching filter would otherwise erase every Dutch school year
- // because there is no authored NL Chemistry textbook pack in this registry.
+ const country=String(code||'').toUpperCase();
+ const subject=moduleKey==='science'&&typeof scienceJourney!=='undefined'?String(scienceJourney.subject||''):'';
+ // Keep Netherlands study-year labels available for advisory science routes:
+ // Physics/Chemistry stage navigation, integrated Biology, and school Astronomy.
+ // These labels do not certify a national annual syllabus.
+ const nlScienceStageRoute=moduleKey==='science'&&country==='NL'&&(
+  ['physics','chemistry'].includes(subject)||
+  subject==='biology'&&['primary','beginner','lower','intermediate','medium'].includes(level)||
+  subject==='astronomy'&&['primary','beginner','lower','intermediate','medium'].includes(level)
+ );
  const rows=nlScienceStageRoute?
   eduYearOptionsUnfiltered(code,level,moduleKey):
   eduTaughtYearsOnly(code,level,moduleKey,eduYearOptionsUnfiltered(code,level,moduleKey));
  if(moduleKey!=='science'||typeof scienceJourney==='undefined')return rows;
- const subject=String(scienceJourney.subject||'');
  const absent=subject==='physics'&&typeof EDU_PHYSICS_ABSENT_YEAR_KEYS!=='undefined'?EDU_PHYSICS_ABSENT_YEAR_KEYS:
   subject==='chemistry'&&typeof EDU_CHEMISTRY_ABSENT_YEAR_KEYS!=='undefined'?EDU_CHEMISTRY_ABSENT_YEAR_KEYS:null;
  if(!absent)return rows;

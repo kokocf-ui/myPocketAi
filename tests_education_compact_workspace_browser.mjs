@@ -20,7 +20,7 @@ window.__compactTest={
   else if(['physics','chemistry','biology'].includes(subject)){Object.assign(scienceJourney,{subject,schoolStage:'upper',grade:'9',stage:'national-lesson'});Object.assign(SCIENCE_NATIONAL,{id:scienceNationalKey().id,pack,lesson:key});scienceJourneyShowChoices(year?'topics':'national-lesson')}
   else if(['history','geography'].includes(subject)){Object.assign(hgJourney,{subject,country:'RO',level:pack.stage,grade:'9',topic:key});HG_NATIONAL_YEAR.pack={...pack,subject};hgOpen(year?'chapters':'lesson')}
   else if(subject==='computing'){COMPUTING_NATIONAL.pack=pack;computingJourney.topic=key;computingOpen(year?'national-chapters':'national-lesson')}
-  else{LIT_NATIONAL_YEAR.pack=pack;Object.assign(litJourney,{country:'RO',level:pack.stage,grade:'9',branch:'program',topic:key+'-0'});litOpen(year?'branches':'workspace')}
+  else{LIT_NATIONAL_YEAR.pack=pack;Object.assign(litJourney,{country:'RO',level:pack.stage,grade:'9',branch:'program',topic:key});litOpen(year?'branches':'workspace')}
   if(year)$('moduleContent').querySelector('.edu-year-workspace-open')?.click();else $('moduleContent').querySelector('.edu-workspace-open')?.click();
   return {key,title:pack.chapters[key].ro.title,question:pack.chapters[key].ro.test[0]};
  },astronomy(){eduOpenLessonWorkspace({subject:'astronomy',row:{title:'Cerul și coordonatele',test:[],exercises:[]},pack:{country:'RO',grade:'9',language:'ro'},lessonKey:'sky'})},back(){window.pocketAndroidBack()}

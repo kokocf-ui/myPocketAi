@@ -16,8 +16,7 @@ export const NETHERLANDS_MATH_SOURCES_2027 = Object.freeze({
   universityWO: 'https://www.uu.nl/bachelors/wiskunde/studieprogramma'
 });
 
-import {mathCountryCourseEntries} from './math_depth_courses.mjs';
-import {netherlandsVmboMathLessons} from './math_netherlands_vmbo_2027.mjs';
+import {netherlandsMathSchoolCourseEntries} from './netherlands_dutch_curriculum_2027.mjs';
 
 const COURSE_TOPICS = Object.freeze({
   'VMBO-BB': ['number-relations','measurement','geometry','functions','statistics'],
@@ -112,24 +111,14 @@ export function netherlandsMathUpperProfile(grade){
 export function netherlandsMathUpperLessons(grade,topic){
  const row=netherlandsMathUpperYears().find(x=>x.id===String(grade));
  if(!row)return [];
- let entries=[];
- if(row.track==='VMBO'){
-  entries=netherlandsVmboMathLessons(topic);
- }else{
-  const number=Number(String(grade).match(/(4|5|6)/)?.[1]||4);
-  const baseGrade=`V${number}`;
-  entries=mathCountryCourseEntries({country:'NL',stage:'intermediate',grade:baseGrade,phase:1,phases:[1,2,3,4],topic});
- }
- const yearNumber=Number(String(grade).match(/(4|5|6)/)?.[1]||4);
- const start=entries.length<=3?0:yearNumber===4?0:yearNumber===5?Math.floor((entries.length-3)/2):entries.length-3;
- return entries.slice(start,start+3).map((entry,index)=>Object.freeze({
+ return netherlandsMathSchoolCourseEntries({stage:'intermediate',grade:row.id,topic}).map((entry,index)=>Object.freeze({
   ...entry,id:`math-nl-${String(grade).toLowerCase()}-${String(topic)}-${String(index+1).padStart(2,'0')}`,
   subject:'math',level:'intermediate',stage:'intermediate',country:'NL',
   grade:row.id,track:row.track,course:row.course,
-  source:row.source,sourceStatus:'source-topic-reference-not-validated',
+  source:row.source,sourceStatus:'dutch-original-general-curriculum',
   curriculumSource:row.source,manualExample:row.textbookUrl,
-  curriculumCompletion:'partial-source-review',
-  curriculumFrame:`Țările de Jos · ${row.id}. Exemplu didactic original cu referință la programa/syllabus-ul relevant și cuprinsul ${row.textbookTitle}. Nu este copiat din manual și nu certifică parcurgerea integrală sau calendarul anual al școlii.`
+  curriculumCompletion:'general-learning-goals',
+  curriculumFrame:`Nederland · ${row.id}. Nederlandstalige, zelfgeschreven lesstof bij de algemene leerdoelen en het gekozen profiel. De schoolmethode en jaarplanning kunnen verschillen; dit is geen overgenomen handboekhoofdstuk.`
  }));
 }
 export function netherlandsMathUpperTextbook(grade){

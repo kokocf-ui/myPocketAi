@@ -5,7 +5,8 @@
 // replaced by the national-pack chapter keys (official programme + textbooks).
 export const LIT_NATIONAL_PACK_YEARS={
  AT:{beginner:['1']},HR:{beginner:['1']},MD:{beginner:['1'],lower:['9'],medium:['12']},
- PL:{beginner:['I'],lower:['VIII'],medium:['L4']},DE:{lower:['10'],medium:['13']},RS:{beginner:['1']},TR:{beginner:['1']}
+ PL:{beginner:['I'],lower:['VIII'],medium:['L4']},DE:{lower:['10'],medium:['13']},RS:{beginner:['1']},TR:{beginner:['1']},
+ NL:{beginner:['G1','G2','G3','G4','G5','G6','G7','G8'],lower:['V1','V2','V3'],medium:['V4','V5','V6']}
 };
 export function literatureClientGradeExpand(programs,journey){
  if(!programs||!journey?.country||!journey?.grade)return null;

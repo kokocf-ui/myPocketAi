@@ -28,6 +28,8 @@ export const CHEMISTRY_UPPER_STUDY_SEQUENCE=Object.freeze([
 export const CHEMISTRY_ENGLAND_KS3='https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study';
 export function chemistryGradeTopicPlan({country='',stage='lower',grade='',years=[],topics=[],track=''}={},fallbackPlan=scienceGradeTopicPlan){
  const id=String(grade),known=CHEMISTRY_GRADE_FRAMEWORKS[country]?.[stage]?.[id];
+ if(String(country).toUpperCase()==='NL'&&stage!=='upper')
+  return fallbackPlan({country:'NL',subject:'chemistry',stage,grade:id,years,topics});
  if(stage==='lower'){
   const schoolYears=years.length?years:country==='RO'?
    ['5','6','7','8'].map(id=>({id})):country==='GB-ENG'?

@@ -342,8 +342,8 @@ export function literatureQuickNormal(text){
  return String(text||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim().toLocaleLowerCase();
 }
 export function literatureQuickSuggestions(prefix,language='ro',limit=12){
- const lang=language==='ro'?'ro':'en',needle=literatureQuickNormal(prefix);
- if(!needle)return [];
+ const lang=String(language||'ro').trim().toLocaleLowerCase(),needle=literatureQuickNormal(prefix);
+ if(!Object.prototype.hasOwnProperty.call(LIT_QUICK_DICTIONARY,lang)||!needle)return [];
  const pool=[...LIT_QUICK_DICTIONARY[lang],...LIT_QUICK_GRAMMAR[lang].map(x=>[x[1],x[2],x[3]])];
  const hits=pool.filter(item=>literatureQuickNormal(item[0]).startsWith(needle));
  const dedup=new Map();
@@ -351,7 +351,9 @@ export function literatureQuickSuggestions(prefix,language='ro',limit=12){
  return [...dedup.values()].sort((a,b)=>a.localeCompare(b,lang)).slice(0,Math.max(1,Math.min(30,limit)));
 }
 export function literatureQuickDefinition(word,language='ro'){
- const lang=language==='ro'?'ro':'en',key=literatureQuickNormal(word);
+ const lang=String(language||'ro').trim().toLocaleLowerCase();
+ if(!Object.prototype.hasOwnProperty.call(LIT_QUICK_DICTIONARY,lang))return null;
+ const key=literatureQuickNormal(word);
  const direct=LIT_QUICK_DICTIONARY[lang].find(x=>String(x[0]).trim().toLocaleLowerCase()===String(word).trim().toLocaleLowerCase())||
   LIT_QUICK_DICTIONARY[lang].find(x=>literatureQuickNormal(x[0])===key);
  if(direct)return {word:direct[0],definition:direct[1],example:direct[2],source:'local'};
@@ -359,7 +361,8 @@ export function literatureQuickDefinition(word,language='ro'){
  return grammar?{word:grammar[1],definition:grammar[2],example:grammar[3],source:'local'}:null;
 }
 export function literatureQuickGrammarSearch(query,language='ro',limit=60){
- const lang=language==='ro'?'ro':'en',needle=literatureQuickNormal(query);
+ const lang=String(language||'ro').trim().toLocaleLowerCase(),needle=literatureQuickNormal(query);
+ if(!Object.prototype.hasOwnProperty.call(LIT_QUICK_GRAMMAR,lang))return [];
  return LIT_QUICK_GRAMMAR[lang].filter(item=>!needle||
   literatureQuickNormal(item[1]).includes(needle)||
   literatureQuickNormal(item[0]).includes(needle))

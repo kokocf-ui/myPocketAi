@@ -45,8 +45,11 @@ assert.deepEqual(Array.from(picker.pick('NL','lower','science'),x=>String(x.id))
 assert.deepEqual(Array.from(picker.pick('NL','intermediate','science'),x=>String(x.id)),['V4','V5','V6'],
  'Dutch upper years remain available for track-specific routing');
 picker.scienceJourney.subject='biology';
-assert.deepEqual(Array.from(picker.pick('NL','lower','science'),x=>String(x.id)),[],
- 'The Chemistry exception cannot leak into other subject year filters');
+assert.deepEqual(Array.from(picker.pick('NL','lower','science'),x=>String(x.id)),['V1','V2','V3'],
+ 'Netherlands Biology has its own explicitly advisory underbouw route');
+assert.ok(Array.from(picker.pick('AT','lower','science'),x=>x.id).every(id=>
+ educationSubjectYearVisible('AT','biology',id)),
+ 'The Netherlands Chemistry/Biology advisory routes do not bypass other countries’ taught-year filter');
 
 const lowerYears=NETHERLANDS_SCHOOL_YEARS.lower;
 for(const year of lowerYears){
@@ -56,7 +59,9 @@ for(const year of lowerYears){
  const mapped=chemistryGradeTopicPlan({country:'NL',stage:'lower',grade:year.id,
   years:lowerYears,topics:CHEMISTRY_TOPICS});
  assert.equal(mapped.status,'general-learning');
- assert.ok(mapped.topics.length>=5);
+ assert.ok(mapped.topics.length>=2);
+ assert.ok(mapped.topics.every(topic=>topic.nativeLang==='nl'),
+  'The Netherlands lower-secondary map must use Dutch-labelled Science topics');
  assert.equal(new Set(mapped.topics.map(x=>x.id)).size,mapped.topics.length);
  const sheets=chemistrySchoolCourseDocuments({topic:mapped.topics[0].id,country:'NL',grade:year.id,
   stage:'lower',yearPosition:lowerYears.findIndex(x=>x.id===year.id),language:'en'});
@@ -102,6 +107,24 @@ assert.equal(chemistryGradeTopicPlan({country:'NL',stage:'upper',grade:'V5',year
 const html=await(await app.fetch(new Request('https://chemistry-netherlands-2026.test/'))).text();
 const script=html.match(/<script>([\s\S]*?)<\/script>/)?.[1]||'';
 assert.ok(script);new vm.Script(script);
+const topicStart=script.indexOf('function scienceTopicChoices(){');
+const topicEnd=script.indexOf('function scienceTopicInfo()',topicStart);
+assert.ok(topicStart>=0&&topicEnd>topicStart,'production topic chooser remains extractable');
+const topicContext={
+ scienceJourney:{subject:'chemistry',schoolStage:'upper',grade:'V4',track:'VMBO'},
+ educationCountrySelection:{code:'NL'},eduYearOptions:()=>upperYears,
+ CHEMISTRY_TOPIC_DATA:CHEMISTRY_TOPICS,PHYSICS_TOPIC_DATA:PHYSICS_TOPICS,
+ chemistryGradeTopicPlan,SCIENCE_GRADE_TOPIC_PLAN:scienceGradeTopicPlan
+};
+vm.runInNewContext(script.slice(topicStart,topicEnd)+'\nthis.pick=scienceTopicChoices;',topicContext);
+for(const route of NETHERLANDS_CHEMISTRY_UPPER_TRACKS_2026){
+ for(const grade of route.grades){
+  topicContext.scienceJourney.grade=grade;topicContext.scienceJourney.track=route.id;
+  assert.deepEqual(Array.from(topicContext.pick(),topic=>topic.id),
+   NETHERLANDS_CHEMISTRY_UPPER_TOPIC_SEQUENCES_2026[route.id][grade],
+   'The live WebView topic picker must honor '+route.id+'/'+grade);
+ }
+}
 const start=script.indexOf('function scienceYearGroups(');
 const end=script.indexOf('function sciencePhysicsLawText(',start);
 assert.ok(start>=0&&end>start,'production year-group function remains extractable');

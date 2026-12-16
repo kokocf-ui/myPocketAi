@@ -25,6 +25,31 @@ assert.ok(university,'university group remains');
 assert.deepEqual(Array.from(university.years,x=>String(x.id)),['uni-ba-1','uni-ba-2','uni-ba-3']);
 assert.ok(groups.every(group=>group.schoolStage==='advanced'||group.years.length),
  'advisory school bands, never empty');
+// Netherlands: suppress only the generic university route; keep integrated
+// school-year astronomy available as an advisory Science strand.
+const netherlands=vm.createContext({
+ educationCountrySelection:{code:'NL'},scienceJourney:{subject:'astronomy',universityRoute:null},
+ eduYearOptions:(country,stage)=>({
+  primary:[{id:'G1',ro:'Groep 1',en:'Group 1'}],
+  lower:[{id:'V1',ro:'VO · onderbouw · jaar 1',en:'VO · lower secondary · year 1'}],
+  intermediate:[{id:'V4',ro:'VO · bovenbouw · jaar 4',en:'VO · upper secondary · year 4'}]
+ }[stage]||[]),
+ scienceNationalUniYears:()=>[],astronomyUniversityYears:()=>[
+  {id:'uni-ba-1',ro:'Universitate 1',en:'University 1'},
+  {id:'uni-ba-2',ro:'Universitate 2',en:'University 2'}
+ ]
+});
+vm.runInContext(source.slice(start,end).replace(/\\\\/g,'\\'),netherlands);
+const nlGroups=JSON.parse(vm.runInContext(
+ "JSON.stringify(scienceYearGroups().map(group=>({stage:group.schoolStage,ids:group.years.map(year=>String(year.id))})))",
+ netherlands));
+assert.deepEqual(nlGroups,[
+ {stage:'primary',ids:['G1']},{stage:'lower',ids:['V1']},{stage:'upper',ids:['V4']}
+]);
+assert.ok(!nlGroups.some(group=>group.stage==='advanced'),
+ 'the generic Astronomy degree path is hidden for NL');
+assert.match(source,/country==='NL'&&subject==='astronomy'&&band\.schoolStage==='advanced'/,
+ 'the Netherlands restriction is scoped to university Astronomy only');
 assert.match(source,/Astronomia poate fi integrată în alte discipline/,'advisory note names astronomy as integrated and advisory');
 assert.match(source,/Lecțiile suplimentare sunt explicativ-orientative/,'extra school lessons are labelled advisory');
 assert.equal(educationSubjectYearVisible('DE','physics','7'),true,'physics is not hidden by astronomy policy');
