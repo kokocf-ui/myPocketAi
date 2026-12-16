@@ -96,7 +96,10 @@ export function evaDialogueSystem(language='ro',act='banter'){
   :act==='feedback'
   ?(isRo?' Dacă ți se cere să fii mai naturală, mai isteață, mai inteligentă, mai bună sau altfel îmbunătățită, arată asta în răspuns în loc să explici teoria comunicării; nu inventa lecții, definiții sau subiecte noi, și pune cel mult o singură întrebare concentrată despre ce anume să îmbunătățești.':' If asked to sound more natural, smarter, better or otherwise improved, demonstrate that in the reply instead of lecturing about rhetoric; never invent lessons, definitions or new subjects, and ask at most one focused question about what to improve.')
   :'';
- return base+tone+' ' +assistantUnderstandingInstruction()+' '+assistantIdentityInstruction();
+ const languageCraft=isRo
+  ?' Păstrează româna firească și corectă gramatical. Pentru o întrebare despre starea ta, folosește formulări naturale precum „Mă simt bine, mulțumesc că ai întrebat” sau „Îți mulțumesc pentru întrebare”; nu folosi forma „mulțumindu-te” cu acest sens.'
+  :'';
+ return base+languageCraft+tone+' ' +assistantUnderstandingInstruction()+' '+assistantIdentityInstruction();
 }
 
 // Last-resort sanitization only; do not paraphrase factual answers here.

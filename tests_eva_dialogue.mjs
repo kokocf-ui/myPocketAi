@@ -4,6 +4,7 @@ import {readFileSync} from 'node:fs';
 import app from './index.js';
 import {classifyEvaTurn,isEvaExitRequest,evaConversationHistory,evaDialogueSystem,cleanEvaReply} from './eva_dialogue.mjs';
 import {POCKET_EXIT_COMMANDS} from './pocket_exit_intent.mjs';
+import worker from './backend.js';
 
 const conversation=[
  ['Bună, frumoaso! Cum te cheamă și ce fel de asistentă ești?','identity'],
@@ -76,6 +77,33 @@ assert.deepEqual(classifyEvaTurn('Fermer l’application',{module:'assistant'}),
 assert.deepEqual(classifyEvaTurn('Schließe die App',{module:'assistant'}),{kind:'exit',speech_act:'device_control'});
 assert.match(evaDialogueSystem('ro','boundary'),/ironie isteață/);
 assert.match(evaDialogueSystem('ro','feedback'),/în loc să explici teoria/);
+const romanianDialogueSystem=evaDialogueSystem('ro','greeting');
+assert.match(romanianDialogueSystem,/mulțumesc că ai întrebat/);
+assert.match(romanianDialogueSystem,/îți mulțumesc pentru întrebare/i);
+assert.match(romanianDialogueSystem,/nu folosi forma „mulțumindu-te”/);
+
+// The Romanian wellbeing greeting must use the local, natural wording rather
+// than trusting a generated gerund construction from the model.
+const savedFetch=globalThis.fetch;
+let unexpectedFetches=0,wellbeingModelCalls=0;
+globalThis.fetch=async()=>{unexpectedFetches++;throw Error('No network expected for conversational greeting')};
+let wellbeingResponse;
+try{
+ wellbeingResponse=await worker.fetch(new Request('https://test.example/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({
+  message:'Salut, Costi! Cum te simți?',module:'assistant',language:'ro',
+  user_profile:{preferred_name:'Costi',age:34,sex:'male'}
+ })}),{AI:{run:async()=>{
+  wellbeingModelCalls++;
+  return {response:'Salut, Costi! Sunt pregătită să vorbim. Mă simt bine, mulțumindu-te pentru întrebare.'};
+ }}});
+}finally{globalThis.fetch=savedFetch}
+const wellbeingData=await wellbeingResponse.json();
+assert.equal(wellbeingResponse.status,200,JSON.stringify(wellbeingData));
+assert.equal(wellbeingData.reply,'Salut, Costi! Mă simt bine, mulțumesc că ai întrebat. Tu cum te simți? 😊');
+assert.doesNotMatch(wellbeingData.reply,/mulțumindu-te/u);
+assert.equal(Object.hasOwn(wellbeingData,'ai_generated'),false,'Internal generation metadata stays hidden');
+assert.equal(wellbeingModelCalls,0,'The phrasing should not depend on variable model output');
+assert.equal(unexpectedFetches,0,'A social wellbeing greeting must not contact external providers');
 
 const history=[
  {role:'user',content:'Eva, cred că ești cam obraznică.'},
