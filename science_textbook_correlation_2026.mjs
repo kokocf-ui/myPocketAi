@@ -10,7 +10,9 @@
 
 import { PHYSICS_EUROPE_REFERENCES } from './physics_europe_frameworks.mjs';
 import { CHEMISTRY_EUROPE_REFERENCES } from './chemistry_country_alignment.mjs';
+import {NETHERLANDS_CHEMISTRY_STAGE_GUIDANCE_2026} from './chemistry_netherlands_tracks_2026.mjs';
 import { BIOLOGY_COUNTRY_REFERENCES } from './biology_country_alignment.mjs';
+import {netherlandsBiologyStageSources} from './netherlands_biology_progression_2027.mjs';
 import { ASTRONOMY_COUNTRY_EVIDENCE } from './astronomy_country_alignment.mjs';
 
 export const SCIENCE_CORE_SUBJECTS = Object.freeze(['physics', 'chemistry', 'biology', 'astronomy']);
@@ -112,17 +114,47 @@ const SUBJECT_LABELS = Object.freeze({
   astronomy: { ro: 'Astronomie și științe spațiale', en: 'Astronomy & Space Science', huCode: 'OH-TER' }
 });
 
-function resolveSubjectFrameworkUrl(subject, country, fallbackPortal) {
-  if (subject === 'physics') return PHYSICS_EUROPE_REFERENCES[country]?.source || fallbackPortal;
-  if (subject === 'chemistry') return CHEMISTRY_EUROPE_REFERENCES[country]?.source || fallbackPortal;
+function referenceStageKey(stage) {
+  const value=String(stage||'');
+  if(['beginner','primary'].includes(value))return 'primary';
+  if(['medium','intermediate','upper'].includes(value))return 'upper';
+  return value;
+}
+
+function resolveSubjectFrameworkUrl(subject, country, fallbackPortal, stage) {
+  if (subject === 'physics') {
+    const ref = PHYSICS_EUROPE_REFERENCES[country];
+    const stageKey = referenceStageKey(stage);
+    return ref?.stageGuidance?.[stageKey]?.sources?.[0]?.url || ref?.source || fallbackPortal;
+  }
+  if (subject === 'chemistry') {
+    if(country==='NL'){
+      const stageKey=referenceStageKey(stage);
+      return NETHERLANDS_CHEMISTRY_STAGE_GUIDANCE_2026[stageKey]?.sources?.[0]?.url||
+        CHEMISTRY_EUROPE_REFERENCES[country]?.source||fallbackPortal;
+    }
+    return CHEMISTRY_EUROPE_REFERENCES[country]?.source || fallbackPortal;
+  }
+  if (subject === 'biology' && country === 'NL') return netherlandsBiologyStageSources(stage)[0] || fallbackPortal;
   if (subject === 'biology') return BIOLOGY_COUNTRY_REFERENCES[country]?.source || fallbackPortal;
   if (subject === 'astronomy') return ASTRONOMY_COUNTRY_EVIDENCE[country]?.source || fallbackPortal;
   return fallbackPortal;
 }
 
-function resolveSubjectProgrammeName(subject, country) {
-  if (subject === 'physics') return PHYSICS_EUROPE_REFERENCES[country]?.name || 'Physics / Integrated Science';
-  if (subject === 'chemistry') return CHEMISTRY_EUROPE_REFERENCES[country]?.name || 'Chemistry / Integrated Science';
+function resolveSubjectProgrammeName(subject, country, stage) {
+  if (subject === 'physics') {
+    const ref = PHYSICS_EUROPE_REFERENCES[country];
+    const stageKey = referenceStageKey(stage);
+    return ref?.stageGuidance?.[stageKey]?.programmeName || ref?.name || 'Physics / Integrated Science';
+  }
+  if (subject === 'chemistry') {
+    if(country==='NL'){
+      const stageKey=referenceStageKey(stage);
+      return NETHERLANDS_CHEMISTRY_STAGE_GUIDANCE_2026[stageKey]?.programmeName||
+        CHEMISTRY_EUROPE_REFERENCES[country]?.name||'Chemistry / Integrated Science';
+    }
+    return CHEMISTRY_EUROPE_REFERENCES[country]?.name || 'Chemistry / Integrated Science';
+  }
   if (subject === 'biology') return BIOLOGY_COUNTRY_REFERENCES[country]?.name || 'Biology / Life Science';
   if (subject === 'astronomy') return 'Astronomy / Earth & Space strand (advisory or integrated)';
   return SUBJECT_LABELS[subject]?.en || subject;
@@ -159,21 +191,38 @@ export function scienceTextbookCorrelationEntry(subject, country, stage, grade) 
   const auth = COUNTRY_AUTHORITIES[code];
   if (!auth) return null;
   const subj = SUBJECT_LABELS[s];
-  const prog = resolveSubjectProgrammeName(s, code);
-  const url = resolveSubjectFrameworkUrl(s, code, auth.portal);
-  const manualUrl = code === 'HU' || code === 'MD' || code === 'AT' ? auth.portal : url;
+  const prog = resolveSubjectProgrammeName(s, code, st);
+  const url = resolveSubjectFrameworkUrl(s, code, auth.portal, st);
+  const dutchSchoolScience=code==='NL'&&['physics','chemistry','biology'].includes(s);
+  const manualUrl = dutchSchoolScience ? null :
+    code === 'HU' || code === 'MD' || code === 'AT' ? auth.portal : url;
+  const referenceTitle = code === 'NL' && ['physics','chemistry'].includes(s)
+    ? 'Official source entry point · annual track allocation unverified'
+    : code === 'NL' && s === 'biology'
+      ? 'Official source entry point · annual sequence unverified'
+      : 'Official Framework & School Reference';
+  const stageKey = referenceStageKey(st);
+  const sourceStatus = s === 'physics' ? PHYSICS_EUROPE_REFERENCES[code]?.stageGuidance?.[stageKey]?.scope :
+    code === 'NL' && s === 'chemistry' ? NETHERLANDS_CHEMISTRY_STAGE_GUIDANCE_2026[stageKey]?.scope :
+    code === 'NL' && s === 'biology' ? stageKey === 'primary'
+      ? 'integrated-primary-learning-goals-not-annual-sequence'
+      : stageKey === 'upper'
+        ? 'track-dependent-exam-reference-not-year-sequenced'
+        : 'slo-stage-goals-not-annual-sequence'
+      : null;
   return {
     id: `${code.toLowerCase()}-tb-${s}-${g.toLowerCase().replace(/[^a-z0-9_-]/g, '')}`,
     country: code,
     subject: s,
     stage: st,
     grade: g,
-    title: `${prog} (${g}) — ${subj.en} Official Framework & School Reference`.slice(0, 220),
+    title: `${prog} (${g}) — ${subj.en} ${referenceTitle}`.slice(0, 220),
     authors: auth.authors.slice(0, 220),
     publisher: auth.publisher.slice(0, 220),
     approvalOrder: auth.order.slice(0, 220),
     syllabus: `${prog} · ${code} (${st})`.slice(0, 220),
     url,
+    ...(code === 'NL' && ['physics','chemistry','biology'].includes(s) ? { sourceStatus } : {}),
     manualExample: manualUrl
   };
 }

@@ -143,7 +143,7 @@ const index=await read('./index.js');
 assert.match(index,/\$\{MATH_NATIONAL_PACKS_SCRIPT\}\n\$\{SCIENCE_NATIONAL_PACKS_SCRIPT\}\n/);
 assert.match(index,/\(stage==='topics'\|\|stage==='national-lesson'\)&&typeof scienceNationalRender==='function'&&scienceNationalRender\(stage,host\)/,'year opens the national pack first, generic chapters as fallback');
 assert.match(index,/else if\(current==='national-lesson'\)scienceJourney\.stage='topics';/,'Back from a lesson returns to the lesson list');
-assert.match(index,/country==='RO'&&band\.schoolStage==='primary'&&scienceJourney\.subject==='biology'\)\n\s*years=years\.filter\(entry=>\['3','4'\]\.includes/,'RO Biology primary shows only grades III–IV');
+assert.match(index,/country==='RO'&&band\.schoolStage==='primary'&&(?:scienceJourney\.subject|subject)==='biology'\)\n\s*years=years\.filter\(entry=>\['3','4'\]\.includes/,'RO Biology primary shows only grades III–IV');
 for(const name of ['scienceNationalKey','scienceNationalLabel','scienceNationalButton','scienceNationalRender'])
  assert.ok(SCIENCE_NATIONAL_PACKS_SCRIPT.includes('var '+name+'=function '+name+'('),'bundler-safe var emission: '+name);
 assert.match(SCIENCE_NATIONAL_PACKS_SCRIPT,/literatureLoadAuthoredCatalog\(\{subject:key\.subject\}\)/);

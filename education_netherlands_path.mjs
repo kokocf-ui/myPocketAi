@@ -4,6 +4,11 @@
 export const NETHERLANDS_EDUCATION_SOURCES = Object.freeze({
   structure: 'https://eurydice.eacea.ec.europa.eu/eurypedia/netherlands/organisation-education-system-and-its-structure',
   nationalGoals: 'https://www.slo.nl/kerndoelen/',
+  dutchLanguageGoals: 'https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-kerndoelen/nederlands/',
+  dutchPrimaryGoals: 'https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-kerndoelen/nederlands/@25212/kerndoelen-primair-onderwijs/',
+  dutchLowerSecondaryGoals: 'https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-kerndoelen/nederlands/@25214/kerndoelen-voortgezet-onderwijs/',
+  dutchExamPrograms: 'https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-examenprogramma/examenprogramma-nederlands/',
+  dutchExamblad2027: 'https://www.examenblad.nl/2027/vakken/talen/nederlands',
   mathematicsGoals: 'https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-kerndoelen/rekenen-wiskunde/@25212/kerndoelen-primair-onderwijs/',
   mathematicsLowerSecondary: 'https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-kerndoelen/rekenen-wiskunde/@25214/kerndoelen-voortgezet-onderwijs/',
   secondaryExams: 'https://www.examenblad.nl/'

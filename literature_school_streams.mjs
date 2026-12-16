@@ -5,6 +5,13 @@ export function literatureTracksForGrade(country,level,grade,tracks=[]){
  const current=Array.isArray(tracks)?tracks:[];
  const named=(ids)=>ids.map(([id,ro,en])=>[id,ro,en||ro]);
  if(level==='advanced'||level==='beginner'&&country!=='MD'&&country!=='RS')return [];
+ if(country==='NL'){
+  if(level!=='medium')return [];
+  const g=String(grade||'');
+  const offered=g==='V4'?['VMBO-BB','VMBO-KB','VMBO-GLTL','HAVO','VWO']:
+   g==='V5'?['HAVO','VWO']:g==='V6'?['VWO']:[];
+  return current.filter(x=>offered.includes(String(x[0])));
+ }
  if(country==='HU'){
   const g=Number(grade);
   if(!Number.isInteger(g))return [];

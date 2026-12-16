@@ -312,8 +312,9 @@ labelContext.state.language='en';
 assert.equal(labelContext.learningLabelNative('Clasa 11','Grade 11',
  'Hessen · Gymnasium G9 · Einführungsphase (E) · Jahrgangsstufe 11','de'),'Grade 11',
  'Native German labels must not replace the selected app language');
-assert.ok(index.includes('eduCountryCurriculumNote(educationCountrySelection.code)'),
- 'Science grade picker shows the same Hessen G9 scope note');
+assert.ok(index.includes("scienceCountryStudyNote(educationCountrySelection.code,scienceJourney.subject,'years')")&&
+ index.includes("phase==='years'&&typeof eduCountryCurriculumNote==='function'?eduCountryCurriculumNote(code):''"),
+ 'Science grade picker uses the same Hessen G9 scope note through its country-note helper');
 assert.ok(index.includes('const hessenNote=country===\'DE\''),
  'History and Geography year picker shows the Hessen profile scope note');
 assert.ok(index.includes("if(litJourney.country==='DE'&&typeof EDU_DE_HESSEN_PROFILE_NOTE!=='undefined')"),

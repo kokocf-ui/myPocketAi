@@ -10,6 +10,7 @@ import {literatureHungaryPrimaryMaterial} from './literature_hungary_primary_bat
 import {literatureNationalAuthoredMaterial,literatureNationalYearMaterial} from './literature_national_authored_material.mjs';
 import {literatureClientGradeExpand,LIT_NATIONAL_PACK_YEARS} from './literature_europe_client_lazy.mjs';
 import {LIT_QUICK_DICTIONARY,LIT_QUICK_GRAMMAR,literatureQuickNormal,literatureQuickSuggestions,literatureQuickDefinition,literatureQuickGrammarSearch} from './literature_quick_reference.mjs';
+import {LIT_WIKTIONARY_LANGUAGE_NAMES,literatureWiktionaryCode,literatureWiktionaryMeanings} from './literature_dictionary_support.mjs';
 import {literatureQuickReferenceAttach} from './literature_quick_reference_ui_v2.mjs';
 import {LIT_REFERENCE_CATALOG} from './literature_reference_catalog.mjs';
 import {RO_YEAR_EXTRA,RO_CHILD_SAFE,romanianExpandedRows,romanianExpandedMaterial} from './literature_ro_expanded_years.mjs';
@@ -17,7 +18,7 @@ import {LIT_UNIVERSITY_YEARS,LIT_UNIVERSITY_UNITS,literatureUniversityPlan,liter
 import {LIT_RO_GRADE_LESSONS,litRomanianGradeMaterial} from './literature_ro_grade_progression.mjs';
 import {RO_SECONDARY_GRAMMAR,roGrammarTopicsForYear} from './literature_ro_grammar_path.mjs';
 import {litEssaySpec,litEssayWords,litEssayQuality} from './literature_essay_contract.mjs';
-export const LITERATURE_TASK_UI_SCRIPT=EDUCATION_EXERCISE_TUTOR_SCRIPT+'\n'+splitLiteraturePages.toString()+'\n'+paginateLiteratureByFit.toString()+'\n'+parseStudyBlocks.toString()+'\n'+'var renderStudyBlocks='+renderStudyBlocks.toString()+';'+'\nconst COMMUNICATION_G1='+JSON.stringify(LIT_PRIMARY_COMMUNICATION)+';\n'+literatureOfflineActivity.toString()+'\n'+literatureEuropeanPractice.toString()+'\n'+literatureGeneralFallback.toString()+'\nconst LIT_HU_GRADE1_CHAPTERS=Object.create(null);\n'+literatureHungaryGrade1Material.toString()+'\nconst LIT_HU_PRIMARY_BATCH=Object.create(null);\n'+literatureHungaryPrimaryMaterial.toString()+'\nconst LIT_NATIONAL_AUTHORED=Object.create(null);\n'+literatureNationalAuthoredMaterial.toString()+'\nconst LIT_NATIONAL_YEAR={pack:null};\n'+'var literatureNationalYearMaterial='+literatureNationalYearMaterial.toString()+';'+'\n'+literatureEuropeanAuthoredMaterial.toString()+'\nconst LIT_NATIONAL_PACK_YEARS='+JSON.stringify(LIT_NATIONAL_PACK_YEARS)+';\n'+literatureClientGradeExpand.toString()+'\nconst LIT_QUICK_DICTIONARY='+JSON.stringify(LIT_QUICK_DICTIONARY)+';\nconst LIT_QUICK_GRAMMAR='+JSON.stringify(LIT_QUICK_GRAMMAR)+';\n'+literatureQuickNormal.toString()+'\n'+literatureQuickSuggestions.toString()+'\n'+literatureQuickDefinition.toString()+'\n'+literatureQuickGrammarSearch.toString()+'\nconst LIT_REFERENCE_CATALOG='+JSON.stringify(LIT_REFERENCE_CATALOG)+';\n'+literatureQuickReferenceAttach.toString()+'\nconst RO_YEAR_EXTRA='+JSON.stringify(RO_YEAR_EXTRA)+';\nconst RO_CHILD_SAFE='+JSON.stringify(RO_CHILD_SAFE)+';\n'+romanianExpandedRows.toString()+'\n'+romanianExpandedMaterial.toString()+'\nconst LIT_UNIVERSITY_YEARS='+JSON.stringify(LIT_UNIVERSITY_YEARS)+';\nconst LIT_UNIVERSITY_UNITS='+JSON.stringify(LIT_UNIVERSITY_UNITS)+';\n'+literatureUniversityPlan.toString()+'\n'+literatureUniversityMaterial.toString()+'\nconst LIT_RO_GRADE_LESSONS='+JSON.stringify(LIT_RO_GRADE_LESSONS)+';\n'+litRomanianGradeMaterial.toString()+'\nconst RO_SECONDARY_GRAMMAR='+JSON.stringify(RO_SECONDARY_GRAMMAR)+';\n'+roGrammarTopicsForYear.toString()+'\n'+litEssaySpec.toString()+'\n'+litEssayWords.toString()+'\n'+litEssayQuality.toString()+'\nconst LIT_STUDY_CSS='+JSON.stringify(STUDY_TYPOGRAPHY_CSS)+';\n'+String.raw`
+export const LITERATURE_TASK_UI_SCRIPT=EDUCATION_EXERCISE_TUTOR_SCRIPT+'\n'+splitLiteraturePages.toString()+'\n'+paginateLiteratureByFit.toString()+'\n'+parseStudyBlocks.toString()+'\n'+'var renderStudyBlocks='+renderStudyBlocks.toString()+';'+'\nconst COMMUNICATION_G1='+JSON.stringify(LIT_PRIMARY_COMMUNICATION)+';\n'+literatureOfflineActivity.toString()+'\n'+literatureEuropeanPractice.toString()+'\n'+literatureGeneralFallback.toString()+'\nconst LIT_HU_GRADE1_CHAPTERS=Object.create(null);\n'+literatureHungaryGrade1Material.toString()+'\nconst LIT_HU_PRIMARY_BATCH=Object.create(null);\n'+literatureHungaryPrimaryMaterial.toString()+'\nconst LIT_NATIONAL_AUTHORED=Object.create(null);\n'+literatureNationalAuthoredMaterial.toString()+'\nconst LIT_NATIONAL_YEAR={pack:null};\n'+'var literatureNationalYearMaterial='+literatureNationalYearMaterial.toString()+';'+'\n'+literatureEuropeanAuthoredMaterial.toString()+'\nconst LIT_NATIONAL_PACK_YEARS='+JSON.stringify(LIT_NATIONAL_PACK_YEARS)+';\n'+literatureClientGradeExpand.toString()+'\nconst LIT_QUICK_DICTIONARY='+JSON.stringify(LIT_QUICK_DICTIONARY)+';\nconst LIT_QUICK_GRAMMAR='+JSON.stringify(LIT_QUICK_GRAMMAR)+';\n'+literatureQuickNormal.toString()+'\n'+literatureQuickSuggestions.toString()+'\n'+literatureQuickDefinition.toString()+'\n'+literatureQuickGrammarSearch.toString()+'\nconst LIT_WIKTIONARY_LANGUAGE_NAMES='+JSON.stringify(LIT_WIKTIONARY_LANGUAGE_NAMES)+';\n'+literatureWiktionaryCode.toString()+'\n'+literatureWiktionaryMeanings.toString()+'\nconst LIT_REFERENCE_CATALOG='+JSON.stringify(LIT_REFERENCE_CATALOG)+';\n'+literatureQuickReferenceAttach.toString()+'\nconst RO_YEAR_EXTRA='+JSON.stringify(RO_YEAR_EXTRA)+';\nconst RO_CHILD_SAFE='+JSON.stringify(RO_CHILD_SAFE)+';\n'+romanianExpandedRows.toString()+'\n'+romanianExpandedMaterial.toString()+'\nconst LIT_UNIVERSITY_YEARS='+JSON.stringify(LIT_UNIVERSITY_YEARS)+';\nconst LIT_UNIVERSITY_UNITS='+JSON.stringify(LIT_UNIVERSITY_UNITS)+';\n'+literatureUniversityPlan.toString()+'\n'+literatureUniversityMaterial.toString()+'\nconst LIT_RO_GRADE_LESSONS='+JSON.stringify(LIT_RO_GRADE_LESSONS)+';\n'+litRomanianGradeMaterial.toString()+'\nconst RO_SECONDARY_GRAMMAR='+JSON.stringify(RO_SECONDARY_GRAMMAR)+';\n'+roGrammarTopicsForYear.toString()+'\n'+litEssaySpec.toString()+'\n'+litEssayWords.toString()+'\n'+litEssayQuality.toString()+'\nconst LIT_STUDY_CSS='+JSON.stringify(STUDY_TYPOGRAPHY_CSS)+';\n'+String.raw`
 
 
 // Bind the existing choice cards to actual Romanian grade chapters.
@@ -198,19 +199,23 @@ if(typeof litOpen==='function'&&typeof LIT_TOPICS==='object'&&
    const units=[];
    for(const unit of nationalPack.units)for(const key of unit.keys){
     const row=nationalPack.chapters?.[key]?.[nationalPack.language];
-    if(row)units.push({id:key+'-'+units.length,topic:'genres',ro:row.title,en:row.title,
+    if(row)units.push({id:key,topic:'genres',ro:row.title,en:row.title,
      focus:row.theory,order:units.length+1,unit:unit.title});
    }
-   if(units.length)return {source:nationalPack.source||null,sourceTitle:nationalPack.sourceTitle||'',
-    verified:false,regions:false,note:nationalPack.sourceTitle||'',units};
+   if(units.length){
+    const base=originalProgram();
+    return {...base,source:nationalPack.source||base.source||null,
+     sourceTitle:nationalPack.sourceTitle||base.sourceTitle||'',verified:false,regions:false,units};
+   }
   }
   let plan=originalProgram();
   // Ten-part national packs: show each chapter under the pack's own title.
   if(nationalPack&&!nationalPack.units&&nationalPack.country===String(litJourney.country)&&
      nationalPack.stage===String(litJourney.level)&&nationalPack.grade===grade)
    plan={...plan,units:plan.units.map(u=>{
-    const row=nationalPack.chapters?.[String(u.id).replace(/-\d+$/,'')]?.[nationalPack.language];
-    return row?{...u,ro:row.title,en:row.title}:u;
+    const key=String(u.id).replace(/-\d+$/,'');
+    const row=nationalPack.chapters?.[key]?.[nationalPack.language];
+    return row?{...u,id:key,ro:row.title,en:row.title}:u;
    })};
   if(litJourney.country!=='RO')return plan;
   if(/^\d{1,2}$/.test(grade)&&typeof LIT_EUROPE_PROGRAMS!=='undefined'){

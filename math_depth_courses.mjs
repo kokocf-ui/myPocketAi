@@ -12,6 +12,8 @@ import {bulkMathFirstLessons} from './math_europe_batch_2026.mjs';
 import {secondBatchMathStarterLessons} from './math_europe_second_batch_2026.mjs';
 import {finalMathStarterLessons} from './math_europe_final_systems_2026.mjs';
 import {ro9Science2026Lessons} from './math_ro9_science_2026.mjs';
+import {netherlandsMathSchoolCourseEntries} from './netherlands_dutch_curriculum_2027.mjs';
+import {netherlandsMathUniversityLessons} from './math_netherlands_university_2027.mjs';
 export {portugalMath2026Lessons,PORTUGAL_MATH_2026};
 export {franceGrade5eLessons,FRANCE_5E_MATH_UNITS};
 export {mathEarlyYearEntries,MATH_EARLY_YEAR_BANK};
@@ -226,6 +228,13 @@ export function mathCountryCourseEntries({country,stage,grade,phase,phases,topic
    if(!key||seen.has(key))return false;
    seen.add(key);return true;
   });
+ }
+ if(String(country||'').toUpperCase()==='NL'){
+  if(stage==='advanced'){
+   const universityYear=String(grade||'').replace(/^univ-/,'');
+   return netherlandsMathUniversityLessons(universityYear,topic);
+  }
+  return netherlandsMathSchoolCourseEntries({stage,grade,topic});
  }
  if(String(country||'').toUpperCase()==='ES'&&['primary','lower','intermediate'].includes(stage)){
   // The national branch is specific to Spanish school/mathematics option.

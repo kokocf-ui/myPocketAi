@@ -60,7 +60,10 @@ for(const [country,grade] of [['NL','G1'],['NL','G2'],['IE','JI'],['IE','SI']]){
  for(const topic of topics.units){
   const cards=mathCountryCourseEntries({country,stage:'primary',grade,phase:1,topic:topic.id});
   assert.equal(cards.length,3,'Three distinct infant-level tasks for '+country+'/'+grade+'/'+topic.id);
-  assert.ok(cards.every(x=>x.sourceStatus==='age-appropriate-advisory'));
+  if(country==='NL'){
+   assert.ok(cards.every(x=>x.sourceLanguage==='nl'&&x.sourceStatus==='dutch-original-general-curriculum'));
+   assert.ok(cards.every(x=>x.curriculumCompletion==='general-learning-goals'));
+  }else assert.ok(cards.every(x=>x.sourceStatus==='age-appropriate-advisory'));
   assert.ok(cards.every(x=>x.statement.length>=58&&x.worked.length>=35&&x.practice.length>=10));
   assert.ok(cards.every(x=>mathInDepthMaterial(x).includes('Exemplu rezolvat')));
  }
@@ -93,9 +96,10 @@ for(const country of ['FR','IT','PL','HU','ES','PT','DE','NL','IE']){
  const sample=mathCountryGradeAreas({country,stage:'lower',grade:yrs(country,'lower')[0].id,years:yrs(country,'lower')});
  assert.equal(sample.status,'general-learning');
  if(country==='NL'){
-  assert.match(sample.note,/SLO.*no fixed nationwide year-by-year syllabus/i);
+  assert.match(sample.note,/SLO/i);
+  assert.match(sample.note,/jaarindeling/);
   assert.equal(sample.source,MATH_EUROPE_SOURCE_REGISTRY.NL.lowerSecondary);
-  assert.ok(sample.units.every(x=>x.curriculumCompletion==='unverified-advisory'));
+  assert.ok(sample.units.every(x=>x.curriculumCompletion==='dutch-general-learning-goals'&&x.nativeLang==='nl'));
  }else if(country==='PT'){
   assert.match(sample.note,/Portugalia:/);
   assert.match(sample.note,/iulie 2018/);
@@ -151,7 +155,8 @@ for(const country of EDUCATION_EUROPE_COUNTRIES){
       country,stage:stage==='beginner'?'primary':stage==='medium'?'intermediate':stage,
       grade:year.id,topic:unit.id,phase:p.phase,phases:p.phases
     });
-    assert.ok(entries.length>=3,country+' '+stage+' '+year.id+' '+unit.id+' has too few lessons');
+    const minimumLessons=country==='NL'&&['beginner','lower'].includes(stage)?1:3;
+    assert.ok(entries.length>=minimumLessons,country+' '+stage+' '+year.id+' '+unit.id+' has too few lessons');
     assert.equal(unit.lessonCount,entries.length,
      country+' '+stage+' '+year.id+' '+unit.id+' advertised a different lesson count');
    }

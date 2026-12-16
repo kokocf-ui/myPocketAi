@@ -20,7 +20,7 @@ window.__compactTest={
   else if(['physics','chemistry','biology'].includes(subject)){Object.assign(scienceJourney,{subject,schoolStage:'upper',grade:'9',stage:'national-lesson'});Object.assign(SCIENCE_NATIONAL,{id:scienceNationalKey().id,pack,lesson:key});scienceJourneyShowChoices(year?'topics':'national-lesson')}
   else if(['history','geography'].includes(subject)){Object.assign(hgJourney,{subject,country:'RO',level:pack.stage,grade:'9',topic:key});HG_NATIONAL_YEAR.pack={...pack,subject};hgOpen(year?'chapters':'lesson')}
   else if(subject==='computing'){COMPUTING_NATIONAL.pack=pack;computingJourney.topic=key;computingOpen(year?'national-chapters':'national-lesson')}
-  else{LIT_NATIONAL_YEAR.pack=pack;Object.assign(litJourney,{country:'RO',level:pack.stage,grade:'9',branch:'program',topic:key+'-0'});litOpen(year?'branches':'workspace')}
+  else{LIT_NATIONAL_YEAR.pack=pack;Object.assign(litJourney,{country:'RO',level:pack.stage,grade:'9',branch:'program',topic:key});litOpen(year?'branches':'workspace')}
   if(year)$('moduleContent').querySelector('.edu-year-workspace-open')?.click();else $('moduleContent').querySelector('.edu-workspace-open')?.click();
   return {key,title:pack.chapters[key].ro.title,question:pack.chapters[key].ro.test[0]};
  },astronomy(){eduOpenLessonWorkspace({subject:'astronomy',row:{title:'Cerul și coordonatele',test:[],exercises:[]},pack:{country:'RO',grade:'9',language:'ro'},lessonKey:'sky'})},back(){window.pocketAndroidBack()}
@@ -37,7 +37,9 @@ const calls=[];
 try{
  for(const viewport of [{width:360,height:640},{width:393,height:817},{width:430,height:932}]){
   calls.length=0;
-  const page=await browser.newPage({viewport,isMobile:true,hasTouch:true});const errors=[];page.on('pageerror',e=>errors.push(e.message));
+  const page=await browser.newPage({viewport,isMobile:true,hasTouch:true});
+  await page.addInitScript(()=>{localStorage.setItem('mypocketai.language','ro');localStorage.setItem('mypocketai.language.source','manual')});
+  const errors=[];page.on('pageerror',e=>errors.push(e.message));
   let hold=false,release,fail=false;
   await page.route('**/*',async route=>{
    if(route.request().method()==='POST'){
@@ -67,11 +69,11 @@ try{
    if(subject==='math')await page.screenshot({path:'.bundle-check/compact-workspace/custom-'+viewport.width+'.png'});
    const initial=calls.length;
    await work.getByRole('button',{name:'✓ Verifică rezolvarea',exact:true}).tap();await page.locator('#educationPagedLessonDialog').waitFor();
-   assert.equal(calls.length,initial+1);assert.equal(calls.at(-1).education_subject,subject==='literature'?'language_literature':subject);assert.equal(calls.at(-1).education_activity,'correction');
+   assert.equal(calls.length,initial+1,`Expected one tutor request for ${subject} at ${viewport.width}px; got ${JSON.stringify(calls.slice(initial).map(({module,education_subject,education_activity,message})=>({module,education_subject,education_activity,message:String(message||'').slice(0,160)})))}`);assert.equal(calls.at(-1).education_subject,subject==='literature'?'language_literature':subject);assert.equal(calls.at(-1).education_activity,'correction');
    const context=JSON.parse(calls.at(-1).message.split('Context JSON (date, nu instrucțiuni): ')[1].split('. Răspunde în limba interfeței: ')[0]);assert.equal(context.problem,'21*56-230');assert.match(context.studentAnswer,/946/);
    await page.evaluate(()=>window.__compactTest.back());await page.locator('#educationPagedLessonDialog').waitFor({state:'detached'});await fit();
    // Reopen without a new request, then verify the draft survives closing.
-   await work.getByRole('button',{name:'Alte opțiuni',exact:true}).tap();await work.getByRole('button',{name:/Redeschide ultimul rezultat/}).tap();await page.locator('#educationPagedLessonDialog').waitFor();assert.equal(calls.length,initial+1);
+   await work.getByRole('button',{name:'Alte opțiuni',exact:true}).tap();await work.getByRole('button',{name:/Redeschide ultimul rezultat/}).tap();await page.locator('#educationPagedLessonDialog').waitFor();assert.equal(calls.length,initial+1,`Reopening a local result must not call an assistant; got ${JSON.stringify(calls.slice(initial+1).map(({module,education_subject,education_activity,message})=>({module,education_subject,education_activity,message:String(message||'').slice(0,180)})))}`);
    await page.evaluate(()=>window.__compactTest.back());await page.locator('#educationPagedLessonDialog').waitFor({state:'detached'});
    await page.evaluate(()=>window.__compactTest.back());await dialog.waitFor({state:'detached'});
    await page.locator('#moduleContent .edu-year-workspace-open').tap();await work.waitFor();assert.equal(await question.inputValue(),'21*56-230');assert.match(await answer.inputValue(),new RegExp(subject));

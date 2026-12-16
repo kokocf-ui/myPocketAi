@@ -67,8 +67,18 @@ for(const country of EDUCATION_EUROPE_COUNTRIES){
    for(const branch of plan.units){
     const lessons=mathCountryCourseEntries({country,stage:schoolStage,grade:year.id,
      phase,phases:alignment.phases,topic:branch.id});
-    assert.ok(lessons.length>=3,
-     country+'/'+stage+'/'+year.id+'/'+branch.id+' lacks year-appropriate detailed maths lessons');
+    if(country==='NL'&&['primary','lower'].includes(schoolStage)){
+     assert.ok(lessons.length>=1,
+      country+'/'+stage+'/'+year.id+'/'+branch.id+' lacks its authored Dutch lesson');
+     assert.ok(lessons.every(lesson=>lesson.sourceLanguage==='nl'&&
+      lesson.sourceStatus==='dutch-original-general-curriculum'),
+      'Netherlands primary/underbouw routes must keep their native authored lessons identifiable');
+     assert.ok(lessons.every(lesson=>mathInDepthMaterial(lesson).length>=420),
+      'Every Netherlands authored maths lesson needs readable explanation, worked example, practice and answer');
+    }else{
+     assert.ok(lessons.length>=3,
+      country+'/'+stage+'/'+year.id+'/'+branch.id+' lacks year-appropriate detailed maths lessons');
+    }
    }
    countryChecks++;
   }

@@ -1,0 +1,374 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "NL",
+ "stage": "lower",
+ "grade": "V1",
+ "version": "2d78c2ea749f3fb95222d15e240c770f776674751aba0ae36e9a1884130fef45",
+ "source": "https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-kerndoelen/nederlands/@25214/kerndoelen-voortgezet-onderwijs/",
+ "sourceTitle": "SLO (2026), kerndoelen Nederlands — onderbouw voortgezet onderwijs, VO · onderbouw · jaar 1. Scholen vertalen brede doelen naar hun eigen leerjaren; deze originele oefenstof is geen officieel jaarprogramma. Onafhankelijke pedagogische en taalkundige beoordeling staat nog open.",
+ "status": "original-material-review-pending",
+ "sourceLanguage": "nl",
+ "labels": [
+  "Eigen oefenset · onafhankelijke beoordeling in afwachting · VO · onderbouw · jaar 1",
+  "Leerdoel",
+  "Origineel voorbeeld",
+  "Uitwerking",
+  "Oefeningen",
+  "Test jezelf",
+  "Eigen oefenmateriaal; geen officiële toets, jaarprogramma of verplichte leeslijst.",
+  "Stap voor stap",
+  "Antwoorden en aandachtspunten"
+ ],
+ "chapters": {
+  "eu-year-nl-lower-v1-parcurs": {
+   "nl": {
+    "title": "Leesdoel, taal en verhaal",
+    "theory": "Een lezer gebruikt luisteren, lezen, spreken en schrijven samen: je kiest een doel, merkt iets op en bespreekt of noteert wat je wilt begrijpen. Maak onderscheid tussen letterlijk gegeven informatie, interpretatie en eigen oordeel; verwijs waar mogelijk naar tekstbewijs. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Tekstdoel, genre en perspectief herkennen en je uitleg met tekstbewijs ondersteunen. Dit is geen vastgestelde leerstofvolgorde voor VO · onderbouw · jaar 1.",
+    "sample": "Evi leest een novelle over een verhuizing in de mediatheek van de school. Daarna kiest Evi één zin die opvalt en bespreekt die met Yusuf. Ten slotte schrijven ze samen op wat ze nog willen weten.",
+    "worked": "Evi leest een verhaal, kiest een opvallende zin, bespreekt die met Yusuf en schrijft een vraag op. Zo combineert dit voorbeeld lezen, spreken en schrijven; de precieze leesvoorkeur blijft persoonlijk.",
+    "exercises": [
+     "Lees het voorbeeld nog een keer en wijs de belangrijkste aanwijzing aan.",
+     "Vertel in je eigen woorden wat er gebeurt of wordt bedoeld.",
+     "Kies één woord dat je wilt uitleggen en gebruik de context.",
+     "Schrijf een vervolgvraag die met het voorbeeld te beantwoorden is.",
+     "Controleer of je antwoord past bij de tekst en de opdracht."
+    ],
+    "test": [
+     "Wat leest Evi?",
+     "Welke zin kiest Evi?",
+     "Met wie bespreekt Evi de zin?",
+     "Wat schrijven ze ten slotte op?",
+     "Welk deel van de leeservaring kan voor iedere lezer anders zijn?"
+    ],
+    "steps": [
+     "Lees de opdracht en bepaal eerst welk doel of welk begrip centraal staat.",
+     "Markeer concrete woorden, tekstgegevens of taalkeuzes die je antwoord kunnen steunen.",
+     "Formuleer een antwoord en maak zichtbaar welk bewijs daarbij hoort.",
+     "Controleer of je conclusie niet stelliger is dan het beschikbare bewijs."
+    ],
+    "answers": [
+     "een novelle over een verhuizing",
+     "Eén zin die opvalt.",
+     "Yusuf",
+     "Wat ze nog willen weten.",
+     "De persoonlijke voorkeur of welke zin iemand het meest aanspreekt."
+    ]
+   }
+  },
+  "eu-year-nl-lower-v1-intelegere": {
+   "nl": {
+    "title": "Tekstbegrip: feiten, volgorde en vragen",
+    "theory": "Haal informatie uit de tekst, zet gebeurtenissen in volgorde en onderscheid wat er staat van wat je alleen vermoedt. Maak onderscheid tussen letterlijk gegeven informatie, interpretatie en eigen oordeel; verwijs waar mogelijk naar tekstbewijs. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Tekstdoel, genre en perspectief herkennen en je uitleg met tekstbewijs ondersteunen. Dit is geen vastgestelde leerstofvolgorde voor VO · onderbouw · jaar 1.",
+    "sample": "Evi vindt een bericht met twee verschillende koppen in de mediatheek van de school. Eerst leest Evi de aanwijzing die erbij ligt. Daarna legt Evi een bericht met twee verschillende koppen op de tafel voor Yusuf. Samen tekenen ze een kaart van de plek.",
+    "worked": "De tekst zegt letterlijk dat Evi een bericht met twee verschillende koppen in de mediatheek van de school vindt, eerst de aanwijzing leest en het voor Yusuf neerlegt. Daarna tekenen ze samen een kaart. De reden waarom ze die kaart maken wordt niet uitgelegd.",
+    "exercises": [
+     "Lees het voorbeeld nog een keer en wijs de belangrijkste aanwijzing aan.",
+     "Vertel in je eigen woorden wat er gebeurt of wordt bedoeld.",
+     "Kies één woord dat je wilt uitleggen en gebruik de context.",
+     "Schrijf een vervolgvraag die met het voorbeeld te beantwoorden is.",
+     "Controleer of je antwoord past bij de tekst en de opdracht."
+    ],
+    "test": [
+     "Waar vindt Evi een bericht met twee verschillende koppen?",
+     "Wat doet Evi eerst?",
+     "Voor wie legt Evi het voorwerp neer?",
+     "Wat tekenen ze samen?",
+     "Waarom tekenen ze de kaart?"
+    ],
+    "steps": [
+     "Lees de opdracht en bepaal eerst welk doel of welk begrip centraal staat.",
+     "Markeer concrete woorden, tekstgegevens of taalkeuzes die je antwoord kunnen steunen.",
+     "Formuleer een antwoord en maak zichtbaar welk bewijs daarbij hoort.",
+     "Controleer of je conclusie niet stelliger is dan het beschikbare bewijs."
+    ],
+    "answers": [
+     "In de mediatheek van de school.",
+     "De aanwijzing lezen die erbij ligt.",
+     "Yusuf",
+     "Een kaart van de plek.",
+     "Dat staat niet in het fragment; de tekst geeft geen reden."
+    ]
+   }
+  },
+  "eu-year-nl-lower-v1-narativ": {
+   "nl": {
+    "title": "Verhaal: personage, probleem en verandering",
+    "theory": "Volg wie iets wil, welke hindernis ontstaat en wat er verandert. Onderbouw je uitleg met een concrete aanwijzing uit het verhaal. Maak onderscheid tussen letterlijk gegeven informatie, interpretatie en eigen oordeel; verwijs waar mogelijk naar tekstbewijs. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Tekstdoel, genre en perspectief herkennen en je uitleg met tekstbewijs ondersteunen. Dit is geen vastgestelde leerstofvolgorde voor VO · onderbouw · jaar 1.",
+    "sample": "Evi wil begrijpen hoe de kop de verwachting van de lezer stuurt. Onderweg merkt Evi dat de kop geeft een stelliger oordeel dan de tekst zelf. Evi vraagt Yusuf om hulp. Samen vergelijken ze de bewoordingen in de kop met de informatie in het artikel. Aan het einde controleren ze of hun plan heeft gewerkt.",
+    "worked": "Het verhaal begint met een doel: Evi wil begrijpen hoe de kop de verwachting van de lezer stuurt. De hindernis is de kop geeft een stelliger oordeel dan de tekst zelf; daarna vraagt Evi Yusuf om hulp. De afloop is dat ze samen vergelijken ze de bewoordingen in de kop met de informatie in het artikel.",
+    "exercises": [
+     "Lees het voorbeeld nog een keer en wijs de belangrijkste aanwijzing aan.",
+     "Vertel in je eigen woorden wat er gebeurt of wordt bedoeld.",
+     "Kies één woord dat je wilt uitleggen en gebruik de context.",
+     "Schrijf een vervolgvraag die met het voorbeeld te beantwoorden is.",
+     "Controleer of je antwoord past bij de tekst en de opdracht."
+    ],
+    "test": [
+     "Wat wil Evi bereiken?",
+     "Welke hindernis ontstaat?",
+     "Aan wie vraagt Evi hulp?",
+     "Wat doen ze samen?",
+     "Welke gebeurtenis laat zien dat het plan gewerkt heeft?"
+    ],
+    "steps": [
+     "Lees de opdracht en bepaal eerst welk doel of welk begrip centraal staat.",
+     "Markeer concrete woorden, tekstgegevens of taalkeuzes die je antwoord kunnen steunen.",
+     "Formuleer een antwoord en maak zichtbaar welk bewijs daarbij hoort.",
+     "Controleer of je conclusie niet stelliger is dan het beschikbare bewijs."
+    ],
+    "answers": [
+     "begrijpen hoe de kop de verwachting van de lezer stuurt",
+     "de kop geeft een stelliger oordeel dan de tekst zelf",
+     "Yusuf",
+     "vergelijken ze de bewoordingen in de kop met de informatie in het artikel",
+     "Aan het einde controleren ze of hun plan heeft gewerkt."
+    ]
+   }
+  },
+  "eu-year-nl-lower-v1-poezie": {
+   "nl": {
+    "title": "Poëzie: klank, beeld en betekenis",
+    "theory": "Lees de versregels aandachtig. Let op klank, herhaling en beeldspraak; leg uit welk effect je leest, zonder één interpretatie als de enige juiste te presenteren. Maak onderscheid tussen letterlijk gegeven informatie, interpretatie en eigen oordeel; verwijs waar mogelijk naar tekstbewijs. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Tekstdoel, genre en perspectief herkennen en je uitleg met tekstbewijs ondersteunen. Dit is geen vastgestelde leerstofvolgorde voor VO · onderbouw · jaar 1.",
+    "sample": "De kop staat in het licht,\nde alinea blijft bedaard.\nWie leest wat erna komt,\nziet hoe het oordeel vaart.",
+    "worked": "Het gedicht bestaat uit 4 versregels. Een concreet beeld is het verschil tussen een opvallende kop en een rustige alinea. De regels kunnen een sfeer oproepen, maar een persoonlijke interpretatie moet aansluiten op woorden die werkelijk in het gedicht staan.",
+    "exercises": [
+     "Lees het voorbeeld nog een keer en wijs de belangrijkste aanwijzing aan.",
+     "Vertel in je eigen woorden wat er gebeurt of wordt bedoeld.",
+     "Kies één woord dat je wilt uitleggen en gebruik de context.",
+     "Schrijf een vervolgvraag die met het voorbeeld te beantwoorden is.",
+     "Controleer of je antwoord past bij de tekst en de opdracht."
+    ],
+    "test": [
+     "Hoeveel versregels heeft het voorbeeld?",
+     "Welk concreet beeld wordt genoemd?",
+     "Welke woorden helpen jou de sfeer te beschrijven?",
+     "Welke mogelijke betekenis lees jij in het gedicht?",
+     "Welk woord of beeld ondersteunt jouw uitleg?"
+    ],
+    "steps": [
+     "Lees de opdracht en bepaal eerst welk doel of welk begrip centraal staat.",
+     "Markeer concrete woorden, tekstgegevens of taalkeuzes die je antwoord kunnen steunen.",
+     "Formuleer een antwoord en maak zichtbaar welk bewijs daarbij hoort.",
+     "Controleer of je conclusie niet stelliger is dan het beschikbare bewijs."
+    ],
+    "answers": [
+     "4 versregels.",
+     "het verschil tussen een opvallende kop en een rustige alinea",
+     "Een eigen antwoord met ten minste één passend woord of beeld uit het gedicht.",
+     "Een eigen, mogelijke interpretatie; meer dan één uitleg kan verdedigbaar zijn.",
+     "Een letterlijk woord of beeld uit het gedicht dat bij de interpretatie past."
+    ]
+   }
+  },
+  "eu-year-nl-lower-v1-dialog": {
+   "nl": {
+    "title": "Gesprek: luisteren, reageren en doorvragen",
+    "theory": "Een goed gesprek sluit aan op de ander. Luister naar de vraag, reageer duidelijk en stel een vervolgvraag als informatie ontbreekt. Maak onderscheid tussen letterlijk gegeven informatie, interpretatie en eigen oordeel; verwijs waar mogelijk naar tekstbewijs. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Tekstdoel, genre en perspectief herkennen en je uitleg met tekstbewijs ondersteunen. Dit is geen vastgestelde leerstofvolgorde voor VO · onderbouw · jaar 1.",
+    "sample": "Evi: “Welke kop geeft het artikel het eerlijkst weer?”\nYusuf: “De opvallendste kop klinkt zekerder dan de tekst.”\nEvi: “Laten we de beweringen met de alinea vergelijken.”\nYusuf: “Goed. Daarna schrijven we op wat we hebben ontdekt.”",
+    "worked": "Evi stelt een vraag over een novelle over een verhuizing; Yusuf reageert en noemt wat eerst besproken moet worden. Daarna doet Evi een vervolgstap voor. De sprekers luisteren op elkaar en bouwen het gesprek op.",
+    "exercises": [
+     "Lees het voorbeeld nog een keer en wijs de belangrijkste aanwijzing aan.",
+     "Vertel in je eigen woorden wat er gebeurt of wordt bedoeld.",
+     "Kies één woord dat je wilt uitleggen en gebruik de context.",
+     "Schrijf een vervolgvraag die met het voorbeeld te beantwoorden is.",
+     "Controleer of je antwoord past bij de tekst en de opdracht."
+    ],
+    "test": [
+     "Wie stelt de eerste vraag?",
+     "Waarover gaat de vraag?",
+     "Wat wil Yusuf eerst doen?",
+     "Wat stelt Evi daarna voor?",
+     "Noem een passende vervolgvraag."
+    ],
+    "steps": [
+     "Lees de opdracht en bepaal eerst welk doel of welk begrip centraal staat.",
+     "Markeer concrete woorden, tekstgegevens of taalkeuzes die je antwoord kunnen steunen.",
+     "Formuleer een antwoord en maak zichtbaar welk bewijs daarbij hoort.",
+     "Controleer of je conclusie niet stelliger is dan het beschikbare bewijs."
+    ],
+    "answers": [
+     "Evi",
+     "een novelle over een verhuizing",
+     "De opvallendste kop klinkt zekerder dan de tekst.",
+     "Laten we de beweringen met de alinea vergelijken.",
+     "Een open vraag die helpt om de tekst of het voorstel beter te begrijpen."
+    ]
+   }
+  },
+  "eu-year-nl-lower-v1-vocabular": {
+   "nl": {
+    "title": "Woordenschat: betekenis in context",
+    "theory": "Leid de betekenis van een woord af uit de zinnen eromheen. Controleer je vermoeden met een woordenboek of een andere betrouwbare bron. Maak onderscheid tussen letterlijk gegeven informatie, interpretatie en eigen oordeel; verwijs waar mogelijk naar tekstbewijs. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Tekstdoel, genre en perspectief herkennen en je uitleg met tekstbewijs ondersteunen. Dit is geen vastgestelde leerstofvolgorde voor VO · onderbouw · jaar 1.",
+    "sample": "Het woord “perspectief” staat in deze uitleg. Een contextaanwijzing is: Evi beschrijft wat de verhuizing voor de hoofdpersoon betekent; Yusuf let op wat de buurman ziet. Gebruik die aanwijzing om de betekenis te onderzoeken.",
+    "worked": "Het voorbeeld geeft bij het woord “perspectief” een aanwijzing: Evi beschrijft wat de verhuizing voor de hoofdpersoon betekent; Yusuf let op wat de buurman ziet. Daarmee kun je de betekenis de positie of invalshoek van waaruit iemand een situatie bekijkt of vertelt afleiden. Controleer daarna of die uitleg in de hele zin past.",
+    "exercises": [
+     "Lees het voorbeeld nog een keer en wijs de belangrijkste aanwijzing aan.",
+     "Vertel in je eigen woorden wat er gebeurt of wordt bedoeld.",
+     "Kies één woord dat je wilt uitleggen en gebruik de context.",
+     "Schrijf een vervolgvraag die met het voorbeeld te beantwoorden is.",
+     "Controleer of je antwoord past bij de tekst en de opdracht."
+    ],
+    "test": [
+     "Welk woord wordt uitgelegd?",
+     "Welke contextaanwijzing staat erbij?",
+     "Wat betekent “perspectief” hier?",
+     "Welk hulpmiddel kan de betekenis verder controleren?",
+     "Schrijf zelf een zin met “perspectief”."
+    ],
+    "steps": [
+     "Lees de opdracht en bepaal eerst welk doel of welk begrip centraal staat.",
+     "Markeer concrete woorden, tekstgegevens of taalkeuzes die je antwoord kunnen steunen.",
+     "Formuleer een antwoord en maak zichtbaar welk bewijs daarbij hoort.",
+     "Controleer of je conclusie niet stelliger is dan het beschikbare bewijs."
+    ],
+    "answers": [
+     "perspectief",
+     "Evi beschrijft wat de verhuizing voor de hoofdpersoon betekent; Yusuf let op wat de buurman ziet",
+     "de positie of invalshoek van waaruit iemand een situatie bekijkt of vertelt.",
+     "Een woordenboek of een tweede betrouwbare bron.",
+     "Een eigen zin waarin de betekenis van het woord duidelijk past."
+    ]
+   }
+  },
+  "eu-year-nl-lower-v1-exprimare": {
+   "nl": {
+    "title": "Taalbeschouwing: formuleren en taalverzorging: werkwoordsvorm bij een enkelvoudig onderwerp",
+    "theory": "Bekijk hoe woordkeuze, zinsbouw, spelling en leestekens de betekenis beïnvloeden. Verbeter een zin en leg uit welke aanwijzing je gebruikte. Maak onderscheid tussen letterlijk gegeven informatie, interpretatie en eigen oordeel; verwijs waar mogelijk naar tekstbewijs. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Tekstdoel, genre en perspectief herkennen en je uitleg met tekstbewijs ondersteunen. Dit is geen vastgestelde leerstofvolgorde voor VO · onderbouw · jaar 1.",
+    "sample": "Onjuiste versie: “De ik-verteller vertellen het voorval achteraf”\nVerbeterde versie: “De ik-verteller vertelt het voorval achteraf.”",
+    "worked": "De juiste versie is “De ik-verteller vertelt het voorval achteraf.” omdat zoek in een hoofdzin de persoonsvorm en controleer of die overeenkomt met het onderwerp. In deze oefening verandert vertellen wordt vertelt, omdat “de ik-verteller” enkelvoud is. Lees na het verbeteren de hele zin om te controleren of de betekenis behouden blijft.",
+    "exercises": [
+     "Verbeter de eerste versie met de regel: werkwoordsvorm bij een enkelvoudig onderwerp.",
+     "Leg uit waarom de verbeterde versie past.",
+     "Maak zelf een tweede voorbeeld van werkwoordsvorm bij een enkelvoudig onderwerp.",
+     "Lees beide zinnen hardop en luister naar het verschil.",
+     "Controleer hoofdletters, spelling en leestekens in je eigen voorbeeld."
+    ],
+    "test": [
+     "Welke versie is correct?",
+     "Wat verandert er tussen de twee versies?",
+     "Welke regel helpt bij deze verbetering?",
+     "Schrijf een nieuwe zin waarin je dezelfde regel toepast.",
+     "Waarom lees je de volledige zin na het verbeteren?"
+    ],
+    "steps": [
+     "Lees de opdracht en bepaal eerst welk doel of welk begrip centraal staat.",
+     "Markeer concrete woorden, tekstgegevens of taalkeuzes die je antwoord kunnen steunen.",
+     "Formuleer een antwoord en maak zichtbaar welk bewijs daarbij hoort.",
+     "Controleer of je conclusie niet stelliger is dan het beschikbare bewijs."
+    ],
+    "answers": [
+     "De ik-verteller vertelt het voorval achteraf.",
+     "vertellen wordt vertelt, omdat “de ik-verteller” enkelvoud is",
+     "Zoek in een hoofdzin de persoonsvorm en controleer of die overeenkomt met het onderwerp.",
+     "Een eigen correcte zin waarin dezelfde regel zichtbaar is.",
+     "Om te controleren of de formulering klopt en de bedoelde betekenis behouden blijft."
+    ]
+   }
+  },
+  "eu-year-nl-lower-v1-redactare": {
+   "nl": {
+    "title": "Schrijven: doel, publiek en herziening",
+    "theory": "Bepaal voor wie je schrijft en waarom. Orden je ideeën, geef passende details en lees je tekst terug op begrijpelijkheid en taalverzorging. Maak onderscheid tussen letterlijk gegeven informatie, interpretatie en eigen oordeel; verwijs waar mogelijk naar tekstbewijs. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Tekstdoel, genre en perspectief herkennen en je uitleg met tekstbewijs ondersteunen. Dit is geen vastgestelde leerstofvolgorde voor VO · onderbouw · jaar 1.",
+    "sample": "Bericht aan Yusuf: “Ik koos een novelle over een verhuizing voor onze leesgroep. Een idee om te bespreken is: de kop moet worden vergeleken met de onderliggende informatie. Ik raad het boek aan aan lezers die graag uitleggen hoe aanwijzingen uit de tekst een interpretatie ondersteunen.”",
+    "worked": "Het bericht is aan Yusuf gericht en noemt een novelle over een verhuizing. De schrijver noemt als bespreekpunt: de kop moet worden vergeleken met de onderliggende informatie. Zo herkent de lezer zowel de doelgroep als een eigen leesreactie.",
+    "exercises": [
+     "Markeer in het voorbeeld het doel en de beoogde lezer.",
+     "Onderstreep de reden die de schrijver geeft.",
+     "Schrijf een eigen aanbeveling van drie samenhangende zinnen.",
+     "Vervang één vaag woord door een preciezer woord.",
+     "Lees je tekst na alsof je de beoogde lezer bent."
+    ],
+    "test": [
+     "Aan wie is het bericht gericht?",
+     "Voor welk doel is het geschreven?",
+     "Welk boek koos Evi?",
+     "Welk idee wil de schrijver bespreken?",
+     "Welke wijziging kan het bericht nog duidelijker maken?"
+    ],
+    "steps": [
+     "Lees de opdracht en bepaal eerst welk doel of welk begrip centraal staat.",
+     "Markeer concrete woorden, tekstgegevens of taalkeuzes die je antwoord kunnen steunen.",
+     "Formuleer een antwoord en maak zichtbaar welk bewijs daarbij hoort.",
+     "Controleer of je conclusie niet stelliger is dan het beschikbare bewijs."
+    ],
+    "answers": [
+     "Yusuf",
+     "Om de keuze voor een leesgroep toe te lichten en het boek aan te bevelen.",
+     "een novelle over een verhuizing",
+     "de kop moet worden vergeleken met de onderliggende informatie",
+     "Een eigen voorstel, bijvoorbeeld de aanbeveling aanvullen met een concreet tekstbewijs."
+    ]
+   }
+  },
+  "eu-year-nl-lower-v1-interpretare": {
+   "nl": {
+    "title": "Literatuur: leeservaring, perspectief en bewijs",
+    "theory": "Beschrijf eerst wat je werkelijk in een literaire tekst waarneemt. Formuleer daarna een mogelijke betekenis en steun die met tekstbewijs. Maak onderscheid tussen letterlijk gegeven informatie, interpretatie en eigen oordeel; verwijs waar mogelijk naar tekstbewijs. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Tekstdoel, genre en perspectief herkennen en je uitleg met tekstbewijs ondersteunen. Dit is geen vastgestelde leerstofvolgorde voor VO · onderbouw · jaar 1.",
+    "sample": "In de mediatheek van de school legt Evi een bericht met twee verschillende koppen op de lege stoel naast zich. Wanneer Yusuf binnenkomt, schuift Evi de stoel iets naar voren. Geen van beiden legt uit waarom.",
+    "worked": "Zeker is dat Evi een bericht met twee verschillende koppen op de lege stoel legt en de stoel naar voren schuift wanneer Yusuf binnenkomt. Waarom Evi dat doet, staat er niet bij. Een interpretatie is dus mogelijk, maar moet als mogelijkheid worden geformuleerd.",
+    "exercises": [
+     "Markeer eerst alleen handelingen die letterlijk worden verteld.",
+     "Bedenk twee verschillende verklaringen voor de handeling.",
+     "Kies voor elke verklaring één tekstaanwijzing.",
+     "Bespreek welke informatie ontbreekt.",
+     "Formuleer een voorzichtige interpretatie met “mogelijk” of “misschien”."
+    ],
+    "test": [
+     "Wat legt Evi op de stoel?",
+     "Wat gebeurt er als Yusuf binnenkomt?",
+     "Welke feiten zijn zeker?",
+     "Waarom legt Evi het voorwerp daar?",
+     "Welk extra detail zou jouw interpretatie helpen toetsen?"
+    ],
+    "steps": [
+     "Lees de opdracht en bepaal eerst welk doel of welk begrip centraal staat.",
+     "Markeer concrete woorden, tekstgegevens of taalkeuzes die je antwoord kunnen steunen.",
+     "Formuleer een antwoord en maak zichtbaar welk bewijs daarbij hoort.",
+     "Controleer of je conclusie niet stelliger is dan het beschikbare bewijs."
+    ],
+    "answers": [
+     "een bericht met twee verschillende koppen",
+     "Evi schuift de stoel iets naar voren.",
+     "Dat Evi het voorwerp neerlegt, Yusuf binnenkomt en de stoel wordt verschoven.",
+     "Dat wordt niet verteld; er zijn meerdere mogelijke verklaringen.",
+     "Een eigen antwoord, bijvoorbeeld wat de personages zeggen of wat eerder in het verhaal gebeurde."
+    ]
+   }
+  },
+  "eu-year-nl-lower-v1-verificare": {
+   "nl": {
+    "title": "Toepassen: bronnen, lezen en reflecteren",
+    "theory": "Controleer wie informatie maakte, waar en wanneer die verscheen en wat de tekst wel of niet zegt. Maak zichtbaar waar een antwoord op gebaseerd is. Maak onderscheid tussen letterlijk gegeven informatie, interpretatie en eigen oordeel; verwijs waar mogelijk naar tekstbewijs. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Tekstdoel, genre en perspectief herkennen en je uitleg met tekstbewijs ondersteunen. Dit is geen vastgestelde leerstofvolgorde voor VO · onderbouw · jaar 1.",
+    "sample": "Leesclubbericht: “een novelle over een verhuizing ligt klaar in de mediatheek van de school. Na het lezen noteert iedere deelnemer één feit uit de tekst en één vraag. De aankondiging noemt geen auteur en geen publicatiedatum.”",
+    "worked": "De aankondiging zegt dat een novelle over een verhuizing in de mediatheek van de school klaarligt en dat deelnemers één feit en één vraag noteren. Auteur en publicatiedatum ontbreken. De aankondiging bewijst dus niet wie de tekst schreef of wanneer die verscheen.",
+    "exercises": [
+     "Omcirkel informatie die letterlijk in de aankondiging staat.",
+     "Zet een ster bij gegevens die ontbreken.",
+     "Bedenk welke primaire bron je zou raadplegen.",
+     "Schrijf één feit en één open vraag op.",
+     "Leg uit waarom ontbrekende gegevens niet zelf mogen worden ingevuld."
+    ],
+    "test": [
+     "Waar ligt het boek klaar?",
+     "Wat noteert iedere deelnemer na het lezen?",
+     "Welke twee brongegevens ontbreken?",
+     "Hoe kun je de auteur of datum controleren?",
+     "Noem één feit en één vraag die je uit de aankondiging kunt halen."
+    ],
+    "steps": [
+     "Lees de opdracht en bepaal eerst welk doel of welk begrip centraal staat.",
+     "Markeer concrete woorden, tekstgegevens of taalkeuzes die je antwoord kunnen steunen.",
+     "Formuleer een antwoord en maak zichtbaar welk bewijs daarbij hoort.",
+     "Controleer of je conclusie niet stelliger is dan het beschikbare bewijs."
+    ],
+    "answers": [
+     "In de mediatheek van de school.",
+     "Eén feit uit de tekst en één vraag.",
+     "De auteur en de publicatiedatum.",
+     "Controleer het boek, de oorspronkelijke publicatie of een betrouwbare catalogus.",
+     "Een feit: het boek ligt klaar op de genoemde plek. Een vraag: wie schreef het of wanneer verscheen het?"
+    ]
+   }
+  }
+ }
+}

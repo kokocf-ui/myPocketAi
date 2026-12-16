@@ -1,11 +1,13 @@
 // Verification for Mathematics school textbook & curriculum reference correlation (2026/27):
 // 1. Romania Grades I–XII (math_ro_textbook_correlation_2026.mjs)
 // 2. All 48 other school-pack jurisdictions across Batches 1–8 (math_textbook_correlation_all_2026.mjs)
-// 3. Decoupled curriculum packs across all 50 / 50 European countries:
-//    620/620 school packs carry manualExample + textbooks[] (including 18 Dutch course/year routes);
+// 3. Mathematics decoupled curriculum packs across all 50 / 50 European countries:
+//    622/622 school packs retain a manualExample pointer + textbooks[] metadata;
 //    194/194 university packs (including VA univ-1..univ-4) stay manualExample === null;
-//    total = 814 decoupled packs.
-// 4. Zero copied textbook prose & honest readiness (fullyApproved === 0).
+//    total = 816 Mathematics packs.
+// 4. Across Math + Sciences, framework citations remain distinct from literal manual examples;
+//    NL Physics, Chemistry and Biology school routes use qualified framework-only sources.
+// 5. Zero copied textbook prose & honest readiness (fullyApproved === 0).
 
 import assert from 'node:assert/strict';
 import worker from './index.js';
@@ -81,23 +83,45 @@ for (const country of ALL_SCHOOL_TEXTBOOK_COUNTRIES) {
     `${country} university stage must not return a school textbook`);
 }
 
-// 3. Verify all 814 Mathematics decoupled packs across 50/50 countries (620 school + 194 university)
+// 3. Verify all 816 Mathematics decoupled packs across 50/50 countries (622 school + 194 university)
 //    plus textbook & university invariants across ALL decoupled packs (Math + Sciences).
-assert.equal(MATH_DECOUPLED_CURRICULUM_PACKS.length, 814, 'Total Mathematics decoupled packs must equal 814 across all 50 countries');
+assert.equal(MATH_DECOUPLED_CURRICULUM_PACKS.length, 816, 'Total Mathematics decoupled packs must equal 816 across all 50 countries');
 const mathSchoolPacks = MATH_DECOUPLED_CURRICULUM_PACKS.filter(p => p.stage !== 'advanced');
 const mathUnivPacks = MATH_DECOUPLED_CURRICULUM_PACKS.filter(p => p.stage === 'advanced');
-assert.equal(mathSchoolPacks.length, 620, 'Expected 620 Mathematics school packs across the 49 school systems (including Dutch track/course routes)');
+assert.equal(mathSchoolPacks.length, 622, 'Expected 622 Mathematics school packs across the 49 school systems (including Dutch integrated-primary and track/course routes)');
 assert.equal(mathUnivPacks.length, 194, 'Expected 194 Mathematics university packs across all 50 European jurisdictions');
 assert.equal(ALL_DECOUPLED_CURRICULUM_PACKS.length, MATH_DECOUPLED_CURRICULUM_PACKS.length + SCIENCE_DECOUPLED_CURRICULUM_PACKS.length);
 
 const schoolPacks = ALL_DECOUPLED_CURRICULUM_PACKS.filter(p => p.stage !== 'advanced');
 const univPacks = ALL_DECOUPLED_CURRICULUM_PACKS.filter(p => p.stage === 'advanced');
 
+let schoolPacksWithManualExample=0;
 for (const pack of schoolPacks) {
-  assert.ok(
-    typeof pack.manualExample === 'string' && pack.manualExample.startsWith('https://'),
-    `School pack ${pack.country}:${pack.stage}:${pack.grade} missing https manualExample`
-  );
+  const isDutchFrameworkReference=pack.country==='NL'&&
+    ['biology','physics','chemistry'].includes(pack.subject);
+  if(isDutchFrameworkReference){
+    assert.equal(pack.manualExample,null,
+      `Dutch ${pack.subject} ${pack.stage}:${pack.grade} has a framework entry, not a claimed manual example`);
+    const allowedStatuses={
+      physics:['integrated-primary-goals-not-year-sequenced',
+       'integrated-and-vmbo-mixed-goals-not-year-sequenced',
+       'track-dependent-exam-entry-point-not-year-specific'],
+      chemistry:['integrated-primary-goals-not-separate-chemistry',
+       'slo-stage-goals-and-advisory-underbouw-map',
+       'track-structure-and-exam-portal-not-annual-syllabus'],
+      biology:['integrated-primary-learning-goals-not-annual-sequence',
+       'slo-stage-goals-not-annual-sequence',
+       'track-dependent-exam-reference-not-year-sequenced']
+    }[pack.subject];
+    assert.ok(allowedStatuses.includes(pack.textbooks?.[0]?.sourceStatus),
+      `Dutch ${pack.subject} ${pack.stage}:${pack.grade} must keep its qualified framework source`);
+  }else{
+    assert.ok(
+      typeof pack.manualExample === 'string' && pack.manualExample.startsWith('https://'),
+      `School pack ${pack.country}:${pack.stage}:${pack.grade} missing https manualExample`
+    );
+    schoolPacksWithManualExample++;
+  }
   assert.ok(
     Array.isArray(pack.textbooks) && pack.textbooks.length >= 1,
     `School pack ${pack.country}:${pack.stage}:${pack.grade} missing textbooks[]`
@@ -110,6 +134,14 @@ for (const pack of schoolPacks) {
     assert.ok(String(v).length <= 260, `Textbook metadata ${pack.country}/${pack.grade}.${k} exceeds bibliographic length`);
   }
 }
+assert.equal(schoolPacks.filter(pack=>pack.subject==='physics'&&pack.country==='NL').length,14,
+  'All Netherlands primary, lower and upper Physics routes use qualified framework-only citations');
+assert.equal(schoolPacks.filter(pack=>pack.subject==='chemistry'&&pack.country==='NL').length,14,
+  'All Netherlands primary, lower and upper Chemistry routes use qualified framework-only citations');
+assert.equal(schoolPacks.filter(pack=>pack.subject==='biology'&&pack.country==='NL').length,14,
+  'All Netherlands primary, lower and upper Biology routes use qualified framework-only citations');
+assert.equal(schoolPacksWithManualExample,schoolPacks.length-42,
+  'All other school packs still keep their specific manualExample evidence');
 
 for (const pack of univPacks) {
   assert.equal(pack.manualExample, null, `University pack ${pack.country}:${pack.grade} must keep manualExample = null`);
@@ -123,5 +155,5 @@ const readiness = mathCurriculumReadiness();
 assert.equal(readiness.fullyApproved, 0, 'Textbook reference correlation must not claim certified annual completion');
 
 console.log(
-  `PASS tests_math_ro_textbook_correlation_2026: 50/50 European countries correlated (${schoolPacks.length}/${schoolPacks.length} school packs have manualExample + textbooks; ${univPacks.length} university packs without textbook; total=${ALL_DECOUPLED_CURRICULUM_PACKS.length}; fullyApproved=${readiness.fullyApproved}).`
+  `PASS tests_math_ro_textbook_correlation_2026: 50/50 European countries correlated (${schoolPacksWithManualExample}/${schoolPacks.length} school packs have manualExample, all have framework citations; ${univPacks.length} university packs without textbook; total=${ALL_DECOUPLED_CURRICULUM_PACKS.length}; fullyApproved=${readiness.fullyApproved}).`
 );

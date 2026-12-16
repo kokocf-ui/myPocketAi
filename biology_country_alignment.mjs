@@ -1,6 +1,7 @@
 // School-stage evidence for Biology in European curricula.
 // Only the listed source's general framework is evidenced; no source below
 // establishes a mandatory chapter-by-year order throughout a country.
+import {NETHERLANDS_BIOLOGY_CURRICULUM_SOURCES} from './netherlands_biology_progression_2027.mjs';
 export const BIOLOGY_COUNTRY_REFERENCES=Object.freeze({
  RO:{source:'https://www.edu.ro/Ordin_ministru_3393_2017',name:'Biologie V–VIII / Științe ale naturii la primar',kind:'separate-lower',scope:'grades-5-8',
   note:'Biologia este disciplină separată în clasele V–VIII; la primar noțiunile despre viețuitoare apar în alte discipline. Materialele de liceu depind de filieră, profil și programa aplicabilă.'},
@@ -37,8 +38,10 @@ export const BIOLOGY_COUNTRY_REFERENCES=Object.freeze({
   note:'Cantonul și limba predării determină obiectivele biologice; traseul propus nu este un curriculum cantonal certificat.'},
  IT:{source:'https://www.mim.gov.it/',name:'Scienze / Biologia',kind:'integrated',scope:'school-stream',
   note:'La școala secundară inferioară, biologia este parte a Scienze; la liceu repartizarea depinde de tipul școlii și filieră.'},
- NL:{source:'https://www.slo.nl/',name:'Natuur en techniek / Biologie',kind:'mixed',scope:'core-goals',
-  note:'Țintele de învățare și cursurile pot fi integrate; tipul de școală și traseul secundar stabilesc predarea distinctă.'},
+ NL:{source:NETHERLANDS_BIOLOGY_CURRICULUM_SOURCES.mensNature.url,
+  name:'Mens en Natuur (PO/onderbouw) · Biologie (VMBO/HAVO/VWO bovenbouw)',kind:'mixed',
+  scope:'broad-learning-goals-and-track-dependent-exam-references',
+  note:'SLO Mens en Natuur oferă obiective largi, nu o secvență anuală de Biologie; țintele actualizate nu stabilesc această ordine și nu sunt un syllabus anual. În primar și onderbouw, predarea poate fi integrată sau organizată local; în bovenbouw, VMBO/HAVO/VWO au programe și sylabi de examen distincte (Examenblad 2027).'} ,
  NO:{source:'https://www.udir.no/lk20/nat01-05?lang=eng',name:'Naturfag',kind:'integrated',scope:'natural-science-competence-goals',
   note:'Naturfag este disciplina integrată; competențele sunt stabilite pe niveluri de progres, nu ca plan biologic anual universal.'},
  FI:{source:'https://www.oph.fi/en/education-and-qualifications/national-core-curriculum-primary-and-lower-secondary-basic-education',

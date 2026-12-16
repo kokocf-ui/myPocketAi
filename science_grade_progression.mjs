@@ -3,11 +3,13 @@ import {scienceLowerTopicContent} from './science_lower_secondary_lessons.mjs';
 import {SCIENCE_GUIDES} from './science_extended_theory.mjs';
 import {scienceRoGradeTopics,SCIENCE_RO_2017_SOURCE} from './science_ro_course_plan.mjs';
 import {physicsCountryGradePlan,PHYSICS_EUROPE_REFERENCES} from './physics_europe_frameworks.mjs';
+import {NETHERLANDS_PHYSICS_STAGE_GUIDANCE_2026} from './physics_netherlands_tracks_2026.mjs';
 import {biologyPrimaryTopics} from './biology_primary_years.mjs';
 import {biologyYearTopicIds} from './biology_year_distribution.mjs';
 import {biologyCountryStageInfo} from './biology_country_alignment.mjs';
 import {astronomyNationalAlignment} from './astronomy_country_alignment.mjs';
 import {chemistryCountryGradePlan} from './chemistry_country_alignment.mjs';
+import {netherlandsScienceGradePlan} from './netherlands_dutch_curriculum_2027.mjs';
 // Pan-European advisory science progression, not a national curriculum or textbook.
 // Country-specific school-year labels come from the existing country picker.
 // Subject knowledge and scientific enquiry are sequenced together.
@@ -53,6 +55,18 @@ export function scienceGradeTopicPlan({country='',subject='',stage='lower',grade
  const rows=SCIENCE_ADVISORY_PROGRESSION[stage]?.[subject]||[];
  const yearList=Array.isArray(years)?years:[];
  const yearIndex=yearList.findIndex(y=>String(y?.id)===String(grade));
+ if(String(country).toUpperCase()==='NL'&&['physics','chemistry','biology'].includes(String(subject))){
+  const dutch=netherlandsScienceGradePlan({country,subject,stage,grade,topics});
+  if(dutch)return {...dutch,
+   physicsTeachingKind:subject==='physics'?dutch.teachingKind:null,
+   physicsProgrammeName:subject==='physics'?NETHERLANDS_PHYSICS_STAGE_GUIDANCE_2026?.[dutch.stage]?.programmeName||null:null,
+   physicsSourceScope:subject==='physics'?NETHERLANDS_PHYSICS_STAGE_GUIDANCE_2026?.[dutch.stage]?.scope||null:null,
+   physicsReference:subject==='physics'?dutch.source?.[0]||null:null,
+   chemistryTeachingKind:subject==='chemistry'?dutch.teachingKind:null,
+   biologyTeachingKind:subject==='biology'?dutch.biologyTeachingKind||dutch.teachingKind:null,
+   sequenceIndex:yearIndex,yearIndex,yearCount:yearList.length,
+   yearSpecificOfficial:false,curriculumReference:dutch.source?.[0]||null};
+ }
  if(!rows.length||yearIndex<0||!grade){
   return {country,subject,stage,grade,status:'invalid-selection',topics:[],source:null};
  }

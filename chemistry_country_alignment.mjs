@@ -2,6 +2,7 @@
 // A country's school-year label is provided by the existing Education country
 // registry. An official stage framework is NOT proof of an official annual order.
 // Unknown national rules remain explicitly advisory; never silently borrow RO.
+import {NETHERLANDS_EDUCATION_SOURCES} from './education_netherlands_path.mjs';
 export const CHEMISTRY_EUROPE_REFERENCES=Object.freeze({
  RO:{source:'https://www.edu.ro/Ordin_ministru_3393_2017',kind:'separate',scope:'lower-secondary-stage',name:'Chimie, VII–VIII'},
  'GB-ENG':{source:'https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study',kind:'combined',scope:'key-stage-3',name:'Science · Chemistry component'},
@@ -17,7 +18,7 @@ export const CHEMISTRY_EUROPE_REFERENCES=Object.freeze({
  AT:{source:'https://www.bmb.gv.at/',kind:'separate',scope:'schulart-stage',name:'Chemie · Sekundarstufe I'},
  CH:{source:'https://www.edk.ch/',kind:'integrated',scope:'cantonal-lehrplan',name:'Natur und Technik (mit Chemie)'},
  BE:{source:'https://eurydice.eacea.ec.europa.eu/national-education-systems',kind:'mixed',scope:'community-dependent',name:'Sciences / Wetenschappen'},
- NL:{source:'https://www.slo.nl/',kind:'combined',scope:'onderbouw-core-goals',name:'Natuur- en scheikunde (NaSk) / Scheikunde'},
+ NL:{source:NETHERLANDS_EDUCATION_SOURCES.nationalGoals,kind:'combined',scope:'onderbouw-core-goals',name:'Natuur- en scheikunde (NaSk) / Scheikunde',noteRo:'SLO Kerndoelen este un punct de intrare pentru obiective generale de etapă, nu o succesiune anuală de Chimie. Oferta NaSk / Scheikunde depinde de filiera și școala aleasă; traseul de studiu rămâne orientativ.',noteEn:'SLO Kerndoelen is an entry point for broad stage goals, not a Chemistry year-by-year syllabus. NaSk / Scheikunde provision depends on school route; this study path remains advisory.'},
  LU:{source:'https://men.public.lu/fr/systeme-educatif/secondaire/apprentissages-evaluation/apprentissages.html',kind:'integrated',scope:'lower-secondary-sciences',name:'Sciences naturelles / Chimie'},
  PL:{source:'https://zpe.gov.pl/podstawa-programowa/szkola-podstawowa/chemia',kind:'separate',scope:'grades-vii-viii-cohort-dependent',name:'Chemia'},
  HU:{source:'https://njt.jog.gov.hu/jogszabaly/2012-110-20-22.4',kind:'mixed',scope:'grades-7-to-8-local-option',name:'Kémia / integrated science module'},
@@ -84,6 +85,9 @@ export const CHEMISTRY_YEAR_TOPIC_SUGGESTIONS=Object.freeze({
  'GB-ENG':{'Y7':['fundamentals','atomic','solutions','periodic'],
            'Y8':['bonding','reactions','inorganic','acids'],
            'Y9':['atomic','bonding','reactions','acids','solutions']},
+ NL:{'V1':['fundamentals','solutions','atomic','periodic','bonding'],
+     'V2':['atomic','periodic','bonding','reactions','inorganic','fundamentals'],
+     'V3':['reactions','inorganic','solutions','acids','bonding','periodic']},
  FR:{'6e':['fundamentals','solutions','reactions'],
      '5e':['fundamentals','solutions','atomic','reactions','periodic'],
      '4e':['atomic','bonding','reactions','solutions','acids','inorganic'],
@@ -162,7 +166,9 @@ export function chemistryCountryGradePlan({country='',stage='lower',grade='',yea
   sourceScope:reference?.scope||'European school structure, not a local chemistry syllabus',
   topics:[...topics],subjectYearIndex:indexAmong,
   subjectYearCount:offered.length,verifiedAnnual:false,
-  note:reference?
-   'Documentul susține cadrul și denumirea materiei, nu ordinea obligatorie a lecțiilor în acest an. Secvența propusă este originală și orientativă.':
-   'Programă chimică anuală neverificată pentru această țară. Materia este un parcurs original orientativ, nu o transcriere de manual.'};
+  note:code==='NL'?
+   'SLO publică obiective generale pentru etapa onderbouw, nu o secvență oficială unică pe V1/V2/V3. Temele de aici sunt o hartă originală de recapitulare și consolidare; NaSk poate integra disciplinele, deci nu se afirmă că fiecare an are Chimie separată.':
+   reference?
+    'Documentul susține cadrul și denumirea materiei, nu ordinea obligatorie a lecțiilor în acest an. Secvența propusă este originală și orientativă.':
+    'Programă chimică anuală neverificată pentru această țară. Materia este un parcurs original orientativ, nu o transcriere de manual.'};
 }

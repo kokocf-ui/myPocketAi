@@ -1,0 +1,374 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "NL",
+ "stage": "medium",
+ "grade": "V5",
+ "version": "1a4f2324f7038f7a7145e41f5e4d9b0b0f8bf743fbb4dc7918ed4f3b80740d70",
+ "source": "https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-examenprogramma/examenprogramma-nederlands/",
+ "sourceTitle": "SLO (2026), definitieve concept-examenprogramma’s Nederlandse taal en literatuur, HAVO 5 / VWO 5; beoogde invoering september 2029. Deze gedeelde, originele oefenset is geen leerweg-specifieke examentraining; actuele examensyllabi staan bij Examenblad. Onafhankelijke pedagogische en taalkundige beoordeling staat nog open.",
+ "status": "original-material-review-pending",
+ "sourceLanguage": "nl",
+ "labels": [
+  "Eigen oefenset · onafhankelijke beoordeling in afwachting · HAVO 5 / VWO 5",
+  "Leerdoel",
+  "Origineel voorbeeld",
+  "Uitwerking",
+  "Oefeningen",
+  "Test jezelf",
+  "Eigen oefenmateriaal; geen officiële toets, jaarprogramma of verplichte leeslijst.",
+  "Stap voor stap",
+  "Antwoorden en aandachtspunten"
+ ],
+ "chapters": {
+  "eu-year-nl-medium-v5-parcurs": {
+   "nl": {
+    "title": "Leesdoel, taal en verhaal",
+    "theory": "Een lezer gebruikt luisteren, lezen, spreken en schrijven samen: je kiest een doel, merkt iets op en bespreekt of noteert wat je wilt begrijpen. Onderbouw interpretaties met controleerbare tekstgegevens en maak expliciet welke conclusie zeker is en welke voorlopig blijft. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Stijl, brongebruik en samenhang vergelijken in complexe teksten en literatuur. Dit is geen vastgestelde leerstofvolgorde voor HAVO 5 / VWO 5.",
+    "sample": "Roos leest een essay over taal en identiteit in de redactieruimte van de schoolkrant. Daarna kiest Roos één zin die opvalt en bespreekt die met Jamal. Ten slotte schrijven ze samen op wat ze nog willen weten.",
+    "worked": "Roos leest een verhaal, kiest een opvallende zin, bespreekt die met Jamal en schrijft een vraag op. Zo combineert dit voorbeeld lezen, spreken en schrijven; de precieze leesvoorkeur blijft persoonlijk.",
+    "exercises": [
+     "Lees het voorbeeld nog een keer en wijs de belangrijkste aanwijzing aan.",
+     "Vertel in je eigen woorden wat er gebeurt of wordt bedoeld.",
+     "Kies één woord dat je wilt uitleggen en gebruik de context.",
+     "Schrijf een vervolgvraag die met het voorbeeld te beantwoorden is.",
+     "Controleer of je antwoord past bij de tekst en de opdracht."
+    ],
+    "test": [
+     "Wat leest Roos?",
+     "Welke zin kiest Roos?",
+     "Met wie bespreekt Roos de zin?",
+     "Wat schrijven ze ten slotte op?",
+     "Welk deel van de leeservaring kan voor iedere lezer anders zijn?"
+    ],
+    "steps": [
+     "Lees de opdracht en bepaal eerst welk doel of welk begrip centraal staat.",
+     "Markeer concrete woorden, tekstgegevens of taalkeuzes die je antwoord kunnen steunen.",
+     "Formuleer een antwoord en maak zichtbaar welk bewijs daarbij hoort.",
+     "Controleer of je conclusie niet stelliger is dan het beschikbare bewijs."
+    ],
+    "answers": [
+     "een essay over taal en identiteit",
+     "Eén zin die opvalt.",
+     "Jamal",
+     "Wat ze nog willen weten.",
+     "De persoonlijke voorkeur of welke zin iemand het meest aanspreekt."
+    ]
+   }
+  },
+  "eu-year-nl-medium-v5-intelegere": {
+   "nl": {
+    "title": "Tekstbegrip: feiten, volgorde en vragen",
+    "theory": "Haal informatie uit de tekst, zet gebeurtenissen in volgorde en onderscheid wat er staat van wat je alleen vermoedt. Onderbouw interpretaties met controleerbare tekstgegevens en maak expliciet welke conclusie zeker is en welke voorlopig blijft. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Stijl, brongebruik en samenhang vergelijken in complexe teksten en literatuur. Dit is geen vastgestelde leerstofvolgorde voor HAVO 5 / VWO 5.",
+    "sample": "Roos vindt een citaat zonder bronvermelding in de redactieruimte van de schoolkrant. Eerst leest Roos de aanwijzing die erbij ligt. Daarna legt Roos een citaat zonder bronvermelding op de tafel voor Jamal. Samen tekenen ze een kaart van de plek.",
+    "worked": "De tekst zegt letterlijk dat Roos een citaat zonder bronvermelding in de redactieruimte van de schoolkrant vindt, eerst de aanwijzing leest en het voor Jamal neerlegt. Daarna tekenen ze samen een kaart. De reden waarom ze die kaart maken wordt niet uitgelegd.",
+    "exercises": [
+     "Lees het voorbeeld nog een keer en wijs de belangrijkste aanwijzing aan.",
+     "Vertel in je eigen woorden wat er gebeurt of wordt bedoeld.",
+     "Kies één woord dat je wilt uitleggen en gebruik de context.",
+     "Schrijf een vervolgvraag die met het voorbeeld te beantwoorden is.",
+     "Controleer of je antwoord past bij de tekst en de opdracht."
+    ],
+    "test": [
+     "Waar vindt Roos een citaat zonder bronvermelding?",
+     "Wat doet Roos eerst?",
+     "Voor wie legt Roos het voorwerp neer?",
+     "Wat tekenen ze samen?",
+     "Waarom tekenen ze de kaart?"
+    ],
+    "steps": [
+     "Lees de opdracht en bepaal eerst welk doel of welk begrip centraal staat.",
+     "Markeer concrete woorden, tekstgegevens of taalkeuzes die je antwoord kunnen steunen.",
+     "Formuleer een antwoord en maak zichtbaar welk bewijs daarbij hoort.",
+     "Controleer of je conclusie niet stelliger is dan het beschikbare bewijs."
+    ],
+    "answers": [
+     "In de redactieruimte van de schoolkrant.",
+     "De aanwijzing lezen die erbij ligt.",
+     "Jamal",
+     "Een kaart van de plek.",
+     "Dat staat niet in het fragment; de tekst geeft geen reden."
+    ]
+   }
+  },
+  "eu-year-nl-medium-v5-narativ": {
+   "nl": {
+    "title": "Verhaal: personage, probleem en verandering",
+    "theory": "Volg wie iets wil, welke hindernis ontstaat en wat er verandert. Onderbouw je uitleg met een concrete aanwijzing uit het verhaal. Onderbouw interpretaties met controleerbare tekstgegevens en maak expliciet welke conclusie zeker is en welke voorlopig blijft. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Stijl, brongebruik en samenhang vergelijken in complexe teksten en literatuur. Dit is geen vastgestelde leerstofvolgorde voor HAVO 5 / VWO 5.",
+    "sample": "Roos wil controleren hoe bron, formulering en publiek het betoog beïnvloeden. Onderweg merkt Roos dat het citaat is uit zijn oorspronkelijke context gehaald. Roos vraagt Jamal om hulp. Samen zoeken ze de volledige passage en vergelijken ze die met de samenvatting. Aan het einde controleren ze of hun plan heeft gewerkt.",
+    "worked": "Het verhaal begint met een doel: Roos wil controleren hoe bron, formulering en publiek het betoog beïnvloeden. De hindernis is het citaat is uit zijn oorspronkelijke context gehaald; daarna vraagt Roos Jamal om hulp. De afloop is dat ze samen zoeken ze de volledige passage en vergelijken ze die met de samenvatting.",
+    "exercises": [
+     "Lees het voorbeeld nog een keer en wijs de belangrijkste aanwijzing aan.",
+     "Vertel in je eigen woorden wat er gebeurt of wordt bedoeld.",
+     "Kies één woord dat je wilt uitleggen en gebruik de context.",
+     "Schrijf een vervolgvraag die met het voorbeeld te beantwoorden is.",
+     "Controleer of je antwoord past bij de tekst en de opdracht."
+    ],
+    "test": [
+     "Wat wil Roos bereiken?",
+     "Welke hindernis ontstaat?",
+     "Aan wie vraagt Roos hulp?",
+     "Wat doen ze samen?",
+     "Welke gebeurtenis laat zien dat het plan gewerkt heeft?"
+    ],
+    "steps": [
+     "Lees de opdracht en bepaal eerst welk doel of welk begrip centraal staat.",
+     "Markeer concrete woorden, tekstgegevens of taalkeuzes die je antwoord kunnen steunen.",
+     "Formuleer een antwoord en maak zichtbaar welk bewijs daarbij hoort.",
+     "Controleer of je conclusie niet stelliger is dan het beschikbare bewijs."
+    ],
+    "answers": [
+     "controleren hoe bron, formulering en publiek het betoog beïnvloeden",
+     "het citaat is uit zijn oorspronkelijke context gehaald",
+     "Jamal",
+     "zoeken ze de volledige passage en vergelijken ze die met de samenvatting",
+     "Aan het einde controleren ze of hun plan heeft gewerkt."
+    ]
+   }
+  },
+  "eu-year-nl-medium-v5-poezie": {
+   "nl": {
+    "title": "Poëzie: klank, beeld en betekenis",
+    "theory": "Lees de versregels aandachtig. Let op klank, herhaling en beeldspraak; leg uit welk effect je leest, zonder één interpretatie als de enige juiste te presenteren. Onderbouw interpretaties met controleerbare tekstgegevens en maak expliciet welke conclusie zeker is en welke voorlopig blijft. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Stijl, brongebruik en samenhang vergelijken in complexe teksten en literatuur. Dit is geen vastgestelde leerstofvolgorde voor HAVO 5 / VWO 5.",
+    "sample": "Een citaat reist alleen,\ntot iemand vraagt vanwaar.\nDe bladzijde geeft geen antwoord,\nde context maakt het klaar.",
+    "worked": "Het gedicht bestaat uit 4 versregels. Een concreet beeld is een citaat zonder herkomst en een vraag naar de bron. De regels kunnen een sfeer oproepen, maar een persoonlijke interpretatie moet aansluiten op woorden die werkelijk in het gedicht staan.",
+    "exercises": [
+     "Lees het voorbeeld nog een keer en wijs de belangrijkste aanwijzing aan.",
+     "Vertel in je eigen woorden wat er gebeurt of wordt bedoeld.",
+     "Kies één woord dat je wilt uitleggen en gebruik de context.",
+     "Schrijf een vervolgvraag die met het voorbeeld te beantwoorden is.",
+     "Controleer of je antwoord past bij de tekst en de opdracht."
+    ],
+    "test": [
+     "Hoeveel versregels heeft het voorbeeld?",
+     "Welk concreet beeld wordt genoemd?",
+     "Welke woorden helpen jou de sfeer te beschrijven?",
+     "Welke mogelijke betekenis lees jij in het gedicht?",
+     "Welk woord of beeld ondersteunt jouw uitleg?"
+    ],
+    "steps": [
+     "Lees de opdracht en bepaal eerst welk doel of welk begrip centraal staat.",
+     "Markeer concrete woorden, tekstgegevens of taalkeuzes die je antwoord kunnen steunen.",
+     "Formuleer een antwoord en maak zichtbaar welk bewijs daarbij hoort.",
+     "Controleer of je conclusie niet stelliger is dan het beschikbare bewijs."
+    ],
+    "answers": [
+     "4 versregels.",
+     "een citaat zonder herkomst en een vraag naar de bron",
+     "Een eigen antwoord met ten minste één passend woord of beeld uit het gedicht.",
+     "Een eigen, mogelijke interpretatie; meer dan één uitleg kan verdedigbaar zijn.",
+     "Een letterlijk woord of beeld uit het gedicht dat bij de interpretatie past."
+    ]
+   }
+  },
+  "eu-year-nl-medium-v5-dialog": {
+   "nl": {
+    "title": "Gesprek: luisteren, reageren en doorvragen",
+    "theory": "Een goed gesprek sluit aan op de ander. Luister naar de vraag, reageer duidelijk en stel een vervolgvraag als informatie ontbreekt. Onderbouw interpretaties met controleerbare tekstgegevens en maak expliciet welke conclusie zeker is en welke voorlopig blijft. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Stijl, brongebruik en samenhang vergelijken in complexe teksten en literatuur. Dit is geen vastgestelde leerstofvolgorde voor HAVO 5 / VWO 5.",
+    "sample": "Roos: “Kunnen we dit citaat als bewijs gebruiken?”\nJamal: “Nog niet; we kennen de oorspronkelijke context niet.”\nRoos: “Laten we de volledige passage en de brongegevens terugzoeken.”\nJamal: “Goed. Daarna schrijven we op wat we hebben ontdekt.”",
+    "worked": "Roos stelt een vraag over een essay over taal en identiteit; Jamal reageert en noemt wat eerst besproken moet worden. Daarna doet Roos een vervolgstap voor. De sprekers luisteren op elkaar en bouwen het gesprek op.",
+    "exercises": [
+     "Lees het voorbeeld nog een keer en wijs de belangrijkste aanwijzing aan.",
+     "Vertel in je eigen woorden wat er gebeurt of wordt bedoeld.",
+     "Kies één woord dat je wilt uitleggen en gebruik de context.",
+     "Schrijf een vervolgvraag die met het voorbeeld te beantwoorden is.",
+     "Controleer of je antwoord past bij de tekst en de opdracht."
+    ],
+    "test": [
+     "Wie stelt de eerste vraag?",
+     "Waarover gaat de vraag?",
+     "Wat wil Jamal eerst doen?",
+     "Wat stelt Roos daarna voor?",
+     "Noem een passende vervolgvraag."
+    ],
+    "steps": [
+     "Lees de opdracht en bepaal eerst welk doel of welk begrip centraal staat.",
+     "Markeer concrete woorden, tekstgegevens of taalkeuzes die je antwoord kunnen steunen.",
+     "Formuleer een antwoord en maak zichtbaar welk bewijs daarbij hoort.",
+     "Controleer of je conclusie niet stelliger is dan het beschikbare bewijs."
+    ],
+    "answers": [
+     "Roos",
+     "een essay over taal en identiteit",
+     "Nog niet; we kennen de oorspronkelijke context niet.",
+     "Laten we de volledige passage en de brongegevens terugzoeken.",
+     "Een open vraag die helpt om de tekst of het voorstel beter te begrijpen."
+    ]
+   }
+  },
+  "eu-year-nl-medium-v5-vocabular": {
+   "nl": {
+    "title": "Woordenschat: betekenis in context",
+    "theory": "Leid de betekenis van een woord af uit de zinnen eromheen. Controleer je vermoeden met een woordenboek of een andere betrouwbare bron. Onderbouw interpretaties met controleerbare tekstgegevens en maak expliciet welke conclusie zeker is en welke voorlopig blijft. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Stijl, brongebruik en samenhang vergelijken in complexe teksten en literatuur. Dit is geen vastgestelde leerstofvolgorde voor HAVO 5 / VWO 5.",
+    "sample": "Het woord “contextualiseren” staat in deze uitleg. Een contextaanwijzing is: Roos vermeldt wie de uitspraak deed, wanneer en in welke discussie. Gebruik die aanwijzing om de betekenis te onderzoeken.",
+    "worked": "Het voorbeeld geeft bij het woord “contextualiseren” een aanwijzing: Roos vermeldt wie de uitspraak deed, wanneer en in welke discussie. Daarmee kun je de betekenis informatie plaatsen in de situatie of omstandigheden die nodig zijn om haar goed te begrijpen afleiden. Controleer daarna of die uitleg in de hele zin past.",
+    "exercises": [
+     "Lees het voorbeeld nog een keer en wijs de belangrijkste aanwijzing aan.",
+     "Vertel in je eigen woorden wat er gebeurt of wordt bedoeld.",
+     "Kies één woord dat je wilt uitleggen en gebruik de context.",
+     "Schrijf een vervolgvraag die met het voorbeeld te beantwoorden is.",
+     "Controleer of je antwoord past bij de tekst en de opdracht."
+    ],
+    "test": [
+     "Welk woord wordt uitgelegd?",
+     "Welke contextaanwijzing staat erbij?",
+     "Wat betekent “contextualiseren” hier?",
+     "Welk hulpmiddel kan de betekenis verder controleren?",
+     "Schrijf zelf een zin met “contextualiseren”."
+    ],
+    "steps": [
+     "Lees de opdracht en bepaal eerst welk doel of welk begrip centraal staat.",
+     "Markeer concrete woorden, tekstgegevens of taalkeuzes die je antwoord kunnen steunen.",
+     "Formuleer een antwoord en maak zichtbaar welk bewijs daarbij hoort.",
+     "Controleer of je conclusie niet stelliger is dan het beschikbare bewijs."
+    ],
+    "answers": [
+     "contextualiseren",
+     "Roos vermeldt wie de uitspraak deed, wanneer en in welke discussie",
+     "informatie plaatsen in de situatie of omstandigheden die nodig zijn om haar goed te begrijpen.",
+     "Een woordenboek of een tweede betrouwbare bron.",
+     "Een eigen zin waarin de betekenis van het woord duidelijk past."
+    ]
+   }
+  },
+  "eu-year-nl-medium-v5-exprimare": {
+   "nl": {
+    "title": "Taalbeschouwing: formuleren en taalverzorging: woordvolgorde in een bijzin",
+    "theory": "Bekijk hoe woordkeuze, zinsbouw, spelling en leestekens de betekenis beïnvloeden. Verbeter een zin en leg uit welke aanwijzing je gebruikte. Onderbouw interpretaties met controleerbare tekstgegevens en maak expliciet welke conclusie zeker is en welke voorlopig blijft. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Stijl, brongebruik en samenhang vergelijken in complexe teksten en literatuur. Dit is geen vastgestelde leerstofvolgorde voor HAVO 5 / VWO 5.",
+    "sample": "Onjuiste versie: “Roos onderzoekt hoe haalt de auteur het citaat uit de context.”\nVerbeterde versie: “Roos onderzoekt hoe de auteur het citaat uit de context haalt.”",
+    "worked": "De juiste versie is “Roos onderzoekt hoe de auteur het citaat uit de context haalt.” omdat in een indirecte vraag die met “hoe” begint, staat de persoonsvorm doorgaans achteraan in de bijzin. In deze oefening verandert “haalt” staat achteraan in de bijzin na “hoe”. Lees na het verbeteren de hele zin om te controleren of de betekenis behouden blijft.",
+    "exercises": [
+     "Verbeter de eerste versie met de regel: woordvolgorde in een bijzin.",
+     "Leg uit waarom de verbeterde versie past.",
+     "Maak zelf een tweede voorbeeld van woordvolgorde in een bijzin.",
+     "Lees beide zinnen hardop en luister naar het verschil.",
+     "Controleer hoofdletters, spelling en leestekens in je eigen voorbeeld."
+    ],
+    "test": [
+     "Welke versie is correct?",
+     "Wat verandert er tussen de twee versies?",
+     "Welke regel helpt bij deze verbetering?",
+     "Schrijf een nieuwe zin waarin je dezelfde regel toepast.",
+     "Waarom lees je de volledige zin na het verbeteren?"
+    ],
+    "steps": [
+     "Lees de opdracht en bepaal eerst welk doel of welk begrip centraal staat.",
+     "Markeer concrete woorden, tekstgegevens of taalkeuzes die je antwoord kunnen steunen.",
+     "Formuleer een antwoord en maak zichtbaar welk bewijs daarbij hoort.",
+     "Controleer of je conclusie niet stelliger is dan het beschikbare bewijs."
+    ],
+    "answers": [
+     "Roos onderzoekt hoe de auteur het citaat uit de context haalt.",
+     "“haalt” staat achteraan in de bijzin na “hoe”",
+     "In een indirecte vraag die met “hoe” begint, staat de persoonsvorm doorgaans achteraan in de bijzin.",
+     "Een eigen correcte zin waarin dezelfde regel zichtbaar is.",
+     "Om te controleren of de formulering klopt en de bedoelde betekenis behouden blijft."
+    ]
+   }
+  },
+  "eu-year-nl-medium-v5-redactare": {
+   "nl": {
+    "title": "Schrijven: doel, publiek en herziening",
+    "theory": "Bepaal voor wie je schrijft en waarom. Orden je ideeën, geef passende details en lees je tekst terug op begrijpelijkheid en taalverzorging. Onderbouw interpretaties met controleerbare tekstgegevens en maak expliciet welke conclusie zeker is en welke voorlopig blijft. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Stijl, brongebruik en samenhang vergelijken in complexe teksten en literatuur. Dit is geen vastgestelde leerstofvolgorde voor HAVO 5 / VWO 5.",
+    "sample": "Bericht aan Jamal: “Ik koos een essay over taal en identiteit voor onze leesgroep. Een idee om te bespreken is: zonder context en herleidbare bron is het citaat onvoldoende controleerbaar. Ik raad het boek aan aan lezers die graag uitleggen hoe aanwijzingen uit de tekst een interpretatie ondersteunen.”",
+    "worked": "Het bericht is aan Jamal gericht en noemt een essay over taal en identiteit. De schrijver noemt als bespreekpunt: zonder context en herleidbare bron is het citaat onvoldoende controleerbaar. Zo herkent de lezer zowel de doelgroep als een eigen leesreactie.",
+    "exercises": [
+     "Markeer in het voorbeeld het doel en de beoogde lezer.",
+     "Onderstreep de reden die de schrijver geeft.",
+     "Schrijf een eigen aanbeveling van drie samenhangende zinnen.",
+     "Vervang één vaag woord door een preciezer woord.",
+     "Lees je tekst na alsof je de beoogde lezer bent."
+    ],
+    "test": [
+     "Aan wie is het bericht gericht?",
+     "Voor welk doel is het geschreven?",
+     "Welk boek koos Roos?",
+     "Welk idee wil de schrijver bespreken?",
+     "Welke wijziging kan het bericht nog duidelijker maken?"
+    ],
+    "steps": [
+     "Lees de opdracht en bepaal eerst welk doel of welk begrip centraal staat.",
+     "Markeer concrete woorden, tekstgegevens of taalkeuzes die je antwoord kunnen steunen.",
+     "Formuleer een antwoord en maak zichtbaar welk bewijs daarbij hoort.",
+     "Controleer of je conclusie niet stelliger is dan het beschikbare bewijs."
+    ],
+    "answers": [
+     "Jamal",
+     "Om de keuze voor een leesgroep toe te lichten en het boek aan te bevelen.",
+     "een essay over taal en identiteit",
+     "zonder context en herleidbare bron is het citaat onvoldoende controleerbaar",
+     "Een eigen voorstel, bijvoorbeeld de aanbeveling aanvullen met een concreet tekstbewijs."
+    ]
+   }
+  },
+  "eu-year-nl-medium-v5-interpretare": {
+   "nl": {
+    "title": "Literatuur: leeservaring, perspectief en bewijs",
+    "theory": "Beschrijf eerst wat je werkelijk in een literaire tekst waarneemt. Formuleer daarna een mogelijke betekenis en steun die met tekstbewijs. Onderbouw interpretaties met controleerbare tekstgegevens en maak expliciet welke conclusie zeker is en welke voorlopig blijft. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Stijl, brongebruik en samenhang vergelijken in complexe teksten en literatuur. Dit is geen vastgestelde leerstofvolgorde voor HAVO 5 / VWO 5.",
+    "sample": "In de redactieruimte van de schoolkrant legt Roos een citaat zonder bronvermelding op de lege stoel naast zich. Wanneer Jamal binnenkomt, schuift Roos de stoel iets naar voren. Geen van beiden legt uit waarom.",
+    "worked": "Zeker is dat Roos een citaat zonder bronvermelding op de lege stoel legt en de stoel naar voren schuift wanneer Jamal binnenkomt. Waarom Roos dat doet, staat er niet bij. Een interpretatie is dus mogelijk, maar moet als mogelijkheid worden geformuleerd.",
+    "exercises": [
+     "Markeer eerst alleen handelingen die letterlijk worden verteld.",
+     "Bedenk twee verschillende verklaringen voor de handeling.",
+     "Kies voor elke verklaring één tekstaanwijzing.",
+     "Bespreek welke informatie ontbreekt.",
+     "Formuleer een voorzichtige interpretatie met “mogelijk” of “misschien”."
+    ],
+    "test": [
+     "Wat legt Roos op de stoel?",
+     "Wat gebeurt er als Jamal binnenkomt?",
+     "Welke feiten zijn zeker?",
+     "Waarom legt Roos het voorwerp daar?",
+     "Welk extra detail zou jouw interpretatie helpen toetsen?"
+    ],
+    "steps": [
+     "Lees de opdracht en bepaal eerst welk doel of welk begrip centraal staat.",
+     "Markeer concrete woorden, tekstgegevens of taalkeuzes die je antwoord kunnen steunen.",
+     "Formuleer een antwoord en maak zichtbaar welk bewijs daarbij hoort.",
+     "Controleer of je conclusie niet stelliger is dan het beschikbare bewijs."
+    ],
+    "answers": [
+     "een citaat zonder bronvermelding",
+     "Roos schuift de stoel iets naar voren.",
+     "Dat Roos het voorwerp neerlegt, Jamal binnenkomt en de stoel wordt verschoven.",
+     "Dat wordt niet verteld; er zijn meerdere mogelijke verklaringen.",
+     "Een eigen antwoord, bijvoorbeeld wat de personages zeggen of wat eerder in het verhaal gebeurde."
+    ]
+   }
+  },
+  "eu-year-nl-medium-v5-verificare": {
+   "nl": {
+    "title": "Toepassen: bronnen, lezen en reflecteren",
+    "theory": "Controleer wie informatie maakte, waar en wanneer die verscheen en wat de tekst wel of niet zegt. Maak zichtbaar waar een antwoord op gebaseerd is. Onderbouw interpretaties met controleerbare tekstgegevens en maak expliciet welke conclusie zeker is en welke voorlopig blijft. Gekozen oefenfocus voor dit zelfgeschreven materiaal: Stijl, brongebruik en samenhang vergelijken in complexe teksten en literatuur. Dit is geen vastgestelde leerstofvolgorde voor HAVO 5 / VWO 5.",
+    "sample": "Leesclubbericht: “een essay over taal en identiteit ligt klaar in de redactieruimte van de schoolkrant. Na het lezen noteert iedere deelnemer één feit uit de tekst en één vraag. De aankondiging noemt geen auteur en geen publicatiedatum.”",
+    "worked": "De aankondiging zegt dat een essay over taal en identiteit in de redactieruimte van de schoolkrant klaarligt en dat deelnemers één feit en één vraag noteren. Auteur en publicatiedatum ontbreken. De aankondiging bewijst dus niet wie de tekst schreef of wanneer die verscheen.",
+    "exercises": [
+     "Omcirkel informatie die letterlijk in de aankondiging staat.",
+     "Zet een ster bij gegevens die ontbreken.",
+     "Bedenk welke primaire bron je zou raadplegen.",
+     "Schrijf één feit en één open vraag op.",
+     "Leg uit waarom ontbrekende gegevens niet zelf mogen worden ingevuld."
+    ],
+    "test": [
+     "Waar ligt het boek klaar?",
+     "Wat noteert iedere deelnemer na het lezen?",
+     "Welke twee brongegevens ontbreken?",
+     "Hoe kun je de auteur of datum controleren?",
+     "Noem één feit en één vraag die je uit de aankondiging kunt halen."
+    ],
+    "steps": [
+     "Lees de opdracht en bepaal eerst welk doel of welk begrip centraal staat.",
+     "Markeer concrete woorden, tekstgegevens of taalkeuzes die je antwoord kunnen steunen.",
+     "Formuleer een antwoord en maak zichtbaar welk bewijs daarbij hoort.",
+     "Controleer of je conclusie niet stelliger is dan het beschikbare bewijs."
+    ],
+    "answers": [
+     "In de redactieruimte van de schoolkrant.",
+     "Eén feit uit de tekst en één vraag.",
+     "De auteur en de publicatiedatum.",
+     "Controleer het boek, de oorspronkelijke publicatie of een betrouwbare catalogus.",
+     "Een feit: het boek ligt klaar op de genoemde plek. Een vraag: wie schreef het of wanneer verscheen het?"
+    ]
+   }
+  }
+ }
+}

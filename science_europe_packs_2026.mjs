@@ -11,6 +11,9 @@ import {
 } from './education_all_country_subject_matrix.mjs';
 import { canonicalPackGrade } from './curriculum_pack_protocol.mjs';
 import { scienceGradeTopicPlan } from './science_grade_progression.mjs';
+import { netherlandsSciencePackLesson } from './netherlands_dutch_curriculum_2027.mjs';
+import { netherlandsChemistryStageSources } from './netherlands_chemistry_progression_2027.mjs';
+import { netherlandsBiologyStageSources } from './netherlands_biology_progression_2027.mjs';
 import { PHYSICS_EUROPE_REFERENCE, PHYSICS_EUROPE_REFERENCES } from './physics_europe_frameworks.mjs';
 import { CHEMISTRY_EUROPE_REFERENCES } from './chemistry_country_alignment.mjs';
 import { chemistryGradeTopicPlan } from './chemistry_school_years.mjs';
@@ -135,8 +138,14 @@ function resolvePackSource(subject, country, stage) {
     if (subject === 'biology') return BIOLOGY_UNIVERSITY_CYCLE_REFERENCE;
     return 'https://ehea.info/page-three-cycle-system';
   }
-  if (subject === 'physics') return PHYSICS_EUROPE_REFERENCES[country]?.source || PHYSICS_EUROPE_REFERENCE;
+  if (subject === 'physics') {
+    const stageKey = stage === 'beginner' ? 'primary' : stage === 'medium' ? 'upper' : stage;
+    return PHYSICS_EUROPE_REFERENCES[country]?.stageGuidance?.[stageKey]?.sources?.[0]?.url ||
+      PHYSICS_EUROPE_REFERENCES[country]?.source || PHYSICS_EUROPE_REFERENCE;
+  }
+  if (subject === 'chemistry' && country === 'NL') return netherlandsChemistryStageSources(stage)[0];
   if (subject === 'chemistry') return CHEMISTRY_EUROPE_REFERENCES[country]?.source || PHYSICS_EUROPE_REFERENCE;
+  if (subject === 'biology' && country === 'NL') return netherlandsBiologyStageSources(stage)[0];
   if (subject === 'biology') return BIOLOGY_COUNTRY_REFERENCES[country]?.source || BIOLOGY_EUROPE_FALLBACK_SOURCE;
   return ASTRONOMY_COUNTRY_EVIDENCE[country]?.source || PHYSICS_EUROPE_REFERENCE;
 }
@@ -155,18 +164,26 @@ function stagePedagogicalCalibration(stage, grade) {
 }
 
 function buildPackTopicLesson({ subject, country, stage, displayGrade, topicKey, programmeName, textbookTitle }) {
+  if (country === 'NL' && ['physics','chemistry','biology'].includes(subject) && stage !== 'advanced') {
+    return netherlandsSciencePackLesson({subject,stage,displayGrade,topicKey});
+  }
   const spec = resolveTopicSpec(subject, topicKey);
   const calibration = stagePedagogicalCalibration(stage, displayGrade);
-  const bibLine = textbookTitle
-    ? `Reper bibliografic și curricular (${country} · ${displayGrade}): ${textbookTitle}. Materialul de mai jos este redactat integral original și urmărește competențele generale ale temei, fără a reproduce text din manuale comerciale.`
-    : `Reper academic general (${country} · ${displayGrade}, ${programmeName}): sinteză universitară originală pentru trunchiul comun de științe, independentă de un curs comercial unic.`;
+  const netherlandsSchool = country === 'NL' && ['physics', 'chemistry'].includes(subject) && stage !== 'advanced';
+  const bibLine = netherlandsSchool
+    ? subject === 'physics'
+      ? 'Lecție originală și orientativă. Nu este o programă națională sau o succesiune anuală verificată (not a national programme or a verified annual sequence). SLO / Examenblad sunt puncte de intrare pentru obiective de etapă și examene; nu confirmă ordinea anuală, filiera exactă sau un manual pentru acest an.'
+      : 'Lecție originală și orientativă. SLO Kerndoelen oferă obiective generale, nu o succesiune anuală de Chimie sau un manual pentru clasa selectată.'
+    : textbookTitle
+      ? `Reper bibliografic și curricular (${country} · ${displayGrade}): ${textbookTitle}. Materialul de mai jos este redactat integral original și urmărește competențele generale ale temei, fără a reproduce text din manuale comerciale.`
+      : `Reper academic general (${country} · ${displayGrade}, ${programmeName}): sinteză universitară originală pentru trunchiul comun de științe, independentă de un curs comercial unic.`;
 
   const title = `${spec.ro} · Sinteză și aplicații (${country} ${displayGrade})`;
   const summary = `Fișă completă pentru ${spec.ro.toLowerCase()} (${country}, ${displayGrade}): formulă și unități SI, exemplu rezolvat și investigație.`;
   const body = [
-    `1. Încadrare și calibrare (${country} · ${displayGrade})`,
+    `1. ${netherlandsSchool ? 'Statutul materialului' : 'Încadrare și calibrare'} (${country} · ${displayGrade})`,
     bibLine,
-    calibration,
+    ...(netherlandsSchool ? [] : [calibration]),
     '',
     `2. Concepte, formulă, simboluri și unități SI`,
     `Temă: ${spec.ro}.`,
@@ -274,7 +291,7 @@ export function buildAllScienceDecoupledPacks() {
   const packs = [];
 
   for (const subject of ['physics', 'chemistry', 'biology', 'astronomy']) {
-    const schoolStagePairs = (subject === 'physics' || subject === 'chemistry')
+    const defaultSchoolStagePairs = (subject === 'physics' || subject === 'chemistry')
       ? [['lower', 'lower'], ['medium', 'upper']]
       : [['beginner', 'primary'], ['lower', 'lower'], ['medium', 'upper']];
 
@@ -290,6 +307,9 @@ export function buildAllScienceDecoupledPacks() {
     // 1. School-stage packs across all 49 national European school systems (`VA` stays external-curriculum)
     for (const country of EDUCATION_EUROPE_COUNTRIES) {
       if (country === 'VA') continue;
+      const schoolStagePairs = country === 'NL' && ['physics','chemistry'].includes(subject)
+        ? [['beginner','primary'], ['lower','lower'], ['medium','upper']]
+        : defaultSchoolStagePairs;
       for (const [packStage, schoolStage] of schoolStagePairs) {
         const years = educationCountrySchoolYears(country, packStage)?.years || [];
         for (const yearObj of years) {
@@ -306,15 +326,15 @@ export function buildAllScienceDecoupledPacks() {
           if (!Array.isArray(plan?.topics) || !plan.topics.length) continue;
 
           const topicSet = new Set(plan.topics.map(t => t.id).filter(Boolean));
-          if (subject === 'chemistry' && schoolStage === 'upper') {
+          if (subject === 'chemistry' && schoolStage === 'upper' && country !== 'NL') {
             const upperChem = chemistryGradeTopicPlan(
               { country, stage: 'upper', grade: displayGrade, years, topics: CHEMISTRY_TOPICS },
               scienceGradeTopicPlan
             );
             for (const t of upperChem?.topics || []) if (t?.id) topicSet.add(t.id);
-          } else if (subject === 'chemistry' && schoolStage === 'lower' && country !== 'RO') {
+          } else if (subject === 'chemistry' && schoolStage === 'lower' && country !== 'RO' && country !== 'NL') {
             for (const t of CHEMISTRY_TOPICS.filter(x => !x.specialty && x.minLevel === 'beginner')) topicSet.add(t.id);
-          } else if (subject === 'physics' && schoolStage === 'upper') {
+          } else if (subject === 'physics' && schoolStage === 'upper' && country !== 'NL') {
             for (const t of PHYSICS_TOPICS.filter(x => !x.specialty)) topicSet.add(t.id);
           }
           const topicIds = [...topicSet];

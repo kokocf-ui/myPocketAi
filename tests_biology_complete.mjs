@@ -96,7 +96,7 @@ const api=vm.runInNewContext('let activeLearningSubject=null;'+script.slice(star
  SCIENCE_PRIMARY_LESSON_BANK,
  LEARNING_SUBJECTS:[['science','⚛️','Științe','Sciences']],
  learningLabel:(ro,en)=>ro,$:id=>els[id]||null,
- eduAttachPrintAction:()=>{},
+ eduAttachPrintAction:()=>{},scienceChemistryRouteContext:()=>'',
  educationCountrySelection:{code:'GB-ENG',label:'Anglia'},
  eduYearOptions:(country,level)=>level==='primary'?[{id:'Y1',ro:'Year 1',en:'Year 1'}]:
   ['lower','beginner'].includes(level)?[{id:'Y7',ro:'Year 7',en:'Year 7'}]:

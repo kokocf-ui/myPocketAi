@@ -35,7 +35,9 @@ for(const country of EDUCATION_EUROPE_COUNTRIES){
    assert.equal(plan.status,'general-learning');
    assert.ok(plan.units.length>=3,country+' '+stage+' '+grade.id+' has usable named branches');
    assert.ok(plan.units.every(x=>x.ro&&x.en));
-   assert.ok(plan.units.every(x=>x.lessonCount>=3),'No empty advertised mathematics lessons for '+country+' '+stage+' '+grade.id);
+   const minAdvertisedLessons=country==='NL'&&['beginner','lower'].includes(stage)?1:3;
+   assert.ok(plan.units.every(x=>x.lessonCount>=minAdvertisedLessons),
+    'No empty advertised mathematics lessons for '+country+' '+stage+' '+grade.id);
    const lessonStage=stage==='beginner'?'primary':stage==='medium'?'intermediate':stage;
    assert.ok(plan.units.every(x=>
     (bank[x.id]?.[lessonStage]||[]).length>0||
@@ -45,7 +47,12 @@ for(const country of EDUCATION_EUROPE_COUNTRIES){
    if(stage==='beginner')assert.ok(plan.units.some(x=>x.id==='arithmetic'),'Primary arithmetic');
    if(stage==='lower'){
     assert.ok(plan.units.some(x=>x.id==='algebra'),'Secondary algebra');
-    assert.ok(!plan.units.some(x=>x.id==='arithmetic'),'No separate secondary arithmetic');
+    if(country==='NL'&&grade.id==='V2'){
+     assert.ok(plan.units.some(x=>x.id==='arithmetic'),
+      'Dutch V2 explicitly teaches fractions, ratios and percentages');
+    }else{
+     assert.ok(!plan.units.some(x=>x.id==='arithmetic'),'No separate secondary arithmetic');
+    }
    }
    examined++;
   }

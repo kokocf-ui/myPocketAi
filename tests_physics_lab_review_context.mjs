@@ -53,7 +53,7 @@ const env={
  $:name=>name==='moduleContent'?host:null,
  scienceTopicInfo:()=>({id:journey.topic,ro:journey.topic,en:journey.topic}),
  scienceJourney:journey,educationCountrySelection:{code:'RO'},state:{language:'ro'},
- learningLabel:(ro,en)=>ro,scienceBack:()=>{},
+ learningLabel:(ro,en)=>ro,scienceBack:()=>{},scienceChemistryRouteContext:()=>'',
  physicsGrade6Laboratories
 };
 const api=vm.runInNewContext(
