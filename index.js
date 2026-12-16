@@ -161,7 +161,7 @@ import {FOREIGN_TOPIC_EXAMPLES,FOREIGN_CLASSICAL_VARIANTS} from './foreign_langu
  */
 const APP = Object.freeze({
   name: "myPocket AI",
-    version: "1.0.208",
+    version: "1.0.209",
   apiUrl: "/api/chat",
   defaultLanguage: "ro",
   maxMessageLength: 4000,
@@ -3920,9 +3920,15 @@ ${ORACLE_COMMUNICATION_SCRIPT}
 'use strict';
 {const av=document.getElementById('avatarImage'),bm=document.querySelector('img.brand-mark,img.home-einstein');if(av&&bm?.getAttribute('src'))av.setAttribute('src',bm.getAttribute('src'));}
 // 01 — State and DOM references
-const nativeEntranceCompleted=new URLSearchParams(location.search).get('nativeLaunch')==='1';
-if(nativeEntranceCompleted)document.documentElement.classList.remove('pocket-boot');
-const CLIENT_CONFIG = Object.freeze({apiUrl:'/api/chat',maxMessageLength:4000,historyLimit:20,version:'1.0.208'});
+const nativeLaunchParams=new URLSearchParams(location.search);
+const nativeEntranceCompleted=nativeLaunchParams.get('nativeLaunch')==='1';
+if(nativeEntranceCompleted){
+ document.documentElement.classList.remove('pocket-boot');
+ const apkVersion=String(nativeLaunchParams.get('nativeApkVersion')||'').trim();
+ if(/^0\.2\.\d+$/.test(apkVersion))window.__pocketNativeAppVersion=apkVersion;
+ window.__pocketNativePreviewBuild=nativeLaunchParams.get('nativeTestBuild')==='true';
+}
+const CLIENT_CONFIG = Object.freeze({apiUrl:'/api/chat',maxMessageLength:4000,historyLimit:20,version:'1.0.209'});
 const POCKET_BCP47_LOCALES=Object.freeze({ro:'ro-RO',en:'en-GB',fr:'fr-FR',de:'de-DE',it:'it-IT',es:'es-ES',pt:'pt-PT',nl:'nl-NL',ru:'ru-RU',pl:'pl-PL',hr:'hr-HR',sr:'sr-RS',hu:'hu-HU',tr:'tr-TR',cs:'cs-CZ',sk:'sk-SK',sl:'sl-SI',bg:'bg-BG',el:'el-GR',fi:'fi-FI',sv:'sv-SE',no:'nb-NO',da:'da-DK',is:'is-IS',et:'et-EE',lv:'lv-LV',lt:'lt-LT',uk:'uk-UA',bs:'bs-BA',mk:'mk-MK',sq:'sq-AL',be:'be-BY',ca:'ca-ES',ga:'ga-IE',cy:'cy-GB',mt:'mt-MT',eu:'eu-ES',gl:'gl-ES',lb:'lb-LU',fo:'fo-FO',hy:'hy-AM',ka:'ka-GE',az:'az-AZ',rm:'rm-CH'});
 function pocketSpeechLocale(lang){const c=String(lang||state?.language||'ro').trim().toLowerCase();return POCKET_BCP47_LOCALES[c]||c||'ro-RO'}
 const POCKET_LANGUAGES=${JSON.stringify(POCKET_LANGUAGES)};
@@ -8228,22 +8234,41 @@ function pocketSyncExitDock(){
 window.addEventListener('resize',()=>{if(pocketExitOpen)pocketSyncExitDock()});
 if(window.visualViewport)window.visualViewport.addEventListener('resize',()=>{if(pocketExitOpen)pocketSyncExitDock()});
 function pocketExitPrompt(){
- if(!['home','assistant'].includes(state.currentView)||pocketExitOpen)return;
+ if(!['home','assistant'].includes(state.currentView))return false;
+ const question=pocketExitQuestion();
+ if(pocketExitOpen){
+  if(!avatarOverlay.classList.contains('visible')){
+   const status=pocketExitAwaitingNativeFinish?learningLabel('Închidere în curs…','Closing app…'):learningLabel('Te ascult…','Listening…');
+   try{showAvatar({message:question,status,speaking:!pocketExitAwaitingNativeFinish})}
+   catch(error){
+    console.warn('Exit confirmation is using the non-3D fallback',error);
+    avatarMessage.textContent=question;avatarStatus.textContent=status;voiceWave.hidden=true;
+    avatarOverlay.classList.add('visible');avatarOverlay.setAttribute('aria-hidden','false');
+   }
+   avatarOverlay.classList.add('exit-mode');
+  }
+  return true;
+ }
  // The exit flow owns the recognizer. Cancel the Assistant's continuous voice
  // session first so its late callbacks cannot compete with the exit listener.
  state.voiceMode=false;state.dictationMode=false;
- setPressed($('voiceBtn'),false);setPressed($('dictationBtn'),false);
- stopSpeech();
- // Reuse the same 3D avatar stage and its animation as on startup and voice replies.
+ try{setPressed($('voiceBtn'),false);setPressed($('dictationBtn'),false)}catch{}
+ try{stopSpeech()}catch(error){console.warn('Assistant speech cleanup failed before exit confirmation',error)}
  pocketClearExitTimer();pocketExitRetryCount=0;pocketExitOpen=true;avatarWelcomeQueued=false;
- pocketSyncExitDock();
+ try{pocketSyncExitDock()}catch(error){console.warn('Exit confirmation dock could not be measured',error)}
  document.documentElement.classList.add('pocket-exit-open');
  document.querySelector('.bottom-nav')?.setAttribute('inert','');
  document.querySelector('main.page')?.setAttribute('inert','');
  clearTimeout(state.avatarTimer);
- const question=pocketExitQuestion();
- showAvatar({message:question,status:learningLabel('Te ascult…','Listening…'),speaking:true});pocketExitStatus(0);
- avatarOverlay.classList.add('exit-mode');
+ const listeningStatus=learningLabel('Te ascult…','Listening…');
+ try{showAvatar({message:question,status:listeningStatus,speaking:true})}
+ catch(error){
+  // The confirmation and its Stay/Close controls must not depend on 3D avatar startup.
+  console.warn('Exit confirmation is using the non-3D fallback',error);
+  avatarMessage.textContent=question;avatarStatus.textContent=listeningStatus;voiceWave.hidden=true;
+  avatarOverlay.classList.add('visible');avatarOverlay.setAttribute('aria-hidden','false');
+ }
+ pocketExitStatus(0);avatarOverlay.classList.add('exit-mode');
  let buttons=avatarOverlay.querySelector('.exit-buttons');
  if(!buttons){
   buttons=document.createElement('div');buttons.className='exit-buttons';
@@ -8263,8 +8288,9 @@ function pocketExitPrompt(){
  const exitButton=buttons.querySelector('.primary-btn');
  if(stayButton)stayButton.textContent=learningLabel('Rămân','Stay');
  if(exitButton)exitButton.textContent=learningLabel('Închide','Close');
- avatar3dSend('start',{text:question});
+ try{avatar3dSend('start',{text:question})}catch(error){console.warn('Exit avatar animation unavailable',error)}
  pocketExitSay(question);
+ return true;
 }
 function pocketExitVoiceResult(data){
  if(!pocketExitOpen)return false;
@@ -26871,8 +26897,21 @@ function requestedTransitCountInMessage(value){
  const words={unu:1,una:1,un:1,o:1,one:1,doi:2,doua:2,two:2,trei:3,three:3,patru:4,four:4};
  return Number(found[1])||words[found[1]]||null;
 }
-async function submitMessage({fromVoice=false}={}){if(state.busy)return;let message=inputEl.value.trim();if(!message)return;
-if(state.currentView==='assistant'&&isEvaExitCommandClient(message)){addBubble(message,'user');state.messages.push({role:'user',text:message});state.messages=state.messages.slice(-40);saveActiveHistory();inputEl.value='';setStatus(dialogText('Confirmă închiderea aplicației.','Confirm closing the app.'));pocketExitPrompt();return;}
+function pocketRouteExitCommand(message){
+ if(!['home','assistant'].includes(state.currentView)||!isEvaExitCommandClient(message))return false;
+ if(pocketExitOpen){pocketExitPrompt();return true;}
+ addBubble(message,'user');
+ state.messages.push({role:'user',text:message});
+ state.messages=state.messages.slice(-40);saveActiveHistory();inputEl.value='';
+ setStatus(dialogText('Confirmă închiderea aplicației.','Confirm closing the app.'));
+ pocketExitPrompt();
+ return true;
+}
+async function submitMessage({fromVoice=false}={}){
+ let message=inputEl.value.trim();if(!message)return;
+ // Handle exit text/transcripts before busy-state checks or any network flow.
+ if(pocketRouteExitCommand(message))return;
+ if(state.busy)return;
 // Validate conversational requests before client-side content shortcuts. Explicit local exit commands were handled above, without depending on this network check.
 if(state.currentView==='assistant'){
  state.busy=true;sendBtn.disabled=true;inputEl.disabled=true;

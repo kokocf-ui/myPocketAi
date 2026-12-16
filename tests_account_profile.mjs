@@ -13,6 +13,10 @@ assert.ok(html.includes('Versiunea interfeței '+interfaceVersion),'Settings sho
 assert.ok(html.includes('id="pocketNativeVersion"'),'Settings reserves a separate row for the installed APK version');
 assert.ok(html.includes('Android APK package version · waiting for Android…'),
  'Android users always see an APK-version row, even while native metadata is still loading');
+const uiSource=readFileSync('index.js','utf8');
+assert.ok(uiSource.includes("nativeLaunchParams.get('nativeApkVersion')")&&
+ uiSource.includes('window.__pocketNativeAppVersion=apkVersion'),
+ 'The package version is loaded from the native launch URL before any WebView event can be missed');
 assert.ok(html.includes('Cont</button>'),'Account entry is visibly labeled');
 assert.ok(!html.includes('id="pocketAccountAge"'),'Age must not be shown in the account');
 assert.ok(!html.includes('Vârstă (calculată automat)'),'Account must not show an age label');

@@ -1531,23 +1531,19 @@ public final class MainActivity extends ComponentActivity {
                     if("exit".equals(message.getData())){
                         android.util.Log.i("PocketNavigation","Received confirmed app-exit request");
                         runOnUiThread(()->{
-                            Runnable removeAppTask=()->{
-                                if(!isFinishing()&&!isDestroyed()){
-                                    android.util.Log.i("PocketNavigation","Removing app task after exit confirmation; taskId="
-                                        +getTaskId()+", isTaskRoot="+isTaskRoot());
-                                    finishAndRemoveTask();
-                                }
-                            };
                             try{
+                                // Acknowledge in the page for its own state cleanup, but do not
+                                // wait for a WebView callback before leaving the Android task.
                                 view.evaluateJavascript(
                                     "window.pocketAndroidNativeExitAcknowledged && window.pocketAndroidNativeExitAcknowledged();",
-                                    result->runOnUiThread(removeAppTask));
-                                // Leaving the app is authoritative even if WebView cannot return
-                                // its acknowledgement callback or the JS prompt remains visible.
-                                voiceEndpointHandler.postDelayed(removeAppTask,1500L);
+                                    null);
                             }catch(Exception error){
                                 android.util.Log.w("PocketNavigation","Exit acknowledgement failed; removing app task natively",error);
-                                removeAppTask.run();
+                            }
+                            if(!isFinishing()&&!isDestroyed()){
+                                android.util.Log.i("PocketNavigation","Removing app task after exit confirmation; taskId="
+                                    +getTaskId()+", isTaskRoot="+isTaskRoot());
+                                finishAndRemoveTask();
                             }
                         });
                     }
@@ -1571,7 +1567,9 @@ public final class MainActivity extends ComponentActivity {
         String setupLanguage=getIntent().getStringExtra("first_setup_language");
         String langParam=setupLanguage!=null && setupLanguage.matches("ro|en|fr|de|it|es|pt|nl|ru|pl|hr|sr|hu|tr|cs|sk|sl|bg|el|fi|sv|no|da|is|et|lv|lt|uk|bs|mk|sq|be|ca|ga|cy|mt|eu|gl|lb|fo|rm")
             ?"&first_setup_language="+Uri.encode(setupLanguage):"";
-        web.loadUrl(APP_URL + "?nativeLaunch=1&uiFresh=" + System.currentTimeMillis()+langParam);
+        String nativeVersionParams="&nativeApkVersion="+Uri.encode(BuildConfig.VERSION_NAME)
+            +"&nativeTestBuild="+BuildConfig.TOOLS_UI_PREVIEW;
+        web.loadUrl(APP_URL + "?nativeLaunch=1&uiFresh=" + System.currentTimeMillis()+langParam+nativeVersionParams);
         // Permissions were requested after the first-launch information screen.
         // Microphone is requested during first-install setup; voice features may request it again only after a previous denial.
         boolean granted=ContextCompat.checkSelfPermission(this,Manifest.permission.ACCESS_FINE_LOCATION)==PackageManager.PERMISSION_GRANTED ||

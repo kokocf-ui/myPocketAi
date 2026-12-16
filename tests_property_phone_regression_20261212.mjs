@@ -169,7 +169,7 @@ assert.equal((cleanReply.match(/https:\/\//g)||[]).length,1,'only a safe clickab
 {
  const source=readFileSync(new URL('./index.js',import.meta.url),'utf8');
  const displayedVersion=source.match(/const APP = Object\.freeze\(\{[\s\S]*?version: "(1\.0\.\d+)"/);
- assert.equal(displayedVersion?.[1],'1.0.208','the test APK carries a visible interface version distinct from prior builds');
+ assert.equal(displayedVersion?.[1],'1.0.209','the test APK carries a visible interface version distinct from prior builds');
  const start=source.indexOf('function appendStructuredPropertyCards(');
  const end=source.indexOf('function answerExceedsFourLines',start);
  assert.ok(start>=0&&end>start,'structured property list renderer exists');

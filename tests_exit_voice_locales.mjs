@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import vm from 'node:vm';
 import {readFileSync} from 'node:fs';
+import app from './index.js';
 
 const source=readFileSync('index.js','utf8');
 const parserStart=source.indexOf('const POCKET_EXIT_ANSWERS=');
@@ -36,6 +37,42 @@ assert.equal(parserContext.exitChoice('Ja, App schließen'),'close');
 assert.equal(parserContext.exitChoice('Schließe die App'),'close');
 assert.equal(parserContext.exitChoice('Nein, bitte nicht schließen'),'stay');
 assert.equal(parserContext.exitChoice('Nicht schließen'),'stay');
+
+// Run the actual shipped local text-command router against the phrase shown in
+// the handset screenshot. This verifies interpretation opens the prompt before
+// any network/busy handling can swallow it.
+const renderedHtml=await(await app.fetch(new Request('https://exit-route.test/'))).text();
+const renderedScript=renderedHtml.match(/<script>([\s\S]*?)<\/script>/)?.[1];
+assert.ok(renderedScript,'Rendered app script is available');
+const normalizeStart=renderedScript.indexOf('function evaClientNormalize(value){');
+const normalizeEnd=renderedScript.indexOf('\nfunction isEvaConversationClient(value){',normalizeStart);
+const routeRuntimeStart=renderedScript.indexOf('function pocketRouteExitCommand(message){');
+const routeRuntimeEnd=renderedScript.indexOf('\nasync function submitMessage',routeRuntimeStart);
+assert.ok(normalizeStart>=0&&normalizeEnd>normalizeStart&&routeRuntimeStart>=0&&routeRuntimeEnd>routeRuntimeStart,
+ 'Rendered app contains command interpretation and exit routing');
+const routeContext={
+ state:{currentView:'assistant',messages:[]},inputEl:{value:'Închide aplicația'},
+ bubbles:[],statuses:[],exitPrompts:0,
+ addBubble(text,role){routeContext.bubbles.push({text,role})},saveActiveHistory(){},
+ setStatus(text){routeContext.statuses.push(text)},dialogText:(ro)=>ro,
+ pocketExitPrompt(){routeContext.exitPrompts++}
+};
+vm.createContext(routeContext);
+vm.runInContext('let pocketExitOpen=false;'+renderedScript.slice(normalizeStart,normalizeEnd)+
+ renderedScript.slice(routeRuntimeStart,routeRuntimeEnd)+
+ ';globalThis.routeExit=pocketRouteExitCommand;',routeContext);
+assert.equal(routeContext.routeExit('Închide aplicația'),true,'Romanian close text is recognized locally');
+assert.equal(routeContext.bubbles[0]?.text,'Închide aplicația','The command reaches the shared assistant UI');
+assert.equal(routeContext.exitPrompts,1,'The command opens the explicit yes/no exit prompt');
+assert.equal(routeContext.inputEl.value,'','The close phrase is consumed locally, not sent to the assistant backend');
+routeContext.state.currentView='module';
+assert.equal(routeContext.routeExit('Close the app'),false,'Other modules do not accidentally trigger app exit');
+assert.equal(routeContext.exitPrompts,1,'Only assistant/home close requests open the exit prompt');
+const renderedSubmitStart=renderedScript.indexOf('async function submitMessage({fromVoice=false}={}){');
+const renderedRouteCall=renderedScript.indexOf('if(pocketRouteExitCommand(message))return;',renderedSubmitStart);
+const renderedBusyGuard=renderedScript.indexOf('if(state.busy)return;',renderedSubmitStart);
+assert.ok(renderedRouteCall>=renderedSubmitStart&&renderedBusyGuard>renderedRouteCall,
+ 'Typed and recognized voice exit commands are routed before busy/network checks');
 
 // Exercise the complete WebView callback dispatcher, exit prompt lifecycle and
 // native navigation message—not just the localized phrase parser in isolation.
@@ -232,8 +269,18 @@ for(const [language,stayLabel,closeLabel] of [
 
 // The native Back route and the direct Assistant close command both open the
 // same confirmation prompt; confirmation itself uses the same native exit path.
-assert.ok(source.includes("if(state.currentView==='assistant'&&isEvaExitCommandClient(message)){addBubble(message,'user');state.messages.push({role:'user',text:message});state.messages=state.messages.slice(-40);saveActiveHistory();inputEl.value='';setStatus(dialogText('Confirmă închiderea aplicației.','Confirm closing the app.'));pocketExitPrompt();return;}"),
- 'Assistant close commands enter the shared exit prompt');
+const routeStart=source.indexOf('function pocketRouteExitCommand(message){');
+const routeEnd=source.indexOf('\nasync function submitMessage',routeStart);
+assert.ok(routeStart>=0&&routeEnd>routeStart,'A shared local exit-command route exists');
+const exitRoute=source.slice(routeStart,routeEnd);
+assert.ok(exitRoute.includes("!['home','assistant'].includes(state.currentView)||!isEvaExitCommandClient(message)")&&
+ exitRoute.includes('pocketExitPrompt();return true;'),
+ 'Parsed close commands enter the same affirmative/negative prompt without going to the Assistant backend');
+const submitStart=source.indexOf('async function submitMessage({fromVoice=false}={}){');
+const routeCall=source.indexOf('if(pocketRouteExitCommand(message))return;',submitStart);
+const busyGuard=source.indexOf('if(state.busy)return;',submitStart);
+assert.ok(routeCall>=submitStart&&busyGuard>routeCall,
+ 'Typed and recognized voice exit commands are handled before a busy request can block them');
 const backStart=source.indexOf('window.pocketAndroidBack=function(){');
 const backEnd=source.indexOf('\nconst LEARNING_SUBJECTS=',backStart);
 assert.ok(backStart>=0&&backEnd>backStart,'Android Back handler exists');
@@ -247,8 +294,7 @@ assert.ok(nativeMain.includes('window.pocketAndroidBack && window.pocketAndroidB
  'The Android system Back button delegates into the JavaScript navigation flow');
 assert.ok(nativeMain.includes('if("exit".equals(message.getData())){')&&
  nativeMain.includes('window.pocketAndroidNativeExitAcknowledged && window.pocketAndroidNativeExitAcknowledged();')&&
- nativeMain.includes('result->runOnUiThread(removeAppTask)')&&nativeMain.includes('Removing app task after exit confirmation')&&
- nativeMain.includes('finishAndRemoveTask();'),
- 'All affirmative routes receive native acknowledgement and remove the complete Android app task');
+ nativeMain.includes('Removing app task after exit confirmation')&&nativeMain.includes('finishAndRemoveTask();'),
+ 'All affirmative routes receive best-effort page acknowledgement and remove the complete Android app task immediately');
 
 console.log('Exit voice tests passed: localized prompt reuse, voice lifecycle, Android callback dispatch, retry lifecycle and native close bridge.');
