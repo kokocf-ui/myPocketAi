@@ -21,9 +21,11 @@ function withoutGreetingAndAddress(t){
   .replace(/^(?:buna dimineata|good morning|salut|buna|hei|hey|hello|hi)\s+(?=(?:vreau|cum ajung|unde|ce este|care este|poti|cauta|gaseste|arata|explica|tradu|verifica)\b)/,'').trim();
 }
 export function isEvaExitRequest(value){
- const t=normalizeEvaUtterance(value).replace(/^(?:(?:buna|salut|hey|hello)\s+)?(?:eva|evo)\s+/,'');
+ const t=normalizeEvaUtterance(value).replace(/^(?:(?:buna|salut|hey|hello)\s+)?(?:eva|evo)\s+/, '');
  return /^(?:(?:eu )?(?:vreau|doresc|as vrea|mi ar placea) sa (?:inchid|ies din|parasesc|opresc)|(?:te rog sa )?(?:inchide|opreste|paraseste)|(?:i want to|please|can you) (?:close|exit|quit)|(?:close|exit|quit)) (?:acum )?(?:aplicatia|aplicatia asta|app|the app|application|mypocket ai|my pocket ai)(?: te rog)?$/.test(t)
-   ||/^(?:inchide aplicatia|ies din aplicatie|close the app|exit the app)$/.test(t);
+   ||/^(?:je veux|je voudrais|je souhaite) (?:fermer|quitter) l (?:application|app|appli)(?: s il vous plait)?$/.test(t)
+   ||/^(?:ferme|fermer|fermez|quitte|quitter|quittez) l (?:application|app|appli)(?: s il vous plait)?$/.test(t)
+   ||/^(?:inchide aplicatia|ies din aplicatie|close the app|exit the app|fermer l application)$/.test(t);
 }
 
 // Return null on actual user tasks. A name is not a command to geocode it:
