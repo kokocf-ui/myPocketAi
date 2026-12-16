@@ -1,3 +1,11 @@
+## Release de producție v1.0.2020 — PR #649: Educație NL și Literatură
+
+- PR #649 a fost integrat în `main` prin `9d8549a3dd61918c84733499999092c589092abd` (sursă `966f47fd`). Include lecții originale de Matematică NL pentru G1–G8/V1–V3; progresii NL pe filiere pentru Biologie/Chimie/Fizică; 13 pachete de Literatură pentru G2–G8 și V1–V6; și dicționar Literature cu fallback Wiktionary plus intrări offline RO/EN.
+- S-au păstrat explicit științele integrate la nivel primar, obiectivele generale orientative și rutele VMBO/HAVO/VWO distincte; pachetele nu certifică programa anuală integrală sau acoperirea unui manual. Au fost actualizate auditul NL, catalogul UI, catalogul Literature și schemele lazy worldwide.
+- Generate și verificate **3.527 pachete de curriculum** (`79.800 KB`, bundle version `z8cde2`); suplimentele Math acoperă 50 de sisteme, cu 128 de înregistrări originale și paritate exactă. Trei harness-uri Literature au fost corectate să folosească cheia capitolului încărcat, iar cheia `NL` duplicată a fost eliminată din registrul de surse.
+- `npm test`, `npm run test:ui`, `npm run test:android`, `npm run check`, blocurile CI relevante și testele mobile browser au trecut local; toate check-urile active ale PR-ului au trecut. Detalii, limite și run IDs: `VERSION_JOB_AUDIT.md` (intrarea „Release de producție v1.0.2020”).
+- **APK semnat de producție:** run `49682886211` SUCCESS; release non-prerelease **v1.0.2020**, versionCode **502051**, UI **1.0.207**, 57.332.762 bytes. [Descărcare APK versionat](https://github.com/kokocf-ui/myPocketAi/releases/download/v1.0.2020/myPocketAI-v1.0.2020.apk) · [Nume stabil](https://github.com/kokocf-ui/myPocketAi/releases/download/v1.0.2020/myPocketAI-signed-release.apk). Deploy Cloudflare run `49682886200` SUCCESS. Instalarea fizică nu a fost verificată de agent.
+
 ## 2026-12-13 — Release de producție Matematică NL — v1.0.2004 / versionCode 502047
 
 - PR #645 merged în `main` la `cbf979bc7e808d44c70ec3cf29cd77926071abff`; rutele Matematică NL sunt incluse în aplicație: G1–G8, V1–V3, 21 rute distincte VMBO/HAVO/VWO și WO UU 1–3 + fază 4 consultativă.
