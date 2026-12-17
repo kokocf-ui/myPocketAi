@@ -15,6 +15,8 @@ assert.match(s,/eduTranslateMaterial\(payload,'fun-quotes-'\+chunk,'ro',\{target
 assert.match(s,/FUN_QUOTES\.slice\(chunk\*12,chunk\*12\+12\)/,'12 quotes per request');
 assert.match(s,/eduSetCachedStrings\(pairs,lang\)/,'translations cached per language');
 assert.match(s,/extraFunText\('Maxima zilei','Thought of the day'\)\+': '\);copy\.append\(extraFunQuoteNode\('span','',funDailyMaximEntry\(today\)\)\)/,'banner: label and quote are separate nodes, quote localized');
+assert.match(s,/window\.pocketFunRefreshDailyQuote=extraFunRefreshDailyQuote/,'daily quote refresh is exposed to the language-change flow');
+assert.match(s,/function extraFunRefreshDailyQuote\(\)[\s\S]*?querySelectorAll\('\.extra-fun-quote-text,\.extra-fun-quote-author'\)[\s\S]*?extraFunQuoteNode\('span','',entry\)/,'already-visible daily quote is rebuilt in the newly selected language');
 assert.doesNotMatch(s,/'Thought of the day'\)\+': '\+funDailyMaxim\(today\)/,'no Romanian quote glued to the English label');
 assert.match(s,/show\.append\(extraFunQuoteNode\('span','',funDailyMaximEntry\(today\)\)\)/,'today’s quote localized');
 assert.match(s,/b\.append\(extraFunQuoteNode\('span','',funDailyMaximEntry\(key\)\)\)/,'archive localized');
