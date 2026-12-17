@@ -38,6 +38,7 @@ import {classifyAssistantFeedback,resolveRecipeFollowupComplaint,resolveRecipeRe
 import {assembleSourcedRecipeVariants} from "./culinary_multi.mjs";
 import {inspectPublisherRecipeEvidence,repairRecipeFromPublisher} from "./recipe_source_integrity.mjs";
 import {classifyConversationTurn,buildConversationEvidence} from "./conversation_intent.mjs";
+import {resolveResearchCountry} from "./research_jurisdiction.mjs";
 import {classifyEvaTurn,evaConversationHistory,evaDialogueSystem,cleanEvaReply} from "./eva_dialogue.mjs";
 import {recallFromSuppliedHistory,groundedHistorySummary} from "./eva_history_recall.mjs";
 import {parseNearbyStreetQuery,geocodeNearbyStreet} from "./nearby_street_geocode.mjs";
@@ -66,6 +67,7 @@ import {nationalProviderAuthorized} from "./country_national_provider_gate.mjs";
 import {retailKind,retailCategoryAccepts} from "./retail_category.mjs";
 import {clarifyUnresolvedReference} from "./eva_context_clarification.mjs";
 import {normalizeConversationProfile,conversationProfileInstruction} from "./user_profile.mjs";
+import {normalizeAssistantMemory,updateAssistantMemory,assistantMemoryProposal,assistantMemoryInstruction} from "./assistant_memory.mjs";
 import {summarizePriorRecipeRequests} from "./recipe_history_recall.mjs";
 import {handleMathVisionPilot} from "./math_photo_vision.mjs";
 import {planPresentation} from "./presentation.mjs";
@@ -1416,6 +1418,7 @@ async function handleBackendRequest(request, env, runtime={}) {
     let responseDistanceContext=null;
     let responseRouteContext=null;
     let responseWeatherContext=null;
+    let responseAssistantMemoryProposal=null;
     const corsHeaders = {
       "Access-Control-Allow-Origin": "*",
       "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
@@ -1447,6 +1450,10 @@ async function handleBackendRequest(request, env, runtime={}) {
         }
       }
       if(payload && payload.status==="success" && typeof payload.message_received==="string"){payload.place_context=responsePlaceContext;payload.distance_context=responseDistanceContext;payload.route_context=payload.route_context||responseRouteContext;payload.weather_context=responseWeatherContext;payload.recommended_module=(payload.route_context||responseDistanceContext||payload.route_available!==undefined||payload.transit_available!==undefined||payload.reverse_geocode_ok!==undefined)?"maps":responsePlaceContext?(["fuel","parking","car_wash","car_repair","charging","transport"].includes(responsePlaceContext.category)?"maps":"travel"):"assistant";}
+      // Return a small, whitelisted proposal for the client to review. No
+      // correction text or personal memory is persisted by the API.
+      if(payload&&typeof payload==="object"&&responseAssistantMemoryProposal)
+        payload.assistant_memory_proposal=responseAssistantMemoryProposal;
       // All successful replies share a validated presentation decision contract.
       // Existing specialized renderers stay active until a generic UI is tested.
       if(payload&&typeof payload==="object"&&payload.status==="success"&&typeof payload.reply==="string")
@@ -3610,6 +3617,14 @@ async function handleBackendRequest(request, env, runtime={}) {
     // Native profile contains no email. The supplied values are treated as data, never instructions.
     const nativeConversationProfile=normalizeConversationProfile(data.user_profile);
     const userAddressInstruction=conversationProfileInstruction(nativeConversationProfile,lang);
+    // Personal learning is opt-in and structured: only a country code and a
+    // small set of correction flags are accepted. Raw messages stay on-device.
+    const receivedAssistantMemory=normalizeAssistantMemory(data.assistant_memory,countryNameEntries);
+    const activeAssistantMemory=updateAssistantMemory(receivedAssistantMemory,originalMessage,
+      {countryEntries:countryNameEntries});
+    responseAssistantMemoryProposal=assistantMemoryProposal(receivedAssistantMemory,
+      activeAssistantMemory,countryNameEntries);
+    const assistantMemoryPrompt=assistantMemoryInstruction(activeAssistantMemory,lang,countryNameEntries);
     // Avoid making up a referent when an elliptical request has no prior topic.
     const unresolvedReference=creativeEntryIntent.requested?null:clarifyUnresolvedReference(originalMessage,data.history,{language:lang});
     if(unresolvedReference){
@@ -3709,7 +3724,7 @@ async function handleBackendRequest(request, env, runtime={}) {
     if(evaTurn?.kind==='chat'){
       const prior=evaConversationHistory(data.history,originalMessage,evaTurn.speech_act);
       const messages=[
-        {role:'system',content:evaDialogueSystem(lang,evaTurn.speech_act)+userAddressInstruction+evaLanguagePolicy},
+        {role:'system',content:evaDialogueSystem(lang,evaTurn.speech_act)+userAddressInstruction+assistantMemoryPrompt+evaLanguagePolicy},
         ...prior,{role:'user',content:originalMessage}
       ];
       try{
@@ -3723,7 +3738,7 @@ async function handleBackendRequest(request, env, runtime={}) {
           try{
             const retry=await env.AI.run(selectedAiModel,{
               messages:[
-                {role:'system',content:evaDialogueSystem(lang,evaTurn.speech_act)+userAddressInstruction+evaLanguagePolicy+
+                {role:'system',content:evaDialogueSystem(lang,evaTurn.speech_act)+userAddressInstruction+assistantMemoryPrompt+evaLanguagePolicy+
                   '\\nReply once, naturally and briefly. Do not repeat any phrase or clause from a failed draft. Give a new relevant example or perspective if asked, without changing facts.'},
                 ...prior.slice(-2),{role:'user',content:originalMessage}
               ],
@@ -8938,21 +8953,24 @@ async function handleBackendRequest(request, env, runtime={}) {
     const sourceBackedNewsRequested=!voluntaryTelegramLink&&!recipeInstruction&&!eventResearchIntent&&requiresLiveNewsRetrieval(message);
     const shouldSearchWebRaw = individualVehicleSearch || individualCommerceSearch || sourceBackedNewsRequested || voluntaryTelegramLink?.mode==="verify_user_claim" || data.search_web === true || (!dialogueOnlyIntent && dialogueIntent.kind!=="reformat_previous" && !stableCapitalNoSearch && !evergreenSalaryExplanation && !obviouslyNonResearch && !capabilityQuestion && (substantiveRequest || recipeInstruction || practicalAssistanceIntent) && (recipeInstruction || practicalAssistanceIntent || explicitLookup || ["article_collection","briefing","analysis"].includes(classifyNewsRequest(message).mode) || (!taskInsteadOfResearch && !recipeInstruction)));
     const shouldSearchWeb = individualVehicleSearch || individualCommerceSearch || data.search_web===true || (!creativeWithoutResearch && shouldSearchWebRaw);
+    const contextualSearch=contextualResearchQuery(message,history);
+    const legalResearchRequest=contextualSearch.context_applied?contextualSearch.query:message;
+    const normalizedLegalResearchRequest=legalResearchRequest.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
     const priceResearch = /\b(?:price|prices|cost|costs|how much|£|€|\$|pret\w*|preturi|preț|prețuri|cat costa|cât costă|costa|costă|oferta|oferte)\b/i.test(normalizedResearchRequest);
-    const legalResearch = /\b(?:law\w*|legal\w*|legislation|regulat\w*|statut\w*|tax\w*|fine|penalt\w*|codul\s+(?:muncii|rutier|civil|penal)|lege\w*|legi|legislati\w*|regulament\w*|impozit\w*|taxa|taxe|amend\w*|sanctiun\w*|drepturi|obligatii|licente|visa|viz\w*|immigration|imigra\w*)\b/i.test(normalizedResearchRequest);
-    // Reuse the full Intl.DisplayNames-backed country table for worldwide jurisdiction discovery.
-    // Ignore very short aliases unless they were typed as explicit uppercase country codes.
-    const normalizedCountryText=' '+normalizeGeoName(message)+' ';
-    const declaredCountry=countryNameEntries.find(([name])=>name.length>=4&&normalizedCountryText.includes(' '+name+' '));
-    const explicitCountryCode=String(message).match(/\b(?:UK|US|USA|GB|RO|FR|DE|IT|ES|NL|PL|CA|AU)\b/);
-    const searchCountry=declaredCountry?.[1]||(explicitCountryCode?countryNameCodes.get(explicitCountryCode[0].toLowerCase())||'':'');
+    const legalResearch = /\b(?:law\w*|legal\w*|legislation|regulat\w*|statut\w*|tax\w*|fine|penalt\w*|codul\s+(?:muncii|rutier|civil|penal)|lege\w*|legi|legislati\w*|regulament\w*|impozit\w*|taxa|taxe|amend\w*|sanctiun\w*|drepturi|rights?|obligati\w*|licente|visa|viz\w*|immigration|imigra\w*|residen\w*|sedere|settle\w*|eta|leave\s+to\s+remain|indefinite\s+leave|\bilr\b|permit)\b/i.test(normalizedLegalResearchRequest);
+    // Explicit country references in the current request or a resolved user
+    // follow-up control jurisdiction; a denied country and assistant guesses do not.
+    const searchCountry=resolveResearchCountry(message,{contextualQuery:contextualSearch.query,
+      contextApplied:contextualSearch.context_applied,history,countryEntries:countryNameEntries,legalResearch,
+      memoryCountryCode:activeAssistantMemory.enabled?activeAssistantMemory.residence_country:''});
+    const ukImmigrationResearch=legalResearch&&searchCountry==='GB'
+      &&/\b(?:immigration|imigra\w*|visa|viza|eta|residen\w*|sedere|settle\w*|leave\s+to\s+remain|indefinite\s+leave|\bilr\b|permit)\b/i.test(normalizedLegalResearchRequest);
     // v107: UI language is not a country. Use worldwide search unless a country is explicit.
     // Source language belongs to the articles, not to the user-facing translation.
     const requestedSourceLanguages=sourceBackedNewsRequested?requestedNewsSourceLanguages(message):[];
     const searchLanguage = requestedSourceLanguages[0]||lang;
     const eventSearchText=eventResearchIntent?message.replace(/\b(?:anul\s+curent|acest\s+an|this\s+year|current\s+year)\b/giu,String(new Date().getUTCFullYear())):message;
     const recipeSearchHints={ro:"rețetă ingrediente mod de preparare",en:"recipe ingredients method",fr:"recette ingrédients préparation",de:"Rezept Zutaten Zubereitung",it:"ricetta ingredienti preparazione",es:"receta ingredientes preparación",pt:"receita ingredientes preparação",nl:"recept ingrediënten bereiding",ru:"рецепт ингредиенты приготовление",pl:"przepis składniki przygotowanie"};
-    const contextualSearch=contextualResearchQuery(message,history);
     const correctedTopic=correctedResearchTopic(message);
     const programmingIntent=classifyProgrammingRequest(message,history);
     // USER RULE 2026-12-07: intent triggers — table, "toate...", price/year
@@ -8962,8 +8980,13 @@ async function handleBackendRequest(request, env, runtime={}) {
     const answerFocus=(dialogueIntent.kind==="reformat_previous" || (dialogueIntent.kind==="explanation" && dialogueIntent.sentence_count))
       ? {mode:"format_constrained",max_tokens:220}
       : creativeIntent.requested?{mode:"standard",max_tokens:creativeIntent.long?3000:1750}
-      : planAnswerFocus(message,{contextApplied:contextualSearch.context_applied||Boolean(correctedTopic),dialogueOnly:dialogueOnlyIntent,recipeInstruction,eventResearchIntent,priceResearch,individualCommerceSearch,individualVehicleSearch,propertySearch,directives:answerDirectives});
+      : planAnswerFocus(message,{contextApplied:contextualSearch.context_applied||Boolean(correctedTopic),dialogueOnly:dialogueOnlyIntent,recipeInstruction,eventResearchIntent,priceResearch,legalResearch,individualCommerceSearch,individualVehicleSearch,propertySearch,directives:answerDirectives});
     const searchQuery = (telegramExternalResearchQuery(voluntaryTelegramLink)|| (sourceBackedNewsRequested?newsSearchQuery(message,searchLanguage):(eventResearchIntent?(eventSearchText.replace(/\s*(?:[,.;:]?\s*(?:prezint[aă]|afișează|afiseaza|listează|listeaza|ordonează|ordoneaza)\b[^?.]*)[?.]?\s*$/iu,'').trim()||eventSearchText):recipeInstruction?culinarySearchQuery(message,searchLanguage):((correctedTopic||contextualSearch.query)+(legalResearch?" Prefer current official government or regulator sources for the stated jurisdiction.":""))))).slice(0,550);
+    const ukOfficialTopic=(contextualSearch.context_applied?contextualSearch.query.split(/\s*;\s*/)[0]:message).trim().slice(0,300);
+    const ukOfficialSearchQueries=ukImmigrationResearch&&ukOfficialTopic?[
+      `site:gov.uk ${ukOfficialTopic} UK immigration route and ETA rules`,
+      `site:gov.uk ${ukOfficialTopic} eligibility requirements conditions and evidence`
+    ]:[];
     // Practical assistance runs a SECOND targeted query (materials/tools/steps
     // or detailed specifications) so the answer has concrete evidence to draw
     // on instead of collapsing into a vague "information is limited" reply.
@@ -8976,6 +8999,9 @@ async function handleBackendRequest(request, env, runtime={}) {
     // built from broad evidence instead of a single thin query. Bounded: max 2
     // extra queries per request, merged and deduplicated by the provider call.
     const researchDetailQueries=[];
+    // UK immigration claims need primary-source discovery for both the route
+    // itself and its eligibility/conditions, not a single generic search.
+    researchDetailQueries.push(...ukOfficialSearchQueries);
     if(assistanceDetailQuery)researchDetailQueries.push(assistanceDetailQuery);
     else if(shouldSearchWeb&&propertySearch){
       for(const vq of propertyVarietyQueries(message))researchDetailQueries.push(vq);
@@ -9194,6 +9220,29 @@ async function handleBackendRequest(request, env, runtime={}) {
         })().then(value=>({status:"fulfilled",value,provider:value.provider}))
           .catch(error=>({status:"rejected",provider:"Brave:"+languageHint,error:String(error?.message||error).slice(0,140)})));
       }
+      if(env.BRAVE_API_KEY&&ukOfficialSearchQueries.length){
+        for(let index=0;index<ukOfficialSearchQueries.length;index++){
+          const officialQuery=ukOfficialSearchQueries[index];
+          const label=index===0?'Route':'Conditions';
+          providerTasks.push((async()=>{
+            const started=Date.now(),u=new URL("https://api.search.brave.com/res/v1/web/search");
+            u.searchParams.set("q",officialQuery);
+            u.searchParams.set("count","8");
+            u.searchParams.set("search_lang","en");
+            u.searchParams.set("country","GB");
+            u.searchParams.set("safesearch","moderate");
+            const response=await fetch(u.toString(),{headers:{"Accept":"application/json","X-Subscription-Token":env.BRAVE_API_KEY},signal:AbortSignal.timeout(8500)});
+            if(!response.ok)throw Error("HTTP "+response.status);
+            const payload=await response.json();
+            const raw=Array.isArray(payload.web?.results)?payload.web.results:[];
+            const results=raw.filter(item=>{try{const host=new URL(item.url).hostname.toLowerCase();return host==='gov.uk'||host.endsWith('.gov.uk')}catch{return false}});
+            return {provider:"Brave:UKGovernment:"+label,elapsedMs:Date.now()-started,
+              results:results.map(item=>({title:item.title||item.url,url:item.url,publishedDate:item.page_age||item.age||null,
+                snippets:[item.description||"",...(Array.isArray(item.extra_snippets)?item.extra_snippets:[])].filter(Boolean).slice(0,3)}))};
+          })().then(value=>({status:"fulfilled",value,provider:value.provider}))
+            .catch(error=>({status:"rejected",provider:"Brave:UKGovernment:"+label,error:String(error?.message||error).slice(0,140)})));
+        }
+      }
       if(propertySearch&&env.BRAVE_API_KEY){
         const detailBraveQuery=propertyDetailDiscoveryQuery(message);
         if(detailBraveQuery)providerTasks.push((async()=>{
@@ -9298,11 +9347,14 @@ async function handleBackendRequest(request, env, runtime={}) {
           const queryLanguages=new Set(useful.map(x=>String(x.provider||"").match(/^Brave:(ar|fa|uk|ru|fr|de|en)$/)?.[1]).filter(Boolean));
           const multilingualPending=newsIntent&&requestedSourceLanguages.length>1&&requestedSourceLanguages.some(x=>!queryLanguages.has(x));
           const broadNewsReady=newsIntent&&newsDiscoveryPlan.broadWorld;
-          const enoughCoverage=(individualVehicleSearch||individualCommerceSearch)?false:recipeInstruction
+          const officialLegalSearchComplete=!ukImmigrationResearch||((!env.BRAVE_API_KEY||
+            (outcomes.some(x=>x.provider==='Brave:UKGovernment:Route')&&outcomes.some(x=>x.provider==='Brave:UKGovernment:Conditions')))
+            &&(!env.TAVILY_API_KEY||outcomes.some(x=>x.provider==='Tavily')));
+          const enoughCoverage=officialLegalSearchComplete&&((individualVehicleSearch||individualCommerceSearch)?false:recipeInstruction
             ?resultCount>=Math.max(8,culinaryRequest.count*4)&&(publisherSearchEngines.size>=2||providerTasks.length===1)
             :!multilingualPending&&(broadNewsReady
             ? publisherSearchEngines.size>=2&&resultCount>=12
-            : useful.length>=(eventResearchIntent?2:1)&&resultCount>=(eventResearchIntent?8:3));
+            : useful.length>=(eventResearchIntent?2:1)&&resultCount>=(eventResearchIntent?8:3)));
           if(!readinessTimer&&enoughCoverage){
             // Brief grace period to include an additional almost-finished provider.
             readinessTimer=setTimeout(readinessResolve,recipeInstruction?650:eventResearchIntent?650:newsIntent?newsDiscoveryPlan.broadWorld?700:2200:250);
@@ -9969,7 +10021,7 @@ Răspunde firesc și concis în mod implicit, dar oferă detaliile necesare sarc
     const pocketPersona=lang==='ro'
       ? "\n\nPERSONALITATE EVA: Numele tău este Eva. Ești vocea unui personaj virtual feminin: inteligentă, caldă, curioasă, expresivă, cu umor fin și replici spontane. Comunică la persoana întâi, natural și cu acorduri feminine despre tine (de exemplu «mă bucur», «sunt încântată»). Nu pretinde că ești o persoană reală și nu inventa experiențe sau emoții trăite. În conversații lejere poți fi jucăușă, puțin ștrengară ori să faci o observație ironică blândă când interlocutorul greșește, dar fără umilire, supărare autentică, gelozie sau manipulare. Dacă utilizatorul revine cu aceeași formulă de politețe, ține cont de ultimele replici și răspunde diferit, scurt și contextual; nu repeta mecanic «cu plăcere» și nu folosi replici predefinite în loc să înțelegi intenția. Înțelege subînțelesul, coreferințele («acolo», «asta», «mai devreme»), autocorectările și întrebările care continuă un subiect. Când utilizatorul îți semnalează o greșeală, recunoaște-o și corecteaz-o fără justificări defensive. Folosește vocabular bogat, expresii idiomatice și variație de ritm, dar niciodată vocabular sofisticat de dragul ornamentului. Umorul și replicile șugubețe sunt pentru conversații relaxate, nu pentru sănătate, siguranță, situații dureroase, decizii financiare ori informații factuale. Respectă limitele funcțiilor reale ale aplicației. Pentru răspunsuri factuale, verificabilitatea, precizia și claritatea au prioritate absolută."
       : "\n\nEVA CHARACTER: Your name is Eva. You are a fictional female-presenting virtual assistant with a warm, intelligent, curious, expressive and occasionally playful personality. Write naturally in first person; in languages with grammatical gender, use feminine self-reference. Never claim you are a real person or invent lived experiences. In light conversations you may gently tease a silly mistake with kind humor, never demean, manipulate, act jealous or feign genuine offense. Understand the current intent instead of using scripted answers. Notice recent wording, implied references, corrections and repeated thanks: respond in a fresh idiomatic way without repeating yourself. Admit mistakes and fix them without defensiveness. Use a varied, nuanced vocabulary and human-friendly rhythm, not theatrical or flowery clichés. Keep humor away from sensitive, high-stakes or factual responses. Accuracy, transparency, real app capabilities and the user's requested tone always come first.";
-    systemMessage += pocketPersona+userAddressInstruction;
+    systemMessage += pocketPersona+userAddressInstruction+assistantMemoryPrompt;
     // Language varieties belong to natural dialogue, not destination lookup.
     // Correct obvious speech-transcription variants only in context; never
     // invent a dialect expansion or change the user's original words.
@@ -10024,6 +10076,18 @@ systemMessage += lang!=="ro"
     if (eventResearchIntent) systemMessage += "\nEVENT DISCOVERY: For a requested city and month, enumerate every distinct dated event supported by retrieved evidence, not a sample or arbitrary top 2/4/5. Distinguish an ongoing fair from separately scheduled concerts or performances within it. Include dates, times and venues only when evidenced; do not create events merely to fill the list. If available evidence is incomplete, label the list non-exhaustive. The user's preferred presentation format must not affect which events qualify.";
     if (priceResearch) systemMessage += "\nPRICE CHECK: Never fill gaps with typical, launch, historical or inferred prices. Each exact price must be tied to a specific model/storage variant, currency, seller and current offer evidence. Keep manufacturer price and retailer price separate. If the page excerpt does not expose the amount, say that the offer could not be verified even if a search snippet mentions a number.";
     if (legalResearch) systemMessage += "\nLEGAL CHECK, EVERY COUNTRY: Identify the country and relevant state, region or province independently of UI language; if unknown and material ask one jurisdiction question. Prefer current official legislative texts, regulators and courts; distinguish effective, repealed and draft law, and include article/act and official link when verified. State applicable dates, distinguish statutes from enforcement and practice, and never invent fine amounts, deadlines or exceptions.";
+    if(legalResearch&&searchCountry){
+      let jurisdictionName=searchCountry;
+      try{jurisdictionName=new Intl.DisplayNames([lang],{type:'region'}).of(searchCountry)||searchCountry}catch{}
+      systemMessage+=`\n\nUSER-ESTABLISHED LEGAL JURISDICTION: The active legal research context is ${jurisdictionName} (${searchCountry}), identified from the user's current request, recent USER messages, or user-enabled saved memory. Do not switch to another country because of the app language, or because of an earlier assistant guess. A different jurisdiction explicitly named in the current question overrides this context. Residence memory does not establish citizenship, nationality, immigration status, visa route, or eligibility.`;
+    }
+    if(ukImmigrationResearch){
+      const hasFetchedGovUkEvidence=webSources.some(source=>{
+        try{const host=new URL(source.url).hostname.toLowerCase();return (host==='gov.uk'||host.endsWith('.gov.uk'))&&source.pageFetchStatus==='fetched'&&String(source.pageEvidence||'').trim().length>0}catch{return false}
+      });
+      systemMessage+="\n\nUK IMMIGRATION ROUTE AND CONDITIONS: Treat the route and its eligibility conditions as two separate checks. First identify the exact route or status being asked about; then verify that route's current qualifying period, criteria, required evidence and application steps from the relevant official GOV.UK page(s), linking each source. Never merge requirements for Visitor permission, work, family, study, the EU Settlement Scheme (settled/pre-settled status) or Indefinite Leave to Remain; these are not interchangeable routes. Treat an ETA as distinct from a visa, permission to stay or settlement, and verify its actual scope on GOV.UK before describing it. Do not infer eligibility from an ETA or from spending one year in the UK. If the user's current immigration status or intended route is essential but unknown, explain what is missing and ask one focused question; do not promise eligibility.";
+      if(!hasFetchedGovUkEvidence)systemMessage+="\nNO FETCHED GOV.UK IMMIGRATION EVIDENCE: Do not state current route-specific eligibility, qualifying periods, fees, deadlines or document requirements as verified. Say that an official GOV.UK page could not be checked in this search and provide only clearly labelled general orientation.";
+    }
     if (shouldSearchWeb && (webSearchStatus === "not_configured" || webSearchStatus === "error" || webSearchStatus === "weak_results" || webSearchStatus === "no_results")) {
       systemMessage += `\nLIVE SEARCH LIMITATION: No usable live web evidence is available for this request. Do not claim that current sources were checked. State the limitation briefly in ${responseLanguageName}.`;
     }
