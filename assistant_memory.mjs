@@ -1,4 +1,4 @@
-import {isExplicitResidenceStatement} from './conversation_context.mjs';
+import {isExplicitResidenceStatement,explicitMemoryRequestBody} from './conversation_context.mjs';
 import {countryCodeFromResearchText} from './research_jurisdiction.mjs';
 
 export const ASSISTANT_MEMORY_VERSION=1;
@@ -16,6 +16,7 @@ const EMPTY_MEMORY=Object.freeze({
 
 const clean=value=>String(value||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'')
  .replace(/[’']/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').replace(/\s+/g,' ').trim();
+const memoryCommandBody=explicitMemoryRequestBody;
 
 function validCountryCode(value,countryEntries=[]){
  const code=String(value||'').trim().toUpperCase();
@@ -39,7 +40,7 @@ export function normalizeAssistantMemory(input,countryEntries=[]){
 }
 
 function stableResidenceStatement(value){
- let text=clean(value).replace(/^(?:acum|now|currently|in prezent)\s+/,'');
+ let text=(memoryCommandBody(value)||clean(value)).replace(/^(?:acum|now|currently|in prezent)\s+/,'');
  if(!isExplicitResidenceStatement(text))return false;
  // Persist durable residence declarations, not temporary presence ("I am in
  // the UK this week") or origin/nationality ("I am from Romania").
@@ -66,22 +67,26 @@ function explicitResidenceCountry(message,countryEntries){
 
 function explicitResidenceRetraction(message){
  return residenceCandidates(message).some(candidate=>{
-  const text=clean(candidate);
+  const text=memoryCommandBody(candidate)||clean(candidate);
   return /^(?:i (?:no longer|dont|do not) (?:live|reside|stay|remain)\b|i (?:have )?moved away from\b|nu mai (?:locuiesc|stau|am resedinta|am domiciliul)\b|nu (?:locuiesc|stau) (?:in|la)\b|m am mutat din\b)/.test(text);
  });
 }
 
 export function classifyAssistantMemoryCorrection(value){
- const text=clean(value);
+ const text=clean(value),command=memoryCommandBody(value);
  if(!text||text.length>500)return {};
- const preferences={};
- if(/\b(?:nu (?:are|e) legatura (?:cu )?(?:intrebarea|ce am intrebat|ce am cerut|subiectul)|raspuns(?:ul)? (?:tau )?(?:e|este )?pe langa(?: subiect)?|ai schimbat subiectul|off topic|unrelated to (?:my question|the question)|not related to (?:my question|what i asked)|nothing to do with what i asked|you changed the subject|your answer is irrelevant)\b/.test(text)){
+ const preferences={},matches=pattern=>pattern.test(text)||Boolean(command&&pattern.test(command));
+ if(matches(/\b(?:nu (?:are|e) legatura (?:cu )?(?:intrebarea|ce am intrebat|ce am cerut|subiectul)|raspuns(?:ul)? (?:tau )?(?:e|este )?pe langa(?: subiect)?|ai schimbat subiectul|off topic|unrelated to (?:my question|the question)|not related to (?:my question|what i asked)|nothing to do with what i asked|you changed the subject|your answer is irrelevant)\b/)
+  ||Boolean(command&&/^(?:stay on topic|keep(?: me)? on topic|remain on topic|stay focused|raspunde(?: mi)?(?: mai intai)? la subiect|ramai la subiect|pastreaza raspunsul la subiect)$/.test(command))){
   preferences.stay_on_topic=true;
  }
- if(/\b(?:ai pierdut contextul|ai uitat (?:contextul|ce am spus|discutia)|nu ai tinut cont (?:de )?(?:context|ce am spus|discutie|conversatie)|nu ai pastrat contextul|ai ignorat (?:ce am spus|contextul|conversatia)|you (?:lost|forgot) (?:the )?(?:context|what i said|our conversation)|you ignored what i said|you did not keep the context)\b/.test(text)){
+ if(matches(/\b(?:ai pierdut contextul|ai uitat (?:contextul|ce am spus|discutia)|nu ai tinut cont (?:de )?(?:context|ce am spus|discutie|conversatie)|nu ai pastrat contextul|ai ignorat (?:ce am spus|contextul|conversatia)|you (?:lost|forgot) (?:the )?(?:context|what i said|our conversation)|you ignored what i said|you did not keep the context)\b/)
+  ||Boolean(command&&/^(?:keep(?: the)?(?: relevant)? context|preserve(?: the)?(?: relevant)? context|do not lose(?: the)? context|pastre(?:aza|zi) contextul(?: relevant)?|nu pierde contextul(?: relevant)?)$/.test(command))){
+
   preferences.preserve_context=true;
  }
- if(/\b(?:nu (?:mai )?(?:presupune|deduce|asocia|alege)\b.{0,80}\b(?:tara|jurisdict|romania|limba|roman)|(?:limba|faptul)\s+(?:romana|ca vorbesc romana)\s+nu\s+(?:inseamna|stabileste)\b|(?:do not|dont)\s+(?:infer|assume)\b.{0,70}\b(?:country|jurisdiction)\b.{0,50}\b(?:language|romanian)\b|romanian (?:language|does not mean)\b.{0,70}\b(?:country|romania|jurisdiction)\b)/.test(text)){
+ if(matches(/\b(?:nu (?:mai )?(?:presupune|deduce|asocia|alege)\b.{0,80}\b(?:tara|jurisdict|romania|limba|roman)|(?:limba|faptul)\s+(?:romana|ca vorbesc romana)\s+nu\s+(?:inseamna|stabileste)\b|(?:do not|dont)\s+(?:infer|assume)\b.{0,70}\b(?:country|jurisdiction)\b.{0,50}\b(?:language|romanian)\b|romanian (?:language|does not mean)\b.{0,70}\b(?:country|romania|jurisdiction)\b)/)
+  ||Boolean(command&&/^(?:(?:do not|dont|not to) (?:infer|assume|deduce) (?:my )?(?:country|jurisdiction) (?:from|based on) (?:my )?(?:language|romanian)|nu (?:deduce|deduci|presupune|presupui) (?:tara|jurisdictia) (?:din|doar din) (?:limba|romana))$/.test(command))){
   preferences.avoid_language_jurisdiction=true;
  }
  return preferences;

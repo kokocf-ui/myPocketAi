@@ -8,7 +8,8 @@ const html=await response.text();
 for(const id of ['pocketAssistantMemoryPanel','pocketAssistantMemoryEnabled',
  'pocketAssistantMemoryDescription','pocketAssistantMemoryStatus','pocketAssistantMemoryForget',
  'pocketAssistantMemoryItems','pocketAssistantMemoryProposals',
- 'pocketAssistantMemorySavedTitle','pocketAssistantMemoryProposalTitle']){
+ 'pocketAssistantMemorySavedTitle','pocketAssistantMemoryProposalTitle',
+ 'pocketAssistantMemoryAdd','pocketAssistantMemoryAddHint','pocketAssistantMemoryAddEditor','pocketSettingsNav']){
  assert.ok(html.includes('id="'+id+'"'),'Missing assistant-memory control '+id);
 }
 assert.match(html,/dezactivată inițial/i,'Memory is opt-in by default');
@@ -21,7 +22,7 @@ assert.match(html,/memoryApi\.setEnabled\(false\)/,'Turning memory off removes l
 assert.match(html,/assistant_memory:state\.currentView==='assistant'/,'Memory is included only for the main assistant conversation');
 assert.match(html,/mypocketai\.assistant-memory\.v1/,'The feature has a dedicated local-storage namespace');
 const source=readFileSync('index.js','utf8');
-assert.match(source,/data\?\.assistant_memory_proposal\)\{const added=window\.pocketAssistantMemory\?\.queueProposal/,
+assert.match(source,/data\?\.assistant_memory_proposal\)\{const memoryApi=window\.pocketAssistantMemory/,
  'Responses are queued as proposals, never applied automatically');
 assert.doesNotMatch(source,/applyServerUpdate/,'No response path automatically overwrites approved memories');
 assert.match(source,/memoryApi\.approveProposal\(item\.id\)/,'Each proposal has an individual approve control');
@@ -30,6 +31,13 @@ assert.match(source,/memoryApi\.editProposal\(item\.id,change\)/,'Pending propos
 assert.match(source,/memoryApi\.setResidenceCountry\(control\.value\)/,'Saved residence can be edited individually');
 assert.match(source,/memoryApi\.removeItem\(item\.key\)/,'Saved memories can be deleted individually');
 assert.match(source,/memoryApi\.clear\(\)/,'All saved memories and proposals can be cleared together');
+assert.match(source,/function openAssistantMemoryAddEditor\(\)/,'The settings panel offers a visible manual add flow');
+assert.match(source,/memoryApi\.setResidenceCountry\(countrySelect\?\.value\)/,'Manual residence memory is explicitly saved locally');
+assert.match(source,/memoryApi\.setPreference\(key,true\)/,'Manual supported preferences are explicitly saved locally');
+assert.match(source,/function openAssistantMemoryApprovalPrompt\(\)/,'A new proposal opens a direct approval dialog');
+assert.match(source,/queueAssistantMemoryApprovalPrompts\(newIds\)/,'New proposals are prompted immediately instead of only showing a short toast');
+assert.match(source,/Aprobă și salvează/,'The dialog has a clear individual approval action');
+assert.match(source,/Mai târziu/,'The user can defer without approving or rejecting a proposal');
 const script=html.match(/<script>([\s\S]*?)<\/script>/)?.[1];
 assert.ok(script,'Rendered app includes its script');
 new vm.Script(script,{filename:'assistant-memory-index.js'});

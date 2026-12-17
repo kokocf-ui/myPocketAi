@@ -12,9 +12,15 @@ const selfContainedDomainRequest=s=>{
  return requirementsTopic(t)&&!requirementsFollowup(t)&&t.split(/\s+/).length>=8
   &&/^(?:cum pot|cum se|cum obtin|how can|how do|can i|i want to|i would like to|vreau sa|as vrea sa|tell me how|explain how)\b/.test(t);
 };
+const EXPLICIT_MEMORY_COMMAND_PREFIX=/^(?:(?:(?:te rog|please|kindly)\s+(?:sa\s+)?|(?:can you|could you|i want you to)\s+(?:please\s+)?))?(?:tine minte|tii minte|memoreaza|pastreaza in memorie|salveaza in memorie|remember|keep in mind|make a note|note)(?:\s+(?:ca|that|to|sa))?\s+/;
+export function explicitMemoryRequestBody(value){
+ const text=clean(value),match=text.match(EXPLICIT_MEMORY_COMMAND_PREFIX);
+ return match?text.slice(match[0].length).trim():'';
+}
 export function isExplicitResidenceStatement(value){
- const raw=String(value||"").trim();
- if(!raw||raw.length>240||/[?？]/.test(raw))return false;
+ const original=String(value||"").trim(),commandBody=explicitMemoryRequestBody(original);
+ const raw=commandBody||original;
+ if(!raw||raw.length>240||(!commandBody&&/[?？]/.test(raw)))return false;
  const t=clean(raw);
  if(/\b(?:can you|could you|please|tell me|find|search|look up|what|how|where|why|need|want|help|cauta|caut|spune|arata|vreau|as vrea|poti|care|ce|cum)\b/.test(t))return false;
  const residenceRetraction=/^(?:i (?:no longer|dont|do not) (?:live|reside|stay|remain)\b|i (?:have )?moved away from\b|nu mai (?:locuiesc|stau|am resedinta|am domiciliul)\b|nu (?:locuiesc|stau) (?:in|la)\b|m am mutat din\b)/.test(t);

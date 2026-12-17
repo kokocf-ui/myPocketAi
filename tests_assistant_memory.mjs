@@ -16,6 +16,12 @@ assert.equal(memory.enabled,true);
 assert.equal(memory.residence_country,'');
 memory=updateAssistantMemory(memory,'Locuiesc în UK, nu în România.',{countryEntries:countries});
 assert.equal(memory.residence_country,'GB','Explicit residence overrides the country negated in the same correction');
+const requestedResidence=updateAssistantMemory({enabled:true},'Ține minte că locuiesc în UK.',{countryEntries:countries});
+assert.equal(requestedResidence.residence_country,'GB','A direct remember request creates a residence proposal candidate');
+const politeRequestedResidence=updateAssistantMemory({enabled:true},'Please remember that I live in the UK.',{countryEntries:countries});
+assert.equal(politeRequestedResidence.residence_country,'GB','Polite English remember commands are recognized');
+const requestedRetraction=updateAssistantMemory({enabled:true,residence_country:'GB'},'Remember that I no longer live in the UK.',{countryEntries:countries});
+assert.equal(requestedRetraction.residence_country,'','A remember request can explicitly propose forgetting an old residence');
 assert.equal(memory.preferences.stay_on_topic,undefined);
 assert.equal(memory.preferences.preserve_context,undefined);
 const residenceProposal=assistantMemoryProposal({enabled:true},memory,countries);
@@ -42,6 +48,10 @@ const contextCorrection=classifyAssistantMemoryCorrection('Ai pierdut contextul 
 assert.equal(contextCorrection.preserve_context,true);
 const jurisdictionCorrection=classifyAssistantMemoryCorrection('Nu presupune țara doar din limba română.');
 assert.equal(jurisdictionCorrection.avoid_language_jurisdiction,true);
+assert.equal(classifyAssistantMemoryCorrection('Remember to stay on topic.').stay_on_topic,true,
+ 'A direct remember command can request an available response preference');
+assert.equal(classifyAssistantMemoryCorrection('Ține minte să păstrezi contextul relevant.').preserve_context,true);
+assert.equal(classifyAssistantMemoryCorrection('Ține minte să nu deduci țara din limbă.').avoid_language_jurisdiction,true);
 memory=updateAssistantMemory({enabled:true},'Ai pierdut contextul și ai schimbat subiectul.',{countryEntries:countries});
 assert.equal(memory.preferences.preserve_context,true);
 assert.equal(memory.preferences.stay_on_topic,true);

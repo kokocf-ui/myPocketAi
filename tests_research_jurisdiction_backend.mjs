@@ -139,12 +139,12 @@ try{
  assert.match(rememberedSystem,/does NOT establish citizenship, nationality, immigration status, visa route, or eligibility/);
  assert.match(rememberedSystem,/The user explicitly corrected off-topic answers/);
 
- // A standalone correction is returned as a small normalized memory update
- // only when the user has opted in; the raw correction is never returned.
+ // An explicit remember request is returned as a small normalized memory
+ // proposal only when the user has opted in; raw text is never returned.
  braveRequests.length=0;modelCalls.length=0;pageReads.length=0;
  const memoryCorrectionResponse=await app.fetch(new Request('https://unit.test/api/chat',{
   method:'POST',headers:{'content-type':'application/json'},
-  body:JSON.stringify({message:'Locuiesc în UK, nu în România.',language:'ro',module:'assistant',history:[],
+  body:JSON.stringify({message:'Ține minte că locuiesc în UK.',language:'ro',module:'assistant',history:[],
    assistant_memory:{version:1,enabled:true,residence_country:'',preferences:{}}})
  }),env);
  const memoryCorrection=await memoryCorrectionResponse.json();
