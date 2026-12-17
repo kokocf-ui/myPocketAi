@@ -12,6 +12,10 @@ export function planAnswerFocus(message,options={}){
  const directives=options.directives;
  if(directives&&(directives.forceTable||directives.exhaustive||directives.hasCriteria||directives.compare))
   return {mode:"research_report",max_tokens:directives.exhaustive?2600:2300};
+ // A short legal follow-up can still require route-specific conditions and
+ // sources. Do not truncate it to the tiny generic follow-up budget.
+ if(options.legalResearch&&options.contextApplied&&text.length<=140)
+  return {mode:"detailed",max_tokens:1150};
  // Product/comparison/research-report questions need room for a complete,
  // structured, evidence-backed answer (tables, sections), not a teaser.
  const productResearch=/\b(?:ma[sș]in\w*|autoturism\w*|car\b|cars\b|vehicle|vehicul\w*|telefon\w*|smartphone|laptop\w*|tablet\w*|electroni\w*|electrocasnic\w*|aparat\w*|biciclet\w*|produs\w*|product\w*|model\b)\b/.test(text);
