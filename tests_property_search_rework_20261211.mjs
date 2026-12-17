@@ -36,6 +36,12 @@ assert.equal(house.mode,'sale');assert.equal(house.kind,'house');assert.equal(ho
 const english=propertyRequest('2 bedroom flat to rent in Leeds under £950 pcm');
 assert.equal(english.mode,'rent');assert.equal(english.bedrooms,2);assert.equal(english.location,'leeds');
 assert.equal(english.budget.value,950);assert.equal(english.budget.period,'month');
+const openEnded=propertyRequest('Caută apartamente în Cluj');
+assert.equal(openEnded.mode,'any');assert.equal(openEnded.kind,'flat');assert.equal(openEnded.location,'cluj');
+assert.equal(propertyRequest('Ce înseamnă proprietate?'),null,'a property noun without a listing intent stays a general question');
+const openQueries=propertySearchQueries('Caută case în Cluj',{country:'RO'});
+assert.ok(openQueries[0].query.includes('case de inchiriat')&&openQueries[0].query.includes('case de vanzare'));
+assert.ok(openQueries.find(x=>x.id==='english')?.query.includes('to rent or for sale'));
 
 // Legal/tax questions stay out of the listing route; so do vehicle rentals.
 for(const message of [
@@ -77,6 +83,12 @@ const pageRow=(n,options,host)=>{
 };
 const portalB='www.imobiliare-exemplu.example';
 const hostFor=n=>n>=3?portalB:'www.portalinmobiliar.example';
+{
+ const request='Caută apartamente în Cluj';
+ const broad=propertyAssessment(request,[pageRow(901,{mode:'rent',locality:'Cluj'}),pageRow(902,{mode:'sale',locality:'Cluj',period:''})],{requestedCountry:'RO'});
+ assert.equal(broad.matched.length,2,'an open-ended property search may show both rent and sale ads without imposing an unasked transaction filter');
+ assert.equal(broad.uncertain.length,0);assert.equal(broad.rejected.length,0);
+}
 const message='Apartament 2 camere de închiriat în Cluj-Napoca, maxim 500 euro pe lună';
 // Two portals, because the read budget is two pages per host and request.
 const sources=[

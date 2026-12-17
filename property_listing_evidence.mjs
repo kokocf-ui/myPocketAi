@@ -93,10 +93,13 @@ export function propertyRequest(message){
  const mentionsHome=Boolean(kind)||/\b(?:imobil\w*|proprietat\w*|properties|property|locuin[țt]\w*|real\s+estate|immobilien|biens?\s+immobiliers?)\b/.test(q);
  const rent=RENT_WORDS.test(q),sale=SALE_WORDS.test(q);
  const auto=AUTO_WORDS.test(q);
+ const directSearch=/(?:^|\b)(?:cauta|caut|gaseste|arata|afiseaza|prezinta|lista|browse|find|search|show|list|look for|compare)(?:\w*\b)/.test(q);
  if(DENY_WORDS.test(q))return null;
- // "caut chirie în Cluj" names no home type but is unambiguously property;
- // vehicle rental/sale wording never enters this route.
- if((!mentionsHome&&(!rent||auto))||(!rent&&!sale)||(auto&&!mentionsHome))return null;
+ // A clearly phrased property search need not state whether the user wants to
+ // rent or buy. Keep both markets in the search and label the transaction as
+ // unspecified rather than silently defaulting to sale. Vehicle wording still
+ // stays out of this route unless an actual property type is named.
+ if((!mentionsHome&&(!rent||auto))||(!rent&&!sale&&!directSearch)||(auto&&!mentionsHome))return null;
  const bedroom=q.match(/\b(\d{1,2})\s*(?:(?:sau|or)\s*(?:mai\s+multe|more)\s*)?(?:dormitoare?|bedrooms?|beds?|camere?|rooms?|zimmer|pi[eè]ces?|habitaciones?|stanze|quartos?)\b/);
  const bedroomRooms=!!bedroom&&/\b(?:camere?|rooms?|zimmer|pi[eè]ces?|habitaciones?|stanze|quartos?)\b/.test(bedroom[0]);
  const minimum=bedroom&&/\b(?:minimum|minim|cel\s+putin|cel\s+pu[țt]in|at\s+least|mai\s+multe|or\s+more|mindestens)\b/.test(q);
@@ -117,7 +120,7 @@ export function propertyRequest(message){
   :null;
  const studio=/garsonier\w*|studio/.test(q);
  const inferredRooms=studio?1:bedroomRange||bedroomMax?null:bedroom?Number(bedroom[1]):null;
- return {mode:rent&&!sale?'rent':sale?'sale':rent?'rent':'sale',kind,
+ return {mode:rent&&!sale?'rent':sale?'sale':rent?'rent':'any',kind,
   bedrooms:bedroomRooms&&!studio?(inferredRooms!=null?Math.max(1,inferredRooms-1):null):inferredRooms,
   rooms:bedroomRooms&&!studio?inferredRooms:null,minimum:Boolean(minimum),
   bedroomsMax:bedroomMax?Number(bedroomMax[1]):bedroomRange?Number(bedroomRange[2]):null,
@@ -166,7 +169,10 @@ export function propertySearchQueries(message,{country='',requestLanguage='ro'}=
  const q=propertyRequest(message);if(!q)return [];
  const place=q.location?q.location.replace(/\b([a-z])/g,(m,c)=>c.toUpperCase()):'';
  const rooms=roomsText(q,'en');
- const local=marketWords(country,q.kind,q.mode);
+ const local=q.mode==='any'
+  ?[...new Set([marketWords(country,q.kind,'rent'),marketWords(country,q.kind,'sale')].filter(Boolean))].join(' ')
+  :marketWords(country,q.kind,q.mode);
+ const modeEn=q.mode==='rent'?'for rent':q.mode==='sale'?'for sale':'to rent or for sale';
  const kindEn=q.kind==='house'?'houses':q.kind==='land'?'land plots':q.kind==='commercial'?'commercial property':q.kind==='room'?'rooms':'flats apartments';
  const out=[];
  // 1. Market wording + place: the query a local portal would answer.
@@ -178,11 +184,11 @@ export function propertySearchQueries(message,{country='',requestLanguage='ro'}=
  const requestWords=String(message||'').replace(/\s+/g,' ').trim().slice(0,220);
  if(requestWords)out.push({id:'request',query:[requestWords,place&&!fold(requestWords).includes(fold(place))?place:''].filter(Boolean).join(' ')});
  // 3. A plain English query (portals index English and translate titles).
- out.push({id:'english',query:[rooms,kindEn,q.mode==='rent'?'for rent':'for sale','in',place].filter(Boolean).join(' ')});
+ out.push({id:'english',query:[rooms,kindEn,modeEn,'in',place].filter(Boolean).join(' ')});
  // 4. Detail-page oriented query: search engines surface individual adverts
  //    instead of category hubs when the wording names the advert itself.
  const detailKind=q.kind==='house'?'house':q.kind==='land'?'plot land':q.kind==='commercial'?'office commercial space':q.kind==='room'?'room':'flat apartment';
- out.push({id:'detail',query:[['flat','house','room',''].includes(q.kind)?rooms:'',detailKind,q.mode==='rent'?'to rent':'for sale',place?'in '+place:'','"property details"'].filter(Boolean).join(' ')});
+ out.push({id:'detail',query:[['flat','house','room',''].includes(q.kind)?rooms:'',detailKind,q.mode==='rent'?'to rent':q.mode==='sale'?'for sale':'for rent or sale',place?'in '+place:'','"property details"'].filter(Boolean).join(' ')});
  const seen=new Set();
  const unique=out.filter(item=>{
   const key=fold(item.query);if(!key||seen.has(key)||key.length<6)return false;seen.add(key);return true;
@@ -205,7 +211,7 @@ export function propertyVarietyQueries(message){
  const q=propertyRequest(message);
  if(!q||q.bedrooms!==null||q.bedroomsMin!=null||q.bedroomsMax!=null)return [];
  const place=q.location||clean(message);
- const mode=q.mode==='rent'?'to rent':'for sale';
+ const mode=q.mode==='rent'?'to rent':q.mode==='sale'?'for sale':'to rent or for sale';
  if(q.kind==='flat')return [
   ['2 bedroom 3 bedroom flats apartments',mode,'in',place,'pcm property details Floorplan'].filter(Boolean).join(' '),
   ['studio 1 bedroom 2 bedroom flats apartments',mode,'in',place,'pcm property details description'].filter(Boolean).join(' ')
@@ -222,7 +228,7 @@ export function propertyDetailDiscoveryQuery(message){
  const q=propertyRequest(message);
  if(!q)return '';
  const place=q.location||clean(message);
- const mode=q.mode==='rent'?'to rent':'for sale';
+ const mode=q.mode==='rent'?'to rent':q.mode==='sale'?'for sale':'to rent or for sale';
  // "2 camere" is asked as "2 room" in English, never as "2 bedroom": the portal
  // would otherwise return three-room flats or skip the real match.
  const bedTerm=q.rooms!=null?`${q.rooms} room`:q.bedrooms!==null?`${q.bedrooms} bedroom`:q.bedroomsMin!=null&&q.bedroomsMax!=null?`${q.bedroomsMin} ${q.bedroomsMax} bedroom`:'1 bedroom 2 bedroom 3 bedroom';
@@ -338,6 +344,8 @@ function priceAppearsInText(text,price){
  return [plain,grouped,dotted,grouped.replace(/,/g,' ')].some(form=>form&&text.includes(form));
 }
 export function extractVisiblePropertyAdvert(html,url){
+ if(!key(url,url)||classifyPropertyUrl(url)==='hub')return [];
+ const detailPage=classifyPropertyUrl(url)==='detail';
  const source=String(html||'').slice(0,400000);
  const headingMatch=source.match(/<h1[^>]*>([\s\S]{0,400}?)<\/h1>/i);
  const titleMatch=source.match(/<title[^>]*>([\s\S]{0,400}?)<\/title>/i);
@@ -354,7 +362,8 @@ export function extractVisiblePropertyAdvert(html,url){
  const headerText=fold(name+' '+blockText.slice(0,1200));
  const forRent=/\b(?:to rent|for rent|to let|de inchiriat|de închiriat|inchiriere|chirie|zu vermieten|mieten|a louer|à louer|location|en alquiler|alquiler|affitto|arrendamento|te huur|huren)\b/.test(headerText);
  const forSale=/\b(?:for sale|to buy|de vanzare|de vânzare|vanzare|vânzare|zu verkaufen|kaufen|a vendre|à vendre|en venta|vendita|venda|te koop|kopen)\b/.test(headerText);
- if(forRent===forSale)return [];
+ const mode=forRent===forSale?'':forRent?'rent':'sale';
+ if(!facts.kind||(!mode&&!detailPage))return [];
  const buffer=fold(stripTags(source.slice(0,60000)));
  if(/\b(?:sold stc|sold subject|let agreed|under offer|withdrawn|no longer available|property not found|listing removed|anunt sters|anunt șters|indisponibil)\b/.test(buffer))return [];
  const prices=[];
@@ -374,25 +383,26 @@ export function extractVisiblePropertyAdvert(html,url){
   const after=block.slice(at+match[0].length,at+match[0].length+40);
   const labelledNotPrice=/\b(?:deposit|depozit|garan[tț]ie|fee|taxa|tax[ăa]|avans|bond|caution|monthly cost|running cost)\b/i.test(before);
   const strong=!labelledNotPrice&&(ASKING_MARKERS.test(after)||ASKING_MARKERS.test(before));
-  prices.push({value,currency,strong});
+  prices.push({value,currency,strong,labelledNotPrice});
  }
  const distinctOf=list=>[...new Map(list.map(item=>[`${item.currency} ${item.value}`,item])).values()];
- const strong=distinctOf(prices.filter(item=>item.strong));
- const all=distinctOf(prices);
+ const asking=prices.filter(item=>!item.labelledNotPrice);
+ const strong=distinctOf(asking.filter(item=>item.strong));
+ const all=distinctOf(asking);
  const price=strong.length===1?strong[0]:all.length===1?all[0]:null;
- if(!price)return [];
- if(!priceAppearsInText(blockText,price.value))return [];
+ if(!price&&!detailPage)return [];
+ if(price&&!priceAppearsInText(blockText,price.value))return [];
  const period=facts.period||(/(?:pcm|per month|pe luna|pe lună|lunar|monthly|mois|monat)/.test(headerText)?'month':
   /(?:\bpw\b|per week|pe saptamana|pe săptămână|weekly|woche|semaine)/.test(headerText)?'week':
   /(?:per night|pe noapte|noapte|nightly|nacht|nuit|noche)/.test(headerText)?'night':'');
  return [{evidenceFormat:'html-visible-advert',url,evidencePage:url,title:name,
-  kind:facts.kind,mode:forRent?'rent':'sale',price:price.value,currency:price.currency,period,
+  kind:facts.kind,mode,price:price?.value??null,currency:price?.currency||'',period,
   address:'',country:'',locality:'',rooms:facts.rooms,bedrooms:facts.bedrooms,bathrooms:null,area:facts.area,
-  seller:'',phone:'',email:'',derivedFacts:['price','mode']}];
+  seller:'',phone:'',email:'',derivedFacts:[...(price?['price']:[]),...(mode?['mode']:[])]}];
 }
 
 export function extractPropertyOffers(html,url){
- const result=[];if(!key(url,url))return result;
+ const result=[];let explicitIdentityMismatch=false;if(!key(url,url))return result;
  // Listing state in visible page content overrides stale embedded JSON-LD.
  // Ignore related-listing widgets: only an explicit page-level status banner
  // or heading may veto this advert.
@@ -404,9 +414,10 @@ export function extractPropertyOffers(html,url){
    const t=type(item['@type']);
    if(!t.some(x=>['realestatelisting','apartment','house','singlefamilyresidence','residence','accommodation'].includes(x)))continue;
    const object=one(item.itemOffered)||one(item.about)||item; if(!object||typeof object!=='object')continue;
-   const offer=one(item.offers)||one(object.offers);if(!offer||typeof offer!=='object'||/aggregateoffer/i.test(String(offer['@type']||'')))continue;
+   const offer=one(item.offers)||one(object.offers);
+   if(offer&&typeof offer==='object'&&/aggregateoffer/i.test(String(offer['@type']||'')))continue;
 
-   const validUntil=offer.validThrough||offer.availabilityEnds;
+   const validUntil=offer?.validThrough||offer?.availabilityEnds;
 
    // REPORTED 2026-12-11: "până ieri îmi găsea anunțuri... de ieri nu mai
    // găsește nimic", and the link did not lead to the advert. Two rules caused
@@ -415,7 +426,7 @@ export function extractPropertyOffers(html,url){
    // did read may point at the individual advert (or at the agent's contact
    // page); accept it when it identifies an advert, and always keep the page we
    // actually read as provenance.
-   const identity=clean(item.url)||clean(item.mainEntityOfPage?.['@id'])||clean(offer.url);
+   const identity=clean(item.url)||clean(item.mainEntityOfPage?.['@id'])||clean(offer?.url);
    if(!identity)continue;
    const samePage=key(identity,url)===key(url,url);
    const canonical=pageCanonical(html,url);
@@ -424,15 +435,19 @@ export function extractPropertyOffers(html,url){
    // A link to the agent/portal (not another advert) does not invalidate the
    // advert we are reading: the page itself stays the advert.
    const foreignAdvert=!samePage&&!canonicalAdvert&&classifyPropertyUrl(identity)==='detail';
+   if(foreignAdvert)explicitIdentityMismatch=true;
    if((!samePage&&!canonicalAdvert)||foreignAdvert)continue;
    const advertUrl=samePage?'':identity;
-   if(/outofstock|soldout|discontinued|reserved/i.test(String(offer.availability||''))||validUntil&&Number.isFinite(Date.parse(validUntil))&&Date.parse(validUntil)<Date.now()){result.push({url,evidenceUnavailable:true});continue;}
+   if(/outofstock|soldout|discontinued|reserved/i.test(String(offer?.availability||''))||validUntil&&Number.isFinite(Date.parse(validUntil))&&Date.parse(validUntil)<Date.now()){result.push({url,evidenceUnavailable:true});continue;}
    const title=clean(item.name)||clean(object.name);if(!title||/\b(?:sold|reserved|let agreed|no longer|withdrawn|previously listed)\b/i.test(title+' '+clean(item.description)))continue;
-   const spec=one(offer.priceSpecification)||{},value=Number(offer.price??spec.price),currency=clean(offer.priceCurrency||spec.priceCurrency).toUpperCase();
-   if(!Number.isFinite(value)||value<=0||!/^\w{3}$/.test(currency))continue;
-   const rawPeriod=fold(spec.unitText||spec.unitCode||offer.unitText||'');
+   const spec=one(offer?.priceSpecification)||{},priceRaw=offer?.price??spec.price;
+   const parsedPrice=priceRaw==null||priceRaw===''?NaN:Number(priceRaw);
+   const rawCurrency=clean(offer?.priceCurrency||spec.priceCurrency).toUpperCase();
+   const value=Number.isFinite(parsedPrice)&&parsedPrice>0&&/^\w{3}$/.test(rawCurrency)?parsedPrice:null;
+   const currency=value===null?'':rawCurrency;
+   const rawPeriod=fold(spec.unitText||spec.unitCode||offer?.unitText||'');
    const period=/^(?:month|monthly|mo|mon|pcm)$/.test(rawPeriod)?'month':/^(?:week|weekly|wk|wwe|pw)$/.test(rawPeriod)?'week':'';
-   const functionText=fold(offer.businessFunction||'')+' '+fold(title)+' '+fold(item.description||'');
+   const functionText=fold(offer?.businessFunction||'')+' '+fold(title)+' '+fold(item.description||'');
    const forRent=/\b(?:leaseout|rent|rental|to let|letting|mieten|vermietung|vermieten|louer|alquiler|alquilar|affitto|arrendamento|arrendar|huren|inchiriat|inchiriere|chirie|de\s+inchiriat)\b/.test(functionText)||/\b(?:location\s+(?:appartement|maison)|(?:appartement|maison)\s+location)\b/.test(fold(title));
    const forSale=/\b(?:sell|for sale|sale|kaufen|verkauf|vente|vendre|venta|vender|vendita|venda|koop|kopen|vanzare|vindere|de\s+vanzare)\b/.test(functionText);
    // Ambiguous pages mentioning both sale and rent do not establish the mode.
@@ -443,7 +458,7 @@ export function extractPropertyOffers(html,url){
      :/\b(?:land|plot|terrain|terreno|grundstuck|grundstück|teren)\b/.test(objType)?'land'
      :/\b(?:office|commercial|retail|buero|büro|birou|spatiu\s+comercial|magazin)\b/.test(objType)?'commercial':'';
    const addr=one(object.address)||one(item.address),address=typeof addr==='string'?clean(addr):addr&&typeof addr==='object'?[addr.streetAddress,addr.addressLocality,addr.addressRegion,addr.postalCode,typeof addr.addressCountry==='object'?addr.addressCountry.name:addr.addressCountry].map(clean).filter(Boolean).join(', '):'';
-   const seller=one(offer.seller)||one(item.seller)||one(item.provider)||null;
+   const seller=one(offer?.seller)||one(item.seller)||one(item.provider)||null;
    const beds=object.numberOfBedrooms==null?null:Number(object.numberOfBedrooms),baths=object.numberOfBathroomsTotal==null?null:Number(object.numberOfBathroomsTotal);
    const country=clean(typeof addr?.addressCountry==='object'?addr.addressCountry?.name:addr?.addressCountry);
    // Facts the structured data omitted but the page states in its heading or
@@ -461,6 +476,9 @@ export function extractPropertyOffers(html,url){
   }
  }
  if(result.length)return consistentStructuredOffers(result);
+ // Do not let visible-page heuristics resurrect a page whose own structured
+ // entity identifies a different individual advert.
+ if(explicitIdentityMismatch)return [];
  const hive=extractPropertyHiveOffer(html,url);
  if(hive.length)return hive;
  // Last resort, still evidence-only: one advert whose single stated price and
@@ -494,7 +512,8 @@ export function propertyAssessment(message,sources,{countryCodeForName=null,requ
   if(classifyPropertyUrl(k)==='hub'){result.unverified.push({row:verifiedRow,reasons:['page_not_individual_advert']});continue}
   seen.add(k);
   const compare=(field,requested,observed)=>{if(!requested)return;if(observed==null||observed==='')missing.push(field);else if(requested!==observed)conflicts.push(field)};
-  compare('mode',q.mode,r.mode);compare('kind',q.kind,r.kind);
+  if(q.mode!=='any')compare('mode',q.mode,r.mode);
+  compare('kind',q.kind,r.kind);
   const observedCountry=countryCodeForName?.(r.country)||(/^[A-Z]{2}$/.test(r.country||'')?r.country:'');
   compare('country',requestedCountry||locationCountry,observedCountry);
   if(q.location&&!locationCountry){
@@ -667,7 +686,7 @@ export function propertyReply(rows,lang='ro',request=null){
   const line=a=>'| '+a.map(x=>String(x??'').replace(/[|\r\n]/g,' ').trim()||'—').join(' | ')+' |';
   const rooms=q.rooms!=null?String(q.rooms)+(q.minimum?'+':''):q.bedroomsMin!=null?`${q.bedroomsMin}–${q.bedroomsMax}`:q.bedroomsMax!=null?'≤ '+q.bedroomsMax:q.bedrooms!=null?String(q.bedrooms)+(q.minimum?'+':''):'—';
   return [title,'',line(ro?['Criteriu','Căutare aplicată']:['Filter','Applied search']),line(['---','---']),
-   line([ro?'Operațiune':'Transaction',q.mode==='rent'?(ro?'Închiriere':'Rent'):(ro?'Vânzare':'Sale')]),
+   line([ro?'Operațiune':'Transaction',q.mode==='rent'?(ro?'Închiriere':'Rent'):q.mode==='sale'?(ro?'Vânzare':'Sale'):(ro?'Nespecificată':'Not specified')]),
    line([ro?'Tip':'Type',propertyText(lang).type[q.kind]||'—']),
    line([ro?'Zonă':'Area',q.location]),line([ro?'Camere / dormitoare':'Rooms / bedrooms',rooms]),
    '',ro?'Disponibilitatea nu este confirmată fără verificarea paginii individuale și confirmarea agentului.':'Availability is not confirmed without checking the individual advert and confirmation from the agent.'].join('\n');
@@ -850,7 +869,7 @@ export function propertyDiscoveryLinks(message,sources,{limit=8,perHost=2}={}){
   const areaMatch=Boolean(q.location&&(' '+placeTokens(text)+' ').includes(' '+placeTokens(q.location)+' '));
   const rentSignal=/\b(?:to rent|for rent|to let|for let|rental|rent|de inchiriat|inchiriere|chirie|pcm|per month|mieten|location|alquiler|affitto|huren)\b/.test(text);
   const saleSignal=/\b(?:for sale|to buy|asking price|offers over|de vanzare|vanzare|kaufen|verkauf|vente|vendre|venta|vendita|kopen)\b/.test(text);
-  const modeMatch=q.mode==='rent'?(rentSignal&&!saleSignal):(saleSignal&&!rentSignal);
+  const modeMatch=q.mode==='any'?(rentSignal!==saleSignal):q.mode==='rent'?(rentSignal&&!saleSignal):(saleSignal&&!rentSignal);
   if(q.location&&!areaMatch)continue;
   if(q.mode==='rent'&&saleSignal&&!rentSignal)continue;
   if(q.mode==='sale'&&rentSignal&&!saleSignal)continue;
