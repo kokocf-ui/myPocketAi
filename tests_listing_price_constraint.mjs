@@ -14,9 +14,13 @@ assert.equal(price('buget £1500 euro').kind,'unsupported');
 assert.deepEqual(price('apartament cu minim 2 dormitoare si buget maxim £1500'),{kind:'max',value:1500,currency:'GBP'});
 assert.ok(isSourcedCommerceRequest('Caută bicicletă sub £1500'));
 const rows=[{url:'https://s.example/1',title:'bicicleta',price:1400,currency:'GBP'},{url:'https://s.example/2',title:'bicicleta',price:1600,currency:'GBP'},{url:'https://s.example/3',title:'bicicleta',price:20,currency:'EUR'},{url:'https://s.example/4',title:'bicicleta',price:null,currency:''}];
-assert.deepEqual(sourcedCommerceRows('Caută bicicleta sub £1500',[{commerceOffers:rows}]).map(x=>x.price),[1400]);
-assert.equal(sourcedCommerceRows('Caută bicicleta cu buget 1500',[{commerceOffers:rows}]).length,0);
-console.log('PASS price ceilings, currency guard and generic product intent');
+const capped=sourcedCommerceRows('Caută bicicleta sub £1500',[{commerceOffers:rows}]);
+assert.deepEqual(capped.map(x=>x.price),[1400,null],'known over-cap and other-currency offers stay excluded, but a real offer with no price is retained');
+assert.deepEqual(capped[1].verificationReasons,['price']);
+const unsupported=sourcedCommerceRows('Caută bicicleta cu buget 1500',[{commerceOffers:rows}]);
+assert.equal(unsupported.length,4,'an unqualified numeric budget is not applied as a currency filter');
+assert.ok(unsupported.every(x=>x.verificationReasons?.includes('price_constraint')));
+console.log('PASS price bounds, unknown-price candidates, currency guard and generic product intent');
 const diverse=[{url:'https://s.example/1',title:'bicicleta electrica',price:1000,currency:'GBP'},{url:'https://s.example/2',title:'masina electrica',price:1000,currency:'GBP'}];
 assert.deepEqual(sourcedCommerceRows('Caută bicicleta electrica sub £1500',[{commerceOffers:diverse}]).map(x=>x.title),['bicicleta electrica']);
 

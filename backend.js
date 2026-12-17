@@ -9710,13 +9710,17 @@ async function handleBackendRequest(request, env, runtime={}) {
     // rendered. Other locales retain the existing assistant route.
     if(individualVehicleSearch&&shouldSearchWeb&&['ro','en','ca'].includes(lang)){
       const listings=matchingVehicleListings(taskRequestMessage,webSources,{requestedCountry:searchCountry,countryCodeForName:value=>countryNameCodes.get(normalizeGeoName(value))||''});
+      const confirmedVehicles=listings.filter(row=>!row.verificationReasons?.length),candidateVehicles=listings.filter(row=>row.verificationReasons?.length);
+      const vehicleVerificationReasons=candidateVehicles.reduce((out,row)=>{for(const reason of row.verificationReasons||[])out[reason]=(out[reason]||0)+1;return out;},{});
       const interpretation=/\bv[ai]ndut(?:e|a|i)?\b/.test(messageFold)?(lang==='ro'?'Am interpretat cererea ca anunțuri de vânzare actuale, nu ca istoric al vânzărilor.\n\n':lang==='ca'?'He interpretat la sol·licitud com a anuncis actuals, no com a historial de vendes.\n\n':'I interpreted the request as current offers, not historical sales.\n\n'):'';
       const priceConstraint=listingPriceConstraint(taskRequestMessage);
       // USER RULE 2026-12-07: a price bound is a filter (max/min/range), never a
       // mechanical refusal; ambiguous bounds keep rows with visible prices.
       const reply=interpretation+vehicleListingsReply(listings,lang)+(listings.length?'':'\n\n'+vehicleEmptySearchDetails(lang,webSearchStatus,webSearchDiagnostics,webSources,taskRequestMessage));
       return json({app:'Pocket AI',version:API_VERSION,status:'success',language:lang,message_received:originalMessage,
-        reply,vehicle_listing_count:listings.length,vehicle_listing_evidence:listings.some(r=>r.evidenceProvider==='PistonTraders')?(listings.some(r=>!r.evidenceProvider)?'mixed_index_and_individual_pages':'provider_index'):'individual_page_schema',
+        reply,vehicle_listing_count:listings.length,vehicle_listing_confirmed_count:confirmedVehicles.length,vehicle_listing_candidate_count:candidateVehicles.length,
+        vehicle_filter_summary:{matched:confirmedVehicles.length,needs_verification:candidateVehicles.length,reasons:vehicleVerificationReasons},
+        vehicle_listing_evidence:listings.some(r=>r.evidenceProvider==='PistonTraders')?(listings.some(r=>!r.evidenceProvider)?'mixed_index_and_individual_pages':'provider_index'):'individual_page_schema',
         sources:listings.map(r=>({title:r.title,url:r.url,...(r.evidenceProvider?{provider:r.evidenceProvider}:{})})),web_search_status:webSearchStatus,
         ...(data.vehicle_diagnostic===true?{vehicle_diagnostic:webSources.slice(0,24).map(x=>({host:(()=>{try{return new URL(x.url).hostname}catch{return ''}})(),status:x.pageFetchStatus||'not_attempted',structured:(x.vehicleListings||[]).length,candidates:(x.detailCandidates||[]).length}))}:{}),
         web_search_diagnostics:webSearchDiagnostics,ai_generated:false,ai_connected:Boolean(env.AI)});
@@ -9724,6 +9728,9 @@ async function handleBackendRequest(request, env, runtime={}) {
     if(individualCommerceSearch&&shouldSearchWeb&&['ro','en','ca'].includes(lang)){
       const assessedProperties=propertySearch?propertyAssessment(taskRequestMessage,webSources,{requestedCountry:searchCountry,countryCodeForName:value=>countryNameCodes.get(normalizeGeoName(value))||''}):null;
       const rows=propertySearch?assessedProperties.matched:sourcedCommerceRows(taskRequestMessage,webSources);
+      const commerceCandidates=propertySearch?[]:rows.filter(row=>row.verificationReasons?.length);
+      const commerceConfirmed=propertySearch?[]:rows.filter(row=>!row.verificationReasons?.length);
+      const commerceVerificationReasons=commerceCandidates.reduce((out,row)=>{for(const reason of row.verificationReasons||[])out[reason]=(out[reason]||0)+1;return out;},{});
       // REWORKED 2026-12-11 (phone report "0 anunțuri, doar tabelul de criterii").
       // Every advert the pages prove is shown: confirmed rows first, then the
       // rows whose page simply does not state a requested fact ("de confirmat"),
@@ -9772,7 +9779,8 @@ async function handleBackendRequest(request, env, runtime={}) {
       // falls through to the general answer instead of printing an empty table.
       if(!propertySearch){
         return json({app:'Pocket AI',version:API_VERSION,status:'success',language:lang,message_received:originalMessage,
-          reply:sourcedCommerceReply(rows,lang),commerce_listing_count:rows.length,commerce_listing_evidence:rows.length?'individual_page_schema':'no_verified_matches',
+          reply:sourcedCommerceReply(rows,lang),commerce_listing_count:rows.length,commerce_listing_confirmed_count:commerceConfirmed.length,commerce_listing_candidate_count:commerceCandidates.length,
+          commerce_listing_evidence:rows.length?'individual_page_schema':'no_verified_matches',commerce_filter_summary:{matched:commerceConfirmed.length,needs_verification:commerceCandidates.length,reasons:commerceVerificationReasons},
           sources:rows.map(r=>({title:r.title,url:r.url})),web_search_status:webSearchStatus,
           web_search_diagnostics:webSearchDiagnostics,ai_generated:false,ai_connected:Boolean(env.AI)});
       }

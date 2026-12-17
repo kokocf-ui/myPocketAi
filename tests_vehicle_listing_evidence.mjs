@@ -21,6 +21,21 @@ assert.equal(matchingVehicleListings('BMW seria 5 de vânzare în Anglia 2012 20
 const modelOnly=extractVehicleListings(source('model-year',2014,7000,{productionDate:undefined,vehicleModelDate:'2014'}).html,'https://classified.example/cars/model-year');
 assert.equal(modelOnly[0].year,null,'Model year alone is not a manufacturing date');
 assert.match(vehicleListingsReply(modelOnly,'ro'),/2014/);
+// Missing fields on a confirmed individual vehicle page become candidates for
+// verification rather than silent exclusions; concrete contradictions remain out.
+{
+ const url='https://classified.example/cars/vehicle-12345678';
+ const page=extractVehicleListings('<html><h1>BMW 5 Series 520d for sale</h1><p>Contact the dealer for details</p></html>',url);
+ assert.equal(page.length,1);assert.equal(page[0].price,null);
+ const request='BMW seria 5 2014 diesel automatic de vânzare în UK sub £10,000';
+ const candidates=matchingVehicleListings(request,[{vehicleListings:page}],{requestedCountry:'GB'});
+ assert.equal(candidates.length,1);assert.deepEqual(new Set(candidates[0].verificationReasons),new Set(['price','year','fuel','transmission','location']));
+ const reply=vehicleListingsReply(candidates,'ro');assert.match(reply,/Nespecificat/);assert.match(reply,/De confirmat:/);assert.doesNotMatch(reply,/NaN/);
+ const manufactured=matchingVehicleListings('BMW seria 5 fabricație 2014 de vânzare',[{vehicleListings:[{...modelOnly[0],url:'https://classified.example/cars/model-year',advertisedYear:null}]}]);
+ assert.equal(manufactured.length,1);assert.ok(manufactured[0].verificationReasons.includes('year'));
+ assert.match(vehicleListingsReply(manufactured,'ro'),/an model 2014; fabricația neconfirmată/);
+ const wrong=source('wrong-price',2014,15000);assert.equal(matchingVehicleListings('BMW seria 5 2014 de vânzare sub £10,000',[{vehicleListings:extractVehicleListings(wrong.html,wrong.url)}]).length,0,'known over-budget cars remain excluded');
+}
 // Registration data is useful in many European ads, but never proves manufacture.
 {
  const make=value=>source('registration',2015,11000,{productionDate:undefined,vehicleModelDate:undefined,dateVehicleFirstRegistered:value,offers:{'@type':'Offer',price:11000,priceCurrency:'EUR',seller:{address:{addressCountry:'DE'}}}});
@@ -82,6 +97,30 @@ try{
  assert.match(body.reply,/\+44 1234 567890/);assert.doesNotMatch(body.reply,/Invented/);
 }finally{globalThis.fetch=original}
 console.log('PASS actual Worker uses classified discovery and directly sourced individual facts');
+// Actual Worker regression: an individually linked page confirms this BMW, but
+// omits requested price/year/fuel/transmission/location fields. It is shown with
+// explicit verification labels, not dropped or counted as fully matched.
+{
+ const detail='https://classified.example/cars/vehicle-12345678';let aiCalls=0,pageReads=0;const prior=globalThis.fetch;
+ globalThis.fetch=async(input,opts={})=>{
+  const u=typeof input==='string'?input:input.url;
+  if(u==='https://api.exa.ai/search')return Response.json({results:[{url:detail,title:'BMW 5 Series 520d for sale',highlights:['BMW 5 Series individual vehicle for sale']} ]});
+  if(u==='https://classified.example/robots.txt')return new Response('User-agent: *\nAllow: /');
+  if(u.startsWith('https://www.pistontraders.co.uk/api/'))return Response.json({vehicles:[]});
+  if(u===detail){pageReads++;return new Response('<html><h1>BMW 5 Series 520d for sale</h1><p>Contact the dealer for details</p></html>',{headers:{'content-type':'text/html'}})}
+  throw Error('unexpected fetch '+u);
+ };
+ try{
+  const response=await worker.fetch(new Request('https://example.test/api/chat',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({module:'assistant',language:'ro',message:'Caută BMW seria 5 2014 diesel automatic de vânzare în UK sub £10,000'})}),{EXA_API_KEY:'fixture',AI:{run:async()=>{aiCalls++;return {response:'Invented'}}}});
+  const data=await response.json();assert.equal(response.status,200);assert.equal(data.vehicle_listing_count,1,JSON.stringify(data));
+  assert.equal(data.vehicle_listing_confirmed_count,0);assert.equal(data.vehicle_listing_candidate_count,1);
+  assert.equal(data.vehicle_filter_summary.needs_verification,1);
+  assert.deepEqual(data.vehicle_filter_summary.reasons,{price:1,fuel:1,transmission:1,year:1,location:1});
+  assert.equal(pageReads,1);assert.equal(aiCalls,0);
+  assert.match(data.reply,/Nespecificat/);assert.match(data.reply,/De confirmat:/);assert.doesNotMatch(data.reply,/NaN/);
+  assert.ok(data.sources.some(source=>source.url===detail));
+ }finally{globalThis.fetch=prior}
+}
 
 // Search can return quickly because providers and page reads finish (or fail)
 // quickly. A blocked listing must be reported, not converted into "no cars".

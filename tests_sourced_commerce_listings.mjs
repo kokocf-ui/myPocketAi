@@ -19,6 +19,25 @@ assert.equal(sourcedCommerceRows(q,[{commerceOffers:rows}]).length,1);
 assert.equal(sourcedCommerceRows('Caută bicicletă electrică în Germania sub €1000',[{commerceOffers:[{...rows[0],currency:'EUR'}]}]).length,1,'a country after the product is not part of its title');
 assert.equal(sourcedCommerceRows('Caută trotinetă electrică în Germania sub €1000',[{commerceOffers:[{...rows[0],currency:'EUR'}]}]).length,0,'object relevance must still apply');
 assert.match(sourcedCommerceReply(rows,'ro'),/Cycle seller.*12 Test Road, Leeds, GB.*\+44 123456.*shop@example.test/);
+// A fetched product detail page can confirm identity while its offer schema or
+// price is absent. Preserve that candidate under a requested cap, but mark the
+// cap unconfirmed; category pages and known out-of-stock products stay excluded.
+{
+ const detailUrl='https://shop.example/products/bicicleta-electrica-model-456789';
+ const visible=extractSourcedCommerceOffers('<html><h1>Bicicletă electrică model test</h1><p>Product details</p></html>',detailUrl);
+ assert.equal(visible.length,1);assert.equal(visible[0].price,null);assert.equal(visible[0].evidenceFormat,'html-visible-product');
+ const missing=sourcedCommerceRows('Caută bicicletă electrică sub £1000',[{commerceOffers:visible}]);
+ assert.equal(missing.length,1);assert.deepEqual(missing[0].verificationReasons,['price']);
+ assert.match(sourcedCommerceReply(missing,'ro'),/Nespecificat/);assert.match(sourcedCommerceReply(missing,'ro'),/De confirmat: prețul/);
+ assert.equal(extractSourcedCommerceOffers('<h1>Biciclete electrice</h1>','https://shop.example/collections/electric-bikes').length,0,'a category page is never an individual product');
+ assert.equal(extractSourcedCommerceOffers('<h1>Biciclete electrice</h1>','https://shop.example/products/category/electric-bikes').length,0,'category URL below /products is still a hub');
+ assert.equal(extractSourcedCommerceOffers('<h1>Bicicletă electrică model test</h1><p>Out of stock</p>',detailUrl).length,0,'unavailable products are not revived by the visible-page fallback');
+ const noOfferItem={'@type':'Product',url:detailUrl,name:'Bicicletă electrică model test'};
+ const schemaOnly=extractSourcedCommerceOffers(html(noOfferItem),detailUrl);assert.equal(schemaOnly.length,1);assert.equal(schemaOnly[0].price,null);
+ assert.equal(sourcedCommerceRows('Caută bicicletă electrică minimum £700',[{commerceOffers:rows}]).length,0,'minimum is enforced against a known price');
+ assert.equal(sourcedCommerceRows('Caută bicicletă electrică between £500 and £700',[{commerceOffers:rows}]).length,1,'range includes a known price inside it');
+ assert.equal(sourcedCommerceRows('Caută bicicletă electrică under 1000',[{commerceOffers:rows}])[0]?.verificationReasons?.[0],'price_constraint','an ambiguous price bound is disclosed, not used to discard the product');
+}
 let searches=0,reads=0,ai=0;const old=globalThis.fetch;
 globalThis.fetch=async input=>{const u=typeof input==='string'?input:input.url;
  if(u==='https://api.exa.ai/search'){searches++;return Response.json({results:[{url,title:item.name,highlights:['Bicicleta electrica de vanzare']}]})}
@@ -33,7 +52,27 @@ try{
  assert.match(data.reply,/Cycle seller/);assert.match(data.reply,/\+44 123456/);assert.match(data.reply,/Verifică în fiecare sursă/);
 }finally{globalThis.fetch=old}
 console.log('PASS generic source-backed purchase lists: individual Product/Service pages, contacts, missing data, limits and no fabricated offers');
-// Search snippets alone and sites which deny crawling are never turned into
+// Exercise the complete Worker path: an accessible individual product page
+// whose title confirms the requested item survives an unverified price cap.
+{
+ const detailUrl='https://shop.example/products/bicicleta-electrica-model-987654';let aiCalls=0,pageReads=0;
+ const prior=globalThis.fetch;
+ globalThis.fetch=async input=>{
+  const u=typeof input==='string'?input:input.url;
+  if(u==='https://api.exa.ai/search')return Response.json({results:[{url:detailUrl,title:'Bicicletă electrică model test',highlights:['Bicicletă electrică model test']} ]});
+  if(u==='https://shop.example/robots.txt')return new Response('User-agent: *\nAllow: /');
+  if(u===detailUrl){pageReads++;return new Response('<html><h1>Bicicletă electrică model test</h1><p>Product details</p></html>',{headers:{'content-type':'text/html'}})}
+  throw Error('unexpected fetch '+u);
+ };
+ try{
+  const response=await worker.fetch(new Request('https://example.test/api/chat',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({module:'assistant',language:'ro',message:'Caută bicicletă electrică sub £1000 și afișează o listă'})}),{EXA_API_KEY:'fixture',AI:{run:async()=>{aiCalls++;return {response:'Invented'}}}});
+  const data=await response.json();assert.equal(response.status,200);assert.equal(data.commerce_listing_count,1,JSON.stringify(data));
+  assert.equal(data.commerce_listing_confirmed_count,0);assert.equal(data.commerce_listing_candidate_count,1);
+  assert.equal(data.commerce_filter_summary.needs_verification,1);assert.equal(data.commerce_filter_summary.reasons.price,1);assert.equal(pageReads,1);assert.equal(aiCalls,0);
+  assert.match(data.reply,/Nespecificat/);assert.match(data.reply,/De confirmat: prețul/);assert.ok(data.sources.some(s=>s.url===detailUrl));
+ }finally{globalThis.fetch=prior}
+}
+// Search snippets alone and sites that deny crawling are never turned into
 // prices, sellers, addresses or individual offers by the language model.
 {
  let aiCalls=0,pageCalls=0;const prior=globalThis.fetch;
