@@ -95,12 +95,10 @@ assert.match(EXTRA_FUN_UI_SCRIPT,/storage\.setItem\(key,'1'\)/,'Maxim only once 
 assert.match(EXTRA_FUN_UI_SCRIPT,/extraFunAstrology/);
 assert.match(EXTRA_FUN_UI_SCRIPT,/extraFunPopup/,'Horoscope must open separate modal');
 assert.match(EXTRA_FUN_UI_SCRIPT,/extraFunPopupLine/,'Detailed modal sections required');
-assert.match(EXTRA_FUN_UI_SCRIPT,/extra-fun-day-strip/,'Weekly/monthly horoscope is paged per day');
-assert.match(EXTRA_FUN_UI_SCRIPT,/block\.hidden=!active/,'Only one day page is shown at a time');
-assert.match(EXTRA_FUN_UI_SCRIPT,/extra-fun-forecast-viewport/,'Each forecast page scrolls inside the bounded result window');
-assert.match(EXTRA_FUN_UI_SCRIPT,/pageViewport\.scrollTop=0/,'Changing the page starts at the top of that day');
-assert.match(EXTRA_FUN_UI_SCRIPT,/sign\.dataset\.pocketPickerMode='scroll'/,'The zodiac list uses a real scroll picker instead of requiring search');
-assert.match(EXTRA_FUN_UI_SCRIPT,/partner\.dataset\.pocketPickerMode='scroll'/,'Partner zodiac choices are also browsable by scrolling');
+assert.match(EXTRA_FUN_UI_SCRIPT,/extra-fun-day-strip/,'Weekly/monthly horoscope offers day selection');
+assert.match(EXTRA_FUN_UI_SCRIPT,/extraFunSignPicker\(parent,label,opts\)/,'Zodiac choices use a compact app-owned picker');
+assert.match(EXTRA_FUN_UI_SCRIPT,/dayPop=extraFunPopup\(title\)/,'The selected weekly/monthly forecast opens in a separate dialog');
+assert.match(EXTRA_FUN_UI_SCRIPT,/extra-fun-day-detail/,'Daily forecast details are kept in their own window');
 assert.match(EXTRA_FUN_UI_SCRIPT,/function extraFunBirthChart/,'Birth-chart details open in a dedicated window');
 assert.match(EXTRA_FUN_UI_STYLE,/extra-fun-paged-content/);
 assert.match(EXTRA_FUN_UI_STYLE,/extra-fun-birth-form-dialog/);
