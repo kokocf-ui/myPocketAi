@@ -11,7 +11,7 @@ assert.equal(classifyProgrammingRequest('Continuă',[{role:'user',content:'Scrie
 assert.match(programmingAssistantInstruction('ro'),/poate SCRIE/);
 assert.match(programmingAssistantInstruction('en'),/cannot claim to execute/);
 const backend=readFileSync(new URL('./backend.js',import.meta.url),'utf8');
-assert.match(backend,/classifyProgrammingRequest\(message,history\)/);
+assert.match(backend,/classifyProgrammingRequest\(taskRequestMessage,history\)/);
 assert.match(backend,/programmingAssistantInstruction\(lang\)/);
 assert.match(backend,/programmingIntent.kind==="coding"\?2600/);
 console.log('PASS coding requests retain source-authoring capability, learner guidance and output budget');
