@@ -31,6 +31,9 @@ assert.match(source,/memoryApi\.editProposal\(item\.id,change\)/,'Pending propos
 assert.match(source,/memoryApi\.setResidenceCountry\(control\.value\)/,'Saved residence can be edited individually');
 assert.match(source,/memoryApi\.removeItem\(item\.key\)/,'Saved memories can be deleted individually');
 assert.match(source,/memoryApi\.clear\(\)/,'All saved memories and proposals can be cleared together');
+assert.match(source,/className='assistant-memory-back'[\s\S]*?heading\.append\(close,title\)/,'Memories dialog uses a top-left Back control');
+assert.ok(source.includes("topLayer?.matches?.('#pocketAssistantMemoriesDialog,#pocketAccountDialog')"),'Android Back closes Memories and Account dialogs before navigating away');
+assert.match(source,/assistant-memory-back\{[^}]*background:#8b283c/,'Memories Back control matches the burgundy account-dialog button');
 assert.match(source,/function openAssistantMemoryAddEditor\(\)/,'The settings panel offers a visible manual add flow');
 assert.match(source,/memoryApi\.setResidenceCountry\(countrySelect\?\.value\)/,'Manual residence memory is explicitly saved locally');
 assert.match(source,/memoryApi\.setPreference\(key,true\)/,'Manual supported preferences are explicitly saved locally');

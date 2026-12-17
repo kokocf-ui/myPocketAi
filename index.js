@@ -1288,7 +1288,11 @@ main.page{flex:1 1 auto!important;min-height:0!important;overflow-y:auto!importa
 #pocketAssistantMemoriesOpen{width:100%;min-height:44px;margin:8px 0 0}
 .assistant-memories-dialog{width:min(620px,calc(100vw - 28px));max-width:none;max-height:88dvh;padding:0;border:1px solid rgba(96,202,218,.55);border-radius:20px;background:#0b2031;color:var(--text);box-shadow:0 18px 60px #0009}
 .assistant-memories-dialog::backdrop{background:#020b12c9}
-.assistant-memories-dialog .pocket-unified-window{max-height:88dvh;overflow:auto}
+.assistant-memories-dialog .pocket-unified-window{max-height:88dvh;overflow:hidden}
+.assistant-memories-dialog .pocket-unified-heading{justify-content:flex-start;gap:14px}
+.assistant-memories-dialog .pocket-unified-heading strong{font-size:20px}
+.assistant-memory-back{flex:0 0 auto;min-height:42px;padding:8px 13px;border:1px solid #e99dad;border-radius:14px;background:#8b283c;color:#fff;font:inherit;font-weight:700}
+.assistant-memories-dialog .pocket-unified-body{overflow-y:auto;overscroll-behavior:contain;max-height:calc(88dvh - 78px)}
 .assistant-memories-dialog .assistant-memory-section{margin-top:10px}
 .assistant-memories-dialog .assistant-memory-item-summary::first-letter{color:#54d9df}
 #pocketSettingsNav{position:relative}
@@ -8411,6 +8415,7 @@ window.pocketAndroidBack=function(){
  const creatorLayer=[...document.querySelectorAll('.creator-business-overlay,.extra-creator-style-overlay,.extra-creator-overlay')].at(-1);if(creatorLayer){creatorLayer.remove();return}
  const funPopup=[...document.querySelectorAll('.extra-fun-modal')].at(-1);if(funPopup?.pocketDismiss){funPopup.pocketDismiss();return}
  const openLayers=[...document.querySelectorAll('dialog[open]')];const topLayer=openLayers.at(-1);
+ if(topLayer?.matches?.('#pocketAssistantMemoriesDialog,#pocketAccountDialog')){topLayer.close();return}
  if(topLayer?.matches?.('.comm-media-viewer,.foreign-practice-dialog,.foreign-resource-dialog,.language-tutor-dialog,.edu-workspace-dialog,.practical-activity-dialog')){topLayer.close();return}
  // The paged Mathematics/Theory reader is layered above the theory catalogue.
  // Close its TOP layer before touching the underlying dialogue or app navigation.
@@ -26489,11 +26494,11 @@ function renderAssistantMemorySettings(){
   dialog.setAttribute('aria-labelledby','pocketAssistantMemoriesHeading');
   const box=document.createElement('div');box.className='pocket-unified-window';
   const heading=document.createElement('header');heading.className='pocket-unified-heading';
-  const title=document.createElement('strong');title.id='pocketAssistantMemoriesHeading';title.textContent=learningLabel('Amintiri','Memories');heading.append(title);
+  const title=document.createElement('strong');title.id='pocketAssistantMemoriesHeading';title.textContent=learningLabel('Amintiri','Memories');
+  const close=document.createElement('button');close.type='button';close.className='assistant-memory-back';close.textContent=learningLabel('← Înapoi','← Back');close.setAttribute('aria-label',learningLabel('Înapoi','Back'));close.addEventListener('click',()=>dialog.close());
+  heading.append(close,title);
   const content=document.createElement('div');content.className='pocket-unified-body';
-  const close=document.createElement('button');close.type='button';close.className='secondary-btn';close.textContent=learningLabel('Închide','Close');close.addEventListener('click',()=>dialog.close());
-  const actions=document.createElement('div');actions.className='pocket-unified-actions';actions.append(close);
-  box.append(heading,content,actions);dialog.append(box);document.body.append(dialog);
+  box.append(heading,content);dialog.append(box);document.body.append(dialog);
   for(const node of [...panel.querySelectorAll(':scope > .assistant-memory-section'),forget])if(node)content.append(node);
   open.addEventListener('click',()=>{renderAssistantMemorySettings();if(!dialog.open)dialog.showModal()});
   panel.append(open);
