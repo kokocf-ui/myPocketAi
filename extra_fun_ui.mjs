@@ -1,4 +1,4 @@
-export const EXTRA_FUN_UI_SCRIPT=String.raw`function extraFunText(ro,en){return learningLabel(ro,en)}function extraFunNode(tag,cls,txt){const x=document.createElement(tag);if(cls)x.className=cls;if(txt!==undefined)x.textContent=txt;return x}function extraFunScreen(ro,en){document.querySelector('.extra-fun-daily-banner')?.remove();const grid=extraToolsV2Screen(ro,en,()=>extraToolsV2OpenGroup('fun'));grid.classList.add('extra-fun-workspace');grid.parentElement?.classList.add('extra-fun-viewport');extraToolsV2ReturnGroup='fun';return grid;}function extraFunPanel(root,title){const section=extraFunNode('section','extra-fun-panel');if(title)section.append(extraFunNode('h3','',title));root.append(section);return section;}function extraFunControl(parent,label,type,value,placeholder){const holder=extraFunNode('label','extra-fun-label',label);const input=extraFunNode('input','extra-fun-input');input.type=type;input.setAttribute('aria-label',label);input.autocomplete='off';if(value!==undefined)input.value=value;if(placeholder)input.placeholder=placeholder;holder.append(input);parent.append(holder);return input;}function extraFunButton(parent,label,action){const btn=extraFunNode('button','extra-fun-action',label);btn.type='button';btn.onclick=action;parent.append(btn);return btn;}function extraFunSelect(parent,label,opts){const holder=extraFunNode('label','extra-fun-label',label);const el=extraFunNode('select','extra-fun-input');el.setAttribute('aria-label',label);for(const[v,title]of opts){const opt=document.createElement('option');opt.value=v;opt.textContent=title;el.append(opt)}holder.append(el);parent.append(holder);return el;}function extraFunOutput(parent){const p=extraFunNode('div','extra-fun-output');p.setAttribute('role','status');p.setAttribute('aria-live','polite');parent.append(p);return p;}function extraFunLine(out,line){out.append(extraFunNode('p','',line))}function extraFunZodiacWheel(sunLongitude,ascLongitude){const ns='http://www.w3.org/2000/svg',svg=document.createElementNS(ns,'svg');svg.setAttribute('viewBox','0 0 320 320');svg.setAttribute('role','img');svg.setAttribute('aria-label',extraFunText('Roata zodiacală simplificată: Soare și ascendent','Simplified zodiac wheel: Sun and ascendant'));svg.classList.add('extra-fun-wheel');const node=(tag,attrs,txt)=>{const x=document.createElementNS(ns,tag);for(const[k,v]of Object.entries(attrs||{}))x.setAttribute(k,String(v));if(txt!==undefined)x.textContent=txt;svg.append(x);return x;};node('circle',{cx:160,cy:160,r:144,fill:'#0a2636',stroke:'#74c8d8','stroke-width':3});node('circle',{cx:160,cy:160,r:112,fill:'none',stroke:'#527d93','stroke-width':2});node('circle',{cx:160,cy:160,r:82,fill:'none',stroke:'#38566d','stroke-width':1});const symbols=['♈','♉','♊','♋','♌','♍','♎','♏','♐','♑','♒','♓'];for(let i=0;i<12;i++){const a=(i*30-90)*Math.PI/180,b=((i+.5)*30-90)*Math.PI/180;node('path',{d:'M '+(160+112*Math.cos(a))+' '+(160+112*Math.sin(a))+' L '+(160+144*Math.cos(a))+' '+(160+144*Math.sin(a)),stroke:'#638aa1','stroke-width':1.3});node('text',{x:160+128*Math.cos(b),y:160+128*Math.sin(b),'text-anchor':'middle','dominant-baseline':'middle',fill:'#d8e6ed','font-size':18},symbols[i]);}const marker=(lon,fill,label,r)=>{if(!Number.isFinite(lon))return;const a=(lon-90)*Math.PI/180,x=160+r*Math.cos(a),y=160+r*Math.sin(a);node('circle',{cx:x,cy:y,r:8,fill,stroke:'#0c1d2c','stroke-width':2});node('text',{x:x+11,y:y-9,fill,'font-size':12,'font-weight':'bold'},label);};marker(sunLongitude,'#edcc83','☀',98);marker(ascLongitude,'#8ae2ed','ASC',98);node('text',{x:160,y:156,'text-anchor':'middle',fill:'#ecf6fb','font-size':14},'Zodiac tropical');node('text',{x:160,y:175,'text-anchor':'middle',fill:'#adcbd7','font-size':11},'Soare • Ascendent');return svg;}
+export const EXTRA_FUN_UI_SCRIPT=String.raw`function extraFunText(ro,en){return learningLabel(ro,en)}function extraFunNode(tag,cls,txt){const x=document.createElement(tag);if(cls)x.className=cls;if(txt!==undefined)x.textContent=txt;return x}function extraFunScreen(ro,en){document.querySelector('.extra-fun-daily-banner')?.remove();const grid=extraToolsV2Screen(ro,en,()=>extraToolsV2OpenGroup('fun'));grid.classList.add('extra-fun-workspace');grid.parentElement?.classList.add('extra-fun-viewport');extraToolsV2ReturnGroup='fun';return grid;}function extraFunPanel(root,title){const section=extraFunNode('section','extra-fun-panel');if(title)section.append(extraFunNode('h3','',title));root.append(section);return section;}function extraFunControl(parent,label,type,value,placeholder){const holder=extraFunNode('label','extra-fun-label',label);const input=extraFunNode('input','extra-fun-input');input.type=type;input.setAttribute('aria-label',label);input.autocomplete='off';if(value!==undefined)input.value=value;if(placeholder)input.placeholder=placeholder;holder.append(input);parent.append(holder);return input;}function extraFunButton(parent,label,action){const btn=extraFunNode('button','extra-fun-action',label);btn.type='button';btn.onclick=action;parent.append(btn);return btn;}function extraFunSelect(parent,label,opts){const holder=extraFunNode('label','extra-fun-label',label);const el=extraFunNode('select','extra-fun-input');el.setAttribute('aria-label',label);for(const[v,title]of opts){const opt=document.createElement('option');opt.value=v;opt.textContent=title;el.append(opt)}holder.append(el);parent.append(holder);return el;}function extraFunSignPicker(parent,label,opts){const holder=extraFunNode('label','extra-fun-label'),caption=extraFunNode('span','',label),picker=extraFunNode('button','extra-fun-input extra-fun-sign-picker');const initial=opts[0]||['0',''];picker.type='button';picker.value=String(initial[0]);picker.setAttribute('aria-label',label+': '+initial[1]);picker.setAttribute('aria-haspopup','dialog');picker.setAttribute('aria-expanded','false');picker.setAttribute('data-sign-picker','');const value=extraFunNode('span','extra-fun-sign-value',initial[1]),caret=extraFunNode('span','extra-fun-sign-caret','⌄');caret.setAttribute('aria-hidden','true');picker.append(value,caret);holder.append(caption,picker);parent.append(holder);picker.addEventListener('click',()=>{const pop=extraFunPopup(label),options=extraFunNode('div','extra-fun-sign-options');options.setAttribute('role','group');options.setAttribute('aria-label',label);picker.setAttribute('aria-expanded','true');pop.onDismiss(()=>picker.setAttribute('aria-expanded','false'));for(const[key,title]of opts){const option=extraFunNode('button','extra-fun-sign-option'),name=extraFunNode('span','',title),check=extraFunNode('span','extra-fun-sign-check',picker.value===String(key)?'✓':'');option.type='button';option.setAttribute('aria-pressed',String(picker.value===String(key)));option.append(name,check);check.setAttribute('aria-hidden','true');option.addEventListener('click',()=>{picker.value=String(key);value.textContent=title;picker.setAttribute('aria-label',label+': '+title);pop.close()});options.append(option)}pop.content.append(options)});return picker;}function extraFunOutput(parent){const p=extraFunNode('div','extra-fun-output');p.setAttribute('role','status');p.setAttribute('aria-live','polite');parent.append(p);return p;}function extraFunLine(out,line){out.append(extraFunNode('p','',line))}function extraFunZodiacWheel(sunLongitude,ascLongitude){const ns='http://www.w3.org/2000/svg',svg=document.createElementNS(ns,'svg');svg.setAttribute('viewBox','0 0 320 320');svg.setAttribute('role','img');svg.setAttribute('aria-label',extraFunText('Roata zodiacală simplificată: Soare și ascendent','Simplified zodiac wheel: Sun and ascendant'));svg.classList.add('extra-fun-wheel');const node=(tag,attrs,txt)=>{const x=document.createElementNS(ns,tag);for(const[k,v]of Object.entries(attrs||{}))x.setAttribute(k,String(v));if(txt!==undefined)x.textContent=txt;svg.append(x);return x;};node('circle',{cx:160,cy:160,r:144,fill:'#0a2636',stroke:'#74c8d8','stroke-width':3});node('circle',{cx:160,cy:160,r:112,fill:'none',stroke:'#527d93','stroke-width':2});node('circle',{cx:160,cy:160,r:82,fill:'none',stroke:'#38566d','stroke-width':1});const symbols=['♈','♉','♊','♋','♌','♍','♎','♏','♐','♑','♒','♓'];for(let i=0;i<12;i++){const a=(i*30-90)*Math.PI/180,b=((i+.5)*30-90)*Math.PI/180;node('path',{d:'M '+(160+112*Math.cos(a))+' '+(160+112*Math.sin(a))+' L '+(160+144*Math.cos(a))+' '+(160+144*Math.sin(a)),stroke:'#638aa1','stroke-width':1.3});node('text',{x:160+128*Math.cos(b),y:160+128*Math.sin(b),'text-anchor':'middle','dominant-baseline':'middle',fill:'#d8e6ed','font-size':18},symbols[i]);}const marker=(lon,fill,label,r)=>{if(!Number.isFinite(lon))return;const a=(lon-90)*Math.PI/180,x=160+r*Math.cos(a),y=160+r*Math.sin(a);node('circle',{cx:x,cy:y,r:8,fill,stroke:'#0c1d2c','stroke-width':2});node('text',{x:x+11,y:y-9,fill,'font-size':12,'font-weight':'bold'},label);};marker(sunLongitude,'#edcc83','☀',98);marker(ascLongitude,'#8ae2ed','ASC',98);node('text',{x:160,y:156,'text-anchor':'middle',fill:'#ecf6fb','font-size':14},'Zodiac tropical');node('text',{x:160,y:175,'text-anchor':'middle',fill:'#adcbd7','font-size':11},'Soare • Ascendent');return svg;}
 function extraFunPopup(title){
  const curtain=extraFunNode('div','extra-fun-modal');
  curtain.setAttribute('role','presentation');
@@ -8,17 +8,19 @@ function extraFunPopup(title){
  const heading=extraFunNode('h2','',title),close=extraFunNode('button','extra-fun-close','✕');
  close.type='button';close.setAttribute('aria-label',extraFunText('Închide','Close'));
  const content=extraFunNode('div','extra-fun-dialog-content');
- const previous=document.activeElement;
+ const previous=document.activeElement,previousModal=[...document.querySelectorAll('.extra-fun-modal')].at(-1)||null;
+ if(previousModal){previousModal.inert=true;previousModal.setAttribute('aria-hidden','true')}
  const viewport=window.visualViewport;
+ let dismissed=false,dismissCallback=null;
  const resize=()=>{curtain.style.top=(viewport?.offsetTop||0)+'px';curtain.style.height=(viewport?.height||window.innerHeight)+'px';curtain.style.bottom='auto'};
- const dismiss=()=>{document.removeEventListener('keydown',onKey);viewport?.removeEventListener('resize',resize);viewport?.removeEventListener('scroll',resize);curtain.remove();if(previous?.isConnected)previous.focus({preventScroll:true})};
+ const dismiss=()=>{if(dismissed)return;dismissed=true;document.removeEventListener('keydown',onKey);viewport?.removeEventListener('resize',resize);viewport?.removeEventListener('scroll',resize);curtain.remove();if(previousModal?.isConnected){previousModal.inert=false;previousModal.removeAttribute('aria-hidden')}dismissCallback?.();if(previous?.isConnected)previous.focus({preventScroll:true})};
  curtain.pocketDismiss=dismiss;viewport?.addEventListener('resize',resize);viewport?.addEventListener('scroll',resize);resize();
- const onKey=e=>{if(e.key==='Escape'){e.preventDefault();dismiss()}else if(e.key==='Tab'){const fields=[...windowBox.querySelectorAll('button,input,select,[tabindex="0"]')].filter(x=>!x.disabled&&!x.hidden);const first=fields[0],last=fields.at(-1);if(e.shiftKey&&document.activeElement===first){e.preventDefault();last?.focus()}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first?.focus()}}};
+ const onKey=e=>{if([...document.querySelectorAll('.extra-fun-modal')].at(-1)!==curtain)return;if(e.key==='Escape'){e.preventDefault();dismiss()}else if(e.key==='Tab'){const fields=[...windowBox.querySelectorAll('button,input,select,[tabindex="0"]')].filter(x=>!x.disabled&&!x.hidden);const first=fields[0],last=fields.at(-1);if(e.shiftKey&&document.activeElement===first){e.preventDefault();last?.focus()}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first?.focus()}}};
  close.onclick=dismiss;curtain.onclick=e=>{if(e.target===curtain)dismiss()};
  document.addEventListener('keydown',onKey);
  head.append(heading,close);windowBox.append(head,content);curtain.append(windowBox);
  document.body.append(curtain);close.focus();
- return {content,curtain,windowBox,close:dismiss};
+ return {content,curtain,windowBox,close:dismiss,closeButton:close,onDismiss(fn){dismissCallback=fn}};
 }
 function extraFunPopupLine(parent,label,text){
  const panel=extraFunNode('section','extra-fun-reading-block');
@@ -32,8 +34,7 @@ function extraFunAstrology(){
  panel.append(extraFunNode('p','extra-fun-note',extraFunText(
  'Alegi doar zodia și perioada. Nicio coordonată nu este necesară. Interpretări simbolice, pentru divertisment.',
  'Just select a zodiac sign and period. No coordinates needed. Symbolic entertainment readings.')));
- const sign=extraFunSelect(panel,extraFunText('Zodia ta','Your zodiac sign'),FUN_SIGNS.map((s,i)=>[String(i),extraFunText(s[0],s[1])]));
- sign.dataset.pocketPickerMode='scroll';
+ const sign=extraFunSignPicker(panel,extraFunText('Zodia ta','Your zodiac sign'),FUN_SIGNS.map((s,i)=>[String(i),extraFunText(s[0],s[1])]));
  const period=extraFunSelect(panel,extraFunText('Perioada','Period'),[
  ['day',extraFunText('Astăzi','Today')],['week',extraFunText('Săptămâna aceasta','This week')],['month',extraFunText('Luna aceasta','This month')]]);
  const actions=extraFunNode('div','extra-fun-buttons');panel.append(actions);
@@ -42,7 +43,8 @@ function extraFunAstrology(){
   const key=period.value==='month'?today.slice(0,7)+'-01':
     period.value==='week'?funLocalDateKey(new Date(now.getFullYear(),now.getMonth(),now.getDate()-((now.getDay()+6)%7))):today;
   const idx=Number(sign.value),mode=humor?extraFunText('Horoscop umoristic','Funny horoscope'):extraFunText('Horoscop','Horoscope');
-  const pop=extraFunPopup(mode+' · '+FUN_SIGNS[idx][0]);
+  const signName=extraFunText(FUN_SIGNS[idx][0],FUN_SIGNS[idx][1]);
+  const pop=extraFunPopup(mode+' · '+signName);
   const lead=period.value==='day'?'Zilnic':period.value==='week'?'Săptămânal':'Lunar';
   pop.content.append(extraFunNode('p','extra-fun-note',lead+' · '+key+' · '+extraFunText(
    'Previziune simbolică, nu informație științifică despre viitor.','A symbolic reading, not a scientific prediction.')));
@@ -63,69 +65,65 @@ function extraFunAstrology(){
   }else{
    const first=new Date(key+'T12:00:00'),days=period.value==='week'?7:
     new Date(first.getFullYear(),first.getMonth()+1,0).getDate();
-   const weekday=new Intl.DateTimeFormat('ro-RO',{weekday:'long',day:'numeric',month:'long'});
-   pop.content.classList.add('extra-fun-paged-content');
+   const locale=String(state.language||'ro');
+   const weekday=new Intl.DateTimeFormat(locale,{weekday:'long',day:'numeric',month:'long'});
    pop.content.append(extraFunNode('p','extra-fun-note',
     period.value==='week'?'Horoscopul săptămânal are câte o pagină pentru fiecare dintre cele 7 zile. Alege ziua din bandă sau folosește săgețile.':
     'Horoscopul lunar are câte o pagină pentru fiecare zi a lunii. Alege ziua din bandă sau folosește săgețile.'));
-   const short=new Intl.DateTimeFormat('ro-RO',{weekday:'short',day:'numeric'});
+   const short=new Intl.DateTimeFormat(locale,{weekday:'short',day:'numeric'});
    const strip=extraFunNode('div','extra-fun-day-strip'),pager=extraFunNode('div','extra-fun-day-pager');
-   const pageViewport=extraFunNode('div','extra-fun-forecast-viewport');
-   strip.setAttribute('role','tablist');strip.setAttribute('aria-label','Zilele perioadei');
-   pageViewport.setAttribute('role','region');
-   pageViewport.setAttribute('aria-label',extraFunText('Previziunea zilei selectate','Forecast for the selected day'));
-   pageViewport.setAttribute('aria-live','polite');
+   strip.setAttribute('role','group');strip.setAttribute('aria-label',extraFunText('Alege ziua','Choose a day'));
    const prev=extraFunNode('button','extra-fun-day-nav','‹ Ziua anterioară'),next=extraFunNode('button','extra-fun-day-nav','Ziua următoare ›');
    prev.type=next.type='button';
    const counter=extraFunNode('span','extra-fun-day-counter','');
    counter.setAttribute('role','status');
    pager.append(prev,counter,next);
-   pop.content.append(strip,pager,pageViewport);
-   const blocks=[],chips=[];
-   let current=0;
+   pop.content.append(strip,pager);
+   const chips=[];
+   let current=0,dayPop=null;
+   const renderSelectedDay=()=>{
+    const day=new Date(first.getFullYear(),first.getMonth(),first.getDate()+current,12);
+    const dateKey=funLocalDateKey(day),dateLabel=weekday.format(day),title=signName+' · '+dateLabel;
+    if(!dayPop?.curtain?.isConnected){
+     dayPop=null;chips[current]?.focus({preventScroll:true});
+     dayPop=extraFunPopup(title);
+     dayPop.closeButton.setAttribute('aria-label',extraFunText('Înapoi la zile','Back to days'));
+     dayPop.onDismiss(()=>{dayPop=null});
+    }else dayPop.windowBox.querySelector('h2').textContent=title;
+    dayPop.content.replaceChildren();
+    const dayBlock=extraFunNode('section','extra-fun-forecast-day extra-fun-day-detail');
+    dayBlock.setAttribute('role','region');dayBlock.setAttribute('aria-label',dateLabel);
+    dayBlock.append(extraFunNode('h3','',dateLabel+(dateKey===today?' · azi':'')));
+    for(const part of funDailyForecast(idx,dateKey,humor)){
+     const split=part.indexOf(' — ');
+     extraFunPopupLine(dayBlock,split>0?part.slice(0,split):'✦',split>0?part.slice(split+3):part);
+    }
+    const dayPager=extraFunNode('div','extra-fun-day-pager extra-fun-day-detail-pager');
+    const dayPrev=extraFunNode('button','extra-fun-day-nav','‹ Ziua anterioară');
+    const dayNext=extraFunNode('button','extra-fun-day-nav','Ziua următoare ›');
+    const dayCounter=extraFunNode('span','extra-fun-day-counter','Ziua '+(current+1)+' din '+days);
+    dayPrev.type=dayNext.type='button';dayPrev.disabled=current===0;dayNext.disabled=current===days-1;
+    dayPrev.addEventListener('click',()=>show(current-1));dayNext.addEventListener('click',()=>show(current+1));
+    dayPager.append(dayPrev,dayCounter,dayNext);
+    dayPop.content.append(dayPager,dayBlock,extraFunNode('p','extra-fun-note',extraFunText(
+     'Textele sunt pentru amuzament și reflecție; nu sunt sfaturi medicale sau financiare.',
+     'For entertainment and reflection only; not medical or financial advice.')));
+   };
    const show=i=>{
     current=Math.max(0,Math.min(days-1,i));
-    blocks.forEach((block,k)=>{
-     const active=k===current;
-     block.hidden=!active;block.setAttribute('aria-hidden',String(!active));
-    });
-    chips.forEach((chip,k)=>{
-     const active=k===current;
-     chip.setAttribute('aria-selected',String(active));chip.tabIndex=active?0:-1;
-     chip.classList.toggle('active',active);
-    });
+    chips.forEach((chip,k)=>{chip.setAttribute('aria-pressed',String(k===current));chip.classList.toggle('active',k===current)});
     prev.disabled=current===0;next.disabled=current===days-1;
     counter.textContent='Ziua '+(current+1)+' din '+days;
-    pageViewport.scrollTop=0;
-    const activeChip=chips[current];
-    if(activeChip){
-     const stripRect=strip.getBoundingClientRect(),chipRect=activeChip.getBoundingClientRect();
-     strip.scrollLeft+=chipRect.left+chipRect.width/2-(stripRect.left+stripRect.width/2);
-    }
+    chips[current]?.scrollIntoView?.({block:'nearest',inline:'center'});
+    renderSelectedDay();
    };
    for(let d=0;d<days;d++){
     const day=new Date(first.getFullYear(),first.getMonth(),first.getDate()+d,12);
-    const dateKey=funLocalDateKey(day),dayBlock=extraFunNode('section','extra-fun-forecast-day');
     const chip=extraFunNode('button','extra-fun-day-chip',short.format(day));
-    dayBlock.id='extra-fun-forecast-'+dateKey;dayBlock.setAttribute('role','tabpanel');
-    chip.id='extra-fun-tab-'+dateKey;chip.type='button';chip.setAttribute('role','tab');
-    chip.setAttribute('aria-controls',dayBlock.id);dayBlock.setAttribute('aria-labelledby',chip.id);
-    chip.tabIndex=-1;
-    dayBlock.append(extraFunNode('h3','',weekday.format(day)+(dateKey===today?' · azi':'')));
-    for(const part of funDailyForecast(idx,dateKey,humor)){
-     const split=part.indexOf(' — ');
-     extraFunPopupLine(dayBlock,part.slice(0,split),part.slice(split+3));
-    }
-    if(dateKey===today){chip.classList.add('today');current=d}
+    chip.type='button';chip.setAttribute('aria-pressed','false');
+    if(funLocalDateKey(day)===today){chip.classList.add('today');current=d}
     chip.addEventListener('click',()=>show(d));
-    chip.addEventListener('keydown',event=>{
-     if(event.key==='ArrowRight'||event.key==='ArrowLeft'||event.key==='Home'||event.key==='End'){
-      event.preventDefault();show(event.key==='Home'?0:event.key==='End'?days-1:current+(event.key==='ArrowRight'?1:-1));
-      chips[current]?.focus({preventScroll:true});
-     }
-    });
-    strip.append(chip);chips.push(chip);blocks.push(dayBlock);
-    pageViewport.append(dayBlock);
+    strip.append(chip);chips.push(chip);
    }
    prev.addEventListener('click',()=>show(current-1));
    next.addEventListener('click',()=>show(current+1));
@@ -137,9 +135,8 @@ function extraFunAstrology(){
  };
  extraFunButton(actions,extraFunText('Citește horoscopul','Read horoscope'),()=>reading(false));
  extraFunButton(actions,extraFunText('Horoscop umoristic','Humorous horoscope'),()=>reading(true));
- const partner=extraFunSelect(panel,extraFunText('Zodia partenerului (opțional)','Partner sign (optional)'),
+ const partner=extraFunSignPicker(panel,extraFunText('Zodia partenerului (opțional)','Partner sign (optional)'),
  FUN_SIGNS.map((s,i)=>[String(i),extraFunText(s[0],s[1])]));
- partner.dataset.pocketPickerMode='scroll';
  extraFunButton(panel,extraFunText('Compatibilitate în dragoste','Love compatibility'),()=>{
   const pop=extraFunPopup('❤️ '+funSignLabel(Number(sign.value))+' + '+funSignLabel(Number(partner.value)));
   extraFunPopupLine(pop.content,'Compatibilitate',funCompatibility(Number(sign.value),Number(partner.value)));
@@ -582,7 +579,7 @@ export const EXTRA_FUN_UI_STYLE=String.raw`#view-module.extra-tools-v2 .extra-fu
 #view-module.extra-tools-v2 .extra-fun-arrow-layout .extra-fun-block{visibility:hidden!important}
 #view-module.extra-tools-v2 .extra-fun-arrow-layout .extra-fun-clue-cell{background:#1c6e57!important}
 #view-module.extra-tools-v2 .extra-fun-arrow-layout .extra-fun-in-grid-clue{background:#1c6e57!important;color:#eafff5!important}
-.extra-fun-forecast-day{padding:13px 0;border-top:1px solid #4a8997}.extra-fun-forecast-day[hidden]{display:none!important}
+.extra-fun-forecast-day{padding:13px 0;border-top:1px solid #4a8997}.extra-fun-forecast-day[hidden]{display:none!important}.extra-fun-day-detail{padding:3px 0 8px}.extra-fun-day-detail-pager{margin:0 0 10px;padding:0 0 9px;border-bottom:1px solid #3e7182}
 .extra-fun-day-strip{display:flex;gap:6px;overflow-x:auto;padding:4px 0 8px;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
 .extra-fun-day-chip{flex:0 0 auto;min-height:40px;padding:6px 11px;border-radius:999px;border:1px solid #4a8997;background:transparent;color:#d9f5ef;font:inherit;font-size:14px;text-transform:capitalize;cursor:pointer}
 .extra-fun-day-chip.today{border-color:#9ce8d6;font-weight:700}
@@ -669,7 +666,7 @@ export const EXTRA_FUN_UI_STYLE=String.raw`#view-module.extra-tools-v2 .extra-fu
 #view-module.extra-tools-v2 .extra-fun-generated-grid.extra-fun-arrow-layout .extra-fun-cross-cell.extra-fun-crossword-legend{color:#d7fff7!important;background:#145344!important;font-size:14px!important}
 
 #view-module.extra-tools-v2 .extra-fun-arrow-layout .extra-fun-index{z-index:2!important;font-size:clamp(6px,1.7vw,9px)!important;line-height:1!important;top:1px!important;left:1px!important;max-width:100%;color:#164d61!important;pointer-events:none}
-.extra-fun-dialog-content.extra-fun-paged-content{display:flex!important;flex-direction:column!important;gap:4px!important;min-height:0!important;overflow:hidden!important;box-sizing:border-box!important}
+.extra-fun-sign-picker{display:flex;align-items:center;justify-content:space-between;gap:12px;text-align:left;cursor:pointer}.extra-fun-sign-value{min-width:0}.extra-fun-sign-caret{font-size:18px;color:#9be2ec;line-height:1}.extra-fun-sign-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:2px}.extra-fun-sign-option{box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;min-width:0;min-height:50px;padding:8px 10px;border:1px solid #4b8398;border-radius:13px;background:#12354b;color:#f5fcff;font:inherit;font-size:clamp(14px,4vw,16px);font-weight:650;text-align:left;cursor:pointer}.extra-fun-sign-option>span:first-child{min-width:0;overflow-wrap:anywhere}.extra-fun-sign-option[aria-pressed=true]{border-color:#8be9f4;background:#16445c;box-shadow:inset 0 0 0 1px #8be9f466}.extra-fun-sign-check{flex:0 0 22px;text-align:center;color:#8be9f4;font-size:20px}.extra-fun-modal .extra-fun-dialog-content.extra-fun-paged-content{display:flex!important;flex-direction:column!important;gap:4px!important;min-height:0!important;overflow:hidden!important;box-sizing:border-box!important}
 .extra-fun-paged-content>*{flex:0 0 auto!important;min-width:0!important}
 .extra-fun-paged-content>.extra-fun-forecast-viewport{flex:1 1 auto!important;min-height:72px!important;overflow-x:hidden!important;overflow-y:auto!important;overscroll-behavior:contain!important;border:1px solid #4a8997!important;border-radius:12px!important;padding:4px 12px!important;box-sizing:border-box!important}
 .extra-fun-paged-content>.extra-fun-day-strip{padding:3px 0 5px!important}
