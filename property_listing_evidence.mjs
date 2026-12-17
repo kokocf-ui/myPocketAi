@@ -56,6 +56,7 @@ const SALE_WORDS=/\b(?:de\s+vânzare|de\s+vanzare|vânzare|vanzare|vandere|cump[
 const AUTO_WORDS=/\b(?:masina|masini|mașin[ăi]|autoturism\w*|auto(?!\s*comercial)|car|cars|vehicle|van|vans|rent[\s-]?a[\s-]?car|rentacar|biciclet\w*|motociclet\w*)\b/;
 // Questions about tenancy law, tax or contracts are answers, not listings.
 const DENY_WORDS=/\b(?:drepturile|legislat\w*|legea|legi|taxe|impozit\w*|laws?|tenant\s+rights|contract\w*\s+de\s+(?:închiriere|inchiriere|vânzare|vanzare)|model\s+contract|acte\s+necesare|garan[țt]ie\s+de\s+închiriere|evict\w*|depunere\w*\s+garan[țt]ie)\b/;
+const NON_PROPERTY_HOME_SEARCH=/\b(?:articol\w*|produse?|bunuri|items?|goods?)\b.{0,40}\b(?:pentru|for)\s+(?:cas[ăa]|casa|house|home)\b|\b(?:cas[ăa]|casa|case)\s+(?:de\s+schimb|de\s+marcat)\b/;
 
 function foldLocation(raw){
  return String(raw||'').replace(/[.,;:!?]+$/,'').replace(/\s+/g,' ').trim().toLowerCase();
@@ -94,7 +95,7 @@ export function propertyRequest(message){
  const rent=RENT_WORDS.test(q),sale=SALE_WORDS.test(q);
  const auto=AUTO_WORDS.test(q);
  const directSearch=/(?:^|\b)(?:cauta|caut|gaseste|arata|afiseaza|prezinta|lista|browse|find|search|show|list|look for|compare)(?:\w*\b)/.test(q);
- if(DENY_WORDS.test(q))return null;
+ if(DENY_WORDS.test(q)||NON_PROPERTY_HOME_SEARCH.test(q))return null;
  // A clearly phrased property search need not state whether the user wants to
  // rent or buy. Keep both markets in the search and label the transaction as
  // unspecified rather than silently defaulting to sale. Vehicle wording still
