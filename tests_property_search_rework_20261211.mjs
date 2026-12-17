@@ -39,6 +39,8 @@ assert.equal(english.budget.value,950);assert.equal(english.budget.period,'month
 const openEnded=propertyRequest('Caută apartamente în Cluj');
 assert.equal(openEnded.mode,'any');assert.equal(openEnded.kind,'flat');assert.equal(openEnded.location,'cluj');
 assert.equal(propertyRequest('Ce înseamnă proprietate?'),null,'a property noun without a listing intent stays a general question');
+assert.equal(propertyRequest('Găsește articole pentru casă în apropierea mea.'),null,'home goods searches are not property searches');
+assert.equal(propertyRequest('Găsește case de schimb valutar în apropierea mea.'),null,'currency exchange offices are not houses');
 const openQueries=propertySearchQueries('Caută case în Cluj',{country:'RO'});
 assert.ok(openQueries[0].query.includes('case de inchiriat')&&openQueries[0].query.includes('case de vanzare'));
 assert.ok(openQueries.find(x=>x.id==='english')?.query.includes('to rent or for sale'));
