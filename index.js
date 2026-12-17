@@ -1276,7 +1276,15 @@ main.page{flex:1 1 auto!important;min-height:0!important;overflow-y:auto!importa
 .assistant-memory-editor{display:grid;gap:8px;margin-top:9px}
 .assistant-memory-editor select{width:100%}
 .assistant-memory-empty{margin:4px 0 0;opacity:.78}
+.assistant-memory-section-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.assistant-memory-section-heading h4{margin:0}
+#pocketAssistantMemoryAdd{min-height:38px;padding:7px 10px;margin:0;font-size:13px}
+.assistant-memory-add-editor{display:grid;gap:8px;margin-top:9px}
+.assistant-memory-add-editor:empty{display:none}
+.assistant-memory-add-editor .assistant-memory-editor{margin-top:0}
 #pocketAssistantMemoryForget{min-height:42px;margin:12px 0 0}
+#pocketSettingsNav{position:relative}
+#pocketSettingsNav.has-memory-proposals::after{content:attr(data-memory-pending);position:absolute;top:2px;right:12px;min-width:17px;height:17px;padding:0 4px;box-sizing:border-box;border-radius:999px;background:#d53e59;color:#fff;font-size:10px;font-weight:800;line-height:17px;text-align:center;box-shadow:0 0 0 2px #071624}
 
 
 /* First-letter language search, in the existing bounded settings dialog. */
@@ -3905,7 +3913,7 @@ main.page:has(#view-module.my-documents-active.active){
 <section class="view" id="view-conversations"><button class="back-btn" data-back>← Acasă</button><h2 class="section-title">Istoric conversații</h2><p class="section-lead">Istoricul salvat pe acest dispozitiv.</p><div id="historyList" class="simple-list"></div><button class="secondary-btn" id="clearHistoryBtn">Șterge istoricul</button></section>
 ${COMMUNICATION_HTML}
 <section class="view" id="view-tools"><button class="back-btn" data-back>← Acasă</button><h2 class="section-title">Instrumente</h2><p class="section-lead">Alege un domeniu pentru a începe.</p><div class="simple-list" id="toolsList"></div></section>
-<section class="view" id="view-settings"><button class="back-btn" data-back>← Acasă</button><div class="pocket-settings-top"><h2 class="section-title">Setări</h2><button type="button" class="pocket-account-open" id="pocketAccountOpen">Cont</button></div><div class="module-panel"><h3>Limba conversației</h3><p>Limba folosită pentru solicitările către asistent.</p><select class="text-field" id="languageSelect" aria-label="Limba conversației"><option value="ro">Română</option><option value="en">English</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="it">Italiano</option><option value="es">Español</option><option value="pt">Português</option><option value="nl">Nederlands</option><option value="ru">Русский</option><option value="pl">Polski</option><option value="hr">Hrvatski</option><option value="sr">Српски</option><option value="hu">Magyar</option><option value="tr">Türkçe</option><option value="cs">Čeština</option><option value="sk">Slovenčina</option><option value="sl">Slovenščina</option><option value="bg">Български</option><option value="el">Ελληνικά</option><option value="fi">Suomi</option><option value="sv">Svenska</option><option value="no">Norsk</option><option value="da">Dansk</option><option value="is">Íslenska</option><option value="et">Eesti</option><option value="lv">Latviešu</option><option value="lt">Lietuvių</option><option value="uk">Українська</option><option value="bs">Bosanski</option><option value="mk">Македонски</option><option value="sq">Shqip</option><option value="be">Беларуская</option><option value="ca">Català</option><option value="ga">Gaeilge</option><option value="cy">Cymraeg</option><option value="mt">Malti</option><option value="eu">Euskara</option><option value="gl">Galego</option><option value="lb">Lëtzebuergesch</option><option value="fo">Føroyskt</option><option value="hy">Հայերեն</option><option value="ka">ქართული</option><option value="az">Azərbaycanca</option><option value="rm">Rumantsch</option></select><p class="small">Recunoașterea vorbirii și vocile disponibile depind de browserul și dispozitivul folosit.</p></div><div class="module-panel"><h3>Despre aplicație</h3><p id="pocketInterfaceVersion">myPocket AI · Versiunea interfeței ${APP.version}</p><p id="pocketNativeVersion" class="small" hidden aria-live="polite"></p><p id="pocketEngineStatus" class="small"></p><p id="pocketLocalPrivacyNote" class="small">Conversațiile locale pot fi șterse din secțiunea Conversații.</p></div><div class="module-panel" id="pocketAssistantMemoryPanel"><h3 id="pocketAssistantMemoryTitle">Memoria asistentului</h3><p id="pocketAssistantMemoryDescription">Opțională și dezactivată inițial. Corecțiile pot genera propuneri, dar nimic nou nu se salvează până nu aprobi fiecare propunere individual; propunerile în așteptare rămân pe acest dispozitiv. Amintirile aprobate sunt păstrate local; numai valorile structurate aprobate sunt trimise cu solicitările către conversația principală și pot fi văzute, editate și șterse. Nu se salvează conversațiile complete și memoria nu antrenează modelul global. Dezactivarea șterge amintirile și propunerile.</p><label class="assistant-memory-toggle" for="pocketAssistantMemoryEnabled"><input type="checkbox" id="pocketAssistantMemoryEnabled"><span id="pocketAssistantMemoryToggleLabel">Ține minte corecțiile mele pe acest dispozitiv</span></label><p id="pocketAssistantMemoryStatus" class="small" aria-live="polite"></p><div class="assistant-memory-section"><h4 id="pocketAssistantMemorySavedTitle">Amintiri salvate</h4><div id="pocketAssistantMemoryItems" class="assistant-memory-list" aria-live="polite"></div></div><div class="assistant-memory-section"><h4 id="pocketAssistantMemoryProposalTitle">Propuneri în așteptarea aprobării</h4><div id="pocketAssistantMemoryProposals" class="assistant-memory-list" aria-live="polite"></div></div><button type="button" class="secondary-btn" id="pocketAssistantMemoryForget">Șterge memoria și propunerile</button></div></section>
+<section class="view" id="view-settings"><button class="back-btn" data-back>← Acasă</button><div class="pocket-settings-top"><h2 class="section-title">Setări</h2><button type="button" class="pocket-account-open" id="pocketAccountOpen">Cont</button></div><div class="module-panel"><h3>Limba conversației</h3><p>Limba folosită pentru solicitările către asistent.</p><select class="text-field" id="languageSelect" aria-label="Limba conversației"><option value="ro">Română</option><option value="en">English</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="it">Italiano</option><option value="es">Español</option><option value="pt">Português</option><option value="nl">Nederlands</option><option value="ru">Русский</option><option value="pl">Polski</option><option value="hr">Hrvatski</option><option value="sr">Српски</option><option value="hu">Magyar</option><option value="tr">Türkçe</option><option value="cs">Čeština</option><option value="sk">Slovenčina</option><option value="sl">Slovenščina</option><option value="bg">Български</option><option value="el">Ελληνικά</option><option value="fi">Suomi</option><option value="sv">Svenska</option><option value="no">Norsk</option><option value="da">Dansk</option><option value="is">Íslenska</option><option value="et">Eesti</option><option value="lv">Latviešu</option><option value="lt">Lietuvių</option><option value="uk">Українська</option><option value="bs">Bosanski</option><option value="mk">Македонски</option><option value="sq">Shqip</option><option value="be">Беларуская</option><option value="ca">Català</option><option value="ga">Gaeilge</option><option value="cy">Cymraeg</option><option value="mt">Malti</option><option value="eu">Euskara</option><option value="gl">Galego</option><option value="lb">Lëtzebuergesch</option><option value="fo">Føroyskt</option><option value="hy">Հայերեն</option><option value="ka">ქართული</option><option value="az">Azərbaycanca</option><option value="rm">Rumantsch</option></select><p class="small">Recunoașterea vorbirii și vocile disponibile depind de browserul și dispozitivul folosit.</p></div><div class="module-panel"><h3>Despre aplicație</h3><p id="pocketInterfaceVersion">myPocket AI · Versiunea interfeței ${APP.version}</p><p id="pocketNativeVersion" class="small" hidden aria-live="polite"></p><p id="pocketEngineStatus" class="small"></p><p id="pocketLocalPrivacyNote" class="small">Conversațiile locale pot fi șterse din secțiunea Conversații.</p></div><div class="module-panel" id="pocketAssistantMemoryPanel"><h3 id="pocketAssistantMemoryTitle">Memoria asistentului</h3><p id="pocketAssistantMemoryDescription">Opțională și dezactivată inițial. Corecțiile pot genera propuneri, dar nimic nou nu se salvează până nu aprobi fiecare propunere individual; propunerile în așteptare rămân pe acest dispozitiv. Amintirile aprobate sunt păstrate local; numai valorile structurate aprobate sunt trimise cu solicitările către conversația principală și pot fi văzute, editate și șterse. Nu se salvează conversațiile complete și memoria nu antrenează modelul global. Dezactivarea șterge amintirile și propunerile.</p><label class="assistant-memory-toggle" for="pocketAssistantMemoryEnabled"><input type="checkbox" id="pocketAssistantMemoryEnabled"><span id="pocketAssistantMemoryToggleLabel">Ține minte corecțiile mele pe acest dispozitiv</span></label><p id="pocketAssistantMemoryStatus" class="small" aria-live="polite"></p><div class="assistant-memory-section"><div class="assistant-memory-section-heading"><h4 id="pocketAssistantMemorySavedTitle">Amintiri salvate</h4><button type="button" class="secondary-btn" id="pocketAssistantMemoryAdd">Adaugă o amintire</button></div><p class="small" id="pocketAssistantMemoryAddHint" aria-live="polite"></p><div id="pocketAssistantMemoryAddEditor" class="assistant-memory-add-editor"></div><div id="pocketAssistantMemoryItems" class="assistant-memory-list" aria-live="polite"></div></div><div class="assistant-memory-section"><h4 id="pocketAssistantMemoryProposalTitle">Propuneri în așteptarea aprobării</h4><div id="pocketAssistantMemoryProposals" class="assistant-memory-list" aria-live="polite"></div></div><button type="button" class="secondary-btn" id="pocketAssistantMemoryForget">Șterge memoria și propunerile</button></div></section>
 </main>
 ${ACCOUNT_HTML}
 <div class="module-quick-layer" id="moduleQuickLayer" aria-hidden="true">
@@ -3924,7 +3932,7 @@ ${ACCOUNT_HTML}
 </dialog>
 <dialog id="pocketSelectDialog" class="pocket-unified-modal pocket-select-modal" aria-labelledby="pocketSelectTitle"><div class="pocket-unified-window"><header class="pocket-unified-heading"><strong id="pocketSelectTitle">Alege o opțiune</strong><button type="button" id="pocketSelectClose" class="back-btn">Revenire</button></header><div class="pocket-unified-body pocket-select-list" id="pocketSelectList"></div></div></dialog>
 <dialog id="longChoiceDialog" class="long-choice-dialog" aria-labelledby="longChoiceTitle"><section class="long-choice-window"><header class="long-choice-header"><strong id="longChoiceTitle">Opțiuni</strong><button type="button" class="long-choice-close" id="longChoiceClose" aria-label="Închide">✕</button></header><div id="longChoiceContent" class="long-choice-content"></div></section></dialog>
-<nav class="bottom-nav" aria-label="Navigare principală"><button class="nav-btn active" data-nav="home"><span class="nav-icon">⌂</span>Acasă</button><button class="nav-btn" data-nav="conversations"><span class="nav-icon">◷</span>Conversații</button><button class="nav-btn" data-nav="communication"><span class="nav-icon">✉</span>Comunicare</button><button class="nav-btn" data-nav="settings"><span class="nav-icon">⚙</span>Setări</button></nav>
+<nav class="bottom-nav" aria-label="Navigare principală"><button class="nav-btn active" data-nav="home"><span class="nav-icon">⌂</span>Acasă</button><button class="nav-btn" data-nav="conversations"><span class="nav-icon">◷</span>Conversații</button><button class="nav-btn" data-nav="communication"><span class="nav-icon">✉</span>Comunicare</button><button class="nav-btn" id="pocketSettingsNav" data-nav="settings"><span class="nav-icon">⚙</span>Setări</button></nav>
 <div class="avatar-overlay" id="avatarOverlay" aria-hidden="true"><button class="avatar-close" id="avatarClose" aria-label="Închide avatarul">×</button><div class="avatar-stage"><img class="avatar-image" id="avatarImage" alt="Avatarul holografic myPocket AI"><iframe id="avatar3dFrame" title="Avatar 3D Pocket AI" loading="eager" aria-hidden="true" style="display:none;width:100%;height:100%;border:0;background:transparent;position:absolute;inset:0" allow="autoplay"></iframe><div class="avatar-message" id="avatarMessage">Salut! Sunt asistentul tău personal.</div><div class="voice-wave" id="voiceWave" hidden><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="avatar-status" id="avatarStatus">Bine ai venit!</div></div></div><div class="notice" id="notice" role="status" aria-live="polite"></div>
 <script>
 window.POCKET_COMM_ORACLE_URL=__POCKET_COMM_ORIGIN__;
@@ -26459,13 +26467,14 @@ function renderAssistantMemorySettings(){
  const title=$('pocketAssistantMemoryTitle'),description=$('pocketAssistantMemoryDescription');
  const toggleLabel=$('pocketAssistantMemoryToggleLabel'),forget=$('pocketAssistantMemoryForget');
  const savedRoot=$('pocketAssistantMemoryItems'),proposalRoot=$('pocketAssistantMemoryProposals');
- if(!memoryApi||!toggle||!status||!savedRoot||!proposalRoot)return;
+ const addButton=$('pocketAssistantMemoryAdd'),addHint=$('pocketAssistantMemoryAddHint'),addRoot=$('pocketAssistantMemoryAddEditor');
+ if(!memoryApi||!toggle||!status||!savedRoot||!proposalRoot||!addButton||!addHint||!addRoot)return;
  const memory=memoryApi.load(),proposals=memoryApi.proposals();
  toggle.checked=memory.enabled===true;
  if(title)title.textContent=learningLabel('Memoria asistentului','Assistant memory');
  if(description)description.textContent=learningLabel(
-  'Opțională și dezactivată inițial. Când o activezi, corecțiile explicite pot genera propuneri structurate. Fiecare propunere trebuie aprobată separat înainte de a fi salvată; propunerile în așteptare rămân pe acest dispozitiv. Amintirile aprobate sunt păstrate local; numai valorile structurate aprobate sunt trimise cu solicitările către conversația principală. Le poți vedea, edita și șterge. Nu se salvează conversațiile complete și memoria nu antrenează modelul global. Dezactivarea șterge amintirile și propunerile.',
-  'Optional and off by default. When enabled, explicit corrections may create structured proposals. Each proposal must be approved individually before it is saved; pending proposals stay on this device. Approved memories are stored locally; only approved structured values are sent with requests in the main assistant conversation. You can view, edit and delete them. This feature does not save full conversations or train the global model. Turning it off deletes memories and proposals.');
+  'Opțională și dezactivată inițial. Poți adăuga manual țara de reședință sau preferințele disponibile mai jos; ori spune, de exemplu, „Ține minte că locuiesc în Regatul Unit”, iar aplicația îți va cere aprobarea. Fiecare propunere trebuie aprobată separat înainte de salvare. Amintirile aprobate sunt păstrate local; numai valorile structurate aprobate sunt trimise cu solicitările către conversația principală. Nu se salvează conversațiile complete și memoria nu antrenează modelul global. Dezactivarea șterge amintirile și propunerile.',
+  'Optional and off by default. You can manually add your country of residence or an available preference below, or say “Remember that I live in the United Kingdom” to receive an approval prompt. Each proposal must be approved individually before it is saved. Approved memories are stored locally; only approved structured values are sent with requests in the main assistant conversation. This feature does not save full conversations or train the global model. Turning it off deletes memories and proposals.');
  if(toggleLabel)toggleLabel.textContent=learningLabel(
   'Activează memoria personală pe acest dispozitiv',
   'Enable personal memory on this device');
@@ -26474,6 +26483,29 @@ function renderAssistantMemorySettings(){
   preserve_context:learningLabel('Păstrează contextul relevant','Preserve relevant context'),
   avoid_language_jurisdiction:learningLabel('Nu deduce țara din limbă','Do not infer country from language')
  };
+ const addableKeys=[];
+ if(!memory.residence_country)addableKeys.push('residence_country');
+ for(const key of ['stay_on_topic','preserve_context','avoid_language_jurisdiction'])
+  if(!memory.preferences?.[key])addableKeys.push(key);
+ addButton.textContent=learningLabel('Adaugă o amintire','Add a memory');
+ addButton.disabled=!memory.enabled||!addableKeys.length;
+ addHint.textContent=!memory.enabled
+  ?learningLabel('Activează memoria de mai sus pentru a adăuga o amintire.','Turn memory on above to add a memory.')
+  :addableKeys.length
+   ?learningLabel('Alege doar o informație structurată din lista oferită. Apăsarea butonului „Salvează” o aprobă și o păstrează pe acest dispozitiv.','Choose a structured item from the offered list. Tapping “Save” approves it and stores it on this device.')
+   :learningLabel('Toate tipurile de amintiri disponibile sunt deja salvate. Le poți edita sau șterge mai jos.','All available memory types are already saved. You can edit or delete them below.');
+ if(!memory.enabled||!addableKeys.length)addRoot.replaceChildren();
+ const settingsNav=$('pocketSettingsNav');
+ if(settingsNav){
+  settingsNav.classList.toggle('has-memory-proposals',proposals.length>0);
+  if(proposals.length){
+   settingsNav.dataset.memoryPending=String(Math.min(proposals.length,99));
+   settingsNav.setAttribute('aria-label',learningLabel('Setări, '+proposals.length+' propuneri de memorie în așteptarea aprobării','Settings, '+proposals.length+' memory proposals awaiting approval'));
+  }else{
+   delete settingsNav.dataset.memoryPending;
+   settingsNav.setAttribute('aria-label',learningLabel('Setări','Settings'));
+  }
+ }
  const addAction=(actions,label,onClick)=>{
   const button=document.createElement('button');button.type='button';button.className='secondary-btn';
   button.textContent=label;button.addEventListener('click',onClick);actions.append(button);return button;
@@ -26541,6 +26573,7 @@ function renderAssistantMemorySettings(){
  }
  for(const item of proposals){
   const card=document.createElement('div');card.className='assistant-memory-item';
+  card.dataset.memoryProposalId=item.id;
   const summary=document.createElement('div');summary.className='assistant-memory-item-summary';
   const valueLabel=item.key==='residence_country'
    ?learningLabel('Țara de reședință','Country of residence')
@@ -26613,6 +26646,143 @@ function renderAssistantMemorySettings(){
   status.textContent=parts.join(' ');
  }
  if(forget){forget.textContent=learningLabel('Șterge memoria și propunerile','Forget memories and proposals');forget.disabled=!memory.enabled||!memoryApi.hasAnything()}
+}
+let assistantMemoryApprovalQueue=[];
+function queueAssistantMemoryApprovalPrompts(ids){
+ for(const id of Array.isArray(ids)?ids:[]){
+  const value=String(id||'');
+  if(value&&!assistantMemoryApprovalQueue.includes(value))assistantMemoryApprovalQueue.push(value);
+ }
+ if(assistantMemoryApprovalQueue.length)window.setTimeout(openAssistantMemoryApprovalPrompt,0);
+}
+function openAssistantMemoryApprovalPrompt(){
+ const memoryApi=window.pocketAssistantMemory,dialog=$('pocketUnifiedModal');
+ const body=$('pocketUnifiedBody'),actions=$('pocketUnifiedActions');
+ if(!memoryApi||!dialog||!body||!actions||dialog.open)return;
+ let item=null;
+ while(assistantMemoryApprovalQueue.length&&!item){
+  const id=assistantMemoryApprovalQueue.shift();
+  item=memoryApi.proposals().find(proposal=>proposal.id===id)||null;
+ }
+ if(!item)return;
+ const preferenceNames={
+  stay_on_topic:learningLabel('Răspunde la subiect','Stay on topic'),
+  preserve_context:learningLabel('Păstrează contextul relevant','Preserve relevant context'),
+  avoid_language_jurisdiction:learningLabel('Nu deduce țara din limbă','Do not infer country from language')
+ };
+ const label=item.key==='residence_country'
+  ?learningLabel('Țara de reședință','Country of residence')+': '+memoryApi.countryName(item.value||item.previous,state.language)+' ('+(item.value||item.previous)+')'
+  :learningLabel('Preferință','Preference')+': '+(preferenceNames[item.key]||item.key);
+ $('pocketUnifiedTitle').textContent=item.action==='delete'
+  ?learningLabel('Aprobi ștergerea acestei amintiri?','Approve deleting this memory?')
+  :learningLabel('Vrei să salvezi această amintire?','Would you like to save this memory?');
+ body.replaceChildren();actions.replaceChildren();
+ const summary=document.createElement('p');summary.textContent=item.action==='delete'
+  ?learningLabel('Propunere de ștergere: ','Proposed deletion: ')+label
+  :label;
+ summary.style.margin='0 0 10px';body.append(summary);
+ const disclosure=document.createElement('p');disclosure.textContent=learningLabel(
+  'Nu se salvează nimic până nu aprobi. După aprobare, doar această valoare structurată rămâne pe dispozitiv și poate fi folosită în conversațiile viitoare cu asistentul; mesajul original nu se salvează.',
+  'Nothing is saved until you approve. After approval, only this structured value stays on this device and may be used in future assistant conversations; the original message is not saved.');
+ disclosure.style.margin='0';body.append(disclosure);
+ const addPromptAction=(text,handler,danger=false)=>{
+  const button=document.createElement('button');button.type='button';button.textContent=text;
+  if(danger)button.className='pocket-danger';
+  button.addEventListener('click',handler);actions.append(button);return button;
+ };
+ addPromptAction(learningLabel('Mai târziu','Later'),()=>{
+  assistantMemoryApprovalQueue=[];dialog.close();
+  notify(learningLabel('Propunerea rămâne în Setări până iei o decizie.','The proposal stays in Settings until you decide.'));
+ });
+ if(item.action==='set')addPromptAction(learningLabel('Editează în Setări','Edit in Settings'),()=>{
+  assistantMemoryApprovalQueue=[];dialog.close();showView('settings');
+  requestAnimationFrame(()=>{
+   const panel=$('pocketAssistantMemoryPanel');
+   const card=panel?.querySelector('[data-memory-proposal-id="'+item.id+'"]');
+   (card||panel)?.scrollIntoView({behavior:'smooth',block:'center'});
+   card?.querySelector('button')?.focus({preventScroll:true});
+  });
+ });
+ addPromptAction(item.action==='delete'?learningLabel('Respinge ștergerea','Keep this memory'):learningLabel('Respinge','Reject'),()=>{
+  if(!memoryApi.removeProposal(item.id)){disclosure.textContent=learningLabel('Propunerea nu a putut fi actualizată pe acest dispozitiv. Încearcă din nou sau gestioneaz-o în Setări.','The proposal could not be updated on this device. Try again or manage it in Settings.');return}
+  renderAssistantMemorySettings();dialog.close();
+  if(!assistantMemoryApprovalQueue.length)notify(learningLabel('Propunerea a fost respinsă; nu s-a salvat.','Proposal rejected; nothing was saved.'));
+ },true);
+ addPromptAction(item.action==='delete'?learningLabel('Aprobă ștergerea','Approve deletion'):learningLabel('Aprobă și salvează','Approve and save'),()=>{
+  if(!memoryApi.approveProposal(item.id)){disclosure.textContent=learningLabel('Amintirea nu a putut fi salvată pe acest dispozitiv. Încearcă din nou sau gestioneaz-o în Setări.','The memory could not be saved on this device. Try again or manage it in Settings.');return}
+  renderAssistantMemorySettings();dialog.close();
+  if(!assistantMemoryApprovalQueue.length)notify(learningLabel('Amintirea a fost aprobată și salvată local.','Memory approved and saved locally.'));
+ });
+ try{dialog.showModal()}
+ catch(error){console.error('Assistant memory approval dialog failed:',error);assistantMemoryApprovalQueue=[];notify(learningLabel('Propunerea a fost salvată în Setări pentru aprobarea ta.','The proposal is waiting in Settings for your approval.'))}
+}
+if(typeof document!=='undefined'&&typeof document.getElementById==='function'){
+ const memoryApprovalDialog=document.getElementById('pocketUnifiedModal');
+ memoryApprovalDialog?.addEventListener('cancel',()=>{assistantMemoryApprovalQueue=[]});
+ memoryApprovalDialog?.addEventListener('close',()=>{
+  if(assistantMemoryApprovalQueue.length)window.setTimeout(openAssistantMemoryApprovalPrompt,0);
+ });
+}
+function openAssistantMemoryAddEditor(){
+ const memoryApi=window.pocketAssistantMemory,root=$('pocketAssistantMemoryAddEditor');
+ if(!memoryApi||!root)return;
+ const memory=memoryApi.load();
+ if(!memory.enabled){notify(learningLabel('Activează memoria înainte de a adăuga o amintire.','Turn memory on before adding a memory.'));return}
+ if(root.firstElementChild)return;
+ const keys=[];
+ if(!memory.residence_country)keys.push('residence_country');
+ for(const key of ['stay_on_topic','preserve_context','avoid_language_jurisdiction'])
+  if(!memory.preferences?.[key])keys.push(key);
+ if(!keys.length){renderAssistantMemorySettings();return}
+ const preferenceNames={
+  stay_on_topic:learningLabel('Răspunde la subiect','Stay on topic'),
+  preserve_context:learningLabel('Păstrează contextul relevant','Preserve relevant context'),
+  avoid_language_jurisdiction:learningLabel('Nu deduce țara din limbă','Do not infer country from language')
+ };
+ const labels={residence_country:learningLabel('Țara de reședință','Country of residence'),...preferenceNames};
+ const editor=document.createElement('div');editor.className='assistant-memory-editor';
+ const kindLabel=document.createElement('label');kindLabel.className='small';
+ kindLabel.textContent=learningLabel('Ce vrei să salvezi?','What would you like to save?');
+ const kindSelect=document.createElement('select');kindSelect.className='text-field';
+ kindSelect.setAttribute('aria-label',kindLabel.textContent);
+ for(const key of keys){const option=document.createElement('option');option.value=key;option.textContent=labels[key];kindSelect.append(option)}
+ const valueRoot=document.createElement('div');let countrySelect=null;
+ const updateValueControl=()=>{
+  valueRoot.replaceChildren();countrySelect=null;
+  if(kindSelect.value==='residence_country'){
+   const countryLabel=document.createElement('label');countryLabel.className='small';
+   countryLabel.textContent=learningLabel('Alege țara de reședință','Choose your country of residence');
+   countrySelect=document.createElement('select');countrySelect.className='text-field';
+   countrySelect.setAttribute('aria-label',countryLabel.textContent);
+   for(const optionData of memoryApi.countryOptions(state.language)){
+    const option=document.createElement('option');option.value=optionData.code;
+    option.textContent=optionData.name+' ('+optionData.code+')';countrySelect.append(option);
+   }
+   countrySelect.value='';
+   valueRoot.append(countryLabel,countrySelect);
+  }else{
+   const note=document.createElement('p');note.className='assistant-memory-empty';
+   note.textContent=learningLabel('Această preferință va fi salvată doar după ce apeși „Salvează”.','This preference is stored only after you tap “Save”.');
+   valueRoot.append(note);
+  }
+ };
+ kindSelect.addEventListener('change',updateValueControl);updateValueControl();
+ const actions=document.createElement('div');actions.className='assistant-memory-item-actions';
+ const save=document.createElement('button');save.type='button';save.className='primary-btn';
+ save.textContent=learningLabel('Salvează','Save');
+ save.addEventListener('click',()=>{
+  const key=kindSelect.value;
+  if(key==='residence_country'&&!countrySelect?.value){notify(learningLabel('Alege mai întâi țara de reședință.','Choose a country of residence first.'));return}
+  const saved=key==='residence_country'
+   ?memoryApi.setResidenceCountry(countrySelect?.value)
+   :memoryApi.setPreference(key,true);
+  if(!saved){notify(learningLabel('Amintirea nu a putut fi salvată pe acest dispozitiv.','The memory could not be saved on this device.'));return}
+  root.replaceChildren();renderAssistantMemorySettings();
+  notify(learningLabel('Amintirea a fost salvată local.','Memory saved on this device.'));
+ });
+ const cancel=document.createElement('button');cancel.type='button';cancel.className='secondary-btn';
+ cancel.textContent=learningLabel('Anulează','Cancel');cancel.addEventListener('click',()=>root.replaceChildren());
+ actions.append(save,cancel);editor.append(kindLabel,kindSelect,valueRoot,actions);root.replaceChildren(editor);
 }
 window.addEventListener('pagehide',saveActiveHistory);
 document.addEventListener('visibilitychange',()=>{
@@ -27172,7 +27342,7 @@ const newsFollowupText=String(message).normalize('NFD').replace(/[\\u0300-\\u036
 const newsContextRequested=Boolean(state.newsConversationContext)&&/(?:surs\\w*|source\\w*|link\\w*|confirmat\\w*|neclar\\w*|verificat\\w*|confirmed|unclear|unverified|original)/i.test(newsFollowupText);
 const browserNow=new Date();
 const clientLocalDay=[browserNow.getFullYear(),String(browserNow.getMonth()+1).padStart(2,'0'),String(browserNow.getDate()).padStart(2,'0')].join('-');
-const backendRequestStartedAt=performance.now();let backendResponseHeadersAt=0;const response=await fetch(CLIENT_CONFIG.apiUrl,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message,language:state.language,user_profile:window.__pocketNativeProfile||undefined,assistant_memory:state.currentView==='assistant'?window.pocketAssistantMemory?.payload():undefined,selected_entity_kind:selectedEntityKind,selected_geographic_entity:selectedGeographicEntity,history,news_context:newsContextRequested?state.newsConversationContext:null,client_local_day:clientLocalDay,module:state.currentView==='module'?state.currentModule:'assistant',route_context:assistantGeoAllowed?(state.routeSearchContext||null):null,travel_mode:travelMode,corner_shop_walk:cornerShopWalk,transit_count:state.requestedTransitCount||undefined,route_destination:routeDestination,transit_destination:travelMode==='transit'?routeDestination:undefined,transit_query:travelMode==='transit'?(state.routeSearchContext?.destination?.label||state.routeSearchContext?.destination_query||undefined):undefined,route_profile:routeStart?'walk':travelMode==='transit'?undefined:travelMode|| (routeDestination?(/driving|rutier|masina/i.test(message)?'drive':'walk'):undefined),route_start:routeStart,route_via_query:assistantGeoAllowed?routeViaQuery:undefined,route_compare:assistantGeoAllowed&&routeCompare,weather_context:assistantGeoAllowed?(state.weatherSearchContext||null):null,place_context:assistantGeoAllowed?(state.placeSearchContext||null):null,distance_context:assistantGeoAllowed?(state.distanceSearchContext||null):null,location_requested:locationIntent,location:coordinates,coordinates,location_error:locationIntent&&!coordinates?(locationErrorText||'Nu s-au obținut coordonate GPS valide.'):undefined})});backendResponseHeadersAt=performance.now();let data;try{data=await response.json()}catch{const unreadable=new Error(dialogText('Serverul a trimis un răspuns care nu poate fi citit.','The server returned an unreadable response.'));unreadable.code='SERVER_RESPONSE_UNREADABLE';throw unreadable}state.lastRequestTimings={total_ms:Math.round(performance.now()-clientRequestStartedAt),gps_ms:gpsElapsedMs,backend_round_trip_ms:Math.round(performance.now()-backendRequestStartedAt),time_to_headers_ms:Math.round(backendResponseHeadersAt-backendRequestStartedAt),response_read_ms:Math.round(performance.now()-backendResponseHeadersAt),server_total_ms:data.server_total_ms??null,backend_version:String(data.version||''),backend_latency:data.latency_breakdown||null};console.info('Pocket AI request timing',state.lastRequestTimings);if(data.error_code==='AI_QUOTA_EXCEEDED'){const quotaError=new Error(data.error||'Daily AI quota exceeded.');quotaError.code='AI_QUOTA_EXCEEDED';throw quotaError;}if(!response.ok||data.status!=='success'||typeof data.reply!=='string'||!data.reply.trim()){const failure=new Error(data.error||data.message||('Serverul nu a returnat un răspuns utilizabil (HTTP '+response.status+').'));if(data.error_code)failure.code=String(data.error_code);failure.httpStatus=response.status;failure.retryable=data.retryable===true;throw failure}if(data?.assistant_memory_proposal){const added=window.pocketAssistantMemory?.queueProposal(data.assistant_memory_proposal)||0;if(added<0)notify(learningLabel('Propunerea nu a putut fi salvată local; nu a fost aprobată.','The proposal could not be saved locally; it was not approved.'));else if(added>0){renderAssistantMemorySettings();if(state.currentView!=='settings')notify(learningLabel('Există o propunere de memorie: deschide Setări pentru a o aproba, edita sau respinge.','Memory proposal ready: open Settings to approve, edit or reject it.'));}}if(data.requires_exit_confirmation===true){loading.remove();if(generation===state.conversationGeneration&&state.currentView==='assistant'){state.messages=state.messages.slice(-40);saveActiveHistory();setStatus(dialogText('Confirmă închiderea aplicației.','Confirm closing the app.'));pocketExitPrompt()}return}if(data.place_lookup)console.info('Pocket AI destination lookup',JSON.stringify(data.place_lookup));if(farewellTurn)data.reply=evaFarewellReply(data.reply,state.language);const reply=String(data.reply).trim();
+const backendRequestStartedAt=performance.now();let backendResponseHeadersAt=0;const response=await fetch(CLIENT_CONFIG.apiUrl,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message,language:state.language,user_profile:window.__pocketNativeProfile||undefined,assistant_memory:state.currentView==='assistant'?window.pocketAssistantMemory?.payload():undefined,selected_entity_kind:selectedEntityKind,selected_geographic_entity:selectedGeographicEntity,history,news_context:newsContextRequested?state.newsConversationContext:null,client_local_day:clientLocalDay,module:state.currentView==='module'?state.currentModule:'assistant',route_context:assistantGeoAllowed?(state.routeSearchContext||null):null,travel_mode:travelMode,corner_shop_walk:cornerShopWalk,transit_count:state.requestedTransitCount||undefined,route_destination:routeDestination,transit_destination:travelMode==='transit'?routeDestination:undefined,transit_query:travelMode==='transit'?(state.routeSearchContext?.destination?.label||state.routeSearchContext?.destination_query||undefined):undefined,route_profile:routeStart?'walk':travelMode==='transit'?undefined:travelMode|| (routeDestination?(/driving|rutier|masina/i.test(message)?'drive':'walk'):undefined),route_start:routeStart,route_via_query:assistantGeoAllowed?routeViaQuery:undefined,route_compare:assistantGeoAllowed&&routeCompare,weather_context:assistantGeoAllowed?(state.weatherSearchContext||null):null,place_context:assistantGeoAllowed?(state.placeSearchContext||null):null,distance_context:assistantGeoAllowed?(state.distanceSearchContext||null):null,location_requested:locationIntent,location:coordinates,coordinates,location_error:locationIntent&&!coordinates?(locationErrorText||'Nu s-au obținut coordonate GPS valide.'):undefined})});backendResponseHeadersAt=performance.now();let data;try{data=await response.json()}catch{const unreadable=new Error(dialogText('Serverul a trimis un răspuns care nu poate fi citit.','The server returned an unreadable response.'));unreadable.code='SERVER_RESPONSE_UNREADABLE';throw unreadable}state.lastRequestTimings={total_ms:Math.round(performance.now()-clientRequestStartedAt),gps_ms:gpsElapsedMs,backend_round_trip_ms:Math.round(performance.now()-backendRequestStartedAt),time_to_headers_ms:Math.round(backendResponseHeadersAt-backendRequestStartedAt),response_read_ms:Math.round(performance.now()-backendResponseHeadersAt),server_total_ms:data.server_total_ms??null,backend_version:String(data.version||''),backend_latency:data.latency_breakdown||null};console.info('Pocket AI request timing',state.lastRequestTimings);if(data.error_code==='AI_QUOTA_EXCEEDED'){const quotaError=new Error(data.error||'Daily AI quota exceeded.');quotaError.code='AI_QUOTA_EXCEEDED';throw quotaError;}if(!response.ok||data.status!=='success'||typeof data.reply!=='string'||!data.reply.trim()){const failure=new Error(data.error||data.message||('Serverul nu a returnat un răspuns utilizabil (HTTP '+response.status+').'));if(data.error_code)failure.code=String(data.error_code);failure.httpStatus=response.status;failure.retryable=data.retryable===true;throw failure}if(data?.assistant_memory_proposal){const memoryApi=window.pocketAssistantMemory;const oldIds=new Set(memoryApi?.proposals().map(item=>item.id)||[]);const added=memoryApi?.queueProposal(data.assistant_memory_proposal)||0;if(added<0)notify(learningLabel('Propunerea nu a putut fi salvată local; nu a fost aprobată.','The proposal could not be saved locally; it was not approved.'));else if(added>0){renderAssistantMemorySettings();const newIds=memoryApi.proposals().filter(item=>!oldIds.has(item.id)).map(item=>item.id);if(newIds.length)window.setTimeout(()=>queueAssistantMemoryApprovalPrompts(newIds),0);}}if(data.requires_exit_confirmation===true){loading.remove();if(generation===state.conversationGeneration&&state.currentView==='assistant'){state.messages=state.messages.slice(-40);saveActiveHistory();setStatus(dialogText('Confirmă închiderea aplicației.','Confirm closing the app.'));pocketExitPrompt()}return}if(data.place_lookup)console.info('Pocket AI destination lookup',JSON.stringify(data.place_lookup));if(farewellTurn)data.reply=evaFarewellReply(data.reply,state.language);const reply=String(data.reply).trim();
  state.lastLocationAnswer=data.current_location===true&&data.location_received===true&&coordinates&&Number.isFinite(Number(coordinates.latitude))&&Number.isFinite(Number(coordinates.longitude))?{reply,coordinates:{latitude:Number(coordinates.latitude),longitude:Number(coordinates.longitude),accuracy:coordinates.accuracy,updatedAt:coordinates.updatedAt},postcode:data.postcode||null,street:data.street||null}:null;
  state.lastResponseSources=Array.isArray(data.sources)?data.sources:[];
  state.lastStructuredResponse=data.structured_list?{reply,list:data.structured_list,sources:data.sources||[]}:null;
@@ -27268,6 +27438,7 @@ $('clearHistoryBtn').addEventListener('click',()=>{
   state.history=[];try{localStorage.removeItem(HISTORY_KEY);localStorage.removeItem(ACTIVE_HISTORY_KEY)}catch{}renderHistory();notify(learningLabel('Istoricul local a fost șters.','Local history deleted.'));
  });
 });
+$('pocketAssistantMemoryAdd').addEventListener('click',openAssistantMemoryAddEditor);
 $('pocketAssistantMemoryEnabled').addEventListener('change',event=>{
  const memoryApi=window.pocketAssistantMemory;
  if(!memoryApi)return;
@@ -27275,7 +27446,7 @@ $('pocketAssistantMemoryEnabled').addEventListener('change',event=>{
   const saved=memoryApi.setEnabled(true);
   if(!saved.enabled){event.target.checked=false;notify(learningLabel('Memoria nu a putut fi salvată pe acest dispozitiv.','Memory could not be saved on this device.'));return}
   renderAssistantMemorySettings();
-  notify(learningLabel('Memoria este activă. Corecțiile pot genera propuneri, iar nimic nou nu se salvează fără aprobarea ta individuală.','Memory is on. Corrections may create proposals; nothing new is saved without your individual approval.'));
+  notify(learningLabel('Memoria este activă. În Setări poți adăuga țara de reședință sau preferințele disponibile; ori spune „Ține minte că locuiesc în...”. Orice propunere necesită aprobarea ta.','Memory is on. In Settings you can add your residence country or an available preference, or say “Remember that I live in…”. Every proposal requires your approval.'));
   return;
  }
  const cleared=memoryApi.setEnabled(false);
