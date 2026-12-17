@@ -36,7 +36,7 @@ assert.equal(evidence.some(x=>x.content===history.at(-1).content),false);
 const backend=readFileSync(new URL('./backend.js',import.meta.url),'utf8');
 const intent=backend.indexOf('const conversationTurn=classifyConversationTurn(message)');
 const correction=backend.indexOf('const cookingCorrection=resolveRecipeFollowupComplaint(message,data.history)');
-const recipes=backend.indexOf('const culinaryRequest=parseCulinaryRequest(message)');
+const recipes=backend.indexOf('const culinaryRequest=parseCulinaryRequest(taskRequestMessage)');
 assert.ok(intent>0&&intent<correction&&correction<recipes,'Intent gate must execute before keyword routing and searches');
 assert.match(backend,/web_search_status:'not_needed',location_received:false/);
 assert.match(backend,/max_tokens:550/);

@@ -38,6 +38,8 @@ import {classifyAssistantFeedback,resolveRecipeFollowupComplaint,resolveRecipeRe
 import {assembleSourcedRecipeVariants} from "./culinary_multi.mjs";
 import {inspectPublisherRecipeEvidence,repairRecipeFromPublisher} from "./recipe_source_integrity.mjs";
 import {classifyConversationTurn,buildConversationEvidence} from "./conversation_intent.mjs";
+import {resolveClarificationContinuation,clarificationContinuationInstruction} from './conversation_clarification.mjs';
+import {normalizeSelectedConversationContext,selectedConversationContextInstruction} from './conversation_archive_context.mjs';
 import {resolveResearchCountry} from "./research_jurisdiction.mjs";
 import {classifyEvaTurn,evaConversationHistory,evaDialogueSystem,cleanEvaReply} from "./eva_dialogue.mjs";
 import {recallFromSuppliedHistory,groundedHistorySummary} from "./eva_history_recall.mjs";
@@ -1419,6 +1421,12 @@ async function handleBackendRequest(request, env, runtime={}) {
     let responseRouteContext=null;
     let responseWeatherContext=null;
     let responseAssistantMemoryProposal=null;
+    let requestConversationContextDiagnostics=null;
+    let originalMessage='';
+    let selectedConversationContext=null;
+    let clarificationContinuation=null;
+    let selectedArchiveFollowup=null;
+    let selectedArchiveFollowupApplied=false;
     const corsHeaders = {
       "Access-Control-Allow-Origin": "*",
       "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
@@ -1450,6 +1458,11 @@ async function handleBackendRequest(request, env, runtime={}) {
         }
       }
       if(payload && payload.status==="success" && typeof payload.message_received==="string"){payload.place_context=responsePlaceContext;payload.distance_context=responseDistanceContext;payload.route_context=payload.route_context||responseRouteContext;payload.weather_context=responseWeatherContext;payload.recommended_module=(payload.route_context||responseDistanceContext||payload.route_available!==undefined||payload.transit_available!==undefined||payload.reverse_geocode_ok!==undefined)?"maps":responsePlaceContext?(["fuel","parking","car_wash","car_repair","charging","transport"].includes(responsePlaceContext.category)?"maps":"travel"):"assistant";}
+      if(payload&&typeof payload==="object"&&payload.status==="success"&&requestConversationContextDiagnostics){
+        const responseContextDiagnostics=payload.context_diagnostics&&typeof payload.context_diagnostics==="object"&&!Array.isArray(payload.context_diagnostics)
+          ?payload.context_diagnostics:{};
+        payload.context_diagnostics={...requestConversationContextDiagnostics,...responseContextDiagnostics};
+      }
       // Return a small, whitelisted proposal for the client to review. No
       // correction text or personal memory is persisted by the API.
       if(payload&&typeof payload==="object"&&responseAssistantMemoryProposal)
@@ -1971,6 +1984,27 @@ async function handleBackendRequest(request, env, runtime={}) {
       data = await request.json();
     } catch {
       return json({ app: "Pocket AI", version: API_VERSION, error: "JSON invalid" }, 400);
+    }
+    if(typeof data?.message==='string')originalMessage=data.message.trim();
+    if((!data?.module||data.module==='assistant')&&typeof data.message==='string'&&
+       data.message.trim()&&data.message.length<=4000){
+      selectedConversationContext=normalizeSelectedConversationContext(data.selected_conversation_context);
+      clarificationContinuation=resolveClarificationContinuation(originalMessage,
+        Array.isArray(data.history)?data.history.slice(-20):[]);
+      const selectedArchiveHistory=selectedConversationContext
+        ?selectedConversationContext.recent_turns.map(turn=>({role:turn.role,content:turn.content})):[];
+      if(selectedConversationContext?.topic&&!selectedArchiveHistory.some(turn=>
+        turn.role==='user'&&turn.content===selectedConversationContext.topic))
+        selectedArchiveHistory.unshift({role:'user',content:selectedConversationContext.topic});
+      selectedArchiveFollowup=!clarificationContinuation&&selectedConversationContext?.topic
+        ?contextualResearchQuery(originalMessage,selectedArchiveHistory):null;
+      selectedArchiveFollowupApplied=selectedArchiveFollowup?.context_applied===true;
+      requestConversationContextDiagnostics={
+        selected_archive_context_applied:Boolean(selectedConversationContext),
+        archive_followup_applied:selectedArchiveFollowupApplied,
+        clarification_continuation_applied:Boolean(clarificationContinuation),
+        ...(selectedArchiveFollowup?.reason?{archive_followup_reason:selectedArchiveFollowup.reason}:{})
+      };
     }
     const requestSearchDiagnosticId=data?.quick_place_search===true
       ?String(data.search_diagnostic_id||crypto.randomUUID()).slice(0,80):null;
@@ -3298,8 +3332,21 @@ async function handleBackendRequest(request, env, runtime={}) {
           error:isWorkersAiQuotaExceeded(error)?'ai_quota_exceeded':'creative_generation_unavailable'},503);
       }
     }
-    let message = data.message.trim();
-    const originalMessage=message;
+    let message=originalMessage;
+    // Resolve a concise answer before task routing so follow-ups can resume the
+    // original request without changing the user-facing latest message.
+    let taskRequestMessage=originalMessage;
+    if(clarificationContinuation){
+      const roots=[clarificationContinuation.goal];
+      const archivedTopic=selectedConversationContext?.topic||'';
+      if(archivedTopic&&archivedTopic!==clarificationContinuation.goal&&!clarificationContinuation.goal.includes(archivedTopic))roots.unshift(archivedTopic);
+      taskRequestMessage=[...roots,...(clarificationContinuation.priorAnswers||[]),originalMessage.slice(0,360)].join('; ').slice(0,1800);
+    }else if(selectedArchiveFollowupApplied){
+      const archiveTopic=selectedConversationContext?.topic||'';
+      const followupQuery=selectedArchiveFollowup.query;
+      taskRequestMessage=(archiveTopic&&!followupQuery.includes(archiveTopic)
+        ?archiveTopic+'; '+followupQuery:followupQuery).slice(0,1800);
+    }
     // Explicit creation is a writing task, never a history search or social
     // small-talk turn merely because a fictional plot mentions a "message".
     const creativeEntryIntent=creativeQualityEnabled?
@@ -3590,16 +3637,16 @@ async function handleBackendRequest(request, env, runtime={}) {
         return json({status:'success',places,search_center:{latitude:lat,longitude:lon},radius_m:5000,availability_verified:false});
       }catch{return json({status:'unavailable',places:[],reason:'provider_timeout'})}
     }
-    const eventDiscoveryRequest=/\b(?:eveniment\w*|festival\w*|spectacol\w*|concert\w*|targ\w*|events?|shows?|performances?)\b/i.test(message.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase())
-      && classifyNewsRequest(message).mode==="none"; // World affairs are reporting/analysis, not venue calendars.
+    const eventDiscoveryRequest=/\b(?:eveniment\w*|festival\w*|spectacol\w*|concert\w*|targ\w*|events?|shows?|performances?)\b/i.test(taskRequestMessage.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase())
+      && classifyNewsRequest(taskRequestMessage).mode==="none"; // World affairs are reporting/analysis, not venue calendars.
     // Document/vehicle requests widen the evidence set and switch on the
     // PDF-delivery and listing-quality instructions below.
-    const messageFold=message.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
-    const documentIntent=/\bpdf\b|\bdocuments?\b|\bfile\b|\bfisier\b|\bfitxer\b|\bdokument\b|\bdatei\b|\barchivo\b/.test(messageFold)||Boolean(propertyRequest(message));
+    const messageFold=taskRequestMessage.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+    const documentIntent=/\bpdf\b|\bdocuments?\b|\bfile\b|\bfisier\b|\bfitxer\b|\bdokument\b|\bdatei\b|\barchivo\b/.test(messageFold)||Boolean(propertyRequest(taskRequestMessage));
     const vehicleIntent=/\b(?:for sale|used (?:car|cars|vehicle|vehicles|van|vans)|second[- ]?hand|car sales|dealership|autoturisme|dezmembrari|de vanzare|in vanzare|v[ai]ndut(?:e|a|i)?|vanzare (?:masini|auto)|coches? (?:de segunda|en venta)|cotxes? (?:de segona|en venda)|te koop|zu verkaufen|annonces?|bilar|begagnad)/.test(messageFold);
-    const individualVehicleSearch=isVehicleListingRequest(message)||(vehicleIntent||isSourcedCommerceRequest(message)||/\b(?:en venda|en venta|for sale|de vanzare|in vanzare|te koop|zu verkaufen)\b/.test(messageFold))&&/\b(?:car|cars|vehicle|vehicles|van|vans|masina|masini|autoturism|autoturisme|cotxe|cotxes|coche|coches|bmw|audi|mercedes|toyota|ford|volkswagen|volvo|vauxhall|opel|renault|peugeot|skoda|tesla|nissan|honda|kia|hyundai|byd|mg|dacia|seat|cupra|mazda|suzuki|lexus|jeep|fiat|citroen|porsche|polestar)\b/.test(messageFold);
-    const propertySearch=!individualVehicleSearch&&Boolean(propertyRequest(message));
-    const individualCommerceSearch=!individualVehicleSearch&&(propertySearch||isSourcedCommerceRequest(message));
+    const individualVehicleSearch=isVehicleListingRequest(taskRequestMessage)||(vehicleIntent||isSourcedCommerceRequest(taskRequestMessage)||/\b(?:en venda|en venta|for sale|de vanzare|in vanzare|te koop|zu verkaufen)\b/.test(messageFold))&&/\b(?:car|cars|vehicle|vehicles|van|vans|masina|masini|autoturism|autoturisme|cotxe|cotxes|coche|coches|bmw|audi|mercedes|toyota|ford|volkswagen|volvo|vauxhall|opel|renault|peugeot|skoda|tesla|nissan|honda|kia|hyundai|byd|mg|dacia|seat|cupra|mazda|suzuki|lexus|jeep|fiat|citroen|porsche|polestar)\b/.test(messageFold);
+    const propertySearch=!individualVehicleSearch&&Boolean(propertyRequest(taskRequestMessage));
+    const individualCommerceSearch=!individualVehicleSearch&&(propertySearch||isSourcedCommerceRequest(taskRequestMessage));
     const supportedLanguages = Object.keys(POCKET_LANGUAGE_NAMES);
     const requestedLanguage = typeof data.language === "string" ? data.language.trim().toLowerCase().split(/[-_]/)[0] : "ro";
     const lang = supportedLanguages.includes(requestedLanguage) ? requestedLanguage : "ro";
@@ -3609,7 +3656,7 @@ async function handleBackendRequest(request, env, runtime={}) {
     // property host is configured (or no structured offers were extracted), the
     // request continues through the general research route (search results with
     // source links, prices marked unverified) instead of "nothing found".
-    const propertyConstraints=propertySearch?propertyRequest(originalMessage):null;
+    const propertyConstraints=propertySearch?propertyRequest(taskRequestMessage):null;
     // 2026-12-11: no licensed-provider allow-list exists any more. "Configured"
     // now means a web search provider is available to find public portals.
     const propertyListingSourcesConfigured=Boolean(env.EXA_API_KEY||env.BRAVE_API_KEY||env.TAVILY_API_KEY);
@@ -3952,7 +3999,7 @@ async function handleBackendRequest(request, env, runtime={}) {
     // Resolve casual wellbeing check-ins before place lookup, routes, news and
     // older conversation context. Otherwise a polite social message may be
     // interpreted as a geographic phrase or sent to a general AI research path.
-    const dialogueIntent=classifyDialogueIntent(message);
+    const dialogueIntent=classifyDialogueIntent(taskRequestMessage);
     const preventImplicitPlace=blocksImplicitPlaceLookup(message)||((data.module||'assistant')==='assistant'&&!assistantUnderstandRequest(message).allowImplicitLocation);
     // T8: App controls are not addresses. Never send them to nearby venue
     // search or to AI generation when the request needs a device-side action.
@@ -7016,7 +7063,7 @@ async function handleBackendRequest(request, env, runtime={}) {
     // Romanian diacritics cannot break category or request detection.
     const earlyPlaceCategoryMention = /(?:^| )(?:restaurant\w*|pubs?|bars?|biergarten\w*|taverns?|taprooms?|takeaway|takeout|food delivery|pizza|burger|sushi|comand\w*|livrare\w*|dinner|fast food|cafe|cafenele?\w*|cofetari\w*|patiseri\w*|gelateri\w*|confectioner\w*|dessert\w*|brutari\w*|deliver food|order food|ordering food|supermarket\w*|groceries|grocery store\w*|food shop\w*|alimentar\w*|shopping mall\w*|mall\w*|centre comerciale|centru comercial|shopping centre\w*|shopping center\w*|retail park\w*|magazin\w*|magazine\w*|shops|shop\w*|stores|store\w*|shopping|cumparaturi|farmaci\w*|pharmacy|pharmacies|chemist\w*|drugstore\w*|parc\w*|parks|garden\w*|gradini|muze\w*|museum\w*|cinema\w*|cinematografe|theatre\w*|teatru\w*|spital\w*|hospital\w*|clinic\w*|clinica\w*|doctor\w*|medic\w*|primarie\w*|town hall|city hall|police\w*|politie\w*|fire station\w*|pompieri|scoala\w*|school\w*|universit\w*|library|bibliotec\w*|benzinar\w*|benzinarii|fuel station\w*|petrol station\w*|gas station\w*|charging station\w*|incarcare electrica|electric vehicle charging|ev charger\w*|parcar\w*|parking\w*|car wash\w*|car washes|spalatorie auto|spalatorii auto|spalatorie de masini|service auto|car repair\w*|mechanic\w*|toilet\w*|toaleta\w*|atm|bancomat\w*|bank\w*|banca\w*|post office|posta\w*|hotel\w*|hoteluri|hotel\w*|bus station\w*|gara\w*|train station\w*|railway station\w*|bus stop\w*|statie de autobuz|airport\w*|aeroport\w*|attraction\w*|obiective turistice|puncte de interes|points of interest|poi)(?: |$)/.test(earlyIntentText);
     const explicitPlaceLookup = /\b(?:find|search|show|recommend|look for|near me|nearby|in my area|closest|nearest|around me|points of interest|poi|what is near|what's near|places around|cauta|gaseste|arata mi|recomanda mi|din apropiere|in apropiere|in jurul|in jurul locatiei mele|ce puncte de interes|ce exista in apropiere|locuri din apropiere|cele mai apropiate|unde gasesc|unde este|unde sunt|gaseste mi|arata mi)/i.test(earlyIntentText) || /\b(?:hotels?|hoteluri|hostels?|restaurants?|shops?|stores?|supermarkets?|pharmacies|chemists?|drugstores?|parks?|cinemas?|hospitals?|clinics?|fuel stations?|petrol stations?|gas stations?|charging stations?|parking|car washes?|spalatorii|farmacii|town halls?|libraries|schools?|universities|restaurants|restaurante|magazine|supermarketuri|farmacii|parcuri|muzee|cinematografe|spitale|benzinarii|parcari|puncte de interes)\s+(?:in|near|around|din|zona|la|langa)\s+[a-z0-9]/i.test(earlyIntentText);
-    const culinaryRequest=parseCulinaryRequest(message);
+    const culinaryRequest=parseCulinaryRequest(taskRequestMessage);
     if(culinaryRequest.isRecipe&&!culinaryRequest.keywords.length){
       return json({app:'Pocket AI',version:API_VERSION,status:'success',language:lang,
         message_received:originalMessage,reply:lang==='ro'
@@ -8914,10 +8961,10 @@ async function handleBackendRequest(request, env, runtime={}) {
     let webSources = [];
     let webSearchStatus = "not_needed";
     let webSearchDiagnostics = null;
-    const normalizedResearchRequest = message.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+    const normalizedResearchRequest = taskRequestMessage.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
     const obviouslyNonResearch = Boolean(classifySocialTurn(message,lang)) || /^(?:hi|hello|hey|salut|buna|bun[aă]|multumesc|merci|thanks|ok|okay|pa|bye)[!.?\s]*$/i.test(normalizedResearchRequest) || /\b(?:translate|translation|tradu|traduce|traducere|rewrite|rescrie|proofread|corecteaza gramatica|write a poem|scrie o poezie|make up a story|inventeaza o poveste)\b/i.test(normalizedResearchRequest);
     const capabilityQuestion = /\b(?:what can you do for me|what can you do|what are you able to do|how can you help me|what do you do|ce poti face(?: pentru mine)?|ce poate a? face(?: pentru mine)?|cu ce ma poti ajuta|ce stii sa faci|care sunt functiile tale|ce functii ai|cum ma poti ajuta)\b/i.test(normalizedResearchRequest) || /\bce\b.{0,35}\b(?:poti|poate|pot)\b.{0,35}\b(?:face|ajuta)\b/i.test(normalizedResearchRequest);
-    const factualQuestion = /[?？]/.test(message) || /\b(?:what|when|where|who|why|how|which|latest|current|today|recent|official|law|legal|tax|government|rights|rules|regulation|price|cost|statistics|study|research|news|update|ce|cand|unde|cine|de ce|cum|care|ultimele|actual|astazi|azi|recent|oficial|lege|legal|taxe|impozit|guvern|drepturi|reguli|pret|cost|statistici|studiu|noutati|actualizare)\b/i.test(normalizedResearchRequest);
+    const factualQuestion = /[?？]/.test(taskRequestMessage) || /\b(?:what|when|where|who|why|how|which|latest|current|today|recent|official|law|legal|tax|government|rights|rules|regulation|price|cost|statistics|study|research|news|update|ce|cand|unde|cine|de ce|cum|care|ultimele|actual|astazi|azi|recent|oficial|lege|legal|taxe|impozit|guvern|drepturi|reguli|pret|cost|statistici|studiu|noutati|actualizare)\b/i.test(normalizedResearchRequest);
     // General questions about the assistant are conversational, even when phrased as questions.
     // An explicit search_web request always takes precedence.
     // Generalist research: ordinary factual requests need not include '?' or belong to a fixed category.
@@ -8938,22 +8985,22 @@ async function handleBackendRequest(request, env, runtime={}) {
       const hit=howTo.test(normalizedResearchRequest)&&domain.test(normalizedResearchRequest);
       return hit&&!writing.test(normalizedResearchRequest);
     })();
-    const substantiveRequest = /[\p{L}\p{N}]/u.test(message)&&(/[?？]/.test(message)||normalizedResearchRequest.trim().split(/\s+/).length>=2);
+    const substantiveRequest = /[\p{L}\p{N}]/u.test(taskRequestMessage)&&(/[?？]/.test(taskRequestMessage)||normalizedResearchRequest.trim().split(/\s+/).length>=2);
     const eventResearchIntent=eventDiscoveryRequest;
     // Dated list requests use the source-grounded calendar; singular event questions keep the general assistant.
     const eventCalendarRequest=eventResearchIntent&&/\b(?:evenimente|evenimentelor|events|concerte|concerts|festivale|festivaluri|festivals|spectacole|shows|performances|targuri|fairs|programul\s+evenimentelor|calendarul\s+evenimentelor|calendar\s+of\s+events)\b/i.test(normalizedResearchRequest);
-    const dialogueOnlyIntent=isConversationOnlyTurn(message)||dialogueIntent.kind==="social_feedback"||dialogueIntent.kind==="self_improvement";
-    const stableCapitalNoSearch=isStableCapitalQuestion(message);
+    const dialogueOnlyIntent=isConversationOnlyTurn(taskRequestMessage)||dialogueIntent.kind==="social_feedback"||dialogueIntent.kind==="self_improvement";
+    const stableCapitalNoSearch=isStableCapitalQuestion(taskRequestMessage);
     const evergreenSalaryExplanation=dialogueIntent.kind==="explanation" && /\b(?:diferenta|difference)\b/.test(normalizedResearchRequest) && /\b(?:brut|gross)\b/.test(normalizedResearchRequest) && /\bnet\b/.test(normalizedResearchRequest) && !/\b(?:impozit\w*|tax\w*|lege\w*|law|20\d\d)\b/.test(normalizedResearchRequest);
     // An explicit article collection MUST search sources before any requested translation.
     // A generic "tradu" command in the same prompt must not send news into AI-only mode.
     const creativeIntent=creativeQualityEnabled?
-      evaCreativeIntent({module:data.module||'assistant',message}):{requested:false};
+      evaCreativeIntent({module:data.module||'assistant',message:taskRequestMessage}):{requested:false};
     const creativeWithoutResearch=creativeIntent.requested&&!creativeIntent.factual;
-    const sourceBackedNewsRequested=!voluntaryTelegramLink&&!recipeInstruction&&!eventResearchIntent&&requiresLiveNewsRetrieval(message);
-    const shouldSearchWebRaw = individualVehicleSearch || individualCommerceSearch || sourceBackedNewsRequested || voluntaryTelegramLink?.mode==="verify_user_claim" || data.search_web === true || (!dialogueOnlyIntent && dialogueIntent.kind!=="reformat_previous" && !stableCapitalNoSearch && !evergreenSalaryExplanation && !obviouslyNonResearch && !capabilityQuestion && (substantiveRequest || recipeInstruction || practicalAssistanceIntent) && (recipeInstruction || practicalAssistanceIntent || explicitLookup || ["article_collection","briefing","analysis"].includes(classifyNewsRequest(message).mode) || (!taskInsteadOfResearch && !recipeInstruction)));
+    const sourceBackedNewsRequested=!voluntaryTelegramLink&&!recipeInstruction&&!eventResearchIntent&&requiresLiveNewsRetrieval(taskRequestMessage);
+    const shouldSearchWebRaw = individualVehicleSearch || individualCommerceSearch || sourceBackedNewsRequested || voluntaryTelegramLink?.mode==="verify_user_claim" || data.search_web === true || (!dialogueOnlyIntent && dialogueIntent.kind!=="reformat_previous" && !stableCapitalNoSearch && !evergreenSalaryExplanation && !obviouslyNonResearch && !capabilityQuestion && (substantiveRequest || recipeInstruction || practicalAssistanceIntent) && (recipeInstruction || practicalAssistanceIntent || explicitLookup || ["article_collection","briefing","analysis"].includes(classifyNewsRequest(taskRequestMessage).mode) || (!taskInsteadOfResearch && !recipeInstruction)));
     const shouldSearchWeb = individualVehicleSearch || individualCommerceSearch || data.search_web===true || (!creativeWithoutResearch && shouldSearchWebRaw);
-    const contextualSearch=contextualResearchQuery(message,history);
+    const contextualSearch=clarificationContinuation?{query:taskRequestMessage,context_applied:true,reason:'clarification_continuation'}:selectedArchiveFollowupApplied?{...selectedArchiveFollowup,query:taskRequestMessage,reason:'selected_archive_followup'}:contextualResearchQuery(message,history);
     const legalResearchRequest=contextualSearch.context_applied?contextualSearch.query:message;
     const normalizedLegalResearchRequest=legalResearchRequest.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
     const priceResearch = /\b(?:price|prices|cost|costs|how much|£|€|\$|pret\w*|preturi|preț|prețuri|cat costa|cât costă|costa|costă|oferta|oferte)\b/i.test(normalizedResearchRequest);
@@ -8967,21 +9014,21 @@ async function handleBackendRequest(request, env, runtime={}) {
       &&/\b(?:immigration|imigra\w*|visa|viza|eta|residen\w*|sedere|settle\w*|leave\s+to\s+remain|indefinite\s+leave|\bilr\b|permit)\b/i.test(normalizedLegalResearchRequest);
     // v107: UI language is not a country. Use worldwide search unless a country is explicit.
     // Source language belongs to the articles, not to the user-facing translation.
-    const requestedSourceLanguages=sourceBackedNewsRequested?requestedNewsSourceLanguages(message):[];
+    const requestedSourceLanguages=sourceBackedNewsRequested?requestedNewsSourceLanguages(taskRequestMessage):[];
     const searchLanguage = requestedSourceLanguages[0]||lang;
-    const eventSearchText=eventResearchIntent?message.replace(/\b(?:anul\s+curent|acest\s+an|this\s+year|current\s+year)\b/giu,String(new Date().getUTCFullYear())):message;
+    const eventSearchText=eventResearchIntent?taskRequestMessage.replace(/\b(?:anul\s+curent|acest\s+an|this\s+year|current\s+year)\b/giu,String(new Date().getUTCFullYear())):message;
     const recipeSearchHints={ro:"rețetă ingrediente mod de preparare",en:"recipe ingredients method",fr:"recette ingrédients préparation",de:"Rezept Zutaten Zubereitung",it:"ricetta ingredienti preparazione",es:"receta ingredientes preparación",pt:"receita ingredientes preparação",nl:"recept ingrediënten bereiding",ru:"рецепт ингредиенты приготовление",pl:"przepis składniki przygotowanie"};
-    const correctedTopic=correctedResearchTopic(message);
-    const programmingIntent=classifyProgrammingRequest(message,history);
+    const correctedTopic=correctedResearchTopic(taskRequestMessage);
+    const programmingIntent=classifyProgrammingRequest(taskRequestMessage,history);
     // USER RULE 2026-12-07: intent triggers — table, "toate...", price/year
     // criteria, comparison — are detected from ANY natural phrasing (no keyword
     // dialog). The directives drive focus, search filtering and presentation.
-    const answerDirectives=detectAnswerDirectives(message);
+    const answerDirectives=detectAnswerDirectives(taskRequestMessage);
     const answerFocus=(dialogueIntent.kind==="reformat_previous" || (dialogueIntent.kind==="explanation" && dialogueIntent.sentence_count))
       ? {mode:"format_constrained",max_tokens:220}
       : creativeIntent.requested?{mode:"standard",max_tokens:creativeIntent.long?3000:1750}
-      : planAnswerFocus(message,{contextApplied:contextualSearch.context_applied||Boolean(correctedTopic),dialogueOnly:dialogueOnlyIntent,recipeInstruction,eventResearchIntent,priceResearch,legalResearch,individualCommerceSearch,individualVehicleSearch,propertySearch,directives:answerDirectives});
-    const searchQuery = (telegramExternalResearchQuery(voluntaryTelegramLink)|| (sourceBackedNewsRequested?newsSearchQuery(message,searchLanguage):(eventResearchIntent?(eventSearchText.replace(/\s*(?:[,.;:]?\s*(?:prezint[aă]|afișează|afiseaza|listează|listeaza|ordonează|ordoneaza)\b[^?.]*)[?.]?\s*$/iu,'').trim()||eventSearchText):recipeInstruction?culinarySearchQuery(message,searchLanguage):((correctedTopic||contextualSearch.query)+(legalResearch?" Prefer current official government or regulator sources for the stated jurisdiction.":""))))).slice(0,550);
+      : planAnswerFocus(taskRequestMessage,{contextApplied:contextualSearch.context_applied||Boolean(correctedTopic),dialogueOnly:dialogueOnlyIntent,recipeInstruction,eventResearchIntent,priceResearch,legalResearch,individualCommerceSearch,individualVehicleSearch,propertySearch,directives:answerDirectives});
+    const searchQuery = (telegramExternalResearchQuery(voluntaryTelegramLink)|| (sourceBackedNewsRequested?newsSearchQuery(taskRequestMessage,searchLanguage):(eventResearchIntent?(eventSearchText.replace(/\s*(?:[,.;:]?\s*(?:prezint[aă]|afișează|afiseaza|listează|listeaza|ordonează|ordoneaza)\b[^?.]*)[?.]?\s*$/iu,'').trim()||eventSearchText):recipeInstruction?culinarySearchQuery(taskRequestMessage,searchLanguage):((correctedTopic||contextualSearch.query)+(legalResearch?" Prefer current official government or regulator sources for the stated jurisdiction.":""))))).slice(0,550);
     const ukOfficialTopic=(contextualSearch.context_applied?contextualSearch.query.split(/\s*;\s*/)[0]:message).trim().slice(0,300);
     const ukOfficialSearchQueries=ukImmigrationResearch&&ukOfficialTopic?[
       `site:gov.uk ${ukOfficialTopic} UK immigration route and ETA rules`,
@@ -9004,7 +9051,7 @@ async function handleBackendRequest(request, env, runtime={}) {
     researchDetailQueries.push(...ukOfficialSearchQueries);
     if(assistanceDetailQuery)researchDetailQueries.push(assistanceDetailQuery);
     else if(shouldSearchWeb&&propertySearch){
-      for(const vq of propertyVarietyQueries(message))researchDetailQueries.push(vq);
+      for(const vq of propertyVarietyQueries(taskRequestMessage))researchDetailQueries.push(vq);
     }else if(shouldSearchWeb&&!individualVehicleSearch&&!individualCommerceSearch&&(priceResearch||answerFocus.mode==='research_report')){
       const depthBase=String(correctedTopic||contextualSearch.query||message).slice(0,300).trim();
       const criteriaFragment=criteriaSearchFragment(answerDirectives,searchLanguage==='en'?'en':'ro');
@@ -9022,21 +9069,21 @@ async function handleBackendRequest(request, env, runtime={}) {
         return u.toString();
       } catch { return null; }
     };
-    const discoveryPublicationDay=publicationDayWindow(message,data.client_local_day)?.day||null;
-    const newsDiscoveryPlan=buildWorldNewsDiscoveryPlan(message,{publicationDay:discoveryPublicationDay});
+    const discoveryPublicationDay=publicationDayWindow(taskRequestMessage,data.client_local_day)?.day||null;
+    const newsDiscoveryPlan=buildWorldNewsDiscoveryPlan(taskRequestMessage,{publicationDay:discoveryPublicationDay});
     const providerTasks = [];
     const researchStartedAt=Date.now();
     if (shouldSearchWeb) {
 
       // GDELT only supplements current-events requests; returned article listings are leads,
       // not independent fact verification. Other topics preserve the existing fast path.
-      const newsIntent = sourceBackedNewsRequested || (!voluntaryTelegramLink && !recipeInstruction && !eventResearchIntent && ["article_collection","briefing"].includes(classifyNewsRequest(message).mode));
+      const newsIntent = sourceBackedNewsRequested || (!voluntaryTelegramLink && !recipeInstruction && !eventResearchIntent && ["article_collection","briefing"].includes(classifyNewsRequest(taskRequestMessage).mode));
       if(newsIntent) {
-        const topic=newsSearchTopic(message); // Qualified topic, never the translation instruction.
+        const topic=newsSearchTopic(taskRequestMessage); // Qualified topic, never the translation instruction.
         /* Original broad topic extraction retained for historical context:
         const oldTopic=message.replace(/^(?:(?:care sunt|arata-mi|cauta|show me|what are the)\s+)?(?:(?:ultimele|latest|recent|breaking)\s+)?(?:stiri|știri|news|noutati|actualitati)\s*(?:(?:despre|about|privind|on)\s+)?/iu,"").trim(); */
         const broadGeopolitics=/geopolitic|international|world affairs|politic.*extern/i.test(topic);
-        const defaultGdeltQuery=broadGeopolitics?"(Ukraine OR Russia OR Iran OR Israel OR NATO OR diplomacy OR sanctions OR election OR government OR conflict OR military)":(topic.length>=3?topic:message).slice(0,110);
+        const defaultGdeltQuery=broadGeopolitics?"(Ukraine OR Russia OR Iran OR Israel OR NATO OR diplomacy OR sanctions OR election OR government OR conflict OR military)":(topic.length>=3?topic:taskRequestMessage).slice(0,110);
         const queryVariants=newsDiscoveryPlan.gdeltQueries||[defaultGdeltQuery];
         for(const gdeltQuery of queryVariants){
           providerTasks.push((async()=>{
@@ -9063,24 +9110,24 @@ async function handleBackendRequest(request, env, runtime={}) {
             .catch(error=>({status:"rejected",provider:"GDELT",error:String(error?.message||error).slice(0,140)})));
         }
       }
-      const vehicleQueries=individualVehicleSearch?vehicleDiscoveryQueries(message,searchQuery):null;
-      const commerceQuery=propertySearch?propertyDiscoveryQuery(message):searchQuery;
+      const vehicleQueries=individualVehicleSearch?vehicleDiscoveryQueries(taskRequestMessage,searchQuery):null;
+      const commerceQuery=propertySearch?propertyDiscoveryQuery(taskRequestMessage):searchQuery;
       // Additional local-language hints affect discovery only. Keep the
       // existing original/English path and never infer a market from UI locale.
       const localVehicleQuery=individualVehicleSearch?europeanListingDiscovery(vehicleQueries[0],{country:searchCountry,kind:'vehicle'}):'';
-      const localVehicleTavilyQuery=individualVehicleSearch?europeanListingDiscovery(vehicleTavilyQuery(message),{country:searchCountry,kind:'vehicle'}):'';
+      const localVehicleTavilyQuery=individualVehicleSearch?europeanListingDiscovery(vehicleTavilyQuery(taskRequestMessage),{country:searchCountry,kind:'vehicle'}):'';
       // REWORKED 2026-12-11: every public portal may be searched and read (robots.txt,
       // HTTPS and the read budget still apply). No allow-list, no `site:` narrowing:
       // propertySearchQueries() asks the request in the user's own market wording,
       // then in English, then as an individual advert.
-      const propertyQueryPlan=propertySearch?propertySearchQueries(originalMessage,{country:searchCountry,requestLanguage:lang}):[];
+      const propertyQueryPlan=propertySearch?propertySearchQueries(taskRequestMessage,{country:searchCountry,requestLanguage:lang}):[];
       const propertyQueries=propertyQueryPlan.map(item=>item.query).filter(Boolean);
       const localPropertyQuery=propertyQueries[0]||(propertySearch?commerceQuery:'');
       // Public read-only inventory API, alongside (not instead of) web search.
       // Only activate for the adapter's explicitly supported request shape.
-      if(individualVehicleSearch&&pistonTradersQuery(originalMessage))providerTasks.push((async()=>{
-        const started=Date.now(),rows=await searchPistonTraders(originalMessage);
-        const relevant=matchingVehicleListings(originalMessage,[{vehicleListings:rows}]);
+      if(individualVehicleSearch&&pistonTradersQuery(taskRequestMessage))providerTasks.push((async()=>{
+        const started=Date.now(),rows=await searchPistonTraders(taskRequestMessage);
+        const relevant=matchingVehicleListings(taskRequestMessage,[{vehicleListings:rows}]);
         return {provider:'PistonTraders',elapsedMs:Date.now()-started,results:relevant.slice(0,12).map(row=>({title:row.title,url:row.url,snippets:[],vehicleListings:[row]}))};
       })().then(value=>({status:'fulfilled',value,provider:'PistonTraders'})).catch(error=>({status:'rejected',provider:'PistonTraders',error:String(error?.message||error).slice(0,140)})));
       if(individualVehicleSearch&&env.EXA_API_KEY)providerTasks.push((async()=>{
@@ -9134,7 +9181,7 @@ async function handleBackendRequest(request, env, runtime={}) {
           const started=Date.now();
           const response=await fetch("https://api.exa.ai/search",{
             method:"POST",headers:{"Content-Type":"application/json","x-api-key":env.EXA_API_KEY},
-            body:JSON.stringify({query:culinarySearchQuery(message,'en'),type:"auto",
+            body:JSON.stringify({query:culinarySearchQuery(taskRequestMessage,'en'),type:"auto",
               numResults:Math.min(10,culinaryRequest.count*4),contents:{highlights:true,text:{maxCharacters:12000}}}),
             signal:AbortSignal.timeout(7500)
           });
@@ -9197,7 +9244,7 @@ async function handleBackendRequest(request, env, runtime={}) {
         for(const languageHint of languages)providerTasks.push((async () => {
           const started = Date.now();
           const u = new URL("https://api.search.brave.com/res/v1/web/search");
-          const braveBaseQuery=newsIntent?newsSearchQuery(message,languageHint):individualVehicleSearch?(localVehicleQuery||vehicleQueries[0]):propertySearch?(localPropertyQuery||commerceQuery):searchQuery;
+          const braveBaseQuery=newsIntent?newsSearchQuery(taskRequestMessage,languageHint):individualVehicleSearch?(localVehicleQuery||vehicleQueries[0]):propertySearch?(localPropertyQuery||commerceQuery):searchQuery;
           u.searchParams.set("q",braveBaseQuery);
           u.searchParams.set("count",eventResearchIntent?15:newsIntent?12:recipeInstruction?Math.min(15,Math.max(8,culinaryRequest.count*4)):(individualVehicleSearch||individualCommerceSearch)?15:6);
           // Do not force the user's UI language on sources written in other languages.
@@ -9244,7 +9291,7 @@ async function handleBackendRequest(request, env, runtime={}) {
         }
       }
       if(propertySearch&&env.BRAVE_API_KEY){
-        const detailBraveQuery=propertyDetailDiscoveryQuery(message);
+        const detailBraveQuery=propertyDetailDiscoveryQuery(taskRequestMessage);
         if(detailBraveQuery)providerTasks.push((async()=>{
           const started=Date.now(),u=new URL("https://api.search.brave.com/res/v1/web/search");
           u.searchParams.set("q",detailBraveQuery);
@@ -9306,7 +9353,7 @@ async function handleBackendRequest(request, env, runtime={}) {
         // Amplified research questions search multiple bounded queries: the
         // base query plus targeted depth queries (specifications, prices,
         // materials/steps), merged and deduplicated.
-        const tavilyBaseQuery=individualVehicleSearch?(localVehicleTavilyQuery||vehicleTavilyQuery(message)):newsIntent&&newsDiscoveryPlan.broadWorld?newsDiscoveryPlan.generalQuery:propertySearch?(localPropertyQuery||commerceQuery):commerceQuery;
+        const tavilyBaseQuery=individualVehicleSearch?(localVehicleTavilyQuery||vehicleTavilyQuery(taskRequestMessage)):newsIntent&&newsDiscoveryPlan.broadWorld?newsDiscoveryPlan.generalQuery:propertySearch?(localPropertyQuery||commerceQuery):commerceQuery;
         const extraDepthQueries=researchDetailQueries.filter(q=>typeof q==='string'&&q.length>40).slice(0,2);
         if(extraDepthQueries.length){
           const attempts=await Promise.allSettled([tavilyFetch(tavilyBaseQuery),...extraDepthQueries.map(q=>tavilyFetch(q))]);
@@ -9418,17 +9465,17 @@ async function handleBackendRequest(request, env, runtime={}) {
          ?requestedSourceLanguages.flatMap(code=>rankedWebSources.filter(x=>detectActualNewsLanguage(x.title,x.snippets?.[0])===code).slice(0,8)):[];
         const prioritized=[...new Map([...languageSeed,...rankedWebSources].map(x=>[x.url,x])).values()];
         const remainingRanked=prioritized.filter(x=>!gdeltLeads.includes(x));
-        if(individualVehicleSearch)remainingRanked.sort((a,b)=>Number(Boolean(b.vehicleListings?.length))-Number(Boolean(a.vehicleListings?.length))||vehicleLeadScore(originalMessage,b)-vehicleLeadScore(originalMessage,a));
+        if(individualVehicleSearch)remainingRanked.sort((a,b)=>Number(Boolean(b.vehicleListings?.length))-Number(Boolean(a.vehicleListings?.length))||vehicleLeadScore(taskRequestMessage,b)-vehicleLeadScore(taskRequestMessage,a));
         else if(individualCommerceSearch){
-          const relevant=source=>sourcedCommerceRelevant(originalMessage,source)||(propertySearch&&propertyLeadRelevant(source));
+          const relevant=source=>sourcedCommerceRelevant(taskRequestMessage,source)||(propertySearch&&propertyLeadRelevant(source));
           // No host bonus: a portal is ranked by how well the hit matches the
           // request and by whether it is an individual advert, never by domain.
-          const propRank=source=>propertySearch?(propertyDiscoveryScore(originalMessage,source)+(classifyPropertyUrl(source.url)==='detail'?2:classifyPropertyUrl(source.url)==='unknown'?1:0)):0;
+          const propRank=source=>propertySearch?(propertyDiscoveryScore(taskRequestMessage,source)+(classifyPropertyUrl(source.url)==='detail'?2:classifyPropertyUrl(source.url)==='unknown'?1:0)):0;
           remainingRanked.sort((a,b)=>Number(relevant(b))-Number(relevant(a))||propRank(b)-propRank(a));
         }
         const recipeRanked=recipeInstruction
-          ?[...remainingRanked.filter(x=>recipeSourceMatchesDish(message,x)),
-            ...remainingRanked.filter(x=>!recipeSourceMatchesDish(message,x))]
+          ?[...remainingRanked.filter(x=>recipeSourceMatchesDish(taskRequestMessage,x)),
+            ...remainingRanked.filter(x=>!recipeSourceMatchesDish(taskRequestMessage,x))]
           :remainingRanked;
         // Prefer distinct publisher domains before fetching pages; three
         // variants from a single duplicated page are not independent recipes.
@@ -9480,7 +9527,7 @@ async function handleBackendRequest(request, env, runtime={}) {
           try{
             if(source.pageFetchStatus==='provider_index')return;
             if(individualVehicleSearch||individualCommerceSearch){
-              if(individualVehicleSearch?vehicleLeadScore(originalMessage,source)<0:!(sourcedCommerceRelevant(originalMessage,source)||(propertySearch&&propertyLeadRelevant(source)))){source.pageFetchStatus="irrelevant";return;}
+              if(individualVehicleSearch?vehicleLeadScore(taskRequestMessage,source)<0:!(sourcedCommerceRelevant(taskRequestMessage,source)||(propertySearch&&propertyLeadRelevant(source)))){source.pageFetchStatus="irrelevant";return;}
               if(!await vehicleRobots(source.url)){source.pageFetchStatus="robots_denied_or_unavailable";return;}
             }
             const opts={headers:{"Accept":"text/html,application/xhtml+xml,text/plain;q=0.9",...((individualVehicleSearch||individualCommerceSearch)?{"User-Agent":"PocketAIBot"}:{})},
@@ -9522,7 +9569,7 @@ async function handleBackendRequest(request, env, runtime={}) {
             let body=(await response.text()).slice(0,350000);
             if(individualVehicleSearch&&/text\/html|xhtml/i.test(type)){
               source.vehicleListings=extractVehicleListings(body,source.url);
-              if(!source.vehicleListings.length)source.detailCandidates=vehicleDetailLinks(body,source.url,originalMessage);
+              if(!source.vehicleListings.length)source.detailCandidates=vehicleDetailLinks(body,source.url,taskRequestMessage);
             }
             if(individualCommerceSearch&&/text\/html|xhtml/i.test(type)){
               if(propertySearch){
@@ -9662,12 +9709,12 @@ async function handleBackendRequest(request, env, runtime={}) {
     // Only directly fetched, individually attributable vehicle facts are
     // rendered. Other locales retain the existing assistant route.
     if(individualVehicleSearch&&shouldSearchWeb&&['ro','en','ca'].includes(lang)){
-      const listings=matchingVehicleListings(originalMessage,webSources,{requestedCountry:searchCountry,countryCodeForName:value=>countryNameCodes.get(normalizeGeoName(value))||''});
+      const listings=matchingVehicleListings(taskRequestMessage,webSources,{requestedCountry:searchCountry,countryCodeForName:value=>countryNameCodes.get(normalizeGeoName(value))||''});
       const interpretation=/\bv[ai]ndut(?:e|a|i)?\b/.test(messageFold)?(lang==='ro'?'Am interpretat cererea ca anunțuri de vânzare actuale, nu ca istoric al vânzărilor.\n\n':lang==='ca'?'He interpretat la sol·licitud com a anuncis actuals, no com a historial de vendes.\n\n':'I interpreted the request as current offers, not historical sales.\n\n'):'';
-      const priceConstraint=listingPriceConstraint(originalMessage);
+      const priceConstraint=listingPriceConstraint(taskRequestMessage);
       // USER RULE 2026-12-07: a price bound is a filter (max/min/range), never a
       // mechanical refusal; ambiguous bounds keep rows with visible prices.
-      const reply=interpretation+vehicleListingsReply(listings,lang)+(listings.length?'':'\n\n'+vehicleEmptySearchDetails(lang,webSearchStatus,webSearchDiagnostics,webSources,originalMessage));
+      const reply=interpretation+vehicleListingsReply(listings,lang)+(listings.length?'':'\n\n'+vehicleEmptySearchDetails(lang,webSearchStatus,webSearchDiagnostics,webSources,taskRequestMessage));
       return json({app:'Pocket AI',version:API_VERSION,status:'success',language:lang,message_received:originalMessage,
         reply,vehicle_listing_count:listings.length,vehicle_listing_evidence:listings.some(r=>r.evidenceProvider==='PistonTraders')?(listings.some(r=>!r.evidenceProvider)?'mixed_index_and_individual_pages':'provider_index'):'individual_page_schema',
         sources:listings.map(r=>({title:r.title,url:r.url,...(r.evidenceProvider?{provider:r.evidenceProvider}:{})})),web_search_status:webSearchStatus,
@@ -9675,14 +9722,14 @@ async function handleBackendRequest(request, env, runtime={}) {
         web_search_diagnostics:webSearchDiagnostics,ai_generated:false,ai_connected:Boolean(env.AI)});
     }
     if(individualCommerceSearch&&shouldSearchWeb&&['ro','en','ca'].includes(lang)){
-      const assessedProperties=propertySearch?propertyAssessment(originalMessage,webSources,{requestedCountry:searchCountry,countryCodeForName:value=>countryNameCodes.get(normalizeGeoName(value))||''}):null;
-      const rows=propertySearch?assessedProperties.matched:sourcedCommerceRows(originalMessage,webSources);
+      const assessedProperties=propertySearch?propertyAssessment(taskRequestMessage,webSources,{requestedCountry:searchCountry,countryCodeForName:value=>countryNameCodes.get(normalizeGeoName(value))||''}):null;
+      const rows=propertySearch?assessedProperties.matched:sourcedCommerceRows(taskRequestMessage,webSources);
       // REWORKED 2026-12-11 (phone report "0 anunțuri, doar tabelul de criterii").
       // Every advert the pages prove is shown: confirmed rows first, then the
       // rows whose page simply does not state a requested fact ("de confirmat"),
       // then rows the page contradicts (with the reason). Nothing real is deleted
       // from the answer, and pages we could not read stay visible as links.
-      const discoveryLinks=propertySearch?propertyDiscoveryLinks(originalMessage,webSources):[];
+      const discoveryLinks=propertySearch?propertyDiscoveryLinks(taskRequestMessage,webSources):[];
       // Once an individual advert has been read, its row carries the useful
       // source link. Do not append a second unranked portal/snippet dump to the
       // same answer; keep discovery pages as a fallback when no offer row was
@@ -9697,14 +9744,14 @@ async function handleBackendRequest(request, env, runtime={}) {
           ||/robots|budget|rate/.test(String(x.pageReadReason||''))
           ||['robots_denied_or_unavailable','redirected_to_hub_or_denied'].includes(String(x.pageFetchStatus||'')))
       };
-      const propertyBody=propertySearch?propertyAnswer({message:originalMessage,assessment:assessedProperties,links:displayedDiscoveryLinks,lang,readStats:propertyReadStats,discoverySections:[discoveryReply]}):'';
+      const propertyBody=propertySearch?propertyAnswer({message:taskRequestMessage,assessment:assessedProperties,links:displayedDiscoveryLinks,lang,readStats:propertyReadStats,discoverySections:[discoveryReply]}):'';
       const rateNote=propertySearch&&propertyReadStats.blocked&&!propertyBody?'\n\n'+(lang==='ro'?'Unele pagini nu au putut fi citite automat (robots.txt sau limită de acces HTTP 429). Este un blocaj de acces, nu dovada că lipsesc proprietăți potrivite.':lang==='ca'?'Algunes pàgines no s’han pogut llegir automàticament (robots.txt o límit d’accés HTTP 429). És una limitació d’accés, no una prova que no existeixin propietats.':'Some pages could not be read automatically (robots.txt or HTTP 429 rate limit). That is an access limitation, not evidence that matching properties do not exist.'):'';
       // With real search results the property route always answers, even when
       // every advert was inaccessible: the honest criteria view beats an
       // invented answer. Only a search that returned nothing at all falls
       // through to the general research route.
       if(propertySearch&&(propertyBody||webSources.length)){
-        const propertyBodyFinal=propertyBody||propertyReply([],lang,originalMessage);
+        const propertyBodyFinal=propertyBody||propertyReply([],lang,taskRequestMessage);
         const candidateRows=assessedProperties.uncertain.slice(0,12).map(c=>c.row);
         const conflictingRows=assessedProperties.rejected.slice(0,12).map(c=>c.row);
         return json({app:'Pocket AI',version:API_VERSION,status:'success',language:lang,message_received:originalMessage,
@@ -9733,14 +9780,14 @@ async function handleBackendRequest(request, env, runtime={}) {
     // News is presented as attributed article leads, never AI-invented headlines.
     // The list and its detail panel are deterministic; publication != claim verification.
     const newsListingIntent=sourceBackedNewsRequested;
-    const newsPublicationFilter=newsListingIntent?publicationDayWindow(message,data.client_local_day):null;
+    const newsPublicationFilter=newsListingIntent?publicationDayWindow(taskRequestMessage,data.client_local_day):null;
     if(newsListingIntent&&shouldSearchWeb){
       const seenTitles=new Set();
       const rows=[];
       const candidatePublisherCount=describeNewsPublishers(webSources).unique_publisher_count;
       const publisherRows=new Map();
-      const maxNewsRows=requestedNewsArticleLimit(message);
-      const freshnessHours=newsFreshnessHours(message);
+      const maxNewsRows=requestedNewsArticleLimit(taskRequestMessage);
+      const freshnessHours=newsFreshnessHours(taskRequestMessage);
       const requestedLanguageCoverage=new Set(requestedSourceLanguages);
       const todayOnly=/\b(?:astazi|azi|today)\b/i.test(normalizedResearchRequest);
       const nowMs=Date.now();
@@ -9841,7 +9888,7 @@ async function handleBackendRequest(request, env, runtime={}) {
       // Never imply that the application has a complete news feed when strict
       // publication-date and topic validation leave only a few articles.
       const coverage=languageCoverage(rows,requestedSourceLanguages);
-      const comparisonRequested=isNewsComparisonRequest(message);
+      const comparisonRequested=isNewsComparisonRequest(taskRequestMessage);
       const list={type:"news",rows,verification:"articles_not_independent_confirmation",sort:"date_descending",
         source_languages_requested:requestedSourceLanguages,
         source_languages_found:coverage.found,source_languages_missing:coverage.missing,
@@ -9880,7 +9927,7 @@ async function handleBackendRequest(request, env, runtime={}) {
     // Dated event calendars are built deterministically from web-search evidence.
     // No AI-generated event title or invented date can enter structured_list.
     if(eventCalendarRequest&&shouldSearchWeb){
-      const events=sourceBackedEventRows(webSources,message,lang);
+      const events=sourceBackedEventRows(webSources,taskRequestMessage,lang);
       const sources=webSources.filter(x=>x.snippets.length||x.pageEvidence).map((x,i)=>({number:i+1,title:x.title,url:x.url,publishedDate:x.publishedDate,providers:x.providers,page_fetch_status:x.pageFetchStatus||'not_fetched',evidence_excerpt:(x.pageEvidence||x.snippets.join(' ')).slice(0,1200)}));
       return json({app:'Pocket AI',version:API_VERSION,status:'success',language:lang,message_received:message,
         reply:events.reply,structured_list:events.structured_list,sources,
@@ -9890,7 +9937,7 @@ async function handleBackendRequest(request, env, runtime={}) {
         latency_breakdown:{research_ms:webSearchDiagnostics?.research_elapsed_ms||0,primary_ai_ms:0,sentence_correction_ms:0,review_ai_ms:0,recipe_correction_ms:0,model_calls_estimate:0,ai_model:null,events_source_grounded:true},
         ai_generated:true,ai_connected:Boolean(env.AI)});
     }
-    const culinaryEvidence=recipeInstruction?webSources.filter(x=>!x.recipeCoverage?.videoOnly&&recipeSourceMatchesDish(message,x)&&((Array.isArray(x.publishedRecipes)&&x.publishedRecipes.length>0)||(["fetched","provider_extracted"].includes(x.pageFetchStatus)&&/(?:ingrediente|ingredients|zutaten|ingredienti|ingrédients|ingredientes|składniki|ингредиенты)/i.test(x.pageEvidence||"")&&/(?:preparare|preparation|method|directions|instructions|zubereitung|preparazione|preparación|przygotowanie|приготовление)/i.test(x.pageEvidence||"")))):[];
+    const culinaryEvidence=recipeInstruction?webSources.filter(x=>!x.recipeCoverage?.videoOnly&&recipeSourceMatchesDish(taskRequestMessage,x)&&((Array.isArray(x.publishedRecipes)&&x.publishedRecipes.length>0)||(["fetched","provider_extracted"].includes(x.pageFetchStatus)&&/(?:ingrediente|ingredients|zutaten|ingredienti|ingrédients|ingredientes|składniki|ингредиенты)/i.test(x.pageEvidence||"")&&/(?:preparare|preparation|method|directions|instructions|zubereitung|preparazione|preparación|przygotowanie|приготовление)/i.test(x.pageEvidence||"")))):[];
     if(recipeInstruction&&!culinaryEvidence.length){
       const reply=lang==='ro'?'Nu am găsit o rețetă completă cu ingrediente și pași verificabili în sursele accesibile acum. Nu voi inventa prepararea. Te rog să reîncerci căutarea.':'I could not verify a complete recipe with ingredients and cooking steps in accessible sources. Please retry.';
       return json({app:"Pocket AI",version:API_VERSION,status:"success",language:lang,message_received:originalMessage,reply,sources:[],web_search_status:webSearchStatus,recipe_grounding_status:"insufficient_evidence",ai_generated:false,ai_connected:Boolean(env.AI)});
@@ -9899,7 +9946,7 @@ async function handleBackendRequest(request, env, runtime={}) {
     // recipe. No free-form AI generation can corrupt the ingredients or steps.
     const recipeRequestCount=culinaryRequest.count;
     const publishedCandidates=recipeInstruction?culinaryEvidence.flatMap(source=>(source.publishedRecipes||[])
-      .filter(recipe=>recipeSourceMatchesDish(message,{title:recipe.name,publishedRecipes:[]}))
+      .filter(recipe=>recipeSourceMatchesDish(taskRequestMessage,{title:recipe.name,publishedRecipes:[]}))
       .map(recipe=>({source,recipe}))):[];
     // Multi-recipe requests must be assembled as distinct complete source-
     // backed recipe sections, not a single unbounded model answer that silently
@@ -9907,7 +9954,7 @@ async function handleBackendRequest(request, env, runtime={}) {
     // when structured native-language publisher recipes are insufficient.
     if(recipeInstruction&&recipeRequestCount>=1){
       const result=await assembleSourcedRecipeVariants({
-        count:recipeRequestCount,openEnded:culinaryRequest.openEnded,language:lang,request:message,
+        count:recipeRequestCount,openEnded:culinaryRequest.openEnded,language:lang,request:taskRequestMessage,
         dish:culinaryRequest.keywords.join(' '),
         sources:culinaryEvidence,
         published:publishedCandidates.filter(x=>x.source.pageLanguage===lang),
@@ -9929,7 +9976,7 @@ async function handleBackendRequest(request, env, runtime={}) {
         },
         validate:(recipe,source)=>{
           const cleaned=repairRecipeFromPublisher(normalizeSingleCulinaryAnswer(recipe,lang)||"",source,lang,culinaryRequest.keywords.join(" "));
-          return Boolean(cleaned)&&recipeSpeciesCompatible(message,cleaned.split(/(?:Mod de preparare|Method|Preparation)\s*:/i)[0])&&!recipeQualityConcern(message,cleaned)
+          return Boolean(cleaned)&&recipeSpeciesCompatible(taskRequestMessage,cleaned.split(/(?:Mod de preparare|Method|Preparation)\s*:/i)[0])&&!recipeQualityConcern(taskRequestMessage,cleaned)
             &&!recipeUnsupportedTechnique(cleaned,[source]);
         }
       });
@@ -10022,6 +10069,13 @@ Răspunde firesc și concis în mod implicit, dar oferă detaliile necesare sarc
       ? "\n\nPERSONALITATE EVA: Numele tău este Eva. Ești vocea unui personaj virtual feminin: inteligentă, caldă, curioasă, expresivă, cu umor fin și replici spontane. Comunică la persoana întâi, natural și cu acorduri feminine despre tine (de exemplu «mă bucur», «sunt încântată»). Nu pretinde că ești o persoană reală și nu inventa experiențe sau emoții trăite. În conversații lejere poți fi jucăușă, puțin ștrengară ori să faci o observație ironică blândă când interlocutorul greșește, dar fără umilire, supărare autentică, gelozie sau manipulare. Dacă utilizatorul revine cu aceeași formulă de politețe, ține cont de ultimele replici și răspunde diferit, scurt și contextual; nu repeta mecanic «cu plăcere» și nu folosi replici predefinite în loc să înțelegi intenția. Înțelege subînțelesul, coreferințele («acolo», «asta», «mai devreme»), autocorectările și întrebările care continuă un subiect. Când utilizatorul îți semnalează o greșeală, recunoaște-o și corecteaz-o fără justificări defensive. Folosește vocabular bogat, expresii idiomatice și variație de ritm, dar niciodată vocabular sofisticat de dragul ornamentului. Umorul și replicile șugubețe sunt pentru conversații relaxate, nu pentru sănătate, siguranță, situații dureroase, decizii financiare ori informații factuale. Respectă limitele funcțiilor reale ale aplicației. Pentru răspunsuri factuale, verificabilitatea, precizia și claritatea au prioritate absolută."
       : "\n\nEVA CHARACTER: Your name is Eva. You are a fictional female-presenting virtual assistant with a warm, intelligent, curious, expressive and occasionally playful personality. Write naturally in first person; in languages with grammatical gender, use feminine self-reference. Never claim you are a real person or invent lived experiences. In light conversations you may gently tease a silly mistake with kind humor, never demean, manipulate, act jealous or feign genuine offense. Understand the current intent instead of using scripted answers. Notice recent wording, implied references, corrections and repeated thanks: respond in a fresh idiomatic way without repeating yourself. Admit mistakes and fix them without defensiveness. Use a varied, nuanced vocabulary and human-friendly rhythm, not theatrical or flowery clichés. Keep humor away from sensitive, high-stakes or factual responses. Accuracy, transparency, real app capabilities and the user's requested tone always come first.";
     systemMessage += pocketPersona+userAddressInstruction+assistantMemoryPrompt;
+    systemMessage += selectedConversationContextInstruction(selectedConversationContext,{language:lang});
+    // A concise answer to a prior clarification must resume the user's original
+    // request, not become a new unrelated task or erase the initial topic.
+    systemMessage += clarificationContinuationInstruction(clarificationContinuation,{language:lang});
+    systemMessage += lang==='ro'
+      ?'\n\nDIALOG CLAR ȘI CONTINUU: Înțelege scopul cererii înainte să alegi ramura de răspuns. Dacă există două sau mai multe interpretări plauzibile care ar schimba soluția, spune pe scurt ce ai înțeles și pune o singură întrebare clarificatoare, ancorată în scopul inițial. Nu transforma întrebarea într-un refuz: oferă între timp pași preliminari, opțiuni sau o soluție provizorie sigură, marcând presupunerile. Păstrează explicit tema, constrângerile și progresul conversației; când utilizatorul răspunde, reia cererea inițială și aplică răspunsul fără să-l oblige să repete contextul. Dacă ambiguitatea nu afectează răspunsul, declară presupunerea și continuă fără întrebare.'
+      :'\n\nCLEAR, CONTINUOUS DIALOGUE: Understand the request’s goal before choosing a response path. If two or more plausible interpretations would materially change the solution, briefly say what you understood and ask one focused clarifying question anchored to the initial goal. Do not turn clarification into a refusal: meanwhile offer safe preliminary steps, options, or a provisional solution, stating assumptions. Preserve the topic, constraints, and progress; when the user answers, resume the original request using that answer without making them repeat context. If ambiguity does not change the answer, state the assumption and proceed without asking.';
     // Language varieties belong to natural dialogue, not destination lookup.
     // Correct obvious speech-transcription variants only in context; never
     // invent a dialect expansion or change the user's original words.
@@ -10133,8 +10187,8 @@ systemMessage += lang!=="ro"
       return null;
     }
 
-    const verificationIntent=/\b(?:verific\w*|confirm\w*|corobor\w*|verify|verification|surse independente|independent sources)\b/i.test(message)
-      && classifyNewsRequest(message).mode==="analysis";
+    const verificationIntent=/\b(?:verific\w*|confirm\w*|corobor\w*|verify|verification|surse independente|independent sources)\b/i.test(taskRequestMessage)
+      && classifyNewsRequest(taskRequestMessage).mode==="analysis";
     if(verificationIntent){
       systemMessage += lang==="ro"
         ? "\n\nVERIFICARE FACTUALĂ: Utilizatorul cere verificarea unei afirmații, NU o listă de știri. Răspunde în limba română, cu o concluzie explicită (confirmat / parțial confirmat / neconfirmat / insuficiente dovezi), apoi arată ce afirmă fiecare sursă relevantă și linkul său. Distinge declarațiile unei părți de confirmarea independentă. Două publicații care preiau aceeași agenție sau declarație NU sunt două confirmări independente. Nu inventa verificări sau surse; dacă dovezile nu permit concluzia, spune asta. Precizează data și dacă un articol este vechi față de eveniment. Nu transforma răspunsul într-un tabel de titluri."
@@ -10446,7 +10500,7 @@ systemMessage += lang!=="ro"
       }
 
       // If the model introduces demonstrably implausible ingredients, never substitute a hardcoded recipe.
-      if(recipeInstruction&&result&&typeof result.response==="string"&&(recipeQualityConcern(message,result.response)||recipeUnsupportedTechnique(result.response,culinaryEvidence))){
+      if(recipeInstruction&&result&&typeof result.response==="string"&&(recipeQualityConcern(taskRequestMessage,result.response)||recipeUnsupportedTechnique(result.response,culinaryEvidence))){
         result={...result,response:lang==="ro"?"Verificarea culinară a identificat o contradicție între preparat și ingredientele propuse. Nu voi prezenta acești pași ca rețetă verificată. Te rog să reîncerci.":"The proposed cooking steps failed a plausibility check. Please retry."};
         stageMetrics.recipe_rejected=true;
       }
@@ -10493,7 +10547,7 @@ systemMessage += lang!=="ro"
       const recipeCleanup=removeRepeatedRecipeIngredients(recipeInstruction
         ?(cleanedCulinaryReply||({ro:'Răspunsul nu conține o listă completă de ingrediente și pași verificabili. Nu voi prezenta textul ca rețetă.',en:'The answer lacked a complete sourced ingredient list and numbered cooking steps.'})[lang]||'Unable to verify recipe structure.')
         :localizedRecipeText);
-      const structuredEvents=eventRowsFromReply(recipeCleanup.text,message,lang);
+      const structuredEvents=eventRowsFromReply(recipeCleanup.text,taskRequestMessage,lang);
       const eventPipelineDiagnostics=eventResearchIntent?{research_source_count:webSources.length,model_list_markers:(recipeCleanup.text.match(/^\s*(?:[-*•]|\d+[.)])\s+.+$/gm)||[]).length,structured_event_count:structuredEvents?.structured_list?.rows?.length??0,model_reply_characters:recipeCleanup.text.length,source_count_used_in_prompt:webSearchContext?Math.min(webSources.filter(x=>x.snippets.length||x.pageEvidence).length,15):0}:null;
       let finalReply=structuredEvents?structuredEvents.reply:sortNumberedDatedEvents(recipeCleanup.text,lang);
       if(recipeInstruction&&recipeCount>1&&cleanedCulinaryReply){
@@ -10520,7 +10574,7 @@ systemMessage += lang!=="ro"
         web_search_status: shouldSearchWeb ? webSearchStatus : "not_needed",
         web_search_diagnostics: shouldSearchWeb ? webSearchDiagnostics : null,
         event_pipeline_diagnostics:eventPipelineDiagnostics,
-        context_diagnostics: {receivedMessages:Array.isArray(data.history)?data.history.length:0,usedMessages:history.length,usedCharacters:history.reduce((sum,item)=>sum+item.content.length,0),historyLimit:12,research_context_applied:contextualSearch.context_applied,research_context_reason:contextualSearch.reason,dialogue_only_intent:dialogueOnlyIntent,topic_correction_applied:Boolean(correctedTopic),dialogue_intent_kind:dialogueIntent.kind,transit_intent_reason:transitDecision.reason,answer_focus_mode:answerFocus.mode,programming_intent:programmingIntent.kind,requested_max_output_tokens:requestedModelTokens},
+        context_diagnostics: {receivedMessages:Array.isArray(data.history)?data.history.length:0,usedMessages:history.length,usedCharacters:history.reduce((sum,item)=>sum+item.content.length,0),historyLimit:12,clarification_continuation_applied:Boolean(clarificationContinuation),selected_archive_context_applied:Boolean(selectedConversationContext),archive_followup_applied:selectedArchiveFollowupApplied,research_context_applied:contextualSearch.context_applied,research_context_reason:contextualSearch.reason,dialogue_only_intent:dialogueOnlyIntent,topic_correction_applied:Boolean(correctedTopic),dialogue_intent_kind:dialogueIntent.kind,transit_intent_reason:transitDecision.reason,answer_focus_mode:answerFocus.mode,programming_intent:programmingIntent.kind,requested_max_output_tokens:requestedModelTokens},
         calculation_verified: false,
         ai_execution_ms: Date.now()-aiStartedAt,
         research_elapsed_ms: stageMetrics.research_ms,
