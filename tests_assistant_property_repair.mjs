@@ -86,7 +86,7 @@ console.log('4. backend wiring');
   assert.ok(backend.includes('PROPRIETATE | Zonă')||backend.includes('Proprietate | Zonă | Suprafață | Camere | Preț | Sursă'),'RO property columns');
   assert.match(backend,/const API_VERSION = "v2(?:3[1-9]|[4-9]\d)"/,'API version is at least v231 for this delivery (exact numbers caused churn)');
   const vehicles=readFileSync(new URL('./vehicle_listing_evidence.mjs',import.meta.url),'utf8');
-  assert.ok(vehicles.includes("cap.kind==='range'")&&vehicles.includes("cap.kind==='min'")&&vehicles.includes("row.price<cap.min"),'vehicle filter understands min/range');
+  assert.ok(vehicles.includes('const price=Number(row.price)')&&vehicles.includes("cap.kind==='max'&&price>cap.value")&&vehicles.includes("cap.kind==='min'&&price<cap.value")&&vehicles.includes("cap.kind==='range'&&(price<cap.min||price>cap.max)"),'vehicle filter applies max/min/range price constraints');
   assert.ok(vehicles.includes("(a.price??Infinity)-(b.price??Infinity)"),'vehicle rows ordered by price ascending');
 }
 
