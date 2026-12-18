@@ -36,9 +36,14 @@ assert.ok(frontend.includes("stage==='street'&&point.kind==='station'"),
  'Verified railway station must not ask for a fake house number');
 assert.ok(frontend.includes("selected.street?.kind==='station'?null"),
  'Verified station destination should not be marked as approximate street');
-assert.ok(frontend.includes("mode==='transit'&&choice.mixedJourney"),
- 'Only European mixed-journey selection should be relabeled, not the separate local TfL mode');
-assert.ok(frontend.includes("'Transport mixt'"));
+const routeModeStart=frontend.indexOf('function showJourneyMode(choice){');
+const routeModeEnd=frontend.indexOf('// Shared UI dialog translations.',routeModeStart);
+assert.ok(routeModeStart>=0&&routeModeEnd>routeModeStart);
+const routeModeChooser=frontend.slice(routeModeStart,routeModeEnd);
+assert.ok(routeModeChooser.includes('assistantRouteModeOptions(null)'),
+ 'An unverified distance must use the conservative drive-only selector');
+assert.ok(!routeModeChooser.includes("journeyMode:'transit'"),
+ 'The route-mode selector must not expose public transport');
 assert.ok(frontend.includes("const seenCandidates=new Set()"),
  'Frontend must de-duplicate repeated provider results');
 

@@ -33,6 +33,40 @@ export function assistantUnderstandRequest(value){
  return result(text.split(/\s+/).length<=4?'unclear':'general','no_spatial_evidence');
 }
 
+// A route-mode button is a trusted, explicit action only when the selected
+// destination and pending mode are both still present. This keeps localized UI
+// labels (for example, “Mașină” and “Pietonal”) from being mistaken for a new
+// bare-place request while preserving the route payload selected by the user.
+export function assistantRouteRequestContext(state,message){
+ const context=state?.routeSearchContext;
+ const point=context?.destination;
+ const mode=String(state?.pendingTravelMode||'').toLowerCase();
+ const validPoint=point&&typeof point==='object'&&
+  point.latitude!==null&&point.latitude!==undefined&&String(point.latitude).trim()!==''&&
+  point.longitude!==null&&point.longitude!==undefined&&String(point.longitude).trim()!==''&&
+  Number.isFinite(Number(point.latitude))&&Number.isFinite(Number(point.longitude))&&
+  Math.abs(Number(point.latitude))<=90&&Math.abs(Number(point.longitude))<=180;
+ const aliases={
+  walk:['pietonal','pe jos','walk','walking','a pied','zu fuss','zu fuß','a piedi','a pie','a pe','lopen','пешком','pieszo'],
+  drive:['masina','cu masina','drive','driving','car','auto','voiture','coche','carro','automobile','автомобиль','samochod'],
+  transit:['transport public','public transport','transports publics','offentliche verkehrsmittel',
+   'trasporto pubblico','transporte publico','transportes publicos','openbaar vervoer',
+   'общественный транспорт','transport publiczny']
+ };
+ const normalizedMessage=String(message||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()
+  .replace(/[!?.,;:]+/g,' ').replace(/\s+/g,' ').trim();
+ const explicitRouteSelection=state?.currentView==='assistant'&&
+  ['walk','drive','transit'].includes(mode)&&context?.pending==='profile'&&Boolean(validPoint)&&
+  (aliases[mode]||[]).includes(normalizedMessage);
+ const allowImplicitLocation=state?.currentView!=='assistant'||explicitRouteSelection||
+  assistantUnderstandRequest(message).allowImplicitLocation;
+ return {
+  allowImplicitLocation,
+  route_context:allowImplicitLocation?(context||null):null,
+  travel_mode:allowImplicitLocation?(state?.pendingTravelMode||undefined):undefined
+ };
+}
+
 export function assistantVariationRequested(message,history=[]){
  const t=String(message||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
  if(/\b(?:repeta exact|identic|cuvant cu cuvant|verbatim|repeat exactly|same wording|citeaza exact)\b/.test(t))return false;

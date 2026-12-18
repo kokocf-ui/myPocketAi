@@ -28,6 +28,8 @@ assert.deepEqual(Array.from(menu.maps,x=>x.title),[
  'Spitale','ATM-uri','Bănci','Case de schimb valutar',
  'Cabinete medicale și stomatologice'
 ]);
+assert.equal(menu.maps[0].kind,'transit','Keep the separate national public-transport card');
+assert.equal(menu.maps[0].nationalPublicTransport,true,'The first Maps card remains the national transport flow');
 assert.deepEqual(Array.from(menu.maps.slice(-5),x=>x.placeCategory),[
  'hospital_only','atm','bank','currency_exchange','medical_dental'
 ]);
@@ -60,8 +62,10 @@ assert.match(ui,/#913653,#63213c/,'Walking action is burgundy');
 assert.match(routeEntry,/kind==='transit'\)showPreciseJourney\(\{\.\.\.choice,journeyMode:'transit'\}\)/);
 const modes=ui.slice(ui.indexOf('function showJourneyMode(choice){'),
  ui.indexOf('// Shared UI dialog translations.',ui.indexOf('function showJourneyMode(choice){')));
-for(const mode of ["'walk'","'transit'","'drive'"])
- assert.ok(modes.includes(mode),'Missing shared journey mode '+mode);
+assert.match(modes,/assistantRouteModeOptions\(null\)/,
+ 'Mode selection without a verified distance uses the shared conservative policy');
+assert.doesNotMatch(modes,/\['transit'|journeyMode:'transit'/,
+ 'The generic route-mode chooser no longer offers public transit');
 const precise=ui.slice(ui.indexOf('function showPreciseJourney(choice){'),
  ui.indexOf('function showTransitDestination(choice){'));
 assert.match(precise,/selectedMode=choice\.journeyMode==='walk'\?'walk':'drive'/);

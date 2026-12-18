@@ -42,6 +42,16 @@ assert.match(card,/article\.parent_country\|\|article\.country_name\|\|f\.englis
  'Locality facts must be labelled with the parent country');
 assert.match(card,/article\.administrative_region\|\|selected\.entity_region/,
  'Locality profiles must retain their administrative region context');
+assert.match(card,/article\.attractions_sources/,
+ 'Mixed tourist lists must expose all underlying sources rather than attributing every item to one provider');
+assert.match(card,/boundaryScope\[lang\]\|\|boundaryScope\.en/,
+ 'Verified locality-boundary attractions must be labelled as locality-scoped');
+assert.match(card,/capitalSourceNote\[lang\]/,
+ 'A capital name without a verified localized label must disclose its source language');
+assert.ok(backend.includes(String.raw`const cityArticle=/\b(?:oraș|oras|municipiu`),
+ 'A city page that mentions its county must not be classified as a county profile');
+assert.doesNotMatch(backend,/fallbackLandmarks/,
+ 'Country tourist lists must not come from hard-coded unsupported landmark entries');
 assert.doesNotMatch(card,/if\(isCountry&&article\.country_facts\)/,
  'Country facts must not be hidden on city pages');
 
