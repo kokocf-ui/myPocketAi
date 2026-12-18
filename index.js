@@ -21185,6 +21185,7 @@ const POCKET_DIALOG_TEXT={
 "Choose a departure address":{fr:"Choisir une adresse de départ",de:"Startadresse wählen",it:"Scegli indirizzo di partenza",es:"Elegir dirección de salida",pt:"Escolher morada de partida",nl:"Kies vertrekadres",ru:"Выберите адрес отправления",pl:"Wybierz adres początkowy"},
 "Departure":{fr:"Départ",de:"Abfahrt",it:"Partenza",es:"Salida",pt:"Partida",nl:"Vertrek",ru:"Отправление",pl:"Wyjazd"},
 "Selected town: ":{fr:"Localité sélectionnée : ",de:"Gewählter Ort: ",it:"Località selezionata: ",es:"Localidad seleccionada: ",pt:"Localidade selecionada: ",nl:"Geselecteerde plaats: ",ru:"Выбранный населённый пункт: ",pl:"Wybrana miejscowość: "},
+"Selected place: ":{fr:"Lieu sélectionné : ",de:"Ausgewählter Ort: ",it:"Luogo selezionato: ",es:"Lugar seleccionado: ",pt:"Local selecionado: ",nl:"Geselecteerde plek: ",ru:"Выбранное место: ",pl:"Wybrane miejsce: "},
 "Verify town":{fr:"Vérifier la localité",de:"Ort überprüfen",it:"Verifica località",es:"Verificar localidad",pt:"Verificar localidade",nl:"Plaats verifiëren",ru:"Проверить населённый пункт",pl:"Zweryfikuj miejscowość"},
 "Driving destination in ":{fr:"Destination en voiture à ",de:"Zielort mit dem Auto: ",it:"Destinazione in auto a ",es:"Destino en coche en ",pt:"Destino de carro em ",nl:"Autobestemming in ",ru:"Пункт назначения на автомобиле: ",pl:"Cel podróży samochodem: "},
 "Find accommodation":{fr:"Rechercher un hébergement",de:"Unterkunft suchen",it:"Cerca alloggio",es:"Buscar alojamiento",pt:"Procurar alojamento",nl:"Accommodatie zoeken",ru:"Найти жильё",pl:"Znajdź nocleg"},
@@ -21578,6 +21579,10 @@ function renderStructuredAddressPicker({body,prefix,onSelect,onBack,region='',co
    fields.country.input.value=selected.country.label;
    fields.country.input.disabled=true;fields.country.search.disabled=true;
    fields.city.input.disabled=false;fields.city.search.disabled=false;
+   // The city row was initially hidden because it started disabled. Keep the
+   // DOM visibility in sync after injecting the country so town selection is
+   // immediately available instead of showing only the country label.
+   syncStageRows();
    if(region){const area=document.createElement('p');area.textContent=t('Regiune selectată: ','Selected region: ')+region;area.style.cssText='font-size:14px;color:#cbe7ef;margin:3px 0 13px';body.prepend(area)}
    if(prefillCityPoint&&Number.isFinite(Number(prefillCityPoint.latitude))&&Number.isFinite(Number(prefillCityPoint.longitude))){
      selected.city={...prefillCityPoint,city:String(prefillCityPoint.city||prefillCity||''),label:String(prefillCityPoint.label||prefillCity)};
@@ -21589,6 +21594,15 @@ function renderStructuredAddressPicker({body,prefix,onSelect,onBack,region='',co
      for(const stage2 of order)fields[stage2].row.hidden=fields[stage2].input.disabled;
      status.textContent=t('Localitate verificată: ','Verified town: ')+fields.city.input.value;
      prewarmStreets();
+    }else if(prefillCity&&cityOnly){
+     // If exact map resolution failed, keep the selected name as an editable
+     // search hint. Locking it here would leave city-only routing with no valid
+     // coordinates and no way for the traveler to choose a verified result.
+     fields.city.input.value=String(prefillCity);
+     fields.city.input.disabled=fields.city.search.disabled=false;
+     fields.city.row.hidden=false;
+     confirmed.disabled=true;
+     status.textContent=t('Localitatea nu a putut fi confirmată automat pe hartă. Caută numele și selectează o localitate verificată.','The town could not be verified automatically on the map. Search its name and select a verified locality.');
     }else if(prefillCity){
      // Keep the already selected village visible and locked even when mapping
      // providers cannot supply its centroid. House-number lookup can still run.
@@ -22330,22 +22344,49 @@ async function resolveAssistantLocalityForJourney(option){
  }catch{return null;}
 }
 function startAssistantLocalityRoute(destination,mode){
- if(!destination||!Number.isFinite(Number(destination.latitude))||!Number.isFinite(Number(destination.longitude)))return false;
+ const latitude=Number(destination?.latitude),longitude=Number(destination?.longitude);
+ if(destination?.latitude==null||destination?.longitude==null||!Number.isFinite(latitude)||!Number.isFinite(longitude)||Math.abs(latitude)>90||Math.abs(longitude)>180)return false;
  const labels=TRAVEL_MODE_TEXT[state.language]||TRAVEL_MODE_TEXT.en;
  const index=mode==='transit'?2:mode==='drive'?3:1;
  state.tripCountryOnChoice=null;
  state.assistantStructuredDestination=false;
  state.pendingTravelConfirmationData=null;
  state.pendingRouteDestination=null;
- state.routeSearchContext={destination_query:destination.label,destination:{...destination},pending:'profile'};
+ state.routeSearchContext={destination_query:destination.label,destination:{...destination,latitude,longitude},pending:'profile'};
  state.pendingTravelMode=mode;
  document.getElementById('pocketStandaloneChoices')?.remove();
  inputEl.value=labels[index];
  void submitMessage();
  return true;
 }
+async function offerAssistantPlaceAccommodation(option){
+ if(state.busy)return false;
+ const place=await resolveAssistantLocalityForJourney(option);
+ if(place)return offerDestinationAccommodationBeforeRoute(place,{autoSearch:true,routeMode:'drive'});
+ const onVerifiedCity=verified=>offerDestinationAccommodationBeforeRoute(
+  {...verified,approximation:'locality'},{autoSearch:true,routeMode:'drive'});
+ return openAssistantStructuredAddress(option,{cityOnly:true,onVerifiedCity});
+}
 function offerAssistantLocalityTravelMode(option){
- const type=assistantGeographicType(option);
+ const type=assistantGeographicType(option),kind=String(option?.entity_kind||'');
+ const labels=TRAVEL_MODE_TEXT[state.language]||TRAVEL_MODE_TEXT.en;
+ // A named, mapped attraction is already an exact verified destination. Do not
+ // turn it into a city lookup or ask for a street before routing to its point.
+ if(kind==='attraction'||kind==='sight'){
+  const place=assistantGeographicPoint(option);
+  if(!place)return false;
+  const host=document.createElement('div');host.dataset.directChoices='true';
+  const note=document.createElement('p');
+  note.textContent=dialogText("Obiectiv selectat: ","Selected place: ")+String(option.entity_title||option.label||place.label);
+  host.append(note);
+  for(const [mode,label] of [['transit',labels[2]],['drive',labels[3]]]){
+   const button=document.createElement('button');button.type='button';button.className='transit-choice-action';
+   button.textContent=label;button.onclick=()=>startAssistantLocalityRoute({...place,label:String(option.entity_title||option.label||place.label)},mode);
+   host.append(button);
+  }
+  openStandaloneChoicePanel(host,String(option.entity_title||option.label||''));
+  return true;
+ }
  // A county or country is not a stop: pick the town once, then choose transport.
  if(type!=='city'){
   openAssistantStructuredAddress(option,{cityOnly:true,onVerifiedCity:verified=>{
@@ -22360,12 +22401,11 @@ function offerAssistantLocalityTravelMode(option){
  const note=document.createElement('p');
  note.textContent=(dialogText("Localitate selectată: ","Selected town: "))+String(option.entity_title||option.label||'');
  host.append(note);
- const labels=TRAVEL_MODE_TEXT[state.language]||TRAVEL_MODE_TEXT.en;
  const select=async mode=>{
   if(state.busy)return;
   document.getElementById('pocketStandaloneChoices')?.remove();
   if(mode==='drive'){offerAssistantCarDestination(option);return;}
-  // Transit always uses the town/nearest carrier stop, never lodging or a private address.
+  // Transit uses the verified town centre/nearest carrier stop, never lodging or a private address.
   const place=await resolveAssistantLocalityForJourney(option);
   if(place){startAssistantLocalityRoute({...place,approximation:'locality'},mode);return;}
   const panel=document.createElement('div');panel.dataset.directChoices='true';
@@ -22383,6 +22423,7 @@ function offerAssistantLocalityTravelMode(option){
   button.textContent=label;button.onclick=()=>{void select(mode)};host.append(button);
  }
  openStandaloneChoicePanel(host,labels[0]);
+ return true;
 }
 function offerAssistantCarDestination(option){
  const host=document.createElement('div');host.dataset.directChoices='true';
@@ -22398,12 +22439,21 @@ function offerAssistantCarDestination(option){
    state.assistantStructuredDestination=true;offerDestinationAccommodationBeforeRoute(verified,{autoSearch:true,scopeOption:option,routeMode:'drive'});
   }});
  };
+ const centre=document.createElement('button');centre.type='button';centre.className='transit-choice-action';
+ centre.textContent=dialogText("Centrul localității","Town centre");
+ centre.onclick=async()=>{
+  document.getElementById('pocketStandaloneChoices')?.remove();
+  const place=await resolveAssistantLocalityForJourney(option);
+  if(place){startAssistantLocalityRoute({...place,approximation:'locality'},'drive');return;}
+  openAssistantStructuredAddress(option,{cityOnly:true,onVerifiedCity:verified=>
+   startAssistantLocalityRoute({...verified,approximation:'locality'},'drive')});
+ };
  const address=document.createElement('button');address.type='button';address.className='transit-choice-action';
  address.textContent=dialogText("Merg la o adresă","Go to an address");
  address.onclick=()=>{document.getElementById('pocketStandaloneChoices')?.remove();
   openAssistantStructuredAddress(option,{onVerifiedDestination:point=>startAssistantLocalityRoute(point,'drive')});
  };
- host.append(lodging,address);openStandaloneChoicePanel(host,label);
+ host.append(lodging,centre,address);openStandaloneChoicePanel(host,label);
 }
 function offerAssistantScopeAccommodation(option){
  const type=assistantGeographicType(option),point=assistantGeographicPoint(option);
@@ -25932,8 +25982,21 @@ function openEncyclopediaCard(article,requestStartMs){
   p.style.cssText='font-size:15px;font-weight:650;color:#c9e9f0;margin:12px 2px 16px;line-height:1.45';
   card.append(p);
  }
- if(isCountry&&article.country_facts){
-  const f=article.country_facts,s=section(L[0]);
+ if(!isCountry){
+  const selected=article.selected_geo_option||{};
+  const regionName=String(article.administrative_region||selected.entity_region||'').trim();
+  const countryName=String(article.parent_country||selected.entity_country_name||'').trim();
+  const regionLabel={ro:'Regiune: ',en:'Region: ',fr:'Région : ',de:'Region: ',it:'Regione: ',es:'Región: ',pt:'Região: ',nl:'Regio: ',ru:'Регион: ',pl:'Region: '}[lang]||'Region: ';
+  const countryLabel={ro:'Țară: ',en:'Country: ',fr:'Pays : ',de:'Land: ',it:'Paese: ',es:'País: ',pt:'País: ',nl:'Land: ',ru:'Страна: ',pl:'Kraj: '}[lang]||'Country: ';
+  const context=[regionName?regionLabel+regionName:'',countryName?countryLabel+countryName:''].filter(Boolean).join(' · ');
+  if(context){const p=document.createElement('p');p.textContent=context;p.style.cssText='font-size:13px;color:#b8d9e5;margin:0 2px 12px;line-height:1.45';card.append(p)}
+ }
+ if(article.country_facts){
+  const f=article.country_facts;
+  const parentName=String(article.parent_country||article.country_name||f.english_name||f.country_code||'').trim();
+  const parentFactsPrefix={ro:'Date despre țara ',en:'Country profile · ',fr:'Données du pays · ',de:'Länderprofil · ',it:'Profilo del paese · ',es:'Perfil del país · ',pt:'Perfil do país · ',nl:'Landprofiel · ',ru:'Данные о стране · ',pl:'Dane kraju · '}[lang]||'Country profile · ';
+  const factsHeading=isCountry?L[0]:parentFactsPrefix+parentName;
+  const s=section(factsHeading);
   const grid=document.createElement('dl');grid.style.cssText='display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:9px;margin:0';
   const fact=(label,value)=>{
    if(!value)return;
@@ -25962,33 +26025,45 @@ function openEncyclopediaCard(article,requestStartMs){
  if(further.length)blocks(further,section(L[7]));
  const validPlaces=items=>(Array.isArray(items)?items:[]).filter(p=>p&&typeof p.name==='string'&&p.name.trim()).slice(0,7);
  const cities=validPlaces(article.major_cities),sights=validPlaces(article.attractions);
- const addPlace=(parent,place,i)=>{
+ const addPlace=(parent,place,i,placeKind='attraction')=>{
   const line=document.createElement('div');line.style.cssText='padding:10px 0;border-bottom:1px solid #2e5266;display:flex;flex-direction:column;gap:5px';
   const title=document.createElement('strong');title.textContent=(i+1)+'. '+place.name;title.style.cssText='font-size:15px;color:#eef9fc';line.append(title);
   if(place.description){const note=document.createElement('span');note.textContent=place.description;note.style.cssText='font-size:13px;line-height:1.4;color:#c3d9e2';line.append(note)}
   if(!isCountry&&place.address){const addr=document.createElement('span');addr.textContent=place.address;addr.style.cssText='font-size:13px;line-height:1.4';line.append(addr)}
   const actions=document.createElement('div');actions.style.cssText='display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin-top:3px';
   const coords=place.latitude!=null&&place.longitude!=null&&Number.isFinite(Number(place.latitude))&&Number.isFinite(Number(place.longitude))&&Math.abs(Number(place.latitude))<=90&&Math.abs(Number(place.longitude))<=180;
-  if(coords){
+  const titleText=String(place.name||'');
+  const selected={...(coords?{latitude:Number(place.latitude),longitude:Number(place.longitude)}:{}),
+   label:titleText,entity_title:titleText,entity_type:'city',entity_kind:placeKind==='attraction'?'attraction':'place',
+   entity_country_code:String(article.country_code||article.parent_country_code||''),
+   entity_region:isRegion?String(article.title||''):String(place.region||'')};
+  // Cities can be routed even when the article supplied no centroid: the shared
+  // locality verifier will request a mapped point before starting directions.
+  if(coords||placeKind==='city'){
    const btn=document.createElement('button');btn.type='button';btn.textContent=L[16]+' · '+place.name;
    btn.style.cssText='border:1px solid #48b6c5;border-radius:9px;background:#125270;color:#e8ffff;font-size:12px;font-weight:650;padding:7px 9px;min-height:36px;max-width:100%;overflow-wrap:anywhere;text-align:left';
    btn.onclick=()=>{
     state.encyclopediaTripActive=true;
     document.getElementById('pocketStandaloneChoices')?.remove();
     state.tripCountryOnChoice=null;
-    const title=String(place.name||''),selected={latitude:Number(place.latitude),longitude:Number(place.longitude),
-     label:title,entity_title:title,entity_type:'city',entity_kind:'place',
-     entity_country_code:String(article.country_code||article.parent_country_code||''),
-     entity_region:isRegion?String(article.title||''):''};
-    // Place lists use the same mode-first flow as an independently selected town.
-    // A POI may use a verified map point, but lodging is never prompted first.
     offerAssistantLocalityTravelMode(selected);
    };
    actions.append(btn);
   }
+  if(coords||placeKind==='city'){
+   const hotel=document.createElement('button');hotel.type='button';hotel.textContent=dialogText("Caută cazare","Find accommodation");
+   hotel.style.cssText='border:1px solid #48b6c5;border-radius:9px;background:#183f50;color:#e8ffff;font-size:12px;font-weight:650;padding:7px 9px;min-height:36px;max-width:100%;overflow-wrap:anywhere;text-align:left';
+   hotel.onclick=()=>{
+    state.encyclopediaTripActive=true;
+    document.getElementById('pocketStandaloneChoices')?.remove();
+    state.tripCountryOnChoice=null;
+    void offerAssistantPlaceAccommodation(selected);
+   };
+   actions.append(hotel);
+  }
   link(place.url,L[17],actions);line.append(actions);parent.append(line);
  };
- if(cities.length){const heading=isRegion?({ro:'Localități importante',en:'Important towns and cities',fr:'Villes et localités principales',de:'Wichtige Orte',it:'Località importanti',es:'Localidades importantes',pt:'Localidades importantes',nl:'Belangrijke plaatsen',ru:'Важные населённые пункты',pl:'Ważne miejscowości'}[lang]||'Important towns and cities'):L[8];const s=section(heading);cities.slice(0,7).forEach((p,i)=>addPlace(s,p,i))}
+ if(cities.length){const heading=isRegion?({ro:'Localități importante',en:'Important towns and cities',fr:'Villes et localités principales',de:'Wichtige Orte',it:'Località importanti',es:'Localidades importantes',pt:'Localidades importantes',nl:'Belangrijke plaatsen',ru:'Важные населённые пункты',pl:'Ważne miejscowości'}[lang]||'Important towns and cities'):L[8];const s=section(heading);cities.slice(0,7).forEach((p,i)=>addPlace(s,p,i,'city'))}
  {
   const scopeName={ro:' (zona capitalei)',en:' (capital area)',fr:' (région de la capitale)',de:' (Hauptstadtregion)',it:' (area della capitale)',es:' (zona de la capital)',pt:' (zona da capital)',nl:' (hoofdstedelijk gebied)',ru:' (район столицы)',pl:' (okolice stolicy)'};
   const sampleName={ro:' (selecție din țară)',en:' (national selection)',fr:' (sélection nationale)',de:' (landesweite Auswahl)',it:' (selezione nazionale)',es:' (selección nacional)',pt:' (seleção nacional)',nl:' (landelijke selectie)',ru:' (подборка по стране)',pl:' (wybór z całego kraju)'};
@@ -26003,11 +26078,14 @@ function openEncyclopediaCard(article,requestStartMs){
  if(Number.isFinite(requestStartMs))showAnswerDuration(card,requestStartMs);
  const sources=section(L[11]);sources.style.cssText+=';margin-bottom:2px';
  link(article.url,'Wikipedia · '+(article.language||''),sources);
- if(isCountry&&article.country_facts?.source){
+ if(article.country_facts?.source){
   const div=document.createElement('div');div.style.marginTop='8px';link(article.country_facts.source,L[12],div);sources.append(div);
  }
- if(article.attractions_source&&(sights.length||cities.length)){
-  const div=document.createElement('div');div.style.marginTop='8px';link(article.attractions_source,L[13],div);sources.append(div);
+ if(article.localities_source&&cities.length){
+  const div=document.createElement('div');div.style.marginTop='8px';link(article.localities_source,L[13]+' · '+L[8],div);sources.append(div);
+ }
+ if(article.attractions_source&&sights.length){
+  const div=document.createElement('div');div.style.marginTop='8px';link(article.attractions_source,L[13]+' · '+L[9],div);sources.append(div);
  }
  host.append(card);
  const nav=document.createElement('button');nav.type='button';nav.className='transit-choice-action';nav.style.cssText='margin:12px 0 4px;text-align:center;min-height:46px;background:linear-gradient(110deg,#24c6cd,#2b8ac7);color:#062338;font-weight:800';
