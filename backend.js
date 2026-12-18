@@ -101,7 +101,8 @@ import {composeNationalAirportGroundConnection} from './mixed_ro_national_access
 import {classifyNewsRequest,requiresLiveNewsRetrieval} from "./response_intent.mjs";
 import {normalizeStorybookRequest,storybookSystemPrompt,storybookUserPrompt,parseStorybookChapters,storybookQualityIssue} from "./storybook_generation.mjs";
 import {fetchStorybookHistory} from "./storybook_history_research.mjs";
-import {searchStorybookCommonsPhotos} from "./storybook_commons_photos.mjs";
+import {normaliseCommonsPhoto,searchStorybookCommonsPhotos} from "./storybook_commons_photos.mjs";
+import {parseOsmOpeningHours} from "./place_opening_hours.mjs";
 import {contextualResearchQuery,isConversationOnlyTurn} from "./conversation_context.mjs";
 import {planAnswerFocus} from "./answer_focus.mjs";
 import {detectAnswerDirectives,directivePromptBlock,criteriaSearchFragment} from "./assistant_intent_triggers.mjs";
@@ -1427,7 +1428,7 @@ const ROUTE_REPLY_TEXT={
 
 async function handleBackendRequest(request, env, runtime={}) {
     if(request.signal?.aborted)return Response.json({status:"error",reason:"search_timeout",transit:[]},{status:408});
-    const API_VERSION = "v240";
+    const API_VERSION = "v241";
     // The previous FP8 model took 32–55 seconds on live mobile requests.
     // Keep the supported fast 8B default; allow only a deployed, active fast model as an override.
     const allowedTextModels=["@cf/meta/llama-3.1-8b-instruct-fast","@cf/meta/llama-3.3-70b-instruct-fp8-fast"];
@@ -1814,47 +1815,120 @@ async function handleBackendRequest(request, env, runtime={}) {
     }
 
     if (url.pathname === "/api/place-media" && request.method === "GET") {
-      const ids = [url.searchParams.get("wikidata"),url.searchParams.get("brand_wikidata")]
-        .filter(v => /^Q[1-9]\d{0,11}$/.test(String(v||""))).slice(0,2);
-      const logos = [], seen = new Set();
+      const validQid=value=>/^Q[1-9]\d{0,11}$/.test(String(value||""));
+      const placeWikidataParam=validQid(url.searchParams.get("wikidata"))?String(url.searchParams.get("wikidata")):"";
+      const brandWikidataParam=validQid(url.searchParams.get("brand_wikidata"))?String(url.searchParams.get("brand_wikidata")):"";
+      const ids=[placeWikidataParam,brandWikidataParam].filter(Boolean).slice(0,2);
+      const logos=[],seenLogos=new Set();
       const placeName=String(url.searchParams.get("name")||"").trim().slice(0,120);
       const lat=Number(url.searchParams.get("lat")),lon=Number(url.searchParams.get("lon"));
       const validCoords=Number.isFinite(lat)&&Number.isFinite(lon)&&Math.abs(lat)<=90&&Math.abs(lon)<=180&&url.searchParams.has("lat")&&url.searchParams.has("lon");
       const details={};
-      // Location-specific OSM tags: do not confuse a company's brand page with its branch.
+      let photoWikidataId=placeWikidataParam;
+      let branchPhotoTitle="";
+      let matchedOsmElement=null;
+      const cleanTag=(value,max=180)=>String(value||"").replace(/[\u0000-\u001f\u007f]/g," ").replace(/\s+/g," ").trim().slice(0,max);
+      const normalizedName=value=>String(value||"").normalize("NFKD").replace(/\p{M}/gu,"").toLowerCase().replace(/[^\p{L}\p{N}]+/gu," ").trim();
+      const distanceMeters=(aLat,aLon,bLat,bLon)=>{
+        const radians=value=>value*Math.PI/180;
+        const dLat=radians(bLat-aLat),dLon=radians(bLon-aLon);
+        const h=Math.sin(dLat/2)**2+Math.cos(radians(aLat))*Math.cos(radians(bLat))*Math.sin(dLon/2)**2;
+        return 6371000*2*Math.atan2(Math.sqrt(h),Math.sqrt(Math.max(0,1-h)));
+      };
+      const osmCommonsTitle=value=>{
+        let raw=cleanTag(value,240);
+        if(/^https?:\/\//i.test(raw)){
+          try{
+            const parsed=new URL(raw);
+            if(parsed.protocol!=="https:"||parsed.hostname!=="commons.wikimedia.org")return "";
+            const match=parsed.pathname.match(/^\/wiki\/(File:.+)$/i);
+            if(!match)return "";
+            raw=decodeURIComponent(match[1]);
+          }catch{return ""}
+        }
+        if(!/^File:/i.test(raw))return "";
+        const filename=raw.slice(5).replace(/_/g," ").trim();
+        if(!filename||filename.length>210||/[\u0000-\u001f\u007f]/.test(filename)||! /\.(?:jpe?g|png|webp)$/i.test(filename))return "";
+        return "File:"+filename;
+      };
+      const wikidataCommonsTitle=value=>{
+        const filename=cleanTag(value,210).replace(/_/g," ").trim();
+        if(!filename||/[\u0000-\u001f\u007f]/.test(filename)||! /\.(?:jpe?g|png|webp)$/i.test(filename))return "";
+        return "File:"+filename;
+      };
+
+      // Fetch only tags attached to the selected map feature. Photos are eligible
+      // only from an exact-name OSM match within 45 m, never from a nearby brand.
       if(validCoords&&placeName){
         try{
           const q='[out:json][timeout:5];(nwr(around:45,'+lat+','+lon+')[name];);out tags center 35;';
           const response=await fetch("https://overpass.kumi.systems/api/interpreter",{method:"POST",body:"data="+encodeURIComponent(q),headers:{"Content-Type":"application/x-www-form-urlencoded"},signal:AbortSignal.timeout(6500)});
           if(response.ok){
             const entries=(await response.json()).elements||[];
-            const normalize=x=>String(x||"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
-            const expected=normalize(placeName);
-            const found=entries.find(e=>{const name=normalize(e.tags?.name);return name===expected||name.length>4&&expected.length>4&&(name.includes(expected)||expected.includes(name))});
+            const expected=normalizedName(placeName);
+            const candidates=entries.map(element=>{
+              const tags=element?.tags||{};
+              const name=normalizedName(tags.name);
+              const elementLat=Number(element?.lat??element?.center?.lat);
+              const elementLon=Number(element?.lon??element?.center?.lon);
+              const distance=Number.isFinite(elementLat)&&Number.isFinite(elementLon)
+                ?distanceMeters(lat,lon,elementLat,elementLon):Infinity;
+              return {element,tags,name,distance};
+            }).filter(candidate=>candidate.name===expected)
+              .sort((a,b)=>a.distance-b.distance);
+            const exact=candidates.find(candidate=>candidate.distance<=45);
+            const found=exact;
             if(found){
-              const tags=found.tags||{};
-              details.opening_hours=tags.opening_hours||"";
-              details.phone=tags["contact:phone"]||tags.phone||"";
-              details.website=tags["contact:website"]||tags.website||"";
-              details.description=tags.description||"";
-              details.services=[tags["wheelchair"]==="yes"?"Wheelchair access":"",tags["delivery"]==="yes"?"Delivery":"",tags["takeaway"]==="yes"?"Takeaway":""].filter(Boolean);
-              if(!ids.length&&/^Q[1-9]\d{0,11}$/.test(tags.wikidata||""))ids.push(tags.wikidata);
+              const tags=found.tags;
+              details.opening_hours=cleanTag(tags.opening_hours,240);
+              details.phone=cleanTag(tags["contact:phone"]||tags.phone,80);
+              details.website=cleanTag(tags["contact:website"]||tags.website,300);
+              details.email=cleanTag(tags["contact:email"]||tags.email,160);
+              details.description=cleanTag(tags.description,500);
+              details.operator=cleanTag(tags.operator,120);
+              details.cuisine=cleanTag(tags.cuisine,120);
+              const amenities=[
+                ["wheelchair",tags.wheelchair],["wheelchair_toilets",tags["toilets:wheelchair"]],
+                ["toilets",tags.toilets],["internet_access",tags.internet_access],
+                ["delivery",tags.delivery],["takeaway",tags.takeaway],
+                ["outdoor_seating",tags.outdoor_seating],["reservation",tags.reservation],
+                ["drive_through",tags.drive_through]
+              ].map(([key,value])=>({key,value:cleanTag(value,50)})).filter(item=>item.value);
+              details.amenities=amenities;
+              details.services=[
+                ["yes","designated"].includes(String(tags.wheelchair||"").toLowerCase())?"Wheelchair access":"",
+                String(tags.wheelchair||"").toLowerCase()==="limited"?"Limited wheelchair access":"",
+                String(tags.delivery||"").toLowerCase()==="yes"?"Delivery":"",
+                String(tags.takeaway||"").toLowerCase()==="yes"?"Takeaway":""
+              ].filter(Boolean);
+              if(exact){
+                matchedOsmElement=exact.element;
+                branchPhotoTitle=osmCommonsTitle(tags.wikimedia_commons||tags["wikimedia_commons"]);
+                const taggedId=validQid(tags.wikidata)?String(tags.wikidata):"";
+                if(taggedId){photoWikidataId=taggedId;if(!ids.includes(taggedId))ids.unshift(taggedId)}
+                const kind=String(exact.element.type||"");
+                const id=String(exact.element.id||"");
+                if(/^(?:node|way|relation)$/.test(kind)&&/^\d+$/.test(id))details.osm_url="https://www.openstreetmap.org/"+kind+"/"+id;
+              }
             }
           }
         }catch{}
       }
+      if(details.opening_hours){
+        details.opening_hours_schedule=parseOsmOpeningHours(details.opening_hours);
+      }
 
-      // Research only the selected place, never the entire nearby-results list.
-      // Search evidence is intentionally not treated as verified branch data without an address match.
+      // Search only when a street address is available for a meaningful branch match.
+      // A generic name-only query both costs quota and cannot verify a specific branch.
       const address=String(url.searchParams.get("address")||"").trim().slice(0,180);
-      const research=env.EXA_API_KEY&&placeName&&validCoords?(async()=>{
+      const research=env.EXA_API_KEY&&placeName&&validCoords&&address?(async()=>{
         try{
           const query=[placeName,address].filter(Boolean).join(" ")+" opening hours facilities official store";
           const response=await fetch("https://api.exa.ai/search",{method:"POST",headers:{"Content-Type":"application/json","x-api-key":env.EXA_API_KEY},body:JSON.stringify({query,type:"auto",numResults:5,contents:{highlights:{numSentences:4},text:{maxCharacters:3000}}}),signal:AbortSignal.timeout(5500)});
           if(!response.ok)return [];
           const results=(await response.json()).results||[];
           const words=address.toLowerCase().replace(/[^a-z0-9 ]/g," ").split(/\s+/).filter(w=>w.length>=4);
-          const verified=results.filter(item=>{try{const u=new URL(item.url);if(u.protocol!=="https:")return false;const hay=[item.title,...(item.highlights||[]),String(item.text||"").slice(0,800)].join(" ").toLowerCase();return words.length>=2&&words.filter(w=>hay.includes(w)).length>=2}catch{return false}}).slice(0,3);
+          const verified=results.filter(item=>{try{const u=new URL(item.url);if(u.protocol!=="https:"||u.username||u.password)return false;const hay=[item.title,...(item.highlights||[]),String(item.text||"").slice(0,800)].join(" ").toLowerCase();return words.length>=2&&words.filter(w=>hay.includes(w)).length>=2}catch{return false}}).slice(0,3);
           const candidates=verified.map(item=>({title:String(item.title||"").slice(0,140),url:item.url,source:"Exa"}));
           // Extract only clearly labelled information from address-matched pages.
           const extracted={};const evidence=[];
@@ -1868,34 +1942,70 @@ async function handleBackendRequest(request, env, runtime={}) {
           return {sources:candidates,extracted,evidence};
         }catch{return []}
       })():Promise.resolve([]);
-      let website = "";
-      for (const id of ids) {
-        try {
-          const r = await fetch("https://www.wikidata.org/wiki/Special:EntityData/"+id+".json", {
-            headers:{Accept:"application/json"}, signal:AbortSignal.timeout(3500)
+
+      let website="";
+      const entities=new Map();
+      await Promise.all([...new Set(ids)].slice(0,3).map(async id=>{
+        try{
+          const r=await fetch("https://www.wikidata.org/wiki/Special:EntityData/"+id+".json",{
+            headers:{Accept:"application/json"},signal:AbortSignal.timeout(3500)
           });
-          if (!r.ok) continue;
-          const entity = (await r.json()).entities?.[id];
-          if (!entity) continue;
-          if (!website) {
-            const candidate = entity.claims?.P856?.[0]?.mainsnak?.datavalue?.value;
-            try { const u = new URL(candidate); if (["https:","http:"].includes(u.protocol) && !u.username && !u.password) website = u.href; } catch {}
+          if(!r.ok)return;
+          const entity=(await r.json()).entities?.[id];
+          if(!entity)return;
+          entities.set(id,entity);
+          // A brand's corporate site describes the company, not necessarily this branch.
+          if(id===photoWikidataId&&!website){
+            const candidate=entity.claims?.P856?.[0]?.mainsnak?.datavalue?.value;
+            try{const u=new URL(candidate);if(["https:","http:"].includes(u.protocol)&&!u.username&&!u.password)website=u.href}catch{}
           }
-          for (const property of ["P154"]) {
-            for (const statement of (entity.claims?.[property]||[]).slice(0,3)) {
-              const filename = statement.mainsnak?.datavalue?.value;
-              if (typeof filename !== "string" || !/\.(png|jpe?g|webp|svg)$/i.test(filename) || filename.length>220) continue;
-              const image = "https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent(filename);
-              if (!seen.has(image)) {logos.push(image);seen.add(image)}
-            }
+          for(const statement of (entity.claims?.P154||[]).slice(0,3)){
+            const filename=statement.mainsnak?.datavalue?.value;
+            if(typeof filename!=="string"||!/\.(png|jpe?g|webp|svg)$/i.test(filename)||filename.length>220)continue;
+            const image="https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent(filename);
+            if(!seenLogos.has(image)){logos.push(image);seenLogos.add(image)}
           }
-        } catch {} // optional enrichment must not block place details
+        }catch{} // optional enrichment must not block selected-place details
+      }));
+
+      const photoTitles=[];
+      if(branchPhotoTitle)photoTitles.push(branchPhotoTitle);
+      const placeEntity=photoWikidataId?entities.get(photoWikidataId):null;
+      const p18=placeEntity?.claims?.P18?.[0]?.mainsnak?.datavalue?.value;
+      const placePhotoTitle=typeof p18==="string"?wikidataCommonsTitle(p18):"";
+      if(placePhotoTitle&&!photoTitles.includes(placePhotoTitle))photoTitles.push(placePhotoTitle);
+      const photos=[];
+      // Never use brand_wikidata P18 or a broad image search as a place photograph.
+      for(const title of photoTitles.slice(0,2)){
+        try{
+          const params=new URLSearchParams({action:"query",titles:title,prop:"imageinfo",
+            iiprop:"url|mime|size|extmetadata",iiurlwidth:"960",format:"json",formatversion:"2"});
+          const response=await fetch("https://commons.wikimedia.org/w/api.php?"+params.toString(),{
+            headers:{Accept:"application/json","User-Agent":"myPocketAI/1.0 (https://github.com/kokocf-ui/myPocketAi; selected-place photo)"},
+            signal:AbortSignal.timeout(4500)
+          });
+          if(!response.ok)continue;
+          const pages=(await response.json()).query?.pages||[];
+          const photo=pages.map(normaliseCommonsPhoto).find(Boolean);
+          if(photo){photos.push(photo);break}
+        }catch{}
       }
+
       const researched=await research;
-      const sources=Array.isArray(researched)?researched:(researched.sources||[]);
-      if(researched.extracted){for(const key of ["opening_hours","phone"])if(!details[key]&&researched.extracted[key])details[key]=researched.extracted[key]}
-      return new Response(JSON.stringify({logos:logos.slice(0,6),website:details.website||website,details,sources:[],evidence:researched.evidence||[],source:"OSM location tags + Wikidata/Wikimedia Commons + verified-address web references"}),{
-        headers:{...corsHeaders,"Content-Type":"application/json; charset=utf-8","Cache-Control":"public, max-age=86400"}
+      if(researched.extracted){
+        for(const key of ["opening_hours","phone"])if(!details[key]&&researched.extracted[key])details[key]=researched.extracted[key];
+      }
+      if(details.opening_hours&&!details.opening_hours_schedule){
+        details.opening_hours_schedule=parseOsmOpeningHours(details.opening_hours);
+      }
+      if(researched.evidence?.length&&matchedOsmElement){
+        const kind=String(matchedOsmElement.type||""),id=String(matchedOsmElement.id||"");
+        if(/^(?:node|way|relation)$/.test(kind)&&/^\d+$/.test(id))details.osm_url="https://www.openstreetmap.org/"+kind+"/"+id;
+      }
+      return new Response(JSON.stringify({logos:logos.slice(0,6),photos:photos.slice(0,1),website:details.website||website,
+        details,sources:researched.sources||[],evidence:researched.evidence||[],
+        source:"Selected OSM feature + place Wikidata + Wikimedia Commons photo metadata"}),{
+        headers:{...corsHeaders,"Content-Type":"application/json; charset=utf-8","Cache-Control":"public, max-age=21600"}
       });
     }
 
