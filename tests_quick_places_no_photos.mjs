@@ -10,9 +10,10 @@ const w=ui.slice(ui.indexOf('function mountPlaceThumbnail(host,place){'),ui.inde
 const detail=ui.slice(ui.indexOf('function renderModulePlaceDetails(place){'),ui.indexOf('const QUICK_SEARCH_ENGLISH='));
 assert.match(w,/mountPlaceLogo\(host,place\)/,'Business identity retained');
 assert.match(detail,/mountPlaceLogo\(logo,place\)/,'Detail keeps company logo');
-assert.doesNotMatch(ui,/resolveVerifiedPlacePhoto|showVerifiedPlacePhoto|showPlacePhoto\(|place-detail-photo|verifiedPhotoRequests/);
+assert.doesNotMatch(w,/data\.photos|appendPhoto|place-detail-photo/,'Result rows never request or render photos');
+assert.match(detail,/place-detail-photo/,'Only the selected-place detail card can render a photo');
+assert.match(detail,/photo\.provider!==\x27Wikimedia Commons\x27/,'Photos must carry verified Commons provenance');
 assert.doesNotMatch(backend,/api\/place-photo-v2|place_photo_public/);
-assert.doesNotMatch(detail,/photo\.style|setVerifiedPhoto|photoHint/);
 assert.ok(ui.includes('placeResultIcon(place)'),'Fallback icon when no brand logo exists');
 const logo=ui.slice(ui.indexOf('function mountPlaceLogo(host,place){'),ui.indexOf('async function enrichPlaceWebsite('));
 assert.match(logo,/favicon\(place\.website\)/);
@@ -65,9 +66,10 @@ try{
  const result=await response.json();
  assert.equal(result.search_ok,true,result.reply);
  assert.ok(result.places.length>=6,'Sufficient Geoapify results');
+ assert.ok(result.places.every(place=>!('photo' in place)&&!('photos' in place)),'Nearby result payloads stay light; media loads only after selection');
  assert.ok(!hosts.includes('overpass-api.de'),'Overpass unnecessary when sufficient mapped locations');
  assert.ok(!hosts.includes('commons.wikimedia.org'));
  assert.ok(!hosts.includes('www.wikidata.org'));
  assert.ok(!hosts.includes('api.exa.ai'));
 }finally{globalThis.fetch=original}
-console.log('PASS no photo pipeline, logos preserved, fast sparse fallback, distinct Asda stores labelled');
+console.log('PASS list stays photo-free, selected details own the Commons photo pipeline, logos and POI results preserved');

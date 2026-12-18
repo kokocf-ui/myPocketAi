@@ -163,7 +163,7 @@ import {FOREIGN_TOPIC_EXAMPLES,FOREIGN_CLASSICAL_VARIANTS} from './foreign_langu
  */
 const APP = Object.freeze({
   name: "myPocket AI",
-    version: "1.0.210",
+    version: "1.0.211",
   apiUrl: "/api/chat",
   defaultLanguage: "ro",
   maxMessageLength: 4000,
@@ -916,6 +916,14 @@ return pocketMinifyCss(`<!doctype html>
 .module-places-results .module-place-details{margin:12px;border:0;border-radius:0;background:transparent}
 .module-place-details{padding:15px;border:1px solid var(--line);border-radius:15px;background:var(--panel);line-height:1.6;overflow-wrap:anywhere}
 .module-place-details a{color:var(--cyan);font-weight:750}
+.place-detail-photo{margin:4px 0 10px;max-width:100%}
+.place-detail-photo img{display:block;width:100%;max-height:240px;object-fit:cover;border-radius:12px;background:#0a1c2a}
+.place-detail-photo figcaption{display:flex;flex-direction:column;gap:5px;margin-top:6px;color:var(--muted);font-size:12px;line-height:1.4}
+.place-detail-photo-links{display:flex;gap:12px;flex-wrap:wrap}
+.place-opening-hours{display:flex;flex-direction:column;gap:4px;margin:3px 0;padding:7px 0;border-top:1px solid rgba(130,180,205,.22)}
+.place-opening-hours-row{display:grid;grid-template-columns:minmax(88px,.8fr) minmax(0,1.5fr);gap:8px;font-size:13px;line-height:1.35}
+.place-opening-hours-row span:first-child{text-transform:capitalize;color:var(--muted)}
+.place-opening-hours-row span:last-child{font-variant-numeric:tabular-nums}
 /* Compact quick-selection place sheet: fixed header actions and independent detail scrolling. */
 .module-quick-sheet.details-mode #moduleLayerBody{min-height:0;overflow-y:auto;overscroll-behavior:contain;max-height:calc(100dvh - 190px)}
 .module-quick-sheet.details-mode .module-place-details{padding:10px 12px;display:flex;flex-direction:column;gap:7px}
@@ -21084,19 +21092,177 @@ function mountPlaceThumbnail(host,place){
  // Photos are deliberately independent and live only in the detail photo slot.
  mountPlaceLogo(host,place);
 }
-function renderModulePlaceDetails(place){document.querySelector('.module-quick-sheet')?.classList.remove('mode-choice-screen');state.moduleSearchReturnMode='details';state.lastQuickPlace=place;$('moduleLayerBody').style.cssText='';document.querySelector('.module-quick-sheet')?.classList.add('details-mode');
+function renderModulePlaceDetails(place){
+ document.querySelector('.module-quick-sheet')?.classList.remove('mode-choice-screen');
+ state.moduleSearchReturnMode='details';state.lastQuickPlace=place;
+ $('moduleLayerBody').style.cssText='';
+ document.querySelector('.module-quick-sheet')?.classList.add('details-mode');
  document.querySelector('.module-quick-sheet')?.classList.remove('results-mode');
- const body=$('moduleLayerBody');body.innerHTML='';const card=document.createElement('div');card.className='module-place-details';
- const t=quickUiText(),l=detailLabels();const title=document.createElement('h3');title.textContent=quickPlaceDisplayName(place,state.moduleSearchResults)||t.location;const logo=document.createElement('span');logo.className='module-place-result-icon place-detail-logo';logo.setAttribute('aria-hidden','true');mountPlaceLogo(logo,place);const heading=document.createElement('div');heading.className='place-detail-header';
- const headingIdentity=document.createElement('div');headingIdentity.className='place-detail-identity';headingIdentity.append(logo,title);
+ const body=$('moduleLayerBody');body.innerHTML='';
+ const card=document.createElement('div');card.className='module-place-details';
+ const t=quickUiText(),l=detailLabels();
+ const displayName=quickPlaceDisplayName(place,state.moduleSearchResults)||t.location;
+ const title=document.createElement('h3');title.textContent=displayName;
+ const logo=document.createElement('span');logo.className='module-place-result-icon place-detail-logo';
+ logo.setAttribute('aria-hidden','true');mountPlaceLogo(logo,place);
+ const heading=document.createElement('div');heading.className='place-detail-header';
+ const headingIdentity=document.createElement('div');headingIdentity.className='place-detail-identity';
+ headingIdentity.append(logo,title);
  const actions=document.createElement('div');actions.className='place-detail-actions';
- const go=document.createElement('button');go.type='button';go.className='primary-btn place-detail-route';go.textContent=dialogText("Alege traseul","Choose route");go.onclick=()=>{if(state.busy)return;offerPlaceTravelModes(place)};
+ const go=document.createElement('button');go.type='button';go.className='primary-btn place-detail-route';
+ go.textContent=dialogText("Alege traseul","Choose route");
+ go.onclick=()=>{if(state.busy)return;offerPlaceTravelModes(place)};
  actions.append(go);heading.append(headingIdentity,actions);card.append(heading);
- const status=document.createElement('p');status.textContent=dialogText('Se caută informații despre locația selectată…','Researching the selected location…');status.style.fontSize='12px';card.append(status);
- // Only display provider-grounded attributes; never fabricate opening hours or services.
- const extraDetails=()=>{const fields=[['description',dialogText('Descriere','Description')],['opening_hours',dialogText('Program','Opening hours')],['services',dialogText('Servicii','Services')]];for(const [key,label] of fields){const value=Array.isArray(place[key])?place[key].filter(Boolean).join(', '):place[key];if(value&&typeof value==='string'&&!card.querySelector('[data-place-field="'+key+'"]')){const p=document.createElement('p');p.dataset.placeField=key;const strong=document.createElement('strong');strong.textContent=label+': ';p.append(strong,document.createTextNode(value));card.append(p)}}};
- extraDetails();
- Promise.resolve().then(()=>loadPlaceMedia(place)).then(data=>{if(!card.isConnected)return;const details=data.details||{};status.textContent=(details.opening_hours||details.description||(Array.isArray(details.services)&&details.services.length))?dialogText('Informații suplimentare găsite','Additional information found'):dialogText('Nu au fost găsite detalii suplimentare verificate','No additional verified details found');for(const key of ['description','opening_hours','services'])if(!place[key]&&details[key])place[key]=details[key];extraDetails();if(!place.phone&&details.phone){place.phone=details.phone;line(l.phone,details.phone)}if(!place.website&&data.website)appendPlaceWebsite(card,data.website);if(Array.isArray(data.evidence)&&data.evidence.length){const detailsLink=document.createElement('details');const summary=document.createElement('summary');summary.textContent=dialogText('Surse verificate','Verified sources');detailsLink.append(summary);for(const evidence of data.evidence){const a=document.createElement('a');a.href=evidence.url;a.target='_blank';a.rel='noopener noreferrer';a.textContent=evidence.field==='opening_hours'?dialogText('Sursa programului','Hours source'):dialogText('Sursa telefonului','Phone source');const p=document.createElement('p');p.append(a);detailsLink.append(p)}card.append(detailsLink)}}).catch(()=>{if(card.isConnected)status.textContent=dialogText('Nu s-au putut încărca detaliile suplimentare.','Additional details could not be loaded.');});
+ const status=document.createElement('p');
+ status.textContent=dialogText('Se caută informații despre locația selectată…','Researching the selected location…');
+ status.style.fontSize='12px';card.append(status);
+ const renderedFields=new Set();
+ const appendLine=(key,label,value)=>{
+  if(renderedFields.has(key)||value===undefined||value===null)return;
+  const text=Array.isArray(value)?value.filter(Boolean).join(', '):String(value).trim();
+  if(!text)return;
+  const p=document.createElement('p');p.dataset.placeField=key;
+  const strong=document.createElement('strong');strong.textContent=label+': ';
+  p.append(strong,document.createTextNode(text));card.append(p);renderedFields.add(key);
+ };
+ const appendOpeningHours=(value,schedule)=>{
+  if(renderedFields.has('opening_hours')||!String(value||'').trim())return;
+  const section=document.createElement('section');section.className='place-opening-hours';
+  section.dataset.placeField='opening_hours';
+  const heading=document.createElement('strong');heading.textContent=dialogText('Program','Opening hours');
+  section.append(heading);
+  if(schedule?.type==='always_open'){
+   const line=document.createElement('p');line.textContent=dialogText('Deschis 24/7','Open 24/7');section.append(line);
+  }else if(schedule?.type==='weekly'&&Array.isArray(schedule.days)&&schedule.days.length===7){
+   const locales={ro:'ro-RO',en:'en-GB',fr:'fr-FR',de:'de-DE',it:'it-IT',es:'es-ES',pt:'pt-PT',nl:'nl-NL',ru:'ru-RU',pl:'pl-PL'};
+   const formatter=new Intl.DateTimeFormat(locales[state.language]||'en-GB',{weekday:'long',timeZone:'UTC'});
+   schedule.days.forEach((day,index)=>{
+    const row=document.createElement('div');row.className='place-opening-hours-row';
+    const label=document.createElement('span');
+    label.textContent=formatter.format(new Date(Date.UTC(2024,0,1+index)));
+    const value=document.createElement('span');
+    const intervals=Array.isArray(day.intervals)?day.intervals:[];
+    value.textContent=intervals.length?intervals.map(interval=>String(interval.start||'')+'–'+String(interval.end||'')).join(', '):dialogText('Închis','Closed');
+    row.append(label,value);section.append(row);
+   });
+  }else{
+   const raw=document.createElement('p');raw.textContent=String(value).trim();section.append(raw);
+  }
+  card.append(section);renderedFields.add('opening_hours');
+ };
+ const appendPhoto=photo=>{
+  if(renderedFields.has('photo')||!photo||photo.provider!=='Wikimedia Commons'||photo.is_ai_generated!==false)return;
+  const safeUrl=(value,hosts)=>{
+   try{const u=new URL(String(value||''));return u.protocol==='https:'&&!u.username&&!u.password&&hosts.includes(u.hostname)?u.href:''}catch{return ''}
+  };
+  const imageUrl=safeUrl(photo.url,['upload.wikimedia.org']);
+  const sourceUrl=safeUrl(photo.source,['commons.wikimedia.org']);
+  if(!imageUrl||!sourceUrl)return;
+  const figure=document.createElement('figure');figure.className='place-detail-photo';
+  const image=document.createElement('img');image.src=imageUrl;image.alt=displayName;
+  image.loading='lazy';image.referrerPolicy='no-referrer';
+  image.onerror=()=>figure.remove();figure.append(image);
+  const caption=document.createElement('figcaption');
+  const credit=document.createElement('span');
+  credit.textContent=[photo.author,photo.license].filter(Boolean).join(' · ')||dialogText('Fotografie Wikimedia Commons','Wikimedia Commons photo');
+  caption.append(credit);
+  const links=document.createElement('span');links.className='place-detail-photo-links';
+  const source=document.createElement('a');source.href=sourceUrl;source.target='_blank';source.rel='noopener noreferrer';
+  source.textContent=dialogText('Sursa foto','Photo source');links.append(source);
+  const licenseUrl=safeUrl(photo.license_url,['creativecommons.org','www.creativecommons.org','commons.wikimedia.org'])||sourceUrl;
+  const license=document.createElement('a');license.href=licenseUrl;license.target='_blank';license.rel='noopener noreferrer';
+  license.textContent=dialogText('Licență','Licence');links.append(license);
+  caption.append(links);figure.append(caption);card.append(figure);renderedFields.add('photo');
+ };
+ const addMetadata=details=>{
+  const data=details||{};
+  appendLine('description',dialogText('Descriere','Description'),place.description||data.description);
+  appendOpeningHours(place.opening_hours||data.opening_hours,data.opening_hours_schedule);
+  appendLine('cuisine',dialogText('Bucătărie','Cuisine'),place.cuisine||data.cuisine);
+  appendLine('operator',dialogText('Operator','Operator'),data.operator);
+  const amenities=Array.isArray(data.amenities)?data.amenities:[];
+  const featureLabels={
+   wheelchair:dialogText('Accesibilitate pentru scaun cu rotile','Wheelchair access'),
+   wheelchair_toilets:dialogText('Toaletă accesibilă','Accessible toilet'),
+   toilets:dialogText('Toalete','Toilets'),
+   internet_access:dialogText('Internet','Internet access'),
+   delivery:dialogText('Livrare','Delivery'),takeaway:dialogText('La pachet','Takeaway'),
+   outdoor_seating:dialogText('Locuri în aer liber','Outdoor seating'),
+   reservation:dialogText('Rezervare','Reservation'),drive_through:dialogText('Servire auto','Drive-through')
+  };
+  const valueLabels={
+   yes:dialogText('Da','Yes'),no:dialogText('Nu','No'),limited:dialogText('Limitat','Limited'),
+   designated:dialogText('Amenajat','Designated'),wlan:'Wi-Fi',wired:dialogText('Prin cablu','Wired'),
+   customers:dialogText('Pentru clienți','For customers'),public:dialogText('Public','Public'),
+   free:dialogText('Gratuit','Free'),paid:dialogText('Cu plată','Paid')
+  };
+  if(amenities.length){
+   for(const item of amenities.slice(0,10)){
+    const key=String(item?.key||'');const raw=String(item?.value||'').trim();
+    if(!featureLabels[key]||!raw)continue;
+    appendLine('amenity_'+key,featureLabels[key],valueLabels[raw.toLowerCase()]||raw);
+   }
+  }else if(Array.isArray(data.services)&&data.services.length){
+   const serviceNames={
+    'Wheelchair access':dialogText('Accesibilitate pentru scaun cu rotile','Wheelchair access'),
+    'Limited wheelchair access':dialogText('Accesibilitate limitată pentru scaun cu rotile','Limited wheelchair access'),
+    Delivery:dialogText('Livrare','Delivery'),Takeaway:dialogText('La pachet','Takeaway')
+   };
+   appendLine('services',dialogText('Servicii','Services'),data.services.map(item=>serviceNames[item]||item));
+  }
+ };
+ const safeEmail=value=>{
+  const email=String(value||'').trim();
+  return /^[^\s@<>]+@[^\s@<>]+\.[^\s@<>]+$/.test(email)?email:'';
+ };
+ const addEmail=value=>{
+  const email=safeEmail(value);if(!email||renderedFields.has('email'))return;
+  const p=document.createElement('p'),strong=document.createElement('strong'),link=document.createElement('a');
+  strong.textContent=dialogText('E-mail','Email')+': ';link.href='mailto:'+email;link.textContent=email;
+  p.dataset.placeField='email';p.append(strong,link);card.append(p);renderedFields.add('email');
+ };
+ addMetadata(place);
+ Promise.resolve().then(()=>loadPlaceMedia(place)).then(data=>{
+  if(!card.isConnected)return;
+  const details=data.details||{};
+  const photos=Array.isArray(data.photos)?data.photos:[];
+  status.textContent=(details.opening_hours||details.description||details.cuisine||details.operator||
+    (Array.isArray(details.services)&&details.services.length)||(Array.isArray(details.amenities)&&details.amenities.length)||photos.length)
+    ?dialogText('Informații suplimentare găsite','Additional information found')
+    :dialogText('Nu au fost găsite detalii suplimentare verificate','No additional verified details found');
+  for(const key of ['description','opening_hours','cuisine'])if(!place[key]&&details[key])place[key]=details[key];
+  addMetadata(details);
+  appendPhoto(photos[0]);
+  if(!place.phone&&details.phone){place.phone=details.phone;line(l.phone,details.phone)}
+  if(!place.website&&data.website)appendPlaceWebsite(card,data.website);
+  if(!place.email&&details.email)addEmail(details.email);
+  if(details.osm_url){
+   const sourceUrl=(()=>{try{const u=new URL(details.osm_url);return u.protocol==='https:'&&u.hostname==='www.openstreetmap.org'?u.href:''}catch{return ''}})();
+   if(sourceUrl){const p=document.createElement('p'),a=document.createElement('a');a.href=sourceUrl;a.target='_blank';a.rel='noopener noreferrer';
+    a.textContent=dialogText('Sursa locației: OpenStreetMap','Place source: OpenStreetMap');p.append(a);card.append(p)}
+  }
+  const sources=Array.isArray(data.sources)?data.sources:[];
+  const evidence=Array.isArray(data.evidence)?data.evidence:[];
+  if(sources.length||evidence.length){
+   const detailsLink=document.createElement('details'),summary=document.createElement('summary');
+   summary.textContent=dialogText('Surse verificate','Verified sources');detailsLink.append(summary);
+   for(const source of sources.slice(0,3)){
+    let safeSourceUrl='';try{const u=new URL(String(source.url||''));if(u.protocol==='https:'&&!u.username&&!u.password)safeSourceUrl=u.href}catch{}
+    if(!safeSourceUrl)continue;
+    const a=document.createElement('a');a.href=safeSourceUrl;a.target='_blank';a.rel='noopener noreferrer';
+    a.textContent=String(source.title||dialogText('Sursă verificată','Verified source')).trim().slice(0,140);
+    const p=document.createElement('p');p.append(a);detailsLink.append(p);
+   }
+   for(const item of evidence){
+    let safeEvidenceUrl='';try{const u=new URL(String(item.url||''));if(u.protocol==='https:'&&!u.username&&!u.password)safeEvidenceUrl=u.href}catch{}
+    if(!safeEvidenceUrl)continue;
+    const a=document.createElement('a');a.href=safeEvidenceUrl;a.target='_blank';a.rel='noopener noreferrer';
+    a.textContent=item.field==='opening_hours'?dialogText('Sursa programului','Hours source'):dialogText('Sursa telefonului','Phone source');
+    const p=document.createElement('p');p.append(a);detailsLink.append(p);
+   }
+   if(detailsLink.children.length>1)card.append(detailsLink);
+  }
+ }).catch(()=>{if(card.isConnected)status.textContent=dialogText('Nu s-au putut încărca detaliile suplimentare.','Additional details could not be loaded.');});
  const line=(label,value)=>{if(value===undefined||value===null||String(value).trim()==='')return;const p=document.createElement('p');const strong=document.createElement('strong');strong.textContent=label+': ';p.append(strong,document.createTextNode(String(value)));card.append(p)};
  line(l.address,place.address||[place.house_number,place.street,place.city,place.postcode].filter(Boolean).join(', '));
  line(t.category,localizedPlaceCategory(place.type||t.unspecified));
@@ -21104,12 +21270,17 @@ function renderModulePlaceDetails(place){document.querySelector('.module-quick-s
  if(place.distance_meters!==undefined)line(t.distance,formatDistance(place.distance_meters));
  if(place.phone){const p=document.createElement('p');const a=document.createElement('a');a.href='tel:'+String(place.phone).replace(/[^+0-9]/g,'');a.textContent=String(place.phone);p.append(l.phone+': ',a);card.append(p)}
  appendPlaceWebsite(card,place.website);
- // Prices are shown only when supplied as explicit provider data; no invented prices.
  if(place.price&&typeof place.price==='string')line(l.price,place.price);
  if(Array.isArray(place.rooms)){for(const room of place.rooms.slice(0,10)){if(!room||typeof room!=='object')continue;const p=document.createElement('p');p.textContent=[room.name||l.rooms,room.price&&room.currency?room.price+' '+room.currency:''].filter(Boolean).join(' · ');card.append(p)}}
- // Coordinates remain available internally for routing, not displayed in the visitor card.
- const url=typeof place.map_url==='string'&&place.map_url.startsWith('https://www.openstreetmap.org/')?place.map_url:'';if(url){const link=document.createElement('a');link.href=url;link.target='_blank';link.rel='noopener noreferrer';link.textContent=t.openMap;card.append(link)}
- const back=document.createElement('button');back.type='button';back.className='primary-btn';back.textContent=t.backResults;back.addEventListener('click',()=>renderModulePlaces(state.moduleSearchResults));body.append(card,back);$('moduleLayerTitle').textContent=t.placeDetails;body.scrollTop=0;
+ const url=typeof place.map_url==='string'&&place.map_url.startsWith('https://www.openstreetmap.org/')?place.map_url:'';
+ if(url){const link=document.createElement('a');link.href=url;link.target='_blank';link.rel='noopener noreferrer';link.textContent=t.openMap;card.append(link)}
+ const osmAttribution=document.createElement('p'),osmAttributionLink=document.createElement('a');
+ osmAttributionLink.href='https://www.openstreetmap.org/copyright';osmAttributionLink.target='_blank';
+ osmAttributionLink.rel='noopener noreferrer';osmAttributionLink.textContent='© OpenStreetMap contributors';
+ osmAttribution.append(osmAttributionLink);card.append(osmAttribution);
+ const back=document.createElement('button');back.type='button';back.className='primary-btn';back.textContent=t.backResults;
+ back.addEventListener('click',()=>renderModulePlaces(state.moduleSearchResults));
+ body.append(card,back);$('moduleLayerTitle').textContent=t.placeDetails;body.scrollTop=0;
 }
 const QUICK_SEARCH_ENGLISH={
 'Benzinării':'Find petrol stations near me.',
@@ -21264,6 +21435,40 @@ Object.assign(POCKET_DIALOG_TEXT,{
 "Preparing response…":{fr:"Préparation de la réponse…",de:"Antwort wird vorbereitet…",it:"Preparazione della risposta…",es:"Preparando respuesta…",pt:"A preparar a resposta…",nl:"Antwoord voorbereiden…",ru:"Готовлю ответ…",pl:"Przygotowuję odpowiedź…"},
 "Pocket AI is preparing a response…":{fr:"Pocket AI prépare une réponse…",de:"Pocket AI bereitet eine Antwort vor…",it:"Pocket AI sta preparando una risposta…",es:"Pocket AI está preparando una respuesta…",pt:"Pocket AI está a preparar uma resposta…",nl:"Pocket AI bereidt een antwoord voor…",ru:"Pocket AI готовит ответ…",pl:"Pocket AI przygotowuje odpowiedź…"},
 "Information":{fr:"Informations",de:"Informationen",it:"Informazioni",es:"Información",pt:"Informações",nl:"Informatie",ru:"Информация",pl:"Informacje"}
+});
+Object.assign(POCKET_DIALOG_TEXT,{
+"Description":{fr:"Description",de:"Beschreibung",it:"Descrizione",es:"Descripción",pt:"Descrição",nl:"Beschrijving",ru:"Описание",pl:"Opis"},
+"Opening hours":{fr:"Horaires d’ouverture",de:"Öffnungszeiten",it:"Orari di apertura",es:"Horario de apertura",pt:"Horário de funcionamento",nl:"Openingstijden",ru:"Часы работы",pl:"Godziny otwarcia"},
+"Open 24/7":{fr:"Ouvert 24 h/24",de:"Rund um die Uhr geöffnet",it:"Aperto 24 ore su 24",es:"Abierto 24/7",pt:"Aberto 24 horas por dia",nl:"24 uur per dag open",ru:"Открыто круглосуточно",pl:"Otwarte całą dobę"},
+"Closed":{fr:"Fermé",de:"Geschlossen",it:"Chiuso",es:"Cerrado",pt:"Fechado",nl:"Gesloten",ru:"Закрыто",pl:"Zamknięte"},
+"Cuisine":{fr:"Cuisine",de:"Küche",it:"Cucina",es:"Tipo de cocina",pt:"Cozinha",nl:"Keuken",ru:"Кухня",pl:"Kuchnia"},
+"Operator":{fr:"Exploitant",de:"Betreiber",it:"Gestore",es:"Operador",pt:"Operador",nl:"Exploitant",ru:"Оператор",pl:"Operator"},
+"Wheelchair access":{fr:"Accès en fauteuil roulant",de:"Rollstuhlzugang",it:"Accesso in sedia a rotelle",es:"Acceso en silla de ruedas",pt:"Acesso para cadeira de rodas",nl:"Rolstoeltoegang",ru:"Доступ для инвалидных колясок",pl:"Dostęp dla wózków inwalidzkich"},
+"Accessible toilet":{fr:"Toilettes accessibles",de:"Barrierefreies WC",it:"Toilette accessibile",es:"Aseo accesible",pt:"Casa de banho acessível",nl:"Toegankelijk toilet",ru:"Доступный туалет",pl:"Dostępna toaleta"},
+"Toilets":{fr:"Toilettes",de:"Toiletten",it:"Servizi igienici",es:"Aseos",pt:"Casas de banho",nl:"Toiletten",ru:"Туалеты",pl:"Toalety"},
+"Internet access":{fr:"Accès à Internet",de:"Internetzugang",it:"Accesso a Internet",es:"Acceso a Internet",pt:"Acesso à Internet",nl:"Internettoegang",ru:"Доступ в интернет",pl:"Dostęp do internetu"},
+"Delivery":{fr:"Livraison",de:"Lieferung",it:"Consegna",es:"Entrega",pt:"Entrega",nl:"Bezorging",ru:"Доставка",pl:"Dostawa"},
+"Takeaway":{fr:"À emporter",de:"Zum Mitnehmen",it:"Da asporto",es:"Para llevar",pt:"Para levar",nl:"Afhalen",ru:"На вынос",pl:"Na wynos"},
+"Outdoor seating":{fr:"Terrasse",de:"Außenplätze",it:"Posti all’aperto",es:"Terraza",pt:"Lugares ao ar livre",nl:"Buitenterras",ru:"Места на открытом воздухе",pl:"Miejsca na zewnątrz"},
+"Reservation":{fr:"Réservation",de:"Reservierung",it:"Prenotazione",es:"Reserva",pt:"Reserva",nl:"Reservering",ru:"Бронирование",pl:"Rezerwacja"},
+"Drive-through":{fr:"Service au volant",de:"Drive-in",it:"Servizio drive-through",es:"Autoservicio",pt:"Drive-through",nl:"Drive-through",ru:"Обслуживание в автомобиле",pl:"Obsługa zmotoryzowanych"},
+"Services":{fr:"Services",de:"Dienstleistungen",it:"Servizi",es:"Servicios",pt:"Serviços",nl:"Voorzieningen",ru:"Услуги",pl:"Usługi"},
+"Yes":{fr:"Oui",de:"Ja",it:"Sì",es:"Sí",pt:"Sim",nl:"Ja",ru:"Да",pl:"Tak"},
+"No":{fr:"Non",de:"Nein",it:"No",es:"No",pt:"Não",nl:"Nee",ru:"Нет",pl:"Nie"},
+"Limited":{fr:"Limité",de:"Eingeschränkt",it:"Limitato",es:"Limitado",pt:"Limitado",nl:"Beperkt",ru:"Ограничено",pl:"Ograniczony"},
+"Designated":{fr:"Aménagé",de:"Ausgewiesen",it:"Attrezzato",es:"Adaptado",pt:"Adaptado",nl:"Aangewezen",ru:"Оборудовано",pl:"Przystosowany"},
+"Wired":{fr:"Câblé",de:"Kabelgebunden",it:"Cablato",es:"Por cable",pt:"Com fios",nl:"Bekabeld",ru:"Проводной",pl:"Przewodowy"},
+"For customers":{fr:"Pour les clients",de:"Für Kunden",it:"Per i clienti",es:"Para clientes",pt:"Para clientes",nl:"Voor klanten",ru:"Для клиентов",pl:"Dla klientów"},
+"Public":{fr:"Public",de:"Öffentlich",it:"Pubblico",es:"Público",pt:"Público",nl:"Openbaar",ru:"Общественный",pl:"Publiczny"},
+"Free":{fr:"Gratuit",de:"Kostenlos",it:"Gratuito",es:"Gratis",pt:"Gratuito",nl:"Gratis",ru:"Бесплатно",pl:"Bezpłatny"},
+"Paid":{fr:"Payant",de:"Kostenpflichtig",it:"A pagamento",es:"De pago",pt:"Pago",nl:"Betaald",ru:"Платно",pl:"Płatny"},
+"Limited wheelchair access":{fr:"Accès limité en fauteuil roulant",de:"Eingeschränkter Rollstuhlzugang",it:"Accesso limitato in sedia a rotelle",es:"Acceso limitado en silla de ruedas",pt:"Acesso limitado para cadeira de rodas",nl:"Beperkte rolstoeltoegang",ru:"Ограниченный доступ для инвалидных колясок",pl:"Ograniczony dostęp dla wózków inwalidzkich"},
+"Photo source":{fr:"Source de la photo",de:"Fotoquelle",it:"Fonte della foto",es:"Fuente de la foto",pt:"Fonte da fotografia",nl:"Fotobron",ru:"Источник фотографии",pl:"Źródło zdjęcia"},
+"Licence":{fr:"Licence",de:"Lizenz",it:"Licenza",es:"Licencia",pt:"Licença",nl:"Licentie",ru:"Лицензия",pl:"Licencja"},
+"Wikimedia Commons photo":{fr:"Photo Wikimedia Commons",de:"Wikimedia-Commons-Foto",it:"Foto Wikimedia Commons",es:"Foto de Wikimedia Commons",pt:"Fotografia Wikimedia Commons",nl:"Wikimedia Commons-foto",ru:"Фотография Wikimedia Commons",pl:"Zdjęcie z Wikimedia Commons"},
+"Email":{fr:"E-mail",de:"E-Mail",it:"E-mail",es:"Correo electrónico",pt:"E-mail",nl:"E-mail",ru:"Электронная почта",pl:"E-mail"},
+"Place source: OpenStreetMap":{fr:"Source du lieu : OpenStreetMap",de:"Standortquelle: OpenStreetMap",it:"Fonte del luogo: OpenStreetMap",es:"Fuente del lugar: OpenStreetMap",pt:"Fonte do local: OpenStreetMap",nl:"Locatiebron: OpenStreetMap",ru:"Источник места: OpenStreetMap",pl:"Źródło miejsca: OpenStreetMap"},
+"Verified source":{fr:"Source vérifiée",de:"Verifizierte Quelle",it:"Fonte verificata",es:"Fuente verificada",pt:"Fonte verificada",nl:"Geverifieerde bron",ru:"Проверенный источник",pl:"Zweryfikowane źródło"}
 });
 function dialogText(ro,en){
  const lang=state.language||'ro';
