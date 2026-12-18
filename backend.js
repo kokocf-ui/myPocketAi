@@ -1014,6 +1014,30 @@ function transitBoardingStop(legs){
 }
 
 const normalizeGeoName=value=>String(value||"").normalize("NFKD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^\p{L}\p{N}]+/gu," ").trim();
+function extractLocalTourismTarget(message){
+ const raw=String(message||'').trim();
+ const normalized=raw.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/\s+/g,' ').trim();
+ const patterns=[
+  /^(?:ce\s+)?(?:obiective(?:\s+turistice)?|atractii?(?:\s+turistice)?|locuri(?:\s+turistice)?\s+de\s+vizitat)\s+(?:(?:sunt|gasesc|se\s+gasesc|se\s+pot\s+vizita)\s+)?(?:in|la|din)\s+(.+?)[?.!]*$/u,
+  /^ce\s+(?:(?:sa\s+)?(?:vizitez|pot\s+vizita|merita\s+vizitat(?:e)?)|pot\s+vedea)\s+(?:in|la|din)\s+(.+?)[?.!]*$/u,
+  /^(?:tourist\s+attractions|attractions|sights|places\s+to\s+visit|things\s+to\s+(?:see|do))\s+(?:in|near)\s+(.+?)[?.!]*$/u,
+  /^what\s+(?:are\s+)?(?:the\s+)?(?:tourist\s+attractions|attractions|sights|places\s+to\s+visit|things\s+to\s+see)\s+(?:in|near)\s+(.+?)[?.!]*$/u,
+  /^what\s+(?:to\s+(?:see|visit)|should\s+i\s+visit|can\s+i\s+visit)\s+(?:in|near)\s+(.+?)[?.!]*$/u,
+  /^(?:sites\s+touristiques|attractions\s+touristiques|lieux\s+a\s+visiter)\s+(?:a|dans|de)\s+(.+?)[?.!]*$/u,
+  /^que\s+(?:visiter|voir)\s+(?:a|dans)\s+(.+?)[?.!]*$/u,
+  /^sehenswurdigkeiten\s+in\s+(.+?)[?.!]*$/u,
+  /^(?:attrazioni\s+turistiche|luoghi\s+da\s+visitare)\s+(?:a|in)\s+(.+?)[?.!]*$/u,
+  /^(?:atracciones\s+turisticas|lugares\s+que\s+visitar)\s+en\s+(.+?)[?.!]*$/u,
+  /^(?:atracoes\s+turisticas|lugares\s+para\s+visitar)\s+em\s+(.+?)[?.!]*$/u
+ ];
+ for(const pattern of patterns){
+  const match=pattern.exec(normalized);if(!match?.[1])continue;
+  const captured=match[1].trim(),offset=match[0].lastIndexOf(captured);
+  const target=raw.slice(match.index+offset,match.index+offset+captured.length).replace(/[?!.,;:]+$/u,'').trim();
+  if(target.length>=2&&target.length<=90)return {target};
+ }
+ return null;
+}
 const countryNameCodes=(()=>{
  const names=new Map();
  const codes="AD AE AF AG AI AL AM AO AQ AR AS AT AU AW AX AZ BA BB BD BE BF BG BH BI BJ BL BM BN BO BQ BR BS BT BV BW BY BZ CA CC CD CF CG CH CI CK CL CM CN CO CR CU CV CW CX CY CZ DE DJ DK DM DO DZ EC EE EG EH ER ES ET FI FJ FK FM FO FR GA GB GD GE GF GG GH GI GL GM GN GP GQ GR GS GT GU GW GY HK HM HN HR HT HU ID IE IL IM IN IO IQ IR IS IT JE JM JO JP KE KG KH KI KM KN KP KR KW KY KZ LA LB LC LI LK LR LS LT LU LV LY MA MC MD ME MF MG MH MK ML MM MN MO MP MQ MR MS MT MU MV MW MX MY MZ NA NC NE NF NG NI NL NO NP NR NU NZ OM PA PE PF PG PH PK PL PM PN PR PS PT PW PY QA RE RO RS RU RW SA SB SC SD SE SG SH SI SJ SK SL SM SN SO SR SS ST SV SX SY SZ TC TD TF TG TH TJ TK TL TM TN TO TR TT TV TW TZ UA UG UM US UY UZ VA VC VE VG VI VN VU WF WS YE YT ZA ZM ZW".split(" ");
@@ -1033,6 +1057,39 @@ function geographicProofHasCountry(proof,countryCode){
  }
  return false;
 }
+// Wikidata labels let country facts follow the selected UI language without
+// guessing a translation from the language of the user's question.
+const localizedCapitalCache=new Map();
+async function getLocalizedCountryCapital(countryCode,locale,sourceCapital){
+ const code=String(countryCode||'').toUpperCase(),fallback=String(sourceCapital||'').trim().slice(0,90);
+ const language=['ro','en','fr','de','it','es','pt','nl','ru','pl'].includes(locale)?locale:'en';
+ if(!fallback)return {name:'',language};
+ if(language==='en'||! /^[A-Z]{2}$/.test(code))return {name:fallback,language:'en'};
+ const key=code+'|'+language+'|'+normalizeGeoName(fallback),cached=localizedCapitalCache.get(key);
+ if(cached&&cached.expires>Date.now())return cached.value;
+ const query=[
+  'PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>',
+  'SELECT ?capital ?localLabel ?englishLabel WHERE {',
+  ' ?country wdt:P297 "'+code+'"; wdt:P36 ?capital.',
+  ' OPTIONAL { ?capital rdfs:label ?localLabel. FILTER(LANG(?localLabel)="'+language+'") }',
+  ' OPTIONAL { ?capital rdfs:label ?englishLabel. FILTER(LANG(?englishLabel)="en") }',
+  '} LIMIT 20'
+ ].join('\n');
+ let value={name:fallback,language:'en'};
+ try{
+  const url=new URL('https://query.wikidata.org/sparql');url.searchParams.set('query',query);url.searchParams.set('format','json');
+  const response=await fetch(url,{headers:{Accept:'application/sparql-results+json','User-Agent':'PocketAI/1.0 (localized country capital)'},signal:AbortSignal.timeout(2400)});
+  if(response.ok){
+   const rows=(await response.json()).results?.bindings||[];
+   const match=rows.find(row=>normalizeGeoName(row.englishLabel?.value)===normalizeGeoName(fallback));
+   const label=String(match?.localLabel?.value||'').trim();
+   if(label)value={name:label.slice(0,90),language};
+  }
+ }catch{}
+ localizedCapitalCache.set(key,{value,expires:Date.now()+15*60*1000});
+ return value;
+}
+
 // Cached ISO country reference data (mledoze/countries, ODbL). Only display
 // values when the source successfully returns real country data.
 let countryMetadataIndex=null,countryMetadataExpires=0,countryMetadataPromise=null;
@@ -1053,7 +1110,8 @@ async function countryMetadata(code,locale='ro'){
  const languageDisplay=new Intl.DisplayNames([locale],{type:'language'});
  const currencies=Object.entries(record.currencies||{}).map(([id,v])=>{let name;try{name=currencyDisplay.of(id)}catch{}return {code:id,name:name||v?.name||id,symbol:v?.symbol||''}}).slice(0,8);
  const languages=Object.entries(record.languages||{}).map(([id,name])=>{let label;try{label=languageDisplay.of(id)}catch{}return label&&label!==id?label:name}).slice(0,15);
- return {country_code:code,currencies,languages,capital:String(record.capital?.[0]||'').slice(0,90),english_name:String(record.name?.common||'').slice(0,100),area_km2:Number.isFinite(Number(record.area))?Number(record.area):null,timezones:(record.timezones||[]).filter(x=>typeof x==='string').slice(0,6),source:'https://github.com/mledoze/countries',language_scope:'official'};
+ const sourceCapital=String(record.capital?.[0]||'').slice(0,90),capital=await getLocalizedCountryCapital(code,locale,sourceCapital);
+ return {country_code:code,currencies,languages,capital:capital.name,source_capital:sourceCapital,capital_language:capital.language,english_name:String(record.name?.common||'').slice(0,100),area_km2:Number.isFinite(Number(record.area))?Number(record.area):null,timezones:(record.timezones||[]).filter(x=>typeof x==='string').slice(0,6),source:'https://github.com/mledoze/countries',language_scope:'official'};
 }
 
 // Verified administrative city lists, separate from tourism queries.
@@ -1133,7 +1191,7 @@ async function getCountryHighlights(wikibaseItem,locale='ro',scope='country'){
    const lat=point?Number(point[2]):NaN,lon=point?Number(point[1]):NaN;
    if(!q||!name||/^Q\d+$/.test(name)||seen.has(q)||!Number.isFinite(lat)||!Number.isFinite(lon)||Math.abs(lat)>90||Math.abs(lon)>180)continue;
    seen.add(q);
-   const place={name:name.slice(0,95),description:String(row.siteDescription?.value||'').slice(0,140),latitude:lat,longitude:lon,url:'https://www.wikidata.org/wiki/'+q};
+   const place={name:name.slice(0,95),description:String(row.siteDescription?.value||'').slice(0,140),latitude:lat,longitude:lon,url:'https://www.wikidata.org/wiki/'+q,source_url:'https://www.wikidata.org/'};
    if(row.kind?.value==='city'&&cities.length<5)cities.push(place);
    else if(row.kind?.value==='sight'&&sights.length<7)sights.push(place);
    if(cities.length>=5&&sights.length>=7)break;
@@ -1149,7 +1207,7 @@ async function getCountryHighlights(wikibaseItem,locale='ro',scope='country'){
 // both its exact name and country. This supports a usable capital fallback when
 // Wikidata has no city coordinates, without routing to an ambiguous homonym.
 async function getVerifiedCapitalPoint(facts,apiKey){
- const code=String(facts?.country_code||'').toUpperCase(),capital=String(facts?.capital||'').trim();
+ const code=String(facts?.country_code||'').toUpperCase(),capital=String(facts?.source_capital||facts?.capital||'').trim();
  if(!/^[A-Z]{2}$/.test(code)||!capital||!apiKey)return null;
  try{
   const geocode=new URL('https://api.geoapify.com/v1/geocode/search');
@@ -1239,12 +1297,70 @@ async function getCountryWideSights(facts,apiKey,locale='ro'){
     if(pass===0&&(cityCount>0||regionCount>0))continue;
     if(pass===1&&(cityCount>0||regionCount>=2))continue;
     if(pass===2&&cityCount>=2)continue;
-    chosen.push({name:p.name,description:p.description,latitude:p.latitude,longitude:p.longitude,url:p.url,source:p.source});
+    chosen.push({name:p.name,description:p.description,latitude:p.latitude,longitude:p.longitude,url:p.url,source:p.source,source_url:'https://www.openstreetmap.org/'});
     chosenNames.add(key);cityCounts.set(p._city,cityCount+1);regionCounts.set(p._region,regionCount+1);
    }
   }
   return chosen;
  }catch{return []}
+}
+
+// Locality tourism entries must come from mapped POIs scoped to the verified
+// settlement boundary. When a boundary ID is unavailable, use a small nearby
+// sample and label it as nearby rather than claiming it is inside the town.
+async function getVerifiedLocalityAttractions({name,countryCode,coordinates,verifiedPlace=null,apiKey,locale='ro'}={}){
+ const target=String(name||'').trim(),targetKey=normalizeGeoName(target),code=String(countryCode||'').toUpperCase();
+ const validPoint=value=>value&&value.latitude!==null&&value.latitude!==undefined&&value.longitude!==null&&value.longitude!==undefined&&
+  Number.isFinite(Number(value.latitude))&&Number.isFinite(Number(value.longitude))&&Math.abs(Number(value.latitude))<=90&&Math.abs(Number(value.longitude))<=180;
+ const exactPlace=value=>{
+  if(!value||!targetKey)return false;
+  const names=[value.city,value.town,value.village,value.municipality,value.name].filter(Boolean);
+  return names.some(v=>normalizeGeoName(v)===targetKey)&&(!code||String(value.country_code||'').toUpperCase()===code)&&validPoint({latitude:value.lat,longitude:value.lon});
+ };
+ if(!targetKey||!apiKey)return {attractions:[],scope:'locality_unavailable',source:null};
+ let place=exactPlace(verifiedPlace)?verifiedPlace:null;
+ if(!place&&validPoint(coordinates)){
+  try{
+   const geocode=new URL('https://api.geoapify.com/v1/geocode/search');
+   geocode.searchParams.set('text',[target,code].filter(Boolean).join(', '));geocode.searchParams.set('type','city');
+   geocode.searchParams.set('limit','8');geocode.searchParams.set('apiKey',apiKey);
+   const response=await fetch(geocode,{signal:AbortSignal.timeout(2600)});
+   if(response.ok){
+    const candidates=(await response.json()).features||[];
+    place=candidates.map(feature=>feature.properties||{}).find(exactPlace)||null;
+   }
+  }catch{}
+ }
+ const point=validPoint(place)?{latitude:Number(place.lat),longitude:Number(place.lon)}:
+  validPoint(coordinates)?{latitude:Number(coordinates.latitude),longitude:Number(coordinates.longitude)}:null;
+ if(!point)return {attractions:[],scope:'locality_unavailable',source:null};
+ const placeId=typeof place?.place_id==='string'&&place.place_id.length>=16?place.place_id:'';
+ const scope=placeId?'locality_boundary':'locality_nearby_sample';
+ try{
+  const url=new URL('https://api.geoapify.com/v2/places');
+  url.searchParams.set('categories','tourism.attraction,tourism.sights,entertainment.museum,tourism.artwork');
+  url.searchParams.set('filter',placeId?'place:'+placeId:'circle:'+point.longitude+','+point.latitude+',5000');
+  if(!placeId)url.searchParams.set('bias','proximity:'+point.longitude+','+point.latitude);
+  url.searchParams.set('limit','40');url.searchParams.set('apiKey',apiKey);
+  if(['ro','en','fr','de','it','es','pt','nl','ru','pl'].includes(locale))url.searchParams.set('lang',locale);
+  const response=await fetch(url,{signal:AbortSignal.timeout(3000)});
+  if(!response.ok)return {attractions:[],scope,source:'https://www.openstreetmap.org/'};
+  const attractions=[],seen=new Set();
+  for(const feature of (await response.json()).features||[]){
+   const p=feature.properties||{},poiName=String(p.name||'').trim(),key=normalizeGeoName(poiName);
+   const latitude=Number(p.lat),longitude=Number(p.lon),placeNames=[p.city,p.town,p.village,p.municipality].filter(Boolean);
+   if(!key||seen.has(key)||p.lat==null||p.lon==null||!Number.isFinite(latitude)||!Number.isFinite(longitude)||Math.abs(latitude)>90||Math.abs(longitude)>180)continue;
+   if(code&&String(p.country_code||'').toUpperCase()!==code)continue;
+   if(placeNames.length&&!placeNames.some(value=>normalizeGeoName(value)===targetKey))continue;
+   seen.add(key);
+   attractions.push({name:poiName.slice(0,95),description:String(placeNames[0]||p.state||p.region||'').slice(0,120),
+    address:String(p.formatted||'').slice(0,180),latitude,longitude,
+    url:'https://www.openstreetmap.org/?mlat='+latitude+'&mlon='+longitude+'#map=16/'+latitude+'/'+longitude,
+    source:'OpenStreetMap'});
+   if(attractions.length>=8)break;
+  }
+  return {attractions,scope,source:'https://www.openstreetmap.org/'};
+ }catch{return {attractions:[],scope,source:'https://www.openstreetmap.org/'}}
 }
 
 function geoQueryParts(query){
@@ -4242,7 +4358,8 @@ async function handleBackendRequest(request, env, runtime={}) {
     // and recognized countries/landmarks. Never mistake a nearby shop name for a country.
     const countryAliases={franta:'Franța',france:'France',romania:'România',germania:'Germania',germany:'Germany',italia:'Italia',italy:'Italy',spania:'Spania',spain:'Spain',anglia:'Anglia',england:'England',londra:'Londra',london:'London',paris:'Paris',nantes:'Nantes',barcelona:'Barcelona',oradea:'Oradea',bucuresti:'București',rome:'Roma',roma:'Roma',portugalia:'Portugalia',polonia:'Polonia',poland:'Poland',japonia:'Japonia',japan:'Japan',grecia:'Grecia',greece:'Greece',turcia:'Turcia',turkey:'Turkey',statele_unite:'Statele Unite ale Americii',usa:'United States'};
     const normalizeTopic=v=>String(v||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'_').replace(/^_|_$/g,'');
-    const bareTopic=message.replace(/^(?:prezintă-mi|prezinta-mi|prezintă|prezinta|povestește-mi despre|povesteste-mi despre|descrie-mi|spune-mi despre|informații despre|informatii despre|ce știi despre|ce stii despre|descrie|tell me about|information about|what is|who is)\s+/i,'').replace(/^(?:orașul|orasul|municipiul|city of)\s+/i,'').replace(/[?.!]+$/,'').trim();
+    const localTourismQuery=extractLocalTourismTarget(message);
+    const bareTopic=localTourismQuery?.target||message.replace(/^(?:prezintă-mi|prezinta-mi|prezintă|prezinta|povestește-mi despre|povesteste-mi despre|descrie-mi|spune-mi despre|informații despre|informatii despre|ce știi despre|ce stii despre|descrie|tell me about|information about|what is|who is)\s+/i,'').replace(/^(?:orașul|orasul|municipiul|city of)\s+/i,'').replace(/[?.!]+$/,'').trim();
     const parts=bareTopic.split(',').map(x=>x.trim()).filter(Boolean);
     const countrySuffixName=normalizeGeoName(parts[1]);
     // Georgia is both a country and a U.S. state; leave that suffix ambiguous.
@@ -4254,13 +4371,14 @@ async function handleBackendRequest(request, env, runtime={}) {
     const possibleCity=parts.length<=2&&parts[0]?.split(/\s+/).length<=3&&/^[\p{L}\s.'-]{3,65}$/u.test(parts[0]||'')&&!/^(?:magazin|market|aldi|tesco|lidl|hotel|restaurant|pub|coffee|decathlon|sport direct)$/i.test(parts[0]||'');
     const geographicNameEvidence=knownTopic||countryNameCodes.has(normalizeGeoName(bareTopic))
       ||['alba','victoria','reading','nice','bath'].includes(normalizeGeoName(bareTopic))
-      ||assistantUnderstandRequest(message).allowImplicitLocation;
-    const cityLookup=geographicNameEvidence&&!seekingRoute&&!data.quick_place_search&&possibleCity&&!explicitKnowledge&&!knownTopic&&!countrySuffix&&parts.length===1;
+      ||Boolean(localTourismQuery)||assistantUnderstandRequest(message).allowImplicitLocation;
+    const cityLookup=geographicNameEvidence&&!seekingRoute&&!data.quick_place_search&&possibleCity&&!explicitKnowledge&&
+      (!knownTopic||Boolean(localTourismQuery))&&!countrySuffix&&(parts.length===1||Boolean(localTourismQuery));
 
     // Resolve short ambiguous names, including explicit knowledge questions such as
     // "Spune-mi despre Alba", before deciding on encyclopedia or geography.
     // Geography and encyclopaedia are separate destinations; Wikipedia text is never routable by itself.
-    const entityChoiceEligible=geographicNameEvidence&&!seekingRoute&&!data.quick_place_search&&(!knownTopic||topicKey==='paris')&&parts.length===1&&
+    const entityChoiceEligible=geographicNameEvidence&&!localTourismQuery&&!seekingRoute&&!data.quick_place_search&&(!knownTopic||topicKey==='paris')&&parts.length===1&&
       /^[\p{L}][\p{L}\s'-]{2,39}$/u.test(bareTopic)&&bareTopic.split(/\s+/).length===1&&
       !countryNameCodes.has(normalizeGeoName(bareTopic))&&!/^(?:magazin|market|restaurant|hotel|pub|cafe|farmacie)$/i.test(bareTopic);
     if(entityChoiceEligible){
@@ -4419,17 +4537,42 @@ async function handleBackendRequest(request, env, runtime={}) {
     if(cityLookup&&env.GEOAPIFY_API_KEY&&!data.selected_geographic_entity){
       try{
         const url=new URL('https://api.geoapify.com/v1/geocode/search');
-        url.searchParams.set('text',parts[0]);url.searchParams.set('limit','10');url.searchParams.set('apiKey',env.GEOAPIFY_API_KEY);
+        const lookupText=localTourismQuery?parts.join(', '):parts[0];
+        url.searchParams.set('text',lookupText);url.searchParams.set('limit','10');url.searchParams.set('apiKey',env.GEOAPIFY_API_KEY);
+        if(localTourismQuery)url.searchParams.set('type','city');
         const res=await fetch(url,{signal:AbortSignal.timeout(5000)}),geo=await res.json();
         const norm=n=>String(n||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
         const matches=(geo.features||[]).filter(f=>{
           const p=f.properties||{};
-          return /^(city|town|village|municipality|suburb|district|locality|county|other)$/.test(String(p.result_type||p.type||''))&&[p.city,p.town,p.village,p.municipality,p.name].some(v=>norm(v)===norm(parts[0]))&&Number.isFinite(Number(p.lat))&&Number.isFinite(Number(p.lon));
+          return /^(city|town|village|municipality|suburb|district|locality|county|other)$/.test(String(p.result_type||p.type||''))&&
+           [p.city,p.town,p.village,p.municipality,p.name].some(v=>norm(v)===norm(parts[0]))&&p.lat!=null&&p.lon!=null&&
+           Number.isFinite(Number(p.lat))&&Number.isFinite(Number(p.lon))&&Math.abs(Number(p.lat))<=90&&Math.abs(Number(p.lon))<=180;
         });
+        if(localTourismQuery&&matches.length){
+          const distinct=new Map();
+          for(const feature of matches){
+            const p=feature.properties||{},key=[String(p.country_code||'').toUpperCase(),normalizeGeoName(p.state||p.region||p.county||''),
+              Math.round(Number(p.lat)*100),Math.round(Number(p.lon)*100)].join('|');
+            if(!distinct.has(key))distinct.set(key,p);
+          }
+          if(distinct.size>1){
+            const targetName=parts[0],reply=lang==='ro'?'Am găsit mai multe localități numite „'+targetName+'”. Precizează județul sau țara ca să verific obiectivele potrivite.':'Several places are named “'+targetName+'”. Add the county or country so I can verify the right sights.';
+            return json({app:'Pocket AI',version:API_VERSION,status:'success',language:lang,message_received:message,reply,
+              needs_location_clarification:true,location_source:'ambiguous_place_name',ai_generated:false});
+          }
+        }
         if(matches.length)verifiedCity=matches[0].properties;
       }catch{}
     }
-    if(!seekingRoute&&!data.travel_mode&&!data.route_profile&&(knownTopic||explicitKnowledge||countrySuffix||verifiedCity||data.selected_geographic_entity)&&bareTopic.length>=2&&bareTopic.length<=90&&!data.quick_place_search){
+    // A matching encyclopedia article is not enough to disambiguate a town name.
+    // Require an exact map lookup for local sightseeing; countries follow their
+    // separate country-profile path and must not be mistaken for city results.
+    if(localTourismQuery&&!verifiedCity&&!countryNameCodes.has(normalizeGeoName(bareTopic))){
+      const reply=lang==='ro'?'Nu am putut verifica localitatea „'+parts[0]+'”. Precizează județul sau țara; nu voi inventa obiective turistice.':'I could not verify the locality “'+parts[0]+'”. Add its county or country; I will not invent tourist sights.';
+      return json({app:'Pocket AI',version:API_VERSION,status:'success',language:lang,message_received:message,reply,
+       needs_location_clarification:true,source_unavailable:true,ai_generated:false});
+    }
+    if(!seekingRoute&&!data.travel_mode&&!data.route_profile&&(knownTopic||explicitKnowledge||countrySuffix||verifiedCity||data.selected_geographic_entity||localTourismQuery)&&bareTopic.length>=2&&bareTopic.length<=90&&!data.quick_place_search){
       // Selection from a disambiguation table must load the selected geographic
       // identity, NOT the unrelated bare homonym (e.g. Alba in Scotland).
       const rawSelection=data.selected_geographic_entity;
@@ -4472,6 +4615,11 @@ async function handleBackendRequest(request, env, runtime={}) {
            const communeOk=!commune||proof.includes(commune);
            const countryOk=geographicProofHasCountry(proof,geographicSelection.code);
            if(!regionOk&&!communeOk||!countryOk&&geographicSelection.type!=='region')continue;
+          }
+          if(localTourismQuery&&verifiedCity){
+           const verifiedName=normalizeWiki(verifiedCity.city||verifiedCity.town||verifiedCity.village||verifiedCity.municipality||parts[0]);
+           const articleName=normalizeWiki(d.title||title);
+           if(articleName!==verifiedName&&articleName!==normalizeWiki(title))continue;
           }
           article={title:d.title||title,description:d.description||'',extract:d.extract.slice(0,1700),image:d.thumbnail?.source||'',url:d.content_urls?.desktop?.page||'',coordinates:d.coordinates?.lat!==undefined?{latitude:d.coordinates.lat,longitude:d.coordinates.lon}:null,wikibase_item:/^Q[1-9]\d*$/.test(String(d.wikibase_item||''))?d.wikibase_item:null,language};break;
         }catch{}
@@ -4579,8 +4727,9 @@ async function handleBackendRequest(request, env, runtime={}) {
         const geoIntentText=String(message||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
         const regionalName=String(article.title||'')+' '+String(article.description||'');
         const explicitCountyQuery=/(?:^|\s)(?:judet(?:ul)?|county|province|provincia|departament(?:ul)?|department|district)(?:\s|$)/i.test(geoIntentText);
+        const cityArticle=/\b(?:oraș|oras|municipiu|comună|comuna|sat|localitate|city|town|village|municipality|township)\b/i.test(String(article.description||''));
         const regionalArticle=/(?:jude[țt](?:ul)?|county|province|provincia|département|department|administrative region|regiune administrativă)/i.test(regionalName)
-          && !/(?:county seat|reședința județului|resedinta judetului|capitala județului)/i.test(String(article.description||''));
+          && !cityArticle&&!/(?:county seat|reședința județului|resedinta judetului|capitala județului)/i.test(String(article.description||''));
         const isRegionProfile=!encyclopedicOnly&&!isCountryProfile&&(explicitCountyQuery||regionalArticle);
         article.is_region=isRegionProfile;
         if(isRegionProfile){const parentCode=/^(?:județ(?:ul)?|judet(?:ul)?)\b/i.test(String(article.title||''))?'RO':countryCode; if(/^[A-Z]{2}$/.test(parentCode)){article.parent_country_code=parentCode;try{article.parent_country=new Intl.DisplayNames([lang],{type:'region'}).of(parentCode)}catch{}}}
@@ -4632,14 +4781,9 @@ async function handleBackendRequest(request, env, runtime={}) {
           }else if(article.major_cities?.length&&!article.localities_source){
             article.localities_source='https://www.wikidata.org/';
           }
-          // Prefer independently notable Wikidata landmarks. Geoapify country-boundary
-          // records are supplemental, not a replacement for nationwide coverage.
-          const fallbackLandmarks={
- RO:[['Castelul Bran','Bran, Brașov',45.515,25.367],['Castelul Peleș','Sinaia, Prahova',45.359,25.542],['Salina Turda','Turda, Cluj',46.587,23.787],['Cetatea Alba Carolina','Alba Iulia',46.068,23.571],['Delta Dunării','Tulcea',45.165,29.335],['Mănăstirea Voroneț','Gura Humorului',47.517,25.864],['Cimitirul Vesel','Săpânța',47.971,23.695],['Sarmizegetusa Regia','Hunedoara',45.623,23.309]],
- ES:[['Sagrada Família','Barcelona',41.4036,2.1744],['Alhambra','Granada',37.1761,-3.5881],['Museo del Prado','Madrid',40.4138,-3.6921],['Park Güell','Barcelona',41.4145,2.1527],['Mezquita-Catedral','Córdoba',37.879,-4.7794],['Catedral de Santiago','Santiago de Compostela',42.8806,-8.5448],['Ciudad de las Artes y las Ciencias','Valencia',39.4549,-0.3505],['Real Alcázar','Sevilla',37.383,-5.9903]]
- };
- const fallback=(fallbackLandmarks[countryCode]||[]).map(([name,description,latitude,longitude])=>({name,description,latitude,longitude,url:'https://www.openstreetmap.org/?mlat='+latitude+'&mlon='+longitude}));
- const candidates=[...fallback,...(highlights?.sights||[]),...nationwide],unique=new Set(),cityCounts=new Map();
+          // Use only independently sourced Wikidata or boundary-scoped Geoapify
+          // records. Never manufacture a country tourist list from hard-coded names.
+          const candidates=[...(highlights?.sights||[]),...nationwide],unique=new Set(),cityCounts=new Map();
           const selected=[];
           for(const p of candidates){
             const key=normalizeGeoName(p.name),city=normalizeGeoName(p.description||'').split(',')[0]||key;
@@ -4651,7 +4795,9 @@ async function handleBackendRequest(request, env, runtime={}) {
           article.attractions=selected;
           if(selected.length){
             article.attractions_scope='country_verified_sample';
-            article.attractions_source=highlights?.sights?.length?'https://www.wikidata.org/':'https://www.openstreetmap.org/';
+            article.attractions_sources=[...new Set(selected.map(p=>p.source_url||
+              (String(p.url||'').includes('wikidata.org')?'https://www.wikidata.org/':'https://www.openstreetmap.org/')))];
+            if(article.attractions_sources.length===1)article.attractions_source=article.attractions_sources[0];
           }else{
             // If nationwide evidence is unavailable, show only real mapped sights
             // near the verified capital and label that narrower geographic scope.
@@ -4661,13 +4807,14 @@ async function handleBackendRequest(request, env, runtime={}) {
               article.attractions=capitalSights;
               article.attractions_scope='capital';
               article.attractions_source='https://www.openstreetmap.org/';
+              article.attractions_sources=[article.attractions_source];
             }else{
               article.attractions=[];
               article.attractions_scope='country_unavailable';
             }
           }
         }else if(countryCode)article.country_facts=await countryMetadata(countryCode,lang);
-        if(verifiedCity&&!article.coordinates)article.coordinates={latitude:Number(verifiedCity.lat),longitude:Number(verifiedCity.lon)};
+        if(verifiedCity&&(!article.coordinates||localTourismQuery))article.coordinates={latitude:Number(verifiedCity.lat),longitude:Number(verifiedCity.lon)};
         if(!article.coordinates&&(knownTopic||geographicSelection?.type==='city'||countrySuffix)&&env.GEOAPIFY_API_KEY&&!/^(?:franta|france|romania|germania|germany|italia|italy|spania|spain|anglia|england|portugalia|polonia|poland|japonia|japan|grecia|greece|turcia|turkey|usa|statele_unite)$/.test(topicKey)){
           try{
             const cityUrl=new URL('https://api.geoapify.com/v1/geocode/search');
@@ -4676,33 +4823,22 @@ async function handleBackendRequest(request, env, runtime={}) {
             const cityRes=await fetch(cityUrl,{signal:AbortSignal.timeout(4500)});if(cityRes.ok){const cityJson=await cityRes.json();const norm=v=>String(v||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();const p=(cityJson.features||[]).map(f=>f.properties||{}).find(p=>[p.city,p.town,p.village,p.municipality,p.name].some(v=>norm(v)===norm(geographicSelection?.name||encyclopediaTitle))&&(!countryCode||String(p.country_code||'').toUpperCase()===countryCode)&&p.lat!=null&&p.lon!=null&&Number.isFinite(Number(p.lat))&&Number.isFinite(Number(p.lon))&&Math.abs(Number(p.lat))<=90&&Math.abs(Number(p.lon))<=180);if(p)article.coordinates={latitude:Number(p.lat),longitude:Number(p.lon)}}
           }catch{}
         }
-        // Optional notable sights, grounded in a geographically scoped place provider.
-        // Never infer country-wide attractions from a country's geographic centroid.
+        // City sights come only from mapped places scoped to the exact locality
+        // boundary, or a clearly labelled five-kilometre nearby sample.
         const isCountryArticle=Boolean(article.is_country);
-        if(!encyclopedicOnly&&!isCountryArticle&&!isRegionProfile&&article.coordinates&&env.GEOAPIFY_API_KEY){
-          try{
-            const u=new URL('https://api.geoapify.com/v2/places');
-            u.searchParams.set('categories','tourism.attraction,tourism.sights,entertainment.museum,tourism.artwork');
-            u.searchParams.set('filter','circle:'+article.coordinates.longitude+','+article.coordinates.latitude+',12000');
-            u.searchParams.set('bias','proximity:'+article.coordinates.longitude+','+article.coordinates.latitude);
-            u.searchParams.set('limit','20');u.searchParams.set('apiKey',env.GEOAPIFY_API_KEY);
-            const response=await fetch(u,{signal:AbortSignal.timeout(2400)});
-            if(response.ok){
-              const result=await response.json(),seen=new Set();
-              article.attractions=(result.features||[]).map(f=>f.properties||{}).filter(x=>{
-                const name=String(x.name||'').trim(),key=normalizeGeoName(name),lat=Number(x.lat),lon=Number(x.lon);
-                if(!name||seen.has(key)||x.lat==null||x.lon==null||!Number.isFinite(lat)||!Number.isFinite(lon)||Math.abs(lat)>90||Math.abs(lon)>180)return false;
-                if(countryCode&&x.country_code&&String(x.country_code).toUpperCase()!==countryCode)return false;
-                seen.add(key);return true;
-              }).slice(0,8).map(x=>({name:String(x.name).slice(0,100),address:String(x.formatted||'').slice(0,180),
-                latitude:Number(x.lat),longitude:Number(x.lon),url:'https://www.openstreetmap.org/?mlat='+Number(x.lat)+'&mlon='+Number(x.lon)+'#map=16/'+Number(x.lat)+'/'+Number(x.lon)}));
-              if(article.attractions.length){article.attractions_source='https://www.openstreetmap.org/';if(isRegionProfile)article.attractions_scope='region_center_sample';}
-            }
-          }catch{}
+        if(!encyclopedicOnly&&!isCountryArticle&&!isRegionProfile&&article.coordinates){
+          const mapped=env.GEOAPIFY_API_KEY?await getVerifiedLocalityAttractions({
+            name:geographicSelection?.name||article.title||encyclopediaTitle,countryCode,
+            coordinates:article.coordinates,verifiedPlace:verifiedCity,apiKey:env.GEOAPIFY_API_KEY,locale:lang
+          }):{attractions:[],scope:'locality_unavailable',source:null};
+          article.attractions=mapped.attractions;
+          if(mapped.attractions.length){article.attractions_scope=mapped.scope;article.attractions_source=mapped.source;article.attractions_sources=[mapped.source];}
+          else if(localTourismQuery)article.attractions_scope='locality_unavailable';
         }
         const realWorldDescription=normalizeGeoName(article.description||article.source_description||'');
         article.can_route=!encyclopedicOnly&&Boolean(article.is_country||article.is_region||
-          (article.coordinates&&/\b(?:city|town|village|municipality|county|province|region|capital|oras|municipiu|comuna|sat|localitate|judet|provincie|localita|ville|stadt|ciudad|cidade)\b/i.test(realWorldDescription)));
+          (article.coordinates&&/\b(?:city|town|village|municipality|county|province|region|capital|oras|municipiu|comuna|sat|localitate|judet|provincie|localita|ville|stadt|ciudad|cidade)\b/i.test(realWorldDescription))||
+          (localTourismQuery&&verifiedCity));
         if(geographicSelection){
           article.can_route=true;
           article.selected_geography=true;
@@ -4722,6 +4858,29 @@ async function handleBackendRequest(request, env, runtime={}) {
         is_region:geographicSelection.type==='region',selected_geography:true,source_unavailable:true};
        return json({app:'Pocket AI',version:API_VERSION,status:'success',language:lang,message_received:message,
         reply:fallback.extract,encyclopedia:fallback,ai_generated:false});
+      }
+      if(localTourismQuery){
+       const point=verifiedCity&&verifiedCity.lat!=null&&verifiedCity.lon!=null&&
+        Number.isFinite(Number(verifiedCity.lat))&&Number.isFinite(Number(verifiedCity.lon))&&
+        Math.abs(Number(verifiedCity.lat))<=90&&Math.abs(Number(verifiedCity.lon))<=180?
+        {latitude:Number(verifiedCity.lat),longitude:Number(verifiedCity.lon)}:null;
+       if(!point){
+        const reply=lang==='ro'?'Nu am putut verifica localitatea „'+parts[0]+'”. Precizează județul sau țara; nu voi inventa obiective turistice.':'I could not verify the locality “'+parts[0]+'”. Add its county or country; I will not invent tourist sights.';
+        return json({app:'Pocket AI',version:API_VERSION,status:'success',language:lang,message_received:message,reply,
+         needs_location_clarification:true,source_unavailable:true,ai_generated:false});
+       }
+       const name=String(verifiedCity.city||verifiedCity.town||verifiedCity.village||verifiedCity.municipality||parts[0]).slice(0,90);
+       const mapped=await getVerifiedLocalityAttractions({name,countryCode:verifiedCity.country_code,coordinates:point,
+        verifiedPlace:verifiedCity,apiKey:env.GEOAPIFY_API_KEY,locale:lang});
+       const extract=mapped.attractions.length
+        ?(lang==='ro'?'Nu am găsit o pagină enciclopedică potrivită. Mai jos sunt doar obiective cartografiate, verificate pentru această localitate.':'No matching encyclopaedia page was verified. The list below contains only mapped sights checked for this locality.')
+        :(lang==='ro'?'Nu am putut verifica obiective turistice pentru această localitate. Nu voi inventa recomandări.':'I could not verify tourist sights for this locality. I will not invent recommendations.');
+       const fallback={title:name,description:[verifiedCity.state||verifiedCity.county||'',verifiedCity.country||''].filter(Boolean).join(', '),
+        extract,language:lang,url:'',coordinates:point,can_route:true,attractions:mapped.attractions,
+        attractions_scope:mapped.scope,attractions_source:mapped.attractions.length?mapped.source:undefined,
+        geographic_source:'https://www.openstreetmap.org/',source_unavailable:!mapped.attractions.length};
+       return json({app:'Pocket AI',version:API_VERSION,status:'success',language:lang,message_received:message,
+        reply:extract,encyclopedia:fallback,ai_generated:false});
       }
     }
     // Căutare reală de restaurante din OpenStreetMap, numai când cererea este locală
@@ -6450,6 +6609,26 @@ async function handleBackendRequest(request, env, runtime={}) {
           if(choices.length!==1){rc.pending=choices.length?'via_choice':'via_detail';rc.candidates=choices;
             return routeReply((lang==='en'?'Specify the waypoint (name, address or postcode).':'Precizează punctul de trecere (nume, adresă sau cod poștal).')+(choices.length?'\n'+choices.map((v,i)=>`${i+1}. ${v.label}`).join('\n'):''),{needs_via_clarification:true});}
           via=choices[0];rc.via=via;
+        }
+        const maxWalkingDistanceKm=5;
+        const walkingDistanceKm=(routeGeoDistance(origin,via||destination)+(via?routeGeoDistance(via,destination):0))/1000;
+        if(rc.profile==='walk'&&walkingDistanceKm>maxWalkingDistanceKm){
+          rc.profile=null;rc.pending='profile';
+          const messages={
+            ro:'Traseul pietonal nu este oferit peste 5 km în linie dreaptă. Alege mașina pentru această distanță.',
+            en:'Walking directions are not offered above 5 km straight-line. Choose driving for this distance.',
+            fr:'Les itinéraires à pied ne sont pas proposés au-delà de 5 km à vol d’oiseau. Choisissez la voiture.',
+            de:'Fußwege werden bei mehr als 5 km Luftlinie nicht angeboten. Bitte wählen Sie Auto.',
+            it:'I percorsi a piedi non sono proposti oltre 5 km in linea d’aria. Scegli l’auto.',
+            es:'No se ofrecen rutas a pie para distancias en línea recta superiores a 5 km. Elige coche.',
+            pt:'Não são sugeridos percursos a pé acima de 5 km em linha reta. Escolha carro.',
+            nl:'Wandelroutes worden niet aangeboden boven 5 km hemelsbreed. Kies de auto.',
+            ru:'Пешие маршруты не предлагаются при расстоянии по прямой более 5 км. Выберите автомобиль.',
+            pl:'Trasy piesze nie są oferowane dla odległości w linii prostej powyżej 5 km. Wybierz samochód.'
+          };
+          return routeReply(messages[lang]||messages.en,{needs_travel_mode:true,walking_unavailable:true,
+            max_walking_distance_km:maxWalkingDistanceKm,straight_line_distance_km:walkingDistanceKm,
+            place_lookup:{strategy:'walking_distance_limit',max_distance_km:maxWalkingDistanceKm}});
         }
         const alternativeText={
           ro:['Standard','Optimizat pentru distanță','Prin','Variante calculate','Serviciul a returnat un singur traseu distinct.','Varianta prin punctul solicitat nu a putut fi verificată.'],

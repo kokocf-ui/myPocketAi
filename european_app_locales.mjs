@@ -207,7 +207,7 @@ const ukrainianUi={
  'Alte puncte de interes':'Інші цікаві місця'
  },
  quickChoiceDetails:{
- 'Deplasare spre…':'Сплануйте подорож різними видами транспорту',
+ 'Deplasare spre…':'Побудуйте автомобільний маршрут',
  'Traseu pietonal':'Побудуйте маршрут пішки',
  'Transport public':'Автобус, поїзд та метро',
  'Benzinării':'Знайдіть найближчі заправки',

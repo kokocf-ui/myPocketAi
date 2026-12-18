@@ -329,6 +329,7 @@ jobs:
           node --check android/app/src/main/assets/avatar-enter.js
           node tests_android_startup_bridge.mjs
           node tests_assistant_quick_route.mjs
+          npm run test:geographic-profiles
           node tests_one_field_live_request.mjs
           node tests_mixed_route_quality.mjs
           node tests_mixed_route_provider_search.mjs

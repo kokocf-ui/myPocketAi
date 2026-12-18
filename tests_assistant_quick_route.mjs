@@ -5,6 +5,7 @@ import frontend from './index.js';
 import worker from './backend.js';
 import {assistantBareDestinationQuery as bare,assistantJourneyHandoff as handoff,
  parseJourneyExpression as parse} from './assistant_bare_destination.mjs';
+import {assistantRouteRequestContext} from './assistant_understanding.mjs';
 
 // Plain place requests are kept, but assistant navigation is redirected.
 for(const value of [
@@ -55,6 +56,36 @@ assert.match(frontSource,/ONE_FIELD_JOURNEY_SCRIPT/);
 assert.match(frontSource,/function showJourneyMode\(choice\)\{\n if\(choice\?\.mixedJourney\)\{showTwoFieldJourney/);
 assert.match(frontSource,/if\(state\.currentView==='assistant'\)\{const route=assistantJourneyHandoff\(message\)/);
 assert.match(frontSource,/if\(state\.currentView==='assistant'\)\{\n  const point=data\.route_context\.destination;/,'Verified Assistant POI handoff must redirect to Deplasare');
+assert.match(frontSource,/const routeRequestContext=assistantRouteRequestContext\(state,message\)/,
+ 'Submit uses the dedicated route-action context when building the request');
+assert.match(frontSource,/route_context:routeRequestContext\.route_context,travel_mode:travelMode/,
+ 'The request body serializes the retained route context and selected transport mode');
+assert.match(frontSource,/route_destination:routeDestination/,
+ 'The request body keeps the exact selected destination coordinates');
+const delta={latitude:45.165,longitude:29.335,label:'Delta Dunării'};
+for(const [label,mode] of [['Mașină','drive'],['Pietonal','walk']]){
+ const routeState={currentView:'assistant',pendingTravelMode:mode,routeSearchContext:{
+  destination_query:delta.label,destination:delta,pending:'profile'}};
+ const fields=assistantRouteRequestContext(routeState,label);
+ const payload={message:label,...fields,
+  route_destination:fields.allowImplicitLocation&&routeState.pendingTravelMode&&fields.route_context?.destination
+   ?fields.route_context.destination:null,
+  route_profile:fields.allowImplicitLocation&&fields.travel_mode&&fields.travel_mode!=='transit'
+   ?fields.travel_mode:undefined};
+ assert.equal(payload.allowImplicitLocation,true,label+' is trusted only in the active route-choice context');
+ assert.equal(payload.route_context.destination.label,delta.label,label+' keeps Delta Dunării in route_context');
+ assert.equal(payload.route_destination.longitude,delta.longitude,label+' keeps the chosen coordinates');
+ assert.equal(payload.travel_mode,mode,label+' sends the selected mode');
+ assert.equal(payload.route_profile,mode,label+' sends the matching route profile');
+}
+assert.equal(assistantRouteRequestContext({currentView:'assistant',pendingTravelMode:'drive',routeSearchContext:{
+ destination_query:delta.label,destination:delta,pending:'profile'}},'Zu Fuß').allowImplicitLocation,false,
+ 'A mismatched localized travel label must not silently change the selected mode');
+const germanWalk=assistantRouteRequestContext({currentView:'assistant',pendingTravelMode:'walk',routeSearchContext:{
+ destination_query:delta.label,destination:delta,pending:'profile'}},'Zu Fuß');
+assert.equal(germanWalk.allowImplicitLocation,true,'German walking action keeps the selected route context');
+assert.equal(assistantRouteRequestContext({currentView:'assistant',pendingTravelMode:'drive',routeSearchContext:null},'Mașină').allowImplicitLocation,false,
+ 'A bare transport label without a selected destination must not trigger an implicit location request');
 const oneField=readFileSync(new URL('./one_field_journey_ui.mjs',import.meta.url),'utf8');
 assert.match(oneField,/input\.addEventListener\('input',schedule\)/,'Android uses the same native input trigger as national search');
 assert.match(oneField,/if\(raw===observedRaw\)return/,'Duplicate IME input events must not repeatedly abort the HTTP request');

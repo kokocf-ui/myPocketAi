@@ -2,6 +2,8 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 
 const source=readFileSync(new URL('./index.js',import.meta.url),'utf8');
+const oneFieldSource=readFileSync(new URL('./one_field_journey_ui.mjs',import.meta.url),'utf8');
+const twoFieldSource=readFileSync(new URL('./two_field_journey_ui.mjs',import.meta.url),'utf8');
 const section=(begin,end)=>{
  const start=source.indexOf(begin);
  const finish=source.indexOf(end,start+begin.length);
@@ -14,6 +16,8 @@ const poi=section('function offerPlaceTravelModes(place){','\nfunction selectedP
 const assistantMode=section('function openTransportModeFromAssistant(data){','\nfunction appendTravelConfirmation(');
 const modalModes=section('function appendTravelModeChoices(data,host){','\n// v1.0.101');
 const journey=section('function showJourneyMode(choice){','\nfunction showTransitDestination(');
+const modePolicy=section('const ASSISTANT_WALK_DISTANCE_LIMIT_KM=5;','\nconst TRAVEL_CONFIRM_TEXT=');
+const localityModes=section('function offerAssistantLocalityTravelMode(option){','\nfunction offerAssistantCarDestination(');
 const transit=section('function showTransitDestination(choice){','\nconst TRANSIT_ACCESS_TEXT=');
 const dispatcher=section('async function runModuleSearch(choice){','\nfunction returnToModuleLanding()');
 
@@ -27,11 +31,54 @@ assert.match(shortWalk,/pendingTravelMode='walk'/,'Existing walk planner preserv
 assert.match(shortWalk,/routeActionsText\(\)\.prompt\+destination/,'Destination is sent to pedestrian router');
 assert.match(landing,/kind==='transit'\)showPreciseJourney\(\{\.\.\.choice,journeyMode:'transit'\}\)/,'Public transport starts the same picker');
 assert.match(poi,/switchConversationModule\('maps'\);enterModuleRouteConversation\(\)/,'POI walk and drive show chat');
-assert.match(assistantMode,/enterModuleRouteConversation\(\);\s*inputEl\.value=t\[i\+1\]/,'Assistant mode choice shows chat');
+assert.match(assistantMode,/return twoFieldJourneyHandoffFromAssistant\(/,
+ 'Assistant route selection hands off to the verified De la/Către planner');
 assert.match(modalModes,/switchConversationModule\('maps'\);enterModuleRouteConversation\(\)/,'Inline mode choice shows chat');
-assert.match(journey,/rememberNavigationSource\(\);enterModuleRouteConversation\(\)/,'A-to-B driving shows chat');
+assert.match(journey,/showTwoFieldJourney\(choice\);return/,'A-to-B entry retains the dedicated De la/Către journey planner');
+assert.match(journey,/assistantRouteModeOptions\(null\)/,'Unknown-distance route choices use the safe mode policy');
+assert.doesNotMatch(journey,/journeyMode:'transit'/,'The route-mode selector does not expose public transport');
 assert.match(transit,/rememberNavigationSource\(\);enterModuleRouteConversation\(\)/,'Typed driving shows chat');
 assert.match(dispatcher,/if\(choice\.kind==='walking'\)\{rememberNavigationSource\(\);enterModuleRouteConversation\(\)/,'Legacy walking entry also shows chat');
+
+const routeModeOptions=new Function('distanceKm','state','TRAVEL_MODE_TEXT',
+ modePolicy+'\nreturn assistantRouteModeOptions(distanceKm);');
+const labels={ro:['Cum vrei să ajungi?','Pietonal','Transport public','Mașină'],
+ en:['How would you like to travel?','Walk','Public transport','Drive']};
+const options=(distance,language='ro')=>routeModeOptions(distance,{language},labels);
+assert.deepEqual(options(4.9),[{id:'walk',label:'Pietonal'},{id:'drive',label:'Mașină'}],
+ 'Walk is offered inside the 5 km threshold, with no public-transport route choice');
+assert.deepEqual(options(5),[{id:'walk',label:'Pietonal'},{id:'drive',label:'Mașină'}],
+ 'The verified 5 km limit itself remains walkable');
+for(const distance of [5.01,6,null,undefined,NaN])
+ assert.deepEqual(options(distance),[{id:'drive',label:'Mașină'}],
+  'Long or unknown distances must not invite a walking route ('+distance+')');
+assert.match(poi,/assistantRouteModeOptions\(distance\)/,'Place results use the shared safe mode policy');
+assert.doesNotMatch(poi,/\['transit'|mode==='transit'|t\[2\]/,
+ 'Place route choices do not expose the unresolved public-transport option');
+assert.match(assistantMode,/assistantRouteModeOptions\(distance\)/,'Assistant route mode screen uses the shared policy');
+assert.match(modalModes,/assistantRouteModeOptions\(distance\)/,'Inline route mode choices use the shared policy');
+assert.match(localityModes,/const distance=distanceToDestinationKm\(place\);[\s\S]*?assistantRouteModeOptions\(distance\)/,
+ 'Mapped tourist sights offer walking only when the selected point is within range');
+assert.match(localityModes,/const distance=distanceToDestinationKm\(option\);[\s\S]*?assistantRouteModeOptions\(distance\)/,
+ 'Town profiles use the verified locality distance before offering a walk');
+assert.doesNotMatch(localityModes,/\['transit'|mode==='transit'|labels\[2\]/,
+ 'Locality and tourist-sight route selectors hide public transport');
+assert.ok(source.includes("if(!['walk','drive'].includes(mode)||"),
+ 'A stale or injected transit click cannot start from a locality card');
+const oneFieldModes=oneFieldSource.slice(oneFieldSource.indexOf('const showModes=()=>{'),
+ oneFieldSource.indexOf('const choose=async(item)=>{'));
+assert.match(oneFieldModes,/makeModeCard\('drive',text\.drive,carArt\)/);
+assert.doesNotMatch(oneFieldModes,/makeModeCard\('(walk|transit)'/,
+ 'The single-field route selector only renders the car option when distance is unknown');
+const twoFieldModes=twoFieldSource.slice(twoFieldSource.indexOf("const cards=document.createElement('div');"),
+ twoFieldSource.indexOf('actionsWrap.append(back,departure,destinationChip,cards)'));
+assert.match(twoFieldModes,/cards\.append\(makeModeCard\('drive',carArt\)\)/);
+assert.doesNotMatch(twoFieldModes,/makeModeCard\('(walk|transit)'/,
+ 'The From/To route selector hides both walking and public transport until supported');
+const twoFieldModeHandler=twoFieldSource.slice(twoFieldSource.indexOf('const runMode=async mode=>'),
+ twoFieldSource.indexOf('const resetJourneyScroll',twoFieldSource.indexOf('const runMode=async mode=>')));
+assert.match(twoFieldModeHandler,/if\(mode!=='drive'\)return/,
+ 'Stale walk/transit clicks cannot start a two-field route');
 
 const routeFn=section('function enterModuleRouteConversation(){','\nfunction showNavigationReturnInPanel(');
 let viewRemoved=[],layerRemoved=[],hidden=null,returned=0;

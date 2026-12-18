@@ -19,7 +19,7 @@
     "test:recipe-reader": "node tests_recipe_pagination_relevance.mjs && node tests_recipe_history_recall.mjs && node tests_recipe_source_completeness.mjs",
     "test:quick-route": "node tests_assistant_quick_route.mjs && node tests_quick_search_retry.mjs && node tests_quick_places_categories.mjs && node tests_place_opening_hours.mjs && node tests_place_selection_media.mjs && node tests_quick_places_no_photos.mjs && node tests_quick_search_reentry.mjs",
     "test:place-details": "node tests_place_opening_hours.mjs && node tests_place_selection_media.mjs && node tests_quick_places_no_photos.mjs",
-    "test:geographic-profiles": "node tests_geographic_profile_regressions.mjs && node tests_address_progressive.mjs && node tests_progressive_selector_policy.mjs && node tests_mixed_selector_ui.mjs",
+    "test:geographic-profiles": "node tests_geographic_profile_regressions.mjs && node tests_geographic_locality_safety.mjs && node tests_address_progressive.mjs && node tests_progressive_selector_policy.mjs && node tests_mixed_selector_ui.mjs",
     "test:exit-voice": "node tests_exit_voice_locales.mjs",
     "test:foreign-resources": "node scripts/check_foreign_language_resources.mjs && node tests_foreign_language_resources.mjs && node tests_foreign_languages.mjs && node tests_foreign_language_practice.mjs",
     "test:foreign-resources:browser": "node tests_foreign_language_resources_browser.mjs",

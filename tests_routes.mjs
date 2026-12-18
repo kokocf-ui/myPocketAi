@@ -52,10 +52,26 @@ d=await ask('Lakeside shopping center',{route_context:pending});assert.equal(d.r
 d=await ask('Folosește locația mea',{route_context:{...successful,pending:'origin',origin_query:''}});assert.equal(d.route_available,true);assert.ok(!d.reply.startsWith('Locația ta aproximativă'));assert.ok(d.route.destination.label.includes('Lakeside'));
 d=await ask('Folosește locația mea',{location:null,route_context:successful});assert.equal(d.needs_origin_clarification,true);assert.equal(d.route_context.destination.label,successful.destination.label);
 d=await ask('Walking route to Lakeside shopping centre',{language:'en'});assert.equal(d.route_available,true);assert.ok(d.reply.includes('Head along London Road'));assert.equal(calls.find(u=>u.pathname==='/v1/routing').searchParams.get('lang'),'en');
+const withinWalkingLimit={latitude:51.48+(4.9/6371)*180/Math.PI,longitude:.28,label:'Nearby mapped sight'};
+d=await ask('walk',{travel_mode:'walk',route_profile:'walk',route_context:{profile:'walk',destination_query:withinWalkingLimit.label,destination:withinWalkingLimit,origin_query:'',pending:'profile',candidates:[]},route_destination:withinWalkingLimit});
+assert.equal(d.route_available,true,'A verified walking destination below 5 km remains routable');
+assert.equal(d.route.profile,'walk');
+const distantWalkingDestination={latitude:51.55,longitude:.28,label:'Distant local sight'};
+d=await ask('walk',{travel_mode:'walk',route_profile:'walk',route_context:{profile:'walk',destination_query:distantWalkingDestination.label,destination:distantWalkingDestination,origin_query:'',pending:'profile',candidates:[]},route_destination:distantWalkingDestination});
+assert.equal(d.route_available,false,'Walking routes beyond the 5 km straight-line limit are never returned');
+assert.equal(d.walking_unavailable,true);assert.equal(d.needs_travel_mode,true);
+assert.ok(d.straight_line_distance_km>5);assert.equal(d.route_context.pending,'profile');
+assert.equal(d.route_context.profile,null);assert.equal(d.route_context.destination.label,distantWalkingDestination.label);
+assert.equal(calls.some(url=>url.pathname==='/v1/routing'),false,'Over-limit walking requests do not reach the routing provider');
+const distantVia={...distantWalkingDestination};
+d=await ask('walk',{travel_mode:'walk',route_profile:'walk',route_context:{profile:'walk',destination_query:distantVia.label,destination:distantVia,origin_query:'',pending:'profile',candidates:[]},route_via_query:'Chafford Hundred'});
+assert.equal(d.route_available,false,'Walking segments through a waypoint also respect the 5 km limit');
+assert.equal(d.walking_unavailable,true);assert.ok(d.straight_line_distance_km>5);
+assert.equal(calls.some(url=>url.pathname==='/v1/routing'),false,'Over-limit waypoint routes do not reach the routing provider');
 d=await ask('Folosește locația mea',{history:[{role:'user',content:'Arată-mi un traseu pietonal până la Lakeside shopping center'},{role:'assistant',content:'Where are you? In Romania?'},{role:'user',content:'Folosește locația mea'}]});assert.equal(d.route_available,true);assert.ok(d.route.destination.label.includes('Lakeside'));
 mode='overseas';d=await ask('Traseu pietonal până la Lakeside shopping center');assert.equal(d.route_available,false);assert.equal(d.needs_destination_clarification,true);assert.ok(!calls.some(u=>u.pathname==='/v1/routing'));assert.ok(!d.reply.includes('Metairie'));assert.ok(calls.find(u=>u.pathname==='/v1/geocode/search').searchParams.get('filter').startsWith('circle:'));
-// Explicit country overrides GPS and permits distant destinations.
-d=await ask('Traseu pietonal până la Lakeside shopping center, SUA');assert.equal(d.route_available,true);assert.equal(d.route.destination.country_code,'US');assert.equal(calls.find(u=>u.pathname==='/v1/geocode/search').searchParams.get('filter'),'countrycode:us');assert.ok(!calls.some(u=>u.pathname==='/v2/places'&&u.searchParams.get('categories')==='commercial.shopping_mall'));
+// Explicit country overrides GPS; distant destinations remain available by car.
+d=await ask('Traseu cu mașina până la Lakeside shopping center, SUA');assert.equal(d.route_available,true);assert.equal(d.route.profile,'drive');assert.equal(d.route.destination.country_code,'US');assert.equal(calls.find(u=>u.pathname==='/v1/geocode/search').searchParams.get('filter'),'countrycode:us');assert.ok(!calls.some(u=>u.pathname==='/v2/places'&&u.searchParams.get('categories')==='commercial.shopping_mall'));
 mode='ambiguous';d=await ask('Traseu pietonal până la Lakeside shopping center');assert.equal(d.route_context.candidates.length,2);pending=d.route_context;d=await ask('2',{route_context:pending});assert.equal(d.route_available,true);assert.ok(d.route.destination.label.includes('other mapped entrance'));
 mode='empty';d=await ask('Traseu pietonal până la Lakeside shopping center');pending=d.route_context;mode='local';d=await ask('Grays UK',{route_context:pending});assert.equal(d.route_available,true);assert.ok(calls.find(u=>u.pathname==='/v1/geocode/search').searchParams.get('text').endsWith('Grays UK'));
 d=await ask('Traseu pietonal până la Lakeside shopping centre',{location:null});assert.equal(d.needs_origin_clarification,true);pending=d.route_context;d=await ask('Departure UK',{location:null,route_context:pending});assert.equal(d.route_available,true);assert.equal(d.route.origin.label,'Departure UK');

@@ -54,7 +54,9 @@ try{
 }finally{globalThis.fetch=original}
 const ui=readFileSync('index.js','utf8'),menu=ui.slice(ui.indexOf('const MODULE_QUICK_CHOICES='),ui.indexOf('function renderModuleLandingChoices'));
 assert.ok(menu.indexOf('nationalPublicTransport:true')<menu.indexOf('mixedJourney:true'));
-assert.match(menu,/transport mixt sau cu mașina/);
+assert.ok(menu.includes("description:'Traseu cu mașina între plecare și destinație.'"));
+assert.ok(!/description:'[^']*(?:transport mixt|public transport)/i.test(menu),
+ 'The directions card no longer advertises an unresolved public-transport route choice');
 assert.match(ui,/appendTransitStopCount\(action,leg\)/);
 assert.match(ui,/appendTransitStopCount\(item,leg\)/);
 console.log('PASS Maps/Hotels shared TfL bus alternatives, per-vehicle stop counts, walking transfers and Maps card order');
