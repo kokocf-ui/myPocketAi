@@ -1022,6 +1022,16 @@ const countryNameCodes=(()=>{
  return names;
 })();
 const countryNameEntries=[...countryNameCodes].sort((a,b)=>b[0].length-a[0].length);
+function geographicProofHasCountry(proof,countryCode){
+ const code=String(countryCode||'').toUpperCase();
+ if(!/^[A-Z]{2}$/.test(code))return false;
+ const normalizedProof=' '+normalizeGeoName(proof)+' ';
+ for(const [name,candidateCode] of countryNameCodes){
+  const normalizedName=normalizeGeoName(name);
+  if(candidateCode===code&&normalizedName.length>2&&normalizedProof.includes(' '+normalizedName+' '))return true;
+ }
+ return false;
+}
 // Cached ISO country reference data (mledoze/countries, ODbL). Only display
 // values when the source successfully returns real country data.
 let countryMetadataIndex=null,countryMetadataExpires=0,countryMetadataPromise=null;
@@ -1134,31 +1144,52 @@ async function getCountryHighlights(wikibaseItem,locale='ro',scope='country'){
 }
 
 
-// Resilient fallback when Wikidata search has no usable country-wide records:
-// look up the verified capital, then obtain real mapped attractions near it.
-// Results are explicitly labelled as capital-area sights, not nationwide highlights.
-async function getCapitalSights(facts,apiKey){
- if(!facts?.capital||!facts.country_code||!apiKey)return [];
+// Resolve the official capital to a map point only when the provider confirms
+// both its exact name and country. This supports a usable capital fallback when
+// Wikidata has no city coordinates, without routing to an ambiguous homonym.
+async function getVerifiedCapitalPoint(facts,apiKey){
+ const code=String(facts?.country_code||'').toUpperCase(),capital=String(facts?.capital||'').trim();
+ if(!/^[A-Z]{2}$/.test(code)||!capital||!apiKey)return null;
  try{
   const geocode=new URL('https://api.geoapify.com/v1/geocode/search');
-  geocode.searchParams.set('text',facts.capital+', '+facts.country_code);
+  geocode.searchParams.set('text',capital+', '+code);
   geocode.searchParams.set('type','city');geocode.searchParams.set('limit','5');geocode.searchParams.set('apiKey',apiKey);
-  const res=await fetch(geocode,{signal:AbortSignal.timeout(1600)});
-  if(!res.ok)return [];
-  const features=(await res.json()).features||[];
-  const p=features.map(f=>f.properties||{}).find(x=>String(x.country_code||'').toUpperCase()===facts.country_code&&normalizeGeoName(x.city||x.name)===normalizeGeoName(facts.capital)&&Number.isFinite(Number(x.lat))&&Number.isFinite(Number(x.lon)));
-  if(!p)return [];
+  const response=await fetch(geocode,{signal:AbortSignal.timeout(1600)});
+  if(!response.ok)return null;
+  const features=(await response.json()).features||[],capitalName=normalizeGeoName(capital);
+  const p=features.map(f=>f.properties||{}).find(x=>{
+   const resultType=String(x.result_type||x.type||'').toLowerCase();
+   return String(x.country_code||'').toUpperCase()===code&&
+    normalizeGeoName(x.city||x.name)===capitalName&&
+    (!resultType||/^(?:city|town|village|municipality|locality)$/.test(resultType))&&
+    x.lat!=null&&x.lon!=null&&Number.isFinite(Number(x.lat))&&Number.isFinite(Number(x.lon))&&
+    Math.abs(Number(x.lat))<=90&&Math.abs(Number(x.lon))<=180;
+  });
+  if(!p)return null;
+  const latitude=Number(p.lat),longitude=Number(p.lon);
+  return {name:capital,city:capital,country_code:code,latitude,longitude,
+   label:capital+', '+code,url:'https://www.openstreetmap.org/?mlat='+latitude+'&mlon='+longitude+'#map=12/'+latitude+'/'+longitude};
+ }catch{return null}
+}
+
+// Resilient fallback when national Wikidata and country-boundary queries have
+// no usable records. The caller labels these results as capital-area sights.
+async function getCapitalSights(facts,apiKey,capitalPoint=undefined){
+ if(!facts?.capital||!facts.country_code||!apiKey)return [];
+ try{
+  const point=capitalPoint===undefined?await getVerifiedCapitalPoint(facts,apiKey):capitalPoint;
+  if(!point||!Number.isFinite(Number(point.latitude))||!Number.isFinite(Number(point.longitude)))return [];
   const url=new URL('https://api.geoapify.com/v2/places');
-  url.searchParams.set('categories','tourism.attraction,tourism.sights,entertainment.museum');
-  url.searchParams.set('filter','circle:'+Number(p.lon)+','+Number(p.lat)+',17000');
-  url.searchParams.set('bias','proximity:'+Number(p.lon)+','+Number(p.lat));
+  url.searchParams.set('categories','tourism.attraction,tourism.sights,entertainment.museum,tourism.artwork');
+  url.searchParams.set('filter','circle:'+Number(point.longitude)+','+Number(point.latitude)+',17000');
+  url.searchParams.set('bias','proximity:'+Number(point.longitude)+','+Number(point.latitude));
   url.searchParams.set('limit','35');url.searchParams.set('apiKey',apiKey);
   const places=await fetch(url,{signal:AbortSignal.timeout(2000)});
   if(!places.ok)return [];
-  const seen=new Set(),sights=[];
+  const code=String(facts.country_code).toUpperCase(),seen=new Set(),sights=[];
   for(const f of (await places.json()).features||[]){
    const x=f.properties||{},name=String(x.name||'').trim(),lat=Number(x.lat),lon=Number(x.lon),key=normalizeGeoName(name);
-   if(!key||seen.has(key)||x.lat===null||x.lon===null||!Number.isFinite(lat)||!Number.isFinite(lon)||Math.abs(lat)>90||Math.abs(lon)>180||(x.country_code&&String(x.country_code).toUpperCase()!==facts.country_code))continue;
+   if(!key||seen.has(key)||x.lat==null||x.lon==null||!Number.isFinite(lat)||!Number.isFinite(lon)||Math.abs(lat)>90||Math.abs(lon)>180||(x.country_code&&String(x.country_code).toUpperCase()!==code))continue;
    seen.add(key);sights.push({name:name.slice(0,95),description:String(x.city||facts.capital).slice(0,90),latitude:lat,longitude:lon,url:'https://www.openstreetmap.org/?mlat='+lat+'&mlon='+lon+'#map=16/'+lat+'/'+lon});
    if(sights.length===6)break;
   }
@@ -4103,7 +4134,10 @@ async function handleBackendRequest(request, env, runtime={}) {
     const normalizeTopic=v=>String(v||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'_').replace(/^_|_$/g,'');
     const bareTopic=message.replace(/^(?:prezintă-mi|prezinta-mi|prezintă|prezinta|povestește-mi despre|povesteste-mi despre|descrie-mi|spune-mi despre|informații despre|informatii despre|ce știi despre|ce stii despre|descrie|tell me about|information about|what is|who is)\s+/i,'').replace(/^(?:orașul|orasul|municipiul|city of)\s+/i,'').replace(/[?.!]+$/,'').trim();
     const parts=bareTopic.split(',').map(x=>x.trim()).filter(Boolean);
-    const countrySuffix=parts.length===2&&/^(?:spania|spain|romania|românia|franța|franta|france|italia|italy|germania|germany|portugalia|portugal|polonia|poland|uk|united kingdom)$/i.test(parts[1]);
+    const countrySuffixName=normalizeGeoName(parts[1]);
+    // Georgia is both a country and a U.S. state; leave that suffix ambiguous.
+    const countrySuffix=parts.length===2&&countryNameCodes.has(countrySuffixName)&&countrySuffixName!=='georgia'&&
+      (countrySuffixName.length>2||/^UK$/i.test(parts[1]));
     const topicKey=normalizeTopic(countrySuffix?parts[0]:bareTopic),knownTopic=countryAliases[topicKey];
     const explicitKnowledge=/^(?:prezintă-mi|prezinta-mi|prezintă|prezinta|povestește-mi despre|povesteste-mi despre|descrie-mi|descrie|spune-mi despre|informații despre|informatii despre|ce știi despre|ce stii despre|tell me about|information about)\s+/i.test(message);
     const seekingRoute=Boolean(data.travel_mode||data.route_profile||data.route_destination||data.transit_destination||data.route_context?.destination)&&/^(?:mașină|masina|drive|driving|transport public|public transport|pietonal|walking|walk)$/i.test(message.trim()) || /\b(?:traseu|ajung|transport|route|directions|navigate|drive|walk|cauta|caută|find|nearby|aproape)\b/i.test(message);
@@ -4272,7 +4306,7 @@ async function handleBackendRequest(request, env, runtime={}) {
       }
     }
     let verifiedCity=null;
-    if(cityLookup&&env.GEOAPIFY_API_KEY){
+    if(cityLookup&&env.GEOAPIFY_API_KEY&&!data.selected_geographic_entity){
       try{
         const url=new URL('https://api.geoapify.com/v1/geocode/search');
         url.searchParams.set('text',parts[0]);url.searchParams.set('limit','10');url.searchParams.set('apiKey',env.GEOAPIFY_API_KEY);
@@ -4285,7 +4319,7 @@ async function handleBackendRequest(request, env, runtime={}) {
         if(matches.length)verifiedCity=matches[0].properties;
       }catch{}
     }
-    if(!seekingRoute&&!data.travel_mode&&!data.route_profile&&(knownTopic||explicitKnowledge||countrySuffix||verifiedCity)&&bareTopic.length>=2&&bareTopic.length<=90&&!data.quick_place_search){
+    if(!seekingRoute&&!data.travel_mode&&!data.route_profile&&(knownTopic||explicitKnowledge||countrySuffix||verifiedCity||data.selected_geographic_entity)&&bareTopic.length>=2&&bareTopic.length<=90&&!data.quick_place_search){
       // Selection from a disambiguation table must load the selected geographic
       // identity, NOT the unrelated bare homonym (e.g. Alba in Scotland).
       const rawSelection=data.selected_geographic_entity;
@@ -4298,12 +4332,17 @@ async function handleBackendRequest(request, env, runtime={}) {
          code:rawSelection.entity_country_code,type:rawSelection.entity_type}:null;
       const encyclopediaTitle=geographicSelection?.name||knownTopic||(countrySuffix?parts[0]:bareTopic);
       const wikiLang=['ro','en','fr','de','it','es','pt','nl','ru','pl'].includes(lang)?lang:'en';
+      const selectedCountryTitle=geographicSelection?.code==='RO'?'România':geographicSelection?.code==='IT'?'Italia':
+       /^[A-Z]{2}$/.test(String(geographicSelection?.code||''))?new Intl.DisplayNames(['en'],{type:'region'}).of(geographicSelection.code):'';
       const geographicTitles=geographicSelection?.type==='region'?
        [geographicSelection.code==='RO'?'Județul '+geographicSelection.name:geographicSelection.name,geographicSelection.name]:
        geographicSelection?.type==='city'&&geographicSelection.region?
-       [geographicSelection.name+', '+geographicSelection.region,
+       [geographicSelection.name,
+        ...(geographicSelection.commune?[geographicSelection.name+', '+geographicSelection.commune+', '+geographicSelection.region,
+          geographicSelection.name+' ('+geographicSelection.commune+')']:[]),
+        geographicSelection.name+', '+geographicSelection.region,
         geographicSelection.name+' ('+geographicSelection.region+')',
-        geographicSelection.name+' ('+(geographicSelection.code==='IT'?'Italia':geographicSelection.code)+')']:
+        ...(selectedCountryTitle?[geographicSelection.name+' ('+selectedCountryTitle+')']:[])]:
        [encyclopediaTitle];
       let article=null;
       const normalizeWiki=v=>String(v||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
@@ -4319,10 +4358,9 @@ async function handleBackendRequest(request, env, runtime={}) {
            // Do not fall back to a homonymous bare-topic article.
            const proof=normalizeWiki([d.title,d.description,d.extract].filter(Boolean).join(' '));
            const region=normalizeWiki(geographicSelection.region),commune=normalizeWiki(geographicSelection.commune);
-           const codeCountry={RO:['romania','românia','rumänien','roumanie','rumania'],IT:['italia','italy','italie','italien','italiano']};
            const regionOk=!region||proof.includes(region)||region==='piedmont'&&proof.includes('piemonte')||region==='piemonte'&&proof.includes('piedmont');
            const communeOk=!commune||proof.includes(commune);
-           const countryOk=(codeCountry[geographicSelection.code]||[]).some(c=>proof.includes(normalizeWiki(c)));
+           const countryOk=geographicProofHasCountry(proof,geographicSelection.code);
            if(!regionOk&&!communeOk||!countryOk&&geographicSelection.type!=='region')continue;
           }
           article={title:d.title||title,description:d.description||'',extract:d.extract.slice(0,1700),image:d.thumbnail?.source||'',url:d.content_urls?.desktop?.page||'',coordinates:d.coordinates?.lat!==undefined?{latitude:d.coordinates.lat,longitude:d.coordinates.lon}:null,wikibase_item:/^Q[1-9]\d*$/.test(String(d.wikibase_item||''))?d.wikibase_item:null,language};break;
@@ -4411,7 +4449,7 @@ async function handleBackendRequest(request, env, runtime={}) {
           }
         }
         // Country code comes from the named country or verified city, not the user's GPS.
-        let countryCode=countryNameCodes.get(normalizeGeoName(encyclopediaTitle))||geoQueryParts(bareTopic).country||String(verifiedCity?.country_code||'').toUpperCase();
+        let countryCode=String(geographicSelection?.code||countryNameCodes.get(normalizeGeoName(encyclopediaTitle))||geoQueryParts(bareTopic).country||verifiedCity?.country_code||'').toUpperCase();
         if(!countryCode&&env.GEOAPIFY_API_KEY){
           try{
             const url=new URL('https://api.geoapify.com/v1/geocode/search');
@@ -4436,6 +4474,12 @@ async function handleBackendRequest(request, env, runtime={}) {
         const isRegionProfile=!encyclopedicOnly&&!isCountryProfile&&(explicitCountyQuery||regionalArticle);
         article.is_region=isRegionProfile;
         if(isRegionProfile){const parentCode=/^(?:județ(?:ul)?|judet(?:ul)?)\b/i.test(String(article.title||''))?'RO':countryCode; if(/^[A-Z]{2}$/.test(parentCode)){article.parent_country_code=parentCode;try{article.parent_country=new Intl.DisplayNames([lang],{type:'region'}).of(parentCode)}catch{}}}
+        if(!isCountryProfile&&/^[A-Z]{2}$/.test(countryCode)&&!article.parent_country_code){
+          article.parent_country_code=countryCode;
+          try{article.parent_country=new Intl.DisplayNames([lang],{type:'region'}).of(countryCode)}catch{}
+        }
+        if(geographicSelection?.type==='city'&&geographicSelection.region)
+          article.administrative_region=geographicSelection.region;
         if(isRegionProfile&&article.wikibase_item){
           const [cities,highlights]=await Promise.all([
             getVerifiedAdministrativeCities(article.wikibase_item,lang,'region'),
@@ -4468,6 +4512,16 @@ async function handleBackendRequest(request, env, runtime={}) {
           if(facts)article.country_facts=facts;
           if(highlights?.cities?.length)article.major_cities=highlights.cities;
           if(!article.major_cities?.length)article.major_cities=await getVerifiedAdministrativeCities(article.wikibase_item,lang,'country');
+          let capitalPoint=null,capitalPointAttempted=false;
+          if(!article.major_cities?.length&&facts?.capital){
+            if(env.GEOAPIFY_API_KEY){capitalPointAttempted=true;capitalPoint=await getVerifiedCapitalPoint(facts,env.GEOAPIFY_API_KEY)}
+            const capitalLabel={ro:'Capitală',en:'Capital',fr:'Capitale',de:'Hauptstadt',it:'Capitale',es:'Capital',pt:'Capital',nl:'Hoofdstad',ru:'Столица',pl:'Stolica'}[lang]||'Capital';
+            article.major_cities=[{name:facts.capital,description:capitalLabel,
+              ...(capitalPoint?{latitude:capitalPoint.latitude,longitude:capitalPoint.longitude,url:capitalPoint.url}:facts.source?{url:facts.source}:{})}];
+            article.localities_source=capitalPoint?'https://www.openstreetmap.org/':facts.source;
+          }else if(article.major_cities?.length&&!article.localities_source){
+            article.localities_source='https://www.wikidata.org/';
+          }
           // Prefer independently notable Wikidata landmarks. Geoapify country-boundary
           // records are supplemental, not a replacement for nationwide coverage.
           const fallbackLandmarks={
@@ -4489,17 +4543,27 @@ async function handleBackendRequest(request, env, runtime={}) {
             article.attractions_scope='country_verified_sample';
             article.attractions_source=highlights?.sights?.length?'https://www.wikidata.org/':'https://www.openstreetmap.org/';
           }else{
-            // Do not quietly replace a nationwide request with minor memorials
-            // in the capital. Clearly report unavailable national coverage.
-            article.attractions=[];
-            article.attractions_scope='country_unavailable';
+            // If nationwide evidence is unavailable, show only real mapped sights
+            // near the verified capital and label that narrower geographic scope.
+            const capitalSights=facts?.capital&&env.GEOAPIFY_API_KEY?
+              await getCapitalSights(facts,env.GEOAPIFY_API_KEY,capitalPointAttempted?capitalPoint:undefined):[];
+            if(capitalSights.length){
+              article.attractions=capitalSights;
+              article.attractions_scope='capital';
+              article.attractions_source='https://www.openstreetmap.org/';
+            }else{
+              article.attractions=[];
+              article.attractions_scope='country_unavailable';
+            }
           }
         }else if(countryCode)article.country_facts=await countryMetadata(countryCode,lang);
         if(verifiedCity&&!article.coordinates)article.coordinates={latitude:Number(verifiedCity.lat),longitude:Number(verifiedCity.lon)};
-        if(!article.coordinates&&knownTopic&&env.GEOAPIFY_API_KEY&&!/^(?:franta|france|romania|germania|germany|italia|italy|spania|spain|anglia|england|portugalia|polonia|poland|japonia|japan|grecia|greece|turcia|turkey|usa|statele_unite)$/.test(topicKey)){
+        if(!article.coordinates&&(knownTopic||geographicSelection?.type==='city'||countrySuffix)&&env.GEOAPIFY_API_KEY&&!/^(?:franta|france|romania|germania|germany|italia|italy|spania|spain|anglia|england|portugalia|polonia|poland|japonia|japan|grecia|greece|turcia|turkey|usa|statele_unite)$/.test(topicKey)){
           try{
-            const cityUrl=new URL('https://api.geoapify.com/v1/geocode/search');cityUrl.searchParams.set('text',article.title+(countrySuffix?', '+parts[1]:''));cityUrl.searchParams.set('limit','10');cityUrl.searchParams.set('apiKey',env.GEOAPIFY_API_KEY);
-            const cityRes=await fetch(cityUrl,{signal:AbortSignal.timeout(4500)});if(cityRes.ok){const cityJson=await cityRes.json();const norm=v=>String(v||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();const p=(cityJson.features||[]).map(f=>f.properties||{}).find(p=>[p.city,p.town,p.village,p.municipality,p.name].some(v=>norm(v)===norm(encyclopediaTitle))&&Number.isFinite(Number(p.lat))&&Number.isFinite(Number(p.lon)));if(p)article.coordinates={latitude:Number(p.lat),longitude:Number(p.lon)}}
+            const cityUrl=new URL('https://api.geoapify.com/v1/geocode/search');
+            const lookupPlace=[geographicSelection?.name||article.title,geographicSelection?.region||(countrySuffix?parts[1]:''),countrySuffix?'':countryCode].filter(Boolean).join(', ');
+            cityUrl.searchParams.set('text',lookupPlace);cityUrl.searchParams.set('type','city');cityUrl.searchParams.set('limit','10');cityUrl.searchParams.set('apiKey',env.GEOAPIFY_API_KEY);
+            const cityRes=await fetch(cityUrl,{signal:AbortSignal.timeout(4500)});if(cityRes.ok){const cityJson=await cityRes.json();const norm=v=>String(v||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();const p=(cityJson.features||[]).map(f=>f.properties||{}).find(p=>[p.city,p.town,p.village,p.municipality,p.name].some(v=>norm(v)===norm(geographicSelection?.name||encyclopediaTitle))&&(!countryCode||String(p.country_code||'').toUpperCase()===countryCode)&&p.lat!=null&&p.lon!=null&&Number.isFinite(Number(p.lat))&&Number.isFinite(Number(p.lon))&&Math.abs(Number(p.lat))<=90&&Math.abs(Number(p.lon))<=180);if(p)article.coordinates={latitude:Number(p.lat),longitude:Number(p.lon)}}
           }catch{}
         }
         // Optional notable sights, grounded in a geographically scoped place provider.
