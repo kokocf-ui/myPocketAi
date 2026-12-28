@@ -1411,6 +1411,15 @@ main.page:has(#view-tools.active){overflow:hidden!important;padding-bottom:calc(
 .assistant-followup-chip{max-width:100%;min-height:38px;border:1px solid #43839a;border-radius:14px;background:#0b3044;color:#e4f8ff;padding:7px 11px;font:inherit;font-size:13px;line-height:1.35;text-align:left;white-space:normal;overflow-wrap:anywhere;cursor:pointer}
 .assistant-followup-chip:hover{background:#12435a;border-color:#5dc6d5}
 .assistant-followup-chip:focus-visible{outline:2px solid #6de7e6;outline-offset:2px}
+.assistant-response-sources{box-sizing:border-box;margin:12px 0 0;padding:11px 13px;border:1px solid #355b6e;border-radius:13px;background:#0a2433;min-width:0;overflow-wrap:anywhere}
+.assistant-response-sources summary{color:#a9e4f3;font-weight:750;line-height:1.4;cursor:pointer}
+.assistant-response-sources h3{margin:0 0 10px;color:#a9e4f3;font-size:15px;line-height:1.4}
+.assistant-response-source-list{display:grid;gap:10px;margin:10px 0 0;padding-left:22px}
+.assistant-response-source{min-width:0;overflow-wrap:anywhere}
+.assistant-response-source-link{color:#8ce9f3;font-weight:700;line-height:1.4;text-decoration:underline;overflow-wrap:anywhere}
+.assistant-response-source-meta{display:block;margin-top:2px;color:#aac1cf;font-size:12px;line-height:1.4;overflow-wrap:anywhere}
+.assistant-response-source-excerpt{margin:4px 0 0;color:#d0e0e8;font-size:13px;line-height:1.45;opacity:.9}
+.assistant-response-sources-note{margin:11px 0 0;color:#aebfca;font-size:12px;line-height:1.45}
 .answer-reader{position:fixed;z-index:25;top:calc(10px + env(safe-area-inset-top,0px));left:10px;right:10px;bottom:108px;display:flex;flex-direction:column;min-height:0;overflow:hidden;border:2px solid #3b7185;border-radius:22px;background:linear-gradient(150deg,#143449,#071827);box-shadow:0 12px 45px #000b;color:#edf6fb}
 .answer-reader-header{display:flex;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid #33556b;flex:0 0 auto}
 .answer-reader-header h2{flex:1;min-width:0;margin:0;font-size:20px;line-height:1.25}
@@ -26047,7 +26056,7 @@ function closeAnswerReader(restoreFocus=true){
 ${RECIPE_READER_PAGES_UI_SCRIPT}
 ${ANSWER_PAGES_UI_SCRIPT}
 ${ASSISTANT_CURRENT_LOCATION_UI_SCRIPT}
-function openAnswerReader(text,origin,fileRequest){
+function openAnswerReader(text,origin,fileRequest,responseSourceValues=null){
  dismissSelectionKeyboard();
  if(state.lastTransitResponse?.reply===String(text).trim()&&Array.isArray(state.lastTransitResponse.transit)&&state.lastTransitResponse.transit.length){showTransitChoices(state.lastTransitResponse.transit);return}
  if(state.lastRouteReply===String(text).trim()&&validMapRoute(state.lastRoute)){const choices=(state.lastRouteOptions||[]).filter(validMapRoute);openWalkingRouteChoices(state.lastRoute,choices);return}
@@ -26060,6 +26069,8 @@ function openAnswerReader(text,origin,fileRequest){
  const structuredPropertyRecord=structuredRecord?.list?.type==='property'?structuredRecord:null;
  const displayingNews=Boolean((state.lastPresentationResponse?.reply===String(text).trim()&&state.lastPresentationResponse.plan?.source_type==='news')||(structuredRecord?.list?.type==='news'));
  const listingData=assistantListingData(text);
+ const responseSources=assistantResponseSources(responseSourceValues??origin?.__pocketResponseSources);
+ const sourcesHandledByStructuredRenderer=Boolean(listingData||['property','events','news'].includes(structuredRecord?.list?.type));
  const readerTitle=(listingData||structuredPropertyRecord)?dialogText('Lista de rezultate','Results list'):displayingNews?({ro:"Știri și detalii",en:"News and details",fr:"Actualités et détails",de:"Nachrichten und Details",it:"Notizie e dettagli",es:"Noticias y detalles",pt:"Notícias e detalhes",nl:"Nieuws en details",ru:"Новости и подробности",pl:"Wiadomości i szczegóły"}[state.language]||"News and details"):t.title;
  title.textContent=readerTitle;
  const saveBtn=document.createElement('button');saveBtn.type='button';saveBtn.className='answer-reader-save-btn';saveBtn.textContent='💾';const saveLabel=dialogText('Salvează în Documentele mele','Save to My documents');saveBtn.setAttribute('aria-label',saveLabel);saveBtn.title=saveLabel;saveBtn.onclick=()=>eduOpenPrint('save',{title:readerTitle,text:String(text)});
@@ -26086,6 +26097,7 @@ function openAnswerReader(text,origin,fileRequest){
   body.append(address);
  }
  const geoCleanup=geoRecord?appendCurrentLocationMap(body,geoRecord):null;
+ if(!geoRecord&&!sourcesHandledByStructuredRenderer&&responseSources.length)appendAssistantResponseSources(body,responseSources);
  document.body.append(layer);
  const reader={layer,origin,frame:0,cleanup:()=>{geoCleanup?.()}};activeAnswerReader=reader;
  let running=!listingData&&!structuredPropertyRecord&&!geoRecord&&!recipePaged&&!answerPaged&&!(state.lastPresentationResponse?.reply===String(text).trim()&&state.lastPresentationResponse.plan?.blocks?.[0]?.kind==='interactive_article_table')&&!(state.lastStructuredResponse?.reply===String(text).trim()&&state.lastStructuredResponse.list?.type==='news'),lastTime=null,startAt=performance.now()+800,position=0;
@@ -26143,9 +26155,10 @@ function prepareAnswerReader(content,bubble,text,autoOpen,fileRequest){
  const currentLocationReply=state.lastLocationAnswer?.reply===String(text).trim();
  const listing=assistantListingData(text);
  const hasFileAction=Boolean(assistantFileExportRow(String(text),fileRequest));
- if(!content.isConnected||(!listing&&!hasFileAction&&!answerExceedsFourLines(content)&&!currentLocationReply&&!(state.lastStructuredResponse?.reply===String(text).trim()&&state.lastStructuredResponse.list?.type==='news')))return;
+ const responseSources=assistantResponseSources(bubble?.__pocketResponseSources);
+ if(!content.isConnected||(!listing&&!responseSources.length&&!hasFileAction&&!answerExceedsFourLines(content)&&!currentLocationReply&&!(state.lastStructuredResponse?.reply===String(text).trim()&&state.lastStructuredResponse.list?.type==='news')))return;
  content.textContent=listing?dialogText('Am găsit '+listing.items.length+' rezultate. Deschide lista pentru detalii.','Found '+listing.items.length+' results. Open the list for details.'):plainAnswerMarkdown(String(text));content.className+=' answer-preview';
- const button=document.createElement('button');button.type='button';button.className='answer-reader-open';button.textContent=readerLabels().open;button.onclick=()=>openAnswerReader(text,button,fileRequest);bubble.append(button);
+ const button=document.createElement('button');button.type='button';button.className='answer-reader-open';button.textContent=readerLabels().open;button.onclick=()=>openAnswerReader(text,button,fileRequest,responseSources);bubble.append(button);
  if((autoOpen||currentLocationReply)&&(state.currentView==='assistant'||state.currentView==='module'))openAnswerReader(text,button,fileRequest);
 }
 function offerTripAccommodation(destination){
@@ -26746,10 +26759,64 @@ function assistantFollowUpLabel(){
  const labels={ro:'Legat de subiect, poți explora:',en:'Related ideas to explore:',fr:'À explorer aussi :',de:'Das könntest du auch noch erkunden:',it:'Puoi approfondire anche:',es:'También puedes explorar:',pt:'Também podes explorar:',nl:'Je kunt ook verder kijken naar:',ru:'Ещё можно изучить:',pl:'Możesz też sprawdzić:'};
  return labels[state.language]||learningLabel('Legat de subiect, poți explora:','Related ideas to explore:');
 }
+function assistantSourceText(value,maxLength){
+ return String(value||'').split(String.fromCharCode(13)).join(' ').split(String.fromCharCode(10)).join(' ').split(String.fromCharCode(9)).join(' ').trim().split(' ').filter(Boolean).join(' ').slice(0,maxLength);
+}
+function assistantResponseSources(values,maxItems=8){
+ const seen=new Set(),result=[],limit=Math.max(1,Math.min(8,Number(maxItems)||8));
+ for(const raw of Array.isArray(values)?values:[]){
+  if(!raw||typeof raw!=='object')continue;
+  let parsed;try{parsed=new URL(String(raw.url||''))}catch{continue}
+  const hostname=String(parsed.hostname||'').toLowerCase();
+  if(parsed.protocol!=='https:'||parsed.username||parsed.password||!hostname||hostname==='localhost'||hostname.endsWith('.localhost')||hostname.endsWith('.local')||hostname.startsWith('127.')||parsed.href.length>1800)continue;
+  const url=parsed.href,canonicalUrl=new URL(url);canonicalUrl.hash='';const key=canonicalUrl.href.toLowerCase();if(seen.has(key))continue;
+  const title=assistantSourceText(raw.title||hostname,180)||hostname;
+  const publishedDate=assistantSourceText(raw.publishedDate||raw.published_at,40);
+  const evidenceExcerpt=assistantSourceText(raw.evidence_excerpt,220);
+  const status=String(raw.page_fetch_status||'').toLowerCase();
+  const pageFetchStatus=['fetched','provider_extracted','provider_index','not_fetched'].includes(status)?status:'';
+  seen.add(key);result.push({title,url,hostname,publishedDate,evidenceExcerpt,pageFetchStatus});
+  if(result.length>=limit)break;
+ }
+ return result;
+}
+function assistantResponseSourceCopy(){
+ const labels={
+  ro:['Surse externe pentru verificare','Paginile de mai jos oferă context; verifică cifrele și metoda direct la sursă.'],
+  en:['External sources to verify','These pages provide context; check figures and methods at the original sources.'],
+  fr:['Sources externes à vérifier','Ces pages donnent du contexte ; vérifiez les chiffres et les méthodes dans les sources originales.'],
+  de:['Externe Quellen zur Prüfung','Diese Seiten bieten Kontext; Zahlen und Methoden bitte in den Originalquellen prüfen.'],
+  it:['Fonti esterne da verificare','Queste pagine offrono contesto; verifica numeri e metodi nelle fonti originali.'],
+  es:['Fuentes externas para verificar','Estas páginas aportan contexto; comprueba cifras y métodos en las fuentes originales.'],
+  pt:['Fontes externas para verificar','Estas páginas dão contexto; confirma números e métodos nas fontes originais.'],
+  nl:['Externe bronnen ter controle','Deze pagina’s bieden context; controleer cijfers en methoden bij de oorspronkelijke bronnen.'],
+  ru:['Внешние источники для проверки','На этих страницах есть контекст; проверяйте цифры и методы в первоисточниках.'],
+  pl:['Źródła zewnętrzne do weryfikacji','Te strony zawierają kontekst; sprawdzaj liczby i metody w źródłach oryginalnych.']
+ };
+ return labels[state.language]||labels.en;
+}
+function appendAssistantResponseSources(host,values,{compact=false}={}){
+ const sources=assistantResponseSources(values);if(!host||!sources.length)return null;
+ const [headingText,noteText]=assistantResponseSourceCopy();
+ const section=document.createElement(compact?'details':'section');section.className='assistant-response-sources'+(compact?' assistant-response-sources-compact':'');
+ if(compact){const summary=document.createElement('summary');summary.textContent=headingText+' ('+sources.length+')';section.append(summary)}
+ else{const heading=document.createElement('h3');heading.textContent=headingText+' ('+sources.length+')';section.append(heading)}
+ const list=document.createElement('ol');list.className='assistant-response-source-list';
+ for(const source of sources){
+  const item=document.createElement('li');item.className='assistant-response-source';
+  const link=document.createElement('a');link.className='assistant-response-source-link';link.href=source.url;link.target='_blank';link.rel='noopener noreferrer';link.textContent=source.title;link.title=source.url;item.append(link);
+  const meta=document.createElement('span');meta.className='assistant-response-source-meta';meta.textContent=[source.hostname,source.publishedDate].filter(Boolean).join(' · ');item.append(meta);
+  if(source.evidenceExcerpt){const excerpt=document.createElement('p');excerpt.className='assistant-response-source-excerpt';excerpt.textContent=source.evidenceExcerpt;item.append(excerpt)}
+  list.append(item);
+ }
+ const note=document.createElement('p');note.className='assistant-response-sources-note';note.textContent=noteText;section.append(list,note);host.append(section);return section;
+}
 function addBubble(text,role='assistant',isError=false,options={}){
  const empty=messagesEl.querySelector('.empty-state');if(empty)empty.remove();
  const el=document.createElement('div');el.className='bubble '+role+(isError?' error':'');
  const content=document.createElement('span');content.className='bubble-text';appendAnswerText(content,String(text));el.append(content);
+ const sources=role==='assistant'&&!isError?assistantResponseSources(options.sources):[];el.__pocketResponseSources=sources;
+ if(sources.length)appendAssistantResponseSources(el,sources,{compact:true});
  const followUps=role==='assistant'&&!isError?assistantFollowUpValues(options.followUpSuggestions):[];
  if(followUps.length){
   const section=document.createElement('div');section.className='assistant-followups';section.setAttribute('role','group');
@@ -26776,7 +26843,7 @@ const POCKET_HISTORY_MAX=60;
 function pocketStoredTurns(messages){
  return (Array.isArray(messages)?messages:[]).filter(m=>
   m&&['user','assistant'].includes(m.role)&&typeof (m.text??m.content)==='string')
-  .map(m=>{const value=String(m.text??m.content);const turn={role:m.role,text:m.role==='assistant'&&typeof assistantListingData==='function'&&assistantListingData(value)?value:value.slice(0,1800)};const followUps=m.role==='assistant'&&Array.isArray(m.followUpSuggestions)?[...new Set(m.followUpSuggestions.map(value=>String(value||'').trim()).filter(value=>value.length>=10&&value.length<=120&&!value.toLowerCase().includes('http://')&&!value.toLowerCase().includes('https://')))].slice(0,3):[];if(followUps.length>=2)turn.followUpSuggestions=followUps;return turn}).slice(-40);
+  .map(m=>{const value=String(m.text??m.content);const turn={role:m.role,text:m.role==='assistant'&&typeof assistantListingData==='function'&&assistantListingData(value)?value:value.slice(0,1800)};const followUps=m.role==='assistant'&&Array.isArray(m.followUpSuggestions)?[...new Set(m.followUpSuggestions.map(value=>String(value||'').trim()).filter(value=>value.length>=10&&value.length<=120&&!value.toLowerCase().includes('http://')&&!value.toLowerCase().includes('https://')))].slice(0,3):[];if(followUps.length>=2)turn.followUpSuggestions=followUps;const sources=m.role==='assistant'?assistantResponseSources(m.sources):[];if(sources.length)turn.sources=sources.map(source=>({title:source.title,url:source.url,publishedDate:source.publishedDate,page_fetch_status:source.pageFetchStatus,evidence_excerpt:source.evidenceExcerpt}));return turn}).slice(-40);
 }
 function loadHistory(){
  try{
@@ -27269,7 +27336,7 @@ function pocketLocalHistoryReply(matches){
 }
 function conversationArchiveContext(item){const turns=pocketStoredTurns(item?.messages);const userTurns=turns.filter(turn=>turn.role==='user');if(!userTurns.length)return null;const initialTopic=userTurns.find(turn=>turn.text.length>=12&&!/^(?:hi|hello|hey|salut|buna|bună|multumesc|mulțumesc|mersi|thanks|thank you|ok|okay)[!.?, ]*$/i.test(turn.text))||userTurns[0];return {title:String(item?.title||initialTopic.text).slice(0,120),topic:initialTopic.text.slice(0,900),recent_turns:turns.slice(-8).map(turn=>({role:turn.role,content:turn.text.slice(0,400)}))}}
 function archiveCurrentConversation(){if(!state.messages.length)return;state.history.unshift({id:Date.now(),title:(state.messages.find(m=>m.role==='user')?.text||dialogText('Conversație nouă','New conversation')).slice(0,72),date:new Date().toLocaleString(),messages:state.messages.slice(-40),placeContext:state.placeSearchContext||null,placeResults:state.lastPlaceResults||[],distanceContext:state.distanceSearchContext||null,routeContext:state.routeSearchContext||null,weatherContext:state.weatherSearchContext||null,newsContext:state.newsConversationContext||null});state.history=state.history.slice(0,POCKET_HISTORY_MAX);saveHistory()}
-function renderHistory(){const list=$('historyList');list.innerHTML='';if(!state.history.length){const p=document.createElement('p');p.className='muted';p.textContent=dialogText('Nu există conversații salvate încă.','No saved conversations yet.');list.append(p);return}state.history.forEach(item=>{const row=document.createElement('div');row.className='list-row';const span=document.createElement('span');span.textContent=item.title+' · '+item.date;const btn=document.createElement('button');btn.textContent=dialogText('Deschide','Open');btn.addEventListener('click',()=>{state.activeArchiveContext=conversationArchiveContext(item);state.messages=Array.isArray(item.messages)?item.messages.slice():[];state.placeSearchContext=item.placeContext||null;state.lastPlaceResults=Array.isArray(item.placeResults)?item.placeResults:[];state.distanceSearchContext=item.distanceContext||null;state.routeSearchContext=item.routeContext||null;state.weatherSearchContext=item.weatherContext||null;state.newsConversationContext=item.newsContext||null;state.lastRoute=null;state.lastRouteOptions=[];messagesEl.innerHTML='';if(!state.messages.length)messagesEl.innerHTML='<div class="empty-state">Conversație goală.</div>';let historyRequest='';state.messages.forEach(m=>{if(m.role==='user')historyRequest=m.text;addBubble(m.text,m.role,false,{fileRequest:historyRequest,followUpSuggestions:m.followUpSuggestions})});state.lastReply=[...state.messages].reverse().find(m=>m.role==='assistant')?.text||'';showView('assistant')});row.append(span,btn);list.append(row)})}
+function renderHistory(){const list=$('historyList');list.innerHTML='';if(!state.history.length){const p=document.createElement('p');p.className='muted';p.textContent=dialogText('Nu există conversații salvate încă.','No saved conversations yet.');list.append(p);return}state.history.forEach(item=>{const row=document.createElement('div');row.className='list-row';const span=document.createElement('span');span.textContent=item.title+' · '+item.date;const btn=document.createElement('button');btn.textContent=dialogText('Deschide','Open');btn.addEventListener('click',()=>{state.activeArchiveContext=conversationArchiveContext(item);state.messages=Array.isArray(item.messages)?item.messages.slice():[];state.placeSearchContext=item.placeContext||null;state.lastPlaceResults=Array.isArray(item.placeResults)?item.placeResults:[];state.distanceSearchContext=item.distanceContext||null;state.routeSearchContext=item.routeContext||null;state.weatherSearchContext=item.weatherContext||null;state.newsConversationContext=item.newsContext||null;state.lastRoute=null;state.lastRouteOptions=[];messagesEl.innerHTML='';if(!state.messages.length)messagesEl.innerHTML='<div class="empty-state">Conversație goală.</div>';let historyRequest='';state.messages.forEach(m=>{if(m.role==='user')historyRequest=m.text;addBubble(m.text,m.role,false,{fileRequest:historyRequest,followUpSuggestions:m.followUpSuggestions,sources:m.sources})});state.lastReply=[...state.messages].reverse().find(m=>m.role==='assistant')?.text||'';showView('assistant')});row.append(span,btn);list.append(row)})}
 // Pocket AI floating 3D avatar
 const avatar3dFrame=$('avatar3dFrame');
 let avatar3dReady=false,avatar3dStarted=false,avatar3dPending=null,avatarWelcomeQueued=false;
@@ -27724,8 +27791,9 @@ const browserNow=new Date();
 const clientLocalDay=[browserNow.getFullYear(),String(browserNow.getMonth()+1).padStart(2,'0'),String(browserNow.getDate()).padStart(2,'0')].join('-');
 const backendRequestStartedAt=performance.now();let backendResponseHeadersAt=0;const response=await fetch(CLIENT_CONFIG.apiUrl,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message,language:state.language,enable_related_suggestions:state.currentView==='assistant',user_profile:window.__pocketNativeProfile||undefined,assistant_memory:state.currentView==='assistant'?window.pocketAssistantMemory?.payload():undefined,selected_entity_kind:selectedEntityKind,selected_geographic_entity:selectedGeographicEntity,history,selected_conversation_context:requestArchiveContext||undefined,news_context:newsContextRequested?state.newsConversationContext:null,client_local_day:clientLocalDay,module:state.currentView==='module'?state.currentModule:'assistant',route_context:routeRequestContext.route_context,travel_mode:travelMode,corner_shop_walk:cornerShopWalk,transit_count:state.requestedTransitCount||undefined,route_destination:routeDestination,transit_destination:travelMode==='transit'?routeDestination:undefined,transit_query:travelMode==='transit'?(state.routeSearchContext?.destination?.label||state.routeSearchContext?.destination_query||undefined):undefined,route_profile:routeStart?'walk':travelMode==='transit'?undefined:travelMode|| (routeDestination?(/driving|rutier|masina/i.test(message)?'drive':'walk'):undefined),route_start:routeStart,route_via_query:assistantGeoAllowed?routeViaQuery:undefined,route_compare:assistantGeoAllowed&&routeCompare,weather_context:assistantGeoAllowed?(state.weatherSearchContext||null):null,place_context:assistantGeoAllowed?(state.placeSearchContext||null):null,distance_context:assistantGeoAllowed?(state.distanceSearchContext||null):null,location_requested:locationIntent,location:coordinates,coordinates,location_error:locationIntent&&!coordinates?(locationErrorText||'Nu s-au obținut coordonate GPS valide.'):undefined})});backendResponseHeadersAt=performance.now();let data;try{data=await response.json()}catch{const unreadable=new Error(dialogText('Serverul a trimis un răspuns care nu poate fi citit.','The server returned an unreadable response.'));unreadable.code='SERVER_RESPONSE_UNREADABLE';throw unreadable}state.lastRequestTimings={total_ms:Math.round(performance.now()-clientRequestStartedAt),gps_ms:gpsElapsedMs,backend_round_trip_ms:Math.round(performance.now()-backendRequestStartedAt),time_to_headers_ms:Math.round(backendResponseHeadersAt-backendRequestStartedAt),response_read_ms:Math.round(performance.now()-backendResponseHeadersAt),server_total_ms:data.server_total_ms??null,backend_version:String(data.version||''),backend_latency:data.latency_breakdown||null};console.info('Pocket AI request timing',state.lastRequestTimings);if(data.error_code==='AI_QUOTA_EXCEEDED'){const quotaError=new Error(data.error||'Daily AI quota exceeded.');quotaError.code='AI_QUOTA_EXCEEDED';throw quotaError;}if(!response.ok||data.status!=='success'||typeof data.reply!=='string'||!data.reply.trim()){const failure=new Error(data.error||data.message||('Serverul nu a returnat un răspuns utilizabil (HTTP '+response.status+').'));if(data.error_code)failure.code=String(data.error_code);failure.httpStatus=response.status;failure.retryable=data.retryable===true;throw failure}if(generation===state.conversationGeneration&&state.currentView==='assistant'&&requestArchiveContext&&state.activeArchiveContext===requestArchiveContext&&data.context_diagnostics?.selected_archive_context_applied===true&&data.context_diagnostics?.archive_followup_applied===false&&data.context_diagnostics?.clarification_continuation_applied===false)state.activeArchiveContext=null;if(data?.assistant_memory_proposal){const memoryApi=window.pocketAssistantMemory;const oldIds=new Set(memoryApi?.proposals().map(item=>item.id)||[]);const added=memoryApi?.queueProposal(data.assistant_memory_proposal)||0;if(added<0)notify(learningLabel('Propunerea nu a putut fi salvată local; nu a fost aprobată.','The proposal could not be saved locally; it was not approved.'));else if(added>0){renderAssistantMemorySettings();const newIds=memoryApi.proposals().filter(item=>!oldIds.has(item.id)).map(item=>item.id);if(newIds.length)window.setTimeout(()=>queueAssistantMemoryApprovalPrompts(newIds),0);}}if(data.requires_exit_confirmation===true){loading.remove();if(generation===state.conversationGeneration&&state.currentView==='assistant'){state.messages=state.messages.slice(-40);saveActiveHistory();setStatus(dialogText('Confirmă închiderea aplicației.','Confirm closing the app.'));pocketExitPrompt()}return}if(data.place_lookup)console.info('Pocket AI destination lookup',JSON.stringify(data.place_lookup));if(farewellTurn)data.reply=evaFarewellReply(data.reply,state.language);const reply=String(data.reply).trim();const followUpSuggestions=assistantFollowUpValues(data.follow_up_suggestions);
  state.lastLocationAnswer=data.current_location===true&&data.location_received===true&&coordinates&&Number.isFinite(Number(coordinates.latitude))&&Number.isFinite(Number(coordinates.longitude))?{reply,coordinates:{latitude:Number(coordinates.latitude),longitude:Number(coordinates.longitude),accuracy:coordinates.accuracy,updatedAt:coordinates.updatedAt},postcode:data.postcode||null,street:data.street||null}:null;
- state.lastResponseSources=Array.isArray(data.sources)?data.sources:[];
- state.lastStructuredResponse=data.structured_list?{reply,list:data.structured_list,sources:data.sources||[]}:null;
+ const responseSources=assistantResponseSources(data.sources);
+ state.lastResponseSources=responseSources;
+ state.lastStructuredResponse=data.structured_list?{reply,list:data.structured_list,sources:responseSources}:null;
 if(data.structured_list?.type==='news'&&Array.isArray(data.structured_list.rows))
  state.newsConversationContext={type:'news',selected_index:null,rows:data.structured_list.rows.slice(0,12).map(row=>({
   title:String(row.title||'').slice(0,240),url:String(row.url||'').slice(0,700),
@@ -27748,7 +27816,7 @@ if(routeLoadingRequested&&routeLoadingProfile!=='transit'&&validMapRoute(data.ro
  return;
 }
 if(routePickerFromPlace||(routeLoadingRequested&&routeLoadingProfile!=='transit'&&(data.route_error_code==='route_arrival_street_unverified'||data.needs_destination_access_verification))){state.messages.push({role:'assistant',text:reply});state.lastReply=reply;state.messages=state.messages.slice(-40);saveActiveHistory();showDedicatedRouteIssue(reply);setStatus(dialogText('Traseu indisponibil.','Route unavailable.'));return;}
-const weatherSummary=reply;const responseNeedsChoice=Boolean(data.weather_ok||data.weather_choices?.length||data.needs_travel_mode||data.needs_travel_confirmation||data.needs_destination_clarification||data.needs_location_clarification||data.choice_options?.length||data.destination_candidates?.length||data.route_available||data.transit?.length);const displayedFollowUps=responseNeedsChoice?[]:followUpSuggestions;const answerBubble=addBubble(weatherSummary,'assistant',false,{autoOpen:!responseNeedsChoice,followUpSuggestions:displayedFollowUps});if(data.weather_ok&&data.weather){answerBubble.remove();showWeatherForecast(data.weather,weatherSummary);}if(data.weather_choices?.length){answerBubble.remove();openPocketSelectionPanel(data.weather_choices,dialogText('Alege localitatea pentru prognoză','Choose a forecast location'),option=>{closeLongChoice();inputEl.value=String(option.number);submitMessage()})}showAnswerDuration(answerBubble,clientRequestStartedAt);if(routeDestination?.approximation&&validMapRoute(data.route))routeApproximationNotices.set(data.route,routeDestination.approximation);retainRouteResult(data,answerBubble);
+const weatherSummary=reply;const responseNeedsChoice=Boolean(data.weather_ok||data.weather_choices?.length||data.needs_travel_mode||data.needs_travel_confirmation||data.needs_destination_clarification||data.needs_location_clarification||data.choice_options?.length||data.destination_candidates?.length||data.route_available||data.transit?.length);const displayedFollowUps=responseNeedsChoice?[]:followUpSuggestions;const answerBubble=addBubble(weatherSummary,'assistant',false,{autoOpen:!responseNeedsChoice,followUpSuggestions:displayedFollowUps,sources:responseSources});if(data.weather_ok&&data.weather){answerBubble.remove();showWeatherForecast(data.weather,weatherSummary);}if(data.weather_choices?.length){answerBubble.remove();openPocketSelectionPanel(data.weather_choices,dialogText('Alege localitatea pentru prognoză','Choose a forecast location'),option=>{closeLongChoice();inputEl.value=String(option.number);submitMessage()})}showAnswerDuration(answerBubble,clientRequestStartedAt);if(routeDestination?.approximation&&validMapRoute(data.route))routeApproximationNotices.set(data.route,routeDestination.approximation);retainRouteResult(data,answerBubble);
  appendOfficialUKJourneySources(data,answerBubble);
  if(Array.isArray(data.transit)&&data.transit.length&&state.navigationReturnContext){answerBubble.remove();showTransitChoices(data.transit)}else appendTransitChoiceAction(data,answerBubble);
  if(state.tripCountryOnChoice&&Array.isArray(data.destination_candidates)&&data.destination_candidates.length){
@@ -27782,7 +27850,7 @@ const weatherSummary=reply;const responseNeedsChoice=Boolean(data.weather_ok||da
   const choicesAdded=Boolean((countryNeedsSelection?false:appendTravelModeChoices(data,choiceHost))|appendConversationChoices(data,choiceHost));
   if(choicesAdded&&choiceHost.querySelector('button')){answerBubble.remove();const placeQuestionTitle=data.location_source==='ambiguous_place_name'?dialogText('La care Alba te referi?','Which Alba do you mean?'):data.location_source==='county_requires_locality'?dialogText('Alege localitatea din județul Alba','Choose a town in Alba County'):dialogText("Alege o opțiune","Choose an option");openStandaloneChoicePanel(choiceHost,placeQuestionTitle)}
   else{appendTravelConfirmation(data,answerBubble)}
- }else{appendTravelModeChoices(data,answerBubble);appendTravelConfirmation(data,answerBubble);appendConversationChoices(data,answerBubble)}state.messages.push({role:'assistant',text:reply,...(displayedFollowUps.length?{followUpSuggestions:displayedFollowUps}:{})});state.lastReply=reply;state.messages=state.messages.slice(-40);saveActiveHistory();setStatus('Răspuns primit.');if(state.voiceMode||fromVoice){speakText(reply,{continuous:state.voiceMode})}else if(state.messages.length===2){/* first reply only: text remains the default */}}catch(error){loading.remove();console.warn('Pocket AI request failed timing',{total_ms:Math.round(performance.now()-clientRequestStartedAt),gps_ms:typeof gpsElapsedMs==='number'?gpsElapsedMs:null,api_elapsed_ms:typeof backendRequestStartedAt==='number'?Math.round(performance.now()-backendRequestStartedAt):null,stage:typeof backendRequestStartedAt==='number'?'api_or_read':'gps_or_preflight'});if(generation===state.conversationGeneration&&(state.currentView==='assistant'||state.currentView==='module')){const messageText=String(error?.message||'Eroare necunoscută.');
+ }else{appendTravelModeChoices(data,answerBubble);appendTravelConfirmation(data,answerBubble);appendConversationChoices(data,answerBubble)}state.messages.push({role:'assistant',text:reply,...(displayedFollowUps.length?{followUpSuggestions:displayedFollowUps}:{}),...(responseSources.length?{sources:responseSources}:{})});state.lastReply=reply;state.messages=state.messages.slice(-40);saveActiveHistory();setStatus('Răspuns primit.');if(state.voiceMode||fromVoice){speakText(reply,{continuous:state.voiceMode})}else if(state.messages.length===2){/* first reply only: text remains the default */}}catch(error){loading.remove();console.warn('Pocket AI request failed timing',{total_ms:Math.round(performance.now()-clientRequestStartedAt),gps_ms:typeof gpsElapsedMs==='number'?gpsElapsedMs:null,api_elapsed_ms:typeof backendRequestStartedAt==='number'?Math.round(performance.now()-backendRequestStartedAt):null,stage:typeof backendRequestStartedAt==='number'?'api_or_read':'gps_or_preflight'});if(generation===state.conversationGeneration&&(state.currentView==='assistant'||state.currentView==='module')){const messageText=String(error?.message||'Eroare necunoscută.');
   const transportError=/failed to fetch|networkerror|network request failed|load failed/i.test(messageText);
   // REPORTED 2026-12-11: an internal server failure used to be shown as a dead end.
   // Server-side errors are retryable here; the diagnostic id stays visible.
