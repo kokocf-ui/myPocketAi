@@ -22,7 +22,7 @@ const THANKS_WORDS = [
   'grazia', 'спасиба'
 ];
 const THANKS_PHRASES = [
-  'thank you', 'many thanks', 'vielen dank', 'danke sehr', 'danke schon', 'merci beaucoup', 'muchas gracias',
+  'thank you', 'many thanks', 'multumesc inca o data', 'vielen dank', 'danke sehr', 'danke schon', 'merci beaucoup', 'muchas gracias',
   'grazie mille', 'muito obrigado', 'muito obrigada', 'dank je', 'dank u', 'dank je wel', 'tak skal du have',
   'tusen takk', 'tack sa mycket', 'go raibh maith agat', 'go raibh maith agaibh', 'eskerrik asko', 'tesekkur ederim',
   'cok tesekkurler', 'sag ol', 'tesekkur edirem', 'хвала вам', 'большое спасибо', 'бардзо дзякуй', 'velika hvala',
@@ -53,6 +53,97 @@ const FILLER = new Set([
 ]);
 
 const tokensOf = text => fold(text).replace(/[^\p{L}\p{N}' ]+/gu, ' ').replace(/\s+/g, ' ').trim();
+
+// Keep Eva's short social dialogue on one strict, shared path. Exact full-turn
+// matching lets "Hi, what's the weather?" continue to the actual task router.
+const evaSocialNorm = value => fold(value)
+  .replace(/[’'‘“”"!?¿¡.,;:()[\]{}–—-]+/g, ' ')
+  .replace(/\s+/g, ' ').trim();
+const EVA_GREETING_PHRASES = [
+  'good morning','good afternoon','good evening','hi there','hello there',
+  'buna dimineata','buna ziua','buna seara','bonjour','bonsoir','guten morgen','guten tag','guten abend',
+  'buongiorno','buonasera','buenos dias','buenas tardes','buenas noches','bom dia','boa tarde','boa noite',
+  'goedemorgen','goedemiddag','goedenavond','доброе утро','добрый день','добрый вечер','здравствуйте','здравствуй','dzien dobry','dobry wieczor',
+  'salut','buna','hei','hey','hello','hi','neata','servus','ceau','ciao','salve','hola','ola','hoi','hallo',
+  'привет','czesc'
+].sort((a,b)=>b.length-a.length);
+const EVA_WELLBEING_PHRASES = new Set([
+  'cum te simti','cum te simti azi','cum te simti astazi','cum esti','cum esti azi','cum esti astazi',
+  'ce mai faci','ce mai faci azi','ce mai faci astazi','ce faci','ce faci azi','ce faci astazi','cum iti merge','cum iti merge azi','cum iti merge astazi',
+  'how are you','how are you today','how are you feeling','how are you feeling today','how do you feel','how do you feel today',
+  'how are you doing','how are you doing today','how is it going','how s it going','how s your day','how s your day going','how are things',
+  'comment tu te sens','comment tu te sens aujourd hui','comment ca va','ca va',
+  'come ti senti','come ti senti oggi','come stai','come va',
+  'como te sientes','como te sientes hoy','como estas','como estas hoy','que tal',
+  'como estas','como estas hoy','como vai','hoe voel je je','hoe voel je je vandaag','hoe gaat het',
+  'wie fuhlst du dich','wie fuhlst du dich heute','wie geht s','wie geht es dir',
+  'как ты себя чувствуешь','как ты себя чувствуешь сегодня','как дела',
+  'jak sie czujesz','jak sie czujesz dzisiaj','jak sie masz'
+]);
+const EVA_NON_NAME_SUFFIXES = new Set([
+  'help','please','search','find','show','tell','explain','translate','calculate','weather','news','what','when','where','who','why','how',
+  'cauta','cauta ma','gaseste','arata','spune','explica','tradu','calculeaza','vremea','stiri','unde','cine','ce','cand','cum','dece'
+]);
+const evaIsNameLike = value => /^[\p{L}][\p{L}'’-]{1,29}$/u.test(value)&&!EVA_NON_NAME_SUFFIXES.has(value);
+
+/**
+ * Classify only standalone greetings or full, explicit check-ins about Eva.
+ * A trailing request or new topic always returns null for normal routing.
+ */
+export function classifyEvaSocialTurn(message){
+  const text=evaSocialNorm(message);
+  if(!text||text.length>140)return null;
+  if(text==='eva'||text==='evo')return 'greeting';
+  if(EVA_WELLBEING_PHRASES.has(text))return 'wellbeing';
+  for(const phrase of EVA_GREETING_PHRASES){
+    if(text===phrase)return 'greeting';
+    if(!text.startsWith(phrase+' '))continue;
+    const suffix=text.slice(phrase.length).trim();
+    if(EVA_WELLBEING_PHRASES.has(suffix))return 'wellbeing';
+    const namedCheckin=suffix.match(/^([\p{L}][\p{L}'’-]{1,29}) (.+)$/u);
+    if(namedCheckin&&evaIsNameLike(namedCheckin[1])&&EVA_WELLBEING_PHRASES.has(namedCheckin[2]))return 'wellbeing';
+    if(suffix==='there'||suffix==='eva'||suffix==='evo'||evaIsNameLike(suffix))return 'greeting';
+  }
+  return null;
+}
+
+const EVA_SOCIAL_REPLIES = Object.freeze({
+  greeting:Object.freeze({
+    ro:['Salut! Cu ce te pot ajuta azi?','Bună! Spune-mi, cu ce te pot ajuta?','Hei! Ce ai vrea să facem azi?'],
+    en:['Hi! What can I help you with today?','Hello! What would you like help with?','Hey! What can I do for you today?'],
+    fr:['Salut ! Comment puis-je t’aider aujourd’hui ?','Bonjour ! De quoi as-tu besoin ?'],
+    de:['Hallo! Wobei kann ich dir heute helfen?','Guten Tag! Was kann ich für dich tun?'],
+    it:['Ciao! Come posso aiutarti oggi?','Buongiorno! Di cosa hai bisogno?'],
+    es:['¡Hola! ¿En qué puedo ayudarte hoy?','¡Buenas! ¿Qué necesitas?'],
+    pt:['Olá! Em que posso ajudar hoje?','Bom dia! De que precisas?'],
+    nl:['Hoi! Waarmee kan ik je vandaag helpen?','Hallo! Waar kan ik je mee helpen?'],
+    ru:['Привет! Чем я могу помочь сегодня?','Здравствуйте! Что для тебя сделать?'],
+    pl:['Cześć! W czym mogę dziś pomóc?','Dzień dobry! Jak mogę pomóc?']
+  }),
+  wellbeing:Object.freeze({
+    ro:['Salut{{name}}! Mă simt bine, mulțumesc că ai întrebat. Tu cum te simți? 😊','Hei{{name}}! Mă bucur să te aud. Cum îți merge ziua?','Bună{{name}}! Sunt bine, îți mulțumesc pentru întrebare. Tu ce mai faci?'],
+    en:["I'm here and ready to chat, thanks for asking. How's your day?","I'm doing well, thanks for asking! What can I help you with?"],
+    fr:['Je vais bien, merci de demander ! Comment vas-tu ?'],
+    de:['Mir geht es gut, danke der Nachfrage! Wie geht es dir?'],
+    it:['Sto bene, grazie per averlo chiesto! Come stai?'],
+    es:['Estoy bien, gracias por preguntar. ¿Cómo estás?'],
+    pt:['Estou bem, obrigada por perguntares. Como estás?'],
+    nl:['Het gaat goed, dank je dat je het vraagt! Hoe gaat het met jou?'],
+    ru:['У меня всё хорошо, спасибо, что спросил(а). Как у тебя дела?'],
+    pl:['Mam się dobrze, dziękuję, że pytasz! A co u ciebie?']
+  })
+});
+export const EVA_SOCIAL_COPY_LANGUAGES=Object.freeze(Object.keys(EVA_SOCIAL_REPLIES.greeting));
+
+/** A neutral greeting or a distinct answer to an explicit wellbeing question. */
+export function evaSocialReply(kind,language='ro',recentAssistantReplies=[],preferredName=''){
+  const variants=EVA_SOCIAL_REPLIES[kind]?.[language]||EVA_SOCIAL_REPLIES[kind]?.en||EVA_SOCIAL_REPLIES.greeting.en;
+  const recent=new Set((Array.isArray(recentAssistantReplies)?recentAssistantReplies:[]).map(evaSocialNorm));
+  const nameSuffix=kind==='wellbeing'&&language==='ro'&&preferredName?', '+String(preferredName).trim():'';
+  const render=value=>value.replaceAll('{{name}}',nameSuffix);
+  for(const candidate of variants.map(render))if(!recent.has(evaSocialNorm(candidate)))return candidate;
+  return render(variants[0]);
+}
 
 // Damerau-Levenshtein distance capped at 2 (enough for one slip of the finger).
 function near(a, b) {

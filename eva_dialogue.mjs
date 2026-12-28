@@ -2,6 +2,7 @@ import {evaFarewellIntent} from './eva_farewell.mjs';
 import {isPocketExitCommand} from './pocket_exit_intent.mjs';
 import {assistantIdentityInstruction} from './assistant_personal_identity.mjs';
 import {assistantUnderstandingInstruction} from './assistant_understanding.mjs';
+import {classifyEvaSocialTurn,classifySocialTurn} from './assistant_social_turns.mjs';
 // Eva's conversation gate. Separate speech acts from location, research,
 // curricular and route commands before the backend starts any provider lookup.
 // This module does not generate canned replies: the model composes the dialogue.
@@ -38,6 +39,9 @@ export function classifyEvaTurn(value,options={}){
  if(evaFarewellIntent(raw))return {kind:'chat',speech_act:'farewell'};
  if(t==='eva'||t==='evo')return {kind:'chat',speech_act:'greeting'};
  if(isEvaExitRequest(raw))return {kind:'exit',speech_act:'device_control'};
+ const socialTurn=classifyEvaSocialTurn(raw);
+ if(socialTurn==='greeting')return {kind:'chat',speech_act:'greeting'};
+ if(socialTurn==='wellbeing')return {kind:'chat',speech_act:'banter'};
  const core=withoutGreetingAndAddress(t);
  // Genuine personal questions should never be interpreted as geocoding a
  // fictional venue named "Eva". Match the user's speech act, not a fixed reply.
@@ -55,11 +59,9 @@ export function classifyEvaTurn(value,options={}){
  if(/^(?:eva|evo) (?:air|braun|peron|strada|street|hotel|restaurant)\b/.test(t))return null;
  if(/^(?:vreau|as vrea|dorest|poti|te rog)\b/.test(core)&&locationWords.test(core))return null;
  if(personalQuestion.test(t))return {kind:'chat',speech_act:'identity'};
- if(/^(?:multumesc|mersi|merci|thanks|thank you|iti multumesc)(?:\s+|$)/.test(core)
+ if(classifySocialTurn(raw,options.language||'')==='thanks'
      ||/^(?:la revedere|pa|ne auzim|pe curand|bye|goodbye)(?:\s+|$)/.test(core))
    return {kind:'chat',speech_act:'courtesy'};
- const greeting=/^(?:buna|salut|hei|hey|hello|hi|neata|buna dimineata|good morning)\b/.test(t);
- if(greeting&&!taskStart.test(core))return {kind:'chat',speech_act:'greeting'};
  if(/^(?:nu prea m ai convins|parca vorbesti|incearca sa fii|fii mai|nu te pricepi|ma contrazici|si daca ma supar|daca ma supar|despre ce te am tachinat|te am tachinat|ce am discutat mai devreme|de ce raspunzi asa|you sound|be more natural|are you joking|i was teasing|do you remember what i said)\b/.test(core))
    return {kind:'chat',speech_act:'feedback'};
  const directAddress=/^(?:(?:buna|salut|hei|hey|hello|hi)\s+)?(?:eva|evo)(?:\s+|$)/.test(t);
@@ -100,6 +102,24 @@ export function evaDialogueSystem(language='ro',act='banter'){
   ?' Păstrează româna firească și corectă gramatical. Pentru o întrebare despre starea ta, folosește formulări naturale precum „Mă simt bine, mulțumesc că ai întrebat” sau „Îți mulțumesc pentru întrebare”; nu folosi forma „mulțumindu-te” cu acest sens.'
   :'';
  return base+languageCraft+tone+' ' +assistantUnderstandingInstruction()+' '+assistantIdentityInstruction();
+}
+
+const EVA_DIALOGUE_UNAVAILABLE_COPY=Object.freeze({
+ ro:Object.freeze({generic:'Serviciul conversațional nu este disponibil momentan, așa că nu pot continua acum. Încearcă din nou în câteva momente.',identity:'Sunt Eva, asistentul virtual din myPocket AI. Serviciul conversațional nu este disponibil momentan; încearcă din nou în câteva momente.'}),
+ en:Object.freeze({generic:"The conversation service is temporarily unavailable, so I can't continue right now. Please try again shortly.",identity:"I'm Eva, the virtual assistant in myPocket AI. The conversation service is temporarily unavailable; please try again shortly."}),
+ fr:Object.freeze({generic:'Le service de conversation est temporairement indisponible. Je ne peux pas poursuivre maintenant ; réessaie dans quelques instants.',identity:'Je suis Eva, l’assistante virtuelle de myPocket AI. Le service de conversation est temporairement indisponible ; réessaie dans quelques instants.'}),
+ de:Object.freeze({generic:'Der Gesprächsdienst ist vorübergehend nicht verfügbar. Ich kann gerade nicht weitermachen; versuch es bitte gleich noch einmal.',identity:'Ich bin Eva, die virtuelle Assistentin von myPocket AI. Der Gesprächsdienst ist vorübergehend nicht verfügbar; versuch es bitte gleich noch einmal.'}),
+ it:Object.freeze({generic:'Il servizio di conversazione non è disponibile al momento. Non posso continuare ora; riprova tra poco.',identity:'Sono Eva, l’assistente virtuale di myPocket AI. Il servizio di conversazione non è disponibile al momento; riprova tra poco.'}),
+ es:Object.freeze({generic:'El servicio de conversación no está disponible ahora. No puedo continuar en este momento; inténtalo de nuevo dentro de un momento.',identity:'Soy Eva, la asistente virtual de myPocket AI. El servicio de conversación no está disponible ahora; inténtalo de nuevo dentro de un momento.'}),
+ pt:Object.freeze({generic:'O serviço de conversa está temporariamente indisponível. Não consigo continuar agora; tenta novamente daqui a pouco.',identity:'Sou a Eva, a assistente virtual da myPocket AI. O serviço de conversa está temporariamente indisponível; tenta novamente daqui a pouco.'}),
+ nl:Object.freeze({generic:'De gespreksdienst is tijdelijk niet beschikbaar. Ik kan nu niet verder; probeer het straks opnieuw.',identity:'Ik ben Eva, de virtuele assistent van myPocket AI. De gespreksdienst is tijdelijk niet beschikbaar; probeer het straks opnieuw.'}),
+ ru:Object.freeze({generic:'Сервис диалога временно недоступен. Сейчас я не могу продолжить; попробуй ещё раз через несколько минут.',identity:'Я Ева, виртуальная помощница myPocket AI. Сервис диалога временно недоступен; попробуй ещё раз через несколько минут.'}),
+ pl:Object.freeze({generic:'Usługa rozmów jest chwilowo niedostępna. Nie mogę teraz kontynuować; spróbuj ponownie za chwilę.',identity:'Jestem Eva, wirtualną asystentką myPocket AI. Usługa rozmów jest chwilowo niedostępna; spróbuj ponownie za chwilę.'})
+});
+export const EVA_DIALOGUE_UNAVAILABLE_LANGUAGES=Object.freeze(Object.keys(EVA_DIALOGUE_UNAVAILABLE_COPY));
+export function evaDialogueUnavailableReply(language='ro',speechAct='banter'){
+ const copy=EVA_DIALOGUE_UNAVAILABLE_COPY[language]||EVA_DIALOGUE_UNAVAILABLE_COPY.en;
+ return speechAct==='identity'?copy.identity:copy.generic;
 }
 
 // Last-resort sanitization only; do not paraphrase factual answers here.

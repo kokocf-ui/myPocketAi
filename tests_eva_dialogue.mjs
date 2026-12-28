@@ -14,6 +14,7 @@ const conversation=[
  ['Eva, despre ce te-am tachinat mai devreme?','feedback'],
  ['Mulțumesc, Eva!','courtesy'],
  ['Mulțumesc încă o dată! 😂','courtesy'],
+ ['Salut!','greeting'],
  ['Salut Eva!','greeting'],
  ['Eva!','greeting'],
  ['Eva, ai un minut?','banter'],
@@ -50,6 +51,9 @@ const tasks=[
  'Eva, găsește-mi o farmacie.',
  'Eva, poți să-mi arăți restaurante în jurul meu?',
  'Salut, unde este Aldi?',
+ 'Salut! Cum e vremea în Londra?',
+ 'Mulțumesc, dar explică-mi mai mult.',
+ 'Thanks, but tell me more.',
  'Ești pregătită să pleci?'
 ];
 for(const value of tasks)assert.equal(classifyEvaTurn(value,{module:'assistant'}),null,
@@ -104,6 +108,46 @@ assert.doesNotMatch(wellbeingData.reply,/mulțumindu-te/u);
 assert.equal(Object.hasOwn(wellbeingData,'ai_generated'),false,'Internal generation metadata stays hidden');
 assert.equal(wellbeingModelCalls,0,'The phrasing should not depend on variable model output');
 assert.equal(unexpectedFetches,0,'A social wellbeing greeting must not contact external providers');
+
+// A plain greeting must not be mistaken for the explicit wellbeing question.
+let greetingModelCalls=0,greetingNetworkCalls=0,greetingResponse;
+const greetingFetch=globalThis.fetch;
+globalThis.fetch=async()=>{greetingNetworkCalls++;throw Error('No network expected for a simple greeting')};
+try{
+ greetingResponse=await worker.fetch(new Request('https://test.example/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({
+  message:'Salut!',module:'assistant',language:'ro'
+ })}),{AI:{run:async()=>{
+  greetingModelCalls++;
+  return {response:'Mă simt bine, mulțumesc că ai întrebat.'};
+ }}});
+}finally{globalThis.fetch=greetingFetch}
+const greetingData=await greetingResponse.json();
+assert.equal(greetingResponse.status,200,JSON.stringify(greetingData));
+assert.equal(greetingData.reply,'Salut! Cu ce te pot ajuta azi?');
+assert.equal(greetingData.conversation_intent,'eva_greeting');
+assert.equal(Object.hasOwn(greetingData,'ai_generated'),false,'Internal generation metadata stays hidden');
+assert.doesNotMatch(greetingData.reply,/mă simt|mulțumesc că ai întrebat/iu);
+assert.equal(greetingModelCalls,0,'A standalone greeting should not depend on model output');
+assert.equal(greetingNetworkCalls,0,'A standalone greeting must not contact external providers');
+
+// If the dialogue model fails, show a short, honest local message instead of
+// returning HTTP 503 that the mobile client would replace with a generic error.
+let unavailableModelCalls=0,unavailableNetworkCalls=0,unavailableResponse;
+const unavailableFetch=globalThis.fetch;
+globalThis.fetch=async()=>{unavailableNetworkCalls++;throw Error('No network expected for model-outage fallback')};
+try{
+ unavailableResponse=await worker.fetch(new Request('https://test.example/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({
+  message:'Eva, ai un minut?',module:'assistant',language:'ro'
+ })}),{AI:{run:async()=>{unavailableModelCalls++;throw Error('simulated_provider_outage')}}});
+}finally{globalThis.fetch=unavailableFetch}
+const unavailableData=await unavailableResponse.json();
+assert.equal(unavailableResponse.status,200,JSON.stringify(unavailableData));
+assert.equal(unavailableData.status,'success');
+assert.equal(unavailableData.conversation_intent,'eva_banter');
+assert.equal(unavailableData.conversation_fallback,'ai_unavailable');
+assert.match(unavailableData.reply,/temporar|câteva momente/u);
+assert.equal(unavailableModelCalls,1,'Do not retry or switch providers for this local social fallback');
+assert.equal(unavailableNetworkCalls,0,'A dialogue fallback must not start web research');
 
 const history=[
  {role:'user',content:'Eva, cred că ești cam obraznică.'},
