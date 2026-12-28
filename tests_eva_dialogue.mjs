@@ -313,20 +313,26 @@ assert.equal(vm.runInContext("pocketRecallPreviousChat('Caută hoteluri în Manc
 const persistenceFrom=script.indexOf("const HISTORY_KEY='mypocketai.history.v1';");
 const persistenceTo=script.indexOf('function archiveCurrentConversation(){',persistenceFrom);
 assert.ok(persistenceFrom>0&&persistenceTo>persistenceFrom,'Persistent local history block exists');
+const sourceHelperFrom=script.indexOf('function assistantSourceText(');
+const sourceHelperTo=script.indexOf('function assistantResponseSourceCopy()',sourceHelperFrom);
+assert.ok(sourceHelperFrom>0&&sourceHelperTo>sourceHelperFrom,'External source metadata validator exists');
 const storage=new Map();
 const storageCtx=vm.createContext({
  state:{currentView:'assistant',language:'ro',messages:[
   {role:'user',text:'Manchester: doresc un hotel aproape de centru și merg cu trenul.'},
-  {role:'assistant',text:'Am înțeles.'}
+  {role:'assistant',text:'Am înțeles.',sources:[{title:'Manchester guide',url:'https://example.org/manchester',publishedDate:'2026-12-28',evidence_excerpt:'A short source excerpt.'}]}
  ],history:[]},
+ URL,
  localStorage:{getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v),removeItem:k=>storage.delete(k)},
  window:{addEventListener:()=>{}},
  document:{addEventListener:()=>{}}
 });
-vm.runInContext(script.slice(persistenceFrom,persistenceTo),storageCtx);
+vm.runInContext(script.slice(sourceHelperFrom,sourceHelperTo)+script.slice(persistenceFrom,persistenceTo),storageCtx);
 vm.runInContext('saveActiveHistory()',storageCtx);
 assert.ok(storage.has('mypocketai.history.active.v1'),'The active exchange is written to on-device storage');
+assert.equal(JSON.parse(storage.get('mypocketai.history.active.v1')).messages[1].sources[0].url,'https://example.org/manchester','Source links are retained in local chat history');
 vm.runInContext('state.messages=[];loadHistory()',storageCtx);
+assert.equal(vm.runInContext('state.history[0].messages[1].sources[0].url',storageCtx),'https://example.org/manchester','Restored chats keep tappable source metadata');
 assert.ok(vm.runInContext("pocketRecallPreviousChat('Ce recomandări mi-ai făcut anterior despre Manchester?')",storageCtx)
  .some(x=>x.content.includes('aproape de centru')&&x.source==='saved'),
  'Recovered active chat is searchable as archived device history');
