@@ -24,6 +24,8 @@ on:
       - 'tests_assistant_social_turns.mjs'
       - 'assistant_quality_eval.mjs'
       - 'tests_assistant_quality_eval.mjs'
+      - 'assistant_follow_up_suggestions.mjs'
+      - 'tests_assistant_follow_up_suggestions.mjs'
       - 'android/app/src/main/java/ai/mypocket/mobile/AvatarLaunchActivity.java'
       - 'android/app/src/main/assets/avatar-enter.js'
       - 'tests_pdf_library_bulk_preview.mjs'

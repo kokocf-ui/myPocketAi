@@ -370,6 +370,7 @@ jobs:
           node tests_eva_dialogue.mjs
           node tests_assistant_social_turns.mjs
           node tests_assistant_quality_eval.mjs
+          node tests_assistant_follow_up_suggestions.mjs
           node tests_first_install_profile_search.mjs
           node tests_response_intent.mjs
           node tests_news_contextual_translation.mjs

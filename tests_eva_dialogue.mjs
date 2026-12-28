@@ -52,6 +52,7 @@ const tasks=[
  'Eva, poți să-mi arăți restaurante în jurul meu?',
  'Salut, unde este Aldi?',
  'Salut! Cum e vremea în Londra?',
+ 'Nu ne-am văzut de mult, cum mai ești? Spune-mi și ce este un haiku.',
  'Mulțumesc, dar explică-mi mai mult.',
  'Thanks, but tell me more.',
  'Ești pregătită să pleci?'
@@ -94,7 +95,7 @@ globalThis.fetch=async()=>{unexpectedFetches++;throw Error('No network expected 
 let wellbeingResponse;
 try{
  wellbeingResponse=await worker.fetch(new Request('https://test.example/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({
-  message:'Salut, Costi! Cum te simți?',module:'assistant',language:'ro',
+  message:'Nu ne-am văzut de mult, cum mai ești?',module:'assistant',language:'ro',
   user_profile:{preferred_name:'Costi',age:34,sex:'male'}
  })}),{AI:{run:async()=>{
   wellbeingModelCalls++;
@@ -103,7 +104,7 @@ try{
 }finally{globalThis.fetch=savedFetch}
 const wellbeingData=await wellbeingResponse.json();
 assert.equal(wellbeingResponse.status,200,JSON.stringify(wellbeingData));
-assert.equal(wellbeingData.reply,'Salut, Costi! Mă simt bine, mulțumesc că ai întrebat. Tu cum te simți? 😊');
+assert.equal(wellbeingData.reply,'Salut, Costi! Sunt aici și gata să vorbim, mulțumesc că ai întrebat. Mă bucur să reluăm conversația. Tu cum mai ești? 😊');
 assert.doesNotMatch(wellbeingData.reply,/mulțumindu-te/u);
 assert.equal(Object.hasOwn(wellbeingData,'ai_generated'),false,'Internal generation metadata stays hidden');
 assert.equal(wellbeingModelCalls,0,'The phrasing should not depend on variable model output');
