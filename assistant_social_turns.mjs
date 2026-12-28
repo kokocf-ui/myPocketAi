@@ -68,10 +68,13 @@ const EVA_GREETING_PHRASES = [
   'привет','czesc'
 ].sort((a,b)=>b.length-a.length);
 const EVA_WELLBEING_PHRASES = new Set([
-  'cum te simti','cum te simti azi','cum te simti astazi','cum esti','cum esti azi','cum esti astazi',
+  'cum te simti','cum te simti azi','cum te simti astazi','cum te mai simti','cum esti','cum esti azi','cum esti astazi','cum mai esti',
   'ce mai faci','ce mai faci azi','ce mai faci astazi','ce faci','ce faci azi','ce faci astazi','cum iti merge','cum iti merge azi','cum iti merge astazi',
+  'nu ne am vazut de mult cum mai esti','nu ne am vazut de mult timp cum mai esti','nu ne am vazut de multa vreme cum mai esti',
+  'nu ne am vazut de mult ce mai faci','nu ne am vazut de mult timp ce mai faci','nu am mai vorbit de mult cum mai esti','nu am mai vorbit de mult timp ce mai faci',
   'how are you','how are you today','how are you feeling','how are you feeling today','how do you feel','how do you feel today',
   'how are you doing','how are you doing today','how is it going','how s it going','how s your day','how s your day going','how are things',
+  'how have you been','long time no see how are you','it s been a while how are you','we haven t seen each other in a while how are you',
   'comment tu te sens','comment tu te sens aujourd hui','comment ca va','ca va',
   'come ti senti','come ti senti oggi','come stai','come va',
   'como te sientes','como te sientes hoy','como estas','como estas hoy','que tal',
@@ -121,7 +124,7 @@ const EVA_SOCIAL_REPLIES = Object.freeze({
     pl:['Cześć! W czym mogę dziś pomóc?','Dzień dobry! Jak mogę pomóc?']
   }),
   wellbeing:Object.freeze({
-    ro:['Salut{{name}}! Mă simt bine, mulțumesc că ai întrebat. Tu cum te simți? 😊','Hei{{name}}! Mă bucur să te aud. Cum îți merge ziua?','Bună{{name}}! Sunt bine, îți mulțumesc pentru întrebare. Tu ce mai faci?'],
+    ro:['Salut{{name}}! Sunt aici și gata să vorbim, mulțumesc că ai întrebat. Mă bucur să reluăm conversația. Tu cum mai ești? 😊','Hei{{name}}! Sunt aici și pregătită să vorbim. Ce s-a mai întâmplat cu tine în ultima vreme?','Bună{{name}}! Mulțumesc că ai întrebat — sunt aici să te ajut și mă bucur că ai revenit. Tu ce mai faci?'],
     en:["I'm here and ready to chat, thanks for asking. How's your day?","I'm doing well, thanks for asking! What can I help you with?"],
     fr:['Je vais bien, merci de demander ! Comment vas-tu ?'],
     de:['Mir geht es gut, danke der Nachfrage! Wie geht es dir?'],

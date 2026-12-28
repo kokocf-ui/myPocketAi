@@ -452,6 +452,7 @@ jobs:
           node tests_eva_dialogue.mjs
           node tests_assistant_social_turns.mjs
           node tests_assistant_quality_eval.mjs
+          node tests_assistant_follow_up_suggestions.mjs
           node tests_fsa_trading_alias.mjs
           node tests_first_install_consent.mjs
           node tests_first_install_profile_search.mjs

@@ -9,6 +9,7 @@ import {createVehicleRobotsChecker} from './vehicle_crawl_policy.mjs';
 import {extractVehicleListings,matchingVehicleListings,vehicleListingsReply,vehicleDiscoveryQuery,vehicleDiscoveryQueries,vehicleTavilyQuery,vehicleEmptySearchDetails,vehicleLeadScore,vehicleDetailLinks,asksManufacturingYear,isVehicleListingRequest,isGenericVehicleUrl} from './vehicle_listing_evidence.mjs';
 import {detectAssistantLanguage,languageGateReply,detectLanguageChangeRequest} from './assistant_language_gate.mjs';
 import {classifySocialTurn,socialTurnReply,classifyEvaSocialTurn,evaSocialReply,EVA_SOCIAL_COPY_LANGUAGES} from './assistant_social_turns.mjs';
+import {ASSISTANT_FOLLOW_UP_MARKER,extractAssistantFollowUpSuggestions} from './assistant_follow_up_suggestions.mjs';
 import {planIrailNationalJourney} from './irail_national_transit.mjs';
 import {planKeylessGtfsJourney} from './keyless_gtfs_transit.mjs';
 import {KEYLESS_GTFS_SOURCES} from './keyless_transport_sources.mjs';
@@ -10546,6 +10547,16 @@ systemMessage += lang!=="ro"
       return foodOrderPattern.test(normalized) || (explicitConditionCount >= 2 && hasListOrBudgetStructure);
     }
 
+    const enableRelatedSuggestions=data.enable_related_suggestions===true
+      &&(data.module||'assistant')==='assistant'
+      &&!dialogueOnlyIntent&&!recipeInstruction&&!eventResearchIntent&&!eventCalendarRequest
+      &&!sourceBackedNewsRequested&&!propertySearch&&!individualVehicleSearch&&!individualCommerceSearch
+      &&answerFocus.mode!=='format_constrained'&&dialogueIntent.kind!=='reformat_previous';
+    if(enableRelatedSuggestions){
+      systemMessage+='\n\nRELATED NEXT-STEP SUGGESTIONS: First complete the requested answer; do not shorten it to make room. Then append this exact marker on its own line: '+ASSISTANT_FOLLOW_UP_MARKER+
+        '\nAfter the marker, write exactly three short, distinct, useful prompts the user could choose to continue the same subject, one per line, each prefixed with "- ". Base them on the completed answer, available evidence and resolved conversation context. Phrase them as a question or actionable request, not as an unsupported factual claim. Avoid generic "tell me more", repetition, unrelated topics, URLs and claims that you performed extra research. Use '+responseLanguageName+'. Do not add a heading, JSON or any text after the third prompt. The tagged block is extracted into separate tappable suggestions and will not appear as answer text. This must not override an exact format or other explicit user constraint.';
+    }
+
     // Diagnostic temporar: nu înregistrăm textul mesajului utilizatorului.
     const diagnosticId = crypto.randomUUID();
     const aiStartedAt = Date.now();
@@ -10553,7 +10564,8 @@ systemMessage += lang!=="ro"
     const recipeFastPath=recipeInstruction&&!shouldSearchWeb;
     const recipeCount=culinaryRequest.count;
     const recipeTokenBudget=recipeInstruction?Math.min(3800,Math.max(1200,Math.round(recipeCount*900+250))):768;
-    const requestedModelTokens=recipeInstruction?recipeTokenBudget:eventResearchIntent?2200:programmingIntent.kind==="coding"?2600:answerFocus.max_tokens;
+    const baseRequestedModelTokens=recipeInstruction?recipeTokenBudget:eventResearchIntent?2200:programmingIntent.kind==="coding"?2600:answerFocus.max_tokens;
+    const requestedModelTokens=enableRelatedSuggestions?Math.min(baseRequestedModelTokens+140,3600):baseRequestedModelTokens;
     const cleanedHistory=history.length&&history[history.length-1]?.role==='user'&&history[history.length-1]?.content.trim()===message.trim()?history.slice(0,-1):history;
     const modelHistory=recipeInstruction&&culinaryRequest.keywords.length?[]:recipeFastPath?cleanedHistory.slice(-4):cleanedHistory;
 
@@ -10881,6 +10893,9 @@ systemMessage += lang!=="ro"
       }
       const evidenceSources = webSources.filter(item=>item.snippets.length||item.pageEvidence);
       if(evidenceSources.length&&finalReply.includes('|'))finalReply=attachRetrievedTableSourceLinks(finalReply,evidenceSources);
+      const relatedFollowUps=enableRelatedSuggestions
+        ?extractAssistantFollowUpSuggestions(finalReply):{reply:finalReply,suggestions:[]};
+      finalReply=relatedFollowUps.reply;
       // v98: sources remain available as structured API metadata; never append them automatically to chat text.
       if (!evidenceSources.length && shouldSearchWeb && webSearchStatus !== "success" && webSearchStatus !== "partial_success") {
         const caveat = ({ro:"Nu am putut verifica surse actuale pe internet pentru această solicitare.",en:"I could not verify current web sources for this request.",fr:"Je n’ai pas pu vérifier de sources web actuelles pour cette demande.",de:"Ich konnte für diese Anfrage keine aktuellen Webquellen überprüfen.",it:"Non ho potuto verificare fonti web aggiornate per questa richiesta.",es:"No pude verificar fuentes web actuales para esta consulta.",pt:"Não consegui verificar fontes atuais na internet para esta solicitação.",nl:"Ik kon voor deze vraag geen actuele webbronnen controleren.",ru:"Не удалось проверить актуальные интернет-источники по этому запросу.",pl:"Nie udało się zweryfikować aktualnych źródeł internetowych dla tego pytania."})[lang];
@@ -10893,6 +10908,7 @@ systemMessage += lang!=="ro"
         language: lang,
         message_received: message,
         reply: finalReply,
+        ...(relatedFollowUps.suggestions.length?{follow_up_suggestions:relatedFollowUps.suggestions}:{}),
         structured_list:structuredEvents?.structured_list||null,
         sources: (recipeInstruction?culinaryEvidence:evidenceSources).map((item,index)=>({number:index+1,title:item.title,url:item.url,publishedDate:item.publishedDate,providers:item.providers,page_fetch_status:item.pageFetchStatus||"not_fetched",evidence_excerpt:(item.pageEvidence||item.snippets.join(" ")).slice(0,1200)})),
         recipe_grounding_status:recipeInstruction?(stageMetrics.recipe_rejected?'rejected_structure_or_quality':'sourced'):undefined,

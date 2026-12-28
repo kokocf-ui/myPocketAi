@@ -16,7 +16,7 @@ const evaSocialCases=[
  ['Salut!','greeting'],['Salut, Costi!','greeting'],['Hello there!','greeting'],['Bonjour!','greeting'],
  ['Guten Morgen!','greeting'],['Ciao!','greeting'],['¡Hola!','greeting'],['Olá!','greeting'],['Hoi!','greeting'],
  ['Привет!','greeting'],['Cześć!','greeting'],
- ['Cum te simți?','wellbeing'],['Salut, Costi! Cum te simți?','wellbeing'],['How are you feeling today?','wellbeing'],
+ ['Cum te simți?','wellbeing'],['Salut, Costi! Cum te simți?','wellbeing'],['Nu ne-am văzut de mult, cum mai ești?','wellbeing'],['Nu ne-am văzut de mult timp! Ce mai faci?','wellbeing'],['How are you feeling today?','wellbeing'],
  ["How's your day going?",'wellbeing'],['Comment tu te sens aujourd’hui ?','wellbeing'],['Wie fühlst du dich heute?','wellbeing'],
  ['Come stai?','wellbeing'],['¿Cómo estás?','wellbeing'],['Hoe voel je je?','wellbeing'],['Как дела?','wellbeing'],['Jak się czujesz?','wellbeing'],
  ['Salut! Spune-mi o glumă.',null],["Hi, what's the weather in London?",null],
@@ -25,7 +25,7 @@ const evaSocialCases=[
 for(const [text,kind] of evaSocialCases)assert.equal(classifyEvaSocialTurn(text),kind,text);
 assert.equal(evaSocialReply('greeting','ro'),'Salut! Cu ce te pot ajuta azi?');
 assert.doesNotMatch(evaSocialReply('greeting','ro'),/mă simt|mulțumesc că ai întrebat/iu);
-assert.equal(evaSocialReply('wellbeing','ro',[],'Costi'),'Salut, Costi! Mă simt bine, mulțumesc că ai întrebat. Tu cum te simți? 😊');
+assert.equal(evaSocialReply('wellbeing','ro',[],'Costi'),'Salut, Costi! Sunt aici și gata să vorbim, mulțumesc că ai întrebat. Mă bucur să reluăm conversația. Tu cum mai ești? 😊');
 assert.notEqual(evaSocialReply('greeting','ro',['Salut! Cu ce te pot ajuta azi?']),'Salut! Cu ce te pot ajuta azi?');
 for(const lang of LANGUAGE_GATE_LANGUAGES){assert.ok(SOCIAL_TURN_LANGUAGES.includes(lang),lang);for(const kind of ['thanks','ack'])assert.ok(socialTurnReply(kind,lang).length>2,lang+kind)}
 for(const lang of EVA_SOCIAL_COPY_LANGUAGES){assert.ok(evaSocialReply('greeting',lang).length>3,lang+' greeting');assert.ok(evaSocialReply('wellbeing',lang).length>3,lang+' wellbeing')}
