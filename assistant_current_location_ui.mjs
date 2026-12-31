@@ -148,8 +148,12 @@ function appendCurrentLocationMap(body,record){
    const route=button(word('Traseu','Route'));route.addEventListener('click',()=>routeTo(poi));
    const remove=button(word('Șterge','Delete'),'min-height:36px;border:1px solid #85516b;border-radius:9px;background:#3a2430;color:#ffeaf1;padding:5px 7px;font:inherit;font-size:11px');
    remove.addEventListener('click',()=>{
-    const ok=typeof window.confirm==='function'?window.confirm(word('Ștergi reperul salvat „'+poi.name+'”?','Delete saved place “'+poi.name+'”?')):true;
-    if(ok){deletePersonalPoi(poi.id);renderSavedPlaces();redrawSavedMarkers();searchStatus.textContent=word('Reper șters de pe acest dispozitiv.','Place deleted from this device.');searchStatus.style.display='block'}
+    if(typeof pocketConfirm!=='function'){
+     showStatus(word('Confirmarea ștergerii nu este disponibilă.','Delete confirmation is unavailable.'),true);return;
+    }
+    pocketConfirm(word('Ștergi reperul salvat „'+poi.name+'”?','Delete saved place “'+poi.name+'”?'),()=>{
+     deletePersonalPoi(poi.id);renderSavedPlaces();redrawSavedMarkers();searchStatus.textContent=word('Reper șters de pe acest dispozitiv.','Place deleted from this device.');searchStatus.style.display='block';
+    });
    });
    row.append(copy,show,route,remove);savedList.append(row);
   }
